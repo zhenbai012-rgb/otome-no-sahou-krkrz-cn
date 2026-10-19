@@ -1,0 +1,95 @@
+# ============================================================
+# woork workspace - 只跟踪脚本 / 文档，忽略素材、生成物和大文件
+# ============================================================
+
+# ---- 系统 / 编辑器 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ---- 日志 ----
+*.log
+*_log.txt
+log.txt
+
+# ---- 压缩包 / 可执行文件 / 大型文档 ----
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.exe
+*.dll
+*.msi
+*.pdf
+*.pptx
+*.docx
+*.xlsx
+*.prproj
+*.mp4
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.ogg
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# ---- 图片 / 贴图素材 ----
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.tga
+*.dds
+*.ico
+*.svg
+
+# ---- 解包 / 生成 / 中间产物目录 ----
+tmp/
+output/
+outputs/
+versions/
+extracted/
+abp_extract/
+boi_decomp/
+halo_extract/
+halo_extract2/
+costume_extract/
+ref_backdrops/
+pyramid_aligned/
+diag/
+ps-5x5-square-brush/
+isaac_rainmaker/
+isaac-first-mod/
+isaac_unpacked_test/
+.pptx-image-upgrade/
+.pptx-teaching-edit/
+Adobe Premiere Pro Audio Previews/
+
+# ---- 工具目录 ----
+.workbuddy/
+.workbuddy-ai/
+.cache/

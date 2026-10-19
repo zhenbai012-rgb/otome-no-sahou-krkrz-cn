@@ -1,0 +1,131 @@
+============================== PAGE 50 ==============================
+3. Additional File Formats
+Adobe Photoshop File Formats Specification
+50
+Brushes
+Brushes settings files are loaded and saved in Photoshop’s “Brushes” palette. 
+These are typically stored in the Goodies/Brushes & Patterns sub–folder 
+in the Mac OS, or the Brushes sub–directory in Windows.
+Table 3-2: Brushes ﬁle types
+OS
+Filetype/extension
+Mac OS
+8BBR
+Windows
+.ABR
+Table 3-3: Brushes ﬁle format
+Length
+Name
+Description
+2 bytes
+version
+=1. Short integer.
+2 bytes
+count
+A short integer indicating how many brushes are in the remain-
+der of the ﬁle.
+Variable
+brushes
+Two types of brushes are currently supported: elliptical, com-
+puted brushes and sampled brushes. Computed brushes are cre-
+ated with the “New Brush” command; sampled brushes are 
+created from selected image data using the “Deﬁne Brush” com-
+mand. See table 3-4.
+Table 3-4: Brush components
+Length
+Name
+Description
+2 bytes
+type
+A short integer indicating the type of brush. 1=Computed brush; 
+2=Sampled brush. Other values are currently undeﬁned.
+4 bytes
+size
+A long integer indicating the number of bytes in the remainder 
+of the brush deﬁnition. Photoshop uses this information to skip 
+over brush types that it doesn’t understand.
+size 
+bytes
+data
+The contents depend on the type of brush. Computed brush data 
+is always 14 bytes; sampled brush data varies in size depending 
+on the image data that makes up the brush tip.
+Table 3-5: Computed brush parameters
+Length
+Name
+Description
+4 bytes
+miscellaneous
+Long integer. Ignored.
+2 bytes
+spacing
+Short integer from 0...999 where 0=no spacing.
+2 bytes
+diameter
+Short integer from 1...999.
+2 bytes
+roundness
+Short integer from 0...100.
+2 bytes
+angle
+Short integer from -180...180.
+2 bytes
+hardness
+Short integer from 0...100.
+Table 3-6: Sampled brush parameters   
+Length
+Name
+Description
+4 bytes
+miscellaneous
+Long. Ignored.
+2 bytes
+spacing
+Short integer from 0...999 where 0=no spacing.
+1 byte
+anti-aliasing
+0=no anti-aliasing when applied; 1=anti-alias when applied. 
+Brushes with sampled data taller or wider than 32 pixels will 
+never be anti-aliased.
+
+============================== PAGE 51 ==============================
+3. Additional File Formats
+Adobe Photoshop File Formats Specification
+51
+8 bytes
+bounds
+Rectangle: Four short integers giving the bounds of the sampled 
+data in the order top, left, bottom, right.
+16 bytes
+bounds-long
+Rectangle, same as Bounds, but in four long integers.
+2 bytes
+depth
+Depth of the sample data. Always 8.
+Variable
+image data
+If the bounds are taller than 16384 pixels, the data is broken into 
+16384-line chunks. Each chunk is streamed as shown in table 3-7.
+Table 3-7: Sampled brush image data structure
+Length
+Name
+Description
+2 bytes
+compression
+0=Raw data, 1=RLE compressed.
+Variable
+data
+The brush tip image data is a single plane of grayscale data, 
+stored in scanline order, with no pad bytes.
+If compression=0, the data is just the raw image data.
+If compression=1, the data starts with the byte counts for all the 
+scan lines (equal to the number of rows, as described by the 
+bounds), with each count stored as a two–byte value. The RLE 
+compressed data follows, with each scan line compressed sepa-
+rately. The RLE compression is the same compression algorithm 
+used by the Macintosh ROM routine PackBits, and the TIFF 
+standard.
+Table 3-6: Sampled brush parameters  (Continued)
+Length
+Name
+Description
