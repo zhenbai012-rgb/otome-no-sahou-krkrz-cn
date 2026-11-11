@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"きゃっきゃウフフどっせーい\"|\"８月中旬\""]
+[scenetitle arg="\"哈哈，嘻嘻，开始泼咯——\"|\"８月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/Y09_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y09_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -29,379 +29,239 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
 [playbgm storage="data1/音楽/bgm52.ogg"]
-[voice storage="data1/ボイス/v_min6241.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「七愛が朝からお父さんと大乱闘してたよ」
+亾v_min6241亂柳之濑凑亃「七爱早上就和父亲大打出手了」
 [p]
 [msgshow]
-[voice storage="data11/ボイス/v_asa4390.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「どういうこと？」
+亾v_asa4390亂小仓朝日亃「怎么回事？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [cm]
-さすがの名波さんも、自らの雇い主と乱闘できるとは思えないけど。
-[p]
-[voice storage="data1/ボイス/v_min6242.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なんかあの、だからほら。今日でゆうちょ帰るじゃん？」
+即使是名波小姐，也应该是不会和自己的雇主打架的。亾v_min6242亂柳之濑凑亃「就是说，所以啊。今天小游不是回去了吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_02.png"]
-[voice storage="data11/ボイス/v_asa4391.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん。お見送りありがとう」
+亾v_asa4391亂小仓朝日亃「嗯。谢谢你来送我」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6243.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「七愛はね、ゆうちょのことを心からお見送りしたかったんだって」
+亾v_min6243亂柳之濑凑亃「七爱呢，本来是想来送小游你的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_00.png"]
 [cm]
-絶対嘘だ。僕と湊を監視して、あわよくばホームから線路へ突きおとすためだ。
-[p]
-[voice storage="data1/ボイス/v_min6244.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもお父さんがね、またなんかあの、二人きりで感動的な見送りしろとかなんとかでね」
+绝对是说谎，她是想监视我和凑，可能还会找个时机把我从月台上推下去。亾v_min6244亂柳之濑凑亃「但是父亲，怎么说呢，说要成全两个人离别送行的动人场景什么的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
 [cm]
-はい。うん。それはなんとなく想像できる。
-[p]
-[voice storage="data1/ボイス/v_min6245.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんでゆうちょをどうしても見送りたい七愛と、それを阻止するお父さんの間でとても派手な大乱闘が。七愛が今回ばかりは死を賭しても譲れないとかなんとか」
+是，嗯，这我想象得出来。亾v_min6245亂柳之濑凑亃「然后，无论如何都想送小游的七爱，和无论如何都想阻止她的父亲大打出手。七爱说这次是堵上性命也不会让步的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_05.png"]
 [cm]
-でも来られなかったってことは、あの体力派っぽいお父さんが力尽くで止めたんだ。ただしばらく会えないのに、名波さんと挨拶もできないのは寂しい……。
-[p]
-[voice storage="data1/ボイス/v_min6246.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「まあそんなわけで、私一人のお見送りになっちゃってごめんだよ」
+但是既然她没有来，看来是那个体力充沛的父亲尽力阻止了吧。但是接下来会有一段时间见不到名波小姐了，没和她打招呼真是很遗憾……亾v_min6246亂柳之濑凑亃「就是这样，变成只有我一个人来送行了，抱歉了啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_03.png"]
-[voice storage="data11/ボイス/v_asa4392.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ぜんぜん。むしろ見送りに来てもらっちゃってごめんだよ。あと一時間も待ってないといけないのに」
+亾v_asa4392亂小仓朝日亃「没这回事，不如说有劳你来送行真不好意思啊，而且还得等上一个小时」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6247.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え？　あれ？　新幹線１０時のやつじゃなかったっけ？」
+亾v_min6247亂柳之濑凑亃「诶？奇怪？新干线不是10点到这里吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
-[voice storage="data11/ボイス/v_asa4393.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ううん１１時」
+亾v_asa4393亂小仓朝日亃「呃，是11点」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[voice storage="data1/ボイス/v_min6248.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えええええ。お母さんが早く行かないとゆうちょが間に合わないとか言うからてっきり！　それで私、時間ないわりにゆうちょはゆっくりしてるなーと思ってたら……そういうことかああ！」
+亾v_min6248亂柳之濑凑亃「诶诶诶诶诶。母亲说不早点过来就赶不上和小游见面了！难怪我看着时间明明很紧张，小游怎么还很悠哉……是这样啊！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_05.png"]
 [cm]
-お母さんが故意だったのかどうかはわからない。
-[p]
-[voice storage="data11/ボイス/v_asa4394.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「一人でも大丈夫だよ。新幹線の駅まで行けばなにかあると思うし。本屋さんでもあれば……」
+倒是不清楚母亲是不是故意的。亾v_asa4394亂小仓朝日亃「我一人也没事，去新干线的车站看看有些什么，比如书店什么的……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[voice storage="data1/ボイス/v_min6249.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「滋賀の駅なめんなよ。新幹線の駅だろうと何もないかもだぜ。本屋なんて夢見すぎ」
+亾v_min6249亂柳之濑凑亃「别小看滋贺的车站。虽说是新干线的车站但是什么都没有，书店的什么简直做梦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
 [cm]
-大げさに言ってるのかと思ってたら目がマジだった。
-[p]
-[voice storage="data1/ボイス/v_min6250.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それにここでサヨナラってなんか寂しーよ！　ちゃんと時間いっぱいまで見送らせてよ！」
+我觉得她说得有些夸张，但她的眼神是认真的。亾v_min6250亂柳之濑凑亃「而且现在在这里说再见太让人遗憾了！让我等时间差不多再送你去吧！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_06.png"]
-[voice storage="data11/ボイス/v_asa4395.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん、湊がそんな風に言ってくれるなら。ありがとう」
+亾v_asa4395亂小仓朝日亃「嗯，凑这么说的话就这样吧。谢谢你」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [cm]
-湊が、僕を送りたいと思ってる気持ちも少しは理解してるつもりだし。
-[p]
-[voice storage="data11/ボイス/v_asa4396.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でも、じゃあ、どうしようか？　どこか喫茶店でも入ろうか」
+也稍微理解了下凑想给我送行的心情。亾v_asa4396亂小仓朝日亃「但是，这样的话，干什么好呢？去哪里的咖啡店吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[voice storage="data1/ボイス/v_min6251.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あー……でもこのへん、知りあいだらけだからなー。近所のお爺ちゃんお婆ちゃん集まってきて、その話聞いてたら一時間過ぎさりそう」
+亾v_min6251亂柳之濑凑亃「啊……但这里都是认识的人啊。左邻右舍的老爷爷老奶奶都聚集在这里，他们问长问短的话，估计要超过一小时了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_03.png"]
-[voice storage="data1/ボイス/v_min6252.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それも高校野球とか相撲とか、今ここでその話じゃなくてもいい話題で」
-[p]
-[voice storage="data11/ボイス/v_asa4397.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なるほど、そこまでわかってるってことは、過去にそのパターンが何度かあったんだね」
+亾v_min6252亂柳之濑凑亃「而且高中棒球和相扑什么的，虽然已经不是这个年代了的了，但也是不错的话题」亾v_asa4397亂小仓朝日亃「原来如此，你这么清楚，过去是不是常有的事啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
 [cm]
-湊ってお年寄りに好かれそうなタイプだから。ちなみに僕もお年寄りから気に入られることに関しては、ちょっぴり自信あったりする。
-[p]
-[voice storage="data11/ボイス/v_asa4398.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だけどこれだけ暑いと外っていうのもね」
+凑是讨年长的人喜欢的类型。顺便一提，我对于能否被年长的人所喜欢，也是略有自信的。亾v_asa4398亂小仓朝日亃「但是这么热的天，在外面的话」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
-[voice storage="data1/ボイス/v_min6253.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ん？　あ、あー……外かあ。そっか、外でもいいね。要は外で涼しいとこか」
+亾v_min6253亂柳之濑凑亃「嗯？啊、啊……外面吗。这样啊，外面也不错，重点是要在凉快的地方嘛」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
-[voice storage="data11/ボイス/v_asa4399.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「何か思いついた？」
+亾v_asa4399亂小仓朝日亃「有这种地方吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
-ここは湊の地元だし、彼女のお勧めがあるなら、完全に任せようと思っていた。
-[p]
-[voice storage="data1/ボイス/v_min6254.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、私が昔から遊んでたとこ。きっとゆうちょにも気に入ってもらえると思うんだ」
+这里是凑的家乡，既然是她推荐的，就完全听她的好了。亾v_min6254亂柳之濑凑亃「嗯，是我以前玩过的地方。小游你一定也会喜欢的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_04.png"]
-[voice storage="data11/ボイス/v_asa4400.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「へえ？」
+亾v_asa4400亂小仓朝日亃「诶？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[voice storage="data1/ボイス/v_min6255.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「山道だけどいい？　てか駅のすぐ裏が山道でごめんね」
+亾v_min6255亂柳之濑凑亃「不过是山路，没关系吧？不如说只是车站附近的山路，抱歉啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_00.png"]
 [cm]
-その場所は駅から歩いて１０分程度らしい。僕は湊の後に付いて炎天下の山道を歩いた。
+从车站到那里只步行了10分钟而已。我跟在凑的后面，走在烈日下的山路上。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min06a.png"]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data1/ボイス/v_min6256.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「どっせーい！」
+亾v_min6256亂柳之濑凑亃「嘿哟！」
 [p]
 [font size="30:30"]
 [playbgm storage="data1/音楽/bgm02.ogg"]
 [playse storage="data5/効果音/se755.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa4401.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あー」
+亾v_asa4401亂小仓朝日亃「啊——」
 [p]
 [font size="24:24"]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [cm]
-なるほど、こういうことか。湊が僕を連れてきれたのは山間に流れる川。子どもの頃に、湊から聞いたことがあった。春は桜が咲き、夏は鮎が釣れ、秋は紅葉が舞い、冬は少し寂しい日本の原風景。その頃はまだ、知識としては知っていても「水が流れる場所」を見たことがなかった僕は、湊の話にとても憧れを持った。本当、何のこともない他愛ない話の数々だった。だけど僕はとても憧れた。そして行ってみたいと思った。言わずに「思った」。それが口にしても実らない願いだと知っていたから。だけど湊は、何も言わずにいたにも関わらず、僕が行きたいと思っていることに決めつけていた。その思いは変わってないんだろう。僕が喜んでくれると思っているんだ。その通りだよ湊。ありがとう。その頃の口にしなかった思いを、僕よりも覚えていてくれたことが嬉しい。
-[p]
-[voice storage="data1/ボイス/v_min6257.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「どっせーい！」
+原来如此，是这么回事啊。凑带我来到的地方是山间的小溪。小时候凑告诉过我的。春天樱花绽放，夏天鲶鱼戏水，秋天红叶飘舞，冬天萧索冷清的日本原始风景。那个时候的我，仅仅停留在知识层面的「有水流动的地方」，并没有亲眼见过，很憧憬凑所说的地方。真的，虽然是不值一提、不足为外人道也的往事。但是我真的是很憧憬。而且希望有一天能去看看。但只是「希望」，没说出口，因为我知道，那是即使说出口也无法实现的愿望。但是凑，不管我说没说出口，就认定我想来这里看看。这份心意没有改变，希望我能为此而高兴。一点也没错，凑，谢谢你。那个时候没有说出口的愿望，你比我记得更清楚，我很感动。亾v_min6257亂柳之濑凑亃「嘿哟！」
 [p]
 [font size="30:30"]
 [playse storage="data5/効果音/se755.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa4402.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あはは」
+亾v_asa4402亂小仓朝日亃「啊哈哈」
 [p]
 [font size="24:24"]
 [faceimg file="大蔵遊星/ASA_F_6_1_08"]
-[voice storage="data1/ボイス/v_min6258.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「どっせーい！」
+亾v_min6258亂柳之濑凑亃「嘿哟！」
 [p]
 [font size="30:30"]
 [playse storage="data5/効果音/se755.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa4403.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「冷たくて気持ちいいね」
+亾v_asa4403亂小仓朝日亃「凉飕飕的，好舒服」
 [p]
 [font size="24:24"]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6259.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「よけろや！」
+亾v_min6259亂柳之濑凑亃「躲开啊你！」
 [p]
 [font size="36:36"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min06c.png"]
 [cm]
-湊はご立腹だった。
+凑很是生气。
 [p]
 [font size="24:24"]
-[voice storage="data1/ボイス/v_min6260.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「普通こーゆーのよけたりするよね！　こう『やめろよ冷たいだろキャ☆』みたいなの！」
-[p]
-[voice storage="data11/ボイス/v_asa4404.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なんで男が最後に『キャ☆』って言うの？」
+亾v_min6260亂柳之濑凑亃「一般来说应该躲开的啊！像这样『快住手，好冷的呀☆』，这样！」亾v_asa4404亂小仓朝日亃「为啥男的还要加『呀☆』这种句尾啊？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
-[voice storage="data1/ボイス/v_min6261.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たとえだよ。そんなことより、もっと川辺の王道イベントを楽しもうよ！」
-[p]
-[voice storage="data11/ボイス/v_asa4405.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「他にはどんなイベントがあるの？」
+亾v_min6261亂柳之濑凑亃「举个例子啦。比起这种事，还是多来享受享受河边的惯例剧情吧！」亾v_asa4405亂小仓朝日亃「还有别的什么吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[voice storage="data1/ボイス/v_min6262.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「まあほんとならバーベキューと花火なんだけどね！　時間ないからそれはできないや、たはははは！」バーベキューと花火。すごいなあ、想像したこともない遊びだ。ルナ様やユルシュール様ならさぞかし呆れるだろうと思う。瑞穂様でかろうじて笑ってくれて、だけどとても肉なんて焼けないだろうなあ。湊らしい。こんな些細な、だからこそ僕が憧れてしまうようなイベントは、実に湊らしい。
-[p]
-[voice storage="data1/ボイス/v_min6263.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんでさー、鮎釣ってその場で焼くのがおいしいんだー。塩かけてさー」
-[p]
-[voice storage="data11/ボイス/v_asa4406.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「来年も来たいね」
+亾v_min6262亂柳之濑凑亃「嘛，本来应该是烧烤啊、放焰火啊什么的！可惜没时间，啊哈哈哈哈！」烧烤和焰火，好厉害，我都没想像过这些好玩的东西。如果是露娜大人和尤希尔大人的话，想必会对此无语的。瑞穗大人估计会勉强一笑，但是不像是能烤肉的样子啊。真有凑的作风，因为这些小玩意，我也非常憧憬，确实很有凑的作风。亾v_min6263亂柳之濑凑亃「因此——钓到鲶鱼当场现烤是很好吃的，撒上盐啊什么的——」亾v_asa4406亂小仓朝日亃「明年再来吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6264.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ほ？」
+亾v_min6264亂柳之濑凑亃「啊？」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min06b.png"]
 [playse storage="data5/効果音/se755.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa4407.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「来年も。一緒に来たいね」
+亾v_asa4407亂小仓朝日亃「明年，也一起来吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [cm]
-よほど意外な発言だったのか、湊の動きが止まってる。
-[p]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「…………」
-[p]
-[voice storage="data11/ボイス/v_asa4408.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊？」
+大概这话说得太过意外，凑的动作停了下来。亂柳之濑凑亃「…………」亾v_asa4408亂小仓朝日亃「凑？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[voice storage="data1/ボイス/v_min6265.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「まあそれは……同じ学校にいれば、当然進学して二年生になるのも同じなんだけど」
-[p]
-[voice storage="data1/ボイス/v_min6266.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもまたここまで来てくれるんだ？」
+亾v_min6265亂柳之濑凑亃「嘛，这当然……在同一所学校里，当然到二年级的时候也是如此」亾v_min6266亂柳之濑凑亃「只是会再到这个地方来吗？」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min06d.png"]
 [cm]
-湊にしては珍しい、やや真面目なトーンの声だった。そういえば一年先の約束なんてしたことなかったなあ、と思ったのは昔の話か今のことか。
-[p]
-[voice storage="data1/ボイス/v_min6267.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「誘ったらまた遊びに来てくれるんだ？」
-[p]
-[voice storage="data11/ボイス/v_asa4409.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうだね……うん、湊となら」
+相当认真的口吻，对凑而言是非常少见的。说起来，没做过什么一年后的约定啊，记得之前就跟现在一样。亾v_min6267亂柳之濑凑亃「我再邀请你，你就会来吗？」亾v_asa4409亂小仓朝日亃「没错……嗯，和凑一起的话」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6268.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「湊となら？」でないとここまでは来なかったと思う。二人きりになるのがわかっていてここまで来たというのは、期待を持たせてるということだ。湊に中途半端な期待は持たせたくない。だから僕はここにいるということは、色んな覚悟がそれなりにあってのことだ。
-[p]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「…………」
-[p]
-[voice storage="data1/ボイス/v_min6269.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「た、たははは！　なんか私だけ特別みたいな言い方だな！　そっかそっか！　そんなにここ来て喜んでくれたんだ！」
-[p]
-[voice storage="data1/ボイス/v_min6270.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、じゃあさ！　じゃあまあ……あの、調子に乗って悪いんだけどさ！　まあうん、あの、少しだけ図に乗った質問していいなら……その」
-[p]
-[voice storage="data1/ボイス/v_min6271.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私のこと、いまどのくらい想ってる？」それはどこか逃げ道を用意した質問だった。期待値より低い答えを受けとって、軽い笑いと共に落胆と共に安堵し、次へ進む為の糧にする現在地確認みたいな儀式だ。あの湊でもこんな風に臆病になるんだと思った。でも当然か。僕は一度突き放してるんだから。
-[p]
-[voice storage="data11/ボイス/v_asa4410.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「昔とは違うと思う」
+亾v_min6268亂柳之濑凑亃「和凑一起的话？」不和你一起的话，应该是不会到这种偏僻的地方来的。知道是二人独处还到这种偏僻的地方来，就是让她能有所期待的意思了。不能让凑抱有着半信半疑的期待，所以我在这里，就代表已经在很多方面都做出觉悟了。亂柳之濑凑亃「…………」亾v_min6269亂柳之濑凑亃「啊、啊哈哈！就好像只有我一个人很特别似的！这样啊这样啊！来这里让你这么开心啊！」亾v_min6270亂柳之濑凑亃「啊，那么！那么……那个，我这么兴奋不太好！嘛嗯，那个，稍微问个厚脸皮的问题……那个」亾v_min6271亂柳之濑凑亃「你，对我是怎么想的？」这是在某方面留着退路的质问。接受比自己期待的要程度低的回答，轻声笑着失落着放下心中的石头，这是为了让自己向下一个目的地前进的基础，也是确认现状的仪式。那个凑大概就是这么胆小的吧。但是毫无疑问，我是孤注一掷的。亾v_asa4410亂小仓朝日亃「和以前不同了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_02"]
 [cm]
-だから僕は湊のぼんやりした期待値の範囲より、さらにあやふやな答えを投げた。湊も答えに困っている。それが良いことなのか、単純に喜んでいいことなのか。ただどちらにしろ、悪い方には進んでないと判断したみたいだ。
-[p]
-[voice storage="data1/ボイス/v_min6272.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そっか！」最初の期待値よりは高かったみたいで、喜んだ笑顔を見せてくれた。とりあえず今はこのくらいでいいのかなと思う。僕自身、湊の恋愛はあまりに健全すぎて、自分の環境から離れすぎていて気持ちと現実の隔離が大きすぎる。
-[p]
-[voice storage="data1/ボイス/v_min6273.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「もー、ゆうちょってばドキッとさせんなよ、へへへ！　どっせーい！」
+因此，相比凑那个模糊的期待值的范围，我做出了更加含糊的回答。凑也困惑于这种回答，这是好事情吗，还是单纯地高兴更好呢。但是无论如何，好像并没有朝着不好的方向前进。亾v_min6272亂柳之濑凑亃「这样啊！」似乎是比最初的期待值要高，她露出了喜悦的笑容。总之，我觉得现在这样就可以了。我自己对凑的恋爱太过健全，离开自己的环境的心情和现实的距离都太大了。亾v_min6273亂柳之濑凑亃「真是，小游你别让我太心动啊，呵呵！嘿哟！」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min06a.png"]
 [playse storage="data5/効果音/se755.ogg" channel="1"]
 [cm]
-でもあの答えで嬉しそうな顔をするって、どれだけ低かったんだろう湊の期待値。
-[p]
-[voice storage="data1/ボイス/v_min6274.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「どっせーい！」
+但因为那种回答就如此高兴，凑的期待值到底有多低呢。亾v_min6274亂柳之濑凑亃「嘿哟！」
 [p]
 [font size="30:30"]
 [playse storage="data5/効果音/se755.ogg" channel="1"]
 [cm]
-数日間は湊と離れるし、まずはお屋敷へ戻ったら、日々の生活へ意識を戻して考えてみよう。
+这几天要与凑分开了，回到公馆以后，为了今后的生活，还是稍微约束一下自己的思念吧。
 [p]
 [font size="24:24"]
-[voice storage="data1/ボイス/v_min6275.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「よけろや！」
+亾v_min6275亂柳之濑凑亃「倒是躲开啊你！」
 [p]
 [font size="36:36"]
 [layopt layer=base page=fore visible=true]
@@ -414,26 +274,20 @@
 [stopse channel="1"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -441,11 +295,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/Y09_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y09_01a.ks" target="*MAIN"]

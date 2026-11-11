@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"温かい（心が）\"|\"４月下旬\""]
+[scenetitle arg="\"温暖（心中）\"|\"4月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -11,7 +11,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/本編/C04_03A2.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_03a2.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -45,33 +45,29 @@
 [cm]
 [endif]
 [eval exp="0"]
-[voice storage="data11/ボイス/v_asa0505.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様。私は教室へ残ることにします」
+亾v_asa0505亂小仓朝日亃「凑大人。我决定留在教室」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[fx kind="effect" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="墶徴寕"]
 [playse storage="data5/効果音/se813.ogg" channel="1"]
-[voice storage="data1/ボイス/v_lun0393.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「馬鹿」
+亾v_lun0393亂樱小路露娜亃「笨蛋」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[voice storage="data11/ボイス/v_asa0506.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いたっ」
+亾v_asa0506亂小仓朝日亃「好疼」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[fx kind="effect" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="墶徴寕"]
 [playse storage="data5/効果音/se813.ogg" channel="1"]
-[voice storage="data1/ボイス/v_lun0394.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「言う」
+亾v_lun0394亂樱小路露娜亃「不准」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -82,35 +78,28 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data11/ボイス/v_asa0507.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ひうっ」
+亾v_asa0507亂小仓朝日亃「啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[fx kind="effect" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="墶徴寕"]
 [playse storage="data5/効果音/se813.ogg" channel="1"]
-[voice storage="data1/ボイス/v_lun0395.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「な」
+亾v_lun0395亂樱小路露娜亃「这么说」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[voice storage="data11/ボイス/v_asa0508.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「きゃんっ！」
+亾v_asa0508亂小仓朝日亃「呀！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-ルナ様の人差し指が僕の鼻の頭を弾いた。出だしは女の子っぽい悲鳴を忘れていたから途中で修正した。
-[p]
-[voice storage="data1/ボイス/v_lun0396.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日、君の主人は誰だ。そしてその主人は、君にどうしろと言った」
+露娜大人的食指弹了一下我的鼻子，我差点忘了要发出女性的悲鸣声，幸好在中途改了过来。亾v_lun0396亂樱小路露娜亃「朝日，你的主人是谁。而那主人，又是怎么对你说的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -118,58 +107,51 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data11/ボイス/v_asa0509.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありません。万が一ルナ様の身に何か起こってはいけないと、側を離れたくありませんでした」
+亾v_asa0509亂小仓朝日亃「真是非常抱歉。但是为防露娜大人身边万一发生什么事，所以不想离开您的身边」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun0397.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は子どもか。もういい、命令する。湊・七愛両名と共にマーケティングへ行け。私になったつもりで、オリジナルのレポートを作成しろ」
+亾v_lun0397亂樱小路露娜亃「我是小孩子吗。行了，我命令你，与凑和七爱两人一起进行市场调查。你就把自己想象成我，代我完成原创报告吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[voice storage="data11/ボイス/v_asa0510.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「畏まりました」
+亾v_asa0510亂小仓朝日亃「谨遵吩咐」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-ルナ様にここまではっきりと言われては仕方ない。筆記用具とメモを鞄に入れて出かける準備を整えた。
+露娜大人都说到这个地步了，那就没办法了。我把学习用具和笔记放入包内，做好外出的准备。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_lun0398.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「悪いな湊、よろしく頼む」
+亾v_lun0398亂樱小路露娜亃「抱歉了，凑，拜托你了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[voice storage="data1/ボイス/v_min0340.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、朝日なら全然。ね、七愛」
+亾v_min0340亂柳之濑凑亃「嗯，朝日的话完全没关系。对吧，七爱」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_nan0036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「…………」
+亾v_nan0036亂名波七爱亃「…………」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data1/ボイス/v_min0341.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ行こう！」
+亾v_min0341亂柳之濑凑亃「那么出发吧！」
 [p]
 [font size="29:29"]
 [layopt layer=2 page=fore visible=true]
@@ -178,7 +160,7 @@
 [playse storage="data5/効果音/se108.ogg" channel="1"]
 [font size="24:24"]
 [cm]
-湊は返事を求めたというよりも、名波さんに念を押しただけみたいだ。廊下に向けて先陣を切った。
+与其说凑是在寻求回复，更像是在叮嘱名波小姐。叮嘱过后，她率先走向走廊。
 [p]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
@@ -190,72 +172,61 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[voice storage="data1/ボイス/v_lun0399.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……あ、そうだ朝日。言いわすれたことがあった」
+亾v_lun0399亂樱小路露娜亃「啊……对了朝日。有件事忘记说了」
 [p]
 [layopt layer=1 page=fore left=640 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[voice storage="data11/ボイス/v_asa0511.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
+亾v_asa0511亂小仓朝日亃「是」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-殿を務めていた僕にしか聞こえなかったのか、湊と名波さんは振り返らずに廊下へ向かってしまった。
-[p]
-[voice storage="data11/ボイス/v_asa0512.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なんでしょう、ルナ様」
+不知是否只有侍奉大小姐的我听见了，凑和名波都没有回头，而是笔直走向走廊。亾v_asa0512亂小仓朝日亃「什么事，露娜大人」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_lun0400.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「鼻をつついて邪険にしてしまったが、朝日の心遣いは嬉しかった」
+亾v_lun0400亂樱小路露娜亃「虽然戳着你的鼻子说了刻薄的话，但朝日的关心我还是很开心的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[voice storage="data1/ボイス/v_lun0401.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「守るというよりも、私を一人にさせないため、残ろうとしたんだろう？　だが八千代もいるし心細くはない」
+亾v_lun0401亂樱小路露娜亃「比起守护，更多的是因为不想留我独自一人，所以才打算留下来的吧？但是有八千代在，我也并不会觉得寂寞不安」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[voice storage="data11/ボイス/v_asa0513.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……はい」
+亾v_asa0513亂小仓朝日亃「啊……是」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_lun0402.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は外へ出られないからな。頼む」
+亾v_lun0402亂樱小路露娜亃「我是没法到外面去的，所以拜托你了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[voice storage="data11/ボイス/v_asa0514.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい。ご期待に添えるよう努力いたします。ありがとうございます、お優しいルナ様」
+亾v_asa0514亂小仓朝日亃「是、是的。为了回应您的期待，我会努力的。谢谢您，温柔的露娜大人」
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-ルナ様は優しい……最後に僕のフォローまでしてくれるなんて。
+露娜大人真的很温柔……在最后还给予了我安慰。
 [p]
 [layopt layer=7 page=fore visible=false]
 [cm]
-ルナ様のために彼女の納得のいくレポートを作りたい。ルナ様のために尽くしたい。そう思わされた。反省しつつ廊下へ向かう途中で振りかえると、ルナ様は自分の席で、ぽつんとデザイン画を描きはじめていた。
+为了露娜大人，我想要完成一份能够让她认可的报告。想为露娜大人鞠躬尽瘁，我心中这么想道。一边反省一边走向走廊，途中回头看了一眼，露娜大人已经坐在自己的座位上，开始独自画起了服装设计图。
 [p]
 [playse storage="data5/効果音/se305.ogg" channel="1"]
 [cm]
@@ -263,8 +234,8 @@
 [stopse channel="1"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C04_03A2.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_03a2.ks" target="*MAIN"]

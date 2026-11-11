@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"いま想う愛しいひと\"|\"１２月上旬\""]
+[scenetitle arg="\"如今思念的爱人\"|\"12月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/L12_02A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_02a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -24,7 +24,7 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="bg/月切り替わり画面_12月"]
+[image layer=base page=fore storage="bg/寧愗傝懼傢傝夋柺_12寧"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
@@ -32,7 +32,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [playbgm storage="data1/音楽/bgm40.ogg"]
-大好きなひとができました。そのひとは素敵なひとです。最近はそのひとのことばかり考えてしまいます。少し意地っ張りだけど、とても優しいひとです。辛い過去を抱えていますが、ぼくと出会ったいまは幸せだと言ってくれました。そのひととはしばらく会っていません。しばらくと言ってもたった一週間なのですが、一日三秋とでも申しましょうか、いまのぼくにとっては一つの季節を無為に過ごしたも同然に感じてしまうほどです。それでも寂しいと感じないのは、会えない日の切なさよりも、次に対面したときの喜びを期待しているからでしょう。彼女とは再会の約束を交わしています。贈り物も用意しました。気障に思われないか少し心配ですが、ぼくはどうしても、このボールガウンを着た彼女が華やかな舞台に立つところを見たいのです。彼女は綺麗なひとですが、恥ずかしがり屋な面もあるから、このようなローブデコルテの衣装は着られないと仰るかもしれません。でもぼくは彼女に脚光を浴びてほしいのです。輝かんばかりの才能を持ちながらも長い時間を籠の中で過ごしてきた彼女には、それが定まった事項から外れていても、幸せになる機会が与えられて然るべきだと思うのです。その瞬間の彼女の笑顔を思うだけで、ぼくがどれほどの幸せな想いを抱くかおわかりでしょうか。だから一週間や一ヵ月ぽっち会えなくてもちっとも寂しくなんてないのです。ただひとつ寂しいと思うことがあるとすれば、ぼくが彼女を愛しすぎるあまりに、あなたから愛された日々を忘れてしまわないかということです。ですから彼女と次に出かける機会があれば、あなたと過ごした故郷を訪れ墓参りに伺います。長らく不義理をいたしました。久方ぶりの挨拶が恋人の紹介ですから照れる気持ちもありますが、彼女は美人で、何よりも心の綺麗なひとですからきっと喜んでもらえると思うのです。あなたがその日を心待ちにしてくれると、ぼくはとても嬉しいです。最近のぼくはそんなことを考えながらまいにち服を縫っています。
+我找到了最喜欢的人。那是个很出色的人，最近满脑子想的都是那个人。稍微有点倔强，却是个非常温柔的人。尽管有着痛苦的过去，她说在遇见我之后，现在很幸福。和那个人好久没有见面了。所谓好久，也仅仅一星期而已，但也可以说是一日三秋，对于现在的我而言，就如同虚度了一个季节。即便如此，我也没有感到寂寞，因为比起无法相见的日子的痛苦，也许我更期待下次见面时的喜悦。我和她立下了再会的约定。礼物也准备好了，稍微有点担心，会不会被她认为过于艳丽，但我无论如何也想看到她穿着这件舞会礼服站在华丽的舞台上。她长得很漂亮，但也很容易害羞，可能会说这种低胸礼服没办法穿。但是我希望她成为引人注目的对象。拥有发光的才能，也曾经长期在笼中度过，所以对她来说那是命中注定的事情，即使已经不复存在。不过我认为她获得幸福的机会也是当然的。您可知道，只要一想到她那一瞬间的笑容，我会感到有多幸福吗。所以一星期或者一个月无法见面，也一点儿也不寂寞。唯一寂寞的是，我太爱她了，也许会因此忘记被您所爱的日子。所以，如果下次有机会和她一起出门，我会带着她造访和您一起生活过的故乡，为您扫墓。很长时间没有尽孝了，时隔已久的问候却在介绍恋人，所以稍微有点害羞，不过她是个美人，最重要的是心地善良，所以我想您一定会高兴的。如果您能期待那一天的到来的话，我会非常开心的。最近我每天一边考虑着这些事情一边缝衣服。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -45,315 +45,232 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_nan3023.ogg"]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「手伝いには誰も来られない」
-[p]
-[voice storage="data14/ボイス/v_yuu0509.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そうですか」
+亾v_nan3023亂名波七爱亃「没人能来帮忙」亾v_yuu0509亂大藏游星亃「是吗」
 [p]
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm30.ogg"]
-[voice storage="data1/ボイス/v_nan3024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「かわいそうだな、とは思うけど」
+亾v_nan3024亂名波七爱亃「真是可怜啊，连我也这么觉得」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
 [cm]
-全員の使いとして来てくれたのは名波さんだった。表向きは、桜屋敷の僕の部屋に残っていた私物を持ってきてくれたとのことだった。取り次ぎは困って兄に確認をしたものの、持ってきたものの内容を全て確認しろと兄に無茶ぶりをされたらしい。僕の私物の大半は洋書だ。
+代表所有人前来拜访的使者是名波小姐。表面上是把我落在樱公馆的私人物品带了过来。传话员不知所措，于是向哥哥确认，被哥哥命令「把拿来的东西全部确认一遍」。其实我的私人物品大半是外语书。
 [p]
 [layopt layer=base page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [cm]
-かわいそうな取り次ぎのひとは、名波さんから「おまえが盗らないか見張る」とさらなる酷い扱いを受けた。さらに名波さんが来たことに気付いたりそなが、上の階からひょこひょこと僕の部屋へやってきて、そのことを教えてくれた。みんなの近況だけでも聞かせてくださいと兄に頼みこむと、なんとか部屋の中へ来てもらうことまでは成功した。見張りの黒服はいたけど、名波さんが突然服を脱ぎだし「セックスするから出てけ」と言ったため、混乱した黒服はすぐ兄に連絡を始めた。そのお陰で、いま僅かだけど会話する時間を得た。
+可怜的传话员从名波小姐那里受到了更过分的待遇，「为了防止你偷东西所以我要盯着」。发现名波小姐到来之后，里想奈从楼上轻快地跑到我的房间来，告诉我这件事。于是我向哥哥请求「就让我问一下大家的近况吧」，总算成功把名波小姐接到我房间里了。本来黑衣人在旁边监视，名波小姐突然开始脱衣服，说「要做爱了，出去」，混乱中的黑衣人马上联系哥哥。拜其所赐，终于得到了一点谈话时间。
 [p]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
 [cm]
-名波さんは手段を選ばないひとだ。でもなんでサーシャさんじゃなくて彼女が来たのかわかった。サーシャさんが同じことを言いだしたら大変なことになっていた。
+名波小姐真是个不择手段的人。我终于明白了为何来的人不是萨莎小姐而是她，如果萨莎小姐说出同样的话那可就不得了了。
 [p]
 [layopt layer=base page=fore visible=false]
 [cm]
-だけど名波さんとの会話の内容自体は、以前のりそなの手紙と同じく明るいニュースにはならなかった。
+但是和名波小姐谈话的内容，并不是像以前里想奈的信那么乐观的新闻。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_nan3025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「ルナ様は……最近は部屋に篭りがちで、みんなといてもあまり喋らなくなった」
+亾v_nan3025亂名波七爱亃「露娜大人……最近经常关在房间里，和大家在一起的时候也不怎么说话了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data14/ボイス/v_yuu0510.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そう、ですか……」
+亾v_yuu0510亂大藏游星亃「是……吗……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_nan3026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「『小倉朝日』の代わりのお付きは、探しているということにはなってるけど、実際にはまるで探そうとしてない……ルナ様も見つけるつもりはないと思う」
+亾v_nan3026亂名波七爱亃「虽然目前正在招聘代替『小仓朝日』的贴身女仆，实际上几乎没怎么找过……我觉得露娜大人也没打算找到吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
-[voice storage="data1/ボイス/v_nan3027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「外出を伴う授業も、日傘と車を駆使して参加してる……私たちがレポートを渡すと言っても聞かない……『朝日』がやってきたことは全て自分がやるって」ルナ様……。
-[p]
-[voice storage="data1/ボイス/v_nan3028.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「山吹メイド長は表向き態度を変えないように振るまってる……明らかに溜め息は増えたけど。お屋敷の中も決して明るい雰囲気じゃない……」
-[p]
-[voice storage="data1/ボイス/v_nan3029.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「スイス人もルナ様に合わせてあまり喋らなくなった……あのひとも従者と部屋に閉じこもる時間が多くなった。花之宮様もそう……あまり笑わなくなった……」
+亾v_nan3027亂名波七爱亃「需要外出的课程也都开车出去，打着太阳伞参加……我们说把报告给她看，她也不听……她说『朝日』做过的事情她要全部自己做」露娜大人……亾v_nan3028亂名波七爱亃「山吹女仆长表面上没有改变态度……但是唉声叹气明显增多了。公馆里俨然没有轻松的气氛了……」亾v_nan3029亂名波七爱亃「瑞士人也和露娜大人一样不怎么说话了……那个人和她的仆从关在房间里的时间也变多了。花之宫大人也一样……不怎么笑了……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_nan3030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「だから湊お嬢様は来られない……いまは湊お嬢様だけが全員のムードメーカーだから……」
-[p]
-[voice storage="data1/ボイス/v_nan3031.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「あのひとだけが、一週間前までの桜屋敷の明るさが完全に消えないようにしてる……いま湊お嬢様がいなくなれば、二度とあの日の空気は戻らない」
+亾v_nan3030亂名波七爱亃「所以凑大小姐来不了……因为现在只有凑大小姐是大家的气氛活跃者……」亾v_nan3031亂名波七爱亃「只有她还在为了不让一星期前樱公馆轻松的气氛完全消失而努力着……如果现在凑大小姐不在的话，就再也找不回那天的气氛了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
-[voice storage="data14/ボイス/v_yuu0511.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「湊が……ありがとう。やっぱり湊は強いな」
+亾v_yuu0511亂大藏游星亃「凑……谢谢。凑果然很坚强啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_nan3032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「そう、お嬢様は強い……だけどいま、教室内はあなたがいなくなったことで、他の生徒たちは面白がって……ルナ様を始め、私たちの班は陰口や嘲笑の中に晒されてる……」
+亾v_nan3032亂名波七爱亃「是啊，大小姐很坚强……但是现在，教室里没有了你，其他学生都感到很好奇……露娜大人和我们朝日班的人都变成了讽刺和嘲笑的对象……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_nan3033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「その声からルナ様を守ろうとして、湊お嬢様は余計な失笑を浴びてでも無理をして笑ってる……だから七愛も来られない……いまあのひとを支えられるのは七愛だけだから……湊お嬢様だって、本当はぼろぼろで……」
-[p]
-[voice storage="data14/ボイス/v_yuu0512.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
+亾v_nan3033亂名波七爱亃「为了保护露娜大人不被那些污言秽语伤害到，凑大小姐即使受到再多的嘲笑也硬挤出一副笑容……所以七爱也来不了……因为现在能够支撑她的只有七爱……凑大小姐，其实也已经遍体鳞伤……」亾v_yuu0512亂大藏游星亃「…………」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-僕のせいで、みんなが傷付いてる。想像するだけで辛い。でもその思いはすぐ名波さんに看破された。
-[p]
-[voice storage="data1/ボイス/v_nan3034.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「おい『自分のせいだ』なんて悲劇のヒロイズムに浸ってんじゃねえぞ」
+都是我的错，让大家受伤了，光是想像都觉得很痛苦。这种想法马上被名波小姐看破了。亾v_nan3034亂名波七爱亃「喂，别沉浸在『都是我的错』之类的悲观英雄主义中了」
 [p]
 [font size="8:8"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_08.png"]
-[voice storage="data1/ボイス/v_nan3035.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「おまえのせいだなんて言うまでもなくわかりきってんだよボケ。泣き言並べるなら最初から目の届かないところに消えろよ。ここで私の話を聞いてるからにはやれることがあるんだろ。さっさと始めろよクソが」
+亾v_nan3035亂名波七爱亃「不言而喻，都是你的错，笨蛋。要诉苦的话从一开始就消失到别人看不见的地方去啊。在这里听我这番话之后有事要做吧。快点开始啊，渣渣」
 [p]
 [font size="9:9"]
 [cm]
-相変わらずのぶつぶつ口調ではあるけど、名波さんは思ってることを伝えてくれた。よそ見なんてせずまっすぐに僕を見てる。
+虽然是一如既往的嘟囔语气，名波小姐却表达了她的想法。没有看向别处，而是直视着我。
 [p]
 [font size="24:24"]
-[voice storage="data14/ボイス/v_yuu0513.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい。わかっているつもりです、やります」
+亾v_yuu0513亂大藏游星亃「好的。我明白，我会去做的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-名波さんに睨まれてやる気が湧いてきた。今は鞄の中に隠してある衣装のことを思いうかべた。
+被名波小姐瞪了一眼，突然有了干劲。我想起了藏在箱子里的衣服。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data14/ボイス/v_yuu0514.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「弱音は吐かないで続けます。湊が以前の空気を繋いでくれてるならなおさら」一ヵ月だけ頑張ってほしい。それだけにいい加減なものは作れないという思いが強くなった。
-[p]
-[voice storage="data14/ボイス/v_yuu0515.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「それでも、もし手伝ってもらえるなら、靴や装飾品の用意だけはお屋敷の方でお願いできると……この部屋だとパーツも用意できなくて、どうしても準備できないんです」
+亾v_yuu0514亂大藏游星亃「我会继续的，绝不说丧气话。既然凑在努力维持以前的气氛，那我就更应该努力了」希望再努力这一个月，然而还是越来越担心做不出像样的东西。亾v_yuu0515亂大藏游星亃「不过，如果可以的话，我想请求公馆的各位帮忙准备鞋子和装饰品……我在这个房间里无法制作那些部件，实在是搞不定」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「…………」
+亂名波七爱亃「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
-[voice storage="data14/ボイス/v_yuu0516.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「デザイン画はルナ様が持っているはずですから……名波さん？」
+亾v_yuu0516亂大藏游星亃「露娜大人应该有服装设计图……七爱小姐？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_nan3036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様はここへ来たいと言ってた……」
-[p]
-[voice storage="data14/ボイス/v_yuu0517.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「え？」
+亾v_nan3036亂名波七爱亃「大小姐说过想来这里……」亾v_yuu0517亂大藏游星亃「诶？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_nan3037.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「お屋敷にいなくちゃいけないとしても、一分でも、一時間でも手伝いをしたいと言ってた……でも七愛が湊お嬢様を止めた」
+亾v_nan3037亂名波七爱亃「她说，虽然公馆那边走不开，就算一分钟、一小时也好，希望能帮帮你……但是七爱把凑大小姐拦住了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
 [playbgm storage="data1/音楽/bgm32.ogg"]
-[voice storage="data14/ボイス/v_yuu0518.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「それは……どうしてですか？」
+亾v_yuu0518亂大藏游星亃「那是……为什么呢？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_nan3038.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様はまだ恋する気持ちを吹っ切れてなくて……大蔵遊星も傷付いている今は、縋るものがあれば甘えてしまいそうだから……」
+亾v_nan3038亂名波七爱亃「大小姐的感情依然藕断丝连……大藏游星也受伤了，现在如果有个依靠的东西就会撒娇……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_nan3039.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「お互いに傷の舐めあいだけで付きあってしまう可能性があるから……それは七愛が許さない」
-[p]
-[voice storage="data14/ボイス/v_yuu0519.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そんなことはしません」
+亾v_nan3039亂名波七爱亃「互舔伤口的话，也有可能会滚床单……七爱不允许这样」亾v_yuu0519亂大藏游星亃「我不会做那种事的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-即座に答えた。でも、そうは言ったものの――
-[p]
-[voice storage="data14/ボイス/v_yuu0520.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「でも、ありがとうございます」
+立刻回答了。但是，就算这么说――亾v_yuu0520亂大藏游星亃「不过，还是非常感谢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-――名波さんの言葉はもっともだとも思っていた。本音を言えば、この一週間だけでも相当に辛かった。兄への恐怖、有限の時間、ルナ様や皆の心配、万が一兄や誰かが確かめに来たときのための警戒……神経をそれなりに磨りへらした。そして精神のダメージは体の弱っているときが一番表に出やすい。誰も管理してくれない中で、毎日遅くまで一人でミシンを走らせ、次の日も早起きするのは一種の戦いだった。そんな時に「もういいよ」と言ってくれるひとが側にいたら、余程強靭な精神があるひとでも甘えてしまうだろう。追われている意識と緊張感。この二つを自分の中から消してはいけない。
-[p]
-[voice storage="data14/ボイス/v_yuu0521.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「みんなの状況を聞いたら、甘えていられないことがよくわかりました。一日も気を緩めずにいます」
+――我觉得名波小姐的话也很合理。说实话，这一星期相当辛苦。对哥哥的恐惧、有限的时间、对露娜大人和大家的担心、对于万一哥哥或者谁来检查的警戒……神经磨折磨得很厉害。而且精神伤害最容易在身体虚弱的时候表现出来。当无人管理的时候，每天一个人踏着缝纫机直到深夜，第二天又早起，这也是一种战斗。这种时候如果有人在旁边说「已经够了哦」，紧绷着的精神就会随便找个人撒娇吧。被追赶的意识和紧张感，这两样东西绝对不能从心里消失。亾v_yuu0521亂大藏游星亃「听了大家的状况就忍不住想撒娇，这个我也很清楚。我一天也不能松懈。」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data14/ボイス/v_yuu0522.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「今日は来てくれてありがとうございました。その、また来られる機会があれば話を……」
+亾v_yuu0522亂大藏游星亃「今天能过来真是非常感谢。那个，如果还有机会过来谈话……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_nan3040.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「警戒されなければ」
+亾v_nan3040亂名波七爱亃「如果没有人戒备的话」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_01.png"]
 [cm]
-名波さんがちらりと見張りのひとに視線を向けた。彼は電話が終わったらしく、こちらへ戻ってくるところだった。
-[p]
-[voice storage="data1/ボイス/v_nan3041.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「もう話をする時間もないから……最後にひとつだけ。自分でプレッシャーをかけておいてなんだけど……」
+名波小姐瞥了监视的人一眼。他好像打完电话了，正往回走。亾v_nan3041亂名波七爱亃「已经没时间瞎掰了……最后还有一件事。你给自己施加了压力……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data14/ボイス/v_yuu0523.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「え？」
+亾v_yuu0523亂大藏游星亃「诶？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_nan3042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「ここへ来て一目でわかった。明らかに体力の限界……そんな顔じゃ、何かしてることが監視の人間に気付かれてもおかしくない……」
+亾v_nan3042亂名波七爱亃「我来到这儿一眼就看出来了，你的体力明显到极限了……那脸色，肯定正在干什么，就算被监视的人发觉也不足为奇……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
-[voice storage="data1/ボイス/v_nan3043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「休んだ方がいい」名波さんに心配されるなんて……なんて冗談を挟もうと思えないほど、彼女の表情は真顔だった。心配しているというよりも、純粋にこれはいけないと思っている目だ。たった一週間で、僕はそれほどやつれてしまったんだろうか。
-[p]
-[voice storage="data14/ボイス/v_yuu0524.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ご忠告ありがとうございます」
+亾v_nan3043亂名波七爱亃「休息一下比较好」名波小姐在担心我……这不像是开玩笑，她的表情很严肃。比起担心，纯粹是「这样做是不行的」的眼神。仅仅一星期时间，我就变得那么憔悴吗。亾v_yuu0524亂大藏游星亃「多谢忠告」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_nan3044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「スイス人の従者からも、あなたが無理をしていないか、衣装を見て確かめてきてと言われていたけど……七愛は縫製にそれほど詳しくないから……」
+亾v_nan3044亂名波七爱亃「瑞士人的仆从也对我说，你很可能在勉强自己，让我看看衣服确认一下……可是七爱对缝制不太精通……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_x023012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠黒服】[/font][r]「ンンッ、衣遠社長からの連絡が入った。セックスは男女間、それと性欲処理のみの愛人に限り認めると……」
-[p]
-[voice storage="data1/ボイス/v_nan3045.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「その必要はない、もう断られた」
+亾v_x023012亂中年男性仐黑衣人亃「咳咳，和衣远社长联系过了，做爱仅限男女之间、仅用来发泄性欲的情人……」亾v_nan3045亂名波七爱亃「没有那个必要，已经被拒绝了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_x023013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠黒服】[/font][r]「マジで？」
+亾v_x023013亂中年男性仐黑衣人亃「真的？」
 [p]
 [playse storage="data5/効果音/se130.ogg" channel="1"]
 [layopt layer=1 page=fore visible=false]
 [cm]
-名波さんはその言葉を最後に帰っていった。性欲処理の愛人……ってことにしておけば、密会もできるし、部屋へ来てもらうこともできるのか、なあ……僕の立場じゃ無理か。
+名波小姐说完那句话就回去了。发泄性欲的情人……这样的话，密会也是可以的，把人叫到房间里来也可以吧……以我的立场还是不行吗。
 [p]
 [stopse channel="1"]
 [cm]
-ただ、そんなことを考えるのに割く時間もあまり無い。サーシャさんの危惧が当たっているからだ。やっぱり僕は縫製のクオリティを以前より下げることができなかった。足りない時間は……睡眠を削ることで補った。
+只不过没有多少时间考虑那种事情了，萨莎小姐的担心很正确。我果然还是不能降低缝制的质量，不够的时间……就减少睡眠来弥补吧。
 [p]
-[playse storage="data5/効果音/ミシン・電動.ogg" channel="1"]
+[playse storage="儈僔儞丒揹摦" channel="1"]
 [cm]
-今日も見張りのひとがいなくなってから、すぐにミシンを走らせた。誤魔化しや張子の虎じゃいけない。あの兄は衣装の完成度まで確かめるんだ。丁寧に、以前と同じものを。針で一山掬うなら正確に。失敗しても腐らずに。ミシンで縫うときは曲がらずに。一針、一針に僕の未来が繋がっていると信じて。ここから桜屋敷までは、どれほどの距離を縫えば辿りつけるだろうか。
+今天也在监视的人走了之后，马上就开动了缝纫机。弄虚作假和纸老虎都是不行的，那个哥哥连衣服的完成度也会检查。认认真真地缝出和以前同样水平的东西，用针缝出一座山的话就要缝合适。即使失败也不能腐朽，用缝纫机缝的时候不能弯曲。我相信这一针一线都和我的未来紧密联系在了一起。从这里到樱公馆，要缝多少针才能到达呢。
 [p]
 [stopse channel="1"]
 [cm]
@@ -361,26 +278,20 @@
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -388,11 +299,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_02A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_02a.ks" target="*MAIN"]

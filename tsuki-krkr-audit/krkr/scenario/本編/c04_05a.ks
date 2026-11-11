@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"皆さま連休のご予定は？\"|\"４月下旬\""]
+[scenetitle arg="\"大家的假期计划是？\"|\"4月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -37,13 +37,11 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg04c.png"]
 [playbgm storage="data1/音楽/bgm13.ogg"]
-[voice storage="data11/ボイス/v_asa0733.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「皆様、食後の紅茶が入りました。本日はカモミールティーになります」
+亾v_asa0733亂小仓朝日亃「各位，饭后的红茶已沏好，今天是甘菊红茶」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_min0604.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「明日から休みだ！」
+亾v_min0604亂柳之濑凑亃「明天开始放假啦！」
 [p]
 [layopt layer=3 page=fore left=465 top=0]
 [layopt layer=3 page=fore visible=true]
@@ -65,39 +63,31 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_00.png"]
 [cm]
-三名のお嬢様方がソファーで寛ぐ中、湊だけはカレンダー片手に元気だった。
-[p]
-[voice storage="data1/ボイス/v_min0605.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「明日からＧＷだけど、みんなどうする？　三連休とかそのあとの四連休とか何して遊ぶ？」
+三位大小姐在沙发上放松休息，只有单手拿着日历的凑一脸精神。亾v_min0605亂柳之濑凑亃「明天开始就是黄金周假期，大家准备怎么过？三连休和之后的四连休准备玩些什么？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_ufj0335.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「えっ、三連休？　月曜日は学校ではありませんの？　どういうことですの？」
+亾v_ufj0335亂尤希尔亃「诶，三连休？星期一不是应该上课的吗？怎么回事的说？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_03.png"]
-[voice storage="data1/ボイス/v_lun0471.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「湊が言いださなければ、月曜の朝にユーシェが一人で制服を着て朝食を待つ姿が見られたのに……なんて勿体無い」
+亾v_lun0471亂樱小路露娜亃「明明凑如果不说的话，就能看到星期一的早上，尤希一个人穿着制服等待早餐的样子了啊……这是何等的可惜」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_06.png"]
-[voice storage="data1/ボイス/v_miz0152.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「今度の月曜日は日本の祝日です。その日だけではなく、来週は祝日が三日間続くんですよ」
+亾v_miz0152亂花之宫瑞穗亃「下个星期一是日本的节日，不仅是那一天，下周的节日将会持续三天哦」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
-[voice storage="data1/ボイス/v_ufj0336.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら、そうでしたの。それで皆さんはどこかへ出かけますの？」
+亾v_ufj0336亂尤希尔亃「哎呀，是这样吗。于是大家就想去哪儿玩吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -106,25 +96,22 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[voice storage="data1/ボイス/v_min0606.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「今からそれを話そうと思って。みんなまだ東京へ来て間もないよね？　せっかくだし遊びに行こうよ！」
+亾v_min0606亂柳之濑凑亃「现在刚想说这个事，大家还刚来东京不久吧？机会难得大家一起出去玩吧！」
 [p]
 [cm]
-湊の手には沢山の旅行雑誌。しかも使いこんでるっぽい。きっと大型連休を楽しみにして、前々から計画を練ってたんだね。
+凑手上拿着众多的旅行杂志，而且看起来已经翻了很多遍了。一定是非常期待这种长时间连休，在很久前就已经开始计划了吧。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[voice storage="data1/ボイス/v_lun0472.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それは楽しそうだ。この近所を買い物して回るだけでも一日が潰れると思う。ああでも、カードは持っていかない方がいいかもしれない。君たちが買い物をすると、百万程度はすぐに使ってしまいそうだからな」
+亾v_lun0472亂樱小路露娜亃「感觉很有趣呢。我想哪怕就在这附近逛逛，购购物就要花一天时间呢。啊，但是，还是别带卡去比较好。你们一旦购起物来，估计百万日元程度的钱瞬间就没了呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data1/ボイス/v_ufj0337.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「買い物ですの……楽しそうですわね」
+亾v_ufj0337亂尤希尔亃「购物吗……感觉会很开心的说呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -133,25 +120,22 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_14.png"]
-[voice storage="data1/ボイス/v_min0607.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「映画観たりもしたいね。あとこっちでしか見られない動物とか魚もいるみたいだし。パンダかわいいよパンダ！」
+亾v_min0607亂柳之濑凑亃「也想看电影呢，还想看看只有在这里才能看到的动物啊鱼啊，熊猫也很可爱哦熊猫！」
 [p]
-[voice storage="data1/ボイス/v_ufj0338.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そういえば私も、カフェを探したいと思っていたのですわ。お庭での紅茶も良いですけど、一人で東京の景色を眺められるような、落ちついた場所を見つけたいですわ」
+亾v_ufj0338亂尤希尔亃「这么说起来，我也想去找一下咖啡店的说。虽然在庭院喝红茶也不错，但我想去寻找能够独自眺望东京的景色，让人心情平静的地方的说」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_miz0153.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私は以前から行きたい場所が……あ、いえ、そこは一人で行きたい場所でした。そうだ、史跡巡りもしたいですね」
+亾v_miz0153亂花之宫瑞穗亃「我有个从很久以前就想去的地方……啊，不，那个地方我想单独一个人去。对了，也想去历史遗迹巡游一番」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_14.png"]
 [cm]
-休日の過ごし方はそれぞれの個性が出るなあ。僕も一度実家へ帰って、りそなに協力してもらったお礼をしたい。
+休息日的过法表现出了每个人的个性。我也想回一次老家，对里想奈给予我的帮助表示感谢。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -163,23 +147,17 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_00.png"]
 [cm]
-けど、メイドの仕事は祝日だから休みってわけでもないし、一日屋敷の中でお掃除かも。先輩方ほど働けてないからここらで挽回しないと。それと時間が余ったら、予習と復習かなあ……。
-[p]
-[voice storage="data1/ボイス/v_miz0154.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「関東の史跡巡りをする時は朝日も一緒に。ね？」
+但是，女仆的工作并不因为是节日就可以休息的，说不定一整天都要在公馆里打扫卫生。因为平日没有像前辈们那样认真做好本职工作，所以必须在这时挽回一些。之后还有剩余时间的话，还要预习和复习呢……亾v_miz0154亂花之宫瑞穗亃「去关东历史遗迹转的时候，朝日也一起来吧，嗯？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
-[voice storage="data11/ボイス/v_asa0734.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　あ、はい。家事の手に余裕があれば……」
+亾v_asa0734亂小仓朝日亃「诶？啊，好的。做完家务后还有空的话……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_miz0155.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「お仕事なら邪魔はできないけど、一日くらいは付きあってね？　朝日と二人でお出かけしたい」
+亾v_miz0155亂花之宫瑞穗亃「有工作的话就不妨碍你了，但就陪我一天吧？我想和朝日两人单独出去玩」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
@@ -203,34 +181,25 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_00.png"]
-瑞穂様はねだるように僕の手を握った。日々僕に対する瑞穂様の友情は強くなっていて、立場の違いもあり、男の子として申し訳ない気持ちが増す一方だ。
+瑞穗恳求般地握着我的手。瑞穗对我的友情每天都不断在加深，既有身份差别，又作为男性的我对她的歉意也在不断增加。
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_0_04.png"]
 [cm]
-それと瑞穂様は親しい相手へのスキンシップが好き……みたいで、手を握られたり、二人きりだと肩をくっつけられたりが最近増えた。僕は男なので、ますます申し訳ない気分になる。
-[p]
-[voice storage="data1/ボイス/v_min0608.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「…………」
+还有，瑞穗大人对亲近的人好像很喜欢……肌肤相亲，像握手啊，两人独处时就会靠到肩膀上来啊，这种举动最近多了许多。因为我是男性，对她的歉意也越来越深了。亾v_min0608亂柳之濑凑亃「…………」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_03.png"]
 [cm]
-僕の正体を知ってる湊は、瑞穂様とくっつくのをじっと見てるし……文句を言いたい感じではなく我慢してる風だから、何も言えないけど。
-[p]
-[voice storage="data1/ボイス/v_lun0473.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今の話を聞いていると、それぞれに予定はあるだろう。空いてる日をまとめてみたらどうだ」
+知道我身份的凑，一直盯着粘着我的瑞穗大人……因为感觉并不是想抱怨，而像是在忍耐，所以我也没办法说什么就是了。亾v_lun0473亂樱小路露娜亃「听刚才的话，大家都有各自的安排吧。把大家都空闲的日子统计一下如何」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[voice storage="data1/ボイス/v_min0609.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ん？　そうだね。んとね、私はね、来週の土日は地元の友だちが来るから、その子たちとその日だけは遊びたいんだ」
+亾v_min0609亂柳之濑凑亃「嗯？是啊。那个，我啊，下周六老家的朋友会来，所以只有那天要和她们一起玩」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -241,33 +210,26 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_02.png"]
-[voice storage="data1/ボイス/v_ufj0339.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私は大使館に父の友人が居て、明日は食事に誘われていますの。今までろくに挨拶もしていなかったものですから、明後日もお会いする約束をしているのですわ」
+亾v_ufj0339亂尤希尔亃「我的话，父亲有朋友在大使馆，他邀请我明天一起进餐。因为到现在都没有好好地问候过，所以约好后天也要见面的说」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_01.png"]
-[voice storage="data1/ボイス/v_miz0156.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私は月曜日に、やんごとなきお方の参加される行事へ出席することになっています。その日だけは外していただけないでしょうか」
+亾v_miz0156亂花之宫瑞穗亃「我周一要出席一位身份高贵的大人所参加的仪式活动，除了那一天都可以」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_03.png"]
 [cm]
-見事に予定が被っている。みんな名前のある人たちだから、挨拶回りは仕方ないのかもしれない。
-[p]
-[voice storage="data1/ボイス/v_min0610.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なんだ、それじゃ全員で一緒に行動できるのって金曜日くらいなんだ。その次の月曜日は平日前だし、みんなでお茶でもしながらゆっくり過ごした方がいいよね？」
+预定都被排得满满当当。大家都是有头有脸的人物，要去到处问候也是没有办法的事。亾v_min0610亂柳之濑凑亃「什么嘛，那么大家能够一起行动的日子就只有星期五了啊。再往后的周一是工作日的前一天，大家一起喝喝茶，悠闲地度过会比较好哦？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_ufj0340.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ではその日に出かけましょう。今から計画を練りますわよ。それぞれの行きたい場所を一つ決めて、できるだけ全員の希望に添う形をとりましょう」
+亾v_ufj0340亂尤希尔亃「那么就在那天一起出门吧。现在开始制定计划，大家各自决定一个想去的地方，尽可能地制定出能够满足大家期望的行程吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -285,7 +247,7 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
-普段は軽々しくはしゃいだりしないお嬢様方も、そこは年頃の女の子。友達と出かける時は、相応に心が浮きたつみたいだ。
+平常不会轻易欢闹起来的大小姐们，在这方面也是年轻的少女。和朋友一起出去的时候，心情貌似也相应地兴奋起来了。
 [p]
 [layopt layer=2 page=fore left=1040 top=0]
 [layopt layer=2 page=fore visible=true]
@@ -296,34 +258,31 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [cm]
-湊はいつも通り明るいし、団体行動では皆に合わせる型の瑞穂様も、ガイドマップを手に行きたい場所を探してる。ユルシュール様も、声を出して笑いながら二人の話を聞いている。いいな、楽しそう。僕も正体さえ隠してなければ同じ立場で出かけてみたい。ルナ様ならどこへ行きたがるのかな？　この人がどんな場所に興味を持つかは聞いてみたい……。あれ？　でもルナ様だけ、話には加わってない？　他のお三方を微笑ましそうに見守ってるだけだ。
+凑和平日一样爽朗，一直在团体活动中配合大家的瑞穗大人，也拿着导游地图寻找着想去的地方。尤希尔大人也一边笑着一边听着两人交谈。真好呢，好像很开心。我如果没有隐藏性别的话也想以同等的身份一起出去玩呢。如果是露娜大人的话，她想去哪里呢？想听听她会对什么样的地方有兴趣……哎呀？只有露娜大人没有参加讨论？她只是微笑地注视着其他三位大小姐。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[voice storage="data1/ボイス/v_min0611.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うーん、一つだけ選ぶとしたら、パンダと水族館は悩むなあ。あの新しくできた大っきい通天閣みたいなのにも上ってみたいし」
+亾v_min0611亂柳之濑凑亃「嗯，只能选一个的话，去看熊猫还是水族馆，真烦恼啊。那个新建的巨型通天阁也想顺便登上去看看」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_03.png"]
-[voice storage="data1/ボイス/v_min0612.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ね、ルナは？　行きたい場所どこかある？　でもルナのことだから、日暮里で生地の問屋街とか選びそう。たはは」
+亾v_min0612亂柳之濑凑亃「那个，露娜呢？有想去的地方吗？不过因为是露娜，觉得会选择日暮里的布料批发街呢。啊哈哈」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[voice storage="data1/ボイス/v_lun0474.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私か？　私は、アトリエでデザイン画を描いてる。三人で楽しんできてくれ」
+亾v_lun0474亂樱小路露娜亃「我吗？我，会在工作室画服装设计图。你们三个就好好玩吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-えっ？
+诶？
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -335,7 +294,7 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_07.png"]
 [cm]
-疑問に思ったのは僕だけじゃないみたいだ。他のお嬢様方も目を丸くしてる。だけどその驚きを持続させたのは僕だけだった。三人のお嬢様方は、すぐに何か思案するような素振りを見せはじめた。
+貌似抱有疑问的不仅仅是我一个，其他大小姐们也目瞪口呆。但吃惊持续了很久的就我一个。三位大小姐，很快就一副恍然大悟的样子。
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -344,16 +303,11 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_01.png"]
 [cm]
-どうしよう。湊たちからは言いにくいだろうし、誰も誘わないなら、僕が口を出した方がいいのかな。
-[p]
-[voice storage="data11/ボイス/v_asa0735.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様、デザイン画はいつでも描けますし、皆様で外出するのなら、一日だけでもお付き合いされてはいかがでしょうか」
+怎么办，凑她们可能难以开口吧，谁都不去邀请的话，还是由我来说比较好吧。亾v_asa0735亂小仓朝日亃「露娜大人，服装设计图什么时候都能画，大家要一起外出的话，就陪她们一天吧，您意下如何呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
-[voice storage="data1/ボイス/v_lun0475.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「必要性を感じない。私は学校へ通う三年間の、一日たりとも無駄にしたくない」
+亾v_lun0475亂樱小路露娜亃「感觉没必要。我在学校学习的这三年，一天都不想浪费」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -364,35 +318,24 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_01.png"]
-[voice storage="data11/ボイス/v_asa0736.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ですが」
+亾v_asa0736亂小仓朝日亃「但是」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
-せっかく「全員で」出かけるため、日程まで合わせたのに。ルナ様が勤勉なのは知ってるけど、彼女たちはお客様だし、付きあいもホストの役目じゃないだろうか。そんな僕の考えてることは「わかっている」と言わんばかりに、ルナ様の目が鋭くなった。
+难得「大家」可以一起外出，连日程都合计好了。虽然知道露娜大人很勤奋，但是她们都是客人，陪同客人不是主人的职责吗。露娜大人锐利的视线，就好像在说「你想的事我都知道」一样。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_05.png"]
-[voice storage="data1/ボイス/v_lun0476.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そういう時のために朝日がいるんだ。私の代わりに彼女たちを案内し、精一杯の持て成しをしてこい。幸い君は気に入られてるようだし、歳も同じだから楽しめるだろう」
-[p]
-[voice storage="data1/ボイス/v_lun0477.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「これは主人としての命令だ。まさか逆らうとは言わないだろう？」ルナ様の語気が強くなった。眉の間に威圧するような力が加わる。
-[p]
-[voice storage="data1/ボイス/v_miz0157.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナ。私たちは車で移動しようと考えているの」
+亾v_lun0476亂樱小路露娜亃「就是为了应对这种时候，才需要朝日吧。代替我作为向导陪她们，尽心招待吧。正好她们也很中意你，年龄也相同，所以能玩得开心吧」亾v_lun0477亂樱小路露娜亃「这是我作为主人的命令，你不会违逆的吧？」露娜大人语气很强硬，眉宇之间的压迫感越发强大。亾v_miz0157亂花之宫瑞穗亃「露娜。我们考虑用车子来代步」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_00.png"]
-[voice storage="data11/ボイス/v_asa0737.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ」
+亾v_asa0737亂小仓朝日亃「啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -402,91 +345,74 @@
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_03.png"]
 [faceimg file="朝日/ASA_F_5_0_16"]
 [cm]
-思わず漏らした声に気付いて、慌てて手で口を押さえた。
+注意到自己不小心发出了声音，急急忙忙用手捂住了嘴。
 [p]
-[fx kind="effect" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="墶徴寕"]
 [cm]
-でも、きっとそういうことだ。ルナ様は、ご自分の健康を気にして、日の光を嫌っているから理由を付けて断ったんだ。本来なら僕が気付かなくてはいけないことだった。自分の鈍さに情けなくなる。
-[p]
-[voice storage="data1/ボイス/v_miz0158.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「水族館や庭園巡りなら日の光も当たらないし、美術館や映画も楽しそう。人混みが嫌ならカフェだけでも一緒にどう？」
+但是，一定是这样。露娜大人很在意自己的健康情况，因为讨厌阳光，所以才找个理由拒绝了。本来这是我应该注意到的事，我对自己的迟钝感到悲哀。亾v_miz0158亂花之宫瑞穗亃「去水族馆或园林的话就不会照到阳光，美术馆和电影院好像也都很有趣。讨厌人多的话就一起去咖啡店如何？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
 [cm]
-瑞穂様の話し方は、同情の色を出さず、自然体で、いかにも放課後に教室で寄り道を誘うような、そんな軽い声だった。ユルシュール様はこの手の話題の時は無口になるし、湊は他の二人ほどルナ様との付き合いが古くないから、なんて言えばいいか迷っていたんだろう。瑞穂様の友情は、僕の無思慮を柔らかく打ち消してくれた。だけど、それでもルナ様は硬い表情を崩さなかった。
-[p]
-[voice storage="data1/ボイス/v_lun0478.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私の健康状態は関係ない。もう一度言うが、私はデザイン画を描きたいんだ」
+瑞穗大人的说话方式，没有表现出同情，很自然。声音就像放学后在教室里邀请别人顺路去哪儿转转般轻松愉快。尤希尔大人在讲到这类话题时会一直保持沉默，凑与露娜大人的交往没有另外两位久，估计迷茫着不知道该说些什么比较好吧。瑞穗大人的友情，温柔地将我的考虑不周给打消了。但是，即使这样也没能让露娜大人消除那严肃的表情。亾v_lun0478亂樱小路露娜亃「与我的健康状态毫无关系。我再说一遍，我只是想画服装设计图而已」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
-[voice storage="data1/ボイス/v_lun0479.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「付き合いの悪いことは認めるが、私の目標は個人のブランドを持つという高い場所にあるんだ。それまで、一日だろうと無駄にするつもりはない」
+亾v_lun0479亂樱小路露娜亃「虽然我承认这样做有点不合群，但我有着想要拥有自己品牌的远大目标。在那之前，我不打算浪费任何一天的时间」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
-[voice storage="data1/ボイス/v_miz0159.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう。ごめんね、無理に誘って」
+亾v_miz0159亂花之宫瑞穗亃「是吗。对不起呢，硬拉你去」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_lun0480.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「気にするな。それと、こちらこそ空気を壊してすまない」
+亾v_lun0480亂樱小路露娜亃「不用在意。还有，我这边才是破坏了现在的气氛，抱歉」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_lun0481.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「当日の昼食はこちらで店を用意させてもらうから、それで許して欲しい。プランが決まったら教えてくれ、最適な店を紹介したい。もちろん昼食の場所が決まっているのなら、食事代だけ当家で受け持たせてもらう」
+亾v_lun0481亂樱小路露娜亃「当天的午餐我们这边会联系好餐厅，所以请原谅我把。方案制定好的话请告诉我，我会介绍最适宜的餐厅的。当然，如果午餐的地点也已经定好了的话，那么费用也请让我来出」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data1/ボイス/v_lun0482.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その昼食の店は朝日が選べ。もう一度念を押しておくが、彼女たちに同行すること。これは命令だ、違反は許さない」
+亾v_lun0482亂樱小路露娜亃「午餐的店面就由朝日来选择吧。我再叮嘱一遍，你要与她们同行。这是命令，不许违抗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data11/ボイス/v_asa0738.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「…………」
+亾v_asa0738亂小仓朝日亃「…………」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_lun0483.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「返事がないが」
+亾v_lun0483亂樱小路露娜亃「没有回答么」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
-[voice storage="data11/ボイス/v_asa0739.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「畏まりました」
+亾v_asa0739亂小仓朝日亃「我明白您的意思了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data1/ボイス/v_lun0484.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「よろしい。では、私が居ては話の続きもしにくいだろう。先に失礼させてもらう」
+亾v_lun0484亂樱小路露娜亃「很好。那么，我在这里的话，大家也难以继续讨论吧，先失礼了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
 [layopt layer=1 page=fore visible=false]
 [cm]
-一言の反論も許さないといった体で、ルナ様は自分の部屋へ帰ってしまった。
+以一副不允许任何反驳的姿态，露娜大人回到自己的房间里去了。
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -495,11 +421,7 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_02.png"]
 [cm]
-彼女の口調は苛烈だった。もしかしてルナ様が屋敷へ残る理由は、本当に「デザイン画を描きたい」だけなんだろうか。正直に言えば、自分の失言の負い目もあって、当日はこの屋敷へ残りたい。だけどそれはルナ様を怒らせることになるのもわかってる。
-[p]
-[voice storage="data1/ボイス/v_miz0160.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日？　ルナのことを心配してる？」
+她的措辞很激烈。难道露娜大人留在公馆的理由，真的只是「想画服装设计图」吗。老实说，我对自己的失言感到自责，当天很想留在公馆里，但是我很清楚这么做只会惹露娜大人生气。亾v_miz0160亂花之宫瑞穗亃「朝日？在担心露娜吗？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
@@ -516,17 +438,15 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
-[voice storage="data11/ボイス/v_asa0740.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ……あ、いえその」
+亾v_asa0740亂小仓朝日亃「诶……啊，不，那个」
 [p]
 [layopt layer=3 page=fore left=240 top=0]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [faceimg file="朝日/ASA_F_5_0_16"]
-[voice storage="data1/ボイス/v_miz0161.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「もし残りたいのなら、私たちに気を使わなくていいの。ルナは優しいから朝日の気持ちをわかってくれるし、もし不安なら、私からも手紙かメールで貴女を責めないように伝えておくから」
+亾v_miz0161亂花之宫瑞穗亃「如果想留下的话，请不要顾虑我们。露娜很善良，一定会明白朝日的心意的。如果感到不安的话，我也会写信或者发短信，让她别责备你的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -534,78 +454,68 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_ufj0341.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私も協力しますわよ」
+亾v_ufj0341亂尤希尔亃「我也会来帮忙哦」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
-[voice storage="data11/ボイス/v_asa0741.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユ、ユルシュール様も？」
+亾v_asa0741亂小仓朝日亃「尤、尤希尔大人也？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
-[voice storage="data1/ボイス/v_ufj0342.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ま、でも、あの性格ですから、朝日はこちらへ来た方が良いとは思いますわよ。私たちと観光するのが嫌なわけではないのでしょう？」
+亾v_ufj0342亂尤希尔亃「嘛，但是，她就是那种性格，我觉得朝日来我们这边会比较好哦。你并不是讨厌跟我们一起观光吧？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data11/ボイス/v_asa0742.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それは、もちろん。とても楽しそうです。お邪魔にならなければご一緒したいです」
+亾v_asa0742亂小仓朝日亃「这是当然的。感觉会非常开心，如果不妨碍你们的话我想一起去呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [cm]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
-[voice storage="data1/ボイス/v_min0613.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「邪魔なわけないって。朝日が来てくれた方が嬉しい。でも、ルナと一緒にいてあげたい気持ちもわかるし……私も、連休に出かけようとか言いだして、ちょっと無神経だったかなって反省してたとこ」
+亾v_min0613亂柳之濑凑亃「怎么会是妨碍啦，朝日能来会更开心啊。但是，我明白你想和露娜在一起的心情……我也是，之前没多考虑就说出了连休一起出去玩吧的话，现在正在反省呢」
 [p]
-[voice storage="data1/ボイス/v_min0614.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なにかルナにしてあげられることってないかなあ」
+亾v_min0614亂柳之濑凑亃「有没有什么能为露娜做的呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_03.png"]
-[voice storage="data1/ボイス/v_ufj0343.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「できることも何も、今さら私たちが観光を中止すれば、ルナのプライドはずたぼろですわよ。彼女の友人として、それは私が認めませんわ」
+亾v_ufj0343亂尤希尔亃「现在已经没办法了，事到如今我们中止观光的话，会让露娜的自尊心粉碎掉的哦。作为她的朋友，我不赞成这么做」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
-[voice storage="data1/ボイス/v_ufj0344.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私たちはルナがそう望むように、気兼ねなく楽しめば良いのですわ。ただ朝日だけは、叱られるのを覚悟しても側にいたいと望むのなら、その気持ちを汲んであげたいというだけのことですわ」
+亾v_ufj0344亂尤希尔亃「我们顺着露娜的意愿，不用在意地去玩就好了的说。但是，如果朝日有着即使被责骂也期望陪在露娜身边的觉悟的话，我也想回应那份心意了。仅此而已的说」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
-[voice storage="data1/ボイス/v_min0615.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「う、うんそうだね。てことは私たちは、精一杯楽しんでお土産を買ってくればいいのか！　あとは、朝日の行動は本人次第だね」
+亾v_min0615亂柳之濑凑亃「嗯嗯，是啊。也就是说，我们尽情去玩，买些土特产给她就好了嘛！然后，朝日的行动，就看你自己想怎么做了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[voice storage="data11/ボイス/v_asa0743.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
+亾v_asa0743亂小仓朝日亃「是」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [cm]
-僕にも最善の選択は三人と同行することだとわかる。だけど、それでも選択の余地があるとすれば……。
+我知道我最好的选择是与那三位同行。但是，如果有选择的余地的话……
 [p]
 
 *SecneBack
 [msgshow]
-[link target="*Qsel1_0"]東京案内[endlink]
-[link target="*Qsel1_1"]ルナの世話をする[endlink]
+[link target="*Qsel1_0"]去逛东京[endlink]
+[link target="*Qsel1_1"]陪露娜[endlink]
 [p]
 *Qseldone_1
 [qlie tag="format" arg="clear:def"]
@@ -634,7 +544,7 @@
 [stopse channel="2"]
 [stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C05_01A1.ks" target="*MAIN"]
+[jump storage="scenario/本編/c05_01a1.ks" target="*MAIN"]
 
 *Qsel1_0
 [call storage="scenario/select.ks" target="*C04_05A_sel1_0"]

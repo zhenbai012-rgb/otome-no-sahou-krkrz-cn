@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"頭隠して尻隠さず\"|\"７月中旬\""]
+[scenetitle arg="\"藏头露尾\"|\"7月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/C07_BAD02.ks" target="*MAIN"]
+[jump storage="scenario/本編/c07_bad02.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,7 +26,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg23a.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-はあ。終業式から戻った夜更け。今日も一日最後の癒しの時間を満喫していた。楽しみだなあフィリコレ。デザイナーの道は半ば諦めていたけど、このチャンスを生かしてがんばるぞ！今日の夜からばりばりデザイン画を描くつもりだ。大蔵遊星の最高のデザインを作りあげてみせるんだ！癒しを満喫しつつ、僕の体にはエネルギーが漲っていた。でもそんな情熱が内側で燃えていたから。
+呼啊。从毕业典礼会场回来时已经是深夜了，今天也享受了每天最后的休闲时刻。菲利展真有意思啊。设计师之路虽然半途而废了，但现在要努力抓住这个机会才是！从今夜开始就要鼓足干劲画设计图了，让你们看看我大藏游星最巅峰的设计吧！随着心情的放松，活力也逐渐回到了我的体内。但这份热情还没来得及释放出来。
 [p]
 [stopbgm]
 [cm]
@@ -34,71 +34,26 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-僕はうっかりお風呂の中で眠ってしまった。今までの疲れもあったし、学期末ということで気も緩んでいたんだと思う。そんな油断をしたせいで――
+我就一不留神在浴池里睡着了。一方面是一直以来的疲惫，或许也有到了期末而不自觉松懈了的缘故。而正是因为这样的疏忽大意――
 [p]
 [cm]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz08a.png"]
-自分が体にタオルを巻かずに入っていたことも忘れていた。
-[p]
-[voice storage="data1/ボイス/v_yat3040.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「あ……？」
-[p]
-[voice storage="data11/ボイス/v_asa1374.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……」時すでに遅し。目が覚めたときには全てが終わっていた。
+我甚至忘了应该用毛巾把自己的身体好好裹住再进去这件事。亾v_yat3040亂山吹八千代亃「啊……？」亾v_asa1374亂小仓朝日亃「啊……」为时已晚。当我发觉的时候一切都已经完了。
 [p]
 [playbgm storage="data1/音楽/bgm30.ogg"]
-[voice storage="data11/ボイス/v_asa1375.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あああのこれは……その」
-[p]
-[voice storage="data1/ボイス/v_yat3041.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「まさか……いやそんな馬鹿なとは思ったけど」
-[p]
-[voice storage="data1/ボイス/v_yat3042.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「付いてんじゃん」
+亾v_asa1375亂小仓朝日亃「那、那那那个啥这其实……呃」亾v_yat3041亂山吹八千代亃「真没想到……不，应该说居然有这种事情」亾v_yat3042亂山吹八千代亃「这不是个带把的吗」
 [p]
 [stopbgm]
 [cm]
-こちらはこちらでかなりの衝撃だったご様子。僕が聞いてきた中でも珍しい部類に入る八千代さんの日常言葉だった。
-[p]
-[voice storage="data1/ボイス/v_yat3043.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ああもう。やっぱり最初の時点で採用を蹴っておけばよかった……」
+听到这话我也是一脸的震惊，八千代小姐这次所用的日常词汇即使在我听过的那些里面也属于比较奇葩的类型。亾v_yat3043亂山吹八千代亃「啊啊真是的，果然在最开始的时候就应该不录用你才对……」
 [p]
 [playbgm storage="data1/音楽/bgm22.ogg"]
 [cm]
-八千代さんがはあと深い溜め息を吐く。申し訳ありません。
-[p]
-[voice storage="data1/ボイス/v_yat3044.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「小倉さん」
-[p]
-[voice storage="data11/ボイス/v_asa1376.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
-[p]
-[voice storage="data1/ボイス/v_yat3045.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「警察には連絡しないから、出てって」
-[p]
-[voice storage="data1/ボイス/v_yat3046.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「温情なんてものは全くないけど、このことが公になれば、当家はお客様としてお越しいただいてる三家に言い訳ができないでしょ」
-[p]
-[voice storage="data1/ボイス/v_yat3047.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「皆さんには、小倉さんが激務のあまり病んでしまったと伝えておくから、今夜中に荷物まとめて出てって」
-[p]
-[voice storage="data11/ボイス/v_asa1377.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい。ただあの、最後になにかできることは――」
+八千代小姐说完以后长长地叹出一口气，真是对不起您了。亾v_yat3044亂山吹八千代亃「小仓小姐」亾v_asa1376亂小仓朝日亃「是」亾v_yat3045亂山吹八千代亃「我不会叫警察来，但相对的，请你离开这里」亾v_yat3046亂山吹八千代亃「这绝非出于人情，而是如果此事被公开的话，本家也无法对来此做客的另外三家做出交代」亾v_yat3047亂山吹八千代亃「我会告诉大家，说小仓小姐是因为操劳过度而病倒了，请你今天夜里就收拾好行李离开这里」亾v_asa1377亂小仓朝日亃「是、是。只不过，那个、最后还有什么我能做的事――」
 [p]
 [stopbgm]
 [cm]
@@ -108,30 +63,29 @@
 [image layer=11 page=fore storage="data2/画像/ev/zzz08b.png"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="effect/集中線1"]
-[fx kind="effect" motion="振動継続" shake="1" shake="1"]
+[image layer=13 page=fore storage="effect/廤拞慄1"]
+[fx kind="effect" motion="怳摦宲懕"]
 [playse storage="data5/効果音/se314.ogg" channel="2"]
-[voice storage="data1/ボイス/v_yat3048.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いいから出てけッッ！！！」
+亾v_yat3048亂山吹八千代亃「别说了赶快给我离开！！！」
 [p]
 [font size="36:36"]
 [playbgm storage="data1/音楽/bgm21.ogg"]
 [playse storage="data5/効果音/se027.ogg" channel="1"]
 [cm]
-こうして僕の桜屋敷での生活はあっさりと幕を閉じた。
+就这样，我在樱公馆的生活便惨淡闭幕了。
 [p]
 [cm]
 [font size="24:24"]
 [layopt layer=13 page=fore visible=false]
 [fx kind="effect" motion="def"]
-暗転。
+舞台暗转。
 [p]
 [layopt layer=11 page=fore visible=false]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
 [cm]
-喜劇、大蔵遊星の夢。今度こそおしまい。この番組は大蔵グループの提供でお送りいたしました。
+喜剧，大藏游星之梦。这次到此结束了。本节目由大藏集团特约赞助播出。
 [p]
 [playse storage="data5/効果音/se155.ogg" channel="1"]
 [cm]
@@ -139,26 +93,20 @@
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -166,11 +114,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C07_BAD02.ks" target="*MAIN"]
+[jump storage="scenario/本編/c07_bad02.ks" target="*MAIN"]

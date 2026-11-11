@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"寒い（心が）\"|\"４月下旬\""]
+[scenetitle arg="\"寒冷（心中）\"|\"4月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -11,7 +11,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/本編/C04_03A9.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_03a9.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -45,21 +45,19 @@
 [stopse channel="2"]
 [endif]
 [eval exp="0"]
-[voice storage="data11/ボイス/v_asa0515.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わかりました。湊様に同行させていただき、お店を見て回ってきます」
+亾v_asa0515亂小仓朝日亃「明白了。就请凑大人允许我同行，一起去店里看看吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_lun0403.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「うん、そうしてくれ。任せる」
+亾v_lun0403亂樱小路露娜亃「嗯，就这样吧。拜托你了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [cm]
-ルナ様は席へ着き、デザイン画を描く準備を始めた。八千代さんが黙っているところを見ると、メイドに任せれば本人が行かなくても構わないみたいだ。
+露娜大人回到座位，准备开始画服装设计图。从八千代小姐保持沉默的样子来看，即使本人不去，交给女仆的话似乎也没关系。
 [p]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se309.ogg" channel="1"]
@@ -68,15 +66,13 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_min0342.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「よし行っこう！　我が友朝日！」
+亾v_min0342亂柳之濑凑亃「好，出发吧！我的好友朝日！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
-[voice storage="data11/ボイス/v_asa0516.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。よろしくお願いします」
+亾v_asa0516亂小仓朝日亃「是。拜托您多多指教了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -86,16 +82,14 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data1/ボイス/v_nan0037.ogg"]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「七愛はよろしくされたくない」
+亾v_nan0037亂名波七爱亃「七爱不想被拜托」
 [p]
 [layopt layer=4 page=fore left=890 top=0]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data1/ボイス/v_min0343.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「こ、こら七愛！　そろそろ朝日と仲良くしなさい！」
+亾v_min0343亂柳之濑凑亃「喂喂，七爱！你也差不多该与朝日好好相处了！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -108,29 +102,25 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_nan0038.ogg"]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様……これでも七愛は、精一杯仲良くしているつもりです……そう、犬と猿程度には」
+亾v_nan0038亂名波七爱亃「大小姐……即使是现在这样，七爱其实也已经在心中想要尽力与她友好相处了……对，就像是犬与猿般的友好程度（注：日语中“犬猿之交”形容势同水火，不共戴天）」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data11/ボイス/v_asa0517.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うう、犬猿の仲ですか。でも私たちの場合は名波さんの方が圧倒的に強いので、ハブとマングースですね」
+亾v_asa0517亂小仓朝日亃「嗯，犬猿之交么。但以我们的情况来看，七爱小姐具有压倒性的强大，应该说是像眼镜蛇与獴（食蛇兽）吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_min0344.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、面白い。朝日、いまの上手い上手い」
+亾v_min0344亂柳之濑凑亃「啊，有趣。朝日，刚刚那个好好笑好有趣」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
-[voice storage="data11/ボイス/v_asa0518.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あは」
+亾v_asa0518亂小仓朝日亃「啊、啊哈」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
@@ -139,32 +129,29 @@
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-湊が誉めてくれた。笑いを取れたのはちょっぴり嬉しかった。
+凑称赞了我，能博得她一笑，我心里稍稍有点高兴。
 [p]
 [stopbgm]
-[voice storage="data1/ボイス/v_nan0039.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「ブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツブツ」
+亾v_nan0039亂名波七爱亃「哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼」
 [p]
 [font size="9:9"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [cm]
-わああああ、隣で名波さんがぶつぶつ言ってるうううぅ。
+哇啊啊啊啊，旁边的名波小姐在嘴里不停嘟囔着什么。
 [p]
 [font size="24:24"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
-[voice storage="data1/ボイス/v_min0345.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えー、面白かったよ。じゃあ七愛もなにか面白いこと言ってみて」
+亾v_min0345亂柳之濑凑亃「诶，刚那个好有趣的哦。那么七爱也说点什么有趣的来听听吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_nan0040.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「申し訳ありません、七愛は他の何よりも面白いことを言うのが苦手です……湊お嬢様を楽しませることができない七愛をお許しください……七愛は役に立たないつまらない女です……」
+亾v_nan0040亂名波七爱亃「非常抱歉，说有趣的话，这个我最不擅长了……请原谅不能逗您一笑的七爱……七爱是个派不上用场的无聊女人……」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
@@ -194,92 +181,72 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_min0346.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「や、や、ごごごめん、そんなつもりなかったよ！　いいよいいよ、私ぜんぜん七愛のこと好きだから！　別に面白いこととか無理して言わなくていいよ！」
+亾v_min0346亂柳之濑凑亃「不、不，对不起，我不是这个意思哦！没关系没关系，我非常喜欢七爱的！不用勉强去说什么有趣的话也没事的哦！」
 [p]
 [layopt layer=2 page=fore left=390 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
 [cm]
-湊は名波さんに優しい……というか甘かった。
+凑对名波小姐很温柔……应该是很宠她。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_nan0041.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「はあ……湊お嬢様に『好き』と言っていただけた……せめてそこの小倉さんよりは、面白いことを言えるように努力いたします……『ハブとマングース』」
+亾v_nan0041亂名波七爱亃「哈啊……被凑大小姐说『喜欢』了……那至少也要努力说出比那边的小仓小姐更有趣的东西……『眼镜蛇与獴』」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data11/ボイス/v_asa0519.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ごめんなさいっ！　上手くないから言いなおさないでください！」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_nan0042.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「『ハブとマングース』ウウウゥ？　面白いですよ？　アーッハハー！」
-[p]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data11/ボイス/v_asa0520.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うううぅ……！」
+亾v_asa0519亂小仓朝日亃「对不起！我说的不好，请让我更正！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-ちょっと上手いこと言ったつもりだったのに、泣きたくなるほど恥ずかしくなってきた。酷いよ名波さん。
-[p]
-[voice storage="data1/ボイス/v_min0347.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちなみにマングースって何目何科？」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_nan0043.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「何目何科？」
+亾v_nan0042亂名波七爱亃「『眼镜蛇与獴』嗯嗯嗯？很有趣哦？啊哈哈！」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data11/ボイス/v_asa0521.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ネ、ネコ目マングース科です」
+亾v_asa0520亂小仓朝日亃「呜呜呜呜……！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_min0348.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ朝日は何目何科？」
+明明只是想说得有趣一点，但现在让人害羞到想哭，太过分了名波小姐。亾v_min0347亂柳之濑凑亃「顺带问一句，獴是什么目什么科？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
 [cm]
-一度スベってる環境で、とんでもなく難しいお題が来た。
-[p]
-[voice storage="data1/ボイス/v_nan0044.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「何目何科？」
+亾v_nan0043亂名波七爱亃「什么目什么科？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [cm]
-見る者全てを嘲笑うかのような表情で名波さんが尋ねてきた。うう、湊の馬鹿。酷すぎる。
+亾v_asa0521亂小仓朝日亃「猫，猫目獴科」
 [p]
-[voice storage="data11/ボイス/v_asa0522.ogg"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「す、水金地火目、土天冥科ぃです」
+亾v_min0348亂柳之濑凑亃「那么朝日是什么目什么科？」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
+[cm]
+在一不小心被套话的情况下，出乎意料的难题出现了。亾v_nan0044亂名波七爱亃「什么目什么科？」
+[p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
+[image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
+[cm]
+名波小姐用一副嘲笑着目光所见的一切的表情如此问道。呜呜，凑是个大笨蛋，太过分了。亾v_asa0522亂小仓朝日亃「水，水金地火目（木），土天冥科（海）（注：这是个涉及太阳系原九大行星的谐音冷笑话）」
 [p]
 [font size="18:18"]
 [layopt layer=7 page=fore visible=true]
@@ -290,32 +257,29 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data1/ボイス/v_nan0045.ogg"]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「え？　え！？　なに？　なになに！？」
+亾v_nan0045亂名波七爱亃「诶？诶！？什么？什么什么！？」
 [p]
-[voice storage="data1/ボイス/v_nan0046.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「七愛はよく聞こえない！　もう一回！」
+亾v_nan0046亂名波七爱亃「七爱没听清楚！再说一遍！」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data11/ボイス/v_asa0523.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ごめんなさああああい！」
+亾v_asa0523亂小仓朝日亃「对不起起起起！」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="振動継続" value1="10" value2="0" value3="30" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦宲懕" value1="10" value2="0" value3="30"]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-普段は声が小さいのに、名波さんはこのときばかりはと割れ鐘のような声を出して尋ねてきた。
+明明平常声音很小的，只有在这个时候，名波小姐的追问声若洪钟。
 [p]
 [font size="24:24"]
 [fx kind="effect" motion="def"]
 [cm]
-でも謝っても許してもらえなくて、駄ギャグをもう一度言わされた。湊はずっと笑ってくれていた。
+但即使道歉也不被接受，我只能再说一遍这个梗，凑则一直在笑着。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -324,17 +288,17 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [cm]
-しかもよく見たら、教壇にいる八千代さんもくすりと笑ってくれていた。ありがとうございます。
+而且仔细看的话，就连在讲台上的八千代小姐也在偷偷笑着。真是谢谢捧场了。
 [p]
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C04_03A9.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_03a9.ks" target="*MAIN"]

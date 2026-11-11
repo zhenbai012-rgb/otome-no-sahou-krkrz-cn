@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"序章　～僕が生まれた日～\"|\"少年時代\""]
+[scenetitle arg="\"序章　～我出生的那一天～\"|\"少年时代\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/C02_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/c02_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -24,182 +24,172 @@
 [cm]
 [facehide]
 [qlie tag="layout" arg="\"full\""]
-悲劇、大蔵遊星の生涯。
+悲剧，大藏游星的一生。
 [p]
 [cm]
-最終章、第三幕。
+最终章，第三幕。
 [p]
 [cm]
-『死後の世界』
+『死后的世界』
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg34d.png"]
-[voice storage="data1/ボイス/v_sta0056.ogg"]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「よう、いい[ruby text="ユメ"]走馬灯見てきたかい？　死にたがりの少年」
+亾v_sta0056亂史丹利亃「哟，看到了[ruby text="美梦"]走马灯了么？想死的少年」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_00.png"]
 [playbgm storage="data1/音楽/bgm31.ogg"]
-[voice storage="data11/ボイス/v_yuu0103.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
+亾v_yuu0103亂大藏游星亃「…………」
 [p]
 [cm]
-すぐには言葉が出なかった。
+立刻说不出话来。
 [p]
 [cm]
-頭も真っ白だったし、口の中はからからだった。
+脑海里一片空白，喉咙里也一阵干涩。
 [p]
 [cm]
-横たわった体を起こす気力もなかった。
+连支起横卧着的身体的力气都没有了。
 [p]
 [cm]
-たったの一瞬で全身からすべての力が吹きだしていったようで、自分が抜け殻になったみたいだった。
+只是一瞬间，全身的力气都像是被抽干了一样，自己也好像变成了一具空壳。
 [p]
 [cm]
-だけど心臓だけは、痛いぐらいに狂おしく拍動していた。
-[p]
-[voice storage="data11/ボイス/v_yuu0104.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はぁ……はぁ……はぁ……」
+然而只有心脏，仍然疯狂地鼓动到近乎疼痛。
 [p]
 [cm]
-すぐには現状を整理しきれないけれど、ひとつだけ確かなことがあった。
+亾v_yuu0104亂大藏游星亃「哈啊……哈啊……哈啊……」
 [p]
 [cm]
-ぼくは生きている。
+虽然没办法立刻理清现状，但只有一件事我可以确定。
 [p]
-[voice storage="data1/ボイス/v_sta0057.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「いやあ、驚かせて悪いね。暗くて見えなかったんだろうけど、コレ銃とかじゃなくて、ただの指鉄砲だから。バァーン！」
+我还活着。
+[p]
+[cm]
+亾v_sta0057亂史丹利亃「哎呀，不好意思吓了你一跳呢。可能因为太暗看不太清楚吧，不过这个可不是真枪，只是用手指比出来的枪而已。砰——！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_05.png"]
-[voice storage="data1/ボイス/v_sta0058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「おっと、よくも騙したななんて怒ってくれるなよ？　俺は最初にちゃんと伝えたぜ、そんなモノは持ってないってね」
+亾v_sta0058亂史丹利亃「哎呀，是不是被骗得很惨，有些生气啊？我最开始不就好好说了吗，没有拿着那种东西啊」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_04.png"]
-[voice storage="data1/ボイス/v_sta0059.ogg"]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「しかしまた、ずいぶん派手にブッ跳んだなあ、少年。君は今後、その芸風を磨いた方がいい。才能を感じさせる、素晴らしいオーバーリアクションだったぜ」
+亾v_sta0059亂史丹利亃「不过啊，这一跳还真是带感呢，少年。从今以后，要继续磨炼这项特技比较好哦。我感觉你很有天分，真是相当出色的过激反应呢」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_05.png"]
-違う。
+不对。
 [p]
 [cm]
-ぼくは避けたんだ。
+我避开了。
 [p]
 [cm]
-ショックで倒れたんじゃない。
+并不是由于惊吓而倒下的。
 [p]
 [cm]
-ぼくは「銃」が火を吹く瞬間、射線から逃れるために体ごと大きく横へ跳んだんだ。
+我在「枪」喷出火苗的瞬间，为了避开弹道，整个人用力向旁边跳开了。
 [p]
 [cm]
-意識的にか無意識的にか忘れたけれど。
+虽然不记得这是下意识的还是无意识的。
 [p]
 [cm]
-あの瞬間、なぜかぼくは、生きることを選んでしまったんだ。
+那个瞬间，不知为什么，我选择了活下去。
 [p]
 [cm]
-なぜだろう。
+这是为什么呢。
 [p]
 [cm]
-なぜぼくは──
+为什么我会──
 [p]
-[voice storage="data1/ボイス/v_sta0060.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「おっ、なんだ少年、君なかなかファンタスティックなもの持ってるじゃないか。ちょっと見せてくれよ」
+亾v_sta0060亂史丹利亃「哦，什么嘛少年，难得你拥有一样梦幻般的东西啊。让我见识下吧」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_08.png"]
 [playse storage="data5/効果音/gravel_65.ogg" channel="1"]
-冷たい地下室の床に頬を付けたまま、ぼくは彼の靴が目の前まで接近してくるのをぼんやり眺めていた。
+脸就这样贴在地下室冰冷的地板上，我恍惚地看着他的鞋尖来到我眼前。
 [p]
-[voice storage="data1/ボイス/v_sta0061.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「へええ、こりゃあ素晴らしい！」
+亾v_sta0061亂史丹利亃「哎呀，这个真不错！」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_05.png"]
 [playse storage="data5/効果音/se208.ogg" channel="1"]
-頭上でばさりと風を切る音がして、あの優しい香りが鼻腔を撫でた。
+头上响起「唰啦」划破空气的声音，那股温柔的香味拂过鼻腔。
 [p]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
 [cm]
-見なくたって分かる。アルコールの臭気が満ちた中でもこの匂いだけは分かる。
+就算看不见也知道，就算充满酒精的臭味，只有这个气息我能分辨出来。
 [p]
-[voice storage="data1/ボイス/v_sta0062.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「うーん……なんだろうなあ、この胸の奥をキュッて優しく触られる感じ。いいよなあ、ずるいよなあ。技術とかセンスとかじゃないんだよなあ、この味は」
+亾v_sta0062亂史丹利亃「唔——嗯……是什么呢，这种能让胸口深处突然一紧的温柔感触，真好啊，太狡猾了。既不是技术也不是感觉呢，这个味道」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_04.png"]
-[voice storage="data1/ボイス/v_sta0063.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「当ててみせるぜ。少年を愛してる誰かさんからの贈り物だろ、コレ」
+亾v_sta0063亂史丹利亃「让我来猜猜看吧，是爱着少年的某人送给你的东西吧，这个」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-ほこりが舞って、ぼくの体を優しい暗闇が包みこんだ。
+尘埃飞舞着，用温柔的黑暗将我的身体包裹起来。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [layopt layer=1 page=fore visible=false]
-抜け殻みたいな体が、懐かしいぬくもりで満たされてゆく気がした。
+空壳一般的躯体，好像渐渐被令人怀念的温暖填满了。
 [p]
 [cm]
-目を閉じれば、頭には白い霞が広がって、黒い雑念を塗りつぶす。
+闭上眼睛，一片迷蒙的白色就在脑海中蔓延开来，覆盖掉了黑色的杂念。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-気が付けばいつの間にか非道な蛮声や銃声が聞こえなくなっていた。
+回过神来，不知什么时候已经听不见那些残暴的吼叫和枪声了。
 [p]
 [cm]
 [stopbgm]
-すでに無法者たちは、地上階の金庫や事務所から満足な収穫を得て去ったみたいだ。
+好像那些暴徒已经从地上的金库和事务所中得到了满意的收获而离去了。
 [p]
 [cm]
-ぼくは世俗の騒音から隔絶されてまどろみをたゆたう。
+我听不见那些世俗的嘈杂声，摇摇晃晃地打起了瞌睡。
 [p]
 [cm]
-そういえば、まともに睡眠を取ったのはいつ以来だろう。
+说起来，有多久没有好好睡过了呢。
 [p]
 [cm]
-体を丸めて毛布を掻きいだくと、ぼくはマンチェスターの屋根裏部屋で母の腕の中にいた。
+我周身被毛毯轻轻包裹起来，在那曼彻斯特的阁楼小屋中，仿佛睡在母亲的臂弯里。
 [p]
 [cm]
-暗転。
+场景转换。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=false]
-悲劇、大蔵遊星の生涯。
+悲剧，大藏游星的一生。
 [p]
 [cm]
-『走馬灯Ｒ』
+『走马灯R』
 [p]
 [cm]
 [cm]
@@ -211,494 +201,438 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=640 top=250]
 [image layer=base page=fore storage="data2/画像/bg/bg33c.png"]
-[voice storage="data11/ボイス/v_yuu0097.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「女の子がいじめられてたんです」
+亾v_yuu0097亂大藏游星亃「因为有女孩子被欺负了」
 [p]
 [playbgm storage="data1/音楽/bgm34.ogg" vol="100"]
 [cm]
-あの夜、いつもの屋根裏部屋。
+那个夜晚，一直住着的阁楼小屋。
 [p]
 [cm]
-母との約束を破ったぼくの記憶。
-[p]
-[voice storage="data11/ボイス/v_yuu0098.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「下で小さい女の子がいじめられてて、わんわん泣いてて……だからぼく、ごめんなさい、助けなきゃって思っちゃったんです」
+打破了和母亲约定的我的记忆。
 [p]
 [cm]
-[voice storage="data11/ボイス/v_yuu0099.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ぼくは誰かの為になる子だから。自分の為じゃなくて、誰かの為になる子だって」
+亾v_yuu0098亂大藏游星亃「在楼下有个小女孩被欺负了，哇哇地哭着……所以我，非常抱歉，就想要去帮助她」
 [p]
 [cm]
-[voice storage="data11/ボイス/v_yuu0100.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そういう立派な大人になる子だって、ぼくはお母さまがそう願って産んでくれた子だからって、勝手にそんなふうに思って──」
+亾v_yuu0099亂大藏游星亃「因为我是个要为谁派上用场的孩子。不是为了自己，而是要为了别人而派上用场的孩子」
 [p]
 [cm]
-[voice storage="data11/ボイス/v_yuu0101.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「──気が付いたら約束を破ってしまいました。お母さま、ごめんなさい」
+亾v_yuu0100亂大藏游星亃「因为我是要变成这样出色大人的孩子，因为我是母亲大人这样祈愿着而生下的孩子，所以就自作主张这样想了──」
 [p]
 [cm]
-[voice storage="data1/ボイス/v_y090030.ogg"]
-[font size=20 color=0xffffff]【遊星の母】[/font][r]「遊星……」
+亾v_yuu0101亂大藏游星亃「──回过神来已经打破了约定。母亲大人，真的非常对不起」
 [p]
 [cm]
-うつろな母の瞳に、幽かな色が戻った。
-[p]
-[voice storage="data1/ボイス/v_y090031.ogg"]
-[cm]
-[font size=20 color=0xffffff]【遊星の母】[/font][r]「そうなの……うん、そうだったのね……」
+亾v_y090030亂游星的母亲亃「游星……」
 [p]
 [cm]
-優しい声が戻った。
-[p]
-[voice storage="data1/ボイス/v_y090032.ogg"]
-[cm]
-[font size=20 color=0xffffff]【遊星の母】[/font][r]「ええ、ほんとに、あなたそれは──」
+母亲空洞的瞳孔中，幽暗的颜色重新凝聚起来。
 [p]
 [cm]
-笑顔が戻った。
-[p]
-[voice storage="data1/ボイス/v_y090033.ogg"]
-[cm]
-[font size=20 color=0xffffff]【遊星の母】[/font][r]「──それはとても良いことをしたわね」
+亾v_y090031亂游星的母亲亃「这种事……嗯，是这样啊……」
 [p]
 [cm]
-けれど涙は一層あふれて止まらなかった。
-[p]
-[voice storage="data11/ボイス/v_yuu0110.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ごめんなさい」
+声音恢复了原来的温柔。
 [p]
 [cm]
-なお謝罪を続けると、母は涙まみれの笑顔を左右に振りみだした。
-[p]
-[voice storage="data1/ボイス/v_y090034.ogg"]
-[cm]
-[font size=20 color=0xffffff]【遊星の母】[/font][r]「いいの、謝らないで。お母さんこそ、ごめんなさい。あなたは間違ってないわ、とっても正しいことをしたのよ。胸を張っていいわ」
-[p]
-[voice storage="data1/ボイス/v_y090035.ogg"]
-[cm]
-[font size=20 color=0xffffff]【遊星の母】[/font][r]「あなたはもう十分、誰かの為になれる強い男の子。よかった。お母さん安心したわ」
+亾v_y090032亂游星的母亲亃「嗯嗯，真的，你这是──」
 [p]
 [cm]
-掠れた涙声でそう囁いて、力いっぱい抱きしめてくれた。
+重新露出了笑容。
 [p]
-[fx kind="effect" motion="横衝撃" shake="1" shake="1"]
+[cm]
+亾v_y090033亂游星的母亲亃「──这是做了一件非常好的事情呢」
+[p]
+[cm]
+然而泪水却止不住地越流越多。
+[p]
+[cm]
+亾v_yuu0110亂大藏游星亃「非常对不起」
+[p]
+[cm]
+我继续重复着谢罪的话语，母亲却以沾满泪水的笑脸不停地左右摇头。
+[p]
+[cm]
+亾v_y090034亂游星的母亲亃「没关系，不需要道歉。妈妈才是，对不起啊。你并没有错，做了非常正确的事呢。可以挺起胸来哦」
+[p]
+[cm]
+亾v_y090035亂游星的母亲亃「你已经成为足以为别人派上用场的可靠的男孩子了，太好了，妈妈放心了呢」
+[p]
+[cm]
+母亲带着嘶哑的哭腔这样在我耳边低语着，用力地抱紧了我。
+[p]
+[fx kind="effect" motion="墶徴寕"]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
 [cm]
-泣きたくなるぐらい温かくて柔らかかった。
-[p]
-[voice storage="data11/ボイス/v_yuu0111.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「お母さま、ありがとうございます」
+那是会让人想要哭出来的温暖与柔软。
 [p]
 [cm]
-ぼくも母の体に腕をまわして言った──
+亾v_yuu0111亂大藏游星亃「母亲大人，非常感谢您」
 [p]
 [cm]
-──言った、ような。言わなかったような。
-[p]
-[voice storage="data11/ボイス/v_yuu0112.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ぼくはこのお屋敷に産まれて良かったです。ありがとうございます」
+我也将母亲的身体用手臂环绕起来说道──
 [p]
 [cm]
-違う。
+好像说了——又好像，没能说出来。
 [p]
 [cm]
-それは違う、それは言ってない。言いたかったけど、言ってないんだ。
-[p]
-[voice storage="data11/ボイス/v_yuu0113.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ぼくはお母さまの子に産まれて本当に良かったです。今までありがとうございました」
+亾v_yuu0112亂大藏游星亃「我能出生在这间公馆里真的太好了，非常感谢您」
 [p]
 [cm]
-違う。そうじゃない。それは言えなかったんだ。
+不对。
 [p]
 [cm]
-これはなんだ。これは嘘だ。これは記憶じゃなくて願望だ。まぼろしだ。
+不是这样，我没有这么说。虽然想要这么说，但是没有说出来。
 [p]
 [cm]
-だって、本当はあのとき、お母さまにちゃんとお礼なんて言ってないのだから。
+亾v_yuu0113亂大藏游星亃「我能身为母亲大人的孩子，真的太好了。直到现在我都心存感激」
 [p]
 [cm]
-だって、まさかこれが今生の別れになるだなんて、夢にも思わなかったのだから。
+不对，不是这样，我没能说出这句话。
 [p]
 [cm]
-住むところが離れ離れになったって、たまには逢えると思っていた。
+这是什么，这是骗人的，这不是记忆而是愿望，是幻觉。
 [p]
 [cm]
-がんばって旅費を稼げば年に一回ぐらいは会えると思っていた。
+因为，其实那个时候，我并没有好好地向母亲道谢。
 [p]
 [cm]
-いつか大人になれば、またふたりで一緒に暮らせると思っていた。
+因为，今生竟然会就此永别这种事，就算做梦也没有想过。
 [p]
 [cm]
-だからあのとき、ぼくはちゃんとしたお礼なんか、言ってないんだ。
+还以为分开居住后，偶尔也能见面。
 [p]
 [cm]
-だからぼくはあの日に帰って言いたかったんだ。
+还以为努力攒旅费的话，一年还是能见面一次的。
 [p]
 [cm]
-ずっとずっと言いたかったんだ。
+还以为总有一天长大成人以后，就能继续两个人一起生活了。
 [p]
 [cm]
-告げられなかった言葉が、伝えたかった思いが、ずっとずっと[ruby text="おもり"]錘みたいにぶら下がっている。
+所以那个时候，我并没有好好地向母亲道谢。
 [p]
 [cm]
-それはとても重いんだ。
+所以我才想回到那一天对母亲说。
 [p]
 [cm]
-どうせ都合のいいまぼろしなら言わせてほしい。
+一直一直都很想说出来。
 [p]
 [cm]
-力のかぎり叫んでみたい。
+没能说出口的话语，想要传达的思念，一直一直都像秤砣一样沉重地压在我胸口。
 [p]
-[voice storage="data11/ボイス/v_yuu0114.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「お母さま！　ありがとう！」
+很重很重。
+[p]
+[cm]
+反正只要有机会，就算是幻觉也想要说出来。
+[p]
+[cm]
+想要竭尽全力喊出来。
+[p]
+[cm]
+亾v_yuu0114亂大藏游星亃「母亲大人！谢谢你！」
 [p]
 [cm]
 [font size="30:30"]
 [msgshow]
-[voice storage="data11/ボイス/v_yuu0115.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「産んでくれてありがとう！」
+亾v_yuu0115亂大藏游星亃「非常感谢您生下了我！」
 [p]
 [cm]
 [cm]
-記憶の中の母が[ruby text="わら"]微笑った。
+记忆中的母亲微笑着。
 [p]
 [cm]
 [font size="24:24"]
-過去が変わってぼくも笑った。
+改变了过去的我也笑了。
 [p]
-[voice storage="data11/ボイス/v_yuu0116.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ぼくは！　誰かの為になる、立派な大人になります！」
+亾v_yuu0116亂大藏游星亃「我！要成为能为谁派上用场的、出色的大人！」
 [p]
 [cm]
 [font size="30:30"]
-[voice storage="data11/ボイス/v_yuu0117.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「お母さまのように毎日笑いながら生きていきます！」
+亾v_yuu0117亂大藏游星亃「要像母亲大人一样每天都笑着活下去！」
 [p]
 [cm]
-[voice storage="data11/ボイス/v_yuu0118.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「生まれて来て幸せです！」
+亾v_yuu0118亂大藏游星亃「来到这个世界我很幸福！」
 [p]
 [cm]
 [cm]
-[voice storage="data1/ボイス/v_y090036.ogg"]
-[font size=20 color=0xffffff]【遊星の母＠声】[/font][r]「ありがとう」
+亾v_y090036亂游星的母亲仐声音亃「谢谢你」
 [p]
 [cm]
 [font size="24:24"]
-ごめんねじゃなかった。
+不是对不起。
 [p]
 [stopbgm]
 [cm]
-母が初めて──
+母亲第一次──
 [p]
 [cm]
-──ぼくにありがとうを言ってくれた。
+对我说了谢谢。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-暗転。
+场景转换。
 [p]
 [cm]
-悲劇、大蔵遊星の生涯。
+悲剧，大藏游星的一生。
 [p]
 [cm]
-最終章、最終幕。
+最终章，最终幕。
 [p]
 [cm]
-『生還』
+『生还』
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg34d.png"]
-[voice storage="data1/ボイス/v_sta0064.ogg"]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「少年、少年」
+亾v_sta0064亂史丹利亃「少年、少年」
 [p]
 [cm]
-[fx kind="effect" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="墶梙傟"]
 [layopt layer=1 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm91.ogg"]
-体を乱雑に揺すぶられていた。
+身体被粗鲁地摇晃着。
 [p]
-[voice storage="data1/ボイス/v_sta0065.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「そろそろ起きろ。危機は去り、救いが訪れる」
+亾v_sta0065亂史丹利亃「快点起来吧。危机过去了，救兵到了」
 [p]
-[fx kind="effect" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="墶徴寕"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
 [cm]
-彼の言うとおり、遠くにパトカーのサイレンが聞こえた。
+正如他所说的那样，从远处传来了巡逻车的警笛声。
 [p]
 [cm]
-朝が来たみたいだ。
-[p]
-[voice storage="data11/ボイス/v_yuu0119.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「……すみません……失礼しました」
+好像已经是早晨了。
 [p]
 [cm]
-ぼくは目を開けた。
+亾v_yuu0119亂大藏游星亃「非常抱歉……我失礼了……」
 [p]
 [cm]
-母の匂いが沁みこんだ夜色の毛布を被っているうちに眠っていたようだ。
+我睁开了眼睛。
 [p]
 [cm]
-十分にも満たないほんのわずかな仮眠だったけれど、不思議なほど寝覚めは悪くない。
+好像盖着浸染着母亲体香的夜色毛毯，不知不觉中就睡着了。
 [p]
 [cm]
-なにか憑き物が落ちたような心地さえした。
+虽然只是连十分钟都不到的短暂假寐，不可思议地醒来后感觉并不坏。
 [p]
-[voice storage="data1/ボイス/v_sta0066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「いやあ、なんだかんだ言って今夜は楽しかったなあ。そう思わない少年？」
+甚至有种摆脱了心魔一样的感觉。
+[p]
+[cm]
+亾v_sta0066亂史丹利亃「哎呀，从各种方面来说今晚都很令人愉快呢。你不这么觉得吗，少年？」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data11/ボイス/v_yuu0120.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「思いません」
+亾v_yuu0120亂大藏游星亃「不觉得」
 [p]
 [cm]
-ぼくは横たわったまま即答した。
+我就这么躺着，斩钉截铁地回答。
 [p]
 [cm]
-だけど。
+不过。
 [p]
 [cm]
-[voice storage="data11/ボイス/v_yuu0121.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「だけど……なにか、意義のある一夜、だったかもしれま」
+亾v_yuu0121亂大藏游星亃「不过……总觉得，这是有意义的一夜，可能也说不定」
 [p]
-[voice storage="data1/ボイス/v_sta0067.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「あ、そう。そりゃ結構」
+亾v_sta0067亂史丹利亃「啊，是吗，那就够了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
 [cm]
-彼はぼくの言葉を遮って、退屈そうに携帯電話を開いた。
+他把我的话盖过去，百无聊赖地打开手机。
 [p]
 [playse storage="data5/効果音/se649b.ogg" channel="1" loop="4"]
-[voice storage="data1/ボイス/v_sta0068.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「まだ圏外か……やれやれ、こんなところへ呼びだした悪友イオンに、早いとこ文句のひとつも言ってやりたいものだ」
+亾v_sta0068亂史丹利亃「还是没有信号吗……哎呀哎呀，真想快点对把我叫到这种地方的损友衣远说句话，哪怕说一句抱怨的话也好」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data11/ボイス/v_yuu0122.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
+亾v_yuu0122亂大藏游星亃「…………」
 [p]
 [cm]
-なるほど、彼は悪逆な強盗団の仲間などではなく、単なる大蔵の客人だったようだ。
-[p]
-[voice storage="data11/ボイス/v_yuu0123.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「類は友を呼ぶ」
+原来如此，他好像并不是凶恶的强盗团伙的同伴，只不过是大藏家的客人而已。
 [p]
 [cm]
-ぼくは毛布に顔を埋めて、桜の国のことわざをつぶやいた。
+亾v_yuu0123亂大藏游星亃「物以类聚」
+[p]
+[cm]
+我把脸埋进毛毯里，嘟哝着樱之国度的成语。
 [p]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
-[voice storage="data1/ボイス/v_sta0069.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「ところで君、まだ起きないの？」
+亾v_sta0069亂史丹利亃「说起来，你啊，还不起来吗？」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data11/ボイス/v_yuu0124.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「お許しいただけるなら、すみません。このところ色々あって、あまりにも疲れました」
+亾v_yuu0124亂大藏游星亃「如果您能允许的话。不好意思，在这里发生了各种各样的事，我很累了」
 [p]
-[voice storage="data1/ボイス/v_sta0070.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「ああ、なに、まだ死にたいんだ？」
+亾v_sta0070亂史丹利亃「啊啊，什么，你还想死吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data11/ボイス/v_yuu0125.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
+亾v_yuu0125亂大藏游星亃「…………」
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
-ぼくは一度まぶたを閉じて、また開いた。
+我闭上了眼睛，然后睁开。
 [p]
-[voice storage="data11/ボイス/v_yuu0126.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「いいえ」
+亾v_yuu0126亂大藏游星亃「不」
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data11/ボイス/v_yuu0127.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「生きたいです」
+亾v_yuu0127亂大藏游星亃「我想活下去」
 [p]
 [cm]
-[voice storage="data1/ボイス/v_sta0071.ogg"]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「あ、そう」
+亾v_sta0071亂史丹利亃「啊，是吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data1/ボイス/v_sta0072.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「…………」
+亾v_sta0072亂史丹利亃「…………」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data1/ボイス/v_sta0073.ogg"]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「うん、イイじゃない。こうしたい、こうなりたいっていう思い。そんなのが胸の奥にポッと芽生えた時点で、それは誰のものでもない。それこそを君の意思って呼ぶんだぜ、少年」
+亾v_sta0073亂史丹利亃「嗯，这不是很好嘛。想这样做、想变成这样的这种想法，当这种想法在你心中萌生的那一刻，它就不是别人的东西了。这正是被称为你的意志的东西哦，少年」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data1/ボイス/v_sta0074.ogg"]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「まあ、『生きたい』ってのはちょっと、夢とか希望とかっていうには大雑把すぎるけど……それは追々な」
+亾v_sta0074亂史丹利亃「嘛、虽然『想活下去』这种东西要是称作梦想或者希望的话，稍微有点草率……从这里开始慢慢来吧」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-夢とか希望とか。
+梦想或者希望。
 [p]
 [cm]
-そんな大それたものを持てる日が、ぼくにも来るんだろうか。
+居然拥有那种近乎妄想的东西，我也会有这么一天吗。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg34d.png"]
-[voice storage="data1/ボイス/v_sta0075.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「少年はいま一歩目を踏みだした。何事も最初の一歩目はどうにも足が重いけど、二歩目三歩目は成り行きと勢いでなんとかなるもんさ」
+亾v_sta0075亂史丹利亃「少年现在已经踏出了第一步，无论什么事，虽然最初的一步都是步履沉重的，但是顺着这个势头，第二步第三步就不成问题啦」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data1/ボイス/v_sta0076.ogg"]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「ま、それだけじゃ五歩目で[ruby text="つまず"]躓いて、十歩目で骨折るけどね」
+亾v_sta0076亂史丹利亃「嘛，虽然如此，第五步会绊一跤，第十步还会骨折呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
 [cm]
-縁起でもないことを楽しそうに言うひとだ。
+真是个会幸灾乐祸地说些不吉利话的人。
 [p]
-[voice storage="data1/ボイス/v_sta0077.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「さて、ぼちぼち大丈夫だろ」
+亾v_sta0077亂史丹利亃「那么，喝一点没关系吧？」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-地下室の天井を見上げる。
+我抬头看着地下室的屋顶。
 [p]
-[voice storage="data1/ボイス/v_sta0078.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「じゃあ少年、お先に。俺は俺の夢と希望に向けて、果てしない道程の百何歩目かを踏みだそう」
+亾v_sta0078亂史丹利亃「那么少年，你先来吧。我也要向着我的梦想和希望，在那没有终点的漫漫长路上踏出几百步了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
+[cm]
+他擅自拿了一瓶瓶装红酒，朝通往地面的楼梯走去。
+[p]
+[cm]
+亾v_yuu0128亂大藏游星亃「那个」
+[p]
+[cm]
+我站了起来。
+[p]
+[cm]
+亾v_yuu0129亂大藏游星亃「非常感谢您，Monsieur·史丹利」
+[p]
+[cm]
+亾v_sta0079亂史丹利亃「喂喂，我们不是共度了一夜的同伴嘛，为了加深友谊就叫我让吧。那么，年轻的朋友，你的名字是？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
 [cm]
-瓶詰めのワインを勝手に一本拝借して、彼が[ruby text="うえ"]地上への階段に向かう。
-[p]
-[voice storage="data11/ボイス/v_yuu0128.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「あの」
+亾v_yuu0130亂大藏游星亃「游星。大藏游星」
 [p]
 [cm]
-ぼくは立ちあがった。
-[p]
-[voice storage="data11/ボイス/v_yuu0129.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ありがとうございました、ムッシュ・スタンレー」
-[p]
-[voice storage="data1/ボイス/v_sta0079.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「おいおい、一夜を共にした仲じゃないか、親しみを込めてジャンと呼んでくれたまえよ。でー、若き友人、君の名は？」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data11/ボイス/v_yuu0130.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「遊星です。大蔵遊星」
+虽然哥哥可能会觉得不太合适，但我还是说出了那个名字。因为想说就说了，这是我的意志。
 [p]
 [cm]
-兄はよく思わないかもしれないけれど、ぼくはその名を告げた。告げたいから告げた。ぼくの意思だ。
-[p]
-[voice storage="data1/ボイス/v_sta0080.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「なるほど、そういうことね」
+亾v_sta0080亂史丹利亃「原来如此，是这样啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
 [playse storage="data5/効果音/se206.ogg" channel="1"]
 [cm]
-ジャンは指を鳴らした。
-[p]
-[voice storage="data1/ボイス/v_sta0081.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「では、あのむっつり兄さんには内緒で、我が新しき友に出逢った記念のプレゼントを贈ろう。遊星、そこにメモあるだろ」
+让打了个响指。
 [p]
 [cm]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-作業用の事務机に、雑に折りたたまれたＯＡ用紙がひとつ。
-[p]
-[voice storage="data1/ボイス/v_sta0082.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「こう見えて俺、なかなか文才あるんだぜ。残念ながら、現代の文壇にはまだまだ理解してもらえないんだが」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data11/ボイス/v_yuu0131.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「なんです、これ」
-[p]
-[voice storage="data1/ボイス/v_sta0083.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「なにって……さっき文面を考えてたんだろ？　君の遺書だよ」
+亾v_sta0081亂史丹利亃「那么，对那个总板着脸的哥哥保密，作为与我的新友人相遇的纪念，送你一个礼物吧。游星，那里有张便条吧」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[voice storage="data11/ボイス/v_yuu0132.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ぼくの？」
+在工作用的办公桌上，有一张随随便便折起来的办公用纸。
 [p]
-[voice storage="data1/ボイス/v_sta0084.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「ああ、遊星は何やらつまんない文章を考えてたみたいだから、俺が代わりに書いてやった。爺さんになってくたばる日まで、大事に取っておいてくれたまえ。アデュー」
+亾v_sta0082亂史丹利亃「别看我这样，其实还是相当有文采的呢。不过很遗憾，现代文坛还不能理解我深邃的思想」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
+[cm]
+亾v_yuu0131亂大藏游星亃「什么啊，这是」
+[p]
+[cm]
+亾v_sta0083亂史丹利亃「什么呢……刚才你在想内容对吧？这是你的遗书哦」
+[p]
+[cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
+亾v_yuu0132亂大藏游星亃「我的？」
+[p]
+[cm]
+亾v_sta0084亂史丹利亃「啊啊，游星之前想的好像是一些无聊的文句，所以我就替你写出来了。要一直好好保管到你变成老爷爷死掉的那天哦。再见啦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -706,96 +640,93 @@
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
 [cm]
-階段の金属音を響かせて、ジャンは地下室を出ていった。
+伴随着楼梯上响起的金属声，让走出了地下室。
 [p]
 [cm]
 [playse storage="data5/効果音/se713.ogg" channel="1" vol="200"]
-静寂が訪れ、急に淋しくなった。
+四周安静下来，突然觉得有些寂寞。
 [p]
 [cm]
-そしてぼくは、淋しいというその死んでいた感情を、いま興味深く受けとめていた。
+然后，这种名为寂寞、一度死去的感情，现在被我饶有兴致地感受着。
 [p]
 [cm]
-ぼくは一度死んで、生まれ変わったのだろうか。
+是因为我死过一次，脱胎换骨了吗。
 [p]
 [cm]
 [playse storage="data5/効果音/se713.ogg" channel="1" vol="0" time="5000"]
-変わってもいいのだろうか。
+有所改变真的好吗。
 [p]
 [cm]
-いや、変わりたい。
+不，我想要改变。
 [p]
 [cm]
-これがぼくの意思だ。
+这是我的意志。
 [p]
 [cm]
-強く願いながら、例の遺書とやらを開いた。
+我一边强烈地祈愿着，一边打开了那份遗书。
 [p]
 [cm]
-いつか遠い将来、天寿をまっとうしたぼくが、遺してゆく大事なひとたちへ告げる最期の言葉。
+在遥远未来的某一天，终尽天年的我，要传达给留下来的重要之人的最后一句话。
 [p]
 [cm]
-籠の中で生まれたぼくが、不条理な一生をがむしゃらに駆けぬけて、疲労困憊くたくたになった末の最期の最後に言う言葉。
+生于鸟笼之中的我，冒冒失失地度过乱七八糟的一生，在筋疲力尽的终点所说出的最后的话。
 [p]
 [playse storage="data5/効果音/se654.ogg" channel="1" vol="200"]
 [cm]
-『ああ楽しかった！』
+『啊啊真愉快呢！』
 [p]
 [cm]
 [font size="36:36"]
 [playbgm storage="data1/音楽/bgm90.ogg"]
 [cm]
-たった一言、豪快な殴り書きだった。
+只有一句以龙飞凤舞的笔迹写下的话。
 [p]
 [cm]
 [font size="24:24"]
-今ぼくの生涯は、とつぜん出逢った年上の友人によってその方向性を定められてしまった。
+现在，我一生的基调，就这样被突然邂逅的年长友人定下来了。
 [p]
 [cm]
-遺書に恥じぬよう、楽しく生きなければと思った。
+为了不让遗书蒙羞，我想我不得不愉快地生活下去了。
 [p]
-[voice storage="data11/ボイス/v_yuu0133.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ジャン！」
+亾v_yuu0133亂大藏游星亃「让！」
 [p]
 [cm]
 [font size="36:36"]
 [playse storage="data5/効果音/se714.ogg" channel="1" vol="200"]
 [cm]
-ぼくは彼のあとを追って階段を駆けのぼった。
+我追在他后面，快步踏上了台阶。
 [p]
 [cm]
 [font size="24:24"]
-なぜだろう。お礼ならもう言った。
+为什么呢，道谢的话已经说过了。
 [p]
 [stopse channel="1"]
 [cm]
-そうだ、思いだした。
+这样啊，我想起来了。
 [p]
 [cm]
-これが友達と別れるときに感じる、名残惜しいという感情だ。
+这就是在与朋友分别时会感觉到的，名为依依不舍的感情。
 [p]
-[voice storage="data1/ボイス/v_sta0085.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「やあ、また会ったね遊星」
+亾v_sta0085亂史丹利亃「呀，又见面了呢游星」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_05.png"]
-ジャンはステップの最上段にいた。
+让站在楼梯的最上层。
 [p]
 [cm]
-まるで追ってくるぼくを待っていたように──
+简直就像在等着我追上来──
 [p]
 [cm]
-──違った。そうじゃない。
+不——不是这样。
 [p]
 [cm]
 [stopbgm]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
-[voice storage="data1/ボイス/v_aeo0018.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふン……久しいな、雌犬の子」
+亾v_aeo0018亂大藏衣远亃「哼……好久不见了，母狗的儿子」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
@@ -806,30 +737,26 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playbgm storage="data1/音楽/bgm05.ogg" vol="100"]
-合流相手が、ここへ来たんだ。
+将与他会合的人，来到了这里。
 [p]
-[voice storage="data1/ボイス/v_sta0086.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「遊星。俺の知るかぎり、君はこれから、ある一本の道を歩かされることになる」
+亾v_sta0086亂史丹利亃「游星，据我所知，从今以后，你将走上某条道路」
 [p]
 [cm]
 [msgshow]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_01.png"]
-[voice storage="data11/ボイス/v_yuu0134.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「え？」
+亾v_yuu0134亂大藏游星亃「诶？」
 [p]
-[voice storage="data1/ボイス/v_sta0087.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「その道は長く険しいが、見晴らしは上々だ。そしてその先には俺もいる。もし君がその道を生涯選びつづけるなら、少々遠いだろうが、いつか俺の場所まで来てくれ。そのときはここのワインで乾杯しよう」
+亾v_sta0087亂史丹利亃「这条道路漫长而艰险，却风光旖旎，而且我也在那条路的前方。如果你将这条路作为自己毕生的选择，虽然可能比较远，不过总有一天会来到我所在的地方吧。到那时就用这瓶酒干杯吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_m_0_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だまれ、スタンレー」
+亾v_aeo0019亂大藏衣远亃「闭嘴，史丹利」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
@@ -853,43 +780,37 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_06.png"]
-そして兄が、ぼくとジャンとの間に立った。
+然后哥哥站到了我与让中间。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_02.png"]
-[voice storage="data1/ボイス/v_aeo0020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「大蔵家の名を貶める薄汚いその姿で、貴様は何をしていた」
+亾v_aeo0020亂大藏衣远亃「搞成这幅有损大藏家名声的邋遢样子，你这家伙在做什么」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_01.png"]
-[voice storage="data11/ボイス/v_yuu0135.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい、少々生まれ変わっておりました」
+亾v_yuu0135亂大藏游星亃「是，我觉得自己有些脱胎换骨了」
 [p]
 [cm]
-ぼくは本質を答えた。
-[p]
-[voice storage="data11/ボイス/v_yuu0136.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ようこそボーヌへ、お兄様。このたびの御用向きは、お仕事ですか、観光ですか」
+我将本质答了出来。
 [p]
 [cm]
-[voice storage="data1/ボイス/v_aeo0021.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「母上から貴様を奪いに来た」
+亾v_yuu0136亂大藏游星亃「欢迎来到博纳，哥哥大人。您到这里来有何贵干呢，是工作呢，还是观光呢」
+[p]
+[cm]
+亾v_aeo0021亂大藏衣远亃「来把你这家伙从母亲手中夺走」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_03.png"]
-[voice storage="data11/ボイス/v_yuu0137.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「……は？」
+亾v_yuu0137亂大藏游星亃「哈……？」
 [p]
 [cm]
-[voice storage="data1/ボイス/v_aeo0022.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ただちに旅支度をしろ、雌犬の子。この大蔵衣遠が、貴様の才能を試してやる。目指す地は……我らが祖国、日本！」
+亾v_aeo0022亂大藏衣远亃「立刻准备出发，母狗的儿子。我大藏衣远，要考验你的才能。目的地是……吾等的祖国，日本！」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=false]
@@ -897,31 +818,28 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
-[voice storage="data11/ボイス/v_yuu0138.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「に、日本……？　ぼくが……？　えっ……？」
+亾v_yuu0138亂大藏游星亃「日、日本……？我吗……？诶……？」
 [p]
 [cm]
-[voice storage="data11/ボイス/v_yuu0139.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「え？　ええっ！　えええええっ！？」
+亾v_yuu0139亂大藏游星亃「诶？诶诶！诶诶诶诶诶！？」
 [p]
 [cm]
 [cm]
 [font size="30:30"]
-[voice storage="data11/ボイス/v_yuu0140.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ええええええええええええぇぇぇ──っ！？」
+亾v_yuu0140亂大藏游星亃「诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶──！？」
 [p]
 [cm]
 [font size="36:36"]
 [msgshow]
-[fx kind="effect" motion="サイン振動" shake="1" shake="1"]
-ぼくの──
+[fx kind="effect" motion="僒僀儞怳摦"]
+我的──
 [p]
 [cm]
 [stopbgm]
-──僕の新しい人生が、オーバーリアクション気味に始まった。
+我的一段新人生，就以有点反应过激的方式开始了。
 [p]
 [cm]
-暗転。
+场景转换。
 [p]
 [cm]
 [cm]
@@ -929,12 +847,12 @@
 [fx kind="effect" file="none"]
 [layopt layer=2 page=fore visible=false]
 [stopse channel="1"]
-友よ、拍手を。悲劇は終わった。
+朋友们，鼓掌吧，悲剧结束了。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [layopt layer=13 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C02_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/c02_01a.ks" target="*MAIN"]

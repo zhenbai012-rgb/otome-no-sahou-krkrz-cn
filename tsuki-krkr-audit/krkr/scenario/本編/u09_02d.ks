@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"僕はまだ彼女の本質に気付いてなかった\"|\"９月中旬\""]
+[scenetitle arg="\"我还没认清她的本质\"|\"9月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/U10_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/u10_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -37,84 +37,64 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_07.png"]
 [playbgm storage="data1/音楽/bgm00.ogg"]
-[voice storage="data1/ボイス/v_min3427.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え？　朝日が抜けるってなんで？　てかルナ何したの」
-[p]
-[voice storage="data1/ボイス/v_miz3358.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナ？　いくら朝日が使用人だからって、あまり酷いことをしては駄目でしょう？　朝日がいたからここまで進められたのに」
+亾v_min3427亂柳之濑凑亃「诶？把朝日排除掉是为什么？话说露娜你到底要干什么」亾v_miz3358亂花之宫瑞穗亃「露娜？朝日再怎么是仆人，也不可以做出这种过分的事吧？因为有朝日在，我们的进展才能如此顺利」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data9/立ち絵/花之宮瑞穂/miz_s_5_1_05.png"]
-[voice storage="data1/ボイス/v_lun5150.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どうして私が何かしたことになってるんだ」
+亾v_lun5150亂樱小路露娜亃「为什么会变成是我做了什么」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_08.png"]
 [cm]
-夕食後の歓談。ユーシェのいないリビングで、ルナ様は何故か叱られていた。
-[p]
-[voice storage="data1/ボイス/v_lun5151.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「違う、私が朝日をイジメたわけじゃない。ただちょっと意地の張りあいの結果、ユーシェの作品もショーに出すという話を私の独断で決めてしまった」
+晚饭后的畅谈，在没有尤希的客厅里，露娜大人不知为何被责备了。亾v_lun5151亂樱小路露娜亃「不对，并不是我在欺负朝日，只是我强调了自己的主张，决定尤希也可以在菲利展上展出作品」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_08.png"]
-[voice storage="data1/ボイス/v_lun5152.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そのために一番型紙を綺麗に引ける朝日をユーシェに付かせることにした。君たちも自分の作品を出したいはずなのにすまない」
+亾v_lun5152亂樱小路露娜亃「为了让尤希顺利展出，我把纸样做得最漂亮的朝日借给了她。你们也应该很想让自己的作品展出吧，真是抱歉」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
-[voice storage="data1/ボイス/v_min3428.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え、私は全然いいけど、それってつまりユーシェのためだよね？　てかルナ何したの」
+亾v_min3428亂柳之濑凑亃「诶，我倒是完全无所谓，不过这也就是说是为了尤希么？话说露娜你到底干了什么」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_01.png"]
-[voice storage="data1/ボイス/v_miz3359.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナ？　そんなにフォローをしてあげないといけないほどユーシェに何をしたの？　あまり酷いことをしては駄目でしょう？」
+亾v_miz3359亂花之宫瑞穗亃「露娜？这种像是不得不去做后援的工作给了尤希，到底是怎么回事？别玩过火好吧？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_02.png"]
 [cm]
-いいことをしてもルナ様は叱られていた。
-[p]
-[voice storage="data1/ボイス/v_lun5153.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「面倒だからツッコミは割愛するが、別にユーシェに花を持たせてやろうなんて話じゃない。むしろコテンパンにしてやるという目論見だ」
+即使做的是好事，但露娜大人还是被责备了。亾v_lun5153亂樱小路露娜亃「因为太麻烦，所以我放弃吐槽吧。我并没有让尤希做出把荣誉让给别人的事，倒不如说我计划要把尤希打得一败涂地」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_01.png"]
-[voice storage="data1/ボイス/v_min3429.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えー、喧嘩はやめてね？　そういえばユーシェも、夕ごはん食べたらすぐ部屋へ戻っちゃったし」
+亾v_min3429亂柳之濑凑亃「喂——不要吵架好吗？说起来，尤希也是吃过晚饭后马上就回自己房间了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_03.png"]
-[voice storage="data1/ボイス/v_miz3360.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん、友人同士で気まずくなったりするのはちょっと……私も苦手」
+亾v_miz3360亂花之宫瑞穗亃「嗯，朋友之间闹别扭，稍微有点……我也不擅长这个」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
-[voice storage="data11/ボイス/v_asa4006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、ルナ様は自分と勝負したがっているユルシュール様の挑戦を受けるためにあえて……」
+亾v_asa4006亂小仓朝日亃「不，是因为露娜大人接到想与自己比赛的尤希尔大人的挑战才硬去……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[fx kind="effect" motion="フラッシュ"]
+[fx kind="effect" motion="僼儔僢僔儏"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_04.png"]
@@ -126,34 +106,27 @@
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_04.png"]
 [playse storage="data5/効果音/se143.ogg" channel="1"]
 [cm]
-あ、やば。余計な口を挟んだらルナ様の怒りを買った。
-[p]
-[voice storage="data1/ボイス/v_min3430.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あー、そういえば今日のコンペで一位がルナで二位がユーシェだって？　それでかあ」
+啊，还是算了，没事插嘴会惹露娜大人生气的。亾v_min3430亂柳之濑凑亃「啊，说起来，今天的设计比赛，好像第一是露娜第二是尤希？原因是这个吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_02.png"]
-[voice storage="data1/ボイス/v_miz3361.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ユーシェの意識を高めるために、次の目標を自分で作ってあげるなんて……好敵手と書いて親友みたい。お互いを高めるために競いあう、私もそんな関係の友人が欲しい」
+亾v_miz3361亂花之宫瑞穗亃「为了提高尤希的竞争意识，自己给自己制定目标。虽然写作『好对手』，但像至交一样。相互为了提高能力而互相竞争，我也好想要这种关系的朋友」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_09.png"]
-[voice storage="data1/ボイス/v_lun5154.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日、さすが君は敵陣営だな。こんな精神攻撃を私に仕掛けてくるとは」
+亾v_lun5154亂樱小路露娜亃「朝日，你不愧是敌方阵营的人，居然主动对我进行这种精神攻击」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_05.png"]
-[voice storage="data11/ボイス/v_asa4007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ももも申し訳ありません。そうだ。私、一度ユルシュール様の様子を見に行ってきます」
+亾v_asa4007亂小仓朝日亃「真真真是非常抱歉。对了，我去看一下尤希尔大人的情况」
 [p]
-[fx kind="effect" motion="ぴょこ" shake="1" shake="1"]
+[fx kind="effect" motion="傄傚偙"]
 [faceimg file="朝日/ASA_F_5_0_17"]
 [cm]
 [cm]
@@ -167,7 +140,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg03c.png"]
-心の中でルナ様に何度もごめんなさいと謝りつつ、ユーシェのいる彼女の部屋へ向かった。ああ、でも……湊にはいずれ時期を見て話さないといけないな。瑞穂様は、いっそ女性同士で付きあってますと打ち明けた方が、受けいれてもらえそうな気がする。
+我一边在心里不断地向露娜大人道歉，一边走向尤希的房间。啊啊，但是……凑早晚都会看到，不说是不行的。瑞穗大人的话，干脆就坦率地说我们是在百合，我有种她一定会接受的感觉。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -176,140 +149,111 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
-[voice storage="data1/ボイス/v_sbj3134.ogg"]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ようこそ王子様」
+亾v_sbj3134亂萨莎亃「欢迎您，王子大人」亾v_asa4008亂小仓朝日亃「你饶了我吧，没有穿女仆装的王子」
 [p]
-[voice storage="data11/ボイス/v_asa4008.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「やめてください。メイド服の王子なんていません」
-[p]
-[fx kind="effect" motion="フラッシュ点滅" speed="50"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵" speed="50"]
 [faceimg file="朝日/ASA_F_5_0_23"]
 [playse storage="data5/効果音/se025.ogg" channel="1" loop="2"]
 [cm]
-サーシャさんは事情を全て聞いた上で微笑ましそうに祝福をしてくれた。
+萨莎小姐在知道来龙去脉之后高兴地祝福了我们。
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_04.png"]
 [cm]
-元々応援するとは言ってくれていたけど、なんだか今の関係になってからだと話すのが気恥ずかしい。
-[p]
-[voice storage="data11/ボイス/v_asa4009.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ただあの誤解のないように言っておくと、僕は女装が好きなわけではなく、事情があってこの格好をしているだけで……」
+虽然萨莎小姐原本就说过会支持我们的，但是不知为何，在告诉他我们现在变成恋人关系的时候感觉相当害羞。亾v_asa4009亂小仓朝日亃「为了不让人误会，我先说好，我并不是喜欢穿女装，只是因为个别理由才穿这身衣服的……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_sbj3135.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「お嬢様？　せっかく王子様が来てくれたのだから、一度手を止めてはいかが？」
+亾v_sbj3135亂萨莎亃「大小姐？王子大人好不容易来这一趟，把手头上的工作停一下如何？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_ufj3911.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「お話があるなら、この一枚を描きおえてからでいい？」
+亾v_ufj3911亂尤希尔亃「如果要说什么，等我画完这一幅设计图如何？」
 [p]
 [faceimg file="ユルシュール/UFJ_F_5_1_01"]
-[voice storage="data11/ボイス/v_asa4010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん、もちろん。邪魔してごめんね」
+亾v_asa4010亂小仓朝日亃「嗯，当然可以，打扰到你真是抱歉」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[voice storage="data1/ボイス/v_sbj3136.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「おやまあ、恋人より仕事を優先させて怒られるのは男の役目なのに……ごめんね、見ての通り学院から戻ってきて今までの間、夕食の時間を除いてずっとこうなんだ」
+亾v_sbj3136亂萨莎亃「哎呀呀，本来应该是女人因为伴侣觉得工作比自己重要而迁怒于对方，被迁怒的都是男方……对不起失言了，正如你所见，她从学校回来后，除去吃午饭时间就一直这样」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_03.png"]
 [cm]
-良かった、ユーシェの目が生き生きしてる。昨日までの楽しそうなユーシェも見てて可愛いなと思うけど、デザインに集中してる僕の恋人はかっこいい。毎日のデザイン画を描く時間も楽しかったけど、目立った賞やコンテストがない分、どこか目標に欠けて、のほほんとしていた。こんなに鬼気迫る空気の彼女を見るのは、ショーのデザイン決めのために描いていたとき以来だ。
-[p]
-[voice storage="data1/ボイス/v_sbj3137.ogg"]
-[cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ま、じゃあ、うちの姫に代わって、僕が美相手しようか……初恋は美しいよね。美しすぎて美なるものの中でも爽やか過ぎる美しさだよ。でも久々に触れてみたくなってね？　ちょっと話を聞かせてよ」
+太好了，尤希的眼中充满了生机。虽说到昨天为止那个经常乐呵呵的尤希看起来比较可爱，但埋头设计的她现在是别样的有神气。每天画服装设计图的时间虽然过得很愉快，不过没有能引人注目的大奖和竞赛，总是感觉缺少目标，有点吊儿郎当的样子。自决定菲利展展出设计以来,她第一次这样阴气沉沉。亾v_sbj3137亂萨莎亃「嘛，那么，我就代替我们家公主大人，就让美丽的我陪你怎样？初恋如此之美……对吧。在这至美的美好中，也有着别样清新的美感。但是你却久久无法触及，对吧？和我说说看是什么感受」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
-[voice storage="data11/ボイス/v_asa4011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、はい。でもあまり恥ずかしい質問は困るかもしれません」
+亾v_asa4011亂小仓朝日亃「啊，好的，但是过于害羞的提问可能无法回答」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_sbj3138.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「うふん。じゃあ尋ねるけど、君って恋愛したことないよねえ？」
+亾v_sbj3138亂萨莎亃「唔哼，那么我问了，你之前没有谈过恋爱吧？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data11/ボイス/v_asa4012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい……そうですね、彼女が初恋のひとです」
+亾v_asa4012亂小仓朝日亃「是的……是这样，她就是我的初恋」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_sbj3139.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「君から言いだした、なんてことがないのはわかってた。というより、今もまだ世間の初恋患者たちみたいに、好き好きちゅっちゅー！　ってカンジじゃないんじゃない？」
+亾v_sbj3139亂萨莎亃「我知道了，你还没主动地表达过自己的心意。说起来，你现在给人的感觉也并不像其他初恋病患那样，和爱人整天甜言蜜语卿卿我我呢」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_04.png"]
-[voice storage="data11/ボイス/v_asa4013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんなことありませんよ。今もドキドキしてます。これでも浮かれてます」
+亾v_asa4013亂小仓朝日亃「没这回事，现在我们的心还在砰砰直跳，就算这样我们已经很快乐了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_sbj3140.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「んふん。恋というのは七つの過程を辿ると呟いたひともいたけれど、君の場合はあれだね」
+亾v_sbj3140亂萨莎亃「嗯哼哼，虽然也有人发过恋爱需要追寻7个过程的牢骚，但是你的情况比较特殊呢」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_sbj3141.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「感嘆は彼女の才能を見てから起こり、自問は自分の才能と照らしあわせて起こり、お互いの才能の完成品を想像して楽しむところから希望が始まっているね」
+亾v_sbj3141亂萨莎亃「在你目睹她的才能后感慨万千，然后你又对比自己的才能而扪心自问，你想象着那二人才能的结合，期待着那将完成的作品，从那时开始，希望之舟才刚刚起航」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_03.png"]
-[voice storage="data11/ボイス/v_asa4014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうなんですか？」
+亾v_asa4014亂小仓朝日亃「是这样吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_sbj3142.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「うん。彼女から求められたことによって、恋愛とは似て非なる感情をそれと錯覚し、いま頃になって本物の恋が生まれ、混ざりつつ、固まってる段階じゃないかな？」
+亾v_sbj3142亂萨莎亃「嗯。根据她所需求的事物来看，把似是而非的感情错认成恋爱，可现在诞生出了真正的恋爱，目前大概处在边混杂边稳固的阶段吧？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
-[voice storage="data1/ボイス/v_sbj3143.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「君が元々愛していたのは彼女の才能と直向きな努力であって、引きかえせなくなった今となっては、恋人を好きでいるために自分の恋愛を刺激する要素を彼女の中に探している段階だね」
+亾v_sbj3143亂萨莎亃「你喜欢的本是她的才能和她一心向上的奋斗精神，渐渐地你变得离不开她。现在的你正处于恋爱中，在这个阶段里，你会努力去她身上发掘各种要素，那些要素会反过来刺激你的恋爱感觉」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_sbj3144.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「つまり君が服飾の才能で憧れる相手、たとえば君のご主人様がお嬢様と同じ場面、同じ状況を辿ったとしても、そこに君との恋愛が発生していたかもしれないということさ」
+亾v_sbj3144亂萨莎亃「也就是说，你很憧憬有服装才能的人，比如说你的主人就和大小姐情况差不多，如果你和你的主人也发展出了同样的情况，这时候你和你的主人说不定就会成为恋爱关系」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_03.png"]
-[voice storage="data11/ボイス/v_asa4015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「さすがにそんなことはありませんよ」
+亾v_asa4015亂小仓朝日亃「再怎么说这种事也不会发生的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
-ルナ様が僕に告白なんて想像できないな。もし「君の才能が必要だ。永久に側にいてほしい」なんて言われたら……。
+我没办法想象露娜大人会对我告白。如果露娜大人对我说「你的才能对我来说是不可或缺的，我喜欢你永远在我的身边」之类的话……
 [p]
 [cm]
 [cm]
@@ -317,7 +261,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=4 page=fore visible=false]
-…………。
+…………
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -325,16 +269,15 @@
 [image layer=base page=fore storage="data2/画像/bg/bg10c.png"]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="data2/画像/effect/回想_白枠.png"]
+[image layer=11 page=fore storage="effect/夞憐_敀榞"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data9/立ち絵/ルナ/lun_m_0_0_14.png"]
-あれ？　ちょっと嬉しい？　いや、もちろん恋愛感情ではないけれど。
+奇怪？稍微有点高兴？不对，这当然不会是恋爱的感情。
 [p]
-[playse storage="data5/効果音/se_キラキラ.ogg" channel="1"]
-[voice storage="data1/ボイス/v_sbj3145.ogg"]
+[playse storage="SE_僉儔僉儔" channel="1"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「未熟な恋に幸あれ！　ああ何も知らない青年の心はとても矛盾と間違いに満ちていて美しい！」
+亾v_sbj3145亂萨莎亃「未成熟的恋爱是幸福的！啊啊，什么都不明白的青年之心充满了许多的矛盾和错误，真是美丽！」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -343,18 +286,17 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data9/立ち絵/サーシャ/sbj_l_1_0_19.png"]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
-[fx kind="effect" motion="フラッシュ" speed="100"]
+[fx kind="effect" motion="僼儔僢僔儏" speed="100"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data9/立ち絵/サーシャ/sbj_l_1_0_08.png"]
 [playse storage="data9/効果音/se054.ogg" channel="1"]
-[voice storage="data1/ボイス/v_ufj3912.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「終わりました」
+亾v_ufj3912亂尤希尔亃「结束了」
 [p]
 [faceimg file="ユルシュール/UFJ_F_1_1_05"]
 [cm]
-サーシャさんの頭にシャープペンシルが刺さった。痛そう。
+自动铅刺到了萨莎小姐的脑袋上，好像很疼。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -368,222 +310,177 @@
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_05.png"]
 [playbgm storage="data1/音楽/bgm03.ogg"]
 [playse storage="data5/効果音/se018.ogg" channel="1" delay="1000"]
-[voice storage="data1/ボイス/v_ufj3913.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「まだ付きあって初日の段階で何を吹きこんでいるんですか。私だって、遊星さんが生まれた時から私を愛する為だけに育ったとは考えていません」
-[p]
-[voice storage="data1/ボイス/v_ufj3914.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「可能性ならルナにも湊にも瑞穂にもあるでしょう。要はきっかけとタイミングが私たちの恋愛にぴたりと嵌ったということです」
+亾v_ufj3913亂尤希尔亃「我们还处在交往第一天的阶段，你在乱灌输什么。我也从未想过游星从一出生就只为爱我一个人而成长」亾v_ufj3914亂尤希尔亃「硬要说的话，露娜凑或者瑞穗才有可能吧。我们俩的爱情只是巧合，我们在合适的时间合适的地方恰巧相遇罢了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_00.png"]
-[voice storage="data11/ボイス/v_asa4016.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それでいいの？」
+亾v_asa4016亂小仓朝日亃「这样说好吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_ufj3915.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「もちろんこの出会いを運命だと言うなら遊星さんは私の運命のひとです。ただこの感情を持つまでに至った経緯にドラマはあっても脚本はなかったはずでしょう？」
+亾v_ufj3915亂尤希尔亃「当然，如果说这样的邂逅是命中注定的话，那游星就是我的白马王子。只是到两人相爱为止的故事，都不像电视剧剧本那样，不是吗？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_00.png"]
-[voice storage="data1/ボイス/v_ufj3916.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私があなたを好きになり、好きになってもらうための行動が、世界中のどの女性よりも早かったということです」
+亾v_ufj3916亂尤希尔亃「我为了变得喜欢你，变得被你喜欢而付出的行动，比世界上任何一个女性都要快很多」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_08.png"]
-[voice storage="data1/ボイス/v_ufj3917.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「それが成立した時点で、他の可能性は全て消えました。もうこの道は戻れないのですから、過去にありえた恋愛なんてこの胸が嫉妬に燃えるだけですから、考えないで欲しいです」
+亾v_ufj3917亂尤希尔亃「在这个行动成立之后的时候，你和其他女孩的可能性就已经全部消失了。走上了这条路就已经回不去了，过去有可能发生的恋爱最多只能让我燃起嫉妒之心而已，我希望你不要再去想这些了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_00.png"]
-[voice storage="data11/ボイス/v_asa4017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
+亾v_asa4017亂小仓朝日亃「好的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [cm]
-というよりも、僕はそんなこと思いもしなかったのに。サーシャさん酷い。
-[p]
-[voice storage="data1/ボイス/v_ufj3918.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「とにかくもう理屈ではないんです。ここまでの経緯を辿るのは自由ですが、今はどんなに後悔しようと反省しようと一度火の点いた愛しさは消えないんです」
+话说，我根本就没有想过这种事，萨莎小姐真是太过分了。亾v_ufj3918亂尤希尔亃「总之你已经没办法狡辩了，走到这一步的过程该怎么想是你的自由，但是现在不管怎么后悔怎么反省，点燃过一次的爱情是不会消失的」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_01.png"]
-[voice storage="data11/ボイス/v_asa4018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん。僕もユーシェのことがたまらなく好きだよ」
+亾v_asa4018亂小仓朝日亃「嗯，我对尤希也是喜欢的不得了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「…………」
+亂尤希尔亃「…………」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_02.png"]
-[voice storage="data1/ボイス/v_ufj3919.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「サーシャ！」
+亾v_ufj3919亂尤希尔亃「萨莎！」
 [p]
 [font size="30:30"]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_04.png"]
 [playse storage="data9/効果音/se512.ogg" channel="1"]
-[voice storage="data1/ボイス/v_sbj3146.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ウィ。狭山のお茶を買いに行って参ります。往復二時間程度でしょうか」
+亾v_sbj3146亂萨莎亃「Oui，我去买狭山的茶叶，回来大概要两小时左右吧」
 [p]
 [font size="24:24"]
 [faceimg file="サーシャ/SBJ_F_1_0_05"]
 [playse storage="data9/効果音/se115.ogg" channel="1"]
 [cm]
-ここでまさかのサーシャさん退場だった。
+没想到萨莎小姐会在这退场。
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_00.png"]
 [cm]
-悪いことをするつもりはないけど、ジャンメール家では恋人とはいえ未婚の男性と娘を二人きりにしていいんだろうか。
-[p]
-[voice storage="data1/ボイス/v_ufj3920.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「遊星さん」
+虽然我没有想过要做那种不好的事，不过让梅尔家会让虽说是恋人但还未结婚的孤男寡女共处一室吗。亾v_ufj3920亂尤希尔亃「游星」
 [p]
 [layopt layer=5 page=fore left=$center top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_00.png"]
 [playbgm storage="data1/音楽/bgm42.ogg" time="2000"]
-[voice storage="data11/ボイス/v_asa4019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
+亾v_asa4019亂小仓朝日亃「在」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_ufj3921.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ウィッグ……取ってもらってもいいですか？」
+亾v_ufj3921亂尤希尔亃「把假发……取下来好吗？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_02.png"]
-[voice storage="data11/ボイス/v_yuu0850.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、うん……これでいい？」
+亾v_yuu0850亂小仓朝日仐大藏游星亃「啊，嗯……这样可以吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_00"]
 [playse storage="data5/効果音/se215.ogg" channel="1"]
 [cm]
-着てるのはメイド服だけど。
-[p]
-[voice storage="data1/ボイス/v_ufj3922.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「もう……」
+虽然穿在身上的只剩女仆装了。亾v_ufj3922亂尤希尔亃「真是的……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_03.png"]
-[voice storage="data11/ボイス/v_yuu0851.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？」
+亾v_yuu0851亂小仓朝日仐大藏游星亃「诶？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_01"]
-[voice storage="data1/ボイス/v_ufj3923.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「もう！」
+亾v_ufj3923亂尤希尔亃「真是的！」
 [p]
-[fx kind="effect" motion="ぴょこ" shake="1" shake="1"]
-[playse storage="data5/効果音/se_ぴこぴこハンマー.ogg" channel="1"]
-[voice storage="data1/ボイス/v_ufj3924.ogg"]
+[fx kind="effect" motion="傄傚偙"]
+[playse storage="SE_傄偙傄偙僴儞儅乕" channel="1"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「もう！　もう！　もうもう！」
+亾v_ufj3924亂尤希尔亃「真是的！真是的！真是的真是的！」
 [p]
-[fx kind="effect" motion="左右"]
+[fx kind="effect" motion="嵍塃"]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_15.png"]
-[playse storage="data5/効果音/se_ぴこぴこハンマー.ogg" channel="1" loop="5"]
-[voice storage="data11/ボイス/v_yuu0852.ogg"]
+[playse storage="SE_傄偙傄偙僴儞儅乕" channel="1" loop="5"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？　ええ？」
+亾v_yuu0852亂小仓朝日仐大藏游星亃「诶？诶诶？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_15"]
 [cm]
-ユーシェが突然僕を叩きはじめた。もちろん全然痛くない。
-[p]
-[voice storage="data11/ボイス/v_yuu0853.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユーシェ？　さっきのサーシャさんとの会話を怒ってる？」
+尤希突然开始敲打起了我，当然一点都不疼。亾v_yuu0853亂小仓朝日仐大藏游星亃「尤希？你因为刚才我和萨莎小姐的对话而生气了？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
-[voice storage="data1/ボイス/v_ufj3925.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「違います、私に嫉妬をさせたあの馬鹿メイドは後で厳しく叱りつけます！　それよりも、遊星さんがここへ来たことです！」
+亾v_ufj3925亂尤希尔亃「才不是，那个让我醋意大发的笨蛋女仆我待会儿会好好收拾他！最重要的是，游星现在到了我这边！」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_15.png"]
-[voice storage="data11/ボイス/v_yuu0854.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、邪魔してごめん。用事はなかったんだけど、ユーシェがどうしてるかなと思って」
+亾v_yuu0854亂小仓朝日仐大藏游星亃「嗯，打扰到你真是抱歉。虽然没什么事，但是我想知道现在尤希在做些什么」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
-[voice storage="data1/ボイス/v_ufj3926.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「理由なんてなくていいんです……でも、今日から早速ルナに勝つために取りくもうと思っていたのに、遊星さんの声を聞いたらとても集中なんてできません」
+亾v_ufj3926亂尤希尔亃「没理由也无所谓……可是，原本我打算从今天开始为了火速胜过露娜而在努力，但是我一听到游星的声音就会变得无论如何都无法集中精神」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_13.png"]
-[voice storage="data1/ボイス/v_ufj3927.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私たちは今日から恋人なんですよ？　想いが燃えて仕方のない日なのに、これであなたのことを考える以外に私ができることはなくなりました」
+亾v_ufj3927亂尤希尔亃「我们今天开始可就是恋人了哦？虽然今天我是五味杂陈，但我会渐渐地变得只去想你的事情」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_12.png"]
-[voice storage="data1/ボイス/v_ufj3928.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「せめていつもの時間に……いいえ、一時間でも遅く来てくれれば、あと数枚はデザイン画が描けたんです」
+亾v_ufj3928亂尤希尔亃「至少在我们平常见面的时间……不，能晚来一个小时的话，之后我就能画好好几张服装设计图」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_16.png"]
-[voice storage="data11/ボイス/v_yuu0855.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「やっぱり邪魔になっちゃった？」
+亾v_yuu0855亂小仓朝日仐大藏游星亃「果然打扰到你了吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
-[voice storage="data1/ボイス/v_ufj3929.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「違います、意地悪な言い方はやめてほしいです。邪魔じゃありません、愛しくて仕方ありません。でもだからこそ、ルナとの勝負も疎かにできない焦る私の心を察していただきたいんです」
+亾v_ufj3929亂尤希尔亃「不是的，希望你不要用这种使坏的说法。你并没有打扰到我，没办法，我太爱你了。但是正因如此，我希望你能体谅我无法怠慢和露娜一决胜负而焦急的心」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_15.png"]
-[voice storage="data1/ボイス/v_ufj3930.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ああこのままじゃ辛いです！　抱きしめてほしいです！　早く！　強く！」
+亾v_ufj3930亂尤希尔亃「啊啊，这样下去我好痛苦！希望你能抱紧我！要快点！用力点！」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_16.png"]
-[voice storage="data11/ボイス/v_yuu0856.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん」
+亾v_yuu0856亂小仓朝日仐大藏游星亃「嗯」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_00"]
 [cm]
-求められるままにユーシェの体を抱きしめた。
+我抱紧了保持着渴望姿态的尤希。
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
@@ -591,148 +488,115 @@
 [playbgm storage="data1/音楽/bgm42.ogg"]
 [playse storage="data5/効果音/se216.ogg" channel="1"]
 [cm]
-冷静な振りをして実は内心ドキドキしてるけど、ここで僕まで付きあった初日の情熱を隠さずに見せたら、それこそ止まらなくなってしまう。顔を手に当てて伏せるユーシェの肩をぎゅっと抱く。彼女はとても恥ずかしがり屋で、耳たぶまで赤色に染めていた。
-[p]
-[voice storage="data1/ボイス/v_ufj3931.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あう、ああぅ、あの……あぁ……苦しい……胸が張りさけそうで苦しいです」
+我虽然装作镇定自若，其实心也在砰砰地跳。如果在这让她看到连我都无法掩盖住交往后第一天的热情，这样下去才会变得无法控制。我紧紧抱住尤希的肩，而尤希正用手捂着自己脸趴着。她十分害羞，已经连耳根子都被染上了绯红。亾v_ufj3931亂尤希尔亃「啊，啊啊，那个……啊啊……好难受……胸口好像要裂开一样难受」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data9/立ち絵/ユルシュール/ufj_m_5_1_16.png"]
-[voice storage="data1/ボイス/v_ufj3932.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あああもう私……こんなに興奮していては今夜は寝られないです……かといって頭が恋でいっぱいでデザインもできません……」
-[p]
-[voice storage="data1/ボイス/v_ufj3933.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「もっとです……もっと抱きしめてもらわないと……もう私、今日はこのまま寝たいです」
+亾v_ufj3932亂尤希尔亃「啊啊啊我已经……这么兴奋的话今晚我会失眠的……而且现在我满脑子都是恋爱，已经没办法去画设计图了……」亾v_ufj3933亂尤希尔亃「再抱紧一些……不能再抱紧一些的话……我想今天就这样被抱着睡觉」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_5_1_12.png"]
-[voice storage="data11/ボイス/v_yuu0857.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「さすがにサーシャさんが許してくれないと思う」
+亾v_yuu0857亂小仓朝日仐大藏游星亃「萨莎小姐应该不会答应的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
-[voice storage="data1/ボイス/v_ufj3934.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゃあ今だけでも構いません。ベッドに遊星さんの香りを残していただきたいです」
+亾v_ufj3934亂尤希尔亃「那么现在也没关系，我希望在床上能够留下游星的香味」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_5_1_13.png"]
 [cm]
-くいくいと袖を引っぱられた。まあ自分で言うのもなんだけど、メイド服着てる今なら大丈夫、かな。この格好で間違いは起こりようがない。自分が情けなくて。ユーシェと一緒にベッドへ寝転がってみる。さっそく彼女は体育座りを横倒ししたように丸まって、僕の胸に額を擦りつけてきた。
-[p]
-[voice storage="data1/ボイス/v_ufj3935.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私、甘えるのが大好きです」
+我不停地被她轻拉袖口。虽然事到如今这么说有点那啥，但现在我穿着女仆装也许帮了大忙。穿这身至少不会引起不必要的误会，都因为我不中用。我和尤希一起横躺在床上。她快速地收着腿蜷曲躺着，使劲地用额头蹭我的胸口。亾v_ufj3935亂尤希尔亃「我最喜欢撒娇了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_5_1_12.png"]
-[voice storage="data1/ボイス/v_ufj3936.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「小さい頃は重症で、家族の誰かに手を握られてないと嫌でした」
+亾v_ufj3936亂尤希尔亃「小时候我得了重病，如果家里没有人握住我的手，我会很不高兴」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_5_1_13.png"]
-[voice storage="data1/ボイス/v_ufj3937.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「久しぶりにこうして体がくっついていますけど、やはり気持ちいいです。遊星さんしかお願いできるひとはいませんから、今のうちにいっぱい甘えておきたいです」
+亾v_ufj3937亂尤希尔亃「好久没有像这样互相贴着身体了，果然感觉很舒服。因为能够这样拜托的人只有游星，所以我想趁着现在尽情地撒娇」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_5_1_10.png"]
-[voice storage="data11/ボイス/v_yuu0858.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユーシェは本当、女の子だね。夢見るお姫様って感じがする」
+亾v_yuu0858亂小仓朝日仐大藏游星亃「尤希真的是女孩子啊，感觉就像是幻想中的公主大人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_06"]
-[voice storage="data1/ボイス/v_ufj3938.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ええ。私は時代が時代ならお姫様ですよ。城だって持っています。それより遊星さん、そろそろいいんじゃありません？」
+亾v_ufj3938亂尤希尔亃「是啊，我要是在那时代的话就会是公主，还会有自己的城堡。先不说别的了游星，我们差不多可以开始了吧？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data9/立ち絵/ユルシュール/ufj_m_5_0_14.png"]
-[voice storage="data11/ボイス/v_yuu0859.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「なにを？」
+亾v_yuu0859亂小仓朝日仐大藏游星亃「开始什么？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_01"]
-[voice storage="data1/ボイス/v_ufj3939.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「キー……」
+亾v_ufj3939亂尤希尔亃「接……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_5_0_12.png"]
-[voice storage="data1/ボイス/v_ufj3940.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「スー……」
+亾v_ufj3940亂尤希尔亃「吻……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_5_0_16.png"]
 [cm]
-恥ずかしかったのか、言い終わったあとにユーシェは体を丸めて足をじたばたとさせた。
-[p]
-[voice storage="data11/ボイス/v_yuu0860.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユーシェ、丸まってたらキスできない」
+很不好意思吗，尤希说完之后害羞地蜷着身子双脚乱蹬。亾v_yuu0860亂小仓朝日仐大藏游星亃「尤希，蜷在那的话是没办法接吻的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
-[voice storage="data1/ボイス/v_ufj3941.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「おでこ空いてます」
+亾v_ufj3941亂尤希尔亃「额头那还空着」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_5_0_13.png"]
 [cm]
-丸まりながら言われても。微笑ましいからおでこにキスをした。
+她蜷着身子如是说，我微笑着亲了亲她的额头。
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_5_0_13.png"]
-[voice storage="data1/ボイス/v_ufj3942.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ほっぺた」
+亾v_ufj3942亂尤希尔亃「脸颊」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data9/立ち絵/ユルシュール/ufj_l_5_1_13.png"]
-[voice storage="data11/ボイス/v_yuu0861.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい」
+亾v_yuu0861亂小仓朝日仐大藏游星亃「好的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_06"]
-[voice storage="data1/ボイス/v_ufj3943.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「鼻の頭がいいです」
+亾v_ufj3943亂尤希尔亃「鼻尖也可以」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data9/立ち絵/ユルシュール/ufj_l_5_1_12.png"]
-[voice storage="data11/ボイス/v_yuu0862.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい」
+亾v_yuu0862亂小仓朝日仐大藏游星亃「好的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_06"]
-[voice storage="data1/ボイス/v_ufj3944.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「最後に唇……」
+亾v_ufj3944亂尤希尔亃「最后是嘴唇……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data9/立ち絵/ユルシュール/ufj_l_5_1_10.png"]
-[voice storage="data11/ボイス/v_yuu0863.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ん」
+亾v_yuu0863亂小仓朝日仐大藏游星亃「嗯」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_03"]
 [cm]
@@ -741,13 +605,13 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=5 page=fore visible=false]
-唇に触れたら、すぐにまたユーシェはじたばたと照れはじめた。
+触碰到嘴唇后，尤希马上又害羞地手脚乱蹬了起来。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
-そんなやり取りを四、五回繰りかえしたと思う。ひとつわかったのは、ユーシェは僕にキスされるのが大好きってことだった。
+这种害羞后手脚乱蹬的行为我想要重复四五次吧。我明白了一件事，那就是尤希非常喜欢被我亲吻。
 [p]
 [cm]
 [stopbgm]
@@ -755,26 +619,20 @@
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -782,11 +640,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/U10_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/u10_01a.ks" target="*MAIN"]

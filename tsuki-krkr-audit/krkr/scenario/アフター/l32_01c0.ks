@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"シリーズ最終作・完全虚勢ゴッドリソナ\"|\"２月中旬\""]
+[scenetitle arg="\"系列最终作·完全虚势God里想奈\"|\"1月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -45,59 +45,42 @@
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_06.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-[voice storage="data12/ボイス/v_res31094.ogg"]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「やはり不合格、ですか……」ルナの部屋で、りそなはまだ起きていた。二人でオンラインゲームの話などをしていたらしい。きっとルナが気を使って、服飾の話は避けてくれたんだ。面接を前にリラックスさせようとしてくれていたんだろう。
-[p]
-[voice storage="data13/ボイス/v_asa31504.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「違うよ、不合格じゃないんだ。面接で加点があれば、合格にしてくれるって言ってた」
+亾v_res31094亂大藏里想奈亃「果然不及格吗……」在露娜的房间里，里想奈还没睡，两个人好像在聊网络游戏的事。一定是露娜为了照顾里想奈的心情，故意避开了服装相关的话题，为了让她在面试前放松吧。亾v_asa31504亂小仓朝日仐大藏游星亃「不对哦，并不是不及格。哥哥大人说如果你在面试环节获得加分的话，就让你及格」
 [p]
 [layopt layer=6 page=fore visible=false]
-[voice storage="data13/ボイス/v_asa31505.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あのお兄様がそこまで言ったんだよ？　すごいことだよ。以前なら絶対に認めようとしなかった、技術の部分であと一歩のところまで迫ったんだから」
+亾v_asa31505亂小仓朝日仐大藏游星亃「那个哥哥大人都说到这个份儿上了哦？这是很厉害的事情哦。以前的他是绝对不会认可的，因为你在技术方面只差一步之遥了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-それが気休めにしかならないとわかってはいたけど、なんとか勇気づけようと力強く励ました。
-[p]
-[voice storage="data12/ボイス/v_res31095.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「逆ですよ、もう不合格のようなものです。私は面接で減点される可能性を考えつつ、今日の試験に挑みました」
+我知道这最多只能起到安慰的作用，但还是为了让她鼓起勇气而给予强力的鼓励。亾v_res31095亂大藏里想奈亃「正好相反哦，已经等同于不及格了。我是在考虑了面试有可能扣分的情况下参加今天的考试的」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
-[voice storage="data12/ボイス/v_res31096.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「それだけの技術で納得させなければ、上の兄が私の言葉に耳を傾けるわけがないと……面接なんて、自分の評価を下げるために行くようなものだと思っていました」
+亾v_res31096亂大藏里想奈亃「如果这样的技术都不能让他认可，那么大哥是不可能听我说话的……面试什么的，就像是为了降低自己的评价而去的一样」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_08.png"]
 [cm]
-う、りそなはかなり弱気になってる……だけどそれは、僕が一番理解してあげられることだった。今でこそ多少は打ち解けたものの、あの兄を恐れる気持ちは僕たち兄妹が共有していたものだ。どんな無茶な質問や、揚げ足取りが待っているかわからない。意に沿わないことを口にすれば、一般の面接者の何倍もの不況を買うだろう。
-[p]
-[voice storage="data13/ボイス/v_asa31506.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「これからシミュレーションしよう。面接の練習をしようよ。大丈夫、ルナに面接官の役をやってもらおう。きっとお兄様と同じくらい意地の悪い質問をしてくれるよ」
+呜，里想奈相当气馁啊……不过这也是我最理解的事情。虽然现在多少有些冰释前嫌了，但是我们兄妹依然怀有对那个哥哥的恐惧之情。不知道有什么样的无理质问和吹毛求疵正等待着我们，一旦说出不合他心意的话，就会招来比一般面试者多几倍的困难。亾v_asa31506亂小仓朝日仐大藏游星亃「现在开始模拟吧，来做面试的练习吧。不要紧，让露娜当面试官吧。一定会提出和哥哥大人同样坏心眼的问题的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31334.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どういう意味だ」
+亾v_lun31334亂樱小路露娜亃「你什么意思」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_08.png"]
-[voice storage="data13/ボイス/v_asa31507.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕も桜小路家の面接に来た時はとても緊張していたんだ。あの時のルナは突然おかしな質問をしてくるから困ったなあ。さ、やってみよう」
+亾v_asa31507亂小仓朝日仐大藏游星亃「我来樱小路家面试的时候也非常紧张。那时候露娜突然抛出奇怪的问题，真让人头疼啊。来，试试吧」
 [p]
 [layopt layer=5 page=fore left=$c_right top=0]
 [layopt layer=5 page=fore visible=true]
@@ -106,230 +89,182 @@
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31335.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「面接の練習は最後でいい。それよりも、りそな」
+亾v_lun31335亂樱小路露娜亃「面试的练习最后再做也可以。比起那个，里想奈」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_05.png"]
-[voice storage="data12/ボイス/v_res31097.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はい、なんでしょう」
+亾v_res31097亂大藏里想奈亃「好的，怎么了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
-[voice storage="data12/ボイス/v_lun31336.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「実は私も気になっていたことがあるんだ。もしかすると、あの学院長代理が求めているものと一致しているのかもしれない」
+亾v_lun31336亂樱小路露娜亃「其实我也有一件比较在意的事，说不定和那个代理校长所要求的东西是相同的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data13/ボイス/v_asa31508.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「えっ」
+亾v_asa31508亂小仓朝日仐大藏游星亃「诶」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31337.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まずはそこをはっきりさせようと思うんだが、少し真面目な話をしてもいいだろうか」
+亾v_lun31337亂樱小路露娜亃「首先把这件事说清楚吧，说点稍微严肃的话可以吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data13/ボイス/v_asa31509.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「良かったね、りそな。お兄様の考えることと近い発想をするルナが居てくれて」
+亾v_asa31509亂小仓朝日亃「太好了呢，里想奈。有个和哥哥大人想法接近的露娜在这里」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31338.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「真面目な話をすると言ってるだろう。余計な言葉は挟まなくていい」
+亾v_lun31338亂樱小路露娜亃「我说了要说严肃的事吧，别说废话」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_05.png"]
 [cm]
-叱られてしまった。
-[p]
-[voice storage="data12/ボイス/v_lun31339.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「本音を言うと、りそな、君と勉強などに関して真面目な話をするつもりはあまりなかったんだ。基本はネット上での友人だし、だからこそ遠からず浅からず、今の関係を続けてこられたという面もある」
+被训斥了。亾v_lun31339亂樱小路露娜亃「说实话，里想奈，我本来不打算和你谈论学习之类的严肃话题。我们基本上只是网友，所以时远时近，维持着现在的关系」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
-[voice storage="data12/ボイス/v_lun31340.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「お互い説教されたり、自分の考えを否定されるのが大嫌いな者同士だからな。まあへらへらとやっていこうというのが、私と君のスタンスだったのだと思う」
+亾v_lun31340亂樱小路露娜亃「我们彼此都很讨厌被人说教，讨厌自己的想法被否定。嘛，虽然我们一直嘻嘻哈哈地说着没营养的话，但是我想这就是我和你之间的立场」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
-[voice storage="data12/ボイス/v_lun31341.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だが君には昨年末に助けてもらった恩があるし、私自身、先輩後輩として、一緒に学院へ通いたいと思っている」
+亾v_lun31341亂樱小路露娜亃「可是你去年年底对我有恩，我自己也想以学姐学妹的关系和你一起去学校上学」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data12/ボイス/v_lun31342.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それでも君が私の口からは聞きたくないというのなら止めよう。どうだろう、私からの耳の痛くなりそうな忠告を聞いてもらえないか？」
+亾v_lun31342亂樱小路露娜亃「即便如此，如果你不想听我说的话那就算了。怎么样，愿意听我的逆耳忠言吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data12/ボイス/v_res31098.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はい……」
+亾v_res31098亂大藏里想奈亃「好……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_06.png"]
 [cm]
-りそなは即効で頷いた。ルナの目をまっすぐに見ることはできないけど、それでも下からちらちらと様子を窺っていた。
-[p]
-[voice storage="data12/ボイス/v_res31099.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「むしろ感謝します。今回は私だってどうしても合格したいので、心に傷を負ったって構いません。どうか厳しいことを、この私に言ってあげてください」
+里想奈立即点头了，尽管她不敢直视露娜的眼睛，但是不停地从下面偷窥着露娜的样子。亾v_res31099亂大藏里想奈亃「其实我应该感谢你，这次我无论如何都想及格，就算心里受点伤也无所谓。请对这样的我进行严厉地说教吧」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
-[voice storage="data12/ボイス/v_lun31343.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうか。頼ってくれてありがとう」
+亾v_lun31343亂樱小路露娜亃「是吗，谢谢你愿意依靠我」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_04.png"]
 [cm]
-脅えるりそなに対して、ルナは優雅な微笑みで応えた。まるでどこかの国のお姫様みたいだ。というよりも、この二人の会話はとても様になって見えた。お姫様の姉妹が、教訓を授けるために城の一室で話をしているみたいだ。いや、ルナと結ばれるつもりの僕を繋いで、二人は本当の姉妹になるんだ。白の姫と黒の姫。どちらも僕にとって大切な、二人のお姫様だった。だけどりそな、ルナの言葉は時として本当にきっついから覚悟してね。本当に。
-[p]
-[voice storage="data12/ボイス/v_lun31344.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「りそながフィリアを進学先として選んだのは、私や夫がいるからだと聞いている」
+露娜用优雅的微笑回应胆怯的里想奈，简直就像哪个国家的公主大人一样。比起那个，这两人的对话看起来很像回事。公主姐妹在城堡的某个房间里为了传授教训而谈话。不，联系到准备和露娜结合的我，这两人就变成真正的姐妹了。白之公主和黑之公主，无论哪边对我来说都是重要的公主大人。里想奈，露娜有时候说话真的非常严厉，做好思想准备哦，真的。亾v_lun31344亂樱小路露娜亃「我听说里想奈选择菲利亚作为升学目标，是因为我和丈夫在这里」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data13/ボイス/v_asa31510.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それなら三年間通えると思ったんだよね？」
+亾v_asa31510亂小仓朝日仐大藏游星亃「那样的话就能上三年学了，你是这么想的吧？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31100.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はあ。学院内でべったりするつもりはないんですが、なんていうかこう、いるだけでありがたいというかですね」
+亾v_res31100亂大藏里想奈亃「是啊，我并不打算在学校里缠着你们，该怎么说呢，只要有你们在就谢天谢地了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_06.png"]
-[voice storage="data12/ボイス/v_lun31345.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それは別に問題ない、というか勝手に頼る分には興味ないんだが、学院へ通う目的はそれだけか？」
+亾v_lun31345亂樱小路露娜亃「那个倒是没问题，或者说我对你的擅自依赖没什么兴趣，但是你上学的目的只有这个吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data12/ボイス/v_lun31346.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「服飾に対して取りくんでみようという気持ちが少しでもあるのかが気になっていた」
+亾v_lun31346亂樱小路露娜亃「我在意的是，你对服装就没有一点想要深入学习的想法吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data12/ボイス/v_res31101.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あー……」
+亾v_res31101亂大藏里想奈亃「啊……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_08.png"]
 [cm]
-りそなが斜めに傾いた。考えたことはあったみたいだ。
-[p]
-[voice storage="data13/ボイス/v_asa31511.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ないの？」
+里想奈的身子倾斜了，看来她似乎考虑过这个问题。亾v_asa31511亂小仓朝日仐大藏游星亃「没有吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31102.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ないです」
+亾v_res31102亂大藏里想奈亃「没有」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_01.png"]
 [cm]
-もうちょっと考える余地があるのかと思っていたら即答だった。
-[p]
-[voice storage="data13/ボイス/v_asa31512.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え、少しも？　本当にないの？　ほんの欠片も？」
+本来以为她会稍微多考虑一下，没想到立即回答了。亾v_asa31512亂小仓朝日仐大藏游星亃「诶，一点也没有？真的没有吗？真的一丁点儿也没有？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31103.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「しつこいですね。いや、欠片くらいならあると思いますよ。で、欠片があったからといって何なんですか」
+亾v_res31103亂大藏里想奈亃「你好烦啊。不，一丁点儿的程度我想还是有的。那么，有一丁点儿又能怎么样」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_08.png"]
 [cm]
-本当だ。欠片があったところで、お兄様が納得してくれるとは思えない。
-[p]
-[voice storage="data13/ボイス/v_asa31513.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そっかあ……りそなが学院へ通いたいと言ってること自体が嬉しくて、その理由はあまり深く考えたことなかった」
+确实，一丁点儿的意愿，应该是无法说服哥哥大人的。亾v_asa31513亂小仓朝日仐大藏游星亃「是吗……我只是对里想奈说想去学校这件事感到高兴，并没有深入考虑过其中的原因」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31347.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや考えてあげろ。大切なことだろう。むしろ一番近くで聞いてたんだから、君が気付いてあげろ」
+亾v_lun31347亂樱小路露娜亃「不，考虑一下吧。这很重要吧，或者说你是和她关系最近的，应该发现这一点」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_08.png"]
-[voice storage="data12/ボイス/v_lun31348.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「『志のない者は必要ない』とか普通に言う学院長代理だ。登校できるようになることが目的です、なんて言ったら、その意思に反するのはわかっていたことだろう」
+亾v_lun31348亂樱小路露娜亃「『没有理想的人一无是处』，那是个能够平淡地说出这句话的代理校长。『能够上学就是我的目的』，说这种话明显违反了他的意思，你也明白吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
-[voice storage="data13/ボイス/v_asa31514.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「でもこう言ってしまうと何だけど、ルナやユルシュール様、それと僕もそうだと言いたいけど、この道で必ず何かを成し遂げるという意思を持って入学したひとは全体で見れば少ない側だと思うよ？」
+亾v_asa31514亂小仓朝日仐大藏游星亃「但是先不管这么说有什么后果，虽然我想说露娜、尤希尔大人、还有我是这样，但是抱着『一定要在这条道路上做出点什么成就』这种想法入学的人在全体学生里面也是少数哦？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31349.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それはわかっている。湊や、瑞穂もまあそうか。それぞれの事情を抱えてフィリアに来たことは問題ないと思っている。実際、彼女たちが勉強を疎かにしたことはないしな」
+亾v_lun31349亂樱小路露娜亃「那个我明白。凑、瑞穗就是那样吗？我认为抱着各种各样的原因来菲利亚上学并没有问题。实际上，她们也没有放松学习啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data12/ボイス/v_lun31350.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だがあれだけのアホな演説をかます学院長代理殿の妹が、教室で自己紹介を求められた時に『不登校を直すために入学しました』で良いと思うのか」
+亾v_lun31350亂樱小路露娜亃「但是做出那么愚蠢的演说的代理校长大人的妹妹，在教室里自我介绍的时候说『为了改正不上学的习惯而入学』，你觉得好吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -338,647 +273,529 @@
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
 [cm]
-確かに良くないなあ。
-[p]
-[voice storage="data12/ボイス/v_lun31351.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まあ好意的に見れば、自分がそういう性格だからこそ、逆差別を受けないようにあらかじめ配慮しているつもりなのかもしれないが」
+确实不好呢。亾v_lun31351亂樱小路露娜亃「嘛，从好意的角度来看，正因为（代理校长）自己是那种性格，为了防止妹妹受到逆向歧视而预先做出防范也说不定」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data12/ボイス/v_lun31352.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「仮に服飾生としての目標が曖昧でも、技術さえあれば文句を言う人間はいない。意思か技術か、どちらかがなければ妹が苦しむことになる……そこまで考えているとするのは買い被りが過ぎるとは思うが」
+亾v_lun31352亂樱小路露娜亃「即使作为服装学生的目标并不明确，只要有技术的话就不会有人抱怨。意愿或者技术，两者都没有的妹妹就会受苦……竟然考虑到这种程度，在我看来真是不值」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data12/ボイス/v_lun31353.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ただあの男、ブラコンだろう。シスコンの気があってもおかしくない」
+亾v_lun31353亂樱小路露娜亃「但是那个男人是弟控吧，就算有妹控的想法也不奇怪」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_09.png"]
 [cm]
-りそなが少し引いていた。ドン引きじゃないのは、あの兄に限ってシスコンということはないだろうと言いたいのかもしれない。
+里想奈露出有点嫌恶的表情，还没到恶心的程度，或许是因为她想说「只有那个哥哥绝不可能是妹控吧」。
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_06.png"]
-[voice storage="data13/ボイス/v_asa31515.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「だけど無いものは仕方ないから、それなりの理由をでっち上げよう。面接なんてそんなものだよ」
+亾v_asa31515亂小仓朝日仐大藏游星亃「但是没有的东西那也没办法，编造一个适当的理由吧，面试就是那种东西哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31354.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ、そんなものかもしれないな。ただし、あの学院長代理殿に看破されないだけの理由を用意しなければいけないな」
+亾v_lun31354亂樱小路露娜亃「啊，就是那种东西也说不定呢。只是，必须要准备一个不被那个代理校长大人看穿的理由才行」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_00.png"]
 [cm]
-うーん、難しい。僕だったら、あの人に嘘を見抜かれない自信がない。
-[p]
-[voice storage="data12/ボイス/v_res31104.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「えー……じゃあ絶望的じゃないですか」
+嗯，好难啊。就算是我，也没有自信能够不被那个人看透。亾v_res31104亂大藏里想奈亃「诶……那不就绝望了吗」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_08.png"]
-[voice storage="data13/ボイス/v_asa31516.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ぜ、絶望的だと言えちゃうほど服飾に興味がないんだ？」
+亾v_asa31516亂小仓朝日仐大藏游星亃「你……你对服装没有兴趣已经到了绝望的程度吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「いえ？　たとえば自分の好きなジャンルの服なら作ってみたいとは思いますよ」
+亾v_res31105亂大藏里想奈亃「不是哦？假如是自己喜欢的风格的衣服，我也想做哦」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
-[voice storage="data12/ボイス/v_lun31355.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そんなものでいい。その好きなジャンルの服についての話を君の言う上の兄の前で存分にぶち撒けてくればいい」
+亾v_lun31355亂樱小路露娜亃「那种东西也可以。关于那种喜欢的风格的衣服，在你所说的大哥面前尽情挥洒吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
-[voice storage="data12/ボイス/v_lun31356.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「好きな服のブランドなら三つか四つは並べられるだろう。今から調べたりしなくていい。いま欲しい服、来季の欲しい服について存分に語ってこい」
+亾v_lun31356亂樱小路露娜亃「喜欢的服装品牌至少能列出三四个吧，现在不用调查也可以。对现在想要的衣服，下个季节想要的衣服进行充分说明吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
-[voice storage="data12/ボイス/v_lun31357.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「自分がそのブランドに務めた場合を想定して、夢物語を語ってこい。着たい服の話だけをしてこい。多分あの男よりも君の方がその道には詳しい。それならもっともらしく聞こえる」
+亾v_lun31357亂樱小路露娜亃「设想一下你为那个品牌工作的情况，说说你的梦想故事吧。只讲你想穿的衣服，在这方面你可能比那个男人更熟悉，这样听起来就会非常可信」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data12/ボイス/v_lun31358.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「服飾の仕事をしたい理由をでっち上げるんだろう？　嘘というものは、事実を一割混ぜるだけで嘘を付いているという自覚が薄くなる。それなら学院長代理殿を騙せるかもしれないな」
+亾v_lun31358亂樱小路露娜亃「不就是编造你想从事服装工作的理由吗？所谓谎言这种东西，只要混入一部分事实，就连自己也会觉得自己不是在说谎。这样或许就能骗过代理校长大人了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data12/ボイス/v_res31106.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そういうものですか」
+亾v_res31106亂大藏里想奈亃「是这样吗」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_01.png"]
-[voice storage="data12/ボイス/v_lun31359.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君は下の兄のどこが好きだ」
+亾v_lun31359亂樱小路露娜亃「你喜欢二哥的哪里」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_08.png"]
-[voice storage="data12/ボイス/v_res31107.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「は？　なんですかいきなり。まあ言葉で表せるものでもないんですが、好きになっちゃったものは仕方ないといったところでしょうかでへへ」
+亾v_res31107亂大藏里想奈亃「哈？怎么突然说起这个。嘛，这也不是能够用语言表达的，『已经喜欢上了，没办法』，这么说可以吗？嘿嘿」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_07.png"]
-[voice storage="data12/ボイス/v_lun31360.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「では下の兄のかっこいいと思う点はどこだ」
+亾v_lun31360亂樱小路露娜亃「那么你觉得二哥哪里比较帅」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data12/ボイス/v_res31108.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「かっこいいと思ったことはありませんね」
+亾v_res31108亂大藏里想奈亃「我从来没觉得帅」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
-[voice storage="data13/ボイス/v_asa31517.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「傷付いたよ？」
-[p]
-[voice storage="data12/ボイス/v_res31109.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「でも強いて言えば、人を疑ったり騙したりしないことでしょうか。下の兄の美しい心は、私が最も憧れる部分でもあります」
+亾v_asa31517亂小仓朝日仐大藏游星亃「我受伤了哦？」亾v_res31109亂大藏里想奈亃「硬要说的话，应该是不怀疑人、不欺骗人吧。二哥的美丽心灵是我最憧憬的地方」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_00.png"]
-[voice storage="data13/ボイス/v_asa31518.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「りそな……ありがとう。ちょっと胸にじんときた」
+亾v_asa31518亂小仓朝日仐大藏游星亃「里想奈……谢谢。感动得心中一痛」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31110.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「抱いてもいいですよ」
+亾v_res31110亂大藏里想奈亃「抱抱我也可以哦」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_04.png"]
-[voice storage="data12/ボイス/v_lun31361.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「では次に、上の兄のどこが好きだ」
+亾v_lun31361亂樱小路露娜亃「那么接下来，你喜欢大哥的哪里」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
-[voice storage="data12/ボイス/v_res31111.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「は？　いえあの、ごめんなさい。好きになれる要素がないです」
+亾v_res31111亂大藏里想奈亃「哈？那个，对不起。没有让我喜欢的要素」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_07.png"]
-[voice storage="data12/ボイス/v_lun31362.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「では上の兄のかっこいいと思う部分はどこだ」
+亾v_lun31362亂樱小路露娜亃「那么你觉得大哥哪里比较帅」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data12/ボイス/v_res31112.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ないです。強いて言える部分もないです」
+亾v_res31112亂大藏里想奈亃「没有，硬要说也没有」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_05.png"]
-[voice storage="data13/ボイス/v_asa31519.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お兄様を誉めるなら、外見は普通にかっこいいと思うよ？」
+亾v_asa31519亂小仓朝日仐大藏游星亃「如果要称赞哥哥大人，我觉得长相挺帅的哦？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31363.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ない」
+亾v_lun31363亂樱小路露娜亃「没有」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_08.png"]
-[voice storage="data12/ボイス/v_res31113.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ないですね」
+亾v_res31113亂大藏里想奈亃「确实没有呢」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_09.png"]
 [cm]
-断定された。背も高いし顔もいいし、一体兄の何が駄目だと言うんだろう。
-[p]
-[voice storage="data13/ボイス/v_asa31520.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「じゃあ外見は人の好みに拠るってことでいいけど、それ以外でも、僕なら何個でもお兄様のかっこいい部分を言えるよ」
+给定型了。个子又高，脸又漂亮，她们到底想说哥哥哪里不好呢。亾v_asa31520亂小仓朝日仐大藏游星亃「那么就算外貌的评价因个人喜好而异，除此之外，我还能说出好多个哥哥大人帅气的部分哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31364.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「言わなくていい、いまここで話してる議題は、学院長代理殿を出来る限り褒めてみようの会じゃない」
+亾v_lun31364亂樱小路露娜亃「不用说也可以，我们现在讨论的议题不是竭尽可能地夸奖代理校长大人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_05.png"]
-[voice storage="data12/ボイス/v_lun31365.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「りそな、わかっただろう。完全なる嘘は通用しないが、強いて言える嘘にはひとの心を動かすだけの力がある」
+亾v_lun31365亂樱小路露娜亃「里想奈，明白了吧。尽管纯粹的谎言是没用的，但是强迫说出的谎言却具有动摇人心的力量」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_00.png"]
-[voice storage="data12/ボイス/v_lun31366.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「強引に捻りだした『大蔵遊星のかっこいい点』については、たとえ嘘でも、本人は気持ちよさそうに聞いていただろう」
+亾v_lun31366亂樱小路露娜亃「关于强迫挤出的『大藏游星帅气的地方』，即使是谎言，他本人听了还是心情不错吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_09.png"]
-[voice storage="data13/ボイス/v_asa31521.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え、嘘じゃないよね？　りそなの本音だったよね？」
+亾v_asa31521亂小仓朝日仐大藏游星亃「诶，不是谎言吧？是里想奈的真心话吧？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31367.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「完全な嘘と少し真実の混じった嘘の差は大きい。強いて言える好きなブランドがあるなら、徹底してゴスロリについてだけ語れ。言ってることがヤバければヤバいだけ、あの男は君の愛を認める」
+亾v_lun31367亂樱小路露娜亃「纯粹的谎言和掺了少量真实信息的谎言差别很大。如果硬要说你喜欢的品牌的话，只针对哥特萝莉风格进行彻底的阐述。说得越夸张，那个男人就越有可能认可你的爱」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_00.png"]
-[voice storage="data12/ボイス/v_res31114.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そ、そんな簡単にいくものでしょうか」
+亾v_res31114亂大藏里想奈亃「那、那么简单就能奏效吗」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
-[voice storage="data12/ボイス/v_lun31368.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今から付け焼刃で好きなものをでっち上げるよりも、遥かに合格の可能性は高くなるだろう。というより簡単じゃない。好きなものを好きというのは難しいものだぞ」
+亾v_lun31368亂樱小路露娜亃「比起现在临时抱佛脚地编造喜欢的东西，及格的可能性要高得多吧。其实一点也不简单，要解释为什么喜欢一个东西是很困难的哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_08.png"]
-[voice storage="data12/ボイス/v_lun31369.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「実際、好きなものをどれだけ好きか語る時に、大抵は相手に引かれないことを意識して喋るだろう。その殻を破れ。気持ち悪い人になれ。ネット上で語るのを想定して喋れ」
+亾v_lun31369亂樱小路露娜亃「实际上，在讲述有多喜欢那个东西时，一般都会意识到不要引起对方反感。而你必须打破这个限制，变成一个恶心的人吧，就像在网络上一样信口开河吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
-[voice storage="data12/ボイス/v_lun31370.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうだ、りそなが一番気持ち悪いのは私の夫について語る時だな。ゴスロリを彼だと思って好きなだけ語れ。きっとそれなら伝わる」
+亾v_lun31370亂樱小路露娜亃「对了，里想奈在谈论我丈夫的时候最恶心呢，把他设想成哥特萝莉，然后尽情发挥吧。那样一定能够表达你的心情」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_04.png"]
-[voice storage="data12/ボイス/v_res31115.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「えー、ゴスロリになら抱かれてもいいとか、ゴスロリとなら結婚してあげますとか言うんですか。ええ確かに気持ち悪いですね。なるほど、これか」
+亾v_res31115亂大藏里想奈亃「诶，你在说被哥特萝莉拥抱、和哥特萝莉结婚的事情吗？是啊，确实很恶心呢。原来如此，就是这样吗」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_06.png"]
 [cm]
-僕への好意は特に否定しないみたいだけど、ここは喜ぶべきところなんだろうか。
-[p]
-[voice storage="data12/ボイス/v_res31116.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「でもゴスロリのために、ルナちょむみたいにアトリエで引きこもったり、兄のように性別変えてまで入学するかっていうと、そこまでの気持ちはないですね」
+她似乎并没有特别否定对我的喜欢，这里应该感到高兴吗？亾v_res31116亂大藏里想奈亃「但是为了哥特萝莉，像露娜酱那样关在工作室里，像哥哥那样改变性别入学，我可没有那种想法呢」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
-[voice storage="data12/ボイス/v_lun31371.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それ面白いな。いっそ男子部へ放りこもう。とても面白いことになりそうだ」
+亾v_lun31371亂樱小路露娜亃「那还真是有趣呢，干脆把你放进男子部吧，肯定会变得非常有趣」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
-[voice storage="data12/ボイス/v_res31117.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「い、嫌ですよ。あ、でも、兄の隣の席限定なら考えないこともないです」
+亾v_res31117亂大藏里想奈亃「讨、讨厌啦。啊，但是，如果限定在哥哥旁边的座位，那么我也不是不能考虑」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_05.png"]
-[voice storage="data12/ボイス/v_lun31372.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「兄の隣か。案外それなら認めてくれるかもしれないな」
+亾v_lun31372亂樱小路露娜亃「哥哥旁边吗？有点出乎我的意料，或许他会同意呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data12/ボイス/v_res31118.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「えっ」
+亾v_res31118亂大藏里想奈亃「诶」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_07.png"]
 [cm]
-男子部？　女子部に比べて人数が不足してるから枠があるとか？
-[p]
-[voice storage="data13/ボイス/v_asa31522.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「りそなはズボンでも似合うと思うよ」
+男子部？和女子部相比人数不足，所以有所不同？亾v_asa31522亂小仓朝日仐大藏游星亃「我觉得里想奈很适合穿裤子哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31373.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんのフォローだ。違う、兄と言っても君じゃない。りそなが言うところの上の兄だ」
+亾v_lun31373亂樱小路露娜亃「你在起什么劲呢。错了，这里说的哥哥不是你，而是里想奈所谓的大哥」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_08.png"]
-[voice storage="data12/ボイス/v_lun31374.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「学院長室であの男の隣に机を並べて勉強しますと、そこまでの覚悟を見せたら認めてくれるかもしれないな」
+亾v_lun31374亂樱小路露娜亃「在校长室里坐在那个男人的旁边学习——展示出这种觉悟的话，他或许会认可你呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_09.png"]
-[voice storage="data12/ボイス/v_res31119.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「いいいいいやですよ。上の兄が認めるわけないと思いますけど、それでも嫌ですよ」
+亾v_res31119亂大藏里想奈亃「不不不不要啊，虽然我觉得大哥不可能同意，就算他同意我也不要啊」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_05.png"]
-[voice storage="data12/ボイス/v_lun31375.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうか。あの男は擦り寄ってくる人間には案外甘そうだと思ったんだが、駄目か。まあ学院長代理でもなくなると言っていたしな」
+亾v_lun31375亂樱小路露娜亃「是吗，我觉得那个男人意外地对蹭过来的人和蔼可亲，不行吗？嘛，他也说了不当代理校长了呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_00.png"]
-[voice storage="data12/ボイス/v_lun31376.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なら学院長代理ではなく、適当なお嬢様のメイドになってでも入学すると脅したらどうだ」
+亾v_lun31376亂樱小路露娜亃「那么不坐在代理校长旁边，而作为某个大小姐的女仆入学，这样吓唬他怎么样」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data12/ボイス/v_lun31377.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「大蔵家の人間がメイドになるような真似をあの男は許さないだろう。それでも四月からなら、あの男は手出しできないんだ」
+亾v_lun31377亂樱小路露娜亃「那个男人不允许大藏家的人当女仆吧。但是从四月开始，那个男人就不能插手了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data12/ボイス/v_lun31378.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ここで落とすならそのくらいのことはしてやるぞ、という気概を見せろ。何しろうちの旦那はそれをやったんだ。このめんどくさい私の下で、約一年間をメイドとして過ごしたんだ」
+亾v_lun31378亂樱小路露娜亃「『让我落榜的话就会干出这种事情哦』，让他看到这种气概吧，毕竟我老公也这么干过。在多事的我的手下，作为女仆度过了大约一年时间」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_05.png"]
-[voice storage="data12/ボイス/v_lun31379.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「『私を落とすとヤバいことになるぞ』という空気を匂わせろ。一瞬でも怯んだら負けだ。何しろ相手は頭のネジが一本飛んでる人間だ。自分もネジを飛ばせ」
+亾v_lun31379亂樱小路露娜亃「『让我落榜了就会发生很危险的事情哦』，让他嗅到这种空气。要是一瞬间怯场你就输了，毕竟对方可是脑子不正常的人。所以你自己也要变得不正常」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
-[voice storage="data12/ボイス/v_res31120.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「それで本当にやれって言われたらどうしましょう」
+亾v_res31120亂大藏里想奈亃「要是他真的说『去做吧』，我该怎么办」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_08.png"]
-[voice storage="data12/ボイス/v_lun31380.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私の金の力で、紅葉を特別待遇の生徒として一年生からやり直させる。金さえ積めばなんとかなる。私はまた新しいメイドでも探すよ」
+亾v_lun31380亂樱小路露娜亃「用我的财力，让红叶作为特别待遇生从一年级开始重新入学，只要肯花钱一定有办法的。我再物色新的女仆吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
-[voice storage="data12/ボイス/v_lun31381.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「つまり君は、メイドのメイドとなるわけだな。性別を変えるよりはマシだと思うが、その程度の苦労をしてでも入学したいという気持ちはあるんだろう？」
+亾v_lun31381亂樱小路露娜亃「也就是说，你将会变成女仆的女仆呢。我觉得比起改变性别已经好多了，为了入学不辞辛苦，这种心情还是有的吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_04.png"]
-[voice storage="data12/ボイス/v_res31121.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ん、むむむ……」
+亾v_res31121亂大藏里想奈亃「嗯、嗯嗯嗯……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_05.png"]
-[voice storage="data12/ボイス/v_lun31382.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君の兄は女装とメイドの二重苦に耐えたぞ？　その半分で音を上げるつもりか？」
+亾v_lun31382亂樱小路露娜亃「你哥哥可是忍耐着女装和女仆的双重辛苦哦？而你只有一半也要放弃吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
-[voice storage="data13/ボイス/v_asa31523.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ、あまり脅さないで。そこまで追いこまなくても、他にも方法があるかもしれないし」
+亾v_asa31523亂小仓朝日仐大藏游星亃「露娜，别太吓唬她了。即使不逼迫到那种程度，还有其他办法也说不定」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31122.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「い、いえ、現状の策としてはそれでいきましょう」
+亾v_res31122亂大藏里想奈亃「不、不，作为现状的对策，就这样做吧」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_01.png"]
-[voice storage="data13/ボイス/v_asa31524.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え、本気で？　じゃあメイドやるの？」
+亾v_asa31524亂小仓朝日仐大藏游星亃「诶，你是认真的吗？要当女仆吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31123.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ま、万が一の場合はやります。血の繋がった母を騙してでもやってみせます」
+亾v_res31123亂大藏里想奈亃「万、万一出现这种情况，我会做的。就算瞒着血脉相连的母亲，我也会做给你看的」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_05.png"]
-[voice storage="data12/ボイス/v_lun31383.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「よく言った。君のサイズの当家のメイド服を用意して待っていよう」
+亾v_lun31383亂樱小路露娜亃「说得好，我会准备好适合你尺寸的本公馆女仆装等着你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_04.png"]
-[voice storage="data12/ボイス/v_res31124.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「いえあの、学院にメイドとして通うことになっても、このお屋敷でメイドをするわけではありませんからね？」
+亾v_res31124亂大藏里想奈亃「不，那个，就算作为女仆去学校上学，也不用在这个公馆当女仆吧？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_09.png"]
-[voice storage="data12/ボイス/v_lun31384.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「りそながメイドになったら何をさせようかな……まずは朝日と並べて、性的なポーズを取らせよう。とてもわくわくする」
+亾v_lun31384亂樱小路露娜亃「里想奈变成女仆以后让她做什么呢……首先和朝日放在一起，摆出性感的姿势，望眼欲穿啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_00.png"]
-[voice storage="data12/ボイス/v_res31125.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「え、ちょ、なんですかこの変態的発想。ドン引きなんですが」
+亾v_res31125亂大藏里想奈亃「诶，等等，什么啊，那么变态的想法，太恶心了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_08.png"]
-[voice storage="data12/ボイス/v_lun31385.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その気の強いところが好感度高しだ。楽しみにしている、フフフ」
+亾v_lun31385亂樱小路露娜亃「那种桀骜不驯的性格也让人好感度很高。我很期待，哼哼哼」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_14.png"]
-[voice storage="data12/ボイス/v_res31126.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あの……ほんと、別れろとまでは言いませんが、付き合い方は考えた方がいいですよ」
+亾v_res31126亂大藏里想奈亃「那个……真的，虽然不说让你们分手，但是再考虑一下交往方式比较好哦」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
-[voice storage="data13/ボイス/v_asa31525.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん。だけどルナは素敵なひとだから」
+亾v_asa31525亂小仓朝日仐大藏游星亃「嗯，但是露娜是个很好的人」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-今だって、りそなの入学のために、色々と打てる手を考えてくれたしね。とりあえず一つの打開策が見つかり、りそなは少し気が楽になったみたいだ。だけど他にも方法はないか、最後まで頭を使おうと眠くなるまで三人で話しあうことにした。
-[p]
-[voice storage="data12/ボイス/v_lun31386.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「彼がシスコンだという確証があれば、露骨な贈り物をして態度を軟化させるという手もあるんだがな」
+即使现在，也在为了里想奈入学而考虑各种各样的对策呢。姑且找到了一个打开困境的方案，里想奈好像也稍微放心了一点，但是还有其他方法吗？我们三人竭尽所能地发挥脑力，一直讨论到发困为止。亾v_lun31386亂樱小路露娜亃「要是能够找到他是妹控的可靠证据，还有一个办法，就是赠送一个露骨的礼物来软化他的态度」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_02.png"]
-[voice storage="data12/ボイス/v_res31127.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「いえ……それはないと思いますよ。いや本当にないんです」
+亾v_res31127亂大藏里想奈亃「不……我认为没有哦。不，真的没有」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_06.png"]
 [cm]
-「私と兄は違うんです」「あの人は妹より弟が好きな変態なんです」と、りそなは力説していた。でも僕はお兄様が変態だなんてことはないと思うよ。
-[p]
-[voice storage="data12/ボイス/v_lun31387.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だったらいっそのこと、愛する弟がバレンタインのチョコレートでも差しだして頼めば、少しは基準が甘くなるんじゃないか」
+「我和哥哥不一样」「那人是个比起妹妹更喜欢弟弟的变态」之类的，里想奈极力主张，但是我觉得哥哥大人不是变态哦。亾v_lun31387亂樱小路露娜亃「那就干脆让心爱的弟弟带着情人节的巧克力去求他，标准就能稍微降低一些不是吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_02.png"]
-[voice storage="data12/ボイス/v_res31128.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ありえそうで怖いですね……」
+亾v_res31128亂大藏里想奈亃「看起来可能，但是太可怕了……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_08.png"]
-[voice storage="data13/ボイス/v_asa31526.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ありえないよ」
+亾v_asa31526亂小仓朝日仐大藏游星亃「不可能哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-この人たちの頭の中はどうなっているんだろう。いくらなんでも、お兄様はそこまで甘い人じゃない。
-[p]
-[voice storage="data12/ボイス/v_res31129.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あ……というか明日……いえもう今日ですよ。バレンタインなんですよね。準備はしていたのに、素で忘れてました」
+这些人的脑子里都在想什么呢。不管怎么样，哥哥大人可不是那么好说话的人。亾v_res31129亂大藏里想奈亃「啊……就是说明天……不，已经今天了。今天是情人节哦，虽然做了一些准备，但是自然而然地忘记了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_07.png"]
-[voice storage="data12/ボイス/v_lun31388.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ほう。ブラコンの君にしては奇跡的なことだな。それほど受験に意識が向いていたのだから、立派じゃないか」
+亾v_lun31388亂樱小路露娜亃「嚯，对于兄控的你来说真是奇迹呢。那么专注于考试，很了不起不是吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
-[voice storage="data12/ボイス/v_res31130.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「いやいやこれが中々どうしましょう。愛情込めた手作りチョコを作る予定だったのに、このままでは間に合いません」
+亾v_res31130亂大藏里想奈亃「不不，现在该怎么办呢。本来计划亲手制作爱的巧克力，这样下去就来不及了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_03.png"]
-[voice storage="data12/ボイス/v_res31131.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「今から部屋へ戻って作ってきますね。明日、面接が終わったら、帰りにまたこちらへ寄らせてください」
+亾v_res31131亂大藏里想奈亃「我现在回房间制作去了哦，明天面试结束之后再过来」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_02.png"]
-[voice storage="data12/ボイス/v_lun31389.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「は？」
+亾v_lun31389亂樱小路露娜亃「哈？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_07.png"]
-[voice storage="data12/ボイス/v_res31132.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「じゃ、一旦帰ります。見送りはいいです」
+亾v_res31132亂大藏里想奈亃「那么，我先回去了，不用送了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_01.png"]
-[voice storage="data12/ボイス/v_lun31390.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや君、明日面接だろう。この時間に帰って、着いた時間からお菓子を作るって、それは本気でやめておけ」
+亾v_lun31390亂樱小路露娜亃「不，你明天还有面试吧。这个时间回去，到了之后再开始做点心，那个真心算了吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_06.png"]
-[voice storage="data12/ボイス/v_res31133.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「だって今からじゃないと本気で間に合わないんですよ。明日になったら下の兄と私の合格祝いで、一晩中こちらのお屋敷でご厄介になる予定ですから」
+亾v_res31133亂大藏里想奈亃「但是不从现在开始的话就真的来不及了哦。明天为了庆祝二哥和我的及格，这个公馆一晚上都会发生各种麻烦事」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_08.png"]
-[voice storage="data12/ボイス/v_lun31391.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん？　受かるのが前提になっている？」
+亾v_lun31391亂樱小路露娜亃「嗯？以及格作为前提吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_08.png"]
-[voice storage="data12/ボイス/v_res31134.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はい、受かります。なんかこう、私にしては珍しくポジティブ思考に切り替わってますから。いい流れなんじゃないかなーと思うんですよね。私が前向きになるなんて珍しいから、きっと大丈夫です」
+亾v_res31134亂大藏里想奈亃「是的，我会考上的。因为我难得切换成了正面思考，我觉得这是个好趋势呢。我难得变得积极向上，一定没问题的」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_04.png"]
-[voice storage="data12/ボイス/v_res31135.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「今から部屋で一人になって、面接で何を話すか頭の中をまとめてきます。なんて、まあ、そこまで真剣になってると思われるのは癪なので、チョコ作ることにしておきます」
+亾v_res31135亂大藏里想奈亃「现在回房间去一个人待着，在脑子里整理一下面试要说的话。嘛，变成那么认真的形象真让人气愤，还是做巧克力吧」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_0_00.png"]
 [cm]
-話しながら、りそなは荷物をまとめ始めた。わざわざ運んできてもらったのにすみませんと、僕にお詫びをしてくれた。いいのに。
-[p]
-[voice storage="data12/ボイス/v_res31136.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「じゃ、話に乗ってくれてありがとうございました。明後日は土曜日じゃないですか。明日は一晩中ルナちょむの部屋で語りあかしますから。覚悟キメといてください」
+一边说话，里想奈开始收拾行李。她向我道歉说「特意为我搬过来真是抱歉」，明明不需要道歉的。亾v_res31136亂大藏里想奈亃「那么，谢谢你们和我谈话。后天不是星期六吗，明晚在露娜酱的房间里彻夜长谈，做好思想准备哦」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_5_1_00.png"]
-[voice storage="data12/ボイス/v_lun31392.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「わかった。君の好きな激辛スナックでも用意してお待ちしておこう」
+亾v_lun31392亂樱小路露娜亃「知道了，那么我就准备好你喜欢的超辣小吃等你吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_04.png"]
-[voice storage="data12/ボイス/v_res31137.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「いいですか、私がいないのは今夜だけですよ。今夜だけですからね。ではハッピーバレンタイン」
+亾v_res31137亂大藏里想奈亃「没问题吗，我只有今夜不在哦，只有今夜哦。那么情人节快乐」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
@@ -988,181 +805,145 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
 [layopt layer=5 page=fore visible=false]
-深夜にも関わらず、僕ではないお世話係を迎えにこさせて、りそなは車の発進音を残して帰っていった。
+尽管是深夜，里想奈召唤仆人前来迎接，留下汽车发动声之后回去了。
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data12/ボイス/v_lun31393.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……やたら今夜『だけ』を強調していたが、私たちに気でも使ったつもりか」
+亾v_lun31393亂樱小路露娜亃「……特别强调『只有』今夜，她是想照顾我们吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_08.png"]
 [cm]
-ルナは呆れ顔だった。僕も少しだけりそなを心配する気持ちはある。でも。
-[p]
-[voice storage="data13/ボイス/v_asa31527.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「気を使う形になったのは偶然で、やっぱり本人の言ってた通り、一人で真剣に面接のことを考えたかったんじゃないかな？」
+露娜露出惊呆了的表情，我也稍微有点担心里想奈，但是。亾v_asa31527亂小仓朝日仐大藏游星亃「变成照顾我们的局面纯属偶然，果然就像她本人说的一样，一个人认真地考虑面试的事情不是吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-それなら光はある気がする。お兄様も一筋縄じゃいかない人だけど、その自分を相手に堂々と渡りあうことができれば、りそなの本気がどの程度のものかわかってくれるんじゃないかと思う。もし喜んでくれるなら、りそなが合格した暁には、僕からもお兄様に贈り物をした方がいいのかな。ネクタイだったりすれば使ってもらえるかもしれない。あ、というか僕もルナに用意してるんだ。偶然とはいえ、せっかくりそなが気を利かしてくれたなら、いま渡してしまおう。でも空気が完全に恋愛のものとなってしまう前に。
-[p]
-[voice storage="data13/ボイス/v_asa31528.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ。せっかく二人きりになったから、確かめておきたいことがあるんだけど、いい？」
+我感觉那样就能看到一线曙光了。虽然哥哥大人也是个不按常理出牌的人，如果能够把自己堂堂正正地展示给对方，他就能理解里想奈到底有多认真吧。如果他高兴的话，在里想奈及格之后，我是不是也给哥哥大人送点礼物比较好呢，送领带什么的或许他会使用。啊，比起那个，我给露娜也准备了礼物。虽说是偶然，难得里想奈为我们着想，现在送给她吧。但是在完全变成恋爱气氛之前还有一件事。亾v_asa31528亂小仓朝日仐大藏游星亃「露娜，难得只有我们两个人了，有件事想跟你确认一下，好吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31394.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんだろう。愛の深さでも確かめたいのか？」
+亾v_lun31394亂樱小路露娜亃「什么，想确认爱有多深吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_00.png"]
-[voice storage="data13/ボイス/v_asa31529.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それはもう分かりきってるからいいよ。それより先月にお願いしたこと。観桜会の案内のことだけど、お兄様以外に届いてるひとはいた？」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31395.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん？　ああ、本家の観桜会か。そうだな、私からではなく、ユーシェや瑞穂を通して確かめてもらったが……参加の返事をした常子さんや勝子さんの話によると、やはり案内は届いているらしい」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data13/ボイス/v_asa31530.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ……そうなんだ」
+亾v_asa31529亂小仓朝日仐大藏游星亃「那个我已经很清楚了，不用了。比起那个，是上个月拜托的事情，关于赏樱会的指南，除了哥哥大人以外，还有人收到吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-お兄様の杞憂であって欲しいと願ったけど、桜小路のご両親は、ルナが参加することを本当に快く思っていないのだろうか。単に不備や手違いがあったのだと思いたい。だけどいくら関西や海外の人間だからと言って、娘と同じ学院へ通っているユルシュール様や瑞穂様に招待状が届いていないのもどうなんだろう。ああ駄目だ、少し不安要素があるとネガティブになるのはよくない。
-[p]
-[voice storage="data12/ボイス/v_lun31396.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「常子さんや勝子さんの話では、毎年、案内状の後に、正式な日程が送られてくるらしい」
+亾v_lun31395亂樱小路露娜亃「嗯？啊，本家的赏樱会吗。是啊，不是我亲自去问，而是通过尤希、瑞穗确认了一下……根据回复了『参加』的常子同学、胜子同学的话，果然已经收到指南了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data12/ボイス/v_lun31397.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「確認するのはその日程の連絡がなかった時でいい。焦る必要はない」
+亾v_asa31530亂小仓朝日仐大藏游星亃「啊……这样啊」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+虽然希望那只是哥哥大人的多虑，但是樱小路家的父母大概真的不高兴露娜参加吧。我希望只是单纯的准备不周或者出了差错，然而就算是关西或者海外的人，和女儿在同一学校上学的尤希尔大人、瑞穗大人也没有收到请柬是什么回事呢。啊，不行，稍微有点不安因素就变得消极，这样不好。亾v_lun31396亂樱小路露娜亃「根据常子同学和胜子同学所说，每年在指南之后，还会送来正式的日程安排」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
+[cm]
+亾v_lun31397亂樱小路露娜亃「在没有收到日程安排的时候再联络即可，没有必要焦急」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
-[voice storage="data13/ボイス/v_asa31531.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん」
+亾v_asa31531亂小仓朝日仐大藏游星亃「嗯」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-ルナの口調に動揺は見られなかった。彼女は両親との関係は割りきっていると明言している。だけど本家の話になると、普段はまっすぐに強い僕の恋人が、どうしても寂しそうに見えるのは何故だろう。僕の受け止め方がいけないのだろうか。もし案内状が来ていなければこうなることは覚悟していたけど、二人とも言葉を失ってしまった。できれば次の話題に移りたい空気だ。その手頃な話は元から用意してあった。すぐ明るい気持ちに切り替えよう。
-[p]
-[voice storage="data13/ボイス/v_asa31532.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そうだルナ。実はルナに渡したいものがあるんだ」
+从露娜的语气看不出动摇，她明确说过已经和父母断绝关系了。但是一旦说到本家的事情，平时很坚强的我的恋人，为什么看起来非常寂寞呢。是因为我的应对方式不行吗。没有收到指南的话就会变成这样吧，尽管我有心理准备，两个人还是无话可说了。这气氛让人想尽可能转移到下个话题。好在我早已有所准备，马上切换到开朗的心情吧。亾v_asa31532亂小仓朝日仐大藏游星亃「对了，露娜，实际上我有个东西想送给你」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31398.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「渡したいもの？　ああもしかして、バレンタインの贈り物とかそういうものか」
+亾v_lun31398亂樱小路露娜亃「送给我的东西？啊，莫非是情人节的礼物吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[voice storage="data13/ボイス/v_asa31533.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん。せっかくの記念日だから、乗っておこうと思って」
+亾v_asa31533亂小仓朝日仐大藏游星亃「嗯。因为是难得的纪念日，所以我不想错过」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31399.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「さすがヨーロッパ出身だな。バレンタインの贈り物は、男性からが標準のお国柄か」
+亾v_lun31399亂樱小路露娜亃「不愧是出身于欧洲呢，情人节的礼物由男生送给女生是标准的国情吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_00.png"]
-[voice storage="data13/ボイス/v_asa31534.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ううん。意識がナチュラルに朝日の状態だった」
+亾v_asa31534亂小仓朝日仐大藏游星亃「不，我的意识很自然的是朝日的状态」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31400.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「大丈夫か君」
+亾v_lun31400亂樱小路露娜亃「你没问题吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_08.png"]
-[voice storage="data13/ボイス/v_asa31535.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「実はさっき作ったばかりなんだけど、受け取ってもらえるかな。深夜だし、食べるのは明日でもいいから」
+亾v_asa31535亂小仓朝日仐大藏游星亃「实际上是刚刚制作的，你能收下吗？现在是深夜了，明天再吃也可以」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31401.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あー。いや、というかだな。ちょっと待ってもらいたい」
+亾v_lun31401亂樱小路露娜亃「啊，不，怎么说呢，稍等一下」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_06.png"]
 [cm]
-キッチンへ向かおうとする僕をルナは引きとめた。
+露娜叫住了准备去厨房的我。
 [p]
 
 *SecneBack
 [qlie tag="branch1" arg=""]
 [qlie tag="branchjmp" arg=""]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -1170,11 +951,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L32_01C1.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l32_01c1.ks" target="*MAIN"]

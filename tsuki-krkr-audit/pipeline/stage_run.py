@@ -67,10 +67,10 @@ def main():
         "; TsukiOtome 移植工程入口（原版 UI 皮肤）",
         '[loadplugin module="wuvorbis.dll"]',
         '[title name="月に寄りそう乙女の作法"]',
-        "[eval exp='kag.setInnerSize(1280, 720)']",
         '[call storage="system/qlie_init.ks"]',
         '[call storage="system/macros.ks"]',
         '[call storage="scenario/ui_init.ks"]',
+        '[deffont face="SimHei" size=24 color=0xffffff bold=false]',
         '[call storage="scenario/本編/c00_01a.ks" target="*MAIN"]',
         "",
     ])

@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"僕は男の子\"|\"１月上旬\""]
+[scenetitle arg="\"我是男孩子\"|\"１月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -14,7 +14,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/アフター/L31_02E2.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02e2.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -40,7 +40,7 @@
 [cm]
 [endif]
 [eval exp="0"]
-そう、恋人関係だった。この格好は瑞穂様が遊星としての僕を受けいれてくれるまでのものとして、恋愛をするときはルナと対等でいたいというのが僕の選んだ道だった。だからお風呂から出たら、一度部屋へ戻って、ウィッグを取っても良い格好でいこう。うん。夜中だし、瑞穂様は寝てるはず……だと思いたい。ただ万が一バレても、平謝りすれば一応許してもらえるのは大きい。すでに何度か遊星のまま遭遇してるけど、瑞穂様はいつも少し驚いたあとで優しく微笑んでくれた。みんな優しい。感謝しながらお風呂場へ向かった。
+没错，是恋人关系。这身装扮仅仅是游星被瑞穗大人接纳之前的过渡样子，在谈恋爱的时候，我想和露娜保持平等关系，这就是我所选择的道路。所以从浴室出来以后，先回一趟房间，取下假发再打扮得好一点。嗯，反正现在也是半夜，瑞穗大人应该正在睡觉……希望如此。万一暴露了，低头道歉姑且也能得到原谅。虽然已经多次以游星的样子遭遇过了，然而瑞穗大人总是略显惊愕之后就对我报以温柔的微笑。大家都很温柔啊，我一边感谢一边走向浴室。
 [p]
 [cm]
 [cm]
@@ -50,33 +50,27 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg06d.png"]
-僕たちの年齢で眠るには、まだたぶん少し早い時間。教室のお嬢様方の話を聞いてると、中にはけっこう遅くまで起きてる方もいるみたいだ。ルナはデザイナー気質というか、その辺が割とルーズなので、本当は規則正しい生活をしてほしい。
+对于我们这个年龄段来说，现在睡觉还稍微早了一点。在教室里听过大小姐们的谈话，貌似其中有人睡得相当晚。应该说露娜有设计师的气质吗，在这方面她表现得异常宽松，所以我真的希望她能养成规律的作息习惯。
 [p]
 [playse storage="data5/効果音/se227.ogg" channel="1" loop="2"]
 [cm]
-だけど僕も先月のショーの衣装作りのときに強行軍をしたせいで生活リズムが一度大きく崩れた。あまりひとのことは言えない。
-[p]
-[voice storage="data12/ボイス/v_lun31057.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「誰だ」
+不过我也在上个月时装秀的服装制作过程中，因为强行军而导致生活节奏一度严重紊乱，那简直不像人干的事。亾v_lun31057亂樱小路露娜亃「谁啊」
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data13/ボイス/v_asa31139.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「遊星だよ」
+亾v_asa31139亂小仓朝日仐大藏游星亃「是游星哦」
 [p]
 [layopt layer=6 page=fore visible=false]
 [stopse channel="1"]
-[voice storage="data12/ボイス/v_lun31058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……どうぞ」
+亾v_lun31058亂樱小路露娜亃「……请进」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [playse storage="data5/効果音/se234.ogg" channel="1"]
 [cm]
-丁寧な言葉が返ってきたので、静かにドアを開いた。夜中だから。
+伴随着客气的回应，房门静悄悄地打开了，因为是半夜嘛。
 [p]
 [cm]
 [cm]
@@ -89,183 +83,154 @@
 [image layer=base page=fore storage="data2/画像/bg/bg08c.png"]
 [playbgm storage="data1/音楽/bgm01.ogg"]
 [playse storage="data5/効果音/se245.ogg" channel="1"]
-[voice storage="data13/ボイス/v_asa31140.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お邪魔します」
+亾v_asa31140亂小仓朝日仐大藏游星亃「打扰了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31059.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「顔は朝日なのに胸がない……それだけで、こんなに印象が変わるとは」
+亾v_lun31059亂樱小路露娜亃「明明是朝日的脸，却没有胸……没想到仅仅这样，印象就发生了如此大的改变」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31141.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「仕方ないよ。廊下で瑞穂様と会ってもいいようにするだけの仮の処置なんだから。よいしょ」
+亾v_asa31141亂小仓朝日仐大藏游星亃「没办法呀，这仅仅是为了在走廊里碰到瑞穗大人时也能妥善处理的临时解决方案，嘿咻」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [stopse channel="1"]
 [playse storage="data5/効果音/se215.ogg" channel="2"]
-[voice storage="data12/ボイス/v_lun31060.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あまり私の夢を壊さないで欲しい。胸のある君は許せるが、胸のない朝日はなんか嫌だ」
+亾v_lun31060亂樱小路露娜亃「希望你不要过于破坏我的美梦。有胸的你尚可原谅，但是没有胸的朝日有点讨厌」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31142.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ごめん、ルナや瑞穂様のそういう感覚が僕にはわからないよ。中身が僕ならそれでいいって言ってくれたのに」
+亾v_asa31142亂小仓朝日仐大藏游星亃「对不起，露娜和瑞穗大人的那种感觉我不太懂啊。你明明对我说过，只要内心是我就好」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31061.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「もちろん愛してはいる。だけど愛と恋は別の感情だろう。ここで私が頭を丸坊主にして、君は嫌じゃないのかという問題だ」
+亾v_lun31061亂樱小路露娜亃「我当然爱着你。但是爱和恋是不同的感情吧。如果我现在剃个光头，你不会讨厌吗？就是这种问题」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [stopse channel="2"]
-[voice storage="data13/ボイス/v_asa31143.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それは嫌かも。ルナの言うとおり愛情は変わらないけど、その綺麗な髪が全てなくなるのは嫌だね」
+亾v_asa31143亂小仓朝日仐大藏游星亃「也许会讨厌。正如露娜所言，即使爱情坚定不移，但我还是不愿看到那些美丽的头发全部消失」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31062.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「つまりはそういうことだ。愛情は精神的な部分に拠るところが大きいものの、恋情は見た目や匂いなどの感覚的な部分の占める割合が大きい」
+亾v_lun31062亂樱小路露娜亃「就是这么回事。虽然爱情主要取决于精神层面的东西，但是恋情却在相貌、气味等感官层面占的比例比较大」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31063.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その点、朝日は完璧だ。見た目も私好みだし、仕草から何から全てが愛おしい。愛と恋の並立、これぞ恋愛というものだな」
+亾v_lun31063亂樱小路露娜亃「在这一点上，朝日是完美的。不仅长相是我喜欢的类型，而且无论举止还是其他方面全都非常可爱。爱和恋并存，这才是所谓的恋爱啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31144.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ふうん」
+亾v_asa31144亂小仓朝日仐大藏游星亃「哼哼」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31064.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君は。なんだそのつまらなそうな物言いは。私はいま君を口説く言葉を口にしたつもりだ。もっと喜べ」
+亾v_lun31064亂樱小路露娜亃「你啊。那个无所谓的语气是怎么回事？我刚刚说的是向你献殷勤的话，更加高兴一点吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31145.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「遊星のことは？」
+亾v_asa31145亂小仓朝日仐大藏游星亃「游星呢？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31065.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「教えない」
+亾v_lun31065亂樱小路露娜亃「不告诉你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ルナはぷいすとそっぽを向いた。ただ、顔は紅潮してる。照れたことを相手に隠せない気の毒なひとだ。
-[p]
-[voice storage="data13/ボイス/v_asa31146.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「もしかして遊星のこともけっこう評価してくれてる？」
+露娜把头转向了一边，不过脸上出现了红潮。无法在别人面前掩饰害羞的心情，真是个可怜的人。亾v_asa31146亂小仓朝日仐大藏游星亃「莫非对游星也有很高的评价？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「夫。私は教えないと言ったはずだが？」
+亾v_lun31066亂樱小路露娜亃「老公，我应该说过不告诉你吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31147.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、ごめん。でもやっぱり嬉しくて」
+亾v_asa31147亂小仓朝日仐大藏游星亃「啊，抱歉。但是我果然很高兴」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31067.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「さっき口説いたときは喜ばなかったくせに」
+亾v_lun31067亂樱小路露娜亃「刚才献殷勤的时候怎么没见你高兴」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31148.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「今は遊星だから」
+亾v_asa31148亂小仓朝日仐大藏游星亃「因为我现在是游星」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31068.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は叱るから部屋へ来いと言ったんだ。呼んだのは朝日だ、君じゃない」
+亾v_lun31068亂樱小路露娜亃「我说过『我要训斥你，到我房间来』。我叫的是朝日，不是你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31149.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「朝日の時間が必要なら後で作るけど、このまま会いたくなったんだ。マンチェスターでの話なんてしたい」
+亾v_asa31149亂小仓朝日仐大藏游星亃「如果朝日的时间是必不可少的话，那等会儿再重新安排，不过我现在想用这个样子见你。我想和你聊聊曼彻斯特的事情」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31069.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まあ君が話したいというなら、それはそれで時間をとるが」
+亾v_lun31069亂樱小路露娜亃「好吧，既然你想聊天，那我只好为此花点时间了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ルナは二、三度、首を動かしたあとにすっくと立ちあがった。すたすたとドアの位置まで進んでいく。
+露娜的脑袋动了两三次之后霍地一下站起来，急急忙忙地向房门的位置走去。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-どころか、僕を置いて部屋から出ていってしまった。
+何止如此，她直接丢下我离开房间了。
 [p]
 [playse storage="data5/効果音/se235.ogg" channel="2"]
-[voice storage="data13/ボイス/v_asa31150.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あれ？」
+亾v_asa31150亂小仓朝日仐大藏游星亃「哎呀？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-なんだろう。もしかして怒っちゃった？　僕が朝日で来なかったから？でも机の上に、恐らく僕が来るまで描いていたデザイン画が数枚残っていたから、それに見惚れて追いかけるのを忘れた。あ、このデザインいいなあ。ルナにすればさらっと描いたものなんだろうけど、栄光を手にしてもその努力と才能に一部の翳りも奢りもない。彼女が彼女である所以だ。
+怎么回事。莫非生气了？怪我没有扮成朝日过来？但是桌子上留下了几张恐怕是在我来之前画的服装设计图，我看得有点入迷而忘了去追露娜。啊，这个设计真好啊。对露娜来说，这是随随便便就能画出来的东西吧。即使手握荣耀，她的努力和才能也没有一部分阴影或奢侈，因为她就是她。
 [p]
 [playse storage="data5/効果音/se234.ogg" channel="1"]
 [cm]
-本当に素敵なひとを恋人に持った……と思っていたら、思ったより早くルナが帰ってきた。
-[p]
-[voice storage="data13/ボイス/v_asa31151.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「おかえり……」
+我找到了一个真的很完美的恋人……正这么想时，露娜回来了，比我预想的还要早。亾v_asa31151亂小仓朝日仐大藏游星亃「欢迎回来……」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
@@ -274,9 +239,8 @@
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31152.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「って、あれ？　八千代さん？」
+亾v_asa31152亂小仓朝日仐大藏游星亃「话说，哎呀，八千代小姐？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -285,17 +249,15 @@
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
 [stopse channel="1"]
-[voice storage="data12/ボイス/v_yat31025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「大蔵遊星様、ようこそ当家へ。ただいまお飲み物をご用意いたしますので、今しばらくお待ちください」
+亾v_yat31025亂山吹八千代亃「大藏游星大人，欢迎光临寒舍。我马上去准备饮料，请稍等」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
-[voice storage="data13/ボイス/v_asa31153.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ええっ！？」
+亾v_asa31153亂小仓朝日仐大藏游星亃「诶诶！？」
 [p]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="20" gy1="0" gz1="0"]
 [font size="30:30"]
@@ -304,15 +266,14 @@
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
 [cm]
-八千代さん、どうしたんですか……と思っていたら、少し早足のルナが追いかけてきた。
+八千代小姐到底怎么了……正这么想时，露娜迈着略显着急的脚步追了过来。
 [p]
 [font size="24:24"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31070.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「八千代、私がやるからいい。君は部屋へ戻れ、わざわざメイド服にまで着替えなおして恥ずかしい」
+亾v_lun31070亂樱小路露娜亃「八千代，放着我来。你回房间去吧，特意重新换上女仆装真是太丢脸了」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
@@ -322,179 +283,140 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_yat31026.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いいえ、お嬢様の婚約者……あ、まだ正式な約束は交わしておりませんでしたね。お嬢様の交際されている方が部屋へ遊びに来ているんです」
+亾v_yat31026亂山吹八千代亃「不，大小姐的未婚夫……啊，还没有正式订婚呢。大小姐的交往对象来房间里玩了」
 [p]
 [layopt layer=7 page=fore left=$c_right top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_yat31027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「桜屋敷のメイド長として、何もしないわけにはいきません。お嬢様に素敵な恋人が現れるこの日を私がどれほど夢見たことか。何か不都合はございませんか？　私になんなりとお命じください」
+亾v_yat31027亂山吹八千代亃「身为樱公馆的女仆长，不可能无动于衷。大小姐面前出现了完美的恋人，这一天我不知道已经梦了多久。有什么不方便的地方吗？请尽管吩咐」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
-[voice storage="data12/ボイス/v_lun31071.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「八千代、いいと言ってるだろう。ああ全く恥ずかしい、早く部屋へ戻るんだ」
+亾v_lun31071亂樱小路露娜亃「八千代，我不是说了没你事了吗？啊，太丢脸了，快点回房间去」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31154.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ……これは？」
-[p]
-[voice storage="data12/ボイス/v_lun31072.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや……朝日ではなく『大蔵遊星』が私の部屋へ来たというのなら、紅茶でも淹れてこようと思ったんだ」
+亾v_asa31154亂小仓朝日仐大藏游星亃「露娜……这是？」亾v_lun31072亂樱小路露娜亃「不……我刚才想了一下，如果说不是朝日而是『大藏游星』来我房间的话，至少得去给你泡个红茶什么的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31155.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナが！？」
+亾v_asa31155亂小仓朝日仐大藏游星亃「露娜给我泡茶！？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31073.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「な、なんだ。確かに私は料理ならオムレツしか作れないが、紅茶は自分で何度も淹れている。その程度の振る舞いを部屋へ来た恋人に対してするのは不自然じゃないだろう」
+亾v_lun31073亂樱小路露娜亃「怎、怎么了。虽然我确实只会做煎鸡蛋卷，但是红茶经常自己泡。为来我房间的恋人致以这种程度的招待没有什么不自然吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ルナ……そんな「普通の恋人」を自分で意識するようなことを……。彼女が自ら客人に紅茶を淹れるなんてことは、過去に何度あっただろう。数えるほどしかないと思う。少なくとも僕が桜屋敷へ来てからの記憶にはない。
-[p]
-[voice storage="data12/ボイス/v_lun31074.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「が、砂糖が切れていたから、買い置きを探したんだ。だけど私には在り処がわからなくて、八千代のもとへ聞きにいった」
+露娜……为了让自己建立「普通的恋人」这种意识……她亲自给客人沏茶什么的，这种事情过去发生过几次呢，我认为屈指可数，至少从我来到樱公馆以来没有这种记忆。亾v_lun31074亂樱小路露娜亃「可是，砂糖用完了，只好找找储藏的。但是我不知道地方，于是去找八千代询问」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31075.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……その結果がこれだ」
+亾v_lun31075亂樱小路露娜亃「……结果就是这样」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_yat31028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「うふうふふふふふ」
+亾v_yat31028亂山吹八千代亃「呜呵呵呵」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data12/ボイス/v_lun31076.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「はあ……八千代ではなく、一度着替えてもらって朝日に買い置きの場所を尋ねればよかった」
+亾v_lun31076亂樱小路露娜亃「哈……早知如此就不找八千代了，让你暂时换了衣服，然后向朝日询问储藏的地方就好了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_yat31029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「せっかく遊星様にお越しいただいているんです。着替えさせるなんてとんでもありません！　砂糖はいま切らしているんです。明日、小倉さんに新しいものを買ってくるように言いつけておきます」
+亾v_yat31029亂山吹八千代亃「难得游星大人过来了，让他换衣服什么的万万不可！砂糖目前用完了，明天我会吩咐小仓小姐重新去买」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[voice storage="data13/ボイス/v_asa31156.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ど、どういうこと？　まだ状況が掴めてないよ？」
+亾v_asa31156亂小仓朝日仐大藏游星亃「到、到底怎么回事？我还是没有搞清状况啊？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31077.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「要は朝日ではなく、大蔵遊星が私の部屋へ来ているのが嬉しいみたいだ」
+亾v_lun31077亂樱小路露娜亃「要点是——不是朝日，而是大藏游星来我房间了，她好像很开心」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ルナや湊や瑞穂様がそういう感覚なのは理解してるけど、八千代さんまで遊星と朝日は別人だと捉えてたんだ……。
-[p]
-[voice storage="data12/ボイス/v_yat31030.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「遊星様と知り合うまで、お嬢様は日頃から恋愛に興味が無いと仰られていました」
+露娜、湊、瑞穗大人有那种感觉尚可理解，但是就连八千代小姐也把游星和朝日当成两个人……亾v_yat31030亂山吹八千代亃「在认识游星大人之前，大小姐平常总是说自己对恋爱没有兴趣」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_yat31031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「恐れながらこの山吹八千代、親愛なるお嬢様のために、いつか桜小路家の格に見合う、お嬢様と並ぶのに相応しい、三国一の男性を探してみせると心に誓っておりました」
+亾v_yat31031亂山吹八千代亃「我山吹八千代不自量力，为了亲爱的大小姐，总有一天要找到和樱小路家门当户对、和大小姐最般配的、举世无双的男人，我在心里这样起誓」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_yat31032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「その相手をお嬢様自身が見付けてきたと思ったら、あの『華麗なる一族』大蔵家の男性とは。心の姉として感動を禁じえません」
+亾v_yat31032亂山吹八千代亃「刚想着大小姐竟然自己找到了对象，没想到是那个『浮华世家』大藏家的男生。作为心灵上的姐姐，我不禁感动了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
-[voice storage="data12/ボイス/v_lun31078.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「心の母などと大げさだ」
+亾v_lun31078亂樱小路露娜亃「心灵上的母亲什么的太夸张了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_yat31033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「私はまだ二十代です」
+亾v_yat31033亂山吹八千代亃「我才不过二十多岁」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [cm]
-そこは見過ごせなかったらしい。八千代さんは真顔で否定した。
-[p]
-[voice storage="data12/ボイス/v_yat31034.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「実のお兄様が“あの”大蔵くんということだけは引っかかりますが、この際家族にまで贅沢は申しません。遊星様とお嬢様が結ばれるだけで充分です」
+在这一点上毫不含糊，八千代小姐用严肃的表情做出否定。亾v_yat31034亂山吹八千代亃「亲哥哥是『那个』大藏君，唯有这一点让人心存芥蒂，不过，在这种情况下就不奢望亲戚是谁了。只要游星大人和大小姐结合就足够了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_02.png"]
 [cm]
-あ、そういえば八千代さんは、お兄様と同級生だった。昔は「大蔵くん」って呼んでたんだ……というより、もう完全にフィリア女学院の講師ではなく、桜屋敷のメイド長モードだ。
-[p]
-[voice storage="data12/ボイス/v_yat31035.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「だというのに、遊星様と会える機会はほんの僅かじゃないですか。普段は朝日として私も接していますから、こうしてお迎えできる機会は滅多にないんです」
+啊，说起来，八千代小姐和哥哥大人曾经是同一届的同学。以前用「大藏君」称呼……比起那个来，现在八千代小姐已经完全不是菲利亚女子学院的讲师，而是樱公馆的女仆长模式了。亾v_yat31035亂山吹八千代亃「虽说如此，能见到游星大人的机会不是很少吗。平时我也是当成朝日对待的，能够这样迎接游星大人的机会实在太少了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_08.png"]
-[voice storage="data12/ボイス/v_yat31036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「遊星様は私の目から見てもご立派です。服飾の技術については、担任である私が一番よく知っています。お嬢様のお相手として、これほど相応しい方はいないでしょう」
+亾v_yat31036亂山吹八千代亃「在我看来，游星大人也是非常优秀的。关于服装方面的技术，身为班主任的我了如指掌。作为大小姐的对象，再没有这么合适的人选了吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
-[voice storage="data12/ボイス/v_yat31037.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「お嬢様？　あまり無茶を言って、遊星様を逃すようなことがあってはいけませんよ！　こんな良物件、一生に二度あると思ってはいけません。この縁を大切に、大切にしてください」
+亾v_yat31037亂山吹八千代亃「大小姐？绝对不能胡言乱语、做出错失游星大人的事哦！不要认为这种好东西一辈子还能遇见第二次，请千万、千万要珍惜这个缘分」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_05.png"]
-[voice storage="data12/ボイス/v_lun31079.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「凄まじい執念だな……これが婚期を逃した女というものか」
+亾v_lun31079亂樱小路露娜亃「多么可怕的执念啊……这就是所谓的剩女吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -503,127 +425,105 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/山吹八千代/yat_s_0_0_15.png"]
-[voice storage="data12/ボイス/v_yat31038.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「私はまだ二十代です！」
+亾v_yat31038亂山吹八千代亃「我才不过二十多岁！」
 [p]
 [cm]
-珍しく八千代さんは興奮気味だ。そんなに認めてもらっているだなんて思わなかったから、嬉しい半面、期待に答えなくちゃいけないという重圧が大きい。
-[p]
-[voice storage="data12/ボイス/v_yat31039.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「そもそも朝日になる必要はないんです。もうずっと遊星様のままで居ても良いのではないでしょうか」
+八千代小姐表现出罕见的兴奋感，因为没想到会被她这么认可，在高兴的同时，也面临着必须对她的期待做出回应的巨大压力。亾v_yat31039亂山吹八千代亃「本来就没必要扮成朝日，以后一直做原原本本的游星大人不是很好吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_asa31157.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それは……瑞穂様がまだ受けいれられないと思います」
+亾v_asa31157亂小仓朝日仐大藏游星亃「那个……我觉得瑞穗大人暂时依然无法接受」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_yat31040.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「その問題さえ解決すれば、今すぐにでも婚約を交わしていただき、内外に二人の交際を通達したいのですが」
+亾v_yat31040亂山吹八千代亃「只要这个问题解决的话，最好立刻订婚，昭告天下二人的交往关系」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_08.png"]
-[voice storage="data12/ボイス/v_lun31080.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああもう、これでは冗談にならないほど過保護な母親そのものだ。八千代、少し落ちつけ」
+亾v_lun31080亂樱小路露娜亃「啊够了，这已经超出了玩笑的程度，俨然就是一个对孩子过度保护的母亲。八千代，稍微冷静一下」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_yat31041.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「落ち着いてなどいられません。これは私の夢だったのです。いいえ、桜屋敷のメイド全員が望んでいたことと言っても過言ではありません」
+亾v_yat31041亂山吹八千代亃「冷静不了，因为这是我的梦想。不，要说这是樱公馆全体女仆的愿望也不为过」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [cm]
-僕は試しにウィッグを装着してみた。
+我试着装备戴上假发。
 [p]
 [playse storage="data5/効果音/se215.ogg" channel="2"]
-[voice storage="data12/ボイス/v_yat31042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「お嬢様が名声のあるお家の出の方とお付きあいされていることに誇りを覚えます。ところで小倉さん、買い出しを頼んだお砂糖はまだですか」
+亾v_yat31042亂山吹八千代亃「大小姐和出生于名门望族的人交往，我感到很自豪。话说回来，小仓小姐，拜托你采购的砂糖还没买到吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
 [cm]
-すごおうい。本当に意識の切り分けができるんだ。僕が再びウィッグを外すと、八千代さんはニコニコし始めた。
+好厉害！真的能做到切换意识。当我再次卸下假发，八千代小姐又开始报以微笑。
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
 [playse storage="data5/効果音/se215.ogg" channel="2"]
-[voice storage="data12/ボイス/v_lun31081.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「はあ。八千代、今日はこんな時間だ。あまり遅い時間まで話すつもりもないし、二人きりにして欲しい」
+亾v_lun31081亂樱小路露娜亃「哈。八千代，今天都这个点了。我不打算聊天聊到太晚，希望你让我们两个独处一会儿」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_yat31043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「遅い時間まで話すつもりがないのなら、私が居ても良いじゃないですか。ちょっとの辛抱です」
+亾v_yat31043亂山吹八千代亃「既然不打算聊到很晚，那么我待在这里不是也挺好吗？稍微忍耐一下吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_lun31082.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どうして僅かでも辛抱しなくてはいけないんだ。いや、八千代に居てもらうのが嫌だと言ってるわけじゃない。この私が自ら紅茶を淹れると言ってるんだ。察しろ」
+亾v_lun31082亂樱小路露娜亃「为什么我非要稍微忍耐一下呢。不，我的意思并不是讨厌八千代留在这里，只是说我要自己泡茶。体谅一下吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_yat31044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ですが、あまり先に進みすぎても問題がありますし」
+亾v_yat31044亂山吹八千代亃「但是，进展太快的话会出问题的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_lun31083.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんてことを言うんだ。馬鹿、八千代、そういうことを察しろと言ったんじゃない」
+亾v_lun31083亂樱小路露娜亃「你在胡说什么呢。笨蛋，八千代，我并不是说让你体谅那种事情」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31084.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああもうわかった、はっきり言う。面倒な家庭の事情を省いて、未来の夫に恋人らしいことをしたい。進みすぎるどころか私の純情な部分だ」
+亾v_lun31084亂樱小路露娜亃「啊知道了，我就直说吧。略过麻烦的家族的事不谈，我想和未来的丈夫做一些恋人爱做的事。别说进展太快了，我还是很纯情的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_yat31045.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「あら、かわいらしい」
+亾v_yat31045亂山吹八千代亃「哎哟，好可爱啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
 [cm]
-本当だ。ルナが恋人らしいことをしたがってるなんて意外だから、少し照れるなあ。
-[p]
-[voice storage="data12/ボイス/v_lun31085.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私にここまで言わせたんだ。もういいだろう」
+真的。露娜竟然自曝想做恋人爱做的事真让人意外，稍微有点害羞呢。亾v_lun31085亂樱小路露娜亃「居然让我说出这些话，已经够了吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_yat31046.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「なんですか、除け者にして。後日あらためて、私も会話に混ぜてもらいますからね」
+亾v_yat31046亂山吹八千代亃「什么啊，把我排除在外。改天重新来过，聊天的时候我也要加入哦」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -631,341 +531,282 @@
 [layopt layer=7 page=fore visible=false]
 [playse storage="data5/効果音/se246.ogg" channel="1"]
 [cm]
-拗ねた口ぶりを残して、八千代さんは部屋を出ていった。残されたルナは、大きなため息をついていた。
+扔下一句别扭话之后，八千代小姐走出了房间。留下来的露娜深深地叹了一口气。
 [p]
 [playbgm storage="data1/音楽/bgm01.ogg"]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31086.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あの過保護っぷりは重症じゃないか。今後もこういったことが続くのかと思うと、頭が痛い」
+亾v_lun31086亂樱小路露娜亃「那个过度保护的作风真是病得不轻吧，一想到今后还会持续这种事我就头痛」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31158.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナの気持ちを優先しようと思って黙ってたけど、僕は別に八千代さんが居ても良かったんだよ？」
+亾v_asa31158亂小仓朝日仐大藏游星亃「为了优先考虑露娜的心情，所以我保持了沉默，但是我觉得即使八千代小姐待在这里也没关系哦？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [stopse channel="1"]
-[voice storage="data12/ボイス/v_lun31087.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だから私が困ると言ってる。君に私の淹れた紅茶を振るまいたかったんだ。なのに結局、砂糖はないままだし、紅茶も少し冷めてしまった。残念だ」
+亾v_lun31087亂樱小路露娜亃「所以说我很棘手。本来想用我亲自泡的红茶招待你，结果还没有砂糖，红茶也有点凉了，真遗憾」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-とは言いつつも、ルナは自分の手でカップに紅茶を注いでくれた。ありがとうと小さく伝える。
-[p]
-[voice storage="data13/ボイス/v_asa31159.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ねえ、ルナ」
+虽然嘴里这么说着，露娜还是亲手为我倒了一杯红茶，我轻轻地说了声谢谢。亾v_asa31159亂小仓朝日仐大藏游星亃「那个，露娜」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31088.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん？　なんだろう」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31160.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「幸せだね」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31089.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんだ藪から棒に」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31161.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「友だちと、親切な人たちと、沢山の優しさに囲まれて、僕たちは幸せだと思ったんだ」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31090.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だから唐突すぎる。私の頭はまだ恋愛脳に切り替わっていない。そういうことを話すなら、雰囲気が出来てからにしてもらいたい」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31162.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ううん。これは恋愛で頭がいっぱいになったあとじゃ話せないことだよ。キスをしたくなると、ルナ以外の全てのことが頭から消えるんだ」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31091.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん、君が何をしたいのかさっぱりわからない。恋愛脳になったら話せないことだと言ったじゃないか。そんなストレートな物言いをされては、こっちは恋愛脳になっていくばかりだ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31163.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「じゃあその前にもう一度言うね。今までの僕は家族だったり、友人だったり……そういったものにほぼ無縁と言ってよかったから、本音を言うと少し戸惑ってもいるんだ」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31092.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「りそながいるだろう」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31164.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん。だからあの子には、これから一生かけてお礼をしていきたいと思うよ」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31165.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それとは別に、僕が使用人だった頃に八千代さんから『自分はルナ様を妹だと思っている』と聞いていたから、そのひとがいずれ、僕にとっても姉代わりになるのかと思って嬉しかったんだ」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31093.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん、いきなりプロポーズされている。なんだ今日は、ずいぶん積極的だな」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31166.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「プロポーズなら半年前にしたよ。ルナの側にいるためなら、どんな努力だってする」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31094.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その時は『一生、使用人で構わない』とも言ってくれたはずだ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31167.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「忘れてないよ。ルナが望むなら朝日としても側にいる。さすがに、あと数年もしたら許して欲しいけどね」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31095.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君は本当に未来を疑わず、幸せそうな顔で話すな……」
+亾v_lun31088亂樱小路露娜亃「嗯？怎么了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ルナはすっくと立ちあがって、すたすた歩きはじめた。急だったから驚いた。
+亾v_asa31160亂小仓朝日仐大藏游星亃「好幸福啊」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31089亂樱小路露娜亃「怎么突然说这个」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31161亂小仓朝日仐大藏游星亃「被朋友们、亲切的人们、还有很多温柔关怀所包围，我觉得我们很幸福」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31090亂樱小路露娜亃「所以说太唐突了，我的脑袋还没有切换到恋爱模式。要说那种事情的话，最好在气氛融洽之后再说」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31162亂小仓朝日仐大藏游星亃「不，脑袋装满恋爱之后就说不出这种话了。一旦想要接吻时，露娜以外的所有事情都从大脑里消失了」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31091亂樱小路露娜亃「嗯，完全不明白你想干什么。你不是说满脑子都是恋爱后就说不出那种话了吗？听到那么直接的说法，反而让我满脑子的恋爱越来越多了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31163亂小仓朝日仐大藏游星亃「那么在此之前我再说一遍哦，之前我和家人、友人……这些东西可以说几乎无缘，说实话稍微有点茫然，不知所措」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31092亂樱小路露娜亃「你有里想奈吧」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31164亂小仓朝日仐大藏游星亃「嗯。所以对那孩子而言，我打算用尽一生去报答她哦」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_asa31165亂小仓朝日仐大藏游星亃「另外，在我当佣人的时候，听八千代小姐说过『自己把露娜大人当作妹妹』，于是我很开心地想到，这个人对我来说早晚会成为姐姐」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31093亂樱小路露娜亃「嗯，突然被求婚了。今天是怎么了，相当积极啊」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31166亂小仓朝日仐大藏游星亃「半年前就已经求婚了哦。为了留在露娜身边，不惜一切代价」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31094亂樱小路露娜亃「你那时候应该说过『当一辈子佣人也没关系』」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31167亂小仓朝日仐大藏游星亃「没有忘记哦。如果露娜希望的话，我就扮成朝日留在你身边。不过，我果然还是希望几年之后你能饶了我呢」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31095亂樱小路露娜亃「你真的是对未来毫不怀疑、一脸幸福地说着这些话呢……」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+露娜霍地一下站起来，急急忙忙地开始走动，突然吓了我一跳。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-もしかして紅茶の次はお菓子でも用意してくれるんだろうか。なんて思ったけど、今回は違った。
-[p]
-[voice storage="data12/ボイス/v_lun31096.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君の家庭にはややこしい事情があるんだったな」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31168.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ん？　うん、まだ詳しく聞いたわけじゃないけど、お兄様は時期が来れば話すと言ってくれたよ」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31169.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕も自分から急いで聞こうとは思わないんだ。家族や親戚には会ってみたいけど、急いでもいいことはないとわかってるから」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31170.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「少なくとも、お兄様やりそなのお母様に受けいれてもらうのには、一生分の時間が掛かるかもしれない。彼女はお父様の正妻で僕は愛人の子。歩みよりが難しい理由はそれで充分だと思う」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31097.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「大丈夫なのかそれは。私はいずれ、ご挨拶しに行きたいと思ってるんだぞ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31171.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それなら尚さら時間を空けた方がいいと思う。少なくとも今は駄目みたい。なんだか親戚間で揉めてるみたいなんだ」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31098.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君が巻きこまれたりはしないのか？」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31172.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ないと思う。逆に僕を巻きこませないために、お兄様はなにも話さないんじゃないかな」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31099.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あの盗作男が、そんな気の使い方をするとも思えないが」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31173.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ……できればその言い方はやめてくれると嬉しい」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31100.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「断る。事実だからな」
+莫非在红茶之后又要给我准备点心吗？我想到了这种可能，不过这次猜错了。亾v_lun31096亂樱小路露娜亃「你的家庭有一堆麻烦事呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ルナはお兄様の仕打ちをまだ許してはいない。だけど面と向かって罵倒したり、結果はさておき、訴えでたりしないのは……。
-[p]
-[voice storage="data12/ボイス/v_lun31101.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ただ、まあ、君の両親の代理として、私と君の交際を公然と認めてくれているのは非常に便利だ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31102.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それに、あの男がいなければ、君は一生、ワイン蔵の中で暮らしていたということらしいからな」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31174.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん。僕の一生が救われた。この感謝は、どんなことがあっても忘れてはいけないものだと思ってる」
+亾v_asa31168亂小仓朝日仐大藏游星亃「嗯？嗯，虽然还没有详细问过，哥哥大人说过，当时机成熟的时候再告诉我」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-この時間も、ルナとの出会いも、全てはあの時に始まり、与えられたものだ。
-[p]
-[voice storage="data12/ボイス/v_lun31103.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だからまあ、百歩譲って、あの男にその部分『だけ』は感謝してやらないこともない。むしろ問題は私の方だ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31175.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、それも事情は聞いてるから、急ぐつもりはないよ。ゆっくり認めてもらおう」
+亾v_asa31169亂小仓朝日仐大藏游星亃「我自己也没想要急着问。虽然想见一下亲戚们，但是我知道心急吃不了热豆腐」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31104.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや、ゆっくりというか、そもそも始まってすらないからな。だからと言ってこのまま話さないわけにもいかない」
+亾v_asa31170亂小仓朝日仐大藏游星亃「至少，让哥哥大人和里想奈的母亲大人接纳我，说不定要花费一辈子的时间。她是父亲大人的正妻，而我是情人的孩子。我觉得这足以成为进展困难的原因」
 [p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31105.ogg"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は桜小路家から独立している。しかし君の家へ行った場合に、両親との関係を絶縁していると説明するのは非常に印象が悪い」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31106.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「しかし黙っていても私の素性は調べられるだろう。説明をせずにしらばっくれることはできない」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31107.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だから、まあ、形だけでも、言質だけでも、父や母に了承を得ておきたい。なあに、大蔵家の縁戚となるのは彼らも望むところだ。邪魔な三女がまさかの役に立ったと喜んでくれるかもしれない」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31108.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「幸い、私の両親と君の兄は面識があるようだ……どころか、中々に密な関係なのかもしれない。どちらの立場が上かは言うまでもないが」
+亾v_lun31097亂樱小路露娜亃「那个没问题吗？我认为我迟早要过去打个招呼哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ルナが表舞台に出るのを邪魔するために縋るくらいだ。それは兄に弱味を明かすようなもので、つまりは最初から優劣ははっきりしているのだから、今さら弱味のひとつや二つ握られても同じことなんだろう。本人はもう気にしていないとは聞いていても、やはり桜小路の本家の話は聞いていて残念だ。
+亾v_asa31171亂小仓朝日仐大藏游星亃「那就更需要等一段时间了，至少现在好像不行，总觉得亲戚间好像不太和睦」
 [p]
-[voice storage="data12/ボイス/v_lun31109.ogg"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ただ私が普通に連絡をとっても会おうとしないからな。そこでこんなものがある」
+亾v_lun31098亂樱小路露娜亃「你没有被卷入吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ルナは机の引き出しの中から、一枚のはがきを取りだした。それを僕に突きつける。読めということだろうから目を通してみると、桜小路本家の観桜会の招待状だった。
+亾v_asa31172亂小仓朝日仐大藏游星亃「我认为没有。相反，为了不让我被卷进去，哥哥大人不是什么都没说吗」
 [p]
-[voice storage="data12/ボイス/v_lun31110.ogg"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私の実家では、昔から付き合いのある名家や、財界の有力者を招待して、毎年三月末に観桜会を行っているんだ」
+亾v_lun31099亂樱小路露娜亃「那个剽窃男，很难相信他有这份好心」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31173亂小仓朝日仐大藏游星亃「露娜……如果可以的话，希望你别再用那个说法了」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31100亂樱小路露娜亃「我拒绝，因为那是事实啊」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+露娜还没有原谅哥哥大人的所作所为。但是她并没有当面痛骂（结果姑且不论）、控诉什么的……亾v_lun31101亂樱小路露娜亃「只是，嘛，作为你父母的代理人，公开承认我和你的交往，这倒是非常方便」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_lun31102亂樱小路露娜亃「而且，如果没有那个男人的话，你好像要在酒窖里度过一辈子呢」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31174亂小仓朝日仐大藏游星亃「嗯。他拯救了我的一生，这份感激无论发生过什么都不能忘记」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+这几年的时间、和露娜的邂逅，全部都是从那时候开始、拜其所赐的。亾v_lun31103亂樱小路露娜亃「所以嘛，姑且退让一百步，『仅仅』对那个男人的这一点致以谢意也未尝不可。其实问题在我这边」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31175亂小仓朝日仐大藏游星亃「啊，那个也在我问过事情之后再说，我并不着急哦，慢慢争取认可吧」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31104亂樱小路露娜亃「不，别说慢慢了，根本就没开始呢，所以说不能再这样隐瞒了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_lun31105亂樱小路露娜亃「我从樱小路家独立出来了，然而去你家的时候，如果说了『我和父母断绝关系了』，就会留下非常差的印象」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_lun31106亂樱小路露娜亃「但是即使不说，我的出身也会被调查吧。不能不做说明，假装不知道」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_lun31107亂樱小路露娜亃「所以，嘛，即使只是装样子，即使只是个口头承诺，我也希望取得父亲或母亲的同意。什么啊，成为大藏家的姻亲也是他们求之不得的。碍事的三女儿竟然发挥作用了，他们说不定会高兴」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_lun31108亂樱小路露娜亃「幸运的是，我父母好像认识你哥哥……何止如此，或许关系还不一般，尽管没必要说哪一方的地位更高」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+他们为了妨碍露娜登台亮相而不惜求助哥哥大人，这样无异于给哥哥暴露了弱点，也就是说双方从一开始就优劣分明，事到如今就算被多掌握一两个弱点也没什么区别。即便她说过已经不在意了，但是听了樱小路本家的事情还是感到遗憾。亾v_lun31109亂樱小路露娜亃「只是，即便收到正常的联系也不会相见的，于是就有了这种东西」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+露娜从桌子抽屉里取出了一张明信片。然后把它塞到我手里，意思是让我读读，于是我看了一遍，原来是樱小路本家赏樱会的请柬。
+[p]
+[cm]
+亾v_lun31110亂樱小路露娜亃「我的老家过去历年都会邀请有关系的名家财团，于三月末举行赏樱会」
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data13/画像/bg/bg57as.png"]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data12/ボイス/v_lun31111.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「もっとも私は参加したことがない。形式的に招待状が送られて来るものの、この見た目だからな。こちらで気を使って、参加をしなかったというわけだ」
+亾v_lun31111亂樱小路露娜亃「我当然没有参加过。虽然请柬出于形式会被送过来，但是因为这副外貌的原因，我就自然而然地不参加了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -983,7 +824,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-そういえばフィリア女学院の入学式の日、ルナは同級生から観桜会の感想を述べられていた。どこか他人事のような口ぶりだったけど、あれはルナ本人が参加してなかったからなんだ。
+说起来在菲利亚女子学院开学典礼那天，有同班同学向露娜讲述赏樱会的感想。那时候露娜的口吻就像无关人员一样，原来是因为她本人没有参加。
 [p]
 [cm]
 [cm]
@@ -995,174 +836,144 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg08c.png"]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data12/ボイス/v_lun31112.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その招待状だが、今年は参加に丸印を付けて送りかえそうと思う」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31176.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31113.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「せっかくの機会だ。君を両親に紹介しようと思ったんだ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31177.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「えっ……ええっ？」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31114.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君の心の準備が出来そうもないというのなら先延ばしにするが。どうだろう、私の両親と会ってくれないだろうか」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31178.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それはもちろん……会ってお話ししたいと思う。ルナが僕のお母様のもとへついて来てくれた時と、同じくらいに気持ちのこもった挨拶をしたい」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31115.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「じゃあ決まりだ。明日には実家へ送っておく」
+亾v_lun31112亂樱小路露娜亃「关于这个请柬，今年我打算在『参加』上画个圈之后送回去」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ボールペンを取ったルナは、電話中にメモ書きをするかのような気安さで、葉書にさらりと丸印を付けた。僕が驚く間もないほどだった。実家を出てからというもの、毎年不参加に印を付けて返信をしていたはずのルナに、感慨深いものはなかったのだろうか。いや。それはきっと、彼女の言う婚約者に見せる顔ではないんだ。僕がいま朝日の姿なら、また別だったかもしれない。少し残念に思いつつ、それでも遊星としての僕にも、伝えられることがあるはずだと、今の自分の気持ちを表せる最適な言葉を探した。
+亾v_asa31176亂小仓朝日仐大藏游星亃「诶？」
 [p]
-[voice storage="data12/ボイス/v_lun31116.ogg"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「さて、私は明日から授業だ。必要なことは話したし、そろそろお開きとしようか」
+亾v_lun31113亂樱小路露娜亃「机会难得，我想把你介绍给我的父母」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31179.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ」
+亾v_asa31177亂小仓朝日仐大藏游星亃「呃……诶诶？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31117.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん？　なんだろう」
+亾v_lun31114亂樱小路露娜亃「如果你还没有做好思想准备的话，那就以后再说。怎么样，愿意见我父母吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31180.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナのご両親に会うなら正装をすることになるよね」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31181.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「その日は、隣を歩くルナが緊張するくらいの自分を見せるつもりでいるから」
+亾v_asa31178亂小仓朝日仐大藏游星亃「那当然……我想见他们，和他们说说话。我想向他们致以饱含心意的问候，就像露娜跟着我去见我母亲大人的时候一样」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-ルナの目が大きく開いた。僕が英国紳士だと知らなかったんだろうか。
+亾v_lun31115亂樱小路露娜亃「那就决定了，明天送回老家」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31182.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「覚悟してね」
+露娜取过圆珠笔，就像在电话中记笔记一样随意，在明信片上爽快地画了个圈。我连惊讶的时间都没有。离家出走以后，每年都在「不参加」上画圈并回信的露娜，难道就没有一点感慨良深的东西吗？不，那一定是因为她不想让她所说的婚约者看到那种表情。如果我现在是朝日的话，可能就是另一种情况了。虽然感到有点遗憾，但是作为游星的我应该也有可以传达的东西，所以我尝试寻找最适合表达现在心情的语句。亾v_lun31116亂樱小路露娜亃「那么，我明天还要上课。要说的事情已经说完了，差不多要开始准备了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31179亂小仓朝日仐大藏游星亃「露娜」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-最後にバキュンと撃ちぬいた。それと同時にルナの頬が緩む。
+亾v_lun31117亂樱小路露娜亃「嗯？怎么了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31180亂小仓朝日仐大藏游星亃「见露娜父母的时候要穿正装吧」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_asa31181亂小仓朝日仐大藏游星亃「那一天，我要让大家看到能够让走在我身边的露娜紧张起来的自己」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+露娜睁大眼睛，她还不知道我是个英国绅士吧。
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31182亂小仓朝日仐大藏游星亃「做好思想准备哦」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+最后啪的一枪射穿她的心。与此同时，露娜的脸颊放松了。
 [p]
 [playse storage="data5/効果音/se038.ogg" channel="2"]
-[voice storage="data12/ボイス/v_lun31118.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「くっ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31119.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「くくっ、くくく……笑ってしまうじゃないか。そういうのは許してくれ……あはは、あーっはっはっは！」
+亾v_lun31118亂樱小路露娜亃「噗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-むかし習ったアーサー先生の教えは正しかったみたいだ。英国紳士は、みな女性を笑顔にさせるパーティージョークを身に付けているものさ。もちろん、ちょっとだけ本気だったんだけどね。
-[p]
-[voice storage="data12/ボイス/v_lun31120.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「明日、授業に望む身としては、いいリラックスの具合だ。私の旦那様は女性との別れ方が上手いな」
+亾v_lun31119亂樱小路露娜亃「噗噗、噗噗噗……太好笑了。那种事情就饶了我吧……啊哈哈，啊哈哈哈！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31183.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「キスをして別れてもいいよ？」
+以前亚瑟老师教的东西似乎是正确的，英国绅士都会说一些让女性露出笑容的party joke。当然，我还是稍微有点认真的。亾v_lun31120亂樱小路露娜亃「作为一个期待明天上课的人，这是个不错的放松状态。我的老公很擅长和女性道别呢」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31183亂小仓朝日仐大藏游星亃「来个吻别也不错哦？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31121.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「駄目だ。八千代も言っていた通り、健全で初々しい交際をしようじゃないか」
+亾v_lun31121亂樱小路露娜亃「不行。就像八千代说的，我们不是应该进行健康纯洁的交往吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-もうとっくに肌を重ねあわせているのに。今度は僕が笑ってしまった。もちろん、キスもちょっとだけ本気だったんだけどね。
+明明早就肌肤相亲过了，这次我笑了。当然，吻别也稍微有点认真哦。
 [p]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -1170,11 +981,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L31_02E2.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02e2.ks" target="*MAIN"]

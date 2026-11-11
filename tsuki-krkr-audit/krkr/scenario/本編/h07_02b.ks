@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"板挟みの幼馴染み\"|\"７月下旬\""]
+[scenetitle arg="\"左右为难的青梅竹马\"|\"7月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/H08_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/h08_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -29,501 +29,416 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg04c.png"]
-夕食のあと、お嬢様方がお風呂に入る。早く上がってきた湊が、ルナお嬢様を待っている僕に声をかけてきた。
+晚餐过后，大小姐们都去入浴了。早早出来的凑，向等待着露娜大小姐的我搭话。
 [p]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min0771.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うーす。ちょい、私の話を聞いてもらおうか」
+亾v_min0771亂柳之濑凑亃「喂，等等，陪我说说话吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_05.png"]
-[voice storage="data11/ボイス/v_asa1492.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん……じゃなくて、はい。いかがなさいましたか」
+亾v_asa1492亂小仓朝日亃「嗯、嗯……啊不是，好的，您怎么了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_min0772.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いかがも何もないよ。あれはどういうこと？　どうして瑞穂が、朝日のために衣装を作るなんてことになってるの」
+亾v_min0772亂柳之濑凑亃「什么怎么了啊，那是怎么回事？为什么瑞穗她，要为了朝日而制作服装」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_05.png"]
-[voice storage="data1/ボイス/v_min0773.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「前々から瑞穂が朝日のこと気に入ってるのは知ってたけど……何だか、親密さがぐっと深まってる気がするんですけど」
+亾v_min0773亂柳之濑凑亃「之前我就知道瑞穗中意朝日……不过怎么感觉你们一下子亲密了很多」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_03.png"]
-[voice storage="data11/ボイス/v_asa1493.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、そうだね……でも、私は小倉朝日ですから。湊の心配するようなことは……ふぁっ」
+亾v_asa1493亂小仓朝日亃「是、是吗……不过，我可是小仓朝日啊。凑所担心的事情……哇啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_23"]
 [cm]
-定型的な言い訳をすると、湊はおもむろに僕の両方のほっぺたをつまんできた。これじゃまともに喋れない……。
+我刚准备说些客套话，凑慢慢地捏住我的两个脸蛋，这样可不好说话……
 [p]
-[fx kind="effect" motion="振動" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_3_2_08.png"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0774.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あのね、私が聞いてるのはそういうことじゃないの。みんな居ないからゆうちょの方で話して」
+亾v_min0774亂柳之濑凑亃「我说啊，我想知道的可不是那种事情。大家都不在嘛，以游星的身份来谈论这件事」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_3_0_05.png"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_asa1494.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……ふぁい。へも、ひゃれれらいんらけど」
+亾v_asa1494亂小仓朝日亃「哇咿……但素，酱紫索不了瓦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_32"]
-[voice storage="data1/ボイス/v_min0775.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「面白い顔でもしてもらわないと気が済まないに決まってるでしょ。あー面白かったー」
+亾v_min0775亂柳之濑凑亃「我肯定要把你的脸弄得够有趣才会收手好吗。啊——真有趣——」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_3_1_09.png"]
-[voice storage="data11/ボイス/v_asa1495.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ひゃ、ひゃれれら……はぶっ！」
+亾v_asa1495亂小仓朝日亃「索、索不了瓦……哈噗！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_35"]
 [cm]
-湊は両方の手のひらで僕のほっぺたをむぎゅっとしてから開放した。どうやら僕は怒られているようだ。
+凑用双手把我的脸狠狠地挤在一起又放开，看来是想惹我生气。
 [p]
-[fx kind="effect" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="墶梙傟"]
 [cm]
-……って、当たり前だよな。湊は僕のことが好きって言ってくれてたから……。
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_15.png"]
-[voice storage="data1/ボイス/v_min0776.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なに？　その同情に満ち満ちた視線は。ここで柳ヶ瀬湊の敗北を宣告した方がいいかなーとか、しゃらくさいこと考えてないでしょうね」
+啊……这是理所当然的嘛，自从凑说了喜欢我之后……
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_15.png"]
-[voice storage="data11/ボイス/v_asa1496.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、そんなことないよ。僕はほんとに、瑞穂様とはなんでもないし」
+亾v_min0776亂柳之濑凑亃「怎么？那充满同情的目光。还是在这里宣告自己是柳之濑凑的手下败将比较好呢，你不会在想这种装怂的事情吧」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_15.png"]
+[cm]
+亾v_asa1496亂小仓朝日亃「才、才没那回事。我和瑞穗大人，真的没什么」
 [p]
 [faceimg file="朝日/ASA_F_5_0_33"]
-[voice storage="data1/ボイス/v_min0777.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そこを何とかなろうとしてるんじゃないの？　そういうの、分かるから。瑞穂もなんか嬉しそうだし」
+亾v_min0777亂柳之濑凑亃「就是那一点让人怀疑好吗？我明白的，那种事情，瑞穗看起来也很高兴」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_15.png"]
-[voice storage="data11/ボイス/v_asa1497.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ええと……そうだな。何から話そうか」
+亾v_asa1497亂小仓朝日亃「那个……是啊，从哪里开始说起呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data11/ボイス/v_asa1498.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂様は、僕をモデルにすると服のデザインが捗るそうなんだ。それで、夏休みに入ってから、ルナ様にお許しをもらって付き添いをしてて」
+亾v_asa1498亂小仓朝日亃「瑞穗大人她让我当模特，才能在服装设计上有所进展。所以，进入暑假后，我获得了露娜大人的许可，在服侍瑞穗大人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_18.png"]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_min0778.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、もういい。なんか詳しく聞くと、部屋で一人でうんうん唸ったり、憂さ晴らしに走ったりしてた自分が情けなくなるから」
+亾v_min0778亂柳之濑凑亃「啊，到此为止吧。要是继续追问下去，感觉在屋子里喃喃自语，阴晴不定的自己太丢脸了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_18.png"]
-[voice storage="data1/ボイス/v_min0779.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「元から瑞穂はあれだけすごいのに、どうしてサポートまでしちゃうかな。私はどうして眼中にないのかなぁ」
+亾v_min0779亂柳之濑凑亃「本来瑞穗那样就很厉害了，为什么还要去帮助她呢，为什么不把我放在眼里呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_03.png"]
-[voice storage="data11/ボイス/v_asa1499.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う……ご、ごめん」
+亾v_asa1499亂小仓朝日亃「唔……对、对不起」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
-[voice storage="data1/ボイス/v_min0780.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「謝るな馬鹿者。私は別に謝られるようなことゆってないし。やるせないな、って言ってるだけだよ」
+亾v_min0780亂柳之濑凑亃「别道歉啊笨蛋，你没做什么必须道歉的事情。真是寂寞啊，我只是说了这么一句而已哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_05.png"]
 [cm]
-そんな話をされたら、僕はやっぱり謝るしかない……と思っていると、湊はふぅ、と深く息をついた。
+听到这种话，我果然还是得道歉……当我这么想的时候，凑『哎』地深深叹了口气。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_16.png"]
-[voice storage="data1/ボイス/v_min0781.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……それで？　それだけじゃないでしょ、あれだけ瑞穂が嬉しそうにしてるのは。何した？」
+亾v_min0781亂柳之濑凑亃「然后呢……？不光那些吧，瑞穗那么高兴，你做了什么？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_13.png"]
-[voice storage="data11/ボイス/v_asa1500.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、そんな言い方しないで。ええと……僕は、瑞穂様と正式に親友になったんだ」
+亾v_asa1500亂小仓朝日亃「请、请别那样说。那个……我，和瑞穗大人正式成为了挚友」
 [p]
 [faceimg file="朝日/ASA_F_5_0_31"]
-[voice storage="data1/ボイス/v_min0782.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふーん。ふーんふーん。へえーー。ほぉーぉ。親友？　マブダチと書いて親友と読む？」
+亾v_min0782亂柳之濑凑亃「嗯——嗯——嗯——诶。喔——哦。挚友？写作朋友读作挚友？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_09.png"]
-[voice storage="data11/ボイス/v_asa1501.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん。今までは正式にそういうことは言ってなかったから、ちゃんと僕も親友にして欲しいって言ったんだ」
+亾v_asa1501亂小仓朝日亃「嗯、嗯。到现在为止都没有正式地说过一次，所以说想和我成为挚友」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_min0783.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……なるほど。瑞穂に男の子ってばらして、それで恋人になったとかいう急展開じゃないんだ」
+亾v_min0783亂柳之濑凑亃「原来如此……不是告诉了瑞穗自己是男生之后，两个人就陷入爱河这种神展开啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
-[voice storage="data11/ボイス/v_asa1502.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、そんなこと言えないよ。学院に通えなくなっちゃうし……」
+亾v_asa1502亂小仓朝日亃「那、那种事情不能说出来啊，不然就无法继续上学了……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_min0784.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、それはそうだ。でもゆうちょ、女の子と親友なんてそんな上手く出来るの？　出来るんだろうけど」
+亾v_min0784亂柳之濑凑亃「嗯，那是当然的。不过游星，你擅长和女生做挚友吗？虽然你这个朋友已经当得不错了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_07.png"]
-[voice storage="data1/ボイス/v_min0785.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちょっとでもその……し、下心とか。エッチなこと考えたら、それだけでルール違反なんですけど？」
+亾v_min0785亂柳之濑凑亃「要是有一点点那个……不、不轨的意图，想些H的事情，光是那一点就已经违反规则了哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_13.png"]
-[voice storage="data11/ボイス/v_asa1503.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だ、大丈夫だよ。それもわかってて、親友になったんだから」
+亾v_asa1503亂小仓朝日亃「没、没关系的。我就是知道那一点，才成为挚友的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_21"]
-[voice storage="data1/ボイス/v_min0786.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ほんとかなあ……男の子って、寝ても覚めてもそういうことしか考えてないんじゃないの？」
+亾v_min0786亂柳之濑凑亃「是真的吗……说起男生，睡觉也好醒着也好，不都在想那种事情吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_18.png"]
-[voice storage="data11/ボイス/v_asa1504.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はは……そんなだったら、女性だけの学院には通えないよ」
+亾v_asa1504亂小仓朝日亃「哈哈……要是那样的话，是没法在只有女生的学校里上学的啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_23"]
 [cm]
-けれど湊の言うとおり、このお屋敷のお嬢様方の仕草やお姿を見ていると、異性として意識することはある。
+不过正如凑所说，看到住在这座公馆里的大小姐们的模样和身姿后，我能意识到自己是异性这件事。
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [cm]
-……湊も例外じゃなくて、すごく可愛くなったと思う。好意には応えられなくても、それは素直な気持ちだ。
-[p]
-[voice storage="data1/ボイス/v_min0787.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ女の子の気持ちを理解して、女の子としてずっと親友でいるの？」
+凑也不例外……我觉得她也很可爱。即使不能回应她的心意，我的那份感情也是不掺杂质的。亾v_min0787亂柳之濑凑亃「那你能理解女生的感情，一直作为女生当她的挚友吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_01.png"]
-[voice storage="data11/ボイス/v_asa1505.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん……そうだよ」
+亾v_asa1505亂小仓朝日亃「嗯……是啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
 [cm]
-肯定の返事をしても、自分でもわかるくらいに歯切れが悪かった。湊にも、それを気取られてしまう。
-[p]
-[voice storage="data1/ボイス/v_min0788.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はー、あんまりいじめるのも可哀想だし。私そんなつもりじゃなくて、その……」
+虽然回答得那么肯定，但我自己也明白这回答有多么含糊不清，凑也能感觉到吧。亾v_min0788亂柳之濑凑亃「诶，再继续欺负你也太可怜了。我也没打算那样，那啥……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
-[voice storage="data1/ボイス/v_min0789.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……が、頑張ろうねってこと。瑞穂のデザインで、朝日がショーに出るかもしれないんだし」
+亾v_min0789亂柳之濑凑亃「不过……你还是得加油啊。朝日或许会穿着瑞穗的设计，参加菲利展」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
-[voice storage="data11/ボイス/v_asa1506.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それなんだけど……さすがにそこまで目立つのはまずいかなと思ってるんだ。完璧に演じきれるならいいけど、自分でも男っぽさが残ってると思うし」
+亾v_asa1506亂小仓朝日亃「那就有点……不过做得那么引人注目就有点不太妙了啊。要是能完美扮演还好说，但我自身还是留有些男生的气质的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
-[voice storage="data1/ボイス/v_min0790.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そうは言っても、瑞穂と約束しちゃったんでしょ？　ルナも一緒に競い合おう、みたいな感じだったし」
+亾v_min0790亂柳之濑凑亃「话是这么说，不过你和瑞穗做了约定吧？和露娜互相竞争什么的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_03.png"]
-[voice storage="data11/ボイス/v_asa1507.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん……でも他の女の子たちに混ざってショーに出たら、さすがに……」
+亾v_asa1507亂小仓朝日亃「嗯、嗯……不过混在其他女生当中一起参加菲利展，还是有些……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_12"]
-[voice storage="data1/ボイス/v_min0791.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ、今よりもっと女の子らしくすればいいと思うよ。はい、もっと内股で歩いてー。少女まんがとかいっぱい読んでー」
+亾v_min0791亂柳之濑凑亃「那，我觉得你只要变得比现在更像个女生就好了啊。对了，走路的时候脚尖再往大腿内侧靠点，多看些少女漫画」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_04.png"]
 [playbgm storage="data1/音楽/bgm22.ogg"]
-[voice storage="data11/ボイス/v_asa1508.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、そんな投げやりな。湊、僕のこと怒ってる？」
+亾v_asa1508亂小仓朝日亃「那、那么敷衍的做法。凑，你在生我的气吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_min0792.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……怒ってるように見える？」
+亾v_min0792亂柳之濑凑亃「我看起来像是在生气吗……？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
 [playse storage="data5/効果音/se128.ogg" channel="1"]
 [cm]
-そこでカチンときてしまったのか、湊の顔が紅潮する。せっかく和やかな雰囲気だったのに、地雷を踏んでしまった。
-[p]
-[voice storage="data1/ボイス/v_min0793.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私は怒ってないよ、怒るとしたら瑞穂の方だよ。私ならまだ情状酌量の余地はあるけど、相手は正真正銘のお嬢様なんだから」
+不知道是不是正好说到痛处了，凑的脸红了。好不容易才缓和了气氛，结果又踩到地雷了。亾v_min0793亂柳之濑凑亃「我才没生气呢，就算生气也该瑞穗生气啊。我还有斟酌的余地，不过对方是真正的大小姐啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_03.png"]
-[voice storage="data1/ボイス/v_min0794.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんな子を、桜小路家のメイドさんがかどわかしたなんて知ったら……かどわかした？　あってるよね？」
+亾v_min0794亂柳之濑凑亃「那样的大小姐，要是知道自己被樱小路家的女仆拐骗的话……拐骗？我没说错吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
 [cm]
-[fx kind="effect" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="墶梙傟"]
 [stopbgm]
 [playse storage="data5/効果音/se135.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa1509.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……本当だよね。僕、最低だ。最低の女装男だ」
+亾v_asa1509亂小仓朝日亃「说得没错……我，太差劲了，最差劲的女装男」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min0795.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちょ、ちょっ……そんな急に、どん底まで落ち込まなくたって……」
+亾v_min0795亂柳之濑凑亃「等、等等……怎么突然就，情绪那么低落了……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
-[voice storage="data11/ボイス/v_asa1510.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いや……幾ら夢のためでも、人には曲がった道に見える。僕は、それを忘れちゃいけない」
+亾v_asa1510亂小仓朝日亃「不……就算是为了梦想，人们总是会走上曲折的道路，我不能忘记这一点」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
 [cm]
-言ってくれた湊に、感謝しているほどだった。りそなにはもう、後ろめたさなんて口には出来ないから。
+我很感谢告诉我这些的凑。因为对里想奈来说，后悔什么的，我已经无法说出口了。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_03.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [cm]
-それなら僕を戒めて欲しい……今の湊がしたように。僕は瑞穂様への好意を、絶対外に出しちゃいけない。
-[p]
-[voice storage="data1/ボイス/v_min0796.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……でもゆうちょ、好きなこと勉強したくて来たんでしょ？」
+那么我也要克制自己……像现在的凑那样。我对瑞穗大人的心意，绝对不能表现出来。亾v_min0796亂柳之濑凑亃「不过游星……是为了学习自己喜欢的东西才来这里的吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_01.png"]
-[voice storage="data11/ボイス/v_asa1511.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん。僕にはそれ以上にやりたいことなんて、無かったから」
+亾v_asa1511亂小仓朝日亃「嗯。因为除此之外，没有其他想做的事情了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_min0797.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そっかそっか。それなら私と同じだよ。自分のしたいことするのに必死になるのは、当たり前だと思う」
+亾v_min0797亂柳之濑凑亃「是吗是吗，那和我就一样哦。我觉得，为了自己想做的事情而拼尽全力是理所当然的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_04.png"]
-[voice storage="data1/ボイス/v_min0798.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でも……もし瑞穂にばれちゃったら、その時は正直に言わなきゃ駄目。ずっと隠すのは無理だよ」
+亾v_min0798亂柳之濑凑亃「但是……如果被瑞穗发现的话，到那时就得说实话了，不可能一直隐瞒下去哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_03.png"]
 [cm]
-湊の言うように出来れば、正直に言って瑞穂様が理解してくれたら……そう思う気持ちがあるのは確かだ。でも、今さらどうやって言えばいいのか。考えただけで、胸が締め付けられるくらい苦しくなる。
-[p]
-[voice storage="data1/ボイス/v_min0799.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いつ正体がばれてもいいって覚悟がゆうちょにあるなら、私はもう何も言わない。ただ逃げるために正体を隠したいなら、協力は出来ないけど」
+如果能够做到像凑所说的那样，哪怕说出实话，瑞穗大人也能理解……在我心里的确这么想过。但是，事到如今到底该怎么说才好呢。光是想到这一点，胸口就像被人揪紧般地痛苦。亾v_min0799亂柳之濑凑亃「如果游星抱着无论何时暴露了身份都无所谓的觉悟的话，我就不多说什么了。不过如果只是为了逃避而隐瞒身份，我可不会帮助你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_01.png"]
-[voice storage="data1/ボイス/v_min0800.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……逃げてないんなら、いいよ。複雑なこと言ってるけど、つまり……」
+亾v_min0800亂柳之濑凑亃「不是在逃避，就行了……虽然说得那么复杂，其实我的意思是……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_12.png"]
-[voice storage="data11/ボイス/v_asa1512.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……僕は、まだ瑞穂様に正体は知られたくない。出来れば、最後までそうしたい」
+亾v_asa1512亂小仓朝日亃「我还……不想让瑞穗大人知道我的真实身份。可以的话，我想隐瞒到最后」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data11/ボイス/v_asa1513.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂様が友達と認めてくれたのが、『小倉朝日』である以上は。僕は、ウソをつき続けるよ」
+亾v_asa1513亂小仓朝日亃「瑞穗大人所认同的朋友，只是『小仓朝日』，我要继续说谎啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_min0801.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……裸とか見ちゃってるのにその開き直りは……って思わなくもないけど」
+亾v_min0801亂柳之濑凑亃「都被看过裸体了……居然还能这么破罐子破摔……我倒不会这么想」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
 [cm]
-[fx kind="effect" motion="振動" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦"]
 [playse storage="data5/効果音/se135.ogg" channel="1"]
-またも刺された……だが、湊にはこれくらい言ってもらった方がいい。
+又被戳到痛处了……不过，就让凑说几句吧。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min0802.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それに正直言って、ゆうちょだって瑞穂のこと憎からず思ってる感じでしょ」
+亾v_min0802亂柳之濑凑亃「而且说实话，游星你也很喜欢瑞穗吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_03.png"]
-[voice storage="data11/ボイス/v_asa1514.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う……き、綺麗な人だし、優しいって思うけど……」
+亾v_asa1514亂小仓朝日亃「唔……人、人很漂亮，也很温柔……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_20"]
-[voice storage="data1/ボイス/v_min0803.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はぁぁ、胸が痛い痛い。ゆうちょと瑞穂の板挟みで、両方にウソつかなきゃいけなくなっちゃった」
+亾v_min0803亂柳之濑凑亃「哈啊啊，心疼啊心疼。我得夹在游星和瑞穗的中间，对两边说谎啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_06.png"]
 [cm]
-そう言いながらも、湊は仕方ないなあというように笑う。僕の胸を締め付けていた痛みは、それでほころぶ。……そう、湊も優しいんだ。彼女は僕に、あえて釘を刺したんだ……このまま瑞穂様の近くにいるには、生半可なことを考えていてはいけないと。
-[p]
-[voice storage="data1/ボイス/v_min0804.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「一緒にアイドルになろーね、『小倉朝日』ちゃん。私の知ってたゆうちょは死にました、ここにいるのは瑞穂の理想のアイドルの卵です。わかった？」
+凑说道，带着一副真拿你没办法的样子笑了。揪着我胸口的痛楚，也渐渐散去了。是的……凑也很温柔，她狠狠地戳到了我的痛处……今后就这么待在瑞穗大人的身边，是不能想这些不彻底的事情的。亾v_min0804亂柳之濑凑亃「一起成为偶像吧，『小仓朝日』酱。我所知道的游星已经死了，站在这里的是瑞穗理想中的偶像之卵，明白了吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_00.png"]
-[voice storage="data11/ボイス/v_asa1515.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……それなんだけど、僕は瑞穂様の方がアイドルに向いてると思ってるんだよね。今のはやりを調べてみたけど、大和撫子っていう感じが主流みたいだ」
+亾v_asa1515亂小仓朝日亃「关于那件事……我反而觉得瑞穗大人比较适合偶像呢。我查了查现今的流行趋势，好像大和抚子这种感觉是流行主流呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
-[voice storage="data11/ボイス/v_asa1516.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「彼女は家のこともあって華道や茶道をやっていたから、立ち居振る舞いは完璧に品がある。歌謡も得意だっていうし、弓道と舞踊で鍛えた運動神経も抜群だ」
+亾v_asa1516亂小仓朝日亃「她因为家庭的关系，学过花道和茶道，行为举止也近乎完美，流行歌曲也很拿手。因射箭和舞蹈而锻炼出的运动神经也是出类拔萃的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
 [faceimg file="朝日/ASA_F_5_0_18"]
-[voice storage="data11/ボイス/v_asa1517.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そして僕には絶対マネ出来ないのが、彼女が生まれ持っているスタイルだよ。ユルシュール様にウェストのことを言われてたけど、十分過ぎるほど細いから気にすることはないと思う」
+亾v_asa1517亂小仓朝日亃「另外我绝对模仿不来的，还有她那与生俱来的气质啊。尤希尔小姐虽然说过西方的那些东西，但我并不觉得过于纤细啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_08.png"]
 [faceimg file="朝日/ASA_F_5_0_21"]
 [playbgm storage="data1/音楽/bgm22.ogg"]
-[voice storage="data1/ボイス/v_min0805.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あー、はいはい……分かった、分かりましたから。なんだこれ、乙女心馬鹿にしてんのか」
+亾v_min0805亂柳之濑凑亃「啊，是是……明白了，我明白了。你这算啥，无视少女的心情吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_09.png"]
-[voice storage="data11/ボイス/v_asa1518.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ……あ、そ、そういう意味じゃなくて。湊には、湊のいいところがあるよ？」
+亾v_asa1518亂小仓朝日亃「诶……啊，不、不是那个意思。凑，凑也有优点哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_05.png"]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_min0806.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「言い訳でそういうこと言われるのが一番くるんだから……もー怒った！　ベアハッグする！」
+亾v_min0806亂柳之濑凑亃「用那种话当借口最让人生气了……真是的，我生气了！给你个熊抱！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_3_1_15.png"]
 [cm]
-[fx kind="effect" motion="振動継続" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦宲懕"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_3_1_15.png"]
 [playse storage="data5/効果音/se124.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa1519.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いたっ、痛い痛い痛い……湊、あ、当たってるし痛い……」
+亾v_asa1519亂小仓朝日亃「疼，疼疼疼……凑、啊，真的很疼……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_28"]
-[voice storage="data1/ボイス/v_min0807.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「瑞穂の方がスタイルいいとか思ってるんだ。ごめんなさいね、私全然出るとこ出てなくて。申し訳なくて涙が出ちゃいそう」
+亾v_min0807亂柳之濑凑亃「原来你觉得瑞穗的气质更出色啊，真是对不起呢，我完全没有那种东西，真是抱歉得都想哭呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_3_2_15.png"]
-[voice storage="data11/ボイス/v_asa1520.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「み……湊……やめて……ほんとに痛っ、痛い……」
+亾v_asa1520亂小仓朝日亃「凑……凑……住手……真的很疼、疼……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_32"]
-[voice storage="data1/ボイス/v_miz0323.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日、湊。二人共、何をしているの？」
+亾v_miz0323亂花之宫瑞穗亃「朝日，凑……你们两个，在干什么呢？」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_3_2_07"]
 [cm]
@@ -533,28 +448,25 @@
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_3_1_17.png"]
 [stopbgm]
 [playse storage="data5/効果音/se130.ogg" channel="1"]
-……リビングでじゃれてれば、こういう事態になってもおかしくはないよね。うん、まあ普通かな。
+在客厅打闹的话……发生这种事也不奇怪啊。嗯，挺正常的吧。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_3_1_17.png"]
-[voice storage="data1/ボイス/v_min0808.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「み、瑞穂……これはね、ちち違うよ？　ちょっとその、勢いがついちゃったっていうかっ……」
+亾v_min0808亂柳之濑凑亃「瑞、瑞穗……这个是啊，不不是你想的那样哦？那个，该说是一不小心就还是该……」
 [p]
 [playbgm storage="data1/音楽/bgm20.ogg"]
-[voice storage="data1/ボイス/v_miz0324.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「まさか二人がそんな関係になっていたなんて……い、いいの？　二人のご両親に、もう許可はとっているの？」
+亾v_miz0324亂花之宫瑞穗亃「没想到你们两人已经是那种关系了……可、可以吗？你们的父母，已经允许了吗？」
 [p]
 [layopt layer=2 page=fore left=$right top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_13.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min0809.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ち、違う違う！　何にもナッシング！　私と朝日は健全な友達関係で、今のはちょっとしたコミュニケーションだから！」
+亾v_min0809亂柳之濑凑亃「不、不是不是！没什么！我和朝日是健全的朋友关系，刚才的那是在交流！」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
@@ -564,32 +476,28 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_13.png"]
-[voice storage="data11/ボイス/v_asa1521.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい……その通りです。私が不躾なことをして、湊さまにお叱りを受けて……ご心配をかけて申し訳ありませんでした」
+亾v_asa1521亂小仓朝日亃「是、是的……就是那样。我做了些不守规矩的事情，凑大人责骂我而已……让您担心了真是非常抱歉」
 [p]
 [faceimg file="朝日/ASA_F_5_0_23"]
-[voice storage="data1/ボイス/v_miz0325.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……二人だけずるいと思ってしまうのは、はしたないかしら。湊、私と朝日はすでに一緒のおふ……」
+亾v_miz0325亂花之宫瑞穗亃「只有你们两个人……真是狡猾，这么想是不是太粗俗了。凑，我和朝日已经一起过……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_11.png"]
-[voice storage="data11/ボイス/v_asa1522.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お、オフショルダーは可愛いんですけど、着こなしには勇気が必要ですよねという話をしてたんです」
+亾v_asa1522亂小仓朝日亃「过肩装虽然很可爱，不过穿它需要勇气呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_23"]
-[voice storage="data1/ボイス/v_min0810.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なんで急にオフショルダー……？　朝日、何か話そらしてない？」
+亾v_min0810亂柳之濑凑亃「为什么突然提到过肩装……？朝日，你是不是转移话题了？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_03.png"]
 [cm]
-ああ……もうダメか、だめなのか。僕が正体を明かさないままに瑞穂様の採寸をしたばかりか、同衾までも済ませてしまったことが知られてしまう。
+啊啊……已经不行了吗、不行了吗。不光隐瞒身份帮瑞穗大人量尺寸，连同床共枕过的事都要暴露了吗。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -597,57 +505,48 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_13.png"]
-[voice storage="data1/ボイス/v_miz0326.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……そうね、一緒にオフショルダーの着こなしを練習しようという話をしていたのよ」
-[p]
-[voice storage="data1/ボイス/v_min0811.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ええっ、瑞穂が！？　だだっ、大胆過ぎっ！　瑞穂はそんなに肌出したりしちゃだめっ！」
+亾v_miz0326亂花之宫瑞穗亃「是啊……的确说过一起练习穿过肩装这种事情呢」亾v_min0811亂柳之濑凑亃「诶诶，瑞穗你！？太太、太大胆了！瑞穗可不能露那么多！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_17.png"]
 [cm]
-湊は瑞穂様の肩に手を置き、がくがくと揺さぶる……ここまで本気で心配するなんて、何て友達甲斐のある子だろう。って、他人ごとみたいに感心してちゃいけない。
+凑握住瑞穗的双肩，来来回回地摇晃着……居然如此认真地担心起她来，这可真是个为朋友两肋插刀的人啊。说起来，置身事外可不行。
 [p]
-[fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="廲梙傟"]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_17.png"]
-[voice storage="data1/ボイス/v_miz0327.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そ、そうね……でもアイドル衣装として、オフショルダーの可能性は否定できないから。肩を出したニットは定番でしょう？」瑞穂様が見事に話を合わせてくれた……ルナ様なら見逃してくれなかっただろうけど、湊なら大丈夫かもしれない。我ながら失礼な思考だ。
+亾v_miz0327亂花之宫瑞穗亃「说、说的也是呢……不过作为偶像服装，可不能否定过肩装的可能性啊。露肩的纺织品是经典款吧？」瑞穗大人巧妙地附和着我的话……要是换成露娜大人，一定不会放过我吧，凑或许没关系。我可真是在想些失礼的事情啊。
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
 [playbgm storage="data1/音楽/bgm04.ogg"]
-[voice storage="data1/ボイス/v_min0812.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「やー、瑞穂がそう言うのなら。肩出し和服って、それだけで大人の魅力があるよね。もちろん、ずり落ちない工夫は必要だけど」
+亾v_min0812亂柳之濑凑亃「呀，瑞穗都这么说的话，露肩的和服，光是这一点就有大人的魅力呢。当然，还需要下点功夫不让它掉下来」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_06.png"]
-[voice storage="data1/ボイス/v_miz0328.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ステージ衣装としては採用は難しそうね。湊、アドバイスをありがとう」
+亾v_miz0328亂花之宫瑞穗亃「作为舞台服装的话，很难采用呢。凑，谢谢你的建议」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_00.png"]
-[voice storage="data1/ボイス/v_min0813.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんなそんな、私が瑞穂にアドバイスなんて……でも、ありがとう。参考になったなら嬉しいよ」
+亾v_min0813亂柳之濑凑亃「怎么会怎么会，我给瑞穗提建议什么的……不过，谢谢。能够当个参考我就很高兴了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
 [cm]
-二人が和気藹々と話をしている……けれど僕が見ていることに気づくと、二人とも顔を見合わせて笑った。
+两个人和和气气地交谈着……不过发现我在看着之后，两人相视一笑。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -655,120 +554,100 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_00.png"]
-[voice storage="data1/ボイス/v_min0814.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「瑞穂、たまには部屋でお話ししよっか。朝日も一緒に来る？」
+亾v_min0814亂柳之濑凑亃「瑞穗，偶尔也来房间里谈谈心嘛。朝日也一起来吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_00.png"]
-[voice storage="data11/ボイス/v_asa1523.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい……ですが、ルナ様をお待ちしないと」
+亾v_asa1523亂小仓朝日亃「好、好的……不过，我得等露娜大人」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_miz0329.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナはお風呂でユーシェと絶賛討論中だと思うわ。二人とも、火が点いてしまうと場所は関係ないですから」
+亾v_miz0329亂花之宫瑞穗亃「我想露娜正和尤希在浴室里激烈讨论吧。那两人，一旦点了火就不分场合了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_00.png"]
 [cm]
-しばらく話せなくなるということは、今のうちに話したいこともいっぱいあるってことだ。
-[p]
-[voice storage="data1/ボイス/v_miz0330.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふふっ……心配しなくても大丈夫よ、朝日。ふたりとも、足だけ浸かってお話していますから」
+也就是说有段时间没说过话，现在就一发不可收拾了。亾v_miz0330亂花之宫瑞穗亃「呵呵……不用担心哦，朝日。她们两个只是泡着脚在说话而已」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_3_1_04.png"]
-[voice storage="data1/ボイス/v_min0815.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それとものぼせたご主人を介抱したいとか、朝日はそういうこと考える人だったり？」
+亾v_min0815亂柳之濑凑亃「还是说你想要服侍泡晕了的主人之类的，朝日原来是想那种事情的人吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_11.png"]
-[voice storage="data11/ボイス/v_asa1524.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ま、まあ……それは、非常事態の時は仕方ありませんが……」
+亾v_asa1524亂小仓朝日亃「嘛、嘛……那是，紧急情况时的紧急手段……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_20"]
-[voice storage="data1/ボイス/v_min0816.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「どうせなら瑞穂にのぼせてほしいって？　朝日ってばだいたーん」
+亾v_min0816亂柳之濑凑亃「还是希望干脆让瑞穗泡晕了？朝日还真够大——胆」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_04.png"]
-[voice storage="data1/ボイス/v_miz0331.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「お風呂は好きだけど、そこまで長く浸かることはないわね……火照ってしまったときは水を浴びますし」
+亾v_miz0331亂花之宫瑞穗亃「虽然我喜欢泡澡，但不会泡那么长的时间呢……感到发热的时候就会用水冲洗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_02.png"]
-[voice storage="data11/ボイス/v_asa1525.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「冷水は心臓の遠くから順にかけてくださいね、瑞穂様」
+亾v_asa1525亂小仓朝日亃「用冷水的话，请离心脏远点，瑞穗大人」
 [p]
 [faceimg file="朝日/ASA_F_5_0_23"]
-[voice storage="data1/ボイス/v_min0817.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……もー、普通に屋敷の誰より仲良しでしょ二人。意地でも二人になんかしてあげない」
+亾v_min0817亂柳之濑凑亃「真是的……你们两个比这公馆里的任何人关系都要好啊。就算想作弄你们也没那心情了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_05.png"]
-[voice storage="data1/ボイス/v_miz0332.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふふっ……私は湊のことも好きよ。朝日はもっと特別っていうだけ」
+亾v_miz0332亂花之宫瑞穗亃「呵呵……我也很喜欢凑哦。只是朝日更加特别一些而已」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_3_1_04.png"]
-[voice storage="data1/ボイス/v_min0818.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はいはい、おのろけはそこまで。友情を重んじるのなら、私の前でいちゃいちゃするの禁止ね」
+亾v_min0818亂柳之濑凑亃「是是，秀恩爱到此为止吧。你要是还知道有我这个朋友的话，还请不要在我的面前卿卿我我」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
-[voice storage="data11/ボイス/v_asa1526.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「っ……い、いちゃいちゃって。私と瑞穂様は、そんなこと……」
+亾v_asa1526亂小仓朝日亃「唔……卿、卿卿我我什么的。我和瑞穗大人，并没有……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_33"]
-[voice storage="data1/ボイス/v_miz0333.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日は私と仲良くするのはいや？　親友になると言ってくれたのに」
+亾v_miz0333亂花之宫瑞穗亃「朝日不愿意和我亲昵吗……？明明说了要做挚友的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_06.png"]
-[voice storage="data11/ボイス/v_asa1527.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うぐっ……そ、それは……」
+亾v_asa1527亂小仓朝日亃「唔……那、那是……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [cm]
-瑞穂様の中では、いちゃいちゃっていうのは友達として仲良くすることだ。でも、湊の目が怖い……。
+在瑞穗大人的心中，卿卿我我就是好朋友之间该做的事情。不过，凑的眼神好恐怖……
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_01.png"]
-[voice storage="data1/ボイス/v_min0819.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「友達でも適度な距離感が大事だよ。うちの七愛みたいになっちゃったら、時々気まずくなっちゃうし」
+亾v_min0819亂柳之濑凑亃「就算是朋友，适当保持距离也很重要哦。要是变成我家七爱那样的话，有时候就闹得很不愉快呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
-[voice storage="data1/ボイス/v_nan0109.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「……お嬢様に捨てられたら、もう生きていけない……」
+亾v_nan0109亂名波七爱亃「被大小姐舍弃了……我不活了……」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
@@ -782,9 +661,8 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
-[voice storage="data1/ボイス/v_min0820.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ひっ……ちょ、ちょー！　いつから居たのいつから！　あっ、今の違うから！　嫌いとかじゃなくて！」
+亾v_min0820亂柳之濑凑亃「咦……我、我说！你从什么时候在的啊什么时候！啊，刚才不是你想的那样！并不是讨厌的意思！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -792,16 +670,14 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_07.png"]
-[voice storage="data1/ボイス/v_nan0110.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「ほっ……良かった。七愛はお嬢様に嫌われてないなら、どうにか生きていける」
+亾v_nan0110亂名波七爱亃「哈……太好了。七爱没有被大小姐讨厌，还是能够活下去的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_min0821.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はぁ……七愛も来る？　今日は朝日のこと、思う存分牽制していいよ」
+亾v_min0821亂柳之濑凑亃「哈啊……七爱也要来吗? 今天可以随你喜欢捉弄朝日哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -809,19 +685,14 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_00.png"]
-[voice storage="data1/ボイス/v_nan0111.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様の許しが出た。とりあえず小倉さんは布団で簀巻きにして、ベッドに転がしておく」
-[p]
-[voice storage="data1/ボイス/v_miz0334.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……過激ね、七愛さんは。それも朝日に対する、親愛の感情の表れなの？」
+亾v_nan0111亂名波七爱亃「大小姐许可了。总之先把小仓小姐用被子卷起来，放在床上翻滚吧」亾v_miz0334亂花之宫瑞穗亃「过激了哦……七爱。那也是在向朝日表示友爱吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_03.png"]
 [cm]
-絶対違うと思ったけど、名波さんは微笑むばかりで何も言わない……簀巻きって初体験だけど、どんな感じなのかな。
+虽然我认为那绝不是一回事，但名波小姐一直笑而不语……被卷起来还是头一回，是什么感觉呢。
 [p]
 [cm]
 [cm]
@@ -834,11 +705,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg09c.png"]
-簀巻きというのは本来は、ムシロで包まれることらしい。湊の布団でするのも何なので、僕は普通にその場にいることを許された。
-[p]
-[voice storage="data1/ボイス/v_min0822.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「瑞穂はとにかく、朝日に対して節度のある距離を保たないとだめだよ。お風呂とか一緒に入るのは禁止ね」
+箦卷，本来是指被竹席包着。虽然用凑的被子卷自己起来有点那啥，但我正是因此才勉强得到留着这里的许可。亾v_min0822亂柳之濑凑亃「总而言之，瑞穗你对朝日需要保持一定的距离哦。不能一起洗澡哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -849,49 +716,39 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_miz0335.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「どうして？　私は裸のお付き合いをしてこそ、女性同士でも友情が深まると思っているわ」
+亾v_miz0335亂花之宫瑞穗亃「为什么？我认为只有坦诚相待，女生之间才能加深友情」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_07.png"]
-[voice storage="data1/ボイス/v_nan0112.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「…………」
+亾v_nan0112亂名波七爱亃「…………」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_10.png"]
-[voice storage="data11/ボイス/v_asa1528.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「名波さん、どうしたんですか？　そんなところで震えたりして」
+亾v_asa1528亂小仓朝日亃「七爱小姐，怎么了？怎么在发抖」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
-[voice storage="data1/ボイス/v_nan0113.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「なんでもない。少し想像したらのぼせただけ」
+亾v_nan0113亂名波七爱亃「没什么。只是稍微想象了下」亾v_min0823亂柳之濑凑亃「就不要泡澡了，和我聊聊鹿角虫的话题！」
 [p]
-[voice storage="data1/ボイス/v_min0823.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「お風呂はいいからクワガタの話しようぜ！」
-[p]
-[fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="廲梙傟"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_08.png"]
 [playse storage="data5/効果音/se107.ogg" channel="1"]
-[voice storage="data1/ボイス/v_miz0336.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「くわが……？　いいえ、それよりもお風呂のことです。私は朝日と一緒に入りたいです、夏休みは長いですし」
+亾v_miz0336亂花之宫瑞穗亃「鹿角……？不了，我还是去泡澡。我想和朝日一起泡，反正暑假来日方长」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_15.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min0824.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うわ、この子頑固だ。朝日、押し切られたぁーとかゆってまた一緒に入ったら、ほんとに簀巻きにするからね」
+亾v_min0824亂柳之濑凑亃「哇，这孩子真是死脑筋。朝日，你要是说因为被强迫结果又一起洗澡的话，我真的会把你卷起来啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -899,30 +756,26 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_nan0114.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「その時は私にお任せください。人を縛るのには慣れています」
+亾v_nan0114亂名波七爱亃「到那时就请交给我吧，绑人这种事情我轻车熟路」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_min0825.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……あの、どうやって勉強したのかとか聞いてもいい？　あまり気は乗らないけど」
+亾v_min0825亂柳之濑凑亃「那个……我能问你是怎么学习的吗？虽然我不太在意啦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_15.png"]
-[voice storage="data1/ボイス/v_nan0115.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「私の秘密を、お嬢様にお教えするのなら……二人きりの水泳大会の時がいい」
+亾v_nan0115亂名波七爱亃「让我把秘密告诉大小姐……只有我们两人的游泳大会上时才可以」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
-[voice storage="data1/ボイス/v_min0826.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「や、今ここであっさり話してもいいよ？」
+亾v_min0826亂柳之濑凑亃「不，现在就在这里说清楚不也行吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -931,7 +784,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_17.png"]
 [cm]
-湊と名波さんの鍔迫り合いを見て、瑞穂様はくすくすと笑っている……笑った顔がやっぱり一番きれいだ。
+看着凑和名波小姐渐渐逼近，瑞穗大人嗤嗤地笑了起来……果然笑脸是最美丽的。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -939,35 +792,30 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_miz0337.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「二人きりの水泳大会……」
+亾v_miz0337亂花之宫瑞穗亃「只有两人的游泳大会……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_2_10.png"]
-[voice storage="data11/ボイス/v_asa1529.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ……み、瑞穂様？　そこに反応を示すのはちょっと……」
+亾v_asa1529亂小仓朝日亃「诶……瑞、瑞穗大人？重点在那里有点……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
-[voice storage="data1/ボイス/v_miz0338.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「い、いえ。何も考えていないわよ？　そろそろルナたちもお風呂から上がる時間ね」
+亾v_miz0338亂花之宫瑞穗亃「不、不是。我什么都没想哦？差不多该到到露娜她们出浴的时间了呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_14.png"]
-[voice storage="data1/ボイス/v_min0827.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そだね、そろそろお開きにしよっか。七愛、また明日ね」
+亾v_min0827亂柳之濑凑亃「是啊，差不多要开了吧。七爱，明天见」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_00.png"]
-[voice storage="data1/ボイス/v_nan0116.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「畏まりました。おやすみなさいませ、お嬢様」
+亾v_nan0116亂名波七爱亃「明白了。晚安，大小姐」
 [p]
 [cm]
 [cm]
@@ -977,85 +825,70 @@
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
-[voice storage="data1/ボイス/v_nan0117.ogg"]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「小倉さん、私は一階の戸締まりを確認してくる。二階はお願い」
+亾v_nan0117亂名波七爱亃「小仓小姐，我去看一下一楼的门窗。二楼就拜托你了」
 [p]
 [layopt layer=3 page=fore left=$center top=0]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
-[voice storage="data11/ボイス/v_asa1530.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。お願いします、名波さん」
+亾v_asa1530亂小仓朝日亃「好的。拜托了，七爱小姐」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [cm]
-名波さんは何も言わず、ただ僕と瑞穂様を見やって、小さく頭を下げて歩き去る。
+名波小姐没有回答什么，只是看着我和瑞穗大人，微微颔首便大步离去了。
 [p]
 [layopt layer=3 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz0339.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……あの、朝日。明日からの予定は決まっていますか？」
+亾v_miz0339亂花之宫瑞穗亃「那个……朝日。明天有什么预定的事吗？」
 [p]
 [layopt layer=2 page=fore left=$center top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_03.png"]
-[voice storage="data11/ボイス/v_asa1531.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様にはお伺いしていませんが……いかがなさいましたか？」
+亾v_asa1531亂小仓朝日亃「我不用服侍露娜大人……您怎么了？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_miz0340.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「前に、皆でプールに行ったでしょう？　お盆に帰省する前に、もう一度行っておきたくて」
+亾v_miz0340亂花之宫瑞穗亃「之前，大家一起去过泳池吧？我想在盂兰盆节回家之前，再去一次」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_00.png"]
 [cm]
-二人きりでプール……ばれる危険が大きいというか、普通に考えてばれない方がおかしいんだけど。けれど、それを乗り越えてこその親友だと言う気もする。瑞穂様に寂しい思いはさせたくないし。
-[p]
-[voice storage="data11/ボイス/v_asa1532.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「かしこまりました。瑞穂様にお誘いをいただけるなら、予定を繰り合わせてもご一緒します」
+只有我们两个人去泳池……暴露的危险很大啊，倒不如说按照正常思维想想，不暴露才奇怪啊。但是，只有跨越那些才能成为挚友，我并不想给瑞穗大人留下寂寞的回忆。亾v_asa1532亂小仓朝日亃「我明白了。被瑞穗大人邀请了的话，就算要更改预定也会陪您一起去的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[voice storage="data1/ボイス/v_miz0341.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ああ……良かった。駄目かもしれないって、どきどきしていたから」
+亾v_miz0341亂花之宫瑞穗亃「啊啊……太好了。我以为你不会答应，一直在紧张呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_14.png"]
-[voice storage="data1/ボイス/v_miz0342.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ありがとう、朝日。でもそろそろ、敬語を使う必要はないわよ。二人きりの時だけは、親友として話して」
+亾v_miz0342亂花之宫瑞穗亃「谢谢你，朝日。不过差不多别用敬语了吧，只有我们两人的时候，像挚友一样说话吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_00.png"]
-[voice storage="data11/ボイス/v_asa1533.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「い、いえ……そういうわけには。北斗さんの手前もありますし……」
+亾v_asa1533亂小仓朝日亃「不、不……不能那样。北斗小姐还在跟前……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_21"]
-[voice storage="data1/ボイス/v_hok0063.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「それではまるで、私が二人の仲を妨げているようではないですか？」
+亾v_hok0063亂杉村北斗亃「这说得，不就像是我在妨碍你们交好吗？」
 [p]
 [layopt layer=5 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa1534.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わっ……ほ、北斗さん。お疲れ様です」
+亾v_asa1534亂小仓朝日亃「哇……北、北斗小姐。辛苦了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_07.png"]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_hok0064.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「お疲れ様です。瑞穂お嬢様、外出の際はいつでもお申し付けください」
+亾v_hok0064亂杉村北斗亃「辛苦了，瑞穗大小姐，准备随时外出的话，请告诉我一下」
 [p]
 [layopt layer=2 page=fore left=$c_left top=0]
 [layopt layer=2 page=fore visible=true]
@@ -1065,74 +898,65 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
-[voice storage="data1/ボイス/v_miz0343.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「もう……居るのなら初めから声をかけなさい。心臓に悪いから」
+亾v_miz0343亂花之宫瑞穗亃「真是的……要是在的话一开始就出个声嘛。这对心脏不好啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_03.png"]
-[voice storage="data1/ボイス/v_hok0065.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「申し訳ございません、お嬢様……最初はお声がけするつもりは無かったのですが、看過できない話題でしたもので」
+亾v_hok0065亂杉村北斗亃「非常抱歉，大小姐……虽然一开始不打算出声的，不过提到了无法忽视的话题了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
-[voice storage="data1/ボイス/v_hok0066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「しかし、咎め立てする気はございません。朝日に、私に気兼ねすることはないと言っておきたかったのですよ」
+亾v_hok0066亂杉村北斗亃「不过，我并不是想责备什么。朝日，我只想告诉你不需要在意我哦」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
-[voice storage="data11/ボイス/v_asa1535.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「北斗さん……」
+亾v_asa1535亂小仓朝日亃「北斗小姐……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_18"]
-[voice storage="data1/ボイス/v_miz0344.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……ふたりの時は『瑞穂』と呼んで下さいと言っているのに、朝日はいつまでもそうしてくれないんだもの」
+亾v_miz0344亂花之宫瑞穗亃「我都说了……只有两个人的时候要叫我『瑞穗』了，朝日一直都不愿意」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_06.png"]
-[fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="廲梙傟"]
 [playse storage="data5/効果音/se135.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa1536.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うぅ……わ、分かりました。北斗さんも、皆様には内緒にしてくれますか？」
+亾v_asa1536亂小仓朝日亃「唔……我，我明白了。北斗小姐，你能向大家保密吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_21"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_hok0067.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「告げ口はいたしませんよ。私の主人は瑞穂様です……彼女の意志に反することはしません」
+亾v_hok0067亂杉村北斗亃「不会说出去的，我的主人是瑞穗大人……我不会做些违背她意志的事情」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
 [cm]
-北斗さんは僕の言葉を待ち、瑞穂様が期待に満ちた目でこちらを見ている……。
+北斗小姐等待着我开口，瑞穗大人用充满期待的眼神看着我……
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_00.png"]
-[voice storage="data11/ボイス/v_asa1537.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「み……瑞穂。これからも、よろしくお願いします」
+亾v_asa1537亂小仓朝日亃「瑞……瑞穗，今后也请多多指教了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_18"]
-[voice storage="data1/ボイス/v_miz0345.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……嬉しい……三ヶ月もかかってしまうとは、思っていなかったから」
+亾v_miz0345亂花之宫瑞穗亃「好高兴……居然会花费三个月，我真没想到」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_04.png"]
 [cm]
-３ヶ月……出会ってからそんなになるのか。僕は感慨を覚えながら、自分で口にした彼女の名前の響きをくすぐったく感じていた。
+3个月……自从相遇后已经过了那么久啊。我在感慨的同时，也感受着自己说出她的名字之后心中的回响。
 [p]
 [cm]
 [cm]
@@ -1148,11 +972,11 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [playse storage="data5/効果音/se671.ogg" channel="1"]
-北斗さんと一緒に戸締まりをして、ルナ様に就寝の挨拶をしたあと、僕は部屋に戻ってきた。
+和北斗小姐一同锁好门窗，问候露娜大人就寝之后，我回到了自己的房间。
 [p]
 [stopse channel="1"]
 [cm]
-今日は色んなことがあったな……ルナ様と、瑞穂様のデザインを両立して制作を進めることになった。ひとつだけ作るよりも大変だろうけど、やり甲斐はある。僕はモデルとしても、立ち居振る舞いを身につけなきゃいけないわけだけど……。
+今天发生了很多事情呢……结果和露娜大人、瑞穗大人分开制作服装了。虽然比一个人制作更加棘手，但有值得做的价值。我作为模特，也得更加注意自己的行为举止……
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -1160,27 +984,26 @@
 [image layer=base page=fore storage="data2/画像/bg/bg07d.png"]
 [playse storage="data5/効果音/se671.ogg" channel="1"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_asa1538.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なんとかなるよね……」
+亾v_asa1538亂小仓朝日亃「船到桥头自然直嘛……」
 [p]
 [faceimg file="朝日/ASA_F_4_0_03"]
 [cm]
-これまでも、正体を知られずに来られたわけだから……僕はきっと大丈夫だ。瑞穂様の衣装を着こなせるように、さらに女性らしいたしなみを身につける努力を……しなきゃ……。
+我隐瞒着身份走到了现在……所以一定没问题的。为了能够穿上瑞穗大人的服装，必须更加努力地变得像个……女生……
 [p]
 [cm]
-[fx kind="effect" motion="振動" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦"]
 [stopbgm]
 [playse storage="data5/効果音/se137.ogg" channel="1"]
-いろいろと女性になりきる努力をしてきたけど、さらにハードルが上がってしまった……僕は一体、どこに向かおうとしてるんだろうか。……もはや開き直って、完璧な女の子を目指すしかない。瑞穂様の言うアイドル像に、及ばずながら近づけるように。
+虽然做了很多更加偏向女性的努力，不过这回的难度更大了……我究竟，该怎么办才好呢。不管三七二十一……以完美的女性为目标就行了。向着瑞穗大人所说的偶像光景，前进吧。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [stopse channel="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
 [stopbgm]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/H08_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/h08_01a.ks" target="*MAIN"]

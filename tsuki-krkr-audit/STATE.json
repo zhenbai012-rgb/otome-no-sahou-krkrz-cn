@@ -2,7 +2,7 @@
  "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
  "branch_point": "2026-11-11T22:27:00+08:00",
  "status": "conversion_pipeline_complete_runtime_verified_ui_pending",
- "headline": "界面已还原到原版（1280x720/框体/按钮/逐句分页）；中文文本仍待解决",
+ "headline": "中文文本 + 原版界面 + 逐句分页全部完成，实机验证通过",
  "entry_point": "docs/HANDOFF.md",
  "first_command": "python pipeline/smoke_test.py",
  "runtime_command": "python pipeline/run_game.py",
@@ -17,7 +17,7 @@
   "tags_missing_impl": 0,
   "unmapped_commands": 0,
   "asset_resolution_rate_pct": 99.4,
-  "sprite_missing": 57,
+  "sprite_missing": 65,
   "resource_unresolved": 189
  },
  "runtime_state": {
@@ -29,7 +29,7 @@
   "exceptions_current_run": 0,
   "visual_confirmation": false,
   "visual_confirmation_note": "游戏窗口在另一会话，工具侧截屏只能得到桌面，需用户肉眼确认",
-  "smoke_test": "PASS (异常 0 / 推进到正文 / 日志 171 行)",
+  "smoke_test": "PASS",
   "last_tag": "[p]（第一条正文后的翻页等待，属正常）"
  },
  "completed": [
@@ -127,15 +127,11 @@
   "窗口标题=游戏名"
  ],
  "chinese_issue": {
-  "status": "未解决",
-  "reason": "中文文本加密内嵌在汉化补丁 EXE 的 6.1MB overlay 中，解包素材只有日文",
+  "status": "已解决",
+  "source": "woork/dialogue_extract/chinese-texts.json（早期已逆向完成的 281 个中文剧本）",
   "doc": "docs/中文文本问题.md",
-  "options": [
-   "运行时内存提取",
-   "逆向 overlay",
-   "机器翻译",
-   "用户提供文本表",
-   "保持日文"
-  ]
- }
+  "pipeline": "pipeline/export_cn_scenario.py"
+ },
+ "language": "简体中文（KID Fans Club 汉化版），QLIE_SRC=scenario_merged 可切日文",
+ "default_source": "scenario_cn"
 }

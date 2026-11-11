@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"そして麗しき日々を\"|\"３月下旬\""]
+[scenetitle arg="\"以及那些美丽的日子\"|\"3月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -15,7 +15,7 @@
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
 [eval exp='Q.ResultStr[0] + "_skip"']
-[jump storage="scenario/アフター/U31_01A.ks" target="*MAIN"]
+[jump storage="scenario/アフター/u31_01a.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -64,84 +64,70 @@
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm90.ogg"]
 [endif]
-その意地悪な表情を見ていたら、彼女に喜んでもらえる提案が思いついた。恐らくルナの許可はなくても大丈夫。僕は兄のもとへ行き、この輪から一度外れたいと告げた。
+看着她那捉弄人的表情，我想到了一个能够让她高兴的方法。恐怕没有露娜的许可也不要紧。我走到哥哥跟前，告诉他我想暂时离开这个圈子。
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data13/ボイス/v_asa31744.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お兄様。皆様にご紹介いただき、ありがとうございました。これから皆様にご挨拶をして回れればと思います」
+亾v_asa31744亂小仓朝日仐大藏游星亃「哥哥大人，非常感谢您把我们介绍给大家，我想接下来转着跟大家依次打招呼」
 [p]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
-[voice storage="data13/ボイス/v_asa31745.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ですがその前に、休憩をいただいても良いでしょうか。彼女はあのドレスです。歩くのにも苦労があり、体力をかなり消耗しているのです」
+亾v_asa31745亂小仓朝日仐大藏游星亃「但是在那之前，我们可以休息一下吗？她穿的是那件礼服，光是走路就很费劲了，耗了不少力气」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-僕の声が聞こえたのか、ルナはきょとんとしたように目を開いていた。
-[p]
-[voice storage="data12/ボイス/v_aeo31237.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「なるほど、休憩を取ることは何も問題がない。一度屋敷の中へ入るといい」
+是听到了我的声音吗，露娜好像很惊讶似地睁开眼睛。亾v_aeo31237亂大藏衣远亃「原来如此，休息的事情没有任何问题，暂时去屋子里也行」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_asa31746.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ありがとうございます」
+亾v_asa31746亂小仓朝日仐大藏游星亃「非常感谢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-お兄様が話をしてくれている間に、ルナを誘って屋敷へ向かった。彼女はまだきょとんとした顔のままだ。
+在哥哥大人对我说话的过程中，我邀请露娜走向屋子。她依然一副摸不着头脑的表情。
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data12/ボイス/v_lun31601.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どうした急に？　ありがたいが、まだ別に疲れたというほどでもない」
+亾v_lun31601亂樱小路露娜亃「怎么这么突然？虽然值得感谢，但是我还不是很累」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_07.png"]
-[voice storage="data13/ボイス/v_asa31747.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？　本気で言ってるの？」
+亾v_asa31747亂小仓朝日仐大藏游星亃「诶？你是认真的吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31602.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どういう意味だろう」
+亾v_lun31602亂樱小路露娜亃「什么意思」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_08.png"]
 [cm]
-普段は敏感で、僕の心をすぐに読むルナが、こんな簡単なことを察せずにいる。家族に認められた嬉しさで動揺しているんだろうか。くすりと息を漏らしながら、僕は恋人に答えを教えてあげた。
-[p]
-[voice storage="data13/ボイス/v_asa31748.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「二人きりになりたいから」
+平时总是敏感的、迅速掌握我心思的露娜，竟然没有察觉到这么简单的事。被家人认可之后高兴得有点不知所措吗。我叹了口气，把答案告诉了我的恋人。亾v_asa31748亂小仓朝日仐大藏游星亃「因为我想和你独处」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-ルナは丸くなっていた目をさらに大きく開いて驚いていた。
+露娜非常吃惊，已经变圆的眼睛现在睁得更大了。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_07.png"]
 [cm]
-でもすぐに「恋人の家で大胆なひとだ」と笑いながら僕の腕を叩いた。だけど彼女の言うことはもっともだから、腕を叩かれるままに何も言いかえしたりはしなかった。
+但是她马上笑着敲打了我的胳膊，「在恋人家里真是大胆」。不过她说的也很在理，被她敲打胳膊的时候我竟无言以对。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -157,44 +143,38 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [playse storage="data5/効果音/se707.ogg" channel="1" loop="infinity"]
-[voice storage="data12/ボイス/v_lun31603.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あー……屋敷の中へ入るのは懐かしいな。本当に、何年ぶりというレベルだ」
+亾v_lun31603亂樱小路露娜亃「啊……进入这间屋子真让人怀念啊。真的，相隔了多少年呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_02.png"]
-[voice storage="data13/ボイス/v_asa31749.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうなのですか？　用事で訪れたりもしなかったのでしょうか」
+亾v_asa31749亂小仓朝日亃「是那样吗？也没有因为办事而造访过吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31604.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「年に一度も来てないな。今までは母親のことがあったんだ。まあ仕方ない」
+亾v_lun31604亂樱小路露娜亃「一年也来不了一次啊，一直都有母亲的事情。嘛，没办法」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_01.png"]
-[voice storage="data12/ボイス/v_lun31605.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だが造りは変わっていないから、迷うことはない……ここだ」
+亾v_lun31605亂樱小路露娜亃「但是结构没有改变，所以不会迷路……就是这里」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
 [stopse channel="1"]
-[voice storage="data13/ボイス/v_asa31750.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ここが……ルナ様の」
+亾v_asa31750亂小仓朝日亃「这里是……露娜大人的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31606.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ。私が子どもの頃を過ごした部屋だ」
+亾v_lun31606亂樱小路露娜亃「啊，这是我小时候住的房间」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -209,71 +189,13 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun38a.png"]
-[voice storage="data12/ボイス/v_lun31607.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「もう何も残っていないな。全て片付けられてしまった」
-[p]
-[voice storage="data13/ボイス/v_asa31751.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。ですが、この部屋へ来ることができただけでも、私は幸せです」
-[p]
-[voice storage="data13/ボイス/v_asa31752.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いつかルナ様の心を訪ねた時にたとえた、この部屋を知ることができて満足です」
-[p]
-[voice storage="data12/ボイス/v_lun31608.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「良い思い出などはない場所だがな。株を当てて、それから成功したことくらいか」
-[p]
-[voice storage="data13/ボイス/v_asa31753.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いいえ。ここで過ごした日々が、今の貴女の心にほんの欠片でも生かされているのだとすれば、私にとってこの部屋で起きた出来事の全てが良い思い出です」
-[p]
-[voice storage="data13/ボイス/v_asa31754.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「貴女の過ごしたこの部屋で、貴女と話すことが出来て本当に嬉しい」
-[p]
-[voice storage="data12/ボイス/v_lun31609.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや、意外と恥ずかしいぞこれは。次はマンチェスターで、君がお母様と過ごした場所へ私が行くんだ。その時になれば、今の私の気持ちがわかるだろう」
-[p]
-[voice storage="data13/ボイス/v_asa31755.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。楽しみにしています」
-[p]
-[voice storage="data12/ボイス/v_lun31610.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だから楽しいわけではないのに……全く、たまに私の言葉ですら耳に届かなくなるな、君は」仕方ありません。実は感激しているのです。貴女の過ごした時間を感じられるというだけで、これほどの悦びが胸を締めつけるとは思いませんでした。その時に私がいることは叶いませんでしたが、今ではこうして側にいられると思うと、出会うことが出来てよかったと心から思えるのです。
-[p]
-[voice storage="data12/ボイス/v_lun31611.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「しかし君の方から朝日になって話したいと言うとは。もう心から私の従者でいてくれるんだな、君は」
-[p]
-[voice storage="data13/ボイス/v_asa31756.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「何を今さら仰っているのですか？　身も心も捧げたではありませんか」
-[p]
-[voice storage="data12/ボイス/v_lun31612.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そういうぎりぎりの発言をするな。こんな場所なのにキスをしたくなる。子どもの頃の私が、女性とキスしてる私を見たら腰抜かすぞ」だけどきっとこの後で僕たちは我慢できなくなる。それほどの愛しさを覚えて、腕の中の人を抱きしめた。
-[p]
-[voice storage="data13/ボイス/v_asa31757.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はあ。これでやっと、八千代さんしか知らないルナ様の一部を手に入れることができました」
-[p]
-[voice storage="data12/ボイス/v_lun31613.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それが目的か！」そんなに驚くことだろうか。もうとっくにバレてるのかと思っていたから意外だった。
+亾v_lun31607亂樱小路露娜亃「已经什么也不剩了呢，全部被收拾掉了」亾v_asa31751亂小仓朝日亃「是。不过，只要能来这个房间，我就感到很幸福了」亾v_asa31752亂小仓朝日亃「曾经进入露娜大人内心的时候拿来做比喻的这个房间，能够看一眼就已经满足了」亾v_lun31608亂樱小路露娜亃「这地方没有什么好的回忆呢，只有投资股票，然后走向成功之类的吧」亾v_asa31753亂小仓朝日亃「不，如果现在您的心里多少还能想起一点在这里度过的日子的话，对我来说，这个房间里发生的事情就全部都是美好的回忆」亾v_asa31754亂小仓朝日亃「在您生活过的这个房间和您说话，真的很开心」亾v_lun31609亂樱小路露娜亃「呀，这意外地让人感到不好意思呢。下次我要去曼彻斯特，看看你和你的母亲大人住过的地方。到了那个时候，你就能明白我现在的心情了吧」亾v_asa31755亂小仓朝日亃「好的，我很期待」亾v_lun31610亂樱小路露娜亃「所以说并没有什么好开心的……真是的，你有时候根本不听我说话呢」没办法，实在是太感动了。只是感受到她度过的时间而已，没想到心里充满了这么多的喜悦。我没办法在那个时候出现，但是现在能够这样待在她身边，让我觉得遇见她真是太好了。亾v_lun31611亂樱小路露娜亃「然而你竟然主动要求以朝日的身份说话，你已经打心里做了我的仆从呢」亾v_asa31756亂小仓朝日亃「事到如今您还在说什么呢？我不是已经把身心都奉献给您了吗」亾v_lun31612亂樱小路露娜亃「别说那种擦边球的话，明明在这种地方却变得想接吻了。要是小时候的我看到我和女性接吻的话，就要吓得直不起腰了哦」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun38b.png"]
-[voice storage="data13/ボイス/v_asa31758.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「大好きですルナ様。いつかあなたの全てを独り占めさせてください」
-[p]
-[voice storage="data12/ボイス/v_lun31614.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君……ちょっと怖いぞ。病んだりはするなよ」今さらです。そんなことを思ったら、やっぱり我慢できなくなってキスしてしまった。
+但是在这之后我们肯定会忍不住的，感到如此强烈的爱意，我抱紧了怀里的人。亾v_asa31757亂小仓朝日亃「哈，这样一来，我终于得到了就连八千代小姐也不知道的露娜大人的一部分」亾v_lun31613亂樱小路露娜亃「那才是目的吗！」有必要那么惊讶吗？我还以为早就被她发现了，真是意外啊。亾v_asa31758亂小仓朝日亃「我太喜欢您了，露娜大人，有朝一日请让我独占您的一切」亾v_lun31614亂樱小路露娜亃「你……有点可怕哦，不要变成病娇啊」已经晚了，想到这里，我们终于忍耐不住接吻了。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -324,4 +246,4 @@
 [layopt layer=10 page=fore visible=false]
 [savepoint arg="1"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/U31_01A.ks" target="*MAIN"]
+[jump storage="scenario/アフター/u31_01a.ks" target="*MAIN"]

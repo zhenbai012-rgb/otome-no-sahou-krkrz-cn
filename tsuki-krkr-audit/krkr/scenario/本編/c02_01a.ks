@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"その後の遊星\"|\"２月上旬\""]
+[scenetitle arg="\"那之后的游星\"|\"2月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/C02_02A.ks" target="*MAIN"]
+[jump storage="scenario/本編/c02_02a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -24,39 +24,35 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="bg/月切り替わり画面_02月"]
+[image layer=base page=fore storage="bg/寧愗傝懼傢傝夋柺_02寧"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-喜劇、大蔵遊星の夢。
+喜剧，大藏游星的梦。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [cm]
-第一章、第一幕。『新天地』
+第一章，第一幕。『新天地』
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30a.png"]
 [cm]
-ようし、僕の人生はこれからだ！
+好嘞，我的人生从现在开始了！
 [p]
 [playbgm storage="data1/音楽/bgm10.ogg"]
 [cm]
-これからは夢と希望を胸に、ばりばり才能を咲かせるぞ！と、燃えに燃えて日本へやって来たのが四年前。アパレル企業を経営している兄の意向で、僕は服飾関連の専門技術を学びはじめた。きっかけは兄の命令だったけど、踏みこんでみればとても魅力的な世界だった。将来の夢、らしきものを持つまで、あまり時間はかからなかった。ぼくは将来、服飾業界へ進みたい。それが自らの意思で決めた夢。自らの意思で定めた希望。毎日が楽しくなった。ばりばり才能を咲かせようとがんばった。結構がんばった。
+从今以后就要怀揣着梦想与希望，干劲十足地施展我的才能了！像这样干劲满满地来到了日本，是四年前的事了。在经营着服装企业的哥哥的打算下，我开始学习服装相关的专门技术。虽然契机是哥哥的命令，但尝试着进入之后就发现这是一个极富魅力的世界。没过多少时间，我就把它当作了将来的梦想之类的东西。我将来，想要进入服装业界。这是我以自己的意志决定的梦想，以自己的意志选择的希望。每天都过得非常愉快。为了努力发掘自己的才华而努力着，拼命地努力着。亾v_aeo0023亂大藏衣远亃「哎，已经够了！果然你这家伙没有才能！滚开，母狗的儿子！」
 [p]
-[voice storage="data1/ボイス/v_aeo0023.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ええい、もうやめろ！　やはり貴様には才能がなかった！　失せろ、雌犬の子！」
-[p]
-[fx kind="effect" file="effect/effect01" motion="振動" value0="300" value1="10" value2="10" value3="5" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦" value0="300" value1="10" value2="10" value3="5"]
 [layopt layer=1 page=fore visible=false]
 [faceimg file="大蔵衣遠/AEO_F_0_0_07"]
 [stopbgm]
 [playse storage="data5/効果音/se314.ogg" channel="1"]
 [cm]
-残念……咲きませんでした、才能。
+真遗憾……没能发掘出来呢，才能。
 [p]
 [playse storage="data5/効果音/se146.ogg" channel="1"]
 [cm]
@@ -64,98 +60,78 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [stopse channel="1"]
-暗転。喜劇、大蔵遊星の夢。おしまい。この番組は大蔵グループの提供でお送りいたしました。
+场景转换。喜剧，大藏游星的梦。剧终。本节目由大藏集团赞助播出。
 [p]
 [playse storage="data5/効果音/se155.ogg" channel="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32a.png"]
-[voice storage="data11/ボイス/v_yuu0141.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「わあ～！」
+亾v_yuu0141亂大藏游星亃「哇啊～！」
 [p]
 [msgshow]
 [layopt layer=2 page=fore visible=false]
 [playse storage="data5/効果音/se153.ogg" channel="1"]
 [cm]
-感動した。それは見たことのないディテールだった。どうしよう。この興奮を今すぐ誰かに伝えたい。だけどこの家には、いま僕と彼女しかいない。迷惑がられるのは分かっているけど、昂ぶる気持ちを抑えきれずに思い切って声を掛けてみることにした。
-[p]
-[voice storage="data11/ボイス/v_yuu0142.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「りそな様、りそな様」
+好感动啊。这是我从来没见过的细节。该怎么办呢。这种兴奋真想马上传达给什么人。但是在这个家里，现在只有我和她。虽然知道会给她添麻烦，由于压抑不住自己内心的兴奋，索性还是去和她搭话了。亾v_yuu0142亂大藏游星亃「里想奈大人，里想奈大人」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [playse storage="data5/効果音/se221.ogg" channel="1"]
-[voice storage="data1/ボイス/v_res0017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「なんです？」
+亾v_res0017亂大藏里想奈亃「什么事？」
 [p]
 [layopt layer=1 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm00.ogg"]
 [cm]
-よかった、振りむいてくれた。これならご機嫌ランクは中の上。今なら僕の興奮を少しだけ理解してくれるかもしれない。
-[p]
-[voice storage="data1/ボイス/v_res0018.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ていうか、いま大蔵のめんどくさい方々いませんから、その『様』って言うのやめてください。妹を様付けで呼ぶ兄とか、正直キモいです。プレイ入ってます」
+太好了，她回过头来了。这说明她的情绪等级属于中上。现在的话我的兴奋她可能会稍微理解一点也说不定。亾v_res0018亂大藏里想奈亃「话说，现在大藏家那些烦死人的家伙们又不在，那个『大人』什么的就请不要再叫了。会带着大人两个字称呼妹妹的哥哥，真的很恶心。就像在玩什么play一样。」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_02.png"]
 [cm]
-訂正。中の中ぐらいかな。
+订正。大概是中中的程度吧。
 [p]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_yuu0143.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そうは言うけどさ……衣遠お兄さまにあっさり見限られちゃった僕は、いま一応りそなのお世話係ってことになってるから……」
+亾v_yuu0143亂大藏游星亃「虽然话是这么说……已经被衣远哥哥大人彻底放弃掉的我，现在多少还算是个照顾里想奈的人，所以……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「しょんぼりしない。無駄に可愛らしい顔した兄にそういうことされると、妹マスコット的存在としての立場なくなります。無駄に女声なのも勘弁してください」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_02.png"]
-[voice storage="data11/ボイス/v_yuu0144.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「無駄にって……」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data11/ボイス/v_yuu0145.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はあ、りそなも昔はもっと無邪気で天使みたいな女の子だったのになあ」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0020.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「仕方ありません。あんな異常な家で育ってたら、いくら元天使の妹でも正気を保てるわけないです。少々ねじ曲がりもします」
+亾v_res0019亂大藏里想奈亃「不要垂头丧气的。让白白长着一张可爱脸蛋的哥哥做出这种动作，妹妹作为吉祥物的立场可就没有了。还有毫无意义地装成女声也请饶了我吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_02.png"]
 [cm]
-りそなは今日も僕の部屋へやってきて、愚痴とポテチの食べカスをこぼす。彼女がたおやかな大和撫子だと信じて疑わない大蔵の旦那さまや奥さまが、こんな真の姿を見てしまったらどう思うのだろう。
+亾v_yuu0144亂大藏游星亃「毫无意义什么的……」
 [p]
-[voice storage="data1/ボイス/v_res0021.ogg"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「昔の話をするなら、兄こそもっと英国紳士のような王子キャラだったと記憶してますけど」
+亾v_yuu0145亂大藏游星亃「哈啊，里想奈也是，以前明明是更加纯粹像天使一样的女孩子呢」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
+[cm]
+亾v_res0020亂大藏里想奈亃「没办法。在那种异常的家庭中长大，无论原来多么像天使的妹妹也没有办法保持理智。多少会有点扭曲的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_02.png"]
-[voice storage="data11/ボイス/v_yuu0146.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「僕？　え、そうだっけ？　ジャンに会った辺りで、お母さんみたいにもっと明るくなりたいって思ったのは覚えてるけど……」
+里想奈今天也来到我的房间，一边发着牢骚一边吃薯片吃得满地掉渣。对她是个温柔娴静的大和抚子深信不疑的大藏家的老爷和夫人，如果看到她像这样的真实姿态会怎么想呢。亾v_res0021亂大藏里想奈亃「说到以前的话，在我记忆中的哥哥才是，是更加像英国绅士一样的王子型角色呢」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/スタンレー/sta_s_0_0_02.png"]
+[cm]
+亾v_yuu0146亂大藏游星亃「我？诶，是这样吗？我记得自己是差不多从遇到让那时开始，才开始想要变成像母亲一样更加开朗的人的……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -169,11 +145,11 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30a.png"]
-あれから色々あった。
+从那之后发生了各种事情。
 [p]
 [msgshow]
 [cm]
-夢を持って、挫折を知って、僕は穢れた大人になってしまったのかなあ。
+拥有了梦想，体会了挫折，我大概变成了一个污秽的大人了吧。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -185,57 +161,43 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
-[voice storage="data1/ボイス/v_res0022.ogg"]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「でー？　なんです、妹を様付けしながらひとの部屋入ってきて」いいえ。ここは僕の部屋です、りそな様。
-[p]
-[voice storage="data11/ボイス/v_yuu0147.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「あっ、そうそう忘れてた！　そんな話はいいの！　いくら嘆いたって、もうあの頃の清らかなりそなは帰ってこないんだから」
+亾v_res0022亂大藏里想奈亃「然后呢？有什么事，一边把妹妹叫做大人一边进到别人房间里来」不。这是我的房间，里想奈大人。亾v_yuu0147亂大藏游星亃「啊，对了对了我都忘了！那些话就不要再说了！反正不管再怎么哀叹，那时候清纯的里想奈也都回不来了呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「たまにナチュラルで失礼ですよね、この兄」
+亾v_res0023亂大藏里想奈亃「偶尔会很自然地说些失礼的话呢，这个哥哥」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_09.png"]
-[voice storage="data11/ボイス/v_yuu0148.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「それより見て、今月の『クワルツ・ド・ロッシュ』！　マラジェラのこのデザイン、いいなあ。見てこの裾の形。おかしいでしょ。こんな切り方、普通なら誰も思いつかないよ。襟元の大胆な広げ方もいいなあ」
+亾v_yuu0148亂大藏游星亃「比起这个，快看，这个月的『QUATZE·DE·ROCHE』！玛拉杰拉的这个设计，真不错呢。你看这裙摆的形状，很奇怪对吧。这种剪裁的方式，一般来说谁都想不到的，领口像这样大胆地敞开也很好呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「妹、服は好きですけど、作ったひとには興味ないです」
+亾v_res0024亂大藏里想奈亃「妹妹，虽然喜欢衣服，但是对做衣服的人没有兴趣」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_02.png"]
 [cm]
-一蹴された。だけどいつものことだからめげない。僕の妹はいま反抗期まっさかりだから（たぶん）、ちょっと素直になれないだけなんだ（たぶん）。
-[p]
-[voice storage="data11/ボイス/v_yuu0149.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ね、少しだけでも見てよ。本当に、一目でわかるほどかっこいいデザインだから。こっちのマンコィーンの服も見て。この西洋の甲冑をそのまま柄にしたような服。これレースかな？　まず発想がすごいよね」
+被泼了冷水，不过这是家常便饭，所以没什么可沮丧的。我的妹妹因为现在正值叛逆期的顶峰（大概），只不过稍微有点不坦率而已（大概）。亾v_yuu0149亂大藏游星亃「喂，看一下就好啦，真的。这是一下就能抓住人眼球的超级帅气的设计哦。也看看这边的曼昆的衣服嘛，这件按照西洋的盔甲样式设计出来的衣服。这个用的是蕾丝吧？最初的理念就很厉害呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あー……妹ちょっとゴロゴロしてて手が放せませんから、適当に心行くまで私の尻にでも話しつづけててください。どうぞ、末永くご勝手に」
+亾v_res0025亂大藏里想奈亃「啊……妹妹正忙于无所事事而脱不开身呢，请您就凑合一下，和我的屁股尽情畅谈好了。请吧，不管聊多久都可以」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
-[voice storage="data11/ボイス/v_yuu0150.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「いいの！？」
+亾v_yuu0150亂大藏游星亃「可以吗！？」
 [p]
 [font size="36:36"]
 [layopt layer=2 page=fore visible=true]
@@ -243,207 +205,168 @@
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [playse storage="data5/効果音/se153.ogg" channel="1"]
 [cm]
-ありがとう、りそな。僕としてはこのファッション誌から受けた感動を声にして発したいだけだから、べつに返事とか意見はなくたっていいんだ。
+谢谢你，里想奈。对我而言，只是想要抒发一下从这本时装杂志里得到的感动而已，所以就算没有回应或者意见之类的东西也无所谓的。
 [p]
 [font size="24:24"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_02.png"]
-[voice storage="data11/ボイス/v_yuu0151.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「いいなあ、このガッバ＆ヴァッギーナのデザインも本当にいいなあ。ウンコロも、この螺旋みたいなフレア、どうやって出してるんだろうなあ。型紙見てみたいと思わない？　描いた人本当に天才じゃないかな」
+亾v_yuu0151亂大藏游星亃「真好啊，嘉班巴吉纳的这个设计真的也很不错呢。温卡罗的也是，这种类似螺旋状的喇叭形，到底是怎么做出来的呢。不会觉得想要看看纸样吗？把它画出来的人确实是天才对吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_yuu0152.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ギシアン・ウェストウッ、ドピュはいつも通りの感じだけど、このパンクな空気はブレないよね。やりたいことがはっきりしてるブランドはかっこいい――あっ」
+亾v_yuu0152亂大藏游星亃「虽然基西安·韦斯特伍德还是平时的感觉，这种朋克的风格依然很鲜明呢。能把想要表现的东西清晰地展示出来的品牌好酷――啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「…………」
-[p]
-[voice storage="data1/ボイス/v_res0027.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「どうしました？　妹、ぶっちゃけ聞いてないですから、そんな意味ありげなフェイントとか入れなくていいですよ」
+亾v_res0026亂大藏里想奈亃「…………」亾v_res0027亂大藏里想奈亃「怎么了？妹妹因为完全没有在听，就算不这样毫无意义地引我去搭话也可以哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
-[voice storage="data11/ボイス/v_yuu0153.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そうじゃなくて、本当に驚いたんだ。ジャンのデザイン画が載ってて」
+亾v_yuu0153亂大藏游星亃「不是这样啦，真的很惊讶呢。让的设计也刊登在上面了哦」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [cm]
-ジャン・ピエール・スタンレー。
+让·皮埃尔·史丹利。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
 [cm]
-僕の年上の友人は、世界的に有名な若手デザイナーだった。あの夜、一度逢ったきりだけど、僕はすっかり彼のファンになっていた。
-[p]
-[voice storage="data1/ボイス/v_res0028.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「Ｊ・Ｐ・スタンレー……でしたっけ？　血の繋がってる兄は、そのデザイナーが本当に好きですね」
+比我年长的友人，其实是一名闻名世界的年轻设计师。那个晚上，虽然只见了一次面，但我已经完全成为他的崇拜者了。亾v_res0028亂大藏里想奈亃「J·P·史丹利……是这个人吗？与我血脉相连的哥哥，还真是喜欢这个设计师呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data11/ボイス/v_yuu0154.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うん。人間として好きだし、クリエイターとして尊敬してる。ジャンのブランドの服は、どれを見ても本当にかっこいいんだ」
+亾v_yuu0154亂大藏游星亃「嗯。不仅喜欢他这个人，还很尊敬身为设计师的他。让的品牌的衣服，无论哪一款看起来都很棒啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data11/ボイス/v_yuu0155.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うわあ、このデザインもいいなあ。こんなの服にしたら再現できるのかな。生地の端とかどうするんだろう。これ、型紙とかも載せてくれないかな。生地の材質なんだろう。僕もこんなの作りたいなあ」
+亾v_yuu0155亂大藏游星亃「呜哇啊，这个设计也很赞喔。要做这样的衣服的话，能再现出来吗。布料的边缘该怎么处理呢。这个，有没有刊载纸样之类的东西呢，布料的材质用什么好呢，我也好想做做看这样的衣服呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あのー」
+亾v_res0029亂大藏里想奈亃「那个——」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data11/ボイス/v_yuu0156.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ん？」
+亾v_yuu0156亂大藏游星亃「嗯？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ちょっと核心ついていいですー？」
+亾v_res0030亂大藏里想奈亃「我能问个关键的问题吗——？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_02.png"]
-[voice storage="data11/ボイス/v_yuu0157.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「お、お手柔らかに」
+亾v_yuu0157亂大藏游星亃「请、请下手轻一点」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そんなに好きなら、なんで服飾の道を諦めてしまったんですか」
+亾v_res0031亂大藏里想奈亃「如果这么喜欢的话，为什么要放弃服装设计这条路呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_09.png"]
-[voice storage="data11/ボイス/v_yuu0158.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「う……」
+亾v_yuu0158亂大藏游星亃「呜……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [cm]
-お手柔らかにって言ったのに。そこを衝かれると、その、しょんぼりする。
-[p]
-[voice storage="data11/ボイス/v_yuu0159.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「諦めたっていうか……衣遠兄さまに見限られちゃって……」
-[p]
-[voice storage="data11/ボイス/v_yuu0160.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「おまえには才能がないって言って……授業ぜんぶ止められちゃったんだよね……」
+明明说了请下手轻一点的。被戳到那里的话，那个，很让人沮丧的。亾v_yuu0159亂大藏游星亃「说是放弃……其实是衣远哥哥大人对我丧失信心了……」亾v_yuu0160亂大藏游星亃「他说我没有才能……然后把所有的课程都停掉了……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「上の兄はハードルが高過ぎるんです。下の兄だって十分すぐれてたじゃないですか。妹てっきり、下の兄も将来デザイナーを目指すものだと思ってました」
+亾v_res0032亂大藏里想奈亃「大哥设定的标准太高了，二哥你不也是相当优秀的嘛。妹妹我觉得，哥哥你将来一定也会成为设计师的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
-[voice storage="data11/ボイス/v_yuu0161.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ありがとう。でもデザイナーっていうのは、本当に狭き門で、その入口に一握りの天才たちが犇めいてる世界だったんだ。服飾に携わる仕事はしたいけど、デザイナーとは別の道を目指すよ」
+亾v_yuu0161亂大藏游星亃「谢谢你。不过所谓的设计师啊，真的是一个龙门难登的世界哦，只有少数的天才们才能挤进它的入口。虽然还想做与服装设计相关的工作，但不会选择设计师这条路了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そうですか」
+亾v_res0033亂大藏里想奈亃「是吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_02.png"]
-[voice storage="data1/ボイス/v_res0034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ちゃら～ん♪　番組の途中ですが、ここで緊急ニュースが入りました。えー、このたび世界を股にかける服飾デザイナー、ＪＰなんたらー氏が、我が国に新しい服飾学校を設立いたしました」
+亾v_res0034亂大藏里想奈亃「叮咚～虽然节目正在播出期间，这里紧急插播一条新闻。嗯，流窜于世界各地的服装设计师，J·P·什么什么先生，这次在我国建立了一所新的服装设计学校」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data11/ボイス/v_yuu0162.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「えっ」
+亾v_yuu0162亂大藏游星亃「诶」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0035.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「調べによるとこの男は、犯行の動機について『かつてない革新的なデザインを次世代に広めたい』などと供述しております。次のニュースです。大蔵遊星容疑者が、愛する妹を様付けで呼ぶプレイについて国会は」
+亾v_res0035亂大藏里想奈亃「根据调查，关于犯罪动机，这个男人作出了『想要向下一代推广具有空前革命性的设计』之类的供述。然后是下一条新闻，针对嫌疑人大藏游星对其深爱的妹妹，实施使用大人称呼的play这一罪行，国会将」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_04.png"]
-[voice storage="data11/ボイス/v_yuu0163.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ちょ……えっ、ＪＰなんたらって……うそ、ひょっとしてＪ・Ｐ・スタンレー！？」
+亾v_yuu0163亂大藏游星亃「喂……呃，J·P·什么什么是说……不会吧，难道说的是J·P·史丹利！？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あー、そうですね、たしかそんなような名前でした」
+亾v_res0036亂大藏里想奈亃「啊——是啊，好像确实是叫这个名字」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
-[voice storage="data11/ボイス/v_yuu0164.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うわあ、行きたいなあ、その学校……僕の身分でそんな我儘ムリだけど」
+亾v_yuu0164亂大藏游星亃「呜哇啊，好想去啊，那所学校……虽然以我的身份不能那样任意妄为」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0037.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ていうか女子校です」
+亾v_res0037亂大藏里想奈亃「话说是女校哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_09.png"]
-[voice storage="data11/ボイス/v_yuu0165.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「なんで！」
+亾v_yuu0165亂大藏游星亃「什么！」
 [p]
 [font size="36:36"]
-[fx kind="effect" file="effect/effect01" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_0_07.png"]
@@ -451,118 +374,100 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [playse storage="data5/効果音/se310.ogg" channel="1"]
-[voice storage="data1/ボイス/v_res0038.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「近いです。離れて離れて」
+亾v_res0038亂大藏里想奈亃「太近了。离远点离远点」
 [p]
 [font size="24:24"]
-[fx kind="effect" file="effect/effect01" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_05.png"]
-[voice storage="data1/ボイス/v_res0039.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「えー、『男性デザイナーばかりが活躍して、女性デザイナーの影が薄くなっている。これからは世界に通用する女性デザイナーの育成に本気で取り組まなければいけない』」
+亾v_res0039亂大藏里想奈亃「嗯——『目前活跃着的都是男性设计师，而女性设计师的影响力则越来越弱。从今以后必须要全身心投入地致力于培养能在世界上独当一面的女性设计师了』」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_01.png"]
-[voice storage="data1/ボイス/v_res0040.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「などと供述しており動機は不明」
+亾v_res0040亂大藏里想奈亃「口供如上所述云云，动机不明」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_02.png"]
-[voice storage="data1/ボイス/v_res0041.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「なので、妹ならともかく、あなたには無理です。残念でしたね」
+亾v_res0041亂大藏里想奈亃「因此，妹妹暂且不论，对你来说就没希望了。真遗憾呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_00.png"]
-[voice storage="data11/ボイス/v_yuu0166.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ううぅ……」
+亾v_yuu0166亂大藏游星亃「呜呜呜……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [cm]
-そんな……幼い頃からずっと憧れてたデザイナーの創設した学校、それも初年度の生徒になれる機会なのに、見逃さなくちゃいけないなんて。
+怎么这样……明明是从小开始就一直憧憬着的设计师所创设的学校，而且还是能成为第一批学生的机会，竟然只能将它眼睁睁地放过了。
 [p]
 [fx kind="effect" file="none"]
-[voice storage="data11/ボイス/v_yuu0167.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「初年度だったら、ジャンがどんなに忙しくても、入学式の挨拶くらいには来るよね。ああ、会いたかったなあ。会っていろいろ教わりたかったなあ」
+亾v_yuu0167亂大藏游星亃「因为是招收的第一批学生，无论让有多忙，至少也会来做开学典礼致辞的吧。啊啊，好想见面啊。好想见到他，然后学到各种各样的东西啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「志望動機が不純かつミーハーですね。その時点で入学資格が無いように思われます」
+亾v_res0042亂大藏里想奈亃「入学动机是不纯过头的追星吗，在这个阶段就会被人认为没有入学的资格了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_09.png"]
-[voice storage="data11/ボイス/v_yuu0168.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「女の子だけかあ。いいな、女の子。僕も女の子に生まれれば良かったなあ。ああ女の子。僕はどうして女の子じゃないんだろう。生まれ変わったら女の子になりたい」
+亾v_yuu0168亂大藏游星亃「只招收女孩子吗，真好啊，女孩子，如果我也是女孩子出生的话就好了呢。啊啊女孩子，我为什么不是女孩子呢，如果有来生的话真想做个女孩子啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「血の繋がった兄がキモいです。正直、妹、引いてます」
+亾v_res0043亂大藏里想奈亃「和我血脉相连的哥哥太恶心了。说实话，妹妹要离你远点」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_08.png"]
-[voice storage="data11/ボイス/v_yuu0169.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「女の子になりたいなあ。今すぐ女の子になれるなら、多少の辛いことでも我慢するんだけどなあ。努力するから女の子になれないかなあ」
+亾v_yuu0169亂大藏游星亃「好想变成女孩子啊。如果现在能立刻变成女孩子的话，哪怕多少有些痛苦的事我也能忍受下来的。努力的话是不是就能变成女孩子了呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「いや努力しても性別は……あ、いや、それほど女の子になって学校へ通いたいんですか？」
+亾v_res0044亂大藏里想奈亃「不，就算你努力，性别也……啊，不，你就这么想变成女孩子然后去学校上学吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
-[voice storage="data11/ボイス/v_yuu0170.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うん。通いたいよ」
+亾v_yuu0170亂大藏游星亃「嗯。想去啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0045.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そこまで覚悟があると言うなら、いっそのこと女の子になったらどうです？」
+亾v_res0045亂大藏里想奈亃「既然说你都有这种程度的觉悟了，索性狠狠心就去做个女孩子怎么样？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_01.png"]
 [cm]
-大蔵りそながおかしなことを言いだした。
-[p]
-[voice storage="data1/ボイス/v_res0046.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「物は試しです。貸してあげるから、妹の服を着てみなさい」
+大藏里想奈说出了奇怪的话。亾v_res0046亂大藏里想奈亃「要知道梨子的滋味，就得亲自尝一尝。妹妹会把衣服借给你的，请穿上试试看吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_00.png"]
-[voice storage="data11/ボイス/v_yuu0171.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「りそなの服？　なに言って……もふっ！」
+亾v_yuu0171亂大藏游星亃「里想奈的衣服？你在说什么……呜咕！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_0_00.png"]
@@ -570,99 +475,83 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [playse storage="data5/効果音/se217.ogg" channel="1"]
-[voice storage="data1/ボイス/v_res0047.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「妹、思うんですが。あなたは声も変声期前みたいに高いし、身体もキモいくらい華奢です。肩も撫肩、そのくせ変に尻が膨らんでいるという気味の悪い体型です」
+亾v_res0047亂大藏里想奈亃「妹妹很纳闷呢。你的声调和变声期之前一样高，身体也纤细得让人觉得恶心，肩也是溜肩，可屁股却是奇怪地翘起来的，就是这样让人不快的体型」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_01.png"]
-[voice storage="data11/ボイス/v_yuu0172.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「傷付くよ？」
+亾v_yuu0172亂大藏游星亃「很伤人哦？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0048.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「この場合は運が良かったと思うべきじゃないですか？　そして何より、妹に似て整ったその美人顔！　ばばん！」
+亾v_res0048亂大藏里想奈亃「在这种情况下难道不应该觉得走运吗？而且最重要的是，这张酷似妹妹的清秀美人脸蛋！梆梆！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_00.png"]
-[voice storage="data11/ボイス/v_yuu0173.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「りそなに似たんじゃなくて、お父さんとお母さんに似たんだね」
+亾v_yuu0173亂大藏游星亃「不是酷似里想奈，是酷似父亲和母亲啦」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
-[voice storage="data1/ボイス/v_res0049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「妹、自分の発言にツッコミ入れられるの大嫌いです。頭にきました。もう下着ごと、中身まで着替えさせてくれるわ」
+亾v_res0049亂大藏里想奈亃「妹妹最讨厌自己说的话被人吐槽了，气死我了。连内裤一起，给我从里到外都换成女装」
 [p]
 [fx kind="effect" file="none"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_05.png"]
-[voice storage="data11/ボイス/v_yuu0174.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ええっ！　それ、自分が損するだけじゃない！？　ていうか兄に下着穿かれるなんて、そっちの方が嫌だと思うんだけど？」
+亾v_yuu0174亂大藏游星亃「诶诶！那种事，不是损人不利己嘛！？话说自己的内裤被哥哥穿了之类的事，我想会觉得讨厌的应该是妹妹吧？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data1/ボイス/v_res0050.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「またツッコミ入れましたね。妹、怒髪が天を衝きました。自分の下着を一枚捨てるより、血の繋がったあなたの羞恥に塗れる顔が見たい。さあお互いのためなんです、早く着替えなさい」
+亾v_res0050亂大藏里想奈亃「又被吐槽了呢，妹妹已经怒发冲冠了。比起丢掉自己的一条内裤，我更想看看血脉相连的你那满脸羞耻的表情。来吧，这对彼此都是好事，快点换衣服」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_09.png"]
-[voice storage="data1/ボイス/v_res0051.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「それともＪＰ何たらーの学校へ通いたい気持ちはその程度ですか」
+亾v_res0051亂大藏里想奈亃「还是说，你对那个J·P·什么什么的学校的渴望只有这种程度吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_08.png"]
-[voice storage="data11/ボイス/v_yuu0175.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うっ。さすがに無理があると思うけど……わかった、やってみるよ」
+亾v_yuu0175亂大藏游星亃「呜。虽然还是觉得是在强人所难……知道了，我穿穿看吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
-[voice storage="data1/ボイス/v_res0052.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ちなみに下着も穿かないと今後一切協力しません」
+亾v_res0052亂大藏里想奈亃「顺便一提，不连内裤也穿上的话，以后绝不提供任何帮助」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_04.png"]
-[voice storage="data11/ボイス/v_yuu0176.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「それは家族として正しいのかな……」
+亾v_yuu0176亂大藏游星亃「这是作为家人应该做的事吗……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
 [cm]
-とは言っても、幼い頃からの夢を目の前にして、僕も多少の不条理には目を瞑る気持ちになっていた。たとえ雑用でも、服飾のデザインに関われる内容なら、それを一生の仕事にしたいと思ってたんだ。
-[p]
-[voice storage="data1/ボイス/v_res0053.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はいウィッグです。いってらっしゃい」
+就算这么说，幼时以来的梦想就在眼前，不管面对多么荒谬的事情，我都可以睁一只眼闭一只眼。就算是打杂，只要是与服装设计相关的工作，我也想把它作为毕生的志愿。亾v_res0053亂大藏里想奈亃「来，这是假发，拿好慢走」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_01.png"]
-[voice storage="data11/ボイス/v_yuu0177.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「わかったよ」
+亾v_yuu0177亂大藏游星亃「我知道了啦」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -674,98 +563,40 @@
 [image layer=base page=fore storage="data2/画像/ev/asa01a.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
-[voice storage="data11/ボイス/v_yuu0178.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「着替えたけど……」
+亾v_yuu0178亂大藏游星亃「我换就是了……」
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm20.ogg"]
-[voice storage="data1/ボイス/v_res0054.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「キモいというより気持ち悪い。妹、引いてます」酷いよ。自分でやれと言ったくせに。
-[p]
-[voice storage="data1/ボイス/v_res0055.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……とは言っても、それは血の繋がった妹としての意見です。主観抜きで本音を言います。このまま街を歩いても、まず女装だと疑われないレベルだと思います」
-[p]
-[voice storage="data11/ボイス/v_yuu0179.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「えっ？」
-[p]
-[voice storage="data1/ボイス/v_res0056.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「本職のオカマさんたちならわかりませんが、女性の目なら欺けます。きちんとブラも着けているみたいですね。胸の大きさはパッドでごまかせるでしょう」あ、嫌がらせだけでブラまで着けさせたわけじゃなかったんだ。ありがとう。
-[p]
-[voice storage="data11/ボイス/v_yuu0180.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「でもこれぶかぶかだよね。こんな大きさじゃ、どんなに固定してもすぐにずり落ちちゃうんじゃないかな」
-[p]
-[voice storage="data1/ボイス/v_res0057.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「妹、ツッコミが大嫌いだと言った筈なんですが。罰としてスカートめくれ。今すぐ」
-[p]
-[voice storage="data11/ボイス/v_yuu0181.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「嫌だよ！？　それこそただの嫌がらせだよ、兄妹ですることじゃないよ？」
+亾v_res0054亂大藏里想奈亃「与其说恶心，不如说很不爽。妹妹要离你远点」好过分啊，明明是你自己说要让我换上的。亾v_res0055亂大藏里想奈亃「话虽如此……这是作为血脉相连的妹妹的意见。刨除主观因素说说真实看法吧，我想已经达到就算走在大街上，也基本不会被人怀疑是男扮女装的程度了」亾v_yuu0179亂大藏游星亃「诶？」亾v_res0056亂大藏里想奈亃「虽然不知道真正的人妖们会不会发现，不过绝对可以骗过女性的耳目。似乎连胸罩也好好地穿着呢，胸部的大小用胸垫就可以掩饰过去了吧」啊，如果只是想捉弄我的话，是不会连胸罩都借给我穿上的呢。谢谢你。亾v_yuu0180亂大藏游星亃「但这个松松垮垮的呀。这种大小无论怎么固定，也会很快滑落下来的，不是吗」亾v_res0057亂大藏里想奈亃「妹妹应该说过最讨厌被人吐槽了吧，作为惩罚，把裙子卷起来，现在马上」亾v_yuu0181亂大藏游星亃「不要啊！？这可就是单纯的捉弄人了，作为兄妹不应该做这种事啊？」
 [p]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data1/ボイス/v_res0058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「先にセクハラ発言したのはどっちですか、この女装兄。一度でも女装した事実を上の兄にバラされたくなければ、大人しく辱めを受けなさい」うぅ……りそなならともかく、お兄様に女装したなんて知られたら、社会的に抹殺されてしまう。
+亾v_res0058亂大藏里想奈亃「先做出性骚扰发言的是谁啊，你这女装哥哥。虽说只有一次，但如果不想让我把你曾经男扮女装的事捅给大哥知道的话，就老老实实地接受羞辱吧」呜呜……里想奈的话暂且不论，被哥哥大人知道我曾经男扮女装过的话，绝对会被他从社会中抹杀掉。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/asa01b.png"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_yuu0182.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「これでいい……？」
+亾v_yuu0182亂大藏游星亃「这样可以吗……？」
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm42.ogg"]
-[voice storage="data1/ボイス/v_res0059.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「恥ずかしさのせいか内股になっていますね。あなたの見た目は華奢ですが、立ち方や歩き方は男然としたところがあります。その姿勢なら女性らしく見えるので、足の角度を忘れないようにしてください」あ、これもただの嫌がらせじゃなくて、女性として過ごすための授業だったんだ。ありがとう。
-[p]
-[voice storage="data1/ボイス/v_res0060.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「後は女性としての生活習慣を身に付けることですね。これから入学までの一ヶ月、毎日女装して過ごしましょう。化粧だったり毛を剃ったり、月のものも本当に『ある』体で生活します。でないとバレます」
-[p]
-[voice storage="data11/ボイス/v_yuu0183.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「それは本気で僕を受験させるつもりで言ってるの？」
-[p]
-[voice storage="data1/ボイス/v_res0061.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「嫌なんですか？」
-[p]
-[voice storage="data11/ボイス/v_yuu0184.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「いや、絶対に受かるよ。服飾の基礎を調べる試験はあるだろうけど、そのぐらいはハウススクーリングで修了してるから」
-[p]
-[voice storage="data1/ボイス/v_res0062.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「良い自信だと思います。キモいけど頑張ってくれるでしょう」
-[p]
-[voice storage="data11/ボイス/v_yuu0185.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うん。自分でもキモいと思うよ。でも夢のために三年間がんばってみる」「夢のため」が免罪符になるわけじゃないけど、世の中には迷惑を掛けずにファッションモデルを続けた男性もいる。一ヵ月このまま生活して、周りが事実を知らずにいれば迷惑が掛からないとわかったら、本気で進学をしよう。
-[p]
-[voice storage="data1/ボイス/v_res0063.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あと一応、犯罪行為ですから、そこだけは忘れないようにした方がいいです」
+亾v_res0059亂大藏里想奈亃「是因为羞耻吗，变成内八字了呢。虽然你看起来很纤细，不过站姿和走路的方式还是有很像男性的地方。如果用这种姿势的话，看着就会更加女性化，所以请不要忘记脚的角度」啊，这也不仅仅是想捉弄，而是为了让我能作为女性生活而进行的授课呢。谢谢你。亾v_res0060亂大藏里想奈亃「之后就是要培养作为女性的生活习惯了。从现在开始到入学的一个月期间，每天都穿着女装度过吧。要化妆、清理体毛，每个月的那个也要像真的『会来』那样生活下去。否则就会露馅的」亾v_yuu0183亂大藏游星亃「这是说真的打算要让我去参加考试吗？」亾v_res0061亂大藏里想奈亃「不想去吗？」亾v_yuu0184亂大藏游星亃「不，我绝对要去考试。虽然可能会有考察服装设计基础的内容，但那种程度的已经在家庭教师那里学过了」亾v_res0062亂大藏里想奈亃「我觉得有自信很好呢，虽然很恶心，不过还是应该说加油吧」亾v_yuu0185亂大藏游星亃「嗯。就算我自己也觉得恶心呢。不过为了梦想，这三年里我会努力看看的」「为了梦想」虽不能成为免罪符，世界上也是有不用给任何人添麻烦也能继续做着时装模特的男性的。像这样生活一个月之后，如果能在周围毫不知情的情况下不给别人添麻烦的话，就真的去上学吧。亾v_res0063亂大藏里想奈亃「还有，因为多少属于犯罪行为，我想这一点你还是不要忘了为好」
 [p]
 [playbgm storage="data1/音楽/bgm42.ogg"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_yuu0186.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うん……でも夢のためだから……」
+亾v_yuu0186亂大藏游星亃「嗯……但是为了梦想，所以……」
 [p]
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C02_02A.ks" target="*MAIN"]
+[jump storage="scenario/本編/c02_02a.ks" target="*MAIN"]

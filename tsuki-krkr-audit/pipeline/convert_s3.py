@@ -15,7 +15,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 from qlie_expr import translate, translate_assign
 
 ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
-SRC = ROOT / "scenario_merged"
+# 默认用汉化版中文剧本；QLIE_SRC=scenario_merged 可切回日文原版
+_DEFAULT_SRC = "scenario_cn" if (ROOT / "scenario_cn").is_dir() else "scenario_merged"
+SRC = ROOT / os.environ.get("QLIE_SRC", _DEFAULT_SRC)
 OUT = ROOT / "krkr" / "scenario"
 REPORT = ROOT / "convert_report.json"
 EXTRACTED = ROOT / "extracted"
@@ -84,6 +86,16 @@ def resolve(assets, kind, name):
     stem = key[:-4] if key.endswith(".ogg") else key
     hit = tbl.get(stem) or tbl.get(key)
     return (hit, True) if hit else (name, False)
+
+
+def decode_script(data):
+    """中文剧本导出为 UTF-8，日文原本是 cp932；严格优先 UTF-8 再回退。"""
+    for enc in ("utf-8-sig", "cp932"):
+        try:
+            return data.decode(enc)
+        except UnicodeDecodeError:
+            pass
+    return data.decode("gb18030", errors="replace")
 
 
 def build_asset_index():
@@ -489,7 +501,7 @@ class Converter:
                 target = pos[0] if pos else rest
                 body = self.includes.get(target)
                 if body is not None and depth < 4:
-                    self.convert_lines(body.decode("cp932", errors="replace"), out, selfname, depth + 1)
+                    self.convert_lines(decode_script(body), out, selfname, depth + 1)
                     block_open = False
                     self.bump("include_inline")
                 else:
@@ -592,16 +604,24 @@ class Converter:
                         out.append(f'[qlie tag="{name}" raw="{esc(",".join(pos))}"]')
                         self.bump("jmp_dynamic")
 
-            elif sig == "\\" and name in (
-                    "t", "pm", "v", "s", "p", "l", "i", "vexs", "for", "wait",
-                    "clk", "case", "del", "init", "vtn", "draw", "svar",
-                    "brk", "e", "file4"):
-                out.append(f'[qop name="{esc(name)}" arg="{esc(rest)}"]')
+            elif name == "env":
+                # 中文版独有的环境层清屏指令；引擎侧无对应层，静默跳过
+                out.append(f'[qop name="env" arg="{esc(rest)}"]')
                 self.bump("qop")
             elif sig == "\\" and name in (
                     "t", "pm", "v", "s", "p", "l", "i", "vexs", "for", "wait",
                     "clk", "case", "del", "init", "vtn", "draw", "svar",
-                    "brk", "e", "file4"):
+                    "brk", "e", "file4", "env"):
+                out.append(f'[qop name="{esc(name)}" arg="{esc(rest)}"]')
+                self.bump("qop")
+            elif name == "env":
+                # 中文版独有的环境层清屏指令；引擎侧无对应层，静默跳过
+                out.append(f'[qop name="env" arg="{esc(rest)}"]')
+                self.bump("qop")
+            elif sig == "\\" and name in (
+                    "t", "pm", "v", "s", "p", "l", "i", "vexs", "for", "wait",
+                    "clk", "case", "del", "init", "vtn", "draw", "svar",
+                    "brk", "e", "file4", "env"):
                 out.append(f'[qop name="{esc(name)}" arg="{esc(rest)}"]')
                 self.bump("qop")
             elif name == "file4":
@@ -653,9 +673,9 @@ class Converter:
         return fixed
 
     def convert_file(self, src, dst):
-        rel = src.relative_to(SRC).with_suffix("")
+        rel = dst.relative_to(OUT).with_suffix("")
         selfname = str(rel).replace("\\", "/")
-        text = src.read_bytes().decode("cp932", errors="replace")
+        text = decode_script(src.read_bytes())
         self.selfname = selfname
         self.pending_filejump = False
         out = []
@@ -668,9 +688,11 @@ class Converter:
 
     def run(self):
         files = sorted(SRC.rglob("*.s"))
-        print(f"待转换 {len(files)} 个脚本", flush=True)
+        print(f"源 {SRC.name} | 待转换 {len(files)} 个脚本", flush=True)
         for i, p in enumerate(files, 1):
-            self.convert_file(p, OUT / p.relative_to(SRC).with_suffix(".ks"))
+            r = p.relative_to(SRC)
+            dst = OUT / r.parent / (r.stem.lower() + ".ks")
+            self.convert_file(p, dst)
             if i % 60 == 0:
                 print(f"  {i}/{len(files)}", flush=True)
 
@@ -728,7 +750,10 @@ def to_storage(path):
         p = p[:-2]
     if not p.lower().endswith(".ks"):
         p = p + ".ks"
-    return "scenario/" + p
+    parts = p.split("/")
+    stem = parts[-1][:-3]
+    parts[-1] = stem.lower() + ".ks"
+    return "scenario/" + "/".join(parts)
 
 
 def load_flow():
@@ -750,7 +775,10 @@ def to_storage(path):
         p = p[:-2]
     if not p.lower().endswith(".ks"):
         p = p + ".ks"
-    return "scenario/" + p
+    parts = p.split("/")
+    stem = parts[-1][:-3]
+    parts[-1] = stem.lower() + ".ks"
+    return "scenario/" + "/".join(parts)
 
 
 def main():

@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"いま会いたい一番のひと\"|\"１２月下旬\""]
+[scenetitle arg="\"如今最想见到的人\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/L12_03B.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_03b.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -29,29 +29,25 @@
 [p]
 [playbgm storage="data1/音楽/bgm34.ogg"]
 [cm]
-十二月も末に近付いて参りましたが、イギリスにはもう雪が降ったでしょうか。かれこれ一ヵ月近くも外出していないので人から伝えきいた話ですが、どうやらこちらは寒いようです。雪こそ降っていませんが、マフラーや手袋などの防寒具は必須とのことでした。いつか二人で体を温めあった寒い日のことを思いだします。僕が側にいなくては凍えてしまうのではないかと心配になります。いまあなたは一人で震えていませんか？あなたに会って話したいことが沢山あります。伝えたかったことも沢山あります。泣きたくなるほどの愛情も、叫びたくなるほどの激情も抱えています。また、会いたいです。あなたはいま、ぼくに会いたいと願ってくれますか？ぼくと過ごしたあの日に帰りたいと思ってくれていますか？…………。
+十二月也接近尾声了，英国已经下雪了吧。大概一个月没有外出，听说这边也很冷的样子。虽然没有下雪，围巾、手套之类的防寒用品也是必不可少的。想起曾几何时两个人互相依偎取暖的日子，我很担心我不在身边，您有没有被冻坏。现在您在一个人发抖吗？我想见您，有很多很多话想对您说。我怀揣着泫然的爱情，叱咤着自己无限激情，想要把好多好多事情全都告诉您。我想再次见到您，您现在也盼望着和我相见吗？您想回到和我一起度过的那些日子吗？…………
 [p]
 [stopbgm]
 [cm]
-嘘です。
+骗人的。
 [p]
 [playbgm storage="data1/音楽/bgm40.ogg"]
 [cm]
-僕は、ひどい嘘をつきました。ごめんなさい。何度あやまっても足りないかもしれません。ぼくがいま一番に会いたいのはあなたではないんです。ぼくがいま、一番に話したいのはあなたではないんです。あなたに会うことはもう叶わないのだから、もしも願いが叶うのなら、ぼくはなにを差しおいてもあなたとの再会を望まなければなりません。でも、違うんです。どうしても、ぼくは彼女に会いたいんです。泣きたくなるほどの愛情も、叫びたくなるほどの激情も、いまはすべて彼女のために捧げる感情なのです。また、会いたいです。ぼくは彼女に会いたい。彼女が一人で震えているのなら、いますぐに駆けつけて抱きしめたい。もう過去に戻りたいなんて思いません。たとえあなたに感謝の言葉を告げられるとしても、彼女と離れることになった一ヵ月前に戻れるとしても、ぼくは時間を戻したいなんて思いません。だから明日の彼女にいますぐ会いたい。会って、ぼくはいま幸せですと告げたい。あなたの笑顔はぼくの世界を変えてくれました。過去が変わり世界は輝き、生まれてきて幸せだと感じました。彼女の笑顔は世界をまた新しく変えてくれました。明日が変わり未来は煌き、生きていて幸せだと感じています。彼女はぼくを「必要だ」と言ってくれました。お互いを求めあう間柄とはなんて素敵な関係でしょう。あなたはぼくの幼い頃に、誰かのために何かをしようとしたぼくの行いを「とても良いこと」だと言ってくれました。その教えはきっと正しかったんです。彼女のためにと願ったぼくは、いまとても幸せな気持ちでいられるからです。だからぼくは今すぐ彼女のもとへ行かなければなりません。気丈ではあっても、まだまだ世間に不慣れな彼女を支えてあげなければいけません。彼女がもし弱っているのなら、泣いているのなら、ぼくはいますぐにでも「良いこと」をしたい。彼女に会いたい。すぐにでも駆けつけたい。
+我撒了个大谎，对不起。可能无论道歉多少次都不够。我现在最想见到的人并不是您。我现在最想说话的人并不是您。因为和您相见的愿望已经无法实现了。假如能够实现的话，我无论舍弃什么也必须祈求与您再会。可是，并非如此。无论如何，我也想见到她。泫然的爱情，无限的激情，现在全都是为她奉献的感情。我想再次见到她，我想见她。如果她正在一个人发抖的话，我想立刻跑过去抱住她。回到过去什么的已经不再去想了。即使您会对我说出感谢的话语，即使可以回到和她离别的一个月前，我也不再想要回到过去了。所以我想立刻见到明天的她，我想见到她，告诉她我现在很幸福。您的笑容改变了我的世界。过去改变了，世界开始闪耀，我深切地感受到被您生下来的幸福。她的笑容再次改变了我的世界。明天改变了，未来光辉灿烂，我深切地感受到活着的幸福。她说过我是「不可或缺的」，彼此不可或缺真是一种美好的关系呢。您在我小的时候，对于我想要为谁做点什么的行为，说「这是非常好的事」。那个教诲一定没有错，因为想要为她效力的我现在感到非常幸福。所以我现在必须马上到她身边去。她虽然很坚强，但是还有点涉世未深，所以我必须支撑起她。万一她正在泄气、正在哭泣的话，我想立刻去做「好事」。我想见她，我现在很想立刻冲到她身边。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-僕はいまルナ様に会いたい！ありがとうお母さん！　僕は幸せです！だからなんの衒いもなく一番の願いを言います。会いたい。ルナ様に会いたい。僕の大好きなひとにもう一度会いたい。大好きです、愛しています。また二人で未来を目指す日を夢見させてください。舞台は世界です。夢なら大きな方がいいでしょう？　笑ってくれて構いません。僕もめいっぱい笑います。あなたの側で、あなたと笑いながら、沢山の服を作りながら生きていきたい。好きです。ルナ様のことが好きです……。愛しています……。
-[p]
-[voice storage="data1/ボイス/v_lun4354.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ＠】[/font][r]「私も愛してる」
+我想马上见到露娜大人！妈妈，谢谢您！我很幸福！所以无需掩饰，说出我最大的愿望。我想见她。我想见露娜大人。我想和我最喜欢的人再次相见。我最喜欢你了，我爱你。请让我梦见两个人再次展望未来的日子。舞台是世界，梦还是大一点比较好吧？就算取笑我也无所谓，我也要尽情大笑。我想要在你身边、和你一边欢笑、一边做出很多衣服，这样生活下去。我喜欢你。我喜欢露娜大人……我爱你……亾v_lun4354亂樱小路露娜仐　　　　亃「我也爱你」
 [p]
 [stopbgm]
 [cm]
-愛してます……僕も……。愛して……。
+我也……爱你……爱你……
 [p]
 [cm]
 [cm]
@@ -59,202 +55,19 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/lun09a.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
-[voice storage="data14/ボイス/v_yuu0538.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナさま……？」
-[p]
-[voice storage="data1/ボイス/v_lun4355.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ほら、また会っただろう？」
-[p]
-[voice storage="data1/ボイス/v_lun4356.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「絶対、会えると思ってたんだ。約束したからな。私は君との約束は破らないんだ」
-[p]
-[voice storage="data14/ボイス/v_yuu0539.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ様……」頭がなにか柔らかいものの上にのせられている。これはルナ様の体……？
-[p]
-[voice storage="data1/ボイス/v_lun4357.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「でも君の方はひとつ約束を破っている。体を大切にしろと言ったのに、少しやつれているじゃないか」からかうようにルナ様が僕を責める。でもその手はとても優しく額の上を撫でていった。たまらなく心地良い。
-[p]
-[voice storage="data14/ボイス/v_yuu0540.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ様……どうしてここに……」
-[p]
-[voice storage="data1/ボイス/v_lun4358.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君が前日になったら衣装をこの部屋まで取りに来てほしいと言ったんだろう」
-[p]
-[voice storage="data14/ボイス/v_yuu0541.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「言いました……でも、ルナ様本人が来てくれるなんて、思いませんでした」
-[p]
-[voice storage="data1/ボイス/v_lun4359.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私以外に誰が来るんだ。君もいま、私に会いたいと言ってくれていたじゃないか」
-[p]
-[voice storage="data14/ボイス/v_yuu0542.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「寝言を……言っていましたか？」
-[p]
-[voice storage="data1/ボイス/v_lun4360.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「言っていた。恥ずかしいほど愛情を訴えてくれていた」聞かれてたんだ。自分が口に出していたのも驚いたけど、それ以上に本人に聞かれてとても恥ずかしい。何度も、愛してるって……言った気がする。しばらく羞恥に戸惑って喋れなかった。ルナ様はそんな僕を上から見下ろして、楽しそうにしていた。だけど羞恥の心は僕の意識をはっきりとさせ、現実の世界に残っている大切な問題を思いださせた。
-[p]
-[voice storage="data14/ボイス/v_yuu0543.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ……」
-[p]
-[voice storage="data1/ボイス/v_lun4361.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どうした？」
-[p]
-[voice storage="data14/ボイス/v_yuu0544.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「衣装が……まだ完成していないんです。あと一つだけですけど工程が残っていて……僕は途中で寝てしまって……しかも、縫っている最中だったのに」千鳥がけの裾始末。縫い方としてはまつり縫いよりも手間の掛かる千鳥がけを選んでしまったから、ルナ様に待ってもらうことになる。一時間掛けても終わる作業じゃない。
-[p]
-[voice storage="data1/ボイス/v_lun4362.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「終わった」
-[p]
-[voice storage="data14/ボイス/v_yuu0545.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？」
-[p]
-[voice storage="data1/ボイス/v_lun4363.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「終わったんだ。君が三時間ほど眠っている間に、私が最後の裾の始末を終えた」三時間？　そんなに自分が寝ていたことにも驚いたけど、じゃあルナ様はその間ずっと僕を起こさずに手縫いをして？
-[p]
-[voice storage="data14/ボイス/v_yuu0546.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ様に、そんな手間と時間の掛かることを……」
-[p]
-[voice storage="data1/ボイス/v_lun4364.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君が自分でやろうとしていたことだろう？　そのうえ君は、ただ終わらせようとしていたんじゃない」
-[p]
-[voice storage="data1/ボイス/v_lun4365a.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まつり縫いでは、裾を靴で踏んでしまったときに引っかかる可能性がある。そう考えたから、自分の手間よりも私のことを優先して、より大変な千鳥がけを選んだんだろう？」
-[p]
-[voice storage="data1/ボイス/v_lun4366.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「こんな状況でも着る人間のことを……私のことを考えて、手間を惜しまなかったんだろう？」ルナ様の手が頬に当たった。親指の先が唇の端に当たっている。
+亾v_yuu0538亂小仓朝日仐大藏游星亃「露娜大人……？」亾v_lun4355亂樱小路露娜亃「你看，又见面了吧？」亾v_lun4356亂樱小路露娜亃「我一直认为我们绝对还能再次相见。因为我们约好了嘛，我不会破坏和你之间的约定的」亾v_yuu0539亂小仓朝日仐大藏游星亃「露娜大人……」我的头枕在某种柔软的东西上面，这是露娜大人的身体……？亾v_lun4357亂樱小路露娜亃「但是你却破坏了一个约定。明明说了要保重身体，你怎么有点瘦了」露娜大人就像揶揄似地责备我。但是她的手非常温柔地抚摸着我的额头，真是舒服极了。亾v_yuu0540亂小仓朝日仐大藏游星亃「露娜大人……为什么在这里……」亾v_lun4358亂樱小路露娜亃「你不是说过在展会的前一天到这个房间来取衣服吗」亾v_yuu0541亂小仓朝日仐大藏游星亃「说过……但是，没想到露娜大人会亲自过来」亾v_lun4359亂樱小路露娜亃「除了我还能有谁来，而且你不是说了现在想马上见到我吗」亾v_yuu0542亂小仓朝日仐大藏游星亃「我说了……梦话吗？」亾v_lun4360亂樱小路露娜亃「你说了，还用令人害羞的话倾诉爱情」被她听到了。从自己口中说出这些话已经很震惊了，此外还被她本人听到了，真是非常丢人。好像说了无数次「我爱你」什么的……我因为害羞而暂时不知道该说什么了。露娜大人低头看着这样的我，似乎很开心的样子。但是羞耻之心使我的意识变得清醒，想起了现实世界中残留的重要问题。亾v_yuu0543亂小仓朝日仐大藏游星亃「啊……」亾v_lun4361亂樱小路露娜亃「怎么了？」亾v_yuu0544亂小仓朝日仐大藏游星亃「衣服……还没有完成。还剩下最后一项工作……我在途中睡着了……而且还是在缝到最中间的时候」千鸟缝的裙裾，因为选择了比暗缝更费工夫的千鸟缝，所以要让露娜大人等一会儿了。这不是一个小时就能完成的工作。亾v_lun4362亂樱小路露娜亃「完成了」亾v_yuu0545亂小仓朝日仐大藏游星亃「诶？」亾v_lun4363亂樱小路露娜亃「已经完成了。你睡了大概三个小时，在此期间我把最后的裙裾完成了」三个小时？我竟然睡了那么久，露娜大人在此期间为了不吵醒我而一直用手缝？亾v_yuu0546亂小仓朝日仐大藏游星亃「竟然让露娜大人做那么费时费力的事……」亾v_lun4364亂樱小路露娜亃「你是想自己做吧？而且你还想自己把它做完不是吗」亾v_lun4365a亂樱小路露娜亃「如果使用暗缝，裙摆被鞋子踩到的时候有可能会拉开，考虑到这一点，宁可自己多费点事也要先考虑到我，所以才选择了更加困难的千鸟缝吧？」亾v_lun4366亂樱小路露娜亃「在这种状况下还为穿的人……为我着想，而不嫌麻烦对吧？」露娜大人的手放在我的脸颊上，大拇指的指尖抚摸我的唇边。
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/lun09b.png"]
-[voice storage="data1/ボイス/v_lun4367.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君は相変わらずだな」
-[p]
-[voice storage="data1/ボイス/v_lun4368.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私のためなら手抜きなんてしない。妥協なんて覚えない。諦めようとしない」
-[p]
-[voice storage="data1/ボイス/v_lun4369.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君の作った衣装を見ればわかる。ほんの少しも疑う余地のないほど、私に対する誠意と愛情が込められていた」
-[p]
-[voice storage="data14/ボイス/v_yuu0547.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「いいえルナ様こそ……いつも僕に感謝して……僕を必要としてくれました」
-[p]
-[voice storage="data14/ボイス/v_yuu0548.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そのひとのためにどれほど尽くそうとしても、ルナ様に喜んでいただけたときの顔を思うと、苦労が苦労でなくなり、結局は自分のためになることばかりです」
-[p]
-[voice storage="data14/ボイス/v_yuu0549.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「これでは誠意ではありません、もっとルナ様のために……尽くさせてください」
-[p]
-[voice storage="data1/ボイス/v_lun4370.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いつか自分の愛で潰れるぞ？」
-[p]
-[voice storage="data14/ボイス/v_yuu0550.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「大丈夫です。ルナ様は僕をコントロールするのがお上手ですから」
-[p]
-[voice storage="data1/ボイス/v_lun4371.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ふん」頬がつねるように引っぱられた。でもそれは故意ではなく、手に力が入ってしまっただけみたいだ。
-[p]
-[voice storage="data1/ボイス/v_lun4372.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君は本当に私のことが好きだな」
-[p]
-[voice storage="data14/ボイス/v_yuu0551.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい、大好きです。お慕いしています」
-[p]
-[voice storage="data1/ボイス/v_lun4373.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私も好きだ」
-[p]
-[voice storage="data14/ボイス/v_yuu0552.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「愛しています」
-[p]
-[voice storage="data1/ボイス/v_lun4374.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私も愛してる」
-[p]
-[voice storage="data1/ボイス/v_lun4375.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「会いたかった」
-[p]
-[voice storage="data14/ボイス/v_yuu0553.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕も……たった一ヵ月の間を何年の別れにも思い……」
-[p]
-[voice storage="data14/ボイス/v_yuu0554.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「また会えるとわかっているのに……ずっと、ずっとお会いしたいと願っていました……！」
+亾v_lun4367亂樱小路露娜亃「你还是一点都没变啊」亾v_lun4368亂樱小路露娜亃「为了我而绝不偷工减料，不知道妥协，不半途而废」亾v_lun4369亂樱小路露娜亃「只要一看你做的衣服就明白了。真的一点让人怀疑的余地都没有，饱含对我的诚意和爱情」亾v_yuu0547亂小仓朝日仐大藏游星亃「不，露娜大人才是……总是感谢我……需要着我」亾v_yuu0548亂小仓朝日仐大藏游星亃「虽然很想为您尽力，但是只要想起露娜大人高兴时的样子，再苦再累也值，结果却成了自私的行为」亾v_yuu0549亂小仓朝日仐大藏游星亃「这不是诚意，请让我为了露娜大人……更加尽力吧」亾v_lun4370亂樱小路露娜亃「你早晚会被自己的爱给击溃哦？」亾v_yuu0550亂小仓朝日仐大藏游星亃「不要紧，因为露娜大人很擅长控制我」亾v_lun4371亂樱小路露娜亃「哼」脸颊被拧了一下。不过好像不是故意的，只是手上单纯地用了点力而已。亾v_lun4372亂樱小路露娜亃「你真的很喜欢我啊」亾v_yuu0551亂小仓朝日仐大藏游星亃「是的，非常喜欢，我爱慕着您」亾v_lun4373亂樱小路露娜亃「我也喜欢你」亾v_yuu0552亂小仓朝日仐大藏游星亃「我爱您」亾v_lun4374亂樱小路露娜亃「我也爱你」亾v_lun4375亂樱小路露娜亃「想死你了」亾v_yuu0553亂小仓朝日仐大藏游星亃「我也是……仅仅一个月却好像分别了多年一样……」亾v_yuu0554亂小仓朝日仐大藏游星亃「明明知道还能再次相见……我一直不停地盼望着见到您……！」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/lun09c.png"]
-[voice storage="data1/ボイス/v_lun4376.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ありがとう……！」
-[p]
-[voice storage="data14/ボイス/v_yuu0555.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ様……！」その手を握った。彼女も握りかえしてくれた。
-[p]
-[voice storage="data14/ボイス/v_yuu0556.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「また会えるとわかっていたから……ずっと笑っているつもりだったのに、会いたいと思ったときに声を聞けないと、苦しくなってしまう気持ちが切なくて……」
-[p]
-[voice storage="data14/ボイス/v_yuu0557.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お会いできて幸せです……僕はあなたのことが好きです……！」
-[p]
-[voice storage="data1/ボイス/v_lun4377.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私も好きだ……大好きなんだ君が……いつでも側にいてほしいんだ、君に……！」
-[p]
-[voice storage="data1/ボイス/v_lun4378.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「愛しているんだ……愛しているから……！」
-[p]
-[voice storage="data14/ボイス/v_yuu0558.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ様……！」
-[p]
-[voice storage="data1/ボイス/v_lun4379.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今は……君の主人じゃない。そのままで愛してくれていい……！」
-[p]
-[voice storage="data14/ボイス/v_yuu0559.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ……」
-[p]
-[voice storage="data14/ボイス/v_yuu0560.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナっ！」
+亾v_lun4376亂樱小路露娜亃「谢谢……！」亾v_yuu0555亂小仓朝日仐大藏游星亃「露娜大人……！」我握住了她的手，她也回握了我的手。亾v_yuu0556亂小仓朝日仐大藏游星亃「因为知道还能相见……所以想微笑着度过这段日子，但是在想见您的时候却听不到您的声音，内心十分痛苦……」亾v_yuu0557亂小仓朝日仐大藏游星亃「见到您真是太幸福了……我喜欢您……！」亾v_lun4377亂樱小路露娜亃「我也喜欢你……最喜欢你了……希望你一直待在我身边……！」亾v_lun4378亂樱小路露娜亃「我爱你……因为我爱你……！」亾v_yuu0558亂小仓朝日仐大藏游星亃「露娜大人……！」亾v_lun4379亂樱小路露娜亃「现在……我不是你的主人，就这样爱我也可以……！」亾v_yuu0559亂小仓朝日仐大藏游星亃「露娜……」亾v_yuu0560亂小仓朝日仐大藏游星亃「露娜！」
 [p]
 [cm]
 [cm]
@@ -266,7 +79,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32d.png"]
-名前を呼んだことで愛情は膨れあがり、抑えきれなくなった僕たちはお互いの体を抱きしめた。めいっぱいの力で抱きしめあった。口付けを何度も交わしあった。求めあう気持ちは、僕たちをより深い行為へと導いていった。
+直呼其名使得爱意更加高涨，再也抑制不住，我们互相拥抱，用最大力气互相拥抱。无数次唇齿相接，互相渴望的心情将我们引向更深的行为。
 [p]
 [cm]
 [stopbgm]
@@ -274,26 +87,20 @@
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -301,11 +108,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_03B.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_03b.ks" target="*MAIN"]

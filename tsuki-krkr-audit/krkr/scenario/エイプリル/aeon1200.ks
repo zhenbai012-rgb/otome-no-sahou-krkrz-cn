@@ -4,7 +4,7 @@
 [eval exp='"Scenario\\RootApril.s"']
 [eval exp='"Scenario\\selectApril.s"']
 [savepoint arg="0"]
-[scenetitle arg="\"『衣遠兄様の華麗なる一日（１２時～）』\"|\"日付不定\""]
+[scenetitle arg="\"『衣远哥哥大人华丽的一天（12点～）』\"|\"日期不明\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -12,7 +12,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/エイプリル/AEON1600.ks" target="*MAIN"]
+[jump storage="scenario/エイプリル/aeon1600.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -30,197 +30,166 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_00.png"]
 [cm]
-[voice storage="data12/ボイス/ap_v_aeo0117.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「俺はこの学院の男女の教室は別々にしようと考えている」
+亾ap_v_aeo0117亂大藏衣远亃「我在考虑，要让这个学校的男女生分开教室上课」
 [p]
 [layopt layer=1 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm50.ogg"]
-[voice storage="data11/ボイス/v_asa0084.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「そうなのですか。でもどうして急に？」
+亾ap_v_asa0084亂小仓朝日仐大藏朝日亃「是这样吗，但是为什么会突然这么想？」
 [p]
 [layopt layer=2 page=fore left=$center top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_01.png"]
-[voice storage="data12/ボイス/ap_v_aeo0118.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「貴様たちの年頃では、男女を同じ教室にすれば勉学以外のことばかり考える。それでは意味がない」
+亾ap_v_aeo0118亂大藏衣远亃「到你们这个年纪，男女同教室的话就老是会考虑些学习以外的事。这样的话就没有意义了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0085.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「そうでしょうか。そういった生徒はごく一部だと思いますが」
+亾ap_v_asa0085亂小仓朝日仐大藏朝日亃「是这样吗，我觉得那样的学生只是一小部分而已」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_02.png"]
-[voice storage="data12/ボイス/ap_v_aeo0119.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ところでその話とはまるで関係ないが、妹よ、男子から告白されたことがあるらしいな」
+亾ap_v_aeo0119亂大藏衣远亃「话说回来，虽然跟刚才的话题完全无关，妹妹啊，听说你被男生告白过吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0086.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「えっ」
+亾ap_v_asa0086亂小仓朝日仐大藏朝日亃「诶」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_16.png"]
 [playse storage="data5/効果音/se135.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0087.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「えっ、ええっ！？　だ、誰からそんな話を……！？」
+亾ap_v_asa0087亂小仓朝日仐大藏朝日亃「诶、诶诶！？这、这是听谁说的……！？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_35.png"]
-[voice storage="data12/ボイス/ap_v_aeo0120.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ククク、俺を甘くみないことだ。裏の世界には裏の情報網というものが存在している」
+亾ap_v_aeo0120亂大藏衣远亃「哼哼哼，不要小看我。地下世界存在着所谓的地下情报网」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0088.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「あ、りそなですか」
+亾ap_v_asa0088亂小仓朝日仐大藏朝日亃「啊，是里想奈吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0121.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「裏の情報網だ」
+亾ap_v_aeo0121亂大藏衣远亃「是地下情报网」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0089.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「りそなはまたそういうことをお兄様に吹きこんで……酷いなあ」
+亾ap_v_asa0089亂小仓朝日仐大藏朝日亃「里想奈又向哥哥大人打这样的小报告……真过分啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_04.png"]
-[voice storage="data12/ボイス/ap_v_aeo0122.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「俺がその情報を得たのは裏の組織によるものだが『吹きこむ』と口にしたということは、告白されたのは事実だな？」
+亾ap_v_aeo0122亂大藏衣远亃「虽说我的情报是从地下情报网获得的，但是既然你说了『打小报告』，也就是说，被告白是事实了？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0090.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「告白ではありませんが、それに近いものはありました」
+亾ap_v_asa0090亂小仓朝日仐大藏朝日亃「虽然算不上告白，不过跟那接近的事情确实发生过」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_05.png"]
-[voice storage="data12/ボイス/ap_v_aeo0123.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「どの生徒だ」
+亾ap_v_aeo0123亂大藏衣远亃「是哪个学生」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0091.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「先ほどのお兄様のお言葉を聞く限り、注意や、謹慎の処分を受けるかもしれません。だから教えられません」
+亾ap_v_asa0091亂小仓朝日仐大藏朝日亃「从前面哥哥大人说过的话来看，那学生说不定会受到警告或者禁闭之类的处分，所以我不会告诉你的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_09.png"]
-[voice storage="data12/ボイス/ap_v_aeo0124.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「八つ裂き程度の処分にしかしない」
-[p]
-[voice storage="data11/ボイス/v_asa0092.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「それ以上の処分なんてありません。それと告白をされる以前に、私には好きなひとがいると周りにはあらかじめ伝えてあります」
+亾ap_v_aeo0124亂大藏衣远亃「只会是五马分尸程度的处分而已啦」亾ap_v_asa0092亂小仓朝日仐大藏朝日亃「没有比这更重的处分了啊。而且，在我被告白之前，我已经对周围人说过，我有喜欢的人了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_04.png"]
-[voice storage="data12/ボイス/ap_v_aeo0125.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「フン、それは聞き捨てならないな。学院長の妹が恋愛などしていては示しがつかない。今ここで、その男の名前を明かしてもらおう」
+亾ap_v_aeo0125亂大藏衣远亃「哼，这可不能当作没听到啊，校长的妹妹谈恋爱可没办法给别人做榜样。现在，就在这儿，把那个男人的名字说出来」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0093.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「いえ、身近にいる兄が素敵すぎて、他の男性は目に入らないと伝えています。私の好きなひとはお兄様ということにさせていただいてます」
+亾ap_v_asa0093亂小仓朝日仐大藏朝日亃「不，我只是告诉了他们，在我身边的哥哥太过优秀，其他的男人都看不上眼而已。也就是说，我把哥哥大人说成是自己喜欢的人了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_06.png"]
-[voice storage="data12/ボイス/ap_v_aeo0126.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「くだらないことを言いふらすな。ところで先ほどの話に戻るが、俺も八つ裂きはやり過ぎだと思っていたところだ。処分等は無しとしよう」
+亾ap_v_aeo0126亂大藏衣远亃「不要到处宣扬无聊的事。返回之前说的话题，我也觉得五马分尸是有些过头了，处分就算了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0127.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だが処分しないのであれば、今までどれだけ告白紛いに声を掛けられたかも言えるだろう。俺には把握しておく義務がある。数を言え。言わなければ、俺が教室へ出向いて直々に調べる」
+亾ap_v_aeo0127亂大藏衣远亃「但是，如果不给予处分的话，到现在为止有多少人向你告白过就能说了吧。我有掌握情况的义务。把数字说出来。不说的话，我就去你的教室亲自调查」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0094.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「それは困ります。教室の中では１８人です」
+亾ap_v_asa0094亂小仓朝日仐大藏朝日亃「那还真是让人为难呢，在我教室里一共有18个人」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_04.png"]
-[voice storage="data12/ボイス/ap_v_aeo0128.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「１８人だと？　ククク、すぐに見破られる嘘をつくな。先ほど教室を見たが、男子は１クラスにつき１４名しかいなかった」
+亾ap_v_aeo0128亂大藏衣远亃「18个人？哼哼哼，不要撒这种马上就会被揭穿的谎。据我刚刚去教室所见，男生每个班都只有14个」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0095.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「ですから告白されたうちの４名は女子です」
+亾ap_v_asa0095亂小仓朝日仐大藏朝日亃「所以说，向我告白的人里有4个是女生」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_05.png"]
-[voice storage="data12/ボイス/ap_v_aeo0129.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「名前を言え。さもなければ教室へ行って一人ずつに問いただす」
+亾ap_v_aeo0129亂大藏衣远亃「告诉我名字，不然的话我就去你教室一个一个地问」
 [p]
-[fx kind="effect" motion="縦衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="廲徴寕"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse storage="data5/効果音/se310.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0096.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「それはあまりと言えばあんまりです。お許しください」
+亾ap_v_asa0096亂小仓朝日仐大藏朝日亃「这个再怎么说也太过分了，请放过我吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_04.png"]
-[voice storage="data12/ボイス/ap_v_aeo0130.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「フン、一名には心当たりがある。桜小路という生徒ではないだろうな」
+亾ap_v_aeo0130亂大藏衣远亃「哼，其中一个我心里有点数，该不会是那个叫樱小路的学生吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0097.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「どうしてそこまでご存知なのですか」
+亾ap_v_asa0097亂小仓朝日仐大藏朝日亃「为什么你会这么清楚」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -237,15 +206,13 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_09.png"]
 [layopt layer=12 page=fore visible=false]
-[voice storage="data12/ボイス/ap_v_aeo0131.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「やはりあの女か……奴だけは許さない。全く駄目だ、認められない。何故なら、貴様が桜小路に少し惹かれていることを知っているからだ」
+亾ap_v_aeo0131亂大藏衣远亃「果然是那个女人么……只有那个家伙我不能允许，绝对不行，我不会同意的。要说为什么的话，那是因为我知道你也对樱小路稍微有些憧憬」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0098.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「そ、そんなことはありません。彼女は女性で、私も女性です。彼女の才能は素晴らしいと思いますが、不純な関係は求めません」
+亾ap_v_asa0098亂小仓朝日仐大藏朝日亃「没、没有这回事。她是女生，我也是女生。虽说她的才能确实非常出色，但我不会去追求不纯洁的关系」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -262,8 +229,7 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg15a.png"]
 [layopt layer=3 page=fore visible=false]
-[voice storage="data12/ボイス/ap_v_aeo0132.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「黙れ！　あの女に二度も機会を与えるわけにはいかない。奴は危険過ぎる……貴様は俺のものだ！」
+亾ap_v_aeo0132亂大藏衣远亃「闭嘴！不能给那个女人第二次机会，那家伙太危险了……你是属于我的！」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=false]
@@ -286,85 +252,71 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_07.png"]
-[voice storage="data11/ボイス/v_asa0099.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「えっ。私がお兄様のもの、ですか？」
-[p]
-[voice storage="data12/ボイス/ap_v_aeo0133.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ちっ……誤解をするな、俺の妹を女にやるわけにはいかないという意味だ」
+亾ap_v_asa0099亂小仓朝日仐大藏朝日亃「呃，我是，属于哥哥大人的吗？」亾ap_v_aeo0133亂大藏衣远亃「切……不要误会，那是『我的妹妹不能交给一个女人』的意思」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0100.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「それでも構いません。今の言葉をもう一度お聞かせ願えないでしょうか」
+亾ap_v_asa0100亂小仓朝日仐大藏朝日亃「哪怕是那样也没关系，刚刚的话能请您再说一次给我听吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_26.png"]
-[voice storage="data12/ボイス/ap_v_aeo0134.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「断る。俺は同じことを二度言うのが嫌いだ。記憶の才能がない己の海馬の出来を悔やむことだな」
+亾ap_v_aeo0134亂大藏衣远亃「我拒绝。我讨厌把同样的话说第二次，没有记忆才能的话就去后悔自己的海马体发育得不好吧（注：海马体是大脑主要负责短期记忆和学习的部分）」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0101.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「お兄様、お願いいたします。もう一度言っていただけるなら、私にできることはなんでもいたします」
+亾ap_v_asa0101亂小仓朝日仐大藏朝日亃「哥哥大人，拜托您了。如果您能再说一次的话，只要是我能做到的事情，我什么都会去做」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_24.png"]
-[voice storage="data12/ボイス/ap_v_aeo0135.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ならば哀れにねだってみせろ。あまりに甘え方が情けなければ、考えてやらないこともない」
+亾ap_v_aeo0135亂大藏衣远亃「那么，就可怜兮兮地求我吧。如果你冲我撒娇的方式实在是非常丢人的话，我倒也不是不能考虑」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0102.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「あ、甘えるのですか……少し苦手ではありますが、お兄様に自分のものだと言っていただけるのであれば、思いつく限りのことをやってみたいと思います。どうかお付きあいください」
+亾ap_v_asa0102亂小仓朝日仐大藏朝日亃「撒、撒娇吗……虽然不太擅长，但是如果能让哥哥大人说出我是属于您的，我会尽力把自己能想到的话都说出来的。请您听着吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_34.png"]
 [stopbgm]
-[voice storage="data11/ボイス/v_asa0103.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「『お兄ちゃんに「俺のものだ」って言って欲しいなっ』」
+亾ap_v_asa0103亂小仓朝日仐大藏朝日亃「『好想让欧尼酱对我说「朝日是属于我的！」啊』」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data12/画像/effect/強調大拡大1a.png"]
+[image layer=base page=fore storage="effect/嫮挷戝奼戝1a"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_26.png"]
 [playbgm storage="data1/音楽/bgm42.ogg"]
-[voice storage="data11/ボイス/v_asa0104.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「こ、こんなのはどうでしょう。自分でも少し恥ずかしいのですが、もうやめた方がいいでしょうか」
+亾ap_v_asa0104亂小仓朝日仐大藏朝日亃「这、这样的怎么样，连我自己都有些害羞了，还是停下来比较好么」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data12/画像/effect/強調小拡大1a.png"]
+[image layer=base page=fore storage="effect/嫮挷彫奼戝1a"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_30.png"]
-[voice storage="data12/ボイス/ap_v_aeo0136.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「やめるな！」
+亾ap_v_aeo0136亂大藏衣远亃「不要停！」
 [p]
-[fx kind="effect" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="墶徴寕"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse storage="data5/効果音/se310.ogg" channel="1"]
-[voice storage="data12/ボイス/ap_v_aeo0137.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「フン……なかなかに哀れだ。研究対象として興味がある。いいだろう、続けろ」
+亾ap_v_aeo0137亂大藏衣远亃「哼……相当可怜嘛，作为研究对象我很有兴趣。好吧，继续」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -372,40 +324,36 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_34.png"]
-[voice storage="data11/ボイス/v_asa0105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「で、ではお言葉に甘えて」
+亾ap_v_asa0105亂小仓朝日仐大藏朝日亃「那、那么就恭敬不如从命」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_21.png"]
-[voice storage="data11/ボイス/v_asa0106.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「『お兄ちゃん、私のこと独り占めしてっ』」
+亾ap_v_asa0106亂小仓朝日仐大藏朝日亃「『欧尼酱，来独占我吧』」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data12/画像/effect/強調大拡大1a.png"]
+[image layer=base page=fore storage="effect/嫮挷戝奼戝1a"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_22.png"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0107.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「『私、今でも将来の夢はお兄ちゃんのお嫁さんだから！』」
+亾ap_v_asa0107亂小仓朝日仐大藏朝日亃「『因为，哪怕是到现在我将来的梦想也是做欧尼酱的新娘！』」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_27.png"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0108.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「『お兄ちゃん以外の誰にも私の身体を見せるつもりなんてないからっ』」
+亾ap_v_asa0108亂小仓朝日仐大藏朝日亃「『完全没有打算让除欧尼酱以外的任何人看到我的身体』」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data12/画像/effect/強調小拡大1a.png"]
+[image layer=base page=fore storage="effect/嫮挷彫奼戝1a"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_l_1_1_29.png"]
@@ -416,8 +364,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_08.png"]
-[voice storage="data1/ボイス/v_res0030.ogg"]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「『お兄ちゃんに会いたくて思わず仕事場まで遊びに来ちゃった』ＴＥ・ＨＥっ☆」
+亾ap_v_res0030亂大藏里想奈亃「『因为想要见到欧尼酱，不知不觉就到欧尼酱工作的地方来玩了』诶☆嘿☆」
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
@@ -428,8 +375,7 @@
 [playse storage="data9/効果音/se113.ogg" channel="1"]
 [layopt layer=2 page=fore visible=false]
 [playse storage="data5/効果音/se019.ogg" channel="2"]
-[voice storage="data1/ボイス/v_res0031.ogg"]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「なーんて、兄がお弁当忘れてたんで持ってきました。親切な妹に感謝してください」
+亾ap_v_res0031亂大藏里想奈亃「开玩笑的，哥哥忘记拿便当所以我给送过来了。要感谢你亲切的妹妹哦」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -439,8 +385,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_08.png"]
-[voice storage="data1/ボイス/v_res0032.ogg"]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あれ……どうして二人とも部屋の隅っこへ逃げたんですか」
+亾ap_v_res0032亂大藏里想奈亃「咦……为什么你们两个都逃到房间的角落里去了」
 [p]
 [camera ax="120" ay="29" zoomx="120" zoomy="120" time="500" move="outquart" texfilter="linear"]
 [cm]
@@ -453,37 +398,32 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_08.png"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
-[voice storage="data12/ボイス/ap_v_aeo0138.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「逃げてなどいない！　この俺に退却の二文字はない……だが見直したぞ妹よ。この俺を一瞬とは言え、窓際まで引きさがらせるとはな！」
+亾ap_v_aeo0138亂大藏衣远亃「才没有逃跑！我的字典里没有『退却』二字……但是令我刮目相看了啊，妹妹哟。虽然只是一瞬间，居然能逼得我向后转移到窗边」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse storage="data5/効果音/se314.ogg" channel="1"]
-[voice storage="data1/ボイス/v_res0033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「逃げてるじゃないですか」
+亾ap_v_res0033亂大藏里想奈亃「这不就是逃了嘛」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_08.png"]
-[voice storage="data12/ボイス/ap_v_aeo0139.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「逃げてなどいない。ただし夢の中とはいえ、先へ進むことを躊躇ったのは事実だがな。初めて貴様に感謝しよう、妹よ」
+亾ap_v_aeo0139亂大藏衣远亃「才没有逃。但是，虽说是在梦中，对于前进产生犹豫却是事实。第一次感谢你啊，妹妹哟」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_res0034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はあ。妹、もしかして二人の邪魔をしましたか」
+亾ap_v_res0034亂大藏里想奈亃「啊。妹妹，难道刚刚做了你们两个人的电灯泡」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_08.png"]
-[voice storage="data11/ボイス/v_asa0109.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「ううん、邪魔なんてしてないよ！　でも話の途中だったから……お兄様、続きは放課後にいたしましょう。１６時頃でしょうか」
+亾ap_v_asa0109亂小仓朝日仐大藏朝日亃「不不、不是电灯泡什么的！但是，因为是在谈话途中……哥哥大人，之后的等到放学之后再做吧。应该是16点左右吧」
 [p]
 [camera time="500"]
 [cm]
@@ -491,29 +431,23 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_05.png"]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -521,11 +455,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/エイプリル/AEON1600.ks" target="*MAIN"]
+[jump storage="scenario/エイプリル/aeon1600.ks" target="*MAIN"]

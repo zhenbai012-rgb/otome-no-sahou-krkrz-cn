@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"そうだ　滋賀、行こう\"|\"８月中旬\""]
+[scenetitle arg="\"是的 出发 去滋贺吧（JR东海标语：是的 出发 去京都吧）\"|\"8月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/Y08_03B.ks" target="*MAIN"]
+[jump storage="scenario/本編/y08_03b.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -25,31 +25,19 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg27a.png"]
 [cm]
-善は急げという。
+择日不如撞日。
 [p]
 [playbgm storage="data1/音楽/bgm51.ogg"]
 [cm]
-湊の里帰りは、翌日の決行となった。特急列車の予約状況などから、出立はちょっと遅めの昼過ぎ。僕は発車時刻までにデパートやショッピングビルを覗いて、足りない旅行用品を揃えることにした。だから、ひとつ屋根の下に暮らしている僕らだけど、今日の待ち合わせは外にしてもらったんだ。それにしても。
-[p]
-[voice storage="data11/ボイス/v_asa4342.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なんか……落ちつかない……」
+凑返乡之日，就定在了第二天。由于特快列车的预约状況紧张，我们的车次在稍晚一些的当天下午。发车前，我在商场和超市里逛着，补充着不够用的旅行用品。所以，虽然是在同一个屋檐下生活，我们今天碰头的地点却定在了外面。不过话说回来。亾v_asa4342亂小仓朝日亃「总觉得……静不下心来啊……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
-僕はいま大蔵遊星として、男の格好で繁華街の真ん中に立っている。ウィッグも付けてない。もし知っているひとに会ってしまったらどうしよう。小倉朝日の姿でないとかえって緊張するっていうのは、いよいよ末期な気もする。そもそも「男の格好」なんて区分け自体が、すでに健全な男の発想じゃない。
-[p]
-[voice storage="data11/ボイス/v_asa4343.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うーん……」
+我现在是大藏游星，以男人的样子站立在繁华的街道正中央。假发也没戴，如果遇到认识的人该怎么办啊。不是小仓朝日的样子反而紧张起来，估计我已经没救了。本来用「男人的样子」来区分说法的这一行为，已经不是健全的男人的想法了。亾v_asa4343亂小仓朝日亃「嗯……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
-やけに短く感じられる自毛をもしゃもしゃ掻きまぜながら、ふたりの到着を待った。
-[p]
-[voice storage="data1/ボイス/v_min6185.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ごめーん、遅れて」
+我胡乱挠着感觉格外短的头发，等待着两人的到来。亾v_min6185亂柳之濑凑亃「抱歉，我迟到了」
 [p]
 [layopt layer=2 page=fore left=$c_left top=0]
 [layopt layer=2 page=fore visible=true]
@@ -60,224 +48,160 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_05.png"]
 [cm]
-集合時刻の数十秒前。湊と名波さんが大きなトラベルバッグを転がしながら現れた。メンゴメンゴはもう飽きたみたいだ。
-[p]
-[voice storage="data11/ボイス/v_asa4344.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「大丈夫、時間には間に合ってるよ。僕がちょっと早く来過ぎちゃっただけだから」
+集合前的几十秒钟，凑和名波小姐滚着一个超大的旅行包出现了。似乎已经厌倦了歉抱歉抱的说法。亾v_asa4344亂小仓朝日亃「没关系，时间刚刚好，是我来得稍微早了一些而已」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [cm]
-すごく楽しみで、じっとしてられなかったんだ。なんて言えないけれど。
-[p]
-[voice storage="data1/ボイス/v_min6186.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いやー、間に合ったってもギリ過ぎだよね、ホントごめん。ゆうべなかなか寝付けなくてさ。七愛もそうなんだって」
+因为太过期待，所以根本静不下来。这话可是不会说出口的。亾v_min6186亂柳之濑凑亃「不，虽然刚好但也太赶了，真的很抱歉。昨晚一直都睡不着啊，七爱说她也是」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_08.png"]
-[voice storage="data11/ボイス/v_asa4345.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「へ、へぇー」
+亾v_asa4345亂小仓朝日亃「诶、诶——」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_04.png"]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
 [cm]
-だけど眠れなかった理由は、湊と違うのでしょうね名波さん。
-[p]
-[voice storage="data1/ボイス/v_nan6059.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「七愛は謝らない。彼女……いやさ彼は、私に悪夢のような現実投下し、安らかな眠りを妨げたまさにその張本人だから」
+但是睡不着的理由，凑和名波小姐应该不一样的吧。亾v_nan6059亂名波七爱亃「七爱不会道歉的。她……哦不，他，把我投入恶梦般的现实，让我无法安然入眠的就是这个人」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
-[voice storage="data11/ボイス/v_asa4346.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ですよね……」
+亾v_asa4346亂小仓朝日亃「果然……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
 [cm]
-名波さんの恨みの視線は、昨日までのそれより一層厳しくなっていた。今回ばかりは至極まっとうな反応だとも思う。名波さんに関しては、最悪、性犯罪として告発される結末まで想定していた。それに比べれば、彼女ひとりの白眼視ぐらいはむしろ寛大な措置だ。
-[p]
-[voice storage="data1/ボイス/v_nan6060.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「正直、まだ頭の整理が付かない。一生、付く気がしない」
+名波小姐仇恨的目光，比起昨日之前更犀利了一层。但是这次我觉得是合情合理的。如果名波小姐愿意，至少可以用性犯罪的罪名告发我。和这个相比，她一个人的白眼已经是宽大的处置了。亾v_nan6060亂名波七爱亃「说实话，我思绪一片混乱。一辈子都不一定能理清楚」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_nan6061.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「それはあまりに常軌を逸した、恥ずべき行為。七愛はとこしえに嫌悪し、ひたすらに軽蔑する」
+亾v_nan6061亂名波七爱亃「这实在是太脱离常规了，是应该感到羞耻的行为。七爱会永远地讨厌你，一味地轻蔑你的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_08.png"]
 [cm]
-かたや僕はとこしえに反省し、ひたすらに謝罪します。
-[p]
-[voice storage="data1/ボイス/v_nan6062.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「だけど慈悲深い湊お嬢様が、許してあげてと七愛にすがる。湊様の願いは何物にも優先されるべき」
+相对的，我就要永远地反省，一味地谢罪了。亾v_nan6062亂名波七爱亃「但是大慈大悲的凑大小姐拜托七爱要原谅你，凑大人的愿望是比任何事情都要优先的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_17.png"]
-[voice storage="data1/ボイス/v_nan6063.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「ゆえに七愛は今日より未来において、表面上あの男を赦し、あたかも受けいれた態を装うのであった」
+亾v_nan6063亂名波七爱亃「因此，七爱从今以后，表面上会赦免这个男人，装出能接受这稀世罕见的情况的态度」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_08.png"]
 [cm]
-え、ええと、ここはありがとうございますと言うべきなのでしょうか。
-[p]
-[voice storage="data1/ボイス/v_min6187.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うちの七愛、優しいよね。なんか言葉は小難しいけど、要は許すってことでしょ？」
+那、那个，这时候应该向她道谢吗。亾v_min6187亂柳之濑凑亃「我家的七爱，很善良吧。言语上还是一点都不让步，但真心原谅他了吧？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_2_04.png"]
 [cm]
-いえ、要は許さないってことだと思います。主人に命令されたから黙認するってだけで。
-[p]
-[voice storage="data1/ボイス/v_min6188.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「おいおい、出発前から暗いぞう。元気出せ、男の子！」
+不，我觉是永远不会真心原谅我的。因为主人下命令了，所以没说话而已。亾v_min6188亂柳之濑凑亃「喂喂，出发前别板着脸。打起精神来，男子汉！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_04.png"]
-[voice storage="data11/ボイス/v_asa4347.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん、そうだね」
+亾v_asa4347亂小仓朝日亃「嗯，嗯，说得对」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
 [cm]
-背中を叩かれて、はっとした。みんなの好意でもらった休暇だ。お見舞いが主目的とはいえ、せっかくだから楽しませてもらおう。
-[p]
-[voice storage="data11/ボイス/v_asa4348.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「よーし、張りきって駅へ行くぞー」
+后背突然被拍了几下。这是受了大家的好意的休假。虽说主要目的是去探望病人，机会难得，还是好好享受吧。亾v_asa4348亂小仓朝日亃「好咯，打起兴致向车站进发——」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6189.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「おー！」
+亾v_min6189亂柳之濑凑亃「哦——！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_08.png"]
-[voice storage="data1/ボイス/v_nan6064.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「……っ！」
+亾v_nan6064亂名波七爱亃「……！」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュ.png"]
+[image layer=13 page=fore storage="effect/僼儔僢僔儏"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_m_1_0_05.png"]
 [playse storage="data5/効果音/se143.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa4349.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「す、すいません！」
+亾v_asa4349亂小仓朝日亃「对、对不起！」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_17"]
 [cm]
-名波さんが険しい目でこっちを見るから、思わず委縮してしまった。だけど、彼女の目が捕えたのは僕じゃなかったらしい。
-[p]
-[voice storage="data1/ボイス/v_nan6065.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「あれは……うちのクラスの……」
+名波小姐用严厉的目光看向我这里，我不由自主哆嗦了下。但是，她眼睛所看着的似乎并不是我。亾v_nan6065亂名波七爱亃「那个是……我们班级的……」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_m_1_0_03.png"]
-[voice storage="data1/ボイス/v_min6190.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ん？　誰かいた？」
+亾v_min6190亂柳之濑凑亃「嗯？有谁在吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
-[voice storage="data1/ボイス/v_nan6066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「はい。名前は記憶してございませんが、たしか湊お嬢様のクラスの糞ビッチどカス女が……いえ、クラスの方が、向かいの歩道に」
+亾v_nan6066亂名波七爱亃「是。虽然记不得叫什么，但确实是凑大小姐班上的粪妓女和渣滓女……不，是班上的小姐们，在对面的人行道上」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_m_1_0_01.png"]
-[voice storage="data11/ボイス/v_asa4350.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ええっ」
+亾v_asa4350亂小仓朝日亃「诶诶」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_15"]
 [cm]
-湊の同級生ということは、もちろん僕の同級生でもある。
-[p]
-[voice storage="data11/ボイス/v_asa4351.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ど、どうしよう、ばれなかったかな……」
+凑的同学，当然也就是我的同学了。亾v_asa4351亂小仓朝日亃「怎、怎么办，会不会暴露呢……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
-[voice storage="data1/ボイス/v_min6191.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「この距離なら大丈夫だよ。髪型ちがうし」
+亾v_min6191亂柳之濑凑亃「这个距离没事的，发型不一样的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_00.png"]
-[voice storage="data1/ボイス/v_nan6067.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「そんなことでいちいち狼狽するチキンハートなら、無理して男の格好なんかして来なければよかったのに」
+亾v_nan6067亂名波七爱亃「这种小事就狼狈不堪，别逞强自己不用男人的样子来不就好了吗」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
-[voice storage="data11/ボイス/v_asa4352.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「む、無理なんかしてません。僕はこれが自然体なんです」
+亾v_asa4352亂小仓朝日亃「哪、哪里逞强了，这才是我自然的样子啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_31"]
 [cm]
-さっき緊張していたのは内緒です。
-[p]
-[voice storage="data11/ボイス/v_asa4353.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「おう、とっとと行くぜ。付いてきな、野郎ども」
+刚才有些紧张，还是不说为好。亾v_asa4353亂小仓朝日亃「哦，赶紧走吧。跟上，伙计们」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_10"]
 [cm]
-僕は男らしさを強調するため、ポケットに手を入れ外股気味に闊歩した。
-[p]
-[voice storage="data1/ボイス/v_nan6068.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「あっ、ルナ様」
+我为了强调自己是男的，把手插进口袋，迈着外八字昂首阔步地走着。亾v_nan6068亂名波七爱亃「啊，露娜大人」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
-[voice storage="data11/ボイス/v_asa4354.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「きゃっ！　ちが、ちがうんです、僕は私じゃなくてっ」
+亾v_asa4354亂小仓朝日亃「呀啊！不是、不是，这不是我」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_35"]
-[voice storage="data1/ボイス/v_nan6069.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「きめぇー」
+亾v_nan6069亂名波七爱亃「恶心——」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_07.png"]
 [cm]
-内股気味に縮こまっておろおろする僕を、名波さんが心から軽蔑した目で睨んでいた。
+对用内八字小心翼翼走路的我，名波小姐用发自内心的蔑视目光盯着。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -286,104 +210,72 @@
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [stopbgm]
-よく晴れた旅行日和。
+正是旅行的好天气。
 [p]
 [playbgm storage="data1/音楽/bgm52.ogg"]
 [playse storage="data5/効果音/se415.ogg" channel="1" vol="200" loop="true"]
 [cm]
-車窓の景色も上々で、わくわくが止まらない。もう旅は始まってるんだなあって実感する。
-[p]
-[voice storage="data11/ボイス/v_asa4355.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ねえ、湊の田舎ってどんなところ？」
+窗外的景色跳上跳下，似乎也兴奋地静不下来。已经有了开始旅行的感觉了。亾v_asa4355亂小仓朝日亃「那个，凑你所说的乡下是哪里？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6192.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「滋賀だよ。湖」
+亾v_min6192亂柳之濑凑亃「滋贺，湖边」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_0_00"]
-[voice storage="data11/ボイス/v_asa4356.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん」
+亾v_asa4356亂小仓朝日亃「嗯，嗯」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_11"]
 [cm]
-ちょっと質問が漠然とし過ぎたかもしれない。
-[p]
-[voice storage="data11/ボイス/v_asa4357.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊の実家はどんなところにあるの？」
+大概问得太笼统了点。亾v_asa4357亂小仓朝日亃「凑的家在什么地方呢？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [cm]
-まさか湖の真ん中ってこともないだろう。
-[p]
-[voice storage="data1/ボイス/v_min6193.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んー？　商店街の中。申し訳ないぐらいフツーな感じだよ」
+难不成是湖的正中央这种地方吧。亾v_min6193亂柳之濑凑亃「嗯？商业街那里，普普通通的房子，有些不好意思」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_04"]
-[voice storage="data11/ボイス/v_asa4358.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「へえぇー」
+亾v_asa4358亂小仓朝日亃「诶——」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
-ある土地のスタンダードが、他の土地の者にとってもスタンダードであるとは限らない。湊の言う「普通の商店街」が楽しみだ。ホテルや旅館が集まったいかにもな観光地とは違って、その土地に暮らす人々の日常的な生活臭を雑味の残ったまま感じられそう。
-[p]
-[voice storage="data1/ボイス/v_nan6070.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「ちなみに旦那さまの柳ヶ瀬運輸は、オフィス街に立派な自社ビルを構えておいでですので念のため」
+有些被当地人说成平常的土地对于别人而言可能并非如此，很期待凑所说的「普通的商业街」。与聚集着酒店和旅馆的观光地不同，也许能感受到生活在这片土地上的人们的日常生活的味道。亾v_nan6070亂名波七爱亃「顺便说下老爷的柳之濑运输，在办公区有幢很气派的公司办公楼。为了避免你可能不知道这件事」
 [p]
 [faceimg file="名波七愛/NAN_F_1_0_05"]
 [cm]
-名波さんが柳ヶ瀬家の威光を誇示するように付けくわえた。
-[p]
-[voice storage="data1/ボイス/v_min6194.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そのビルも買い手が見つかり次第、手放すって話だけどねー」
+名波小姐似乎是在炫耀柳之濑家的威望一样追述道。亾v_min6194亂柳之濑凑亃「那个办公楼说是找到了买家，就放手了——」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_0_03"]
 [cm]
-ある種の謙遜なんだろう、湊は自慢話を笑い話へと落とした。笑っていいものか、微妙だったけれど。
-[p]
-[voice storage="data1/ボイス/v_min6195.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「不景気のばかやろー！　って叫びたいけど、最近の電車、窓開かないし」
+也是谦逊的一种吧，凑把值得自满的话题说成了笑话。虽说也可以笑，但是却很微妙。亾v_min6195亂柳之濑凑亃「真不景气啊这混蛋——！真想这么向外喊，最近的电车，窗户都打不开啊」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_1_09"]
-[voice storage="data11/ボイス/v_asa4359.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「近代化のばかやろーだね」
+亾v_asa4359亂小仓朝日亃「现代化太混账了——这类」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_nan6071.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「大蔵遊星のばかやろーです」
+亾v_nan6071亂名波七爱亃「大藏游星是混蛋」
 [p]
 [faceimg file="名波七愛/NAN_F_1_0_07"]
 [cm]
-和やかに駅弁を囲みながら、僕らはあははと笑────えないですよ！？
+享用着车站便当，我们哈哈哈地大笑────得出来才怪！？
 [p]
 [playse storage="data5/効果音/se149.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa4360.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの、名波さん……いまの流れで大蔵遊星ばかやろーって、それ全然脈絡なくないですか？」
+亾v_asa4360亂小仓朝日亃「那个，名波小姐……仅凭刚才的话题就推断出大藏游星是混蛋，是不是完全没有逻辑啊？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
-[voice storage="data1/ボイス/v_nan6072.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「はい、ないです。ただ言いたかっただけですから」
+亾v_nan6072亂名波七爱亃「是的，没有。我就是想说这句话而已」
 [p]
 [faceimg file="名波七愛/NAN_F_1_0_00"]
-[voice storage="data11/ボイス/v_asa4361.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わあ、言いたかったならしょうがないですね！」
+亾v_asa4361亂小仓朝日亃「哇啊，既然想说，那就算了吧！」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_08"]
 [cm]
-あはははは。僕らの笑顔を乗せて電車は走る。
+啊哈哈哈。电车带着我们的欢笑飞奔着。
 [p]
 [cm]
 [cm]
@@ -392,26 +284,20 @@
 [stopse channel="1"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -419,11 +305,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/Y08_03B.ks" target="*MAIN"]
+[jump storage="scenario/本編/y08_03b.ks" target="*MAIN"]

@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"付き合い始めにありうる光景\"|\"１１月上旬\""]
+[scenetitle arg="\"刚开始交往时可能有的光景\"|\"11月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/Y11_02A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y11_02a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -24,14 +24,14 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="bg/月切り替わり画面_11月"]
+[image layer=base page=fore storage="bg/寧愗傝懼傢傝夋柺_11寧"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
-１１月に入ってから、少し肌寒くなってきた……けれど朝起きるのが、一人の時よりつらくない。
+进入11月，已经稍微有些冷了……但是早起比一个人的时候更轻松了。
 [p]
 [playbgm storage="data1/音楽/bgm00.ogg"]
 [cm]
@@ -39,7 +39,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-一緒のベッドに、湊が眠っているから……恋人の温もりがそばにあると、何よりも暖かく感じる。
+因为在同一张床上，有凑睡在身旁……身边恋人的温存感，比什么都让人感到温暖。
 [p]
 [cm]
 [msgshow]
@@ -47,32 +47,19 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07a.png"]
 [playse storage="data5/効果音/se211.ogg" channel="1"]
-夜はじゃれ合ったり、口でしてもらったり……ということが、ほとんど一日もおかずに、ここ最近は数日連続で続いていた。きのうの夜は真面目に授業の予習をして寝た……そして朝を迎えて。
-[p]
-[voice storage="data1/ボイス/v_min6527.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「わ……やっぱり。ゆうちょ、朝こっち向かないと思ったら……」
+夜里互相玩弄，用嘴帮我做……这类事情，基本不是一天就结束了的，最近连续几天在继续着。昨天夜里认真地学习预习后睡觉了……然后到了早上。亾v_min6527亂柳之濑凑亃「哇……果然。小游，我还想他为什么从来都不朝这边睡……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_03"]
-[voice storage="data11/ボイス/v_asa4519.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ん……んん……」
+亾v_asa4519亂小仓朝日亃「唔……唔嗯……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_13"]
 [cm]
-布団がそろそろと剥がされている……まだちょっと寒い。まだ目覚ましは鳴ってないし、もう少しだけ布団の中で……、
-[p]
-[voice storage="data1/ボイス/v_min6528.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……普通に起こすのもそろそろ飽きてきたし。とか言い訳しつつ……ひぇぇ、おっきい……」
+被子被慢慢地剥走……还有些冷。闹钟还没有响，还想再在被子里……亾v_min6528亂柳之濑凑亃「……普普通通地把他叫起来应该也该腻了。带着这样的借口……诶，好大……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_11"]
 [cm]
-何だか下半身がスースーする……朝はその部分に血が集まっているから、心地よいといえばそうなんだけど。
-[p]
-[voice storage="data11/ボイス/v_asa4520.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……っ！　み、湊っ……何してるの？」
+总觉得自己下半身凉凉的……早晨那个部分充血，说舒服倒是蛮舒服的。亾v_asa4520亂小仓朝日亃「……啊！凑、凑你……你在干什么？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_35"]
 [stopbgm]
@@ -86,57 +73,11 @@
 [image layer=base page=fore storage="data2/画像/ev/min13e.png"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [qlie tag="savefilter" arg="1"]
-[voice storage="data1/ボイス/v_min6529.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……寝てればいいのに。これ、すっきりさせといてあげるよ？」
+亾v_min6529亂柳之濑凑亃「……你睡着就行了。这个？我让你舒畅一点哦？」
 [p]
 [msgshow]
-[voice storage="data11/ボイス/v_asa4521.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「す、すっきりって……こんな、朝から……」
-[p]
-[voice storage="data1/ボイス/v_min6530.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちょっと早めに起きたから、シャワー浴びればばれないよ……はむっ」いきなり湊が口をいっぱいに開けて、僕のものを口に半ばまで含む。温かく濡れた感触に包みこまれて、声を上げそうなほどの快楽が生まれる。
-[p]
-[voice storage="data1/ボイス/v_min6531.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んぐっ……んん。ゆうちょのを一日に一回可愛がってあげないと、物足りなくなっちゃって……ちゅっ」
-[p]
-[voice storage="data11/ボイス/v_asa4522.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、それは……嬉しいんだけど……っ、くぅ……っ」ここ最近で、生涯で一番エッチなことを集中的にしてる……射精した回数も、湊にしてもらってから既に両手で足りないくらいだ。たまにお嬢様方や、同僚のメイドさんに『やつれましたか』と言われるくらい……湊はそれくらい好奇心が旺盛だった。けれど、僕のことが大好きだっていう気持ちが伝わってくるから……愛撫されるたびに悶え苦しむほど感じて、そのたびに湊を好きになっていた。
-[p]
-[voice storage="data1/ボイス/v_min6532.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょ、このぷよぷよしてるの食べちゃっていい？　白玉みたいでおいしそう……あむっ」
-[p]
-[voice storage="data11/ボイス/v_asa4523.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、それは食べ物じゃなくて……ひぎぃっ……！」湊がやわらかい唇で精嚢をあむあむと愛撫しながら、肉棒をしなやかな手つきでしごいてくる。もはや、初めての時のつたなさはどこにもなかった。
-[p]
-[voice storage="data1/ボイス/v_min6533.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んむ……私のこと、エッチだなんて思わないでよね。いっぱい焦らしたゆうちょのせいなんだから」
-[p]
-[voice storage="data11/ボイス/v_asa4524.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「くぅぅ……み、湊には……かなわない……うぁぁっ……い、いく……」
-[p]
-[voice storage="data1/ボイス/v_min6534.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えー、もう？　最近一回いっちゃうとくにゃってなっちゃうじゃん。しっかりしなさいっ」湊は僕に優しく喝を入れつつ、ぎゅっ、と肉棒を握る。僕はほぼいきそうになって、シーツを掴んでのけぞってふるふると震える。
-[p]
-[voice storage="data11/ボイス/v_asa4525.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……あぁ……だ、ダメだよ……耐えられない……こんなのっ……」
-[p]
-[voice storage="data1/ボイス/v_min6535.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そっか……じゃあ、二回出しちゃおう。もういっちゃえ、こちょこちょこちょ」
-[p]
-[voice storage="data11/ボイス/v_asa4526.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「っ……ふぁぁぁっ……！」
+亾v_asa4521亂小仓朝日亃「舒，舒畅……这，一大早就……」亾v_min6530亂柳之濑凑亃「因为起得早了点，只要冲个澡就不会暴露的……啊呜」凑突然张开大口，把我的那个一半含在嘴里。温暖湿润的感觉包裹上来，产生的快感让我差点叫出来。亾v_min6531亂柳之濑凑亃「咕……嗯。如果每天不好好疼爱一下小游，就会不满足……啾」亾v_asa4522亂小仓朝日亃「这、这虽然……让我很高兴啊……呃，唔……呃」最近集中做了一生中最厉害的H的事情……射精的次数，也因为凑一直在帮我做，两只手都数不过来了。有时候大小姐们会对女仆同事们说『变憔悴了点啊』……凑就是如此好奇心旺盛。但她喜欢我的心意都传达给我了……被爱抚的时候，感到苦闷的同时，我也喜欢凑。亾v_min6532亂柳之濑凑亃「小游，这个圆滚滚的东西能吃吗？像糯米团子一样好好吃的样子……啊呜」亾v_asa4523亂小仓朝日亃「这、这不是吃的东西……哎呀……！」凑啊呜啊呜地用柔软的嘴唇爱抚着我的精囊，用柔韧的手撸动着肉棒。第一次时候的笨拙已经完全看不到了。亾v_min6533亂柳之濑凑亃「嗯唔……不要把我想得太H啊。是一直在让我着急的小游你的错啊」亾v_asa4524亂小仓朝日亃「呃……凑、凑你……太厉害了……哇……要、要去了……」亾v_min6534亂柳之濑凑亃「诶，这么快？最近总是只射一回就萎了。你要挺住啊」凑对我温柔地喝道，一把握住肉棒。我已经要射了，抓住床单后仰不断地颤抖着。亾v_asa4525亂小仓朝日亃「啊……啊……不、不行了……忍不住啊……这种……」亾v_min6535亂柳之濑凑亃「是吗……那，再射一次吧。快射吧，我挠我挠我挠」亾v_asa4526亂小仓朝日亃「呃……哇啊啊啊……！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -146,46 +87,38 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
 [qlie tag="savefilter" arg="0"]
-恋人になって、朝からこんなことしていられる……それは紛れもない幸せで、文字通り天国にいきそうなほど気持ちも良かったけれど。
+成为恋人，早上就给我做这种事情……这理所当然是幸福的，如同到了天国般名副其实的舒服。
 [p]
 [cm]
-[voice storage="data1/ボイス/v_min6536.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「むー……ゆうちょの、ぐったりしてる。早くおっきくなるようにくわえてよっと。あむっ……ちゅぷっ……」
+亾v_min6536亂柳之濑凑亃「嗯……小游的萎下来了。为了让你快点变大，我含住吧。啊姆……啾噗……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_15"]
-[voice storage="data11/ボイス/v_asa4527.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「み、湊……もうちょっと待って、そしたら自然に……あぁ……」
+亾v_asa4527亂小仓朝日亃「凑、凑……稍等一下，这么做自然……啊……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_33"]
 [cm]
-……愛されるっていうのは、体力が必要だ。湊の頭を撫でて愛撫への感謝を伝えながら、まったりした意識の中でそんなことを考えていた。
+……被人爱着的时候，确实相当需要体力。我摸着凑的头，用爱抚表达自己感谢之情的同时，在混沌的意识中如此想到。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
-[cm]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -193,11 +126,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/Y11_02A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y11_02a.ks" target="*MAIN"]

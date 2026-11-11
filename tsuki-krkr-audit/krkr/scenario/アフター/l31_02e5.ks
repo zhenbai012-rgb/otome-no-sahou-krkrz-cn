@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"やっぱり付いてんじゃん\"|\"１月上旬\""]
+[scenetitle arg="\"果然带着呢\"|\"1月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -14,7 +14,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/アフター/L31_02E6.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02e6.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -40,17 +40,17 @@
 [cm]
 [endif]
 [eval exp="0"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「…………」
+亂小仓朝日仐大藏游星亃「…………」
 [p]
 [layopt layer=6 page=fore visible=false]
 [cm]
-そうだよね……そんな、一度思いだした記憶が間違ってることなんてそうそうないよね。うん、わかってた。あの日僕が選んだのは、今はまだ小倉朝日としてルナの側に仕えること。だから朝日のままの姿で会いにいこう。それがきっと彼女のためになることだから。僕は新しいメイド服の準備をしつつ、ウィッグを手に取った。とりあえずは、お風呂に浸かりながら、心を徹底的に朝日へ戻してこよう。ルナじゃなくてルナ様。僕は使用人でルナ様の恋人。
+是啊……那种一度想起的记忆不太可能是错的。嗯，我知道了。那天我选择的是，目前仍然作为小仓朝日在露娜身边效劳。所以就以朝日的姿态去见面吧，因为这一定是对她有益的。我一边准备新的女仆装，一边伸手取过假发。总之，在泡澡的同时，让心彻底变回朝日吧。不是露娜而是露娜大人，我既是佣人又是露娜大人的恋人。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg23a.png"]
-あ。裸になって、浴槽の前で気が付いた。そういえばマンチェスターのお土産に、向こうの入浴剤を買ったんだった。もちろんみんなに贈ったものが主体だけど、その中で自分用のものも買っておいた。イギリスでしか買えない入浴剤。向こうはシャワー文化なのに、不思議と品質の良いものが結構あるので買っておいた。しかも僕の生まれた土地で作られた入浴剤。故郷の香りがするかもしれない。こっちへ戻ってきてから、使おう使おうと思って今まで忘れていた。せっかくだから今日使っちゃおーっと。でも今まで着てたメイド服は洗濯機の中。着替えるのにも手間が掛かる。自分の部屋まで３００ｍ弱。備え付けのバスローブでなんとかなる距離だろうか。食堂とリビングを通過するけど、この時間なら誰とも遭遇しない……かな。一応、瑞穂様と出会ったときのことを考えて、ウィッグは装着した。ゆったりしたローブだから、胸は腕で隠せば問題ないと思う。
+啊。脱光衣服站在浴池前才意识到，我在曼彻斯特购买了当地的沐浴露作为礼物。当然，主要是送给大家的，不过其中也买了自用的。那是只有在英国才能买到的沐浴露。明明那边是淋浴文化，竟然有很多不可思议的优质产品，于是就买了一些。而且是我出生的土地上出产的沐浴露，或许会散发出故乡的芬芳。回到这边以后，总想着要使用它，可是每次都忘了。难得想起来了，今天就用一下吧。但是一直穿着的女仆装在洗衣机里，要换衣服也挺麻烦的。从这里到我的房间不足300米。这么点距离只要穿上配置的浴衣应该就可以了吧。虽然要通过餐厅和大厅，不过这个时间应该不会遇到谁……吧。姑且考虑了可能遇到瑞穗大人的情况，于是戴上假发。因为浴衣比较宽大，胸部用胳膊遮住应该没问题。
 [p]
 [cm]
 [cm]
@@ -60,7 +60,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
-そんなわけで、一度自分の部屋へ戻ってから、再度お風呂場へ向かってはみたものの。
+于是，我又回了一趟自己房间，然后再次来到浴室。
 [p]
 [cm]
 [cm]
@@ -70,7 +70,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-バスローブをえいっと脱いで更衣室を注意もなく通過し。
+我快速脱掉浴衣，也没有留意更衣室的情况就直接通过。
 [p]
 [cm]
 [cm]
@@ -80,7 +80,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg23a.png"]
-湯気で曇る浴室内で、えいやと入浴剤を撒いたのがいけなかった。
+在雾气朦胧的浴室内，不能嗨哟一声把沐浴露撒进去。
 [p]
 [cm]
 [stopbgm]
@@ -88,38 +88,22 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/zzz31a.png"]
 [facehide]
-人が居た。
+有人。
 [p]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [cm]
-しかも思い切りこっちを見ていた。それはそうだ。だって僕は普通に音を立てて入り、隠れているわけでもないのだから。メイド服に着替えていればよかった。更衣室に（恐らく）着替えがあるのに気付かず、バスローブを洗濯機に放りこんだだけで浴室へ入ってしまった。つまり僕はいま全裸だ。これらのことが全て頭の中でまとまったのは、八千代さんと目が合って一秒程度のことだった。
-[p]
-[voice storage="data13/ボイス/v_asa31184.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「わあ！」
+而且正在尽情地看着我。这也是正常的。因为我在进入时发出了声响，并没有偷偷摸摸地躲藏。刚才要是换上女仆装就好了。也没有意识到更衣室里（可能）有别人替换的衣服，就直接把浴衣放进洗衣机然后进入浴室了。也就是说，我现在是全裸。在脑子里总结出这些东西的过程全部发生在和八千代小姐目光相接的一秒中内。亾v_asa31184亂小仓朝日仐大藏游星亃「哇！」
 [p]
 [camera gmode1="random" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="10" gy1="10" gz1="0"]
 [font size="30:30"]
 [playbgm storage="data1/音楽/bgm21.ogg"]
 [playse storage="data5/効果音/se814.ogg" channel="1"]
 [cm]
-そして実際、原因とか対応とかごめんなさいなんて言語化できるだけの思考が頭をよぎった時に、僕はもう更衣室の方を振りかえっていた。
+实际上，为了把原因、应对措施、道歉等等变成语言而绞尽脑汁的时候，我已经转向更衣室的方向了。
 [p]
 [font size="24:24"]
 [cm]
-そんな僕の耳に、呟いているだけのはずの八千代さんの声が聞こえてきた。
-[p]
-[voice storage="data12/ボイス/v_yat31047.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「うわあ」
-[p]
-[voice storage="data12/ボイス/v_yat31048.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「せめてウィッグは外していて欲しかった」八千代さんは普段の丁寧な言葉づかいをせず、素に戻っていた。
-[p]
-[voice storage="data12/ボイス/v_yat31049.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「明日から顔を見るたびに思いだしそう……」忘れてくださいっ……！
+这时我的耳朵竟然听到了八千代小姐自言自语的嘀咕声。亾v_yat31047亂山吹八千代亃「呜哇」亾v_yat31048亂山吹八千代亃「希望你至少把假发摘掉」八千代小姐没有使用平时的礼貌用语，而是回到了本质状态。亾v_yat31049亂山吹八千代亃「看来明天以后，每次见面就会想起……」请忘了吧……！
 [p]
 [playse storage="data5/効果音/se811.ogg" channel="3"]
 [cm]
@@ -132,32 +116,26 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
-再びバスローブをまとい、僕は一気に屋敷の反対側まで逃げだした。申し訳ありません、お優しいルナ様……僕はあなた以外のひとにこの肌を晒してしまいました。ええ、あちらも見たくもなかっただろうし、思いだしたくもないとは思いますが！
+我再次穿上浴衣，一口气逃到了公馆的另一边。非常抱歉，温柔的露娜大人……我把身体暴露给了您以外的人。唉，对方应该也不想看到吧，也不想再想起吧！
 [p]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -165,11 +143,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L31_02E6.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02e6.ks" target="*MAIN"]

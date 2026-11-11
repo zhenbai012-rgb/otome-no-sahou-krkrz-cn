@@ -4,7 +4,7 @@
 [eval exp='"Scenario\\RootApril.s"']
 [eval exp='"Scenario\\selectApril.s"']
 [savepoint arg="0"]
-[scenetitle arg="\"『衣遠兄様の華麗なる一日（０時～）』\"|\"日付不定\""]
+[scenetitle arg="\"『衣远哥哥大人华丽的一天（0点～）』\"|\"日期不明\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -26,44 +26,36 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data12/画像/cutin/cuta000.png"]
-[playse storage="data5/効果音/se155.ogg" channel="1"]
-[layopt layer=base page=fore visible=true]
-[layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32a.png"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
-[voice storage="data11/ボイス/v_asa0001.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ひとを幸せにするには、自分も幸せになることが大事なのだと気付きました」
+亾ap_v_asa0001亂小仓朝日仐大藏游星亃「给别人带去幸福的同时，自己也会变得幸福，我发现这才是最重要的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_01.png"]
 [faceimg file="朝日/ASA_F_6_1_01"]
-[voice storage="data11/ボイス/v_asa0002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕がお兄様の為になるのなら、あなたから愛されたいと思います」
+亾ap_v_asa0002亂小仓朝日仐大藏游星亃「如果我能为哥哥大人派上用场的话，希望你也能够爱我」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_03.png"]
 [faceimg file="朝日/ASA_F_6_1_03"]
-[voice storage="data1/ボイス/v_aeo0001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「図に乗るな雌犬の子！　俺が貴様を愛するだと？　天地がひっくり返っても有りえない！」
+亾ap_v_aeo0001亂大藏衣远亃「别得寸进尺了，母狗的儿子！我爱你？就算天地逆转那也是不可能的！」
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data1/ボイス/v_aeo0002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「俺は貴様を手に入れるだけだ！　貴様が俺に施せるものなど何もない、ただ俺が一方的に与えるだけだ！」
+亾ap_v_aeo0002亂大藏衣远亃「我只是把你这家伙握在手里而已！你这家伙根本没有任何能给我的东西，只有我单方面地施舍你罢了！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
-[fx kind="effect" motion="フラッシュ点滅2"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -72,22 +64,20 @@
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]
-[fx kind="effect" motion="フラッシュ点滅"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵"]
 [layopt layer=2 page=fore visible=false]
 [playse storage="data5/効果音/se015.ogg" channel="1"]
-[fx kind="effect" motion="サイン振動" shake="1" shake="1"]
+[fx kind="effect" motion="僒僀儞怳摦"]
 [layopt layer=12 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa0003.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「う……けほっ」
+亾ap_v_asa0003亂小仓朝日仐大藏游星亃「呜……咳咳」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_12.png"]
 [faceimg file="朝日/ASA_F_6_1_12"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_aeo0003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「愛してほしいなどと、その声と顔で口にするとは……まるで本当にあの雌犬だ」
+亾ap_v_aeo0003亂大藏衣远亃「用这个声音和这张脸说什么想要被爱……简直和那条母狗一模一样」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
@@ -98,65 +88,43 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [playse storage="data5/効果音/se420.ogg" channel="1" vol="50" loop="infinity"]
-[voice storage="data1/ボイス/v_aeo0004.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ちっ、腹立たしい。なにが愛されたいだ、雌犬の子めが」
-[p]
-[voice storage="data1/ボイス/v_aeo0005.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「よもや何かしら画策する気力などないだろうが……」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「…………」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「おい。遊星が外部の者と接触している様子はないのだな」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_his0001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「はっ。社長のお申し付け通り、弟君は我々で監視……あ、いえ、見守らせていただいております」
-[p]
-[voice storage="data1/ボイス/v_aeo0008.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「やつの通信記録はすべてこちらにも回せ。念のため、俺が直接確認しよう」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_his0002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「かしこまりました」
-[p]
-[voice storage="data1/ボイス/v_aeo0009.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「まったく家名の恥だ、愚かなる弟め。いっそ大蔵の後継者たりえぬ、女として生まれてくれば良かったものを」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0010.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「尤も、雌犬の子がまた雌ならば、親娘ともに同じ運命を辿っていただろうがな。ククク……クハハハハ！」
+亾ap_v_aeo0004亂大藏衣远亃「切，真不爽。什么『想被爱』啊，这母狗的儿子」亾ap_v_aeo0005亂大藏衣远亃「他该不会有策划点什么事出来的胆量吧……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「…………」
+亾ap_v_aeo0006亂大藏衣远亃「…………」
 [p]
-[voice storage="data12/ボイス/ap_v_his0003.ogg"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「（後部座席で笑ってるよ……怖わぁ）」
+亾ap_v_aeo0007亂大藏衣远亃「喂。游星没有和外面的人接触的迹象吧」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[cm]
+亾ap_v_his0001亂秘书A亃「是。按照社长吩咐的，弟弟一直由我们监视……啊、不，守护着」亾ap_v_aeo0008亂大藏衣远亃「把那家伙的通信记录全都调到我这里来。保险起见，我要直接确认」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[cm]
+亾ap_v_his0002亂秘书A亃「明白」亾ap_v_aeo0009亂大藏衣远亃「简直就是家族的耻辱啊，愚蠢的弟弟，你干脆生为一个无法成为大藏家继承人的女人还好一点」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[cm]
+亾ap_v_aeo0010亂大藏衣远亃「不过话说回来，如果母狗的孩子还是母的，母女大概会走向同样的命运吧。呵呵呵……哈哈哈哈哈！」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[cm]
+亂秘书A「…………」亾ap_v_his0003亂秘书A亃「（在后座上笑着……好可怕）」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -180,20 +148,17 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_00.png"]
-[voice storage="data11/ボイス/v_asa0004.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「よかった……さすがに監視役のひとは消えてくれた」
+亾ap_v_asa0004亂小仓朝日仐大藏游星亃「太好了……负责监视的人终于不见了」
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-[voice storage="data11/ボイス/v_asa0005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「と言っても電話は取りあげられてるし……ＰＣはネットが繋がってるけど、どうせ管理されてるだろうから迂闊なことは出来ないな。お兄様のことだから、履歴もキャッシュも全部確認しそうな気がする」
+亾ap_v_asa0005亂小仓朝日仐大藏游星亃「虽说如此，电话也被没收了……电脑虽然连着网络，但反正也是被人监控着的吧，可不能大意啊。按照哥哥大人的行事风格，总觉得浏览记录和缓存可能都会被检查一遍」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_04.png"]
-[voice storage="data11/ボイス/v_asa0006.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「悔しいから適当にリンクを踏みまくって、無駄にログを増やしとこっと。えいえいえい」
+亾ap_v_asa0006亂小仓朝日仐大藏游星亃「实在是不甘心，所以就随便点些链接，增加点没有意义的浏览记录吧。嘿嘿嘿」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
@@ -219,16 +184,14 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg15c.png"]
 [layopt layer=11 page=fore visible=false]
-[voice storage="data1/ボイス/v_aeo0012.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ん、もうこんな時間か。学院に長居し過ぎたな、そろそろ戻らねば──」
+亾ap_v_aeo0012亂大藏衣远亃「嗯，已经这个时间了嘛。在学校里呆得太久了，差不多应该回去——」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playbgm storage="data1/音楽/bgm34.ogg"]
-[voice storage="data1/ボイス/v_aeo0013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「──いや、遊星の通信記録が届いていたな。念のため確認しておくか」
+亾ap_v_aeo0013亂大藏衣远亃「──不，游星的通讯记录传过来了。保险起见确认一下吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -239,27 +202,24 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data12/画像/cutin/cut9000.png"]
-[voice storage="data1/ボイス/v_aeo0014.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ほう？　随分と熱心にウェブの海を掛けずり回っていたと見える。ククク、愚かなる弟がいったい何を調べたのやら……ダイナマイトの作成法か？　巨万の富の築き方か？」
+亾ap_v_aeo0014亂大藏衣远亃「哦？看起来好像相当积极地在网上四处浏览啊。呵呵呵，我这愚蠢的弟弟到底在调查什么呢……是炸药的制作方法吗？还是如何积累起巨额的财富？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「何を知ったところで無駄な足掻きよ。遊星、傍流の貴様がその卑しき運命を変えたくば、正統なる大蔵を継ぐさだめのこの俺の、愚かなる弟として人生をやり直すしかないのだ！　ククク、クハハハハハハ──」
+亾ap_v_aeo0015亂大藏衣远亃「就算你知道了什么也不过是徒劳的挣扎罢了。游星，庶出的你小子如果想改变那卑贱的命运，就只有把那作为我，这个注定的大藏家正统继承人愚蠢的弟弟的人生，重新来过一次啊！呵呵呵，呵哈哈哈哈哈哈──」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0016.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「──ハアあッ！？」
+亾ap_v_aeo0016亂大藏衣远亃「──哈啊！？」
 [p]
 [cm]
 [font size="36:36"]
-[fx kind="effect" motion="サイン振動" shake="1" shake="1"]
-[fx kind="textani" motion="テキスト振動継続" shake="1" shake="1"]
+[fx kind="effect" motion="僒僀儞怳摦"]
+[fx kind="textani" motion="僥僉僗僩怳摦宲懕"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
@@ -278,21 +238,19 @@
 [camera az="0" time="700" move="outquart"]
 [camera texfilter="linear"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data1/ボイス/v_aeo0017.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「……！」
+亾ap_v_aeo0017亂大藏衣远亃「……！」
 [p]
 [font size="24:24"]
-[fx kind="textani" motion="テキスト振動" shake="1" shake="1"]
+[fx kind="textani" motion="僥僉僗僩怳摦"]
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data12/画像/effect/強調小拡大1a.png"]
+[image layer=base page=fore storage="effect/嫮挷彫奼戝1a"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data1/ボイス/v_aeo0018.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「…………！」
+亾ap_v_aeo0018亂大藏衣远亃「…………！」
 [p]
-[fx kind="textani" motion="テキスト振動" shake="1" shake="1"]
+[fx kind="textani" motion="僥僉僗僩怳摦"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
@@ -300,50 +258,45 @@
 [layopt layer=base page=fore visible=false]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data12/画像/effect/強調大拡大1a.png"]
+[image layer=base page=fore storage="effect/嫮挷戝奼戝1a"]
 [playse storage="data5/効果音/se812.ogg" channel="1"]
 [camera ax="-420" ay="240" zoomx="300" zoomy="300" time="300" texfilter="linear"]
 [camera ax="-10" ay="240" time="2000" move="outquart"]
 [camera time="300" texfilter="linear"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data12/画像/effect/強調大拡大1a.png"]
-[voice storage="data1/ボイス/v_aeo0019.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「………………！」
+[image layer=base page=fore storage="effect/嫮挷戝奼戝1a"]
+亾ap_v_aeo0019亂大藏衣远亃「………………！」
 [p]
-[fx kind="textani" motion="テキスト振動" shake="1" shake="1"]
+[fx kind="textani" motion="僥僉僗僩怳摦"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「なんだこれはァァァ──ッ！」
+亾ap_v_aeo0020亂大藏衣远亃「这是什么玩意啊啊啊──！」
 [p]
 [font size="36:36"]
-[fx kind="effect" motion="振動" shake="1" shake="1"]
-[fx kind="textani" motion="テキスト振動継続" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦"]
+[fx kind="textani" motion="僥僉僗僩怳摦宲懕"]
 [playbgm storage="data1/音楽/bgm20.ogg"]
 [playse storage="data5/効果音/se149.ogg" channel="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg15c.png"]
-[fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="廲梙傟"]
 [playse storage="data5/効果音/se118.ogg" channel="1"]
-[voice storage="data12/ボイス/ap_v_his0004.ogg"]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「社長っ！？　いかがなさいました！？」
+亾ap_v_his0004亂秘书A亃「社长！？发生什么事了！？」
 [p]
 [fx kind="textani" motion="def"]
-[voice storage="data1/ボイス/v_aeo0021.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「おい、何だこのインモラルな検索ワード群は。これをあの遊星が検索したというのか」
+亾ap_v_aeo0021亂大藏衣远亃「喂，这堆道德败坏的搜索关键词是什么鬼啊，这就是游星那家伙搜索过的东西吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_his0005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「は？　もちろん遊星様は部屋にお一人でしたから、他の何者かがということは有りえませんが、いったい……なになに、駄目だよお兄ちゃん僕たち男の子……」
+亾ap_v_his0005亂秘书A亃「哈？游星少爷当然是独自一人呆在房间里，所以不可能会是其他什么人搜索的啊，到底……让我看看，不可以哦哥哥，我们都是男孩子哦……」
 [p]
 [cm]
 [cm]
@@ -352,142 +305,116 @@
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
-[image layer=12 page=fore storage="effect/集中線1"]
+[image layer=12 page=fore storage="effect/廤拞慄1"]
 [playse storage="data5/効果音/se031.ogg" channel="1"]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_aeo0022.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「屑がァァァ！」
+亾ap_v_aeo0022亂大藏衣远亃「渣渣啊啊啊！」
 [p]
 [font size="30:30"]
-[fx kind="effect" motion="サイン振動" shake="1" shake="1"]
+[fx kind="effect" motion="僒僀儞怳摦"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse storage="data5/効果音/se015.ogg" channel="2"]
-[voice storage="data12/ボイス/ap_v_his0006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「ひっ……」
+亾ap_v_his0006亂秘书A亃「咿……」
 [p]
 [font size="24:24"]
-[voice storage="data1/ボイス/v_aeo0023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だ、誰が見ていいと言った！　ましてや誰が音読していいと言った！　他人のプライバシーを侵すなど衆愚の行いだ、恥を知れ俗物！　俺の前から失せろ、屑がッ！」
+亾ap_v_aeo0023亂大藏衣远亃「谁、谁跟你说可以看了！还有谁跟你说可以读出声了！竟然做出侵犯他人隐私这种愚俗之人的行径，不知羞耻的庸人！赶快从我眼前消失，渣渣！」
 [p]
 [stopse channel="2"]
 [playse storage="data5/効果音/se231.ogg" channel="1"]
-[voice storage="data12/ボイス/ap_v_his0007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「（あんたに言われたくねえよ、恐わぁ）」
-[p]
-[voice storage="data1/ボイス/v_aeo0024.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「くっ、なんだこれは。どういうつもりだ……もしや遊星め、この兄自らがログを調べると知って、かくもおぞましい[ruby text="マインドトラップ"]精神攻撃を？」
+亾ap_v_his0007亂秘书A亃「（我可不想被你这么说啊，好可怕）」亾ap_v_aeo0024亂大藏衣远亃「咕，这都是什么啊。他到底想干什么……难道说游星这家伙，知道我这个做哥哥的会亲自调查他的浏览记录，才设计了如此可憎的[ruby text="mind trap"]精神攻击？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_aeo0025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「しかし、待て……いまの腑抜けたあやつに、果たして反骨の気概などあろうか。俺への恭順を誓い、愛されたいなどとまでほざいた、あの愚かなる弟に……」
+亾ap_v_aeo0025亂大藏衣远亃「不过，等等……现在的那个窝囊废，当真会有进行反抗的骨气吗。那个发誓从顺于我、甚至说出什么想要被爱的，那个愚蠢的弟弟……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「では……よもやこれは、あの愚かなる弟の偽らざる本心！？　馬鹿な……」
+亾ap_v_aeo0026亂大藏衣远亃「那么……难道这些是那个愚蠢的弟弟毫无掩饰的真实想法！？开玩笑……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「愛されたい……愛してほしい……馬鹿な、こういう意味だったとでも言うのか……兄と弟……禁断の……駄目だよお兄ちゃん……」
+亾ap_v_aeo0027亂大藏衣远亃「想要被爱……想要我去爱他……不会吧，他所说的其实是这个意思吗……哥哥与弟弟……禁忌的……不行啊哥哥……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse storage="data5/効果音/se235.ogg" channel="1"]
-[voice storage="data12/ボイス/ap_v_his0008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「社長？　なにが駄目とおっしゃいまし……」
+亾ap_v_his0008亂秘书A亃「社长？你刚才说什么不行……」
 [p]
 [cm]
-[fx kind="effect" motion="フラッシュ点滅"]
-[voice storage="data1/ボイス/v_aeo0028.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「屑がァァァ！」
+[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+亾ap_v_aeo0028亂大藏衣远亃「渣渣啊啊啊！」
 [p]
 [font size="30:30"]
-[fx kind="effect" motion="振動" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse storage="data5/効果音/se015.ogg" channel="2"]
-[voice storage="data12/ボイス/ap_v_his0009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「ひいぃぃぃ！」
+亾ap_v_his0009亂秘书A亃「咿咿咿咿咿！」
 [p]
 [playse storage="data5/効果音/se019.ogg" channel="1"]
-[voice storage="data1/ボイス/v_aeo0029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「お、おのれ、忌まわしき雌犬め！　死してなおこの俺を惑わすとは、呪うべき毒婦の遺伝子！　親子揃って、どこまでも我が覇道に立ちふさがるつもりか！」
+亾ap_v_aeo0029亂大藏衣远亃「可、可恶啊，不祥的母狗！这活该下地狱的毒妇的遗传基因，人死之后还想继续迷惑我吗！母子勾结在一起，到底想阻碍我的霸业到什么时候啊！」
 [p]
 [font size="24:24"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_his0010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「社長、ひょっとして熱でもおありでは？　少々お顔が上気していらっしゃる御様子で……」
+亾ap_v_his0010亂秘书A亃「社长，难道说您发烧了？您的脸看起来稍微有点红……」
 [p]
 [playse storage="data5/効果音/se314.ogg" channel="2"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_aeo0030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「屑が！　あらぬことをほざくな、凡人。この大蔵衣遠、駄目だよお兄ちゃんごときで頬を染めるほど惰弱な精神は持ちあわせておらぬわ！」
+亾ap_v_aeo0030亂大藏衣远亃「渣渣！别说些没影的事。我大藏衣远，怎么可能是精神软弱到会因为『不行啊哥哥』这种东西就脸红的人呢！」
 [p]
-[fx kind="effect" motion="縦衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="廲徴寕"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふン、まあいい、このまま床に入っては夢見が悪そうだ。対策を考えるのは明日以降にしよう」
+亾ap_v_aeo0031亂大藏衣远亃「哼，算了，就这样就寝的话大概会做恶梦。明天之后再考虑对策吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [stopse channel="2"]
-[voice storage="data12/ボイス/ap_v_his0011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「社長、明日の起床時刻は？」
-[p]
-[voice storage="data1/ボイス/v_aeo0032.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふむ、６時だ。６時にクルマを回せ」
+亾ap_v_his0011亂秘书A亃「社长，明天起床的时间是？」亾ap_v_aeo0032亂大藏衣远亃「唔，6点吧。6点把车开过来」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_his0012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【秘書Ａ】[/font][r]「はっ。畏まりました、お兄ちゃん」
+亾ap_v_his0012亂秘书A亃「是，我知道了，哥哥」
 [p]
-[fx kind="effect" motion="縦衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="廲徴寕"]
 [playse storage="data5/効果音/se314.ogg" channel="1"]
-[voice storage="data1/ボイス/v_aeo0033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「屑がァァァ！」
+亾ap_v_aeo0033亂大藏衣远亃「渣渣啊啊啊！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_aeo0034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「まったく、気色の悪い。これも奴が気色の悪い格好をしていたためだ。まるであの雌犬のような声、姿で……ちっ、忌々しい……」
+亾ap_v_aeo0034亂大藏衣远亃「真是的，感觉糟透了。这也是那家伙摆出了一副令人作呕的样子的错。和那条母狗一模一样的声音，样子……啧，真是可憎……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]

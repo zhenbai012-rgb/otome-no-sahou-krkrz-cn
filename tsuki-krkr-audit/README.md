@@ -65,7 +65,8 @@ python pipeline/stage_run.py         # 装配到 runtime/run
 python pipeline/run_game.py       # 自动把窗口撑到原版 1280x720 并启动
 ```
 
-界面效果见 `docs/界面效果图.png`。中文文本现状见 `docs/中文文本问题.md`。
+界面与中文效果见 `docs/界面效果图.png`。中文来源见 `docs/中文文本问题.md`。
+默认使用**简体中文**剧本；`QLIE_SRC=scenario_merged python pipeline/convert_s3.py` 可切回日文。
 
 ## 运行
 

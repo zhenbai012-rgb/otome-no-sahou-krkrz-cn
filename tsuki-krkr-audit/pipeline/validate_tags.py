@@ -4,17 +4,44 @@ from pathlib import Path
 ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
 KRKR = ROOT / "krkr"
 
-# KAG 内置标签（不需要自定义宏）
-BUILTIN = {
-    "cm", "ct", "p", "l", "r", "er", "wait", "quake", "font", "ruby", "endruby",
-    "if", "else", "elseif", "endif", "ignore", "endif",
-    "call", "jump", "return", "link", "endlink", "button", "endbutton",
-    "bg", "image", "position", "ld", "cl", "trans", "delay", "stoptrans",
-    "bgm", "stopbgm", "fadeinbgm", "fadeoutbgm", "se", "stopse", "sebuf",
-    "eval", "emb", "loadplugin", "history", "macro", "endmacro",
-    "locate", "style", "current", "graph", "backlay", "foreground", "commit",
-    "wt", "hr", "nowait", "locklink", "unlocklink", "config", "save", "load",
+# KAG3 内置标签：优先从引擎源码动态提取，避免静态表过时
+# （旧表里把 bg / ld / se / endruby 当成内置，实际 KAG3 根本没有；
+#   又漏了 layopt / playse / playbgm 等真实标签，曾造成误报）
+CONTROL = {
+    "if", "else", "elseif", "endif", "ignore", "call", "jump", "return",
+    "macro", "endmacro", "label", "emb", "iscript", "endscript", "eval",
+    "wait", "l", "p", "r", "cm", "ct", "er", "s", "link", "endlink",
+    "ruby", "font", "deffont", "resetfont", "glyph", "title", "loadplugin",
+    "playbgm", "stopbgm", "playse", "stopse", "fadebgm", "fadese",
+    "image", "layopt", "position", "quake", "stopquake", "trans", "stoptrans",
+    "wt", "current", "backlay", "forelay", "commit", "freeimage", "ptext",
+    "locklink", "unlocklink", "nowait", "history", "defstyle", "resetstyle",
+    "style", "locate", "hact", "endhact", "indent", "endindent", "graph",
+    "delay", "clickskip", "cancelskip", "autowc", "button", "endbutton",
+    "save", "load", "clearvar", "clearsysvar", "move", "stopmove",
 }
+FALLBACK = {
+    "cm", "ct", "p", "l", "r", "er", "wait", "quake", "font", "ruby",
+    "if", "else", "elseif", "endif", "call", "jump", "return", "link",
+    "endlink", "button", "image", "position", "layopt", "trans",
+    "stopbgm", "playbgm", "stopse", "playse", "eval", "emb", "loadplugin",
+    "history", "macro", "endmacro", "locate", "current", "glyph", "deffont",
+    "title", "nowait", "locklink", "unlocklink", "ptext", "freeimage",
+}
+
+
+def kag3_builtin():
+    src = ROOT / "runtime" / "run" / "data" / "system" / "MainWindow.tjs"
+    if src.exists():
+        t = src.read_text(encoding="utf-8")
+        found = set(re.findall(
+            r"^\t([A-Za-z_]\w*)\s*:\s*function\s*\(elm\)", t, re.M))
+        if len(found) > 80:
+            return found | CONTROL
+    return FALLBACK | CONTROL
+
+
+BUILTIN = kag3_builtin()
 
 TAG_RE = re.compile(r"^\[([a-zA-Z_][a-zA-Z0-9_]*)")
 

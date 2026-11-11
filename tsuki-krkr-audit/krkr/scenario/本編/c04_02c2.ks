@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"大きい方\"|\"４月上旬\""]
+[scenetitle arg="\"比较大的那位\"|\"4月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -11,7 +11,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/本編/C04_02C9.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_02c9.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -38,45 +38,39 @@
 [stopse channel="2"]
 [endif]
 [eval exp="0"]
-[voice storage="data11/ボイス/v_asa0441.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お二人がそれで構わないというのでしたら、瑞穂様の採寸をいたします」
+亾v_asa0441亂小仓朝日亃「两位如果觉得这样也没关系的话，我就帮瑞穗大人量尺寸了」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz0118.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「わ、嬉しい。それではルナ、ユーシェ、朝日をお借りします」
+亾v_miz0118亂花之宫瑞穗亃「哇，好高兴。那么露娜、尤希，朝日就先借我一下啦」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_0_0_04.png"]
-[voice storage="data11/ボイス/v_asa0442.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でもあの、北斗さんはいいんですか？」
+亾v_asa0442亂小仓朝日亃「但是那个，北斗小姐没关系吗？」
 [p]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_04.png"]
-[voice storage="data1/ボイス/v_hok0023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「はい、構いません。我々の部族にこのような言葉があります。『太陽を見る時は空を見上げるな。その姿を直に見る者は、怒りに触れて目を焼かれてしまうぞ。太陽は泉に写して見よ』」
+亾v_hok0023亂杉村北斗亃「是，没关系。在我们部落有这样一句话：『汝等且观日于水中，切勿举目相望，直视必灼其目』」
 [p]
 [layopt layer=4 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa0443.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いい言葉ですね」
+亾v_asa0443亂小仓朝日亃「非常棒的话呀」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [cm]
-しかし現状とは特に関係がないみたいだから解説は聞かなかった。
+但是貌似与现状并没有什么关系，所以就没听其继续解说。
 [p]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz0119.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日。準備ができたから、お願い」
+亾v_miz0119亂花之宫瑞穗亃「朝日，我准备好了，拜托你了」
 [p]
 [layopt layer=2 page=fore visible=false]
 [cm]
@@ -84,125 +78,54 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz02a.png"]
-[voice storage="data1/ボイス/v_miz0120.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「体のサイズを測るのは、昨年の身体測定以来だから……少しは成長してるといいけど」
+亾v_miz0120亂花之宫瑞穗亃「量尺寸什么的，从去年的身体测定以来，还是第一次……能稍稍有点成长就好了」
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm04.ogg"]
-[voice storage="data11/ボイス/v_asa0444.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂様はスマートですから、腰回りはもう少し肉を付けてもよいのではないでしょうか」
-[p]
-[voice storage="data1/ボイス/v_miz0121.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日？　女性として、太りたいなんて思ってる人はいないと思う。これでもお肉が付かないよう、休日に馬場を駆けたり、弓を射たり、運動をして、努力してるよ？」
-[p]
-[voice storage="data11/ボイス/v_asa0445.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「乗馬に弓道ですか。素晴らしいご趣味ですね」
-[p]
-[voice storage="data1/ボイス/v_miz0122.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ううん、[ruby text="やぶさめ"]流鏑馬」
+亾v_asa0444亂小仓朝日亃「瑞穗大人的身材很好，腰上稍微再长点肉不也是挺好的吗」亾v_miz0121亂花之宫瑞穗亃「朝日？作为女性，我认为没人会想胖的。别看这样，我在休息日时也会去做骑马、射箭之类的运动，一直都是在努力着哦？」亾v_asa0445亂小仓朝日亃「马术和弓道吗，真是很棒的爱好呢」亾v_miz0122亂花之宫瑞穗亃「不，是骑射」
 [p]
 [playse storage="data5/効果音/se814.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0446.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「流鏑馬！」
+亾v_asa0446亂小仓朝日亃「骑射！」
 [p]
 [font size="29:29"]
-[voice storage="data1/ボイス/v_miz0123.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「もちろん普通の乗馬に弓道も嗜むけど、関東へ来てから、たまたま流鏑馬を教わる機会があって。滅多に体験できるものでもないでしょう？」
+亾v_miz0123亂花之宫瑞穗亃「当然啦，虽然也喜欢平常的马术和弓道，但来了关东之后，偶然遇到了学习骑射的机会。这是很难得能体验到的东西啊，不是吗？」
 [p]
 [font size="24:24"]
-[voice storage="data11/ボイス/v_asa0447.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、日常的に行っているわけではないんですね、良かった……」
-[p]
-[voice storage="data1/ボイス/v_miz0124.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「日常的どころか、本当に偶然で……先生は東北の方だから、たまたま所用で東京へ来ていただけのところを捕まえて。来週には青森へ帰ってしまわれるから、もう教わることができなくて残念だと思っていたところ」
-[p]
-[voice storage="data11/ボイス/v_asa0448.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「その先生は女性の方なのですか？」
-[p]
-[voice storage="data1/ボイス/v_miz0125.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう。東北には女性だけで行われる日本で唯一の流鏑馬の大会があるの。女性に限定しなければ、流鏑馬を教われる乗馬クラブは他にもあるけど……」
-[p]
-[voice storage="data11/ボイス/v_asa0449.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「男性から教わるのは嫌ですか？」
-[p]
-[voice storage="data1/ボイス/v_miz0126.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「嫌。というよりも、最近また嫌な思いが増えたから。先々週のことだけど、先生が当日来られないことになって、代わりの指導に男性の方を手配してくれていたんだけど……」
-[p]
-[voice storage="data1/ボイス/v_miz0127.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「先生の厚意を無駄にしてはいけないと、我慢しながら受けていた指導の途中で、その先生が私の身体を見ながらこう言ったの。『君は胸が大きいから、弓を射るのに向いていないな』って」わあ。地雷踏んじゃった。
+亾v_asa0447亂小仓朝日亃「啊，并不是日常进行的项目啊，太好了……」亾v_miz0124亂花之宫瑞穗亃「不要说日常了，真的是非常偶然……老师是东北那一带的人，是偶尔有事来东京才被我抓住的。下周就要回青森了，没法再获得指导我正觉得可惜呢」亾v_asa0448亂小仓朝日亃「那位老师是女性吗？」亾v_miz0125亂花之宫瑞穗亃「是啊。东北有着仅限女性参加的日本里唯一的骑射大赛，如果不局限于女性的话，还有其它教导骑射的俱乐部，不过呢……」亾v_asa0449亂小仓朝日亃「讨厌被男性指导吗？」亾v_miz0126亂花之宫瑞穗亃「讨厌。与其那么说，最近令人讨厌的回忆又增加了。虽然是上上个星期的事了，由于老师当天来不了，于是作为代替，安排了一位男性来指导，但……」亾v_miz0127亂花之宫瑞穗亃「想着不能浪费老师的好意，努力忍耐着接受指导的中途，那个老师边看着我的身体边说道：『你的胸部太大，不太适合射箭啊』」哇啊，踩到地雷了。
 [p]
 [playse storage="data5/効果音/se028.ogg" channel="1"]
 [cm]
-きっとその先生も親切で言ってくれたんだと思う。幾つの人かわからないけど、年配の方だったとして、自分の孫ほどの年齢の相手なら、デリカシーを気にすることもないだろうと思ったのかもしれない。
+我想那老师也是出于好意才开口提的，虽然不知道那人多少岁，不过我觉得如果是作为长辈，对方又是和自己孙子相仿的年龄的话，大概在说话时是不会去留意这种纤细的感情问题的。
 [p]
 [stopse channel="1"]
 [cm]
-でも知らなかったこととは言え、相手が悪かった。どんなに真っ当なことでも、男性が苦手な瑞穂様に身体の特徴を指摘したら、それは火に水爆を放りこむようなもので……。
-[p]
-[voice storage="data1/ボイス/v_miz0128.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「この胸が弓の邪魔になることは、成長し始めた頃から自分でもよく知ってるのに。今さら、それも男性に言われたら、悲しくなると思わない？」
-[p]
-[voice storage="data1/ボイス/v_miz0129.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「どうして男性は、すぐに体ばかり見るのでしょう」人より目立つ大きさだからだと思います。
-[p]
-[voice storage="data1/ボイス/v_miz0130.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「とても嫌な気持ちにならない？　朝日もそういった経験があるでしょう？」
-[p]
-[voice storage="data11/ボイス/v_asa0450.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ある……ような、ないような気がします」今は男性に限らず、自分の外見に注目されたくない時期なので、じろじろと見られるのは嫌というよりも困ります。そして男性である僕は、瑞穂様の胸を直視していますごめんなさい。震える手でメジャーを絞った。
+虽说不知者无罪，但说话的对象实在是太不凑巧了。就算是再怎么正经的事，当着不擅长应对男性的瑞穗大人的面指摘她的身体特征，那就如同往火里扔氢弹一样……亾v_miz0128亂花之宫瑞穗亃「这对胸部妨碍我拉弓射箭，在它成长的时候我就很清楚了。可到现在还会被男性说，不觉得会很伤心吗？」亾v_miz0129亂花之宫瑞穗亃「为什么男性，总是没见面多久就只盯着我的身体看呢」我想这是因为你的大小比其他人更加醒目。亾v_miz0130亂花之宫瑞穗亃「你不觉得这样很讨厌吗？朝日也有类似的经历吧？」亾v_asa0450亂小仓朝日亃「感觉好像……有，又好像没有」不仅限于男性，现在我正处于不想因为外貌引起别人注目的时期，因而如果被人盯着看的话，比起讨厌，应该说更多的是困扰。而作为男性的我，正直视着瑞穗大人的胸部，实在是对不起。我用颤抖的手将卷尺收紧。
 [p]
 [playse storage="data5/効果音/se124.ogg" channel="1"]
-[voice storage="data1/ボイス/v_miz0131.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ……」
+亾v_miz0131亂花之宫瑞穗亃「啊……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz02b.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_miz0132.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「な、なんだか、そうやって間近で見つめられると照れるかも……恥ずかしい」
+亾v_miz0132亂花之宫瑞穗亃「不，不知道为什么，像这样被人在跟前盯着看有点害羞……好难为情」
 [p]
 [msgshow]
 [cm]
-女性ならいいんだ……。
-[p]
-[voice storage="data1/ボイス/v_miz0133.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日は、そう思ったりしない？　女性同士だし、普通はないのかな。私がおかしいのかも」
-[p]
-[voice storage="data11/ボイス/v_asa0451.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「女性同士でも照れたりはします。瑞穂様はスタイルも良いですし」
-[p]
-[voice storage="data1/ボイス/v_miz0134.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日にそう言われると嬉しい」瑞穂様、大丈夫かな……女子校へ来て、本当に目覚めてしまわないといいんだけど。それと胸のサイズは９０だった。周りと比べても、特別大きい。
+女性就可以吗……亾v_miz0133亂花之宫瑞穗亃「朝日，不会这么想吗？同为女性，一般来说应该不会吧。也许是我很奇怪吧」亾v_asa0451亂小仓朝日亃「就算同为女性也是会害羞的，而且瑞穗大人身材又很好」亾v_miz0134亂花之宫瑞穗亃「朝日这么说我很开心」瑞穗大人，不要紧吗……来到女校，不要真的觉醒了奇怪的兴趣就好了。还有胸部的尺寸是90，与周围的比起来，特别的大。
 [p]
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C04_02C9.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_02c9.ks" target="*MAIN"]

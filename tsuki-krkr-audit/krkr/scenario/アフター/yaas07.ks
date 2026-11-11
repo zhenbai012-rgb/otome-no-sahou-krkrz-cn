@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"あの素晴らしき日々をもう一度\"|\"１月１８日\""]
+[scenetitle arg="\"再一次迎来那美好的时光\"|\"1月18日\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -30,7 +30,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg01f.png"]
 [playbgm storage="data1/音楽/bgm90.ogg"]
-そして、新しい春が来た。僕と湊、そして名波さんは、ルナ様のご厚意もあって桜屋敷に戻ることになった。懐かしい部屋で、ルナ様のメイドとしてお務めをする……けれど、それは家の中だけでのこと。学院では、僕は湊のお付き。七愛さんはルナ様のお付きをすることになった。僕が湊の傍にいたいという希望を、ルナ様が汲んでくださった形だ。
+于是，新春到来了。我与凑以及名波小姐，承蒙露娜大人的厚意安排，返回了樱公馆。我继续在令人怀念的房间里，担任露娜大人的女仆一职……不过，这仅限于在家中的时候。在学院之中，我是凑的随从。露娜大人的随从则由七爱小姐担任。露娜大人很理解我更希望伴随在凑的身边。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -39,7 +39,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg12a.png"]
-始業の日。僕と湊は久しぶりの学院を少しでも早く見たくて、みんなより早く家を出た。復学する僕らは、みんなと違う手続きもある。最初の日だけは、僕は湊とふたりで学院に向かった。名波さんも気を配ってくれて、僕らを二人にしてくれた。
+开学的那一天，我和凑为了能够更早一点见到阔别已久的学院，比其他人提前出了家门。而且作为复学生的我们，还有一些与大家不一样的手续要办。名波小姐也网开一面，仅在这最初的一天，允许我和凑得享二人世界，一同上学。
 [p]
 [cm]
 [cm]
@@ -50,39 +50,23 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/min38a.png"]
 [facehide]
-[voice storage="data13/ボイス/v_asa32376.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は今年から、学院では湊のメイドだから。湊と一緒に、二人三脚で勉強したいな」
+亾v_asa32376亂小仓朝日亃「我从今年开始，在学院里就是凑的女仆了。接下来就要和湊一起同甘共苦了」
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data13/ボイス/v_min32348.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えへへ……ありがと。そうだ、もう朝日って言わないとだね。それにしてもお兄ちゃん、よく女装のこと許してくれたね」
-[p]
-[voice storage="data13/ボイス/v_asa32377.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん……本当なら、私は二度とお兄様に顧みられないようなことをしたと思う」
+亾v_min32348亂柳之濑凑亃「诶嘿嘿……谢谢。对了，现在得称呼你朝日了呢。话说回来，哥哥居然还真能原谅你穿女装的事啊」亾v_asa32377亂小仓朝日亃「嗯……真要说起来，我还以为做下这件事会让我与哥哥大人从此形同陌路呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data13/ボイス/v_asa32378.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お兄様は私を許したわけじゃなくて……私に重ねたひとを、許してくれたんだと思う。偶然が重なったようなところはあるけれどね」
+亾v_asa32378亂小仓朝日亃「我觉得哥哥大人并非是宽恕了我……而是宽恕了与我形象重叠的某个人。虽然只是偶然在某些方面重叠了而已」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data13/ボイス/v_min32349.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふーん……そっか。朝日のお兄ちゃんって怖いのか、優しいのかわかんないね」
-[p]
-[voice storage="data13/ボイス/v_asa32379.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「厳しさにも理由があるんだってこと、私も今は分かるようになってきたよ」
-[p]
-[voice storage="data13/ボイス/v_min32350.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「この半年くらいで、私たちも色々揉まれたからね。週二回はバイトもあるし、頑張らないと」
+亾v_min32349亂柳之濑凑亃「嚯……这样啊。也不知道该说朝日的哥哥的是个可怕的人呢，还是个温柔的人呢」亾v_asa32379亂小仓朝日亃「他如此严格也是有缘由的，我现在已经能够理解了」亾v_min32350亂柳之濑凑亃「这差不多半年里，我们还真是各种事揉成一堆呢。每个礼拜还有两次打工，再不加把劲可不行了」
 [p]
 [cm]
 [cm]
@@ -92,7 +76,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg61as.png"]
-僕と湊、名波さんは、ジュエリーティアーズ二号店の、通常スタッフになった。今では、オールタイムで出勤出来る天王寺さんが店長代理を務めている。宝井さんは進学したけれど、僕たちと同じように週二回は勤務を続けてくれていて、今ではトップクラスの人気を持っている。小泉さんは勉強と両立出来る範囲で、週三回勤務している。彼女は描いていたマンガを持ち込んで、今度編集者さんがついてくれることになったらしい……進路もみんな色々だ。キャロルさんは探偵業が暇だと言いつつ、お店に入り浸って手伝ったり手伝わなかったりらしい。彼女のスコーンが受けたので、広橋さんは食品通販にまで商売の幅を広げた。そして大阪からやってきた新しい店員さんたちも、熱心に勤めてファンを増やしている。三号店の話も出て、今は池袋でテナントを探しているそうだった。
+我和凑、名波小姐成为了『Jewelry Tears』二号店的普通员工。目前，能够全职上班的天王寺小姐担任了代理店长的职务。宝井小姐虽然选择了升学，但却也和我们一样继续着每周两次的班次，现如今已经有了最高的人气。小泉小姐在兼顾学业的范围内，维持着每周三次的班次。她将漫画毛遂自荐，如今似乎已经有了自己的责任编辑……大家的发展方向可谓多种多样。卡罗尔小姐似乎总是念叨着侦探业很闲什么的，泡在店里呆着不走，时不时还会帮个忙的样子。她的司康饼干很受欢迎，拜此所赐广桥小姐的业务一直拓展到开设食品网店的程度。另外，从大阪过来的新店员们也积极地工作，支持者也有所增多。三号店的建立已被提上日程，如今正在池袋那边寻找出租的房源。
 [p]
 [cm]
 [cm]
@@ -102,88 +86,55 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/min38a.png"]
-[voice storage="data13/ボイス/v_asa32380.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「今年から、上の学年の人とも交流して服を作るんだよね。楽しみだな」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data13/ボイス/v_min32351.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そのときは、大手を振ってルナのこと手伝えるね。はー、今から楽しみ。やっぱり私、才能はないけどみんなとわいわいするのは好きだな」
-[p]
-[voice storage="data13/ボイス/v_asa32381.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いや……今度は、湊が何に向いてるか分かってるから。それも含めて、可能性を試していこう」
+亾v_asa32380亂小仓朝日亃「从今年开始，就可以和高年级的人进行交流，再去做衣服了。真令人期待啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
-驚くべきことだけど、お兄様も最近は、湊との交際について聞いてくるようになった。お店の内装を湊がやっていたと知って、そちらでは使えなくもない、なんて嬉しいことを言ってくれてた。湊と僕のことを認めるのは、僕のことを大蔵本家から隠しておくには都合がいいというのもあるらしい。それは僕たちとお兄様の間で、完全に利害が一致する点だった。
+亾v_min32351亂柳之濑凑亃「到了那时候，就可以大摇大摆地去帮露娜的忙了呢。好啦，从现在开始要好好期待。果然，我虽然没什么天赋，但就是喜欢和大家在一起热热闹闹的」亾v_asa32381亂小仓朝日亃「不……这一次，我们已经知道凑擅长的是什么了。也把那些包含在里面，做出各种尝试吧」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[cm]
+虽说有些令人吃惊，不过哥哥大人最近似乎听说了我在和凑交往的事情。得知店内的装饰是出自凑的手笔，还说了『在那里还有点用嘛』这样的令人高兴的话。据说认同了我和凑的交往，似乎有利于隐藏我和大藏本家之间的关系。这是我们和哥哥大人之间，利害完全一致的一点。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/min38b.png"]
 [cm]
-何もかもが上手くいっている。お兄様の力あってのことだけど……僕と湊のことを、後押ししてくれるなんて夢にも思ってなかった。けれど今、夢のようだと思っていた現実の中に、僕らはいる。そして、新しい夢へと続く道の上に立っている。
-[p]
-[voice storage="data13/ボイス/v_min32352.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日、明るくなったね。そういう夢とか希望とか、すごくいい顔で言うようになった」
-[p]
-[voice storage="data13/ボイス/v_min32353.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんな朝日を見る度に、私がどう思ってるかわかる？」
-[p]
-[voice storage="data13/ボイス/v_asa32382.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なんて思っていらっしゃるんですか？　教えてください、湊お嬢様」
+无论哪方面都进行得很顺利。虽然这是托了哥哥的福……他能够对我和凑的事情伸以援手，这简直让我恍如梦中。然而如今，我们确实是身处这如梦似幻般的现实之中。而且，还踏上了追寻新的梦想的道路。亾v_min32352亂柳之濑凑亃「朝日你变得开朗了呢。变得可以神采飞扬地说起这些梦想啦、希望啦之类的话题了呢」亾v_min32353亂柳之濑凑亃「你知道每当看到这样的朝日的时候，我是怎么想的吗？」亾v_asa32382亂小仓朝日亃「有关您的想法吗？　请您告诉我吧，凑大小姐」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
-僕は彼女のメイドとして言う。湊は楽しそうに笑いながら、僕の肩をつつきながら言った。
-[p]
-[voice storage="data13/ボイス/v_min32354.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「好きになって良かった、って。私なんかを選んで、朝日が不幸になっちゃったらって、ずっと心配だったんだ」
-[p]
-[voice storage="data13/ボイス/v_asa32383.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は……湊と一緒にいると、いつも楽しい。湊が笑うと、私だって笑いたくなる」
+我以她的女仆的口吻应答。凑一边很乐在其中地笑着，一边轻轻推了我的肩膀一下，继续说了下去。亾v_min32354亂柳之濑凑亃「我想，能喜欢上你真的是太好了。我一直在担心，担心选了我这样的人，会给朝日带来不幸」亾v_asa32383亂小仓朝日亃「我……能和凑在一起，无论何时都是非常开心的。当你笑起来的时候，我也会变得想要一起笑」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data13/ボイス/v_asa32384.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「人生の価値は、大好きな人と一緒にどれだけ笑ったかで決まると思うんだ」
+亾v_asa32384亂小仓朝日亃「我认为，人生的价值是可以衡量的，那就是和自己所爱之人一起获得了多少欢笑」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data13/ボイス/v_min32355.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん……ありがと。これからもいっぱい笑わせてあげられるように頑張るね。ルナや七愛や、みんなの力も時々借りたりしながら」
-[p]
-[voice storage="data13/ボイス/v_asa32385.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうだね。これからは……前にルナ様が言ってたように、雇ってもらえるように技術を磨こうか。湊は手先が器用だから、湊にしか出来ないこともあるよ」
+亾v_min32355亂柳之濑凑亃「嗯……谢谢。从今往后，我也要努力给你带来更多的欢笑。露娜也好七爱也好，也需要时常借助大家的力量」亾v_asa32385亂小仓朝日亃「是的呢。接下来要……像露娜大人之前说过的那样，为了获得雇佣而磨练自己的技术吧。因为凑的手指很灵巧，也有一些事是只有凑才能做到的哟」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data13/ボイス/v_min32356.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そうだといいね。じゃなくて、そうなるように頑張る。ゆうちょがおだてたら、私は空だって飛べるよ」
+亾v_min32356亂柳之濑凑亃「那样的话就太好了。不对，应该是为了做到那样要努力。只要小游给我鼓劲，我也是能一飞冲天的哟」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/min38c.png"]
-僕たちは、他の人たちから見たら、少し遠回りをしたように見えるのかもしれない。けれど、何一つ無駄じゃなかった。幾つもの出会いが、経験がなければ、僕らはこんな気持ちで夢を見ることも、前を向くこともできていなかった。ルナ様、ユルシュール様、瑞穂様。色とりどりのきらびやかな才能を見ながら、僕も湊も、いつもコンプレックスを抱いていた。今は、違うように考えられる。誰でもひとつ、星のように輝く、その人にしか出来ないことを持っている。それを、ジュエリーティアーズの皆が教えてくれた。僕も湊も、まだ長い道を一緒に歩きはじめたばかりだけど。夢を夢のままで終わらせず、輝きを放ちたい。幾千の時を超えても色褪せることのない、宝石のような光を。
+在别人的眼中，我们或许看起来像是绕了些远路似的。但是，这一切都是有意义的。若非那许许多多的相逢获得了经验，我们连抱着如此的心态去发掘梦想、追寻梦想都做不到。露娜大人、尤希尔大人、瑞穂大人……面对她们那多种多样、熠熠生辉的天赋，我和凑一直都有一种自卑感。但是如今，我已经不再这样认为了。无论是谁，都会拥有独一无二、灿烂夺目、旁人无可替代的方面。是ＪｅｗｅｌｒｙＴｅａｒｓ的各位，让我明白了这一点。我与凑，虽然才刚刚一同踏上这条漫长的道路。但我不要让梦想变得只是个梦想，最终离散破灭，而是希望它绽放辉煌。绽放出那任由时光流逝、沧海桑田，却永不褪色的，宝石般的光芒。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]

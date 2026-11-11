@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"僕たちの明日\"|\"１２月下旬\""]
+[scenetitle arg="\"我们的明天\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/L12_04A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,7 +26,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [facehide]
-それから僕はしばらく眠っていた。寝るつもりはなかった。ルナとのせっかくの時間を一秒でも無駄にしたくなかったから。でも寝不足の限界で、体力は残ってなくて、何より僕を撫でてくれるルナの手が心地良くて寝てしまった。だけど、どうしてもルナと話したかった。だからとても目蓋は重かったけど、何度かの微睡みの末にはっきりと意識を覚醒させた。この次に微睡んだときは、朝まで起きられないのを覚悟しながら……。
+在那之后，过了一会我就睡着了。我并没有要睡觉的打算，因为我不想浪费与露娜在一起的时间，哪怕一秒钟。但是我已经到了极限，加上体力所剩无几，最主要的是露娜的手抚摸着我太舒服了，最后我还是睡着了。可是不管怎么样，我还是想和露娜说话。虽然眼皮沉重不堪，不过不管我打多少次瞌睡，最后都能恢复意识。我虽然做好了下次打瞌睡的时候，会到第二天早上都起不来的觉悟，不过……
 [p]
 [cm]
 [cm]
@@ -34,175 +34,16 @@
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun10a.png"]
 [playbgm storage="data1/音楽/bgm41.ogg"]
-[voice storage="data1/ボイス/v_lun4614.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「これじゃあまるで私は本物の娼婦じゃないか」
+亾v_lun4614亂樱小路露娜亃「这样我不就和娼妇一样了么」亾v_yuu0640亂小仓朝日仐大藏游星亃「娼妇？」我眼前的天使说出了表里不一的话语，所以我反问了回去。亾v_lun4615亂樱小路露娜亃「过来了、被抱住、拿了报酬就回去，这简直就是娼妇」亾v_yuu0641亂小仓朝日仐大藏游星亃「因为有爱，所以我认为这与娼妇的行为完全不同」亾v_lun4616亂樱小路露娜亃「她们也是有爱的，虽然一夜情和至死不渝有所不同罢了」亾v_yuu0642亂小仓朝日仐大藏游星亃「但我们是恋人吧？而且也认真地告白过了，那么恋人和娼妇到底有何不同？」亾v_lun4617亂樱小路露娜亃「区别不就是第二天有没有一起迎来清晨吗」亾v_yuu0643亂小仓朝日仐大藏游星亃「这个，我想两边都差不多……」亾v_lun4618亂樱小路露娜亃「拿了报酬，工作也随之结束，之后就没必要看到恋人的脸了吧，但不包括回头客」不要拘泥于这种话题啊，难道是因为和我睡过了，所以闹别扭？亾v_yuu0644亂小仓朝日仐大藏游星亃「如果盯着你的睡脸，会因为过于耀眼，让我不得不闭上双眼。绝对不是打瞌睡」亾v_lun4619亂樱小路露娜亃「为什么你突然变得像冒牌意大利人一样，完全不绅士了」亾v_lun4620亂樱小路露娜亃「我并没有因为你睡着了而生气，说娼妇是为了偷偷跑到你这里而用的理由」亾v_yuu0645亂小仓朝日仐大藏游星亃「理由？比起这个，你说偷偷跑到我这里？」亾v_lun4621亂樱小路露娜亃「为了到这来，我用了点强硬的手段。假装自己是里想奈的朋友来这里玩，我想要熟悉这个作战计划就一定要先见她，不然什么都没用」亾v_lun4622亂樱小路露娜亃「我取了个叫月路樱的假名。虽然若是让那个代理校长听到，立刻就会露馅，但我想还是一天的话还是能蒙混过去的。如果不能一次性让里想奈明白的话，那就没有意义了」亾v_lun4623亂樱小路露娜亃「相当麻烦啊。不管怎么说，这模样肯定会遭到怀疑的，所以我套上了假发，最后连彩色隐形眼镜都带上了。我还化了自己最不擅长的妆，这都是为了让自己的肤色变得更深」原来如此……这样的话，说不定可以骗过只知道名字和照片的管理员和仆从了。这特殊的外貌反而立了功，不过。亾v_yuu0646亂小仓朝日仐大藏游星亃「露娜……没有弄伤你的肌肤就好」亾v_lun4624亂樱小路露娜亃「我做过过敏试验，只有一天的话估计没问题。比起这个来，快点夸夸我下的这番功夫」亾v_yuu0647亂小仓朝日仐大藏游星亃「嗯，谢谢」亾v_lun4625亂樱小路露娜亃「还有，我见过一次里想奈，但是她好像是在你的房间里帮忙做衣服。在此期间，我在她的房间里待命，到这里来用了点强硬的手段」亾v_yuu0648亂小仓朝日仐大藏游星亃「强硬？」亾v_lun4626亂樱小路露娜亃「里想奈出门后，我为了继续留在她的房间里而骗了仆从，之后里想奈以想在你出发去英国之前夺去你的童贞为由与我交涉」亾v_yuu0649亂小仓朝日仐大藏游星亃「咕」
 [p]
-[voice storage="data14/ボイス/v_yuu0640.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「娼婦？」目の前の天使が、その外見とちぐはぐなことを言うから聞きかえした。
-[p]
-[voice storage="data1/ボイス/v_lun4615.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「来て、抱かれて、報酬を貰って帰る。これじゃあ本当に娼婦だなと言ったんだ」
-[p]
-[voice storage="data14/ボイス/v_yuu0641.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「愛があるから娼婦とは全く異なるものだと思うよ」
-[p]
-[voice storage="data1/ボイス/v_lun4616.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「彼女たちにだって愛はある。一晩の恋か、永遠の愛かの違いはあるが」
-[p]
-[voice storage="data14/ボイス/v_yuu0642.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「でも僕たちは恋人だよ？　きちんと告白もしたのに。それじゃ恋人と娼婦はなにが違うの？」
-[p]
-[voice storage="data1/ボイス/v_lun4617.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「次の日の朝を共に迎えるか迎えないかの違いじゃないか」
-[p]
-[voice storage="data14/ボイス/v_yuu0643.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それはどちらも同じだと思うけど……」
-[p]
-[voice storage="data1/ボイス/v_lun4618.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「対価を受けとって用事も済んだら恋人の顔をする必要がないだろう。ただしリピートの可能性がない客に限る」この話題に拘るなあ。もしかして僕が寝てたから拗ねてる？
-[p]
-[voice storage="data14/ボイス/v_yuu0644.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「君の寝顔を見つめていたら、眩しすぎるから目を閉じていたんだ。居眠りしてたわけじゃないさ」
-[p]
-[voice storage="data1/ボイス/v_lun4619.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どうして急に似非イタリア人みたいになった。全く紳士的じゃない」
-[p]
-[voice storage="data1/ボイス/v_lun4620.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「べつに君が寝ていたから怒ってるんじゃない。娼婦というのは、ここへ潜りこむために使った方便だ」
-[p]
-[voice storage="data14/ボイス/v_yuu0645.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「方便？　というより潜りこむって？」
-[p]
-[voice storage="data1/ボイス/v_lun4621.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ここへ入るために強引な手段を使った。りそなの部屋へ遊びに来た友人という体にした。まず作戦を練るにも、あいつに会わなければなんともならないと思ってな」
-[p]
-[voice storage="data1/ボイス/v_lun4622.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「偽名は月路桜。あの学院長代理が聞いたらすぐにバレそうだが、一日ならごまかせるだろうと思ったんだ。りそなに一発で伝わらないと意味がなかったし」
-[p]
-[voice storage="data1/ボイス/v_lun4623.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「大変だったんだぞ。さすがにこの外見じゃ怪しまれると思って、かつらを被って、カラコンまで入れて。私の苦手な化粧までしたんだ。肌の色を濃くみせるために」なるほど……それなら名前と写真程度でしかルナを知らない、管理人や付き人なら騙されるかもしれない。この特徴的な外見が逆に功を奏した。でも。
-[p]
-[voice storage="data14/ボイス/v_yuu0646.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ……肌に影響が残らないといいけど」
-[p]
-[voice storage="data1/ボイス/v_lun4624.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「パッチテストはしたし一日程度なら大丈夫だろう。それよりもこの工夫を誉めろ」
-[p]
-[voice storage="data14/ボイス/v_yuu0647.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、ありがとう」
-[p]
-[voice storage="data1/ボイス/v_lun4625.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「で。りそなと一度会ったんだが、彼女は君の部屋で製作を手伝っていたみたいじゃないか。その間は彼女の部屋で待機した。ここからがわりと強引だった」
-[p]
-[voice storage="data14/ボイス/v_yuu0648.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「強引？」
-[p]
-[voice storage="data1/ボイス/v_lun4626.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「りそなが出かけ、私が彼女の部屋へ残るために付き人を騙した。君がイギリスへ旅立つ前に、筆おろしをさせてあげたいとりそなが交渉してくれた」
-[p]
-[voice storage="data14/ボイス/v_yuu0649.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ぶっ」
-[p]
-[fx kind="effect" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="墶梙傟"]
 [playse storage="data5/効果音/se135.ogg" channel="1"]
-[voice storage="data1/ボイス/v_lun4627.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あと一日だし、兄には内緒で……という話だ。本人、つまり君も望んでいるみたいだし、日本の最後の思い出を作ってあげたい。私も相応の金銭さえもらえば了解している。という話で、袖の下も含めて納得させた」じゃあ僕はいま筆おろしをしていることになってるんだ。りそなの付き人さんの中で。うん、実際にしちゃったんだけど。
-[p]
-[voice storage="data1/ボイス/v_lun4628.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「で、りそなから合鍵を受けとってここへ来たというわけだ」
-[p]
-[voice storage="data1/ボイス/v_lun4629.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「制服はその一環として役立った。実はこれ、明日の朝まで帰れなかったら、衣装を持って直接学校へ行こうと思って持ってきたんだ」
+亾v_lun4627亂樱小路露娜亃「她说只剩下一天，请向哥哥保密……本人，也就是你似乎也希望如此，所以想在日本的最后一天创造出美好的回忆。我是只要给我相应的好处就会答应的人，因为这些话和贿赂，所以我就同意了」那么我就要被露娜上了，假装成里想奈的仆从。嗯，实际上我已经被上了。亾v_lun4628亂樱小路露娜亃「所以，我从里想奈那拿了备用钥匙后就来你这了」亾v_lun4629亂樱小路露娜亃「制服在这一环节中起了很大的用处，如果明天早上没办法回去的话，我就准备直接拿着衣服去学校」
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun4630.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君の兄に隠したい理由として、彼の学院の生徒だから、援交がバレて退学になったら困るというのを主な理由とした。くれぐれも内密に、ということで了解してくれたよ」
-[p]
-[voice storage="data14/ボイス/v_yuu0650.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それは……ご迷惑をお掛けしました」苦労をかけさせたことについて詫びると、ルナはくすりと小さな笑みを浮かべた。
-[p]
-[voice storage="data1/ボイス/v_lun4631.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「こちらこそ悪かった。前もって連絡ができなくて」
-[p]
-[voice storage="data14/ボイス/v_yuu0651.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、ううん、全然。嬉しかった」
-[p]
-[voice storage="data1/ボイス/v_lun4632.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「遅くなってすまなかったな」
-[p]
-[voice storage="data14/ボイス/v_yuu0652.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「こっちこそ何も手を打てなくてごめん。外出すると監視がつくから手紙も出せないし……ケータイは取りあげられて、ネット上の通信は全て管理されてたから。りそなも同じ」
-[p]
-[voice storage="data14/ボイス/v_yuu0653.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「だからひたすら衣装を作ってた……ルナならなんとかして取りに来てくれると思って」
-[p]
-[voice storage="data1/ボイス/v_lun4633.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「うん。間に合って良かった。一人で不安だっただろう？」
-[p]
-[voice storage="data14/ボイス/v_yuu0654.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「もし今回が駄目でも、次があると思ってたから。怖くなかったよ」
-[p]
-[voice storage="data1/ボイス/v_lun4634.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「でも全く連絡も取れずに一人きりは……心細かっただろう？」
-[p]
-[voice storage="data14/ボイス/v_yuu0655.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……うん。一度だけ、本当に一度きりだけど、もしこのまま会えなかったらどうしようって思った」
-[p]
-[voice storage="data1/ボイス/v_lun4635.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「すまない」ルナは僕を両腕で抱きしめてくれた。その温かさに夢じゃないことを再確認する。
-[p]
-[voice storage="data1/ボイス/v_lun4636.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「手を打てなかったことを謝るのは私も同じだ。私は君と違って、間に合わなかった」
-[p]
-[voice storage="data14/ボイス/v_yuu0656.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「間に合わない……？」
-[p]
-[voice storage="data1/ボイス/v_lun4637.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうだ。私も君の実力をあの学院長代理に認めさせようと思って、衣装を作ろうとしたんだ。サーシャに話を聞く前から」
-[p]
-[voice storage="data11/ボイス/v_asa3353.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え……？」初耳だ。名波さんはそんなことを言ってなかった。
+亾v_lun4630亂樱小路露娜亃「想要瞒住你哥哥，多半的理由是因为我是他学校里的学生，若是暴露了援交这事而导致退学的话，我会很困扰的。所以你要好好帮我保密啊」亾v_yuu0650亂小仓朝日仐大藏游星亃「这真是……给您添麻烦了」我因为给她添了麻烦，所以向她道歉，之后露娜扑哧地笑了起来。亾v_lun4631亂樱小路露娜亃「我这边也对不起了，事先没能联络你」亾v_yuu0651亂小仓朝日仐大藏游星亃「啊，唔嗯，没有。我很高兴」亾v_lun4632亂樱小路露娜亃「现在才跟你说，真是对不起」亾v_yuu0652亂小仓朝日仐大藏游星亃「我这边才是，没有采取任何对策真是对不起。我一出门就会有人监视所以没办法寄信给你……手机也被抢走，网上通信也全部都被限制住了。里想奈也和我一样」亾v_yuu0653亂小仓朝日仐大藏游星亃「所以我就一个劲地制作衣服……我认为露娜的话一定会想办法来拿走的」亾v_lun4633亂樱小路露娜亃「嗯。能够来得及真是太好了。一个人很不安吧？」亾v_yuu0654亂小仓朝日仐大藏游星亃「我认为如果这次不行的话，还会有下次的。所以一点都不害怕」亾v_lun4634亂樱小路露娜亃「但是完全得不到连络而且还只有一个人……心里会很不安吧？」亾v_yuu0655亂小仓朝日仐大藏游星亃「……嗯。只有一次，真的只有那么一次，我那时这样想过如果就这样见不到面的话我该怎么办」亾v_lun4635亂樱小路露娜亃「抱歉」露娜抱紧了我的双臂。这份温暖让我再次确认这不是梦。亾v_lun4636亂樱小路露娜亃「我也要为没能采取对策而道歉。和你不一样的是，我没能赶上」亾v_yuu0656亂小仓朝日仐大藏游星亃「没能赶上……？」亾v_lun4637亂樱小路露娜亃「对了。从萨莎那听说之后，我想让你的实力能够得到那个代理校长的认同，所以我开始动手做衣服了」亾v_asa3353亂小仓朝日亃「诶……？」第一次听说这事，而且名波小姐也从来没有提过。
 [p]
 [cm]
 [cm]
@@ -216,21 +57,15 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
-[voice storage="data1/ボイス/v_lun4638.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君がデザイン決めのときに描いたデザイン画があっただろう？　あの衣装を作ろうとしたんだ。君がいないから私が型紙を引いて」
+亾v_lun4638亂樱小路露娜亃「你当初画的服装设计图不是还在吗？我就照着那个开工了，因为你不在，所以我就用了你的纸样」
 [p]
 [faceimg file="ルナ/LUN_F_0_0_00"]
-[voice storage="data1/ボイス/v_lun4639.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君のデザインで最優秀賞を取れば、あの男が君を見直すんじゃないかと思ったんだ」
+亾v_lun4639亂樱小路露娜亃「如果用你的设计图拿到了最优秀奖，我想那个男人一定会对你刮目相看的」
 [p]
 [faceimg file="ルナ/LUN_F_0_0_09"]
 [cm]
-僕と同じ考えだ……ルナは、諦めてたわけじゃなかったんだ。
-[p]
-[voice storage="data1/ボイス/v_lun4640.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だけど私は君と違って全然駄目だったな。ろくに生地の裁断までも進まなかった。私一人じゃ、仮縫いすら終わらないんだ」
+我也是那么想的……露娜应该也不会轻易放弃的。亾v_lun4640亂樱小路露娜亃「但是我与你完全不可同日而语。我连剪裁布料都做不好，更不要说一个人试缝完成了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -255,8 +90,7 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_01.png"]
-[voice storage="data1/ボイス/v_lun4641.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「みんなに頭を下げて頼んでも、湊もユーシェも瑞穂も君のように要領よくは進められないだろう？　あまり出来の良くない衣装になった。君の衣装とは並べられない出来だ」
+亾v_lun4641亂樱小路露娜亃「即使低头拜托大家，无论是凑、尤希还是瑞穗，都没办法像你那样游刃有余吧？做出来的衣服都不怎么样，跟你的完全没法比」
 [p]
 [faceimg file="ルナ/LUN_F_0_0_03"]
 [cm]
@@ -272,131 +106,40 @@
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun10a.png"]
 [facehide]
-[voice storage="data1/ボイス/v_lun4642.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「すまない」
-[p]
-[voice storage="data14/ボイス/v_yuu0657.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そんなこと……聞いてないよ。湊は大変だって話だし、ユルシュール様も落ちこんでいて……瑞穂様も怒ってるって」
-[p]
-[voice storage="data1/ボイス/v_lun4643.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「全て事実だ。湊は私たちを励ましてくれたし、ユーシェは彼女なりに解決策を考えていた。瑞穂は傷付いていたけど、決して君のことを嫌ってはいなかった」
-[p]
-[voice storage="data1/ボイス/v_lun4644.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だから衣装を作りたいと私が頼んだときに、みんなは賛成してくれた。君をまた桜屋敷へ連れもどすために、力を貸してくれたんだ」
-[p]
-[voice storage="data1/ボイス/v_lun4645.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君に伝えなかったのは、期待をさせてはいけないと思ったんだ。こちらに期待を持たせることで、君の心を緩ませてはいけないと。君に一人で無理をさせて、私は酷い恋人だ」
-[p]
-[voice storage="data14/ボイス/v_yuu0658.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そんなことない……ルナの言ってることは正しい。知ってたら、甘えていたかもしれない」
-[p]
-[voice storage="data14/ボイス/v_yuu0659.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ありがとう……厳しい心でいてくれてありがとう。お陰で最後までやれたよ。あと一歩届かなかったけど」
-[p]
-[voice storage="data1/ボイス/v_lun4646.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あんなのは届かなかったなんて言わない。君ならすぐにできたことじゃないか」
-[p]
-[voice storage="data1/ボイス/v_lun4647.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私はやっぱり一人じゃ駄目だ。次に会うときは強くなると約束したのに、全く恥ずかしい話だ」
-[p]
-[voice storage="data14/ボイス/v_yuu0660.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「違うよ……」
+亾v_lun4642亂樱小路露娜亃「抱歉」亾v_yuu0657亂小仓朝日仐大藏游星亃「这种事……闻所未闻。凑大失所望，尤希尔大人垂头丧气……瑞穗大人愤愤不平」亾v_lun4643亂樱小路露娜亃「全都是事实。凑鼓励着我们，尤希以她自己的方式在思考解决的办法。瑞穗虽然很受伤，但是绝对没有讨厌你」亾v_lun4644亂樱小路露娜亃「所以我以想要做衣服为由拜托她们的时候，大家都同意帮助我了。为了把你带回樱公馆，她们都给了我帮助」亾v_lun4645亂樱小路露娜亃「本来不把这件事情告诉你，是为了不让你抱有期待。不能因为你对这边抱有期待，而让你的心情得到缓和。让你一人那么辛苦，我真是个残忍的恋人」亾v_yuu0658亂小仓朝日仐大藏游星亃「完全没有这回事……露娜所说的是对的。现在知道了这件事，我说不定会向你撒娇」亾v_yuu0659亂小仓朝日仐大藏游星亃「谢谢……对我那么严格，真是谢谢。多亏了这份严格，才让我干到了最后。虽然还有一步之遥」亾v_lun4646亂樱小路露娜亃「不要说什么一步之遥，你应该马上就能踏出那一步吧」亾v_lun4647亂樱小路露娜亃「果然单凭我一个人什么都做不到。明明约好下次见面时要变得坚强起来，真是惭愧」亾v_yuu0660亂小仓朝日仐大藏游星亃「不对啊……」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun10b.png"]
-いつの間にか、涙がこぼれ始めていた。恋人の前で男が泣くなんて、どれだけかっこ悪いんだろう。だけど、止まらない。
-[p]
-[voice storage="data14/ボイス/v_yuu0661.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナが僕のために頭を下げるなんて……そんなに、強くなってくれていたなんて思わなかった」
-[p]
-[voice storage="data14/ボイス/v_yuu0662.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ありがとう……ルナがそこまで僕のために尽くしてくれたことが嬉しい……」
-[p]
-[voice storage="data1/ボイス/v_lun4648.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私だっていつも同じ気持ちだった。尽くされるとは感謝することだ」
-[p]
-[voice storage="data14/ボイス/v_yuu0663.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「みんなが、僕のために力を合わせてくれたことが嬉しい……」
-[p]
-[voice storage="data1/ボイス/v_lun4649.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「みんな君のことが好きなんだ。今でも戻ってきて欲しいと思ってる」
-[p]
-[voice storage="data14/ボイス/v_yuu0664.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それだけじゃない……みんな、ルナのことが好きだから……ルナが負けずにいるから手を貸してくれたんだ」涙を流すということが、これほど体力を使うことだとは思わなかった。それなのに止まらない。目蓋を開いているだけの力すら削られていく。僕はルナの腕の中で赤ん坊のように泣きつづけた。
-[p]
-[voice storage="data14/ボイス/v_yuu0665.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ありがとう……」
-[p]
-[voice storage="data14/ボイス/v_yuu0666.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕の好きなひとが、僕と同じ気持ちでいてくれてありがとう……」
-[p]
-[voice storage="data14/ボイス/v_yuu0667.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕のたいせつなひとたちが、僕と同じ未来を見ててくれてありがとう……」
-[p]
-[voice storage="data14/ボイス/v_yuu0668.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「みんなが……僕の大好きなひとを好きでいてくれてありがとう……」
-[p]
-[voice storage="data1/ボイス/v_lun4650.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あとは任せておけ」
-[p]
-[voice storage="data1/ボイス/v_lun4651.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今度こそ、君の力になってみせる。絶対、君のしてくれたことを無駄にしない」
+不知何时，我开始泪流满面了。作为一个男人，在女朋友面前哭泣，这是何等的差劲。但是，我却停不下来。亾v_yuu0661亂小仓朝日仐大藏游星亃「露娜居然会为了我去低头求人……我完全没有想到露娜你会变得那么坚强」亾v_yuu0662亂小仓朝日仐大藏游星亃「谢谢……我好高兴，露娜居然为了如此尽心尽力……」亾v_lun4648亂樱小路露娜亃「我也是同样的心情，感谢你一直为我尽心尽力」亾v_yuu0663亂小仓朝日仐大藏游星亃「大家齐心协力帮助我，我好高兴……」亾v_lun4649亂樱小路露娜亃「大家都很喜欢你，现在也是很希望你能回来」亾v_yuu0664亂小仓朝日仐大藏游星亃「不光是这样……因为，大家都喜欢露娜……因为不想向露娜示弱，所以才会帮你的」我完全没有想到流泪会如此消耗体力。尽管如此，依然泪流不止。现在我连睁开眼皮的力量都没了，我在露娜的怀里如同婴儿一样哭泣着。亾v_yuu0665亂小仓朝日仐大藏游星亃「谢谢……」亾v_yuu0666亂小仓朝日仐大藏游星亃「我喜欢的人，和我有着同样的心情，谢谢……」亾v_yuu0667亂小仓朝日仐大藏游星亃「对我而言，最重要的大家啊，和我展望着同样的未来，谢谢……」亾v_yuu0668亂小仓朝日仐大藏游星亃「大家……喜欢着我喜欢的人，谢谢……」亾v_lun4650亂樱小路露娜亃「接下来就交给我吧」亾v_lun4651亂樱小路露娜亃「这次我一定会成为你的力量，绝对不会让你的努力付之东流的」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=13 page=fore visible=false]
-赤子は安堵すれば寝てしまう。今の僕も母の腕の中で包まれた時間のように心が安らいでいた。遠い、記憶の中。きっと今なら世界の全てに感謝することができる。やがて涙も止まっていた。だけどそれが何時頃のことだったのか、僕は意識がなくなっていたから知らない。
+婴儿如果安心下来的话就会睡着，现在的我如同被包裹在母亲怀里一般地感到安心。从那遥远的记忆当中回归，现在的我应该能对这世上的一切都怀着感恩的心。眼泪终于停了下来。而这是何时的事情，失去意识的我无从知晓。
 [p]
 [stopbgm]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -404,11 +147,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_04A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04a.ks" target="*MAIN"]

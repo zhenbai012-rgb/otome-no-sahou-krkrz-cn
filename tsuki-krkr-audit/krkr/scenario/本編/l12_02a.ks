@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"いま想う大切なひと\"|\"１２月中旬\""]
+[scenetitle arg="\"如今思念的重要之人\"|\"12月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/L12_03A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_03a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,7 +26,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [playbgm storage="data1/音楽/bgm40.ogg"]
-たいせつなひとができました。そのひとたちと共に過ごせて幸せでした。そこで見たもの、得たものの中には、いままで知らなかった多くの人間らしいものがありました。毎日だれかが笑っていた気がします。喜びのときも、哀しみのときも、共に助けあい、真心を尽くしあったと思います。不束者ながら、このぼくも年頃の男女のように、相談を受けたり、自分から話したりもしました。あなたと話す上でこの言葉を使うのは気が引けますが、それは恐らく「家族」のようなものだったのだと思います。住んでいたお屋敷はぼくの「家」と呼べる場所になったのだと思います。家族とは共に過ごし、家には帰るものだと聞いています。だからいまは少し遠いところにいますが、ぼくはいつかそこへ帰るのだと思います。あなたはそれを薄情だと言うでしょうか。いいえ、きっと喜んでくれるのだと思います。いつかぼくがあの屋根裏部屋を離れて、あの大きなお屋敷ではない別のどこかで暮らすのだと、覚悟をしてくれていたのだと思います。ありがとうございます。そして祝福をください。ぼくはいまこんなにも幸せです。帰る家と迎えてくれる家族と出会うことができて、心から幸せです。ぼくはいまもそんなことを考えながらまいにち服を縫っています。
+我遇见了重要的人。能够和她们一起生活真是幸福。在那里看到的、得到的东西里面，有很多以前不知道的富有人情味的东西。回想起来，每天都有人在欢笑。有开心的时候，也悲伤的时候，大家互相帮助，真诚相待。虽然有些鲁莽，我也像花季少年一样，听过别人的倾诉，也吐露自己的心声。和您说话的时候，使用这个词可能有点令人不快，我觉得她们就像「家人」一样。居住过的樱公馆对我来说，就是可以称之为「家」的地方。我听说家人要一起生活，家是回去的地方。所以，虽然现在身在远方，但我迟早要回到那里去。您是否会说那是薄情呢。不，我想您一定会高兴的。您大概早已料到，总有一天我会离开那个屋顶阁楼，离开那个巨大的房子，到别的地方去生活。非常感谢。请祝福我吧，我现在是如此幸福。找到了回去的家和迎接我的家人，我从心里感到幸福。我现在依然每天一边想着这些事情一边缝衣服。
 [p]
 [cm]
 [cm]
@@ -40,245 +40,186 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_res3063.ogg"]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「もういいじゃないですか」
+亾v_res3063亂大藏里想奈亃「已经够了吧」
 [p]
 [playbgm storage="data1/音楽/bgm32.ogg"]
 [cm]
-不覚をとった居眠りのあと、目が開けてみればりそなが部屋へ来ていた。彼女の手には封筒。その中には大量の原稿が入っている――ことになっている。二週間前に名波さんから注意を受けた僕は、監視や、兄の息がかかったりそなの付き人の目を欺くため、寝ていない理由を偽装する必要があった。考えた末、小説家を目指していることにした。絵や音楽と違い、文章なら適当な文字の羅列を印刷しただけでも、監視の目には内容が判別できないからだ。しかも数ヵ国語を使いわければ効果覿面だ。彼らがいかに優秀でも日本人。馴染みの薄いアラビア語やヒンディー語の文章では何が書いてあるかもわからないはずだ。文章自体は適当な個人の小説を拝借した。それを自分が書いたものとして印刷し、りそなに読んでもらっているという体をとった。これが思ったより僕とりそなの秘密通話の役に立った。小説の話にかこつけて「らしい」会話ができるからだ。だけど日に日にりそなは僕を止める側に走っていた。
-[p]
-[voice storage="data1/ボイス/v_res3064.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「現状の完成度が六割ですか？　計算が合わないでしょう。どうやっても間に合いませんよ」
+粗心大意地打了个盹之后，睁开眼睛看到里想奈来我房间了。她手里拿着一个信封，里面装着大量的手稿。两周前受到名波小姐的提醒之后，为了欺骗监视的人、以及哥哥派来的里想奈的贴身佣人，我必须把没有睡觉的原因伪装起来。考虑之后，我决定以小说家为目标。不同于绘画和音乐，文章只需要把适当的文字排列印刷出来即可，以监视者的水平是无法判别内容好坏的。而且使用多国语言之后效果更佳。他们再优秀也只是日本人，用不太熟悉的阿拉伯语或印地语写的文章，应该不明白写的是什么。文章本身借用了一些比较适合的个人小说，将其作为自己写的东西印刷出来，然后让里想奈阅读。这比想象的更有利于我和里想奈的秘密谈话，因为以讨论小说为借口就可以进行一些似是而非的谈话。但是里想奈对我的劝阻也在一天天增多。亾v_res3064亂大藏里想奈亃「现在的完成度有六成吗？你失算了吧，无论如何也赶不上了哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
-[voice storage="data14/ボイス/v_yuu0525.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「でも最後まで仕上げたいんだ。諦めるわけにはいかないし」
+亾v_yuu0525亂大藏游星亃「但是直到最后，我也想把它做完，而且现在也不可能放弃了」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_res3065.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「それならせめて妥協してください。今のままでは兄が死にます」
+亾v_res3065亂大藏里想奈亃「那么请稍微休息一下吧，这样下去哥哥会死的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-大げさだよ……とは言いたいけど、たったいまもいつ落ちたのか記憶になかった。これからさらに睡眠時間は削られていく。遅れていればより追いつめられるのは当然なわけで……ここまで来ればあとは根性論だ。
-[p]
-[voice storage="data14/ボイス/v_yuu0526.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「これでも毎日寝てはいるんだ。まだ削れる時間はあるよ」
+太夸张了吧……虽然想这么说，现在我也不记得什么时候倒下了。之后还要进一步减少睡眠时间。既然已经迟了，当然会更加紧迫……事到如今，剩下的就只能靠顽强坚持了。亾v_yuu0526亂大藏游星亃「其实我每天都在睡觉，还可以少睡点哦」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_res3066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「寝てると言っても四、五時間でしょう？　それもずっとやり通しで……これ以上睡眠時間を削るつもりですか？　何にそれほど時間がかかっているんですか？」
+亾v_res3066亂大藏里想奈亃「只睡了四五个小时吧？而且一直如此……还想睡得更少吗？到底什么东西那么花时间？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
 [cm]
-僕はパソコンにアラビア文字で単語を打ちだした。「始末」。生地は端の始末をしないと、当然ながら糸がぼろぼろと解けていく。縫製で最も時間の掛かる作業の一つだ。それも処理をしなければならない範囲の多いドレスのディテールの一つ一つに至るまで。機材も資金も道具もパーツもない今の環境では、ロックミシンの処理ができない部分は手縫いでやっていくしかない。桜屋敷や学校と比べて、僕の個人の所有物では設備の不足は否めない。アイロンなんてかなり時間を取られる重要なアイテムなのに、家庭用に毛が生えた程度のものしか持ってない。生地の刺繍が済んでいたことがまだ救いだった。だけど飾りつける為のパールは、やはり手縫いで付けないといけない。まだ気の遠くなるほどの単純作業が残っている。なんてことまでは言えないし、長文を打ちはじめては怪しまれるから僕は黙った。
-[p]
-[voice storage="data1/ボイス/v_res3067.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……まだ諦めるつもりがないんでしょう」
+我在电脑上用阿拉伯语打出了一个单词：「始末」。（注：「始末」作为动词有处理、了结的意思）如果不处理好布料边子，线头当然会扑簌扑簌地散开。这是缝制过程中最花时间的作业之一。而且礼服必须处理的地方有很多，每个细节都要做好。现在的环境下，器材、资金、道具、部件都没有，无法用锁头缝纫机处理的部分就只能用手缝了。和樱公馆或学校相比，就我个人的所有物而言，不可否认的是设备严重不足。像熨斗这种能够节省大量时间的重要东西，现在也只有比家庭用的级别稍微好一点的而已。幸好布料的刺绣已经完成了。但是装饰用的珍珠，还是必须得用手缝。还有很多几乎让人晕过去的单调工作。这种话也不能细说，打字太多会被怀疑，所以我只好沉默。亾v_res3067亂大藏里想奈亃「……还是不想放弃吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[voice storage="data14/ボイス/v_yuu0527.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ごめん」
+亾v_yuu0527亂大藏游星亃「对不起」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_res3068.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「私に手伝えることはないんですか。兄と同じ思いをしてもいいです」
+亾v_res3068亂大藏里想奈亃「就没有我能够帮忙的事情吗？就算和哥哥受同样的苦也没关系」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
-[voice storage="data14/ボイス/v_yuu0528.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
+亾v_yuu0528亂大藏游星亃「…………」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-ほぼ素人とはいえ、手伝ってもらえるならとても助かる。部外者ではあるけど、プロとは違い、お兄ちゃんのお手伝いを妹がする程度なら、朝日班の誰も気が咎めないだろう。りそながちらりと付き人に目を向ける。彼からすれば、僕たちが余計な真似をすれば自分が責められることになるので、とても帰りたそうにしている。彼に罪はない上にとても悪いことをしている気分になるから、僕はあまり目を合わせないようにしていた。
-[p]
-[voice storage="data1/ボイス/v_res3069.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……久しぶりに兄で遊びたくなりました」
+虽说完全是外行，她愿意帮忙的话也会更上一层楼。作为一个无关人员，和专业人士不同，只是妹妹帮助哥哥这种程度的话，朝日组应该没人会责怪吧。里想奈瞥了一眼贴身佣人。对他来说，如果我们做了多余的事情，他就会受到责备，所以他看上去很想回去。因为他并没有什么错，而我却做让他难为的事情，所以我不太敢和他对视。亾v_res3069亂大藏里想奈亃「……隔了好久，又想玩哥哥了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_04.png"]
-[voice storage="data14/ボイス/v_yuu0529.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「え？」
+亾v_yuu0529亂大藏游星亃「诶？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_res3070.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「女装しなさい。久しぶりに弄ってあげます」
+亾v_res3070亂大藏里想奈亃「穿上女装。让我来玩弄你吧，很久没有这样了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data14/ボイス/v_yuu0530.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「は、えっ……いま！？」
+亾v_yuu0530亂大藏游星亃「哈、呃……现在！？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data1/ボイス/v_res3071.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そうです、今です……っしょ」
+亾v_res3071亂大藏里想奈亃「没错，就是现在……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
 [cm]
-りそなは服を脱ぎはじめた。普段から装飾の多い服装を好む彼女の貴重な肌が露出される。
-[p]
-[voice storage="data14/ボイス/v_yuu0531.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「何してるの！？」
+里想奈开始脱衣服，平时就喜欢在衣服上装饰上许多饰品的她露出了珍贵的肌肤。亾v_yuu0531亂大藏游星亃「你在干什么！？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_res3072.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「兄も着替えなさい……馬場！　私の部屋から何着かの服と下着を持ってきなさい！」
+亾v_res3072亂大藏里想奈亃「哥哥也换衣服吧……马场！去我的房间拿几件衣服和内衣过来！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
-[voice storage="data1/ボイス/v_res3073.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「それと私の下着姿を少しでも見たら兄に言いつけますよ」不幸だったのは今回の付き人の馬場というひとが執事だったことだ。突然のことだったから、兄の部下に適任の女性がいなかったのだろうか。馬場さんは慌てて部屋から出ていき、上の階にあるりそなの部屋へ向かっていった。彼がいなくなると、りそなはすぐに服を着直した。
+亾v_res3073亂大藏里想奈亃「如果稍微看到一点我穿内衣的样子，我就告诉哥哥哦」这个不幸的人就是现在作为贴身佣人的马场先生。可能因为事出突然，哥哥的部下里没有找到合适的女性。马场先生慌忙走出房间，向着楼上里想奈的房间而去。他走了之后，里想奈马上又把衣服穿好了。
 [p]
 [stopse channel="1"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_s_0_0_18.png"]
-[voice storage="data1/ボイス/v_res3074.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「以前に名波というひとが使った手の妹版です。さすがにセッ……言えませんし」倫理的にも問題あるけど、それ以前に、りそなの羞恥心的な問題で単語すら口にできなかったみたいだ。
-[p]
-[voice storage="data1/ボイス/v_res3075.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「これで数時間なら手伝えます。私の下の兄に対する過度な好意は、上の兄も知っているでしょうから、最後の二、三日は『別れたくない』という理由で泊まりこみます……下着で」
+亾v_res3074亂大藏里想奈亃「这是以前叫做七爱的人使用过的手段的妹妹版。做……什么的果然说不出口」虽然也有伦理上的问题，不过在此之前，由于里想奈的羞耻心的问题，她好像连那个单词都说不出口。亾v_res3075亂大藏里想奈亃「这样就能帮你几个小时了。我对二哥抱有过度的好感，大哥应该也知道吧，所以最后的两三天，我就用『不想分开』这个理由在这里留宿……只穿着内衣」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
-[voice storage="data14/ボイス/v_yuu0532.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そ、それはまずいよね？　りそな的にも恥ずかしいよね？」
+亾v_yuu0532亂大藏游星亃「这、这样不好吧？里想奈也会感到害羞吧？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_res3076.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「羞恥心とか言ってる場合じゃないでしょう。ほら兄もメイド服に着替えなさい。せっかく衣装もそこにありますし。馬場が入って来られないよう、戯れる振りをします」
+亾v_res3076亂大藏里想奈亃「现在不是讨论羞耻心的时候吧。来吧，哥哥也换上女仆装，难得衣服就在那里。为了不让马场进来，装作互相调戏的样子」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
-[voice storage="data1/ボイス/v_res3077.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「妥協できないならその程度は我慢しなさい。これが最後の手段です」
-[p]
-[voice storage="data14/ボイス/v_yuu0533.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「これはこれで兄さまが知ったらとんでもないことになりそうだけど……」
+亾v_res3077亂大藏里想奈亃「无法妥协的话，这种程度就忍耐一下吧。这是最后的手段了」亾v_yuu0533亂大藏游星亃「看来这个要是让哥哥大人知道了可就不得了了……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-でもあと一週間なら、兄も僕をイギリスへ移してしまえば終わりだと考えるかな……。
-[p]
-[voice storage="data1/ボイス/v_res3078.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「前日は上の兄も日本へ着いているでしょう。この部屋へ来ないよう、私が彼を引きつけておきます……本心を言えば怖いですが」
+但是考虑到再过一星期，哥哥把我带到英国去的话就完了……亾v_res3078亂大藏里想奈亃「在那前一天，大哥也会到达日本吧。为了不让他来这个房间，我会把他牵制住的……说实话我也很害怕」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[voice storage="data14/ボイス/v_yuu0534.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「最後の最後までありがとう、りそな」
+亾v_yuu0534亂大藏游星亃「直到最后的最后，谢谢你，里想奈」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_res3079.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「姫と呼びなさい。昔のように」
+亾v_res3079亂大藏里想奈亃「叫我公主，就像以前那样」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_04.png"]
 [cm]
-血の繋がっている家族の中にも、たった一人だけど僕の味方がいた。それがもし、幼い頃に一度きりの母の約束を破った行為の……彼女が良いことをしたと誉めてくれた行動の結果だとすれば、あれはやはり正しい行いだったのだと思う。名ばかりじゃない「家族」がいてくれて良かった。本当に救われた。
-[p]
-[voice storage="data14/ボイス/v_yuu0535.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「だけどもしりそなが無理をするなと言っても……僕は倒れるようなことになっても、今回だけは最後まで縫いつづけると思う」
+血脉相连的家族里面，我的伙伴仅此一人。莫非，小时候唯一一次打破和母亲的约定的那件事……她表扬我做了一件好事，如果这是那次行动的结果的话，我想那果然是没做错。拥有这样一个不只是名义上的「家人」真是太好了。我真的被她拯救了。亾v_yuu0535亂大藏游星亃「不过，即使里想奈对我说不要勉强……即使我可能会倒下，只有这次我要一直缝到最后」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「…………」
+亂大藏里想奈亃「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data14/ボイス/v_yuu0536.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「それどころか、もし僕が寝たら間に合わないのだとすれば、針で刺してでも意識を覚ましてほしい。もしりそなが僕を甘やかしてしまうと思うのなら、協力は……」
+亾v_yuu0536亂大藏游星亃「甚至如果我睡着了耽误了时间，希望你用针刺我，让我醒过来。如果里想奈想纵容我的话，帮忙……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_res3080.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「姫と呼んでください」
+亾v_res3080亂大藏里想奈亃「请叫我公主」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_res3081.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そうすれば、私はあなたの大抵の願いは聞いてあげられます。あなたを傷付けても、あなたが望むことの為に行動をします」
+亾v_res3081亂大藏里想奈亃「这样一来，我就能满足你的大部分愿望。就算会伤害到你，我也会为了你的愿望而行动」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
-[voice storage="data14/ボイス/v_yuu0537.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ありがとう……姫」
+亾v_yuu0537亂大藏游星亃「谢谢……公主」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -292,46 +233,39 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
-それから毎日、りそなは僅かな時間だけでも手伝いに来てくれた。時には大胆な演技も必要となったけど、兄からの注意を「この一週間を下の兄との末期の別れと思っている」と跳ねのけた。それと嬉しい誤算だったのは、りそなの縫製の腕が、僕の考えていたものより遥かにレベルが高かったことだ。彼女は来年、本気でフェリア女学院へ入学するつもりだったらしい。その為の努力の成果みたいだ。その献身のお陰で、最終工程まで一日か二日分の時間は確実に稼げたと思う。けど時間は足りず、僕は寝る時間を削り、睡眠欲を刺激しないため食事も最低限に減らし、入浴の時間すら削った。こんな汚い体をしていたら、たとえルナ様が迎えに来てくれても会うことなんてできないな。でも衣装さえできれば、僕はこの部屋でりそなからの報告を待てばいい。明日になれば桜屋敷の誰かが衣装を取りに来てくれる。それまでに間に合わせさえすれば。間に合わせるんだ。ルナ様と出会ってから、桜屋敷へ訪れてからの一日ずつを思いだしながら。そうして一週間、人間らしい生活を捨てて、僕はルナ様の衣装を作るためだけの針子になった。
+从那以后，里想奈每天都会过来帮忙，即使只有很少的时间。有时也需要大胆的演技，如果被哥哥警告了，就用「我把这一周当作和二哥最后的告别」搪塞过去。另外还有个令人高兴的误算，里想奈的缝制技术远远超过我的想象，具有很高的水平。似乎她是真的打算明年进入菲利亚女子学院学习，这就是她努力的成果吧。由于里想奈的倾力相助，在最终完工之前确实赚到了一两天吧。但是时间还是不够，我继续减少睡眠时间，为了不刺激瞌睡，把饭量也减少到最低限度，甚至连入浴的时间也砍掉了。这么脏的身体，假如露娜大人前来迎接，我可能没法和她见面吧。但只要做完衣服了，我只需在这个房间里等待里想奈的报告即可。到了明天，樱公馆就会派人人过来取衣服，只要在那之前完成的话就没问题了。来得及的。我回想着遇见露娜大人以来、进入樱公馆以来的每一天。这一个星期内，我舍弃了人类的生活，变成了只为制作露娜大人的衣服而存在的裁缝。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
-それでも前日の夜更けになってまだ――最後の工程だけが残っていた。
+即便如此，在前一天的深夜到来之前——还剩下最后一个工程。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
-[voice storage="data1/ボイス/v_res3082.ogg"]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「それじゃ私は、上の兄を引きつけに出かけます。最後まで諦めないで」りそなの声を聞いたとき、僕は三日も寝てなかった。ぼんやりとした目で手を振りながら彼女を部屋から送りだした。
+亾v_res3082亂大藏里想奈亃「那么告辞了，我去把大哥牵制住。直到最后也不要放弃」听到里想奈的声音之时，我已经三天没有睡觉了。我朦朦胧胧地挥了挥手送走了里想奈。
 [p]
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -339,11 +273,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_03A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_03a.ks" target="*MAIN"]

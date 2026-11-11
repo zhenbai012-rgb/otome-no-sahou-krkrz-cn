@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"そして輝かしき日々を\"|\"３月下旬\""]
+[scenetitle arg="\"以及那些闪耀的日子\"|\"3月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -15,7 +15,7 @@
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
 [eval exp='Q.ResultStr[0] + "_skip"']
-[jump storage="scenario/アフター/L33_02C2.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l33_02c2.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -60,50 +60,38 @@
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm90.ogg"]
 [endif]
-[voice storage="data12/ボイス/v_aeo31234.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「遊星。どうやらおまえたち二人の為に、曲を流してくれるという」
+亾v_aeo31234亂大藏衣远亃「游星，好像正在播放献给你们二人的曲子」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data13/ボイス/v_asa31739.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「えっ。曲……ですか？」
+亾v_asa31739亂小仓朝日仐大藏游星亃「诶，曲子……吗？」
 [p]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data12/ボイス/v_aeo31235.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そうだ。だから踊れ。皆がおまえたちに注目する。下手な踊りをすれば、次から何処へ行っても笑われることになるぞ」
+亾v_aeo31235亂大藏衣远亃「没错，所以跳舞吧，大家都在注视你们。如果跳得很糟糕的话，接下来不管走到哪里都会被人耻笑哦」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
-兄からも困った顔を見て笑われてしまった。
+哥哥也看到了我困扰的表情并取笑了我。
 [p]
 [layopt layer=7 page=fore visible=false]
 [cm]
-だけど今度はルナも人事ではなくなり唸っていた。ちなみに僕はダンスもひと通り教わっているけど、ルナは踊れるのかな。
-[p]
-[voice storage="data13/ボイス/v_asa31740.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ、大丈夫だよ。僕がリードするから」
+然而这次就连露娜也无法事不关己了，她低声嘟囔着什么。顺便一提，我学过一些舞蹈，但是露娜会跳舞吗。亾v_asa31740亂小仓朝日仐大藏游星亃「露娜，不要紧哦，我来引导」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31598.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それ以前の問題だ。私はダンスのダの字も知らない」
+亾v_lun31598亂樱小路露娜亃「是比那更基础的问题，我连跳舞的跳字都不知道怎么写」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_06.png"]
 [cm]
-やっぱり。こんなに素敵な人なのに、全てを完全にこなすことができないのも彼女の魅力だ。だけど僕の足を踏んで困った顔をする彼女の顔を周りのみんなが楽しむだろう。それはとても微笑ましい光景じゃないか。
-[p]
-[voice storage="data12/ボイス/v_aeo31236.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「では始めよう」
+果然。即使这么优秀的人，也并不能万事精通，不过这也是她的魅力。但是周围的观众也很期待她踩到我脚时候的表情吧，那不是非常愉快的情景吗。亾v_aeo31236亂大藏衣远亃「那么开始吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -119,27 +107,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun37a.png"]
 [facehide]
-流れるクラシックに乗り、僕たちは不器用なダンスを踊った。彼女の生まれたこの家で、多くの人に祝福を捧げられながら、夜桜の散る中でステップを踏んだ。ルナはその言葉通り全くの素人で、とても僕には制御することができず、何度も足を踏んで、何度も僕の胸に鼻をぶつけ、最後には抱きあってしまった。だけど楽しかった。ルナの表情からも笑顔が消えることはなかった。この幸せな空気に浸り、僕たちは目が合う度に微笑みあった。全てが美しく輝くこの世界の中で。僕たちはいまとても幸せな安穏を手に入れた。
-[p]
-[voice storage="data13/ボイス/v_asa31741.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「今日はとても良い日になったね」
-[p]
-[voice storage="data12/ボイス/v_lun31599.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ。だが夫、言いにくいことだが、一つだけ困ったことがある」
-[p]
-[voice storage="data13/ボイス/v_asa31742.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん？　なんだろう。気にしなくてもいいから言ってみて」
-[p]
-[voice storage="data12/ボイス/v_lun31600.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「この服、ダンスに向いてない。裾を踏んだら破けた」
-[p]
-[voice storage="data13/ボイス/v_asa31743.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うわあ。でも大丈夫だよ、僕が直せるから」やっぱり全てが順調とまではいかないみたいだ。でも良かった。僕は彼女に困らされるのが大好きだから。そして衣装に関わることが大好きだから。この人が側にいてくれるのなら、全てを一から作りなおしても構わない。そんな風に思った。
+伴随着流动的古典音乐，我们开始跳起笨拙的舞蹈。在她出生的这个家里，在很多人献上祝福的同时，在夜晚飘舞的樱花中，我们踏着舞步。露娜正如她所说，完全是个新手，让我很难控制，踩了很多次脚，在我胸口撞了好多次鼻子，最后互相拥抱在一起。但是很快乐，露娜脸上的笑容也没有消失。沉浸在这个幸福的气氛中，我们每次目光相接都会互相微笑。在这一切都很美好、闪耀的世界中，我们现在得到了非常幸福的安稳生活。亾v_asa31741亂小仓朝日仐大藏游星亃「今天真是不错的一天呢」亾v_lun31599亂樱小路露娜亃「啊，但是老公，虽然很难开口，但是有件很麻烦的事」亾v_asa31742亂小仓朝日仐大藏游星亃「嗯？是什么呢。不用在意，说说看」亾v_lun31600亂樱小路露娜亃「这件衣服，不是用来跳舞的，踩到裙摆就会撕破」亾v_asa31743亂小仓朝日仐大藏游星亃「呜哇，但是不要紧哦，我能补好」好像果然不是万事如意。不过这样也好，因为我最喜欢被她为难了，另外也因为我最喜欢与衣服相关的事。只要这个人在我身边，就算全部从头开始重做也无所谓，我如此想着。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -190,4 +158,4 @@
 [layopt layer=10 page=fore visible=false]
 [savepoint arg="1"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L33_02C2.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l33_02c2.ks" target="*MAIN"]

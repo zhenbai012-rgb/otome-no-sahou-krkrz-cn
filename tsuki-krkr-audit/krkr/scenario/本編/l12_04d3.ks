@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"ある犯罪の物語\"|\"１２月下旬\""]
+[scenetitle arg="\"罪恶史（法国作家维克多·雨果同名作品）\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -47,77 +47,64 @@
 [playbgm storage="data1/音楽/bgm01.ogg" vol="100" loop="true" time="800" pan="50" voltype="bgm"]
 [endif]
 [eval exp="0"]
-……まあ、でも。ルナも今は昔ほどやんちゃしないし、そこまでひどいことにはならないだろう。
+……嘛，不过，露娜也没有以前那么顽皮了，我应该不会变得那么悲惨吧。
 [p]
 [facehide]
 [cm]
-そうだよ。今はこんなに優しいし、ちょっとからかわれる程度かも。
-[p]
-[voice storage="data14/ボイス/v_yuu0818.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「じゃあやっぱり主じゅ……」
+是啊，她现在如此温柔，也许最多只是会被她揶揄而已。亾v_yuu0818亂大藏游星亃「那么果然还是主从……」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_lun4787.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうだ今の内にパソコンを起動させておいてくれ。ある画像を参考にしたいんだ」
+亾v_lun4787亂樱小路露娜亃「对了，现在给我把电脑启动起来，我有一些图片想要参考」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun11a.png"]
-[fx kind="effect" motion="振動" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦"]
 [playse storage="data5/効果音/se809.ogg" channel="1"]
 [cm]
-ロクでもない画像の予感がする！
+我预感那一定是不好的图片！
 [p]
 [font size="32:32"]
-[voice storage="data14/ボイス/v_yuu0819.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「え、画像ってなに？　それは僕が見てもいいの？」
+亾v_yuu0819亂大藏游星亃「诶，什么图片？我可以看吗？」
 [p]
 [font size="24:24"]
-[voice storage="data1/ボイス/v_lun4788.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なにを言っている、健全なお子様には見せられない。君は黙って私の言うことに従うんだ。主従関係を選んだ場合はな」
+亾v_lun4788亂樱小路露娜亃「你在说什么呢，好孩子当然不能看了。在选择了主从关系的情况下，你只要默默地服从我说的话就好」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun11c.png"]
 [stopse channel="1"]
 [cm]
-す、すごくいやらしい顔で笑ってる。これはもう一度だけ考え直した方がよさそうだ。どうしよう……。
+非、非常下流的微笑。这个似乎应该再重新考虑一遍比较好，怎么办……
 [p]
 
 *SecneBack
 [msgshow]
-[link target="*Qsel1_0"]ごめんなさい普通がいい[endlink]
-[link target="*Qsel1_1"]大変なことになるけど主従がいい[endlink]
+[link target="*Qsel1_0"]抱歉还是普通关系比较好[endlink]
+[link target="*Qsel1_1"]虽然很抱歉还是主从关系好[endlink]
 [p]
 *Qseldone_1
 [cm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -125,14 +112,11 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_04D4.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04d4.ks" target="*MAIN"]
 
 *Qsel1_0
 [call storage="scenario/select.ks" target="*L12_04D3_sel1_0"]

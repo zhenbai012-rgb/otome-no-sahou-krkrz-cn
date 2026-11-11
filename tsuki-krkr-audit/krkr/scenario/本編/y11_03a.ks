@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"田舎町ラブストーリー\"|\"１１月上旬\""]
+[scenetitle arg="\"乡村爱情故事（柴门文漫画/电视剧《东京爱情故事》）\"|\"11月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/Y11_04A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y11_04a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -27,231 +27,40 @@
 [image layer=base page=fore storage="data2/画像/ev/min14a.png"]
 [qlie tag="savefilter" arg="1"]
 [playbgm storage="data1/音楽/bgm42.ogg"]
-畳に布団を敷き、その上に湊が横たわる。
+在榻榻米上铺上棉被，凑躺了上去。
 [p]
 [msgshow]
 [cm]
-桜屋敷のベッドでもこんな彼女の姿を幾度となく見た……僕も湊も、好きになると抑えが聞かないほうみたいだ。けれど、今日は今までとは違う……途中までで終わることはない。湊は緊張に瞳を潤ませている。
-[p]
-[voice storage="data1/ボイス/v_min6609.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……ずっと、途中までしか出来なくてごめんね」
-[p]
-[voice storage="data14/ボイス/v_yuu1433.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「いや……十分過ぎるくらいだったよ。湊はどんどん上手になっていくから」
-[p]
-[voice storage="data1/ボイス/v_min6610.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だって、楽しいんだもん……ゆうちょの反応が可愛くて」大きな声を出さないようにしてると、僕は乙女のような仕草で我慢するしか無かったから……それを湊は、可愛いと思ってくれたようだった。
-[p]
-[voice storage="data1/ボイス/v_min6611.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「かっこいいゆうちょも好きだけど……可愛いほうもいいかなとか。そっちのほうも目覚めちゃったよ」
-[p]
-[voice storage="data14/ボイス/v_yuu1434.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「湊も両方あると思うよ。今日は、可愛い方を見せてくれるかな」
-[p]
-[voice storage="data1/ボイス/v_min6612.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「お、おう……出来ればそうしたいけど。照れくさかったら、凄い野太い声とか出すかも」どんな時でも、湊は女の子らしい可愛い声をしてると思う。けれど僕は彼女の冗談を訂正せず、笑いあい……。
+在樱公馆的床上也见过几次她这个样子……我和凑，似乎都是一旦喜欢上彼此就再也不能阻止的类型。但是，今天和以往不同……不会再中途停止了。凑的眼睛湿润着，略有些紧张。亾v_min6609亂柳之濑凑亃「……抱歉，一直以来都只能做到一半」亾v_yuu1433亂小仓朝日仐大藏游星亃「不……那已经非常满足了。凑逐渐变得熟练起来了」亾v_min6610亂柳之濑凑亃「因为，很开心啊……小游的反应太可爱了」为了尽量不发出太大的响声，我只能像个少女一样忍耐着……而这些，在凑看来似乎都是可爱的举止。亾v_min6611亂柳之濑凑亃「虽然我很喜欢帅气的小游……但这种可爱也不赖。我这种兴趣似乎也已经觉醒了」亾v_yuu1434亂小仓朝日仐大藏游星亃「凑也同时具有双面性啊。今天，可以让我看到你可爱的一面吗」亾v_min6612亂柳之濑凑亃「哦，哦哦……我也希望这样。如果太难为情，有可能用粗嗓门喊出来的」不管什么时候，凑的女孩子的声音都很可爱。但我没有纠正她的玩笑，只是笑着……
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min14b.png"]
-彼女の服に手をかけて、脱がせていく。最後の一枚……可愛らしいパンティは、湊が自分で脱いでくれた。
+将手放在她的衣服上，慢慢脱下来，直至最后一件……凑则自己脱了下了可爱的内裤。
 [p]
 [msgshow]
-[voice storage="data14/ボイス/v_yuu1435.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「綺麗だよ、湊」
-[p]
-[voice storage="data1/ボイス/v_min6614.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「や……そういうの、今は全部恥ずかしい……」湊は隠したそうにしながらも、手で覆ったりせずに見せてくれている……美しい形をした乳房と、くびれて少し腹筋の浮いたお腹のライン。彼女は本当に無駄のない身体をしてる。
-[p]
-[voice storage="data1/ボイス/v_min6615.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「布団かぶらないと寒いかなと思ったけど……まだ何もしてないのに暑い。お風呂入りたい……」
-[p]
-[voice storage="data14/ボイス/v_yuu1436.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「気にしなくていいよ……うん、湊はいつもいい匂いがする」
-[p]
-[voice storage="data1/ボイス/v_min6616.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ええー……匂いフェチとか？　ゆうちょ、色んな趣味を隠してたり？」
-[p]
-[voice storage="data14/ボイス/v_yuu1437.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あはは……そんなことないよ。湊が大好きっていうだけだよ」
-[p]
-[voice storage="data1/ボイス/v_min6617.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だからってくんくんされても……ふぁっ……」彼女に覆いかぶさるように身を乗り出して、首元に顔を埋める……すごく落ち着く。
-[p]
-[voice storage="data1/ボイス/v_min6618.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……み、耳……耳ですか最初。いままでそんなこと……んんっ……」顔を埋めてから、僕は湊の耳に唇を近づけて、ぺろっと舐めた。何だか、そうしたい気持ちになったからだ。
-[p]
-[voice storage="data1/ボイス/v_min6619.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「くすぐったい……うぅ。耳で感じるとか……くぅっ……うぅんっ……」湊の頬に触れながら、僕は耳を伝って、首筋まで舐めたり、キスをしたりして愛撫していく。アパートの中にちゅっ、ちゅっと小さく水音が立つ。緊張で抑えこまれていた熱情が、少しずつ高まっていく……。僕は鎖骨のあたりまでキスをしてから、顔を上げる。そして、改めて彼女の乳房を真近で見た。
-[p]
-[voice storage="data1/ボイス/v_min6620.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……なめていいよ？　ゆうちょ、なめるの好きみたいだし」ちょっと素直じゃない言い方をしながら、ちらっと湊が期待するように見てくる……理性がどうにかなりそうなほど可愛い。
-[p]
-[voice storage="data14/ボイス/v_yuu1438.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「じゃあ、お言葉に甘えて……」僕は湊の服に手をかけ、するすると脱がせ始める。ブラのホックも、抱きしめるようにして背中に手を回し、指先だけで外した。
+亾v_yuu1435亂小仓朝日仐大藏游星亃「很漂亮，凑」亾v_min6614亂柳之濑凑亃「呀……这种话，现在好难为情……」虽然凑想极力遮掩，但没有把手盖上去，而是任由我欣赏……形状美丽的乳房，纤细而又显出一些腹部肌肉的腹部曲线。她的身体完全没有赘肉。亾v_min6615亂柳之濑凑亃「原以为不盖上被子会有些冷……明明没干什么却很热。好想洗澡……」亾v_yuu1436亂小仓朝日仐大藏游星亃「不用太在意……嗯，凑一直都散发着香味」亾v_min6616亂柳之濑凑亃「诶……你是气味控？小游，你难道还藏着这种兴趣？」亾v_yuu1437亂小仓朝日仐大藏游星亃「啊哈哈……没这回事。我是说凑让我太喜欢了」亾v_min6617亂柳之濑凑亃「那也不至于嗅来嗅去吧……啊……」我探过头去，像是把她盖住一样，将脸埋在她脖子上……非常安心。亾v_min6618亂柳之濑凑亃「……耳、耳……耳朵还是第一次。以前都没有做过这种……嗯唔唔……」脸保持埋着的状态，我把嘴唇贴近凑的耳朵，伸出舌头舐了一口。总觉得就是想要这么做而已。亾v_min6619亂柳之濑凑亃「好痒……唔。连耳朵都有感觉了……唔……嗯唔……」我摸着凑的脸，沿着耳朵，一直舔到她脖子，不断吻着爱抚下去。公寓中，回响着啾啾的水声。因为紧张而不能抑制的热情，渐渐地亢奋了起来……我吻了一下锁骨附近的地方，抬起了头。然后，再次近距离盯着她的乳房。亾v_min6620亂柳之濑凑亃「……可以舔哦？小游，似乎挺喜欢舔的」凑用着有些不太直白的说法，看起来还是有些期待的样子……这份可爱简直要击溃我的理性。亾v_yuu1438亂小仓朝日仐大藏游星亃「那，我就恭敬不如从命了……」我把手放在凑的衣服上，开始顺滑地脱了起来。像是抱住她一样，从背后绕过去，用指尖挑开了胸罩的扣子。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min14c.png"]
-[voice storage="data14/ボイス/v_yuu1439.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「いくよ……あむっ」
-[p]
-[voice storage="data1/ボイス/v_min6621.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふぁっ……あ、あむって……そんなふうに……んっ、んぁぁっ……」
+亾v_yuu1439亂小仓朝日仐大藏游星亃「开始啦……啊姆」亾v_min6621亂柳之濑凑亃「呼啊……啊，啊姆什么……这样子……嗯，嗯啊……」
 [p]
 [msgshow]
 [cm]
-湊の乳房に手を添えて、乳首を口に含むようにしてしゃぶりつく。吸いながら引っ張るようにすると、水まりのような弾力を感じさせる乳房が伸びる。そこで唇の力を緩めると、ぷるんと乳房が定位置に戻る。
-[p]
-[voice storage="data14/ボイス/v_yuu1440.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「次は逆側も……ちゃんと見てないとダメだよ」
-[p]
-[voice storage="data1/ボイス/v_min6622.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うぅ……み、見てらんないそんなの……ふぁっ……く、うぅっ……」逆側の乳首に吸い付き、感じてる湊の顔を見ながら舌を出して、乳首を舐めて転がす。湊の桃色の尖塔はすぐにぷっくりと立ち上がってくる……てらてらと艶やかに濡れ光って、もっと愛撫したいという気持ちにさせる。
-[p]
-[voice storage="data1/ボイス/v_min6623.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はぁっ……あっ……む、胸ばっかり……ゆうちょ、そんなに好きだったんだ」
-[p]
-[voice storage="data14/ボイス/v_yuu1441.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「今までは控えめにしてたんだ。湊は胸ばかりされるのは、あんまり好きじゃない？」尋ねている間は愛撫を止める。湊が嫌がってないのはわかるんだけど、集中して愛撫するのは良くないかもしれない。
-[p]
-[voice storage="data1/ボイス/v_min6624.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「舐められてるの見ると、たまらないっていうか……気持ちいいんだけど……」
-[p]
-[voice storage="data14/ボイス/v_yuu1442.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……恥ずかしい？」尋ねると、湊は僕の頭に両手を添えて、優しく髪を梳いてから……わしっ、と痛くない程度につかんできた。
-[p]
-[voice storage="data1/ボイス/v_min6625.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……このまま、ゆうちょを絞めおとしたくなるくらいの気持ち」
-[p]
-[voice storage="data14/ボイス/v_yuu1443.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そっか……じゃあ、気をしっかり持たないとね。ちゅっ……あむ……」
-[p]
-[voice storage="data1/ボイス/v_min6626.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……うー……気持ちいい。ゆうちょ、なめるの上手……」湊は負けを認めたみたいに、僕の頭を撫でてくれる。それが嬉しくて、僕は夢中になって湊の胸にしがみついた。
-[p]
-[voice storage="data1/ボイス/v_min6627.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はぁっ……ぁ……んっ……んぅっ……くふっ……」乳房に手を添えて優しく乳首を吸いやすいようにして、唇と舌で存分に愛撫する。唇も湊の乳房もべたべたになるくらい舐めてから、次は指で弄りはじめる……だんだん、湊の反応が変わってきてる。
-[p]
-[voice storage="data1/ボイス/v_min6628.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「となりの人に聞こえそうで、やっぱり声出せない……」
-[p]
-[voice storage="data14/ボイス/v_yuu1444.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「……そうだね。ちょっと抑えぎみの方がいいかもしれない……ごめん、好き放題しちゃって」
-[p]
-[voice storage="data1/ボイス/v_min6629.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ほんとだよ……そんなにしてたら皮がむけちゃうよ」そうだな……胸が良くなってきたとはいえ、もう愛撫は十分だろう。僕も十分に堪能した。……ずっと前戯だけみたいなじゃれ合いをしてきたから、焦らずに進められてる。僕は湊としてきたことを思い返しながら……今まで一度も目にしなかったそこを覗きこんだ。
-[p]
-[voice storage="data1/ボイス/v_min6630.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……顔から火が出そう……死にたい……」湊に足を広げてもらって、そこを真近で見る。これが、湊の……。初めて見るとショックを受けるなんてことを聞いたことがあったけど、そんなことは全然ない……花弁のような陰唇がぴったりと閉じている。……ここをどうしたらいいだろう。ここ全部が感じるのかな……やってみないと分からない。
-[p]
-[voice storage="data1/ボイス/v_min6631.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちょっ……うっ、うぅ……な、なんかあったかいのが……」
-[p]
-[voice storage="data14/ボイス/v_yuu1445.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん……ごめん、舐めてるよ」
-[p]
-[voice storage="data1/ボイス/v_min6632.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あぁ～……お風呂入ってないのにいきなり……うぅ、綺麗にはしといたけど……ん、んんっ……？」陰裂を下から上に、ぺろりと舌を出して舐め上げてみる。湊の反応は……まだよくわからないみたいだけど、しっかり濡れてはいる。
-[p]
-[voice storage="data1/ボイス/v_min6633.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……恥ずかしくてよくわかんないな……パンツの上から触ったほうが気持ちよかった」
-[p]
-[voice storage="data14/ボイス/v_yuu1446.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「んむ……まあ、そう言わずに。こういうふうにしたら、どうかな？」僕は花びらを唇ではさんで、はむはむと動かしてみる。覗いたピンクの膣口から、半透明の愛液が滲み出してきた。
-[p]
-[voice storage="data1/ボイス/v_min6634.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ん、んー？　……ちょっと待って……な、なんかっ……なんかっ……」陰唇も感じてるみたいだけど……僕はひとつ先に進むことにする。両手の人差し指で花びらを広げて、ひくつく柔肉を、ぴちゃぴちゃと犬のように音を立てて舐め始めた。
+手放在凑的乳房上，嘴巴含着乳头不停吸吮着。将乳房吸过来的时候，它像水球一样弹力十足地伸长了。这时嘴唇的力量一松，乳房马上就回到了原来的位置。亾v_yuu1440亂小仓朝日仐大藏游星亃「接下来是另一边……要好好看着哦」亾v_min6622亂柳之濑凑亃「唔……看、看不下去啊这……呼……咕，唔……」吸住另一边的乳头，看着有感觉的了凑的表情，伸出舌头转着舔乳头。凑桃色的尖塔立刻就竖了起来……反射着艳丽湿润的光芒，让我更加地想爱抚她。亾v_min6623亂柳之濑凑亃「哈……啊……胸，净是胸……小游，你居然这么喜欢这吗」亾v_yuu1441亂小仓朝日仐大藏游星亃「我是忍到现在的。凑不太喜欢净是被玩弄胸部吗？」询问她的同时停止了爱抚。虽然知道凑不讨厌这样，集中爱抚一个地方可能确实不太好。亾v_min6624亂柳之濑凑亃「看着你舔舐我，该说是有些情不自禁……虽然感觉很舒服……」亾v_yuu1442亂小仓朝日仐大藏游星亃「……难为情吗？」问下之后，凑把双手放在我头上，温柔地梳着我的头发……然后一把抓住我，但没有弄疼我。亾v_min6625亂柳之濑凑亃「……像这样，想要把小游舒服地拽住」亾v_yuu1443亂小仓朝日仐大藏游星亃「这样啊……那，你稍微忍一忍吧。啾……啊姆……」亾v_min6626亂柳之濑凑亃「……唔……好舒服。小游，真的很擅长舔啊……」凑像是认输般摸着我的头。我则越发专注地抓住凑的胸。亾v_min6627亂柳之濑凑亃「哈……啊……嗯……嗯……唔……」手放在乳房上，温柔地压住，以便于吸吮，唇和舌尽情地爱抚着。舔到嘴唇和凑的乳房都黏糊糊的时候，开始用手指玩弄……凑的反应渐渐奇怪起来。亾v_min6628亂柳之濑凑亃「总觉会被隔壁的人听见，还是不要发出声音……」亾v_yuu1444亂大藏游星亃「……没错。你最好还是克制住……抱歉，我这么为所欲为」亾v_min6629亂柳之濑凑亃「就是啊……如果真的这样我觉得会脱层皮的」也是……虽然胸部确实变舒服了，爱抚也已经差不多了。我已经很满足了。……每次的交合，做的都是类似前戏一般的事情，不急不躁地前进着。我觉得对我和凑而言已经是时候了……然后，眼睛看向了至今以来都一直回避的地方。亾v_min6630亂柳之濑凑亃「……脸上都快着火了……想死……」让凑分开脚，然后贴近看那里。这里就是凑的……原本听说第一次看这里会吓一跳，但我完全没有这种情况……花瓣一样的阴唇紧紧地闭着。……接下来该怎么办呢。这里全部都很敏感吗……不试试看还是不知道。亾v_min6631亂柳之濑凑亃「喂……唔，唔……有、有什么暖暖的……」亾v_yuu1445亂小仓朝日仐大藏游星亃「嗯……抱歉，我要舔了哦」亾v_min6632亂柳之濑凑亃「啊啊～……还没洗澡哦你就突然……呜，虽然是弄干净过的……嗯，嗯嗯……？」伸出舌头，从阴裂口自下而上勾着舔了上去。凑的反应……还不是很清楚，但是确实变湿了。亾v_min6633亂柳之濑凑亃「……太难为情，不知道怎么回事……但隔着内裤碰的感觉要更好」亾v_yuu1446亂小仓朝日仐大藏游星亃「唔嗯……嘛，别这么说。我这么做，怎样？」我用嘴堵住花瓣，试着张口闭口。瞄见粉红的蜜穴口，渗出了半透明的爱液。亾v_min6634亂柳之濑凑亃「嗯、嗯？……稍等一下……总、总觉得……总觉得……」似乎阴唇也是有感觉的……我决定还是再进一步。用两手食指打开花瓣，像狗一样开始一下一下舔起颤动的柔肉。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min14d.png"]
-[voice storage="data1/ボイス/v_min6635.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「く……うっ、うぅっ……ふぁ……ァっ、はぁっ……あぁっ……」
+亾v_min6635亂柳之濑凑亃「唔……嗯、嗯……唔……啊，哈……啊啊……」
 [p]
 [cm]
-あまり大きな声を出しちゃいけない……なんてことを意識していられないほど、湊が甘い声を上げて感じ始める。舐めているうちに僕は、舌がある部位に当たると、湊の反応が大きいことに気づく……そこがおそらく、皮を被ったままのクリトリスだ。陰裂の上にある小さな豆。そこを責めたい気持ちに駆られつつ、僕は黙々と舐める愛撫を続ける。
-[p]
-[voice storage="data1/ボイス/v_min6636.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はっ……あぁ……あんっ……ゆ、ゆうちょ……気持ちいいよ……っ」
-[p]
-[voice storage="data14/ボイス/v_yuu1447.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……良かった。初めては痛いっていうから、いっぱいしておこう」
-[p]
-[voice storage="data1/ボイス/v_min6637.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「い、いっぱいって言われても……うぅっ……く、んぁぁっ……」湊は僕の頭に手を添えて、仰け反るようにして感じている……すでに愛液が僕の唾液と一緒に、おしりの方まで伝ってしまっている。布団が濡れてしまうな……これからは、お尻の下にタオルを敷いたほうがいいかもしれない。思ったよりも女の子の濡れ方ってすごいんだな。湊もそろそろ限界みたいだ……僕も抑えきれなくなってきてる。僕は愛液をまとわせた人指し指をさらに舐めて濡らしてから、彼女の秘裂に慎重に差し入れた。
-[p]
-[voice storage="data1/ボイス/v_min6638.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふぁ……な、なに……指……？　んっ、んんっ……！」にゅるにゅるとうごめく湊の中を、襞をかきわけて指が進んでいく……人差し指一本なのに、狭いと感じるほど締め付けてくる。ある程度進んだところで指をゆっくり回転させる。そして、浅く抜き差しするように動かしてみた。
-[p]
-[voice storage="data1/ボイス/v_min6639.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うぅっ……や、やだ……それ、音するからっ……くぅぅっ……」くちゅくちゅと立つ音が恥ずかしいみたいで、湊が僕の手を止めてくる……すでに指を伝って出てきた愛液が、手のひらにまでたれてきそうだった。
-[p]
-[voice storage="data14/ボイス/v_yuu1448.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「じゃあ……これが最後。そうしたら、次は……僕のを入れるよ」
-[p]
-[voice storage="data1/ボイス/v_min6640.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「う、うん……くぅっ……んぁぁっ……」僕のものよりは細いけど……事前に少しでも慣らしておかないと。そう思って、指を二本揃えて彼女の膣内を広げていく。
-[p]
-[voice storage="data1/ボイス/v_min6641.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……さっきより気持ちいい……いきそう……っ」いく……そうだ、いっぱい気持ちよくなれれば、湊も僕と同じように、『いく』んだ。淫らな水音を立てないように、ゆっくりと指を出し入れする……どろどろに熱くなった湊の膣内は、時折耐えかねたようにビクビクと震えている。
-[p]
-[voice storage="data1/ボイス/v_min6642.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……ゆうちょ、そろそろいいと思う……このまましてたらいっちゃうから……」
-[p]
-[voice storage="data14/ボイス/v_yuu1449.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そうだね……うん、分かった」
+不能发出太大的声音……凑担心着这种事情，发出甜美的声音，渐渐有了感觉。我舔的时候，发现舌头碰到某个部位时，凑的反应特别大……这里大概就是，被皮所包裹着的阴蒂了。阴裂上一个小豆。只要调戏这个就会不断有舒服的浪袭去，我一言不发继续爱抚着这里。亾v_min6636亂柳之濑凑亃「哈……啊啊……啊……小、小游……好舒服……」亾v_yuu1447亂小仓朝日仐大藏游星亃「……太好了。因为听说一开始会很疼，我先尽力玩弄一番吧」亾v_min6637亂柳之濑凑亃「就，就算说什么尽力……呃，嗯啊……」凑把手放到了我的头上，仰着弓起身体感觉着……爱液已经和我的唾液一起，一直流向了屁股。被褥都弄湿了啊……从现在开始，屁股下面还是垫一块毛巾吧。女孩子比我预想的要湿得厉害啊。凑差不多要到极限了……我也快要忍不住了。我把裹着爱液的食指再次舔湿，小心插入了她的蜜穴里。亾v_min6638亂柳之濑凑亃「唔……什、什么……手指……？嗯，嗯嗯……！」在凑黏黏皱皱蠕动着的里面，手指摩擦着缝隙慢慢前进……明明只是一个食指，也被狭窄地紧紧地包裹着。进到一定程度后，手指转了一下。然后，浅浅地拔出插入地动了起来。亾v_min6639亂柳之濑凑亃「唔……不、不要……这，会有声音的……呜唔……」凑大概觉得这种啪啾啪啾很难为情，让我的手停了下来……爱液已经沿着手指，流到了手心里了。亾v_yuu1448亂小仓朝日仐大藏游星亃「那……这是最后了。这个做完，接下来……就把我的放进去」亾v_min6640亂柳之濑凑亃「嗯，嗯……唔……嗯啊……」虽然比我的细……事前还是尽量让她习惯起来。这么想的时候，两手指一起张开她的蜜穴。亾v_min6641亂柳之濑凑亃「……比刚才更舒服……快去了……」快……去了，如果是这么舒服，凑也和我『会去』吗。为了不发出淫荡的水声，慢慢把手指进出……凑黏黏的蜜穴，有时会忍不住一般一跳一跳地振动着。亾v_min6642亂柳之濑凑亃「……小游，我想已经差不多了……再这么做下去就要去了……」亾v_yuu1449亂小仓朝日仐大藏游星亃「对啊……嗯，我明白了」
 [p]
 [cm]
 [cm]
@@ -261,162 +70,41 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min15a.png"]
-指を引き抜くと、とろりと絡みついた愛液が糸を引く。指を抜いたあとも、陰裂は少し開いたまま、蜜を垂らしつづけていた。
+抽出手指，粘稠地拉出爱液的线。抽出手指的时候，阴裂少许打开，蜜汁流了下来。
 [p]
 [cm]
-[voice storage="data1/ボイス/v_min6643.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んっ……お、おっきい……入るかな、これ……」僕は膣口に先端を押し当てて、愛液で滑りを良くしようと考える。それだけでも、湊が不安そうな顔をした。指二本でも狭かったそこは、僕のものが容易に通り抜けることは出来そうにない……初めはやっぱり苦労しそうだ。
-[p]
-[voice storage="data14/ボイス/v_yuu1450.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あんまり痛かったら、途中でも抜くから。湊の身体が一番大事だからね」
-[p]
-[voice storage="data1/ボイス/v_min6644.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……痛くても、やめなくていいよ。私は、今日ゆうちょと……したいし……」
-[p]
-[voice storage="data1/ボイス/v_min6645.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ずっと待ってたんだから……やめちゃだめだよ。最後までするの」
-[p]
-[voice storage="data14/ボイス/v_yuu1451.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……ありがとう。いくよ、湊」
-[p]
-[voice storage="data1/ボイス/v_min6646.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うぅ……痛いのがなかったら、嬉しいだけなのに。エッチって大変だね、いろいろ」
-[p]
-[voice storage="data1/ボイス/v_min6647.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……私が口でしてあげてたのが、下から入ってくるんだよね。すごいよね」
-[p]
-[voice storage="data14/ボイス/v_yuu1452.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……いっぱいしてくれて、ありがとう。ごめんね、僕は今までいかせてあげられなくて」
-[p]
-[voice storage="data1/ボイス/v_min6648.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いいよ、処女なのにいっちゃうとか変だよ。これからいっぱい……言わないけど」これ以上なく緊張しながら、僕らはその時を迎えるまで、微笑みながら言葉をかわし続ける……そして。
+亾v_min6643亂柳之濑凑亃「嗯……好、好大……进得来吗，这……」我的先端抵住蜜穴口，想用爱液让它更加顺滑一点。即使这样，凑还是露出了不安的表情。两只手指都显得狭隘的那里，似乎不是那么容易让我的那个穿过的……第一次似乎是有些辛苦了。亾v_yuu1450亂小仓朝日仐大藏游星亃「如果太疼了，我会中途拔出来的。凑的身体最重要」亾v_min6644亂柳之濑凑亃「……即使很疼，也不用停下来。我，今天想和小游……做……」亾v_min6645亂柳之濑凑亃「我一直都等着这时候……不要停下来，直到最后」亾v_yuu1451亂小仓朝日仐大藏游星亃「……谢谢。我要上了，凑」亾v_min6646亂柳之濑凑亃「唔……就算很痛，也只觉得高兴。H真的不容易，从很多方面来说」亾v_min6647亂柳之濑凑亃「……我曾经用嘴做过的那个，就要进入了啊。好厉害」亾v_yuu1452亂小仓朝日仐大藏游星亃「……你为我做了这么多，谢谢。抱歉，我至今都没有让你高潮过一次」亾v_min6648亂柳之濑凑亃「不用，明明是处女却高潮，是很奇怪的。现在开始要痛快地……还是不说了」在紧张到极点的同时，我们在迎接那个时刻之前，微笑着聊着天……然后。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min15b.png"]
-[voice storage="data1/ボイス/v_min6649.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……ぁ……あぁっ……！」
+亾v_min6649亂柳之濑凑亃「……啊……啊啊……！」
 [p]
 [msgshow]
 [cm]
-腰を前に押し出すようにして、陰裂を僕のものが押し割って侵入していく。暖かい膣内に、僕のものが少しずつ飲み込まれていく……指を入れておいても、効果があったのか分からないほどに、湊の中は狭かった。
-[p]
-[voice storage="data14/ボイス/v_yuu1453.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……くぅっ……！」途中で引き返すべきか、湊の中を傷つけてしまってないか……本当に奥まで入るものなのか。
-[p]
-[voice storage="data1/ボイス/v_min6650.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「い……痛い痛い……っ、ひーひーふー……ひーひー……ってこれ違う……っ」
-[p]
-[voice storage="data14/ボイス/v_yuu1454.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「っ……うぁっ……！」湊がラマーズ法で呼吸を始めて、自分で笑う……その瞬間、湊の緊張が一瞬ゆるんで、僕のものが一気に奥まで入った。
-[p]
-[voice storage="data1/ボイス/v_min6651.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はーっ、はーっ……これ、入ってるよね……？　いた……痛いけど……」
-[p]
-[voice storage="data14/ボイス/v_yuu1455.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん……は、入ってるね……」結合部に視線を送ると、陰裂の中に僕のものが９割ほど埋没している。締め付けがきつすぎて、肉棒の感覚が麻痺してしまっていた。……痛いのなら、多少なりと出血しているだろう。このまま動いていいものなのか……。
-[p]
-[voice storage="data1/ボイス/v_min6652.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「さ、さて……ここからどうしたものか。ゆうちょ、これで気持ちいいの……？」湊は痛みをにじませつつも、僕に尋ねてくる……だんだん湊の中の感触がはっきりしてきて、肉棒にじわじわと快楽が広がり始める。
-[p]
-[voice storage="data14/ボイス/v_yuu1456.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……このままじっとしててもいきそうな気はするけど……湊の中、あったかくて気持ち良いから」
-[p]
-[voice storage="data1/ボイス/v_min6653.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私の中、あったかいナリ……とか言ってる場合じゃないよね。うぅ……はらわたがよじれる……」
-[p]
-[voice storage="data14/ボイス/v_yuu1457.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「な、内臓が……大変だ。病院って、この時間にも空いてるかな」
-[p]
-[voice storage="data1/ボイス/v_min6654.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「う、ううん……そうじゃなくて、今笑うと、ほんとの意味でお腹が痛いってこと」
-[p]
-[voice storage="data14/ボイス/v_yuu1458.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……どのみち心配だね、あとで怪我してないか見てみないと」
-[p]
-[voice storage="data1/ボイス/v_min6655.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いいよ、ほっといたら治るよ。こんなところ見せるの恥ずかしいし……」普通に話が出来るくらいに緊張が緩んできた……あれほどきつかった膣内が、少し緩くなってる。
-[p]
-[voice storage="data1/ボイス/v_min6656.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……ゆうちょ、そろそろいいよ。まだちょっと痛いけど、我慢できそう」
-[p]
-[voice storage="data14/ボイス/v_yuu1459.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん……分かった。そっと動くよ、湊……」
+把腰往前送，我的东西推开阴裂侵入进去。温暖的蜜穴，把我的东西慢慢吞了进去……之前放进过手指，不知道有没有效果，凑的里面还是很狭窄。亾v_yuu1453亂小仓朝日仐大藏游星亃「……呃……！」中途是不是该抽回来，有没有伤到凑的里面……是不是应该进到更深的地方才好呢。亾v_min6650亂柳之濑凑亃「痛……痛痛……呃，呼呼哈……呵呵……这不对……」亾v_yuu1454亂小仓朝日仐大藏游星亃「嗯……唔……！」凑开始使用拉玛泽呼吸法，然后自己笑了下……这一瞬间，凑的紧张缓和下来，我的东西一口气进到了深处。亾v_min6651亂柳之濑凑亃「哈、哈……这，是进去了吧……？虽……然很痛……」亾v_yuu1455亂小仓朝日仐大藏游星亃「嗯……进、进去了……」往结合部看去，蜜穴里，我的东西有9成埋没了进去。因为包得太紧，肉棒的感觉都要麻痹了。……如果太疼，还是多少会出血的。就这样继续动起来吗……亾v_min6652亂柳之濑凑亃「那、那么……这样下去怎么办。小游，这个很舒服吗……？」凑因疼痛而失神的时候，我问了下……慢慢地，凑的里面的感触清晰起来，肉棒开始有着阵阵快感。亾v_yuu1456亂小仓朝日仐大藏游星亃「……如果继续做下去就会感觉去了……凑的里面，很温暖，很舒服」亾v_min6653亂柳之濑凑亃「我的里面，很暖什么的……不是说这个的时候。嗯……肠子要扭过去了……」亾v_yuu1457亂小仓朝日仐大藏游星亃「内、内脏……坏了。医院这时候还开着吗」亾v_min6654亂柳之濑凑亃「不、不是……不是这个，现在笑起来，就要真正意义上的肚子疼的意思」亾v_yuu1458亂小仓朝日仐大藏游星亃「……不管怎么说我还是担心啊，之后会好好看看有没有受伤的」亾v_min6655亂柳之濑凑亃「行了，放着不管自然会治好的。这种地方被看太难为情……」似乎紧张感已经缓和到了能好好说话的程度……那么紧的里面，也稍微缓和了下来。亾v_min6656亂柳之濑凑亃「……小游，差不多可以了。虽然还有点疼，但还是可以忍耐的」亾v_yuu1459亂小仓朝日仐大藏游星亃「嗯……我明白了。我慢慢动哦，凑……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min15d.png"]
-[voice storage="data1/ボイス/v_min6657.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うぅっ……く、んんっ……ぁっ……んぅっ……」
+亾v_min6657亂柳之濑凑亃「唔……咕，嗯嗯……啊……嗯……」
 [p]
 [cm]
-ゆっくりと腰を引いて、もう一度入れる……ぬるついた柔襞にこすられ、僕のものに強烈な快感が広がる。
-[p]
-[voice storage="data14/ボイス/v_yuu1460.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うぁ……ぁぁっ……凄い……湊の、中がっ……からみついてきて……締まって……」
-[p]
-[voice storage="data1/ボイス/v_min6658.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ど、どういたしまして……んんっ……くぅ……あぅっ……ん、んぁっ……」初めは一度動くたびに、あまりの快楽に止めなければいけなかった……すぐに達してもおかしくない。そうするべきなのかもしれないと迷いながら動くうちに、何とか射精を耐えながら快楽を感じることが出来るようになってきた。
-[p]
-[voice storage="data14/ボイス/v_yuu1461.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「湊……まだ続けても大丈夫かな……」
+慢慢抽出，再放进去……湿润的皱褶摩擦着我的东西，强烈的快感开始扩散开来。亾v_yuu1460亂小仓朝日仐大藏游星亃「哇……啊啊……厉害……凑的，里面……缠着我……绕着我……」亾v_min6658亂柳之濑凑亃「不、不用客气……嗯……呃……啊……嗯，嗯……」刚开始每次动的时候，快感太过强烈，根本无法抑制……马上就射也不奇怪。打算要这样的时候，迷茫地动几下，算是能忍住射精的冲动。亾v_yuu1461亂小仓朝日仐大藏游星亃「凑……继续也没关系吧……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min15c.png"]
-[voice storage="data1/ボイス/v_min6659.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「う、うん……全然私は……平気……っ、あっ……あんっ……」湊の言葉どおりに、言葉に甘いものが混じってくる……少しでも痛みから意識がそれるように、僕は揺れている乳房の片方に手を伸ばした。
-[p]
-[voice storage="data1/ボイス/v_min6660.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふぁっ……ぁ、あぅっ……うぅ……っ、ゆうちょ……」僕の手に自分の手を重ねて、湊が熱っぽい瞳で見つめてくる。僕の手は愛撫を続け、熱く蕩けた膣奥へと、いきり立った肉棒の抽送をつづける。……こんなに本能のままに動いているのに、僕の頭は裏腹に、彼女のことを繊細に、大切な扱いたいと考えている。本能に従うのなら、このまま……初めての時くらいは。強まり続ける快楽の中で、理性的な思索は官能に埋もれていく。
-[p]
-[voice storage="data14/ボイス/v_yuu1462.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「湊……もう……いきそうだ……っ」
+亾v_min6659亂柳之濑凑亃「嗯、嗯……我完全……没事……呃，啊……嗯……」正如凑所说的那样，话语里混有甜美的感觉……意识到要让疼痛略微偏移，我一只手伸向摇动的乳房。亾v_min6660亂柳之濑凑亃「呼……啊，啊……嗯……呃，小游……」将自己的手放在我的手上，凑发热的眼瞳看着我。我的手继续爱抚，不断抽送着硬起的肉棒，深入到灼热得快融化的内部。……明明是这样靠本能在动，我的头脑中，总想着要对她更加纤细，更加小心。如果只是跟从本能，这么下去……第一次时，大概也会在强烈持续的快感中，让理性的思索被欲望埋没。亾v_yuu1462亂小仓朝日仐大藏游星亃「凑……快……射了……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min15d.png"]
-[voice storage="data1/ボイス/v_min6661.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はぁっ、はあっ……あっ、あぁっ……いつでも……いつでもきて……っ」
-[p]
-[voice storage="data1/ボイス/v_min6662.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私の……っ、なかに……ゆうちょ……っ、あぁっ……！」僕の肉棒が、射精の前兆に熱く脈動する。その瞬間、湊の膣内が応えるように、吸い付くように肉棒を締め付け始めた。生きもののように動く膣肉に肉棒がこすられ、今まで以上の快感が訪れる……僕は気が遠くなるように感じながら、湊の腰に手を添えて最後の律動を始めた。
-[p]
-[voice storage="data14/ボイス/v_yuu1463.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うぁ……あぁっ……、湊……っ！」
+亾v_min6661亂柳之濑凑亃「哈，哈啊……啊，啊……随时……随时来吧……啊」亾v_min6662亂柳之濑凑亃「我的……啊，里面……小游……嗯，啊……！」我的肉棒有了射精前兆炎热的脉动。这个瞬间，凑的里面像是回应一般，像是想要吸进去一样缠住了肉棒。生物般的里面的肉摩擦着肉棒，未曾体味过的强烈快感来袭……我像是意识远去了一般，手放上凑的腰开始最后有节奏的抽动。亾v_yuu1463亂小仓朝日仐大藏游星亃「嗯……啊……，凑……啊！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -426,209 +114,58 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min15e.png"]
-[voice storage="data1/ボイス/v_min6663.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふぁっ……ぁ……はぁぁっ……」
+亾v_min6663亂柳之濑凑亃「呼啊……啊……哈啊啊……」
 [p]
 [msgshow]
 [cm]
-初めの一度の脈動は、湊の中で訪れる。遅いと感じながら肉棒を抜き去った瞬間、快楽に蕩けきった肉棒が大きく震えて、熱い精液を迸らせていく。
-[p]
-[voice storage="data1/ボイス/v_min6664.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……あったかい……ゆうちょの……いっぱい出てる……」
-[p]
-[voice storage="data14/ボイス/v_yuu1464.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「くっ……ぁぁ……っ」
+在凑的里面迎来了最开始的一次脉动。虽然觉得迟了但拔去肉棒的瞬间，被快感融化的肉棒剧烈震动，迸发出炎热的精液。亾v_min6664亂柳之濑凑亃「……好暖和……小游的……出了好多……」亾v_yuu1464亂小仓朝日仐大藏游星亃「呃……啊……呃」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh.png"]
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H"]
 [cm]
-湊の身体に精液がかかるところを見てさらに波が訪れ、激しい脈動を生む……同時に、目の前の景色が薄れるような脱力感を覚えた。
-[p]
-[voice storage="data1/ボイス/v_min6665.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はぁっ……はぁっ……ゆうちょ、気持ちよかった……？」
+看到凑的身体沾满精液的光景，浪又再次袭来，产生激烈的脉动……同时，感觉到面前的景色变得迷糊，有了无力感。亾v_min6665亂柳之濑凑亃「哈啊……哈啊……小游，舒服吗……？」
 [p]
 [layopt layer=13 page=fore visible=false]
-[voice storage="data14/ボイス/v_yuu1465.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……ごめん、中で……」
-[p]
-[voice storage="data1/ボイス/v_min6666.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ううん……大丈夫。してる間、ずっと中で出してほしいって思ってたから……」
-[p]
-[voice storage="data14/ボイス/v_yuu1466.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……い、いいの？」
-[p]
-[voice storage="data1/ボイス/v_min6667.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん……」子供が出来たら、それこそ湊のご両親にスーツを着て挨拶に行って、いろいろあるんだけど……。いや、それは覚悟の上だ。そして湊が許してくれるなら、全然問題はない……って、開き直りすぎか。
-[p]
-[voice storage="data1/ボイス/v_min6668.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あんまり気にしすぎると寿命が短くなるよ？　一秒でももったいないよ」
-[p]
-[voice storage="data14/ボイス/v_yuu1467.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……ありがとう、湊」
-[p]
-[voice storage="data1/ボイス/v_min6669.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん……たはは、心配ないって。あ……出てきてる……」湊の中をいっぱいにした僕の精液が、あふれてきている……僕はティッシュを取ってきて、拭いてあげようとする。
-[p]
-[voice storage="data1/ボイス/v_min6670.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じ、自分で出来るから……拭かなくていいよ、恥ずかしいし」
-[p]
-[voice storage="data14/ボイス/v_yuu1468.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、でも湊がしてると間に合わないから」
-[p]
-[voice storage="data1/ボイス/v_min6671.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うぅ……ゆうちょ、楽しんでない……？　ああ、もうお嫁に行けない……行ってるけど……」湊は僕に拭かれている間、ふるふると身体を震わせてる……ちょっと気持ちいいみたいだ。
+亾v_yuu1465亂小仓朝日仐大藏游星亃「……抱歉，里面……」亾v_min6666亂柳之濑凑亃「不……没关系。做的时候，就一直想要你在里面射出来的……」亾v_yuu1466亂小仓朝日仐大藏游星亃「……可，可以吗？」亾v_min6667亂柳之濑凑亃「嗯……」如果有了孩子，那就真的是要穿上正装去拜访凑的双亲了，虽然中间还有曲折……不，这是我已经做出的觉悟。而且凑也允许了，完全没有问题……呃，是不是太乐观向上了。亾v_min6668亂柳之濑凑亃「如果太在意这种事情寿命可是会变短的哦？一秒也是浪费啊」亾v_yuu1467亂小仓朝日仐大藏游星亃「……谢谢你，凑」亾v_min6669亂柳之濑凑亃「嗯……啊哈哈，不用担心。啊……流出来了……」灌满了凑的里面的我的精液，慢慢溢了出来……我拿来纸巾，想要擦掉。亾v_min6670亂柳之濑凑亃「自，自己能办到的……不用给我擦，好难为情」亾v_yuu1468亂小仓朝日仐大藏游星亃「嗯，但是如果凑来的话就来不及了」亾v_min6671亂柳之濑凑亃「呃……小游，是不是太高兴了……？啊啊，已经不能嫁人了……虽然已经嫁了……」在我擦拭凑的时候，身体一抖一抖地颤动着……似乎是非常舒服。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-[voice storage="data1/ボイス/v_min6672.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……ゆうちょ、おっきくなってない？　もしかして今ので……？」
+亾v_min6672亂柳之濑凑亃「……小游，是不是变大了？难道说是刚才的……？」
 [p]
 [cm]
 [msgshow]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg21d.png"]
-[voice storage="data14/ボイス/v_yuu1469.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ご、ごめん……我ながらエッチなことしてるな、とは思ってたんだけど」
-[p]
-[voice storage="data1/ボイス/v_min6673.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……まだ夜は長いよ？」
-[p]
-[voice storage="data14/ボイス/v_yuu1470.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え……み、湊？」彼女が何を考えてるか分かってはいた。僕が元気だと、立たなくなるまで抜こうとする……そんな、ちょっと過激なところがあったから。
-[p]
-[voice storage="data1/ボイス/v_min6674.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょがしたくなくても、私が上に乗っかるよ。痛いの済んだから、元気になってきちゃった」
-[p]
-[voice storage="data14/ボイス/v_yuu1471.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え、えーと……」
-[p]
-[voice storage="data1/ボイス/v_min6675.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょがしたいのなら、私はどんなかっこうでもするよ。ねえねえ」本当にかなわないな……湊には。これから当分の間、僕は彼女に操縦されることになりそうだ。
-[p]
-[voice storage="data14/ボイス/v_yuu1472.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「じゃあ……よ、四つん這いになってもらえるかな」
-[p]
-[voice storage="data1/ボイス/v_min6676.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「わ……ゆうちょがついに本性を出したね。男らしいね」四つん這いってやっぱりそう思われるのか……後ろからの姿勢だと入れやすいかな、というだけの理由なんだけど。……入れやすいって、処女を奪ったばかりなのに何を考えてるんだ僕は。エッチなことで頭がいっぱいじゃないか……。
-[p]
-[voice storage="data1/ボイス/v_min6677.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……あの、恥ずかしいんだけど。これって丸見えじゃない？」湊は布団の上に四つん這いになって、すでにスタンバイしていた……身体が冷えてしまうし、あまり待たせちゃいけないな。
+亾v_yuu1469亂小仓朝日仐大藏游星亃「抱，抱歉……我居然在做这么H的事情，我只是这么想了」亾v_min6673亂柳之濑凑亃「……夜还很长哦？」亾v_yuu1470亂小仓朝日仐大藏游星亃「诶……凑，凑？」我明白了她想要说什么。既然我还精神，就想一直把我榨到站不起来为止……也不是没有过这种过激的事情。亾v_min6674亂柳之濑凑亃「就算小游不想做，我就在上面。疼痛缓解了以后，我有些精神了」亾v_yuu1471亂小仓朝日仐大藏游星亃「呃，嗯……」亾v_min6675亂柳之濑凑亃「如果小游想做，我随便什么姿势都可以。喂喂」真的是敌不过凑啊……看来将来，我就会被她操控于股掌之间了。亾v_yuu1472亂小仓朝日仐大藏游星亃「那……四，四脚趴着吧」亾v_min6676亂柳之濑凑亃「哇……小游露出本性了。好有男子汉气概啊」果然让她四脚趴着就有这种说法吗……因为从后面进去更方便，只是这个理由而已。……进去更方便什么的，我刚夺去人的处女就想着这种事情。脑子里除了H还有啥啊……亾v_min6677亂柳之濑凑亃「……那个，这很难为情啊。已经看光了吧？」凑四脚趴在被褥上，已经准备就绪……这样下去身体会变冷着凉，不应该让她等太久。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-[voice storage="data14/ボイス/v_yuu1473.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「いくよ……湊。くっ……」
+亾v_yuu1473亂小仓朝日仐大藏游星亃「我来了……凑。呃……」
 [p]
 [cm]
 [msgshow]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min16a.png"]
-[voice storage="data1/ボイス/v_min6678.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……もうちょっと上……うん、そこ……っ、ふぁぁっ……！」湊の柔らかいお尻をつかみながら、腰を前に押し出して一気に奥まで入っていく……初めての時よりずっとスムーズに、奥の奥まで入っていく。
-[p]
-[voice storage="data14/ボイス/v_yuu1474.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「っ……き、きつい……湊、もうちょっと力を……抜いて……」根本の血が止まりそうなほどの締め付けに、思わず弱音を口にしてしまう……何て気持ちいいんだろう。
-[p]
-[voice storage="data1/ボイス/v_min6679.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そ、そんなこと言われても……力入っちゃうし……っ、あぅぅっ……」なんとか少しだけ腰を引き戻すと、湊が敏感に反応して声を上げる……まずい、こんなことだと３回も動いたら達してしまう。何とか我慢するしかない。動きやすいことは動きやすい姿勢だから……無心になるしか……。
-[p]
-[voice storage="data14/ボイス/v_yuu1475.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「くっ……うぅっ……あぁ……」
-[p]
-[voice storage="data1/ボイス/v_min6680.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んっ……んぁっ……恥ずかしい……おしり、見えてない……？」確かに……おしりの穴と陰裂はすごく位置が近い。けれどそんなことを意識することも出来ないほど、愛液に潤った膣壁に包まれ、肉棒が快楽に喘いでいる。
-[p]
-[voice storage="data14/ボイス/v_yuu1476.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うぅっ……あ……い、いく……」
-[p]
-[voice storage="data1/ボイス/v_min6681.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふぁっ……だ、だめ……まだいっちゃだめ。早いよ、ゆうちょ……っ」
-[p]
-[voice storage="data14/ボイス/v_yuu1477.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そ、そんなこと言われても……うっ……くぅっ……」あまりに気持ちよすぎて泣きたい気持ちになってくる……肉棒が脈動しかけるたびに、動きを止めてやり過ごすしかない。けれど、これじゃ湊は大して感じられないだろう。もう出してしまうことも覚悟して、連続して動くしかない。
+亾v_min6678亂柳之濑凑亃「……还要再上面一点……嗯，这里……啊，哈啊……！」抓着凑柔软的屁股，腰挺向前一口气进到了深处……比第一次顺滑，所以到了更加深处的地方。亾v_yuu1474亂小仓朝日仐大藏游星亃「啊……好，好紧……凑，再放……放松一些……」缠得简直是要把根部的血止住一样，我不由得就说出了示弱的话……为什么这么舒服呢。亾v_min6679亂柳之濑凑亃「就，就算你这么说……已经放松不下来了……咕，啊唔……」尽力地把腰抽回，凑敏感地反应发出了声音……不好，这样来个3回估计就到终点了。总之先得忍住。动起来方便是因为这姿势方便……只能尽量不要太在意……亾v_yuu1475亂小仓朝日仐大藏游星亃「咕……嗯……啊……」亾v_min6680亂柳之濑凑亃「嗯……嗯……难为情啊……屁股，有没看……？」确实……菊花就在阴裂附近。但是我已经连这都无法注意，被爱液润湿的腔壁包住的肉棒在快感中喘息着。亾v_yuu1476亂小仓朝日仐大藏游星亃「嗯……啊……射，射了……」亾v_min6681亂柳之濑凑亃「呼……不，不行……还不能射。太快了，小游……」亾v_yuu1477亂小仓朝日仐大藏游星亃「就，就算你这么说……唔……呃……」太过舒服已经是舒服到想哭了……肉棒每次脉动的时候，都必须停下来挺住。但是，这样的话凑就不会舒服了吧。只能做好射的觉悟，连续动而已。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min16b.png"]
-[voice storage="data1/ボイス/v_min6682.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あっ……あんっ……あぅぅ……ゆうちょ……気持ちいい……そのまま動いて……っ」
+亾v_min6682亂柳之濑凑亃「啊……啊嗯……啊……小游……好舒服……就这样动……啊」
 [p]
 [msgshow]
 [cm]
-粘膜がこすれ合うじゅぷっ、じゅぷっという水音が立ち始める。湊の真ん丸な臀部に僕の腰が当たると、パンパンと音が立つ。芯まで蕩けそうな熱い快感を味わいながら、僕はひたすら耐えて動き続ける……セックスは忍耐だ、と結構まじめに考えてしまう。
-[p]
-[voice storage="data1/ボイス/v_min6683.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はぅっ……くぅんっ……んぅっ……奥まで……あたってる、ゆうちょの……ふぁぁんっ……」奥までぬるんだ肉壁を何度も貫くうちに、少しずつ締め付けが和らいでくる……思い出したような締め付けがきついものの、腰を動かしながら話す余裕ができてきた。
-[p]
-[voice storage="data14/ボイス/v_yuu1478.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「湊……大丈夫？　痛くはない……？」
-[p]
-[voice storage="data1/ボイス/v_min6684.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん……うんっ、大丈夫……ふぁぁっ……！」僕は腰を動かしながら、身体を前に倒して腕を伸ばし、ぷるぷると揺れていた湊の乳房を揉み始めた。
-[p]
-[voice storage="data1/ボイス/v_min6685.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はぅぅっ……うぅんっ……ゆうちょ、すごい……もっとぎゅって……ぎゅってしてっ……」
-[p]
-[voice storage="data14/ボイス/v_yuu1479.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「こ、こんなにしてるのに……平気なの……？」僕は膝に力を入れて、湊の両方の乳房を掴み締めるようにしながら、乳首をこりこりと解しながら腰を突き入れる……手に伝わる肉感に、ますます官能が強さを増す。
-[p]
-[voice storage="data1/ボイス/v_min6686.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふぁぁっ……い、いく……ゆうちょ、いきそう……っ」
-[p]
-[voice storage="data14/ボイス/v_yuu1480.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん……僕も……僕も、もうっ……」乳房をひとしきり揉んだ後で、僕は湊の腰を労るように撫でながら、可能な限り早く腰を振りたて始めた。
-[p]
-[voice storage="data1/ボイス/v_min6687.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あっ、あんっ……はぁぁっ……んぁぁぁぁっ……！」
-[p]
-[voice storage="data14/ボイス/v_yuu1481.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……っ、いく……っ！」
+粘膜互相擦动，发出咕嘟咕嘟的水声。凑圆圆的臀部撞到我的腰，发出啪啪啪的水声。品味着要融化内心的灼热快感，我边忍边动……做爱就是忍耐，我相当认真地考虑着。亾v_min6683亂柳之濑凑亃「哈……咕……嗯……深处……碰到了，小游的……呼嗯……」几次穿过深处都湿润了的肉壁，缠紧的感觉略有些减弱……在预想的紧度下，我有了一边动腰一边说话的余力。亾v_yuu1478亂小仓朝日仐大藏游星亃「凑……没事吧？疼吗……？」亾v_min6684亂柳之濑凑亃「嗯……嗯，没事……呼啊……！」我动着腰，身体向前倒去伸出手，揉起凑抖动着的乳房。亾v_min6685亂柳之濑凑亃「哈啊……嗯……小游，好厉害……再抱紧点……抱紧我……」亾v_yuu1479亂小仓朝日仐大藏游星亃「明，明明我做得这么激烈……没事吗……？」我膝盖用力，像是要抱紧两边乳房一样缠住凑，玩弄着乳头突着腰……传达到手上的肉感，让快感更加强烈。亾v_min6686亂柳之濑凑亃「哈……要，去了……小游，你要去了吗……」亾v_yuu1480亂小仓朝日仐大藏游星亃「嗯……我也……我也，已经……」在专注揉摸完乳房后，我像是按摩凑的腰一样抚摸了上去，尽可能快的动起了腰。亾v_min6687亂柳之濑凑亃「啊，啊嗯……哈啊啊啊……嗯啊啊啊啊……！」亾v_yuu1481亂小仓朝日仐大藏游星亃「……呃，去了……啊！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -638,75 +175,17 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min16c.png"]
-最後にぐりぐりと湊のお尻に腰を押しつけたあとで、辛うじて引きぬく……すると、僕の肉棒がひくついて、遅れて夥しい量の白濁液がほとばしった。
-[p]
-[voice storage="data1/ボイス/v_min6688.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んぅぅっ……んっ、んぁぁっ……ま、まだきてる……すごい……」湊は身体を仰け反らせて震えながら、僕の射精をその体で受け止める。彼女の紅潮した肌に、とろりとした精液が降りかかり流れ落ちていく。二度目の射精は、やはり一度目より体力の消耗が激しい……気がつくと、僕は汗びっしょりになっていた。
-[p]
-[voice storage="data14/ボイス/v_yuu1482.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はぁっ……はぁっ……凄かった……くっ……」
-[p]
-[voice storage="data1/ボイス/v_min6689.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……まだ出てる……ゆうちょの……」湊は身体に精液がかかっているのが分かるみたいで、恍惚とした様子で後ろに手を伸ばし、かかった精液を拭い取る。
-[p]
-[voice storage="data1/ボイス/v_min6690.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んん……すごいいっぱい……ゆうちょ、やっぱりまだ元気だったね……」
+最后把腰推向颤抖着的凑的屁股，辛苦地抽回……然后，我的肉棒抖动着，放出了大量的乳白色液体。亾v_min6688亂柳之濑凑亃「嗯唔……嗯，嗯嗯……又，又来了……厉害……」凑弓起身体颤抖着，身体接住我的射精。她泛出红潮的皮肤上，粘稠的精液慢慢流了下来。第二次的射精，果然比第一次要消耗更多的体力……回过神来，我已经浑身都是汗了。亾v_yuu1482亂大藏游星亃「哈啊……哈啊……好厉害……呃……」亾v_min6689亂柳之濑凑亃「……还在出来啊……小游的……」凑知道身体被浇满精液，一副恍惚的样子往背上伸出手，擦下一块沾上的精液。亾v_min6690亂柳之濑凑亃「嗯……味道好厉害……小游，果然还这么精神……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min16d.png"]
-[voice storage="data14/ボイス/v_yuu1483.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「さすがにもう限界だよ……湊の中、凄く気持ちいいから。我慢するのも大変なんだ」
+亾v_yuu1483亂小仓朝日仐大藏游星亃「我已经极限了……凑里面，太过舒服了。要忍着实在是辛苦」
 [p]
 [msgshow]
-[voice storage="data1/ボイス/v_min6691.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんなにすごいんだ……ゆうちょが我慢してるとこ、見てみたい……」
-[p]
-[voice storage="data14/ボイス/v_yuu1484.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あはは……情けない顔してそうだから、見せられないよ」
-[p]
-[voice storage="data1/ボイス/v_min6692.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私としてるとき、ゆうちょがそんなになってるなんて……勝ったって感じ……えへへ」
-[p]
-[voice storage="data14/ボイス/v_yuu1485.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん……湊は凄いよ」
-[p]
-[voice storage="data1/ボイス/v_min6693.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……次はゆうちょが勝っちゃってもいいよ……？　今日は二回いっちゃったけど……次は、私が……」
-[p]
-[voice storage="data14/ボイス/v_yuu1486.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「っていうことは……良かった。湊、さっきはいけたんだね」
-[p]
-[voice storage="data1/ボイス/v_min6694.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん……いかされちゃった。私、激しくしてもらうの好きみたい……」
-[p]
-[voice storage="data1/ボイス/v_min6695.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょにめちゃくちゃにされたいっていうか……そんなこと言ったら、笑う？」
-[p]
-[voice storage="data14/ボイス/v_yuu1487.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ううん……湊が気持ちよくなれること、なんでもしたいと思うよ」
-[p]
-[voice storage="data1/ボイス/v_min6696.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「これからいっぱいして、慣れていこうね……ゆうちょ、大好き」
-[p]
-[voice storage="data14/ボイス/v_yuu1488.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕も大好きだよ、湊……」
+亾v_min6691亂柳之濑凑亃「原来这么厉害吗……小游忍着的样子，好想看……」亾v_yuu1484亂小仓朝日仐大藏游星亃「啊哈哈……估计是很丢脸的，不会给你看的」亾v_min6692亂柳之濑凑亃「和我做的时候，小游就这样……似乎赢了的感觉……哎嘿嘿」亾v_yuu1485亂小仓朝日仐大藏游星亃「嗯……凑好厉害」亾v_min6693亂柳之濑凑亃「……下回小游你赢可以啊……？今天射了两回……下一次，我来……」亾v_yuu1486亂小仓朝日仐大藏游星亃「话说回来……太好了。凑，刚才你也高潮了」亾v_min6694亂柳之濑凑亃「嗯……被你弄高潮了。我似乎是喜欢做得激烈的那种……」亾v_min6695亂柳之濑凑亃「想要被小游你很厉害地搞……如果我这么说，你会笑吗？」亾v_yuu1487亂小仓朝日仐大藏游星亃「不会……能让凑舒服的事情，我什么都愿意做」亾v_min6696亂柳之濑凑亃「这之后要做许多，一起适应吧……小游，好喜欢」亾v_yuu1488亂小仓朝日仐大藏游星亃「我也喜欢你，凑……」
 [p]
 [cm]
 [cm]
@@ -714,7 +193,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [qlie tag="savefilter" arg="0"]
-心地良い疲労感と、それ以上に充足を感じながら、僕らは睦言を交わしつづけた。
+舒适的疲劳感，以及更为强烈的充足感，我们在甜言蜜语中接吻。
 [p]
 [cm]
 [cm]
@@ -722,33 +201,27 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg21d.png"]
 [playse storage="data5/効果音/se799.ogg" channel="1" loop="true"]
-そのあとは、二人でお風呂に入る。桜屋敷の１０分の１もないお風呂場だったけれど、身体が触れ合うくらいの空間が、今の僕らには心地よかった。
+那之后我们一起洗了澡。虽然面积连樱公馆的浴室的十分之一都不到，但对这个身体能够互相接触的空间，我们感到很舒心。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
-[cm]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -756,11 +229,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/Y11_04A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y11_04a.ks" target="*MAIN"]

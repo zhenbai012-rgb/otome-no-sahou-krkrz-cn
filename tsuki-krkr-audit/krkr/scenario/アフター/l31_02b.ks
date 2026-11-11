@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"先輩朝日ちゃん指導するの巻\"|\"１月上旬\""]
+[scenetitle arg="\"前辈朝日酱指导之卷\"|\"1月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -13,7 +13,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/アフター/L31_02C.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02c.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -46,51 +46,42 @@
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [playbgm storage="data1/音楽/bgm50.ogg"]
-[voice storage="data13/ボイス/v_asa31040.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「というわけで、一番メインの仕事となる皆さまのお世話について教えるため、ご挨拶をしに伺いました」
+亾v_asa31040亂小仓朝日亃「因此，为了指导她做好照顾大家的生活起居这个最重要的工作，我们前来问候了」
 [p]
 [layopt layer=6 page=fore visible=false]
-[voice storage="data12/ボイス/v_iyo31006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「八十島壱与です。よろしくお願いします」
+亾v_iyo31006亂八十岛壹与亃「我是八十岛壹与，请多关照」
 [p]
 [layopt layer=7 page=fore visible=false]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_09.png"]
 [cm]
-まずは難易度を低めに、優しいお客様のもとへ挨拶に行くのがいいだろうと思って、瑞穂様を探した。
+为了降低难度，我觉得先去温柔的客人面前打招呼比较好，于是找到了瑞穗大人。
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_19.png"]
 [cm]
-そして彼女はすぐに見付けられたものの、言葉の辛辣さではルナにも劣らないユルシュール様も一緒だった。果たして大丈夫かな。
-[p]
-[voice storage="data12/ボイス/v_miz31006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「八十島さん……でいいんだよね。私は花之宮家の人間で、瑞穂っていうの。生まれは京都。よろしくね」
+虽然很快就找到她了，但是语言的辛辣程度不输于露娜的尤希尔大人也在一起，真的没问题吗。亾v_miz31006亂花之宫瑞穗亃「八十岛小姐……这样叫你好吗。我是花之宫家的人，叫做瑞穗，出生在京都，请多关照」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_00.png"]
-[voice storage="data12/ボイス/v_iyo31007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「はい。花之宮家の名は聞き及んでおります。ご用の向きがあれば、これからは小倉先輩に代えて、私へお申しつけください」
+亾v_iyo31007亂八十岛壹与亃「好的。我听说过花之宫家的大名，以后我会接替小仓前辈，您有事的话就请吩咐我吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「小倉先輩ほどの器量はありませんが、何事にも真剣に取りくませていただきます」
+亾v_iyo31008亂八十岛壹与亃「虽然没有小仓前辈那样的器量，但是无论什么工作我都会认真努力的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_miz31007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう、ありがとう。これからお世話になるね」
+亾v_miz31007亂花之宫瑞穗亃「是吗，谢谢。以后就麻烦你了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -99,40 +90,31 @@
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
 [cm]
-さすがは瑞穂様。新人を怖がらせないよう、萎縮させないよう、柔らかい挨拶で返してくれた。僕もこの笑顔に何度助けられたかわからない。
-[p]
-[voice storage="data12/ボイス/v_miz31008.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ただ、私と朝日は親友だから、ちょっとした用事は彼女に頼んでしまう機会が何度かあると思うの。そんな時は、私と朝日の仲が良いだけだから気にしないでね。私と朝日は本当に、心からの友人なだけだから」
+不愧是瑞穗大人。为了不让新人害怕、缩手缩脚，而回以了温柔的问候。我也已经不知道被这笑容拯救过多少次了。亾v_miz31008亂花之宫瑞穗亃「只是，因为我和朝日是挚友，所以一些小事就拜托她了，这种情况我想可能也不少，那时请不要介意哦。只是因为我和朝日的关系好而已，因为我和朝日是真正的知心好友」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_03.png"]
 [cm]
-瑞穂様は和解して二週間程度しか経ってないにも関わらず、僕……というより「朝日」を親友として扱ってくれていた。そのやや過剰な具合は以前のままだ。
+尽管我和瑞穗大人和解以来还没有超过两周，我……或者说「朝日」被当成挚友对待，这种稍微有点过剩的状态仍和以前一样。
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_miz31009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私と朝日は辛い思いをしたこともあったけど、今はわかりあえて、以前よりいっそう絆が深まったと思ってるの。あ、八十島さんはこの話聞きたい？　お茶でも飲む？」
+亾v_miz31009亂花之宫瑞穗亃「虽然我和朝日之间也有过痛苦的回忆，但是现在已经相互理解，我觉得我们的羁绊比以前更深了。啊，八十岛小姐想听吗？喝茶吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
 [cm]
-瑞穂様は二つのカップにこぽぽと紅茶を注ぎはじめた。こういう場合は一杯分いただいてから、仕事へ戻ってくださいと八十島さんに教えてあげた。
-[p]
-[voice storage="data12/ボイス/v_ufj31011.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「その新人さんは男性ですの？」
+瑞穗大人开始往两个茶杯里倒入红茶。幸好我已经教过八十岛小姐，这种场合应该喝一杯，然后再回到工作中去。亾v_ufj31011亂尤希尔亃「那个新人是男人的说？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
 [cm]
-そんな中、誰もが口にしづらかったであろうことにユルシュール様が突っこんだ。さすが欧州、遠慮しない。
+就在这时，大家都觉得不好意思开口的事情被尤希尔大人捅破了。不愧是欧洲人，毫不客气。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -140,30 +122,26 @@
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ルナ様からお名前を伺っております。はじめましてユルシュール様、私は女性です」
+亾v_iyo31009亂八十岛壹与亃「我从露娜大人那里听说了您的名字。初次见面，尤希尔大人，我是女的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ええ。まだ、はしたないところがあるから、些細な仕草がちょっぴり男性のように見えてしまうかもしれませんね」
+亾v_iyo31010亂八十岛壹与亃「那个，因为我还有点欠缺礼仪，所以一些琐碎的举止看起来可能多少有点像男人吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_ufj31012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いえ、外見ですわ。随分と逞しい体をしていらっしゃいますわね」
+亾v_ufj31012亂尤希尔亃「不，是外貌的说。你的体格相当强壮呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
-[voice storage="data12/ボイス/v_hok31001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「ええ、まるで屈強な戦士のようです。ですが、私とは鍛えてある筋肉の種類が違いますね。恐らくは格闘技などではなく、ボディビルのような『魅せる』ための筋肉でしょう」
+亾v_hok31001亂杉村北斗亃「是啊，就像坚强的战士一样。不过，和我锻炼的肌肉种类不同呢。恐怕不是格斗技之类的，而是像健美那样追求『魅力』的肌肉吧」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
@@ -172,8 +150,7 @@
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data12/ボイス/v_sbj31001.ogg"]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「あなたたちにはあの筋肉の美しさが美からないの！？」
+亾v_sbj31001亂萨莎亃「你们不明白那些肌肉的美吗！？」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
@@ -185,32 +162,28 @@
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
-サーシャさんは絶叫のような声をあげた。その美しさがわからなかった僕たちは、全員で頷いた。
+萨莎小姐发出了一声尖叫，不明白那种美的我们一起点着头。
 [p]
-[voice storage="data12/ボイス/v_sbj31002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「トレ美アン……なんて美しい体付きなのよ。私とは目指す美方向性が違うけれど、カポディモンテ美術館にあるヘラクレス像のように美しいわよ！」
+亾v_sbj31002亂萨莎亃「Très bien……多么美丽的身体啊。虽然和我追求的美的方向有所不同，但是就像卡波迪蒙蒂博物馆收藏的赫拉克勒斯像一样美啊！（注：卡波迪蒙蒂博物馆，位于意大利那不勒斯。赫拉克勒斯，古希腊罗马神话中的大力神）」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_19.png"]
-[voice storage="data12/ボイス/v_ufj31013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ヘラクレス、男ですわよ」
+亾v_ufj31013亂尤希尔亃「赫拉克勒斯是男人的说哦」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
-[voice storage="data12/ボイス/v_sbj31003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「美しい筋肉に性別が関係あると思って！？　ジャンメール伯の孫娘ともあろう美方が、何を些細で瑣末で他愛のない重箱の隅を突くが如く器の小さいことを美っているの！？」
+亾v_sbj31003亂萨莎亃「你觉得美丽的肌肉和性别有关系吗！？身为让梅尔伯爵的孙女，竟然在说这样鸡毛蒜皮、无聊幼稚、鸡蛋里挑骨头一样器量狭小的话！？」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data9/立ち絵/サーシャ/sbj_s_0_0_12.png"]
-[voice storage="data12/ボイス/v_hok31002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「君はそういうが、私にはそれほど美しいとは思えないな。筋肉とは生活の必要に応じて鍛えられるべきもので、見世物にするようなものじゃない」
+亾v_hok31002亂杉村北斗亃「就算你这么说，我也不认为有那么美。肌肉是为了适应生活需要才锻炼的东西，而不是为了成为观赏玩物」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
@@ -219,19 +192,16 @@
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data12/ボイス/v_sbj31004.ogg"]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「あらやだ！　これだから原始人は困るのよね！　機能だけにこだわるのなら、あなたの美族の体や武器に付ける飾りは何のために付けるの？　美しいからじゃないの？」
+亾v_sbj31004亂萨莎亃「哦不！正因为这样，所以说原始人让人头疼呢！单纯拘泥于功能的话，你们族人的身体和武器上的装饰物又是为了什么而存在的呢？难道不是因为美吗？」
 [p]
-[voice storage="data12/ボイス/v_hok31003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「我々の装飾には祈りと力が込められている。大地・大空・太陽と交信するためのものだ。ただの飾りなどとふざけたことを言うな、文明に踊らされし悲しき旅人め」
+亾v_hok31003亂杉村北斗亃「我们的装饰里蕴含着祝福和力量，那是用来和大地、天空、太阳交流的东西。别再说『只是个装饰』这种蠢话，被文明操弄的可悲旅人」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_05.png"]
-[voice storage="data12/ボイス/v_sbj31005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「んまーっ、なんて腹立たしい！　ちょっと表出なさいよ！」
+亾v_sbj31005亂萨莎亃「嘛，太火大了！你给我出来下！」
 [p]
 [cm]
 [cm]
@@ -246,12 +216,11 @@
 [layopt layer=8 page=fore visible=false]
 [layopt layer=9 page=fore visible=false]
 [playse storage="data5/効果音/se049.ogg" channel="1" loop="infinity"]
-二人は中庭へ出ていったので、こういうときは止めなくていいですと八十島さんに教えてあげた。
+两人去了中庭以后，我告诉八十岛小姐「这时候可以不用阻止」。
 [p]
 [cm]
 [layopt layer=11 page=fore visible=false]
-[voice storage="data12/ボイス/v_iyo31011.ogg"]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私の筋肉を誉めてくれるとは嬉しいですね。私は学生の頃にウェイトリフティング部の部長を務めていて、ボディビル選手権の学生部門で全国優勝の経験があるんです」
+亾v_iyo31011亂八十岛壹与亃「很高兴我的肌肉受到称赞。我在学生时代曾担任举重部的部长，还在健美选手的学生部门有过全国优胜的经历」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -263,61 +232,47 @@
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [stopse channel="1"]
-[voice storage="data12/ボイス/v_miz31010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「えっ、すごい！　じゃあ本格的に取りくんでたんだ？」
+亾v_miz31010亂花之宫瑞穗亃「诶，好厉害！那你是真正努力训练过吧？」
 [p]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
 [layopt layer=9 page=fore visible=false]
-[voice storage="data12/ボイス/v_ufj31014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら、ただの飾りじゃありませんのね。サーシャの審美眼はさすがですわ」
+亾v_ufj31014亂尤希尔亃「哎呀，不仅仅是装饰呢。萨莎的审美眼光可不是浪得虚名的说」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
-[voice storage="data13/ボイス/v_asa31041.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それはすごいですね。でもどうして、その経験を活かせる仕事を選ばなかったのですか？　なぜ使用人の道へ？」
+亾v_asa31041亂小仓朝日亃「那还真是厉害呢。但是为什么没有选择能够有效利用那个经验的工作呢？为何走上了佣人的道路？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「フフ小倉先輩……話せば長くなるけれど、よくぞ聞いてくれました」
-[p]
-[voice storage="data12/ボイス/v_miz31011.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あれ？　最初は私と朝日が親友になるまでの道のりを話すはずだったのに、いつの間にか話題が変わって……？」
+亾v_iyo31012亂八十岛壹与亃「呵呵小仓前辈……虽然说来话长，不过您终于问到点子上了」亾v_miz31011亂花之宫瑞穗亃「哎呀？最初应该在说我和朝日成为挚友的过程，什么时候话题改变了……？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_03.png"]
-[voice storage="data12/ボイス/v_iyo31013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私はボディビル選手権で優勝したその日の夜に、当時焦がれていた男性に告白しました……」
+亾v_iyo31013亂八十岛壹与亃「我在健美选手权优胜的那天晚上，向当时爱慕的男生告白了……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [cm]
-八十島さんの話は止まりそうになかった。こういう時はお嬢様の話を聞いてあげてくださいと後で伝えなくちゃいけない。
-[p]
-[voice storage="data12/ボイス/v_iyo31014.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「精一杯の勇気を振りしぼり乙女でした……ですがその想い人はこう言ったのです。『僕は女性らしい人が好きだ』と……」
+八十岛小姐的讲话没有停下来的意思。看来之后必须告诉她「这种时候请听大小姐的话」。亾v_iyo31014亂八十岛壹与亃「好不容易鼓起勇气的少女……可是那个心上人却说『我喜欢有女孩子气质的人』……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「悔しかった……本気で好きだったのに……自分に足りないものは何か気付かされ乙女でした……！」
+亾v_iyo31015亂八十岛壹与亃「好不甘心……明明那么认真地喜欢他……我就是个被人发现了缺点的少女……！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -329,18 +284,13 @@
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [cm]
-熱が入ってきたから止めた方がいいのかな、とも思ったけど、瑞穂様とユルシュール様が思いの外聞きいっているから、長くなりすぎないようなら最後まで聞いてみることにした。
-[p]
-[voice storage="data12/ボイス/v_iyo31016.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私は一晩泣いて過ごし、やがて日が昇る頃に決意して、ウェイトリフティングを退部しました……泣いて引きとめてくれる部員たちを残して……」
+有点来劲儿了，是不是制止一下比较好呢」，虽然这么想着，不过瑞穗大人和尤希尔大人意外地听入迷了，如果不是太长的话就听到最后吧。亾v_iyo31016亂八十岛壹与亃「我哭了一晚上，在太阳升起的时候终于下定决心，从举重部退出了……丢下了哭着挽留我的部员们……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「それも全ては愛のため……女性らしさを身に付けるために、家事の修行を行い、自分の技術を徹底的に磨いたのです……」
+亾v_iyo31017亂八十岛壹与亃「这全都是为了爱……为了获得女性的气质，我开始试着做家务，彻底打磨自己的技术……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -351,140 +301,116 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_miz31012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「愛のためにこの道を選んだんだ。それはとても素敵なことだと思う」
+亾v_miz31012亂花之宫瑞穗亃「原来是为了爱而选择这条道路的，我觉得这是非常美好的事情」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_2_10.png"]
-[voice storage="data12/ボイス/v_ufj31015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「少し羨ましいですわ。私の前にも人生を捧げられるほどの男性が現れて欲しいものですわ。私、きっと恋には情熱を燃やすタイプなんですの、オホホホホ」
+亾v_ufj31015亂尤希尔亃「稍微有些羡慕的说。希望我的面前也出现能让我奉献人生的男人的说。我啊，一定是个容易对恋爱燃起热情的类型，哦呵呵呵呵呵」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
 [cm]
-ユルシュール様の恋人になる方はどんな男性だろう。彼女の相手が務まる程となると、外見も中身も王子様のような人なんだろうな。
-[p]
-[voice storage="data12/ボイス/v_iyo31018.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私も人生を尽くしたいほどに想っていましたが、彼は早々に学生結婚してしまい、今では手の届かないひとになってしまいました……その幸せを邪魔するつもりはありません」
+尤希尔大人的恋人会是怎样的男人呢。要成为她的对象的话，无论外貌还是内涵都应该像王子一样吧。亾v_iyo31018亂八十岛壹与亃「我也有过孤守一生的想法，不过他在上学期间就早早地结婚了，现在已经成了遥不可及的人……我不想打扰他的幸福」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ですが、再び彼と会った時に『女性らしくなったね』と言われたくて……未練はなくても、そう言ってもらえた時に初めて、次の恋に移れる気がするんです」
+亾v_iyo31019亂八十岛壹与亃「可是，我想在下次见到他的时候被他说『你变得有女人味了呢』……虽然已经没有留恋了，但是我感觉在得到他的这句话以后，我才能转向下一段恋爱」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_miz31013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「いい話じゃない。相手が男性でさえなければ」
+亾v_miz31013亂花之宫瑞穗亃「多好的故事啊，假如对方不是男性的话」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_04.png"]
 [cm]
-瑞穂様は軽く感動したご様子。八十島さんを応援する側に回っていた。
-[p]
-[voice storage="data12/ボイス/v_ufj31016.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ええ。愛の為にそれまでの自分を捨てるなんて、中々できることではありませんわ。私も家事の一つでも身に付けてみようかと思わされましたわ、オホホホホ」
+瑞穗大人稍微有些感动，她已经站到了支援八十岛小姐的一方。亾v_ufj31016亂尤希尔亃「是啊。为了爱而抛弃过去的自己，这不是干得挺好吗。我也觉得是否应该学一种家务试试看，哦呵呵呵呵呵」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
-[voice storage="data12/ボイス/v_iyo31020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ふふ、私は二年間の修行を続けて、ようやく家事に自信が付いてきたんですよ。これで少しは女性らしくなれただろうかと思っているんです……」
+亾v_iyo31020亂八十岛壹与亃「哼哼，我坚持了两年的修行，终于对家务有了自信。我想这样就稍微有点女性气质了吧……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31021.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「これでしばらく中断していたウェイトリフティングも本格的に再開できそうです。最近は多くても一日二時間しかやっていなかったから楽しみ乙女です」
+亾v_iyo31021亂八十岛壹与亃「这样一来，中断了许久的举重大概也能正式重新开始了。最近每天最多只练两小时，所以我是个快乐的少女」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_ufj31017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「お待ちになって。ウェイトリフティングは続けてるんですの？」
+亾v_ufj31017亂尤希尔亃「等一下，举重还在继续的说？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
-[voice storage="data12/ボイス/v_iyo31022.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「え？　はい。だってウェイトリフティングは私のライフワークですから。部活は辞めても、筋トレそのものはやめませんよ」
+亾v_iyo31022亂八十岛壹与亃「诶？是的，因为举重是我毕生的事业。即使不再参加社团活动，肌肉锻炼也不会停止哦」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_ufj31018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いえ、あの……女性らしくなりたいのなら、まず何よりも先にトレーニングをやめるべきだと思いますわよ？」
+亾v_ufj31018亂尤希尔亃「不，那个……要想变得有女性气质，我觉得首先最重要的是必须停止训练哦」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_09.png"]
-[voice storage="data12/ボイス/v_iyo31023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「え、どうしてです？　女性らしさと筋肉は関係ありませんよね？」
+亾v_iyo31023亂八十岛壹与亃「诶，为什么？女性气质和肌肉没有关系吧？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_ufj31019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ありますわよ。というよりも、あなたの想い人はそれを一番気にしていたと思いますわよ？　はっきり言ってしまえば外見が問題なんじゃありませんの？」
+亾v_ufj31019亂尤希尔亃「有啊。或者说，我觉得你的心上人最在意的就是那个哦。说得直接一点，不就是外貌问题吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
-[voice storage="data12/ボイス/v_iyo31024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「フフ『女性らしさ』とは己の内面から滲みでるもの……家事を完璧に身に付けさえすれば、筋肉の鎧なんて、ちょっとしたお化粧程度にしか思わなくなるはずです」
+亾v_iyo31024亂八十岛壹与亃「哼哼，『女性气质』是由内而外流露出的东西……只要能够完美地做好家务，肌肉的铠甲什么的，只不过是化妆这种程度的事情而已」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_ufj31020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そう……なんですの？　でしたら、私が申しあげることは何もありませんです？」
+亾v_ufj31020亂尤希尔亃「这样……的说吗？既然如此，我要说的话已经没有了吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_03.png"]
-[voice storage="data13/ボイス/v_asa31042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様、語尾が普段と少し違っております。『ありませんわよね？』と仰りたかったのですね」
+亾v_asa31042亂小仓朝日亃「尤希尔大人，句尾和平时稍微有点不一样。您是想说『没有了的说』吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_miz31014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「がんばって。私は応援してるから。男性との恋なんて、早く吹っ切っちゃって」
+亾v_miz31014亂花之宫瑞穗亃「加油。我支持你。和男人的恋爱早点吹了吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
-[voice storage="data12/ボイス/v_iyo31025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「なんて心優しき乙女……！　私は桜屋敷へ来て、瑞穂様と出会えて良かった……！」
+亾v_iyo31025亂八十岛壹与亃「多么心地善良的少女……！我来到樱公馆，遇见瑞穗大人真是太好了……！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [cm]
-そこでカップが空になったので、僕は二人に挨拶をして、メイドの仕事へ戻ることにした。どこかで手を借りたい先輩はいないかな？
+这时茶杯也空了，我对二人打了个招呼，然后回归女仆的工作。有哪里需要帮忙的前辈吗？
 [p]
 [playbgm storage="data1/音楽/bgm13.ogg"]
 [playse storage="data5/効果音/se510.ogg" channel="1"]
@@ -498,8 +424,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg23b.png"]
-[voice storage="data13/ボイス/v_asa31043.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「すごい……！」
+亾v_asa31043亂小仓朝日亃「好厉害……！」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -508,197 +433,153 @@
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [cm]
-ルナが誉めるだけあって、風呂掃除については、文句の付けようがない出来だった。その掃除は、まるで力強いタンゴを観ているようにパワフル。申し訳ないことに、自分の手を止めて数秒ほど見とれてしまった。その巨体から繰りだされるモップ掛けはそれだけで一見の価値があるし、雑巾を使って浴槽を擦るだけでも迫力がある。それでいて仕事は繊細だった。その筋肉から生まれるパワーは疑うべくもないけど、何をする場合でも力任せではなく、床や壁を傷付けないよう丁寧に擦っている。だからしつこい汚れも完璧に落ちる。僕は男だから、他の女性のメイドの先輩と比べて力がある方で、風呂掃除を終えたときはいつも「朝日の仕事は完璧だね」と誉めてもらえたものだ。だけど八十島さんの掃除のあとでは、誉められたのが恥ずかしくなるくらいだ。上には上がいる。この道は深い。
-[p]
-[voice storage="data13/ボイス/v_asa31044.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「すごいじゃないですか。素晴らしい出来栄えですね、これなら私が教えられることは何もありません」
+不愧是被露娜称赞的人，在清扫浴室方面让人无可挑剔。她的扫除就像强有力的探戈一样看得人热血沸腾。抱歉，我不知不觉地停下自己手上的活，呆若木鸡了几秒。被那个巨体挥舞的拖把本身就很有一看的价值，用抹布擦洗浴槽的动作也很有迫力。她的工作同时也有纤细的一面。虽然那肌肉产生的力量毋庸置疑，但她并不是在任何场合都使用蛮力，她为了不损伤地板和墙壁而小心翼翼地擦洗着，所以那些顽固的污垢也完美地一扫而光了。我因为是男的，比其他女仆前辈们更有力气，所以每次打扫完浴室之后都会得到「朝日的工作完美无缺」的表扬。但是在看了八十岛小姐的扫除之后，自己被表扬的事变得令人羞愧起来。天外有天，人外有人，这条道还深不可测。亾v_asa31044亂小仓朝日亃「这不是很厉害吗？做得非常好呢，这样我已经没有东西能教给你了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ありがとうございます、感激です。これからも自分を高められるように努力します」
+亾v_iyo31026亂八十岛壹与亃「非常感谢，感激不尽，今后我会继续努力提升自己的水平的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [cm]
-しかも謙虚だった。この分なら料理やその他の仕事も期待していいのかな。安心して勉強に打ちこめる。
-[p]
-[voice storage="data13/ボイス/v_asa31045.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ええと、それではこのお風呂場の掃除は任せてしまっても良いですか？　私はルナ様に呼ばれているので、アトリエへ向かおうと思います」
+而且还很谦虚。这样的话，料理和其他工作也可以有所期待吧。我也可以安下心来专注学习了。亾v_asa31045亂小仓朝日亃「那个，那么这个浴室的扫除就交给你了好吗？露娜大人正在叫我，我得先去工作室了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31046.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「昼食の準備が始まる頃になったら呼びにきます。それまでに終わらせることを目標に頑張ってください」
+亾v_asa31046亂小仓朝日亃「到了准备午饭的时候我再来叫你，在此之前请努力打扫完浴室吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「はい！　憧れの小倉先輩の期待に応えられるように力を尽くします！」
+亾v_iyo31027亂八十岛壹与亃「是！小仓前辈是我仰慕的对象，我会为了回应您的期待而竭尽全力的！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31047.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「憧れですか？」
+亾v_asa31047亂小仓朝日亃「仰慕？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-似たような言葉を仕事へ入る前にも言われた気がする。僕の話をどこで聞いたんだろう。小倉朝日の存在を知っているひとが、この世の中にそれほどいるとは思えない。
-[p]
-[voice storage="data13/ボイス/v_asa31048.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私のどこに憧れたのでしょう？」
+类似的话语好像在她工作前也听到过。也许她在哪里听到过我的故事吧，我不认为这个世界上有很多知道小仓朝日存在的人。亾v_asa31048亂小仓朝日亃「你仰慕我的哪方面呢？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「はい。ルナ様からお聞きしています。小倉先輩は男性なんですよね？」
+亾v_iyo31028亂八十岛壹与亃「是这样，我从露娜大人那里听说了，小仓前辈是男的吧？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
-[voice storage="data13/ボイス/v_asa31049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ」
+亾v_asa31049亂小仓朝日亃「呃」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-当然と言えば当然のことだけど知ってたんだ。ここまで彼女から聞かれなかったし、僕の性別を気にする素振りも見せなかったから、男性だと伝わってることに気付けなかった。
-[p]
-[voice storage="data13/ボイス/v_asa31050.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい……そうですね、私は男です。心が女性というわけでもないのに、こんな格好でメイドとして仕事をして、中途半端なのだと思います」
+要说当然的话，这也是理所应当的，没想到她已经知道了。她至今都没有问过我，也没有表现出对我的性别有所在意的样子，所以我没有意识到自己是男性的事实已经被她知道了。亾v_asa31050亂小仓朝日亃「是的……确实如此呢，我是男的。明明内心并不是女的，却穿成这样干着女仆的工作，就连我自己也觉得不伦不类」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [stopse channel="1"]
-[voice storage="data12/ボイス/v_iyo31029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「いいえ。その女性らしさには見習う部分が多いです。数時間側にいるだけでも『男性の思う女性らしい女性像』が伝わってきます。『本物とは別種の本物らしさ』を見事にこなしているのだと思います」
+亾v_iyo31029亂八十岛壹与亃「不，您的女性气质有很多值得学习的地方。我仅仅在您身边待了几个小时就感觉到『这就是男性心目中富有女性气质的女性形象』。我觉得您完美地演绎了『不同于正品的另一种正品风格』」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31051.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……そんな、感じでしたか」
+亾v_asa31051亂小仓朝日亃「啊……那种感觉吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「はい。小倉先輩のような女性が普通にいたら、よく出来過ぎていて逆に怖いです。男性に好かれる女性とはこういうものなのだと思いました」
+亾v_iyo31030亂八十岛壹与亃「是的。假如小仓前辈这样的女性在现实中出现的话，就会因为太过完美反而有点可怕。我认为男性喜欢的女性就是这样的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31052.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だ、男性からは、友情以外の意味では好かれたくないですね……」最初から男性だと知っているせいかもしれないけど、そんな風に見えてたんだ。今まで誤魔化せていたのは「メイド」や「お嬢様のお付き」フィルターがかかっていたのかもしれない。
-[p]
-[voice storage="data13/ボイス/v_asa31053.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でもそれはこのお屋敷へ来てから感じたことですよね？」
+亾v_asa31052亂小仓朝日亃「男、男性那边，我可不想被友情以外的意义喜欢上……」也许是因为她从一开始就知道我是男性，所以才会那样看我吧。而我以前能够瞒天过海或许是因为拥有「女仆」、「大小姐的仆从」这些滤色镜吧。亾v_asa31053亂小仓朝日亃「不过，那是来到这个公馆之后才感觉到的吧？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「そうですね、私が小倉先輩に憧れたのは、ルナ様との面接です。私も樅山さんも、面接は二回に分けて行われたんです」
+亾v_iyo31031亂八十岛壹与亃「没错呢，我对小仓前辈的仰慕是从露娜大人面试之后开始的。我和枞山小姐一样，面试都是分成两次进行的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31054.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「二度ですか？　私の時は一度でしたが……」
+亾v_asa31054亂小仓朝日亃「两次吗？我那时候是一次……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「恐らく、一度目は私たちを見る面接で、ある程度信用できると踏んだ相手にのみ、小倉先輩のことを話したのだと思います。『当家には女装している男性のメイドがいる』と聞かされました」
+亾v_iyo31032亂八十岛壹与亃「恐怕第一次面试是为了观察我们，只有达到某种可信程度的人，才会被谈及小仓前辈的事情。『本公馆有个穿着女装的男性女仆』，露娜大人这样告知我」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [cm]
-あ……。ルナが朝礼の時に言ってた「僕との兼ね合いを考慮した人選」って言うのは、このことだったんだ。
-[p]
-[voice storage="data12/ボイス/v_iyo31033.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私は最初から気にしなかったのですが、ルナ様がなぜ男性を付き人としているのかと、少し嬉しそうに話すので、思わず質問をしてしまいました。その方はルナ様の恋人の方ですか、と」
+啊……露娜在朝礼时说的「考虑到和我保持平衡而做出的人选」，原来就是这么回事啊。亾v_iyo31033亂八十岛壹与亃「我最初并没有在意露娜大人为何让一个男性当贴身女仆，但是因为谈得稍微有点开心，就不假思索地提问了『他是露娜大人的恋人吗』」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31055.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わあ。踏みこみましたね」
+亾v_asa31055亂小仓朝日亃「哇，这都被你发现了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「でもルナ様は軽く微笑みながら『そうだ』と答えてくれましたよ。その笑顔を見て、私はルナ様がかわいいなと思いました。私のご主人超かわいい」
+亾v_iyo31034亂八十岛壹与亃「不过露娜大人只是微微一笑回答说『是的』。看到她的笑容，我心想露娜大人好可爱啊，我的主人超可爱」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31035.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「そして恋人のために、恐らく何かの事情を抱えつつ、メイドとして過ごす小倉先輩……その愛の強さに心を打たれました」
+亾v_iyo31035亂八十岛壹与亃「还有为了恋人忍辱负重、作为女仆生活的小仓前辈……我的心被这份爱的强大给打动了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ああ、愛！　愛です、素敵！　小倉先輩とルナ様は、心の底から愛しあっている……そんな気持ちが、言葉にしなくても伝わってきましたから！　だから私は小倉先輩に憧れ乙女なのです！」
+亾v_iyo31036亂八十岛壹与亃「啊，爱！这就是爱，太美好了！小仓前辈和露娜大人，从心底相爱着……那种心意即使不说出来，我也能感受到！所以我是仰慕小仓前辈的少女！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31056.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ど、どうも。少し、恥ずかしいですね」
+亾v_asa31056亂小仓朝日亃「谢、谢谢。稍微……有些不好意思呢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31037.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「恥ずかしがらないでください。性別を変えた格好をしてまで、側にいたいと思える相手は中々いないと思います。お二人の関係は素敵……支えたい、その恋心。冬」
+亾v_iyo31037亂八十岛壹与亃「请不要感到不好意思。能够让人不惜易装也想陪伴其身边的对象，我想那真是凤毛麟角。您二位的关系真是太好了……我想支持这份恋爱之心」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31057.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わかりました。では私も、憧れの先輩でいられるように努力します」
+亾v_asa31057亂小仓朝日亃「明白了，那么我也要努力做一个让人仰慕的前辈」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -707,12 +588,10 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31038.ogg"]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「素敵イイイィ！　小倉先輩、先輩さえ良ければ、私のことは親しみを込めて『いよいよ』って呼んでね！」
+亾v_iyo31038亂八十岛壹与亃「太棒了——！小仓前辈，如果前辈不嫌弃的话，可以对我使用更亲密的『壹与壹与』来称呼！(注：在日语中“壹与壹与”的发音有“更加、越来越、终于”等意思)」
 [p]
-[voice storage="data13/ボイス/v_asa31058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「検討しておきます」
+亾v_asa31058亂小仓朝日亃「我会考虑的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -721,12 +600,11 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31039.ogg"]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「いよいよ素敵イイイィ！」
+亾v_iyo31039亂八十岛壹与亃「壹与壹与太棒了——！」
 [p]
 [layopt layer=7 page=fore visible=false]
 [cm]
-そうなんだ。ルナは僕のことを考えて、正体を知っても偏見を持たないひとを後輩に選んでくれた。
+原来如此。露娜考虑了我的情况，然后选择了即使知道我的真实性别也不持有偏见的后辈。
 [p]
 [cm]
 [cm]
@@ -736,32 +614,26 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg03a.png"]
-そんな思いやりが嬉しい。今すぐ顔が見たくなったから、掃除は後輩に任せて、ルナのアトリエに急いだ。
+这份用心让我很高兴。我想立刻见到她，于是把扫除交给后辈，向着露娜的工作室急奔而去。
 [p]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -769,11 +641,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L31_02C.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02c.ks" target="*MAIN"]

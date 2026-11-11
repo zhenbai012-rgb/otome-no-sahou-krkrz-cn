@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"花爛漫\"|\"ある晴れの日\""]
+[scenetitle arg="\"花烂漫\"|\"某个晴朗的日子\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -14,7 +14,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp='Q.ResultStr[0] + "_skip"']
-[jump storage="scenario/アフター/L31_01A.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -31,7 +31,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
-僕は大蔵遊星であると素性を明かしながら、小倉朝日として学院に在籍し続けることを許された。
+尽管我大藏游星的真实身份已经公开，但仍然被允许作为小仓朝日继续在学校学习。
 [p]
 [cm]
 [cm]
@@ -41,7 +41,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz13a.png"]
-そして、瑞穂は春のコレクションでも結果を残すことになる。春コレはチャリティの意味合いが強くて、作った服をオークションに出して収益を寄付することになった。自分たちが着て良さを競うだけでなく、目は外に向いていく。これからは、顧客を想定して服を作ることが多くなりそうだった。
+而且，瑞穗在春季时装展上也取得了成果。春季展慈善的意义很强，做出来的衣服被送去拍卖，收益则捐了出去。不仅是自己之间竞争服装的穿着效果，我们的眼光也逐渐向外界投去。今后，考虑到顾客的需求来做衣服的情况估计会越来越多吧。
 [p]
 [cm]
 [cm]
@@ -51,7 +51,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg01f.png"]
-新しい春が来て、桜が舞い散り始めたころ。僕と瑞穂は空いた時間に作り続けていた服を、皆の前に披露する機会を得た。
+新的一年春天到来，樱花开始飞舞的时节。我和瑞穗在空闲时间一直制作着的衣服，得到了个在大家面前展现的机会。
 [p]
 [cm]
 [cm]
@@ -61,97 +61,13 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/miz34a.png"]
-冬のクリスマス・コレクション、春のチャリティコレクション。その次に僕と瑞穂が作った三つ目の服は……日舞の衣装、振袖だった。桜屋敷でお花見をすることになって、瑞穂は出し物として日舞を見せることになった。みんな興味があって、どういうものか一度見てみたかったんだという。日陰で見られる場所と、特設の舞台を作る……花之宮家の協力があれば、それはさほど難しいことじゃない。
-[p]
-[voice storage="data12/ボイス/v_lun34074.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ふぅん……ほんとに踊れるんだな、瑞穂。なかなか風流じゃないか」
-[p]
-[voice storage="data12/ボイス/v_yat34029.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ええ……素敵ですね。私もこういう艶姿というのでしょうか、それを身につければ……」
-[p]
-[voice storage="data12/ボイス/v_sbj34042.ogg"]
-[cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「そんなに焦らなくてもいいんじゃない？　メイド長。モテるために習い事なんて、映画の話みたいだし」
-[p]
-[voice storage="data12/ボイス/v_yat34030.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「私はまだ二十代ですので、全く焦っていません」
-[p]
-[voice storage="data12/ボイス/v_ufj34043.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「これがジャパニーズ・お着物……重たくて動きにくそうですけれど。瑞穂くらい鍛えていると、全然平気ですのね」
-[p]
-[voice storage="data12/ボイス/v_hok34164.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「お嬢様は物心づく前からお稽古をされていますので、着物は身体の一部なのですよ」
-[p]
-[voice storage="data12/ボイス/v_nan34018.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「意外にいい。全員で外に出て花の散り際を眺めるなんて、どうしようもなく面倒で憂鬱だったけど」
-[p]
-[voice storage="data12/ボイス/v_min34040.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たまにはこういうのもいいよねえ。あ、飲み物に花びらが入っちゃった。ほら朝日、風流風流」
-[p]
-[voice storage="data13/ボイス/v_asa34336.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん、風流だね……」
-[p]
-[voice storage="data12/ボイス/v_min34041.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ああっ、見とれちゃってる……いいけどね。私も教えてもらおうかな、瑞穂に」
-[p]
-[voice storage="data12/ボイス/v_lun34075.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ、それはいいかもな。私もちょっとくらいは、室内で習う運動をしてみたいと思っていたんだ。ほんの少しだけな」
-[p]
-[voice storage="data12/ボイス/v_ufj34044.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いいですわね。身体を動かすことなら、私はルナには負けませんし。デザイン以外で勝負というのも、なかなか面白そうですわ」
-[p]
-[voice storage="data12/ボイス/v_sbj34043.ogg"]
-[cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「あらあら……美しさを競うっていうの？　そういうことなら、私も黙っていられないわね」
-[p]
-[voice storage="data12/ボイス/v_hok34165.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「ははは……やっぱりみんな、負けず嫌いだね。瑞穂お嬢様に、良きライバルが多くて何よりだ」北斗さんが言うと、みんなは話すのを一旦やめて、瑞穂の日舞を鑑賞する。ひとつひとつの基本動作が組み合わさり、視線の送り方一つでも、瑞穂がすると胸に響くものがある。――北斗さんはああ言ったけれど、僕は知ってる。みんな負けず嫌いだって言うけれど……それは、彼女だって同じだ。
+冬季的圣诞时装展，春季的慈善时装展。在那之后我和瑞穗制作的第三件衣服是……日本舞蹈的衣装，振袖和服。在樱公馆举办的赏花活动中，瑞穗表演的日本舞蹈成为了其中的一个节目。因为大家都很有兴趣，想看一下日本舞蹈到底是什么样。在有荫凉的赏花处，制作一个特设的舞台……有了花之宫家的协助，真是轻而易举。亾v_lun34074亂樱小路露娜亃「呼嗯……原来跳得这么好啊，瑞穗。这不是相当风雅嘛」亾v_yat34029亂山吹八千代亃「嗯嗯……很棒呢。如果我也能把这个，应该叫做是艳姿么，掌握了的话……」亾v_sbj34042亂萨莎亃「不用那么着急不也可以吗？女仆长，为了受欢迎而去学习技艺什么的，像是电影里的情节呢」亾v_yat34030亂山吹八千代亃「我还只有二十多岁，完全没有着急」亾v_ufj34043亂尤希尔亃「这就是Japanese·和服……虽然看起来很重，不方便活动，但只要像瑞穗那样锻炼过，就完全没问题的说呢」亾v_hok34164亂杉村北斗亃「大小姐在懂事之前就开始训练，和服已经是身体的一部分了哦」亾v_nan34018亂名波七爱亃「出乎意料地好。虽然大家外出眺望飘散的花瓣什么的，非常麻烦，让人有些忧郁」亾v_min34040亂柳之濑凑亃「偶尔这样来一次也很不错嘛。啊，有花瓣掉到饮料里了。看啊朝日，风雅风雅」亾v_asa34336亂小仓朝日亃「嗯，很风雅呢……」亾v_min34041亂柳之濑凑亃「啊啊，看入迷了……倒也无所谓啦。要不要让瑞穗也来教教我呢」亾v_lun34075亂樱小路露娜亃「啊啊，那说不定也不错呢。我也稍微有点想要学些能在室内做的运动了，虽然只是稍微有点」亾v_ufj34044亂尤希尔亃「不错的说呢。身体运动的话，我也不会输给露娜。在设计之外一决胜负，也相当有趣的说」亾v_sbj34043亂萨莎亃「哎呀哎呀……是说要相互竞争美丽的程度吗？这样的话，我也不能默不作声了」亾v_hok34165亂杉村北斗亃「啊哈哈……果然大家都很好强呢。瑞穗大小姐，有这么多好对手真是比什么都好」北斗小姐说完，大家都暂时停止了说话，鉴赏起瑞穗的日本舞蹈。每一个基本动作组合，甚至是一个眼神，瑞穗都做得动人心弦。——虽然北斗小姐这么说，但我是知道的。大家的确都很好强……但是，她也是一样的。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/miz34b.png"]
-ずっと集中していた瑞穂が、僕にウィンクを送る。目を合わせるだけで、彼女の言いたいことがわかる。
-[p]
-[voice storage="data12/ボイス/v_miz34446.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「（遊星さんのことにおいては、私が一番だから……みんなには、負けてあげられない）」
-[p]
-[voice storage="data13/ボイス/v_asa34337.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「（……うん。今日はとても綺麗だよ、瑞穂）」
-[p]
-[voice storage="data12/ボイス/v_miz34447.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「（……今日は？）」
-[p]
-[voice storage="data13/ボイス/v_asa34338.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「（今日だけじゃなくて、ずっと。瑞穂は、私の……）」どんなことでも出来てしまい、それでいて気取ることなく、いつも自然体でいる彼女。――そして、僕のことをいつでも、誰よりも可愛いと言ってくれる……アイドルだと言ってくれる、そんな彼女こそが。
-[p]
-[voice storage="data13/ボイス/v_asa34339.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「（瑞穂が、私のアイドルだから。これからも、そのまま輝いていて）」
-[p]
-[voice storage="data12/ボイス/v_miz34448.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「（ええ……精一杯頑張る。あなたがよそ見したりしないように……だから、見ていて）」
-[p]
-[voice storage="data12/ボイス/v_miz34449.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「（私、もっと素敵な女性になるから……あなたが選んで良かったと、思ってくれるくらいに）」
+一直集中于舞蹈的瑞穗，向我眨了眨眼。仅仅是眼神相交，我就知道她想要说的是什么了。亾v_miz34446亂花之宫瑞穗亃「（关于游星，我才是第一名……才不会输给大家）」亾v_asa34337亂小仓朝日亃「（……嗯。今天非常漂亮哦，瑞穗）」亾v_miz34447亂花之宫瑞穗亃「（……今天？）」亾v_asa34338亂小仓朝日亃「（不止是今天，一直都是。瑞穗，是我的……）」不论什么事都做得到，但同时却从不装模作样，一直保持着自然态度的她。——而且，总是对我说，我比谁都可爱……说我是偶像的，是这个女孩子。亾v_asa34339亂小仓朝日亃「（瑞穗，是我的偶像呢。今后，也要一直这样闪亮哦）」亾v_miz34448亂花之宫瑞穗亃「（嗯嗯……会全力加油的。为了让你不会去东张西望……所以，看着我吧）」亾v_miz34449亂花之宫瑞穗亃「（我，要变成更出色的女性……要让你觉得，选择了我实在是太好了）」
 [p]
 [cm]
 [cm]
@@ -161,7 +77,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg01f.png"]
-降り注ぐ桜の雨の中で、瑞穂は扇を翻して優雅に舞う。みんなはそれを、もはや言葉もなく見つめ続ける。それは、ある晴れた日のこと。新しい学年の始まりを控えた、穏やかな春の午後。今年はどんなことが起こるだろう。光さす未来に思いを馳せながら、今は散りゆく花を惜しみ、僕らは同じ景色を目に焼き付けていた。
+在不断飘落的樱花雨中，瑞穗翻转扇子优雅地跳着舞。大家被这幅美景夺去了话语，只是默默凝视着。这是在某个晴朗的日子发生的事，这是新学期开始前的，某个安稳的春日午后。今年会发生什么事呢，一边畅想着光辉的未来，一边为眼前飘零的花瓣感到惋惜，我们将同样的光景深深地烙印在眼中。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -212,4 +128,4 @@
 [layopt layer=10 page=fore visible=false]
 [savepoint arg="1"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L31_01A.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_01a.ks" target="*MAIN"]

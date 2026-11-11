@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"死刑囚最後の日\"|\"１２月下旬\""]
+[scenetitle arg="\"一个死囚的末日（法国作家维克多·雨果同名作品）\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -47,63 +47,52 @@
 [playbgm storage="data1/音楽/bgm01.ogg" vol="100" loop="true" time="800" pan="50" voltype="bgm"]
 [endif]
 [eval exp="0"]
-うん。もうある程度覚悟は決めよう。ひどいことされるつもりでいこう。
+嗯，事已至此，那就做好某种程度的思想准备吧，就算会被残酷地对待也要进行下去。
 [p]
 [facehide]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data14/ボイス/v_yuu0820.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うんじゃあ、やっぱり主じゅ……」
+亾v_yuu0820亂大藏游星亃「嗯，那么，果然还是主从……」亾v_lun4789亂樱小路露娜亃「这样终于可以开始我和朝日的初体验了。你当然也已经做好被夺走第一次的觉悟了吧？」
 [p]
-[voice storage="data1/ボイス/v_lun4789.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「さてこれでようやく朝日との初体験だ。もちろん君は初めてを奪われる覚悟はできているな？」
-[p]
-[fx kind="effect" motion="振動" value1="30" value2="30" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦" value1="30" value2="30"]
 [playse storage="data5/効果音/se810.ogg" channel="1"]
 [cm]
-死刑宣告わーい！
+这是死刑宣告啊！
 [p]
 [font size="29:29"]
 [cm]
-どど、どうしよう？　いまはっきりと死刑宣告されたけど？　男としてありえないことを言われたけど？
+怎怎、怎么办？刚刚收到了明确的死刑宣告？被说了绝不可能会发生在男性的事情？
 [p]
 [font size="24:24"]
 [cm]
-しかもはっきり「朝日」って言ったけど、それでも僕は？
+而且她明确地说了「朝日」，那么，我该坚持吗？
 [p]
 [stopse channel="1"]
 
 *SecneBack
 [msgshow]
-[link target="*Qsel1_0"]まだ引きかえせるから普通がいい[endlink]
-[link target="*Qsel1_1"]絶対に後悔しないから主従がいい[endlink]
+[link target="*Qsel1_0"]还可以回头所以还是普通关系[endlink]
+[link target="*Qsel1_1"]绝对不会后悔所以主从关系[endlink]
 [p]
 *Qseldone_1
 [cm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -111,14 +100,11 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_04D5.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04d5.ks" target="*MAIN"]
 
 *Qsel1_0
 [call storage="scenario/select.ks" target="*L12_04D4_sel1_0"]

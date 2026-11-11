@@ -3,7 +3,7 @@
 *MAIN
 [qlie tag="savefilter" arg="0"]
 [savepoint arg="0"]
-[scenetitle arg="\"夜想曲\"|\"１２月下旬\""]
+[scenetitle arg="\"夜想曲\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -12,7 +12,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp='Q.ResultStr[0] + "_skip"']
-[jump storage="scenario/本編/L99_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l99_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -27,200 +27,45 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-しばらく眠っていたらしい。目が覚めたのは、単に眠りが浅かっただけなんだと思う。ただ掛け布団を着ているのに寒いな、と思った。おかしいな、ルナがいるはずだ。元々狭いベッドなのに、こんなに寒いわけがない……。次にまだ目を開いていない内から眩しいなと思った。こんな深夜に明かり……？
+我好像睡着了一会儿。醒过来的原因，我想只是因为睡得很浅。明明盖着被子却感觉好冷啊。好奇怪啊，露娜应该在这里才对。本来床就很窄，不应该这么冷……然后，眼睛还没有睁开就感觉好耀眼啊。这么深的夜晚却很亮……？
 [p]
 [cm]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/bg/bg_wh.png"]
-明かりの差す方へ顔を向けるとルナが窓際に椅子を置いて座っていた。
+把脸转向光亮的方向，发现露娜坐在窗边的椅子上。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun24a.png"]
 [playbgm storage="data1/音楽/bgm01.ogg"]
-まだ僕には気付いてない様子だった。窓の外を見上げている。明かりはそこから入ってきたんだろうか。でも月に明かりがそこまで強いとは思えないけど……。というより何が驚いたって、窓を開けてる……？
-[p]
-[voice storage="data14/ボイス/v_yuu0824.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ……寒いかも」
+看样子还没有察觉我已经醒来。我仰望窗外，光亮就是从那里进来的吧，但是我觉得月光应该没有那么明亮才对……不过更令人惊讶的是，窗户开着……？亾v_yuu0824亂小仓朝日仐大藏游星亃「露娜……可能有点冷」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun24b.png"]
-[voice storage="data1/ボイス/v_lun4943.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん、起きたのか」声を掛けるとすぐに返事をしてくれた。でも窓は閉めてくれない。
-[p]
-[voice storage="data14/ボイス/v_yuu0825.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「寒くない？　十二月なのに」
-[p]
-[voice storage="data1/ボイス/v_lun4944.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「すまない。昼に興奮した分の残り火を冷ましていたんだ。もう少しだけでいいからこのままにさせてくれ」
-[p]
-[voice storage="data14/ボイス/v_yuu0826.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ん……いいよ」本当は少し寒いけど、ルナがそう望むなら。
-[p]
-[voice storage="data14/ボイス/v_yuu0827.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「月を見てるの？」
-[p]
-[voice storage="data1/ボイス/v_lun4945.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いやなんとなく空を見ていた。でも目についてしまうから、やはり月を見ているのかもな」
-[p]
-[voice storage="data14/ボイス/v_yuu0828.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「よく見える？」
+亾v_lun4943亂樱小路露娜亃「嗯，醒了吗」向她搭话之后立刻就收到了回答，但是她并没有关上窗户。亾v_yuu0825亂小仓朝日仐大藏游星亃「你不冷吗？明明是十二月」亾v_lun4944亂樱小路露娜亃「抱歉，我正在冷却白天兴奋之后的残火，让我再稍微这样多待一会儿」亾v_yuu0826亂小仓朝日仐大藏游星亃「嗯……好吧」虽然确实有点冷，不过既然露娜希望这样，那就无所谓了。亾v_yuu0827亂小仓朝日仐大藏游星亃「你在赏月吗？」亾v_lun4945亂樱小路露娜亃「不，我只是随便看着天空。但是月亮进入了视野，所以可能确实在赏月」亾v_yuu0828亂小仓朝日仐大藏游星亃「好看吗？」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun24a.png"]
-[voice storage="data1/ボイス/v_lun4946.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「少し雲が邪魔だ。ああでも、今は綺麗に見えるな」ルナが空の方へ意識を戻した。まだ窓は閉めてくれそうもない。黙ってると寒いし、せめて話相手にはなってもらおうかな。
-[p]
-[voice storage="data14/ボイス/v_yuu0829.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「何を考えてたの？」
+亾v_lun4946亂樱小路露娜亃「云稍微有点碍事。啊，但是现在看起来很漂亮呢」露娜的意识又回到了天空，还是没有关上窗户的意思。不说话就会感到冷，至少陪我说说话吧。亾v_yuu0829亂小仓朝日仐大藏游星亃「你在想什么呢？」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun24b.png"]
-[voice storage="data1/ボイス/v_lun4947.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん？　ああ……別のことを考えようとしていたんだが、どうしても今日の……もう昨日かな、昼間のことを思いだして困っているところなんだ」
-[p]
-[voice storage="data1/ボイス/v_lun4948.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ショーの景色を頭に浮かべると、今でも体の中がじんわりと熱くなってくるんだ。頭と体を冷やしているのに、全く意味がないな」
-[p]
-[voice storage="data14/ボイス/v_yuu0830.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それだけ熱い出来事だったんだよ。僕もしばらくは忘れられないと思う。夢で見る度に喜べそう」
-[p]
-[voice storage="data1/ボイス/v_lun4949.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それが私にとってよくないなと思ったんだ」
-[p]
-[voice storage="data14/ボイス/v_yuu0831.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？」
-[p]
-[voice storage="data1/ボイス/v_lun4950.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「言い方は悪いが、ショーと言っても学院内の規模だろう？　そこで最優秀と言っても、世界的なコンテストと比べて知名度があるわけじゃない」
-[p]
-[voice storage="data1/ボイス/v_lun4951.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「このまま満足していると、次の目標に気持ちがなかなか移ってくれないんじゃないかと思ったんだ」
-[p]
-[voice storage="data1/ボイス/v_lun4952.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私たちの最終目標はプロのデザイナーになり、自分たちの店を出すことだ。少しでも時間を無駄にすることはできない」
-[p]
-[voice storage="data1/ボイス/v_lun4953.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……ということを自分に問いただしていた」さすが……というか、ルナと言えばルナらしい。
-[p]
-[voice storage="data1/ボイス/v_lun4954.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あ、もし聞いていて嫌な思いをしたならすまない。せっかくの喜びに水をさすつもりはないんだ。ただ私が、自分の心配をしているだけだ」
-[p]
-[voice storage="data1/ボイス/v_lun4955.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それもあって君を起こさないでいたんだ。何も今日くらい、と自分でも思うからな」
-[p]
-[voice storage="data14/ボイス/v_yuu0832.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ううん。そういう気持ちでいることは大切だと思うよ。少し見習わなきゃと思うくらい」僕はどうしても受動的で、ルナの行動待ちみたいなところがある。デザインがなければ服を作れないって理由はあるにしても。
-[p]
-[voice storage="data14/ボイス/v_yuu0833.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それに、そこまで真面目なルナが、ここまで引っぱっちゃうくらい昨日のことは嬉しかったんだと思うと、頑張った甲斐があったと思える」
-[p]
-[voice storage="data1/ボイス/v_lun4956.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「うん、昨日のことは特別だった。私が何かの『賞』をきちんともらったのは初めてだからな」
-[p]
-[voice storage="data1/ボイス/v_lun4957.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「しかも君との共同の作品となると嬉しさもより強くなる。抑えきれなくなってくる。だから余計に困るんだが」ルナは自重気味に小さく笑った。だけどそれは否定的な笑みじゃない。
-[p]
-[voice storage="data1/ボイス/v_lun4958.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その喜びを抱えつつ、昨日のことを引きずらないようにするため……明日からまた新しいデザインに励もうと思う」
-[p]
-[voice storage="data1/ボイス/v_lun4959.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そのためには君の協力が不可欠だ。これからも力を貸してほしい」
-[p]
-[voice storage="data14/ボイス/v_yuu0834.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「もちろん。だけど僕が力になれるのはデザインが決まってからで、ルナが苦労して描いてる間は何もできないよ？」
-[p]
-[voice storage="data1/ボイス/v_lun4960.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君は忘れたのか？　私は朝日を弄ると創作意欲が増すと言ったじゃないか」
-[p]
-[voice storage="data14/ボイス/v_yuu0835.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「えっ……それ、まだ続いてたんだ。じゃあルナと二人きりのときも朝日でいろってこと？」
-[p]
-[voice storage="data1/ボイス/v_lun4961.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「デザイン画を描くときだけでいい。でもそのときは色んなことをさせてもらうと思う。私のデザインのためだけに」
-[p]
-[voice storage="data14/ボイス/v_yuu0836.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「う、うんいいよ……でもお手柔らかに」
+亾v_lun4947亂樱小路露娜亃「嗯？啊……本来想考虑点别的事情，但是无论如何，今天的……已经是昨天了吗，一想起白天的事情就陷入烦恼」亾v_lun4948亂樱小路露娜亃「直到现在每当脑海里浮现出展会的情景，身体里面就逐渐变热。明明正在冷却大脑和身体，却完全没有意义呢」亾v_yuu0830亂小仓朝日仐大藏游星亃「毕竟是那么热烈的事件哦，我想我也短时间内无法忘记，每次梦见都会很开心」亾v_lun4949亂樱小路露娜亃「但是那对我来说其实并不好」亾v_yuu0831亂小仓朝日仐大藏游星亃「诶？」亾v_lun4950亂樱小路露娜亃「说的难听一点，所谓的展会也只是学院内的规模吧？就算在这里是最优秀的，和世界性的竞赛相比不可能有什么知名度」亾v_lun4951亂樱小路露娜亃「如果就这样满足了，那么下个目标不就没有动力了吗，我是这么想的」亾v_lun4952亂樱小路露娜亃「我们的最终目标是成为专业设计师，开一家自己的店，片刻也不能浪费」亾v_lun4953亂樱小路露娜亃「……刚才一直在质问自己这些事情」不愧是……或者说，露娜真有露娜的风范。亾v_lun4954亂樱小路露娜亃「啊，万一听了之后让你心情不好那就抱歉了，难得这么高兴，我也不想泼冷水，我只是在担心自己而已」亾v_lun4955亂樱小路露娜亃「所以我没有叫醒你。我自己也在想，不管怎样至少今天开心一点」亾v_yuu0832亂小仓朝日仐大藏游星亃「不，我认为保持那种居安思危的状态也很重要，我也必须慢慢习惯」我好像总是在被动地等待露娜的行动，即使有着「没有设计就做不了衣服」这个理由。亾v_yuu0833亂小仓朝日仐大藏游星亃「而且，那么认真的露娜，就算之前一直紧绷着神经严格要求自己，昨天也还是笑逐颜开了，一想到这些，我就觉得努力终于有价值了」亾v_lun4956亂樱小路露娜亃「嗯，昨天的事情比较特别，因为那是我第一次正式得到某个『奖』哦」亾v_lun4957亂樱小路露娜亃「而且还是和你的合作作品，喜悦就更上一层了，已经快要无法自已，所以更加烦恼了」露娜大人有些自重似地微笑了，但那并不是否定性的微笑。亾v_lun4958亂樱小路露娜亃「在怀抱这份喜悦的同时，也不要被昨天的事情影响……从明天开始继续努力做出新的设计吧」亾v_lun4959亂樱小路露娜亃「为此，你的协助是不可缺少的，希望以后也助我一臂之力」亾v_yuu0834亂小仓朝日仐大藏游星亃「当然了。不过我只能在设计定下之后方可发挥作用，在露娜辛苦画服装设计图期间什么也做不了哦？」亾v_lun4960亂樱小路露娜亃「你忘记了吗？我不是说过我在玩弄朝日的时候创作欲望会增加吗」亾v_yuu0835亂小仓朝日仐大藏游星亃「呃……那个、还在继续啊。就是说和露娜单独相处的时候变成朝日？」亾v_lun4961亂樱小路露娜亃「仅仅在画服装设计图的时候就行。但是那个时候，要配合我做各种各样的事情哦，为了我的设计」亾v_yuu0836亂小仓朝日仐大藏游星亃「嗯，好吧……尽量手下留情」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun24c.png"]
 [cm]
-苦笑いを浮かべる僕を見て、ルナは楽しそうに微笑んだ。もしかしたら、今も僕の困る顔を見て良いデザインの一つか二つ浮かんでるかもしれない。そんな意地悪なお姫様だけど、いまこうして見ている笑顔は天使としかいいようがない。困ったひとに惚れちゃったなあ。でも大好きだ。
-[p]
-[voice storage="data1/ボイス/v_lun4962.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君がいないと私は駄目なんだ、全てにおいてそうだ」
-[p]
-[voice storage="data1/ボイス/v_lun4963.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その代わり、君が支えてくれるなら強く大きく輝いてやる。この業界で私という光が大きくなれば、いずれ君も自然と輝くだろう」
-[p]
-[voice storage="data1/ボイス/v_lun4964.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私ばかりが太陽として表に出てしまうが、今こうして見ていても月は充分に美しい。太陽と月のような関係でいて欲しい」
-[p]
-[voice storage="data14/ボイス/v_yuu0837.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「もちろんそのつもりだけど、太陽と月なら逆だよ？　朝日の僕が月で、月を意味するルナが太陽ってことになるから」
-[p]
-[voice storage="data1/ボイス/v_lun4965.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「たとえ話に茶々を入れるな」声は不満気だったけど、ルナの顔は笑っていた。その笑顔を見ていたら、寒いのはどうでもよくなってきた。でも風邪を引いたら困るから布団を体に巻きつける。
-[p]
-[voice storage="data14/ボイス/v_yuu0838.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕も月を見たくなっちゃった。隣に行くね」
-[p]
-[voice storage="data1/ボイス/v_lun4966.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だったら布団を脱いだらどうだ。簀巻きみたいな格好だぞ」
-[p]
-[voice storage="data14/ボイス/v_yuu0839.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「だって寒いから。よかったらルナも一緒に丸まって温まろう？」
-[p]
-[voice storage="data1/ボイス/v_lun4967.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ全く、冬の夜空を見て少しだけ浸っていたのに台無しだ。仕方ない、月を見ながら抱きあおう」
+看见我露出苦笑，露娜大人很开心地微笑了。或许现在看见我困扰的表情，又冒出了一两个好设计也说不定。尽管是个坏心眼的公主大人，现在我所凝望的笑容只能用天使来形容。我迷上了一个麻烦的人啊，可是我太喜欢她了。亾v_lun4962亂樱小路露娜亃「我没有你是不行的，各种意义上」亾v_lun4963亂樱小路露娜亃「反之，有你支持的话我就能发出更强大的光辉。在这个业内，如果我变得更加耀眼，迟早你也会自然地闪光吧」亾v_lun4964亂樱小路露娜亃「即使只有我作为太阳在外面露脸，现在这么看来月亮也足够美丽，希望我们之间也形成太阳和月亮一样的关系」亾v_yuu0837亂小仓朝日仐大藏游星亃「我当然也是这种打算，不过太阳和月亮反了哦？因为作为朝日的我是月亮，让月亮有意义的露娜是太阳」亾v_lun4965亂樱小路露娜亃「只是打个比方而已，不要太纠结」尽管语气有点不满，露娜的表情还是微笑。看着她的笑容，就连寒冷也变得无所谓了。但是感冒了也很麻烦，所以我把被子卷在身上。亾v_yuu0838亂小仓朝日仐大藏游星亃「我也想赏月了，去你身边哦」亾v_lun4966亂樱小路露娜亃「那就把被子脱了怎么样？你看起来就像竹席卷一样哦」亾v_yuu0839亂小仓朝日仐大藏游星亃「因为很冷啊。不介意的话，露娜也一起卷进来取暖吧？」亾v_lun4967亂樱小路露娜亃「啊，真是的，看着冬天的夜空，才刚有点沉浸其中就被你糟蹋了。没办法，一边赏月一边拥抱吧」
 [p]
 [cm]
 [cm]
@@ -231,7 +76,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
-僕たちは月に見守られるなか抱きしめあった。冬の空気の中、体を寄せあうことで存在を確かめあうかのように。お互いを深く求めあい、月明かりが雲に隠れるまで、僕たちは微笑みながら抱きあい続けた。
+我们在月亮的守护下互相拥抱。就像在冬天的空气中通过互相倚靠身体来确认存在感一样。互相深入追求，直到月光被云遮住为止，我们微笑着继续相拥。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -258,4 +103,4 @@
 [stopse channel="1"]
 [stopse channel="2"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L99_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l99_01a.ks" target="*MAIN"]

@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="1"]
-[scenetitle arg="\"オープニングムービー\"|\"日付不定\""]
+[scenetitle arg="\"僆乕僾僯儞僌儉乕價乕\"|\"擔晅晄掕\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/C04_04A.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_04a.ks" target="*MAIN"]
 [endif]
 [endif]
 [qop name="wait" arg="1000"]
@@ -22,4 +22,4 @@
 [endif]
 [qop name="clk" arg="1000"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C04_04A.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_04a.ks" target="*MAIN"]

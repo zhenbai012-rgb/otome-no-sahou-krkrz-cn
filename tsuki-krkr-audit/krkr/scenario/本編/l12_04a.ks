@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"歩いてきた一年の\"|\"１２月下旬\""]
+[scenetitle arg="\"走过的这一年\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/L12_04B.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04b.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,47 +26,42 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32a.png"]
 [playse storage="data5/効果音/se768.ogg" channel="1" loop="true"]
-ん……ぅ。朝……随分ひさしぶりの……こうして朝日を浴びることなんて……。朝日……いや、いまの僕は遊星で……でもルナがお気に入りだから、きっとまた朝日にならなくちゃいけないんだろうな……。
+嗯……唔。清晨……真是好久没有……像这样沐浴在朝阳里了……朝日……不，现在的我是游星……但是露娜还是很中意朝日，所以我现在不成为朝日是不行的……
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [cm]
-昨日はルナと会えて嬉しかったな……。もし朝日のままいれば二人で一緒にいてもいいと言ってくれるなら……いっそのこと、それならずっと朝日でもいいかなあ……。ルナと一緒に……。いられるなら……。
+昨天和露娜见面很高兴……如果说一直扮演朝日就可以和她在一起的话……那我索性就这样永远变成朝日也不错啊……和露娜……在一起的话……
 [p]
 [stopse channel="1"]
 [cm]
-…………。ルナは？体に掛けてあった布団をばさりと捲る。丁寧に首まで被せてくれていた。
+…………露娜呢？我一下掀开了盖在自己身上的被子，然后又慢慢地盖到我的头上。
 [p]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
 [cm]
-もしかしなくても、布団を掛けてくれたのはルナ？　だとすれば彼女はもうこの部屋にいない……？改めて窓の外を見る。朝日と思っていた日光は、すでに南天の高い位置まで昇っていた。どう見てももう朝じゃない。ショーの開場は１０時から……と、時計を見るのが怖い……。いや、まさかね。まさかだよね……いくらなんでも、こんな日に僕を置いたまま行ってしまうなんてことは……。１１時！
+难道说给我盖上被子的是露娜？如果是这样的话，她是不是已经离开这个房间了……？我再次看了看窗外，朝阳的位置和我想的一样，已经升到南边很高的位置了，不管怎么看现在都是早上。展会从10点开始……我，我现在很怕去看时钟……不，不会的。一定不会的……不管怎么说，在这样重要的日子里把我抛下，然后去参加展会什么的……11点！
 [p]
 [playse storage="data5/効果音/se814.ogg" channel="1"]
 [cm]
-絶望的な時間だった。い、いや、諦めるのはまだ早い。開場が１０時で、開演が１１時だったはず……今から学院まで電車が噛みあえば最高速で３０分。ぎりぎりラストには間に合う。起こしていってくれても……と嘆きながら最低限の支度をしていた僕の目に入ったのは、スヌーズ機能の切れた目覚まし時計だった。起きられる環境だけは整えておいてくれたみたいだ。出かける間際、自分の作った衣装がないことにふと気付く。
+令人绝望的时间。不，不对，现在放弃太早了点。10点是开场，不过11点应该才开演……如果现在去学校能碰巧上得了车的话，最快30分钟就能到，勉强能赶得上。我一边叹息，要是露娜能叫我起来就好了，一边穿上最普通的便装。这个时候，映入我眼帘的是那个已经关掉叫醒功能的闹钟。明明说了要叫我起来的，结果就只放了个闹钟。我快要出门的时候，突然发现自己做好的衣服不见了。
 [p]
 [stopse channel="1"]
 [cm]
-ルナは試着をしたと言ってくれていたけど、大丈夫だろうか。いや、ルナに限って服飾のことで気休めや嘘は言わない。僕は信じて、黙って観にいこう。ショーの登場順はこの一ヵ月の間に教室内で決めているはず。ルナたちが後半を選んでいることを願おう。
-[p]
-[voice storage="data14/ボイス/v_yuu0669.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「今から出かけます。見張りが必要なら一緒に来てください」
+虽然露娜说自己试穿过，不过真的没问题吗。不，只有露娜不会说这种安安心心的谎话。我相信露娜，所以静静地看着就好。展会的登场顺序应该是这一个月在教室里决定的，我希望露娜她们能够选中后半段。亾v_yuu0669亂大藏游星亃「现在我要出门，如果觉得有监视我的必要就请一起来吧。」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data14/ボイス/v_yuu0670.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「今日は兄が日本へ来ているはずなので、今から会いに学院へ向かいます」
+亾v_yuu0670亂大藏游星亃「哥哥今天应该已经来到日本了，所以我现在要去学校。」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-管理人室へ連絡を入れ、部屋を出る寸前。ボディに着せてあるメイド服とウィッグが視界に映った。フィリア女学院へ行くのに、この二つのアイテムを着けずに行くのって、もしかして初めてじゃないかな。思いかえしてみたけど記憶になかった。今さら少し恥ずかしい。でも今日は女の格好はなしで行くんだ。途中で同級生に会って好奇の目で見られるかもしれない。だけどそれも引っ括めて、覚悟を決めていこう。
+向管理员联络后，在出门前，穿在塑料模型身上的女仆装和假发映入眼帘。明明要去的是菲利亚女子学院，结果却不穿上这两件必需品，说不定我还是第一次这样。我试着回忆了一下但还是没有相关的记忆，事到如今有些难为情。但是今天我不会打扮成女性去学校的。中途说不定会被同学们用好奇的目光盯上，但是包括这些在内，我早已有了觉悟。
 [p]
 [stopbgm]
 [playse storage="data5/効果音/se230.ogg" channel="1"]
 [cm]
-ルナの勝利を観るために。
+为了看到露娜的胜利。
 [p]
 [cm]
 [cm]
@@ -78,7 +73,7 @@
 [image layer=base page=fore storage="data2/画像/bg/bg27f.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [playse storage="data5/効果音/se415.ogg" channel="1" loop="true"]
-電車で移動中、停車中に窓から渋谷の景色が見えた。電車の中から「マルカン」も見える。学院へ通ってる間は何度もお世話になった。
+电车正在行驶中，停车时，我透过窗外看了下涩谷的风景。我在电车中看到了「马尔卡恩」，上学期间多次受到了它的关照。
 [p]
 [cm]
 [cm]
@@ -88,7 +83,7 @@
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/min01a.png"]
-それと、湊と数年ぶりに再会した場所でもあった。久しぶりに会った湊は、昔と変わらず元気で明るかった。でもそんな部分も含めた男勝りな彼女が、とても女の子らしくなって、しかも僕のことを好いてくれた。
+还看到了和凑数年不见后再次相遇的地方。好久不见的凑还是和以前一样朝气十足。但是那次重逢中，也发现胜似男孩子的她变得更有女人味了，而且她还很喜欢我。
 [p]
 [cm]
 [cm]
@@ -99,7 +94,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg27f.png"]
-湊には感謝しなくちゃいけないことが沢山ある。何度も助けてもらった。彼女がいたから救われた部分が数多くある。会いたい。早く会ってお礼を言いたい。これからも楽しい会話で何度も笑わせて欲しい。
+有很多事必须要向凑道谢才行，毕竟帮助了我那么多次，不少事因为有她在，我才能够得救。好想见到她，好想快点对她说谢谢。今后也想愉快地交谈彼此欢笑。
 [p]
 [cm]
 [cm]
@@ -110,7 +105,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg25f.png"]
-この道を脅えずに堂々と歩くのも久しぶりだ。日本で一番のファッションの中心地。大手を振ってまっすぐにその道を進んでいく。
+很久没有堂堂正正地走在这条曾经令我惶惶不安的路上了。这里是日本最时尚的中心地区，我大摇大摆地在这条路上前行。
 [p]
 [cm]
 [cm]
@@ -120,7 +115,7 @@
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/miz01a.png"]
-そういえば桜屋敷へ初めて向かう日は恥ずかしかったな。ここで声を掛けられて、男だとバレるのが怖くて、困っていて……瑞穂様に助けてもらって。そう、瑞穂様だ。彼女はいつも優しかった。なにか困ったことがあると、すぐに庇ってくれて、いつでも笑顔で……。
+说起来，我第一次去樱公馆的那一天相当尴尬。我在这被人搭讪，因为害怕暴露出自己是男性，所以相当困扰……最后瑞穗大人帮了我。没错，是瑞穗大人，她一直都很温柔。在我为难的时候，她马上就会来帮助我，脸上总是充满笑容……
 [p]
 [cm]
 [cm]
@@ -131,7 +126,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg25f.png"]
-その笑顔を曇らせた。だけどもし僕の作った衣装が認められたら、また以前のように笑顔を向けてくれるだろうか。また会いたい。会って誠意を込めて謝りたい。そして願わくば、これからも良い友人として接したい。
+那副笑容因我而失去了光彩。但如果我做的衣服得到了认可，那副笑容还会和从前一样回来吗。还想再次与她相见。见面后想诚心实意地向她道歉，希望今后能以一名好友的身份与她见面。
 [p]
 [cm]
 [cm]
@@ -141,7 +136,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg26f.png"]
-青山へ着くと、賑やかだった表参道からのひとの流れも多少落ちついた。ここは買い物で何度も通った。ルナの好きだったケーキ屋もあるし、みんなで服を観に店を回ったこともあった。おいしいマカロンの店もあるし、ユルシュール様は何軒かお気に入りのカフェを見つけていた。
+到达青山之后，原本熙熙攘攘的表参道上，人流也渐渐变少了。我买东西时经常来这里。这里有露娜喜欢的点心店，还有和大家一起买过衣服的服装店。也有好吃的马卡龙店，我还看到了几家很受尤希尔大人中意的咖啡店。
 [p]
 [cm]
 [cm]
@@ -151,7 +146,7 @@
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/ufj01a.png"]
-ユルシュール様は真面目なひとだ。服飾に対する真摯な思いはルナと同じか、それ以上かもしれない。彼女から学ぶべきところはまだまだある。競いあっていければお互いの大きな成長になると思う。
+尤希尔大人是一位非常严肃的人。在服装上投入的真挚之情和露娜相差无几，或许还在露娜之上。能够在她身上学到的东西还有很多。如果和她比赛的话，我想双方都会进步不少。
 [p]
 [cm]
 [cm]
@@ -162,7 +157,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg26f.png"]
-彼女に僕の作った衣装を見てほしい。遠慮のないユルシュール様だからこそ気付かせてくれることがある。きっと今回の衣装は誉めてくれるんじゃないか。そんな自信がある。そして舞台に立つルナのことを喜んでくれるんじゃないか。
+我好想让她看看我做的衣服，因为尤希尔大人毫不做作，所以才能让我发现这些。这次展示的服装一定受到表扬吧，我有这样的自信，站在舞台之上的露娜也一定会非常高兴吧。
 [p]
 [cm]
 [cm]
@@ -172,7 +167,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
-そして桜屋敷……。一ヵ月前と何も変わってない。葉の落ちた樹が寂しくなったとは思うけど、その佇まいは僕がいた頃と……いや、僕が初めて来た頃から変わらない。だけど中に住む僕たちは大きく変わった。
+还有樱公馆……和一月前相比没有什么变化，感觉秋叶飘零的树木显得非常寂寞，这种氛围和我在这的时候……不，和我最初来这里时相比完全没有变化。不过住在其中的我们却有了很大的改变。
 [p]
 [cm]
 [cm]
@@ -182,7 +177,7 @@
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun01a.png"]
-ルナ。いや、ルナ様。僕の主人。今は僕の恋人。それでも主人としての威厳を崩さない誇り高いひと。彼女からは強さを与えてもらった。彼女自身も強くなった。彼女はこれから大きな舞台に立てるひとだ。その実力を発信できるだけの環境を作る強い心を手に入れた。その側にいたいと思う。これからも隣にいられたらと思う。
+露娜，不，露娜大人，我的主人。现在是我的恋人。即使如此还是没有失去作为主人的威严，是一位自尊心非常强的人。我从她那得到了坚强，她自身也变得坚强了。今后她会站立在巨大的舞台之上，拥有足够的自信和资本后，接下来就是大展拳脚的时候了。我想待在她的身边，想今后也一直伴在她的身边。
 [p]
 [cm]
 [cm]
@@ -194,7 +189,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=640 top=0]
 [image layer=base page=fore storage="data2/画像/bg/bg12f.png"]
-そのための大きな一歩を踏みだす日が今日であって欲しい。時計を見ると１１時４０分。これならまだショーが終わるまでには間に合うだろう。どうかその瞬間に立ちあいたいと思う。これまで長い不遇の時期を過ごした僕の恋人が。僕の主人が輝ける一歩を踏みだして、全ての表と裏がひっくり返される瞬間。光と影が、幸と不幸が、太陽と月が逆さまになる興奮をこの目で見たい！
+为了这个愿望，我希望今天是可以迈出一大步的日子。看了看表，现在是11点40分。这样看来应该能在展会结束前赶到吧，我希望能在露娜出场的瞬间进入会场。跨过了目前无数困难的我的恋人啊。我的主人将散发着光芒迈着步伐，将台前幕后的一切全部都推翻，那一瞬间。我想亲眼目睹能够将光与影，幸运与灾祸，太阳和月亮颠倒过来的激昂！
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
@@ -204,24 +199,24 @@
 [layopt layer=base page=fore left=640 top=360]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [playse storage="data5/効果音/se426.ogg" channel="1" loop="true"]
-エレベーターの中で、係員の腕章を着けた生徒たちと一緒になった。彼女たちは少し大げさなくらい熱気のこもった声で話していた。「まるで月から降りてきた妖精みたいだった！」着替えが済んで、舞台袖で出番を待つ生徒の中にそんなひとがいるらしい。
+在电梯中，戴着主管人员臂章的学生们也和我在一起。她们用略带激动的声音夸张地说着。「简直就像是从月亮上降临而来的妖精！」换好衣服在侧台等待出场的学生里，似乎有这样一位像妖精般的人。
 [p]
 [playse storage="data5/効果音/se427.ogg" channel="1"]
 [cm]
-この時点で僕は涙ぐんでいたかもしれない。でも悲しくて涙ぐんだんじゃない。ひとは誰しも感動を覚えたときにこうなるんだ。
+这一时刻我说不定都热泪盈眶了，但这不是因为悲伤而流泪。不论是谁，激动时一定都会是这样。
 [p]
 [stopse channel="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
-扉の前は静かだ。まだ終わってないと信じてる。僕は大きな扉の取っ手を掴んで――――いま万感の思いを込めて。
+门的前方非常安静，相信还没有结束。我用手抓住了那扇大门的把手——思绪万千的我——
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-感動の中へ飛びこんだ。
+飞身而入那片感动之中。
 [p]
 [stopbgm]
 [qlie tag="format" arg="clear:def"]
@@ -250,4 +245,4 @@
 [stopse channel="2"]
 [stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_04B.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04b.ks" target="*MAIN"]

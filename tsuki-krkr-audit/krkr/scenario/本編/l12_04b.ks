@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"シャイニー・ムーン\"|\"１２月下旬\""]
+[scenetitle arg="\"Shiny·Moon\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/L12_04C.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04c.ks" target="*MAIN"]
 [endif]
 [cm]
 [endif]
@@ -25,14 +25,14 @@
 [qlie tag="syssub" name="Avg_OnMovieBegin"]
 [eval exp='Q.copy(Q, "snd[0]", "")']
 [qop name="i" arg=""]
-[qop name="l" arg="\"音楽\\ShinyMoon_Short_puls_BGM54.ogg\""]
+[qop name="l" arg="\"壒妝\\ShinyMoon_Short_puls_BGM54.ogg\""]
 [qop name="t" arg="0"]
 [qop name="pm" arg="1"]
 [qop name="vtn" arg="4"]
 [qop name="v" arg="255"]
 [eval exp='Q.copy(Q, "Imo_Image[0]", "")']
 [qop name="i" arg=""]
-[qop name="l" arg="\"画像\\effect\\L12_04B_base.b\""]
+[qop name="l" arg="\"夋憸\\effect\\L12_04B_base.b\""]
 [qop name="p" arg="0,0,0"]
 [qop name="draw" arg=""]
 [eval exp='Q.copy(Q, "snd[0]", "")']
@@ -51,27 +51,15 @@
 [qop name="vtn" arg="0"]
 [qlie tag="syssub" name="Avg_OnMovieEnd"]
 [eval exp='Q.copy(Q, "flog", "")']
-[qop name="s" arg="\"画像\\ev\\LUN21A.bmp\",1"]
-[qop name="s" arg="\"画像\\ev\\LUN21B.bmp\",1"]
-[qop name="s" arg="\"画像\\ev\\LUN21C.bmp\",1"]
-[qop name="s" arg="\"画像\\ev\\LUN22A.bmp\",1"]
+[qop name="s" arg="\"夋憸\\ev\\LUN21A.bmp\",1"]
+[qop name="s" arg="\"夋憸\\ev\\LUN21B.bmp\",1"]
+[qop name="s" arg="\"夋憸\\ev\\LUN21C.bmp\",1"]
+[qop name="s" arg="\"夋憸\\ev\\LUN22A.bmp\",1"]
 [eval exp='Q.copy(Q, "", "")']
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/lun23a.png"]
-――そこにあったのは、歓声、熱狂、万雷の拍手。その最後方で、全てが見渡せる最高の場所で、僕はこの感動を眺めていた。みんながいる。みんながいて、全員が僕たちの衣装とルナに酔いしれてる。ずっと彼女の求めていたものがこの会場中を埋めつくしていた。
-[p]
-[voice storage="data1/ボイス/v_miz3300.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「綺麗……ルナ、本当に綺麗」
-[p]
-[voice storage="data1/ボイス/v_ufj3380.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「Ｂｒａｖｏ！　完璧なウォーキングですわ！　今回ばかりはあの子を誉めてあげますわ！」
-[p]
-[voice storage="data1/ボイス/v_min3342.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ルナ最高！　ありがとう！　あの子はわしが育てた！」湊が手を叩いてる。ユルシュール様が叫んでる。瑞穂様が涙を流してる。彼女たちだけじゃない。八千代さんも名波さんも、サーシャさんも北斗さんもりそなもいる。全ての観客が、呆然とした一瞬のあとに歓声を巻きおこしていた。これまでの作品たちがどんな評価を受けてきたのか僕は知らない。だけど他と比べたりしなくていい。する必要がない。この衣装を誉めたたえてくれる沢山の歓声と拍手を僕たちはいま受けとめていた。その拍手はなかなか鳴りやまなかった。歓声の渦に打たれてぼうっとしていた僕は、しばらくしてようやく気が付いた。ルナの出番がショーの最後、大トリだったんだ。僕は夢のような出来事の中にしばらく身を浸していた。この手を叩いている人たちが賞賛を贈るのはルナに対してだ。デザイナーとして、衣装を自ら着て歩いたモデルとして、その姿は忘れられないものになるだろう。僕の存在なんて誰も知ることはない。でも、それでいい。こんな感動を味わえるなら、僕は彼女の影でいい。輝く月に寄りそう影のままがいい。この感動はなかなか醒めなかった。名残惜しそうに手を叩く音と、そこかしこから聞こえる話し声はなかなか止まない。
+——在那里的是欢呼、狂热以及雷鸣般的掌声。我在最后面，在可以一览无余的最高点注视着这激动的一幕。大家在这里，大家全都沉浸在我们的衣服和露娜身上。她一直渴望的东西现在正弥漫在这会场之中。亾v_miz3300亂花之宫瑞穗亃「好美……露娜真的好美」亾v_ufj3380亂尤希尔亃「Bravo！真是完美的步伐的说啊！只限这次我会称赞她！」亾v_min3342亂柳之濑凑亃「露娜最棒！谢谢！那孩子是我教出来的！」凑在拍手，尤希尔大人在尖叫，瑞穗大人在流泪。不光是她们。八千代小姐、名波小姐、萨莎小姐、北斗小姐还有里想奈也都在这。所有的观众在呆住的一瞬间后卷起了欢呼声。我并不知道在此之前的作品受到了怎样的评价。不过没有和其他作品相比的必要了，因为我们得到了很多赞美这衣服的欢呼声和掌声。掌声经久不息，欢呼雀跃让我惊呆了，过了好一会儿我才注意到，露娜是展会的最后一位选手，是压轴的。我暂时沉浸于其中，仿佛梦一般。这些鼓掌的人们所送出的赞美同样也是对露娜的。作为设计师和穿着衣服走上展台的模特，这姿态恐怕是难以忘怀的吧。我的存在谁都不会知道，但是，足够了。如果我能够欣赏这份激动，就算做她的影子也无妨，做可以贴近皓月的影子就够了。这份激动并没有醒来，依依不舍的掌声和比比皆是的话语声也没有停下。
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
@@ -80,212 +68,158 @@
 [stopse channel="1"]
 [playse storage="data5/効果音/se778.ogg" channel="2" loop="true"]
 [cm]
-仕方なく現実は夢を終わりへ導いた。担当の教員が時間の限界を覚えてマイクを手に取り舞台の脇へ立つ。
-[p]
-[voice storage="data1/ボイス/v_y113001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年女性＠教員Ａ】[/font][r]「ただいまご来場いただいた皆様の投票を集めております。お手元のタッチパネルにチェックを入れ、送信ボタンを押してください。投票は一度きりですので、よくご確認の上での操作をお願いいたします」
+但是没办法，现实引导着梦境走向了结束。担当主持人的老师发现时间快到了，之后拿着麦克风站到了侧台。亾v_y113001亂中年女性仐老师A亃「现在请到场的各位投票。请仔细核对自己的选择，然后按一下触屏上的确认按钮。因为只能投一次票，所以请仔细确认后再进行操作」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg17g.png"]
 [layopt layer=12 page=fore visible=false]
 [cm]
-投票するためのタブレットは僕の手になかった。最初から観ている客にしか渡されてないんだろう。当然と言えば当然だった。集計まではまだ時間があるみたいだ。僕は行き先を求めて、しばらくその場に立ちつくした。観客席は満員だ……立ち見がいるくらいだから、最後の最後に来た僕が座れる場所なんてなさそうだ。
+我手中没有可以进行投票的面板，只有从一开始就观看展会的客人才有吧。如果说当然，那就是理所当然吧。距离统计结果出来似乎还有一段时间，我暂时站在这里寻找着目标。观众席都坐满了……站台上倒是有位置，所以似乎没有什么地方能让我这种最后时分赶到的人坐下来。
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
-投票なんて無視して帰る客が大勢かと思いきや、数人が僕の脇を通っていくだけで誰も去ろうとしない。みんな、一人の女性の上に栄光が輝く瞬間を見たいんだ。
+我以为有很多人都是那种不管投票，看完就直接回去的客人，没想到只有几个人从我身边走过，而且谁都没有回去。大家都想亲眼目睹那位女性在舞台上闪耀的瞬间。
 [p]
 [stopse channel="2"]
 [cm]
-前方が来賓者席、後方が生徒席みたいだ。湊たちは声を掛けられる位置にいるけど……まだ仲直りができたわけじゃないのに、僕からは声を掛けづらい。それに同級生たちもいるだろうし……髪型や服装が違うとはいえ、さすがに気付かれるだろう。十ヵ月近くも一緒にいたんだから。ここで大人しくしていよう……。
-[p]
-[voice storage="data1/ボイス/v_lun4652.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「せいっ」
+前方似乎是贵宾席，后方似乎是学生席。虽然通过凑她们的声音让我弄清楚了她们的位置……不过现在还没有和她们重归于好，所以我很难出声叫她们。而且同学们也在那……虽说现在我的发型和衣服都和那时不一样，不过再这么说都会被发现的。毕竟差不多有十个月都在一起。老老实实呆在这里就行了……亾v_lun4652亂樱小路露娜亃「嘿」
 [p]
 [facehide]
-[voice storage="data14/ボイス/v_yuu0671.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「あうっ」
+亾v_yuu0671亂大藏游星亃「哇啊」
 [p]
-[fx kind="effect" motion="頷き"]
+[fx kind="effect" motion="桴偒"]
 [faceimg show="true"]
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm01.ogg"]
 [cm]
-何の予告もなしにひざかっくんをされた。振りかえれば恋人がいた。
+我突然被推倒跪在了地上，回头一看，发现在那里的是我的恋人。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
-[voice storage="data1/ボイス/v_lun4652a.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君にこれを与える」
+亾v_lun4652a亂樱小路露娜亃「我要给你这个」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_00.png"]
-[voice storage="data14/ボイス/v_yuu0672.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「与えるって……なにこれ？」
+亾v_yuu0672亂大藏游星亃「给我……这是什么？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-ルナが首に付けてたパールのネックレスだ。何の意味があるんだろう。もしかして、スポーツの選手が優勝した時にユニフォームを観客席に投げたりする感じの意味合い？　不思議な感覚をしたひとだ。
-[p]
-[voice storage="data1/ボイス/v_lun4653.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「来たのか」
+那是戴在露娜脖子上的珍珠项链，有什么意义吗。难道是和运动员胜利后往观众席扔运动服的意思一样？真是一位不可思议的人。亾v_lun4653亂樱小路露娜亃「你来啦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_01.png"]
-[voice storage="data14/ボイス/v_yuu0673.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「それは……来るよ。僕たちの未来にも関わることだし」
+亾v_yuu0673亂大藏游星亃「这个……我来了。毕竟这和我们的未来有关」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data14/ボイス/v_yuu0674.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「というよりルナはどうしてここにいるの。いますごい歓声だったんだよ。こんなところにいたら騒ぎになるよ。その格好、目立つんだし」
+亾v_yuu0674亂大藏游星亃「比起这些，露娜你为什么会在这里。刚才的欢呼声好厉害啊，在这地方会引起骚动的，那身装束太显眼了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_lun4654.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ、すまない。でも君の顔が見えたら共に喜びたい衝動が止まらなくなった。数時間前まで愛しあっていたんだ。当然だろう？」
+亾v_lun4654亂樱小路露娜亃「啊啊，不好意思。但是一看到你的脸，我就想和你一起分享喜悦，不能自已。毕竟数小时之前我们还在一起相爱着，这是当然的吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_03.png"]
 [cm]
-どうしてそんな恥ずかしいことを言うかな。僕は黙らざるを得なくなってしまった。あ、そうだ監視。僕の後ろに控えてるんだった。
-[p]
-[voice storage="data14/ボイス/v_yuu0675.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「このあと二人で兄のところへ話をしに行くんで、それまで報告するのは待っててください。ほら、兄も発表の準備で忙しそうですし」
+为什么要说这种害羞的话，我一下子哑口无言。啊，对了，监视的人，监视的人还在我的身后。亾v_yuu0675亂大藏游星亃「因为这之后，我们两人要去哥哥那谈话，所以在此之前，请不要去报告。你看，哥哥似乎也在忙着准备发表讲话呢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-と、監視役の人には断りを入れつつ。
-[p]
-[voice storage="data14/ボイス/v_yuu0676.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そのコサージュ、よく間に合ったね。衣装も一着作ってたんだよね？」
-[p]
-[voice storage="data1/ボイス/v_lun4654a.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ。君の衣装が完成したときに『任されたアクセサリーが間に合わなかった』じゃ話にならないからな。これらだけは最優先で仕上げた」
+我这样向监视的人事先打了招呼。亾v_yuu0676亂大藏游星亃「这个胸花，居然赶上了，服装也是配套做出来的吗？」亾v_lun4654a亂樱小路露娜亃「啊。你的服装完成的时候，如果要求做的饰品赶不上的话就万事休矣了，所以只有这个是最先做出来的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_01.png"]
-[voice storage="data1/ボイス/v_lun4654b.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それとデザインのときは意識してなかったが、月下美人の花言葉が思ったより気に入ったからどうしても用意したくなった」
+亾v_lun4654b亂樱小路露娜亃「还有，在设计的时候虽然没有意识到，不过月下美人的花语比我想象的更中意，所以不管怎么样我都想用它（注：月下美人，即昙花）」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_00.png"]
-[voice storage="data14/ボイス/v_yuu0677.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「『ただ一度だけ会いたい』だっけ？」
+亾v_yuu0677亂大藏游星亃「是『好想再见你一次』吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-一度きりじゃ困るけど、そのくらいどうしても会いたいと思っていたのは僕も同じだ。
-[p]
-[voice storage="data1/ボイス/v_lun4654c.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私の目の前で言うか。優秀な君でも花言葉までは知らないだろうと思って話したのに。ちっ、黙ってれば良かった」
+虽然感觉只见一次面很困难，不过我也有那种不管怎样都想再见一次的感情。亾v_lun4654c亂樱小路露娜亃「要当着我的面说吗。比如『如此优秀的你连花语都不知道吗』之类的。切，早知道不说话就好了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_08.png"]
 [cm]
-ルナは文句を言いつつ僕から目を逸らしてしまった。その先には舞台がある。
+露娜一边向我抱怨着一边别开了脸，出现在她眼前的是舞台。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_02.png"]
 [cm]
-数分前まで立っていた自分を思いだしたのか、徐々にルナの表情は落ちつき始めた。
-[p]
-[voice storage="data1/ボイス/v_lun4655.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あとは結果を待つだけだな。なかなか心地いい緊張だ」
+可是想起了数分钟前站在那的自己，露娜的表情渐渐地开始冷静了下来。亾v_lun4655亂樱小路露娜亃「之后就只剩下等待结果了，心里好紧张」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_00.png"]
-[voice storage="data14/ボイス/v_yuu0678.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「僕は前半を見てないからかなり緊張してる。今までどんな作品があったのか――」
+亾v_yuu0678亂大藏游星亃「我没有看到展会的前半部分，所以现在十分紧张。到目前为止出现过什么样的作品——」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_y113002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠教員Ａ】[/font][r]「集計が終わりましたので、当学院の理事長であるＪ・Ｐ・スタンレー氏より発表と総評を述べていただきます」
+亾v_y113002亂中年女性仐老师A亃「统计结果已经完成，现在有请现学院理事长J·P·史丹利先生宣布结果并总结陈词」
 [p]
 [stopbgm]
-[voice storage="data14/ボイス/v_yuu0679.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「――っ！」
+亾v_yuu0679亂大藏游星亃「啊——！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_lun4656.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あ……」
+亾v_lun4656亂樱小路露娜亃「啊……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_07.png"]
 [cm]
-ジャン……も来てたんだ。僕の憧れた二人、ルナともう一人が同時に舞台へ上がる。あのひとの口から僕たちの未来を発表されるんだ。喜ぶとしても報われない結果になるとしても、彼の言葉なら悔やまずに済む気がした。
-[p]
-[voice storage="data1/ボイス/v_y113003.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年女性＠教員Ａ】[/font][r]「衣装を来た生徒は、全員壇上へ並んでください」
-[p]
-[voice storage="data14/ボイス/v_yuu0680.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
+让……也来了。我所憧憬的两个人，露娜和另一个人都登上了这个舞台。我们的未来会从那个人的口中发表而出，只要是他给予的评价，无论结果如何，我都能毫无遗憾地接受。亾v_y113003亂中年女性仐老师A亃「请上过台的学生们，全部并排站到台上来」亾v_yuu0680亂大藏游星亃「…………」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data14/ボイス/v_yuu0681.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「えっ……あれ？　ルナもあそこにいないとまずいんじゃ？」
+亾v_yuu0681亂大藏游星亃「呃……那个？露娜不去的话不太好吧？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_lun4657.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「もう少し時間が掛かると思ってたんだ。素でまずいな」
+亾v_lun4657亂樱小路露娜亃「我以为还要花点时间的，真是麻烦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_02.png"]
 [layopt layer=1 page=fore visible=false]
 [cm]
-ルナはひゅるっと身を翻して舞台の裏側へ駆けていった。え、えええっ……どうか間に合ってください……と僕が祈っている間に舞台の上では挨拶が始まっていた。
+露娜呼呼地纵身向舞台后方奔去。诶，诶诶诶……请一定要赶上……在我祈祷时，舞台上开始了寒暄。
 [p]
 [cm]
 [cm]
@@ -298,101 +232,78 @@
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_sta3001.ogg"]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「あー……」
+亾v_sta3001亂史丹利亃「啊啊……」
 [p]
 [playbgm storage="data1/音楽/bgm54.ogg"]
-[voice storage="data1/ボイス/v_sta3002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「やるじゃん日本人」
+亾v_sta3002亂史丹利亃「干得不错啊，日本人」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_06.png"]
 [cm]
-今日も学院理事に相応しくないお道化た挨拶。その外見に反して流暢な日本語が、そのちぐはぐ感をさらに増していた。
-[p]
-[voice storage="data1/ボイス/v_sta3003.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「なんていうかさ、あるんだよな時々。期待せずにふらっと寄った古着屋で、ばっかみたいに安いスゲエいい服見つけちゃったみたいの」
+今天也是在用那种和学院理事完全不着调的滑稽式寒暄，与外表完全截然相反的流畅日语，让这种不协调感进一步加强了。亾v_sta3003亂史丹利亃「怎么说呢，时常会有吧。不抱啥期待，突然靠近一家老服装店，然后就像是笨蛋一样发现了物美价廉的衣服那样」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_sta3004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「いやごめんな、本当は期待してなかった。でも今は来てよかったと思ってるよ。昨日食ったとんかつもそんな感じだったな。あの地味めのもっさい店構えなのにやたら上手い店。なあイオン、なんて名前だっけ？」
+亾v_sta3004亂史丹利亃「不，抱歉，其实我原来没有期待的。但是现在，我认为我能来这里真是太好了。昨天吃过的炸猪排也有同样的感觉，那种土里土气，气氛又不好的店没想到还挺有人气的。喂衣远，那店叫啥来着？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_05.png"]
-[voice storage="data1/ボイス/v_aeo3209.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「進行を妨げるなスタンレー。おまえの食った夕飯のメニューなど誰も興味はない」
+亾v_aeo3209亂大藏衣远亃「史丹利，别碍事，没有人会对你吃过的晚饭菜谱感兴趣」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [cm]
-憧れのひとの隣に僕の恐れるひとがいる。だけど不思議といまは以前より怖くない。一度腹を括ったからだろうか。
-[p]
-[voice storage="data1/ボイス/v_sta3005.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「ああいや、悪い。でもさ、やっぱ違うと思うんだよな。ロクにこの子たちの面倒見てない俺じゃなくてさ。『最優秀』なんて肩書きは提出物に残らず目を通してる、イオン、おまえが発表するべきだよ」
+憧憬的人旁边，是我最害怕的人。不过不可思议的是，我现在没有以前那样特别怕他了，大概是已经下定决心了吧。亾v_sta3005亂史丹利亃「啊啊，不，抱歉。但是呢，我果然还是搞错了。最优秀什么的头衔不应该由完全没有照顾过这些孩子们的我来发表，而是会把上交资料一张不落都看了一遍的衣远来，应该你来发表」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_03.png"]
-[voice storage="data1/ボイス/v_aeo3210.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふん」
+亾v_aeo3210亂大藏衣远亃「哼」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_sta3006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「いやなんか決まった瞬間悔しそうだったし？　自分の口で言うのが嫌なら代わってやってもいいけど？」
+亾v_sta3006亂史丹利亃「不，怎么说呢，在决定之时好像还很不甘心？如果讨厌从自己的嘴里说出来，我倒是可以代替你哦？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_06.png"]
-[voice storage="data1/ボイス/v_aeo3211.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「進行を妨げるな。たかが発表をするのに嫌も何もない。奴はその方が喜ぶと思っただけだ」
+亾v_aeo3211亂大藏衣远亃「别碍事，不过是发表个成绩，没什么讨厌不讨厌的。我是觉得你来发表的话，那家伙会更高兴」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [cm]
-え？　奴？
-[p]
-[voice storage="data1/ボイス/v_aeo3212.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「発表しよう。フィリア・クリスマス・コレクションにおける栄えある初年度の最優秀賞に選ばれたのは――『桜小路ルナ』おまえだ！」
+诶？那家伙？亾v_aeo3212亂大藏衣远亃「那我发表了。获得菲利亚·圣诞节·时装展首届最优秀奖的是——是你『樱小路露娜』！」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [stopbgm]
 [cm]
-一瞬呆けたあとに重大な発表をされた僕は、反応するのが周りよりもワンテンポ遅れた。
+在我发呆的那一瞬间后，一件重要的宣布被公布于众，我的反应比周围的人慢了一拍。
 [p]
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [playse storage="data5/効果音/se204.ogg" channel="1"]
 [cm]
-沸きおこる喝采はルナが舞台にいたときよりも大きく僕の耳を打つ。しかしそこで祝福を受けるはずの女生徒は舞台の上にいなかった。兄の声が響いたきり、ショーの進行は止まっている。
-[p]
-[voice storage="data1/ボイス/v_lun4658.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「遅れました」
+赞不绝口之声比露娜在台上时的还要大，潮水般的喝彩声不绝于耳。但是应该在这里受到祝福的女学生却没有出现在舞台上。哥哥的声音响起后，展会的进程就停了下来。亾v_lun4658亂樱小路露娜亃「我迟到了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_03.png"]
 [cm]
-一人、舞台袖から現れた女生徒は、明らかに走ってきたとわかる息の乱れを整えつつ、兄の待つ中央へと進んだ。
+有一个女学生出现在了舞台侧面，可以明显看出她是跑过来的，她一边调整着自己的呼吸，一边向哥哥所等待的舞台中央前进。
 [p]
 [layopt layer=5 page=fore left=190 top=0]
 [layopt layer=5 page=fore visible=true]
@@ -403,262 +314,216 @@
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [cm]
-眉を吊りあげる兄の顔を見て、舞台の上でジャンが爆笑していた。観客席では湊も爆笑していた。
+看到皱起眉头的哥哥，舞台上的让哄堂大笑了起来，在观众席里的凑也大笑了起来。
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_05.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun4659.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「この学院における初の栄光を授かり大変な名誉を感じています」
+亾v_lun4659亂樱小路露娜亃「关于这所学校授予的无上荣誉，我感到万分荣幸。」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
 [playbgm storage="data1/音楽/bgm54.ogg"]
 [cm]
-そしてルナはお手本のように上品な受けこたえを述べた。それを聞いた兄の顔は多少落ちついたものの、まだ不満そうな色は隠しきれていなかった。だけど兄は個人的な不満を覚えていても、全体の進行が乱れることを嫌うひとだ。この場面では何も言わず授賞式を優先した。賞状を手に取りルナの前へ差しだす。
-[p]
-[voice storage="data1/ボイス/v_aeo3213.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「これは賞状とトロフィーだ。それと来年度から編成する《特別育成クラス》への進級を約束しよう」
+然后露娜就像是一位模范一样雍容典雅地进行应答。虽然听过回答的哥哥脸色稍微好了点，不过一丝不悦的神色还是没有藏住。但哥哥是一位就算自己对个性不满，也不想打断整个大局进行的人。所以这个场面对哥哥来说，依然以颁奖式为先而无视了露娜的不满，然后把奖状递给了她。亾v_aeo3213亂大藏衣远亃「这是奖状和奖杯，以及来年开始组建的『特别培养组』的晋级约定吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_lun4660.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん、これは間違っています。賞状に私の名前しか記載されていません」
+亾v_lun4660亂樱小路露娜亃「嗯，这个有点不对，奖状上只写了我的名字」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_01.png"]
 [cm]
-こんな場面だというのに、ルナはいちゃもんを付けはじめた。八千代さんも暗闇でもわかるほどこめかみに血管を浮かびあがらせていた。切れてしまわないかとても不安だ。お願いルナ。普通に済ませて。
-[p]
-[voice storage="data1/ボイス/v_lun4661.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今回はグループでの製作だったはずです。班員全員の名前か、せめて班名が記載されていないと賞状は受けとれません」
+明明在这种场合，露娜居然开始找起了碴儿。八千代小姐的太阳穴上浮现出了即便在黑夜也清晰可见的青筋，感觉就像随时会断掉一样可怕。拜托了露娜，正常点。亾v_lun4661亂樱小路露娜亃「这次的服装应该是我们小组制作出来的。就算不写上所有组员的名字，也至少把组名写上去，要不然我可不会去拿奖状」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_02.png"]
-[voice storage="data1/ボイス/v_aeo3214.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「生意気な。最優秀賞を取りけしてやろうか」
+亾v_aeo3214亂大藏衣远亃「别太自以为是了。要让我取消最优秀奖的资格吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
-[voice storage="data1/ボイス/v_sta3007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「まあまあ。一度与えようとしたものを取りさげたんじゃ賞の権威が落ちるぜえ？」
+亾v_sta3007亂史丹利亃「嘛，把给过的奖取消的话，这个奖不就没有权威了吗？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_06.png"]
 [cm]
-ジャンがルナの両肩にぽんと手をのせた。まるで保護者だ。
+让啪地把手地放到了露娜的双肩上，就像是守护者。
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
 [cm]
-ところでジャンの手が肩にのってる今のルナが羨ましい。僕は昔から彼の手が好きだった。だというのに、ルナは自分の肩にのるジャンの手を煩わしそうに見ていた。コミュニケーションを図ろうとしてきた父親を煙たがる娘そのものだ。
+话说，好羡慕现在能被让用手搭肩膀的露娜，我从以前开始就很喜欢他的手。我明明很喜欢，不过露娜看到自己的肩被让用手搭着似乎相当讨厌，就像是父亲想要和女儿交流，但是女儿却相当不爽。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_06.png"]
 [cm]
-手を払わなかっただけよしとしたい。
-[p]
-[voice storage="data1/ボイス/v_sta3008.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「ていうか、だから、俺は言ったんだよ。『班の名前を書いた方がいいんじゃ？』って。イオンが頑なに嫌がるからさ」
+希望只要不被拒绝就好了。亾v_sta3008亂史丹利亃「话说回来，所以我才说过啊，『把组名写上比较好吧』，都是衣远你太顽固不愿意写」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_sta3009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「なんだっけ『ライジング・サン』？　俺は日本名の響きの方が好きだな。ええーと……」
+亾v_sta3009亂史丹利亃「是什么『Rising·Sun』来着？我还是喜欢日本名字的发音，那个……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_08.png"]
-[voice storage="data1/ボイス/v_lun4662.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「『朝日』班です」
+亾v_lun4662亂樱小路露娜亃「是『朝日』班」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
-[voice storage="data1/ボイス/v_sta3010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「そうそれ。じゃあイオンが嫌なら俺が書いてあげるよ。ちょっと借りるよ」
+亾v_sta3010亂史丹利亃「就是这个。那么衣远不愿意的话，就由我来写吧，稍微借我用一下」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_05.png"]
 [cm]
-ジャンは兄の手から賞状を取りあげると、マジックを持ってこさせてひょいひょいと文字を書きくわえていった。
+让从哥哥手中拿过奖状，之后拿来了油性笔轻轻地把字写了上去。
 [p]
 [layopt layer=5 page=fore left=290 top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_05.png"]
 [cm]
-ルナは隣でそれを見つめていたけど、ジャンの手が進むにつれて、その表情が驚いたものに変化した。
+虽然露娜在一旁看着，不过随着让的手逐渐移动，露娜的表情变得越来越吃惊。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_07.png"]
 [cm]
-どうしたのかな……？
+发生什么事了吗……？
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_00.png"]
 [cm]
-だけどそれはネガティブな意味合いではなかったみたいで、改めてジャンから渡された賞状をルナは黙って受けとっていた。その所作のひとつひとつが美しい。
+但是这似乎没有否定的意思，让从手中递过奖状的时候，露娜默默地接到了手中，接过奖状的每一个动作都非常优美。
 [p]
 [cm]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_04.png"]
-[voice storage="data1/ボイス/v_sta3011.ogg"]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「じゃあ、シャープな感想はイオンにまかせて、こっちはまとめに入ろうかな。ルナ、その衣装いいよ。才能を感じる」
+亾v_sta3011亂史丹利亃「那么，尖锐的评论就交给衣远了，我这边就做总结吧。露娜，这件衣服非常棒，我感觉到了你的才能」
 [p]
 [layopt layer=5 page=fore left=240 top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_04.png"]
-[voice storage="data1/ボイス/v_sta3012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「これから先、君みたいな子がわらわら出てくるならこの学院も安心だ。日本の服飾業界を盛りあげてやるぜくらいの気持ちで頑張ってよ」
+亾v_sta3012亂史丹利亃「今后如果有更多像你这样的孩子出现，这个学校也就能放心了。抱着可以在日本服装界脱颖而出的劲头而努力吧」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_05.png"]
-[voice storage="data1/ボイス/v_lun4663.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「はい」
+亾v_lun4663亂樱小路露娜亃「是」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
 [cm]
-煙たがりはしたものの、ルナはお父さんに逆らったりはしなかった。反抗期は済んでいたみたいだ。
-[p]
-[voice storage="data1/ボイス/v_sta3013.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「ま、でもその衣装はちょっとずるいよな。作ったの誰？」
+虽然讨厌父亲，不过露娜并没有去违抗父亲，就像是已经过了叛逆期一样。亾v_sta3013亂史丹利亃「嘛，但是这件衣服稍微使了点滑头，是谁制作的？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_08.png"]
 [cm]
-ジャンの言葉に会場中が目を丸くした。あの兄ですら驚いた顔をしてる。
+让的这句话让会场中的人们大吃一惊，连那个哥哥都露出了惊讶的表情。
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_08.png"]
-[voice storage="data1/ボイス/v_aeo3215.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「おいスタンレー、その言い方はやめろ。まるでこの女が外部に製作を依頼したみたいじゃないか」
+亾v_aeo3215亂大藏衣远亃「喂史丹利，快闭嘴。这样不就像是在说，这个女人依赖了外面的帮助了吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
-[voice storage="data1/ボイス/v_sta3014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「あ。ごめんな、言い方悪かった。そんな、外部の人間とかじゃこの感じは出ないんだよ」
+亾v_sta3014亂史丹利亃「啊。抱歉，是我的表达方式有问题。要是外面的人的话，绝对做不出这种感觉」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_sta3015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「技術とかセンスじゃないんだよ、この味は。だからこそ、そこに技術とセンスが乗っかったときに生まれる……あー、なんだっけほら、君たちの国で言うじゃん」
+亾v_sta3015亂史丹利亃「这种味道，并不仅仅只有技术和美感。正因为如此，才能凌驾于技术和美感之上时所诞生……啊，那啥，你看，用你们国家的话讲」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_04.png"]
-[voice storage="data1/ボイス/v_sta3016a.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「『神服』ってやつ？」
+亾v_sta3016a亂史丹利亃「叫『神服』的东西？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_05.png"]
 [cm]
-ルナの袖をつまんで、僕の作った衣装をジャンがぴらぴらとめくる。
+让捏着露娜的袖子，然后轻轻地摆动着我做出来的衣服。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_02.png"]
 [cm]
-そのミシン目も手縫いのあともじっと見つめてる。それがとても優しい目だからわからないけど、ルナも邪魔をしたりはしなかった。
-[p]
-[voice storage="data1/ボイス/v_lun4664.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いいだろう。私の自慢の衣装だ。本当はまあ、あと三着あったんだが」
+聚精会神地盯着衣服上的缝纫口和手工缝制后的痕迹。因为在用非常温柔的眼神看着，虽然露娜不知道是怎么回事，但是并没有去打扰他。亾v_lun4664亂樱小路露娜亃「好吧，这是我的得意之作。其实，嘛，还有那么三件」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_01.png"]
 [cm]
-紅い瞳がじろりと兄を睨む。もちろん彼がそんなことを気にするはずもなく、ふんと鼻を鳴らしただけで謝りもしなかった。
+红色的眼眸用锐利的眼光盯着哥哥。当然哥哥他也不会在意这件事，仅仅用鼻子哼了一声，也没有去道歉。
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data1/ボイス/v_sta3017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「でもさあ、ここ女子しかいないよな？　それでこの味は無理があるって。愛情てんこもりだろ。何これ姉妹？　だけど同学年だから、それも無理だよなあ」
+亾v_sta3017亂史丹利亃「但是啊，这里只有女生吧？在这里出现这种感觉完全不可能。里面包含了爱情吧，这是姐妹之情？但要求是同学年的学生，所以这也不可能」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_sta3018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「どれだけ信頼しあってどれだけお互いを大事にすれば、こんな衣装が生まれるんだよ。ずるいよなあ、独り占めしないでその方法を教えてよ」
+亾v_sta3018亂史丹利亃「到底有多么的互相信赖有多么的互相珍视，才会诞生出这样的衣服。真狡猾啊，不要一个人独占，这个方法也教教我吧」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_lun4665.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「教えても何も……いま御自分で言ったでしょう？　私のことを、好きで好きで仕方ないやつがいるんです」
+亾v_lun4665亂樱小路露娜亃「即使让我教你……刚才您自己也说了吧？有一个非常喜欢我，喜欢到不得了的家伙在」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_09.png"]
 [cm]
-あっ。まずい、ルナのことだから、誰が衣装の制作をしたか、本当のことを言いかねない。退学扱いの僕が製作に関わったことについて、こちら側の解釈としては、そもそもが兄の盗作から始まっているし、僕の処分に関してルナは受けいれるとは言ってない。だから他の生徒たちへの後ろめたさはありつつも、こちらにも言い分はあるから、衣装の出来の良し悪しを判断基準にしましょう、というのが僕のスタンスだった。だけど兄は自分が間違っているとは欠片も思ってない。僕が作ったことを口にしたら、兄は容赦なく最優秀賞を取りけしにするだろう。もちろん授賞式が終わったら、型紙を引いたのは僕だと話すつもりでいる。授賞式さえ終えてしまえば、先ほどジャンが言ったとおり、簡単に取りけしたりはできないと思う。桜屋敷の全員の苦労に報いるため、この場で賞だけは貰っておいて欲しい。だからお願い。言わないで――――そんな心配をしたけれど、ルナも今回だけは賞が欲しかったらしい。
+啊，不好，因为是露娜，所以很有可能会说出衣服是谁制作出来的。对于退学后的我参与制作一事，我方的说明是这件事本来就是从哥哥的剽窃开始的，关于我的处分，露娜并没有承认。我的立场是对其他的学生们感到很抱歉，但是我这边也不能让步，所以还是以衣服的质量为判断基准吧。但是哥哥一点都不认为自己有错，如果说出是我制作出来的话，哥哥估计会毫不留情地取消最优秀奖吧。当然如果颁奖式结束了，使用了我的纸样的我本来就打算去和哥哥谈一谈。只要颁奖式结束的话，就会如刚刚让所说过的，不能简单就取消奖项。为了报答樱公馆所有人的辛苦付出，只有这个奖项我想拿到手，所以拜托了，千万不要说————虽然我如此担心，不过露娜似乎也想得到这次的奖项。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_01.png"]
-[voice storage="data1/ボイス/v_lun4666.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ひとつ教えておいてあげましょう」
-[p]
-[voice storage="data1/ボイス/v_lun4667.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ファッションデザイナーには同性愛者が多いらしいですよ」
+亾v_lun4666亂樱小路露娜亃「让我来教你一点吧」亾v_lun4667亂樱小路露娜亃「服装设计师中似乎有很多搞同性恋的人在哟」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_04.png"]
 [cm]
-製作に関わったのは遊星ではなく、あくまで「朝日」という考えのもとに行動してくれた。
-[p]
-[voice storage="data1/ボイス/v_sta3019.ogg"]
-[cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「あっはははは、女の子同士かあ。そっか、それもいいなあ。でもさ、やっぱ恋愛は健全な方がいいよ。性嗜好は問わないけど」
+露娜始终都是认为参与制作的人是「朝日」而不是游星，并以此作为思考依据来行动的。亾v_sta3019亂史丹利亃「啊哈哈哈哈，女性友人啊。是吗，这也不错啊。但是呢，恋爱果然是要健全一点比较好，虽然我不准备打听你的性趣。」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
@@ -666,67 +531,56 @@
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_sta3020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「うん、クリエイターがまだ若いうちは、恋愛で馬鹿ンなった方が神作も生まれるってもんだよな。そうだイオン、俺いいこと思いついた」
+亾v_sta3020亂史丹利亃「嗯，俗话说恋爱才会出神作。对了衣远，我突然想到了一件好事」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_06.png"]
-[voice storage="data1/ボイス/v_aeo3216.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「思いつきで方針を変えるのはやめろと普段から言ってるだろう。実務をこなすのは俺なんだ」
+亾v_aeo3216亂大藏衣远亃「我平时就说过吧，不要因为一时兴起而改变方针，处理实际业务的可是我」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
 [cm]
-にこにこ微笑むジャンの顔を見て、兄はうんざりとした目を彼に向けた。それでも兄が彼から離れないのは何故だろう。もしかしたら、僕とルナのように深い信頼関係があるのかもしれない。もっと軽い間柄かと思っていた。あの兄にも親友と呼べるひとがいるんだな。
-[p]
-[voice storage="data1/ボイス/v_aeo3217.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「まあどうせ俺の言葉など聞かないんだろう。いいこととやらを言ってみろ」
+看到让一脸笑眯眯的样子，哥哥用嫌弃的眼神看着他。但是为什么哥哥不从他身边离开呢，说不定他们像我和露娜一样，有着非常深厚的羁绊。我还以为你们没那么深的关系呢，那个哥哥居然也有能够称为至交的人在啊。亾v_aeo3217亂大藏衣远亃「嘛，反正你也不会听我的话吧，如果是好事的话就说说看吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data1/ボイス/v_sta3021.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「もっとさ、日本人には恋をさせた方がいいよ。来年から共学にしよう。もちろん女子クラスと男子クラスは分けるけどさ。もう一個クラス作ろう」
+亾v_sta3021亂史丹利亃「我觉得呢，还是让日本人去恋爱比较好。从明年开始搞男女同校吧，当然女生班和男生班分开来办，再建立另一个班级吧」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_04.png"]
 [cm]
-ざわめく会場、溜め息をつく兄。そして舞台の上のルナは、目を大きく開いて最後方にいる僕をまっすぐに見た。
+喧闹的会场上，正在叹气的哥哥，还有站在舞台上的露娜，都目瞪口呆地直盯着我。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_07.png"]
-[voice storage="data1/ボイス/v_sta3022.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「それで、いいよな？　うん決まった。それじゃ今年の日本校の総評に入ろう」
+亾v_sta3022亂史丹利亃「这样可以吧？嗯，就那么定了。那么接下来进行今年的日本分校的总评吧」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_sta3023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「オシャレして、外に出て、恋をしろ。イオン、この言葉、来年から院則みたいなのに加えといてもらえる？」
+亾v_sta3023亂史丹利亃「好好地打扮下，然后去外面谈恋爱吧。衣远，这句话感觉像校训一样，能不能从明年开始加进去？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_05.png"]
-[voice storage="data1/ボイス/v_aeo3218.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「断る。そもそも学院長である俺に恋をするつもりがない」
+亾v_aeo3218亂大藏衣远亃「我拒绝。本来作为校长的我就没有要谈恋爱的打算」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
-[voice storage="data1/ボイス/v_sta3024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【スタンレー】[/font][r]「あそ？　んじゃ次の入学式になったら俺から話すよ。みんなありがとう、今年のショーは楽しかった！　また来年、アデュー！」
+亾v_sta3024亂史丹利亃「是吗？那么下次开学典礼的时候由我来说吧。谢谢大家，今年的展会让我感到非常开心！明年再见，再会吧！」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
@@ -738,54 +592,44 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [cm]
-総評を終えて、ジャンは舞台上から姿を消した。一分や二分でいいから話したかったけど、今から追いかけても捕まえられないだろう。彼はのんびりしてるくせに、いつも出発は慌ただしい。でもしっかりとプレゼントだけは残してくれた。共学校になれば兄に脅えず、堂々とこの学院へ通うことができる。僕が来年から、改めて彼の下で学ぶための機会を与えてくれた。舞台の上のルナはまだびっくりした顔のまま僕を見つめてる。僕は彼女に向けて手を銃型に構えてＢＡＮ！と撃ちだした。ちょっとキザだけど僕の憧れたひとの真似だ。
+总评结束后，让从舞台上消失了。只有一两分钟也好，我想和让说说话，不过就算现在追过去也追不到吧。他平时很闲，一到动身的时候总是很匆忙。不过他的的确确把礼物留了下来。如果能够男女同校的话，就可以不用再怕哥哥而正大光明地到这所学校来上学。让给予了我可以从明年开始重新在他那学习的机会。站在舞台上的露娜还目瞪口呆地看着我。我把手摆成了手枪的样子然后向着露娜「嘭」地开了一枪，虽然有点装模装样，不过这是在模仿我所憧憬的人的样子。
 [p]
 [playse storage="data5/効果音/se038.ogg" channel="1"]
 [cm]
-見事に心臓を撃ちぬかれたルナは胸を押さえて笑いはじめた。
+心脏被漂亮地一击而过的露娜捂着自己的胸口笑了起来。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_04.png"]
 [cm]
-来年からルナの後輩だ。まだ合格したわけじゃないし、兄とも話さなくちゃいけないけど、最優秀賞の衣装を作ったんだ。自信はある。受験は二月。あの兄は僕だけに特別な試験を課すかもしれない。でも機会さえもらえれば挑むことはできる。あと二ヵ月間めいっぱい努力すれば、またルナや桜屋敷のみんなと一緒に学校へ通うことができる！
-[p]
-[voice storage="data14/ボイス/v_yuu0682.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ルナ、おめでとう！」
+我从明年开始就是露娜的后辈了。虽然我并没有合格，也必须要与哥哥谈一谈，不过我做出了获得最优秀奖的衣服。我有这样的自信。考试是在二月，哥哥可能会给我布置特别的试题，但是只要给了我机会，我就一定会去挑战。还有两个月，在此期间我如果能全力努力的话，一定可以再和露娜以及樱公馆的大家们一起上学的！亾v_yuu0682亂大藏游星亃「露娜，恭喜你了！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [stopse channel="1"]
 [cm]
-今まで月に影に徹していたけど、あまりの嬉しさに僕は大きな声をあげた。その声が舞台まで届いたかはわからないけど、湊もユルシュール様も瑞穂様も、その従者たちも、みんなが僕の嬉しそうな顔に気付いて振りかえった。
+之前都低调地呆在这不为人知的地方，不过因为太过兴奋，所以我大声喊了出来。我并不清楚自己的声音有没有传到舞台上，不过凑、尤希尔大人、瑞穗大人，以及那些仆从们，大家全都注意到了我的笑容，然后回头看了过来。
 [p]
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -793,11 +637,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_04C.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04c.ks" target="*MAIN"]

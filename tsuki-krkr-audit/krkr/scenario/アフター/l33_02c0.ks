@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"あの日、彼女が生まれたこの場所で\"|\"３月下旬\""]
+[scenetitle arg="\"那天，在她出生的这个地方\"|\"3月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -42,271 +42,139 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg58as.png"]
 [playse storage="data9/効果音/se727.ogg" channel="1" loop="infinity"]
-[voice storage="data12/ボイス/v_aeo31222.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「いや、本日は中々に盛況なようで。普段の人徳が窺えるというものです」
+亾v_aeo31222亂大藏衣远亃「呀，今天好像相当热闹啊，平时的人品可以略窥一二」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playbgm storage="data1/音楽/bgm34.ogg"]
-[voice storage="data13/ボイス/v_x2831001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「ん、大蔵さん。今日は代理ではなく、ご長男の衣遠殿自らに足を運んでいただき何より」
-[p]
-[voice storage="data13/ボイス/v_x2831002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「もっとも、色々と困った注文も付けられましたが。あなたとは今後も密な関係を築いていきたい。どうかあまり無茶を押し付けずにいていただけませんか」
-[p]
-[voice storage="data12/ボイス/v_aeo31223.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「我が弟のことでしょうか。関係を密にしたいからこそ、一族を婿に入れていただくのでしょう。何か不都合でもありましたか」
+亾v_x2831001亂露娜的父亲亃「嗯，大藏先生。今日没有委派代理，而是长子衣远大人亲自莅临，真是不胜荣幸」亾v_x2831002亂露娜的父亲亃「虽然给我出了各种各样的难题，但是今后我想和您构筑密切的关系。请别再给我强加太过离谱的要求了好吗」亾v_aeo31223亂大藏衣远亃「我弟弟的事情吗？正因为我想让关系更加密切，才把族人作为女婿送给你们家对吧。有什么不方便的地方吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_x2831003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「いいえ『あの』大蔵家の一員を一族に迎えられるとは、大変な光栄ですが……その『格』に当家の娘がどうにも見合っていない」
-[p]
-[voice storage="data13/ボイス/v_x2831004.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「大恩ある大蔵家に醜女を押しつけたとなれば、引け目を覚えるのは当然のことでしょう。恥ずかしい限りです」
+亾v_x2831003亂露娜的父亲亃「不，能够将『那个』大藏家的一员迎入我们家族，那是无上的光荣……但是在『级别』上鄙家的小女怎么看都不相称」亾v_x2831004亂露娜的父亲亃「把丑女硬塞给对我们有大恩的大藏家的话，当然会感到自卑吧。真是惭愧之至」
 [p]
 [stopse channel="1"]
-[voice storage="data12/ボイス/v_aeo31224.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ほう。あなたの娘は私の生徒であり、デザイナーとして、またモデルとしても私はその才能を高く評価している。当学院の最優秀賞を与えたその生徒を醜女と言われては、見る目がなかったと言われているようでこちらも大変困る」
+亾v_aeo31224亂大藏衣远亃「嚯。你女儿是我的学生，她无论作为设计师还是模特，我对其才能评价很高。把我授予本学院最优秀奖的学生称作丑女，就好比说我没有看人的眼光一样，让我非常困扰」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[voice storage="data13/ボイス/v_x2831005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「それも内心では、何故よりにもよってあの娘をと思ったものです。いや、この楽しい日にこんな話はよしましょう。自慢の酒を用意しますので、それでご容赦願いたい」
-[p]
-[voice storage="data13/ボイス/v_x2831006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「こちらは私の家内です。身体が病弱なため、この観桜会にはあまり参加していなかったのです。衣遠殿とは初対面だと思いますが、せっかくの機会なのでご挨拶させてください」
-[p]
-[voice storage="data13/ボイス/v_y3631001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの母】[/font][r]「はじめまして。先日は娘の件で相談に乗っていただき、ありがとうございました」
-[p]
-[voice storage="data13/ボイス/v_y3631002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの母】[/font][r]「そのお世話になっている大蔵家の方と、娘が婚約をすると聞いています。私はあの娘が、一流の家に入り、その姿のために蔑まれないか不憫で……どうか温かく見守ってやってください」
-[p]
-[voice storage="data12/ボイス/v_aeo31225.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「不憫と。あれほど美しく、才能を持った女性を不憫などと思う目で見たことはありませんが」
+亾v_x2831005亂露娜的父亲亃「我内心也在思索，您为什么偏偏选中那个孩子。不，在这个高兴的日子就别说那种话了。我准备了自己最得意的好酒，希望您能谅解」亾v_x2831006亂露娜的父亲亃「这是我的内人。因为体弱多病的缘故，基本上没参加过这个赏樱会。我想她和衣远大人是初次见面，机会难得，请让她和您打个招呼」亾v_y3631001亂露娜的母亲亃「初次见面，前几天和您商量了女儿的事，真是非常感谢」亾v_y3631002亂露娜的母亲亃「我听说女儿要和正在照顾她的大藏家人订婚。我对于那个女儿进入一流家族后会不会因为样貌的原因受人蔑视而感到可怜……恳请您给予她温暖的守护」亾v_aeo31225亂大藏衣远亃「你说可怜，我从来没有用可怜的目光看过那么才貌双全的女性」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_y3631003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの母】[/font][r]「それでも人と違っていることには変わりがありません。大蔵家の中でどのような扱いになるか、考えるだけで恐ろしくて……どうかこの親心をご理解ください。私はあの子が可哀想で仕方がないのです」
-[p]
-[voice storage="data12/ボイス/v_aeo31226.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クク……クククク！　なるほど、よく理解いたしました。では彼女のために大蔵家の中において、私が出来る限りのことはいたしましょう」
+亾v_y3631003亂露娜的母亲亃「即便如此，她还是和其他人有所不同。在大藏家中会遭受何种对待，光是想想就觉得非常可怕……恳请您理解我作为母亲的心。那孩子太可怜了，我没有办法」亾v_aeo31226亂大藏衣远亃「哈哈……哈哈哈哈！原来如此，我终于理解了。那么在大藏家中，我会尽我所能地帮助她」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_y3631004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの母】[/font][r]「ありがとうございます……どうかお願いいたします。私は今でもあの子が少しでも、人並みの幸せを得て暮らしてくれればと……願っているのです」
-[p]
-[voice storage="data13/ボイス/v_x2831007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「家内が申し訳ありません。このような話を蒸し返して……その話は終わった。衣遠殿を不快にさせるな」
-[p]
-[voice storage="data12/ボイス/v_aeo31227.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「いいえ？　こちらはまだ、話を終わらせたつもりはありませんが」
+亾v_y3631004亂露娜的母亲亃「非常感谢……我恳求您了。只要那孩子活着能够多得到一点普通人的幸福……我至今仍在祈祷」亾v_x2831007亂露娜的父亲亃「非常抱歉，内人又在说这种话……这件事到此为止。别让衣远大人感到不快」亾v_aeo31227亂大藏衣远亃「不，我这边还没有打算结束谈话」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[voice storage="data13/ボイス/v_x2831008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「ん？」
-[p]
-[voice storage="data12/ボイス/v_aeo31228.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「実は先ほどからすぐ近くに控えさせ、紹介する機を窺っていたのです。先ほどのお約束通り、彼女のために私が出来ることをしましょう」
+亾v_x2831008亂露娜的父亲亃「嗯？」亾v_aeo31228亂大藏衣远亃「实际上刚才一直在附近等候窥探介绍的时机。正如刚才的约定，我要尽我所能地帮助她」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_aeo31229.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「遊星、もう出てきても構わない。桜小路の両親に挨拶をしろ」
+亾v_aeo31229亂大藏衣远亃「游星，已经可以出来了。和樱小路的父母打个招呼」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data13/ボイス/v_asa31735.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。この機会をご用意いただき、ありがとうございます衣遠兄様。そしてお初にお目にかかります、桜小路のご頭首様、並びに奥様」
+亾v_asa31735亂小仓朝日仐大藏游星亃「是。非常感谢您为我准备这个机会，衣远哥哥大人。然后，初次拜见，樱小路的家主大人以及尊夫人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
 [layopt layer=6 page=fore visible=false]
-[voice storage="data13/ボイス/v_y3631005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの母】[/font][r]「あ……」まだ挨拶もしていない両親の前で、恋人の肌に触れるのはいかがなものかと思った。だけど僕は腕を組みながら挨拶をした。ご両親に向けて、僕たちの関係をわかりやすく伝えたかったためだ。
-[p]
-[voice storage="data13/ボイス/v_asa31736.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「大蔵家次男の遊星です。ルナさんとは、今年から同じ学院へ通うことになりますが、それ以前から服飾生としてお付き合いをさせてもらっています」
+亾v_y3631005亂露娜的母亲亃「啊……」在还没打过招呼的父母面前，和恋人肌肤相亲会不会失礼呢。但我还是在挽着露娜胳膊的同时向他们致以问候，因为我想让露娜的父母更简单地明白我们的关系。亾v_asa31736亂小仓朝日仐大藏游星亃「我是大藏家的次子游星。我和露娜小姐将从今年起在同一所学校上学，在此之前一直以学习服装技术的学生身份交往着」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31737.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「豊かな才能に加え、外見も、性格も、とても素敵な方なので、私から交際を申しこみました。彼女からも好い返事をいただけたので、ご両親にも認めていただければと、今日はご挨拶に伺いました」
+亾v_asa31737亂小仓朝日仐大藏游星亃「她才貌双全，包括性格，所以我提出了交往的请求，而她也给了我回应。为了同时得到父母的认可，我们今天过来问候了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31593.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「お父様、お母様、こうして直に会うのは久しぶりですね。ルナです」
+亾v_lun31593亂樱小路露娜亃「父亲大人，母亲大人，很久没有这样直接见面了呢。我是露娜」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_01.png"]
-[voice storage="data12/ボイス/v_lun31594.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「この人が私の選んだ好い人です。先日、一足先に彼のお母様にも挨拶をするためマンチェスターを訪れました。あちらでは私たちの関係は認めていただきました」
+亾v_lun31594亂樱小路露娜亃「这个人就是我选择的好人。前几天，我们提前一步去曼彻斯特和她的母亲大人打了招呼，那边也认可了我们的关系」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
 [cm]
-随分堂々と言うものだ。僕のお母様は一言も、何も口にしていないのに。だけど僕もお母様なら認めてくれると思ってる。僕たちがそうだと決めたなら、それは事実だ。
-[p]
-[voice storage="data12/ボイス/v_lun31595.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どうか、お父様、お母様も、私たちの関係をお認めください」
+真是堂堂正正的说法呢，明明我的母亲大人一句话也没有说。不过我也觉得母亲大人肯定会认可的，既然我们都这样决定了，那就是事实。亾v_lun31595亂樱小路露娜亃「恳请父亲大人，以及母亲大人，请同意我们的关系」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_01.png"]
-[voice storage="data13/ボイス/v_x2831009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「私は、別に反対などしない。だが遊星君と言ったか、君が……その娘と結ばれて、後悔しないのかと心配している」
-[p]
-[voice storage="data13/ボイス/v_x2831010.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「見ての通り、我が娘は髪の色も、瞳の色も君とは別の色をしている。その娘と共に歩くだけで、どれだけの注目を受けて生きることになるか……」
-[p]
-[voice storage="data13/ボイス/v_asa31738.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。多くの人に見守られながら、同じ数だけの祝福を受けて、生きていきたいと思います」
+亾v_x2831009亂露娜的父亲亃「我无所谓，不会反对的。但是，叫做游星君吗，你呢……和这个女儿结婚之后，你不会后悔吗，我很担心这个」亾v_x2831010亂露娜的父亲亃「如你所见，我女儿的发色、眼睛的颜色和你不同。只要和这个女儿走在一起，你将在多少人的注视下生活……」亾v_asa31738亂小仓朝日仐大藏游星亃「是的。被很多人守望着，受到同样数量的祝福，我想这样活下去」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-僕の返事を聞いて、これから父と呼ぶことになる人は、呆然と口を開いた。きっと娘に恋人が出来た父親というものは、いつだって悲しい思いをするものだ。だけどごめんなさい。あなたの娘であるこの素敵な女性は、僕が貰っていきます。
-[p]
-[voice storage="data12/ボイス/v_aeo31230.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「どうやら異論はないようですね。それでは後ほど、書面でも将来の婚姻の約束を……ん？」
+听了我的回答之后，今后要叫父亲的这个人，目瞪口呆。当女儿找到恋人之后，做父亲的肯定会一直伤心。但是对不起，身为你女儿的这个优秀女性，我收下了。亾v_aeo31230亂大藏衣远亃「看来好像没有异议了呢。那么过一会儿，就以书面形式写下将来的婚约……嗯？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_x2931001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの兄】[/font][r]「ルナ？　ルナなのか？　久しぶりじゃないか。どうしてここに？」
-[p]
-[voice storage="data12/ボイス/v_lun31596.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「お兄様。ご無沙汰しています、私が桜屋敷へ移って以来でしょうか。今日はお父様に、恋人の紹介をするために訪れました」
+亾v_x2931001亂露娜的哥哥亃「露娜？是露娜吗？好久不见了，你怎么在这里？」亾v_lun31596亂樱小路露娜亃「哥哥大人，好久不见，自从我搬到樱公馆以后就没见过了对吧。今天为了向父亲大人介绍我的恋人而前来拜访」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
 [cm]
-あ、ルナのお兄さん……話は聞いていたけど、顔を見るのは初めてだ。はっきり美形と言える、爽やかな顔立ちをした好青年だった。
-[p]
-[voice storage="data13/ボイス/v_x2931002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの兄】[/font][r]「そうか、恋人ができたのか。随分と立派な人だ。それと、ルナのその服は？　とても素晴らしいドレスじゃないか！」
-[p]
-[voice storage="data12/ボイス/v_lun31597.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「はい。この恋人が縫いました。私がデザインしたものをドレスとして仕上げてくれたんです」
+啊，露娜的哥哥……虽然听说过，但是第一次见面。可以很干脆地说是个美男子，一副爽朗面容的好青年。亾v_x2931002亂露娜的哥哥亃「是吗，找了恋人了吗，是个相当优秀的人。另外，露娜的那个衣服呢？真是件非常漂亮的礼服！」亾v_lun31597亂樱小路露娜亃「是的。是我的恋人缝制的，是他把我的设计做成了礼服」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_04.png"]
-[voice storage="data13/ボイス/v_x2931003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ルナの兄】[/font][r]「さっきから皆、ルナのことを見ているよ。遠くからでもとても目立つんだ」
-[p]
-[voice storage="data13/ボイス/v_x2831011.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「なに？　ほうら見ろ、やはりこの娘のこの姿は目立ってしまう。それがどのように思われるかを私は――」
-[p]
-[voice storage="data13/ボイス/v_x2931004.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの兄】[/font][r]「そうじゃない、お父様。よく見た方がいい。皆、ルナのドレスを着た姿を見て憧れているんだ」
-[p]
-[voice storage="data13/ボイス/v_y3631006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの母】[/font][r]「えっ」
+亾v_x2931003亂露娜的哥哥亃「大家从刚才就一直在看露娜哦，即使从远处看也非常显眼」亾v_x2831011亂露娜的父亲亃「什么？你看吧，这孩子的这样子果然很显眼，他们将会如何看待我呢——」亾v_x2931004亂露娜的哥哥亃「不是那样，父亲大人，你再仔细看看比较好。大家看到露娜穿着礼服的样子都非常向往」亾v_y3631006亂露娜的母亲亃「诶」
 [p]
 [stopbgm]
 [cm]
-ルナの両親はぐるりと周囲を見回した。彼らの息子の言うとおり、いつの間にか僕たちの周りを人垣が囲んでいる。もしかすると、この会場にいる全ての人が集まっているのかもしれない。何しろ主催者の家族が集まっているんだ。何か変わった出来事があれば、注目を受けるのは当然だ。彼らはこれを恐れていた。自分たちの一族に「他とは違う者」がいると見られることを恐れていた。だけど恐らく彼の想像と違ったのは周りの反応だ。僕はこの声を知っている。あのクリスマスのショーで、同じ感動を目にしている。
+露娜的父母环视周围。正如他们儿子所说，不知什么时候起，我们周围已经围起了人墙。或许这个会场上的所有人都聚集过来了，毕竟主办者的家人都聚在这里，发生什么异常情况的话，当然会引人瞩目。他们害怕这个，害怕别人看到自己家族里有「与众不同的人」。但是周围的反应恐怕和他想象的不一样。我记得这个声音，我看到了和那个圣诞节时装展上同样的感动。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_00.png"]
-[voice storage="data13/ボイス/v_x2431001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性Ａ＠男性客】[/font][r]「凄い！」
+亾v_x2431001亂青年男性A仐男客人亃「了不起！」
 [p]
 [playbgm storage="data1/音楽/bgm90.ogg"]
-[voice storage="data13/ボイス/v_y3231002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年女性Ａ＠女性客】[/font][r]「素敵！」
-[p]
-[voice storage="data13/ボイス/v_x2931005.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの兄】[/font][r]「素晴らしいよ！」この服を見れば誰もがこうなる。この両親を除いて、全員が一目でわかったんだ。「この衣装は素晴らしい」そして「こんな素敵な衣装が似合う彼女自身はもっと素晴らしい」ってことに。周りの感動、賞賛の声を聞き、ルナのご両親は言葉をなくした。そのだらりと力の抜けた父親の下へ行き、お兄さんが声を掛けた。
-[p]
-[voice storage="data13/ボイス/v_x2931006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの兄】[/font][r]「お父様、きっと俺たちが間違っていたんだ。いや、俺だって前から気付いていたよ。だから早々にこの家を出て一人暮らしを始めたんだ」
-[p]
-[voice storage="data13/ボイス/v_x2931007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの兄】[/font][r]「こんなに綺麗な娘に恋人が出来たのに、悔しがらないのはお父様くらいだよ。今日この会場の中で、一番に輝いてるじゃないか」
-[p]
-[voice storage="data13/ボイス/v_x2831011a.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの父】[/font][r]「…………」
-[p]
-[voice storage="data13/ボイス/v_y3631007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ルナの母】[/font][r]「ルナが……一番に輝いてる？　誰よりも……今日この場で……」いいえ、今日だけじゃありません。僕の恋人はこれから先も、大きく、強く輝くひとです。だけどそこまで言うのは恋人として少し格好悪い気がしたので、僕はルナの腕を強く抱くことで彼女だけに気持ちを伝えた。彼女の両親からの言葉は未だない。それでも見て分かる。ルナは今、彼女を永く閉じこめた人たちから、可哀想だと思われることはなくなったんだ。それを見て充分だと思ったのか、僕の兄が手近にあったマイクを拾った。
-[p]
-[voice storage="data12/ボイス/v_aeo31231.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「お集まりの皆様、暫しの座興にお付き合いいただけないでしょうか。実は今日、桜小路家の三女であるルナさんに交際を申しこむため、この大蔵衣遠の弟を連れてきました」
+亾v_y3231002亂青年女性A仐女客人亃「好漂亮！」亾v_x2931005亂露娜的哥哥亃「多么优美啊！」看到这件衣服的话，无论谁都会变成这样。除了这对父母，其他人全部一目了然。「这件衣服太美了」还有「和这么漂亮的衣服相适的她本身更出色」等等。听到周围感动赞许的声音，露娜的父母无话可说了。露娜的哥哥走到颓然失去力气的父亲跟前向他搭话。亾v_x2931006亂露娜的哥哥亃「父亲大人，肯定是我们错了。不，我从很久以前就意识到了哦，所以早早地离开这个家开始一个人生活」亾v_x2931007亂露娜的哥哥亃「这么漂亮的女儿找到了恋人，父亲大人应该已经无憾了吧。在今天这个会场里面，她不是最闪耀的吗」亾v_x2831011a亂露娜的父亲亃「…………」亾v_y3631007亂露娜的母亲亃「露娜是……最闪耀的？超过任何人……在今天这个会场……」不，不只是今天。我的恋人从今以后也会更加璀璨夺目。但是作为恋人说那种话有点自鸣得意的感觉，我用力抱紧露娜的胳膊，仅仅向她一个人表达了我的心情。她的父母还是说不出话来，即便如此，看着他们就会明白，露娜现在已经不会被曾经长期禁闭她的人们觉得可怜了。或许是因为看到这个之后觉得已经足够了，我的哥哥捡起了手边的麦克风。亾v_aeo31231亂大藏衣远亃「聚集在这里的诸位，可以暂时配合一下我的余兴节目吗？实际上今天，为了向樱小露家的三女儿露娜小姐请求交往，我大藏衣远带着弟弟过来了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_aeo31232.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「この場を借りて紹介いたします。こちらが私の弟である遊星、そして、弟が心から焦がれ、この人と結ばれたいと私に相談した相手…ルナさんです」
+亾v_aeo31232亂大藏衣远亃「借这个场合介绍一下，这是我的弟弟游星，以及弟弟一心向往的、为了和这个人结婚而找我商量的对象……露娜小姐」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -315,59 +183,52 @@
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [cm]
-なんだか今、とても恥ずかしいことをされている。顔を伏せてしまいたかったけど、兄の厚意を無碍にするわけにもいかないため、全身が熱くなるのを感じながらもこの羞恥に耐えた。
+总感觉现在正受到非常难为情的对待。我虽然很想低下头，但是又不能妨碍哥哥的厚意，只好在感受浑身发热的同时忍耐着这份难为情。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_03.png"]
-[voice storage="data12/ボイス/v_aeo31233.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「その結果は見ての通り、幸せな結末を得ることとなりました。本日の観桜会に彩りを添える、この若き二人の交際に、どうか温かい祝福をいただけないでしょうか」
+亾v_aeo31233亂大藏衣远亃「结果如大家所见，他们有了幸福的结局。为了给今日的赏樱会增光添彩，请诸位给予这两个年轻人的交往致以温馨的祝福」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
-大げさな兄の演技で大げさに盛りあがる聴衆たち。なにかもう本当に立っているのも辛くて、逃げだしたくて仕方がなかった。
+在哥哥夸张的演技带领下，听众们也夸张地沸腾起来。我感觉真的就连站着也非常难受，没办法，很想逃走。
 [p]
-[playse storage="data12/効果音/拍手・揃った.ogg" channel="1"]
+[playse storage="攺庤丒懙偭偨" channel="1"]
 [cm]
-ルナはどうだろうと思って見てみれば、にやにやしながら僕の顔を見ている。
+「露娜现在怎么样呢」，我这么想着转头看她，结果她正笑眯眯地看着我的脸。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/ルナ/lun_m_6_0_04.png"]
 [cm]
-どうやら自分の羞恥より、僕の困った顔が楽しいみたいだ。女は強い。
+看来比起自己的难为情，她似乎更喜欢欣赏我困扰的表情，女人真强。
 [p]
 
 *SecneBack
 [qlie tag="branch1" arg=""]
 [qlie tag="branchjmp" arg=""]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -375,11 +236,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L33_02C1.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l33_02c1.ks" target="*MAIN"]

@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"みんなとミナト！\"|\"３月中旬\""]
+[scenetitle arg="\"大家和凑！\"|\"3月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/C04_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -30,28 +30,24 @@
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
 [playbgm storage="data1/音楽/bgm02.ogg"]
 [playse storage="data5/効果音/se1009.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0126.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃ、改めまして！」
+亾v_min0126亂柳之濑凑亃「那么，再自我介绍一次！」
 [p]
 [cm]
-[voice storage="data1/ボイス/v_min0127.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「滋賀県から来ました柳ヶ瀬湊です！　ルナとはお父さん同士が知りあいだったんで仲良くなりました！　特技は物を運ぶことです！　実家は運送会社です！　ここ笑うとこです！」
+亾v_min0127亂柳之濑凑亃「我是来自滋贺县的柳之濑凑！因为我父亲和露娜的父亲之间有过来往，所以我和露娜就成为了朋友！擅长的事情是搬东西！因为我家是开运输公司的！这里是笑点！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_0_04.png"]
 [playse storage="data5/効果音/se1009.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0128.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「服飾業界を目指してる理由は、憧れの人の影響を受けてです！　まだ勉強を始めて一年ちょっとですが、ジャンパーをブルゾンと言える程度にはオシャレになりました！　カットソーの定義はわかりません！」
+亾v_min0128亂柳之濑凑亃「希望进入服装设计界的原因是受了喜欢的人的影响！虽然开始学习服装设计仅仅一年左右，但是已经时髦到能用法语说出夹克衫这个词了！不过还不明白到底什么才算是针织衫！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_0_05.png"]
 [playse storage="data5/効果音/se1009.ogg" channel="1"]
-[voice storage="data1/ボイス/v_miz0062.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「お久しぶりです湊さん。父の誕生日会の折は、湊さんのお父様と我が家までお越しいただきありがとうございました」
+亾v_miz0062亂花之宫瑞穗亃「凑小姐好久不见了呢。父亲过生日的时候，非常感谢凑小姐与您的父亲一同莅临寒舍。」
 [p]
 [layopt layer=4 page=fore visible=false]
 [cm]
@@ -69,26 +65,22 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_2_04.png"]
-[voice storage="data1/ボイス/v_miz0063.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あの時は挨拶を交わした程度であまり話すことはできませんでしたが、縁は異なものとでも言えばいいのか、これから三年間、同じ家から同じ学び舎へ通う間柄になりました。どうか仲良くしてください」
+亾v_miz0063亂花之宫瑞穗亃「那时只能和您打个招呼，并没有多少交谈，不过缘分还真是奇妙的东西啊，这以后的三年，我们又变成住在同一个屋檐下、去同一所学校上学的关系了。希望能与您好好相处」
 [p]
-[voice storage="data1/ボイス/v_min0129.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はい！　その折は！　お誘いいただいてありがとうございました！　ところで私、花之宮さんみたいにすらすら丁寧言葉出てこないので、時々無礼な発言とかあっても許していただけるでしょうか！」
+亾v_min0129亂柳之濑凑亃「啊！那一次啊！非常感谢您邀请我们！顺便一提，我没办法像花之宫小姐一样那么流利地说出彬彬有礼的话来，如果偶尔有失礼的发言，能请您多见谅吗！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_05.png"]
-[voice storage="data1/ボイス/v_miz0064.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ええ、もちろん。それに、ルナと比べれば大抵のことは失礼だと思わなくなりますし」
+亾v_miz0064亂花之宫瑞穗亃「嗯嗯，当然了。而且，而且跟露娜比起来，大部分的事都算不上是失礼了」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_2_0_15.png"]
-[voice storage="data1/ボイス/v_lun0232.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その発言の方が失礼だ。私は敬語を使わないだけで、瑞穂に対しては比較的甘い方だ。大きい、柔らかい、と思ってはいても口に出さないはずだ」
+亾v_lun0232亂樱小路露娜亃「你的这个发言才更失礼吧。我只是不用敬语，而且面对瑞穗就会使用比较撒娇的语气。就算想要表现得大方、温柔，应该也是说不出口的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -100,40 +92,35 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
-[voice storage="data1/ボイス/v_lun0233.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私が失礼なことを言うのは、自分に対して無礼な女、つまりこっちのスイス人だけだ。ああ湊、紹介しよう。こっちの金髪はユルシュール。ユルシュール＝ムキニナール＝スグマケールだ」
+亾v_lun0233亂樱小路露娜亃「我只会对对我无礼的女人，也就是这边的瑞士人说失礼的话。啊啊凑，给你介绍一下吧。这边的金发女是尤希尔，尤希尔·会炸毛·很快就投降」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_sbj0011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ルナ様？　自己紹介から、私の主人の名前を適当に伝えてもらっては困っちゃうわ。私の主人の名前は、ユルシュール＝スグテガデール＝ケルナグールでございます」
+亾v_sbj0011亂萨莎亃「露娜大人？在替别人做自我介绍的时候，随便乱改我主人的名字让人有些为难呢。我的主人的名字是，尤希尔·很快就出手·拳打脚踢（注：后面两个词和尤希尔的名字结尾都是ル）」
 [p]
 [layopt layer=7 page=fore visible=false]
 [cm]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
-[voice storage="data1/ボイス/v_ufj0117.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ジャンメールですわ！」
+亾v_ufj0117亂尤希尔亃「是让梅尔的说啊！」
 [p]
 [faceimg file="ユルシュール/UFJ_F_2_0_05"]
-[fx kind="effect" file="effect/effect01" motion="フラッシュ" speed="300"]
+[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏" speed="300"]
 [playse storage="data5/効果音/se106.ogg" channel="1"]
-[voice storage="data1/ボイス/v_sbj0012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ぶっ飛ばサレール！」
+亾v_sbj0012亂萨莎亃「一拳就揍飞！（注：这个词和让梅尔的结尾都是ル）」
 [p]
-[fx kind="effect" file="effect/effect01" motion="振動" value0="300" value1="50" value2="50" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦" value0="300" value1="50" value2="50"]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_5_0_04.png"]
-[voice storage="data1/ボイス/v_ufj0118.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「欧州の名門ジャンメール伯爵家の三女、ユルシュール＝フルール＝ジャンメールですわ。世界に名立たる国際都市・ジュネーヴから来ましたの」
+亾v_ufj0118亂尤希尔亃「我是欧洲名门让梅尔伯爵家的三女儿，尤希尔·弗洛·让梅尔的说。来自闻名天下的国际都市日内瓦」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -146,37 +133,32 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[voice storage="data1/ボイス/v_min0130.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「わーっ、ジュネーヴってスイス？　ヨーロッパの中でも特に有名だよね。国際連合の機関とかいっぱいあるよね？　それも伯爵家！　すごい！　小説の中の人みたい！」
+亾v_min0130亂柳之濑凑亃「哇，日内瓦的话就是瑞士人了？在欧洲也是非常有名的地方呢。那里有很多联合国的机关之类的机构吧？而且还是伯爵家！好厉害！就像小说里的人物一样啊！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_ufj0119.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「気に入りました。湊さんとは仲良くできそうですわ。これからはひとつ屋根の下で暮らすのですし、私のことはユーシェと呼んでいただいて構いませんわ」
+亾v_ufj0119亂尤希尔亃「我喜欢你，好像能和凑小姐相处得很愉快的说呢。从今以后就要同住一个屋檐下了，您就算称呼我为尤希也没关系哦」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_10.png"]
-[voice storage="data1/ボイス/v_lun0234.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今の今まで湊を警戒していたのに、一度誉められただけで手の平を返すあたり、ユーシェは愛すべき単細胞だな。見ていて面白いから特に直そうとは思わないが」
+亾v_lun0234亂樱小路露娜亃「明明刚才都还对凑抱有警惕心的，只是被称赞了一下态度就180度大转弯，尤希还真是单细胞得可爱啊。虽然看着挺好玩，我就不特意纠正了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
-[voice storage="data1/ボイス/v_lun0235.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ただし湊の勘違いに付いては色々と修正しておこう。まず大切なことだが、スイスでは貴族を制度として認めていない。それと瑞穂の実家の旧爵位はユーシェより上だ」
+亾v_lun0235亂樱小路露娜亃「不过凑好像产生了各种误会，就订正一下吧。首先很重要的是，瑞士并不承认贵族制度，而且瑞穗本家以前的爵位要比尤希更高」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
-[voice storage="data1/ボイス/v_lun0236.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ちなみにスイスの建国は１２９１年となっているが、実際にはスイス連邦が成立した１８４８年が国家の成立とみなしていいだろう。つまり大した歴史はないということだな」
+亾v_lun0236亂樱小路露娜亃「顺便一提，瑞士虽然建国于1291年，但实际上把瑞士联邦成立的1848年作为国家成立的时间也是可以的。也就是说这个国家并没有多么深厚的历史」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -191,15 +173,13 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_2_0_15.png"]
-[voice storage="data1/ボイス/v_ufj0120.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「もう許せませんわ！　サーシャ、今すぐトマトを用意しなさい、ルナの顔にぶつけて血まみれのようにしてやります！」
+亾v_ufj0120亂尤希尔亃「已经忍不了了！萨莎，现在就去准备西红柿，我要把它砸在露娜脸上，让她看起来血流满面！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
-[voice storage="data1/ボイス/v_min0131.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「やーでも、私そういう歴史背景とかよくわかんないし、なんかもう見た目から貴族オーラ出てるし、ユーシェは生まれつきの貴族だなって普通に思うよ！　私と違って本物のお嬢様だ！」
+亾v_min0131亂柳之濑凑亃「哎呀，不过我并不是很明白历史背景之类的东西啦，总觉得尤希一眼看上去就有贵族的气息，会认为她生来就是贵族也很自然啊！和我不一样，是真正的大小姐呢！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -211,36 +191,31 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_ufj0121.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「大変に気分がよろしくてよ！　オーッホッホッホ！」
+亾v_ufj0121亂尤希尔亃「心情实在是太好了！哦——呵呵呵！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0237.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ユーシェ。その単純さと笑い方は面白すぎるぞ。まあこれで同級生の紹介は終わりだ。次はそれぞれの使用人の紹介に移りたいんだが……」
+亾v_lun0237亂樱小路露娜亃「尤希，你这种单纯和笑法实在太有趣了，那么同学介绍就结束了，虽然我想接下来就轮到介绍各自的佣人了……」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_03.png"]
-[voice storage="data1/ボイス/v_min0132.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん？　お願いするよ。どうぞ」
+亾v_min0132亂柳之濑凑亃「嗯？拜托了，请继续」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_lun0238.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや、私付きのメイドがだな……朝日。さっきから黙っているが、私たちの会話を聞いていたか」
+亾v_lun0238亂樱小路露娜亃「不，跟着我的女仆啊……朝日。从刚才开始就一直沉默，你在听我们说话吗」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
-[voice storage="data11/ボイス/v_asa0315.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はいっ！？　え、あの、もも、ももちろん聞いてましたよ？　どんなご用件でしょうか」
+亾v_asa0315亂小仓朝日亃「是！？诶，那个、当当、当当然在听了？是什么事呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -255,14 +230,13 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_2_04.png"]
-[voice storage="data1/ボイス/v_min0133.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「聞いてないじゃん！」
+亾v_min0133亂柳之濑凑亃「不是完全没在听嘛！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
 [stopbgm]
 [playse storage="data5/効果音/se107.ogg" channel="1"]
 [cm]
-湊のツッコミに助けられたけど、ルナ様は僕のことをしかめ面で睨んでいた。
+凑的吐槽虽然帮了大忙，不过露娜小姐却皱起眉头盯着我。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -272,11 +246,7 @@
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_05.png"]
 [playbgm storage="data1/音楽/bgm10.ogg"]
 [cm]
-というかごめんなさい、全然聞いてませんでした。湊の自己紹介の辺りから、声だけは耳に入ってくるけど、内容は全く頭の中に残ってません。だって湊が……昼に会った時はなんとか無事に話が済んで、学校が始まるまでに対策を考えなくちゃと思ってたところだったのに、湊がルナ様の知りあいだったなんて。どうしよう。ボロを出さない自信がない。迂闊なことを話せば、正体がバレてしまうかもしれない。
-[p]
-[voice storage="data1/ボイス/v_lun0239.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日。黙っているだけならともかく、ここへ座ってから、何故ずっと顔を伏せている」
+顺便，真的非常抱歉，之前我完全没有在听。大概从凑的自我介绍开始，就只有声音进入了耳朵，内容完全没留在脑袋里。因为凑她……中午见面时，虽然设法平安无事地结束了对话，明明还在思考着必须要在开学之前找到对策，结果没想到凑竟然是露娜小姐的熟人。该怎么办啊，我没有自信不露出马脚。如果大意地和她聊天的话，说不定我的真实身份就要暴露了。亾v_lun0239亂樱小路露娜亃「朝日。如果你只是一言不发还另当别论，从你坐到这里开始，为什么一直低着头啊」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -285,71 +255,63 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_2_0_15.png"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_asa0316.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お客様の顔を正面から見つめては、失礼かと思いまして」
+亾v_asa0316亂小仓朝日亃「我觉得直接看着客人的脸可能会很失礼」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_lun0240.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ユーシェと瑞穂のときは普通だっただろう」
+亾v_lun0240亂樱小路露娜亃「和尤希还有瑞穗相处的时候就很普通啊」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
-[voice storage="data1/ボイス/v_min0134.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「てか、顔なんか全然見ていいよ。だって朝日とは、この家へ来る前から仲良くなったんだしさ。友達友達！」
+亾v_min0134亂柳之濑凑亃「话说，看着我的脸完全没关系啊。因为我和朝日，在来到这个家之前就已经很要好了。是朋友啦朋友！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
-[voice storage="data1/ボイス/v_miz0065.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふふふ、私もこの家へ来る前に仲良くなったんですよ」
+亾v_miz0065亂花之宫瑞穗亃「呵呵呵，我也是来到这个家之前就和她亲近起来了呢」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_2_0_15.png"]
-[voice storage="data1/ボイス/v_lun0241.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「面識があるなら紹介はしなくてもいいと思うが、何故こんな態度で湊と接するのかわからない。先に知りあっていたのなら、なおさら話もしやすいだろう。朝日、その陰気な態度をいい加減にやめろ」
+亾v_lun0241亂樱小路露娜亃「虽然我觉得之前认识的话，就算不介绍也可以，不过实在不明白你为什么要用这种态度面对凑。如果之前就认识了，反倒应该更谈得来才对吧。朝日，你那种阴暗的态度要适可而止啊」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
-[voice storage="data11/ボイス/v_asa0317.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「も、申し訳ありませんっ」
+亾v_asa0317亂小仓朝日亃「真、真是非常抱歉」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [cm]
-ルナ様の言ってることはよくわかる。だけど無理だよ。だって湊と……子どもの頃に一年間過ごした相手と、三年間過ごして正体バレないようにするなんて。
+我很理解露娜大人说的话，但是没办法啊，因为和凑……和小时候共同生活了一年的人，在共同生活三年的期间，怎么可能不暴露真实身份啊。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_00.png"]
 [cm]
-湊は「女の子らしくなる」のを目標にしてると言ってた。それに僕が初恋……どころか、今も恋愛の対象だって。その相手が女らしくどころか、女のふりをしていたらどう思うだろう。あああ、バレるバレちゃう。バレたらがっかりさせるし、嫌われる。そして当然この家には居られなくなるし、もうどうすればいいのかわかんないよ。
+凑说过自己的目标是「变得有女孩味」，我还是她的初恋……而且，现在也还是她喜欢的对象。要是知道这个对象不仅是有点像女孩子，甚至还男扮女装，她会怎么想呢。啊啊啊，要露馅了要露馅了。露馅之后她会对我失望的，会讨厌我的。然后当然就不能再呆在这个家里了，我已经不知道该怎么办才好了啊。
 [p]
 [playse storage="data5/効果音/se157.ogg" channel="1" loop="true"]
-[voice storage="data1/ボイス/v_min0135.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、てゆかルナは聞いてないの？　朝日はずっと体調悪かったんだって。私と会ってた時も貧血起こしたみたいに一度倒れたんだよ」
+亾v_min0135亂柳之濑凑亃「啊，话说露娜不知道吗？朝日的身体状况一直不好呢。和我见面的时候，好像也是贫血发作，曾经晕倒了一次哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_02.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun0242.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん、そうだったのか。午前中は元気だったから気付かなかった。今日は気温が高かったし、相当な人混みだっただろうから、それで体調を崩したのか？」
+亾v_lun0242亂樱小路露娜亃「嗯，是这样吗。因为上午还很精神就没注意到。今天气温也比较高，可能也去了人多的地方，所以身体就不舒服了吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -358,30 +320,24 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_2_0_15.png"]
 [cm]
-ルナ様の声が柔らかくなった。これは素の音に近いんだろうか。顔色が悪い理由は健康上の理由じゃないから、騙してるみたいでとても申し訳ない。でも今は男であることを隠すために……ごめんなさい、嘘をつきます。
-[p]
-[voice storage="data11/ボイス/v_asa0318.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありません。お客様が来ると聞いていたので、役目を放棄するわけにもいかず、言いだせませんでした」
+露娜大人的声音变温柔了，这个声音和她真实的声音很接近吧。不过因为我脸色不好并不是因为健康方面的理由，所以感觉像是在欺骗她一样，感觉非常有愧。但是现在为了隐瞒我是男人这件事……非常抱歉，我说谎了。亾v_asa0318亂小仓朝日亃「真是非常抱歉。因为听说有客人要来，又不能放弃自己的职责，所以就没告诉您」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_lun0243.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうか、無理をさせて悪かった。強い陽の光の下を歩く辛さは私もよく知っている。すまなかったな」
+亾v_lun0243亂樱小路露娜亃「是吗，不好意思让你勉强了。在强烈的阳光下步行的辛苦，我也很清楚的，抱歉呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_06.png"]
 [cm]
-ルナ様がすごく優しい……だから余計に心が痛む。嘘をついてごめんなさい。明日はとびきりの料理を作ってお返しします。
+露娜大人实在太温柔了……所以我更加心疼了。非常抱歉对您说了谎，明天我会做一顿丰盛的饭菜作为补偿的。
 [p]
 [playse storage="data5/効果音/se124.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0136.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日」
+亾v_min0136亂柳之濑凑亃「朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -390,9 +346,8 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_2_01.png"]
-[voice storage="data11/ボイス/v_asa0319.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ」
+亾v_asa0319亂小仓朝日亃「啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
 [layopt layer=6 page=fore visible=true]
@@ -400,23 +355,22 @@
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [playse storage="data5/効果音/se131.ogg" channel="1"]
 [cm]
-ルナ様に感謝してたら、気付いたときには湊が間近まで近付き、僕の顔を覗きこんでいた。
+正感谢露娜大人的时候，不知不觉凑已经凑到了离我很近的地方，正盯着我的脸看。
 [p]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [cm]
-え、なにして……あんまり近付かれると正体バレそうで怖いよ？
+诶，做什么……离我太近的话好像就要被拆穿真实身份了，很可怕啊？
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min0137.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「目はしっかりしてるね。でも、一度倒れてるんだから、ちゃんと言わなくちゃ駄目だよ？　お姉さんとの約束だ！」
+亾v_min0137亂柳之濑凑亃「眼神看起来还是很清醒的。不过，都晕倒一次了，不好好说出来的话不行哦？这是和姐姐的约定！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_2_00.png"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
 [cm]
-どうやら湊も僕の身体の心配をしてくれたみたいだ。この幼なじみの優しさは相変わらずだ。
+好像凑也很担心我的身体，这个青梅竹马还是一如既往地温柔啊。
 [p]
 [cm]
 [layopt layer=4 page=fore visible=true]
@@ -465,18 +419,13 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_2_0_15.png"]
-そして何故か瑞穂様まで顔を間近に寄せてきた。僕との親密度の高さで湊への対抗心があるみたいだけど、僕がどうして彼女にそこまで気に入られてるのかは未だにわからない。東京で最初に知りあった友人、ってのが大きいんだろうけど、嬉しい反面複雑だ。だって僕は男だから。
-[p]
-[voice storage="data1/ボイス/v_lun0244.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「湊への紹介も済んだし、朝日は部屋へ戻るといい。それと明日は無理せず、朝の体調を八千代に報告すること。これは命令だ、わかったな？」
+然后为什么连瑞穗大人都凑到旁边来了啊。虽然好像是因为和我的亲密度很高，于是产生了与凑对抗的意识，不过我还是不明白为什么她会这么喜欢我。我是她在东京认识的第一个朋友，这应该是一件了不起的大事吧，不过高兴之余心情却很复杂，因为我是男人啊。亾v_lun0244亂樱小路露娜亃「已经向凑介绍过了，朝日你可以回房间了。而且明天也不要勉强自己，要把早上的身体状况报告给八千代。这是命令，懂了吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
-[voice storage="data11/ボイス/v_asa0320.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。畏まりました」
+亾v_asa0320亂小仓朝日亃「是。我知道了」
 [p]
 [layopt layer=1 page=fore left=140 top=0]
 [layopt layer=1 page=fore visible=true]
@@ -493,7 +442,7 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_01.png"]
-ルナ様は普段が厳しいけど、根っこは優しい。たとえ「ツッパリが雨の日に捨て犬を抱きしめると優しく見える法則」だとしても、ルナ様になら騙されてもいい。
+露娜大人平时虽然很严厉，不过本质却非常温柔。就算这只是「不良少年在雨天紧紧抱住流浪狗看起来也很温柔法则」的作用，如果是露娜大人的话，我被骗了也无所谓。
 [p]
 [layopt layer=2 page=fore left=1140 top=0]
 [layopt layer=2 page=fore visible=true]
@@ -504,29 +453,23 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_07.png"]
-[voice storage="data1/ボイス/v_min0138.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、もうちょっとだけ」
+亾v_min0138亂柳之濑凑亃「啊，稍等一下」
 [p]
-[fx kind="effect" file="effect/effect01" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
 [cm]
-だけど部屋へ戻ろうと立ったら、湊に服の裾を掴まれた。
-[p]
-[voice storage="data1/ボイス/v_min0139.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日が部屋へ戻る前に、うちのメイドの紹介だけしておきたいんだ。体調のことがあるし、手短に済ませるから」
+不过在我站起来要回房间的时候，凑拉住了我衣服的下摆。亾v_min0139亂柳之濑凑亃「在朝日回房间之前，我想介绍一下我家的女仆。考虑到你的身体状况，会很快结束的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [cm]
-あ、そういえば。さっきから、湊の隣に静かなメイドさんが控えている。せっかくの紹介の場を僕の体調のせいで予定を狂わせちゃって申し訳なかったかもしれない。
+啊，这么说来。从刚才开始，在凑的旁边就有一位安静的女仆小姐侍候着。难得的介绍机会却因为我的身体原因计划被打乱了，我对她也稍微有些歉意。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data1/ボイス/v_nan0001.ogg"]
-[font size=20 color=0xffffff]【名波七愛＠湊のメイド】[/font][r]「うちのお嬢様が訪ねてきた日に体調崩してんじゃねえよ。それがおまえの仕事だろうが。お陰で私も考えてた挨拶を短くしなくちゃいけねえじゃねえか。あーもう、うざってえな。死ね。犬小屋で」
+亾v_nan0001亂名波七爱仐凑的女仆亃「别挑在我家大小姐要来的这天身体不舒服啊，保持身体健康也是你的工作吧。托你的福，我这不是也必须把之前想好的问候语缩短了吗。啊——真是的，麻烦死了。去死吧。死在狗屋里」
 [p]
 [font size="2:2"]
 [layopt layer=1 page=fore left=15 top=0]
@@ -535,16 +478,12 @@
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_08.png"]
 [playbgm storage="data1/音楽/bgm22.ogg"]
 [cm]
-え？
+诶？
 [p]
 [font size="24:24"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [cm]
-何かいま……小声だけど、僕への批判が聞こえたような……。
-[p]
-[voice storage="data11/ボイス/v_asa0321.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あの。まだご挨拶しておりませんでした。ルナ様付きの小倉朝日です。よろしくお願いいたします」
+刚才的是什么……虽然声音很小，但听起来好像是对我的批评啊……亾v_asa0321亂小仓朝日亃「那、那个。还没和您打过招呼。我是服侍露娜大人的小仓朝日。请多关照」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
 [layopt layer=6 page=fore visible=true]
@@ -554,17 +493,15 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_nan0002.ogg"]
-[font size=20 color=0xffffff]【名波七愛＠湊のメイド】[/font][r]「小倉朝日……？　ええと小倉朝日は、湊お嬢様に近づきすぎ……」
+亾v_nan0002亂名波七爱仐凑的女仆亃「小仓朝日……？呃，小仓朝日就是，和凑大小姐亲近过头的……」
 [p]
 [font size="19:19"]
 [layopt layer=1 page=fore left=90 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data11/ボイス/v_asa0322.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい……は？」
+亾v_asa0322亂小仓朝日亃「对……啊？」
 [p]
 [font size="24:24"]
 [layopt layer=2 page=fore visible=true]
@@ -580,18 +517,16 @@
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_nan0003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛＠湊のメイド】[/font][r]「私がホテルで準備してる間、湊様が一人のところを狙って、取り入ろうとでもしてたの……帰ってから『朝日』って名前ばかり聞いていたせいで、気分が悪い……明日の朝日も嫌いになりそう……」
+亾v_nan0003亂名波七爱仐凑的女仆亃「趁我在酒店做准备的期间，竟然瞄准凑大人独自一人的机会，想要取而代之吗……因为她回来之后就一直念叨着『朝日』这个名字，感觉太糟糕了……连明天早上的朝日都变得讨厌了……」
 [p]
 [font size="19:19"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [font size="24:24"]
-[voice storage="data1/ボイス/v_min0140.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「な、七愛？　よく聞こえないけど、失礼なこと言ってないよね？　朝日に失礼なこと言ったら怒るよ！」
+亾v_min0140亂柳之濑凑亃「七、七爱？虽然听得不是很清楚，不过不要说失礼的话啊？如果你对朝日说失礼的话，我就生气了哦！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -601,19 +536,14 @@
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_04.png"]
 [layopt layer=5 page=fore visible=false]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_nan0004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「…………」
+亾v_nan0004亂名波七爱亃「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
 [cm]
-僕には聞こえるけど、湊には届かないように音量と顔の向きを調節して……。
-[p]
-[voice storage="data1/ボイス/v_min0141.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ごめんね皆。この子、すごく丁寧にお世話してくれるんだけど、ちょっと声が小さかったり、口が悪いのが玉に瑕で。たは、たははー」
+虽然我能听得见，不过她似乎为了让凑听不见而调整了音量和脸的朝向……亾v_min0141亂柳之濑凑亃「不好意思各位。这孩子一直都很认真地照顾着我，不过声音有点小，还有嘴巴比较坏，算是白璧微瑕啦。啊哈、啊哈哈——」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
@@ -622,8 +552,7 @@
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data11/ボイス/v_asa0323.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、気にしておりません」
+亾v_asa0323亂小仓朝日亃「不，我不在意的」
 [p]
 [layopt layer=2 page=fore left=1140 top=0]
 [layopt layer=2 page=fore visible=true]
@@ -642,66 +571,60 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_nan0005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛＠七愛】[/font][r]「七愛もあなたから気にされたくないし」
+亾v_nan0005亂名波七爱仐七爱亃「七爱也不想被你在意」
 [p]
 [font size="19:19"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0324.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ええっ！？」
+亾v_asa0324亂小仓朝日亃「诶诶！？」
 [p]
 [font size="24:24"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [cm]
-[font size=20 color=0xffffff]【七愛】[/font][r]「…………」
+亂七爱亃「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
 [cm]
-な、なにこの人？　何故か僕とても嫌われてる？　ていうか憎悪？　憎まれてる！？
+这、这人怎么回事啊？为什么这么讨厌我啊？还是说憎恶？我被憎恨了！？
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
-[voice storage="data1/ボイス/v_nan0006.ogg"]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「皆様、はじめまして。柳ヶ瀬家メイド、名波七愛でございます……この度は私が虫垂炎を起こして入院したために、湊お嬢様の到着を遅らせ、予定を狂わせて申し訳ありません……」
+亾v_nan0006亂名波七爱亃「各位，初次见面。我是柳之濑家的女仆名波七爱……这次由于我因阑尾炎而住院，延误了大小姐的行程，打乱了大家的预定，非常抱歉……」
 [p]
 [layopt layer=1 page=fore left=140 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
-[voice storage="data1/ボイス/v_nan0007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「本来なら、私の事情で湊お嬢様の予定を狂わせるなど万死に値するのですが、これから三年間お世話をする使命を考えると、まだすべきことがあると気付き……『生きようと私は思った』」
+亾v_nan0007亂名波七爱亃「本来，因为我的原因打乱了凑大小姐的预定实在是罪该万死，不过一想这以后的三年里，我还担负着要照顾凑大小姐的使命，我就注意到自己还有必须要做的事情……『我想，还是要活下去』」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_nan0008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「趣味は首刈り、武器は鉞、好きなものは遠距離からの闇討ち……大好きなものは三島……三島、由紀夫」
+亾v_nan0008亂名波七爱亃「我的兴趣是猎取人头，武器是板斧，喜欢做的事是远距离暗杀……最喜欢的是三岛……三岛由纪夫」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
 [cm]
-あ……さっきの「生きようと私は思った」って、三島由紀夫の「金閣寺」の一文だ。
+啊……刚才那句「我想，还是要活下去」，就是出自三岛由纪夫的「金阁寺」那篇文章啊。
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_05.png"]
-[voice storage="data1/ボイス/v_nan0009.ogg"]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「嫌いなものは大蔵遊星。あの男だけは、七愛許さない……そして今日から小倉朝日も嫌い」
+亾v_nan0009亂名波七爱亃「讨厌的东西是大藏游星。只有那个男人，七爱绝不原谅……然后从今天开始也讨厌小仓朝日了」
 [p]
 [font size="19:19"]
 [layopt layer=1 page=fore left=15 top=0]
@@ -709,7 +632,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_05.png"]
 [cm]
-嫌われてる！
+被讨厌了！
 [p]
 [font size="24:24"]
 [layopt layer=5 page=fore visible=true]
@@ -725,33 +648,29 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_nan0010.ogg"]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「七愛は死なない。あいつを殺すまで……よろしく」
+亾v_nan0010亂名波七爱亃「七爱不会死的，直到杀了那家伙……请多指教」
 [p]
 [font size="19:19"]
 [layopt layer=1 page=fore left=140 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
-[voice storage="data11/ボイス/v_asa0325.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「どどっ、どうして遊星様や私はそこまで名波さんに嫌われているのでしょうか。心当たりがありません」
+亾v_asa0325亂小仓朝日亃「为为、为什么游星少爷和我会被七爱小姐讨厌到这种程度呢，完全不能理解啊」
 [p]
 [font size="24:24"]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_nan0011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「七愛は湊お嬢様に害ある人を許さない……七愛は、お嬢様が好き。お嬢様のためだけに生きてるから……お嬢様がいつも名前を口にする大蔵遊星は許さない……そして今日は、小倉朝日の名前ばかりを聞いたから」
+亾v_nan0011亂名波七爱亃「七爱绝不原谅会伤害凑大小姐的人……七爱喜欢大小姐。因为我是只为了大小姐才活着的……所以绝不原谅那个大小姐一直把名字挂在嘴边的大藏游星……还有今天，一直听大小姐念叨小仓朝日这个名字」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_00.png"]
-[voice storage="data11/ボイス/v_asa0326.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様、助けてください……」
+亾v_asa0326亂小仓朝日亃「凑大人，请您救救我……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_14"]
 [layopt layer=6 page=fore visible=true]
@@ -762,8 +681,7 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_min0142.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「こら七愛！　朝日になにかしたら私が怒るよ！」
+亾v_min0142亂柳之濑凑亃「喂，七爱！你要是对朝日做了什么的话我就生气了哦！」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
@@ -779,42 +697,38 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_09.png"]
-[voice storage="data1/ボイス/v_lun0245.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いいや七愛、私が許す。好きにするがいい、私は朝日の困る顔をもっと見たい」
+亾v_lun0245亂樱小路露娜亃「不，七爱，我原谅你。你想做什么就做什么吧，我还想看到更多朝日困扰的表情」
 [p]
 [layopt layer=3 page=fore left=640 top=0]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_09.png"]
 [cm]
-ルナ様酷い！
+露娜大人好过分！
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
 [playse storage="data5/効果音/se809.ogg" channel="1"]
-[voice storage="data1/ボイス/v_nan0012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「ルナ様ありがとうございます、この御恩は忘れません……私はもう決して、ルナ様には逆らいません。靴は一日に何回舐めればよろしいでしょうか」
+亾v_nan0012亂名波七爱亃「露娜大人，非常感谢您，我绝不会忘记您的恩情的……我已经决定了，绝不违抗露娜大人。每天需要舔您的靴子几次呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_07.png"]
 [cm]
-そして絶対権力者には逆らわないこの要領の良さ！
+而且完全掌握了不能违抗拥有绝对权力的人这个要点啊！
 [p]
 [playse storage="data5/効果音/se810.ogg" channel="1"]
 [font size="24:24"]
-[voice storage="data1/ボイス/v_lun0246.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日を困らせてもいい……が、今日は朝日の体調が悪いから手を出すな。そうだな、ちょっかいを出すなら学校が始まるまで待て。その場合も身体に傷を付けるのは許さない。それと私の靴は舐めなくていい」
+亾v_lun0246亂樱小路露娜亃「你可以随便给朝日添乱的……不过，今天朝日身体不太舒服所以就不要出手了。这样吧，要是想给她找麻烦的话还是等到开学之后吧。不过就算那时也不许你伤害她的身体。还有你不用舔我的鞋」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
-[voice storage="data1/ボイス/v_nan0013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「わかりました。ルナ様のお言葉には、湊お嬢様の言い付けと同じように従います……」
+亾v_nan0013亂名波七爱亃「我知道了。我会和遵从凑大小姐的命令一样，服从露娜大人的话的……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -830,16 +744,14 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_ufj0122.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「オーッホッホッホ！　それでは私の言うことにも従ってくださるわね！」
+亾v_ufj0122亂尤希尔亃「哦呵呵呵！那么也请你服从我说的话吧！」
 [p]
 [layopt layer=2 page=fore left=1140 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_nan0014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「うるさいスイス人。全身の血を献血でもしてろ」
+亾v_nan0014亂名波七爱亃「你很吵啊瑞士人，把全身的血都拿去献血吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -848,8 +760,7 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_07.png"]
-[voice storage="data1/ボイス/v_ufj0123.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですわ！？」
+亾v_ufj0123亂尤希尔亃「的说！？」
 [p]
 [font size="29:29"]
 [layopt layer=2 page=fore visible=true]
@@ -857,31 +768,28 @@
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_07.png"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
 [cm]
-ああ……名波さんの格付けでは、ルナ様≧湊≧瑞穂様＞＞＞ユルシュール様なんだ。
+啊啊……名波小姐是按照露娜大人≧湊≧瑞穗大人＞＞＞尤希尔大人这样划分等级的。
 [p]
 [font size="24:24"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_06.png"]
-[voice storage="data1/ボイス/v_lun0247.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「では七愛。悪いが朝日を部屋まで送ってやってくれ」
+亾v_lun0247亂樱小路露娜亃「那么七爱，不好意思，麻烦你送朝日回房间」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_09.png"]
-[voice storage="data11/ボイス/v_asa0327.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様！？　お許しください、私が殺されちゃいます！」
+亾v_asa0327亂小仓朝日亃「露娜大人！？饶了我吧，我会被杀的！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [playse storage="data5/効果音/se812.ogg" channel="1"]
-[voice storage="data1/ボイス/v_nan0015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「大丈夫、まだ手を出さないから……休戦の言い付けは守るの。胸糞は悪いけど、お嬢様のためだから……」
+亾v_nan0015亂名波七爱亃「没关系，因为还不能出手……我会遵守休战的命令的。虽然心情很不好，不过为了大小姐……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -892,25 +800,23 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_nan0016.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「さ、私の肩へ掴まって。大丈夫、怖くない……まだ何もしない……『まだ』『まだ』『まだ』」
+亾v_nan0016亂名波七爱亃「来，扶住我的肩吧。没关系，不要害怕……暂时还不会做什么的……『暂时』『暂时』『暂时』」
 [p]
 [layopt layer=1 page=fore left=30 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_l_1_0_02.png"]
-[voice storage="data11/ボイス/v_asa0328.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ル、ルナ様、ルナ様ああああっ！」
+亾v_asa0328亂小仓朝日亃「露、露娜大人，露娜大人啊啊啊啊！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
 [layopt layer=1 page=fore visible=false]
 [faceimg file="朝日/ASA_F_5_0_10"]
 [playse storage="data5/効果音/se221.ogg" channel="2"]
 [playse storage="data5/効果音/se020.ogg" channel="1"]
 [cm]
-だけどルナ様は、悲しむ僕の顔を恍惚の表情を浮かべながら見つめるだけで、救いの手は差しのべてくれなかった。ぐすん。
+不过露娜大人只是露出恍惚的表情看着我悲痛欲绝的脸，并没有向我伸出援手。消沉。
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=3 page=fore visible=true]
@@ -930,8 +836,7 @@
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[voice storage="data11/ボイス/v_asa0329.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの、できれば名波さんとも仲良くしたいのですが……」
+亾v_asa0329亂小仓朝日亃「那个，可以的话我也想和七爱小姐交个朋友……」
 [p]
 [msgshow]
 [faceimg file="朝日/ASA_F_5_0_05"]
@@ -939,36 +844,32 @@
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-[voice storage="data1/ボイス/v_nan0017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「うるせえな、話し掛けんじゃねえよ雌豚。どうせ男に突っこまれたらひぃひぃ口にするビッチの癖に。湊お嬢様に悪い男なんか紹介したらブッ殺してやる。殺すじゃねえ、バラしてやる。みじん切りにしてやる」
+亾v_nan0017亂名波七爱亃「吵死了，别和我说话，母猪，反正横竖是个被男人插入就会唔唔地叫出声来的贱女人。如果敢把凑大小姐介绍给坏男人的话就宰了你。不能光宰了你，还要碎尸万段，把你剁成碎末」
 [p]
 [font size="2:2"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_l_1_0_08.png"]
 [cm]
-小声だけど、今度は間近にいるせいで、何を言ってるかよく聞こえる……うう、僕はビッチになれません。男なので。
+虽然声音很小，但是这次因为离得很近，就能很清楚地听见她在说什么……呜呜，我不会变成贱女人的。因为我是男人。
 [p]
 [font size="24:24"]
-[voice storage="data1/ボイス/v_nan0018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「部屋はどこ？」
+亾v_nan0018亂名波七爱亃「房间在哪里？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_l_1_0_02.png"]
-[voice storage="data11/ボイス/v_asa0330.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「一階の南側です……ごめんなさい、一番遠くて」
+亾v_asa0330亂小仓朝日亃「一楼的南侧……不好意思，在最远的地方」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_nan0019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「ああ重い……でも好きでやってるわけじゃないから。言い付けだから仕方なくやってるだけ……でも気分がいいから、もっと謝って……」
+亾v_nan0019亂名波七爱亃「啊啊好重……不过我也不是喜欢才做的。只是因为被吩咐了才无奈为之而已……但是感觉还不错，再道个歉来听听……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -983,72 +884,62 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
-[voice storage="data11/ボイス/v_asa0331.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「んぷっ！」
+亾v_asa0331亂小仓朝日亃「噗！」
 [p]
 [cm]
-[fx kind="effect" file="effect/effect01" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
 [playse storage="data5/効果音/se208.ogg" channel="2"]
-[voice storage="data1/ボイス/v_nan0020.ogg"]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「ん……もっとかわいい声出すのかと思ったら下品。そういうカワイ子ぶらないところは嫌いじゃない」
+亾v_nan0020亂名波七爱亃「嗯……本来还以为会发出更可爱的声音的，比想象中没品啊。像这样不故意装出可爱女孩的样子，倒是不讨厌」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
 [cm]
-怪我の功名。普段は気を付けてるつもりの男の声が、名波さんから好意的に捉えられたみたいだ。それなら攻めこんでみよう。このまま黙って嫌われ続けるよりも、せめてマイナスからゼロへ戻る努力だけはしないと。
-[p]
-[voice storage="data11/ボイス/v_asa0332.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あの」
+歪打正着。平时一直都想要小心掩饰的男声，在名波小姐这里好像反倒给了她好印象。就从这里攻略试试看好了。与其一直这样继续沉默着被她讨厌，多少还是努力让自己的印象分从负数变成零吧。亾v_asa0332亂小仓朝日亃「那、那个」
 [p]
 [faceimg file="朝日/ASA_F_5_0_08"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_nan0021.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「あ、言い忘れたけど、湊お嬢様に指一本でも触れたら、私の胸が痛んだ分と同じだけの嫌がらせ……そうだ、胸の痛みだと分かりやすいよう、同じ数、同じ時間だけ、あなたの乳房を掴むから……」
+亾v_nan0021亂名波七爱亃「啊，忘记说了，你要是敢碰凑大小姐一根指头的话，我的心有多痛，就会欺负你多少次……对了，为了让你更容易理解我的心痛，就按照同样的力度、同样的时间，用力揪住你的胸部好了……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
-[voice storage="data11/ボイス/v_asa0333.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「明らかに故意じゃない場合は許してください」
+亾v_asa0333亂小仓朝日亃「在明显不是故意的情况下请您原谅我」
 [p]
 [faceimg file="朝日/ASA_F_5_0_14"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_nan0022.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「恋じゃない場合？　んー……そこに愛がなければ許してあげる……」
+亾v_nan0022亂名波七爱亃「不是恋爱的情况下？嗯……如果其中没有爱的话就原谅你吧……（注：“恋爱”和“故意”发音相近）」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [cm]
-平にご容赦を願うと、名波さんは蔑んだ目をこちらへ向けつつ部屋から出て行った。僕は放りすてられたベッドの上からそれを見ていた。
+向名波小姐恳求原谅之后，她朝我投来轻蔑的目光，就这样离开了房间。我被她扔在床上，目睹了这一切。
 [p]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se235.ogg" channel="1"]
 [stopse channel="2"]
-[voice storage="data11/ボイス/v_asa0334.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「つっ……」
+亾v_asa0334亂小仓朝日亃「呃……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [cm]
-疲れたあ。ああ、でも。名波さんの性格には驚いたけど、きっと彼女から誤解される要素が僕にあるのがいけないんだろうな。それにもし彼女と争ったりすれば、湊が悲しむかもしれない。それに恨みを買って監視されたりしても、自分が損するだけだから喧嘩はしない方がいい。そう。現状だと、名波さんも含めて僕の性別はバレてない。りそなの援護があったにしても、昼間だって隠し通せたじゃないか。そうだ、まだ大丈夫。湊が知ってる僕は子どもの頃の姿だ。従姉妹の設定も効いて、露程も大蔵遊星だとは思ってないはずなんだ。
+好累啊。啊啊，不过。虽然名波小姐的性格让我有些惊讶，不过她之所以会对我产生误解，其中应该也是有我做得不好的原因吧。而且如果和她变成敌对关系的话，凑说不定会伤心的。就算被人憎恨着监视着，吵起来也只会让我自己吃亏，所以还是不要和她产生争执比较好。对，现在的话，包括名波小姐在内都还没有看穿我的性别，而且还有里想奈为我做援护，白天应该一直掩藏得很好吧。对，还不要紧。凑所知道的我还是小时候那副样子，还有堂兄妹的设定加持，她肯定完全不会把我当作大藏游星的。
 [p]
 [stopse channel="1"]
 [cm]
-そう、男だとは思われてない……。……そこに喜んでる僕ってどうなんだろう。むしろ全く疑われてないことに、男として反省を覚えるべきじゃ……いや、そんなことを考えたら本当にバレるかもしれない。この考え方は封印しよう。これからより一層、女として見られるように努力しなくちゃいけない。ふう。卒業式まで女として過ごして、三年後に性別を戻して生活する日が来たとして……ちゃんと男らしくできるのかな。少し心配だ。それと性別を戻したら、ルナ様や湊と今みたいに仲良く話したりはできるのかな……。
+对，不会把我当成男人的……我为什么会对这种事感到高兴啊……作为男人，反倒应该对自己完全没被怀疑这一点进行反省才对……不，如果去想这种事的话说不定真的就要露馅了，还是把这种想法封印起来吧。从今以后，必须要为了让自己看起来更像女孩子而加倍努力了。呼。到毕业都要以女性的身份度过，三年后要恢复原本性别生活的那一天到来的时候……我能好好做出男孩子应有的举止吗，有点担心啊。而且恢复性别之后，还能和露娜大人还有凑像现在一样亲密地交谈吗……
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
@@ -1062,14 +953,13 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_01.png"]
-まだ一ヵ月も過ぎていないけど、ルナ様も久しぶりにあった湊も、優しかったり楽しかったりいい人ばかりだ。その温かさは、今までの僕の生活にはないものだった。僕は今の生活を好きになり始めているのかもしれない。
+虽然才过了不到一个月，露娜大人也好，许久未见的凑也好，都是些对我很温柔，让我很开心的人。这种温暖，是我在迄今以来的生活中从未体验过的东西。我说不定已经开始喜欢现在的生活了。
 [p]
 [cm]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa0335.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「好き……」
+亾v_asa0335亂小仓朝日亃「喜欢……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [layopt layer=6 page=fore visible=true]
@@ -1077,62 +967,50 @@
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [cm]
-す、好きって単語で思いだした。そういえば湊って僕のこと好きなんだ。でもそれは忘れるようにしなくちゃ。いま男に戻ったとしても気持ち的に湊と付きあえるわけじゃないし、本人もまだ僕には知られたくないはずだ。
+想起了喜、喜欢这个单词。这么说起来凑是喜欢我的。但是必须要把这一点忘掉。现在就算恢复男性的身份，从感情上也无法对凑作出回应，她本人应该也还不想让我知道这件事。
 [p]
 [playse storage="data5/効果音/se227.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0143.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あさひー」
+亾v_min0143亂柳之濑凑亃「朝日——」
 [p]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se134.ogg" channel="2"]
 [cm]
-わああああ！
+哇啊啊啊啊！
 [p]
-[fx kind="effect" file="effect/effect01" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
 [cm]
-湊のことを考えていた時に本人がやってきた。心臓がどくんと大きく跳ねた。
-[p]
-[voice storage="data11/ボイス/v_asa0336.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はいなんでしょう……ドアは開いてます」
+正在考虑凑的事情时本人就过来了，心脏猛地一颤。亾v_asa0336亂小仓朝日亃「是，有什么事吗……门开着」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [playse storage="data5/効果音/se245.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0144.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ほんと？　じゃあお邪魔しまーす」
+亾v_min0144亂柳之濑凑亃「真的？那么我就打扰啦——」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [cm]
-湊は相変わらずの笑顔で、でも少し心配そうな色を混ぜた表情を浮かべながら部屋へ入ってきた。
+凑一如既往笑容满面地走进房间，不过脸上的表情却稍微混杂了一些担心的神色。
 [p]
 [stopse channel="2"]
-[voice storage="data1/ボイス/v_min0145.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ごめんね、うちのメイドがきついこと言ってるみたいで。いつも声が小さいから、よく聞こえないんだけど……でもあの子、本当は悪い子じゃないんだよ。許してあげて」
+亾v_min0145亂柳之濑凑亃「不好意思，我家的女仆好像说了一些很过分的话。因为她的声音一直都很小，所以听不太清楚……不过她其实不是个坏人哦。请原谅她」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [cm]
-そうだね、きっと湊のことを心配してるから故の言動なんだよね。
-[p]
-[voice storage="data1/ボイス/v_min0146.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「てか、顔色戻ったね！　横になったからかな？　さっきよりも体調良さそうに見える」
+确实如此，她一定是在担心凑所以才会有那样的言行吧。亾v_min0146亂柳之濑凑亃「哎呀，脸色变好了！是因为躺了一会吗？身体看上去比起刚才舒服多了呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
-[voice storage="data11/ボイス/v_asa0337.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　あ、そ、そうですね。はい、楽になりました」
+亾v_asa0337亂小仓朝日亃「诶？啊，是、是这样的。嗯，舒服多了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
 [layopt layer=6 page=fore visible=true]
@@ -1140,56 +1018,44 @@
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [stopse channel="1"]
 [cm]
-湊はベッドの縁へ座りながら、僕を見てにこにこし始めた。割と顔は近かった。
+凑坐到床边，看着我露出了笑容，脸离我意外地近。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
-[voice storage="data1/ボイス/v_min0147.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ね、朝日」
+亾v_min0147亂柳之濑凑亃「喂，朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
-[voice storage="data11/ボイス/v_asa0338.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
+亾v_asa0338亂小仓朝日亃「是」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_min0148.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日と話してると、昔のゆうちょと話してるみたいに思う瞬間があるんだあ」
+亾v_min0148亂柳之濑凑亃「和朝日说话的时候，时不时就会觉得像是在和以前的小游说话一样呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [cm]
-うん、本人だからね。正解だよ。
-[p]
-[voice storage="data1/ボイス/v_min0149.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私が振りまわしたり……あ、物理的にじゃなくてね。うん、無茶言ったり馬鹿やったりしても、ゆうちょは少し困った顔で笑って、でも付いてきてくれて……」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
-[voice storage="data1/ボイス/v_min0150a.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもずっと後を付いてくるのかと思ったら、私が花瓶を割ったとき、手を引いて二人で謝りに行ってくれたり、はっとするような男らしさを見せてくれる時もあったんだ」
+嗯，因为就是本人啊，答案正确。亾v_min0149亂柳之濑凑亃「我总是把他折腾得团团转……啊，不是指物理上那种啦。嗯，无论是说任性话的时候也好，对他做蠢事的时候也好，小游总会露出有些困扰的表情笑笑，不过还是会陪着我……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [cm]
-男らしい……そうだったかな。その一つ一つは思いだせないけど。
+亾v_min0150a亂柳之濑凑亃「虽然以为他一直都是跟在我身后，在我打破花瓶的时候，都是他拉着我的手两个人一起去道歉的，有时他也会让我看到令人惊讶的男子汉一面呢」
 [p]
-[voice storage="data1/ボイス/v_min0151.ogg"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だから『かわいい』って言われた時はムッとしたけど、自分のどこかで『男の子に女の子として扱ってもらった』って気持ちはあったんだろうね」
+男子汉……是这样吗。虽然我没办法——想起来。亾v_min0151亂柳之濑凑亃「虽然被人说『可爱』的时候会很不爽，不过其实我自己的内心深处还是有想要『让男孩子把我当做女孩子对待』的想法吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -1208,11 +1074,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
-かわいい……そういえば昼に喫茶店で話したときに、僕がそう言ったと話してた。僕自身はその、申し訳ないことに、その時の会話をはっきりと覚えてるわけじゃないけど。
-[p]
-[voice storage="data1/ボイス/v_min0152.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「その時は『かわいくなんかない！』ってゆうちょのこと叩いちゃったけど、次はもうそんなことしない。『ありがとう、ゆうちょのために頑張ったよ』って答えたいんだ」
+可爱……这么说起来，白天在咖啡厅聊天的时候，她好像提到了我当时确实这么说过。我自己嘛，那个，虽然很不好意思，已经记不太清楚那时所说的话了。亾v_min0152亂柳之濑凑亃「虽然那时我一边叫着『才不可爱呢！』一边敲了小游的脑袋，不过下一次绝对不会再做那种事了。我想要回答小游『谢谢你，我就是为了小游才努力这么做的』」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=false]
@@ -1221,26 +1083,20 @@
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
-[voice storage="data1/ボイス/v_min0153.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そのためには、もう一度『かわいい』って言ってもらえるだけの見た目にならないとねえ……たはは、これでも努力したんだもん。ゆうちょが自然にかわいいと認めちゃうくらいの女になりたいよ」
+亾v_min0153亂柳之濑凑亃「为了这个目的，就必须要让自己看起来能让小游再对我说一次『很可爱』了呢……啊哈哈，别看我这样，我也是努力过的呢。我想变成能让小游自然地感觉很可爱的女孩子」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
-[voice storage="data11/ボイス/v_asa0339.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それは、大丈夫だと思います。きっと、今の湊様なら」
+亾v_asa0339亂小仓朝日亃「我想这应该没问题。现在的凑大人的话，一定没问题」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [cm]
-だって湊だと気付かずに出会った時の僕の印象は「女の子らしくてかわいい」だったんだから。
-[p]
-[voice storage="data1/ボイス/v_min0154.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たは、ありがと。なんかゆうちょの面影がある朝日に言われると自信湧くね」
+因为刚见面还没认出凑的时候，我对她的印象就是「有女孩味而且很可爱」了。亾v_min0154亂柳之濑凑亃「啊哈，谢谢你。总觉得被依稀有些像小游的朝日这么说了之后，就涌出自信了呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -1249,108 +1105,84 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
-[voice storage="data1/ボイス/v_min0155.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「てかごめん！　体の心配して見に来たのに、自分の恋愛話ばっかりしてて。朝日はゆうちょの従姉妹なんだから、そんなこと言われても困るよね」
+亾v_min0155亂柳之濑凑亃「哎呀不好意思！明明是因为担心你的身体才来的，结果说的都是我自己的恋爱故事。因为朝日是小游的表妹，所以听到这些事也很困扰吧」
 [p]
-[voice storage="data11/ボイス/v_asa0340.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんなことはありません。また私で良ければ、いつでも話しに来てくださ――」
+亾v_asa0340亂小仓朝日亃「没有这种事啊。如果觉得我可以的话，什么时候都可以过来聊——」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [cm]
-あれっ、話しに来ていいのかな？　僕だと気付いてないのに、僕への恋心を語らせちゃ駄目なんじゃ？だけど答えが出る前に、湊はぱっと咲いた花のような明るい笑顔を浮かべていた。
-[p]
-[voice storage="data1/ボイス/v_min0156.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ありがとっ！　お言葉に甘えて、これからもちょくちょく遊びに来るから仲良くしてね！」
+诶，她过来聊天真的好吗？毕竟她没发现我是谁，应该不能对我本人谈对我的心意吧？不过在我得出答案之前，凑脸上已经露出了仿佛绽放的鲜花一般明媚的笑容。亾v_min0156亂柳之濑凑亃「谢谢你！那就恭敬不如从命，我以后也会时常过来玩的，要好好相处哦！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [cm]
-それに接触が増えると性別がバレる確率も高くなる……なんてことに気付いたけど後の祭りだった。せめて「仕事の手の空いたときならお付き合いします」程度にしておけばよかった。
-[p]
-[voice storage="data11/ボイス/v_asa0341.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい。三年間よろしくお願いいたします。桜小路家の使用人として心を込めてお世話いたします」
+而且多接触的话，被拆穿性别的概率也会变高……虽然意识到了这些，不过为时已晚。至少留个「如果手头没有工作的话再来陪您」这种程度的余地就好了。亾v_asa0341亂小仓朝日亃「好、好的。这三年里请多关照了。我会作为樱小路家的女仆全心全意服侍您的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_08"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_min0157.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「まーたそんなのいいって！　でも周りの目が気になるって言うなら、たまには二人でどこか出かけたりしよーね！　二人きりならお嬢様とか関係ないし！」
+亾v_min0157亂柳之濑凑亃「又来了，不要这样啊！不过如果说你在意周围人的眼光的话，偶尔我们就两个人单独去哪里玩吧！两人独处的话就跟小姐和佣人什么的没关系啦！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [cm]
-湊はすっくと立ちあがった。話しに来たというより、僕の身体が心配で、軽く様子を見に来ただけみたいだ。
+凑嚯地站了起来。她好像并不是来聊天，而只是因为担心我的身体，才过来看看情况的。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
-[voice storage="data1/ボイス/v_min0158.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それじゃみんなのとこ戻るね。朝日は早く寝ないと駄目だよ？」
+亾v_min0158亂柳之濑凑亃「那么我就回大家那里了，朝日不可以睡得太晚哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
-[voice storage="data11/ボイス/v_asa0342.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。おやすみなさいませ」
+亾v_asa0342亂小仓朝日亃「好的，晚安」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_min0159.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、おやすみ」
+亾v_min0159亂柳之濑凑亃「嗯，晚安」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_04.png"]
 [cm]
-最後に湊が、布団の上からぽんと体を叩いてくれた。
+最后，凑隔着被子轻轻地拍了下我的身体。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-湊は優しいな……一本気なところは変わってない。昔の僕は、湊のそんな性格が大好きだった。
+凑真是温柔啊……她那种单纯一点都没变，我以前也很喜欢凑的这种性格。
 [p]
 [layopt layer=4 page=fore visible=false]
 [cm]
-性別は隠したままだけど、仲良くできるといいな……ん？　ドアに隙間が開いてる？
+虽然还对她隐瞒着性别，不过应该也能成为好朋友吧……嗯？门开了一个小缝？
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_08.png"]
 [stopbgm]
-[voice storage="data1/ボイス/v_nan0023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様に触んなっつっただろうが、何いきなり人の言うこと無視してんだよあの馬鹿。虫か？　虫けらだから人の言うこと無視したのか？　ウェットに飛んだ冗句じゃねえか、だったら虫みてえに潰してやるよ」
+亾v_nan0023亂名波七爱亃「我应该说过不准碰大小姐了吧，为什么突然无视别人说的话啊，那个笨蛋，你是虫子吗？因为是虫子所以才会无视别人的话吗？这样的话还真是个让人作呕的笑话啊，直接把你当成虫子干掉好了。（注：“虫子”和“无视”发音接近，所以是个谐音笑话）」
 [p]
 [font size="4:4"]
 [layopt layer=4 page=fore left=1300 top=0]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_08.png"]
-[voice storage="data1/ボイス/v_nan0024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「テメエは過去に見てきたどの女よりも可愛さが完成されているのに、何故かどこか女性らしさが欠けていて、そこにお嬢様が惹かれていくんじゃないかと思うと七愛は妬ましく憎らしくとても恐ろしい」
-[p]
-[voice storage="data1/ボイス/v_nan0025.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「『それは完全を夢みながら完結を知らず、次の美、未知の美へとそそのかされていた』。恋とは無縁そうだから今回は許してやるけど、次はない、七愛はもう許さない、二度と許さない許さない許さない……」
-[p]
-[voice storage="data1/ボイス/v_nan0026.ogg"]
-[cm]
-[font size=20 color=0xffffff]【名波七愛】[/font][r]「『ポケットをさぐると、小刀と手巾に包んだ○○○○○の瓶とが出て来た』。七愛はいつでもクチュッとやれる。くたばれリア充、私は生まれた時から約束された幸福を猜む。貴様のことだアアアァー！　ウワァー！」
+亾v_nan0024亂名波七爱亃「你这家伙明明比我过去见过的女人都更可爱，不知为什么在某些地方又缺少女人味，就是这一点引诱了大小姐吗，这样一想七爱就好嫉妒好恨好害怕啊」亾v_nan0025亂名波七爱亃「『那是一边梦想着完美，一边不知休止地继续被下一种美、未知的美所唆使、诱惑』。因为好像和恋爱没有关系，所以这次先饶了你，不过没有下次了，七爱不会再原谅你了，下一次绝不原谅绝不原谅绝不原谅……」亾v_nan0026亂名波七爱亃「『探了探口袋，就摸到了小刀和用手帕包起来的○○○○○瓶』。七爱随时都能给你咔嚓一下。去死吧现充，我从出生开始就一直嫉恨着那种命中注定幸福的人。就是你啊啊啊啊啊——！呜哇啊——！」
 [p]
 [font size="7:7"]
 [font size="24:24"]
@@ -1359,17 +1191,17 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_08.png"]
 [cm]
-やがてドアは自然に閉まったけど、その後も外から恨めしい声が聞こえてきた。僕はドアの前から、ごめんなさい、許してくださいと何度も、何度も謝った。
+虽然门最后关上了，不过这之后也能听到充满恨意的声音从外面传来。非常对不起，请原谅我，我在门前无数次无数次地道歉着。
 [p]
 [playse storage="data5/効果音/se246.ogg" channel="1"]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [faceimg file="none"]
 [stopse channel="1"]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C04_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_01a.ks" target="*MAIN"]

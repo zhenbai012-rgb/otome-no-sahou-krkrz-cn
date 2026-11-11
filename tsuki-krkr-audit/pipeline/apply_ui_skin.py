@@ -50,7 +50,7 @@ VALUES = {
     "defaultFontSize":    "24",
     "defaultLineSpacing": "8",
     "defaultPitch":       "0",
-    "userFace":           '"ＭＳ Ｐ明朝,MS PMincho,Yu Mincho,SimSun,ＭＳ ゴシック"',
+    "userFace":           '"SimHei,黑体,Microsoft YaHei,SimSun,ＭＳ Ｐ明朝"',
     "defaultChColor":     "0xffffff",
     "defaultBold":        "false",
 

@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"午前のお茶会レモンティー編\"|\"４月上旬\""]
+[scenetitle arg="\"上午的茶会 柠檬茶篇\"|\"4月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/C04_01C.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_01c.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -30,36 +30,32 @@
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
 [playbgm storage="data1/音楽/bgm13.ogg"]
 [playse storage="data5/効果音/se227.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0197.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あれ、いない？」
+亾v_min0197亂柳之濑凑亃「哎呀，人不在？」
 [p]
 [cm]
-ルナ様の部屋の扉には鍵が掛かっていた。ノックをしても返事はない。
+露娜大人的房门紧锁着，敲了敲也没有回应。
 [p]
 [playse storage="data5/効果音/se236.ogg" channel="2"]
-[voice storage="data1/ボイス/v_min0198.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあやっぱりアトリエだ。地下へゴー！」
+亾v_min0198亂柳之濑凑亃「那么果然是在工作室了，去地下吧！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data11/ボイス/v_asa0355.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの湊様、やはりやめておいた方が……」
+亾v_asa0355亂小仓朝日亃「那个凑大人，我觉得还是不要去比较……」
 [p]
 [layopt layer=3 page=fore visible=false]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [stopse channel="2"]
-[voice storage="data1/ボイス/v_min0199.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ダイジョブだって！　こう見えてルナとは結構仲いいんだよ。あの子はその程度のことで怒らないって」
+亾v_min0199亂柳之濑凑亃「没关系的啦！别看我这样，我和露娜的关系很好的。这种程度她是不会生气的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [cm]
-ホントに大丈夫かなあ。僕も前に、好奇心が勝ったせいで、軽い気持ちのまま訪ねて怒られたことがある。
+真的没关系吗。我之前也是，因为输给了好奇心，就轻率地过去拜访，结果让她生气了。
 [p]
 [cm]
 [cm]
@@ -74,11 +70,10 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [playse storage="data5/効果音/se618.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0200.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「もしもー？　あ、ルナ？　今からちょっと入るね」
+亾v_min0200亂柳之濑凑亃「喂喂？啊，露娜？我现在就进去了哦」
 [p]
 [cm]
-すごい。押せ押せだ。湊のアクティブなところは昔から変わらずで、僕は子どもの頃のように、ハラハラしながら彼女を見守ることしかできなかった。
+好厉害，威武霸气啊。凑这种主动出击的性格和以前完全没变，我也只能像小时候那样，提心吊胆地在一旁看着了。
 [p]
 [cm]
 [cm]
@@ -96,28 +91,25 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_05.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun0248.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「邪魔するな馬鹿たれ」
+亾v_lun0248亂樱小路露娜亃「别给我添乱，你这笨蛋」
 [p]
 [cm]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-怒られた。
+生气了。
 [p]
 [playbgm storage="data1/音楽/bgm01.ogg"]
-[voice storage="data1/ボイス/v_min0201.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ごめんなさい……」
+亾v_min0201亂柳之濑凑亃「非常对不起……」
 [p]
 [layopt layer=1 page=fore left=890 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_06.png"]
-[voice storage="data1/ボイス/v_lun0249.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日。君がいて、湊に何も言わなかったのか。そうか。私がアトリエへ篭っている場合はどうすればいいか、まだわかっていないようだな」
+亾v_lun0249亂樱小路露娜亃「朝日。你明明在，却什么都没有对凑说吗？是这样啊，我在工作室里专心设计的时候应该怎么做，你好像还不是很清楚啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -126,12 +118,10 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
-[voice storage="data1/ボイス/v_min0202.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちちち違うよ！？　朝日は何度か私を止めたよ？　ユーシェも瑞穂さんも！　でもあの、私が大丈夫大丈夫って言って聞かなくて！」
+亾v_min0202亂柳之濑凑亃「不不不不是这样的啊！？朝日制止了我好几次哦？尤希和瑞穗也是！只是那个，我一直说没关系没关系，就没听她们的！」
 [p]
-[voice storage="data1/ボイス/v_lun0250.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「じゃあ悪いのは全て湊か。よし、定規で素肌を叩こう。足を出せ」
+亾v_lun0250亂樱小路露娜亃「那么全都是凑的错吗？好，用规尺直接打在肌肤上吧，把腿伸出来」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -140,74 +130,61 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_min0203.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あー待って待って、私が全て悪いかって言うと、それは観念論の問題だよね。だからまあ、私一人が罰を受ければいいかっていうと、朝日がほんの少しでも受け持ってくれると嬉しいな」
+亾v_min0203亂柳之濑凑亃「啊——等等等等，说全都是我不对，这也太过于唯心主义了呢。所以那个，也就是说只有我一个人接受惩罚不太好吧，如果朝日也能帮我分担一点就太好了」
 [p]
-[voice storage="data11/ボイス/v_asa0356.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様？　裏切りました？」
+亾v_asa0356亂小仓朝日亃「凑大人？你卖队友啊？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_lun0251.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「冗談だ。仮にも客である湊を定規で叩けるわけがないだろう。というわけで朝日、尻を出せ」
+亾v_lun0251亂樱小路露娜亃「我开玩笑的。无论怎样，也没有让身为客人的凑被规尺打的道理吧。所以朝日，把屁股露出来」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data11/ボイス/v_asa0357.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様酷い！」
+亾v_asa0357亂小仓朝日亃「露娜大人好过分！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="振動" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0204.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「やめてあげて！　いくらルナの付き人とは言え、朝日がかわいそうだよ！　体罰よくない！」
+亾v_min0204亂柳之濑凑亃「手下留情啊！朝日虽说是露娜的佣人，但也很可怜的！体罚一点都不好！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
-[voice storage="data11/ボイス/v_asa0358.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの、湊様？　一見すると、かわいそうな使用人を庇ってる風ですけど、私を追いこんだのは湊様ですよ？　完全に巻き添えですよ？」
+亾v_asa0358亂小仓朝日亃「那个，凑大人？乍一看您好像是在袒护可怜的女仆，不过让我陷入这种危险境地的正是凑大人啊？完全被您牵连了啊？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_min0205.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ私に裏切られてルナから叩かれるのと、助けてもらって叩かれないのとどっちがいい？」
+亾v_min0205亂柳之濑凑亃「那么被我背叛之后再被露娜打，和我帮助你之后免于体罚，哪一个比较好？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data11/ボイス/v_asa0359.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「助けてくださいお願いします……」
+亾v_asa0359亂小仓朝日亃「拜托您帮帮我……」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
 [faceimg file="朝日/ASA_F_5_0_14"]
-[voice storage="data1/ボイス/v_min0206.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だって。というわけで、朝日のことを許してあげて」
+亾v_min0206亂柳之濑凑亃「我就说嘛。所以，原谅朝日吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [cm]
-明るい笑顔で言われた。昔からちょっと憎たらしいくらいの時でも、湊のこの表情を見せられると許してあげなくちゃって気持ちになる。そういえば湊の悪戯がバレて、それを僕が庇って……なんてこともあったな。なんだか懐かしい。へへ。
-[p]
-[voice storage="data1/ボイス/v_lun0252.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「微笑み合ってるところに悪いが、誰が許すと言った」
+凑一脸灿烂的笑容说道。以前就是这样，即使有时会觉得她有点可恨，但见到这种表情后就不得不原谅她了。这么说来，凑的恶作剧被拆穿之后，我去袒护她……这种事也发生过啊。总觉得有点怀念，嘿嘿。亾v_lun0252亂樱小路露娜亃「虽然在你们相视而笑的时候打扰很不好意思，不过我可没说要原谅朝日」
 [p]
 [layopt layer=2 page=fore left=515 top=0]
 [layopt layer=2 page=fore visible=true]
@@ -215,37 +192,34 @@
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_m_2_2_08.png"]
 [playse storage="data5/効果音/se021.ogg" channel="1"]
 [cm]
-[fx kind="effect" motion="フラッシュ点滅"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵"]
 [playse storage="data5/効果音/se105.ogg" channel="2"]
-[voice storage="data11/ボイス/v_asa0360.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ぁいたあっ！」
+亾v_asa0360亂小仓朝日亃「好疼！」
 [p]
 [font size="29:29"]
-[fx kind="effect" file="effect/effect01" motion="振動" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦"]
 [layopt layer=2 page=fore left=640 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_05.png"]
 [playse storage="data5/効果音/se022.ogg" channel="2"]
 [cm]
-[fx kind="effect" motion="フラッシュ点滅"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵"]
 [playse storage="data5/効果音/se106.ogg" channel="1"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
-[voice storage="data1/ボイス/v_min0207.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いたあぁい！」
+亾v_min0207亂柳之濑凑亃「好疼啊！」
 [p]
 [cm]
-ルナ様は容赦なかった。定規で一閃、露出している肌に一撃ずつ加えていった。
+露娜大人毫不留情，尺规一闪，就在露出来的肌肤上施加了一击。
 [p]
 [font size="24:24"]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_07.png"]
-[voice storage="data1/ボイス/v_min0208.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、あのあの、私、客人だから許されるんじゃ……」
+亾v_min0208亂柳之濑凑亃「那、那个那个，我，不是说因为是客人，所以可以被原谅吗……」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
@@ -255,8 +229,7 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_lun0253.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あらやだうっかり。あまりに安心しているから、世の中の厳しさを叩きこみたくなった」
+亾v_lun0253亂樱小路露娜亃「哎呀，一不留神就打了。因为你看起来太过松懈了，就忍不住想让你体会一下社会的艰辛」
 [p]
 [layopt layer=2 page=fore left=390 top=0]
 [layopt layer=2 page=fore visible=true]
@@ -264,48 +237,39 @@
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_07.png"]
 [stopse channel="1"]
 [stopse channel="2"]
-[voice storage="data11/ボイス/v_asa0361.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うう……ルナ様、体罰は嫌いだっていつも言ってるのに」
+亾v_asa0361亂小仓朝日亃「呜呜……露娜大人，明明一直都说什么讨厌体罚的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
 [faceimg file="朝日/ASA_F_5_0_13"]
-[voice storage="data1/ボイス/v_lun0254.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その大嫌いな行為をするほど、デザインを邪魔されたことは許せなかったと解釈しろ。それと、音は派手でも痛くはない叩き方を身に付けている」
+亾v_lun0254亂樱小路露娜亃「那你就解释成：比起这种我最讨厌的行为，打扰我的设计更加不可原谅吧。还有，我是掌握了声响很大，但却不怎么疼的打人技巧的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
 [cm]
-あ、ほんとだ。肌が赤くなってないし、それほど痛くない。
-[p]
-[voice storage="data1/ボイス/v_lun0255.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「というわけだ湊。親しき仲にも礼儀あり。私がアトリエにいる時は声を掛けるな」
+啊，真的。皮肤没有变红，也没有那么疼。亾v_lun0255亂樱小路露娜亃「所以说，凑，就算关系再好也要保持礼貌。我在工作室的时候就不要来找我了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
-[voice storage="data1/ボイス/v_min0209.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもルナ、いっつもアトリエに篭ってるよ？　どうしても話したい時はどうすればいい？　ルナの顔を見たくて仕方なくなった時は？」
+亾v_min0209亂柳之濑凑亃「但是露娜，你一直都把自己关在工作室里啊？无论如何都想和你聊天的时候该怎么办？忍不住想看露娜的脸的时候又该怎么办？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_09.png"]
-[voice storage="data1/ボイス/v_lun0256.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「屁理屈を。緊急時なら声を掛けても構わない。だがそれ以外の時は集中させてくれ。顔は写真で我慢しろ」
+亾v_lun0256亂樱小路露娜亃「强词夺理，事态紧急的时候当然可以来找我。不过除此之外的时间，请你让我集中精力。至于脸嘛，就看照片忍耐下吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data1/ボイス/v_min0210.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、わかった！　じゃあ写メ撮っていい？　会いたい時はそれで我慢する」
+亾v_min0210亂柳之濑凑亃「嗯，我知道了！那么可以拍张照吗？想和你见面的时候就用这个忍耐一下」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -326,20 +290,18 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_05.png"]
-[voice storage="data1/ボイス/v_lun0257.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「恋人か」
+亾v_lun0257亂樱小路露娜亃「你是我的恋人吗」
 [p]
 [layopt layer=1 page=fore left=890 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_08.png"]
 [cm]
-ルナ様の定規ツッコミをかわしつつ、湊はケーキ屋のマスコットよろしくウインクしながら舌を出した。
+凑一边躲掉露娜大人的规尺攻击，一边吐出活像蛋糕店的吉祥物一样粉红的小舌头。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min0211.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ごめんねルナ。みんなでお茶してたから、一人だけ声掛けないのも嫌だなと思って」
+亾v_min0211亂柳之濑凑亃「抱歉哦露娜。因为之前大家在一起喝茶，就觉得不叫上你的话也不太好」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -352,26 +314,20 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
-[voice storage="data1/ボイス/v_lun0258.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は一人でも構わないんだ。湊たちと話したくないわけじゃないが、今はデザインに集中したい。気を使ってくれた礼は言っておく」
+亾v_lun0258亂樱小路露娜亃「我一个人也没关系，虽然并不是不想和凑你们说话，但现在更希望能专注于设计。不过还是谢谢你这样为我着想」
 [p]
 [layopt layer=2 page=fore left=390 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
-[voice storage="data1/ボイス/v_min0212.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うんわかった。じゃあルナの気が向いた時は声掛けてね。私はいつでもウェルカムだから」
+亾v_min0212亂柳之濑凑亃「嗯，我知道了。那么露娜有兴致的时候就来找我哦，我无论何时都很欢迎你的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [cm]
-そげない対応をされても、湊はにこにこ笑っていた。親切の押し売り。さすがのルナ様も、大きく溜息をついた。
-[p]
-[voice storage="data1/ボイス/v_lun0259.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……集中が途切れて、一度気持ちをリセットしたいんだ。少しだけ雑談に付きあってくれ」
+即使被随便敷衍了一下，凑也依然用一幅笑眯眯的样子待人。这是亲切感的强行推销啊，就连露娜大人也深深地叹了一口气。亾v_lun0259亂樱小路露娜亃「因为注意力被打断了……我也想稍微转换一下心情，那就和你们少聊一会吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -380,12 +336,10 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_min0213.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん！　ありがと！」
+亾v_min0213亂柳之濑凑亃「嗯！谢谢你！」
 [p]
-[voice storage="data11/ボイス/v_asa0362.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、ではお飲み物をお持ちします。それと、他のお二人もお誘いした方がよろしいでしょうか」
+亾v_asa0362亂小仓朝日亃「啊，那么我去拿点喝的东西来。还有，是不是把另外两位也一起邀请过来比较好呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -394,11 +348,10 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_05.png"]
-[voice storage="data1/ボイス/v_lun0260.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あー駄目だ駄目だ。全員揃ったら、いつまで経っても再開できなくなる。今日は私と湊と朝日の三人で充分だ」
+亾v_lun0260亂樱小路露娜亃「啊——不行不行。所有人都聚到一起，就别想回到设计工作中去了。今天只有我和凑还有朝日三个人就够了」
 [p]
 [cm]
-僕も参加させてもらえるんだ。ルナ様のアトリエにお邪魔できるのが好きだから嬉しい。これで少しは明日の緊張を紛らわせることができそうな気がした。
+我也被允许加入她们中间了。因为很喜欢拜访露娜大人的工作室，我真的很开心，甚至连明天开学而产生的紧张也因此得到了缓解。
 [p]
 [cm]
 [cm]
@@ -418,196 +371,159 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-[voice storage="data1/ボイス/v_min0214.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ルナはどうしてそんなにデザイン画を描くのが速いの？」
+亾v_min0214亂柳之濑凑亃「露娜画服装设计图的速度为什么这么快呀？」
 [p]
 [cm]
-[voice storage="data1/ボイス/v_lun0261.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「毎日描いてるからだ」
+亾v_lun0261亂樱小路露娜亃「因为每天都画」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 [cm]
-反論の余地がない的確な回答だった。
-[p]
-[voice storage="data1/ボイス/v_min0215.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「何かちょっとでも速くなるコツはないかな？　私、明日からの授業に付いていけるか心配で。ルナからアドバイス貰えればと思ったんだ」
+毫无反驳余地而又的的确确的回答。亾v_min0215亂柳之濑凑亃「有没有什么能稍微提高一点速度的秘诀呢？我很担心自己能不能跟得上明天开始的课程啊。所以露娜能不能给我一点建议呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
-[voice storage="data1/ボイス/v_lun0262.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんだ、私と話す用事があったんじゃないか。どうしてそれを最初に言わない。服飾の用件なら大切なことだ、それなら叩いたりしない」
+亾v_lun0262亂樱小路露娜亃「什么嘛，原来是有事要和我商量啊。为什么一开始不说出来呢。既然与服装设计有关，这样我就不会打你了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data1/ボイス/v_min0216.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え？　これって『緊急な用事』に入るんだ？」
+亾v_min0216亂柳之濑凑亃「诶？这个可以归入『紧急情况』的范围里吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_lun0263.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「毎度話しに来られても困るが、明日からの授業に備えたいということであれば。グループでの衣装製作が始まった時は私が助けてもらうことになるだろう？　湊の腕が向上するなら協力は惜しまないつもりだ」
+亾v_lun0263亂樱小路露娜亃「虽然每次都来也会让我很为难，不过为了明天开始的课程做准备的话就没关系。而且刚开始分组制作服装的时候，我也需要你们的帮助对吧？如果能帮助凑提高水平，我是不会吝惜自己的帮助的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 [cm]
-あ、ルナ様優しい。自分の為だ的なことを言ってるけど、なんだかんだ言って湊にアドバイスはしてくれるみたいだ。
-[p]
-[voice storage="data1/ボイス/v_lun0264.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「結論から言うと、即座に手が速くなるコツはない。毎日自分で決めた数を必ず描け」
+啊，露娜大人好体贴。虽然说得像是为了自己，可讲了半天应该还是会给凑提建议的。亾v_lun0264亂樱小路露娜亃「从结论而言，没有能马上提高绘图速度的窍门。每天给自己规定一定数量的设计图，然后全部画完吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
 [cm]
-でもやっぱり容赦なかった。湊の頼みの綱をばっさりと切りおとした。
-[p]
-[voice storage="data1/ボイス/v_min0217.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「う、うぅ、厳しい。ルナ、それは厳しいよ」
+果然毫不留情啊，干净利索地斩断了凑唯一的希望。亾v_min0217亂柳之濑凑亃「呜，呜呜，太严格了。露娜，这样太严格了啦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_06.png"]
-[voice storage="data1/ボイス/v_lun0265.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「甘えるな。急がば回れなどと教師みたいなことを言うつもりはないが、速さは地道に数を重ねることで身につくものだ。一枚一枚を丁寧に描いても、芸術品ではないから評価されない」
+亾v_lun0265亂樱小路露娜亃「别撒娇，虽不打算像老师那样说『欲速则不达』这种说教的话，速度是要靠脚踏实地积累数量才能训练出来的东西。就算认认真真地画了一张又一张，如果不是艺术品的话就得不到认可」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_lun0266.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「最初は無茶な設定でもいいから、とにかく決めた枚数を目指して描け。描ききれなければ、次の日は目標の数を５枚下げろ。目標をクリアできたら、同じ数で今後は丁寧に描くことを心掛けろ」
+亾v_lun0266亂樱小路露娜亃「最开始可以设定一个无法完成的目标，然后想方设法试着将它们尽量画完。如果画不完的话，第二天就把目标数量下调5张。等到能完成目标之后，再去认真画好相同数量的图纸」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data1/ボイス/v_lun0267.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それを繰りかえしている内に、自然と慣れてきて手が早くなる。私はそうだった」
+亾v_lun0267亂樱小路露娜亃「重复这个过程时，自然就能习惯，速度也会变快。我就是这样做的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data1/ボイス/v_min0218.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あれ……私、いつの間にか諭されてる。ルナがいいこと言ってくれてる」
+亾v_min0218亂柳之濑凑亃「哎呀……我不知不觉中就受教了。露娜给我提了很好的建议啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_lun0268.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「授業料。百万円」
+亾v_lun0268亂樱小路露娜亃「学费，一百万日元」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[voice storage="data1/ボイス/v_min0219.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そして台無しだ」
+亾v_min0219亂柳之濑凑亃「光辉形象瞬间崩塌了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [cm]
-たははと笑う湊につられたのか、ルナ様もくすりと口端を緩めた。結局、具体的に手の速くなる方法は教えてくれなかったけど、湊の緊張は少し和らいだみたいだ。
+是被「啊哈哈」地笑着的凑影响了吗，露娜大人也噗嗤一声笑了出来。结果，露娜大人虽然没有教给凑具体应该怎样提高绘图速度，但凑的紧张感似乎减轻了一些。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data1/ボイス/v_lun0269.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「うん……それにしても、湊の向上心は思ったより高かったんだな。随分とデザインに対してアクティブじゃないか」
+亾v_lun0269亂樱小路露娜亃「嗯……话说回来，凑的进取心比我想象中要强呢。没想到你对服装设计相当积极啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_04.png"]
-[voice storage="data1/ボイス/v_min0220.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そ、そりゃそうだよ。だって明日から学校へ入るんだよ？　置いていかれたくないし、みんなの足を引っ張りたくないよ。それ以上に、服飾の世界でお仕事したい理由もあるし」
+亾v_min0220亂柳之濑凑亃「那，那当然了。因为明天就要开学了啊？我既不想落在后面，也不想拖大家的后腿嘛。除此之外，我想在服装设计界工作也是有理由的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
-[voice storage="data1/ボイス/v_lun0270.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その理由なら前に聞いたが、恋愛程度のものだろう？」
+亾v_lun0270亂樱小路露娜亃「这个理由我之前听说过，就是恋爱之类的东西吧？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_08.png"]
 [cm]
-危うく紅茶を噴くところだった。湊はルナ様に初恋のことを話してたんだ。湊からすれば、服飾業界を目指す理由を聞かれたとして、隠すことでもないと思ったんだろうけど……。
+还是差点把红茶喷了出来，凑对露娜大人说过初恋的事了。虽说我事先已经想到了，凑被问到想进入服装设计界的理由时，应该会毫无保留地全盘托出的……
 [p]
-[fx kind="effect" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" motion="墶徴寕"]
 [playse storage="data5/効果音/se310.ogg" channel="1"]
-[voice storage="data1/ボイス/v_lun0271.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「悪いが『たかだか初恋で』と思ってしまっていた。本音を言えば、あまり向上意欲があるとは思っていなかった。すまないと思っている」
+亾v_lun0271亂樱小路露娜亃「虽然很不好意思，之前我确实认为『不过是初恋而已』。说实话，我以前并不觉得你会有什么进取心，现在我感到有些歉意了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[voice storage="data1/ボイス/v_min0221.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「まあしょうがないよ。『初恋で将来決めるのってどうなの？』って自分でも思ったから。実際、何度か吹っ切ろうとはしたよ？」
+亾v_min0221亂柳之濑凑亃「哎呀这也是没办法的，因为我自己也想过『用初恋决定自己的未来算什么嘛？』。其实，我好多次都打算要放弃了哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
-[voice storage="data1/ボイス/v_min0222.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でも駄目なんだ。ゆうちょに『かわいい』って言ってもらえる場面を想像するだけで……たはは、今もそうなっちゃったけど、内側からもの凄いエネルギーが湧いてくるんだもん。他のことが手につかないくらい」
+亾v_min0222亂柳之濑凑亃「可做不到啊，只是想象到小游对我说『很可爱啊』的情景……啊哈哈，其实现在也是如此，内心就会涌起很大的动力呢。大到没办法去做其它的事情了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [cm]
-この話を聞くたびに、三年後は湊に謝る覚悟を決めておかなくちゃいけないのかと思うと、こっちも申し訳なさで頭がパンクしそうになる。
-[p]
-[voice storage="data1/ボイス/v_lun0272.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は恋をしたことがないから偉そうに言えないが『恋は一時の錯覚だ』なんて類の言葉は、あらゆる比喩表現を用いて星の数ほどあるだろう？　ずいぶんと長い錯覚に囚われているんだなと思う」
+听到这句话，想到自己还在犹豫三年之后是不是必须要向凑道歉，脑袋就已经快被歉意撑破了。亾v_lun0272亂樱小路露娜亃「虽然我没有谈过恋爱，不能说多么了不起的话。不过『恋爱是一时的错觉』这类说法，加上各种比喻的表述方式有漫天繁星那么多吧？我觉得你还真是在错觉中沉迷了相当长的时间呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data1/ボイス/v_min0223.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「『恋愛とは忍耐である』萩原朔太郎」
+亾v_min0223亂柳之濑凑亃「『所谓的恋爱就是忍耐』萩原朔太郎」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_1_00.png"]
-[voice storage="data1/ボイス/v_lun0273.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「『恋愛を前にしてただ一つの勇気は逃げることである』ナポレオン・ボナパルト」
+亾v_lun0273亂樱小路露娜亃「『在爱情的战场上，唯一的获胜秘诀就是逃跑』拿破仑·波拿巴」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data1/ボイス/v_min0224.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んーでも、ルナは昔の私を知らないから驚かないだろうけどさ。ほんとにその、いわゆる錯覚？　一度の錯覚で、人生変えられちゃったんだもん。私がスカートを穿くなんて、子どもの頃の私が一番信じないよ」
+亾v_min0224亂柳之濑凑亃「呜——不过，露娜不知道我以前的样子，所以才不会觉得吃惊吧。那个真的是所谓的错觉吗？因为一次错觉，我的人生都被改变了呢。我竟然会穿裙子，这种事，小时候简直无法相信呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_02.png"]
-[voice storage="data1/ボイス/v_lun0274.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だったらさっさと会いに行けばいいだろう。それだけの行動力があれば、たとえ居場所が海外だろうと壁にならないはずだ。どうして本人のもとへ行って告白しないんだ」
+亾v_lun0274亂樱小路露娜亃「那么你快点去见他不就好了。既然有这么强大的行动力，就算他在海外也绝对不足以成为障碍的。为什么你不去他本人所在的地方告白呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -616,8 +532,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
-[voice storage="data1/ボイス/v_min0225.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「簡単に言わない！　こっちにも色々と準備あるの！　てかそんな簡単に告白できないのが恋なの！」
+亾v_min0225亂柳之濑凑亃「不要说得那么简单！我也是要做各种各样的准备的！而且正因为无法随随便便告白才算是恋爱！」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
@@ -627,148 +542,116 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
-[voice storage="data1/ボイス/v_lun0275.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「め、めんどくさい……」
+亾v_lun0275亂樱小路露娜亃「好，好麻烦……」
 [p]
 [layopt layer=2 page=fore left=290 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
-[voice storage="data1/ボイス/v_min0226.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私の人生の中で『今の自分が一番かわいい！』って言える自信がまだないから！」
+亾v_min0226亂柳之濑凑亃「因为我还没有能够说出，『在我的人生中，现在的我是最可爱的！』这种话的自信啦！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_05.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun0276.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私が認めてやる。湊は充分かわいい。それじゃ駄目なのか」
+亾v_lun0276亂樱小路露娜亃「我来认可你，凑已经足够可爱了，这样不行吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
-[voice storage="data1/ボイス/v_min0227.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「駄目だねえ。これだけはしくじるわけにいかないので」
+亾v_min0227亂柳之濑凑亃「不行啦，因为这个是绝对不能允许失败的啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [cm]
-僕も今の湊は充分かわいいと思うよ。小倉朝日に言われても意味がないんだろうけど。
+我也认为现在的凑已经够可爱的了。不过这话由小仓朝日说出来应该也没意义吧。
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_09.png"]
-[voice storage="data1/ボイス/v_lun0277.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「湊の不幸を祈るつもりはないが、相手がとんでもない不細工に育っていたのを知って、それでも心から好きだと言えるかは興味あるな」
+亾v_lun0277亂樱小路露娜亃「虽然没有要诅咒凑的意思，不过我很好奇，即便知道了对方长大后的样子惨不忍睹，你也仍然能发自内心地说喜欢他吗」
 [p]
 [layopt layer=2 page=fore left=390 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_09.png"]
 [cm]
-ぶっそうなこと言わないでください。
-[p]
-[voice storage="data1/ボイス/v_lun0278.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それでも気持ちがブレなけば真実の愛だと認めるよ。ああ、大蔵遊星が不細工になってないかな。それか、少女趣味やホモ・セクシャル等の、通常とは異なる性的嗜好に目覚めていて欲しい。女装趣味とかな」
+不要说这种可怕的话啊。亾v_lun0278亂樱小路露娜亃「如果你的心意仍然不变，我就承认那是真正的爱。啊啊，大藏游星应该不会长得很难看吧。那么，真希望他能在一些少女的爱好或者同性恋之类异乎寻常的性癖上获得觉醒啊。比如女装癖之类的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-じょ、女装はしちゃってます。鏡を見て悦んではいないから、目覚めて……はないと思います。
-[p]
-[voice storage="data1/ボイス/v_min0228.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ホモ・セクシャルかあ……それは少しありえるかも。顔がすごく綺麗だったから、そっち系の人には好かれてそうなんだよ。そのくせ性格は男らしいとこあったし。あれ、ゲイに育ってないか心配になってきた」
+我，我正穿着女装。照镜子时还是不会感到愉悦的，所以我想这大概……不算觉醒吧。亾v_min0228亂柳之濑凑亃「同性恋吗……这个说不定有可能。因为他的脸非常漂亮，好像确实会惹得那些人喜欢呢。明明如此，性格上还是很有男子气概的。哎呀，有点担心他会不会变成基佬了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
 [cm]
-なにか妙な疑いをかけられてる！　ないない、それはない！　この前男の人に声を掛けられたけど、恋愛感情はない！ていうか男らしい人が好きな場合「ザ・筋肉！」とか「ザ・マッチョ！」って体格の人がタイプだと思うんだ。僕は筋肉が全然付かないから駄目だよ。あれ……でも僕、昔からこういう体型だったような？　外見としてマッチョな要素がないのに、湊は何をもって大蔵遊星を男らしいと思ったんだろう。
-[p]
-[voice storage="data1/ボイス/v_lun0279.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私も財界の大家、大蔵家の話くらいは耳にしている。直接会ったことはないが、遊星という男は女みたいでひょろっちぃ奴だと聞き及んでいるぞ」
+总觉得被强加上了奇怪的嫌疑！没有没有，这个没有啊！虽然之前被男人搭讪了，不过我对他是没有恋爱感觉的！顺便一提，我觉得喜欢有男子气概的人应该会更中意「The·肌肉男！」或者「The·纯爷们！」之类的体型吧。我完全没肌肉，所以不行的。哎呀……不过我以前好像就是这种体型啊？从外表上明明看不出任何有男人味的特征，凑到底是因为什么才会觉得大藏游星有男子气概呢。亾v_lun0279亂樱小路露娜亃「关于财界名门，大藏家的情况，我也略有耳闻。虽然没有亲眼见过，但我听说这个叫游星的男孩子是个像女孩一样纤细瘦弱的家伙啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
 [cm]
-そして僕が思っていることをルナ様がそのまま言ってくれた。不名誉ではあるけど、本人も否定するつもりがないからルナ様は間違ってない。
-[p]
-[voice storage="data1/ボイス/v_min0229.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んー、確かに腕は細かったな。喧嘩したら絶対に私が勝ちそう……っていうか、喧嘩すらしたことなかったし。怒るっていう感情に乏しい子だったかもしれない」
+于是我的心事就被露娜大人这样说出来了。虽然很丢脸，不过连本人都不打算否定，露娜大人说得没错。亾v_min0229亂柳之濑凑亃「嗯——他的胳膊确实很细呢。如果打起架来绝对会是我赢……或者说，我们连架都没有打过。他说不定是个缺少『愤怒』这种感情的人呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_lun0280.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「踏めば踏むほど這い蹲るタイプか」
+亾v_lun0280亂樱小路露娜亃「是越被踩就越卑躬屈膝的类型吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[voice storage="data1/ボイス/v_min0230.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもそんな子がだよ？」
+亾v_min0230亂柳之濑凑亃「但就是这样的人哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_14.png"]
 [cm]
-マイペースで話していた湊の声に、突如熱が宿った。拳を握ったその手が赤い。
-[p]
-[voice storage="data1/ボイス/v_min0231.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私がいざって時に熱くなってくれたらどう思う？　大の大人が揃って手を咥えてる時に、一人だけ歯を食いしばって私のもとへ駆けつけてくれたらどう思う？」
+一贯按平常的风格说话的凑，突然抬高了声调。那只紧握成拳头的手也有些发红。亾v_min0231亂柳之濑凑亃「如果他在我有危险时会充满热心的话你怎么看？在那些成年人都聚在一起束手无策时，只有他一人咬紧牙关冲到我身边的话你怎么看？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_lun0281.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ほう？　たとえば？」
+亾v_lun0281亂樱小路露娜亃「哦？比如说呢？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_min0232.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「木から落ちたんだ。いま見たら大したことないのかもしれないけど、当時の私からすれば大きい、大っきい木だよ」
+亾v_min0232亂柳之濑凑亃「我从树上掉下来了。虽然现在看起来并不算什么了不起的事，对当时的我来说，那可是一棵很大很大的树哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_min0233.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私がよじのぼって、足を滑らせて落ちちゃって。掴まろうとして伸ばした手が、目の前の枝に全然届かなかったのを覚えてる」
+亾v_min0233亂柳之濑凑亃「我爬到树上，结果脚下一滑摔了下去。记得当时自己虽然伸手想要抓住面前的树枝，但是完全够不到」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_02.png"]
 [cm]
-え、それは……覚えてる。湊ほど昔のことを覚えていない僕だけど、その事件は一大事だったから、当時の光景が鮮明に思いだせる。
+呃，这事……我记得。虽然我对以前的事不像凑记得那么清楚，但这可是件大事，所以现在还能清晰地回想起当时的情景。
 [p]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_07.png"]
-[voice storage="data1/ボイス/v_min0234.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「で、そのまま真っ逆さまー！　なんだけど、周りに居た大蔵家の使用人が誰も動けなくて」
+亾v_min0234亂柳之濑凑亃「然后，就那样一个倒栽葱掉下来了！不知为什么，周围的大藏家的佣人谁都没有动」
 [p]
-[voice storage="data1/ボイス/v_lun0282.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんだそれは、湊を守るためにいたんだろう？　大蔵家の使用人は使えないな。ようし、私がきつく文句を言ってやる。朝日、君は元々大蔵家の使用人だったな」
+亾v_lun0282亂樱小路露娜亃「这算什么嘛，他们不是为了保护凑而呆在那里的吗？大藏家的佣人真没用。好，我会替你严厉地教训他们的。朝日，你本来是大藏家的佣人吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -798,16 +681,14 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_min0235.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だけど動けない使用人さんたちを尻目に、その場の誰よりも先にゆうちょが駆けこんできて！　すんごい速かった！　も、普段の何倍も何倍も何倍もの速度で走ってきて！」
+亾v_min0235亂柳之濑凑亃「但是小游把那些动弹不得的佣人甩在后面，比在场的任何人都要快地跑过来了！跑得超级快！啊，用比平时快好几倍好几倍好几倍的速度跑过来了！」
 [p]
 [layopt layer=1 page=fore left=890 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0283.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なに、本当か？　やるじゃないか、いいぞ大蔵遊星」
+亾v_lun0283亂樱小路露娜亃「什么，真的吗？不是挺能干嘛，干得漂亮大藏游星」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -830,27 +711,24 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
 [playse storage="data5/効果音/se017.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0236.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そして間一髪スライディング！　地面を滑ってザザーって！　数メートル上から落ちてきた私をナイスキャッチ！」
+亾v_min0236亂柳之濑凑亃「然后在千钧一发之际滑垒！顺着地面沙沙地滑了过来！稳稳地接住了从几米高的地方掉下来的我！」
 [p]
 [layopt layer=1 page=fore left=690 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
-[voice storage="data1/ボイス/v_lun0284.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なに、ナイスキャッチ？　普通なら腕が折れてるところだ。よくやった、大蔵遊星！」
+亾v_lun0284亂樱小路露娜亃「什么，稳稳接住？一般来说胳膊会骨折的吧。干得漂亮，大藏游星！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_07.png"]
 [cm]
-いえ、キャッチはしてません。おそらく湊が過去を美化して記憶を盛ってるだけです。滑りこんで下敷きになりました。骨は折れませんでしたが。
+不，我不是接住了凑，恐怕只是凑把过去的记忆修饰美化过了而已。我只是滑过去然后垫在她的身下，不过确实没有骨折。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun0285.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「すごいな、男らしいじゃないか。見直したぞ大蔵遊星。その手の感情に疎い私でも、それなら湊が恋に目覚めたのも納得がいく」
+亾v_lun0285亂樱小路露娜亃「很厉害啊，这不是很爷们嘛。让我刮目相看啊大藏游星。如果是这样的话，就连对那方面感情不太了解的我，也能理解凑为什么会喜欢上他了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -859,57 +737,44 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[voice storage="data1/ボイス/v_min0237.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でしょ？　たははー」
+亾v_min0237亂柳之濑凑亃「对吧？啊哈哈——」
 [p]
 [layopt layer=1 page=fore left=890 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [cm]
-はは、照れるなあ……あの時は、自然に体が動いただけだから。
-[p]
-[voice storage="data1/ボイス/v_lun0286.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「フフ、朝日も大蔵遊星の活躍を聞いて興奮しているようだな。顔が赤い」
+哈哈，好难为情……那时，身体不自觉地就动起来了。亾v_lun0286亂樱小路露娜亃「呼呼，朝日听到大藏游星的活跃之后好像也有些兴奋了呢。脸红红的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data1/ボイス/v_min0238.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日は従姉妹なんだから好きになっちゃ駄目だよ？」
+亾v_min0238亂柳之濑凑亃「朝日是他的表亲，所以不可以喜欢上他哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_05.png"]
-[voice storage="data1/ボイス/v_lun0287.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんだ、朝日は大蔵家の親戚だったのか？　道理で育ちが良さそうだとは思っていたんだ。りそなに仕えることになった経緯は、家庭の事情があるだろうから聞かないが」
+亾v_lun0287亂樱小路露娜亃「什么，朝日是大藏家的亲戚吗？怪不得感觉你家教良好呢。不过你会去服侍里想奈的原因，应该是家庭的问题吧，我就不多问了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_lun0288.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なるほど、親戚……そうだ、湊が目指しているということは、大蔵遊星もこちらの業界に興味があるんだろう？　一度会ってみたくなった」
+亾v_lun0288亂樱小路露娜亃「原来如此，亲戚……对了，既然凑希望进入服装设计界，大藏游星应该也对这个行业感兴趣吧？真想见见他呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
 [cm]
-いま目の前にいます。
-[p]
-[voice storage="data1/ボイス/v_min0239.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ルナも好きになっちゃ駄目だよ？　会うなら私がコクった後にして」
+现在就在您的面前。亾v_min0239亂柳之濑凑亃「露娜也不可以喜欢上他哦？想见的话，等我告白之后再说吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
-[voice storage="data1/ボイス/v_min0240.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「で、落ちた私を助けたゆうちょは、最後まで声を掛けつづけてくれたんだけど……そこで私の意識が飛んじゃって、夢心地のままブラック・アーゥ」
+亾v_min0240亂柳之濑凑亃「然后，小游救了从树上掉下来的我，直到最后都在和我说话……那时我已经失去意识了，迷迷糊糊中就晕了过去」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -922,8 +787,7 @@
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [stopbgm]
-[voice storage="data1/ボイス/v_lun0289.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まるで映画のワンシーンだな。大蔵遊星はなんて言ってたんだ？」
+亾v_lun0289亂樱小路露娜亃「简直就像是电影里的场景啊。大藏游星说了什么？」
 [p]
 [cm]
 [msgshow]
@@ -932,23 +796,21 @@
 [image layer=11 page=fore storage="data2/画像/ev/min02b.png"]
 [playbgm storage="data1/音楽/bgm40.ogg"]
 [cm]
-[voice storage="data1/ボイス/v_min0241.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たはは、それは覚えてなくて……そだ！　次に会ったら、あの時なんて言ってたのかも聞きたいな。私の名前を何度も呼んでくれたことしか記憶に残ってないから」
+亾v_min0241亂柳之濑凑亃「啊哈哈，这个记不住了……对了！下次见面的话，也问问看那时他说了什么吧。我只记得他一直在叫我的名字」
 [p]
 [msgshow]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min02a.png"]
 [cm]
-思いだすと恥ずかしいけど「僕がずっと湊の側にいてあげるから」って何度も声掛けたんだよ。あの時は湊が目を閉じたから慌てちゃって、死んじゃ嫌だと本気で泣きそうになって……必死だった。
+虽然一想起来就难为情，但我当时一直在说「我会一直陪伴在凑身边的」。那时因为凑闭上双眼吓了我一跳，很害怕她会死掉，真的差点哭出来……当时真玩命啊。
 [p]
 [cm]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
-[voice storage="data1/ボイス/v_min0242.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でね？　次に目が覚めた時はベッドの上だった。ゆうちょが心配そうに私の顔を覗きこんでた」
+亾v_min0242亂柳之濑凑亃「然后呢？接下来睁开双眼的时候，我已经躺在床上了。小游一副担心的样子盯着我的脸」
 [p]
 [cm]
 [cm]
@@ -956,34 +818,30 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg30a.png"]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data1/ボイス/v_lun0290.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「助けてくれた王子様と感動のご対面というわけだ。さぞかし美しい光景だったんだろうな」
+亾v_lun0290亂樱小路露娜亃「这就是与救了自己的王子殿下感人的再会啊。想必一定是非常美好的情景呢」
 [p]
 [layopt layer=2 page=fore visible=false]
-[voice storage="data1/ボイス/v_min0243.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んーにゃ。ゆうちょの顔を見るなり『着地するつもりだったのに余計なことすんな』ってほっぺた引っぱたいた」
+亾v_min0243亂柳之濑凑亃「呜喵。看到小游的脸之后，我一边说『我本来打算落地的，你不要多管闲事啦』一边去扯他的脸颊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0291.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君はなんてことするんだ。大蔵遊星に謝れ」
+亾v_lun0291亂樱小路露娜亃「看你都干了些什么啊，快向大藏游星道歉」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
 [cm]
-いえ、気にしてないんで謝らなくてもいいです。
+不，我一点都不介意，所以不道歉也没关系的。
 [p]
 [cm]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
-[voice storage="data1/ボイス/v_min0244.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、次に会った時は謝るよ」
+亾v_min0244亂柳之濑凑亃「唔，下次见面时会道歉的」
 [p]
 [cm]
 [cm]
@@ -991,63 +849,43 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-謝ってくれるんだ。気にしてないから、いいのに。
-[p]
-[voice storage="data1/ボイス/v_min0245.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「その時の私は、本当に男の子のつもりでいたから気付けなかったんだ」
-[p]
-[voice storage="data1/ボイス/v_min0246.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもその後でゆうちょのことを意識しはじめたら、それまで積もり積もってきた好きになる要素が、一度にまとめて胸を締めつけてきて」
+被道歉了。我并不在意啊，明明没关系的。亾v_min0245亂柳之濑凑亃「那时候的我，真心把自己当成一个男孩子，所以才没注意到」亾v_min0246亂柳之濑凑亃「不过，自从对小游的事产生自觉之后，在那之前不断累积起来的会让我喜欢上他的原因，一下子全都涌了上来，让我揪心不已」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_min0247.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「一年分だよ？　普段から恋愛に興味ないって言ってる、ルナが理解できるほどの出来事だよ？　そんな思い出が何個も同時に恋愛感情へ変化したから止まんなくなっちゃって」
+亾v_min0247亂柳之濑凑亃「整整一年哦？都是连平时说着对恋爱不感兴趣的露娜也能理解的事哦？许许多多这样的回忆同时转化成了恋爱感情，使得我无法自拔了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0292.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「んー……そうだな、似たような経験があったかもしれない。一度スイッチが入ると、それまで特定の相手に対して溜まっていた些細な怒りがまとめて結合して膨らんで、一瞬で大嫌いになったことがあった」
+亾v_lun0292亂樱小路露娜亃「嗯——是啊，说不定我也有类似的经验呢。一旦点燃了导火线，对某个特定对象迄今为止积累起来的琐碎的怨念全都集中在一起膨胀起来，瞬间就让我变得极端讨厌那个人了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
 [cm]
-ルナ様、湊の大切な気持ちと負の感情を一緒にしないであげてください……。
-[p]
-[voice storage="data1/ボイス/v_min0248.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「もう自分の好きだって感情に目覚めてからの数日間は、ドキドキして毎日寝られないほど惚れこんじゃってたよ。そんな初恋だから未だに消化できてなくて、ぜんぜん気持ちが収まんないんだよね」
+露娜大人，请不要把凑珍贵的感情和那种负面感情相提并论……亾v_min0248亂柳之濑凑亃「真是的，刚发现自己喜欢上小游的那几天，一直沉醉在恋慕之情中，心跳不已到每天都失眠呢。正因为是这样的初恋，所以到现在也无法放下，完全不能抑制自己的心情啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0293.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「聞いてるこっちが恥ずかしくなるな。見ろ、朝日なんて耳まで真っ赤だ」
+亾v_lun0293亂樱小路露娜亃「作为听众的我都觉得难为情啊。你看，像朝日这样的脸都已经红到耳根了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
 [cm]
-はい。さっきから猛烈な告白を受けつづけているので、恥ずかしいです。
-[p]
-[voice storage="data1/ボイス/v_min0249.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うう、私も体中から情熱が迸って叫びたくなってきた。大声出していい？」
+是的。因为从刚刚开始就一直接受着如此热烈的告白，我真的很难为情。亾v_min0249亂柳之濑凑亃「呜呜，我的心中也是激情澎湃，几乎想要叫出来了。可以大声叫吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0294.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「逆さ吊りで頭を冷やしたいなら叫べ」
+亾v_lun0294亂樱小路露娜亃「如果你想被倒吊起来冷静一下头脑的话，就叫吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -1056,154 +894,125 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-声が本気のトーンだったから、湊はぶるぶる何度も首を横に振った。ルナ様はそれをやる人だ。
+因为露娜大人的语气是认真的，凑拼命地不停摇头。露娜大人就是会这么做的人。
 [p]
-[voice storage="data1/ボイス/v_lun0295.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ただ、まあ、中々楽しかった。誰かと恋バナなんてしたのは初めてだ」
+亾v_lun0295亂樱小路露娜亃「不过，这个，让我相当愉快呢。这还是我第一次和别人谈论恋爱话题」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-[voice storage="data1/ボイス/v_min0250.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え？」
+亾v_min0250亂柳之濑凑亃「诶？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0296.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「驚いた顔するな。初めてなんだ、恋話。ほら今まで、湊に好きな人がいるとは聞いていたが、その経緯や心情までは詳しく聞かなかっただろう」
+亾v_lun0296亂樱小路露娜亃「别露出一副惊讶的表情。我真的是第一次聊恋爱的事啊。你看，在这之前虽然听说过凑有个喜欢的人，但那个原因和你的感情就没有具体听过了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
-[voice storage="data1/ボイス/v_min0251.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「や、そっちに驚いたんじゃなくて……ルナは楽しかったんだ？　自分でも一方的に話しすぎて、しかも勝手に盛りあがっちゃったから、謝ろうとしてたのに」
+亾v_min0251亂柳之濑凑亃「不，我不是因为这一点感到惊讶……露娜觉得很愉快？连我自己都觉得自己过于自说自话，而且还越说越来劲，正想对你道歉呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_min0251a.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「てか、恋愛に興味ないって言ってなかったっけ？」
+亾v_min0251a亂柳之濑凑亃「话说，露娜不是说过对恋爱不感兴趣吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0297a.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「というよりも、私が興味を持たないのは自分の恋愛だ。友人の話ならそれなりだ」
+亾v_lun0297a亂樱小路露娜亃「与其这么说，不如说是我对自己的恋爱不感兴趣。如果是朋友的恋爱，就多少有些兴趣了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
-[voice storage="data1/ボイス/v_lun0298.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なかなかにいい恋愛をしてるじゃないか、湊」
+亾v_lun0298亂樱小路露娜亃「这不是一场相当不错的恋爱吗，凑」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
-[voice storage="data1/ボイス/v_min0252.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んん……ルナにそんなこと言ってもらえるとは思わなかったから嬉しいな。たはは」
+亾v_min0252亂柳之濑凑亃「嗯嗯……因为没想到露娜会对我说这种话，所以好开心啊。啊哈哈」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
 [cm]
-あ、なんだか女子っぽい空気だ。ルナ様は仙人みたいな暮らし方してるけど、こうして笑っていれば普通に年頃の女の子だ。元がいいっていうのはあるけど、ルナ様は笑うと本当にかわいいな。
-[p]
-[voice storage="data1/ボイス/v_min0253.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そうだ朝日は？　朝日は好きな人とか居ないの？」
+啊，总觉得气氛很有女孩子的风格呢。虽然露娜大人的生活方式像仙人般不食人间烟火，但像这样笑起来的话，就让人感觉还是个平凡的妙龄少女。虽说原本的样子也不错，不过露娜大人笑起来真的很可爱啊。亾v_min0253亂柳之濑凑亃「对了朝日呢？朝日没有喜欢的人吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data11/ボイス/v_asa0363.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私ですか？」
+亾v_asa0363亂小仓朝日亃「您问我吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
-[voice storage="data1/ボイス/v_min0254.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私だけ好きな人の話するのもなんだなーと思って。ルナは今まで好きになった人いないって言ってたし、朝日しかいないじゃん？」
+亾v_min0254亂柳之濑凑亃「觉得只有我一个人说自己喜欢的人也很无聊嘛。露娜也说过到现在为止还没有喜欢的人，那么剩下的（还没说自己恋爱经历的）不就只有朝日了吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
 [cm]
-もう少し恋愛話を続けたかったのか、湊が僕にお題を振ってきた。でも、うーん。
-[p]
-[voice storage="data11/ボイス/v_asa0364.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ごめんなさい。湊様のように、はっきり恋愛感情と呼べるものを持った相手には、今まで出会ったことがありません」
+是还想再稍微延续一下有关恋爱的话题吗，凑把话题转向了我。但是，嗯。亾v_asa0364亂小仓朝日亃「非常抱歉。到现在为止，不像凑大人那样，我还没有遇到过给我的感觉能明确地称之为恋爱的人」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
-[voice storage="data1/ボイス/v_min0255.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そっか。朝日の好きな人なんて見てみたかったけどな」
+亾v_min0255亂柳之濑凑亃「是吗。虽然我还挺想见见朝日喜欢的人呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0299.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それは私も見てみたい。この三年間で好きな相手ができたら、隠さず私に言って欲しい。恋愛は自由に認めるし、時間の便宜は計るつもりだ」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
-[voice storage="data11/ボイス/v_asa0365.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、ありがとうございます。ですが、学校へ通わせていただいてる間は、デザイン以外のことに気を取られないようにいたします」
-[p]
-[layopt layer=3 page=fore visible=true]
-[layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
-[voice storage="data1/ボイス/v_lun0300.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「真面目だな。でもそういうところは好きだ」
+亾v_lun0299亂樱小路露娜亃「这个人我也想见见。如果在这三年里找到了喜欢的人，希望你能告诉我，不要隐瞒。我允许你自由地去恋爱，在时间上也会为你提供方便的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
 [cm]
-恋バナで楽しんだせいか、今日のルナ様は特に優しい。僕の腕をぽんと優しく叩いてくれた。
-[p]
-[voice storage="data1/ボイス/v_min0256.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ん？」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data11/ボイス/v_asa0366.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様？　どうしました？」
+亾v_asa0365亂小仓朝日亃「是，非常感谢您。不过，在学校读书期间，我会努力不让自己为服装设计以外的事而分心」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
-[voice storage="data1/ボイス/v_min0257.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いや、なんでだろう。いま、ルナと朝日を見てたら、胸になんとも言えないもやっとしたものが」
+亾v_lun0300亂樱小路露娜亃「太认真了。不过我也很喜欢你的这一点」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
+[cm]
+是因为正对恋爱话题津津乐道吗，今天的露娜大人特别温柔。她非常轻柔地拍了拍我的胳膊。亾v_min0256亂柳之濑凑亃「嗯？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data11/ボイス/v_asa0367.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ど、どうしてでしょう？」
+亾v_asa0366亂小仓朝日亃「凑大人？怎么了？」
+[p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
+[image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
+[cm]
+亾v_min0257亂柳之濑凑亃「哎呀，怎么回事呢。现在，看着露娜和朝日的样子，心里好像微妙地有点不舒服」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
+[cm]
+亾v_asa0367亂小仓朝日亃「这、这是怎么回事呢？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -1212,58 +1021,48 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
 [cm]
-ヤキモチ……じゃないよね？　面影があると言っても、今の僕は朝日で、ルナ様と性別が同じ扱いなんだから。
-[p]
-[voice storage="data1/ボイス/v_min0258.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でも不思議と内からメラメラと燃えあがるものが……」
+嫉妒……应该不会吧？虽说样子有些相似，现在的我是朝日，肯定是会被当成与露娜大人性别相同的人啊。亾v_min0258亂柳之濑凑亃「但是不可思议，心中的妒火就是在熊熊燃烧啊……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
 [playse storage="data5/効果音/se759.ogg" channel="1"]
-[voice storage="data1/ボイス/v_lun0301.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「よくわからないが、話が一段落ついたのなら私はデザインを再開したい。紅茶も冷めたし、休憩にしては長く時間を取りすぎた」
+亾v_lun0301亂樱小路露娜亃「虽然不知道是怎么回事，如果话题已经告一段落的话，我想接着开始画设计图了。红茶也凉了，休息的时间已经够长了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
-[voice storage="data11/ボイス/v_asa0368.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様、そろそろユルシュール様や瑞穂様のもとへ戻りましょう？」
+亾v_asa0368亂小仓朝日亃「凑大人，我们差不多也该回到尤希尔大人和瑞穗大人那里去了吧？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_0_04.png"]
-[voice storage="data1/ボイス/v_min0259.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うーん、なんだろう。うーん、なんなんだろう」
+亾v_min0259亂柳之濑凑亃「嗯——是怎么回事呢。嗯——到底是怎么回事呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
 [cm]
-湊は腕を組みながら悩んでいた。その理由はわからないけど、きっと僕に対する感情とは別のこと……だと思う。
+凑把手臂环抱在胸前烦恼着。虽然不太明白具体原因，不过这与对我的感情一定是两回事……大概吧。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun0302.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それと、二人も明日に備えて荷物の確認だけはしておいた方がいいぞ」
+亾v_lun0302亂樱小路露娜亃「然后，你们两个还是为明天做好准备，至少去确认一下行李比较好哦」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
-[voice storage="data1/ボイス/v_min0260.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、そのことで聞きたかったんだ。明日が入学式だから、私ちょっと固くなってて。ルナは緊張とかしてない？」
+亾v_min0260亂柳之濑凑亃「啊，我正想问这件事。明天就是开学典礼了，稍微有点紧张呢。露娜你都不紧张吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0303.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「全然」
+亾v_lun0303亂樱小路露娜亃「一点也不」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -1272,10 +1071,10 @@
 [stopbgm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C04_01C.ks" target="*MAIN"]
+[jump storage="scenario/本編/c04_01c.ks" target="*MAIN"]

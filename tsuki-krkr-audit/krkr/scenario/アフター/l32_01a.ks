@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"新番組・傲岸暴君ゴッドイオン\"|\"２月中旬\""]
+[scenetitle arg="\"新节目·傲岸暴君God衣远\"|\"2月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -14,7 +14,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/アフター/L32_01B.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l32_01b.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -32,7 +32,7 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="bg/月切り替わり画面_02月"]
+[image layer=base page=fore storage="bg/寧愗傝懼傢傝夋柺_02寧"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
@@ -43,180 +43,138 @@
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-[voice storage="data12/ボイス/v_aeo31130.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「手を止めろ、試験はここまでとする」通常の試験とは違い、時間の在る限り製作を続けるマラソンレース。それも終わりの時間すら教えてもらえなかった。そんな通常とは異なる環境での試験がとうとう終わってしまった。
-[p]
-[voice storage="data12/ボイス/v_aeo31131.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「提出物は俺自ら目を通す。明日の面接の後に、遅くても明々後日の夜までには結果を連絡する。電話が繋がらないなどということはないようにしておけ」
+亾v_aeo31130亂大藏衣远亃「把手停下，考试到此为止」和通常的考试不同，这是在有限的时间内持续制作服装的马拉松比赛。而且连结束时间都不告诉我们，这种异常环境下的考试终于结束了。亾v_aeo31131亂大藏衣远亃「提交的作品我会亲自过目。明天的面试之后，最迟在大大后天的晚上通知结果，注意保持电话畅通」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_aeo31132.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「では解散とする。結果を告げるまで、俺はおまえたちと共に行動をしない。従って今日の食事は別にとる」
+亾v_aeo31132亂大藏衣远亃「那么解散吧。在告知结果以前，我不和你们一起行动，所以今天不在一起吃饭」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [layopt layer=7 page=fore visible=false]
 [cm]
-以前に僕の通っていた教室からは、遥か離れた場所にある学院の空き教室。他の受験者を一人も見かけない中、僕たち二人は兄直々の監督の下、フィリア学院の入試を終えた。課題はさすがお兄様と思えるほど厳しいもので……それでも長年のハウススクーリングと半年間の授業の成果は出せたと思う。あとはお兄様の判断次第だ。窓の外を見ると、一般の受験者たちがぞろぞろと帰っていく様子が見えた。
-[p]
-[voice storage="data13/ボイス/v_asa31446.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「一般の受験者と重ならないように、少し時間をずらして帰ろうか？」
+这是学校里的一间距离我以前上学的教室非常遥远的空教室。其他考生一个人也没见到，我们两个在哥哥的直接监督下，结束了菲利亚学院的入学考试。课题很难，让人觉得「不愧是哥哥大人出的题」……不过我觉得我已经发挥出了多年的家庭教育和半年上学的成果，剩下的就看哥哥大人的判断了。透过窗户可以看到一般考生熙熙融融回家的样子。亾v_asa31446亂小仓朝日仐大藏游星亃「为了避开一般考生，稍微错开一点时间回去吗？」
 [p]
 [layopt layer=6 page=fore visible=false]
 [cm]
-そう思ったのは、りそなの格好が目立つためだ。いくら受験者の数が多いと言っても、ほとんどが制服。僕たちは私服だ。その中でもゴスロリとなれば少し変わっている。入学後に顔を覚えているひとがいるかもしれない。学院長の妹という点で目立つのは避けられない。それでも他と変わっていると思われそうな要素は少しでも削った方がいいんじゃないか。そう思っての提案だった。
-[p]
-[voice storage="data12/ボイス/v_res31078.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はい……」
+我这么想，是因为里想奈的装扮太显眼了。虽说考生数量很多，但基本上都是制服，而我们穿的是便服。即使是在便服里面，哥特萝莉装也略显奇怪，上学以后或许有人还记得她的长相。校长的妹妹」这个显眼的头衔是无法避免的。即便如此，让人觉得奇怪的要素还是尽量减少一些比较好不是吗？所以我才做出这个提议。亾v_res31078亂大藏里想奈亃「好吧……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[voice storage="data12/ボイス/v_res31079.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「重ならない……というより、ちょっと疲れたので……休んでから帰りたいです」
+亾v_res31079亂大藏里想奈亃「避开那些人……比起那个，我稍微有点累了……我想休息一下再回去」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
-[voice storage="data13/ボイス/v_asa31447.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん」
+亾v_asa31447亂小仓朝日仐大藏游星亃「嗯」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-終わってしまったものは慰めようもないけど、りそなは試験終了直後から落ちこんでいる風だった。実力が全て発揮できなかったのだろうか。僕だって、今になってあれをすれば良かった、これをすれば良かったという反省が次から次へと消えることがない。
-[p]
-[voice storage="data13/ボイス/v_asa31448.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「りそなの作品も見えたけど、良い出来だと思うよ」
+已经结束的东西就算安慰也没有用，可是里想奈在考试结束后立刻陷入了消沉状态。实力没有全部发挥出来吗？就算是我，现在也在不停地反省这里没做好、那里没做好之类的。亾v_asa31448亂小仓朝日仐大藏游星亃「里想奈的作品我也看到了，我认为做得不错哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31080.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「でも下の兄と比べて、速度が段違いで遅いものでした……それを上の兄がどう評価するか」
+亾v_res31080亂大藏里想奈亃「但是和二哥相比做得太慢了，速度不在同一个级别……大哥会如何评价这一点呢」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_asa31449.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「持てる力は全て出せた？」
+亾v_asa31449亂小仓朝日仐大藏游星亃「掌握的力量全部使出来了吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31081.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「いいえ、それは……もちろん全力は尽くしましたが、その全てが私のベストかと聞かれれば、どうなのでしょう」
+亾v_res31081亂大藏里想奈亃「不，那个……我当然尽全力了，但是要问那是不是我的最高水平，谁知道呢」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[voice storage="data13/ボイス/v_asa31450.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「後は自分の力を信じて」
+亾v_asa31450亂小仓朝日仐大藏游星亃「既然已经过去了，就相信自己的力量吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31082.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はい」
+亾v_res31082亂大藏里想奈亃「好」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_1_08.png"]
-[voice storage="data13/ボイス/v_asa31451.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「明日には面接もあるんだ。気を引き締め直して頑張ろう」
+亾v_asa31451亂小仓朝日仐大藏游星亃「明天还有面试，重新振作起来加油吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31083.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はい」
+亾v_res31083亂大藏里想奈亃「好」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-僕の言葉に頷いてはくれた。それでも最後まで、不安気な色がりそなの表情から消えることはなかった。うーん、このまま一人にするのは可哀想だし……僕と一緒に、桜屋敷へ連れていこう。
+里想奈点头回应我说的话。但是直到最后，不安的神色并没有从她的表情里消失。嗯，就这样让她一个人回家真是太可怜了……带她和我一起回樱公馆吧。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg03a.png"]
 [layopt layer=5 page=fore visible=false]
-[voice storage="data13/ボイス/v_asa31452.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ただいま戻りました」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_y4031046.ogg"]
-[cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「おかえり、朝日ー！　試験どうだった？」
-[p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data13/ボイス/v_asa31453.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。持てる力は出せたと思います」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_y4131038.ogg"]
-[cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「だったら安心だね。なんたって最優秀賞の衣装を作った朝日なんだから！」
-[p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data13/ボイス/v_asa31454.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうだといいのですが。いえ、そう信じています」
+亾v_asa31452亂小仓朝日亃「我们回来了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-弱気になれば事実が伴う。桜小路ルナの衣装を作ったのは僕だ、という自信のもとに胸を張った。だけどいま、弱気を隠せないひともいるわけで……。
+亾v_y4031046亂女仆A亃「欢迎回来，朝日！考试怎么样？」
 [p]
-[voice storage="data12/ボイス/v_y4031047.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「で、りそな様、っていうか妹さんの方は？」
+亾v_asa31453亂小仓朝日亃「还行。我觉得我已经发挥出了自己的实力」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_res31084.ogg"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「わかりません……何せ、試験官が兄なので」
+亾v_y4131038亂女仆B亃「那就放心了，因为朝日制作的衣服获得过最优秀奖呢！」
 [p]
-[voice storage="data13/ボイス/v_y4131039.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「だったらむしろ安心じゃないんですか？　身内なら少しくらい贔屓してくれますよ、きっと」
+亾v_asa31454亂小仓朝日亃「要是那样就好了。不，我相信一定没问题的」
 [p]
-[faceimg file="その他/FAC_0018"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-僕とりそなは高速で首を横に振った。
+怯懦总是伴随着坏事。为樱小路露娜制作衣服的人是我，带着这种自信挺起胸膛。但是现在，这里还有一个隐藏不了怯懦的人……亾v_y4031047亂女仆A亃「那么，里想奈大人，或者说妹妹小姐这边呢？」
+[p]
+[faceimg file="偦偺懠/FAC_0017"]
+[cm]
+亾v_res31084亂大藏里想奈亃「不知道……总之，考官是哥哥」
+[p]
+[cm]
+亾v_y4131039亂女仆B亃「那就更加放心了不是吗？自家人肯定会稍微照顾一下的」
+[p]
+[faceimg file="偦偺懠/FAC_0018"]
+[cm]
+我和里想奈用最高速度摇头。
 [p]
 [playse storage="data5/効果音/se221.ogg" channel="1"]
 [cm]
-むしろ身内は厳しく採点する人です。あの兄は。
-[p]
-[voice storage="data12/ボイス/v_mom31041.ogg"]
-[cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「とりあえず今日の家事は私たちに任せて、小倉先輩は休んでいてください」
+那个哥哥对自家人打分反而更严厉。亾v_mom31041亂枞山红叶亃「总之今天的家务活交给我们吧，请小仓前辈好好休息」
 [p]
 [layopt layer=8 page=fore left=$left top=0]
 [layopt layer=8 page=fore visible=true]
@@ -226,181 +184,146 @@
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_iyo31069.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「そうですよ。お疲れ乙女でしょう？　夕食の準備もいましていますから」
+亾v_iyo31069亂八十岛壹与亃「说得没错哦。你是疲倦少女对吧？晚饭我已经在准备了」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31455.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ありがとう。なんだか申し訳ないですね、この一週間はほとんど何もしていないから」
+亾v_asa31455亂小仓朝日亃「谢谢。总感觉有点抱歉呢，这个星期基本上什么没干」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「小倉先輩を受験に集中させることは、ルナ様の指示でもありますから」
+亾v_mom31042亂枞山红叶亃「让小仓前辈集中精力备考，这也是露娜大人的指示」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_iyo31070.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ええ。二人の愛のためならば、私たちはいくら働こうと気になりません」
+亾v_iyo31070亂八十岛壹与亃「是啊。为了你们两人的爱，我们工作再多也不介意」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_asa31456.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「感謝します。明日からは結果が出るまですることがないので、じっとしてても落ちつかないからばりばり働きますよ」
+亾v_asa31456亂小仓朝日亃「感谢你们。从明天开始到结果出来为止没事可做，就算闲着发呆也平静不下来，所以我会干劲十足地工作哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31071.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「大変！　あの伝説のメイド・小倉先輩が完全復帰となれば、いよいよ私の仕事が奪われちゃう！」
+亾v_iyo31071亂八十岛壹与亃「不得了了！如果那个传说级的女仆小仓朝日前辈完全回归的话，我的工作就要被夺走了！」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_07.png"]
-[voice storage="data12/ボイス/v_y4031048.ogg"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「いやー、朝日が戻ってくるなら楽で助かる」
+亾v_y4031048亂女仆A亃「不，朝日回来的话我们就轻松了」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data13/ボイス/v_y4131040.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「これでうちらがサボっても朝日がフォローしてくれるね。やったあ」
+亾v_y4131040亂女仆B亃「这样一来就算我们偷懒朝日也会帮忙呢，太好啦」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data12/ボイス/v_mom31043.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「先輩から頼られ、後輩からは恐れられる、少年漫画で言うところの、なんらかの事情でレギュラーから外れていた主人公が復帰するところですね」
+亾v_mom31043亂枞山红叶亃「被前辈依赖，被后辈敬畏，就像少年漫画里讲的因为某些事情而脱离组织的主人公回归时的情景」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31457.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんな活躍ができればいいですね。もう、復帰したらもりもり掃除しますよ。壁とかめっちゃピカピカにします」
+亾v_asa31457亂小仓朝日亃「我要是有那么活跃就好了呢，回归之后我会拼命地打扫卫生哦，把墙壁什么的擦得特别闪闪发亮」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-今までの恩返しも含めて。僕を受験に専念させてくれたこのお屋敷の全てにお礼をしなくちゃ。
-[p]
-[voice storage="data13/ボイス/v_asa31458.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「りそなもたまにはメイド業やってみる？　意外と楽しいんだよ」
+这也是为了报答至今为止的恩情，我不能不感谢让我专心备考的这个公馆的一切。亾v_asa31458亂小仓朝日亃「里想奈偶尔也尝试一下女仆工作如何？意外地很好玩哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31085.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「え？　あ、はい……ええ、楽しそうですね」
+亾v_res31085亂大藏里想奈亃「诶？啊，好吧……是啊，看起来很好玩呢」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_iyo31072.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「小倉先輩の妹となれば素質はバッチリですね」
+亾v_iyo31072亂八十岛壹与亃「既然是小仓前辈的妹妹，资质一定很出色呢」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_y4031049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「やったあ、また手が増える。てことは楽になる」
+亾v_y4031049亂女仆A亃「太好啦，人手又增加了，意味着我们更轻松了」
 [p]
-[faceimg file="その他/FAC_0017"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-周りがあははと笑う中、りそなだけは合わせて笑顔を作っているのがありありとわかってしまった。
+在周围啊哈哈的笑声中，我明白只有里想奈是配合着大家强颜欢笑的。
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
 [cm]
-うーん、これは……ここへ連れてくるどころか、一人で帰すのも良くない気がする。
-[p]
-[voice storage="data13/ボイス/v_asa31459.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「りそな。今日は泊まっていく？」
+嗯，这个……也许不该带她过来，但是感觉让她一个人回去也不好。亾v_asa31459亂小仓朝日亃「里想奈，今天住这儿吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31086.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「は？」
+亾v_res31086亂大藏里想奈亃「哈？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_07.png"]
-[voice storage="data13/ボイス/v_asa31460.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「着替えは取ってきてあげるから。昨日もそうだったけど、今日はね、皆さんが試験に向けてごちそうを用意してくれるんだ。勝ちにちなんでとんかつだって」
+亾v_asa31460亂小仓朝日亃「换洗的衣物我去给你取来。虽然昨天也是这样，今天呢，大家为了考试而准备了很多美味佳肴，其中包括带来胜利的红烧排骨」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31461.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様も湊様も一緒だから。ね？　泊まるのが駄目なら、夕食だけでも一緒に食べよう？」
+亾v_asa31461亂小仓朝日亃「还可以和露娜大人、凑大人一起玩哦。好吗？如果不能住下来的话，至少一起吃个晚饭吧？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31087.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はい……まあ荷物だけは取りに、一度部屋へ戻りますが」
+亾v_res31087亂大藏里想奈亃「好吧……嘛，我要先回一趟房间取点东西」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
 [cm]
-良かった。人付き合いが苦手なりそなだから断られるかと思ったけど、このお屋敷なら大丈夫みたいだ。
-[p]
-[voice storage="data13/ボイス/v_asa31462.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「では私たちは、帰ってきた報告をしにルナ様の部屋へ行ってきます」
+太好了。本以为不擅长人际交往的里想奈会拒绝，看来在这个公馆里好像没问题。亾v_asa31462亂小仓朝日亃「那么我们去露娜大人的房间报告一下我们回来了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「あ、ルナ様はアトリエです。今日は授業がないから、一日こもると言ってました」
+亾v_mom31044亂枞山红叶亃「啊，露娜大人在工作室里。她说今天不上课，所以一天都会待在里面」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
-[voice storage="data13/ボイス/v_asa31463.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「授業が？　自分の受験のことで頭がいっぱいでしたけど、在校生はお休みなんですね」
+亾v_asa31463亂小仓朝日亃「不上课？我满脑子想的都是自己的考试，原来在校生今天休息呢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-受験会場として学院を使うから？　でもあのビル、空いてる教室なんて山ほどあるのになあ。
-[p]
-[voice storage="data12/ボイス/v_mom31045.ogg"]
-[cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「『生徒は休みなのに、私たちは試験監督と採点でむしろ仕事が増えてばかり』って八千代さんが嘆いてました」
+因为要把学校当成考场使用吗？但是那座大楼里面空教室多得是啊。亾v_mom31045亂枞山红叶亃「八千代小姐感叹道『明明学生都在休息，我们却因为监考和阅卷反而增加了很多工作』」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_02.png"]
 [cm]
-ああ……講師の数が足りないんですね。ごめんなさい、そんなこと想像もしませんでした。ご苦労様です。
+啊……就算有教室，讲师的人数还是不够呢。对不起，我没有想到这个问题，辛苦了。
 [p]
 [cm]
 [cm]
@@ -413,196 +336,152 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg05a.png"]
-[voice storage="data13/ボイス/v_asa31464.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様、ただいま戻りました。作業中に申し訳ありません」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31327.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「おかえり。君なら別にいつでも入ってきて構わないが。それで、結果はどうだった？」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
-[cm]
-僕は先輩方にしたものと同じ説明を繰りかえした。合わせてりそなを今夜泊めてもいいかの確認もとりつつ。
-[p]
-[voice storage="data12/ボイス/v_lun31328.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ふうん。それなら客間ではなく、私の部屋で一緒に寝るか。姉妹間の仲を深めようじゃないか」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data12/ボイス/v_res31088.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あ、はい。どうもです」
+亾v_asa31464亂小仓朝日亃「露娜大人，我们回来了，很抱歉打扰了你的作业」亾v_lun31327亂樱小路露娜亃「欢迎回来，你可以随时进来也没关系。那么，结果如何？」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
+[cm]
+我把刚才跟前辈们说的话又重复了一遍，同时确认了今天晚上是否可以让里想奈留宿。
+[p]
 [layopt layer=5 page=fore left=$c_right top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
 [cm]
-うわ、反応が薄い。今回ばかりは本気で落ちこんでるっぽい。
-[p]
-[voice storage="data12/ボイス/v_lun31329.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ただ一つ気になるのは、明後日以降は受験がないのか？　フィリア学院が本命だとして、滑り止めに別の学校を受験したりはしないのか」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[voice storage="data12/ボイス/v_res31089.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「しません。フィリア以外の学校なら、進学するつもりはなかったので」
-[p]
-[layopt layer=5 page=fore visible=true]
-[layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[voice storage="data13/ボイス/v_asa31465.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[cm]
-ルナとりそなしかいないという安心感はあるにしても、思わず素の声を漏らしてしまった。初耳だ。てっきり他にも受験はするものだと思っていた。
-[p]
-[voice storage="data12/ボイス/v_res31090.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「驚くことでもないと思います。ずっと服飾の勉強してたんです。普通の勉強なんてする時間ないでしょう」
-[p]
-[layopt layer=5 page=fore visible=true]
-[layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
-[voice storage="data13/ボイス/v_asa31466.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「でもりそなの学力なら、今さら勉強しなくても、それなりの進学先は選択肢としてあるのに……」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_res31091.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ルナちょむやあなたのいない学院に興味ないです。だから落ちたらそこまでです」
-[p]
-[layopt layer=5 page=fore visible=true]
-[layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_res31092.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「母にしても、上の兄が当然のように私を合格させるものだと思っていますから、滑り止めなんて発想はないと思います。だから何も言われなかったんです」
-[p]
-[layopt layer=5 page=fore visible=true]
-[layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[voice storage="data12/ボイス/v_res31093.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「だけど今回の上の兄は……たとえ母と喧嘩になっても、駄目なものは駄目だと言う気配です。採点に甘やかしは一切ないでしょうね……」
-[p]
-[layopt layer=5 page=fore visible=true]
-[layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
-[voice storage="data13/ボイス/v_asa31467.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そうなんだ……」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[cm]
-りそながこちらの想像以上に落ちこんでいた理由が今さらわかった。もちろん「別の学院でも受かればいい」なんて考えはなかったけど「学生生活そのものが懸かっている」というところまで深刻に考えてはいなかった。受かって欲しいなあ。受かるといいなあ、本当に。りそなも僕も言葉を失い、しばらく気まずい沈黙が続いたあとで、ルナは二度頷いてから僕の妹に声を掛けた。
-[p]
-[voice storage="data12/ボイス/v_lun31330.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今回は色々な思いを込めて受験に挑んだんだな。だが過ぎたものは結果を待つしかない。お疲れ様だった」
+亾v_lun31328亂樱小路露娜亃「哼，既然如此，那就别睡客房了，在我房间里一起睡吧。正好可以加深姐妹之间的关系不是吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data12/ボイス/v_lun31331.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まあ落ちたら、その時は当家のメイドとして使ってやろう。朝日と二人並べて愛でてやる。喜べ」
+亾v_res31088亂大藏里想奈亃「啊，好的，谢谢」
+[p]
+[cm]
+呜哇，好冷淡的反应，这次好像真的非常消沉。亾v_lun31329亂樱小路露娜亃「有件事我比较在意，过了后天就没有考试了吗？就算菲利亚学院是第一志愿，为了保底没有报考别的学校吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31468.ogg"]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ……」
+亾v_res31089亂大藏里想奈亃「没有，因为我没打算进菲利亚以外的学校」
+[p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
+[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[cm]
+亾v_asa31465亂小仓朝日仐大藏游星亃「诶？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-りそなを元気付けるためかもしれないけど、なんてことを……。
+这里只有露娜和里想奈，所以我比较安心，但是没想到不经意间发出了本来的声音。初次听说，我以为她肯定还有别的考试。亾v_res31090亂大藏里想奈亃「我觉得没什么好惊讶的。我一直在学习服装，普通的学科根本就没时间吧」
+[p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
+[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
+[cm]
+亾v_asa31466亂小仓朝日仐大藏游星亃「但是以里想奈的水平，现在就算不学习，也有一些不错的学校可以选择……」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_res31091亂大藏里想奈亃「露娜酱和你不在的学校我没有兴趣，所以如果落榜的话就到此为止了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_lun31332.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「桜屋敷の美人メイド姉妹。うん、想像するだけで絵になるな。姉が従順で、妹が生意気という点も気に入った」
+亾v_res31092亂大藏里想奈亃「母亲也觉得大哥理所应当会让我及格，保底什么的根本没有想过。所以什么也没说」
+[p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
+[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[cm]
+亾v_res31093亂大藏里想奈亃「但是这次的大哥……感觉他就算和母亲吵架，不行的东西还是不行。打分一点也不会留情吧……」
+[p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
+[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
+[cm]
+亾v_asa31467亂小仓朝日仐大藏游星亃「这样啊……」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+现在终于明白了里想奈为什么比我想象的更消沉了。「考上别的学院也好」什么的当然没有想过，然而我并没有考虑到「这关系到我的学生生活」这么严重的问题。真希望她能考上啊，考上了该多好啊，真的。里想奈和我都无话可说了，尴尬的沉默持续了一段时间后，露娜再次点了点头，对我的妹妹开口了。亾v_lun31330亂樱小路露娜亃「这次带着很多思念挑战了考试呢，但是已经过去的东西也只能等待结果了，辛苦了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
+[cm]
+亾v_lun31331亂樱小路露娜亃「嘛，要是落榜了，就让你在本公馆当个女仆吧。和朝日并列在一起疼爱，高兴吧」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31468亂小仓朝日仐大藏游星亃「露娜……」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+也许是为了让里想奈打起精神，但是这个想法……
+[p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
+[image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
+[cm]
+亾v_lun31332亂樱小路露娜亃「樱公馆的美人女仆姐妹。嗯，光是想象就变成了一幅画呢。姐姐顺从，妹妹傲慢，这一点我也很喜欢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_09.png"]
-[voice storage="data13/ボイス/v_asa31469.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ……姉妹じゃないからね？」
+亾v_asa31469亂小仓朝日仐大藏游星亃「露娜……我们不是姐妹哦？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31333.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「りそなを虐めるのも楽しそうだな。フフフ今からメイド服を用意しておかなくては」
+亾v_lun31333亂樱小路露娜亃「捉弄里想奈也很好玩呢。呵呵呵，现在就要开始准备女仆装了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_04.png"]
-[voice storage="data13/ボイス/v_asa31470.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「いやあの……受かるからね？」
+亾v_asa31470亂小仓朝日仐大藏游星亃「不，那个……她会考上哦？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-冗談で言ってると信じたいけど、ルナの目が少し輝いていたから注意した。どうかりそなが合格しますように。神様お兄様仏様！　両手ぱんぱん！
+我宁愿相信她在开玩笑，但是露娜的眼睛有些闪闪发光，只好提醒她一下。请保佑里想奈合格。神啊，哥哥大人啊，佛祖啊！两手砰砰！
 [p]
-[playse storage="data5/効果音/se_拍手2回.ogg" channel="1"]
+[playse storage="SE_攺庤2夞" channel="1"]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -610,11 +489,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L32_01B.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l32_01b.ks" target="*MAIN"]

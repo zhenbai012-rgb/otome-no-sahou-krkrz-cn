@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"新婚びんびん？　物語\"|\"１１月中旬\""]
+[scenetitle arg="\"新婚期也疯狂（日剧《老师也疯狂》）\"|\"11月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/Y11_06A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y11_06a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -29,179 +29,136 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
 [playbgm storage="data1/音楽/bgm00.ogg"]
-[voice storage="data1/ボイス/v_min6710.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝だー！　おはよー！」
-[p]
-[voice storage="data14/ボイス/v_yuu1501.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「おはよう湊、もうお弁当出来てるよ。朝食はパンを焼こうか、それともご飯を……」
+亾v_min6710亂柳之濑凑亃「天亮了——！早上好——！」亾v_yuu1501亂小仓朝日仐大藏游星亃「早上好，凑，便当已经做好了。早饭是吃烤面包，还是白米饭……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6711.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私の方が遅かった！　だんなさま早い！　早起きすぎ！」
+亾v_min6711亂柳之濑凑亃「居然是我起晚了！老公你早了！起床太早了！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_07.png"]
 [playse storage="data5/効果音/se135.ogg" channel="1"]
-[voice storage="data14/ボイス/v_yuu1502.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あはは……お屋敷と同じタイミングで起きたら、やたら余裕があって。湊はゆっくり着替えて」
+亾v_yuu1502亂小仓朝日仐大藏游星亃「啊哈哈……和在公馆里同一时间起床，时间实在是太过充裕了。凑慢慢换衣服吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_08"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min6712.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……だんなさまってどさくさ紛れに言ったけど、それについてのコメントは？」
+亾v_min6712亂柳之濑凑亃「……刚乘乱叫了老公，关于这点你有什么说法没？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_11.png"]
-[voice storage="data14/ボイス/v_yuu1503.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「みんなに湊を奥さんだって紹介出来る日が楽しみだよ」
+亾v_yuu1503亂小仓朝日仐大藏游星亃「我很期待有一天把凑作为我的夫人介绍给大家」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6713.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「わ、模範解答だ。私のツッコミを許さない気だ」
+亾v_min6713亂柳之濑凑亃「哇，模范回答。根本不容我有任何吐槽啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_15.png"]
-[voice storage="data14/ボイス/v_yuu1504.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「まあまあ。それで、パンにする？　それともご飯？」
+亾v_yuu1504亂小仓朝日仐大藏游星亃「嘛嘛。那么，是吃面包？还是米饭？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[voice storage="data1/ボイス/v_min6714.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んー、そだねえ。せっかくもらってきたし、パンにしようかな」
+亾v_min6714亂柳之濑凑亃「嗯，也是。既然别人好心送了，就先吃面包吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
-[voice storage="data14/ボイス/v_yuu1505.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「バゲットは硬いからどうしようかなと思ったんだけど、レンジにトースター機能もついてるんだね」
+亾v_yuu1505亂小仓朝日仐大藏游星亃「本来还在想长面包太硬了不知道怎么处理，原来微波炉还有烤面包的功能啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[voice storage="data1/ボイス/v_min6715.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「庶民のレンジは色んな機能が詰め込んであるからね。さー、着替えよー」
+亾v_min6715亂柳之濑凑亃「庶民的烤箱整合了很多不同的功能啊。来，换衣服了——」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
 [cm]
-湊は張り切って、着替えを持って脱衣所に入っていく。うーん、何だかドキドキするな……屋敷でも何度か、『着替えるから後ろ向いてて』と言われたことはあったけど。
+凑精神抖擞，拿着要换上的衣服走向更衣室。嗯，总觉得心跳加快……在公馆里也有不少次，她说『我要换衣服你转过去』。
 [p]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se211.ogg" channel="1"]
 [cm]
-……とりあえずパンを焼こう。と思っても、僕の聴覚が恐ろしく鋭敏に、かすかな衣擦れの音を聞き取る。
-[p]
-[voice storage="data1/ボイス/v_min6716.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょ、覗いたりしてないよねー？」
+……总之先去烤面包吧。这么想着时，我的听觉难以置信地敏锐起来，听到不少衣服的摩擦声。亾v_min6716亂柳之濑凑亃「小游，你没有在偷看吧？」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_05"]
-[fx kind="effect" file="effect/effect01" motion="縦衝撃" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
 [playse storage="data5/効果音/se135.ogg" channel="1"]
-[voice storage="data14/ボイス/v_yuu1506.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「しししてないよ、ちゃんとこっちで待ってるよ」
+亾v_yuu1506亂小仓朝日仐大藏游星亃「没没没没有，我只是在这里等着而已」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_35"]
-[voice storage="data1/ボイス/v_min6717.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あはは、言ってみただけー。ゆうちょ、いつまでもピュアだね」
+亾v_min6717亂柳之濑凑亃「啊哈哈，我只是说说。小游，一直都这么纯洁啊」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_0_04"]
 [cm]
-ついに大人の階段を登ったといえるのに、確かに僕は……湊に異性を意識するだけで、未だに緊張している。……僕はどんどん彼女を好きになっている。結ばれても、二人で暮らしてもなお、恋しさが募るばかりだ。
-[p]
-[voice storage="data1/ボイス/v_min6718.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あい、おまたせー。洗濯ものはどうしよっか、私たち留守になっちゃうし」
+虽然已经走上了成人的台阶，我的确……意识到凑是异性的时候，还是很紧张的。……我越来越喜欢她了。合体之后，两人的共同生活也让爱慕之情越发强烈。亾v_min6718亂柳之濑凑亃「啊，久等了。换洗衣服怎么办，我们没有人看家」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [cm]
-そうだな……女の子の下着を夕方まで放置していたら、ちょっと危険かもしれない。この町がいい人ばかりといっても、全員が知り合いじゃないし。
-[p]
-[voice storage="data1/ボイス/v_min6719.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そうだ、ゆうちょのパンツで防御しとこう。男らしいパンツっていっぱい持ってる？」
+是啊……把女孩子的内衣一直放到傍晚的话，可能会有些危险的。即使这个小镇所有人都是好人，也并不是所有人都是熟人。亾v_min6719亂柳之濑凑亃「对了，用小游的内裤来防御吧。你不是有很多男子用的内裤吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[voice storage="data14/ボイス/v_yuu1507.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「比較的シンプルなのしか無いけど……トランクスなら、湊の下着は隠せそうだね」
+亾v_yuu1507亂小仓朝日仐大藏游星亃「只有一些朴素的而已……平角裤那种还是能藏凑的内衣的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[voice storage="data1/ボイス/v_min6720.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だね。部屋の中に干してもいいけど、天気がいいと外に干したいよね」
+亾v_min6720亂柳之濑凑亃「是啊。虽然放在房间里也能晾干，天气不错还是希望能放外面晒干啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data14/ボイス/v_yuu1508.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、そうだね。僕ので防犯効果があるといいけど……」
+亾v_yuu1508亂小仓朝日仐大藏游星亃「嗯，没错。希望我的裤子能有些防范效果……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
-僕はいったんベランダに出て、すでに干してあった湊の衣類を、僕の服で隠した。二階の部屋だけど、こうしておくに越したことはない。
-[p]
-[voice storage="data1/ボイス/v_min6721.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はー、ゆうちょが居てくれて良かった。頼れる旦那さまって感じだよね、こうして見ると」
+我从阳台走回来，用我的衣服将凑干了的衣服藏起来。虽然是二楼的房间，但不管怎样还是预防一下为好。亾v_min6721亂柳之濑凑亃「哈，有小游在太好了。这么看上去真是那种值得依靠的丈夫啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
-[voice storage="data14/ボイス/v_yuu1509.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「困ったことがあったらすぐ相談するんだよ、だいたい解決出来ると思うから」
+亾v_yuu1509亂小仓朝日仐大藏游星亃「如果有麻烦一定马上来找我商量啊，我基本都能解决的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
-[voice storage="data1/ボイス/v_min6722.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「やーんもー、頼り甲斐ありすぎー。ご飯まで作ってくれるし。当たり前みたいに洗濯してるし」
+亾v_min6722亂柳之濑凑亃「啊——真是，太值得依赖了。连饭都做好了，还理所当然地洗衣服」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_14.png"]
-[voice storage="data1/ボイス/v_min6723.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「これはもう、私も頑張って稼がないとだね。ゆうちょをヒモにする勢いで」
+亾v_min6723亂柳之濑凑亃「这真是，我得加油好好挣钱才是，要有那种让小游成为妇男的决心」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [cm]
-ヒモか……というか専業主夫か。向いているかもしれないと思ったけど、今は汗をかいて働きたい。
-[p]
-[voice storage="data14/ボイス/v_yuu1510.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「仕事は、商工会の人が紹介してくれるんだよね。早めに出た方がいいかな」
+妇男吗……也就是说专职家庭主夫了。虽然我觉得我蛮适合的，现在只想流汗工作。亾v_yuu1510亂小仓朝日仐大藏游星亃「工作的话，商会的人说是要给你介绍吧，早点出发为好」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[voice storage="data1/ボイス/v_min6724.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、７時になったら出よう。はー、でも外寒そうだね。ちゃんと着てってね、ゆうちょ」
+亾v_min6724亂柳之濑凑亃「嗯，我7点就出发。啊，但是外面很冷啊。要多穿点衣服，小游」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_07.png"]
 [cm]
-僕らはひとしきり話してから、席について食事を始める。昨日貰った食材で作った朝食は、お屋敷のものと大きな差はなかった。
+我们说完话后，在餐桌旁开始用餐。昨天收到的食材做的早饭，和公馆里的差别并不是非常大。
 [p]
 [cm]
 [cm]
@@ -213,126 +170,68 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg22f.png"]
-僕と湊は戸締りをしてアパートを出ると、その足で商店街にある商工会の事務所に向かった。
+我和凑锁上门走出公寓，步行走向了商业街的商会事务所。
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm53.ogg"]
-[voice storage="data1/ボイス/v_x026012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠商工会会長】[/font][r]「やあ、柳ヶ瀬さんとこのお嬢さんだね。お父さんから話は聞いてるよ」
-[p]
-[voice storage="data1/ボイス/v_x026013.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年男性＠商工会会長】[/font][r]「確か夏祭りのときに、東京で勉強してるって聞いたけど。地元でゆっくりしたくなったんかい？」
-[p]
-[voice storage="data1/ボイス/v_min6725.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「は、はい……いろいろありまして。しばらく、この町でお世話になります」
-[p]
-[voice storage="data1/ボイス/v_x026014.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年男性＠商工会会長】[/font][r]「いつでも帰ってきてええからね、最近若い人は都会に出てくばっかやから。うちの娘も、大阪の方に出とるよ」それが地元民の素なのだろう、少し訛りのある口調で世間話をしながら、商工会の会長さんはいくつかの資料を出してくれる。
-[p]
-[voice storage="data1/ボイス/v_x026015.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年男性＠商工会会長】[/font][r]「印刷工場の仕事と、大学の学食の仕事があるんだけど。話に聞くぶんには、学食のほうが大変みたいだね。大きいごはんの釜を運んだりするからね」
-[p]
-[voice storage="data1/ボイス/v_min6726.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆう……じゃなくて、遊星はどっちがいいと思う？」
+亾v_x026012亂中年男人仐商会会长亃「呀，柳之濑家的大小姐。我已经从你父亲那听说了你的事情了」亾v_x026013亂中年男人仐商会会长亃「我记得夏天祭典的时候，你在东京上学。是想在故乡享受悠闲的生活了吗？」亾v_min6725亂柳之濑凑亃「是、是……发生了不少事。一时半会要在这里打扰一阵子了」亾v_x026014亂中年男人仐商会会长亃「想什么时候回来都可以啊，最近的年轻人都尽往城市里跑啊。我家女儿也是，去了大阪也不回来了」这就是乡下本地人的特色吧，带着些口音谈着些世道话题，商会的会长把一些资料拿了出来。亾v_x026015亂中年男人仐商会会长亃「这里有印刷厂的工作和大学食堂里的工作。根据听到的情况，食堂里的活比较累，会要搬大的炒菜锅什么的」亾v_min6726亂柳之濑凑亃「小……哦不，游星你觉得哪个好？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_01.png"]
 [cm]
-さすがにこういう場で愛称は礼儀に反するからな……けれど湊の言う『遊星』ってすごく新鮮だ。名前を呼ばれただけでドキッとする。
-[p]
-[voice storage="data14/ボイス/v_yuu1511.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「じゃあ、僕が学食のほうにしよう」
+在这里叫昵称确实不太好……但是被凑叫成『游星』是非常新鮮的。只是被叫到名字让我不由得心动了一下。亾v_yuu1511亂小仓朝日仐大藏游星亃「那我去食堂吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[voice storage="data1/ボイス/v_min6727.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、じゃあ私は工場にします。男女は関係ないですか？」
+亾v_min6727亂柳之濑凑亃「嗯，我就去工厂了。男女没有关系的吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_x026016.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠商工会会長】[/font][r]「両方とも、男女同じくらいの比率の職場だよ。今回の募集では、特に指定はされてないね」
-[p]
-[voice storage="data14/ボイス/v_yuu1512.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ありがとうございます。面接などは……」
+亾v_x026016亂中年男人仐商会会长亃「两边都是男女比例相近的工作啊。这次应聘的职位，并没有指定性别这种条件」亾v_yuu1512亂小仓朝日仐大藏游星亃「非常感谢。面试怎么办……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[voice storage="data1/ボイス/v_x026017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠商工会会長】[/font][r]「ああ、大丈夫大丈夫。即戦力ってことでの募集だから。今日だけ時給が下がるってこともないしね」東京のバイトは結構試用期間というのがあると聞いたけど、地方は良心的だな……今は千円の違いでもありがたい。
-[p]
-[voice storage="data1/ボイス/v_x026018.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年男性＠商工会会長】[/font][r]「それにしても二人共、べっぴんさんだね。これは評判になりそうだ」
-[p]
-[voice storage="data1/ボイス/v_min6728.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あはは……おじさんたら、お上手ですね」
+亾v_x026017亂中年男人仐商会会长亃「啊，没问题没问题。听说你是有经验的人才招的，不会降你工资的」听说在东京打工有相当长的试用期，小地方真是良心啊……现在就算多出一千日元都是谢天谢地的了。亾v_x026018亂中年男人仐商会会长亃「话说回来，你们两个人都很楚楚动人啊。这应该会大受好评的」亾v_min6728亂柳之濑凑亃「啊哈哈……大叔可真会夸人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [cm]
-僕も男だと分かってるはずなのに、それでも別嬪さんと言われてしまった……湊も分かっていて、悪戯っぽく僕を見やって笑っていた。
+已经知道我是男的情况下，还夸我靓丽……凑也发现了这点，嘲弄我一样看着我直发笑。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
 [layopt layer=1 page=fore visible=false]
-僕は大学の学食に行って、三角巾と割烹着を着て、大量の野菜の皮を剥いたり、米を研いだりといった仕込みを担当することになった。
+我到了大学的食堂，戴上三角头巾，穿上围裙，负责大量蔬菜的削皮和淘米之类的工作。
 [p]
 [msgshow]
-[voice storage="data1/ボイス/v_y116006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠おばさん】[/font][r]「あらー、あんた手際いいわね。こういう仕事、前にもしてたの？」
-[p]
-[voice storage="data14/ボイス/v_yuu1513.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい、ご主人様の食事を作る仕事を……あっ」
+亾v_y116006亂中年女人仐大妈亃「哎呀，手下很熟练啊。这工作，以前做过吗？」亾v_yuu1513亂小仓朝日仐大藏游星亃「是，给主人做饭的工作……啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
-サラリとご主人様と言ってしまった……変に思われないかな、と思ったけれど。
-[p]
-[voice storage="data1/ボイス/v_y116007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年女性＠おばさん】[/font][r]「ほんと大したもんよ、普通は新人さんだと倍くらい時間かかるもんね。仕込み終わったら、別の仕事も教えていい？　人出が足んなくてね」
-[p]
-[voice storage="data14/ボイス/v_yuu1514.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はいっ、何でもやります。ぜひ教えてください」
+主人这词脱口而出……会不会让人觉得奇怪呢，我这么想到。亾v_y116007亂中年女人仐大妈亃「真的很厉害啊，一般的新人需要花几倍的时间呢。这些杂事做完后，我给你别的事情做吧？这里人手不足啊」亾v_yuu1514亂小仓朝日仐大藏游星亃「是，我什么都做。请务必交给我吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
-[voice storage="data1/ボイス/v_y116008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠おばさん】[/font][r]「……怒らないでほしいんだけど、大蔵くんって男の子よね？　こんな綺麗な子見たことないわ、東京でスカウトとかされなかった？」
-[p]
-[voice storage="data14/ボイス/v_yuu1515.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あはは……そんなことないですよ」
+亾v_y116008亂中年女人仐大妈亃「……有句话希望你听了别生气，大藏君是男孩子吧？这么漂亮的孩子真的前所未见啊，在东京没有被星探相中过吗？」亾v_yuu1515亂小仓朝日仐大藏游星亃「啊哈哈……没这回事」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30g.png"]
-そんなこんなで、僕は職場の人たちにも受け入れられ、夕方まで一日忙しく働いて、帰途についた。
+就这样，我被职场的人们所接受，一直工作到傍晚，然后踏上了归途。
 [p]
 [msgshow]
 [cm]
-色々と思っても見なかった出来事はあったけど……家に帰ってからの湊との報告会で、いろいろ話したいと思う。給料が振り込みになるまでは、日当を現金で受け取る。封筒の重みを感じながら、僕は家の近くまでバスに揺られた。
+虽然发生了很多未曾预想到的事情……想回到家以后把这些事情报告给凑。在工资变成转账形式之前，当天就能拿到现金的日薪。感受着信封的重量，我愉快地坐上了到家附近的巴士。
 [p]
 [playse storage="data5/効果音/se412.ogg" channel="1"]
 [cm]
@@ -342,212 +241,162 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg22g.png"]
-商店街でバスを降りたところで、湊からメールがあった。『お疲れ様。買い物してるから、そのへんで見つけて』とのことだった。
-[p]
-[voice storage="data1/ボイス/v_min6729.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、ゆうちょ、お疲れ様ー！　メールでは聞いてたけど、どうだった？」
+在商业街下了车后，收到了凑的短信。内容是『辛苦了。我买些东西，到那里找我』。亾v_min6729亂柳之濑凑亃「啊，小游，辛苦了！虽然在短信里说过了，怎么样？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [cm]
-昼休みに『うまくやっていけそう』とメールはしてあった。終わったあとも、その感想は変わってない……むしろ。
-[p]
-[voice storage="data14/ボイス/v_yuu1516.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、いい職場だったよ。先輩方も良くしてくれたし」
+中午休息时间发过一个『看来能搞定』的短信。结束的时候，我的感想也没有变……不如这么说。亾v_yuu1516亂小仓朝日仐大藏游星亃「嗯，不错的地方，前辈们也对我很好」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
-[voice storage="data1/ボイス/v_min6730.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それがねえ……ゆうちょ、やっぱりすごいよ。もう、商店街でも評判になっちゃってる」
+亾v_min6730亂柳之濑凑亃「这当然啦……小游，你果然很厉害啊。当然，好评都传到商业街来了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
-[voice storage="data14/ボイス/v_yuu1517.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え……ぼ、僕のことが？　どうして？」
+亾v_yuu1517亂小仓朝日仐大藏游星亃「呃……我、我的事情？为什么？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_16"]
-[voice storage="data1/ボイス/v_min6731.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「商工会から紹介したから、会長さんが私たちの仕事ぶりを気にしててね」
+亾v_min6731亂柳之濑凑亃「商会介绍了之后，会长很在意我们的工作是否顺利」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
-[voice storage="data1/ボイス/v_min6732.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「大学に電話して聞いちゃったんだって、ゆうちょがしっかりやってるかどうか」
-[p]
-[voice storage="data1/ボイス/v_min6733.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そしたら、もう天井知らずにゆうちょのこと褒めちぎってたって。すごい子が来た、って、商工会に来る人全部に言ってるらしいよ」
+亾v_min6732亂柳之濑凑亃「打电话到大学里询问来着，小游干得怎么样之类的」亾v_min6733亂柳之濑凑亃「结果，真的是把小游夸得比天都高啊。这孩子太强了，来商会的人都这么说哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[voice storage="data14/ボイス/v_yuu1518.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そ、そうなんだ……普通に仕事をしてただけなんだけど、褒めてもらえたのは嬉しいな」
+亾v_yuu1518亂小仓朝日仐大藏游星亃「这，这样啊……感觉只是干了普通的工作而已，受到表扬我很高兴啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
-[voice storage="data1/ボイス/v_min6734.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょにとって当たり前のことが、周りの人にはすごいことなんだよね。私も鼻が高いよ」
-[p]
-[voice storage="data1/ボイス/v_min6735.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それで、またこんなにもらっちゃった。半分は自分で買ったんだけどね」
+亾v_min6734亂柳之濑凑亃「对于小游而言是理所当然的事情，但对你周围的人而言是很厉害的。我也很有面子啊」亾v_min6735亂柳之濑凑亃「然后，还收到这么多东西。只有一半是自己买的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
-[voice storage="data14/ボイス/v_yuu1519.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「た、食べきれるかな……もう冷蔵庫いっぱいだし」
+亾v_yuu1519亂小仓朝日仐大藏游星亃「能、能吃得完吗……冰箱已经塞满了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
-[voice storage="data1/ボイス/v_min6736.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「仕事始めのご祝儀だと思って受け取ってきたけど、お父さんたちにお裾分けしたいくらいだよ」
+亾v_min6736亂柳之濑凑亃「虽然觉得这是庆祝开始工作的礼金，所以收下了，但还是很想把这些和父亲他们分享啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
 [cm]
-僕たちは二人共、そんなに食べるほうじゃない……生活にはまったく問題がなく、２日で安定してしまったようだ。
-[p]
-[voice storage="data14/ボイス/v_yuu1520.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そうだ、お給料は湊に預けておくよ。しばらくは現金で受け取ってくるから」
+我们两个人都不是吃货……生活上完全没有问题，仅仅两天时间就完全安定下来了。亾v_yuu1520亂小仓朝日仐大藏游星亃「对了，工资给凑保管吧。我这些日子的工资都是直接拿现金的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[voice storage="data1/ボイス/v_min6737.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え……いいの？　ゆうちょ、欲しいものとかないの？」
+亾v_min6737亂柳之濑凑亃「诶……可以吗？小游，你没有想要的东西吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_01.png"]
-[voice storage="data14/ボイス/v_yuu1521.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、今のところはないよ。湊は女の子だから、いろいろ入り用だと思うし……」
+亾v_yuu1521亂小仓朝日仐大藏游星亃「嗯，现在还没有啊。凑是女孩子，应该是有不少想要的东西的……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6738.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……ねえ、どうしてそんなに人間が出来てるの？　全然非のうちどころがないよ？」
+亾v_min6738亂柳之濑凑亃「……喂，为啥会有这样的人啊？完全没有能够挑刺的地方啊！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_05.png"]
-[voice storage="data14/ボイス/v_yuu1522.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そんなことはないよ、普通だよ。昔からレディ・ファーストなんだ」
+亾v_yuu1522亂小仓朝日仐大藏游星亃「完全没有这回事，很普通啊。从以前开始就是女士优先的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[voice storage="data1/ボイス/v_min6739.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……右よし、左よし。荷物よし」
+亾v_min6739亂柳之濑凑亃「……右边OK，左边OK。包裹OK」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_02.png"]
 [cm]
-湊はきょろきょろと周りを見回してから、持っていた買い物袋を降ろして僕に向かって身構える……そして。
+凑扭扭捏捏地看了看周围，放下拿着的购物袋向我靠了过来……然后。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_1_10.png"]
 [playse storage="data5/効果音/se215.ogg" channel="1"]
-[voice storage="data14/ボイス/v_yuu1523.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「わっ……み、湊、こんな町中で……」
+亾v_yuu1523亂小仓朝日仐大藏游星亃「哇……凑、凑，在这大街上……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_35"]
 [cm]
-湊は思い切り、僕の胸に飛び込んできた。一歩後ずさるだけでなんとか受け止める。
+凑一口气就扑到了我的怀里，我后退了一步才接了下来。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min6740.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いいの、誰も見てないって確認して抱きついたから。ゆうちょ、だーいすき。かっこいい」
+亾v_min6740亂柳之濑凑亃「没关系，我确认好没人会看到才抱上来的。小游，我最喜欢你了，太帅了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_0_14.png"]
-[voice storage="data14/ボイス/v_yuu1524.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「っ……湊……」
+亾v_yuu1524亂小仓朝日仐大藏游星亃「凑……凑……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_18"]
 [cm]
-無邪気にそんなふうに言われると、何というか……愛しくてしょうがなくなる。けれどここじゃ、いちゃついているといずれ見咎められてしまう。
+被如此天真地告白，总觉得……太让人怜爱了。但在这里一直这么亲亲我我的话，早晚会被别人看到的。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_10.png"]
 [cm]
-僕は湊の背中を撫でて落ち着いてもらう。そして、湊が置いた荷物を変わりに持った。
-[p]
-[voice storage="data1/ボイス/v_min6741.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……はー、このへんに誰もいない公園とかないかな。抱きついてくるくる回るやつがやりたい」
+我抚摸着凑的背让她冷静下来，然后把凑放着的袋子都拿了过来。亾v_min6741亂柳之濑凑亃「……哈，这附近没有谁都不在的公园什么的吗，想抱着滚来滚去」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
-[voice storage="data14/ボイス/v_yuu1525.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そういうことなら、探してみようか。湊のリクエストには答えたいし」
+亾v_yuu1525亂小仓朝日仐大藏游星亃「如果是这个，我找找看。凑的要求我会尽可能去实现的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_min6742.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ほんとに？　よーし、ゆうちょのことくるくる回しちゃうよ。ジャイアントスイング的に」
+亾v_min6742亂柳之濑凑亃「真的吗？好，就拽着小游转啦，像是格斗技的大回旋那样的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
-[voice storage="data14/ボイス/v_yuu1526.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「えっ、回されるのは僕なの？」
+亾v_yuu1526亂小仓朝日仐大藏游星亃「诶，被转的人是我吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_16"]
-[voice storage="data1/ボイス/v_min6743.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「一本勝負だよ、勝ったほうが今夜の主導権を握るんだよ」
+亾v_min6743亂柳之濑凑亃「一次定胜负，赢的那个就获得今晚的主导权」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_08.png"]
-[voice storage="data1/ボイス/v_min6744.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……なんて勢いで言ってみたけど、毎日は大変だよね。ごめん、今のは冗談」
+亾v_min6744亂柳之濑凑亃「……虽然这么顺着性子说了，每天这样不好吧。抱歉，刚才开玩笑的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_13.png"]
 [cm]
-湊が恥じらいを取り戻したところで、逆に悪戯心が湧いてくる……僕は耳を塞いで、拙い演技をした。
-[p]
-[voice storage="data14/ボイス/v_yuu1527.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……えっ？　今なんて言ったの？　聞こえなかったよ」
+凑难为情地收回她说的话，我突然想捉弄她一下……我塞住耳朵，故意演砸了。亾v_yuu1527亂小仓朝日仐大藏游星亃「……诶？刚才说了啥？我没听到啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[voice storage="data1/ボイス/v_min6745.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……き、聞こえてなかったんならそれでいいよ。たはは……」
+亾v_min6745亂柳之濑凑亃「……没，没听到就好。啊哈哈……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_13.png"]
 [cm]
-ということは……今夜も……想像しただけで未だにぼーっとしてしまう。昨日が初めてだったっていうのに……こんな頻度でいいんだろうか。湊もはっきりとは言わないけど、期待するような目を僕に向けていた。
+这也就是说……今晚也……只是想像一下就又开始走神了。昨天才做了第一次……这种频率真的可以吗。凑虽然没有明说，但是朝我看过来的眼神里充满了期待。
 [p]
 [cm]
 [stopbgm]
@@ -555,7 +404,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
 [layopt layer=1 page=fore visible=false]
-夕食の時間に、僕らは二人でお互いの仕事場について詳しく報告し合った。
+晚饭时间，我们两个人详细报告了彼此工作的情况。
 [p]
 [msgshow]
 [cm]
@@ -570,363 +419,265 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-[voice storage="data1/ボイス/v_min6746.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「印刷工場って持ち場がいろいろあるんだけど、私は刷り上がりを検品する仕事をしたんだよ」
+亾v_min6746亂柳之濑凑亃「虽然印刷厂里有很多搬东西的体力活，但我担任的是印刷成品检验的工作」
 [p]
 [cm]
-[voice storage="data14/ボイス/v_yuu1528.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「印刷物がきれいに出来てるかどうか、チェックする仕事だね。どうだった？」
+亾v_yuu1528亂小仓朝日仐大藏游星亃「印刷物有没有很好地印刷出来，检验这种的工作是吧。怎么样？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
-[voice storage="data1/ボイス/v_min6747.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、だいたい綺麗にできてるんだけど、たまーに紙ががたついてたり、落丁してるのがあったりしてね」
+亾v_min6747亂柳之濑凑亃「嗯，基本都印得很好，有时会有纸张折起来、缺页什么的情况发生」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_01.png"]
-[voice storage="data1/ボイス/v_min6748.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「めくるときも慎重にやらなきゃいけなくて、最初は時間かかったけど、わりとすぐ慣れたよ」
-[p]
-[voice storage="data14/ボイス/v_yuu1529.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「湊は注意力があるから、そういう仕事は向いてるね」
+亾v_min6748亂柳之濑凑亃「翻页的时候必须要非常小心，刚开始很花时间，但很快就习惯了」亾v_yuu1529亂小仓朝日仐大藏游星亃「凑的注意力很好，估计很适合这类工作」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_06"]
-[voice storage="data1/ボイス/v_min6749.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ていうか、服を作るのもミリ単位のずれが命取りじゃん。そういうのには敏感なんだよね、うちらは」
+亾v_min6749亂柳之濑凑亃「不如说，做衣服的时候差之毫厘就是要命了。我们对这种事情很敏感啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
 [cm]
-そういうことか……学院で勉強したことが、少なからず役に立っているんだ。僕はメイドとして働いたことが、学食での仕事に直結してる。東京での日々が、ここでの生活の礎になってくれている……。
-[p]
-[voice storage="data1/ボイス/v_min6750.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょの仕事ぶりは、すっごい評判だったんだよね」
+原来是这样啊……在学校学到的东西，还是起到一些用处的。我当女仆时的工作，也和食堂的工作相似。在东京生活过的日子，成为了在这里的生活基础……亾v_min6750亂柳之濑凑亃「小游干活的样子，可谓是大受好评啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_04.png"]
-[voice storage="data14/ボイス/v_yuu1530.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「まだ初日だしこれからだよ、最初だけと思われても困るし」
+亾v_yuu1530亂小仓朝日仐大藏游星亃「虽然只是第一天，但要是被别人觉得光开头是这样就不太好了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
-[voice storage="data1/ボイス/v_min6751.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「学生さんからも評判良かったみたいだよ、あの学食の異常な美人誰？って」
+亾v_min6751亂柳之濑凑亃「学生中也是各种好评啊，都在说食堂里那个非常漂亮的美女是谁？」亾v_yuu1531亂小仓朝日仐大藏游星亃「我是男的啊！？」
 [p]
-[voice storage="data14/ボイス/v_yuu1531.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「男だよ！？」
-[p]
-[fx kind="effect" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="墶梙傟"]
 [faceimg file="大蔵遊星/ASA_F_4_1_17"]
 [playse storage="data5/効果音/se136.ogg" channel="1"]
 [cm]
-湊の話によると、学食に男子学生から何件か、今日から働き始めた僕について問い合わせがあったようだ。
+据凑说，食堂的男学生们有不少在询问今天开始工作的我的资料。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min6752.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「三角巾に割烹着だったら仕方ないよね。ゆうちょ、顔だけ見たらどう見ても女の子だし」
+亾v_min6752亂柳之濑凑亃「戴着三角头巾，穿着围裙确实是没办法啊。小游，只看脸不管怎么看都是个女孩子」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
-[voice storage="data14/ボイス/v_yuu1532.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そうか……三角巾だと女性に見えるかもしれないね。って、それはそれでショックだよ……」
+亾v_yuu1532亂小仓朝日仐大藏游星亃「这样啊……三角头巾确实让人觉得是女生啊。这、这也让我很沮丧啊……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_14"]
-[voice storage="data1/ボイス/v_min6753.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「何言ってんの、それだけ綺麗だから女装とか出来るんじゃん。一種の才能だよ、そこまできたら」
+亾v_min6753亂柳之濑凑亃「说什么啊，这么漂亮不是可以男扮女装了吗。这种程度也是一种才能啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
-[voice storage="data1/ボイス/v_min6754.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「女装が懐かしくなったりしたら、たまにはしてもいいよ。なんちゃって」
-[p]
-[voice storage="data14/ボイス/v_yuu1533.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あはは……そうそうすることは無いと思いたいな」
+亾v_min6754亂柳之濑凑亃「如果很怀念女装，偶尔也可以试试啊。我说说罢了」亾v_yuu1533亂小仓朝日仐大藏游星亃「啊哈哈……我可不想随随便便就做这种事情啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
 [cm]
-学食に女装して通勤したら、どんなことに……いや、冗談でも考えるべきじゃないな、そんなことは。
-[p]
-[voice storage="data14/ボイス/v_yuu1534.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「湊も……その、美人だから。工場で騒ぎになったりしなかった？」
+如果再穿着女装去食堂工作，那会怎么样啊……不，即使是玩笑也不该想这种事情吧。亾v_yuu1534亂小仓朝日仐大藏游星亃「凑也是……那个美女啊。在工厂没有造成轰动吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_04"]
-[voice storage="data1/ボイス/v_min6755.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あー、それなんだけど……どうしようか迷ったけど、捨てるのもしのびなくて……」
+亾v_min6755亂柳之濑凑亃「啊，关于这件事……很迷茫该怎么办，扔掉也觉得不忍心……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_03.png"]
-[voice storage="data14/ボイス/v_yuu1535.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……？」
+亾v_yuu1535亂小仓朝日仐大藏游星亃「……？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_01"]
 [cm]
-湊は持って帰ってきていた荷物の一つ、紙袋を持ってくる。そして、中から取り出したのは……大量の封筒だった。
-[p]
-[voice storage="data1/ボイス/v_min6756.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「その場で捨てちゃうことも出来ないから、持って帰ってきたんだけど……申し訳ないけど、読む気はないんだよね」
+凑从带回来的包裹里，拿出了一个纸袋。然后，从里面取出来的……是大量的信封。亾v_min6756亂柳之濑凑亃「也不能当场就扔掉，只能带回来了……很对不住，总不会想读吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
-[voice storage="data14/ボイス/v_yuu1536.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それって、もしかして……全部ラブレター？」
+亾v_yuu1536亂小仓朝日仐大藏游星亃「这，难道……全部是情书？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_04"]
 [cm]
-湊は困ったように笑って頷く。１０通じゃきかない……湊、初日からものすごい人気だったんだ。
-[p]
-[voice storage="data1/ボイス/v_min6757.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「お昼休みにいきなり渡されたのが最初で、お仕事終わって帰るときにはこんなになってて……」
-[p]
-[voice storage="data1/ボイス/v_min6758.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「仕事中にこんなの書いてるなんてダメだと思うから、読まないけどね。来週の燃えるゴミの日に出しといてね」
+凑苦笑着点了点头。超过10份……仅仅第一天凑就这么有人气了。亾v_min6757亂柳之濑凑亃「从午休的时候突然交给我的第一封开始，到工作完回去的时候就这样子了……」亾v_min6758亂柳之濑凑亃「我觉得在工作的时候写这种东西不太好，而且我也不会去读。下周收可燃物垃圾的日子拿去扔掉吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
 [cm]
-１０人以上の恋心を、僕の手で葬るのか……いや、僕がするべきことだな。少し申し訳ないけど、きっぱりと捨てさせてもらおう。
-[p]
-[voice storage="data1/ボイス/v_min6759.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それで終わりかと思ったら、商店街で買い物するときに……」
+10人以上的恋心，将在我手中葬送……不，我就应该如此。虽然很抱歉，我还是果断把它们扔掉吧。亾v_min6759亂柳之濑凑亃「我以为这就结束了，结果在商业街买东西的时候……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_03.png"]
-[voice storage="data14/ボイス/v_yuu1537.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ええっ……ま、町でも声をかけられたとか？」
+亾v_yuu1537亂小仓朝日仐大藏游星亃「诶诶……在街上都被搭话了？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_16"]
-[voice storage="data1/ボイス/v_min6760.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たはは……驚くよね。私だって驚いたよ、ていうか正直言ってちょっと引いたよ」
+亾v_min6760亂柳之濑凑亃「啊哈哈……吃惊吧。我也很惊讶，说实话我差点就被吓倒了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
 [cm]
-湊はまたも、困ったように頬をかいて頷く。
-[p]
-[voice storage="data1/ボイス/v_min6761.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私が帰ってきたっていうの商店街で評判になってて、昔の同級生の人たちがね……」
+凑又一次苦着脸点了点头。亾v_min6761亂柳之濑凑亃「我回来的事情在商业街成为了话题，以前的同学们……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_02.png"]
-[voice storage="data1/ボイス/v_min6762.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「全然話したことないような人まで、買い物してるときに声かけてきて。みんな、前から好きだったとかそんなこと言うんだよね」
+亾v_min6762亂柳之濑凑亃「完全都没怎么说过话的人都在买东西的时候向我搭话。大家都说从前就一直喜欢我了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_03.png"]
-[voice storage="data1/ボイス/v_min6763.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いきなり言われても困るし、私にはゆうちょがいるし。全部断ってきたよ」
+亾v_min6763亂柳之濑凑亃「突然这么说也是很让我困惑的，我已经有小游了，所以全部拒绝了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_04.png"]
 [cm]
-あっけらかんと言う湊。僕は安心すると同時に、すごい女の子を恋人にしてしまったな……と感嘆する。
-[p]
-[voice storage="data1/ボイス/v_min6764.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「しゃべったことある人もいたけど、私って親しみやすいけど、社長令嬢で高嶺の花的な存在だったんだって」
+凑满不在乎地说着。我在安心的同时，不禁感叹到……自己真的找了一个厉害的女孩子做恋人啊。亾v_min6764亂柳之濑凑亃「也有一些和我说过话的人，虽然我平易近人，但觉得社长千金是太高不可攀的存在了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_01.png"]
-[voice storage="data1/ボイス/v_min6765.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「七愛もいつもそばに付いててガードしてくれてたしね」
+亾v_min6765亂柳之濑凑亃「而且还有七爱在我身边做保镖」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_00.png"]
-[voice storage="data1/ボイス/v_min6766.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でも会社が倒産したって聞いて、七愛もいなくて……チャンスだとか、そんなふうに思ったみたい」
+亾v_min6766亂柳之濑凑亃「但是听说公司倒闭、七爱也不在之后……觉得这是个好机会，好像是这么想的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
-[voice storage="data1/ボイス/v_min6767.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いやいや、私にはだんなさまが居るしって言いたくなっちゃって、実際言っちゃったんだけどね」
-[p]
-[voice storage="data14/ボイス/v_yuu1538.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「言っちゃったんだ……それは、一発でとどめになりそうだね」
+亾v_min6767亂柳之濑凑亃「不不，我真的是很想说自己其实是有丈夫了，不过确实说了啦」亾v_yuu1538亂小仓朝日仐大藏游星亃「居然说了……这，真的是要一击必杀了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_13.png"]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
-[voice storage="data1/ボイス/v_min6768.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それが、全然諦めてくれなくて……ゆうちょの写真見せても、女の子とルームシェアしてるとか、都合よく勘違いされちゃってさ」
+亾v_min6768亂柳之濑凑亃「可是根本就不放弃啊……给他们看小游的照片，结果说只是和女孩子同居而已，很微妙地给误会了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_05.png"]
 [cm]
-……これほど男らしい写真を撮りたいと思ったことはなかった。僕には今、奇跡の一枚が必要だ。
-[p]
-[voice storage="data1/ボイス/v_min6769.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「とにかくアドレス聞きたいとか、そういうこと言う人もいたけど。仕事に出るとき携帯持ってないとか、そういう言い訳で切り抜けてきちゃった」
+……我觉得这一张已经照得很有男子气了，我现在需要充满奇迹的一张照片。亾v_min6769亂柳之濑凑亃「无论如何都想知道我的住处，这么说的人也不少。我用在工作场所不带手机这类的借口给拒绝了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
 [cm]
-持ってるんだけどね、と湊はカバンから携帯電話を取り出す。お茶目な仕草に微笑みながら、心底からの安心と、深い感謝を覚える。
+虽然我是带着的，凑从包里拿出手机。看到她做鬼脸朝我微笑的样子，我从心底感到安心和深深的感谢。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_09.png"]
-[voice storage="data1/ボイス/v_min6770.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「家まで聞きだそうとするから、早めに終わったのに時間潰すしかなかったよ。商店街の人達にも、内緒にしといてってお願いしといたよ」
+亾v_min6770亂柳之濑凑亃「因为他们连家住在哪里都想打听出来，工作提前结束了却只能浪费时间。我也拜托了商业街的人们帮我隐瞒住处。」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_03.png"]
-[voice storage="data1/ボイス/v_min6771.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「好きになってもらえるのは嬉しいけど……ううん、こうなったらね、申し訳ないけど必要ないものって言わなきゃいけないよね」湊は紙袋をそのまま玄関先に出す。そして、申し訳ないという言葉通りに手紙に両手を合わせた。
+亾v_min6771亂柳之濑凑亃「虽然说喜欢我，我很高兴……不，因为这样，虽然很对不住，但必须告诉他们我不要这些东西」凑拿着纸袋走到玄关。然后，很抱歉地合上双手。
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data1/ボイス/v_min6772.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ありがとう、みんなの気持ちは無駄にしないからね。いや、この時点で無駄にしてるけど」
+亾v_min6772亂柳之濑凑亃「谢谢你们，我不会辜负大家的心情的。不，这时候确实是辜负了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
-[voice storage="data14/ボイス/v_yuu1539.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……ありがとう、湊」
+亾v_yuu1539亂小仓朝日仐大藏游星亃「……谢谢你，凑」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [cm]
-僕のことだけを見ていてくれる。その迷いのない気持ちが、すごく嬉しかった。
-[p]
-[voice storage="data1/ボイス/v_min6773.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ラブレター捨ててありがとうっていうのも……それで嬉しいって思う私も、ひどいよね」
+只看我一个人。这份毫无迷惘的心情，我真的很高兴。亾v_min6773亂柳之濑凑亃「对扔了情书的我说谢谢的凑……和听到这句而感到高兴的我，都好过分」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_03.png"]
-[voice storage="data14/ボイス/v_yuu1540.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん……でも、仕方がない」
+亾v_yuu1540亂小仓朝日仐大藏游星亃「嗯……但是，没办法啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_09"]
-[voice storage="data1/ボイス/v_min6774.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……ゆうちょ、焼き餅焼いてくれてる。えへへ、なんか嬉しい。独占欲とかあるのかなって思ってたから」
+亾v_min6774亂柳之濑凑亃「……小游好像是吃醋了。诶嘿嘿，有点高兴。还以为你是那种没有独占欲的人呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_14.png"]
 [cm]
-少し前までは言われるままに生きていた僕には……独占欲なんて、ありえない感情だったけれど。……今になって、名波さんの気持ちが分かる。自分の好きな人が、誰かに心を奪われるなんて……想像するだけで、胸が張り裂けそうになる。
-[p]
-[voice storage="data14/ボイス/v_yuu1541.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「独占欲……僕にも、あるみたいだよ。ずっと、僕だけの湊で居て欲しい」
+对不久以前只会听别人话生活的我而言……独占欲真的是从来不会有过的感情啊。……现在很理解名波小姐的心情了。自己喜欢的人，被别人夺去了心……光是想像一下，胸口就想要裂开来了。亾v_yuu1541亂小仓朝日仐大藏游星亃「我似乎……也是有独占欲的啊。我希望你是只属于我的凑」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_09"]
-[voice storage="data1/ボイス/v_min6775.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「わ……そ、そんな、情熱的な。ゆうちょ、ごはん食べて元気出ちゃった？」
+亾v_min6775亂柳之濑凑亃「哇……这、这么，热情的。小游，吃了饭以后有精神了？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_17.png"]
-[voice storage="data14/ボイス/v_yuu1542.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「う、うん。湊、お風呂に入ってきていいよ」
+亾v_yuu1542亂小仓朝日仐大藏游星亃「嗯、嗯。凑，可以先去洗澡哦」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_20"]
-[voice storage="data1/ボイス/v_min6776.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……一緒に入ろうよ、せっかくだから。ね？」
+亾v_min6776亂柳之濑凑亃「……一起进去吧，机会难得。不是吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_14.png"]
-[voice storage="data1/ボイス/v_min6777.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「昨日みたいに、布団が凄いことになっちゃったらその……困るし……」
+亾v_min6777亂柳之濑凑亃「像昨天那样，被子弄得一团糟的话，那个……不太好……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_19.png"]
 [cm]
-話してるうちに、お互いに気持ちが高まってしまって……お風呂から上がってきたらしようとか、どうやって切り出そうとか、そんなことを考えてた。
+说话的同时，两人的心情越来越高涨……洗澡的时候做，怎么能说出口，尽是想着这种事情。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_10.png"]
 [cm]
-桜屋敷で、お風呂に湊と瑞穂が無邪気に入ってきてしまったころが懐かしい。あの時とは全然違う気持ちで、混浴することになりそうだ……。
+好怀念在樱公馆里，洗澡时凑和瑞穗天真烂漫地进来的日子。看来是会和那个时候完全不同的心情，开始混浴了……
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
-[cm]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -934,11 +685,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/Y11_06A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y11_06a.ks" target="*MAIN"]

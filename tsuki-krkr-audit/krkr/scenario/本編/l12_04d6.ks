@@ -2,8 +2,8 @@
 
 *MAIN
 [savepoint arg="0"]
-[eval exp='Q.copy(Q, "sys", "\\n2,0,"ルナ様がっかり僕ぐったり"")']
-[eval exp='Q.copy(Q, "sys", "\\n2,1,"１２月下旬"")']
+[eval exp='Q.copy(Q, "sys", "\\n2,0,"露娜大人失望而我很累"")']
+[eval exp='Q.copy(Q, "sys", "\\n2,1,"12月下旬"")']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -12,7 +12,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/本編/L12_04D7.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04d7.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -36,7 +36,7 @@
 [layopt layer=12 page=fore left=640 top=360]
 [image layer=12 page=fore storage="data2/画像/ev/lun19d.png" opacity=$FF]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" file="effect/effect01" motion="縦衝撃" show="true" x="0" y="0" z="0" ax="0" ay="0" az="0" scalex="100" scaley="100" scalez="100" rotx="0" roty="0" rotz="0" pri="-10" addpri="0" align="left:top" time="0" move="linear" movepow="100" alpha="$FF" mulcolor="$FFFFFF" addcolor="$000000" blend="pass" texfilter="pass" speed="100" imgfilter="none" voltype="se" vol="100" dchannel="0" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="廲徴寕" show="true" x="0" y="0" z="0" ax="0" ay="0" az="0" scalex="100" scaley="100" scalez="100" rotx="0" roty="0" rotz="0" pri="-10" addpri="0" align="left:top" time="0" move="linear" movepow="100" alpha="$FF" mulcolor="$FFFFFF" addcolor="$000000" blend="pass" texfilter="pass" speed="100" imgfilter="none" voltype="se" vol="100" dchannel="0"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -50,161 +50,61 @@
 [endif]
 [eval exp="0"]
 [qlie tag="savefilter" arg="1"]
-うん。ここまでで充分だ。後は彼女の為すままに身を任せよう。
-[p]
-[voice storage="data1/ボイス/v_lun6335.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ほらほら。出していいぞ、ほらほらほら」わしわしと擦られる。こんな格好で……それも好きなひとに見られてるのに。今は何が辛いかと言えば、ルナ様の顔も見られないし、手を握ることもできない。ただされるがままになってるだけだ。
-[p]
-[voice storage="data11/ボイス/v_asa3470.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様……ううっ、私は……」
-[p]
-[voice storage="data1/ボイス/v_lun6336.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん？　どうした？」
-[p]
-[voice storage="data11/ボイス/v_asa3471.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様のことが、好き、です」
-[p]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「…………」
+嗯，到此为止已经足矣，之后就如她所愿把身体交给她吧。亾v_lun6335亂樱小路露娜亃「好啦好啦，可以射了哦，来吧来吧来吧」还在被她的手哇唏哇唏地摩擦着。这种下流的姿态……被喜欢的人注视着。现在最痛苦的是，看不到露娜大人的脸，也无法握住她的手，只是单方面地被她玩弄而已。亾v_asa3470亂小仓朝日亃「露娜大人……呜呜，我……」亾v_lun6336亂樱小路露娜亃「嗯？怎么啦？」亾v_asa3471亂小仓朝日亃「我、喜欢、露娜大人」亂樱小路露娜亃「…………」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19c.png"]
-[voice storage="data1/ボイス/v_lun6337.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いやだから、この状況で私の胸をきゅんとさせることを言われても。こんなことしかしてやれない」
+亾v_lun6337亂樱小路露娜亃「我都说了，这种状况下不用再说让我心神荡漾的话，我所能做的事情仅此而已」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19d.png"]
 [cm]
-また先端を舐められる感触がする。胸が切なくなっているいまの状態だと、体がやけに敏感な反応をする。
+再次感觉到前端被她舔了。在现在心情难受的状态下，身体却不由自主地做出敏感的反应。亾v_lun6338亂樱小路露娜亃「嘞咯，嗯，嘞咯……啾……嗯？」亾v_asa3472亂小仓朝日亃「怎、怎么了？」亾v_lun6339亂樱小路露娜亃「说起来从刚才开始，这里一直在噗噜噗噜地跳动」亾v_asa3473亂小仓朝日亃「诶……怎么回事……」亾v_lun6340亂樱小路露娜亃「这样如何……啊嗯姆」露娜大人咬住的是我的前端和指头插入点之间的某个东西。敏感地收缩了的那个东西，被她完全含进口中，能让人硬直的巨大快感袭遍全身。亾v_asa3474亂小仓朝日亃「啊——……啊，啊嘿……啊！」亾v_lun6341亂樱小路露娜亃「嗯姆……嗯姆，嗯姆，噗哈……」亾v_lun6342亂樱小路露娜亃「哦哦……指头的压迫好厉害啊，感觉相当爽吧」特别难以回答。因为根本不用说话，身体已经做出反应了。亾v_lun6343亂樱小路露娜亃「那么这里用嘴，这边用手……今天就这样吧？」亾v_asa3475亂小仓朝日亃「啊……好、好的……」露娜大人再次用嘴把我身体的膨胀完全吞进去，手上依然重复着最后的上下运动。亾v_lun6344亂樱小路露娜亃「嗯姆，嗯啾，嗯姆纽……嗯姆，嘞咯，嘞啦嘞啦嘞啦……嗯姆纽……」亾v_asa3476亂小仓朝日亃「哈……哈，哈，哈……啊，啊，啊……」亾v_lun6345亂樱小路露娜亃「嗯姆啾，姆啾，嗯姆……啾呸咯，嗯啾，啾……嘞咯，嘞咯……嘞咯」亾v_lun6346亂樱小路露娜亃「嗯啾，啾啾叭，嘞咯嘞咯……嗯姆，啾，嗯，啾噗！」亾v_asa3477亂小仓朝日亃「弗啊，啊，啊……露娜、大人……我、又、已经」手指的摩擦运动最大限度地榨出了快感，给我的前端带来了急速的射精感。
 [p]
-[voice storage="data1/ボイス/v_lun6338.ogg"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「れろっ、ん、れろっ……ちゅう……ん？」
-[p]
-[voice storage="data11/ボイス/v_asa3472.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「な、なんでしょう？」
-[p]
-[voice storage="data1/ボイス/v_lun6339.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そういえばさっきからこれ、ずっとぷるぷるしてる」
-[p]
-[voice storage="data11/ボイス/v_asa3473.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え……どういうことで……」
-[p]
-[voice storage="data1/ボイス/v_lun6340.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「こんなのはどうだ……うぁむ」ルナ様が咥えたのは、僕の先端と指が刺さっている間にあるものだった。敏感に縮まったそれを口の中へ丸ごと咥えられ、硬直するほどの快感が全身を襲った。
-[p]
-[voice storage="data11/ボイス/v_asa3474.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ふああああああっ……あ、あひぅっ……ふあっ！」
-[p]
-[voice storage="data1/ボイス/v_lun6341.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「んむ……んむ、んむ、ぷはっ……」
-[p]
-[voice storage="data1/ボイス/v_lun6342.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「おお……指の締めつけがすごい。よほど気持ちよかったんだな」とても答えられない。だって言葉にするまでもなく、身体が反応してしまっているから。
-[p]
-[voice storage="data1/ボイス/v_lun6343.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「じゃあここを口でして、こっちは手で……それで今日はいいな？」
-[p]
-[voice storage="data11/ボイス/v_asa3475.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ふあっ……は、はいっ……」ルナ様の口が再び僕の身体の膨らみを丸呑みにし、手はわしわしと最後の上下運動を繰りかえした。
-[p]
-[voice storage="data1/ボイス/v_lun6344.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「んむ、んちゅ、んむにゅっ……んむぅ、れろっ、れられられら……んむにゅっ……」
-[p]
-[voice storage="data11/ボイス/v_asa3476.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はッ……はあっ、はっ、はっ……あ、ああッ、あっ……」
-[p]
-[voice storage="data1/ボイス/v_lun6345.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「んむちゅっ、むちゅ、んむっ……ちゅべろっ、んちゅ、ちゅう……れろ、れろぉ……れろっ」
-[p]
-[voice storage="data1/ボイス/v_lun6346.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「んちゅうっ、ちゅちゅばっ、れろれろっ……んむ、ちゅっ、んっ、ちゅぶっ！」
-[p]
-[voice storage="data11/ボイス/v_asa3477.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ふああっ、あ、あっ……ルナ、さま、またっ……私、もうっ」わしわしと擦られる手の動きは快感を限界まで搾りだし、僕の先端に急速な射精感をもたらした。
-[p]
-[fx kind="effect" motion="フラッシュ点滅2"]
-[voice storage="data11/ボイス/v_asa3478.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、ひぅっ、ふあ、あっ、やっ――！」
+亾v_asa3478亂小仓朝日亃「啊，嘿，啊，啊，呀――！」
 [p]
 [cm]
-[fx kind="effect" motion="フラッシュ点滅2"]
-[fx kind="effect" motion="フラッシュ点滅2"]
-[voice storage="data11/ボイス/v_asa3479.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あっ、ふあ、あ、ああっ……ふあああああっ！」
+[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+亾v_asa3479亂小仓朝日亃「啊，啊，啊，啊……啊——！」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19e.png"]
 [cm]
-乳牛のように搾りだされた僕の精液は、ぼたぼたとベッドの上へ垂れおちていった。
-[p]
-[voice storage="data1/ボイス/v_lun6347.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「よーしよしよし」しかも扱いまで牛そのものだった。
-[p]
-[voice storage="data1/ボイス/v_lun6348.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いっぱい気持ちいい思いをしたな？　それじゃあそろそろメインディッシュの朝日の初体験を……」
-[p]
-[voice storage="data11/ボイス/v_asa3480.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うう……」応えたい。応えてあげたい。その為にここまでしてきたのに。ここで倒れたら、ここまでの行為が何の意味もなかったことになる。
+我的精液像奶牛一样被榨出来，滴答滴答地垂落到床上。亾v_lun6347亂樱小路露娜亃「好、好、好」而且连待遇也和牛一样了。亾v_lun6348亂樱小路露娜亃「享受了很多快感吧？接下来差不多该上主菜了，朝日的初体验……」亾v_asa3480亂小仓朝日亃「呜、呜呜……」我想回应。我想回应她的期待。正是为了这个目的而做到这一步的，在这里倒下的话，此前的行为就变得毫无意义了。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [layopt layer=12 page=fore visible=false]
-[fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="廲梙傟"]
 [faceimg show="true"]
 [playse storage="data5/効果音/se018.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa3481.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でも無理です……ごめんなさい」
+亾v_asa3481亂小仓朝日亃「但是不行……对不起」
 [p]
 [layopt layer=7 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_lun6349.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「はっ？」
-[p]
-[voice storage="data1/ボイス/v_lun6350.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんだそれ……あ、朝日！？　それでは私の初体験はどうなる！　ちょ、なっ……朝日ーっ！？」
+亾v_lun6349亂樱小路露娜亃「哈？」亾v_lun6350亂樱小路露娜亃「怎么能这样……朝、朝日！？轮到我的初体验呢！等等……朝日！？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_05.png"]
 [cm]
-だってルナ様がやり過ぎるから……。
+都怪露娜大人玩得太过了……
 [p]
 [stopse channel="1"]
 [cm]
-ルナ様に何度も揺り動かされたけど、もう体はぴくりとも動かなかった。申し訳ありません、お厳しいルナ様。
+即使被露娜大人反复摇摆，身体已经再也动弹不得了。真是非常抱歉，严厉的露娜大人。
 [p]
 [qlie tag="savefilter" arg="0"]
 [cm]
@@ -212,26 +112,20 @@
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -239,11 +133,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_04D7.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04d7.ks" target="*MAIN"]

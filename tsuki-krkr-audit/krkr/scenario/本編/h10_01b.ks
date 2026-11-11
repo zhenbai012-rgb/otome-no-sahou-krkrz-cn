@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"ふたつの道\"|\"１０月上旬\""]
+[scenetitle arg="\"两条路\"|\"10月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/H10_02A.ks" target="*MAIN"]
+[jump storage="scenario/本編/h10_02a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -25,7 +25,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07b.png"]
-今日は、僕は厨房に入らなくていいことになっている。ルナ様の部屋でお付きをしようと思って、僕は着替えてから部屋を出た。
+今天我不用去厨房，准备去露娜大人的房间候着。于是我换好衣服就出了房间。
 [p]
 [cm]
 [cm]
@@ -35,60 +35,45 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg04b.png"]
-階段を上がるためにエントランスに向かう。リビングを通り抜ける途中で、話し声が聞こえてきた。
-[p]
-[voice storage="data1/ボイス/v_miz0638.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ありがとうございます……」
+我向楼梯走去准备上楼，经过客厅时，听见了说话声。亾v_miz0638亂花之宫瑞穗亃「谢谢……」
 [p]
 [layopt layer=1 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [cm]
-エントランスで瑞穂が他のメイドさんと話をしてる……どうしたんだろう。
+瑞穗在门口和其他的女仆们说着话……怎么了。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg03b.png"]
-話していたメイドさんが居なくなったところで、僕は何かを持って立ち尽くしている瑞穂に近づいた。
-[p]
-[voice storage="data11/ボイス/v_asa1894.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……どうしたの、瑞穂」
+等说话的女仆走远后，我走近站在那里一动不动的瑞穗。亾v_asa1894亂小仓朝日亃「……怎么了，瑞穗」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz0639.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日」
+亾v_miz0639亂花之宫瑞穗亃「……朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [cm]
-瑞穂の手には封筒があった。どうやら、実家から送られてきたみたいだ……花之宮の家紋が押されている。
-[p]
-[voice storage="data1/ボイス/v_miz0640.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「いえ……すみません、何でもないんです」
+在瑞穗的手中有封信。看样子是从本家那寄过来的……印着花之宫的家纹。亾v_miz0640亂花之宫瑞穗亃「没……抱歉，没什么」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [cm]
-瑞穂は言って、歩いて行ってしまおうとする。けれど階段を登る前に立ち止まった。
+瑞穗说完就走开了，但是在上楼梯前停了下来。
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz0641.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……だめだよね、こんな急に他人行儀になって。親友だって言っておいて……」
+亾v_miz0641亂花之宫瑞穗亃「……不好，突然这么客气。说过是挚友的……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data11/ボイス/v_asa1895.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は……瑞穂が言いたくないことなら、無理には聞かない。でも、できるなら……」
+亾v_asa1895亂小仓朝日亃「我……要是瑞穗不想说的话，就不勉强你了。但是，如果可以的话……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -97,7 +82,7 @@
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-聞かせてほしい。そう言う前に、瑞穂は少し力なく微笑んだ。
+希望你说给我听。在这么说之前，瑞穗无力地笑了。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -111,221 +96,176 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg02g.png"]
-[playse storage="data5/効果音/se_風と葉擦れ.ogg" channel="1"]
-瑞穂が外で話したいというので、僕は彼女について外に出てきた。しばらく、瑞穂は何も言わずに花を見ていた。高ぶっていた気持ちを、話す前に静めているかのように。急かすことはない。気持ちを静かにして待っていると……瑞穂がこちらを向いて、ついに口を開く。
-[p]
-[voice storage="data1/ボイス/v_miz0642.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……私の家はね、もとはただの呉服屋だったの。歴史を遡ると、江戸時代くらいから続いているのよ」
+[playse storage="SE_晽偲梩嶤傟" channel="1"]
+因为瑞穗想在外面说，我便跟着她走到了外面。有好一会儿，瑞穗一言不发地看着花。似乎是要在说话之前，让自己激动的心情平静下来。别急，心平气和地等待平静下来……之后瑞随转了过来，终于说道。亾v_miz0642亂花之宫瑞穗亃「……我家呢，本来是和服店。追溯历史的话，差不多是江户时代就起家了哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_asa1896.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……花之宮家は、公家の家じゃなかった？」
-[p]
-[voice storage="data1/ボイス/v_miz0643.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう、本家はね。私たちの先祖と花之宮家の間で婚姻を結んで……私たちの家は、花之宮の分家になったの」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data1/ボイス/v_miz0644.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私の先祖は、堺でも名前を知らないもののない大商人だった。有り余るお金の次に人が欲しがるのは、いつの時代も名誉……簡単には手に入らない『血筋』だったみたい」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data1/ボイス/v_miz0645.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私たちは分家だけれど、婚姻を結んだときに家督を本家の人間に譲った。その人が、舞踊の家元をしていた」
-[p]
-[voice storage="data1/ボイス/v_miz0646.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「それで私の家は、代々舞踊の家元を継いでいくことになった。初めは男の人が家元だったけれど、途中で男の人の跡継ぎが途絶えて、女性でも継げるようになった……」
+亾v_asa1896亂小仓朝日亃「……花之宫家，不是侍奉朝廷的贵族吗？」亾v_miz0643亂花之宫瑞穗亃「啊，那是本家。我们的祖上和花之宫家定下亲事……我们家，也就成为了花之宫的分家」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [cm]
-……瑞穂は花之宮の分家の出身。家は、日本舞踊の宗家でもある。それが、彼女が少し沈んで見えることと、どういう関わりがあるのだろう……と考えて。僕は一つのことに思い当たる。女性が家元を継ぐということなら……瑞穂が、後継者にあたる立場のはずだ。
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data11/ボイス/v_asa1897.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……瑞穂は、家元を継ぐっていうこと？」
-[p]
-[voice storage="data1/ボイス/v_miz0647.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……いえ。私は、家元に必要な一番大切な資格を持っていないから」
+亾v_miz0644亂花之宫瑞穗亃「我的祖上，过去是一户在堺市无人不知的大商人。有了钱以后，人就会开始追求名誉，这在哪个时代都一样……也就是无法轻易得到的『血统』」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [cm]
-それは何かと聞くことをためらう。薄々と想像がついているから……なおさら。
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data1/ボイス/v_miz0648.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「一度家元の血が絶えそうになってから……跡継ぎには、血を残せるかどうかという資質が求められるようになった」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data1/ボイス/v_miz0649.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私も、そのために婚約を強制されそうになった。でも、男の人のことをそんなふうに受け入れる気には、絶対になれなかった……」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data1/ボイス/v_miz0650.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……物心づいだ時から日舞の練習はしてきたけれど。私は家元を継ぐために結婚を決めるほど、全てを捧げることは出来なかったのよ」
+亾v_miz0645亂花之宫瑞穗亃「我们家是分家，在结婚后就把一家之长的位子让给了本家的人。而那个人，以前是日本传统舞蹈的掌门人」亾v_miz0646亂花之宫瑞穗亃「于是在我家，代代都会继承舞蹈掌门人之位。虽然最开始是由男性继承，但后来没了男性的继承人，只能让女性继承……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [cm]
-瑞穂は少し寂しそうに笑う。僕はその笑顔に込められた感情を、少なからず察することができた。
+……瑞穗是花之宫分家的出身，家里还是日本传统舞蹈的掌门人身份。那和她看起来有些消沉有什么关联吗……这么想着，我想到了一件事。既然要由女性继承掌门人……那瑞穗应该是继承人。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [cm]
-舞踊を習っていたことを一度も言わなかったのは……彼女が後継者となることを諦めたから。それが、今も彼女の中で大きなこととして存在している証拠だ……。
-[p]
-[voice storage="data1/ボイス/v_miz0651.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「でも……日舞からは遠ざかっても、私はやっぱり、芸事が好きだった」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data1/ボイス/v_miz0652.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「自分で演じるのと同じくらい、見ていることも好き。ステージに立つアイドルの姿を見ていると、凄く気持ちが晴れやかになった」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data1/ボイス/v_miz0653.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そのうちに思ったの。私の家は服飾と繋がりが強いから、服を作る勉強をして……アイドルが着るような衣装を作りたい、って」
+亾v_asa1897亂小仓朝日亃「……瑞穗，要继承掌门人吗？」亾v_miz0647亂花之宫瑞穗亃「……不。因为，我并不拥有继承掌门人最重要的资格」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [cm]
-そう思って、服飾の勉強を始めて……彼女は『きもの創造コンクール』に出品して、賞を取った。そういうことになるんだろう。
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data11/ボイス/v_asa1898.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だから、きものをアイドル衣装のようにして作ったんだね……」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz0654.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……最初からそうするつもりじゃなかった。家の方針で、着物のコンテストにしか出品出来なかったのよ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data1/ボイス/v_miz0655.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私は……その時は、ただ反発してたのかも。何もかもを縛ろうとする家に反抗して、驚かせたかった」
-[p]
-[voice storage="data1/ボイス/v_miz0656.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「それが成功したのかは分からないけど……賞を貰えた時は、嬉しかった。私は好きな事をしてもいいんだって、そう思えたから」
+我犹豫着是否该询问那是什么。又隐隐约约地想到了些什么……更加无法忍受了。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [cm]
-そう言ってはにかむ瑞穂を見ていると、純粋に凄いと思う。僕はそうやって、自分の道を切り開くことがまだ出来ていないから。
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data11/ボイス/v_asa1899.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……日舞のことは、今はどう思ってるの？」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz0657.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……私が継がないから、従妹の女の子が継ぐことになるって。きっと、この手紙に……」
+亾v_miz0648亂花之宫瑞穗亃「似乎掌门人的血统断绝过……之后的继承人，需要有继承了血统的资质」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
 [cm]
-瑞穂は言って、封筒を開けて確認する。彼女の思った通りの内容だったのか、その表情がはっきりわかるほど曇った。
-[p]
-[voice storage="data1/ボイス/v_miz0658.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「継がないって言っておいて……落ち込むなんて。私、未練がましいよね……」
+亾v_miz0649亂花之宫瑞穗亃「我也因为那个原因才强制地接受了婚约。不过，我绝对无法那样接受男人……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data11/ボイス/v_asa1900.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……そんなことないよ。私の方が、ずっと……」
+亾v_miz0650亂花之宫瑞穗亃「……打我懂事的时候就在练习日本舞蹈。但是要我为了继承掌门人而决定结婚的话，我没办法把自己的一切都奉献出来」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+瑞穗有些寂寥地笑着。而我对于那笑容中所包含的感情，察觉到了些许。
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+一次都没有说过练习舞蹈的事情……是因为她放弃了继承人的身份吗。而那则成为了如今在她心中还占有很大地位的存在的证据……亾v_miz0651亂花之宫瑞穗亃「但是……就算远离了日本舞蹈，我果然还是喜欢艺事」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+亾v_miz0652亂花之宫瑞穗亃「和自己演起来一样，我也喜欢看。看到站在舞台上的偶像，心情就很愉快」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+亾v_miz0653亂花之宫瑞穗亃「在那期间我就想到了，我家和服装的关系很大，那么就学习服装制作……想要做出让偶像穿的服装」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+如此想着便开始学习服装制作……她参加了『和服制作大赛』并获了奖。就是这样吧。
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+亾v_asa1898亂小仓朝日亃「所以，要以和服来做成偶像的服装啊……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-一度は諦めたのに。お兄様にも匙を投げられたのに……僕は、夢を捨てられなかった。瑞穂が僕に近づいてくる。そして彼女の腕がふわりと広がり、正面から抱きしめてきた。
+亾v_miz0654亂花之宫瑞穗亃「……一开始并不是那样打算的。因为家里的规定，才只能用和服参加比赛啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data1/ボイス/v_miz0659.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……もう少しだけ傍にいて。朝日……」
+亾v_miz0655亂花之宫瑞穗亃「我……或许那个时候，只是在顶嘴吧。反抗着什么都在束缚我的家，他们大吃一惊」亾v_miz0656亂花之宫瑞穗亃「我并不知道那算不算成功……但获奖的时候，我很高兴。我也可以做自己喜欢的事情，如此想着」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
-[voice storage="data11/ボイス/v_asa1901.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……大丈夫。落ち着くまで、幾らでも待つから」
+看着这样说话的瑞穗，我单纯地觉得她非常了不起。我就是那样才无法走出自己的道路啊。
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+亾v_asa1899亂小仓朝日亃「……日本舞蹈，现在你怎么想？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-甘い香りの中で、柔らかい女性の身体に触れても……僕は、今だけは落ち着いていられた。
+亾v_miz0657亂花之宫瑞穗亃「……因为我不会继承，所以由堂妹来继承。这封信肯定是……」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+瑞穗边说边拆开了信封想确认下。是她所想的内容吗，那阴沉的表情一眼就能看出来。亾v_miz0658亂花之宫瑞穗亃「光说不继承……就消沉起来。我还不够成熟呢……」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+亾v_asa1900亂小仓朝日亃「……没那回事哦。我才……」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+明明曾经放弃过，明明被哥哥大人用汤勺砸过……而我，还是没能舍弃梦想。瑞穗走近我。接着张开双臂，从正面抱住了我。
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+亾v_miz0659亂花之宫瑞穗亃「……再待在我身边一会。朝日……」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+亾v_asa1901亂小仓朝日亃「……没关系。我会一直等到你冷静下来」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+在香甜的芬芳中，触碰女性柔软的身体……我只有现在无法冷静下来。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-瑞穂がアイドルを好きになった理由……服飾を志した理由。それが、彼女が今まで語らなかった部分に秘められていた。隠し事が一つ消えて……僕は、彼女の心に、また一つ近づいたように感じて。同時に胸の奥に生まれた棘が、痛みを増していく。……瑞穂が日舞を諦めたのは、男性に対する不信があるから。僕はそれを聞いてもなお、彼女を騙しつづけられるのか……。
+瑞穗喜欢上偶像的原因……对服装感兴趣的原因。那些都掩藏在她至今没有说出的那些话里。每知道一个秘密……我便感觉，更接近她的内心一点。同时，生长在内心中的刺，也更加疼痛。……瑞穗之所以会放弃日本舞蹈，都是由于对男性的不信任。所以当我听到这些后，还得继续欺骗下去吗……
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30g.png"]
-いつか、こんな日々に終わりが来て……僕は、瑞穂の傍に居られなくなる。『大蔵遊星』であることに悩んだことなんて無かった……それが当然のことだと享受してきた。夢のために作った仮の姿だった『小倉朝日』が、実像を持ち始めている。それが消えるとき、僕自体が消えてなくなってしまうほどに。
+总有一天，那样的日子会到来……我，会无法待在瑞穗的身边。再也没有烦恼过我是『大藏游星』的事……我把它当成理所当然的事并为之高兴。为了梦想而捏造出来的虚假身份『小仓朝日』，则开始拥有了实体。当它消失的时候，我自身也会消失。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -341,49 +281,41 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
-夜になってから、僕はルナ様に学園であったことを伝えた。僕らを監視しているような動きがある……なんて、物騒な話になってしまうけど。
+入夜后，我向露娜大人报告了学校发生的事。我们正在被人监视动向……之类的，感觉很危险。
 [p]
 [playbgm storage="data1/音楽/bgm01.ogg"]
-[voice storage="data1/ボイス/v_lun1027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……なるほど。デザインはデザイナーにとって財産だ。私もそれが狙われるほどの存在になった、というのは考えられなくはないな」
+亾v_lun1027亂樱小路露娜亃「……原来如此。设计图对设计师来说就是财产。我也被别人盯上了吗，也不得不这样考虑啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
-[voice storage="data11/ボイス/v_asa1902.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。絶対に外に漏れないよう、セキュリティを徹底します」
+亾v_asa1902亂小仓朝日亃「是的。要严防死守，杜绝泄露」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun1028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君、そんなに言い切れるほど自信があるのか？　大蔵のメイドは優秀だな……まさか、データを身体を張って守ろうと言い出すとは」
+亾v_lun1028亂樱小路露娜亃「你如此断言，那么有自信？大藏的女仆真是优秀呢……居然会说出用自己的身体保护数据这种话」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_03.png"]
 [cm]
-男としての僕は、自分の身を守るくらいの力はある。でも、今の僕はそういうイメージは持たれていないだろう。そして情報を守るということに関しても、十分に教え込まれた。機密を漏らすようでは、僕は大蔵の一員として機能しないから。
-[p]
-[voice storage="data11/ボイス/v_asa1903.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……ただ、一つ気がかりがあるとすれば」
+身为男生的我，有能够自保的能力。但是，如今的我没有留给别人那种印象吧。而且，也被非常严格地教育过要如何保密。若是泄密了，作为大藏家一员的我就没有履行好职责。亾v_asa1903亂小仓朝日亃「……只是，要是说，让人不安的事情」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun1029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ショーの衣装は、事前に提出して審査がある……か」
+亾v_lun1029亂樱小路露娜亃「菲利展的服装，需要提前提交进行审查……吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_08.png"]
 [cm]
-そう……僕は学院の人たちを信用しているけれど、ひとつ気がかりがある。
+对……虽然我相信学校的人，但还是对一件事感到不安。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -395,11 +327,11 @@
 [image layer=base page=fore storage="data2/画像/bg/bg13a.png"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/黒帯.png"]
+[image layer=13 page=fore storage="effect/崟懷"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
-ルナ様がクワルツ賞の一次選考を通過したとき、お兄様はすぐに駆けつけてきた。お兄様はクワルツ賞で最優秀賞を取ったことで、その後の有名ファッションデザイナーとしての道筋をつけた。つまりお兄様こそが、もっともクワルツ賞の価値を理解している。賞を取れるかもしれないルナ様の服の価値を、高く評価している……。
+露娜大人通过Quartz奖的第一次选拔时，哥哥大人很快便赶了过来。哥哥大人会借由获得Quartz最优秀奖这件事，让她走上知名时尚设计师这条路。也就是说，哥哥大人本人才是最理解Quartz奖价值的人。这才对露娜大人可能获奖的服装价值，进行了高度评价……
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -413,57 +345,43 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
-[voice storage="data1/ボイス/v_lun1030.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……まあ、ショーに出す衣装とクワルツ賞に出すものは違うが。もし盗用するとしても、意味はあるまい」
-[p]
-[voice storage="data11/ボイス/v_asa1904.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ……フィリコレに向けてデザインされたものは、恐れ多くも申し上げますが。クワルツ賞に出品されたものと同じか、それ以上のものだと思います」
+亾v_lun1030亂樱小路露娜亃「……嘛，参加菲利展和Quartz奖的衣服也不一样。万一被盗用的话，也没什么意义」亾v_asa1904亂小仓朝日亃「不……以菲利展为目的而设计的东西，估计会有很多吧。和以Quartz奖为目的而设计的一样吗，我觉得有所不同」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun1031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「む……そうか。君が私情を抜いて客観的にそう思うのなら……ショーとクワルツ賞は、延長線上にあると考えることもできるな……」
+亾v_lun1031亂樱小路露娜亃「唔……是吗。你撇除私情客观考虑的话……也就是说，菲利展和Quartz奖，是在同一条线上的吗……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
 [cm]
-けれど、僕のことがお兄様に知れてしまったら……兄様はきっと、僕のことを潰そうとする。ルナ様、そして瑞穂様のデザインで、僕らがショーを無事に終える……そんなことを、黙って見逃してくれるとは思えない。一度挫折した僕を、お兄様がどう見ているのか。それは、入学式の談話で十分に身にしみていた。
-[p]
-[voice storage="data11/ボイス/v_asa1905.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……でも、これは全て推測です。私が作業をしているタイミングで、誰かに様子を見られていたというだけで」
+不过，要是被哥哥大人知道了我的事情的话……他一定会摧毁我的。露娜大人，还有瑞穗大人的设计，我们的菲利展一帆风顺……这种事情，我想他绝不会袖手旁观的。对于一度受挫的我，哥哥大人是如何看待的呢。那些都在开学典礼的谈话中了解得很清楚了。亾v_asa1905亂小仓朝日亃「……不过，这全部都是推测。只是在我进行作业的时候，不知道被谁在窥视着」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun1032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうだな。だが、北斗の勘もあるのなら看過はできない」
+亾v_lun1032亂樱小路露娜亃「也是啊。不过，北斗也有感觉的话，就不能视而不见了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_05.png"]
-[voice storage="data1/ボイス/v_lun1033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「注意を喚起してくれて感謝する。瑞穂にも、気をつけるようにと言っておいてくれ」
+亾v_lun1033亂樱小路露娜亃「谢谢你提醒我要注意这点，告诉瑞穗也要注意」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_09.png"]
-[voice storage="data11/ボイス/v_asa1906.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「かしこまりました。それでは、今夜はそろそろ失礼いたします」
+亾v_asa1906亂小仓朝日亃「我明白了。那么，今晚我就先退下了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun1034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「うん、ゆっくり休んでくれ」
+亾v_lun1034亂樱小路露娜亃「嗯，好好休息」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -474,85 +392,67 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg06c.png"]
 [playse storage="data5/効果音/se246.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa1907.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……はぁ」
+亾v_asa1907亂小仓朝日亃「……是」
 [p]
 [stopse channel="1"]
 [cm]
-兄様に疑いを向けてしまった……僕とりそなは彼に育ててもらったとも言えるのに、僕は兄不孝だろうか。
-[p]
-[voice storage="data1/ボイス/v_hok0206.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……今日の話をしてきたんだね、朝日。どうだった？」
+居然对哥哥大人抱有怀疑……明明是他养育了我和里想奈，这是我对哥哥的不义。亾v_hok0206亂杉村北斗亃「……说了今天的事吗，朝日。怎么样了？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
-[voice storage="data11/ボイス/v_asa1908.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「北斗さん……」
+亾v_asa1908亂小仓朝日亃「北斗小姐……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-一階に降りる階段のそばで、北斗さんが僕を待っていた。歩み寄ってきて、心配そうに声をかけてくる。
-[p]
-[voice storage="data11/ボイス/v_asa1909.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「注意しよう、ということになりました。それしかありませんから」
+在一楼的楼梯旁，北斗小姐正等着我。她走到我身旁，有些担心地向我搭话。亾v_asa1909亂小仓朝日亃「要我注意点。也只能这样了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_hok0207.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「そうなるだろうね……気をつけるしかない。追い討ちをかけるようだけど、今日のことがあってから、何か胸騒ぎがするんだ」
+亾v_hok0207亂杉村北斗亃「果然会这样呢……只能注意点了。不知道是不是在追击我们，自从发生了今天的那件事后，总有些坐立不安啊」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_06.png"]
-[voice storage="data1/ボイス/v_hok0208.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「星の位置も、波乱が起こることを暗示している。くれぐれも気をつけて……あいまいなことを言ってすまないけど」
+亾v_hok0208亂杉村北斗亃「星象也暗示着山雨欲来风满楼。请务必注意……说这些莫名其妙的事情真是不好意思」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_05.png"]
 [cm]
-北斗さんはそう言いおいて、自分の部屋に戻っていった。
+北斗小姐说完便回了自己房间。
 [p]
 [layopt layer=3 page=fore visible=false]
 [playse storage="data5/効果音/se707.ogg" channel="1"]
 [cm]
-……北斗さんは、何を感じ取っているのか。それに気がつかないほど、僕も鈍くない。きっと彼女は遠からず、はっきりと思い出してしまうだろう。僕と、お風呂場で会った時に……僕がウィッグを外して、男の姿を見せていたことを。
+……北斗小姐，究竟感觉到什么了呢，我还没迟钝到那种程度。她最近肯定回想起来了吧。和我在浴室碰见的那个时候……看到了我卸下假发的男性姿态。
 [p]
 [stopse channel="1"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
-[cm]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -560,11 +460,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/H10_02A.ks" target="*MAIN"]
+[jump storage="scenario/本編/h10_02a.ks" target="*MAIN"]

@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"彼女は二挺拳銃\"|\"８月下旬\""]
+[scenetitle arg="\"女朋友的双枪（N+社游戏《天使ノ二挺拳铳》）\"|\"8月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -13,7 +13,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/アフター/U32_01A.ks" target="*MAIN"]
+[jump storage="scenario/アフター/u32_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -29,99 +29,64 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg10c.png"]
 [playbgm storage="data1/音楽/bgm41.ogg"]
-[voice storage="data12/ボイス/v_ufj33092.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「遊星さん、覚悟してください」
+亾v_ufj33092亂尤希尔亃「游星，觉悟吧」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_08"]
 [cm]
-僕のスカートの中からユーシェの声が聞こえた。なんだか変な気分だ。彼女はごそごそと僕のタイツと下着を下ろしている。手で押さえようとしたら払われた。明らかに普通は立場が逆だ。
-[p]
-[voice storage="data12/ボイス/v_ufj33093.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私は遊星さんが性的なことに興味を持ってくれればと思い、今日は自分から積極的に動こうと思います」
+尤希的声音从我裙子里面传来，总有种奇怪的感觉。她一点点地脱下了我的裤袜和内裤，想要用手去阻止却被她拨开了，明显跟正常的立场反了。亾v_ufj33093亂尤希尔亃「我觉得游星对性这方面的事情应该也有兴趣，所以今天打算采取积极的行动」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_1_00"]
-[voice storage="data13/ボイス/v_asa33055.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユーシェは普段から積極的だよ」
+亾v_asa33055亂小仓朝日仐大藏游星亃「尤希平常就很积极哦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
-この手の行為はなんだかんだで月に一度は求められるけど、その日はデザイン画が描けなくなるので、僕はもう少し頻度を減らしてもいいんじゃないかなと思っていた。
-[p]
-[voice storage="data12/ボイス/v_ufj33094.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「遊星さんは消極的すぎます。何故ですか？　気持ちよくないんですか？」
+经过一番讨价还价，这种行为最后决定是一月进行一次，但做爱当天就不能画服装设计图了，所以我觉得频度再稍微减少一些也许更好。亾v_ufj33094亂尤希尔亃「游星实在是太消极了，为什么？感觉不舒服吗？」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_1_03"]
-[voice storage="data13/ボイス/v_asa33056.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「気持ちいいとは思うよ。僕だって求めたくなる時はあるし」
+亾v_asa33056亂小仓朝日仐大藏游星亃「我觉得很舒服哦，就算是我也有想要的时候」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data12/ボイス/v_ufj33095.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「本当です！？　じゃあ何故その時に言ってくれないんですか？」
+亾v_ufj33095亂尤希尔亃「真的吗！？那为什么那个时候不对我说呢？」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_14"]
-[voice storage="data13/ボイス/v_asa33057.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「だってここはお屋敷の中だし、誰に聞こえるかわからないんだよ。そもそもルナ様から借りてる部屋であって、なんだか罪悪感みたいなものもあるし」
+亾v_asa33057亂小仓朝日仐大藏游星亃「因为这里是樱公馆，说不定会被谁听到。再说这个房间也是向露娜大人借的，总觉得有种罪恶感……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_12"]
-[voice storage="data13/ボイス/v_asa33058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それといつ誰が来るかもわからないよね。サーシャさんもそうだし、ルナ様だって物音がすれば尋ねて来るかも」
+亾v_asa33058亂小仓朝日仐大藏游星亃「而且不知道什么时候就会有人来。不但萨莎小姐是这样，如果听到声音的话，露娜大人也可能会过来问」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data12/ボイス/v_ufj33096.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「理性的な回答は結構です！」
+亾v_ufj33096亂尤希尔亃「理性的回答已经够了！」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_1_05"]
 [cm]
-怒られた。
-[p]
-[voice storage="data12/ボイス/v_ufj33097.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「もっと遊星さんから欲望を剥きだしにして求められたいのに……どうしてわかってくれないんですか」
+发火了。亾v_ufj33097亂尤希尔亃「明明想要让游星更加欲望全开地向我求欢……为什么你就是不明白呢」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_06"]
-[voice storage="data13/ボイス/v_asa33059.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うーん、言われて剥きだしにできるものかはわからないけど……」
-[p]
-[faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data12/ボイス/v_ufj33098.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「遊星さんは愛の営みに対して保守的すぎます……」
+亾v_ufj33098亂尤希尔亃「游星对于爱的行为太过保守了……」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_03"]
 [cm]
-守りに入ってしまうのは、僕の元からの性格でもあるかもしれない。
-[p]
-[voice storage="data12/ボイス/v_ufj33099.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「日本人は昔からそういう気質らしいですね。サムライ然り。ナデシコ然り。もっともそれが遊星さんの篤実で真面目で真っ直ぐな性格を育てたのなら、嫌いではありません」
+容易采取守势，这是我的本性也说不定。亾v_ufj33099亂尤希尔亃「日本人自古以来就是这种气质呢，武士如此，大和抚子亦如此。不过话说回来，如果是因此让游星养成了耿直的性格的话，我倒是也不讨厌」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_1_01"]
-[voice storage="data13/ボイス/v_asa33060.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ。僕、マンチェスター育ちだよ。サムライよりイギリス紳士って言われたい」
+亾v_asa33060亂小仓朝日仐大藏游星亃「我，是在曼彻斯特长大的哦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[voice storage="data12/ボイス/v_ufj33100.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ムキーッ！」
+亾v_ufj33100亂尤希尔亃「火大！」
 [p]
-[fx kind="ef01" file="effect/effect01" motion="振動" shake="1" shake="1"]
+[fx kind="ef01" file="effect/effect01" motion="怳摦"]
 [faceimg file="ユルシュール/UFJ_F_3_1_05"]
 [cm]
-いいこと言ってたのに邪魔してしまったみたいだ。
-[p]
-[voice storage="data12/ボイス/v_ufj33101.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ふう。何度かしてもまだ抵抗はありますが、遊星さんの身体だと思えば――」
+好像是觉得自己明明说了句好话却被我搅乱了。亾v_ufj33101亂尤希尔亃「呼，虽然不管做了几次仍然心里有些抵触，不过只要想到是游星的身体——」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_03"]
 [cm]
@@ -132,483 +97,102 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj32a.png"]
 [playbgm storage="data1/音楽/bgm42.ogg"]
-[voice storage="data12/ボイス/v_ufj33102.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「――あむっ」
-[p]
-[voice storage="data13/ボイス/v_asa33061.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「んっ」
+亾v_ufj33102亂尤希尔亃「——啊呜」亾v_asa33061亂小仓朝日仐大藏游星亃「嗯」
 [p]
 [playse storage="data5/効果音/se207.ogg" channel="1" vol="50"]
 [cm]
-滑らかな感触を覚えて、思わずスカートを捲ってみれば、ユーシェが貴族としてはあるまじき行為をしていた。
-[p]
-[voice storage="data13/ボイス/v_asa33062.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「う……そ、それするの？」
-[p]
-[voice storage="data12/ボイス/v_ufj33103.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んー、むー、むー」口に含んでいるから喋れませんと言いたいんだろう。ユーシェは首を横に振った。
-[p]
-[voice storage="data12/ボイス/v_ufj33104.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んちゅ……ちゅ、んちゅっ……れろっ」
+感受到湿滑的触感，下意识地将裙子掀起来一看，尤希正在做着贵族不应该做的行为。亾v_asa33062亂小仓朝日仐大藏游星亃「唔……要、要做这个吗？」亾v_ufj33103亂尤希尔亃「嗯—、唔—、呜—」是想表达自己嘴里含着东西没办法说话的意思吧，尤希摇了摇头。亾v_ufj33104亂尤希尔亃「嗯啾……啾，啾……唔唔」
 [p]
 [stopse channel="1"]
 [cm]
-その間にもユーシェは僕の体の一部に舌を絡めながら這わせる。本音を言えば「これ」は苦手だった。どうも僕は一方的に「されている」側が苦手みたいで、奉仕されるより相手に尽くしたい気持ちが申し訳なさを生んでしまう。
-[p]
-[voice storage="data12/ボイス/v_ufj33105.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「れろっ、ちゅる……れろ、れろぉ……れろ、れろっ……んちゅ」
-[p]
-[voice storage="data12/ボイス/v_ufj33106.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「れろれろ……んん、んちゅっ……ちゅぱぁ……れろ、ちゅっ……れちゅっ」
-[p]
-[voice storage="data13/ボイス/v_asa33063.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユ、ユーシェ……その、僕も、しようか？」ふるふると首が横に動く。お互いに、というのは拒否された。
-[p]
-[voice storage="data12/ボイス/v_ufj33107.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「れろっ、れろ、ちゅるっ……れろ、れろ、れろぉ……ちゅ、んちゅっ、ちゅっ」
-[p]
-[voice storage="data12/ボイス/v_ufj33108.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゅるぅ……ん、ちゅぱっ、れろっ……んちゅ、ん、んうっ……ちゅう、れろんっ……」
-[p]
-[voice storage="data13/ボイス/v_asa33064.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ん……ふっ、んんっ……」この絡みつくような快感も苦手だ。抑えたい性欲が無理やり搾りだされるような気がして、そんなものを吐きだす自分が恐ろしくなる。
-[p]
-[voice storage="data12/ボイス/v_ufj33109.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んぶっ、ちゅっ、んじゅるっ……んちゅ、ちゅっ、れろっ、んっ……じゅぽ、じゅるっ……んちゅ、ちゅうぅ」
-[p]
-[voice storage="data12/ボイス/v_ufj33110.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゅっぽ！　じゅぷっ、んちゅうぅ……ちゅぱ、ちゅぱっ、んちゅ……ちゅっ！　んちゅ、んじゅるる……んぐっ」
-[p]
-[voice storage="data12/ボイス/v_ufj33111.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「けほっ、けほ……ん、んんむぅ……」
-[p]
-[voice storage="data13/ボイス/v_asa33065.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユ、ユーシェ？　きついなら少し休んでもいいよ？」言ってから気付いた。消極的な姿勢はやめてくださいと注意されたばかりなのに、どうして僕は気を使ってしまうんだろう。
-[p]
-[voice storage="data12/ボイス/v_ufj33112.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そこまで私に気を使ってくれるのなら、ウィッグを外していただけません……？」
-[p]
-[voice storage="data13/ボイス/v_asa33066.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え、これ？」意外な提案だった。何故そんなことを求めるんだろう。
-[p]
-[voice storage="data13/ボイス/v_asa33067.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「どうして？　だって外すと、後で付けるのにも時間が掛かるし……」
-[p]
-[voice storage="data12/ボイス/v_ufj33113.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私は普段の遊星さんが好きです。このままではまるで、女性と行為に及んでいるみたいです」
-[p]
-[voice storage="data13/ボイス/v_asa33068.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「大切なのは外見じゃなくて中身だと思うんだ。僕はどんな格好でもユーシェのことが好きだよ」正直に言えばウィッグを付け直すのは割と面倒なので、僕は適当な言い逃れをした。
-[p]
-[voice storage="data12/ボイス/v_ufj33114.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そういうものですか……？　まあいいです。大切なのは遊星さんに性欲を持ってもらうことです。というわけで、ここから激しくいきます」
-[p]
-[voice storage="data13/ボイス/v_asa33069.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「えっ」
+这期间，尤希一直用舌头裹紧我身体的某部分并且舔弄着。说实话我很不擅长应对「这个」。看来我是不适应「被别人侍奉」的角色啊，比起被人侍奉更希望为别人效劳的心情使我产生了负疚感。亾v_ufj33105亂尤希尔亃「唔，啾……呼，唔……啾，啾……嗯」亾v_ufj33106亂尤希尔亃「啾啾……嗯嗯，啾……啾……唔，唔……嗯啾」亾v_asa33063亂小仓朝日仐大藏游星亃「尤、尤希……那个，我也，来做吧？」她不断地摇着头，拒绝了我两人互相来做的提案。亾v_ufj33107亂尤希尔亃「唔嗯，唔嗯，啾……嗯，嗯，嗯……啾，啾，唔嗯」亾v_ufj33108亂尤希尔亃「啾……嗯，啾，嗯……呼，嗯，啾……啾，啾……」亾v_asa33064亂小仓朝日仐大藏游星亃「嗯……呼，嗯嗯……」这种缠绕的快感我也很不擅长应付。有种想要压抑下去的性欲正被人强行压榨出来的感觉，而把那种东西释放出的自己让我觉得很可怕。亾v_ufj33109亂尤希尔亃「嗯，嗯，啾……嗯，啾，啾，嗯……呼，唔……啾，唔唔」亾v_ufj33110亂尤希尔亃「啾！啾，嗯……啾，……啾！唔嗯，嗯……咕」亾v_ufj33111亂尤希尔亃「咳咳、咳咳……嗯，嗯嗯唔……」亾v_asa33065亂小仓朝日仐大藏游星亃「尤，尤希？难受的话稍微休息一会儿也可以哦？」说完我才意识到，明明刚才因为态度消极被尤希提醒了，为什么我又开始顾虑了呢。亾v_ufj33112亂尤希尔亃「要是这么顾虑我的话，能把假发取下来吗……？」亾v_asa33066亂小仓朝日仐大藏游星亃「诶，这个？」意外的提议，为什么她会有这种要求呢。亾v_asa33067亂小仓朝日仐大藏游星亃「为什么？你看啊，取下来的话之后再戴上也很花时间……」亾v_ufj33113亂尤希尔亃「我喜欢平常状态的游星。现在这样，简直就像是在和女人发生关系一样」亾v_asa33068亂小仓朝日仐大藏游星亃「我觉得重要的不是外表而是内在，不管我是什么打扮，都喜欢尤希哦」老实说，重新戴假发相当麻烦，所以我随口说了些敷衍的话。亾v_ufj33114亂尤希尔亃「是这么回事吗……？嘛，算了，重要的是要让游星提起性欲。所以，接下来我要做得更激烈些了」亾v_asa33069亂小仓朝日仐大藏游星亃「诶」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj32b.png"]
-[voice storage="data12/ボイス/v_ufj33115.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゅぽっ……んじゅっ、じゅぱっ、じゅるるうっ！」
-[p]
-[voice storage="data13/ボイス/v_asa33070.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「んっ……！　ん、ふうッ……！」ユーシェの手が僕の棒の部分を固く握った。そのまま上下に手が動きはじめる。こうされてしまうと、いよいよ快感が抑えることができなくて、自分を見失いそうな感覚に快感とは別の意味で身体が震える。
-[p]
-[voice storage="data13/ボイス/v_asa33071.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「やっ、あん、まり……強くは……」
-[p]
-[voice storage="data12/ボイス/v_ufj33116.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んじゅっ！　じゅるっ！　んじゅっ……じゅぽ！　じゅぱっ、じゅぷるっ……ちゅ、じゅうっ！」
-[p]
-[voice storage="data12/ボイス/v_ufj33117.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゅぷ！　じゅるっ、んじゅっ、ちゅっ……れろ、れろぉ、んちゅっ、れろっ、じゅぱっ！」全然言うことを聞いてくれない。むしろ動きが激しくなった。
-[p]
-[voice storage="data12/ボイス/v_ufj33118.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んん……んふふ」
-[p]
-[voice storage="data13/ボイス/v_asa33072.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あっ……」おまけにユーシェの手が、僕の触れられたくない部分に伸びてきた。僕の根本にある袋の部分。その細い指がいやらしく動き、官能的な部分をくすぐるように弄りまわす。
-[p]
-[voice storage="data13/ボイス/v_asa33073.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「う、ううっ……それ、嫌かも……んんっ！」そこを弄られるのは、射精するためとは違い、性欲を刺激するための行動だ。つまり本来ならなくても良いもので、脳が溶かされるようなこの快感は、自分の無垢な部分を削られていくみたいでひどく怖い。だけどその快感を否定したことも、彼女に身体を預けている今の状態では失策でしかなかった。
-[p]
-[voice storage="data12/ボイス/v_ufj33119.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んふ？　んふふふ……」ユーシェがわざと唾液を根本に垂らした。僕の触れられたくない部分に、ぬるりとそれが塗りつけられる。彼女の指も唾液でべとべとになり、そのぬめりが淫靡に光っている。やめてと僕が言う前に、快感を増幅させる粘液がたっぷり付いた状態で掻きまわされた。
-[p]
-[voice storage="data13/ボイス/v_asa33074.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ひっ！　あっ、やっ、んんっ……ふうッ、はっ、やっ……んっ！」
-[p]
-[voice storage="data12/ボイス/v_ufj33120.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゅぶっ！　じゅるっ、んじゅっ、ちゅっ……んじゅっ、ちゅっ、んじゅ！　ちゅっ、んちゅううぅ……」
-[p]
-[voice storage="data12/ボイス/v_ufj33121.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゅるるっ、んちゅっ、ちゅう……はッ、はあっ、んっ、じゅるぅ……ちゅぱっ！　じゅるっ！　んちゅっ！」
-[p]
-[voice storage="data13/ボイス/v_asa33075.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「やっ、待って……！　もう、そんな風にされたら、すぐっ……！」だけどユーシェは待ってくれない。より強く手を握り、先端を口で愛撫する。
-[p]
-[voice storage="data12/ボイス/v_ufj33122.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んじゅっ！　じゅぷっ！　じゅぽっ！　じゅるっ！　んジュルッ！　んじゅっ！」
-[p]
-[voice storage="data12/ボイス/v_ufj33123.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゅぱっ！　じゅぽっ！　じゅるるっ、んじゅっ！　じゅっぱ！　じゅぽっ！　じゅるるぅ……じゅるっ！」
-[p]
-[voice storage="data12/ボイス/v_ufj33124.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゅっぷ、れろっ、れろれろ……んむっ、じゅうっ！　じゅるッ！　じゅるッ……じゅぽ！　じゅぽっ！」
-[p]
-[voice storage="data13/ボイス/v_asa33076.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はあっ、はッ、あっ……やっ、んんんッ……はッ、はああっ！」思わず足を外側へ開く。恋人の前でだらしのない格好をしようとしているのに、より快楽を求められる体勢を求めて、情けなくも膝を開いてしまう。
-[p]
-[voice storage="data12/ボイス/v_ufj33125.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んじゅるっ！　じゅるじゅる……じゅぷっ！　ちゅうっ、ちゅっ！　んちゅ、じゅるるっ……！」ユーシェの頭を抱えたい。でもそれだけは超えてはいけない一線となって、快楽だけを求めてしまいそうな自分の中に、一点の理性を保たせることができた。
-[p]
-[voice storage="data13/ボイス/v_asa33077.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「で、出るっ……ごめんっ、出そっ……で、出ちゃうっ……！」
-[p]
-[voice storage="data12/ボイス/v_ufj33126.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んじゅっ！　じゅるっ！　じゅっぱ！　じゅぽっ！　じゅぶっ、じゅぶるるっ、じゅぶんっ！」
-[p]
-[voice storage="data12/ボイス/v_ufj33127.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「じゅっぽ！　れろッ、れろんっ……んじゅっ！　じゅぽっ！　じゅぽっ！　じゅぽんっ……じゅぶるうっ！」
-[p]
-[voice storage="data13/ボイス/v_asa33078.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「んっ！　やっ、はッ……あ、あああああっ！」
+亾v_ufj33115亂尤希尔亃「啾……嗯啾，嗯啾，啾嗯嗯！」亾v_asa33070亂小仓朝日仐大藏游星亃「嗯……！嗯，啊……！」尤希的手紧紧地握住了我的棒状物。然后开始就那样上下动了起来。被她这样对待之后，快感终于要抑制不住，而那快要迷失自我的感觉，也从跟快感不同的另一种意义上让我的身体颤抖起来。亾v_asa33071亂小仓朝日仐大藏游星亃「呀，不，要……那么激烈……」亾v_ufj33116亂尤希尔亃「啾！啾！嗯啾……呜！啾，啾……啾，唔嗯！」亾v_ufj33117亂尤希尔亃「啾！啾，嗯，嗯……呼，唔，嗯，呜呜，啾！」完全不听我说话。不如说动作越发激烈了。亾v_ufj33118亂尤希尔亃「嗯嗯……嗯呼呼」亾v_asa33072亂小仓朝日仐大藏游星亃「啊……」与此同时，尤希另一只手进一步向我不想被人触摸到的部位伸去。作为我的根本的袋子那部分。她纤细的手指淫靡地动作，轻轻地将我官能的部分不断玩弄着。亾v_asa33073亂小仓朝日仐大藏游星亃「唔唔……那个，讨厌……嗯嗯！」玩弄那里，并不是为了让我射精，而是为了刺激我性欲的行动。也就是说，那本来不用做也可以的行为，那要融化我大脑的快感，就好像是在不断地消减着我纯真的部分一样，让我感觉非常害怕。但是我却连否定那个快感也做不到，把身体交给尤希的现在这个状态只能说是失策了。亾v_ufj33119亂尤希尔亃「呼嗯？呼呼呼呼……」尤希故意让唾液流到了我的命根上。我那不想让别人触碰的部位，被涂上了粘湿的唾液。她的手指也被唾液弄得黏糊糊的，闪着淫靡的光。在我说出不要之前，那能够增幅快感的粘液就已经保持着涂满命根的状态被她的手指搅弄着了。亾v_asa33074亂小仓朝日仐大藏游星亃「啊！啊，呀，嗯嗯……呼，哇，呀……嗯！」亾v_ufj33120亂尤希尔亃「啾！啾，嗯啾，啾……嗯啾，啾，啾！啾，嗯啾啾唔唔……」亾v_ufj33121亂尤希尔亃「啾，嗯嗯，啾啾……呼啊，嗯，啾……啾！啾！啾！」亾v_asa33075亂小仓朝日仐大藏游星亃「不要，等等……！已经，被你这样对待的话，马上就会……！」但是尤希没有等我。她的手握得更紧，用嘴巴爱抚着尖端。亾v_ufj33122亂尤希尔亃「啾！啾！啾！啾！嗯嗯！啾嗯！」亾v_ufj33123亂尤希尔亃「啾！啾！啾，嗯！啾啪！啾啪！啾唔唔唔……啾！」亾v_ufj33124亂尤希尔亃「啾啪，呼，呼……嗯呼，啾！啾！啾……啾！啾啪！」亾v_asa33076亂小仓朝日仐大藏游星亃「哈啊，啊……呀，嗯嗯……哈，啊啊！」双腿下意识地向外打开了。明明不想在恋人面前露出丢脸的样子，结果还是摆出了追求更多快乐的姿势，丢脸地将双腿打开了。亾v_ufj33125亂尤希尔亃「嗯啾！啾啾……啾啪！啾唔，啾！嗯啾、啾唔唔唔……！」想要抱住尤希的头。但只有这点是绝对不能跨越的一条线，最终我成功地在贪求快乐的自己的心中，保留了最后一点理性。亾v_asa33077亂小仓朝日仐大藏游星亃「要，射了……对不起，要射了……射了……！」亾v_ufj33126亂尤希尔亃「啾！啾！啾啪！啾啪！啾，啾，啾嗯！」亾v_ufj33127亂尤希尔亃「啾啪！呼，呼……嗯啾！啾啪！啾啪！啾嗯……啾唔唔！」亾v_asa33078亂小仓朝日仐大藏游星亃「嗯！呀，哇……啊，啊啊啊啊啊！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj32c.png"]
-[fx kind="ef01" file="effect/フラッシュH"]
-[voice storage="data13/ボイス/v_asa33079.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、ああああああ――っ……はあッ！」
-[p]
-[voice storage="data12/ボイス/v_ufj33128.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んぶッ！？　んぐっ、ん、んぐ……んぐ、んぐっ、ごく……ごくん」
-[p]
-[voice storage="data13/ボイス/v_asa33080.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はッ、はあっ、はっ……はぁ……あ、はあっ……ああ……」
+[fx kind="ef01" file="effect/僼儔僢僔儏H"]
+亾v_asa33079亂小仓朝日仐大藏游星亃「啊，啊啊啊啊啊啊啊――……啊！」亾v_ufj33128亂尤希尔亃「呼嗯！？咕嗯，嗯，咕……咕，咕，咕嗯……咕嗯」亾v_asa33080亂小仓朝日仐大藏游星亃「哈，哈，哈……哈……啊，哈……啊啊……」
 [p]
 [fx kind="ef01" file="none"]
 [cm]
-ユーシェの……口の中へ、出しちゃった……。ぐったりと全身から力が抜ける。何が嫌だと言えば、この時のどうしようもない倦怠感が僕は嫌いだった。前向きな活力と、その後の行動の意思を奪われるような虚脱感……家事も、デザイン画も、今日はもういい……と思う自分が生まれてしまうことが嫌だった。だけど、どうしようもなく気持ちがいい……荒い息を吐きながら、ユーシェの手を握った。
-[p]
-[voice storage="data13/ボイス/v_asa33081.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ありがとう……えっと、すごく気持ち良かった……」懸命に奉仕してくれた彼女に礼を述べる。少し強引ではあったものの、ユーシェが僕のためを思ってしてくれたことだ。
-[p]
-[voice storage="data13/ボイス/v_asa33082.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「でも、今日はここまでだね……僕の方からはユーシェに全然してあげられなくてごめん……」
+在尤希的……嘴里，射出来了……全身的力量一下子就跑掉了。要问我讨厌H哪点的话，就是这种时候无可避免的倦怠感让我讨厌。夺走了积极向上的活力，和今后行动的意志的这种虚脱感……家务也好，设计图也好，今天就都算了吧……会让自己产生这样的想法所以很讨厌。但是，这也舒服得令人不能自拔……我一边喘着粗气，一边握住了尤希的手。亾v_asa33081亂小仓朝日仐大藏游星亃「谢谢……那个，非常舒服……」向努力侍奉我的尤希道谢。虽然稍微有些蛮干，但尤希是为我着想才采取了这样的行动。亾v_asa33082亂小仓朝日仐大藏游星亃「但是，今天也就到此为止了吧……我什么都没能为尤希做，抱歉……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj32d.png"]
-[voice storage="data12/ボイス/v_ufj33129.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んちゅう……」
-[p]
-[voice storage="data13/ボイス/v_asa33083.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「！？」
+亾v_ufj33129亂尤希尔亃「啾……」亾v_asa33083亂小仓朝日仐大藏游星亃「！？」
 [p]
 [font size="40:40"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
 [cm]
-びっくりした。何故ならユーシェが、出したばかりの僕のその箇所を吸いはじめたから。
+吓到我了。要问为什么的话，那是因为尤希又开始吸起我刚刚才射过精的那个地方了。
 [p]
 [font size="24:24"]
 [cm]
-あの舌が絡みついてくるような、滑らかな快感に襲われる。呑みこまれる自分を想像して、ぶんぶんと首を横に振った。
-[p]
-[voice storage="data13/ボイス/v_asa33084.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユ、ユーシェ？　今日はもうしてもらったから、これ以上は……」
-[p]
-[voice storage="data12/ボイス/v_ufj33130.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あとひと押しの気がします……遊星さんが、愛情のままに私を求めてくれそうな気配が、先ほどしました……」ぎくりとした。確かに僕は求めてしまいそうになった。ユーシェの頭を抱えて「もっと強く」とねだってしまいそうになった。それがバレている。このままだと、ユーシェの狙い通りに求めてしまう。お互いに一個の性欲の塊となって、融けあうような身体の交わりを重ねてしまう。
-[p]
-[voice storage="data12/ボイス/v_ufj33131.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んちゅ、んちゅう……れろっ」艶かしい感触は、僕の身体の芯を溶かしていく。このままだと理性が壊れてしまいそうで……。
-[p]
-[voice storage="data12/ボイス/v_ufj33132.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んちゅっ、ちゅっ、れろぉ……ちゅ、ちゅうっ……んふふふ」うう、見透かされてる気がする……こうなっては、ユーシェの狙いを回避する方法は一つに思われた。
-[p]
-[voice storage="data13/ボイス/v_asa33085.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユ、ユーシェ」
-[p]
-[voice storage="data12/ボイス/v_ufj33133.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なんです？」
-[p]
-[voice storage="data13/ボイス/v_asa33086.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕から、していい？　ユーシェの身体に挿れたい」
-[p]
-[voice storage="data12/ボイス/v_ufj33134.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「えっ……本当です！？」主導権を僕が握り、乱れすぎた行為に及ばないこと。それが理性を保ちつつ、愛の行為を全うする方法だと考えた。
-[p]
-[voice storage="data12/ボイス/v_ufj33135.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「遊星さんの方から私の身体を求めてくれるなんて嬉しいです。どういう風にしてくれます？　できれば遊星さんの顔が見える形がいいです」顔は、見られたくないなあ。恋人の要望ではあったけど、ユーシェの背中側に回った。もちろん文句を言われたけど、恥ずかしいからとごめんなさいさせてもらった。
+那舌头紧密缠绕，温暖湿滑的快感再次袭来。想象到自己正被吞下，我慌忙地摇起头。亾v_asa33084亂小仓朝日仐大藏游星亃「尢，尤希？今天你已经给我做过了，再继续的话……」亾v_ufj33130亂尤希尔亃「感觉只差一点了……游星，马上就要被爱情所驱使向我索求了，刚刚我有种这样的感觉……」正中靶心。确实我刚才差点就要去主动索求了。差点就要抱住尤希的头，要求她「再用力点」了。而这个暴露了。这样下去的话，我就会像尤希计划的那样向她索求了。我们两个就会变成一整块性欲的结晶，像是要把彼此融化般地将身体交合纠缠在一起了。亾v_ufj33131亂尤希尔亃「嗯啾，嗯啾……唔嗯」那销魂的感触，正在不断地融化我身体的内部。这样下去的话理性要崩坏了……亾v_ufj33132亂尤希尔亃「嗯啾，啾，唔唔……啾，啾……嗯呼呼呼」呜呜，好像被她看透了……在这种情况下，我想到了一个可以避开尤希的企图的方法。亾v_asa33085亂小仓朝日仐大藏游星亃「尤、尤希」亾v_ufj33133亂尤希尔亃「怎么了？」亾v_asa33086亂小仓朝日仐大藏游星亃「能让我，主动来做吗？想要插进尤希的身体里」亾v_ufj33134亂尤希尔亃「诶……真的吗！？」也就是由我来掌握主导权，从而避免太过淫靡的行为。我认为这是在保持理性的同时，完成爱的行为的办法。亾v_ufj33135亂尤希尔亃「游星主动来索求我的身体真让人开心。你要怎么来做呢？可以的话，最好是能看见游星的脸的姿势」我的脸，不想被看到呢。虽然恋人有这样的要求，我还是转到尤希的背后去了。理所当然地被她抱怨了，但是因为我实在是太害羞了，所以抱歉啦。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj33a.png"]
-[voice storage="data12/ボイス/v_ufj33136.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「よく考えたら、これは私の方が恥ずかしい気がします……」そこに気付かれてしまった。
-[p]
-[voice storage="data12/ボイス/v_ufj33137.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「はっ！　しかもこのままではキスができません！」
+亾v_ufj33136亂尤希尔亃「仔细想想，这样的姿势总觉得我更害羞啊……」然后被她发现了。亾v_ufj33137亂尤希尔亃「哈！而且这样的话就没办法接吻了！」
 [p]
 [playse storage="data5/効果音/se131.ogg" channel="2"]
-[voice storage="data13/ボイス/v_asa33087.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「いまちょっとだらしない顔してるから。ごめんね」
-[p]
-[voice storage="data12/ボイス/v_ufj33138.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ゆ、遊星さんのだらしない顔……？」快楽で蕩けたところに、ユーシェの甘い言葉で誘われたら、自分が陥落してしまう予感がする。だからこの形を選んだ。
-[p]
-[voice storage="data12/ボイス/v_ufj33139.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あの真面目な遊星さんの乱れる顔なら見たいですっ」
-[p]
-[voice storage="data13/ボイス/v_asa33088.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユーシェの前ではもうちょっと紳士でいさせて」メイドの格好をした紳士もないだろうけど、僕はまだ夢見がちなお年ごろだった。それじゃ……紳士なら、いきなりだなんて乱暴な真似は避けないと。
-[p]
-[voice storage="data13/ボイス/v_asa33089.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「じゃあ、いきます」
-[p]
-[voice storage="data12/ボイス/v_ufj33140.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あ……遊星さんが、自分からその気に」ユーシェに口でしてもらったから、ある程度の硬さは保ててる。彼女の入り口を目で確認しながら、自分の先端を押しあてた。
+亾v_asa33087亂小仓朝日仐大藏游星亃「现在脸上的表情稍微有点下流呢，对不起啦」亾v_ufj33138亂尤希尔亃「游、游星的下流表情……？」在快要被快乐融化的时候，如果再被尤希甜美的话语引诱，我有种自己会陷落的预感，所以选择了这种姿势。亾v_ufj33139亂尤希尔亃「如果是那个认真的游星的淫荡表情的话，我想看！」亾v_asa33088亂小仓朝日仐大藏游星亃「在尤希的面前还是让我再多保持一会儿绅士的形象吧」虽说没有绅士会打扮成女仆的样子，不过我还处于爱做梦的年纪。那么……绅士的话，就必须避开突然乱来之类的粗暴举动呢。亾v_asa33089亂小仓朝日仐大藏游星亃「那么，我要来了」亾v_ufj33140亂尤希尔亃「啊……游星他，自己有了这种想法」因为刚被尤希用嘴弄过，现在还保持着一定程度的硬度。一边用眼睛确认她入口的情况，一边将自己的前端压了上去
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj33b.png"]
-[voice storage="data12/ボイス/v_ufj33141.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んんッ……」唾液が潤滑油になり、ユーシェの体を楽々と割いていく。すぐに根本まで見えなくなった。
-[p]
-[voice storage="data13/ボイス/v_asa33090.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ぜ、全部入ってる……これから動くよ」
-[p]
-[voice storage="data12/ボイス/v_ufj33142.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「遊星さんとずっと繋がったままでいるのにも憧れますけど……」
-[p]
-[voice storage="data13/ボイス/v_asa33091.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それは心地いいだろうけど、時間にキリがないと思うよ。それにこのまま朝を迎えたら、夏とはいえ風邪を引きそう」
-[p]
-[voice storage="data12/ボイス/v_ufj33143.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「こんな時でも健康の心配ですか。遊星さんは冷静ですね」
-[p]
-[voice storage="data13/ボイス/v_asa33092.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「紳士だからね」くすりと笑われた。ちょっとは本気だったのに、ひどい。それなら英国紳士のリードを見せてあげよう。ユーシェに「とても良かったです」と言ってもらえることを目指して、彼女の中で往復を始めた。
-[p]
-[voice storage="data12/ボイス/v_ufj33144.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んっ！　んんッ……ふっ……」
-[p]
-[voice storage="data12/ボイス/v_ufj33145.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「はッ、んぅ……んっ！　んんっ、はッ、ああっ……ん、んうっ！」甘い声が漏れはじめた。ここまでは僕がユーシェにしてもらうばかりだったから、ようやくユーシェに尽くせている思いだ。
-[p]
-[voice storage="data12/ボイス/v_ufj33146.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あッ、やっ……んっ、はあっ、ふッ……はっ、ああっ、んっ……んんッ、ふふっ……」
-[p]
-[voice storage="data13/ボイス/v_asa33093.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「わ、笑ってる……？」
-[p]
-[voice storage="data12/ボイス/v_ufj33147.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「はい……好きな人にしてもらっていると思うと、気持ちよくなってくるので……ふふっ」今日はなんだかユーシェに余裕があるなあ。普段は僕だってもう少し余裕があったと思うんだけどな。でも拗ねて乱暴にならないよう、ゆっくりと、彼女の呼吸に合わせて挿入のリズムをとる。
-[p]
-[voice storage="data12/ボイス/v_ufj33148.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んっ……んッ、んっ、はっ……はあっ、んっ……あっ！　ああッ、あっ……」
-[p]
-[voice storage="data12/ボイス/v_ufj33149.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ああッ、あっ……うっ、んんっ……んっ、んっ！　んんっ、はッ、あっ、あああっ！」
-[p]
-[voice storage="data12/ボイス/v_ufj33150.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あんっ！　あ、はッ……んっ……ふッ、くうっ……んんんっ！　あんっ！　あっ！　あぁ……」いい調子だ。ユーシェの息遣いと、僕のリズムが合ってきてる。徐々にこちらの快感も高まってきた。時折、ユーシェが自ら快感を求めたのか、腰を押しつけるように動く時がある。この誤差がある程度で、僕はきちんと恋人のリードができている。
-[p]
-[voice storage="data12/ボイス/v_ufj33151.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「やっ、ふッ、くっ……んんっ……んっ！　んっ、はッ……あ、ああッ、あんっ……や！　うッ、くぅ……」
-[p]
-[voice storage="data12/ボイス/v_ufj33152.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「はっ、ふあっ、あっ、んっ！　いい、ですっ……あっ、はッ、感じ、られます……んっ！　はあっ、ふあっ、はあっ……」
-[p]
-[voice storage="data12/ボイス/v_ufj33153.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「気持ちいい、です……ふふッ、私の呼吸に合わせようとして動いているのが、かわいい……」
+亾v_ufj33141亂尤希尔亃「嗯嗯……」唾液成为了润滑油，使我轻松地插进了尤希体内。不一会儿就连根部都没进去看不见了。亾v_asa33090亂小仓朝日仐大藏游星亃「全、全部插进去了……接下来要动了哦」亾v_ufj33142亂尤希尔亃「虽然像这样跟游星一直结合在一起也很令人向往……」亾v_asa33091亂小仓朝日仐大藏游星亃「那样虽说应该会很舒服，但时间上就没完没了了哦。再说，真保持现在这样睡一晚上的话，哪怕是夏天估计也会感冒的」亾v_ufj33143亂尤希尔亃「到这种时候还在担心健康问题吗，游星真是冷静呢」亾v_asa33092亂小仓朝日仐大藏游星亃「因为是绅士嘛」被她吃吃地笑了。明明我是稍微有些认真的，真过分。那就让她见识一下英国绅士的引导技巧吧。以让尤希说出「感觉非常棒」为目标，开始在她身体里做起往复运动。亾v_ufj33144亂尤希尔亃「嗯！嗯嗯……呼……」亾v_ufj33145亂尤希尔亃「啊，嗯……嗯！嗯嗯，哈，啊啊……嗯，嗯唔！」她开始吐露出甘甜的呻吟声。直到刚才都是我在接受尤希的服务，到现在终于有了在为尤希尽力服务的感觉。亾v_ufj33146亂尤希尔亃「啊，不要……嗯，哈，呼……啊，啊啊，嗯……嗯嗯，呼呼……」亾v_asa33093亂小仓朝日仐大藏游星亃「笑，笑了……？」亾v_ufj33147亂尤希尔亃「是的……一想到是自己喜欢的人在跟自己做，就觉得非常舒服……呼呼」总觉得今天的尤希很游刃有余啊。我觉得平常我也会再游刃有余一点。为了让她不因为闹别扭而乱来，我慢慢地，配合她的呼吸调整起插入的节奏。亾v_ufj33148亂尤希尔亃「嗯……嗯，嗯，哈……啊，嗯……啊！啊啊，啊……」亾v_ufj33149亂尤希尔亃「啊啊，啊……唔，嗯嗯……嗯，嗯！嗯嗯，哈，啊，啊啊啊！」亾v_ufj33150亂尤希尔亃「啊嗯！啊，啊……嗯……呼，咕……嗯嗯嗯！啊嗯！啊！啊啊……」感觉不错啊，尤希的呼吸，和我的节奏配合起来了。慢慢地，我的快感也高涨起来。时不时地，尤希似乎是想要自己追求快感，自己把腰压过来前后动。虽然有这种程度的误差，但我还是很好地引导了自己的恋人。亾v_ufj33151亂尤希尔亃「呀，呼，咕……嗯嗯嗯……嗯！嗯，哈……啊，啊啊啊，啊嗯……呀！呜，咕……」亾v_ufj33152亂尤希尔亃「哈，呼啊，啊，嗯！好，舒服……啊，哈，有感，觉了……嗯！哈，呜，啊啊……」亾v_ufj33153亂尤希尔亃「好，舒服……呼呼，配合着我的呼吸来动，真可爱……」
 [p]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
 [cm]
-見抜かれてる！やはり努力は普段からの経験がものを言う。付け焼刃で結果を出そうなんて、思い上がりでしかないことを僕はよく学んだ。ユーシェに喜んでもらえるのなら、座学だけでもこの手の行為の勉強をしようかなあ。
+被看穿了！
 [p]
-[voice storage="data12/ボイス/v_ufj33154.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んッ、ふっ、んんっ……くっ、はあっ、はっ、あっ……んっ！　あっ、はッ……」
+果然，努力靠的是平时积累起来的经验呢。临阵磨枪想要取得好结果，那只不过是狂妄的幻想。我深刻地学习到了这点。
+[p]
+[cm]
+如果能让尤希高兴的话，哪怕是纸上谈兵也好，要去学习一下这方面行为的知识么。亾v_ufj33154亂尤希尔亃「嗯，呜，嗯嗯……咕、啊，哈，啊啊……嗯！啊、呜……」
 [p]
 [stopse channel="1"]
-[voice storage="data12/ボイス/v_ufj33155.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「はあっ、あっ……はンっ！　あんっ！　あっ、ああッ、くっ……あ、ああっ！　あんっ！」
+亾v_ufj33155亂尤希尔亃「啊，啊……哈！啊嗯！啊，啊啊，咕……啊，啊啊！啊嗯！」亾v_asa33094亂小仓朝日仐大藏游星亃「哈……尤希……那个，好像，马上就要出来了……」英国绅士不会擅自射精。我觉得只有我一个人满足是不好的，所以把自己的情况告诉了尤希。亾v_ufj33156亂尤希尔亃「哈，啊啊，嗯，咕……好的，请吧……我的话，不管什么时候都……」亾v_ufj33157亂尤希尔亃「嗯，嗯……哈，啊啊！啊，呼啊，啊，啊……啊、啊啊啊」亾v_ufj33158亂尤希尔亃「啊啊，呀，啊……嗯，咕，啊啊，嗯啊，啊，啊啊……啊，呀，呜啊，啊，啊，啊啊！」
 [p]
-[voice storage="data13/ボイス/v_asa33094.ogg"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はッ……ユーシェ……その、もう、出そうかも……」英国紳士は勝手に果てない。一人で満足してはいけないと思い、ユーシェに自分の状況を伝えた。
-[p]
-[voice storage="data12/ボイス/v_ufj33156.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「はっ、ああっ、はッ、んくっ……はいっ、どうぞ……私の方は、いつでも……」
-[p]
-[voice storage="data12/ボイス/v_ufj33157.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「んんッ、んっ……はっ、ああっ！　あっ、ふあっ、あっ、はッ……はあっ、ああっ」
-[p]
-[voice storage="data12/ボイス/v_ufj33158.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ああッ、やっ、はっ……んっ、くっ、ああっ、んあっ、あっ、ああっ……あっ、やっ、ぅあっ、あっ、ああっ！」
-[p]
-[fx kind="effect" motion="フラッシュ点滅"]
-[voice storage="data13/ボイス/v_asa33095.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「んっ、くっ……で、出るっ……！」今日二度目の純粋の消失。僕はユーシェの中から引きぬくと、その背中に搾りだされた快感を迸らせた。
+亾v_asa33095亂小仓朝日仐大藏游星亃「嗯，咕……射，射了……！」今天第二次的纯真的消失。我刚把自己的东西从尤希身体里拔出，从背后压迫着我的快感便迸发出来。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj33c.png"]
-[fx kind="effect" motion="フラッシュ点滅2"]
-[voice storage="data12/ボイス/v_ufj33159.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あっ、はあっ……！　あっ、んんっ、はッ……はっ、はあっ、はっ、はあッ……」
-[p]
-[voice storage="data13/ボイス/v_asa33096.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「んッ、くうっ……んっ、ううっ、はあッ……はっ、くうっ……んっ、んんっ……」最初は勢いよく飛びだしたものの、その後はぽたぽたと、残滓のような液体がユーシェの体へ垂れていった。気持ちいい……んだけど、一度目に比べると、刹那的な快感のようだった気もする。
+[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+亾v_ufj33159亂尤希尔亃「啊，哈啊……！啊，嗯嗯，哈……哈，哈啊，哈，哈啊……」亾v_asa33096亂小仓朝日仐大藏游星亃「嗯，咕……嗯，唔唔，哈……哈，咕……嗯，嗯嗯……」虽然最初是很有气势地飞射，但不久就变成了残渣般的液体，一滴一滴地垂落到尤希的身上。好舒服……但是，跟第一次比起来，有种「刹那般的快感」的感觉。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj33d.png"]
-[voice storage="data12/ボイス/v_ufj33160.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ふふっ……遊星さん、まだどこか遠慮してました……？」
+亾v_ufj33160亂尤希尔亃「呼呼……游星，到现在还在顾虑些什么吗……？」亾v_asa33097亂小仓朝日仐大藏游星亃「这、这种事你也能明白吗？」吓到我了。明明主动来做的我这边都还不能明白尤希的心情，像她这样把我的想法暴露出来，我不就更没办法游刃有余了么。亾v_ufj33161亂尤希尔亃「倒也说不上是能明白，但以前毫无保留地互相渴求的时候，感觉你的动作更加忘我……那个，比如说菲利展那天教室里的那段时间」亾v_ufj33162亂尤希尔亃「刚才的你是应该说畏手畏脚好呢，还是应该说瞻前顾后好呢……明明已经肌肤相亲过这么多次了」亾v_asa33098亂小仓朝日仐大藏游星亃「嗯。想象起自己渴求这样的行为，沉浸其中的样子，有时就会觉得害怕……虽然不常有，但偶尔会觉得自己像是要堕落了一样」如果说这就是顾虑的话，第一次和第二次的快感之差，就如实地反映出了它的结果吧。这种行为的基本，大概有一部分就是看双方能够多么投入其中吧。想要向尤希展现出作为恋人的诚意的话，也许应该心无旁骛地追求快乐才对。亾v_asa33099亂小仓朝日仐大藏游星亃「如果让你觉得我感情不够投入的话抱歉」亾v_ufj33163亂尤希尔亃「不用道歉的。今天可以说是我单方面把游星卷进来了」亾v_asa33100亂小仓朝日仐大藏游星亃「没有这回事，这种事是你情我愿的。嗯，互相触摸彼此身体的话，就会有种恋人的心情哦」亾v_ufj33164亂尤希尔亃「为恋人圆场的游星我最喜欢了。来吧，接下来让我们开始相互疼爱吧」亾v_asa33101亂小仓朝日仐大藏游星亃「接下来！？」
 [p]
-[voice storage="data13/ボイス/v_asa33097.ogg"]
+[playse storage="data5/効果音/se811.ogg" channel="2"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そ、そういうのもわかるものなの？」ドキリとした。してる側はユーシェがどんな気持ちかわからないのに、こちらの考えてることだけ筒抜けなら、僕に余裕なんてないじゃないか。
+第三次我可做不到啊？为了表达这样的意思，我的头高速地摇了起来。看到我这副样子的尤希吃吃地笑了。
 [p]
-[voice storage="data12/ボイス/v_ufj33161.ogg"]
+[playse storage="data5/効果音/se221.ogg" channel="2"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「わかるというほどのものではありませんけど、以前に心行くまで求めあった時は、もっと夢中になって動いていた気がします……あの、ショーの日の教室での時間などです」
-[p]
-[voice storage="data12/ボイス/v_ufj33162.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「何か恐る恐るというか、探り探りというか……何度も肌を重ねているのにです」
-[p]
-[voice storage="data13/ボイス/v_asa33098.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん。この行為を求めて、浸っている自分を想像すると、怖くなる時があって……いつもではないんだけど、たまに自分が堕落してしまいそうで」それが遠慮というなら、一度目と二度目の快感の差は、その結果が如実に出た形なんだろうか。この行為の基本は、どれだけ没頭できるものなのかという部分かもしれない。ユーシェに恋人として誠意を見せるのなら、快楽だけを求めるべきなんだろうか。
-[p]
-[voice storage="data13/ボイス/v_asa33099.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「もし愛情が足りないと思われたのならごめん」
-[p]
-[voice storage="data12/ボイス/v_ufj33163.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「謝らなくてもいいです。今日は私の方から遊星さんを巻きこんだようなものでした」
-[p]
-[voice storage="data13/ボイス/v_asa33100.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そんなことないよ。こういうのはお互いの気持ちだよ。うん、体を触れあわせるのは、恋人だなって気持ちになるよ」
-[p]
-[voice storage="data12/ボイス/v_ufj33164.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「恋人にフォローを入れてくれる遊星さんが大好きです。さ、今から愛しあいましょう」
-[p]
-[voice storage="data13/ボイス/v_asa33101.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「今から！？」三度目は無理だよ？　という意思を伝えようと、首を高速で横に動かした。そんな僕を見たユーシェはころころと笑っていた。
-[p]
-[voice storage="data12/ボイス/v_ufj33165.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「遊星さんの頭がその方面で一色になっています。私が一番求めるものは何だと思いますか？」
-[p]
-[voice storage="data13/ボイス/v_asa33102.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、もしかして……キス？」
-[p]
-[voice storage="data12/ボイス/v_ufj33166.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そうです。せっかくこれだけ触れあっているのに、全然キスをしていません」
+亾v_ufj33165亂尤希尔亃「游星的脑子里已经完全被那方面的东西填满了呢，你觉得我最渴望的东西是什么？」亾v_asa33102亂小仓朝日仐大藏游星亃「啊，难道说……是接吻？」亾v_ufj33166亂尤希尔亃「就是这样。难得像这样紧密地肌肤相亲，却完全没有接吻」
 [p]
 [cm]
 [faceimg show="true"]
@@ -620,71 +204,57 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg10c.png"]
-ぷうと顔を膨らませるユーシェが想像できたので、僕の恋人の輪郭を崩したままにしてはいけないと、体の向きを変えた。僕の顔が真正面に来ると、ユーシェは喜んでキスをした。何度も何度も優しいキスも熱いキスも繰りかえした。この分なら、ルナ様のことは一度忘れることができたかな？
-[p]
-[voice storage="data13/ボイス/v_asa33103.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「これで明日からはデザインが沢山描けそうだね」
+完全想象得出尤希气鼓鼓地撅起嘴的样子。想着不能让我的恋人保持这种脸部轮廓走形的样子，于是将她的身体转了过来。当我的脸凑近到她的正前方时，尤希高兴地吻了下去。一次又一次地或温柔或热情地吻着。吻这么多次的话，尤希应该也能暂时忘记露娜大人参加竞赛的事吧？亾v_asa33103亂小仓朝日仐大藏游星亃「这样一来，从明天开始应该就能画很多设计图了呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_3_0_08.png"]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[voice storage="data12/ボイス/v_ufj33167.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そのことを言うのはやめてください。今は現実逃避していたいんです」
+亾v_ufj33167亂尤希尔亃「不要说这种事啊。现在我还想再逃避现实一会儿」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_3_0_03.png"]
-[voice storage="data13/ボイス/v_asa33104.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あれ？　『情熱』をテーマにしたデザインを想像したいと言ってたよね？」
+亾v_asa33104亂小仓朝日仐大藏游星亃「咦？你不是说过要用『激情』作为主题来创造新的设计吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data12/ボイス/v_ufj33168.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「卑猥な服になりそうなのでやめました。次のテーマは『キス』にします」
+亾v_ufj33168亂尤希尔亃「因为很可能做出淫秽的衣服，所以我放弃了。下次的主题就定成是『亲吻』了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_3_1_00.png"]
-[voice storage="data13/ボイス/v_asa33105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それは……いま自分がしたいことを口にしてるだけだね」
+亾v_asa33105亂小仓朝日仐大藏游星亃「这个……只是把你现在想要做的东西说出来而已吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]
-言ってることは間違ってなかったと思うけど、キスで口を塞がれたから何も言えなくなった。
+虽然我觉得自己说的一点不错，不过因为嘴被尤希的吻堵住了，所以什么都说不出来了。
 [p]
 [layopt layer=2 page=fore visible=false]
 [cm]
-本当に大丈夫かなあ、フィリコレのデザイン。
+真的没问题么，菲利展的设计。
 [p]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -692,11 +262,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/U32_01A.ks" target="*MAIN"]
+[jump storage="scenario/アフター/u32_01a.ks" target="*MAIN"]

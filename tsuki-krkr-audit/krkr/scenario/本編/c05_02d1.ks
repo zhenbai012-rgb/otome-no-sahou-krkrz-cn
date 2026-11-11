@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"僕を使ってください\"|\"５月下旬\""]
+[scenetitle arg="\"请使唤我吧\"|\"5月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -11,7 +11,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/本編/C05_02D2.ks" target="*MAIN"]
+[jump storage="scenario/本編/c05_02d2.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -48,40 +48,35 @@
 [playbgm storage="data1/音楽/bgm13.ogg"]
 [endif]
 [eval exp="0"]
-[voice storage="data11/ボイス/v_asa0996.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「本格的な五月病ですと明日の授業にも関わりますし、今日は湊様のお話を聞きます」
+亾v_asa0996亂小仓朝日亃「要是真有五月病的话，就会影响明天的课程了，所以今天就请让我先听听凑大人要说什么吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
 [cm]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_04.png"]
-[voice storage="data1/ボイス/v_min0721.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「やたっ」
+亾v_min0721亂柳之濑凑亃「太好了」
 [p]
-[voice storage="data1/ボイス/v_ufj0438.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「話が早く済んだら、私の部屋を訪ねてくるといいですわ」
+亾v_ufj0438亂尤希尔亃「如果对话很快就结束的话，再到我的房间来一下也可以」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_04.png"]
-[voice storage="data1/ボイス/v_miz0219.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「その後、私の部屋で夜通しお話するのも楽しいと思う」
+亾v_miz0219亂花之宫瑞穗亃「那之后如果能来我房间和我通宵聊天的话，感觉应该会很开心的」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_0_04.png"]
-[voice storage="data1/ボイス/v_lun0680.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日の時間を無駄に奪うな」
+亾v_lun0680亂樱小路露娜亃「不要白白浪费朝日的时间」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_05.png"]
 [cm]
-三人はこの後も雑談するみたいだ。僕は湊と二人でその場から離れた。
+三个人好像之后还想在这里闲聊，我和凑便先离开了。
 [p]
 [layopt layer=4 page=fore visible=false]
 [cm]
@@ -104,88 +99,74 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
-[voice storage="data11/ボイス/v_asa0997.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「よく考えたら、ボディとシーチングがないと、立体裁断は教えられない……」
+亾v_asa0997亂小仓朝日亃「仔细想想，没有人台和粗纺棉布的话，就没办法教立体剪裁了啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_min0722.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たはは。まあ仕方ない」
+亾v_min0722亂柳之濑凑亃「啊哈哈，嘛，那就没有办法了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
 [cm]
-ボディはリビングに置いてきたし、シーチングは僕の部屋か生地置き場だ。
-[p]
-[voice storage="data11/ボイス/v_asa0998.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「取りに行ってくる」
+人台放在了客厅里，粗纺棉布在我房间里或布料房中有。亾v_asa0998亂小仓朝日亃「我去取一下」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_min0723.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、ちょい待って。教材がないなら今日は仕方ない。うん、普通にお話ししよう」
+亾v_min0723亂柳之濑凑亃「啊，稍等一下，既然没有教材，今天就没有办法了。嗯，随便说说话吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
-[voice storage="data11/ボイス/v_asa0999.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　立体裁断の勉強がしたかったんじゃ？」
+亾v_asa0999亂小仓朝日亃「诶？不是想学立体剪裁吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_min0724.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、それもお願いしたいけど。たまにはこう、二人で話す時間も欲しいなって？」
+亾v_min0724亂柳之濑凑亃「嗯，虽然那个也很想拜托你，不过我偶尔也想要点那种，只属于两人的闲聊时间之类的？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_04.png"]
-[voice storage="data11/ボイス/v_asa1000.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「五月病は……」
+亾v_asa1000亂小仓朝日亃「五月病呢……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_min0725.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「治った。ままいいから、そこ座って」
+亾v_min0725亂柳之濑凑亃「治好了。嘛嘛，好啦，坐在这吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_01.png"]
 [cm]
-湊が慌ててクッションを探しはじめた。僕も同じくらい慌てて湊を止めた。
+凑慌张地寻找着靠垫，我同样慌张地阻止了凑。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_01.png"]
-[voice storage="data11/ボイス/v_asa1001.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「い、いいよ、湊はお客さんなんだし、僕が探すから」
+亾v_asa1001亂小仓朝日亃「好、好了，凑可是客人，我自己来找吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_min0726.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なんで。私の部屋のものがどこにあるかは、私が一番知ってるに決まってるって。てかお客さんはゆうちょの方だからね？　座ってってば」
+亾v_min0726亂柳之濑凑亃「为什么？我自己房间里的东西在哪里，当然是我自己最清楚了。话说小游你才是客人吧，真是的快坐下」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_05.png"]
-[voice storage="data11/ボイス/v_asa1002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でも、僕はルナ様の使用人で、湊は――」
+亾v_asa1002亂小仓朝日亃「但是，我可是露娜大人的佣人，凑是——」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -195,94 +176,74 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_05.png"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0727.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それっ！」
+亾v_min0727亂柳之濑凑亃「嘿！」
 [p]
 [cm]
-湊にズビしと指を突きつけられた。身長１０ｃｍ差。目の前というよりは鼻の先。
-[p]
-[voice storage="data1/ボイス/v_min0728.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「リビングで話してた時も気になってたけど！　ゆうちょがルナの使用人してるのって演技なんだよね？」
+被凑用手指指着了，身高有10cm的差距，说是眼前倒不如说是鼻尖。亾v_min0728亂柳之濑凑亃「在客厅的时候就很在意了，小游当露娜的佣人时那是在演戏吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
-[voice storage="data11/ボイス/v_asa1003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？」
+亾v_asa1003亂小仓朝日亃「诶？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_min0729.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ルナのために型紙がんばるとか言ったり、一生使ってやるとか言われて喜んでたり……今だって、私相手に使用人の演技する必要ないよ？」
+亾v_min0729亂柳之濑凑亃「像是说为了露娜的纸样而努力啦，听到露娜说会雇用你一辈子感觉很高兴啦之类的表现……现在也是，有必要在我面前继续演佣人吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_03.png"]
-[voice storage="data1/ボイス/v_min0730.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「まさかとは思うけど、ゆうちょ、本気で自分のこと使用人だと思ってないよね？」
+亾v_min0730亂柳之濑凑亃「虽然我也觉得不太可能。但小游，你应该不会真的认为自己是佣人了吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
 [stopse channel="1"]
 [cm]
-えっ……。
+呃……
 [p]
 [playse storage="data5/効果音/se134a.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0731.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょは大蔵家の人間で、桜小路家の使用人じゃないんだよ？」
+亾v_min0731亂柳之濑凑亃「小游是大藏家的人，不是樱小路家的佣人哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_03.png"]
 [cm]
-そんなつもりはないし、湊からそう見えてたなんて驚きだけど……あれ？　でも言われてみれば、ルナ様から期待されて喜んでた？や、や、それは違う！　期待されて喜んだのは、新しい自分の可能性を見つけたってだけで、そんな、身も心も使用人なんてことはない。
-[p]
-[voice storage="data11/ボイス/v_asa1004.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「違うよ、型紙に関しては、自分の技術を誉められたのが嬉しかっただけで。それと湊の前で使用人みたいなことを言ったのは、演技の延長っていうか、勢いでつい」
+虽然没有那样的想法，不过在凑看来居然是那样，真让我吃惊……咦？但是仔细想想的话，我刚刚是因为得到了露娜大人的期待而在高兴吧？不、不，不是的！被期待而感到高兴，只是因为自己找到了新的可能性而已，不可能是身心都变成佣人了。亾v_asa1004亂小仓朝日亃「不是的啊，只是因为自己纸样方面的技术得到了表扬才高兴的。在凑面前像佣人一样的言行，该说是演技的延长吧，只是不小心演过头了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_min0732.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふうん？」
+亾v_min0732亂柳之濑凑亃「嗯？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
 [cm]
-湊にじっと睨まれた。目を逸らしちゃいけないと思って、真っ向から受けとめた。
+被凑目不转睛地盯着，心想不能避开眼睛，所以正面迎上了她的目光。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_min0733.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ま、ゆうちょがわかってるならいっか！」
+亾v_min0733亂柳之濑凑亃「嘛，小游明白的话，这就算了！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
 [layopt layer=1 page=fore visible=false]
 [cm]
-そして数秒見つめあっていたら、湊はすぐに納得してくれた。クッション探しを再開する。でもどっちかって言うと、しこりが残ったのは僕の方だ。使用人的な考えにはならないよう、今まで何度も否定してきたつもりだったのに。ルナ様から認められた時、すごく嬉しかった。でもそれは、自分の居場所を見つけたからで、ルナ様に使ってもらえることを喜んだんじゃないはずだ。そうだ。僕は大丈夫。大蔵遊星だ。小倉朝日じゃない。
+互相对视了数秒后，凑很快相信了我。又重新开始找靠垫。但真要说的话，无法释然的是我。不能有作为佣人的想法，明明到现在为止已经否定过很多次了。被露娜大人认可的时候，真的很高兴。但这只是因为我找到了自己的归宿，应该不是因为被露娜大人使唤而感到高兴。没错，我不要紧的。我是大藏游星，不是小仓朝日。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
-[voice storage="data1/ボイス/v_min0734.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はいゆうちょ、クッション」
-[p]
-[voice storage="data11/ボイス/v_asa1005.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ。ありがとうございます」
+亾v_min0734亂柳之濑凑亃「小游，给你靠垫」亾v_asa1005亂小仓朝日亃「啊，非常感谢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -291,45 +252,34 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_5_0_05.png"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0735.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「敬語だ――！」
-[p]
-[voice storage="data11/ボイス/v_asa1006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「違うよ！　今のは本当にうっかりだよ！」
+亾v_min0735亂柳之濑凑亃「还用敬语——！」亾v_asa1006亂小仓朝日亃「不是啊！刚刚真的只是一不小心啦！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-き、気を付けないと……。
+必、必须要注意了啊……
 [p]
 [stopse channel="1"]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -337,11 +287,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C05_02D2.ks" target="*MAIN"]
+[jump storage="scenario/本編/c05_02d2.ks" target="*MAIN"]

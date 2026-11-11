@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"敗者の美学\"|\"７月下旬\""]
+[scenetitle arg="\"败者的美学\"|\"7月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/U08_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/u08_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,37 +26,37 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-ああ……。自己嫌悪。その自己嫌悪にも自己嫌悪。現在、精神的に負のスパイラル真っ最中。どうしてあの時、決まったことを覆すような発言を……や、それは間違ってないから、考えが何周もしてるんだ。ユルシュール様の──いや、僕たちの──デザイン画が、ルナ様のものより優れていると本気で思ったのなら、それを口にして悪いことはないはずだ。だけど正直な気持ちなら何でも口にしていいのかと言えば、世の中はそれほど真っ平にできているわけじゃない。感情とタイミングが複雑な起伏を作り、削れて、盛りあがって、複雑な地形ができあがる。今回の僕はユルシュール様のボコボコの岩礁みたいになった心情の海へ、全速力で猛突進したようなもので……見事なまでに座礁した。
+啊啊……自我厌恶，对那种自我厌恶也感到厌恶，现在正处于精神上的负螺旋正中央。为什么在那时说出了推翻既定事实的言论……不，那并没有错，已经考虑得很周到了。尤希尔大人的──不，我们的──服装设计图，如果真心觉得比露娜大人的设计图更加优秀的话，将其说出来也应该不是坏事。但要说真正的感觉无论是什么都能说出来的话，这个世界并非一马平川。感情和时机会创造出复杂的起伏，有凹陷也有隆起，最后形成复杂的地形。现在的我就好像拼尽全力栽进尤希尔那星罗棋布着礁石的心情之海里的人……然后漂亮地触了礁。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-教室での多数決の後、ルナ様ならすぐにでも作業を始めたいと思っているはずなのに、湊がほぼ徹夜で作業していたのもあって、今日は休養日になった。
+在投票表决后，尽管以露娜大人的精力，现在应该就能直接开工，但由于凑之前几乎天天熬夜，所以今天变成了休息日。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
-その後の昼食にはユルシュール様も参加した。本当は傷付いているはずなのに、微笑みさえ浮かべて気丈さを見せる彼女を見ているのは心が痛んだ。
+尤希尔大人之后也一起用了午餐。明明应该很受伤的，我看着强颜欢笑的她，感觉实在心痛。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_1_0_09.png" opacity=$80]
 [cm]
-だけど普段より言葉数が少ないのは明らかで、さらに僕とはほとんど目を合わせることはなかった。たまに視線がぶつかっても、すぐに逸らされた。
+不过比起平时明显寡言少语了，而且几乎和我没有对上过视线。尽管视线有时会撞上，但也很快移开了。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_1_1_06.png"]
 [cm]
-もうすぐ夕食。このままだと、話もしないままもう一度顔を合わせることになる。そこでまた胸に靄のかかったような思いをするくらいなら、直接会って話した方がすっきりするはずだ。
+很快就到晚餐时间了。如果再这样下去，就会在连话都没说上的状态下再次见面了。总是有如同迷雾一般的想法缭绕在心头，直接找她交谈应该更加舒畅。
 [p]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se234.ogg" channel="1"]
 [cm]
-よし行こう。もしかしたら会ってもらえないかもしれないけど、部屋の中にいて一人で悩んでるよりマシだ。
+好的，走吧，虽然可能连见都见不上，但也比一个人闷在房间里好。
 [p]
 [cm]
 [cm]
@@ -66,86 +66,72 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg03c.png"]
-だけどその前に、どうしても話を聞いておきたい相手がいた。目的の場所へ辿りつく前に、ユルシュール様と鉢合わせしなければいいのだけど……と思いつつ階段を上がる。
+不过在这之前，有几个无论如何也想要事先商量的人要见下。在到达目的地前，如果没有和尤希尔大人碰面就好……我这么想着走上了楼梯。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_07.png" opacity=$FF]
-[voice storage="data1/ボイス/v_sbj3115.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「[ruby text="おや"]美」
-[p]
-[voice storage="data11/ボイス/v_asa3704.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、サーシャさん？」
+亾v_sbj3115亂萨莎亃「美（哎）呀」亾v_asa3704亂小仓朝日亃「啊，萨莎小姐？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [cm]
-彼が主人と一緒でないことに、僕は安堵する。その指先でくるくる踊る銀色の鍵。愛車・トレ美ああ～ん号のイグニッション・キーだ。
+她没有和主人在一起，这一点让我安心了。萨莎小姐的指尖滴溜溜地转着的银色的钥匙。爱车·托蕾美安号的引擎钥匙。
 [p]
 [playse storage="data5/効果音/se503.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa3705.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お出かけですか？」
+亾v_asa3705亂小仓朝日亃「要出门吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_sbj3116.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「うん。買い物へ行こうと思ってね」
+亾v_sbj3116亂萨莎亃「嗯，准备去买东西」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data11/ボイス/v_asa3706.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「今からですか？　もうすぐ夕食ですし、言いつけてくだされば、僕か当家の使用人が――」
+亾v_asa3706亂小仓朝日亃「现在去吗？很快就到晚餐时间了，如果有吩咐的话，我或者当班的佣人都可以——」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_sbj3117.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ノン」
+亾v_sbj3117亂萨莎亃「Non」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [cm]
-まだ言い終えてない内に、サーシャさんの指が僕の言葉を遮った。クルマの鍵ごと、人差し指が揺れる。
+话还没说完，萨莎小姐连带着车钥匙一起摇晃着手指，打断了我的话。
 [p]
 [playse storage="data5/効果音/se503.ogg" channel="1"]
-[voice storage="data1/ボイス/v_sbj3118.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「他の人にはわからないものなんだ。僕じゃないとね」
+亾v_sbj3118亂萨莎亃「是除了我以外，其他人都不知道的东西」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data11/ボイス/v_asa3707.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうですか？　でも、目的のお店とお品を教えていただければ……」
+亾v_asa3707亂小仓朝日亃「是这样吗？不过，如果告诉了要去商店和要买的东西……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_sbj3119.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ノン。お嬢様が故郷で好きだった味に、一番近いお菓子を選んであげたいんだ」
+亾v_sbj3119亂萨莎亃「Non，想挑选最接近大小姐在故乡喜欢的味道的点心给她」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_04.png"]
-[voice storage="data11/ボイス/v_asa3708.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　お菓子ですか？」
+亾v_asa3708亂小仓朝日亃「诶？点心吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_sbj3120.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「そう、スイスのお菓子。早くしないと夕食が始まっちゃうから、急いで行ってくるよ。[ruby text="サリュ"]またね」
+亾v_sbj3120亂萨莎亃「嗯，瑞士的点心。再不快点就该吃晚饭了，我就先走了，salut（再见）」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
 [layopt layer=1 page=fore visible=false]
 [cm]
-あ……もしかして、ユルシュール様を慰めるために？きっと、言葉は尽くしたのかもしれない。そして慰めの次は彼女を喜ばせるために、言葉とは別のものを探しに行ったんだ。彼女の好きなお菓子は、この屋敷ではサーシャさんしかわからない。たとえばルナ様が落ちこんでいたとして、彼女の好みをそこまで把握してない僕には真似できない行動だ。付き添ってきた期間の長さは、何物にも代えがたい武器だ。羨ましい。ただ、羨んでいても何も起こらない。僕は僕の考えた今すべきことを為すために、二階の北側奥の部屋へ向かった。
+啊……难道，是为了安慰尤希尔大人？一定是能说的都已经说完了吧，安慰之后为了让她开心，出去寻找语言以外的东西了。她喜欢的点心，在这公馆里只有萨莎小姐才知道。如果换作露娜大人失落了，对她的爱好并没有了解到这种程度的我可无法模仿这样的行为。长时间的跟随，是什么都无法代替的武器，真羡慕。不过，就算羡慕也不会发生什么。我为了去做自己现在觉得能做到的事，向着二楼北侧最深处的房间走去。
 [p]
 [cm]
 [cm]
@@ -158,106 +144,73 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
-[voice storage="data1/ボイス/v_min3379.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ルナの衣装を選んだ理由？」
-[p]
-[voice storage="data11/ボイス/v_asa3709.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん」
+亾v_min3379亂柳之濑凑亃「选择露娜的服装的理由？」亾v_asa3709亂小仓朝日亃「嗯」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
 [cm]
-最初に訪れたのは湊の部屋。どうしても聞いておきたかった。
-[p]
-[voice storage="data11/ボイス/v_asa3710.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「その、正直、二人のデザインにそれほど差があったとは思えなくて。湊がどうしてルナ様の方が良いと思ったか、その理由だけでも知りたい」
+最先拜访的是凑的房间，无论如何都想听听。亾v_asa3710亂小仓朝日亃「那个，说实话，我认为两人的设计没有很大的差距。凑为什么觉得露娜的设计更好，只是很想知道那个理由」
 [p]
 [faceimg file="朝日/ASA_F_5_0_11"]
-[voice storage="data11/ボイス/v_asa3711.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「自分でもしつこいとはわかってるんだけど、ルナ様の衣装製作に、何の迷いもなく没頭するために」
+亾v_asa3711亂小仓朝日亃「虽然我也知道自己烦人，但也是为了能毫无迷茫、专心致志地投入到露娜大人的服装制作中」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_min3380.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「よっぽどユーシェの衣装が気に入ったんだね」
+亾v_min3380亂柳之濑凑亃「还真是相当喜欢尤希的服装呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_01.png"]
-[voice storage="data11/ボイス/v_asa3712.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ん、まあ……ああまで一つに票が集中しちゃうと、僕の美的感覚はおかしいのかなーとか不安になって」
+亾v_asa3712亂小仓朝日亃「嗯，嘛……想着票不要集中在一个上面，还有对我的美感是不是变得奇怪了而感到不安」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [cm]
-僕自身が関わっていたから、とは言わないでおいた。湊はふうんと呟いてから、デザイン画を見たときの気持ちを振りかえった。
-[p]
-[voice storage="data1/ボイス/v_min3381.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うーん、私は一番素人だから、衣装にしたときおもしろそうとか、技術がどの程度いるかとか、その手のことはわからなかったんだけどさ。たはは」
+因为与我自身有关系，倒不会这么说。凑唔地嘟囔了一下，回想了一下看到服装设计图时的感受。亾v_min3381亂柳之濑凑亃「唔，我是最外行的了。衣服做完时的兴奋啊，技术有多厉害啊，我对做衣服的事情是一窍不通。哈哈哈」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_03.png"]
 [cm]
-となると直感かな……それはもう個人の好みだから、偶然としか言いようがない。
-[p]
-[voice storage="data1/ボイス/v_min3382.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んー、なんか私がこんなこと偉そうに言うのもなんなんだけどさ。いつものユーシェより、ルナっぽいデザインに見えた気がした」
+也就是说是直觉吗……因为那已经是个人爱好了，要说也只能说是偶然。亾v_min3382亂柳之濑凑亃「嗯，虽然我这么说有点装作了不起，但这次的设计与尤希平时的相比，感觉有点像露娜的风格」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
-[voice storage="data11/ボイス/v_asa3713.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？」
+亾v_asa3713亂小仓朝日亃「诶」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_min3383.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なんだろ、少し意識したのかな？　全然そんなことないのかもしれないけど、私はそう感じちゃったんだよ」
+亾v_min3383亂柳之濑凑亃「怎么说呢，稍微有点意识到了？虽然可能完全没有这回事，但我是这么感觉的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_02.png"]
-[voice storage="data1/ボイス/v_min3384.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちょっと普段のユーシェっぽくないなー……って。素敵なデザインだなと思った。でも純正ユーシェじゃない気がした。ほんと、ちょっとだけだったけど」
+亾v_min3384亂柳之濑凑亃「和尤希平时的风格有点不太像什么的……我认为那是非常好的设计，不过感觉不是纯正的尤希风格。真的，虽然只有那么一点点」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_07.png"]
 [cm]
-あ……それは気付かなかった。だけどユルシュール様が誰よりも実力を認めているのは、ライバルとして見なしているルナ様のはずだ。影響を受けているなら、今で言えば僕もそうだ。二人で無意識の内に、ルナ様のデザインに寄せてしまっていたんだろうか。だとすれば、僕にも責任はある。少し安心した。それなら、きちんと謝る理由がある。ユルシュール様に対して、訳もなくただ頭を下げることにはならない。湊の選んだ理由を聞きにきてよかった。
-[p]
-[voice storage="data1/ボイス/v_min3385.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、ゆうちょだから話したけど、こんなこと絶対他の人に言わないでね？　ルナかユーシェに言おうものなら、久方ぶりのローリング・クレイドルするよ？」
+啊……我居然没注意到这个，但是尤希尔大人应该比任何人都更认同作为竞争对手的露娜大人。要说受到影响，现在说来我也如此，或许我们早在无意识中就受到露娜大人的设计风格影响了吧如果是这样，我也有责任。有些安心了，这样的话，就有了要好好道歉的理由，在面对尤希尔大人时，不会变得无话可说只能低头了。来听凑的理由真是太好了。亾v_min3385亂柳之濑凑亃「啊，因为是小游，所以才对你说了，这件事绝对不要和其他人说哦？如果告诉露娜或着尤希的话，那可就要使出久不见经传的回旋摇椅绞了哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_08.png"]
 [cm]
-幼い頃に自分の部屋の絨毯で苦しんだ思い出が蘇った。
-[p]
-[voice storage="data11/ボイス/v_asa3714.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん。絶対言わない。というかプロレス技はもう永久封印しようよ」
+小时候，在自己房间地毯上的痛苦回忆苏醒了。亾v_asa3714亂小仓朝日亃「嗯，嗯，绝对不会说的。话说，赶快把职业摔跤技能永久封印掉啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
-[voice storage="data1/ボイス/v_min3386.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「わかってるよ。わかってはいるんだけど、時々体が無性に技を掛けたがってる時があって。ゆうちょは？　私とプロレスしたくなる時ない？」
+亾v_min3386亂柳之濑凑亃「我知道啦。虽然知道了，但有时候身体会无意识地想要发动技能呢。小游呢？不会有时突然想和我玩摔跤吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
-[voice storage="data11/ボイス/v_asa3715.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ない。絶対。ダメ。絶対」
+亾v_asa3715亂小仓朝日亃「没有，绝对。不行，绝对」
 [p]
 [faceimg file="朝日/ASA_F_5_0_12"]
 [cm]
@@ -270,7 +223,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg06c.png"]
-これ以上いると体が危ない。時間もないし、次の人の部屋へ向かうことにした。
+再在这里呆下去会有生命危险的，而且也没时间了，我走向了下一个人的房间。
 [p]
 [cm]
 [cm]
@@ -288,125 +241,92 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_miz3336.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナの衣装を選んだ理由？」
-[p]
-[voice storage="data11/ボイス/v_asa3716.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。他言いたしませんので、理由を聞かせていただけないかと思いまして」
+亾v_miz3336亂花之宫瑞穗亃「选择露娜的服装的理由？」亾v_asa3716亂小仓朝日亃「是的。不会对别人说的，所以能不能让我听听理由」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [cm]
-次に訪れたのは瑞穂様の部屋。彼女の側には北斗さんがいた。それにしても瑞穂様の部屋は来るたびに和式に改造されていくなあ……僕の一存で許可しちゃったけど、本当にいいのかな。
-[p]
-[voice storage="data1/ボイス/v_miz3337.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「票を入れたときにも言ったけど、個人的な好みじゃ駄目？」
+下一个访问的是瑞穗的房间，北斗小姐在她身边。不过说来，每次来瑞穗大人的房间都感觉改造得更加和式了……虽然我个人的意见是允许了，但这样真的好吗。亾v_miz3337亂花之宫瑞穗亃「虽然在投票时已经说过了，个人的喜好不行吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_2_01.png"]
-[voice storage="data11/ボイス/v_asa3717.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それは色使いやディテールの面でしょうか？」
+亾v_asa3717亂小仓朝日亃「那是上色或着细节那方面吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_miz3338.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん、そうだと思う。感覚的な部分だから、言葉で表すのは難しいけど」
+亾v_miz3338亂花之宫瑞穗亃「嗯，是这么想的。因为是感觉上的，很难用语言表达」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_02.png"]
 [cm]
-今度こそユルシュール様の実力とは別の問題かな。それなら、ただ運が悪かったと言える。そう思った時に、北斗さんが「私の所感ですが」と言葉を挟んできた。
-[p]
-[voice storage="data1/ボイス/v_hok3053.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「今回ユルシュール様がテーマにされたものは故郷のジュネーヴでした。お嬢様も旅行された経験があり、掛け値なしに素晴らしい街だと仰られていましたが」
+因为这次不是尤希尔大人的实力问题。这样的话，可以说只是运气不好。这么想的时候，北斗小姐插了一句「虽然只是我的感想」。亾v_hok3053亂杉村北斗亃「这一次尤希尔大人是将故乡日内瓦作为主题。大小姐也曾去那里旅行过，可以毫不夸张地说，是座非常美妙的城市，话虽如此」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
 [cm]
-ユルシュール様のテーマを否定しないよう、北斗さんは前置きをしつつ。
-[p]
-[voice storage="data1/ボイス/v_hok3054.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「和の文化をこよなく愛する瑞穂お嬢様の好みを考えれば、マイナスとまでは申しませんが、同程度に良いと感じたデザインのどちらかを選ぶことになった場合は、不利に働くことになるかと思われます」
+北斗小姐为了不否定尤希尔大人的主题，同时说起了前奏。亾v_hok3054亂杉村北斗亃「考虑到格外喜欢和风文化的瑞穗大小姐的喜好的话，虽谈不上是负面影响，但在对两个同样优秀的设计进行选择时，我认为会变成不利因素」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [cm]
-それがどこまで瑞穂様の感覚を捉えているかはわからないけれど、いかにも説得力のある指摘をした。
-[p]
-[voice storage="data1/ボイス/v_hok3055.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「もし、どうしてもそのテーマで勝負をするのであれば、この国で発表する場合に多かれ少なかれ関わってくる問題かと」
+虽然不知道其对瑞穗大人的感觉掌握到何等程度，但确实是个很有说服力的揭示。亾v_hok3055亂杉村北斗亃「如果无论如何也要用这个主题一决胜负的话，在这个国家发表，或多或少会有与此相关的问题」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_hok3056.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「実際の衣装にしたときは、スイスをまったく知らない相手にすら、かの国の景色を連想させるほどのアイデアが必要になってくるものと思います」
+亾v_hok3056亂杉村北斗亃「我认为在做出实际的服装时，甚至是让完全不知道瑞士的人来看时，必须要有一个可以让他们联想到那个国家景色的想法」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [cm]
-これも説得力がある……僕もユルシュール様と同じく育ちが海外だから、国民性という課題にはまるで無頓着だった。
-[p]
-[voice storage="data11/ボイス/v_asa3718.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私もマンチェスターの生まれで、海外で暮らした経験が多く……想像が及びませんでした」
+这也很有说服力……因为我和尤希尔大人同样都是在国外长大的，可以说对国民性这个课题从来没在意过。亾v_asa3718亂小仓朝日亃「我也是在曼彻斯特出生的，在国外生活的时间更多一些……没能想到这些」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data1/ボイス/v_hok3057.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「申し訳ありません。我が国は海外の皆様から驚かれるほど、未だに鎖国時代の気質が抜けていないのです」
+亾v_hok3057亂杉村北斗亃「真是非常抱歉。我国闭关锁国时的风气依然残存至今，没能改掉，这种程度足以让海外的各位感到惊讶吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_05.png"]
-[voice storage="data1/ボイス/v_miz3339.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私の親戚には、未だに横文字すら使わない人もいるくらいだから。ユーシェには悪いことをしたのかも」
+亾v_miz3339亂花之宫瑞穗亃「在我的亲戚里甚至还有连西洋文字都不用的人，我或许对尤希做了不好的事呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_01.png"]
-[voice storage="data11/ボイス/v_asa3719.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、いえ、そんなことは。全てを踏まえた上で、多数決という形なのですから」
+亾v_asa3719亂小仓朝日亃「啊，不，绝无此事。因为一切都是基于多数表决的形式之上的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_01.png"]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]
-瑞穂様は少しほっとした顔をした。自ら力不足と認めていた湊と違い、選ばれなかったのは瑞穂様も同じ。ユルシュール様の悔しさは想像できるはずだ。
+瑞穗大人稍稍松了一口气。与承认自己能力不足的凑不同，瑞穗大人同样没被选上，应该可以想象到尤希尔大人的不甘心。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_1_00.png"]
-[voice storage="data1/ボイス/v_miz3340.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「でも北斗は割と開放的かも。海外で暮らしていた経験があるから？」
+亾v_miz3340亂花之宫瑞穗亃「不过北斗意外地开放呢，是因为有在国外生活过的经验吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_2_01.png"]
-[voice storage="data1/ボイス/v_hok3058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「大地の民は全てが平等で差別はありません。ポゥ！」
+亾v_hok3058亂杉村北斗亃「大地之民人人平等，没有差别。Pow！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [cm]
-瑞穂様と北斗さんからも貴重な意見が聞けた。感謝しないといけない。よし。これで気になっていたことは解決した。ユルシュール様の部屋へ行こう。
+从瑞穗大人和北斗小姐那听到了宝贵的意见，不得不感谢她们。好的，这样一来，在意的事都解决了，去尤希尔大人的房间吧。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -414,15 +334,11 @@
 [image layer=base page=fore storage="data2/画像/bg/bg06c.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
-瑞穂様の部屋とユルシュール様の部屋は、お互いの使用人の部屋を挟んで並んでいる。いま訪ねて部屋を出て、数歩も進めば目的地の前に着いた。会うのを拒否された場合はどうしよう。そんな想像が頭に浮かぶと、ノックをする手に躊躇いが生じる。だけど夕食までそれほど時間があるわけじゃないし、今ここで声を掛けないと、食事中が気まずくなる。今後のためにもいくぞ――あ、あれ？いざノブを掴もうと手を伸ばしたら、ドアが少し開いていることに気が付いた。その上、隙間から僅かに声が聞こえる。誰かが部屋にいるわけでもなく、電話というわけでもない――というよりも、そもそも会話をしていない。
-[p]
-[voice storage="data1/ボイス/v_ufj3620.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「………………」
+瑞穗大人和尤希尔大人的房间夹在她们佣人的房间之间，从刚访问完的房间里出来走几步后就到达目的地前了。如果拒绝见面应该怎么办呢，头脑中一浮现出这种想法，准备敲门的手就犹豫了起来。不过离晚餐已经没多少时间了，如果现在不说几句的话，吃饭时会很不愉快的。为了今后的事我也要上——哎、哎呀？一伸手碰到门把手，发现门微微开着。而且从门缝里能微微听到一点声音。并不是有谁在房间里，也不是在打电话——不如说，原本就没人在说话。亾v_ufj3620亂尤希尔亃「………………」
 [p]
 [stopbgm]
 [cm]
-ユルシュール様は、ドアが開いていることに気付かないまま、声を漏らしてしまっている？ドアを閉じれば、誰かがいたと気付くだろう。その相手がわからないままだと、夕食に来られないかもしれない。何事もなければ、ノックの後で返事を待たずにドアを開けたことにすればいい。それなら僕が非礼を謝れば済む。だけどもし、僕が考えている通りだったなら……どうしよう。サーシャさんを呼びたいところだけど、彼はいま出かけてしまっている。部屋の中を覗くという行為に抵抗はあったけど、このままでは他の誰かに聞かれてしまうかもしれない。そっと隙間に目を当ててみた。電気は点けてないみたいだ。暗くて、目をこらさなければよく見えない。
+尤希尔大人没注意到门依旧开着，而就这样漏出声音了？把门关上的话，就会注意到有人在这了吧。不知道对方是谁的话，可能就不会来吃晚饭了吧。没什么事的话，敲门之后不等待回应开门就行了。要是这么做了，我为我的失礼道歉即可。但是如果，就如同我所想的……该怎么办啊。虽然这时候想去叫萨莎小姐，但她刚刚出去了。虽说对于偷窥屋子里的情况有所抵触，但这样放任下去的话可能会被其他人听到，于是悄悄地朝缝隙看去。似乎没有开灯啊，黑乎乎的，不仔细看几乎看不清。
 [p]
 [cm]
 [cm]
@@ -432,31 +348,18 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/ufj05a.png"]
-あ……。
+啊……
 [p]
 [playbgm storage="data1/音楽/bgm31.ogg"]
-[voice storage="data1/ボイス/v_ufj3621.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ううっ、うっく……くっ、ううっ……」ユルシュール様は、ベッドに載せた肘の上へ顔を被せて泣いていた。いや、泣いている……んだと思う。もし声が外へ漏れたらと、必死に堪えようとしている。だけど彼女の意思とは裏腹に、人間のすすり泣く声は、どんなに我慢しても想像以上に大きい。さらに、きっと彼女の想定外だろうことに、ドアが閉まりきっていなかった。だから僕が気付いたんだ。そして彼女は、まだこちらの気配を露程も感じとっていない。
-[p]
-[voice storage="data1/ボイス/v_ufj3622.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「うぐっ……くっ、んううっ……！」その証拠に、大きな波が来たのか、袖を噛むように声を殺しながら顔をより深く埋めた。あの高貴で品性を重んじるスイスの貴族が、僕の前で鼻を啜っている。これ以上、自分の存在を隠して見ているわけにはいかない。それに、廊下を誰が通らないとも限らない。叱られるのを覚悟して、彼女の部屋へ足を踏みいれた。その時点でも、まだ人が入ってきたことに気付いていないようだった。
+亾v_ufj3621亂尤希尔亃「呜呜呜，呜……呜咕，呜呜……」尤希尔把胳膊垫在床上，头埋在里面哭过了。不，应该是正在哭……我觉得。要是声音会漏出去，就拼命地忍下来。不过与她的想法事与愿违，人啜泣时的声音无论如何忍耐都比想象中的要大，再加上令她没想到的，是门没有关好。所以我才注意到了，然后她一点也没有注意到我的存在。亾v_ufj3622亂尤希尔亃「呜咕……咕，呜呜呜……！」证据就是身体在大幅度地起伏，一边咬着袖子来捂住声音，一边把脸深深地埋着。那位重视德高望重的瑞士贵族，在我前面啜泣着。不能再这样偷偷看下去了，再有就是，说不定有人会到走廊来。做好了被骂的心理准备后，我走进了她的房间。就算如此，她似乎也还没发现有人进来。
 [p]
 [playse storage="data5/効果音/se235.ogg" channel="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/ufj05b.png"]
-だけどドアを閉め、鍵をかける音で、ようやく人の気配を感じとった。その蒼い瞳がひときわ大きく見開かれる。
-[p]
-[voice storage="data1/ボイス/v_ufj3623.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「[ruby text="ＭｏｎＤｉｅｕ"]神さま……」他領に入りては他領に従うが貴族、という誇り高きジャンメール伯の教えを遵守するユルシュール様が、いまこの遥か異邦にあって人知れず故郷の言葉を漏らした。神よ──天に乞うほど彼女は[ruby text="おのの"]慄いていた。泣き顔をひとに見られてしまったことを。僕は一瞬、我を忘れた。蒼い目をみはった彼女の[ruby text="いとけな"]稚い表情、そしてその輪郭をなぞる涙の輝きが、あまりに神々しく、美しかったから。しかし、僕が呆けたのは一瞬だった。細かく震える唇は、恐慌の前兆。まずい。闇の中、速やかに彼女のもとへ滑りこむ。
-[p]
-[voice storage="data1/ボイス/v_ufj3624.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ひっ」
+不过因为关门和锁门的声音，她终于发现有人在了，不禁睁大了湛蓝的双眸。亾v_ufj3623亂尤希尔亃「Mon Dieu…」所谓贵族，就是随遇而安逆来顺受。遵循着自尊心如此高的让梅尔伯爵教导的尤希尔大人，现在在遥远的异邦不禁发出了无人知晓的故乡的语言。神啊──她好像向天祈祷时一般颤栗着，祈祷着哭相被人窥见了。在这一瞬间，我忘记了自我。因为她那睁大着的湛蓝眼眸和天真无邪的表情，还有描摹出她脸轮廓的泪晶，如此庄严，如此美丽。但是，我的呆滞也只是一瞬间。那微微颤抖的嘴唇，是危机的前兆。糟了，在黑暗中，我迅速赶到她的身边。亾v_ufj3624亂尤希尔亃「咦」
 [p]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
 [cm]
@@ -467,10 +370,9 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
-[voice storage="data1/ボイス/v_ufj3625.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ぃいいやああっ――むぐっ！？」
+亾v_ufj3625亂尤希尔亃「咿咿咿咿呀啊啊——唔！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="振動" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg10d.png"]
@@ -479,378 +381,225 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_15.png"]
 [cm]
-ユルシュール様が雷よりも大きな悲鳴をあげそうになった瞬間、僕は彼女の口を両手で押さえていた。
-[p]
-[voice storage="data1/ボイス/v_ufj3626.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「むっ、むぐっ、むぐぐっ……！」
-[p]
-[voice storage="data11/ボイス/v_asa3720.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありません。ですが大声を出しては人が来てしまいます、事情はこれから説明いたしますので、どうかお静かに」
+在尤希尔发出雷鸣般悲鸣的一瞬间，我用双手将她的口捂住了。亾v_ufj3626亂尤希尔亃「唔、唔、唔……！」亾v_asa3720亂小仓朝日亃「真是非常抱歉，不过如果发出这么大的声音会有人来的。接下来我会好好说明的，总之，拜托先安静下来」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
 [cm]
-僕は咄嗟に錆びついた記憶を掘りおこし、彼女の故郷の公用語であるフランス語で囁いた。
-[p]
-[voice storage="data1/ボイス/v_ufj3627.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「むっ、むぐ……んぐ」
+我立刻挖掘封尘的记忆，用她家乡公共语言的法语低声对她说。亾v_ufj3627亂尤希尔亃「唔、唔姆……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_13.png"]
 [cm]
-ユルシュール様は納得してくれたみたいだ。手をゆっくりと離し、彼女の体を自由にする。さぞかし怒っているだろう……と思いきや。ユルシュール様はその場にぺたんと座りこみ、目蓋を伏せがちにした表情で俯くだけだった。
-[p]
-[voice storage="data11/ボイス/v_asa3721.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様？」
+尤希尔大人似乎理解我的意思了。我慢慢把手松开，放开了她的身体。想必一定会发怒的吧……虽然是这么想的，但尤希尔大人轻轻地坐在那里一动不动，只是垂着眼睑低着头。亾v_asa3721亂小仓朝日亃「尤希尔大人？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_ufj3628.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「怒っては……いませんわ。なぜ、朝日がここに……？」
+亾v_ufj3628亂尤希尔亃「没有……生气啦。为什么，朝日会在这里？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_06.png"]
 [cm]
-返ってきたのは日本語だった。誇り高きジャンメールの教え。しかし、声にも体にもまるで力がない。普段の騒々しさが嘘のように、いま目の前の彼女はか弱かった。元気付けてあげたい……でも今はまず、自分の不誠実な行動の弁解をしないと。
-[p]
-[voice storage="data11/ボイス/v_asa3722.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありません。僕がここにいる理由を聞いても許せないようなら、いくらでもお叱りください。先ほどユルシュール様の部屋を訪ねようとしたら、ドアが開いていて、部屋の中から声が聞こえたもので……」
+用日语回答了。遵从着高贵的让梅尔家族的教诲，不过从声音和身体上都感觉不到力气，就像平时吵闹的样子是假的一样，现在的她非常柔弱。想让她恢复精神……不过现在，首先不解释下自己不诚实的行为是不行的。亾v_asa3722亂小仓朝日亃「实在对不起。如果听了我在这的理由还是无法饶恕我的话，想怎么责骂就怎么责骂我吧。刚才准备拜访尤希尔大人的房间时，发现门开着，听到里面传来声音……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_ufj3629.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あ……私、そんな迂闊なことを？　他の誰かに聞かれていたら、自殺ものですわね」
+亾v_ufj3629亂尤希尔亃「啊……我做了这么粗心的事？如果被其他人听到了的话，干脆去自尽的说吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_16.png"]
-[voice storage="data11/ボイス/v_asa3723.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんな、自殺なんて恐ろしいことを言わないでください」
+亾v_asa3723亂小仓朝日亃「怎么会，请不要说自尽这么可怕的事」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
-肩へ手を当て、気力を注入するかのように彼女の体を揺する。さすがに大げさな冗談だったのか、彼女も自嘲した笑みを浮かべて、ごめんなさいと謝った。……だけど謝りつつ、彼女の大切な言葉は聞きのがさなかった。ユルシュール様は「他の誰かに聞かれていたら」と言ってくれたけど、それは僕になら聞かれてもいいとも捉えられる。
-[p]
-[voice storage="data11/ボイス/v_asa3724.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様、どうして泣いていたのですか？」
+手扶着她的肩膀，像要给她打气一般摇晃着她的身体。虽说这是个夸张的玩笑吗，她也还是露出了自嘲的笑容，说着对不起向我道歉。……虽然道过歉了，但没能听到她重要的话。虽然尤希尔大人说了「如果被其他人听到了」，不过这里面也包含了我在内，所以听了也没关系。亾v_asa3724亂小仓朝日亃「尤希尔大人为什么哭呢？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「…………」
+亂尤希尔亃「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_06.png"]
-[voice storage="data11/ボイス/v_asa3725.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「もし僕で良ければ打ち明けてください。地面に穴を掘って叫ぶよりは、お力になれると思います」
+亾v_asa3725亂小仓朝日亃「如果可以的话，请对我倾诉吧。比起在地面上挖个洞去喊，我觉得我更能成为你的力量」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_ufj3630.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「王様の耳はロバの耳ですの？　地面に穴なんて掘るわけにはいきませんの。だってあの物語の最後は王様に……いえ、この屋敷で言えば、お姫様に全てを聞かれてしまいますわよ」
+亾v_ufj3630亂尤希尔亃「国王的耳朵是驴的耳朵的说吗？在地上挖个坑什么的是不可以的。因为国王在那个故事的最后……不，以这个公馆来说的话，会被公主全部听到的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_1_06.png"]
-[voice storage="data1/ボイス/v_ufj3631.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「泣いている理由なんて、この姿を見られた朝日以外の人には話せませんわ。朝日は……ええ、朝日だけは、最後まで協力してくれたから、求められれば話しますけど……」
-[p]
-[voice storage="data11/ボイス/v_asa3726.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「聞きます。いえ、聞かせてください。きっと、ユルシュール様と同じ悔しさを味わえるのは、僕だけですから」
+亾v_ufj3631亂尤希尔亃「哭的理由什么的，是不会对看到我这副姿态的朝日以外的人说的。朝日……嗯，只有朝日，直到最后为止都在帮助我，如果想的话，我会说的……」亾v_asa3726亂小仓朝日亃「我会听的，不，请让我听吧。和尤希尔大人一样肯定能感受到悔恨的，只有我而已」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
 [cm]
-一週間、僕たちはデザイン画を見せあって意見も言いあった。だから今回のことに関しては、彼女の気持ちを僅かでも理解できるのは僕しかいないという自負がある。先ほど肩へ触れた手に力を込めると、ユルシュール様の体が密着した。今の彼女には、このくらいの強い支えが必要だ。
-[p]
-[voice storage="data1/ボイス/v_ufj3632.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日……」
+这一星期，我们互相看过彼此的服装设计图，也交换过意见。所以说关于这次的事情，能够略微理解她的心情的人只有我，我有这种自负感。从刚才碰着她肩膀的手上用了点劲，把尤希尔大人的身体紧贴在我身上。现在的她，需要这种强硬的程度。亾v_ufj3632亂尤希尔亃「朝日……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_06.png"]
-[voice storage="data1/ボイス/v_ufj3633.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そう、朝日だけ……私も、貴方だけが理解できると思いますわ。その貴方が聞かせてくれと言ってくれるのなら、話したいと思っていますの……誰かに、聞いてほしいと思っていたんですの」
-[p]
-[voice storage="data1/ボイス/v_ufj3634.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私は今日の多数決で……湊と、瑞穂がルナの衣装に票を入れた瞬間、平静を装って、自分を保とうとしましたけど、本音では」ユルシュール様が僕の手に触れる。今度はこちらが支える形ではなく、彼女の方が僕を引きよせた。
-[p]
-[voice storage="data1/ボイス/v_ufj3635.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「本音では……私たちの作品が選ばれなくて、心から悔しかったですわ」その言葉を口にするのも悔しかったのか、ユルシュール様は小さく震えはじめた。それと同時に、僕の胸の中へその顔を深く埋めた。
-[p]
-[voice storage="data1/ボイス/v_ufj3636.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「こんなに悔しかったのは初めてですわ。クワルツ賞の時よりも悔しかったですわよ。せっかく、朝日と二人で、本当に良いデザインができたと喜んでいたのに……」
-[p]
-[voice storage="data11/ボイス/v_asa3727.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。とても良いデザインでした」
+亾v_ufj3633亂尤希尔亃「嗯，只有朝日……我也觉得，只有朝日可以理解。如果这样的你说想听我说的话，我也想对你说……想让别人听我说话」亾v_ufj3634亂尤希尔亃「我在今天的多数表决中……凑和瑞穗投票给露娜的服装的那一瞬间，虽然我故作镇定控制住了自己的情绪，但其实真正的想法是……」尤希尔大人拉着我的手，这次不是让我撑着，而是把我向她那边拉了过去。亾v_ufj3635亂尤希尔亃「真正的想法是……对我们的作品没有被选上，打心底感到不甘心」是因为说出这些话也很不甘心吗，尤希尔大人开始微微地颤抖，同时把脸深深地埋在我胸口。亾v_ufj3636亂尤希尔亃「这还是第一次这么的不甘心，比Quartz奖时更不甘心啊。好不容易和朝日两人一起，为做出了这么好的设计而感到欣喜……」亾v_asa3727亂小仓朝日亃「嗯，是非常好的设计」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_ufj3637.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「毎日、楽しかったのに……本当に、頑張りましたのに。朝日も、今回のものが選ばれれば、デザインを諦めないと言ってくれましたわよね。来年の、その先について話したことも、無駄になってしまいましたわ」
-[p]
-[voice storage="data1/ボイス/v_ufj3638.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「自分が滑稽で、とても惨めですわ。きっと選ばれると信じて疑わなかった自分が……情けないですわ」
-[p]
-[voice storage="data11/ボイス/v_asa3728.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんなことはありません。何も恥じることはない作品でした」
+亾v_ufj3637亂尤希尔亃「明明，每天都很开心……真的，明明都那么努力了。朝日也说了，如果这次被选上的话，就不会放弃设计了。明年的，之前说的关于这以后的话也没有意义了」亾v_ufj3638亂尤希尔亃「感到自己很滑稽，非常惨不忍睹，自己不曾质疑，相信着一定能被选上……真是非常可悲」亾v_asa3728亂小仓朝日亃「没有这回事，这绝不是丢人的作品」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data1/ボイス/v_ufj3639.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「でも、選ばれなければ意味がありませんわ。作品を世に出すことも、今以上の誰かに見てもらうこともできませんもの」一度選ばれなかったデザインを他のコンテストに回したりすることは、彼女のプライドが許さないんだろう。つまりあの作品は二度と陽の目を浴びることはない。
-[p]
-[voice storage="data1/ボイス/v_ufj3640.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「だからこそ悔しいですわっ……共に努力した人と手を叩いて成功を喜んで、華やかな舞台へ上がることを一瞬でも夢見ることができたのに……！」感情が昂ったのか、再びユルシュール様の目に涙が溢れだしてきた。ユルシュール様は今とても弱っている。この人は弱くはないけど、決して強くもない、精神的には普通の女の子だ。強がることはできても、打たれることには慣れてない。完全に弱ってしまっている。ここに追い打ちを一撃でも加えれば、デザインの道を諦めてしまいかねない予感すらする。なんとか彼女を慰めてあげたい。その細い身体を抱きしめながら、どうすれば元気を取りもどせるか考えた。ユルシュール様は感情の揺れ幅が大きい人だ。今もこうして泣いているし、楽しいときは笑い、喜んだときは素直にはしゃぐ。喜怒哀楽の喜楽が駄目で、力に変えられる感情を起こさせるなら……。
-[p]
-[voice storage="data11/ボイス/v_asa3729.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「僕は、本当に良いデザインだと思いました」
+亾v_ufj3639亂尤希尔亃「不过，没有被选上就没有意义了。这个作品既不会向世界展示，也没有机会向其他人展示了」用没被选上的设计参加其他比赛，这是她的自尊心所不容许的吧。也就是说，这件作品不会再面世了。亾v_ufj3640亂尤希尔亃「正因如此才会不甘心啊……明明和共同努力的人一起因成功的喜悦而击掌相庆了，登上华丽的舞台，那如同梦一般的瞬间就要做到了……！」是情绪又起来了吗，尤希尔大人再次留下了眼泪。尤希尔大人现在非常柔弱。虽然她不是一个脆弱的人，但也绝不很坚强，精神上也就是普通女孩子的水平。虽说喜欢逞强，但是不习惯被打击。已经完全弱下来了，如果这里在给她补刀的话，估计就连放弃设计之路也不是不可能了。得想办法安慰她。我一边抱着她瘦小的身体，一边考虑着如何让她回复精神。尤希尔大人是感情波动很大的人。像现在这样也会哭，高兴的时候也会笑，感到喜悦的时候也会老老实实地闹腾。喜怒哀乐的喜乐是不行了，如果将被外力改变的感情唤醒的话……亾v_asa3729亂小仓朝日亃「我打心底里觉得这是很好的设计」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data1/ボイス/v_ufj3641.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「はい。私もそう思いますわ。だからこそ、このまま世に出ず眠ってしまうことが悲しいのですわ」僕は今から確実に怒られることを言う。ごくんと喉が鳴るほど唾を呑みこんだ。
-[p]
-[voice storage="data11/ボイス/v_asa3730.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だから僕はユルシュール様のデザインに一票入れました。どうしてユルシュール様は票を入れてくれなかったんですか」
+亾v_ufj3641亂尤希尔亃「是，我也是这么想的。正因为这么想，所以还未面世就让其陷入了永远的睡眠，这才感到悲伤的说啊」我等会要说一定会激怒她的话，不禁咽了咽口水。亾v_asa3730亂小仓朝日亃「所以我投票给了尤希尔大人的设计，为什么尤希尔大人没有投给自己呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data1/ボイス/v_ufj3642.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なんッ……」
+亾v_ufj3642亂尤希尔亃「什……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_07.png"]
 [cm]
-逃げられたり、引っぱたかれたりしないよう、腕の中の体を拘束するみたいにがっしりと抱きしめる。ユルシュール様の目は驚いたように僕を見上げていた。
-[p]
-[voice storage="data11/ボイス/v_asa3731.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様は諦めないものと信じていました。だから僕たちのデザインへの票を入れて欲しかったのに」
+为了不让她逃开，不让她打我，我将怀中抱着的身体如同束缚般更加用力地抱紧了。尤希尔大人目瞪口呆，抬起头来看着我。亾v_asa3731亂小仓朝日亃「尤希尔大人相信着不能放弃的东西，明明如此才希望有人投票给我们的设计图」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data1/ボイス/v_ufj3643.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なっ、なにを言っているんですの？」
-[p]
-[voice storage="data11/ボイス/v_asa3732.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「同じ投票をして他の人がルナ様の作品に何票入れても、僕は今でもユルシュール様のデザインに一票を入れます」
+亾v_ufj3643亂尤希尔亃「你、你在说什么的说啊？」亾v_asa3732亂小仓朝日亃「无论在同样的投票中，有多少人投给了露娜大人的作品，我现在也会投给尤希尔大人的设计一票的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data1/ボイス/v_ufj3644.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あなたはっ！」
+亾v_ufj3644亂尤希尔亃「你这家伙！」
 [p]
 [font size="29:29"]
-[fx kind="effect" file="effect/effect01" motion="振動" value1="30" value2="30" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦" value1="30" value2="30"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_15.png"]
 [cm]
-至近距離からのユルシュール様の怒声。鼓膜が破れるかと思った。
-[p]
-[font size="24:24"]
-[voice storage="data1/ボイス/v_ufj3645.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あなたは何を言っているんですの？　まだ私のことを馬鹿にしたいんですのっ！？」じたばたとユルシュール様が僕の腕の中でもがく。エネルギッシュなユルシュール様が復活した。
+尤希尔大人的近距离怒吼，快要把耳膜震破了。
 [p]
 [font size="24:24"]
 [cm]
-今はこれでいい。デザインを辞めるなんて言いだすよりよほどマシだ。これから、爆発したエネルギーを別の感情に転換させてあげればいい。
+亾v_ufj3645亂尤希尔亃「你到底在说什么的说啊？还把我当做笨蛋的说吗！？」她在我怀中惊慌失措地挣扎着，精神抖擞的尤希尔大人复活了。
 [p]
-[voice storage="data11/ボイス/v_asa3733.ogg"]
+[font size="24:24"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でも僕は本当に良いデザインだと思うんです。たとえ一人でも票を入れたかったんです」
+现在这样就好，比起说出放弃设计要强多了。接下来只要把爆发的能量转换到其他感情上就好了。亾v_asa3733亂小仓朝日亃「不过，我真的认为是很好的设计，就算只有一票也想投给它」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data1/ボイス/v_ufj3646.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「しつこいですわ！　それに、往生際まで悪いですわ！　大体あの時だって、既に票決が決まって済んでいた話をぶり返して……！」
-[p]
-[voice storage="data1/ボイス/v_ufj3647.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私たちがルナのデザインに票を入れなければ、みんなが困るだけだと考えなかったんですの？　潔く負けを認めることは敗者の責務、プライドですわ！」力ではこちらに分があるといっても、怒ったユルシュール様はじたばたとがむしゃらに暴れつづける。疲れを知らないかのように、動かない腕に力を入れ、戒めから必死に逃れようとする。
-[p]
-[voice storage="data1/ボイス/v_ufj3648.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「それにあんな状況では、まるで私のために票を入れたみたいで……あれでは、余計に惨めですわ！」
-[p]
-[voice storage="data11/ボイス/v_asa3734.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「思い入れがあったことは否めません。個人的な感情があったことも否めません」
+亾v_ufj3646亂尤希尔亃「好烦的说啊！而且，垂死挣扎的样子很糟糕的说啊！再说了，那个时候，把已经决定好结果的投票话题再次……！」亾v_ufj3647亂尤希尔亃「我们没有给露娜的设计投票的话，你就没想过只会给大家都造成困扰的说吗？果断认输是失败者的义务、尊严的说！」虽说比起力量我更有优势，但暴怒的尤希尔大人还是不顾一切地继续狂暴挣扎，不知疲倦，向动弹不得的手臂施力，想要从我的禁锢中挣脱。亾v_ufj3648亂尤希尔亃「而且在那种情况下，就像是为了我而投一票似的……更让我感到悲惨的说！」亾v_asa3734亂小仓朝日亃「我不否定有这想法，也不否定带有个人感情在里面」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data1/ボイス/v_ufj3649.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「やっぱり……！」腕を解放させようと、ぐぐぐと限界まで力が入りはじめた。足もエビのように跳ねて、遠心力を使って僕の力を跳ねのけようとしてる。さすがに限界を感じた僕は、彼女を押さえつけて動きを封じるため、抱きしめたまま床の上へ押したおした。
+亾v_ufj3649亂尤希尔亃「果然……！」为了解放手臂，施的力气快要到达我的临界点了。腿也像虾一般在弹跳着，想要运用离心力弹开我的力量。虽说我快到极限了，为了封住她的行动，我在抱着她的情况下把她压倒在了床上。
 [p]
-[fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="廲梙傟"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_17.png"]
 [playse storage="data5/効果音/se018.ogg" channel="1"]
-[voice storage="data1/ボイス/v_ufj3650.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「きゃっ！」
-[p]
-[voice storage="data11/ボイス/v_asa3735.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だけど僕も諦められないくらい好きだったんです」
+亾v_ufj3650亂尤希尔亃「呀！」亾v_asa3735亂小仓朝日亃「不过，我也是像这种不放弃一般喜欢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_10"]
 [cm]
-ほとんど鼻の頭はくっついていた。至近距離からの告白に、ユルシュール様は言葉をなくした。
-[p]
-[voice storage="data11/ボイス/v_asa3736.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「僕はあのデザインについて、充分なプレゼンテーションを受けています」
+在几乎要碰到鼻子的超近距离告白之下，尤希尔大人不说话了。亾v_asa3736亂小仓朝日亃「关于那个设计图，我已经充分了解其要表达的意思了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data1/ボイス/v_ufj3651.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「え？　あ……あ、ああ、好きって、デザインのことですの？」
+亾v_ufj3651亂尤希尔亃「诶？啊……啊、啊啊，喜欢的是设计的说吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_06.png"]
-[voice storage="data11/ボイス/v_asa3737.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「僕は間近でよく見ていたし、ユルシュール様がどういう気持ちで、どのようなテーマを込めていたか知っているから、作品を他のみんなより理解できていたんです」
+亾v_asa3737亂小仓朝日亃「我近距离看到了全过程，知道尤希尔大人是抱着怎样的感受去设计，又对作品赋予了什么主题的，因此比起其他人更能理解这个作品」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data11/ボイス/v_asa3738.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それなら票を入れてしまうのも、仕方ありません。だってどこが優れていて、衣装にしたときにどうすればより輝くか、僕は知っているんですから」
+亾v_asa3738亂小仓朝日亃「既然如此，投票给这个作品也是没办法的。因为到底哪个更优秀，做成衣服时要如何才能更加耀眼夺目，我是知道的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data1/ボイス/v_ufj3652.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「でも……そんな、個人的感情で」
+亾v_ufj3652亂尤希尔亃「但是…怎么这样，因为个人感情」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_05.png"]
-[voice storage="data11/ボイス/v_asa3739.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂様は、和の文化をこよなく愛する人です。だから今回のテーマは、彼女が感応し辛いものだったのではないかと北斗さんが分析していました」
+亾v_asa3739亂小仓朝日亃「瑞穗大人是非常喜爱和风文化的人，因此北斗小姐分析这次的主题对她来讲，或许很难产生共鸣」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_ufj3653.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あ……」
+亾v_ufj3653亂尤希尔亃「啊……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_07.png"]
-[voice storage="data11/ボイス/v_asa3740.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「僕はマンチェスターの生まれで、海外を転々として暮らしていました。欧州に住んでいた時期もあります。だから気付けませんでした」
+亾v_asa3740亂小仓朝日亃「我是在曼彻斯特出生的，辗转于各地，也曾在欧洲生活过，因此没能注意到这一点」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
-僕が納得したのと同様、ユルシュール様にも思う部分があったみたいだ。その表情から怒気が抜けていく。
-[p]
-[voice storage="data11/ボイス/v_asa3741.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ですから作品としては悪くなかったんです。後は、僕に思い入れがあったのと同様、投票した人が受けた個人的な感覚の差だけで」
+和在我弄明白时一样，尤希尔大人好像也想到了什么，愤怒的表情开始逐渐消失了。亾v_asa3741亂小仓朝日亃「因此并不是它作为作品本身不好。之后就和我带着自己的想法一样，是投票人所接受的个人感觉的差异而已」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [cm]
-そしてごめんなさい湊。今から黙ってろと言われたことを話そうと思う。あとでプロレス技受けるから。
-[p]
-[voice storage="data11/ボイス/v_asa3742.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊には、今回のユルシュール様のデザインは、ルナ様の影響が僅かながら入っているように感じたと言われました」
+然后对不起了，凑，你嘱咐我不能告诉别人的话我现在要说出来了，等会我会好好领教你的格斗术的。亾v_asa3742亂小仓朝日亃「凑说了，尤希尔大人这次的作品呢，感觉似乎有点受到了露娜大人的影响」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data11/ボイス/v_asa3743.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「良い影響ならともかく、同じ土俵に上がっては、オリジナルであるルナ様に分があります。もしかすると僕が参加したことで悪い影響があったのかもしれません」
+亾v_asa3743亂小仓朝日亃「好的影响暂且不提，同样是要登场，作为原设计者的露娜大人有资格。或许是因为我的参加而受到了不好的影响」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data1/ボイス/v_ufj3654.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そんなことありませんわ！」
+亾v_ufj3654亂尤希尔亃「没有这回事！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_05.png"]
 [cm]
-全力で否定された。だけど怒っているわけではなく、僕を否定しないための強く、優しい意思だ。
-[p]
-[voice storage="data1/ボイス/v_ufj3655.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日に手伝ってもらったことで、悪い影響が出たなんて考えもしませんわ。貴方がいなければ、私は行き詰った末のデザインしか生みだせなかったはずですわ」
-[p]
-[voice storage="data11/ボイス/v_asa3744.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ありがとうございます、お優しいユルシュール様」
+全力否定了。不过不是因为生气，是为了不否定我，所以强硬了点，是温柔体贴的意思。亾v_ufj3655亂尤希尔亃「得到朝日的帮助，就从没想过会产生负面影响。如果没有你在的话，我应该只会停滞不前，连设计都做不出来的说」亾v_asa3744亂小仓朝日亃「谢谢，真不愧是温柔体贴的尤希尔大人」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_18.png"]
 [cm]
-ユルシュール様の吐息がほうっと漏れた。密着している胸の辺りで、とくんと脈の鳴る音が聞こえた気がした。
+尤希尔大人的吐息呼呼地吹着，紧贴在我的胸口附近，感觉能够听到咚咚的心跳声。
 [p]
 [stopbgm]
-[voice storage="data11/ボイス/v_asa3745.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「本当は、僕もチームのためを考えるなら、ルナ様に投票するべきだと思いました。だけどその理性が働いても、僕たちのデザインに票を入れたかったんです」
+亾v_asa3745亂小仓朝日亃「其实，我要是也考虑到团队的话，也应该投票给露娜大人吧。不过即使是在理性的驱使下，我还是想投票给我们自己的设计」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「…………」
+亂尤希尔亃「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_12.png"]
 [cm]
-ユルシュール様は困ったように目を逸らした。子どものような、僅かに口を尖らせた顔をしている。でも最後には受けいれてくれたみたいで、今度は暴れるのではなく、僕の胸を手できゅっと握ってくれた。
-[p]
-[voice storage="data1/ボイス/v_ufj3656.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そこまで言われると……嬉しいですわ。私の作品を愛してもらえて、二人で描いた甲斐がありましたわ」
+尤希尔大人困惑地避开了我的视线，像小孩子一样嘟着嘴。但最后似乎还是接受了，这回不乱动了，用手紧紧抓住了我的胸口。亾v_ufj3656亂尤希尔亃「说到这个地步……我很高兴的说。有人喜欢我的作品，我们的制作就有价值了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_19.png"]
 [playbgm storage="data1/音楽/bgm41.ogg"]
-[voice storage="data1/ボイス/v_ufj3657.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「その、さっきは選ばれなければ意味がないなどと言って、申し訳ありませんわ。ここまで愛してもらえたなら、あのデザイン画を描いた意味は充分にあったと思いますの」
-[p]
-[voice storage="data11/ボイス/v_asa3746.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。大切にファイリングしてください。元気が欲しいときに見せていただきたいです」
+亾v_ufj3657亂尤希尔亃「那个，刚才我说没被选上就没有意义之类的，实在对不起。你这么喜欢这部作品，画这服装设计图就已经有了足够的意义」亾v_asa3746亂小仓朝日亃「嗯，请好好收起来吧。在我需要精神的时候，希望能让我看看」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_ufj3658.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私も、弱りそうだったり、迷ったときに見れば、力が湧いてきそうな気がいたしますわ」
+亾v_ufj3658亂尤希尔亃「我也是。当我失落、迷茫时看到它的话，感觉就会有力量涌上来」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -859,236 +608,173 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_08.png"]
 [cm]
-ふふっと二人で微笑みあう。もう大丈夫そうだと思い、僕は彼女から体を離した。
-[p]
-[voice storage="data1/ボイス/v_ufj3659.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「……もう少し、くっついていても良かったのですわよ？」
+两个人相视而笑，应该已经没问题了，我离开了她的身边。亾v_ufj3659亂尤希尔亃「……再，多抱着我一会儿也可以哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_12.png"]
-[voice storage="data11/ボイス/v_asa3747.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　あ、でも苦しくありませんでしたか？　というより申し訳ありません」
+亾v_asa3747亂小仓朝日亃「诶？啊，不过这样不辛苦吗？比起这个来，还是先道个歉，对不起」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_ufj3660.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「苦しくはありませんでした……あ、いえ、重かったですわ！　私に苦しい思いをさせた責任を取っていただきたいですわ！」
+亾v_ufj3660亂尤希尔亃「并不辛苦了……啊，不，重的要命的说！你要对你给我带来的痛苦负责的说！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_05.png"]
-[voice storage="data11/ボイス/v_asa3748.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……はい。叱られる覚悟はしていました。何なりと罰をお与えください」
+亾v_asa3748亂小仓朝日亃「啊…是的，我已经做好挨骂的觉悟了，请随意处罚我吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [cm]
-正座をしてユルシュール様と向かいあう。僕の真似をしたのか、彼女もしばらく正座のまま考えて、やがて呟くような声を出した。
-[p]
-[voice storage="data1/ボイス/v_ufj3661.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「これからも私に協力していただきたいですわ」
+我朝着尤希尔正坐好。是模仿我的动作吗，她也正坐着思考起来，最终嘟噜似的说了句。亾v_ufj3661亂尤希尔亃「从今以后，也想要你来帮助我的说」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_12.png"]
-[voice storage="data11/ボイス/v_asa3749.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「協力？」
+亾v_asa3749亂小仓朝日亃「帮助？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_ufj3662.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですわ。今まではショー用のデザインを描くためという目的がありましたけど……今後は良いデザインを生みだすために協力していただきたいですわ」
+亾v_ufj3662亂尤希尔亃「是的。虽然到现在为止都在绘制表演时用的服装设计……今后希望你能为了创作出好的设计而帮助我的说」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_10.png"]
-[voice storage="data11/ボイス/v_asa3750.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それは、呼ばれたときにユルシュール様のお部屋へ来れば良いのですか？」
+亾v_asa3750亂小仓朝日亃「这样的话，尤希尔大人叫我时，我来你的房间就可以了吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_ufj3663.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私が部屋にいるときはいつでもデザイン画を描いていますから、来たいときに来てくれれば良いですわ」
-[p]
-[voice storage="data11/ボイス/v_asa3751.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。承りました。今後ともよろしくお願いいたします、ユルシュール様。また毎日が楽しくなりそうで、嬉しいです」
+亾v_ufj3663亂尤希尔亃「我在房间里时一直都在画服装设计图，想来的时候就过来好了」亾v_asa3751亂小仓朝日亃「好的，我明白了。今后也拜托了，尤希尔大人。以后每天又会非常开心了，我很开心」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[voice storage="data1/ボイス/v_ufj3664.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「楽しまれては困りますわ。これは罰ですのよ」
+亾v_ufj3664亂尤希尔亃「如果开心我就困扰了，这可是处罚啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_13.png"]
-[voice storage="data11/ボイス/v_asa3752.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。誠心誠意を込めてお手伝いいたします」
+亾v_asa3752亂小仓朝日亃「是，我会诚心诚意地帮忙的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[voice storage="data1/ボイス/v_ufj3665.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「当然ですわ。それとあと一つ……」
+亾v_ufj3665亂尤希尔亃「那是当然的，还有一件事……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_10.png"]
-[voice storage="data11/ボイス/v_asa3753.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あと一つ？」
+亾v_asa3753亂小仓朝日亃「还有一件事？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [cm]
-ユルシュール様に指でくいくいと引きよせられ、正座のままで姿勢でにじり寄った。今度はなんだろう？
-[p]
-[voice storage="data1/ボイス/v_ufj3666.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「やっぱり安心するから……もう少し触れていたいですわ」
+尤希尔大人用手指拉着我，保持正坐挪动着膝盖靠了过来。这次是怎么了？亾v_ufj3666亂尤希尔亃「果然可以安下心来……想再多碰碰你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_12.png"]
-[voice storage="data11/ボイス/v_asa3754.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ……は？」
+亾v_asa3754亂小仓朝日亃「诶……哈？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
-[voice storage="data1/ボイス/v_ufj3667.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「わ、私が人前で泣いたことなんて、本当に久しぶりなんですのよ。朝日にはそれを見せたのですわ。もっと感激していただきたいですわ」
+亾v_ufj3667亂尤希尔亃「我、我已经好久没在别人面前哭过了。被朝日看见了的说，你应该更加赶感激我才对的说」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_15.png"]
-[voice storage="data1/ボイス/v_ufj3668.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「こんなにありのままの自分を見せたのなんて……初めてですわ」
+亾v_ufj3668亂尤希尔亃「被别人看见这么真实的自己……还是第一次的说」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_13.png"]
-[voice storage="data11/ボイス/v_asa3755.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……は、はい。嬉しく思います」
+亾v_asa3755亂小仓朝日亃「啊…好、好的。我很高兴」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_ufj3669.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「で、では、どうするんですの？」
+亾v_ufj3669亂尤希尔亃「那、那么，该怎么做的说呢？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_16.png"]
-[voice storage="data11/ボイス/v_asa3756.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「この、くらいでしょうか」
+亾v_asa3756亂小仓朝日亃「是……这种程度？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_21"]
 [cm]
-控えめに手を握る。だけどそれは逆に恥ずかしかったみたいで、顔を真っ赤にしたユルシュール様にぶんぶんと首を横に振られた。手では駄目みたいだ。肩が触れるように、その隣へ座る。
-[p]
-[voice storage="data11/ボイス/v_asa3757.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「では、このくらいでしょうか」
-[p]
-[faceimg file="朝日/ASA_F_5_0_20"]
-[voice storage="data1/ボイス/v_ufj3670.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「足りませんわ」
-[p]
-[voice storage="data11/ボイス/v_asa3758.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ではこのくらいでしょうか？」
+一言不发地握住了她的手，不过这样反而更难为情，满脸通红的尤希尔大人把头撇了过去。只有手好像还不行，我靠着她的肩，坐在了她身边。亾v_asa3757亂小仓朝日亃「那么，这种程度如何」
 [p]
 [faceimg file="朝日/ASA_F_5_0_20"]
 [cm]
-数ｃｍほど体を寄せてみた。だけどユルシュール様は納得していないように首を振った。
+亾v_ufj3670亂尤希尔亃「还不够」亾v_asa3758亂小仓朝日亃「那么这个程度呢？」
 [p]
-[voice storage="data1/ボイス/v_ufj3671.ogg"]
+[faceimg file="朝日/ASA_F_5_0_20"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「……だっこ」
+又贴近了大约几厘米，不过尤希尔大人撇着脑袋，似乎还不能接受。亾v_ufj3671亂尤希尔亃「……抱我」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_0_12.png"]
-[voice storage="data11/ボイス/v_asa3759.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は？」
+亾v_asa3759亂小仓朝日亃「哈？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_34"]
-[voice storage="data1/ボイス/v_ufj3672.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「だっこ。していただきたいですわ」よほど恥ずかしかったのか、希望を出した瞬間、高速で反対側を向かれてしまった。
+亾v_ufj3672亂尤希尔亃「抱，想要你抱我」是因为太害羞了吗，在说出所想的一瞬间，以超高速把脸朝向了反方向。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_3_1_12.png"]
 [cm]
-その動作があまりにかわいかったので、少し吹き出した後に、彼女の身体を抱きかかえた。
+因为那个动作实在是太可爱了，我呼了呼气，把她抱在怀里。亾v_ufj3673亂尤希尔亃「呀」
 [p]
-[voice storage="data1/ボイス/v_ufj3673.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「きゃっ」
-[p]
-[fx kind="effect" motion="頷き"]
+[fx kind="effect" motion="桴偒"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_17.png"]
-[voice storage="data11/ボイス/v_asa3760.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「軽いです。さすがユルシュール様、見た目通りですね」
+亾v_asa3760亂小仓朝日亃「好轻，不愧是尤希尔大人，人如所见」
 [p]
 [faceimg file="朝日/ASA_F_5_0_25"]
-[voice storage="data1/ボイス/v_ufj3674.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ま、まあ軽くて当然ですわ。それより先ほど、息を吹きだしたように聞こえましたわよ？」
+亾v_ufj3674亂尤希尔亃「嘛，轻是当然了。还有，刚才你呼气，我可是听到了哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_3_0_18.png"]
-[voice storage="data11/ボイス/v_asa3761.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありません」
+亾v_asa3761亂小仓朝日亃「真是非常抱歉」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data1/ボイス/v_ufj3675.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「認めてしまいますのね……朝日は意外と意地が悪いですわ」
+亾v_ufj3675亂尤希尔亃「承认了是吧……朝日真是意外地有坏心眼呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data9/立ち絵/ユルシュール/ufj_l_3_0_13.png"]
 [cm]
-ユルシュール様は僕の膝の上で気持ちよさそうにしていた。そのまま夕食まで、二人きりでくっつきながら時間を過ごした。
-[p]
-[voice storage="data11/ボイス/v_asa3762.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、それと……そろそろユルシュール様に、正しい日本語をお教えしたいのですが」
+尤希尔大人在我膝盖上似乎很舒服。就这样到晚餐为止，我们两人一直这样黏在一起消磨着时光。亾v_asa3762亂小仓朝日亃「哦，还有……差不多该教尤希尔大人正确的日语了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_ufj3676.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですの？」
+亾v_ufj3676亂尤希尔亃「[ruby text="的说"]什么？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data9/立ち絵/ユルシュール/ufj_l_3_0_11.png"]
 [stopbgm]
-[voice storage="data11/ボイス/v_asa3763.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ほとんどの現代日本人は、言葉の最後に『ですの』『ですわ』を付けて使いません」
+亾v_asa3763亂小仓朝日亃「其实现在的日本人呢，在说话时最后是不会加『[ruby text="ですの"]的说』『[ruby text="ですわ"]的说』的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
-[voice storage="data1/ボイス/v_ufj3677.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですのーっ！？」
+亾v_ufj3677亂尤希尔亃「[ruby text="的说"]真的！？」
 [p]
 [font size="36:36"]
 [msgshow]
@@ -1102,26 +788,20 @@
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -1129,11 +809,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/U08_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/u08_01a.ks" target="*MAIN"]

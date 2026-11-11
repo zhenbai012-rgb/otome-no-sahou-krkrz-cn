@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"朝日のアトリエ（臨時）\"|\"７月下旬\""]
+[scenetitle arg="\"朝日的工作室（临时）\"|\"7月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/L07_02B.ks" target="*MAIN"]
+[jump storage="scenario/本編/l07_02b.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -33,191 +33,134 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_yat3049.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「というわけで、昨日まで小倉さんはデザイン画に集中していましたが、今日からは本格的にお嬢様の衣装を作ることとなります」
+亾v_yat3049亂山吹八千代亃「因为上述原因，小仓小姐最近在集中精力画服装设计图，从今天开始正式着手为大小姐制作衣服」
 [p]
 [playbgm storage="data1/音楽/bgm13.ogg"]
-[voice storage="data1/ボイス/v_yat3050.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「本人は製作と家事の両立を希望しましたが、ルナ様から小倉さんは衣装に集中させて欲しいと直々の指名がありました」
-[p]
-[voice storage="data1/ボイス/v_yat3051.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「今回はルナ様も特に力を入れていて、また、製作には相当の時間と労力が掛かります。小倉さんが疲れて休んでいる場合もあると思いますが、皆さんも気を悪くしないように」
+亾v_yat3050亂山吹八千代亃「虽然她本人希望裁缝家务两不误，但是露娜大人直接点名让她把精力集中到做衣服上」亾v_yat3051亂山吹八千代亃「这次露娜大人付出了很大心血，而制作也需要相当多的时间和精力。即便小仓小姐会在劳累之后休息，也请大家不要为难她」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_02.png"]
-[voice storage="data11/ボイス/v_asa2396.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「一番新人の私が、家事を手伝わずに申し訳ありません。お嬢様のために全力を注ぎますので、どうかお力添えください」
+亾v_asa2396亂小仓朝日亃「作为刚来不久的新人，不能帮忙做家务真是十分抱歉。我会为大小姐倾注全力的，恳请大家助我一臂之力」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_lun3294.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「暖かく見守ってやって欲しい」
+亾v_lun3294亂樱小路露娜亃「希望你们能给予她温馨的关怀」
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [cm]
-今日の朝礼は、ルナ様も参加してのものだった。僕からお願いしたわけでもなく、八千代さんから依頼したわけでもない。僕が起こすより早くルナ様はエントランスで新聞を読んでいて、そのまま朝礼に参加した。僕のことを思いやってくれたのかな。やはりルナ様はお優しい人だ。
-[p]
-[voice storage="data1/ボイス/v_y123011.ogg"]
-[cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「朝日。お嬢様のパタンナーを勤めてるんだって？　もしその道で成功して、お嬢様がブランドを設立した際はチーフパタンナーに大抜擢かもよ」
-[p]
-[voice storage="data1/ボイス/v_y133007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「すごいじゃーん！　未来の稼ぎ頭かもね。今の内に仲良くしとこーっと」
-[p]
-[voice storage="data11/ボイス/v_asa2397.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「もちろんお嬢様のお役には立ちたいですが、まだまだ未知の世界の話です。それにプロのパタンナーになりたければ、現場で三年の下積みは必要ですし、すぐに抜擢なんて夢のまた夢ですよ」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_y123012.ogg"]
-[cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「まあまあ、お嬢様はそのくらいの期待をしてると思うよ？　ほら頑張って。もうクワルツ賞みたいなことにはならないでね」
-[p]
-[voice storage="data11/ボイス/v_asa2398.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それは……はい、きっと。お嬢様を支えてみせます」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_y133008.ogg"]
-[cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「やぁーだ、朝日ってまさかお嬢様とイケナイ関係！？」
-[p]
-[voice storage="data1/ボイス/v_y123013.ogg"]
-[cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「馬鹿なこと言わないの。はいはい、私たちは今日も掃除洗濯料理の支度するよ」先輩方は嫌味の一つもなく、僕のことを応援してくれた。
-[p]
-[layopt layer=1 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa2399.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「この屋敷には良い人ばかりですね。本当に、感謝することしきりです」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3295.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「偏屈な私の下で使用人を務めているくらいだからな。皆、心が広いんだよ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
-[cm]
-ルナ様、ご自分で言わなくても。だけど感情を読みにくいルナ様が、先輩メイドの皆様に感謝していることがわかってちょっと良かった。あ、僕のことも、ちょっとだけでいいから信頼してくれてるといいな。まだ日が浅いから、贅沢は言えないけど。
-[p]
-[voice storage="data1/ボイス/v_lun3296.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「さて朝日。それじゃ早速、製作に入って欲しい」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
-[voice storage="data11/ボイス/v_asa2400.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。とってもやる気に満ちています。今ならテンション最高値です」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3297.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「テンションは下げてもらいたい。細かい作業をするのに暴走気味のやる気は邪魔なだけだ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
-[cm]
-駄目出しされた。やっぱりルナ様は手厳しい。
-[p]
-[voice storage="data1/ボイス/v_lun3298.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「というわけでほどほどに頑張ってもらいたいんだが、その前に一つ聞きたい。どうして君は制服を着てるんだ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
-[voice storage="data11/ボイス/v_asa2401.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。学校へ登校するためです。部屋は手狭ですし、瑞穂様のボディは学校にしかないので、製作は基本的に教室で行うつもりです」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3299.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「夏休み中は、事前申請しなければ教室には入れない仕組みだが」
-[p]
-[voice storage="data11/ボイス/v_asa2402.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「八千代さんに確認済みです。本日の許可はいただきました。日直の先生が見回りに来てくれるそうです」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3300.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「根回しがいいな。さすがは朝日、そういうやる気の見せ方は好ましい」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
-[cm]
-誉められた。やっぱりルナ様はお優しい。
-[p]
-[voice storage="data1/ボイス/v_lun3301.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ただ、学校にも機材はあるが、食事や申請の手間など、何かと面倒だろう。それと私も朝日と打ち合わせたい場面が多々出てくるはずだ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
-[voice storage="data11/ボイス/v_asa2403.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3302.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「というわけで、朝日には専用の仕事場を用意する。付いてきてほしい」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
-[voice storage="data11/ボイス/v_asa2404.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「専用の仕事場……え、私にですか？　えっ？」
+今天的早会，露娜大人也参加了。并不是我和八千代小姐请她过来，而是在我去叫她起床之前她就已经在门口看了会报纸，然后直接来参加早会了。是为了我而来的吗，露娜大人果然是个好人啊。亾v_y123011亂女仆A亃「朝日，听说你在给大小姐当版型师？如果在这条道路上成功了的话，大小姐创立品牌的时候说不定会提拔你为首席版型师哦」亾v_y133007亂女仆B亃「这不是很厉害吗！说不定是未来的摇钱树呢，从现在开始就要和你搞好关系了」亾v_asa2397亂小仓朝日亃「我当然很想为大小姐效劳，但那个还是未知世界的事。而且想成为职业版型师的话，还需要三年的实践锻炼，立即提拔什么的做梦也不敢想啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-まさかショーの衣装用に一部屋作ったというのだろうか。彼女なら可能ではあるけど、工事の期間が短すぎる気もする。
+亾v_y123012亂女仆A亃「嘛嘛，我想大小姐对你是抱有那种期待的吧？好了加油吧。不要再发生Quartz奖那种事了」亾v_asa2398亂小仓朝日亃「那个……好的，一定。我会好好支持大小姐的」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+亾v_y133008亂女仆B亃「不要啊，莫非朝日和大小姐有不得了的关系！？」亾v_y123013亂女仆A亃「别说傻话。好了好了，我们也开始准备今天的扫除洗涤料理吧」前辈们一点也没抱怨，都很支持我。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-ルナ様は階段を下りていってしまうので、黙って付いていくしかなかった。
+亾v_asa2399亂小仓朝日亃「这个公馆里都是好人呢，真的是感激不尽」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+亾v_lun3295亂樱小路露娜亃「因为在性格乖僻的我的手下当佣人嘛，大家都是心胸宽广的人」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
+[cm]
+露娜大人，您不说我也明白。不易读懂感情的露娜大人其实对女仆前辈们抱有感激之情，知道这一点之后挺开心的。啊，要是我也能被露娜大人稍微信赖一点点该多好啊。不过毕竟时日尚浅，说这个还有点奢侈。亾v_lun3296亂樱小路露娜亃「好了朝日，早点开工吧」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
+[cm]
+亾v_asa2400亂小仓朝日亃「是。我感觉浑身充满干劲，现在激动的心情已经达到最高值了」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+亾v_lun3297亂樱小路露娜亃「别那么激动，要做的是细腻的工作，鲁莽情绪带来的干劲只会添乱」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
+[cm]
+被批评了，露娜大人果然很严厉。亾v_lun3298亂樱小路露娜亃「所以希望你适度地努力，不过有个事先问一下，你为什么还穿着校服」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
+[cm]
+亾v_asa2401亂小仓朝日亃「是的，因为我准备去学校。房间有点伸不开手，瑞穗大人的人台也在学校，所以我打算把制作主要放在教室里」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+亾v_lun3299亂樱小路露娜亃「按照规定，暑假期间要事先申请才能进教室的」亾v_asa2402亂小仓朝日亃「已经跟八千代小姐确认过了，今天的许可也拿到了，听说值日的老师也会过来巡视」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+亾v_lun3300亂樱小路露娜亃「准备工作做得不错嘛。不愧是朝日，干活的积极性令人欣慰」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
+[cm]
+受到表扬了。露娜大人果然是个好人啊。亾v_lun3301亂樱小路露娜亃「只是，学校虽然也有器材，但是用餐呀申请手续呀等等都很麻烦吧。而且我和朝日需要开会的情况应该也很多」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
+[cm]
+亾v_asa2403亂小仓朝日亃「是的」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+亾v_lun3302亂樱小路露娜亃「所以，我给朝日准备了专用的工作场地，跟我来吧」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
+[cm]
+亾v_asa2404亂小仓朝日亃「专用的工作场地……诶，为我吗？诶？」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+莫非为了展会的服装而专门搞了一个房间？虽然这对她来说也是有可能的，但是感觉使用的时间又太短了。
+[p]
+[layopt layer=1 page=fore visible=false]
+[cm]
+露娜大人走下了台阶，我也只好默默地跟着。
 [p]
 [playse storage="data5/効果音/se711.ogg" channel="2"]
 [cm]
-え？　階段下りる？　この屋敷で地下にある部屋って……。
+诶？要下台阶？在这个公馆地下的房间只有……
 [p]
 [stopbgm]
 [playse storage="data5/効果音/se252.ogg" channel="1"]
 [stopse channel="2"]
-[voice storage="data1/ボイス/v_lun3303.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ここだ」
+亾v_lun3303亂樱小路露娜亃「就是这里」
 [p]
 [playse storage="data9/効果音/se247.ogg" channel="1"]
 [cm]
@@ -231,61 +174,51 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_00.png"]
 [playbgm storage="data1/音楽/bgm01.ogg"]
-[voice storage="data1/ボイス/v_lun3304.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今日からここを好きに使っていい」咄嗟に返事ができなかった。
+亾v_lun3304亂樱小路露娜亃「从今天开始这里就供你随意使用了」一瞬间不知道怎么回答。
 [p]
 [stopse channel="1"]
 [cm]
-「ここへ来るのは久しぶりです。やっぱり素敵な場所ですね」と言おうとした矢先に言われたからだ。え？　ここ？　ここが僕の仕事場？え……だってここはルナ様の大切なアトリエで、よほどの用事がない限り、声を掛けることも許されていない場所で……えっ？呆然としたまま突っ立っている僕を見て、ルナ様は少しだけ意地悪な微笑みを浮かべた。
-[p]
-[voice storage="data1/ボイス/v_lun3305.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そんな反応をしてもらえると嬉しいな。朝日のことだから、感動してくれているんだろう？」
+因为刚想说「好久没来这里了，果然是个好地方啊」的时候，露娜大人先开口了。诶？这里？这里是我的工作场所？呃……但这里是露娜大人重要的工作室，没什么事的话，在这里就连向她搭话都不被允许……诶？看见我呆若木鸡的样子，露娜大人的脸上微微浮现出捉弄般的微笑。亾v_lun3305亂樱小路露娜亃「很高兴你有这个反应。因为是为朝日特意准备的，所以很感动对吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_09.png"]
-[voice storage="data11/ボイス/v_asa2405.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ……感動する以前に、まだ状況が整理できていません。だってここは、ルナ様の、ルナ様だけの聖域じゃないですか」
+亾v_asa2405亂小仓朝日亃「不……在感动之前，还没有把状况搞清楚。因为这里不是……露娜大人的、露娜大人一个人的圣域吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3306.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「聖域……って、大げさにも程があるな。まあでも、ここへ来ると集中できるのは確かだ。ああそうだ、私の聖域だ。それを衣装が完成するまでの間、君に貸そう」
+亾v_lun3306亂樱小路露娜亃「圣域……什么啊，就算夸张也该有个限度吧。不过，这里确实是个进来后就能集中精神的地方。啊你说对了，这就是我的圣域。在衣服完成之前，暂时借给你了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_08.png"]
-[voice storage="data11/ボイス/v_asa2406.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え、だって……いいんですか？」
+亾v_asa2406亂小仓朝日亃「啊，但是……真的可以吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3307.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いい。許可する。ほら鍵だ」
+亾v_lun3307亂樱小路露娜亃「可以。我允许了。拿着，这是钥匙」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_04.png"]
 [cm]
-ルナ様が手ずから僕に握らせてくれた。よりにもよって、その時に感動が爆発してしまった。
+露娜大人亲手把钥匙放到我手里握了起来，这下子我的感动终于爆发了。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_0_04.png"]
 [playse storage="data5/効果音/se503.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa2407.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様！」
+亾v_asa2407亂小仓朝日亃「露娜大人！」
 [p]
 [font size="30:30"]
-[fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="廲梙傟"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_3_0_07.png"]
@@ -294,53 +227,47 @@
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse storage="data5/効果音/se122.ogg" channel="2"]
 [cm]
-思わず目の前の人を抱きしめた。だってなんかもう。感動で何が何やら。
+不假思索地将眼前的人紧紧抱住，因为我已经感动得不知道怎么办好了。
 [p]
 [font size="24:24"]
 [playse storage="data5/効果音/se124.ogg" channel="1"]
-[voice storage="data1/ボイス/v_lun3308.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「お……ぃ……もしかして、いま感動してるのか」
+亾v_lun3308亂樱小路露娜亃「喂……莫非，你这么感动吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_3_0_08.png"]
 [stopse channel="2"]
-[voice storage="data11/ボイス/v_asa2408.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい感動しました！　だって私も自分のアトリエを、ここを真似たものが欲しいと思っていたのに！　そんな憧れの場所を使わせていただけるなんて、もう何てお礼を言えばいいのやら」
+亾v_asa2408亂小仓朝日亃「是的，我很感动！因为我也曾想要一个和这里相似的、属于自己的工作室！能在憧憬的地方工作，我已经不知道该怎么感谢您了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3309.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ありがとうございますじゃ駄目なのか」
+亾v_lun3309亂樱小路露娜亃「直接说谢谢不行吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data9/立ち絵/ルナ/lun_l_3_0_06.png"]
-[voice storage="data11/ボイス/v_asa2409.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ありがとうございます！」
+亾v_asa2409亂小仓朝日亃「谢谢！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3310.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「こふっ……あ、朝日は力が強いな……そろそろ辛くなってきた」
+亾v_lun3310亂樱小路露娜亃「咳……啊，朝日的力气真大啊……差不多该放开我了吧，很难受」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_3_0_03.png"]
 [cm]
-こんな大切な場所を貸してもらえるなんて、これは信頼の証だと思いたい。嬉しい。そしてルナ様の信頼に応えたい。
+把这么重要的场所借给我，我可以认为这是信赖的证明吗。好开心。好想报答露娜大人的信任。
 [p]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_asa2410.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「真心を込めて製作いたします。決して期待を裏切らないように努めます」
+亾v_asa2410亂小仓朝日亃「我会全心全意地制作服装，一定努力工作，绝不背叛您的期待」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -348,139 +275,118 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3311.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「けほ、こほ……ああ、やっと解放された……ん、裏切らない？　そうして欲しい。君には期待してる。必要なものは用意しておいたから、好きに使うといい。とりあえず製図用紙とシーチングは山ほど用意しておいた」
+亾v_lun3311亂樱小路露娜亃「咳咳、咳咳……啊，终于解放了……嗯，不背叛我？希望如此。我对你寄予厚望，所以把需要的东西都给你准备好了，随便用。目前已经准备了堆积如山的制图用纸和粗纺棉布」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_0_06.png"]
-[voice storage="data1/ボイス/v_lun3312.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あ、それとクワルツ賞のことがあっただろう。瑞穂のボディは彼女が学校で用意したものとは別に作っておいたんだ」
+亾v_lun3312亂樱小路露娜亃「啊，另外也考虑到Quartz奖那次的事情，瑞穗的人台除了她在学校用的以外，我又另外搞了一个」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_0_00.png"]
-[voice storage="data1/ボイス/v_lun3313.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「他に欲しいものがあれば……まあ君の性格上、当家のメイドには頼みにくいだろうから、通販でも買い物でも好きに行け。この桜小路家の身分証さえあれば、大抵の生地屋で現金がなくても買い物ができる」
+亾v_lun3313亂樱小路露娜亃「如果还有其它什么想要的……嘛，以你的性格，可能不想麻烦家里的女仆，那就网购或者上街买，随你便。只要有樱小路家的身份证明，大部分布料店不用现金也可以买到」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_0_02.png"]
-[voice storage="data11/ボイス/v_asa2411.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「数々の心配りをありがとうございます。これ以上ないほど充分な環境です。これより贅沢を望んだらバチが当たります」
+亾v_asa2411亂小仓朝日亃「谢谢您为我考虑了这么多，环境已经应有尽有，别无他求，如果再奢望什么的话会遭报应的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data11/ボイス/v_asa2412.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、でも、その間のルナ様はどこでデザイン画を？」
+亾v_asa2412亂小仓朝日亃「啊，但是，这段时间露娜大人在哪儿画服装设计图呢？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3314.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「部屋で描く。というより私も含めて他人のことは気にするな。ただ製作に集中して欲しい」
+亾v_lun3314亂樱小路露娜亃「在我房间里画。另外，别在意我和其他人的事，我希望你把精力集中到制作上」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_2_01.png"]
-[voice storage="data11/ボイス/v_asa2413.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。あ、でも……その間、ルナ様のお世話は誰が？」
+亾v_asa2413亂小仓朝日亃「好的。啊，但是……这段时间，谁来照顾露娜大人的生活呢？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3315.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だから気にするなと言っているのに……別に誰でもいい、屋敷にはこれだけ人がいるんだから、必要なときは適当に呼ぶ。それと私は一人じゃ生きられないわけでもない」
+亾v_lun3315亂樱小路露娜亃「我不是说了让你别在意了吗……换谁都行，公馆里有这么多人，必要的时候我会适当叫人的。难道我一个人就活不下去吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_2_00.png"]
-[voice storage="data11/ボイス/v_asa2414.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ですがルナ様が紅茶を飲みたくなった際は、誰が用意をすればいいのかと……」
+亾v_asa2414亂小仓朝日亃「但是露娜大人想喝茶的时候，谁去准备才好呢……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3316.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「普通に八千代じゃ駄目なのか。直子でも賢子でもいい」
+亾v_lun3316亂樱小路露娜亃「就让八千代去做不行吗。或者直子、贤子也可以」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_2_08.png"]
-[voice storage="data11/ボイス/v_asa2415.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ですがルナ様がおやつを食べたくなったときは、誰が作ってくれるのかと……」
+亾v_asa2415亂小仓朝日亃「但是露娜大人想吃点心的时候，谁去做呢……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3317.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「子どもか」
+亾v_lun3317亂樱小路露娜亃「你是小孩子吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_2_05.png"]
-[voice storage="data11/ボイス/v_asa2416.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様がデザイン画を描くのに用紙が足りなくなったら、誰が買い物へ行けばいいのかと……」
+亾v_asa2416亂小仓朝日亃「露娜大人要画画的时候纸不够了，谁去购买才好呢……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_lun3318.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「わかった、私もここでデザイン画を描けばいいんだな？　どうしても集中したいときは部屋へ戻るが、それで満足なんだな？」
+亾v_lun3318亂樱小路露娜亃「知道了，我也在这里画服装设计图行了吧？想一个人呆着的时候就回房间，这样满足了吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data9/立ち絵/ルナ/lun_m_3_0_03.png"]
-[voice storage="data11/ボイス/v_asa2417.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい！」
+亾v_asa2417亂小仓朝日亃「是！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-嬉しそうに机の上へダンボールを載せる僕を見て、ルナ様は少し呆れた顔をしていた。テンションが高くてごめんなさい。
+看着我高高兴兴地将纸板搬到桌子上，露娜大人有些发呆，都怪我太激动了，对不起。
 [p]
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -488,11 +394,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L07_02B.ks" target="*MAIN"]
+[jump storage="scenario/本編/l07_02b.ks" target="*MAIN"]

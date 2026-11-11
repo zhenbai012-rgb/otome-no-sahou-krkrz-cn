@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"ぬればや人の、見えつらむ\"|\"１２月下旬\""]
+[scenetitle arg="\"念久终深睡，所思入梦频（小野小町《古今和歌集》十二卷，恋歌，）\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -11,7 +11,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/本編/H12_03A9.ks" target="*MAIN"]
+[jump storage="scenario/本編/h12_03a9.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -52,49 +52,37 @@
 [endif]
 [eval exp="0"]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa2273.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂、部屋に戻って待っててくれるかな。出来るだけ早く行くから」
-[p]
-[voice storage="data1/ボイス/v_miz3536.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん、分かった……あっ」
+亾v_asa2273亂小仓朝日亃「瑞穗，你能先回房间等着吗？我会尽量早点去的」亾v_miz3536亂花之宫瑞穗亃「嗯，知道了……啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-瑞穂は何かを思い立ったという顔をする。そして、何故だか頬を赤らめた。
-[p]
-[voice storage="data11/ボイス/v_asa2274.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「どうしたの？　瑞穂……顔が赤いよ？」
+瑞穗一副像是想到了什么似的样子，而且还不知为何脸红了。亾v_asa2274亂小仓朝日亃「怎么了？瑞穗……脸红了哦？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3537.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「い、いえ……なんでもないのよ。折角だから、なんて何も考えていないわ」
+亾v_miz3537亂花之宫瑞穗亃「没，没什么……没什么啦。因为难得，什么都没想哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2275.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「せっかく……？」
+亾v_asa2275亂小仓朝日亃「难得……？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3538.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「時間はまだあるから、朝日も急がずにルナの所に行ってきて。それじゃ、また後でね」
+亾v_miz3538亂花之宫瑞穗亃「还有时间的，朝日你也赶紧快去露娜那里吧。那么，稍后见」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-瑞穂は軽い足取りで、先にお屋敷に入っていく……どうしたんだろう。後で瑞穂の部屋に行けば分かることか。
+瑞穗迈着轻快的步伐先回房间了……到底怎么了。之后去了她房间就知道了吧。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
@@ -107,213 +95,181 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07a.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-ルナ様は夕方まで休まれるとのことで、僕はいったん部屋に戻ってきた。
+因为露娜大人要休息到傍晚，所以我先回了一次房间。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
 [cm]
-途中で北斗さんに会って、一緒に部屋まで来てもらう。そして、瑞穂と二人で過ごしたいとお願いすると……。
-[p]
-[voice storage="data1/ボイス/v_hok3079.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「ははは……そうか、お屋敷の中でデートか。だったら、私は不粋をするべきじゃないね」
+在途中遇到了北斗小姐，让她一起到了我的房间。然后，对她说了我想和瑞穗度过两人世界之后……亾v_hok3079亂杉村北斗亃「哈哈哈……是嘛，房间里的约会啊。那么，我也不能不解风情了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
-[voice storage="data11/ボイス/v_asa2276.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ありがとうございます、北斗さん」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_hok3080.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……明るいうちから、ということはないと思うけれど。くれぐれも瑞穂お嬢様の部屋に近づかないように、みんなに言っておいた方がいいか」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_15.png"]
-[voice storage="data11/ボイス/v_asa2277.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「っ……え、ええと……そういうことは無いと思います。まだ、交際を始めて間もないですし」
+亾v_asa2276亂小仓朝日亃「谢谢你，北斗小姐」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-花之宮の令嬢と、結婚前に……なんて、ご両親に心配をかけてしまう。というか、僕は瑞穂のお父さんにたたっ斬られてもおかしくない……歴史の長い公家だしな。
-[p]
-[voice storage="data1/ボイス/v_hok3081.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……どちらかといえば、旦那さまはその……複雑な気分ながら、待ち望んでおられるというか、何というか」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_16.png"]
-[voice storage="data11/ボイス/v_asa2278.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え……ど、どういうことですか？」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_hok3082.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「その……大蔵家の血を引く跡取りが生まれたら、という期待をなさっているということです。もちろん、お二方の意志が最も尊重されるべきですが」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_10.png"]
-[voice storage="data11/ボイス/v_asa2279.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、それはいくらなんでも気が早いんじゃ……い、いえ、責任を取らないということではなくてですねっ」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_hok3083.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……責任？　も、もしや……朝日、既に瑞穂様と……」
+亾v_hok3080亂杉村北斗亃「……虽然我觉得光天化日之下不会做那种事。但还是请多加小心，对大家说一下不要接近瑞穗大小姐的房间为好吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_15.png"]
 [cm]
-あっ……い、言ってしまった。北斗さんの立場を考えると、絶対言っておかなければいけないことだけど……。即座に槍で貫かれるということは無いだろうか……と思っていると。北斗さんは、ふっと相好を崩した。
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_10.png"]
-[voice storage="data1/ボイス/v_hok3084.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「初めて出会った頃は、小さな少女だった瑞穂様が……もう、そんなに大人になられて……はっ」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_16.png"]
-[voice storage="data1/ボイス/v_hok3085.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……などとしみじみ言える立場では、私は全くないですね。こんな私では大人になるどころか、貰い手はないでしょうから」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_10.png"]
-[voice storage="data11/ボイス/v_asa2280.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんなこと無いですよ、北斗さんはとても魅力的だと思います」
+亾v_asa2277亂小仓朝日亃「诶……那，那个……我觉得不会那样。才刚开始交往的嘛」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-男装していても、北斗さんの本質を見ぬいて見初めてくれる人はいるんじゃないかな……と思う。
+和花之宫的大小姐在结婚前……什么的，会让父母担心的。不如说，我会被瑞穗的父亲砍死也不奇怪……毕竟是有历史的名门啊。亾v_hok3081亂杉村北斗亃「……怎么说呢，主人还是那个……有复杂的心情，盼望着之类的，无法言喻的心情」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_16.png"]
+[cm]
+亾v_asa2278亂小仓朝日亃「诶……是，是什么事呢？」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+亾v_hok3082亂杉村北斗亃「那个……就是期待着流淌着大藏家血统的孩子出生。当然，最重要的是尊重双方的意见」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_10.png"]
+[cm]
+亾v_asa2279亂小仓朝日亃「那，那个再怎么说也太早……不，不是，不是不想负责任」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+亾v_hok3083亂杉村北斗亃「……责任？难，难道……朝日已经和瑞穗……」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_15.png"]
+[cm]
+啊……说，说出口了。考虑到北斗小姐的立场，这是绝对不能说的事……不会就这样被枪贯穿吧……应该不会。北斗小姐突然露出了笑容。
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_10.png"]
+[cm]
+亾v_hok3084亂杉村北斗亃「第一遇到的时候还是少女的瑞穗大小姐……已经，成为大人了啊……啊」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_16.png"]
+[cm]
+亾v_hok3085亂杉村北斗亃「……我完全没有说这种痛切之语的立场。这样的我不要说成为大人了，根本不会有人要我的吧」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_10.png"]
+[cm]
+亾v_asa2280亂小仓朝日亃「没有那回事哦，我觉得北斗小姐很有魅力」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+就算是男装，也会有虽然没看到北斗小姐的本质但仍投来目光的人吧……
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_17.png"]
 [cm]
-けれど北斗さんは、なぜか僕に熱い視線を注いでくる……こ、これは……どうしたことだろう。
+但是北斗小姐为什么向我投来了热情的视线……这，这是……怎么一回事啊
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_18.png"]
-[voice storage="data1/ボイス/v_hok3086.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……初めは君にアプローチして、男装を磨こうと思っていたのに。いつの間にか、逆転してしまったね」
+亾v_hok3086亂杉村北斗亃「……第一次接触到你，还打算改进男装技巧的。但是不知道什么时候，被逆转了啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_13.png"]
-[voice storage="data11/ボイス/v_asa2281.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ……そ、そうだったんですか。でも仕方ないです、私は……」
+亾v_asa2281亂小仓朝日亃「诶……是，是吗。但没办法的啊，我是……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-男だったから……北斗さんのことを初めは美男子と思っても、それはあくまで男性の視点からだ。
-[p]
-[voice storage="data1/ボイス/v_hok3087.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「いや、一本取られたよ。君は完璧に女性だったし、これからもそうであり続けるだろう……私はもう、男装の必要さえなくなってしまいそうだ」
+是男的……就算我一开始认为北斗小姐是美男子，但那只是从男性的视角看的。亾v_hok3087亂杉村北斗亃「啊，被摆了一道。你是完美的女性，之后也会这样下去的吧……我似乎已经没必要再穿男装了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
-[voice storage="data11/ボイス/v_asa2282.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それは……そうかもしれませんね。でも、北斗さんが自然だと思う姿が一番良いと思います」
+亾v_asa2282亂小仓朝日亃「那个……也许是那样吧。但是，我觉得自然的北斗小姐就最好」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_hok3088.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……自然……そうか。大自然とともに生きる、その心を私は忘れかけていたような気がする」
+亾v_hok3088亂杉村北斗亃「……自然……是吗。和大自然一起生存，我感觉自己忘了那样的心情」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_hok3089.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「私はこれからも、自分のスタイルを崩さないよ。君と末永く、友情を築いていくためにも」
+亾v_hok3089亂杉村北斗亃「我这之后也会努力不让自己的风格崩坏的。也为了和你构筑永久的友谊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
-[voice storage="data11/ボイス/v_asa2283.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……私は北斗さんとも、ずっと一緒にいられるんでしょうか？」
+亾v_asa2283亂小仓朝日亃「……我能和北斗小姐一直在一起吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-付き人とはいえ、ずっと付き添っているのかどうか……それは決まったことじゃない。北斗さんは即答はせずに、考えこむような仕草を見せた。
+虽说我是佣人，但能不能一直在身边……那不是确定的是。北斗小姐没有立刻回答，而是一副陷入思考的样子。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_02.png"]
-[voice storage="data1/ボイス/v_hok3090.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……仕事というよりは、もはや生き方のようなものなんだ。花之宮に仕え、瑞穂様の傍にいるということは」
+亾v_hok3090亂杉村北斗亃「……比起工作，这已经是生存方式一样的事了。为花之宫家服务，在瑞穗大人身边」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_hok3091.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「だから、私は朝日とずっと一緒にいることになるね。文字通り、末永くよろしく頼むよ」
+亾v_hok3091亂杉村北斗亃「所以，我应该能和朝日一直在一起的。就如字面意思，永远拜托你了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
 [cm]
-北斗さんは右手を差し出してくる。僕はそれに、迷うことなく手を差し出して応えた。
+北斗小姐伸出了右手。我也毫无犹豫地伸出了手对此回应。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/北斗/hok_m_0_0_04.png"]
-[voice storage="data1/ボイス/v_hok3092.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……その……お屋敷で他の部屋の音が聞こえることは、そう無いと思うけれど。自重しないと、皆様方に知られたらいいわけがきかなくなってしまうよ」
+亾v_hok3092亂杉村北斗亃「……那个……虽然我觉得房间里不会听到其他房间的声音。但是不自重的话，被大家知道了就没有好借口了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_m_0_0_18.png"]
-[voice storage="data11/ボイス/v_asa2284.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい……」
+亾v_asa2284亂小仓朝日亃「知，知道了……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-今度は、簡単に北斗さんの言うことを否定することは出来なかった……彼女に対して、ウソをついてはいけないということを思い出したから。
+这一次我无法简单否定北斗小姐的话……我想起来了，我是绝对不能对她说谎的
 [p]
 [cm]
 [cm]
@@ -325,20 +281,18 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg06a.png"]
-お茶の準備をして、ポットとティーセットをトレイに載せて二階に上がってきた。北斗さんはあんなふうに気にしていたけど、部屋に行ったくらいでそういう雰囲気になったりするものなのかな……。明るいうちだったら、瑞穂は真面目な子だから絶対そういうことはしないと言いそうだけど……僕自身も、そんな大胆なことは……。……あまり瑞穂が可愛かったら、どうなるかわからない。初めての時のことを、ふとした瞬間に思い返してしまうくらいだから。僕は瑞穂の部屋の前に立って、軽くノックをする。このときに片手でトレイを支えるっていうのが、メイドになってから身についたことの一つだ。
+做沏茶的准备，把罐子和茶具放在托盘上来到了二楼。虽然北斗小姐那样介意，但只是去一下房间应该不会变成那种气氛的吧……瑞穗像是那种一本正经说天还亮着不能做那种事的人……而且我自己也不敢做这么大胆的事…………瑞穗太可爱了，不知道会发生什么。因为第一次的事情，一瞬间就会回想起来。我站在瑞穗的房间前，轻轻地敲了门。虽然这时候一只手托着托盘，但这是一种成为女仆后掌握的技巧。
 [p]
 [playse storage="data5/効果音/se227.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa2285.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂お嬢様、私です。入ってもよろしいですか？」
+亾v_asa2285亂小仓朝日亃「瑞穗大小姐，是我。能进去吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_miz3539.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ちょっと待って……うん、これでいいかな。朝日、入ってきて」
+亾v_miz3539亂花之宫瑞穗亃「等等……嗯，这就好了。朝日，进来吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -352,39 +306,29 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg11c.png"]
 [playse storage="data5/効果音/se245.ogg" channel="1"]
-許可が出たところでドアを開けて中に入っていく……すると、瑞穂の姿が初め見つからなかった。
-[p]
-[voice storage="data11/ボイス/v_asa2286.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂……？　どこに行ったの？」
+得到许可之后我就打开门进去了……然后，没看到瑞穗的身影。亾v_asa2286亂小仓朝日亃「瑞穗……？你去哪里了」
 [p]
 [faceimg show="true"]
-[voice storage="data1/ボイス/v_miz3540.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日、ひとつ約束して。これから、どんなものを見ても、びっくりしてそのトレイを落とさないって」
+亾v_miz3540亂花之宫瑞穗亃「……朝日，和我做个约定。这之后无论你看到什么，都不许吃惊得把托盘摔了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [facehide]
 [cm]
-声は右の物陰から聞こえてくる……というか、本気で隠れるつもりはないみたいで、服の端が既に見えている。あの衣装は……もしかして。僕はショーの日のことを思い出していた……司会の先生が、『瑞穂のファッションショーは、後日個人的にも開催される』と言っていた。
-[p]
-[voice storage="data11/ボイス/v_asa2287.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……大丈夫、心の準備はできてるよ。出てきて、瑞穂」
+声音从右边的东西背后传来……尤其这个，瑞穗没有想要认真躲藏的意思，已经看得到衣服的一边了。那衣服……难道是。我想起了展览会那天的事……主持人说『花之宫同学将在后天以个人的名义举办时装秀』。亾v_asa2287亂小仓朝日亃「……没事的，我做好心理准备了。出来吧，瑞穗」
 [p]
 [faceimg file="朝日/ASA_F_5_0_18" show="true"]
-[voice storage="data1/ボイス/v_miz3541.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はい……行きます。しっかり見ていてね、朝日」
+亾v_miz3541亂花之宫瑞穗亃「好……我来了。好好看哦，朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [facehide]
 [cm]
-そして瑞穂が、少し間を置いてから……僕の目の前まで歩いてくる。ショーの時は遠くにしか見られなかった、あの衣装を身にまとった姿で。
+瑞穗稍微留了些距离……走到了我的面前。那是展览会那天只在远处看到的，穿着那身衣服的样子。
 [p]
 [cm]
 [faceimg show="true"]
@@ -392,91 +336,67 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-瑞穂は静々と僕の前に歩いてくると、くるりと回って全身を余すこと無く見せてくれた。
+瑞穗静静地走到了我面前后，转了一圈让我饱看了她的全身。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data1/ボイス/v_miz3542.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……控え室で着替えてしまって、朝日に見せられなかったから。いつ見せようかと思っていたの」
-[p]
-[voice storage="data11/ボイス/v_asa2288.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……ありがとう。こんなに近くで見られるなんて……やっぱり似合うね、瑞穂に」
+亾v_miz3542亂花之宫瑞穗亃「……在等候室换好后没能给朝日看。所以想着哪天给你看来着」亾v_asa2288亂小仓朝日亃「……谢谢。在这么近的距离看……果然很合适你啊，瑞穗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3543.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「自分で作った服を着るのって、凄く恥ずかしかったんだけど……みんなと朝日が作ってくれたものだから」
+亾v_miz3543亂花之宫瑞穗亃「穿着自己做的衣服真是好害羞啊……但这是朝日和大家为我做的衣服」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-そう言って、瑞穂ははにかんだ笑顔を見せてくれる。彼女に見とれていた僕も、微笑みを返した応じた。
-[p]
-[voice storage="data1/ボイス/v_miz3544.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「これを着ると、今は誇らしい気持ちになれる。沢山の人に見られても、胸を張れる……これが、私たちの衣装だって言えるわ」
+瑞穗这么说着，露出了害羞的笑容。对着她看呆了的我也用微笑回应。亾v_miz3544亂花之宫瑞穗亃「穿着这个，现在感到了骄傲。被很多人看着，就很自豪……能说这是我们的衣服了呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2289.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん……私たちみんな、そう思ってる。これからも、一緒に素敵な服を作り続けていこうね」
+亾v_asa2289亂小仓朝日亃「嗯……我们大家都这么想。以后也继续一起做漂亮的衣服吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3545.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「今更言うのもなんだけど、私の服って変わっているでしょう。朝日はルナの衣装の方が、本来の志向に近いんじゃない？」
+亾v_miz3545亂花之宫瑞穗亃「现在说可能有点那个，但我的衣服有点奇怪吧。朝日本来是要做适合露娜的衣服的吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2290.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……今でも、最初にルナ様の絵を見たときの驚きは忘れない。けどそれは、唯一じゃないから」
+亾v_asa2290亂小仓朝日亃「……我现在也无法忘记看到露娜大人的设计图时的震惊。但那不是唯一的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data11/ボイス/v_asa2291.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「星の瞬く夜空みたいなものだよ。才能を持った人たちは沢山いて、それぞれに輝きを放つ」
+亾v_asa2291亂小仓朝日亃「如同星光璀璨的夜空一般。有很多有才能的人，焕发着各自的光辉」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3546.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……私はあなたの中で、ルナよりも輝いていられてる？」
+亾v_miz3546亂花之宫瑞穗亃「……我在你心里，比露娜更闪耀吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-誰かへの対抗心を見せることの少ない瑞穂が、これだけは譲れないという顔で尋ねてくる。僕はいくらも迷うことはなかった。彼女の姿はあのショーの日と変わらず、まるで世界中の光の粒を集めたように、僕の心を照らしてくれていたから。
-[p]
-[voice storage="data11/ボイス/v_asa2292.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「月も花も、同じように輝くことに変わりはない。瑞穂は、私にとってたった一つの花……」
-[p]
-[voice storage="data11/ボイス/v_asa2293.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……一番愛おしくて、一番近くにいたい。そのことは、いつも覚えていて」
+很少对别人显露出对抗心理的瑞穗，这一次用了毫不退让的表情询问道。我已经不再迷茫了。她的身影就如同展览会那天像要把全世界的光辉全部吸收一样，照亮着我的心。亾v_asa2292亂小仓朝日亃「月亮也好，花也好，都会同样一成不变地闪耀着。瑞随对我来说是唯一的花……」亾v_asa2293亂小仓朝日亃「……最可爱的、最想亲近的。这感觉我会永久铭记」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3547.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日……」
+亾v_miz3547亂花之宫瑞穗亃「朝日……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -485,18 +405,17 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-彼女が名前を呼ぶ。僕の心から、愛しさが水のように溢れ出す……そして、止められなくなる。
+她呼唤着我的名字。爱情像水一样从我的心中涌出……然后，无法停止。
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz3548.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……ん……」
+亾v_miz3548亂花之宫瑞穗亃「……嗯……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-……北斗さんが心配してたとおりになったな。僕は少し気恥ずかしく思いながらも、瑞穂に始まりを告げるキスをした。
+……变成北斗小姐担心的那样了。我带着少许的害羞，对瑞穗来了个告白之吻。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -507,242 +426,168 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg11c.png"]
 [playbgm storage="data1/音楽/bgm41.ogg"]
-[voice storage="data1/ボイス/v_miz3549.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ちゅっ……だめ、朝日。もうちょっと……んむ。んぅ……ちゅっ。あむ……」
+亾v_miz3549亂花之宫瑞穗亃「啾……不行，朝日。再来……嗯。嗯……啾。啊……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-瑞穂はキスが好きみたいで、なかなか僕を離してくれない……でもそれも嬉しいから、僕は彼女が満足するまで、唇と舌を絡め合わせる。
-[p]
-[voice storage="data1/ボイス/v_miz3550.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ちゅ……ちゅっ……ふぁ……」
+瑞穗好像喜欢接吻，一直不让我离开……但这也让我高兴，我们交缠着嘴唇和舌头，直到她满足为止。亾v_miz3550亂花之宫瑞穗亃「啾……啾……呼……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-唇と唇の間に、透明な糸が伸びる。二人とも、てらてらになってしまってるんだろうな……舐めたり、吸ったりしすぎているから。
+嘴唇和嘴唇之间有了透明的线。两个人都亲到光泽四溢了……舔吸过多了。亾v_miz3551亂花之宫瑞穗亃「……朝日，可以摸哦。反正衣服是要拿去洗的」
 [p]
-[voice storage="data1/ボイス/v_miz3551.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日、触ってもいいよ？　衣装はどのみち、クリーニングに出すから」
-[p]
-[voice storage="data11/ボイス/v_asa2294.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん……今日は積極的だね、瑞穂」
-[p]
-[voice storage="data1/ボイス/v_miz3552.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……分かってる？　この格好をしたのは、朝日にかわいいって思って欲しいからだっていうこと」
+亾v_asa2294亂小仓朝日亃「嗯，嗯……今天真积极啊，瑞穗」亾v_miz3552亂花之宫瑞穗亃「……知道了？我这个打扮，是想让朝日觉得我可爱」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2295.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……それはそうだね。そういうことなら、私も……わ……」
+亾v_asa2295亂小仓朝日亃「……是这样啊。既然这样，我也……哇……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-すっと手を伸ばして、衣装の上から瑞穂の胸を持ち上げてみる……服の上からでもその豊かさがよく分かる。……こうしたほうが興奮するっていうか……くるものがあるな。直接触ったときの感覚を覚えてるから、期待がますます高まってしまっている。
-[p]
-[voice storage="data1/ボイス/v_miz3553.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「んっ……朝日、今日はどういうふうにしてほしい？」
+我伸出手，试着按在衣服上提起瑞穗的胸……就算隔着衣服也知道胸部很饱满……与其说这么做会更兴奋……还伴随着其它的东西。因为记得直接触摸的感觉，期待之情逐渐高涨。亾v_miz3553亂花之宫瑞穗亃「嗯……朝日，今天想怎么做？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2296.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……そ、そうだね。うーん……私もこういうこと、慣れてないから……あまりやり方を知らなくて」
+亾v_asa2296亂小仓朝日亃「……是，是啊。嗯……我也不习惯这种事……不怎么知道做法」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3554.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……そう言いながら……んぅ……さっきから、胸を触ってるけど。胸が好きなの？」
+亾v_miz3554亂花之宫瑞穗亃「……虽然你这么说着……嗯……刚才起就摸着我的胸。喜欢胸部？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2297.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あっ……ご、ごめん。私も男の人っていうことかな……大きい胸が好きなんて」
+亾v_asa2297亂小仓朝日亃「啊……不，不好意思。我也是男人啊……喜欢巨乳」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3555.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日は……ルナくらいのほうが好きなのかな、って思ってた。胸パッドがあまり大きめじゃないから」
+亾v_miz3555亂花之宫瑞穗亃「朝日是……喜欢露娜那样的，我一直这么以为。因为胸部衬垫不会很大」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2298.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あまり大きいと、ずれたら一発でばれちゃうからね。ばれない、っていうのが前提の女装だったから」
+亾v_asa2298亂小仓朝日亃「太大了的话，稍微歪一点就会露出来。因为不露点是女装的前提」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3556.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……お風呂に入っても気づかないなんて、私が鈍かったのかな？　でも、湊もあのときはまだ……」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2299.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん……あの後のことだよ、湊が私のことに気づいたのは」
-[p]
-[voice storage="data1/ボイス/v_miz3557.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう……少し複雑だけど、許してあげる。今となっては私はいいけど、湊は見られたら恥ずかしいよね……」
+亾v_miz3556亂花之宫瑞穗亃「……到了浴室都没发现，是我太迟钝了吗？但是，那个时候凑也……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-これは俗にいうところに、勝利宣言なのでは……って、瑞穂はそういう子じゃないな。……そして僕は、瑞穂の胸から手を離しても、その余韻に浸ってたりする……大きい胸っていいな（確認）。
+亾v_asa2299亂小仓朝日亃「嗯，嗯……是那之后的事，凑发现我的时候」亾v_miz3557亂花之宫瑞穗亃「是吗……虽然有点复杂，但原谅你了。事到如今虽然我没问题，但是被凑看到了还是会害羞的吧……」
 [p]
-[voice storage="data11/ボイス/v_asa2300.ogg"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……」
+这个用俗话说就是胜利宣言吧……不过，瑞穗不是那种人啊。……即使我的手离开了瑞穗的胸部，但还沉浸在那余韵中……巨乳就是正义（确认）亾v_asa2300亂小仓朝日亃「啊……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3558.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……？　どうしたの、朝日。やっぱり胸が気になるの？」
+亾v_miz3558亂花之宫瑞穗亃「……？怎么了，朝日。果然还是对胸有意思？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-まだ二回目なのに……ちょっと言い過ぎだろうか。でも、どういうふうにしてほしいかって聞かれたし……。……そんなふうにして気持ちいいのかな？　という疑問はあるけど。僕は男性としての好奇心を発揮して、瑞穂にだめもとでお願いしてみることにした。
-[p]
-[voice storage="data11/ボイス/v_asa2301.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あの……胸でしてもらうっていうのは、だめかな」
+还只是第二次……这么说过分了吧。但是，既然被问了希望怎么做…………那样做就会舒服吗？虽然有这样的疑问。我抱着男人的好奇心，对瑞穗说了不行也没事的请求。亾v_asa2301亂小仓朝日亃「那，那个……能不能用胸部来做呢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3559.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……胸？　胸でするって、なにをすればいいの？」
+亾v_miz3559亂花之宫瑞穗亃「……胸？用胸做？怎么做好呢？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-それはそうなるよな……僕だって、ストレートには言いづらい。大きな胸ではさんでしてもらう……ポンパドゥール夫人という人が始めた技術だそうだけど、自分がしてもらおうとする日が来るとは思っていなかった。
-[p]
-[voice storage="data11/ボイス/v_asa2302.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「その……私のを、瑞穂の胸の間にはさんでもらって……そのままこするっていうか。手や口の代わりに、胸を使って……」
+那个嘛……我也不好意思说出口啊。用巨乳夹着来做……好像是蓬帕杜夫人首创的技术，但没想到我也会有享受如此待遇的一天（注：蓬帕杜夫人，法国皇帝路易十五的著名情妇、社交名媛）。亾v_asa2302亂小仓朝日亃「那个……瑞穗用你的胸部把我的那个夹着……然后就那样摩擦。用胸代替手和嘴……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3560.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ、朝日……頭がおかしくなってしまったの？　突然、そんなことを言い出すなんて……」
+亾v_miz3560亂花之宫瑞穗亃「啊，朝日……你的脑袋不合适吗？突然说出这种话什么的……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [playse storage="data5/効果音/se137.ogg" channel="1"]
 [cm]
-い、言われてしまった……確かに、僕が変になったと思われてもしかたがないけど。ああ、申し訳なくて土下座をしたくなってきた。
-[p]
-[voice storage="data1/ボイス/v_miz3561.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……胸で……してほしいのね。上手く出来るかわからないけど、それでもいい？」
+挨骂了……确实，我会被当做怪人也不奇怪。啊啊，惭愧得都想跪下磕头赔罪了。亾v_miz3561亂花之宫瑞穗亃「……想要……用胸来做吧。虽然不知道能不能做好，但那样就行？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2303.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん。お願いしてもいいかな……気持ちよくないってことは、無いと思うから」
+亾v_asa2303亂小仓朝日亃「嗯，嗯。能不能拜托你呢……我觉得不会不舒服的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz3562.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そ、そうね……手で触ったりしても気持ちよさそうだったから……胸で触るのも、その延長よね」
+亾v_miz3562亂花之宫瑞穗亃「是，是啊……用手触摸也感觉很舒服的吧……用胸触碰的话，就是那个的延伸吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data1/ボイス/v_miz3563.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……せっかく着たんだけど、衣装をはだけないと。はしたないかっこうでごめんなさい」
+亾v_miz3563亂花之宫瑞穗亃「……虽然难得穿上，但还是得脱下啊。这么丢人的样子真不好意思」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2304.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……っ」
+亾v_asa2304亂小仓朝日亃「……」
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-恥じらいながら、瑞穂が可憐な衣装をはだけて、健康的な艶かしい肌を晒す……その瞬間、僕は思わず息を飲んでしまった。
-[p]
-[voice storage="data1/ボイス/v_miz3564.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日、お布団を敷いてくれる？　畳の上でするよりはいいと思うから」
-[p]
-[voice storage="data11/ボイス/v_asa2305.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……は、はい。かしこまりましたっ」
-[p]
-[voice storage="data1/ボイス/v_miz3565.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「自分で言っておいて、そんなに緊張してるなんて……ふふっ。朝日、可愛い」
+瑞穗一边害羞着一边脱下了漂亮的衣服，露出了健康而妖艳的身体……那一瞬间，我不由得屏住了呼吸。亾v_miz3564亂花之宫瑞穗亃「……朝日，能铺上被子吗？应该会比直接在榻榻米上做好些吧」亾v_asa2305亂小仓朝日亃「啊……好，好的。了解了」亾v_miz3565亂花之宫瑞穗亃「自己这么说的，竟然会那么紧张……呼呼，朝日真可爱」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-というより、瑞穂の肌を見ると僕は頭が上がらなくなってしまう。彼女になら、進んでお尻に敷かれたいな……物理的な意味じゃなくて。布団を敷いて、その上にお邪魔して……スカートの中で男性の部分の拘束を解いて、そのあとで瑞穂に見せる。
-[p]
-[voice storage="data1/ボイス/v_miz3566.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……改めて見ると不思議ね、朝日にこんなものがついているなんて」
+比起这个，瑞穗的肌肤映入眼帘，我都抬不起头了。亂亃要是她的话，真想成为妻管严啊……不是物理上的意义。铺好被子，解开在那上面……阻碍着男性部分的拘束，之后把那个给瑞穗看。亾v_miz3566亂花之宫瑞穗亃「……再看一次真觉得不可思议啊，朝日竟然有这样的东西」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
 [cm]
-昼の光が窓から差し込む中でまじまじと見られると、何か爛れた生活を送ってる気がしてくる……けれど、こうなったら引き返すことは出来ない。
-[p]
-[voice storage="data1/ボイス/v_miz3567.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ……大きくなってきてる。これをはさめばいいのね……」
+白天的光从窗外照射进来，在这之中仔细一看的话，总觉得正在过着多么糜烂的生活……不过，开弓没有回头箭。亾v_miz3567亂花之宫瑞穗亃「啊……变大了。把这个夹住就好了吧……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_12.png"]
-[voice storage="data11/ボイス/v_asa2306.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん……あっ、やっぱり、これはちょっとまだ……」
+亾v_asa2306亂小仓朝日亃「嗯，嗯……啊，果然，这个有点……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -756,168 +601,40 @@
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz19a.png"]
 [qlie tag="savefilter" arg="1"]
-二回目でこんなことさせるなんて、気の迷いだ……と言う前に。瑞穂は大きな胸で、半分くらい大きくなった肉棒を挟み込んできた。
-[p]
-[voice storage="data11/ボイス/v_asa2307.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わ……す、凄い……」僕のものが、瑞穂の胸の谷間にすっぽり収まってる……ぴっちり挟み込まれてしまってる。
-[p]
-[voice storage="data1/ボイス/v_miz3568.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ、朝日こそ……凄く熱い。脈もすごいみたいだけど、平気？」
-[p]
-[voice storage="data11/ボイス/v_asa2308.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん……平気だよ。こうしてるだけで気持ちいいし……あ……」快感がぴりりと肉棒の芯を走って、先から透明な露がこぼれる。恥ずかしくて顔が熱くなってしまった。
-[p]
-[voice storage="data1/ボイス/v_miz3569.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「前みたいに濡れてきてる……気持ちいいっていうのは、間違いないのね。はさむだけでいいの？」
-[p]
-[voice storage="data11/ボイス/v_asa2309.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え、ええと……はさんで、動いてみてくれるかな。少しでいいから……ぅっ……あぁ……」お願いすると、瑞穂は僕のものを胸で挟み込んだまま、ゆっくりと身体を前後にゆする。少し冷たくて弾力のある乳房に、熱い肉棒がこすれる……ジンと痺れるような快感が広がって、僕は思わず小さく喘いでしまった。
-[p]
-[voice storage="data1/ボイス/v_miz3570.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……あっ、抜けちゃった。逃げないでおとなしくしていてね……もう少し強くしていい？」
-[p]
-[voice storage="data11/ボイス/v_asa2310.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あまり強くされたらいっちゃいそうなんだけど……ふぁっ……！」お腹のほうに反り返ってしまう僕のものを、瑞穂が逃がさないようにぎゅっと強く挟み込む……柔らかい肉がぐにぐにと押し付けられて翻弄される。
-[p]
-[voice storage="data1/ボイス/v_miz3571.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「んっ……これなら抜けなさそうね。朝日、気持ちいい……？」露が垂れてしまっても、瑞穂は気にせずに強く僕のものを挟んだままゆっくりと動く。前後だけでなく、乳房を手で支えて上下にも擦ってくれる。
-[p]
-[voice storage="data11/ボイス/v_asa2311.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……凄く気持ちいい。ありがとう、瑞穂」
-[p]
-[voice storage="data1/ボイス/v_miz3572.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ううん、あまり上手に出来なくて……んっ……ごめんね、朝日……」確かにじれったいくらいの愛撫だけど、おかげですぐに達しなくて済んでいるところもあった……滑らかにされたら、それこそ瞬殺だったと思う。きめ細かでたっぷりとした瑞穂の乳房は、僕のものを優しく包んでくれる。圧迫を強めると、皮が剥けて先端の感じるところが露出し、かすかに摩擦される。
-[p]
-[voice storage="data1/ボイス/v_miz3573.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ちょっと引っかかる感じがする……朝日が痛くないように、濡らした方がいいよね」
-[p]
-[voice storage="data11/ボイス/v_asa2312.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「大丈夫、私は……あっ……」瑞穂は恥ずかしそうにしながら、つぅ、と唾液を僕の肉棒に垂らす。すると先走りの露と混じって、僕のものがちょうどよく濡れて滑りが増した。
+第二次让瑞穗做这种事，真是不知所措……刚想说这个。瑞穗用巨乳夹住了勃起了一半的肉棒。亾v_asa2307亂小仓朝日亃「哇……好，好厉害……」我的东西，被瑞穗的乳沟紧紧地包裹着……毫无间隙。亾v_miz3568亂花之宫瑞穗亃「啊，朝日才是……好热啊。脉搏跳动好像也很激烈，没事吧？」亾v_asa2308亂小仓朝日亃「嗯，嗯……没事。只是这么做就很舒服……啊……」快感在肉棒中快速游走，从前端渗出了透明的液体。实在太害羞了，脸都热了。亾v_miz3569亂花之宫瑞穗亃「像上次那样湿了……你很舒服，这是毫无疑问的吧。只要夹着就好？」亾v_asa2309亂小仓朝日亃「那，那个……夹着，再试试动动看吧。一点点就好……唔……啊……」请求之后，瑞穗的胸夹着我的东西，开始慢慢地前后动起身体。稍微有点冷又有弹性的乳房，摩擦着火热的肉棒……像要麻痹般的快感在扩散，我不由得小声喘息起来。亾v_miz3570亂花之宫瑞穗亃「……啊，拔出来了。老老实实待着别跑啊……稍微用力点可以吗？」亾v_asa2310亂小仓朝日亃「啊，再用点力就会去了……呼……！」已经回到腹部这边的我的东西，被瑞穗不想让它逃走般用力地夹住了……柔软的肉不断挤压玩弄着肉棒。亾v_miz3571亂花之宫瑞穗亃「嗯……这样就不会出去了吧。朝日，舒服吗……？」就算前段流下了液体，瑞穗也毫不介意地夹着我的肉棒慢慢动着。不是前后动，而是用手支撑着乳房上下摩擦。亾v_asa2311亂小仓朝日亃「……太爽了。谢谢，瑞穗」亾v_miz3572亂花之宫瑞穗亃「嗯，我做得不太好……嗯……对不起，朝日……」虽然确实是有点焦急的爱抚，还好没有立即高潮就结束了……被滑溜溜地玩弄了的话，才是秒杀。瑞穗那细致又饱满的乳房，温柔地包裹着我的东西。加强压迫后，包皮被剥开露出了前段敏感的地方，慢慢摩擦着。亾v_miz3573亂花之宫瑞穗亃「稍微有点不顺滑的感觉……为了不让朝日疼，弄湿了更好吧」亾v_asa2312亂小仓朝日亃「没事的，我……啊……」瑞穗好像有点害羞地向我的肉棒上滴下了唾液。然后唾液和前列腺液混在一起，正好把我的东西弄湿增加了润滑度。
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz19b.png"]
-[voice storage="data1/ボイス/v_miz3574.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……舐めたりもするから、いいかなと思って。朝日はいやだった？」はにかみながら聞いてくる瑞穂に、僕は首を振って応える。瑞穂がするなら、どんなことでも嫌なわけがない。……それに、つばを垂らすところがすごくエッチで……なんて、言えないけど。瑞穂は嬉しそうに微笑むと、再び乳房で僕のものをこすり始めた。
-[p]
-[voice storage="data1/ボイス/v_miz3575.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「んっ……い、いやらしい音がしてる……いいのかな、こんな……」ぐちゅ、ぐちゅっと僕のものが瑞穂の胸の間を出入りする。にゅる、と亀頭が顔を出して、ぬぶぬぶと飲み込まれることを繰り返す。……こんなに凄いことだったんだ、胸でするって。愛撫のしかたの一つだと、僕は甘く考えてた……想像以上に淫靡きわまりない行為だ。
-[p]
-[voice storage="data1/ボイス/v_miz3576.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……どうしたの？　ぼーっとして……あまり気持ちよくなかった？」
-[p]
-[voice storage="data11/ボイス/v_asa2313.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、ううん……違うよ。凄くいい……夢を見てるかと思うくらい」
-[p]
-[voice storage="data1/ボイス/v_miz3577.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう……良かった。あ……本当、また濡れてきてる……」僕の先はだらしなく口を開けて、とろとろと先走りを垂らしている。瑞穂が動くたびに走る快楽を、我慢しきれていない感じがする……。濡れた乳房と肉棒が擦れあう音が、耐えようとしても理性をくすぐり、突き崩す。僕は布団を掴んで、絶頂の寸前で辛うじて耐え続ける。
+亾v_miz3574亂花之宫瑞穗亃「……舔一下的话，会不会更好呢。朝日你讨厌吗？」瑞穗害羞地问着，我点头回答道。只要是瑞穗做的，无论什么都不讨厌。……而且，滴下唾液实在是太H了……这种事说不出口。瑞穗开心地笑着，再次开始用乳房摩擦我的东西。亾v_miz3575亂花之宫瑞穗亃「嗯……好，好下流的声音……可以吗，这样的……」我的东西咕啾咕啾在瑞穗的乳沟间出没。龟头露出来，不断被乳沟吞噬着。……原来这么厉害啊，用胸部来做。认为这只是一种爱抚，我真是太天真了……这是比想象的更淫靡的行为啊。亾v_miz3576亂花之宫瑞穗亃「……怎么了？发着呆……不怎么舒服吗？」亾v_asa2313亂小仓朝日亃「嗯，嗯……不是啦。好舒服……都觉得在做梦了」亾v_miz3577亂花之宫瑞穗亃「是吗……太好了。啊……真的又开始湿了……」我的前端下流地开了口，流出液体。瑞穗每次动，快感就游走着，快忍不住了……湿润的乳房和肉棒摩擦着的声音，就算想忍耐理性也逐渐崩坏了。我紧抓着被子，在高潮前痛苦忍耐着。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
-[voice storage="data11/ボイス/v_asa2314.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「くっ……ぁ……あぁ……もうそろそろ……ダメかも、しれない……っ」
-[p]
-[voice storage="data1/ボイス/v_miz3578.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「もう少しでいきそう……？　最後は口で受けたほうがいいのかな……前は飛んじゃったから」
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
+亾v_asa2314亂小仓朝日亃「库……啊……啊……差不多……可能，不行了……」亾v_miz3578亂花之宫瑞穗亃「快要去了……？最后用嘴接住比较好吧……之前都飞溅出去了」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
-[voice storage="data11/ボイス/v_asa2315.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うっ……く……あ、あんまり……エッチなことを、言うとっ……うぁぁ……」ビクビクと肉棒が震えて、快楽に耐えかねた僕の中枢神経が、精管へと熱いものを送り込む。それを寸前で堪えると、とろりと再び透明な露が垂れた。……先走りだけで、一回射精したくらいの量が出てしまってる。こんなになるんだ……僕の身体は。
-[p]
-[voice storage="data11/ボイス/v_asa2316.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はぁっ、はぁっ……瑞穂……」
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
+亾v_asa2315亂小仓朝日亃「唔……库……别，别说……太下流的话……啊……」肉棒哔库哔库地震颤着，我的神经中枢忍耐着快感，向输精管中注入了热流。在高潮前忍耐着，透明的液体再次流了下来。……虽然是前列腺液，但也有射一次左右的量了。我的身体……变成这样了啊。亾v_asa2316亂小仓朝日亃「哈，哈……瑞穗……」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz19c.png"]
 [cm]
-僕の快楽に奉仕し続けてくれる彼女の名前を、敬愛を込めて呼ぶ。すると瑞穂は、蕩けそうなくらい熱い視線を僕に向ける。
-[p]
-[voice storage="data1/ボイス/v_miz3579.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日のそんな顔を見られるのは、私だけ……なのよね……」
-[p]
-[voice storage="data11/ボイス/v_asa2317.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん……他の人には、とても見せられない……うぁっ……あぁ……」瑞穂は僕の顔を見ながら、ひざを使って、乳房の谷間で僕の肉棒を上下に擦り始める。慣れてくると、徐々に摩擦が早まり始めた。
-[p]
-[voice storage="data11/ボイス/v_asa2318.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うっ……うぅ……み、瑞穂……もう少しゆっくり……くぅっ……！」
+我满怀爱意地叫出为我的快乐而奉献着的她的名字。瑞穗听到后用让人融化般的热切视线看着我。亾v_miz3579亂花之宫瑞穗亃「……能看到这种样子的朝日，只有我……是吧……」亾v_asa2317亂小仓朝日亃「唔，嗯……是不能给别人看的……唔……啊……」瑞穗看着我的脸，动着膝盖，用乳沟上下摩擦起我的肉棒。习惯之后，开始加快了摩擦速度。亾v_asa2318亂小仓朝日亃「唔……唔……瑞，瑞穗……稍微慢点……库……！」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
-[voice storage="data1/ボイス/v_miz3580.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……いつでも出していいのよ？　今度は、口で受けてあげるから」
-[p]
-[voice storage="data11/ボイス/v_asa2319.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、そんなこと……駄目だよ……身体に、よくない……っ」
-[p]
-[voice storage="data1/ボイス/v_miz3581.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そうなの……？　朝日の身体でつくるものなら、そんなことないと思うけど……んぅっ……」ずっとしてもらってるばかりで、失念していたけど……彼女の桃色の乳首がぴんと立って、僕の愛撫を欲しがっているように見える。
-[p]
-[voice storage="data1/ボイス/v_miz3582.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あっ……だ、だめ……してる時に触られると、気が散ってしまうから……んんっ……」
-[p]
-[voice storage="data11/ボイス/v_asa2320.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「こりこりに硬くなってる……瑞穂も興奮してるんだ」乳首を指先で摘んでふにふにと解すと、瑞穂の愛撫が止まる……それどころか、身体が跳ねるくらい感じてしまってる。
-[p]
-[voice storage="data1/ボイス/v_miz3583.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふぁっ……も、もう……悪戯する子は……」瑞穂は咎めるみたいに言いつつ、僕の愛撫を我慢しながら、対抗するようにお返しをしてくれた。
-[p]
-[voice storage="data11/ボイス/v_asa2321.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う……くっ……いく……いくよ、瑞穂……っ」
-[p]
-[voice storage="data1/ボイス/v_miz3584.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん……朝日、最後は……一緒に……私の胸に、手をそえて……」僕は瑞穂に言われるままに、彼女の両の乳房に触れて、自分のものを挟み込むようにぎゅっと寄せた。
-[p]
-[voice storage="data1/ボイス/v_miz3585.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう……このまま動くね……私は大丈夫だから、好きなだけ強くして……んっ……んんっ……」加減を自由にしていい……ということなら。僕は瑞穂の胸を揉みしだくようにして、ぎゅっ、ぎゅっと断続的に寄せ始めた。
-[p]
-[voice storage="data1/ボイス/v_miz3586.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「んぁっ……あぁっ……くぅ……いつでもいって……遠慮しないで……っ」瑞穂の言葉のひとつひとつが、射精を押し留めていた堰を切っていく。僕は最後は少しだけ腰を動かして、自分から快楽を求めるように動かした。
-[p]
-[voice storage="data11/ボイス/v_asa2322.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うっ……ぁぁっ……い、いく……っ！」
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
+亾v_miz3580亂花之宫瑞穗亃「……什么时候出来都可以哦。这次，我会用嘴巴接住的」亾v_asa2319亂小仓朝日亃「那，那种事……不行啊……对身体，不好……」亾v_miz3581亂花之宫瑞穗亃「是那样吗……？这是朝日的身体做的东西，应该不会不好……嗯……」一直让她为我做，可能忘记了……她樱桃色的乳头已经立起，看上去想要我的爱抚。亾v_miz3582亂花之宫瑞穗亃「啊……不，不行……在我做的时候摸的话，会分心的……嗯……」亾v_asa2320亂小仓朝日亃「一下一下硬起来了……瑞穗也很兴奋啊」用指尖捏着乳头慢慢玩弄后，瑞穗停止了爱抚……不仅如此，身体像是要跳起来一样。亾v_miz3583亂花之宫瑞穗亃「呼……真，真是的……恶作剧的孩子……」瑞穗责骂般说着，忍耐着我的爱抚，像要反抗一样还以颜色。亾v_asa2321亂小仓朝日亃「唔……库……去……去了，瑞穗……」亾v_miz3584亂花之宫瑞穗亃「嗯……朝日，最后……一期……用手贴着我的胸……」我照瑞穗说的，触摸着她的两个乳房，像要夹紧我的东西般靠紧着。亾v_miz3585亂花之宫瑞穗亃「对……就这么动……我没事的，随你喜欢地用力……嗯……嗯……」随你喜欢就好……既然这样。我肆无忌惮地揉着瑞穗的胸，断断续续地靠紧着。亾v_miz3586亂花之宫瑞穗亃「嗯……啊……库……随时都可以去……不要介意……」瑞穗的每一言每一句，都让阻止射精的大坝崩塌。我在最后稍稍动了腰，开始自己追求快乐般动着。亾v_asa2322亂小仓朝日亃「唔……啊……去，去了……！」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
@@ -925,42 +642,18 @@
 [image layer=13 page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh.png"]
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz19d.png"]
-胸を寄せていた両手を離して、僕は仰け反るようにして絶頂に達する。一気に吹き上がった精液が、先端からぶしゅっと間欠泉のように吹き上がった。
-[p]
-[voice storage="data1/ボイス/v_miz3587.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「きゃっ……」……口で受けてくれると言ってたけど、そんな余裕はなかった。白濁が何度も走って、瑞穂の顔から胸にかけてを汚していってしまう。
-[p]
-[voice storage="data11/ボイス/v_asa2323.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……はぁっ……ご、ごめん……またかけちゃって……」
-[p]
-[voice storage="data1/ボイス/v_miz3588.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふぁ……まだ出てる……」
+我放开揉着胸部的手，后仰着达到了高潮。一下子喷出的精液，像间歇泉一样喷射着。亾v_miz3587亂花之宫瑞穗亃「啊……」……虽然她说要用嘴巴接住，但是没来得及。乳白的液体射了好多次，从脸到胸都被染上了。亾v_asa2323亂小仓朝日亃「……哈……对，对不起……又弄脏了……」亾v_miz3588亂花之宫瑞穗亃「呼……还在出来……」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
-瑞穂の胸に挟み込まれたまま、僕のものがふたたび震えて精液をほとばしらせる……これで、一度目の射精は打ち止めだった。
-[p]
-[voice storage="data1/ボイス/v_miz3589.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……気にしなくてもいいのよ。勢い良く出るものだから、我慢するほうが身体に悪いし」
-[p]
-[voice storage="data11/ボイス/v_asa2324.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん……ありがとう。瑞穂は優しいね……」
-[p]
-[voice storage="data1/ボイス/v_miz3590.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……そのぶんだけ、後で優しくしてくれると嬉しい……んんっ。目に入っちゃいそう……」
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
+我的东西仍被瑞穗的胸夹着，一动一动震颤着迸出精液……这样，第一次的射精就结束了。亾v_miz3589亂花之宫瑞穗亃「……不用介意哦。因为很好地出来了，忍耐对身体不好」亾v_asa2324亂小仓朝日亃「嗯……谢谢。瑞穗真温柔啊……」亾v_miz3590亂花之宫瑞穗亃「……这一份，之后你对我温柔的话就好……嗯。好像进到眼睛里了……」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
@@ -970,23 +663,11 @@
 [image layer=12 page=fore storage="data2/画像/bg/bg_bl.png"]
 [stopbgm]
 [cm]
-瑞穂にかかった精液を綺麗にしてから、僕は今度は彼女に布団に横になってもらった。
+瑞穗弄干净身上的精液，这次我让她躺在了被子上。
 [p]
 [layopt layer=13 page=fore visible=false]
 [cm]
-改めて衣装をまとった姿を目にする……ステージ上でみんなを魅了したアイドルが、今僕の目の前で素肌をさらしている。
-[p]
-[voice storage="data1/ボイス/v_miz3591.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日……大丈夫そうだったら、入れてみて……」スカートをめくって足を開いてもらう。そうして指先で確かめてみると、もう愛撫の必要もないくらいに濡れていた。僕のものはすでに硬さを取り戻して、ぱんぱんに張り詰めている……向きを変えることも大変なくらいだった。
-[p]
-[voice storage="data1/ボイス/v_miz3592.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ……う、うん……そこ……そのまま……」肉棒の先端を割れ目に押し付けると、瑞穂が正解を示してくれる。僕は彼女の太ももの裏に手を添え、挿入する体勢を整えた。
-[p]
-[voice storage="data11/ボイス/v_asa2325.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いくよ……瑞穂」
+看到瑞穗整理好了衣服的样子……舞台上魅惑着众人的偶像，现在就在我面前全裸着。亾v_miz3591亂花之宫瑞穗亃「朝日……应该没事了，进来吧……」我让她掀起了裙子张开了脚。用指尖试着确认了一下，已经湿到不需要爱抚的地步了。我的东西已经重新硬了起来，啪啪地膨胀着……改变方向都很困难。亾v_miz3592亂花之宫瑞穗亃「啊……唔，嗯……那里……就这样……」把肉棒贴到裂缝之后，瑞穗指明了正确的地方。我用手撑着她的大腿内侧，准备好了插入的姿势。亾v_asa2325亂小仓朝日亃「去了哦……瑞穗」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
@@ -995,211 +676,63 @@
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz20a.png"]
 [playbgm storage="data1/音楽/bgm42.ogg"]
-[voice storage="data1/ボイス/v_miz3593.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はぁぅっ……ぅ……入って……入ってくるっ……あさひ……」前は正面からではうまく入らなかったのに……今度は上手くいった。僕のものは瑞穂の濡れた膣内をぐぶぐぶと押し割り、一気に奥まで埋没する。
-[p]
-[voice storage="data11/ボイス/v_asa2326.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……す、凄い締め付けだね……相変わらず……くぅっ……」
-[p]
-[voice storage="data1/ボイス/v_miz3594.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はぁっ、はぁっ……ごめんなさい、緩められなくて……くぅぅっ……うぅんっ……」瑞穂のお尻に腰が当たるまで、深くひとつになる。肉棒の根本から半ばまでの締め付けがきつくて、痺れるみたいな快感が伝わってくる。
-[p]
-[voice storage="data1/ボイス/v_miz3595.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……動いて……今日は、だいじょうぶ……痛くない……っ、あぁっ、あぅぅっ……」
-[p]
-[voice storage="data11/ボイス/v_asa2327.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ゆっくり動くからね……無理はしちゃだめだよ……くっ……」腰を抜く時に、柔らかいひだが容赦なく絡み付いてくる……十分に潤った瑞穂の中は、締め付けこそ強いけれど引っ掛かりを感じることはない。僕は膝に力を入れて、前後にゆっくりと律動を始める。そのたびに濡れた粘膜が擦れあい、じゅぶっ、じゅぷっと水音が立った。
-[p]
-[voice storage="data11/ボイス/v_asa2328.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「くっ……うぁ……あぁっ……はぁっ、だめだ……気持ちよすぎて……」
-[p]
-[voice storage="data1/ボイス/v_miz3596.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふあっ……くぅっ、うぅっ……私も……私も、頭が……頭が、おかしくなりそう……っ、あぁっ……！」さっきは僕がおかしくなったのかと言われてしまったけど……今は、瑞穂が同じくらい感じてくれてる。僕は少しでも彼女が気持ちよくなれるように、奥に入れたままで腰をゆっくり回すようにして、感じる場所を探そうとした。
+亾v_miz3593亂花之宫瑞穗亃「哈……唔……来吧……来吧……朝日……」之前没能从正面顺畅进去……这次顺利地进去了。我的东西撑开瑞穗湿润的里面，一下子就埋没在深处。亾v_asa2326亂小仓朝日亃「……夹，夹得好紧……还是老样子……库……」亾v_miz3594亂花之宫瑞穗亃「哈，哈……对不起，没能放松……库……唔嗯……」瑞穗的屁股碰到了我的腰，我们俩深深地结合在一起。从肉棒的深处到中部为止都被紧紧夹着，麻痹般的快感扩散开来。亾v_miz3595亂花之宫瑞穗亃「……动吧……今天没事的……不疼……啊，啊……」亾v_asa2327亂小仓朝日亃「我会慢慢动的……不可以逞强哦……库……」动腰的时候，柔软的内壁不留情地夹上来……瑞穗的里面已经很湿润了，虽然夹得很紧，但没感到疼痛。我把力气用到膝盖上，开始慢慢地前后抽动。每一次都有湿润的粘膜摩擦，发出啾啾的水声。亾v_asa2328亂小仓朝日亃「库……唔……啊……哈，不行……太舒服了……」亾v_miz3596亂花之宫瑞穗亃「呼啊……库，唔……我也……我也……脑子变得奇怪了……啊……！」虽然刚才我被说脑子是不是变得奇怪了……但现在瑞穗也有同样的感觉。我为了让她变得更舒服，保持肉棒在深处慢慢地动着腰，寻找着她的敏感处。
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz20b.png"]
-[voice storage="data1/ボイス/v_miz3597.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ……あぅっ……んくぅ……あさひ……」
-[p]
-[voice storage="data11/ボイス/v_asa2329.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん……どうしたの？　瑞穂……」瑞穂が何か言いたげにするので、僕はいったん腰の動きを止めた。つながったままでも、瑞穂の中は時折、思い出したようにきゅぅっと吸い付いてくる。
-[p]
-[voice storage="data1/ボイス/v_miz3598.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……その……押しつけたところ、当たって……気持ちいいなって思って……」挿入して腰を回すときに、クリトリスがこすれて気持ちよかったっていうことらしい。
-[p]
-[voice storage="data11/ボイス/v_asa2330.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「これ、クリトリスってところだと思うんだけど……中に入れるよりも気持ちいいの？」
-[p]
-[voice storage="data1/ボイス/v_miz3599.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……同じくらい……朝日のも、気持ちいい」
-[p]
-[voice storage="data11/ボイス/v_asa2331.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「っ……そ、そっか……うん、分かった。じゃあ、一緒にしてあげる」僕は身体を起こして、ゆっくりと律動を始める。そして、結合部の上にあるクリトリスに手を伸ばして、親指で皮を剥いて弄り始めた。
-[p]
-[voice storage="data1/ボイス/v_miz3600.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふぁっ……あっ、あぁっ……あぅぅ……っ、くぅぅんっ……、はぁっ……あぁ……っ！」
-[p]
-[voice storage="data11/ボイス/v_asa2332.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いっぱい声が出てるね……それに。中のほうも、気持ちよさそうだよ」陰核への刺激に反応して、瑞穂の括約筋がきゅっと締まる。僕はそれを心地よく感じながら、肉棒を彼女の奥へと突き入れ続ける。奥のほうまで潤いきって、結合部から愛液が泡と一緒ににじみ出てくる。僕はそれを拭い取って舐めとりながら、再びクリトリスを攻め始める。
-[p]
-[voice storage="data1/ボイス/v_miz3601.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あっ……あぁっ……あぅぅ……ふぁっ……あ、あぅぅっ……くぅ……」瑞穂の身体を突き動かすたびに、大きな乳房がぷるん、ぷるんと残像を残して揺れている。僕は手を添えて胸が揺れないようにして、ぎしぎしと動き始めた。
-[p]
-[voice storage="data1/ボイス/v_miz3602.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はぁっ、あ……いく……いきそう……あさひ……」
-[p]
-[voice storage="data11/ボイス/v_asa2333.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん……いいよ、我慢しないで……私はまだ、大丈夫だから……」瑞穂の胸を両手で交互に揉みこみ、乳首を人差し指の先でつつきながら、僕は絶えず動き続ける……止めると、彼女の性感が落ち着いてしまう感じがしたから。
-[p]
-[voice storage="data1/ボイス/v_miz3603.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「くぅぅっ……うぅ……もっと……もっとぎゅっとして……いっぱいして……っ」
-[p]
-[voice storage="data11/ボイス/v_asa2334.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……これくらいでも平気？」瑞穂の求めに応じて、僕は十分強くしているかと思ったけれど、乳房を強く揉みしだきながら、乳首を摘み上げながら、彼女の身体が跳ねるほど腰の動きを激しくした。
-[p]
-[voice storage="data1/ボイス/v_miz3604.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あっ、あぅ……ぅぅっ……く、ふぁっ……あぁぁ……っ！」
+亾v_miz3597亂花之宫瑞穗亃「啊……啊……嗯……朝日……」亾v_asa2329亂小仓朝日亃「嗯……怎么了？瑞穗……」瑞穗好像要说什么，我暂时停止了腰的动作。这样交缠在一起，瑞穗的里面也有时会一下子收紧。亾v_miz3598亂花之宫瑞穗亃「……那个……顶着的地方，撞击吧……很舒服……」好像是插入着动着腰的时候，阴蒂被摩擦着很舒服。亾v_asa2330亂小仓朝日亃「这个，是阴蒂那里吧……比插到里面更舒服吗？」亾v_miz3599亂花之宫瑞穗亃「……差不多……朝日的那个，也舒服」亾v_asa2331亂小仓朝日亃「……是，是吗……嗯，知道了。那么，一起来吧」我直起身子，开始慢慢抽动。然后把手伸向结合部的阴蒂，用大拇指剥开皮开始玩弄。亾v_miz3600亂花之宫瑞穗亃「呼……啊，啊……啊……库，嗯……哈……啊……！」亾v_asa2332亂小仓朝日亃「发出很多声音了呢……而且。里面也很舒服吧」瑞穗对阴核的刺激有了反应，括约肌一下收紧了。我感受这那样的舒适，继续往她的深处插着肉棒。深处已经很湿润，爱液和水泡从结合部那里一起渗出。我用手指沾着那些并舔着，再次向阴蒂进攻。亾v_miz3601亂花之宫瑞穗亃「啊……啊……啊……呼……啊，啊……库……」瑞穗的身体每突起动一下，巨大的乳房就留下残像般摇动着。我把手贴住乳房让它不摇晃，开始发出巨响般地动着。亾v_miz3602亂花之宫瑞穗亃「哈，啊……去了……快去了……朝日……」亾v_asa2333亂小仓朝日亃「嗯……可以哦，别忍着……我还可以的……」我用两手交互揉着瑞穗的乳房，用食指玩着乳头，不断地动着……因为觉得停下来的话，她的性感就会沉静下来亾v_miz3603亂花之宫瑞穗亃「库……唔……更多……靠更紧点……用力地……」亾v_asa2334亂小仓朝日亃「……这样也没事吗？」回应着瑞穗的要求，我用力地动着，使劲地揉着乳房，往上提着乳头，让她的身体跳起来般激烈地动着。亾v_miz3604亂花之宫瑞穗亃「啊，啊……唔……库，哈……啊……！」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
-瑞穂が悲鳴みたいな声を上げて、びくびくと身体を反らせる。同時に長く強い締め付けが襲ってきて、僕は動くのを止めて顔を上げた。
-[p]
-[voice storage="data1/ボイス/v_miz3605.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はぁっ、はぁっ……ぁ……あぁっ……」もう一度小さく身体を震わせると、締め付けが緩んでいく……僕は彼女の頬にかかる髪をよけてキスをしてから、身体を起こして腰を引いた。半分ほど肉棒が抜けると、とろとろと愛液が流れて、僕のお尻のほうまで伝っていってしまう……まるでお漏らしをしてしまったかのような濡れ方だ。
-[p]
-[voice storage="data11/ボイス/v_asa2335.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……いっちゃったんだね、瑞穂」
-[p]
-[voice storage="data1/ボイス/v_miz3606.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……だ、大丈夫……朝日は、まだいってないから……」一度出させてもらっているのに、そんなことを言ってくれる瑞穂は凄くけなげだと思う。動かずに待っていると、締め付け方が元に戻ってきた……瑞穂の呼吸に合わせて、きゅっ、きゅっと締めてくれる。
-[p]
-[voice storage="data1/ボイス/v_miz3607.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……もう一回……きて。次は、朝日がいくまで我慢できるから」
-[p]
-[voice storage="data11/ボイス/v_asa2336.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん……ゆっくりするからね」僕は瑞穂の太股を労りを込めてさすってから、彼女の腰に手を添えて、再び動き始めた。
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
+瑞穗发出了悲鸣般的声音，身体逐渐弓起来了。同时向我的肉棒袭来了又长又强的夹紧感，我停下了动作抬起了头。亾v_miz3605亂花之宫瑞穗亃「哈，哈……啊……啊……」让她的身体稍微震颤后，夹紧感舒缓了……我亲吻着她脸上的头发，直起身子收腰。拔出一半肉棒后，爱液流了出来，甚至流到了我的屁股那里……就像小便一样湿润了。亾v_asa2335亂小仓朝日亃「……去了啊，瑞穗」亾v_miz3606亂花之宫瑞穗亃「……没，没事的……朝日你还没去吧……」已经被她弄去了一次，能说出这种话的瑞穗真是意志坚定啊。要是不动等着的话，夹紧的方式又会变回去……配合着瑞穗的呼吸，一点一点变紧。亾v_miz3607亂花之宫瑞穗亃「……再一次……来吧。这一次我会忍耐到朝日高潮的」亾v_asa2336亂小仓朝日亃「嗯……我会慢慢来的」我用力撑起瑞穗的大腿，把手放在她的腰上，再次动了起来。
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz20c.png"]
-[voice storage="data1/ボイス/v_miz3608.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ……あぁっ……くぅ……うぅんっ、んふっ……あっ……あぁ……」瑞穂が既にいきそうになって、それを我慢してるのがわかる……膣内が突き入れるたびに、ぎゅっと締め付けて喜んでくれている。離すまいというかのように、にゅるにゅると絡み付いて、吸い付いてくる……ここに入れて今まで持っていたことが不思議なくらい気持ちがいい。
-[p]
-[voice storage="data1/ボイス/v_miz3609.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふぁっ、はぁっ……あぁ……いい……気持ちいい……あさひ……」
-[p]
-[voice storage="data11/ボイス/v_asa2337.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「くぁっ……あぁ……気持ちいい……僕も気持ちいいよ、瑞穂……っ」つい『僕』と言ってしまうけれど、瑞穂の耳には入ってないみたいだった……もう、意識が朦朧としてるみたいだ。……それでも、こう思う僕は酷いだろうか。もっと、意識が飛んでしまうほど気持ちよくさせてあげたいなんて。
-[p]
-[voice storage="data1/ボイス/v_miz3610.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ……だめ……そこは……またいっちゃう……くぅぅっ、んぁっ……あぁっ……！」
-[p]
-[voice storage="data11/ボイス/v_asa2338.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「今度は一緒にいこう、瑞穂。もう一度、可愛いところを見せて……」
-[p]
-[voice storage="data1/ボイス/v_miz3611.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うぅんっ……だ、だめ……朝日が……朝日がいくまで、私っ……あぁぁっ……！」瑞穂の片方の股をつかんで腰を動かしながら、もう片方の手でクリトリスを弄り始める……きゅっとつまみ、傷つけないように濡れた指でこする。
-[p]
-[voice storage="data11/ボイス/v_asa2339.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「くぅっ……ぁ……いく……私もいくよ、瑞穂っ……」
-[p]
-[voice storage="data1/ボイス/v_miz3612.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「きて……来てっ、朝日……私、もう……もうっ……だめ……あっ……はぁぁっ……！」
+亾v_miz3608亂花之宫瑞穗亃「啊……啊……库……嗯，嗯……啊……啊……」我知道瑞穗已经快要去了，她正在忍耐着……每次插入到深处，都会一下夹紧，让我很高兴。好像难以分开一样，一直紧紧交缠着，吸紧着……让人感到能插入到这里真是不可思议般，非常舒服。亾v_miz3609亂花之宫瑞穗亃「呼，哈……啊……舒服……好舒服……朝日……」亾v_asa2337亂小仓朝日亃「库……啊……好舒服……[ruby text="僕"]我也好舒服，瑞穗……」不小心说了[ruby text="僕"]我，不过瑞穗好像没听到……好像意识已经开始朦胧了.……即便如此，这么想的我是不是太残酷了，必须让她更舒服。亾v_miz3610亂花之宫瑞穗亃「啊……不行……那里……又要去了……库，嗯……啊……啊……！」亾v_asa2338亂小仓朝日亃「这次一起高潮吧，瑞穗。再让我看一次你可爱的样子……」亾v_miz3611亂花之宫瑞穗亃「嗯……不，不行……朝日……直到朝日你去为止，我……啊……！」我抓着瑞穗的大腿动着腰，一只手开始玩弄起瑞穗的阴蒂……一下子摘着，不让她受伤般用湿润的手指摩擦着。亾v_asa2339亂小仓朝日亃「库……啊……去了……我也要去了，瑞穗……」亾v_miz3612亂花之宫瑞穗亃「来吧……来吧，朝日……我，已经……已经……不行……啊……哈……啊啊啊啊……！」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
-泣いてるみたいな声を出して、瑞穂が二度目の絶頂に達する。それは一度目よりも激しく、長い波だった。
-[p]
-[voice storage="data11/ボイス/v_asa2340.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うぁ……ぁぁっ……！」
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
+瑞穗发出哭泣般的声音，第二次高潮了。比第一次更激烈，更长。亾v_asa2340亂小仓朝日亃「唔……啊……！」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/bg/bg_wh.png"]
-瑞穂が達したあと、僕は無心に腰を動かして、追いかけるようにして絶頂に向かう……そして。
+瑞穗去了之后，我一门心思动着腰，想要追上一样朝着高潮而去……然后。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh.png"]
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz20d.png"]
-[voice storage="data11/ボイス/v_asa2341.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「くぁっ……あぁ……」僕は瑞穂と深く繋がったままで、二度目の射精をする。彼女の絶頂にともなう締め付けが続く膣内に、おびただしく熱い精液を迸らせる。ドクン、ドクンと激しい脈動が続く……僕の情欲のすべてが、愛しい人のなかを満たしていく。
-[p]
-[voice storage="data1/ボイス/v_miz3613.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あっ……あぁ……いっぱい出てる……」
-[p]
-[voice storage="data11/ボイス/v_asa2342.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……はぁっ、はぁっ……くっ……」
+亾v_asa2341亂小仓朝日亃「库……啊啊啊啊……」我和瑞穗深深地交缠着，第二次射精了。朝着她高潮时不断夹紧着的里面，射出大量的精液。脉搏的跳动咚咚地持续着……我所有的情欲充满了爱着的人。亾v_miz3613亂花之宫瑞穗亃「啊……啊……射出了好多……」亾v_asa2342亂小仓朝日亃「……哈，哈……库……」
 [p]
 [layopt layer=13 page=fore visible=false]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
-最初の大きな脈動のあとも、小さな波が続く。精管を大量の精液が通り抜けて、芯に鈍い痛みを感じる……。
-[p]
-[voice storage="data1/ボイス/v_miz3614.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日……大好き……」
-[p]
-[voice storage="data11/ボイス/v_asa2343.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……私も、瑞穂のことが好きだよ……これからもずっと……」僕は少しのあいだ、瑞穂と見つめ合う……繋がったままの性器を意識することなく、ただ自然にそうしたいと思ったから。
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
+最初的剧烈跳动后，小波的还在持续着。大量的精液通过了输精管，里面有钝感的疼痛……亾v_miz3614亂花之宫瑞穗亃「……朝日……我喜欢你……」亾v_asa2343亂小仓朝日亃「……我也喜欢瑞穗哦……这之后也是……」我和瑞穗互相凝视了一会儿……没有意识到交缠在一起的性器，只是自然地想那么做。
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]
 [qlie tag="savefilter" arg="0"]
 [cm]
-……そして。こうして身体を起こしていることにさえ距離を感じて……僕は前にそっと身体を倒して、彼女の胸を苦しくさせないように気をつけながら、覆いかぶさってキスをした。
+……然后，觉得这样直起身体都会有距离感……我突然向前倒下，注意着不让她的胸部感到苦闷，压着她亲吻着。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -1227,4 +760,4 @@
 [stopse channel="2"]
 [stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/H12_03A9.ks" target="*MAIN"]
+[jump storage="scenario/本編/h12_03a9.ks" target="*MAIN"]

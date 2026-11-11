@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"隣にある温もり\"|\"１２月下旬\""]
+[scenetitle arg="\"身边的温暖\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -11,7 +11,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp='Q.ResultStr[0] + "_skip"']
-[jump storage="scenario/本編/H_EP.ks" target="*MAIN"]
+[jump storage="scenario/本編/h_ep.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,7 +26,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
-その日の夜、僕たちは半ばみんなの公認で、二人一緒のベッドで眠ることになった。
+那天晚上，我们几乎在大家的公认下，两人在同张床上睡下了。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -35,7 +35,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07d.png"]
 [cm]
-夜になると一層冷えこみが増すけれど、二人なら寒さは苦にならない。すぐそばにいる瑞穂から、甘い香りがふわりと届く。
+到了夜晚更冷了，不过两人在一起的话这点冷算不了什么。近在咫尺的瑞穗身上，散发着好闻的香味。
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
@@ -44,77 +44,26 @@
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/miz04a.png"]
 [playbgm storage="data1/音楽/bgm40.ogg"]
-[voice storage="data1/ボイス/v_miz3615.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……ふふっ」
-[p]
-[voice storage="data11/ボイス/v_asa2344.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「どうしたの？　瑞穂……嬉しそうだね」
-[p]
-[voice storage="data1/ボイス/v_miz3616.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「初めて朝日と一緒に寝た時のことを思い出していたの。懐かしいなって」
-[p]
-[voice storage="data1/ボイス/v_miz3617.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……これからもずっと、朝日と一緒にいられるのね」
-[p]
-[voice storage="data11/ボイス/v_asa2345.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん……もう、裏切ったりしない。約束する」
-[p]
-[voice storage="data1/ボイス/v_miz3618.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「本当に？　じゃあ……もう一度、指切りしましょうか」
-[p]
-[voice storage="data11/ボイス/v_asa2346.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……嘘をついたら、瑞穂の家に引き取られる……って約束したね。本当になっちゃった」
+亾v_miz3615亂花之宫瑞穗亃「……呵呵」亾v_asa2344亂小仓朝日亃「怎么了？   瑞穗……看起来很高兴呢」亾v_miz3616亂花之宫瑞穗亃「我想起了第一次和朝日一起睡的时候。觉得真让人怀念呢」亾v_miz3617亂花之宫瑞穗亃「……今后也，能一直和朝日在一起呢」亾v_asa2345亂小仓朝日亃「嗯……我再也，不会背叛你了。我和你约定」亾v_miz3618亂花之宫瑞穗亃「真的吗？    那……再，拉钩钩」亾v_asa2346亂小仓朝日亃「……如果我说谎的话，那就离开瑞穗家……是这么预定的吧。结果变成真的了」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/miz04b.png"]
-[voice storage="data1/ボイス/v_miz3619.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そんなこともあったね……そのときは冗談のつもりだったけど」
-[p]
-[voice storage="data1/ボイス/v_miz3620.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「気持ちをこめて言ったことって、現実になるのかもしれない。朝日が言ったことも全部、現実になっているでしょう？」夢は現実に訪れたりはしない。叶うことはないなんて、一度は諦めていたこともあった。……けれど、今の僕は違うと言い切れる。夢はずっと遠くに存在し続けて、そこに辿り着くための道を探すことが、生きていくということなんだと。
-[p]
-[voice storage="data11/ボイス/v_asa2347.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「僕の夢は……デザイナーになることだった。今は、少しだけ違ってる」
-[p]
-[voice storage="data11/ボイス/v_asa2348.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……これからも輝きを増していく瑞穂のそばで、ずっと見てる。君の夢が、僕の夢でもあるんだ」
-[p]
-[voice storage="data1/ボイス/v_miz3621.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……ありがとう、朝日。そして……遊星さん」
+亾v_miz3619亂花之宫瑞穗亃「的确有那么一回事呢……不过那时候我是在开玩笑啦」亾v_miz3620亂花之宫瑞穗亃「富含感情的话语，或许会成为现实。朝日所说的全部，也会变成现实吧？」梦境不会降临在现实中。也曾放弃过无法实现的事情。……但是，如今的我可以肯定地说那是错的。梦想一直都存在于那遥远的彼方，寻找去往那里的道路，这就是所谓的生存。亾v_asa2347亂小仓朝日亃「我的梦想……曾经是成为一名设计师。不过现在，有了些许的改变」亾v_asa2348亂小仓朝日亃「……从今往后在不断闪耀的瑞穗身边，一直守护着你。你的梦想，也是我的梦想」亾v_miz3621亂花之宫瑞穗亃「……谢谢你，朝日。另外……游星」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/miz04a.png"]
 [cm]
-恥ずかしそうに言う瑞穂。遊星さんか……やっぱり嬉しいな、男としても認めてもらえるっていうことは。
+瑞穗羞涩地说着。游星么……果然还是会开心啊，能够作为男生被认可这件事情。
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/miz04d.png"]
-[voice storage="data1/ボイス/v_miz3622.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……私は……朝日のデザインも、好きよ。あたたかい感じがして……」
-[p]
-[voice storage="data1/ボイス/v_miz3623.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……すぅ……すぅ……」
-[p]
-[voice storage="data11/ボイス/v_asa2349.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……ありがとう」眠る間際の瑞穂の言葉が、僕に新しい目標を生む。そして、揺るぎない誓いに変わっていく。瑞穂と二人でデザインをした服を作りたい。そして、彼女に着てもらおう。花之宮と大蔵が婚姻を結ぶことになれば……いや、その前にも乗り越えなければならないことはいっぱいあるけれど。彼女と一緒なら、僕はもう迷わない。彼女を守り続けていく……そうして、幸福になろうと思う。「生まれてきて幸せです」。そう、母さまに言ったころの頃の僕が、心のどこかで笑う。そのころの僕に、今は胸を張って言うことができる。苦しいこと、哀しいこともあるけれど……きみは大切な人に出会い、生涯幸せであり続けるんだと。
+亾v_miz3622亂花之宫瑞穗亃「……我……也喜欢朝日的设计哦。能让人感到温暖……」亾v_miz3623亂花之宫瑞穗亃「……呼……呼……」亾v_asa2349亂小仓朝日亃「……谢谢」在快要睡着之前，瑞穗所说的那些话，让我有了全新的目标。并且，也成为了不可动摇的誓言。我想把和瑞穗共同的设计制成衣服。并且，让她穿上。如果花之宫家和大藏家要联姻的话……不，在那之前还有很多需要渡过的难关。只要和她在一起，我就不会迷茫。我想一直守护她……那么，便就能获得幸福。「能来到这个世界我很幸福」。嗯，和母亲大人说出这般话的时候，我在心里开心的笑了。如今的我，能够挺起胸膛地对那时候的我说。会有痛苦，会有悲伤……不过你将会和重要的人相遇，一生幸福美满下去。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -141,4 +90,4 @@
 [stopse channel="1"]
 [stopse channel="2"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/H_EP.ks" target="*MAIN"]
+[jump storage="scenario/本編/h_ep.ks" target="*MAIN"]

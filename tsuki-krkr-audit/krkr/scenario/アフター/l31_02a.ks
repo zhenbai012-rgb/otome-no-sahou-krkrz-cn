@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"新体制による桜屋敷の華やかなる誕生\"|\"１月上旬\""]
+[scenetitle arg="\"新制度下的樱公馆华丽诞生\"|\"1月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -13,7 +13,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/アフター/L31_02B.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02b.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -27,7 +27,7 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="bg/月切り替わり画面_01月"]
+[image layer=base page=fore storage="bg/寧愗傝懼傢傝夋柺_01寧"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
@@ -35,202 +35,123 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg04a.png"]
 [playbgm storage="data1/音楽/bgm10.ogg"]
-[voice storage="data12/ボイス/v_y4031001.ogg"]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「それで、お嬢様とのイギリス旅行どうだったの？　なんだっけロンドン？」
+亾v_y4031001亂女仆A亃「那么，你和大小姐的英国旅行如何？是去了伦敦吗？」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data13/ボイス/v_asa31019.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、マンチェスターです。ロンドンよりも更に北の位置にあるので、今の時期はとても寒かったです」
+亾v_asa31019亂小仓朝日亃「不，是曼彻斯特，是比伦敦更北的地方，所以这时候非常寒冷」
 [p]
 [layopt layer=6 page=fore visible=false]
-[voice storage="data12/ボイス/v_y4131001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「イギリスってどのくらい北なんだっけ？　北海道くらい？」
+亾v_y4131001亂女仆B亃「英国有多北？和北海道差不多吗？」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data12/ボイス/v_y4031002.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「あんた、いいとこのお嬢様大学出てるんだからさあ。北海道よりはるか北。ぜんぜん北」
+亾v_y4031002亂女仆A亃「你啊，好歹也是不错的大小姐大学出身的吧。比北海道更北，完全在北方」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_y4131002.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「そうなの？　え、じゃあ寒くないの？」
+亾v_y4131002亂女仆B亃「是吗？诶，那么不冷吗？」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data12/ボイス/v_y4031003.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「だから朝日が寒いって言ったのに。聞いてた？」
+亾v_y4031003亂女仆A亃「所以朝日都说了很冷，你没在听吗？」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_y4131003.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「聞いてたけど、そういう寒さじゃなくてさあ。だって北海道より北でしょ？　骨まで凍る寒さっていうの？　あー寒いのやだやだ。雪なんかすごくて、もう動けないでしょ？」
+亾v_y4131003亂女仆B亃「在听啊，但不是那种冷吧，因为比北海道更北对吧？意味着冰冷刺骨？啊，寒冷好讨厌好讨厌，雪这么大，已经动不了了吧？」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data13/ボイス/v_asa31020.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの国は雪があまり降りませんね。もし降られていたら厄介でしたが、ずっと曇り空でした」
+亾v_asa31020亂小仓朝日亃「那个国家几乎不下雪呢，要是下了就麻烦了，好在一直都是多云」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_y4131004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「なんで降らないの？　お嬢様って晴れ女？　いや曇り女？」
+亾v_y4131004亂女仆B亃「为什么不下雪？大小姐是晴女？不，云女？」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data12/ボイス/v_y4031004.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「だーから、イギリスには雪があんま降らないんだって、朝日が言ってるのに」
+亾v_y4031004亂女仆A亃「所以说，英国基本上不下雪，朝日都说了的」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_y4131005.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「だって北で冬で寒いのに降らないって方がおかしくない？　普通そう思うって。思うよね、朝日？」
+亾v_y4131005亂女仆B亃「但是在北方寒冷的冬天不下雪反而很奇怪吧？一般都会这么想的。你也这么认为吧，朝日？」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data13/ボイス/v_asa31021.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうですね、私も日本で育っていれば、冬は雪が降るものと思ってしまうかもしれません」
+亾v_asa31021亂小仓朝日亃「是啊，要是我也在日本长大的话，说不定对冬天必然下雪深信不疑」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_y4131006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「北海道より北なんて想像するだけで、あーさむさむ。聞いてるだけで寒くなってきた。でも行きたいなあ、ロンドン」
+亾v_y4131006亂女仆B亃「比北海道更北什么的，光是想象就觉得『啊——好冷好冷』。光听着听着就感到冷了，但是好想去啊，伦敦」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data12/ボイス/v_y4031005.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「マンチェスターだっての。寒いの嫌だ嫌だ、って言っておいて結局行きたいってどういうことよ」
+亾v_y4031005亂女仆A亃「说了是曼彻斯特。刚才说寒冷好讨厌好讨厌，结果又说想去，到底闹哪样啊」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_y4131007.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「イギリス行けるなら寒くても我慢するよ。でも海外は高くて行けないなあ」
+亾v_y4131007亂女仆B亃「要是能去英国的话，就算再冷我也会忍耐哦，但是国外太贵了去不了啊」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data13/ボイス/v_asa31022.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「では寒い場所繋がりで北海道へ行くのはどうでしょう」
+亾v_asa31022亂小仓朝日亃「那就去同样冷的北海道怎么样」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_y4131008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「いや寒い場所で繋げなくていいよ。嫌だよ寒いところ。でも北海道は行きたいなあ」
+亾v_y4131008亂女仆B亃「不，不必去同样冷的地方了。好讨厌寒冷的地方啊，但是我想去北海道啊」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data12/ボイス/v_y4031006.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「冬の北海道はどうやっても寒いよ。寒いの我慢するか、北海道行くの我慢するかどっちかにしなよ」
+亾v_y4031006亂女仆A亃「冬天的北海道不管怎样都很冷哦。是忍耐寒冷呢，还是忍住不去北海道呢，你倒是选一个呀」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_y4131009.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「寒くない冬の北海道へ行きたい」
+亾v_y4131009亂女仆B亃「我想去不冷的冬天的北海道」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data12/ボイス/v_y4031007.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「そんな北の国は存在しないよ」
+亾v_y4031007亂女仆A亃「那种北方国度不存在哦」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_y4131010.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「だって寒いのは嫌だけど、いくら丼は食べたーい」
+亾v_y4131010亂女仆B亃「可是，我虽然讨厌寒冷，但是想吃鲑鱼子盖饭啊」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data13/ボイス/v_asa31023.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、私、鮭といくらの親子丼がいいです」
+亾v_asa31023亂小仓朝日亃「啊，我就点个鲑鱼及鱼子盖饭吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_y4031008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「え、だったら私、ジンギスカン食べたい。あと、うに！　カニ！」
+亾v_y4031008亂女仆A亃「诶，既然这样，我想吃成吉思汗锅。还有，海胆！螃蟹！」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_y4131011.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「そだ、お屋敷のメイドで社員旅行とかないの？　ねえ朝日、ルナ様にお願いしといてよ。北海道！　北海道！」
+亾v_y4131011亂女仆B亃「对了，公馆的女仆们来个集体旅行吧？喂，朝日，你去跟大小姐说说吧。北海道！北海道！」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data12/ボイス/v_y4031009.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「ほったって！　ほったって！」
+亾v_y4031009亂女仆A亃「帆～立～贝！帆～立～贝！」
 [p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_y4131012.ogg"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「くっまにく！　くっまにく！」
+亾v_y4131012亂女仆B亃「熊～肉！熊～肉！」
 [p]
-[faceimg file="その他/FAC_0018"]
-[voice storage="data12/ボイス/v_y4031010.ogg"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「それはヤだよ！」
+亾v_y4031010亂女仆A亃「那个不要啊！」
 [p]
-[faceimg file="その他/FAC_0017"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-桜屋敷のみんなで旅行なんて楽しそうだ。今度ルナに話してみたい……けど、今回の墓参りのような事情がない限り、彼女自身が旅行できないだろうし、やっぱりやめておこうかな。
-[p]
-[voice storage="data12/ボイス/v_ufj31001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら、なんの騒ぎですの。デッカイドーの話ですの？」
-[p]
-[layopt layer=3 page=fore left=$c_right top=0]
-[layopt layer=3 page=fore visible=true]
-[layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[layopt layer=4 page=fore left=$c_left top=0]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data12/ボイス/v_min31001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「まーたユーシェは変な単語教えられて。デッカイドーじゃなくてホッカイドー」
-[p]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
-[voice storage="data12/ボイス/v_y4031011.ogg"]
-[cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「あ！　お嬢様方、おはようございます」
-[p]
-[faceimg file="その他/FAC_0017"]
-[voice storage="data12/ボイス/v_y4131013.ogg"]
-[cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「お騒がせして申し訳ありません、ほほほ。朝日、ここは任せた。あとで時間に遅れないようにね」
-[p]
-[faceimg file="その他/FAC_0018"]
-[playse storage="data5/効果音/se112.ogg" channel="1"]
-[cm]
-お喋りしていたことが八千代さんにバレると叱られるので、先輩メイドの二人は全力でこの場から逃げた。僕なら仲がいいからフォローできると踏んでのことだろう。
-[p]
-[voice storage="data13/ボイス/v_asa31024.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「おはようございます。今朝は皆さん、随分とお早いですね」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_min31002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そう？　私、いつもこんなもんだよ。毎朝走ってるから。そしたら朝日の声で北海道とか聞こえたから、なんじゃいと思って」
-[p]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[stopse channel="1"]
-[voice storage="data12/ボイス/v_miz31001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「マンチェスター……とも聞こえたけど、イギリス旅行の話？」
+樱公馆的大家一起旅行什么的好像很好玩。下次试着跟露娜说一下……但是，如果没有这次的扫墓之类的事情，她自己大概是不能旅行的吧，果然还是算了吧。亾v_ufj31001亂尤希尔亃「哎呀，在吵什么的说？大海道的话题的说？」
 [p]
 [layopt layer=2 page=fore left=$left top=0]
 [layopt layer=2 page=fore visible=true]
@@ -244,87 +165,105 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data13/ボイス/v_asa31025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、はい。と言っても観光したわけではないので、覚えているのは寒かった記憶しかないのですが」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31026.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「皆さまのご実家でのお話の方が楽しそうです。お正月はいかがでしたか？」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_miz31002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私は花之宮本家、分家が集まっての年始会があって、人と挨拶してるだけで終わっちゃった」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_04.png"]
-[voice storage="data12/ボイス/v_min31003.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うちも地元のみんなと久しぶりに会ったから、次から次に色んな友だちの家を連れまわされて。ごはん食べてたら終わっちゃった」
+亾v_min31001亂柳之濑凑亃「尤希又被教了奇怪的单词，不是大海道，是北海道」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
-[voice storage="data12/ボイス/v_ufj31002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私なんて、湊や瑞穂、それにルナと朝日までいないから、サーシャと二人きりでしたのよ。年始だからとテンションの上がったサーシャのポージングを無視するのは大変でしたわ」
+亾v_y4031011亂女仆A亃「啊！大小姐们，早上好」
+[p]
+[faceimg file="偦偺懠/FAC_0017"]
+[cm]
+亾v_y4131013亂女仆B亃「对不起吵到你们了，嚯嚯嚯。朝日，这里就交给你了，等下别迟到哦」
+[p]
+[faceimg file="偦偺懠/FAC_0018"]
+[playse storage="data5/効果音/se112.ogg" channel="1"]
+[cm]
+如果说闲话的事被八千代小姐知道了的话会挨训的，所以两位女仆前辈飞速溜之大吉了。而我跟八千代小姐关系比较好，还能够顶住，因此她们就把后事留给我了吧。亾v_asa31024亂小仓朝日亃「早上好，大家今早起得相当早呢」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_min31002亂柳之濑凑亃「是吗？我啊，一直都是这个时间哦，因为每天早上要跑步。然后听见了朝日的声音在说北海道之类的，心想你们在聊什么呢」
+[p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
+[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
+[stopse channel="1"]
+[cm]
+亾v_miz31001亂花之宫瑞穗亃「还有曼彻斯特……也听到了，在说英国旅行的事情吗？」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_01.png"]
+[cm]
+亾v_asa31025亂小仓朝日亃「啊，是的。话虽如此，我们并不是去观光的，留下的记忆也只有寒冷而已」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_asa31026亂小仓朝日亃「还是大家老家的话题似乎更有意思一些，正月过得怎么样？」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_miz31002亂花之宫瑞穗亃「我因为有花之宫本家、分家聚集的年始会，光是和人们打招呼就过完了」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
+[cm]
+亾v_min31003亂柳之濑凑亃「我也因为和老家的人们久别重逢，被各种朋友拉着去到处串门，在吃饭中过完了」
+[p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
+[image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
+[cm]
+亾v_ufj31002亂尤希尔亃「我呢，因为凑、瑞穗、还有露娜和朝日不在的缘故，只好和萨莎两个人一起过年呢。萨莎因为新年而情绪高涨，光是无视她的姿势就已经很辛苦了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_06.png"]
-[voice storage="data12/ボイス/v_ufj31003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「まあ日本の年越しは初めてですから楽しめました。日本人は、みな元日に山へ登るのですわよね？」
+亾v_ufj31003亂尤希尔亃「嘛，因为是第一次在日本过年，也算比较开心了。日本人都会在元旦那天去登山的说吧？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
-[voice storage="data12/ボイス/v_ufj31004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「タカオザンの頂上で見るゴ・ライコウは大変素敵でした。良い経験をしましたわ、オホホホホホ」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data9/立ち絵/花之宮瑞穂/miz_s_2_2_07.png"]
-[layopt layer=3 page=fore visible=true]
-[layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_07.png"]
-[cm]
-ああユルシュール様、またしてもサーシャさんに嘘を教えられて。湊も瑞穂様もわかってはいるはずだけど、にこやかに微笑んでいた。
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_2_00.png"]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_1_00.png"]
-[voice storage="data12/ボイス/v_ufj31005.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「随分な人出なので驚きましたわ。山登りは大変で、寒さもかなりきつかったのですが、あの清々しさと美しさはとても気に入りました」
+亾v_ufj31004亂尤希尔亃「在高尾山的山顶观看日出真是非常壮丽，我有了一次不错的体验，哦呵呵呵呵呵（注：高尾山在关东山地的东部边缘，位于距东京都中心50千米左右的地方，海拔599米）」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
-[voice storage="data12/ボイス/v_ufj31006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「湊や瑞穂はどんな山へ登ったんですの？　来年は二人と同じ山へ登りたいですわ」
+啊，尤希尔大人又被萨莎小姐给骗了，凑和瑞穗大人应该也明白，不过她们都笑而不语。
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_02.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
+[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_02.png"]
+[cm]
+亾v_ufj31005亂尤希尔亃「热闹的人流把我都惊呆了，登山太辛苦了，冻得人瑟瑟发抖，但是那种清爽和美丽我特别喜欢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_09.png"]
-[voice storage="data12/ボイス/v_min31004.ogg"]
+[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「別に日本人は正月だからって山登んないよ」
+亾v_ufj31006亂尤希尔亃「凑和瑞穗，你们登了什么山的说？我想明年去登和你们一样的山的说」
+[p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
+[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
+[cm]
+亾v_min31004亂柳之濑凑亃「日本人并不一定要在正月登山哦」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
@@ -332,14 +271,13 @@
 [cm]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
-[playse storage="data5/効果音/se149.ogg" channel="1"]
-[voice storage="data12/ボイス/v_ufj31007.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですわ！？」
+[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
+[playse storage="data5/効果音/se811.ogg" channel="1"]
+亾v_ufj31007亂尤希尔亃「的说！？」
 [p]
 [font size="40:40"]
 [cm]
-来年が気の毒になったのか、湊はユルシュール様に真実を教えてあげた。
+或许是不想看到她来年继续犯傻，凑把真实情况告诉了尤希尔大人。
 [p]
 [font size="24:24"]
 [layopt layer=3 page=fore visible=true]
@@ -347,139 +285,115 @@
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_06.png"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_02.png"]
-[voice storage="data12/ボイス/v_min31005a.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「や、ただ私もスキーは行ったよ。滋賀の北の方は雪がすんごいからね。雪質もいいんだよー」
-[p]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
-[stopse channel="1"]
-[voice storage="data12/ボイス/v_miz31003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私も以前から出雲大社や吉野へお参りしたいと思っていたから、いつかユーシェも一緒に行きましょう？」
+亾v_min31005a亂柳之濑凑亃「不过，我也去滑雪了哦。因为滋贺北方的雪非常厉害呢，雪质也很好哦」
+[p]
+[stopse channel="1"]
+[cm]
+亾v_miz31003亂花之宫瑞穗亃「我也是因为从以前就想去出云大社和吉野等地方参观所以才去的，以后有机会的话尤希也一起去吧？（注：出云大社位于岛根县出云市，是日本最古老的神社之一）」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_04.png"]
-[voice storage="data12/ボイス/v_ufj31008.ogg"]
+[image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あ、あら、やっぱり皆さん、山登りをして過ごすのですわね？　安心しましたわ」
+亾v_ufj31008亂尤希尔亃「哎、哎呀，果然大家过节时都去登山了的说呢，我安心了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_09.png"]
 [cm]
-ユルシュール様の誤解が解けるのはいつになるんだろう。でも本人が楽しんでるのならいいのかもしれない。
-[p]
-[voice storage="data12/ボイス/v_min31006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、あとで朝日にも滋賀のお土産渡すね。バウムクーヘンとお茶がおいしいよ」
+尤希尔大人的误解什么时候能解开呢？不过如果她本人很开心的话也无所谓吧。亾v_min31006亂柳之濑凑亃「啊，稍后也有送给朝日的滋贺特产呢，年轮蛋糕和茶都很美味哦」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data12/ボイス/v_miz31004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「京都のお茶もあるの。他にもみんなへのお土産が山ほどあるから」
+亾v_miz31004亂花之宫瑞穗亃「还有京都的茶，给大家的其他礼物也堆积如山」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
-[voice storage="data12/ボイス/v_ufj31009.ogg"]
+[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_04.png"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「先ほど見ましたが、本当に山のようでしたわ。あれだけの量、誰が食べますの？」
+亾v_ufj31009亂尤希尔亃「刚才看过了，真的像山一样呢。那么大的量，谁吃啊？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_02.png"]
-[voice storage="data13/ボイス/v_asa31027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は日本のお菓子にそれほど詳しくないので楽しみです。ありがたくいただきます」
+亾v_asa31027亂小仓朝日亃「我对日本的点心没那么熟悉，所以很期待，满怀感激地接受您的好意」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_min31007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、どういたしまして。それじゃ朝日も、はいイギリス土産」
+亾v_min31007亂柳之濑凑亃「嗯，不客气。那么朝日也把英国特产拿来吧」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[voice storage="data13/ボイス/v_asa31028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ」
+亾v_asa31028亂小仓朝日亃「诶」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_min31008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「よこせや」
+亾v_min31008亂柳之濑凑亃「拿来呀」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_08.png"]
-[voice storage="data13/ボイス/v_asa31029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「イングランドのお土産はルナ様から皆様へお渡しできればと……」
+亾v_asa31029亂小仓朝日亃「我想着英格兰的特产如果由露娜大人送给大家的话……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_min31009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そっか、同じ場所行ったんだもんね。じゃあお土産話でいいや、面白いことあった？」
+亾v_min31009亂柳之濑凑亃「是吗，你们去了相同的地方呢。那么说点旅行见闻也行，有什么有趣的事吗？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[voice storage="data13/ボイス/v_asa31030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、申し訳ありません。できればゆっくりとお話ししたいのですが、生憎いまから朝礼なんです」
+亾v_asa31030亂小仓朝日亃「啊，非常抱歉。如果可以的话我想慢慢讲来，但是很不巧现在要去参加早会了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「今朝はルナ様も参加されての特別朝礼なので、遅れるわけにはいかないんです」
+亾v_asa31031亂小仓朝日亃「今早是露娜大人也参加的特别早会，一定不能迟到」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_miz31005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「特別？　もしかして昨日言ってたあれのこと？」
+亾v_miz31005亂花之宫瑞穗亃「特别？莫非是昨天说过的那件事？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_00.png"]
-[voice storage="data13/ボイス/v_asa31032.ogg"]
+[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_01.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。後ほど皆様のお部屋へ挨拶に回ると思います」
+亾v_asa31032亂小仓朝日亃「是的，我想过一会儿，我们会去大家的房间依次拜访的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_ufj31010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「メイドの朝礼になんて私は興味ありませんわ。瑞穂、ここでお茶でもしていましょう」
+亾v_ufj31010亂尤希尔亃「女仆的早会我没有兴趣。瑞穗，我们就在这儿喝茶吧」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
-[voice storage="data12/ボイス/v_min31010.ogg"]
+[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_01.png"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えー、ちょっと参加したいけどなー。だけど私も七愛待たせてるから走ってくる」
+亾v_min31010亂柳之濑凑亃「诶，我有点想参加呢。但是七爱正在等我，所以我也要走了」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
 [cm]
-湊は着替えに、ユルシュール様と瑞穂様は自分たちの従者に紅茶の準備を始めさせた。僕も玄関へ急ごう。
+凑去换衣服了，尤希尔大人和瑞穗大人让自己的仆从开始准备红茶，我也急忙走向玄关。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -488,49 +402,42 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
 [layopt layer=4 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
+[cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg03a.png"]
+[layopt layer=2 page=fore visible=false]
+[layopt layer=3 page=fore visible=false]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[playbgm storage="data1/音楽/bgm13.ogg"]
-[voice storage="data12/ボイス/v_yat31001.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「――というわけで、昨年末から連絡していた通り、本日より二名の新人が当家のメイドとして加わります」
-[p]
-[voice storage="data12/ボイス/v_yat31002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「基本的にはお嬢様付きとなるため、皆さんとは業務そのものが異なります。これまで小倉さんが担当していた仕事を引きついでもらうことになります」
+[playbgm storage="data1/音楽/bgm13.ogg" time="3000"]
+亾v_yat31001亂山吹八千代亃「——因此，和去年年底联系的一样，从今天开始有两名新人作为本公馆的女仆加入我们」亾v_yat31002亂山吹八千代亃「她们是以成为大小姐的贴身女仆为出发点的，所以和大家的工作内容有所不同。这就要求她们得继承之前小仓小姐所担当的工作」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_yat31003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「彼女のたちの教育係ですが、他に兼任者のいない部署ということもあり、小倉さんに担当していただきます」
+亾v_yat31003亂山吹八千代亃「至于她们的指导员，因为没有安排其他的人兼任，所以请小仓小姐担任」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
+亾v_asa31033亂小仓朝日亃「好的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_yat31004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「新人二名は未経験者です。新学期まで時間もありませんし、受験に向けての勉強で忙しいとは思いますが、当家のメイドとして最低限恥ずかしくないようになるまで指導してください」
+亾v_yat31004亂山吹八千代亃「两位新人都没经验，新学期开学之前已经没有时间了，备考的学习应该也很忙，但是在她们成为最起码不会给本公馆丢脸的女仆之前，请给予指导帮助」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [cm]
-今日から桜屋敷に新しいメイドが加わることになった。僕がこの屋敷へやってきて以来、十ヵ月ぶりの新人だ。その理由となったのは、もちろん僕の事情だった。
+从今天开始，新的女仆加入了樱公馆。从我来到这个公馆以来，阔别十个月终于又有新人了。其中的原因，当然是我的事情。
 [p]
 [cm]
 [cm]
@@ -541,21 +448,21 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
-僕はユルシュール様や瑞穂様に性別を明かした。それとショーの当日、男として会場に顔も出した。まだバレたという話は聞かないけど、一度男として学院へ足を踏みいれた以上、もう女装を続けるつもりはない。つまり女子部には通えなくなる。そうでなくても、来年度からは男子部に正式な入学を果たすつもりだ。だからルナは代わりの付き人を探す必要があった。本音を言えば少し寂しいし、残念だ。ルナの側を離れたくない気持ちもあるし、彼女の付き人は僕こそがという自負もある。一年間、才能ある人の側で授業を受けるのは楽しかった。その居場所がなくなるのは悲しい。だけど僕には、ルナの新しい付き人を受けいれなければいけない事情があった。
+我对尤希尔大人、瑞穗大人公开了自己的性别。而且在菲利展当日，以男性的身份在会场露脸了。虽然尚未听说已经暴露，但是一度作为男性踏入那个学校之后，我已经不想继续女装了。也就是说，我不能再去女子部上学了。即使不是这样，我也已经做了「从明年开始在男子部正式入学」的打算，所以露娜大人需要寻找替代我的贴身女仆。说实话稍微有点寂寞，令人遗憾。其实我并不想离开露娜身边，而且我也有「她的贴身女仆只能是我」的自负。这一年间，在有才能的人身边听课很开心，失去那个位置是一件悲伤的事。但是对我来说，有必须接受露娜的新贴身女仆的原因。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-フィリア女学院の授業には外出を伴う教科がある。ルナはその健康上の理由で、日中は外を出歩くことができない。強い日差しはその肌に傷を残す恐れがある。
+菲利亚女子学院的授课有伴随着外出的科目。露娜因为健康上的原因，不能在阳光下外出行走，强烈的日光可能会在她的皮肤上留下伤痕。
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=0 top=720]
 [image layer=11 page=fore storage="data2/画像/bg/bg12f.png"]
-にも関わらず、僕が自分の部屋へ閉じこめられている間、ルナは「小倉朝日」は在籍しているものだと主張するために、日傘を使って外へ出ることを厭わなかった。新しい人間を雇わずに、僕の居場所を守ってくれた。その肌に痛みが走ることも恐れずに。
+尽管如此，在我被关进自己房间的那段时间，露娜为了主张「小仓朝日」确有其人，不辞辛苦打着遮阳伞外出。没有雇佣新人，守护了我的地位，甚至不怕肌肤遭受的痛苦。
 [p]
 [cm]
 [cm]
@@ -563,7 +470,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-その話を知った時に、僕は自分の気持ちのために彼女を傷付けてはいけないと思った。だから自分で彼女の部屋を訪れ、どうか新しい付き人を探してほしいと願いでた。
+知道这些事情以后，我认为不能再为了顾及自己的感受而伤害她了，所以我亲自造访她的房间，请求她寻找新的贴身女仆。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -572,7 +479,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-ルナは「君が私の側を他人に譲るとは思わなかった」と少し僕をからかった後で「ありがとう」と小さく添えて僕を抱きしめてくれた。
+露娜说「没想到你会把我的身边让给其他人」这样稍微揶揄我之后，伴随着小声的「谢谢」给了我一个拥抱。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -583,13 +490,13 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
-だから僕は、新しくルナの付き人を務める女性に感謝をしなくてはいけない。そこに一片の邪な感情が入ることは絶対に許されない。それは自らの手で「ルナを傷付ける」と公言するに等しい。
+所以我必须感谢来担任露娜贴身女仆的新女性。在这件事情上绝不允许掺入一点自私的感情，因为那和亲手伤害露娜没什么区别。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
-この気持ちと似たものは、八千代さんも抱えていたかもしれない。彼女は僕を頼りにしてくれている。自分も同じようにできるとは限らないけど、優しく、厳しく、愛情を持って接するようにしよう。
+八千代小姐可能也有过和我类似的心情，但她还是把露娜托付给我了。虽然我不一定能做到像她那样，但是尽量温柔地、严格地、带着关爱对待新人吧。
 [p]
 [cm]
 [cm]
@@ -599,84 +506,65 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg03a.png"]
-[voice storage="data12/ボイス/v_yat31005.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「教育係は小倉さんですが、他の皆さんも、困っているようなら助言を与え、至らないと思った点があれば迷わず注意してください」
+亾v_yat31005亂山吹八千代亃「虽然指导者是小仓小姐，但其他人也要在她们遇到困难的时候给予帮助，如果有认为做得不够的地方，请毫不犹豫地指出来」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_yat31006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「くれぐれも、いま当家で過ごしているお嬢様方に迷惑の掛かることがないように。彼女たちの恥は当家の恥、引いては自分の恥だと思って行動を見守ること」
-[p]
-[voice storage="data13/ボイス/v_asa31034.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
+亾v_yat31006亂山吹八千代亃「我反复强调下，不要给现在住在本公馆的大小姐们添麻烦。新人的耻辱也是本公馆的耻辱，引申一下就是自己的耻辱，请带着这种想法留意她们的举动」亾v_asa31034亂小仓朝日亃「是」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-今までど新人の位置に甘えていた部分もあるし、先輩としてこれからは気を引きしめなくちゃいけない。
-[p]
-[voice storage="data12/ボイス/v_yat31007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「小倉さんのように優秀な方なら何の心配もないのですが」
+一直在新人的位置上受到不少照顾，作为前辈今后必须振作起来。亾v_yat31007亂山吹八千代亃「如果是像小仓小姐这样优秀的人的话，我就放心了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31035.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ」
+亾v_asa31035亂小仓朝日亃「呃」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_yat31008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「まあ彼女は特別です。同じ動きを期待するのはやめてください。私とお嬢様も、小倉さんと同じ務めを一人でこなすのは不可能だと判断し、二名の採用をすることに決めました」
+亾v_yat31008亂山吹八千代亃「嘛，她是特别的。请不要期待新人会有和她一样的表现。我和大小姐也断定一个人不可能完成与小仓小姐同样的职务，于是决定采用两名新人」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[voice storage="data13/ボイス/v_asa31036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様と八千代さんが……」
+亾v_asa31036亂小仓朝日亃「露娜大人和八千代小姐……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-それほど僕の仕事を評価してくれていたなんて。普段はまず口にすることがないから、その分、僕の感動も大きい。
-[p]
-[voice storage="data13/ボイス/v_asa31037.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ありがとうございます。皆様が安心して仕事を任せられる後進を育ててみせます。教育係・小倉朝日、やる気マンゴスチンです」
+竟然对我的工作评价这么高。因为平时基本上没说过这种话，所以我也相当感动。亾v_asa31037亂小仓朝日亃「非常感谢。我会努力培养出能够让大家安心委托工作的后辈。指导者小仓朝日，干劲满够思亲（译注：满够思亲/マンゴスチン/mangosteen是热带水果山竹，朝日的本意可能是“干劲满满”）」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_yat31009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「つまらないギャグは挟まないでください」
+亾v_yat31009亂山吹八千代亃「请不要插入无聊的噱头」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_08.png"]
 [cm]
-僕がやる気を出しすぎると、大抵の場合はほどほどでいいと釘を刺される。あと、つまらないって言われた。
+正在斗志昂扬的时候却被当头一棒，似乎在说「大部分场合可以适可而止」，还被说了「无聊」。
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data12/ボイス/v_yat31010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「では皆さんの前で挨拶をしてもらいます。呼んできますからここで待機していてください」
+亾v_yat31010亂山吹八千代亃「下面请她们在大家面前打个招呼。我去把她们叫来，请大家在这里等一下」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
 [cm]
-八千代さんが姿を消すと、周りの先輩たちが小さく囁きあった。やっぱりみんな興味をそそられているんだ。かくいう僕も、寂しさよりも期待の方が高まってきた。ようし、教育係がんばるぞ！
+八千代小姐的身影消失之后，周围的前辈们开始交头接耳，新人的到来果然勾起了大家的兴趣。就连说了佳句的我也不再寂寞，期待愈发高涨起来。很好，指导者加油！
 [p]
 [layopt layer=8 page=fore left=$c_left top=0]
 [layopt layer=8 page=fore visible=true]
@@ -687,49 +575,35 @@
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_00.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「…………」
+亂小仓朝日亃「…………」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-[font size=20 color=0xffffff]【メイド全員】[/font][r]「…………」
-[p]
-[voice storage="data12/ボイス/v_mom31001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「皆さま、はじめまして。この度、桜小路家へ仕えることになった樅山紅葉です」
+亂所有女仆亃「…………」亾v_mom31001亂枞山红叶亃「大家好，初次见面。我是这次来樱小路家工作的枞山红叶」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_mom31002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「生まれは広島です。桜小路家の出資する縫製工場を父が経営していて、今回はその縁でお声が掛かりました」
-[p]
-[voice storage="data12/ボイス/v_mom31003.ogg"]
-[cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「将来は家業の助けになればと思い、服飾学校へ通うつもりでいました。一流の学校で学ばせていただける今回のお話は、願ってもない機会だと思っています」
+亾v_mom31002亂枞山红叶亃「我出生在广岛，父亲经营着樱小路家投资的缝制工场，这次是因为这层关系而搭上线的」亾v_mom31003亂枞山红叶亃「为了将来帮助家业，我打算进入服装学校上学。这次听说可以让我去一流的学校学习，我觉得这是一个求之不得的机会」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_mom31004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「『服飾』の面でルナお嬢様を支えられるよう尽力いたします。どうかよろしくお願いします」
+亾v_mom31004亂枞山红叶亃「我会为了能在『服装』方面支持露娜大小姐而尽力，恳请多多关照」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_03.png"]
 [cm]
-樅山さんは最後に深々とお辞儀をして挨拶を終えた。
+枞山小姐最后深深一鞠躬，结束了她的致辞。
 [p]
 [playse storage="data5/効果音/se203.ogg" channel="1"]
 [cm]
-まともだ。それが普通なんだけど、挨拶があまりにまとも過ぎて僕は心配になった。ルナは少し変わった性格の子を好む傾向があるから。
-[p]
-[voice storage="data12/ボイス/v_iyo31001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私は八十島です」
+中规中矩。虽然这也很正常，但是致辞太中规中矩了，让我有点担心起来。因为露娜有一种倾向，喜欢稍微性格稍微有点奇怪的孩子。亾v_iyo31001亂八十岛壹与亃「我是八十岛」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
@@ -738,78 +612,63 @@
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
 [cm]
-そして僕の不安が解消される間もなく、もう一人の新人さんは挨拶を始めた。
-[p]
-[voice storage="data12/ボイス/v_iyo31002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「以前より家事全般の腕を振るえる職場を探していました。料理や掃除の腕には自信があります。力仕事も得意です」
+然后，在我的不安刚刚消解之际，另一位新人开始致辞了。亾v_iyo31002亂八十岛壹与亃「我从以前就在寻找能够施展家务全能的工作，我对自己在料理和扫除等方面的技能很有自信，也很擅长干力气活」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_00.png"]
 [cm]
-はい。得意そうですね、力仕事。
-[p]
-[voice storage="data12/ボイス/v_iyo31003.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「人の為に食事を作り、人の住まう屋敷を磨き、皆さまの健やかな生活を守ることが私の喜びです」
+是的，看起来很擅长呢，力气活。亾v_iyo31003亂八十岛壹与亃「为别人做饭，打扫别人居住的房间，守护大家的健康生活，这就是我的快乐」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_iyo31004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「『家事』の面でルナお嬢様に喜んでいただけるような奉仕をいたします。どうかよろしくお願いいたします」
+亾v_iyo31004亂八十岛壹与亃「我会在『家务』方面为赢得露娜大小姐的满意而努力效劳的，恳请多多关照」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_03.png"]
 [cm]
-性別は？
+性别呢？
 [p]
 [playse storage="data5/効果音/se203.ogg" channel="1"]
 [cm]
-誰もが気になるその疑問に言及はなかった。両手を脇にぴっちりと当て、八十島さんはぐいっと力の込もったお辞儀をした。逞しい。
+没有提到这个无论是谁都会在意的疑问。双手紧紧地抱在腋下，八十岛猛地用力鞠躬，好强壮。
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_04.png"]
 [cm]
-これはまた外見的に個性の大人しめな方と、強烈な方が同時に来たものですね。僕がお二人の教育を担当するのですか。
+又一次，外表看起来个性稳重的人和个性强烈的人同时来了呢。我要给予这两个人教育指导吗？
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_y4031012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【メイドＡ】[/font][r]「朝日」
+亾v_y4031012亂女仆A亃「朝日」
 [p]
-[faceimg file="その他/FAC_0017"]
+[faceimg file="偦偺懠/FAC_0017"]
 [cm]
-鍋島先輩と百武先輩に脇をつつかれた。朝礼中だから当然小声だ。
+锅岛前辈和百武前辈戳了戳我的腰，在早会中当然是小声了。
 [p]
-[voice storage="data12/ボイス/v_y4131014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【メイドＢ】[/font][r]「がんばって」
+亾v_y4131014亂女仆B亃「加油」
 [p]
-[faceimg file="その他/FAC_0018"]
+[faceimg file="偦偺懠/FAC_0018"]
 [cm]
-なぜ同情口調なのでしょう。お二人とも挨拶は極めて正常ですが。
+为什么是同情的语气呢，明明那两个人的致辞都极其正常。
 [p]
 [layopt layer=1 page=fore left=140 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-正常なんですが、この不安はなんでしょう。こんな気持ちは初めてです。ひとを外見で判断してはいけないというのに。
-[p]
-[voice storage="data12/ボイス/v_lun31017.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ま、そういうわけで仲良くやって欲しい」
+虽然很正常，但是这份不安又是什么呢。这种心情还是第一次，明明不能以貌取人。亾v_lun31017亂樱小路露娜亃「嘛，所以希望你们友好相处」
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-ここにきて他人ごとのような言葉を淡々と述べたのは、桜屋敷のご主人様だった。
+来到这里、像事不关己一样淡淡说话的，正是樱公馆的主人。
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
@@ -817,26 +676,20 @@
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_lun31018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ちなみに面接は私が行った。朝日の後任となるため、彼女との兼ね合いについて考慮した人選をしたつもりだ」
+亾v_lun31018亂樱小路露娜亃「顺便说一下，她们是我面试的。这是为了培养朝日的后继、考虑到和她的平衡而做出的人选」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-なるほど、人選を行ったのはルナだったんだ。
-[p]
-[voice storage="data12/ボイス/v_lun31019.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「紅葉は以前から父親の手伝いをして、休みの日は縫製の仕事も手伝っていたらしい。ただしそればかりやっていたため、家事の腕はからきしとのことだ」
+原来如此，人选是露娜做的。亾v_lun31019亂樱小路露娜亃「红叶从以前就在帮她父亲干活，休息日好像也帮忙做缝纫工作。但是由于做的都是这些，所以家务技能一点也不会」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それについての条件は呑んだ上での採用だ。何しろ時間がなかったからな、この短期間の内に私の側で服飾のサポートが務まる人間が見つかっただけでも幸いだ。その他の短所には目を瞑る」
+亾v_lun31020亂樱小路露娜亃「我是在容忍了这些条件之上后采用她的。毕竟时间有限啊，这么短的时间内能够找到在我身边给做服装打下手的人已经很幸运了，其它的缺点就睁一只眼闭一只眼了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -844,83 +697,69 @@
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_lun31021.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だから彼女にはしばらく家事をさせないように。間違っても私の食事など作らせるな」
+亾v_lun31021亂樱小路露娜亃「所以这段时间尽量不要给她安排家务活，即使弄错了也不要让她给我做饭」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-ルナは主に僕の目を見て言った。
-[p]
-[voice storage="data12/ボイス/v_lun31022.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そのために壱与を雇った。彼女は非常に家事の才能がある。料理や整頓の面に関しては朝日と同じほどに気の利く女性だ」
+露娜主要是看着我的眼睛说的。亾v_lun31022亂樱小路露娜亃「为此雇佣了壹与。她是家务全能手，是个在料理和整理方面与朝日不相上下的能干的女性」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-女性だったんだ。もしかして同じ気持ちを共有できるひとが現れたのかもしれないと思ってごめんなさい。
+原来是女性。我还在想莫非出现了能够和我共享心情的人呢，对不起。
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_00.png"]
 [cm]
-サーシャさんなら一目でわかるのかな。僕はまだまだ半人前だ。もちろんこの先、一人前になるつもりはない。
-[p]
-[voice storage="data12/ボイス/v_lun31023.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「新人は半人前で当然。二人合わせて朝日一人分の働きだ」
+如果是萨莎小姐的话，应该一眼就能看出吧，我还是个半瓶水。当然，以后也并不打算成为这方面的专家。亾v_lun31023亂樱小路露娜亃「新人不成熟是当然的，她们两个合起来干了朝日一个人的工作」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-女装男子としては半人前でも、仕事の腕はルナに一人前だと認めてもらっていた。評価に本人の性格を挟まないルナだから、嬉しい方面で少し驚いた。僕もまだメイドとして一年弱なのに。これは喜ぶべきこと……いや、メイドと認められても喜んじゃいけない？いや。以前に桜屋敷へ残れるか残れないかの瀬戸際だった時、一番下っ端でもいいからここへ残りたいと思ったじゃないか。自分がメイドであることは受けいれよう。できれば執事がいいけど「朝日」として残りたいと思ったのも自分だし、この現状の全てに感謝しよう。僕は小倉朝日。桜小路家のメイドだ。
+虽然作为女装男子还是个半瓶水，但是工作技能得到了露娜的合格认可。因为露娜在评价中没有掺入她本人的个性，所以我高兴得有点吃惊。我也明明才当了不到一年的女仆，这是理应高兴的事情……不，作为女仆得到认可也不能高兴啊？不。以前在不知道能不能留在樱公馆的紧要关头，我不是想过「即使是最低下的地位我也想留在这里」吗？接受自己是女仆的事情吧。可以的话，最好是当管家，然而想作为「朝日」留下来的也是我自己，所以这个现状就全部感谢下吧。我是小仓朝日，是樱小路家的女仆。
 [p]
 [layopt layer=7 page=fore left=1190 top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_lun31024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「さて、それじゃ紅葉は私に付いてこい。明日からの授業について、私が必要とすることと、そうでないものの説明をする」
+亾v_lun31024亂樱小路露娜亃「好了，红叶跟我过来。关于明天开始的课程，我要对必要的和不必要的事情做一下说明」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「壱与は朝日に付いて業務の流れを教わること。朝日はひと通りの説明を終えたら、昼食までの家事を彼女に任せてアトリエまで来い」
+亾v_lun31025亂樱小路露娜亃「壹与跟着朝日学习业务流程。朝日在说明完一遍之后，把午饭之前的家务交给她，然后到工作室来」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31038.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「かしこまりました」
+亾v_asa31038亂小仓朝日亃「明白了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_yat31011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「新人二人の分担は決まったようですね。それでは普段通り、桜小路家メイド五訓を唱和してから、業務へ就いてください」
+亾v_yat31011亂山吹八千代亃「看来两位新人的职责分工都已经决定好了呢。那么和平时一样，请先朗诵樱小路家的女仆五训，然后进入各自的工作」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
-[voice storage="data12/ボイス/v_yat31012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「では始めます。一つ、掃除は自らを映す鏡、清潔な環境は清潔な心から」
+亾v_yat31012亂山吹八千代亃「开始吧。第一，扫除是映照自我的镜子，清洁的环境来自清洁的心」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [cm]
-いつもの挨拶が始まり、僕たちは各々の持ち場へ移動した。
+一如既往的仪式开始了，我们走向各自的工作岗位。
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=8 page=fore visible=false]
@@ -938,43 +777,32 @@
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_iyo31005.ogg"]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「小倉先輩。私、先輩の話を聞いて、お会いできるのを楽しみにしていました！　あなたの指導のもとで働けることを嬉しく思います！」
-[p]
-[voice storage="data13/ボイス/v_asa31039.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、よろしくお願いします」
+亾v_iyo31005亂八十岛壹与亃「小仓前辈。我听了前辈的故事以后，很期待和您相会！能在您的指导下工作，我觉得非常开心！」亾v_asa31039亂小仓朝日亃「好的，请多关照」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-先輩・小倉朝日か。そう呼ばれると、以前より桜屋敷に馴染んだ気持ちになった。新人としての恩恵もあるにはあったけど、僕もそろそろメイドとして成長していい時期だ。ようし、ちょっと燃えてきた。先輩として指導をすることに意欲が湧いてきたぞ。ふぁいおー！
+前辈？小仓朝日吗？被这么称呼之后，感觉比以前更熟悉樱公馆了。虽然当新人也有好处，但是我作为女仆也到了应该有所成长的时候了。很好，稍微有点燃起来了。作为前辈来指导新人的欲望涌现出来了，加油！
 [p]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -982,11 +810,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L31_02B.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02b.ks" target="*MAIN"]

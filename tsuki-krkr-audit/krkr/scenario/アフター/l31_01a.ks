@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"訪墓\"|\"１月上旬\""]
+[scenetitle arg="\"扫墓\"|\"1月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -13,7 +13,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/アフター/L31_02A.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -29,16 +29,16 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [playbgm storage="data1/音楽/bgm40.ogg"]
-お母さま。親愛なるお母さま。身体のお加減はいかがでしょうか。あの空に光るお星様の上はいつも快適で、この身のある現世よりも遥かに居心地が良いものと、子供心に空想しがてら、お母さまの健やかなるを願っている次第です。
+母亲大人。亲爱的母亲大人，您的身体还好吗？在那照亮夜空的星星之上，是一个很舒适，比我所在的现世好很多的地方吧——我一边做着这样幼稚的幻想，一边祈祷着母亲大人的健康。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=0 top=720]
 [image layer=base page=fore storage="data2/画像/bg/bg33a.png"]
-[fx kind="ef02" file="effect/回想_白枠"]
-[fx kind="ef01" file="effect/ノイズ_上乗"]
+[fx kind="ef02" file="effect/夞憐_敀榞"]
+[fx kind="ef01" file="effect/僲僀僘_忋忔"]
 [cm]
-ぼくのいるマンチェスターは、ここ一週間ほどの曇り空続き。本日も絶好のお天気、絵に描いたような墓参り日和です。親愛なるお母さま、いつぞやの約束は覚えておられるでしょうか。長らく不義理をいたしました。そのお詫びと言っては的外れも甚だしいのですが、ぼくのお付きあいしている方を紹介するとの約束です。いいえ。
+我所在的曼彻斯特，最近一周持续多云。今天也是绝好的天气，如画一般的扫墓好日子。亲爱的母亲大人，您还记得曾经的约定吗？很久没有尽孝了，把这作为道歉也有点风马牛不相及，但是我和您约好了给您介绍我正在交往的人。不。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -46,28 +46,28 @@
 [fx kind="ef02" file="none" show="false"]
 [fx kind="ef01" file="none" show="false"]
 [cm]
-覚えておられるはずがありません。何故ならぼくは、お母さまと話したわけではないのです。
+您不可能记得。因为我，并没有和母亲大人说过。
 [p]
 [layopt layer=base page=fore visible=false]
 [cm]
-疲労困憊の末に意識を失い、愛しいひとの夢を見ました。その内容について詳しいことは申せませんが、ぼくの心の内を打ちあける大切な告白だったのです。
+在疲劳困倦的末尾，我失去了意识，梦见了心爱的人。关于梦的内容我无法详说，但那是打开我内心壁垒的重要告白。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=1280 top=0]
 [image layer=base page=fore storage="data2/画像/ev/lun09a.png"]
 [cm]
-改めてご報告いたします。このぼくにも、恋人と呼べる方ができました。
+重新向您报告。即使是我，也找到了可以称之为恋人的人。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [cm]
-驚かれるのも当然です。まだ幼子だったあの日以来、あなたと会うのは久しぶりです。
+您会惊讶也是当然的，从我还是幼儿的那天以来，我们就再没有相见过。
 [p]
 [layopt layer=base page=fore visible=false]
 [cm]
-不肖の息子ではありますが、良い恋人に出会えました。惚気話にも等しいですが、最良の人と結ばれました。今日はその人と共に参りました。いまこの場へ来ています。ぼくからは名前のみを告げます。自分の口で馴れ初めを話したい気持ちもありますが、あなたには彼女の挨拶を聞いていただきたいのです。紹介します。彼女がぼくの恋人。この身を捧げて共に生きていくと誓った愛しいお方――――桜小路ルナさん。
+我虽然是个不孝之子，却也遇到了一个好恋人。就像那些甜蜜的爱情故事一样，我和最好的人结合了。今天我和那个人一起过来了，现在就在这里。我仅报告她的名字，虽然也想亲口讲述我们相识的故事，不过我希望您先听听她的问候。向您介绍，她就是我的恋人，是我发誓为其献身、并与其一起生活下去的心爱之人————樱小路露娜。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -83,44 +83,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun31a.png"]
-[voice storage="data13/ボイス/v_asa31001.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ、大丈夫？　日差しはきつくない？」
-[p]
-[voice storage="data12/ボイス/v_lun31001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「日焼け止めのクリームは塗ったし、特注の日傘もある。それと今日は曇り空だ、一日程度なら問題ない」
-[p]
-[voice storage="data13/ボイス/v_asa31002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「でも心配だよ。サングラスも外してるし」
-[p]
-[voice storage="data12/ボイス/v_lun31002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「恋人の母親と初めて顔を合わせるのに、サングラスをかけて挨拶をするような真似ができるか。何事も第一印象が大切だ」
-[p]
-[voice storage="data13/ボイス/v_asa31003.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あと寒くない？　それも心配なんだ」
-[p]
-[voice storage="data12/ボイス/v_lun31003.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「冬が寒いのは当然だ。しかもここは東京より遥かに高緯度のマンチェスターなんだ、寒くないわけがない」
-[p]
-[voice storage="data12/ボイス/v_lun31004.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「しかし寒いからと言って、私だけ温かくしてくれと頼んだところで、誰が気温を変えてくれる？　君も、君のお母様も寒い思いをしているのに、私だけ特別扱いして欲しいだなんて言うつもりはない」
-[p]
-[voice storage="data12/ボイス/v_lun31005.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「自分の家族の都合だから、なんて言うなよ。君のお母様の話を聞いたときに、挨拶をしたいと言ったのは私の方だ」
-[p]
-[voice storage="data12/ボイス/v_lun31006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どんな都合があろうと、これだけは優先しなくてはいけない。私がそう思ったんだ」
-[p]
-[voice storage="data13/ボイス/v_asa31004.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん……ありがとう」
+亾v_asa31001亂小仓朝日仐大藏游星亃「露娜，没事吧？阳光不厉害吧？」亾v_lun31001亂樱小路露娜亃「我已经涂了防晒霜，又有特制的遮阳伞。况且今天还是阴天，一天的话是没问题的」亾v_asa31002亂小仓朝日仐大藏游星亃「但我还是很担心啊。你连太阳镜都摘掉了」亾v_lun31002亂樱小路露娜亃「和恋人的母亲初次见面，怎么可能戴着太阳镜打招呼？凡事第一印象都很重要」亾v_asa31003亂小仓朝日仐大藏游星亃「那你冷吗？也有点担心这个」亾v_lun31003亂樱小路露娜亃「冬天冷是当然的。而且这里可是纬度高出东京很多的曼彻斯特啊，不可能不冷」亾v_lun31004亂樱小路露娜亃「不过，假如我说太冷了，拜托给我单独取暖，谁又能改变气温呢？你、你的母亲大人正承受着同样的寒冷，我可没打算一个人享受特殊待遇」亾v_lun31005亂樱小路露娜亃「你可别说这是自己家人的原因啊。听你讲述母亲大人的故事时，是我自己说要过来问候的」亾v_lun31006亂樱小路露娜亃「不管方不方便，只有这件事必须优先对待，我当时就是这么想的」亾v_asa31004亂小仓朝日仐大藏游星亃「嗯……谢谢」
 [p]
 [cm]
 [cm]
@@ -130,11 +93,11 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
-僕は今、ルナと共に母の眠る故郷へ来ていた。
+我现在和露娜一起来到了母亲长眠的故乡。
 [p]
 [playbgm storage="data1/音楽/bgm40.ogg"]
 [cm]
-年末年始のこの時期では、航空機のチケットを取るだけでも一苦労だった。だけど冬休みを逃せば次は春休みになると彼女は言い、持てる財力で全てを解決した（パスポートの取得を間に合わせるためには相当の金額を積んだらしい）。母の眠る場所はお兄様に尋ねた。「他の家族との面会はまだ認めない」ことを条件に、兄はこの場所を教えてくれると言った。今はそれで構わないと思ったから、僕は彼に礼を述べて地図を受けとった。その際に、兄は「この墓地は夜間の立ち入りを許可していない」と助言をくれた。ルナの身体を心配してくれたんだろう。僕も同じ気持ちで、彼女に繰りかえし確認した。だけどそれについてもルナは一顧だにしなかった。僕が母の話をした時から、自分は必ず彼女に逢いにいかなければならない、とルナは言ってくれた。
+年末年初的这段时期，光是弄到飞机票就已经很不容易了。但是她说错过寒假的话就只能等春假了，于是用她持有的财力全部解决了（为了及时取得护照似乎花费了相当大的一笔钱）。母亲长眠的地点是向哥哥大人问来的。条件为「暂时不接受你和其他亲戚见面」，哥哥把这个地点告诉我了。我觉得现在不见面也无所谓，于是向他道谢之后领取了地图。那时，哥哥还好心地告诉我「这个墓地不允许夜间进入」，他是在担心露娜的身体吧。我也抱着同样的心情，向她反复确认。但是露娜一次也没有犹豫过。在我讲述了母亲的故事以后，露娜说，自己必须要去见她一面。
 [p]
 [cm]
 [cm]
@@ -144,7 +107,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/lun24c.png"]
-僕たちの願いが叶ったショーの日の夜、僕はルナと毛布に包まりながら母親の話をしたんだ。
+在实现我们愿望的菲利展那天晚上，我和露娜裹在毛毯里说了母亲的故事。
 [p]
 [cm]
 [cm]
@@ -154,7 +117,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
-母と過ごした日のこと、母と別れた日のこと、母と永遠に別れた日のこと、僕が生まれ変わった日のこと、全てを彼女に打ちあけた。僕の話を最後まで聞いた彼女は、短い言葉でこう言ってくれた。「私は君と出会えて良かった」。その出会いの根源。僕の生まれた理由。それを祝福するために、彼女は僕の母に逢いたいと言ってくれた。陽の光を厭う彼女にとっては、無茶にも等しいこの願いを。彼女は迷うことなく自分から言いだしてくれた。僕と同じ願いを彼女が抱いてくれたことに、本当は感謝の気持ちが止まらなかった。でも恋人の前で泣くのはかっこ悪いことだと思ったから、僕は涙をこらえて礼を述べた。
+和母亲一起度过的日子，和母亲分开后的日子，和母亲永远分别之后的日子，以及我脱胎换骨之后的日子，全部对她坦白了。一直听我讲到最后的她，说了一句简短的话，「我能遇见你真是太好了」。这场邂逅的根源，我出生的理由。为了对其献上祝福，她说她想见我的母亲。对于讨厌阳光的她来说，这等同于无理的请求，但是她自己毫不犹豫地提出来了。她和我抱有同样的愿望，对此我感激不已。但是在恋人面前哭鼻子太难看了，我只好忍住眼泪向她道谢。
 [p]
 [cm]
 [cm]
@@ -164,146 +127,50 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun31a.png"]
-そして僕たちは、年も明けていない内からイングランドへ旅立ち、年を跨ぐ瞬間もマンチェスターで迎えた。天気の悪い日を選び、こうして母の眠る場所を訪れることができた。
-[p]
-[voice storage="data13/ボイス/v_asa31005.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ、足下には気を付けて。日本と違って、本当に蛇が出るよ」
-[p]
-[voice storage="data12/ボイス/v_lun31007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「蛇だろうと鬼だろうと八千代だろうと、日本でも出るときは出る。それより君のお母様に挨拶をしたらどうだ」
-[p]
-[voice storage="data13/ボイス/v_asa31006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、そうだね――お母様、お久しぶりです。遊星です」それまで意識してなかった訳ではないのだけど、口から声として音を出すと、途端に彼女と別れてからの日々が頭をよぎった。これはいけない。話したい思い出は山ほどあるけど、今日はそれらを語るのが目的じゃない。目頭を熱くするのは一人で訪れたときにしたい。僕は恋人の前で涙をこぼすのが恥ずかしかった。
-[p]
-[voice storage="data13/ボイス/v_asa31007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お母様、長らく親不孝をいたしましたが、久闊を詫びるより先に、紹介したい人がいます。喜んでください、この私に胸を張って素敵な方だと言える恋人ができました」
-[p]
-[voice storage="data13/ボイス/v_asa31008.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「日本の名家、桜小路家の生まれの方です。まだ向こうのご両親には挨拶を済ませてはいませんが、まずは私の大好きなお母様に会いたいと、こうしてはるばる日本から来てくださったのです」
-[p]
-[voice storage="data13/ボイス/v_asa31009.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「彼女が僕の恋人、桜小路ルナさんです」
+然后我们在新年尚未到来时赶往英国，在跨年的瞬间到达了曼彻斯特。又选择了一个天气不好的日子，如此这般，终于来到了母亲长眠的地方。亾v_asa31005亂小仓朝日仐大藏游星亃「露娜，注意脚下。和日本不同，这里真的有蛇出没哦」亾v_lun31007亂樱小路露娜亃「不管是蛇是鬼还是八千代，在日本该出来的时候也一样会出来。比起这个，先和你的母亲大人打个招呼怎么样」亾v_asa31006亂小仓朝日仐大藏游星亃「啊，没错呢——母亲大人，好久不见，我是游星」虽然之前也并非没有意识到，然而从口中发出声音之后，和她分别以来的日子忽然涌上心头。这样不行，想聊的回忆堆积如山，但是今天来此的目的不是说这些。让人眼眶发热的事情，我想一个人来的时候做，因为我觉得在恋人面前流泪太丢脸了。亾v_asa31007亂小仓朝日仐大藏游星亃「母亲大人，犬子不孝，但在为久别道歉之前，我想先向您介绍一个人。请开心点吧，我交到了一位可以让我挺起胸膛称赞对方的恋人」亾v_asa31008亂小仓朝日仐大藏游星亃「她是日本的名门望族、樱小路家的人。虽然还没有和对方的父母打过招呼，但是她说她想先见见我最喜欢的母亲大人，于是不远万里从日本来到这里」亾v_asa31009亂小仓朝日仐大藏游星亃「她就是我的恋人，樱小路露娜」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun31b.png"]
-[voice storage="data12/ボイス/v_lun31008.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「はじめまして。遊星さんから紹介いただいた、桜小路ルナです」
-[p]
-[voice storage="data12/ボイス/v_lun31009.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「遊星さんとは出会って一年ほどになります。桜の蕾が膨らむ季節に、同じ学校へ通い、同じ夢を目指すために知りあいました」
-[p]
-[voice storage="data12/ボイス/v_lun31010.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「お母様は服を作ったことがおありでしょうか。私がデザインをし、遊星さんが形にします。衣装の型紙を引き、生地を裁断し、実際に自分たちの手で縫います」
-[p]
-[voice storage="data12/ボイス/v_lun31011.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その私たちの作った服が、私たちが最初の目標としたコンクールでグランプリに輝きました。学院内のことではありますが、確かな自信と手応えを感じました」
-[p]
-[voice storage="data12/ボイス/v_lun31012.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「これからは、さらに大きな舞台で勝負をしたいと思います。遊星さんも私と同じ道を進むと言ってくれました。その時に目指す夢と気持ちを確かめあい、私たちは交際を始めました」
-[p]
-[voice storage="data12/ボイス/v_lun31013.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「大きな苦労もあると思いますが、お互いに支えあい、助けあい、今の学院を卒業した後は、この道のプロとして生きていくつもりです」
-[p]
-[voice storage="data12/ボイス/v_lun31014.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「服飾業界は流行り廃りの大きな世界です。そうでなくとも、私はこの外見です」
-[p]
-[voice storage="data12/ボイス/v_lun31015.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「愛しい我が子の将来に不安を抱くのは当然のことだと思いますが、どうか私たちの交際を認め、この先を見守っていただきたいと――」
+亾v_lun31008亂樱小路露娜亃「初次见面，我就是游星刚刚介绍的樱小路露娜」亾v_lun31009亂樱小路露娜亃「我和游星相遇快一年了。在樱花花蕾膨胀的季节，我们在同一个学校上学，为了共同的梦想而努力，因此互相认识了」亾v_lun31010亂樱小路露娜亃「母亲大人做过衣服吗？我做设计，游星做版型，打好衣服的纸样，裁剪布料，用自己的双手缝制出来」亾v_lun31011亂樱小路露娜亃「我们做的衣服，在我们最初目标所指的比赛上获得了最优秀奖而大放光彩。虽然只是学校内的事，但是我们从中感受到了切实的自信和反响」亾v_lun31012亂樱小路露娜亃「今后，我想在更大的舞台上参加比赛，游星也说过他会和我在同样的道路上前进。那时互相确认了彼此的梦想和心意，我们就开始交往了」亾v_lun31013亂樱小路露娜亃「虽然难免会非常辛苦，但是我们会互相扶持、互相帮助，从现在的学校毕业以后，打算在这条道路上作为职业人士生存下去」亾v_lun31014亂樱小路露娜亃「时装界是个充满流行和过时的世界。即使并非如此，而我也是这副样子」亾v_lun31015亂樱小路露娜亃「对于心爱的孩子的将来抱有不安，我想这是理所当然的，但是恳请您认可我们的交往，守护我们的未来——」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun31a.png"]
-[voice storage="data13/ボイス/v_asa31010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「彼女には才能があります」ルナの挨拶の途中で、僕は割って入った。彼女が何を与えてくれたのかを伝えたかったからだ。
-[p]
-[voice storage="data13/ボイス/v_asa31011.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「誰もが認める才能があります。そんな彼女が僕のことを必要だと言ってくれました」
-[p]
-[voice storage="data13/ボイス/v_asa31012.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「技術だけではありません。僕との出会いを喜び、過去を祝福し、未来を導いてくれました」
-[p]
-[voice storage="data13/ボイス/v_asa31013.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「誰かのためになりたいと願った僕に、側にいてくれてありがとうと言ってくれました。居場所を与えてくれただけではなく、何もかもが自由に選べる世界を教えてくれました」
-[p]
-[voice storage="data13/ボイス/v_asa31014.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「だから僕は今もあなたに心から感謝できます。ありがとう、お母さん」
-[p]
-[voice storage="data13/ボイス/v_asa31015.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕はあのお屋敷に産まれて良かったです。ありがとうございます」
-[p]
-[voice storage="data13/ボイス/v_asa31016.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ぼくはお母さまの子に産まれて本当に良かったです。今までありがとうございました」僕は言えた。ずっと、ずっと、言えなかった言葉をいま口にできた。また目頭が熱くなる。でも今は大丈夫、泣いたりはしない。だって僕は、お母様に笑っている自分を見せたかったんだ。生きていて幸せですと見せてあげたかったんだ。あなたの与えてくれた生は、いまこんなにも祝福を受けていますと、胸を張ってお別れを告げに来たんだ。
-[p]
-[voice storage="data12/ボイス/v_lun31016.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私が夢を掴むには彼が必要です。遊星さんが笑って過ごすためにも私が必要です」
-[p]
-[voice storage="data13/ボイス/v_asa31017.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「だから僕は行きます。そしてまたこの場所を訪れ、その度に幸せですと告げます。もう過去を振りかえったりはしません。だから――」
+亾v_asa31010亂小仓朝日仐大藏游星亃「她很有才」在露娜打招呼的途中，我插话了。因为我想把她给予我的东西告诉母亲大人。亾v_asa31011亂小仓朝日仐大藏游星亃「她拥有谁都承认的才能。那样的她，对我说了她需要我」亾v_asa31012亂小仓朝日仐大藏游星亃「不仅仅是技术，她还为我们的相遇感到高兴，祝福我的过去，引导我的未来」亾v_asa31013亂小仓朝日仐大藏游星亃「我曾经盼望成为对别人有用的人，而她对我说了『谢谢你留在我身边』。不只是给了我一个容身之处，还告诉了我一个可以自由选择一切的世界」亾v_asa31014亂小仓朝日仐大藏游星亃「因此我至今从心里感谢您。谢谢，母亲大人」亾v_asa31015亂小仓朝日仐大藏游星亃「我出生在那个公馆里真是太好了，非常感谢」亾v_asa31016亂小仓朝日仐大藏游星亃「我能生为母亲大人的孩子真是太好了，至今以来非常感谢」我说出来了。一直、一直、没能说出的话，现在终于说出口了。眼角又变热了，不过现在不要紧，我不会哭的。因为我想让母亲大人看见笑着的我，我想让她看到我活得很幸福。「您给与我的生命，现在正受到如此之多的祝福」，我是来挺起胸膛对她说告别的。亾v_lun31016亂樱小路露娜亃「他是我想要抓住梦想的必不可少之人，我也是游星为了笑着活下去的必不可少之人」亾v_asa31017亂小仓朝日仐大藏游星亃「所以我会继续前进，下次来访时，再向您禀报我的幸福。我已经不会再回首过去了，所以——」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun31c.png"]
-僕たちは目を閉じた。祝福と感謝を捧げるために。
-[p]
-[voice storage="data13/ボイス/v_asa31018.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「どうか安らかにお眠りください」これが別れというものなのですね。名残惜しいとは思いますが、いま初めて実感することができました。さようなら、お母様。僕はこの人と生きていきます。
+为了献上祝福和感谢，我们闭上眼睛。亾v_asa31018亂小仓朝日仐大藏游星亃「请安息」这就是所谓的诀别吧，早就知道这会让人留恋不已，如今第一次有了现实感。再见，母亲大人，我要和这个人生活下去。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-いつまでもあなたに、深い、深い、感謝をするために。彼女と幸せに歩み続けることを誓います。
+为了能永远深深地、深深地感谢您，我发誓会和她幸福地继续走下去。
 [p]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -311,11 +178,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L31_02A.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02a.ks" target="*MAIN"]

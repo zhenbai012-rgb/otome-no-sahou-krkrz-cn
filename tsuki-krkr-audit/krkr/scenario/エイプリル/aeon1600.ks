@@ -4,7 +4,7 @@
 [eval exp='"Scenario\\RootApril.s"']
 [eval exp='"Scenario\\selectApril.s"']
 [savepoint arg="0"]
-[scenetitle arg="\"『衣遠兄様の華麗なる一日（１６時～）』\"|\"日付不定\""]
+[scenetitle arg="\"『衣远哥哥大人华丽的一天（16点～）』\"|\"日期不明\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -12,7 +12,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/エイプリル/AEON2000.ks" target="*MAIN"]
+[jump storage="scenario/エイプリル/aeon2000.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -27,22 +27,19 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg12b.png"]
 [cm]
-[voice storage="data11/ボイス/v_asa0110.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「遅くなりまして申し訳ありません。教室を出ようとしたら友人に捕まってしまいまして」
+亾ap_v_asa0110亂小仓朝日仐大藏朝日亃「抱歉我来迟了，从教室里出来的时候被朋友抓住了」
 [p]
 [layopt layer=2 page=fore left=$center top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_08.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-[voice storage="data12/ボイス/ap_v_aeo0140.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「また桜小路か」
+亾ap_v_aeo0140亂大藏衣远亃「又是樱小路吗」
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa0111.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「お兄様は何故それほど彼女を意識されるのですか」
+亾ap_v_asa0111亂小仓朝日仐大藏朝日亃「哥哥大人为什么会对她在意到这种程度呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -60,8 +57,7 @@
 [layopt layer=4 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
-[voice storage="data12/ボイス/ap_v_aeo0141.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「やはり奴か。どうせ他には柳ヶ瀬の小娘やジャンメール家の末妹、花之宮の分家の娘などがいるのだろう」
+亾ap_v_aeo0141亂大藏衣远亃「果然是那家伙么。其他人反正就是柳之濑家的小丫头，让梅尔家的小女儿，还有花之宫分家的女儿吧」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=false]
@@ -77,93 +73,80 @@
 [layopt layer=4 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa0112.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「はい。彼女たちに、お茶でもして帰らないかと誘っていただきました。寄り道などしては学院長であるお兄様はお叱りになるでしょうか」
+亾ap_v_asa0112亂小仓朝日仐大藏朝日亃「是，她们邀请我在回家的路上一起去喝茶。回家路上绕路去玩，对于作为校长的哥哥大人来说是应该训斥的事吗」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_06.png"]
-[voice storage="data12/ボイス/ap_v_aeo0142.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「罰則を加えてやりたいところだが、登校、下校どちらの時でも、学生の行動に制限を加えた覚えはない」
+亾ap_v_aeo0142亂大藏衣远亃「虽然很想加上这条惩罚规则，但是我不记得之前增加过在上学路上，或者放学回家时对学生行动加以限制的校规」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0143.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「デザインを想像する限られた時間を服飾以外のことに使うのであれば、それは本人の責任だ」
+亾ap_v_aeo0143亂大藏衣远亃「把用于想象设计都很有限的时间花在服装以外的地方的话，那是她们自己的责任」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0144.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「俺に言わせれば無駄以外の何物でもないがな」
+亾ap_v_aeo0144亂大藏衣远亃「要我说的话，那只是浪费时间而已」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0113.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「ではお兄様とお茶をしてみたいなどと思うのは我儘でしょうか。一度で良いから経験してみたかったのですが」
+亾ap_v_asa0113亂小仓朝日仐大藏朝日亃「那么，我要是说想要和哥哥大人一起去喝茶的话也是任性的要求吗。哪怕只有一次也好，我想要体验一下呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_05.png"]
-[voice storage="data12/ボイス/ap_v_aeo0145.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「おまえと茶を飲むだと？　クク、実にくだらないな、俺では浮かぶことのない発想だ」
+亾ap_v_aeo0145亂大藏衣远亃「跟你一起去喝茶？哼哼，实在是无聊啊，这种想法我根本连想都不会去想」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0146.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だが俺にはない思考回路を理解すれば、新たなるデザインを創造するきっかけとなるかもしれない。よって渋々ではあるものの、クリエイターとしての自身の成長のために今回だけは付きあおう」
+亾ap_v_aeo0146亂大藏衣远亃「但是，如果能够理解我所没有的思考回路，说不定就能成为创造出新的设计的契机。所以，虽然我很不情愿，但为了作为创作者的自身的成长，只限这次就陪陪你吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0114.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「本当ですか？　ありがとうございます、お優しい衣遠兄様。思いきってお誘いしてよかった」
+亾ap_v_asa0114亂小仓朝日仐大藏朝日亃「真的吗？非常感谢您，温柔的衣远哥哥大人。下定决心来邀请实在是太好了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_06.png"]
-[voice storage="data12/ボイス/ap_v_aeo0147.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クク、この俺も、留学していた際には、馬鹿な友人に付きあわされて悪い遊びなども経験したものだ」
+亾ap_v_aeo0147亂大藏衣远亃「哼哼，哪怕是我，在留学的时候，也是有过陪着笨蛋朋友玩些坏坏的游戏的经验的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0115.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「わ、悪い遊びですか。そこには女性との恋愛なども含まれるのですか」
+亾ap_v_asa0115亂小仓朝日仐大藏朝日亃「坏、坏坏的游戏吗，其中也包含跟女生的恋爱吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_16.png"]
-[voice storage="data12/ボイス/ap_v_aeo0148.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クク、だとすればどうする」
+亾ap_v_aeo0148亂大藏衣远亃「哼哼，如果是这样的话又怎么样」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0116.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「少し悲しくなりました。今日はもうこのまま帰りましょう」
+亾ap_v_asa0116亂小仓朝日仐大藏朝日亃「突然稍微有些伤心了，今天就这样回家去吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_1_1_13.png"]
-[voice storage="data12/ボイス/ap_v_aeo0149.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「馬鹿を言うな、俺のデザインのためだと言っただろう。大体、寄り道をしたいと言ったのはおまえだ。大蔵家の誇りにかけて、前言を翻すことなど俺が許さない。自分の発言には責任を持て、甘ったれるな妹よ」
+亾ap_v_aeo0149亂大藏衣远亃「不要说傻话，不是说过这是为了我的设计吗。再说，说了要绕路的不是你吗。赌上大藏家的荣誉，出尔反尔的事我绝对不能允许。对自己的发言负起责任，不要太撒娇了啊，妹妹哟」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -171,106 +154,93 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_16.png"]
-[voice storage="data11/ボイス/v_asa0117.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「で、ではひとつだけお願いがあります。この寄り道をお兄様との放課後デートと定めてもよろしいでしょうか」
+亾ap_v_asa0117亂小仓朝日仐大藏朝日亃「那、那么，我稍微有一个请求要拜托您，可以把这次绕路当成是和哥哥大人的放学后约会吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_20.png"]
 [cm]
 [cm]
-[fx kind="effect" motion="フラッシュ点滅"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵"]
 [playse storage="data5/効果音/se127.ogg" channel="1"]
-[voice storage="data12/ボイス/ap_v_aeo0150.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「甘ったれるな妹よ！」
+亾ap_v_aeo0150亂大藏衣远亃「不要太撒娇了啊妹妹哟！」
 [p]
 [font size="32:32"]
-[fx kind="textani" motion="テキスト振動" shake="1" shake="1"]
+[fx kind="textani" motion="僥僉僗僩怳摦"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0118.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「きゃっ！　申し訳ありません！」
+亾ap_v_asa0118亂小仓朝日仐大藏朝日亃「哇！真是非常抱歉！」
 [p]
 [font size="24:24"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_15.png"]
 [playse storage="data5/効果音/se134.ogg" channel="2"]
-[voice storage="data12/ボイス/ap_v_aeo0151.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だが己自身の心の中で放課後デートと規定するなら、たとえ俺が禁止しようと、その影響の及ぶところではあるまいよ。好きにしろとは言わないが、勝手にするといい……」
+亾ap_v_aeo0151亂大藏衣远亃「但是，如果是在自己心中把这当成是放学后约会的话，就算我想要去禁止，也是没办法影响到你的想法的。虽然我不会说你愿意怎么样就怎么样，不过随便你了……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0119.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「は、はい。ありがとうございます、お優しい衣遠兄様。では兄妹仲良く、手など握ってみても良いでしょうか」
+亾ap_v_asa0119亂小仓朝日仐大藏朝日亃「啊，是。非常感谢您，温柔的衣远哥哥大人。那么，兄妹要好地牵着手一起走也可以吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_26.png"]
 [cm]
 [cm]
-[fx kind="effect" motion="フラッシュ点滅"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵"]
 [playse storage="data5/効果音/se744.ogg" channel="1"]
-[voice storage="data12/ボイス/ap_v_aeo0152.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「甘ったれるな妹よ！」
+亾ap_v_aeo0152亂大藏衣远亃「不要太撒娇了啊妹妹哟！」
 [p]
 [font size="36:36"]
-[fx kind="textani" motion="テキスト振動" shake="1" shake="1"]
+[fx kind="textani" motion="僥僉僗僩怳摦"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0120.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「きゃっ！　申し訳ありません！」
+亾ap_v_asa0120亂小仓朝日仐大藏朝日亃「啊！真是非常抱歉！」
 [p]
 [font size="24:24"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_15.png"]
-[voice storage="data12/ボイス/ap_v_aeo0153.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「手を握るなどと大の大人が恥ずかしい。だがどうしてもと言うなら仕方がない、肩を抱くのなら兄妹として許される範囲だろう。もっと寄り添え」
+亾ap_v_aeo0153亂大藏衣远亃「牵手什么的，上了年纪的大人这边很难为情吧。但是，如果你说无论如何都想要的话，抱肩膀对于兄妹来说应该是允许范围内的吧。再靠近过来点吧（※《近兄少女的礼仪》火热上演中！）」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0121.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「は、はい……な、なんだか、こんなに近付くと、てて、照れてしまいますね」
+亾ap_v_asa0121亂小仓朝日仐大藏朝日亃「好、好的……总、总觉得，靠这么近的话，有、有些害羞呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_l_1_1_23.png"]
-[voice storage="data12/ボイス/ap_v_aeo0154.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「これはおまえの意思で行ったことだ。弱気なことを口にするな」
+亾ap_v_aeo0154亂大藏衣远亃「这是按照你的意志才发生的事，别说这种软弱的话」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0122.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「はい。夢のような現実に、このまま自分が消えてしまわないか不安を覚えました。申し訳ありません」
+亾ap_v_asa0122亂小仓朝日仐大藏朝日亃「是。面对这如梦幻般的现实，我都有些不安自己会不会就这样消失掉了，真是非常抱歉」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_l_1_1_29.png"]
-[voice storage="data12/ボイス/ap_v_aeo0155.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ではこのまま青山へ向かうとしよう……だがひとつだけ済ませておかなければならないことがある」
+亾ap_v_aeo0155亂大藏衣远亃「那么，就这样朝青山出发吧……但是，唯有一件事必须要在那之前完成」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0156.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「このような場面が今日だけで二度あった。その度に、もう一人の妹の乱入があったものだが……俺は同じ過ちを繰りかえさない。奴がいまどこにいるか、あらかじめ確認しておくとしよう」
+亾ap_v_aeo0156亂大藏衣远亃「像这样的场景仅仅是今天就出现两次了。每一次，另外一个妹妹都会乱入进来……我不会再犯同样的错误。那家伙现在在哪儿，让我从一开始就确认好吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -278,9 +248,8 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_16.png"]
-[voice storage="data12/ボイス/ap_v_aeo0157.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「もしもし。俺だ、貴様の兄、衣遠だ。りそなよ。貴様はいまどこで何をしている」
+亾ap_v_aeo0157亂大藏衣远亃「喂喂，是我，你的哥哥，衣远。里想奈哟，你现在在哪儿干什么呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -288,30 +257,26 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_02.png"]
-[voice storage="data1/ボイス/v_res0035.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はあ。今は自宅でポテチなどを食しております」
+亾ap_v_res0035亂大藏里想奈亃「哈，现在在家里吃着薯片呢」
 [p]
 [layopt layer=3 page=fore visible=false]
-[voice storage="data12/ボイス/ap_v_aeo0158.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ならばそれでいい。そのまま動くな、ではこれで通話を切る」
+亾ap_v_aeo0158亂大藏衣远亃「这样就好，保持那样别动，那么，我挂电话了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data1/ボイス/v_res0036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「わざわざ確認のために掛けてきたということは、姉と二人で帰りにどこかで寄り道でもするつもりですかもしかして。こんな電話なんてしたらバレバレですよ」
+亾ap_v_res0036亂大藏里想奈亃「特地打电话来确认，难道是想要和姐姐两个人在回家路上绕路到什么地方去么，打这样的电话来可是完全暴露了哦」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_08.png"]
-[fx kind="effect" motion="サイン振動" shake="1" shake="1"]
+[fx kind="effect" motion="僒僀儞怳摦"]
 [playse storage="data5/効果音/se105.ogg" channel="1"]
-[voice storage="data12/ボイス/ap_v_aeo0159.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ぐああっ！　馬鹿な、この俺の完璧な作戦が、愚かなる妹に見透かされるとは……！　なんたる屈辱！」
+亾ap_v_aeo0159亂大藏衣远亃「咕啊！怎么会，我完美的作战，居然会被愚蠢的妹妹看穿……！何等屈辱！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -320,37 +285,30 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_m_1_1_16.png"]
 [playse storage="data5/効果音/se018.ogg" channel="2"]
-[voice storage="data1/ボイス/v_res0037.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「別に邪魔しませんから、夕食の時間までには帰ってきてください。妹、お腹を空かせて待ってますから。２０時頃までゆっくりお茶してくるといいですよ」
+亾ap_v_res0037亂大藏里想奈亃「不会去打扰你们啦，到晚饭前回来就好。妹妹我会空着肚子等着你们的。20点之前你们去悠闲地喝茶就好」
 [p]
 [cm]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_08.png"]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -358,11 +316,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/エイプリル/AEON2000.ks" target="*MAIN"]
+[jump storage="scenario/エイプリル/aeon2000.ks" target="*MAIN"]

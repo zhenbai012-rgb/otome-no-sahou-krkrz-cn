@@ -2,8 +2,8 @@
 
 *MAIN
 [savepoint arg="0"]
-[eval exp='Q.copy(Q, "sys", "\\n2,0,"服飾の遺伝子"")']
-[eval exp='Q.copy(Q, "sys", "\\n2,1,"１２月下旬"")']
+[eval exp='Q.copy(Q, "sys", "\\n2,0,"服装的基因"")']
+[eval exp='Q.copy(Q, "sys", "\\n2,1,"12月下旬"")']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -12,7 +12,7 @@
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [eval exp="0"]
-[jump storage="scenario/本編/H12_02C2.ks" target="*MAIN"]
+[jump storage="scenario/本編/h12_02c2.ks" target="*MAIN"]
 [endif]
 [eval exp="1"]
 [endif]
@@ -48,143 +48,87 @@
 [endif]
 [eval exp="0"]
 [qlie tag="savefilter" arg="1"]
-僕は前に身体を倒して、突き動かされるたびに揺れている瑞穂の乳房を揉みながら動き始めた。
-[p]
-[voice storage="data1/ボイス/v_miz0880.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はぁっ……ん、んんっ……朝日……もっと触って。気持ちいい……」
-[p]
-[voice storage="data11/ボイス/v_asa2150.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「良かった……こうした方が良いかなと思って……っ、くぅ……」
+我向前倒去，慢慢揉捏着瑞穗那稍微有些动作就摇动的乳房。亾v_miz0880亂花之宫瑞穗亃「哈啊……嗯、嗯嗯……朝日……多摸几下。好舒服……」亾v_asa2150亂小仓朝日亃「太好了……我也不知道这么做是不是比较好……唔、呜……」
 [p]
 [faceimg file="none"]
 [cm]
-覆いかぶさるようにして動きながら、左手で乳房を揉み、乳首を指でつまむ。柔らかい乳首が立ち上がってきたところで、今度は逆側の乳房を右手ですくって揉みしだく。
-[p]
-[voice storage="data1/ボイス/v_miz0881.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「くぅっ、うぅ……っ、んぅっ……もっと強くして……」思うままに愛撫しているつもりなのに、まだ強くしてもいいなんて……揉み潰すくらいにぐにゅぐにゅと乳房をこね回しながら、僕は次第に限界を感じ始めた。愛撫をしながら動けば、それだけ高ぶりが増す……一度腰を入れるたびに、快楽が核心へと加速度的に近づいていく。
-[p]
-[voice storage="data11/ボイス/v_asa2151.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……はぁっ、あ……あぁっ……いくよ、瑞穂……もう一度……」
+压在瑞穗的上方动着，一边用左手揉捏着乳房，手指捏着乳尖。当柔软的乳尖渐渐坚挺的时候，右手由下往上地揉着另一边的乳房。亾v_miz0881亂花之宫瑞穗亃「唔唔、唔唔……呃、嗯唔……再用点力……」本打算着爱抚就好了，没想到还要再用点力……像是要揉坏一般来回地揉搓着乳房，我便开始感觉到了极限。一边爱抚一边动的话，便会增加相应的兴奋……每次靠近腰部，快感就加速地向核心靠近。亾v_asa2151亂小仓朝日亃「……哈啊、啊……啊啊……要去了哦，瑞穗……再一次……」
 [p]
 [faceimg file="none"]
-[voice storage="data1/ボイス/v_miz0882.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん……いつでも……っ、いつでもいって……朝日……っ、あっ、くぅぅっ……！」覆いかぶさるような姿勢のまま、僕は近づく快楽に抗うことなく、腰を振り立て始める……一度、二度、三度。熱くとろけた肉洞を往復するうちに……。
+亾v_miz0882亂花之宫瑞穗亃「嗯……什么时候……唔，什么时候都可以去……朝日……唔、啊、唔唔唔唔……！」以压在上面的姿势，我无法抗拒快感降临的感触，开始活动起腰部……一次，两次，三次。在炙热的肉洞中重复着……
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
-……目の前が白く瞬くような間隔……もう、抑え切れない。そう知っていながら、僕は情欲のままに、愛する人の身体に肉棒を突き入れて快楽を貪った。
-[p]
-[voice storage="data1/ボイス/v_miz0883.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふぁっ、あぁっ……あ……あぅぅぅっ……！」
-[p]
-[voice storage="data11/ボイス/v_asa2152.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「く……ぁぁっ、いく……っ！」
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
+……眼前一瞬只剩下白色……已经，无法忍受了。即便知道这一点，我也遵从着情欲，在所爱之人的身体里贪取着抽插肉棒的快感。亾v_miz0883亂花之宫瑞穗亃「呼啊、啊啊……啊……啊唔唔唔……！！」亾v_asa2152亂小仓朝日亃「唔……啊啊，要去了……！」
 [p]
 [faceimg file="none"]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh.png"]
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz16e.png"]
-[voice storage="data11/ボイス/v_asa2153.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……ぁ……あぁっ……」
+亾v_asa2153亂小仓朝日亃「……啊……啊啊……」
 [p]
 [faceimg file="none"]
 [cm]
-瑞穂の一番深いところで、最後は静かに絶頂が訪れて……トクン、と熱いものが肉棒の先から流れ出していく。
-[p]
-[voice storage="data1/ボイス/v_miz0884.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「くぅっ……うぅ……朝日のが……出てる……っ」一回目の脈動で既にいっぱいになった膣内に、さらに精液を送り込む……さっき口で出してもらった時よりも、遥かに深い快楽に身を浸しながら。
-[p]
-[voice storage="data11/ボイス/v_asa2154.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はぁっ、はぁっ……瑞穂……」
+在瑞穗的最深处，最后慢慢地达到了顶端……咚咯，炙热的液体从肉棒的顶端淌了出来。亾v_miz0884亂花之宫瑞穗亃「唔唔……唔……朝日的……出来了……」在第一次就已经跳动着充满精液的蜜穴里，射入了更多的精液……比起刚才用嘴做的时候，全身充溢着更深的快感。亾v_asa2154亂小仓朝日亃「哈啊、哈啊……瑞穗……」
 [p]
 [faceimg file="none"]
-[voice storage="data1/ボイス/v_miz0885.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日のが、いっぱい……熱い……」射精のあとに訪れる圧倒的な脱力感に耐えながら、僕は辛うじて身体を起こす。そうして、繋がったままの肉棒をぬるりと抜きさった。
+亾v_miz0885亂花之宫瑞穗亃「……朝日的精液，好多……好热……」无法忍受射精之后袭来的那汹涌的无力感，我撑起疲惫的身体。并且，抽出了紧紧结合的肉棒。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/bg/bg_wh.png"]
 [qlie tag="savefilter" arg="0"]
-開いたままの膣口から、しばらく置いて精液が流れ出てくる。打ち付けているうちに少し赤くなった太ももに、泡だった朱混じりの精液が伝っていく。
+张开的阴道口里，还流淌着之前的精液。混着血丝的精液缓慢地流向因为冲撞而微微发红的臀部。
 [p]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=12 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa2155.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……中で……ごめん、断りもせずに……」
-[p]
-[faceimg file="none"]
-[voice storage="data1/ボイス/v_miz0886.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ううん……大丈夫」
-[p]
-[voice storage="data1/ボイス/v_miz0887.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日のこと……信じてるから。私のこと、裏切らないって……」
-[p]
-[voice storage="data11/ボイス/v_asa2156.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……うん。もしものときは、責任を取るよ」
-[p]
-[faceimg file="none"]
-[voice storage="data1/ボイス/v_miz0888.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日の赤ちゃんだったら……早い内に欲しいな……」
-[p]
-[voice storage="data11/ボイス/v_asa2157.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……ありがとう」
+亾v_asa2155亂小仓朝日亃「……里面……抱歉，都没给你拒绝的机会……」
 [p]
 [faceimg file="none"]
 [cm]
-ベッドに倒れ伏したままでも睦言に答えてくれる瑞穂を、今は労ってあげたい。だから僕はありったけの想いを込めて、彼女の頬にそっと口づけをした。
+亾v_miz0886亂花之宫瑞穗亃「没……没关系」亾v_miz0887亂花之宫瑞穗亃「因为……我相信朝日。不会再，背叛我……」亾v_asa2156亂小仓朝日亃「……嗯。有个万一的话，我会承担责任的」
+[p]
+[faceimg file="none"]
+[cm]
+亾v_miz0888亂花之宫瑞穗亃「……朝日的孩子……我好想怀上呢……」亾v_asa2157亂小仓朝日亃「……谢谢你」
+[p]
+[faceimg file="none"]
+[cm]
+瑞穗即使趴在床上也要告诉我心里话，我想犒劳她，所以在她的脸颊上，落下了包含着我所有心意的一吻。
 [p]
 [cm]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -192,11 +136,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/H12_02C2.ks" target="*MAIN"]
+[jump storage="scenario/本編/h12_02c2.ks" target="*MAIN"]

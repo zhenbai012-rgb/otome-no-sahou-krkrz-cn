@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"変わっていく僕ら\"|\"９月中旬\""]
+[scenetitle arg="\"渐渐改变的我们\"|\"9月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/H10_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/h10_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,7 +26,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01c.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-帰宅して夕食を取ったあと、お嬢様方が入浴する。そのあいだに、僕は片付けを済ませて部屋に戻った。
+回到公馆用过晚餐后，各位大小姐都入浴了。在那期间，我收拾完后就回了自己的房间。
 [p]
 [cm]
 [cm]
@@ -36,247 +36,176 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
-文化祭の時に騒ぎがあったことを、僕はりそなに知らせておくことにした。学院のことは、彼女もいつも知りたがっているから。
-[p]
-[voice storage="data11/ボイス/v_asa1833.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……っていうことがあって、今日はちょっと大変だったんだ」
+我决定告诉里想奈文化祭发生的骚动。只要是学校的事，她总是想知道。亾v_asa1833亂小仓朝日亃「就是这样……今天有些麻烦呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_res0233.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「高層ツインタワーですから、火事の対策はしておいた方がいいですね」
+亾v_res0233亂大藏里想奈亃「高层的双子塔嘛，还是要有些应对火灾的对策比较好呢」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_01"]
-[voice storage="data11/ボイス/v_asa1834.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうだね。りそなも入学したら避難訓練することになると思うけど、気をつけてね」
+亾v_asa1834亂小仓朝日亃「是啊。我想里想奈要是入学的话也会进行避难训练，注意点哦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_res0234.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「う……高層階から階段を使って降りるんですか。それは、生徒が嫌がるのも納得できますね」
+亾v_res0234亂大藏里想奈亃「唔……从高层走楼梯下楼吗。学生讨厌这点我也可以理解」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_06"]
-[voice storage="data11/ボイス/v_asa1835.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「もしもの時の備えは必要だよ。まあ、僕も一緒に在学してる間なら、何があっても助けるけどね」
+亾v_asa1835亂小仓朝日亃「以防万一的准备是有必要的。嘛，和我一起上学时，无论发生什么我都会帮助你的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_res0235.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……兄はそういうことをためらいなく言うので好きです」
+亾v_res0235亂大藏里想奈亃「哥哥总喜欢这样说话不饶弯子呢……」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_10"]
-[voice storage="data11/ボイス/v_asa1836.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あはは……どうしたのりそな、そんなこと急に言われたら恥ずかしいよ」
+亾v_asa1836亂小仓朝日亃「啊、啊哈哈……怎么了里想奈，突然说那种事情，怪难为情的啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_23"]
-[voice storage="data1/ボイス/v_res0236.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「その反応もわりとキュンときました。ああダメです、これはもうダメです」
+亾v_res0236亂大藏里想奈亃「那种反应也让我小鹿乱撞了，啊啊无药可救了，这已经无药可救了」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_08"]
-[voice storage="data1/ボイス/v_res0237.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「というか、私学院で警報が鳴ったこと知ってました。テレビ中継を見ていましたから」
+亾v_res0237亂大藏里想奈亃「说起来，我知道学校里警报响起的事，我看了电视转播」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_01"]
-[voice storage="data11/ボイス/v_asa1837.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうだったんだ……どういう場面を映してた？」
+亾v_asa1837亂小仓朝日亃「是吗……拍出来是什么样子？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_02"]
-[voice storage="data1/ボイス/v_res0238.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「実は……兄と、もう一人女性みたいに整った顔の男性が映ってました。あと、すごく大きな声を出しているナース姿の女の人です」
+亾v_res0238亂大藏里想奈亃「实际上……拍到了哥哥和另一名看着像是女性的清秀男性。还有嗓门非常大的护士打扮的女生」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_02"]
 [cm]
-……夢中で気が付かなかったけど、あの時テレビカメラに映ってたのか。恥ずかしいな……。
-[p]
-[voice storage="data1/ボイス/v_res0239.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「途中で中継が終わってしまったので、ネット上でも結構騒動になってたんですよ。『フィリア女学院オワタ』『全焼乙ｗｗ』とか雨のように書き込まれて」
+太忘我了……都没注意到，那个时候被摄像机拍到了吗。真难为情啊……亾v_res0239亂大藏里想奈亃「转播中途给掐掉了，所以在网上引起了轩然大波。比如『菲利亚女子学院完蛋了』『全部烧毁辛苦了ww』之类的评论」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_08"]
-[voice storage="data11/ボイス/v_asa1838.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん……ごめん、連絡するのが遅れて」
+亾v_asa1838亂小仓朝日亃「嗯、嗯……抱歉，这么迟才联络你」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
-そこまで情報を把握していたら、幸い無事に解決したことも知ってると思うんだけど……。
-[p]
-[voice storage="data1/ボイス/v_res0240.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そんなこんなで、しばらくぶりに、兄の顔が見たくなりました。出来たら、会いにきてくれますか」
+既然掌握了这么多的情报，估计最后顺利解决的事情也知道了吧……亾v_res0240亂大藏里想奈亃「说起来，有段时间没见到哥哥了。如果可以的话，能来看看我吗」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
-[voice storage="data11/ボイス/v_asa1839.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん、いいよ。スケジュールは何とか調整してみる」
+亾v_asa1839亂小仓朝日亃「嗯，可以啊。我尽量调整行程表」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_res0241.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……ごめんなさい、実は私が兄に会いたいのは、もうひとつ理由があります」
+亾v_res0241亂大藏里想奈亃「对不起……其实我想和哥哥见面，还有另外一个理由」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
-[voice storage="data11/ボイス/v_asa1840.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え……？」
+亾v_asa1840亂小仓朝日亃「诶……？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
 [cm]
-りそなは少し迷う素振りを見せる……息遣いで分かる。この子がこういう態度を見せるときは、おそらく……。
-[p]
-[voice storage="data1/ボイス/v_res0242.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「長兄が遊星兄のことを気にしてる素振りを見せたんです。うちに来て、様子を見に来るまではしてませんが」
+里想奈有些犹豫……光听呼吸声就能知道。这孩子摆出这种态度的时候，估计……亾v_res0242亂大藏里想奈亃「看起来大哥很在意游星哥的样子。虽然他在来我家，在来看我之前还不是这样的」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_06"]
 [stopbgm]
 [playse storage="data5/効果音/se828a.ogg" channel="1"]
 [cm]
-……やっぱり、お兄様のことだった。僕は胸を殴りつけられたような衝撃を感じつつ、動揺を声に出さないように努めた。
-[p]
-[voice storage="data11/ボイス/v_asa1841.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……それは、どういうこと？」
+果然……是哥哥大人的事情。我感到胸口受到重重一击，努力让自己不发出动摇的声音。亾v_asa1841亂小仓朝日亃「那是……怎么回事？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [playbgm storage="data1/音楽/bgm32.ogg"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_res0243.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……あの、長兄の言ってるままですから、気を悪くしないで聞いてください。私も本当は、こんな言い方は嫌です」
+亾v_res0243亂大藏里想奈亃「那个……这是大哥的原话，请不要生气。听我说，其实我也讨厌这种说话方式」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_08"]
-[voice storage="data11/ボイス/v_asa1842.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん、分かってる……僕は大丈夫だから」
+亾v_asa1842亂小仓朝日亃「嗯，我知道了……我没事的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [cm]
-そう言って促しても、りそなは口を開くことを躊躇っている……畏怖している対象のお兄様の言葉を、そのまま口にするには勇気が必要だろう。
-[p]
-[voice storage="data1/ボイス/v_res0244.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……『負け犬がどこで遊んでいるかなど興味はないが。俺には、奴の動向を知る権利がある』」
+即使有我的催促，里想奈对这事还是有些犹豫……毕竟，把那个她所畏惧着的哥哥大人的原话就这么转述，还是需要很大的勇气的。亾v_res0244亂大藏里想奈亃「……『虽然我对丧家犬在哪里玩耍没什么兴趣。不过我呢，可是有权利知道那家伙的情况的』」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_06"]
-[voice storage="data1/ボイス/v_res0245.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「『大蔵の名を持つ以上、駒として使われる心の準備をしておけ。売り物として価値を高める努力はしていたはずだ』」
+亾v_res0245亂大藏里想奈亃「『只要他还没舍弃大藏之名，就该做好成为弃子的准备。他只需要努力去思考如何提升自己的利用价值就行』」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
 [cm]
-僕が大蔵の血を引く者として、様々な教育を受けてきたこと……それが、売り物としての価値か。なるほど、お兄様が言いそうなことだ。
-[p]
-[voice storage="data11/ボイス/v_asa1843.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……うん。ありがとう、りそな……辛かったね」
+我作为大藏血统的继承人，接受了各式各样的教育……那是作为利用的价值吗。原来如此，这很像哥哥大人会说的话。亾v_asa1843亂小仓朝日亃「嗯……谢谢你，里想奈……很难受吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
-[voice storage="data1/ボイス/v_res0246.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……そして、兄の現況の写真を渡せと言ってきました。政略に使おうとしているのかもしれません」
+亾v_res0246亂大藏里想奈亃「而且……还让我给他看哥哥现状的照片，或许有什么阴谋」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_08"]
-[voice storage="data11/ボイス/v_asa1844.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「現況か……『大蔵遊星』として写らなきゃいけないんだね。分かった」
+亾v_asa1844亂小仓朝日亃「现状啊……必须得写上『大藏游星』啊，我明白了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_12"]
-[voice storage="data1/ボイス/v_res0247.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「私に任せてください。長兄の気分を害さない程度に、写真を見た人が兄に求婚する気を起こさないくらいの、絶妙な写真を作ります」
+亾v_res0247亂大藏里想奈亃「请教教我。我会做出一张不伤哥哥心的、让看到的人不会有向哥哥求婚的想法的照片」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_04"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [cm]
-サブリミナルな情報を写真に仕込むとかかな……りそななら、それくらいのスキルがあってもおかしくないけど。
-[p]
-[voice storage="data11/ボイス/v_asa1845.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「大丈夫、僕に求婚したいなんて人は居ないよ」
+有内涵的照片吗……是里想奈的话，有那种技术也不足为奇。亾v_asa1845亂小仓朝日亃「没关系，没人会想对我求婚的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_res0248.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……大丈夫じゃないから心配してるんです。分かってるのに、分からないふりをしないでください」
+亾v_res0248亂大藏里想奈亃「才不是没关系呢……我是在担心。既然明白了的话，就别装糊涂」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
-[voice storage="data11/ボイス/v_asa1846.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うっ……ご、ごめん……」
+亾v_asa1846亂小仓朝日亃「唔……对、对不起」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
-誰も僕に好意を持たないなんて言ったら、僕は文字通り最低だ……湊に、りそなに、そして瑞穂に、顔向けができない。……けれど僕は女装していてもいなくても、初めから恋愛音痴だ。
-[p]
-[voice storage="data11/ボイス/v_asa1847.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……分からないふりか。そうだね……りそなの言うとおりだ」
+要是说出没人对我抱有好感的话，我就是字面意思上的差劲了……没脸面对凑、里想奈，还有瑞穗。不过……不论我有没有扮成女生，从一开始就是个恋爱白痴。亾v_asa1847亂小仓朝日亃「装糊涂么……是啊……就像里想奈说的那样」
 [p]
 [faceimg file="朝日/ASA_F_5_0_12"]
-[voice storage="data1/ボイス/v_res0249.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「妹が傍にいたいということ、冗談として捉えたりしていませんか。それも分からないふりをされそうで、時々不安になります」
+亾v_res0249亂大藏里想奈亃「妹妹陪在你身边这种事，是不是当成玩笑看待。就连这点也要装糊涂，有时候会很不安」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
-[voice storage="data11/ボイス/v_asa1848.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うーん……わ、わかった。りそながずっと結婚しなかったら、責任を取って一緒に暮らすよ」
+亾v_asa1848亂小仓朝日亃「嗯、嗯……我明白了。要是里想奈一直不结婚的话，我会负起责任一起生活的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
-[voice storage="data1/ボイス/v_res0250.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……奥さんと仲良くしないといけないですね。でも奥さんって口に出したら胸がざわめきました」
+亾v_res0250亂大藏里想奈亃「得和夫人处好关系呢……不过说出夫人这个词的时候，胸口就躁动起来」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_13"]
-[voice storage="data1/ボイス/v_res0251.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「まあそれはいいです。家で写真を撮る必要があるので、近いうちに会いましょう」
+亾v_res0251亂大藏里想奈亃「嘛，那就算了。需要在家里拍照片，所以过几天见一面吧」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_02"]
 [cm]
-場所も指定なのか……屋敷の部屋を閉めきってこっそり、なんてわけにはいかないようだ。
-[p]
-[voice storage="data11/ボイス/v_asa1849.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……そういえば、今日あのお兄様がみんなの前で頭を下げたんだよ。警報が鳴って、大騒ぎになったから」
+原来连照相地点也都定死了啊……还想着关上房门偷偷照的，看来这样根本行不通。亾v_asa1849亂小仓朝日亃「说起来……今天那位哥哥大人在大家面前低头认错了哦。因为警报想起，引发了骚动」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_res0252.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ふふっ……それは痛快ですね」
+亾v_res0252亂大藏里想奈亃「呵呵……那可真大快人心呢」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_04"]
-[voice storage="data11/ボイス/v_asa1850.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん。でもやっぱり、お兄様はお兄様だった」
+亾v_asa1850亂小仓朝日亃「嗯。不过，哥哥大人果然就是哥哥大人」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data1/ボイス/v_res0253.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ラスボスとしては一番やっかいなパターンですね……転んでもただでは起きないとは、プレイヤー泣かせにも程があります」
+亾v_res0253亂大藏里想奈亃「作为大BOSS，真是最麻烦的一种呢……就算倒地也不会就这么站起来，这样子可是让玩家摔手柄的心都有了」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_08"]
-[voice storage="data11/ボイス/v_asa1851.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でも、今日のお兄様は、僕らの夢を守ってくれた。感謝しないといけないね」
+亾v_asa1851亂小仓朝日亃「不过，今天的哥哥，守住了我们的梦想。得谢谢他呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_res0254.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そういう言い方をしたら、あの人は……面と向かって罵倒されるよりもずっと、嫌な顔をしそうです」
+亾v_res0254亂大藏里想奈亃「你这么对他说的话，估计那人……会摆出一幅比自己被面对面臭骂还要苦瓜的表情」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_00"]
 [cm]
-僕らは電話越しに笑い合う。深刻な空気も、二人で話しているうちにいつの間にか吹き飛んでいた。
+我们隔着电话笑了。严肃的气氛也在两人说话的时候烟消云散了。
 [p]
 [cm]
 [cm]
@@ -286,98 +215,78 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg08c.png"]
-入浴とお風呂の掃除を終えてから、ルナ様の部屋に伺う。彼女はすでに、文化祭から日常に意識を切り替えていた。彼女は来年のクワルツ賞に向けて描いているデザインを、幾つか僕に見せてくれる……僕はそのひとつひとつを見て、胸の高鳴りが抑えられなかった。
-[p]
-[voice storage="data11/ボイス/v_asa1852.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わぁ……どれも素敵ですね。これ、試しにモデルを作ってみてもいいですか？」
+在洗完澡打扫完浴室后，我就前去露娜大人的房间。此时的她，早已从文化祭的状态切换成的平时的样子。她把面向明年的Quartz奖而画的设计图，给我看了几张……我看完一张又一张，无法抑制内心的激动。亾v_asa1852亂小仓朝日亃「哇……无论哪张都很出色呢。这个，可以试着做出来吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[voice storage="data1/ボイス/v_lun0989.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん……君は、瑞穂のほうに付いていてやらなくていいのか。賞に出品する服まで手伝ってくれるのか」
+亾v_lun0989亂樱小路露娜亃「嗯……你不用给瑞穗那边打下手吗，不是连参加比赛的衣服都要帮忙吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_02.png"]
-[voice storage="data11/ボイス/v_asa1853.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい……あの、そんなに色々と手を出すのは、やはり良くないでしょうか」
+亾v_asa1853亂小仓朝日亃「是、是……那个，我插手太多的话，果然不太好吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_lun0990.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや、そんなことはない……助かるが。私のデザインのパターンを作るのは、そうとう骨が折れるだろう」
+亾v_lun0990亂樱小路露娜亃「不，没那回事……你帮了我很多。想要做出我设计的纸样，会很费劲吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_02.png"]
-[voice storage="data11/ボイス/v_asa1854.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「就寝前に少しずつやりたいと思っています」
+亾v_asa1854亂小仓朝日亃「我想在睡觉前慢慢做」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_lun0991.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……作るかもわからない服のパターンを？」
+亾v_lun0991亂樱小路露娜亃「做这种不一定能做出来的服装纸样……？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_01.png"]
-[voice storage="data11/ボイス/v_asa1855.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「実現出来るかどうか、実現出来ないのであればどうすればいいのか。そういうことを考えるのは、凄く楽しいですから」
+亾v_asa1855亂小仓朝日亃「能做出来的话会怎样，做不出来的话该怎么样。因为考虑这种事情会非常有趣」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
-[voice storage="data1/ボイス/v_lun0992.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうか。じゃあ、遠慮なく頼む」
+亾v_lun0992亂樱小路露娜亃「是吗。那，我就不客气地拜托你了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_00.png"]
-[voice storage="data11/ボイス/v_asa1856.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。では、何点か絵をお預かりして良いですか？　厳重に保管しますので」
+亾v_asa1856亂小仓朝日亃「是。那吗，什么时候把图还给您才好呢？我会小心保管的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[voice storage="data1/ボイス/v_lun0993.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……朝日。今日のことだが……君はどうして、私と一緒に逃げなかったんだ？」
+亾v_lun0993亂樱小路露娜亃「朝日……关于今天的事情……你为什么不和我一起逃走？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_05.png"]
 [stopbgm]
 [cm]
-この部屋に来てからずっと、感じていたことではあった。ルナ様の態度が、いつもより硬い……。
+来到这房间之后，一直能感受得到露娜大人的态度，比以往要僵硬不少……
 [p]
 [playbgm storage="data1/音楽/bgm14.ogg"]
-[voice storage="data1/ボイス/v_lun0994.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「瑞穂や北斗のことを案じていたのは分かる。君の選択は正しかった」
+亾v_lun0994亂樱小路露娜亃「我明白你担心瑞穗和北斗，你的选择是正确的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_02.png"]
-[voice storage="data1/ボイス/v_lun0995.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……しかし、一つの答えが出た。君はああいう場面で、私ではなく瑞穂を選ぶ」
-[p]
-[voice storage="data11/ボイス/v_asa1857.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……ルナ様、それは……」
+亾v_lun0995亂樱小路露娜亃「不过……我得出了一个结论。你在那种情况下，选择的不是我而是瑞穗」亾v_asa1857亂小仓朝日亃「露娜大人……那是……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_lun0996.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そんなやつの手を借りるわけにいかないと言ったら……君は、私の狭量を責めるか」
+亾v_lun0996亂樱小路露娜亃「若是我说，并不想借那种人的协助……你会埋怨我的气量小吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_08.png"]
 [cm]
-そう言われてしまったら、僕には返す言葉がない。責められるとしたら僕のほうだ。
+听到这种话，我无法回答。该受责备的应该是我。
 [p]
 [cm]
 [cm]
@@ -388,81 +297,67 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz08c.png"]
-僕はルナ様のメイドとしてしか、ここに存在しないのに……あの時、瑞穂の近くにいることを優先した。そこに、迷い一つ感じていなかった。
+我明明只能作为露娜大人的女仆而存在于此……那个时候，我把待在瑞穗身边作为首要的事。并且，没有感到一丝的犹豫。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg08c.png"]
-[voice storage="data1/ボイス/v_lun0997.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……済まない。私は自分が主人として、あまりにも不甲斐なかったから……君に当たっているだけだ」
-[p]
-[voice storage="data1/ボイス/v_lun0998.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんだろうな……君が瑞穂たちと一緒に走っていくのを見て、何も言えなくなった。湊も同じだったようだが」
+亾v_lun0997亂樱小路露娜亃「没关系……我自己身为主人，也太没用了……你只是在遵从自己而已」亾v_lun0998亂樱小路露娜亃「怎么回事呢……看着你和瑞穗她们一起走的时候，什么都说不出来。似乎凑和我一样」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_02.png"]
-[voice storage="data1/ボイス/v_lun0999.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私が行っても、大したことは出来ないのにな。北斗と瑞穂、そして君の運動神経にはかなわない」
+亾v_lun0999亂樱小路露娜亃「明明就算我去了，也做不出多么了不起的事情。我比不过北斗和瑞穗，还有你的运动神经」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_08.png"]
-[voice storage="data11/ボイス/v_asa1858.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうです。私は丈夫ですから……自分にしなければならないことがあると思いました」
+亾v_asa1858亂小仓朝日亃「对啊，因为我身体很结实……我当时想，对我而言有些事是我必须去做的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
-[voice storage="data1/ボイス/v_lun1000.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「瑞穂が心配だったと言え。そうだろう？」
+亾v_lun1000亂樱小路露娜亃「想说担心瑞穗，对吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_05.png"]
-[voice storage="data11/ボイス/v_asa1859.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……はい。ルナ様の、おっしゃるとおりです」
+亾v_asa1859亂小仓朝日亃「是的……露娜大人，说得没错」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [cm]
-僕はもう誤魔化すことはしなかった。ルナ様は少し拗ねたような顔をしていたけれど……。
+虽然听到这话的露娜大人似有不快……但我已经没法掩饰下去。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_05.png"]
-[voice storage="data1/ボイス/v_lun1001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……子供じみたことを言ってしまって、自分が嫌になるな。今日はもういい、明日になったら今のことは忘れてくれ」
+亾v_lun1001亂樱小路露娜亃「尽说些孩子气的话……连我都讨厌自己了。今天就这样吧，到了明天给我忘记刚才的事情」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_06.png"]
-[voice storage="data11/ボイス/v_asa1860.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「忘れることが出来るほど、私は器用ではありません」
+亾v_asa1860亂小仓朝日亃「我还没精明到能忘记这种事情」
 [p]
 [faceimg file="朝日/ASA_F_5_0_11"]
-[voice storage="data1/ボイス/v_lun1002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……そうだな。君はいつも一筋縄ではいかないし、柔弱なようで頑固だ。従順とは言いがたい」
+亾v_lun1002亂樱小路露娜亃「是啊……你从来都是一根筋，看着很柔弱，实际上顽固得很，很难说这是听话」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_09.png"]
-[voice storage="data1/ボイス/v_lun1003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だが、そういうことなら私も気兼ねなく君を利用させてもらう。私も、私のしたいようにする」
+亾v_lun1003亂樱小路露娜亃「不过，我不会因为在意那种事而利用你，我也会做自己想做的事情」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_00.png"]
-[voice storage="data11/ボイス/v_asa1861.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。それでこそ、私の尊敬するルナ様です」
+亾v_asa1861亂小仓朝日亃「是啊，那才是我所尊敬的露娜大人」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [cm]
@@ -476,69 +371,53 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg06c.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-ルナ様に認められることが嬉しい気持ちと……瑞穂の親愛を嬉しく思う気持ち。それは、どちらかを選ぶようなものじゃない。……いや、『分からないふり』はもう止めにしなきゃいけない。ルナ様は、僕が迷いなく瑞穂様についていったところを見て……言うなれば……。
-[p]
-[voice storage="data11/ボイス/v_asa1862.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……焼き餅……？」
+被露娜大人认可的愉悦之情……以及能和瑞穗亲近的喜悦之情。这两种感情是无法作比较的。不……必须停止『装糊涂』。露娜大人看见我毫不犹豫地跟着瑞穗大人的样子……要说的话，就是……亾v_asa1862亂小仓朝日亃「吃醋……？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
-[voice storage="data1/ボイス/v_miz0612.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日、何をひとりごとを言ってるの？」
+亾v_miz0612亂花之宫瑞穗亃「朝日……自言自语什么呢？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
-[voice storage="data11/ボイス/v_asa1863.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……み、瑞穂。どうしたんですか、こんな夜更けに」
+亾v_asa1863亂小仓朝日亃「啊……瑞、瑞穗。怎么了，大半夜的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_15"]
-[voice storage="data1/ボイス/v_miz0613.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日に、今日のことのお礼を言おうと思って……部屋に行っても、いつまで経っても戻ってこないんだもの」
+亾v_miz0613亂花之宫瑞穗亃「我想，就今天的事向朝日说声谢谢……我去了你房间，等了好久也没见你回来」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_00.png"]
 [cm]
-ルナ様の部屋に入ってから、もう３時間も経ってる……瑞穂のこと、かなり待たせてしまったみたいだ。
-[p]
-[voice storage="data1/ボイス/v_miz0614.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……なんて、冗談です。簡単にしびれを切らしたりしません、座禅で鍛えていますから」
+因为自从进到露娜大人的房间开始，已经过了3个小时……瑞穗，应该等了很久吧。亾v_miz0614亂花之宫瑞穗亃「什么啊……开玩笑呢。我不会那么简单就耐不住性子的，坐禅都锻炼出来了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_0_04.png"]
-[voice storage="data1/ボイス/v_miz0615.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナはお仕事ですか？　それとも、デザインのほう？
+亾v_miz0615亂花之宫瑞穗亃「露娜还在工作？还是在画设计图？
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_01.png"]
-[voice storage="data11/ボイス/v_asa1864.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。既に、来年のご予定まで考えておいでです……私もこれから、パターンを試作してみます」
+亾v_asa1864亂小仓朝日亃「是的。已经在考虑明年的打算了……我在这之后准备试着画下纸样」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_miz0616.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そうですか……私も朝日がＣＡＤをやっているところを見てみたいです。パソコンの扱いは苦手なので」
+亾v_miz0616亂花之宫瑞穗亃「是吗……我也想看看朝日用CAD的样子，因为我不太擅长用电脑」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_04.png"]
-[voice storage="data11/ボイス/v_asa1865.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いつでもお見せしますよ。私の数少ないとりえですから、お役に立てるなら嬉しいです」
+亾v_asa1865亂小仓朝日亃「随时都可以哦。这是我为数不多的长处，很高兴能帮上忙」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[voice storage="data1/ボイス/v_miz0617.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……いつも一緒に寝たいとか、甘えてばかりでもだめだと思って。親友は、一緒に切磋琢磨しないとね」
+亾v_miz0617亂花之宫瑞穗亃「一直想要一起睡觉什么的……也不能总是宠着我呢。作为挚友，得一起切磋琢磨呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -551,7 +430,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07d.png"]
-けれど瑞穂がそう言ってから、３０分も経たないうちに……僕らの部屋の電気は消えてしまった。
+在瑞穗说完话之后，过了30分钟……我们房间停电了。
 [p]
 [cm]
 [cm]
@@ -561,33 +440,11 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04c.png"]
-[voice storage="data1/ボイス/v_miz0618.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「こんなことだと、初めから一緒に寝にきたみたいに思うよね……」
+亾v_miz0618亂花之宫瑞穗亃「早知如此，一开始就一起睡了……」
 [p]
 [facehide]
-[voice storage="data11/ボイス/v_asa1866.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、この時間ですから……明日も早いですし、もう休んだほうが良いです」
-[p]
-[voice storage="data1/ボイス/v_miz0619.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……ルナが頑張ってる間、私は朝日を待ってるだけで……呆れちゃうかな、こんなことだと」そう言ってはにかむ瑞穂が愛らしく感じて、その髪を分けてあげた。僕の立場では烏滸がましい行為だと知りながら。
-[p]
-[voice storage="data11/ボイス/v_asa1867.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「今日の瑞穂は凄く可愛かった。写真を撮れなかったのが残念だったね」
-[p]
-[voice storage="data1/ボイス/v_miz0620.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「報道部の人が撮った写真があるけど……どんなふうに写ってると思う？　変なところだったりしたら……」
-[p]
-[voice storage="data11/ボイス/v_asa1868.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「可愛いか、かっこいいかのどちらかだと思う。瑞穂のことだから」
-[p]
-[voice storage="data1/ボイス/v_miz0621.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日は優しいね。私なんて、そんなに言ってもらうほどのことないのに」
+亾v_asa1866亂小仓朝日亃「不，都这个点了……明天还要早起，还是休息比较好」亾v_miz0619亂花之宫瑞穗亃「在露娜努力的时候，我只能等着朝日……这种事真让人吃惊啊」瑞穗让人感到怜爱般害羞地说着，分开那发丝。即使我知道以自己的立场来看，绝不能做出这种放肆的举动。亾v_asa1867亂小仓朝日亃「今天的瑞穗非常可爱，没能拍到照片真是可惜」亾v_miz0620亂花之宫瑞穗亃「报道部的人拍了照片的……不过你觉得会拍成什么样？要是很奇怪的话……」亾v_asa1868亂小仓朝日亃「不是可爱，就是帅气吧。因为是瑞穗啊」亾v_miz0621亂花之宫瑞穗亃「朝日很温柔呢……我就说不出这种话」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -596,46 +453,35 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-話しているうちに、瑞穂の反応が緩やかになって……やがて、その目が閉じられる。皆を助けようとしたときの凛とした姿。そして、今見せてくれている僕を信頼しきった姿……。両方ともを見られる自分は、どれだけ贅沢をしているんだろうと思う。
-[p]
-[voice storage="data1/ボイス/v_miz0622.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……おやすみ、朝日……お疲れ様……」
+说着说着，瑞穗的反应变慢了……最后，闭上了双眼。帮助大家时威严的身影。以及，现在看到的信赖我的姿态……能够看到这两面的我，究竟是有多奢侈呢。亾v_miz0622亂花之宫瑞穗亃「晚安……朝日……辛苦了」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_5_2_10" show="true"]
-[voice storage="data11/ボイス/v_asa1869.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お疲れ様……瑞穂」
+亾v_asa1869亂小仓朝日亃「辛苦了……瑞穗」
 [p]
 [faceimg file="朝日/ASA_F_4_0_06"]
 [cm]
-一日の疲れを労う言葉をお互いに掛け合う。すると、間もなく僕にも心地良い睡魔が忍び寄ってきた。
+互相说着慰问彼此的话。没过多久，好心的睡魔也不知不觉地来到我身边。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
-[cm]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -643,11 +489,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/H10_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/h10_01a.ks" target="*MAIN"]

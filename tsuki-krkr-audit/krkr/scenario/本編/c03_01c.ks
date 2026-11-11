@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"大和撫子パリジェンヌ\"|\"３月上旬\""]
+[scenetitle arg="\"大和抚子与巴黎女郎\"|\"3月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/C03_01D.ks" target="*MAIN"]
+[jump storage="scenario/本編/c03_01d.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,7 +26,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg06a.png"]
 [playbgm storage="data1/音楽/bgm13.ogg"]
-着替えは終わったけど、急いだつもりが慣れない女性用の衣服に戸惑い、思っていたよりも遅くなった。八千代さんが挨拶を長引かせて、お客様を家の中へ迎えいれるまで繋いでくれているみたいだ……ごめんなさい。すぐに行きます。
+虽然换好了衣服，本想要快一点，却因为对还不习惯的女性衣服不知所措，结果比想象中到得更晚。不仅让八千代小姐去打招呼拖延时间，好像连将客人带到家里的事都让她帮我做了……非常抱歉。我马上就过去。
 [p]
 [cm]
 [cm]
@@ -39,103 +39,83 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
-[voice storage="data1/ボイス/v_yat0073.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ええ、本当にお嬢様は相変わらずで……」
+亾v_yat0073亂山吹八千代亃「嗯，大小姐还真是老样子……」
 [p]
 [cm]
-[voice storage="data1/ボイス/v_yat0074.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「あ、小倉さん。故障していた客室の照明は直りましたか？」
+亾v_yat0074亂山吹八千代亃「啊，小仓小姐，坏掉的客房灯泡修好了吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
 [cm]
-うう、八千代さん優しい。着替えが遅れた僕のミスなのに、お客様の前では住宅設備の不備という形にしてくれてる。八千代さん自身の失態だと受けとられるかもしれないのに。よし、期待に応えられるよう、お客様の接待はきちんとこなしてみせよう！
-[p]
-[voice storage="data11/ボイス/v_asa0121.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ようこそルナ様のお屋敷へいらっしゃいました。皆様が学校へ通われる三年の間、身の回りのお世話をさせていただきます、小倉朝日と申します」
+呜呜，八千代小姐好温柔。明明是我换衣服太慢的错，在客人面前还是用住宅设备的不完善来替我掩饰过去了。明明这弄不好会被当成八千代小姐自己的错误。好吧，为了回应她的期待，我要努力好好招待客人了！亾v_asa0121亂小仓朝日亃「欢迎光临露娜大人的公馆，我是各位就学的三年期间，即将照料各位生活起居的小仓朝日」
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_ufj0023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら？」
+亾v_ufj0023亂尤希尔亃「哎呀？」
 [p]
 [layopt layer=2 page=fore left=465 top=740]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_sbj0007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「美」
+亾v_sbj0007亂萨莎亃「美」
 [p]
 [layopt layer=4 page=fore left=140 top=740]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_miz0018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「まあ」
+亾v_miz0018亂花之宫瑞穗亃「哎呀」
 [p]
 [layopt layer=3 page=fore left=815 top=740]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_07.png"]
-[voice storage="data1/ボイス/v_hok0010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「ほう」
+亾v_hok0010亂杉村北斗亃「噢」
 [p]
 [layopt layer=5 page=fore left=1140 top=740]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_07.png"]
-[voice storage="data11/ボイス/v_asa0122.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ……」
+亾v_asa0122亂小仓朝日亃「诶……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/ルナ/lun_m_2_2_18.png"]
 [cm]
-目の前にある四つの顔はどれも一様に驚いていた。だけど僕だって人のことは言えない。きっといま、目の前の四人と同じ表情をしているはずだ。
-[p]
-[voice storage="data1/ボイス/v_ufj0024.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日さん？」
+面前的四张脸无论哪一张都是同样的震惊，不过我也没资格去说别人。现在，我的表情一定和面前这四个人是一样的。亾v_ufj0024亂尤希尔亃「朝日小姐？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
-[voice storage="data1/ボイス/v_miz0019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日さん！」
+亾v_miz0019亂花之宫瑞穗亃「朝日小姐！」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
-[voice storage="data11/ボイス/v_asa0123.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュールさん！　それと、瑞穂さん！？」
+亾v_asa0123亂小仓朝日亃「尤希尔小姐！还有，瑞穗小姐！？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/ルナ/lun_m_2_2_18.png"]
-[voice storage="data1/ボイス/v_yat0075.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「小倉さん！　ルナお嬢様のお客様に向かって『さん』付けでは、敬意が足りません！」
+亾v_yat0075亂山吹八千代亃「小仓小姐！对露娜大小姐的客人用这种不庄重的称呼，实在是有失敬意！」
 [p]
 [layopt layer=6 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa0124.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あっ」
+亾v_asa0124亂小仓朝日亃「啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/ルナ/lun_m_2_2_18.png"]
-[voice storage="data11/ボイス/v_asa0125.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「し、失礼いたしました。ユルシュール様、瑞穂様」
+亾v_asa0125亂小仓朝日亃「我、我失礼了。尤希尔大人，瑞穗大人」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
@@ -146,19 +126,17 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/ルナ/lun_m_2_2_18.png"]
-[voice storage="data1/ボイス/v_miz0020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そんな！　余所余所しい呼び方はやめてください！」
+亾v_miz0020亂花之宫瑞穗亃「怎么这样！请不要用这种生疏的方式称呼我！」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_05.png"]
 [playse storage="data5/効果音/se073.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0126.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ……わっ！？」
+亾v_asa0126亂小仓朝日亃「诶……哇！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_01.png"]
@@ -170,101 +148,86 @@
 [image layer=7 page=fore storage="data12/立ち絵/ルナ/lun_m_2_2_18.png"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
 [cm]
-瑞穂様、意外と動きが速い！高速で駆けよってきたと気付いた時には、もう両手を握られていた。
-[p]
-[voice storage="data1/ボイス/v_miz0021.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「今日の内に、再び朝日さんと会えるなんて思っていませんでした。これは運命というものですね」
+瑞穗大人，动作意外的快啊！注意到她正快步跑过来的时候，双手已经被握住了。亾v_miz0021亂花之宫瑞穗亃「没想到在今天能再次与朝日小姐见面呢，这就是所谓的命运吧」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_0_00.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_miz0022.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私と朝日さんは、きっと友人となるべくして出会ったのだと思います。嬉しい。だから、様付けなんていりません。瑞穂と呼び捨てでもいいんです」
+亾v_miz0022亂花之宫瑞穗亃「我想我与朝日小姐，一定是为了成为朋友而邂逅的，好开心。所以，请不要叫我大人，直接叫我瑞穗就可以了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_2_04.png"]
-[voice storage="data1/ボイス/v_yat0076.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「瑞穂様、この者は当家の使用人です。ルナお嬢様の体面にも関わりますので、どうかご容赦ください」
+亾v_yat0076亂山吹八千代亃「瑞穗大人，这一位是我们家的佣人。因为关系到露娜大小姐的声誉，无论如何都请您谅解」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_miz0023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「八千代さん。ですが朝日さんは、私が友人として決めた方です。対等の立場で接したい」
+亾v_miz0023亂花之宫瑞穗亃「八千代小姐，可我已经决定要将朝日小姐当作我的朋友了，我想用平等的立场和她相处」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_2_08.png"]
-[voice storage="data1/ボイス/v_hok0011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「お嬢様。小倉さんを対等に扱うということは、桜小路家、そしてルナ様の顔を潰すことになります。そうなれば小倉さんは桜小路家を解雇されるかもしれず、結果として迷惑を掛けることになります」
+亾v_hok0011亂杉村北斗亃「大小姐。如果您平等地对待小仓小姐，这将会有损于樱小路家，还有露娜大人的声誉。这样小仓小姐说不定就会被樱小路家解雇，结果反而会给她添麻烦的」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_hok0012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「友人と仰られるのでしたら、小倉さんの事情を察してあげることこそが、正しい友情と呼べるのではないでしょうか」
+亾v_hok0012亂杉村北斗亃「如果您将小仓小姐称为朋友的话，就更应该体谅小仓小姐的情况，这样才能算作真正的友情吧」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_02.png"]
-[voice storage="data1/ボイス/v_miz0024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「…………」
+亾v_miz0024亂花之宫瑞穗亃「…………」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_2_05.png"]
 [cm]
-僕の手を握っていた瑞穂様の手が、はらりと解けていった。北斗さんの言葉に納得はしたみたいだけど、明らかに不満そうだ。おっとりしていてもそこはお嬢様育ち。感情が表に出やすい。そして瑞穂様は、手を離したから距離も離れると思ったら、逆に僕の耳元まで唇を近づけてきた。
+瑞穗大人轻轻地松开了紧握着我的手，她好像接受了北斗小姐的意见，不过明显有些不满。虽然看上去温文尔雅,但实际还是大小姐脾气，很容易就把感情写在脸上了。接着，我原本以为瑞穗大人松开手之后也会和我拉开距离，没想到她反倒贴到了我的耳边。
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_l_2_2_01.png"]
-[voice storage="data11/ボイス/v_asa0127.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ」
+亾v_asa0127亂小仓朝日亃「诶」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_5_0_16.png"]
-[voice storage="data1/ボイス/v_miz0025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「皆があのように言うので、周りに人がいる時は遠慮します。ですが、私と朝日さんはお友達ですよね？」
+亾v_miz0025亂花之宫瑞穗亃「既然大家都那么说，在周围有人的时候我会注意的。不过，我和朝日小姐是朋友哦？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_l_2_0_03.png"]
-[voice storage="data1/ボイス/v_miz0026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「必ず、お電話くださいね。二人きりの時は『瑞穂』で構いませんから」
+亾v_miz0026亂花之宫瑞穗亃「请务必给我打电话哦。两人独处的时候即使叫我『瑞穂』也没关系」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_l_2_0_04.png"]
 [cm]
-僕にだけ聞こえる程度の音量で内緒話をすると、瑞穂様は今度こそ離れていった。
+瑞穗大人用只有我能听见的声音说了几句悄悄话之后，这才从我身边离开。
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_01.png"]
-[voice storage="data1/ボイス/v_ufj0025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら瑞穂、知りあいでしたの？　偶然ですわね、私も彼女とは知りあいですの」
+亾v_ufj0025亂尤希尔亃「哎呀瑞穗，是你的熟人吗？真偶然呢，我也认识她的说」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
-[voice storage="data1/ボイス/v_miz0027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ユーシェも？　もしかして朝日さんは、どこか名門のお家の出なのですか？」
+亾v_miz0027亂花之宫瑞穗亃「尤希也是？难道说朝日小姐，出身于某个名门吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -272,125 +235,103 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_07.png"]
-[voice storage="data11/ボイス/v_asa0128.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、そのようなことはございません、ただの一使用人です。ユルシュール様とは、私が困っていたところを助けていただいた縁と言いますか、その」
+亾v_asa0128亂小仓朝日亃「不，没没种事，我只不过是个佣人。我和尤希尔大人，应该说是在遇到麻烦时得到了她的帮助吧，这个」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_5_0_04.png"]
-[voice storage="data1/ボイス/v_ufj0026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私の飼い犬が、朝日さんに迷惑を掛けてしまいましたの。うちのモトカレがどのようなことをしたのかは、私も同じ目に遭っているから、恥ずかしくて言えませんわ」
+亾v_ufj0026亂尤希尔亃「我养的狗给朝日小姐添了麻烦。至于我家的莫特卡雷做了什么事，由于我也遭受了同样悲惨的经历，很难为情，所以不能说」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
-[voice storage="data1/ボイス/v_miz0028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日さんとユーシェが恥ずかしい目に……？」
+亾v_miz0028亂花之宫瑞穗亃「朝日小姐和尤希尔遭遇了难为情的事……？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_02.png"]
-[voice storage="data1/ボイス/v_ufj0027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ええ。ですから助けたというよりも、飼い主として当然のことをしたまでですわ。彼女には申し訳ないことをしてしまいましたの――と思っていたのですけど！」
+亾v_ufj0027亂尤希尔亃「嗯。不过，与其说是帮助了她，不如说这是作为饲主理所应当去做的事的说。做了很对不起她的事——虽然我之前是这么想的！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
 [cm]
-えっ、どうして僕を睨むんですか。
+诶，为什么瞪着我看呢。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
-[voice storage="data1/ボイス/v_ufj0028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「まさかルナの使用人だとは思いませんでしたわ！　それならもっと、雑に扱ってしまっても良かったのに！」
-[p]
-[voice storage="data1/ボイス/v_ufj0029.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「敬称を付ける必要もありませんわね！　貴女など呼び捨てで充分ですわ。朝日！　この朝日！」
+亾v_ufj0028亂尤希尔亃「没想到竟然是露娜家的佣人！早知道再多使唤你一点就好了！」亾v_ufj0029亂尤希尔亃「也没有对你使用敬称的必要了呢！你这种人直接叫名字就够了的说。朝日！就你，朝日！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
-[voice storage="data1/ボイス/v_miz0029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「わあ、呼び捨て素敵。私も朝日と敬称を付けずに呼び合う関係になりたい」
+亾v_miz0029亂花之宫瑞穗亃「哇啊，不用敬称太好了。我也想和朝日变成这种不用敬称相互称呼的关系呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_14.png"]
-[voice storage="data1/ボイス/v_ufj0030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日ですわ！　貴女などただの朝日ですわ！」
+亾v_ufj0030亂尤希尔亃「区区朝日的说嘛！你这家伙不就是个朝日而已的说嘛！」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
 [cm]
-ユルシュール様の態度が一変した。あの天使のような微笑を浮かべていた彼女が、まるで金色の夜叉みたいだ。君は貫一、僕はお宮。
-[p]
-[voice storage="data11/ボイス/v_asa0129.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ややや八千代さん？　これは一体？」
+尤希尔大人的态度忽然来了个急转弯，曾经露出过那种仿佛天使一样微笑的她，现在简直就像个金色夜叉。你是贯一，我是阿宫。（注：贯一和阿宫分别是电影《金色夜叉》的男女主人公，金色夜叉是贯一的外号）亾v_asa0129亂小仓朝日亃「八八八八千代小姐？这到底是？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_5_0_17.png"]
-[voice storage="data1/ボイス/v_yat0077.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ユルシュール様が私たちと接する場合の標準的な態度です。お嬢様も事前に仰っていたでしょう？」
+亾v_yat0077亂山吹八千代亃「这是尤希尔大人与我们相处时的标准态度，大小姐也在事前告知过你了吧？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [cm]
-はっ！　そういえば、ルナ様がエキセントリックな方だと言っていたような！　いや「エキセントリック」の部分は、僕が勝手にそう解釈しただけなんだけど！
+啊！这么说起来，露娜大人好像说过她是个阴晴不定的人啊！不，虽然「阴晴不定」这部分只是我自己擅自这样理解的而已！
 [p]
 [playse storage="data5/効果音/se131.ogg" channel="1"]
-[voice storage="data1/ボイス/v_ufj0031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ルナの使用人だと知っていれば、モトカレにスカートをめくらせたまま、私のように転ばせてしまえば良かったですわ！　下着が丸出しになる格好で！」
+亾v_ufj0031亂尤希尔亃「早知道你是露娜的佣人，就放着你被莫特卡雷掀起裙子不管，最后像我一样摔倒在地了的说！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
-[voice storage="data1/ボイス/v_miz0030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ユーシェ？　せっかく伏せていた『恥ずかしい目』の内容を自分で明かしてしまいましたよ？」
+亾v_miz0030亂花之宫瑞穗亃「尤希？好不容易隐瞒下来的『难为情的事』你自己把内容说出来了哦？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_02.png"]
-[voice storage="data1/ボイス/v_ufj0032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なんですった！？」
+亾v_ufj0032亂尤希尔亃「你说神马！？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data1/ボイス/v_sbj0008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「お嬢様、今の日本語はノンです。母音は『ａ』ではなく『ｅ』です」
+亾v_sbj0008亂萨莎亃「大小姐，您刚才的日语出错了。韵母并不是『a』而是『e』」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_05.png"]
-[voice storage="data1/ボイス/v_ufj0033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ねんですって！？」
+亾v_ufj0033亂尤希尔亃「乃说什么！？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
-[voice storage="data1/ボイス/v_sbj0009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「お嬢様、母音を直す位置がノンよ。余計におかしくなったじゃない。頭大丈夫ですか」
+亾v_sbj0009亂萨莎亃「大小姐，您改正韵母的位置不对啊，这不反倒变得更奇怪了嘛。您的脑袋没问题吗」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
@@ -399,36 +340,28 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_ufj0034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「オーッホッホッホ！　私が選ばれし者であることは当然ですわ！」
+亾v_ufj0034亂尤希尔亃「哦呵呵呵！我当然是被选中的人的说！」
 [p]
-[voice storage="data1/ボイス/v_sbj0010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「お嬢様、私が言った日本語の意味を高確率で間違えまくりよ。私は『あなた変ですよ』と言ったのであって、お嬢様を誉めたわけじゃないのよ？」
+亾v_sbj0010亂萨莎亃「大小姐，您很有可能搞错了我所说的日语的意思。我说的是『您有点奇怪哦』，这可并不是在称赞大小姐啊？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_06.png"]
-[voice storage="data1/ボイス/v_ufj0035.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ねんですって、私は誉められたいのですわ！　今すぐ私の日本語を誉めませんか？」
+亾v_ufj0035亂尤希尔亃「乃说什么，我可是想被夸奖的啊！现在能讲点马上夸奖我的日语吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
 [cm]
-ユルシュール様は心根がとても良い人に思えるけど、その日本語のせいで、色々とかわいそうな位置にいる人だとわかった。
-[p]
-[voice storage="data1/ボイス/v_lun0082a.ogg"]
-[cm]
-[font size=20 color=0xffffff]【声】[/font][r]「ハハハハ！　アーッハハハハハ！」
+虽然我觉得可以把尤希尔大人看作一个本质上非常善良的人，不过因为她那种日语，我也明白了在某种意义上她是个境遇值得同情的人。亾v_lun0082A亂声音亃「哈哈哈哈！啊哈哈哈哈哈哈哈哈！」
 [p]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
-[voice storage="data1/ボイス/v_ufj0036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「はっ！　このお声は！？」
+亾v_ufj0036亂尤希尔亃「啥！这声音是！？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -484,8 +417,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_07.png"]
-[voice storage="data1/ボイス/v_lun0083.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ユーシェ、私に対して丁寧語を使う必要はない。相変わらず日本語が不自由で何より。瑞穂も、ようこそ私の屋敷へ」
+亾v_lun0083亂樱小路露娜亃「尤希，对我没有使用敬语的必要。你的日语仍然一塌糊涂实在是太好了。瑞穗也是，欢迎来到我的公馆」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -493,73 +425,63 @@
 [layopt layer=4 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm20.ogg"]
-[voice storage="data1/ボイス/v_miz0031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナ！」
+亾v_miz0031亂花之宫瑞穗亃「露娜！」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_ufj0037.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ルナ！」
+亾v_ufj0037亂尤希尔亃「露娜！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
-[voice storage="data1/ボイス/v_yat0078.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「お嬢様……皆様を客間へお通しして、それからご挨拶ができればと考えていたのですが」
+亾v_yat0078亂山吹八千代亃「大小姐……我本来是想着将各位带去客厅，让您在那里和她们寒暄一番的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_lun0084.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ユーシェと瑞穂だろう？　そんなに堅苦しい挨拶はいらない。もっと私たちの間柄は気安くていいんだ」
+亾v_lun0084亂樱小路露娜亃「这是尤希和瑞穗吧？不需要那么死板的寒暄了。对我们之前的关系，你可以更放心一点的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_lun0085.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それよりも、せっかくデザイン画を描くため集中していたのに、面白すぎるユーシェの声が聞こえたから出てきてしまった。私も混ぜて欲しい」
+亾v_lun0085亂樱小路露娜亃「比起这个，虽然很难得地在为画服装设计图而集中精神时，因为听到尤希太过好笑的声音才出来。我也想加入其中啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_ufj0038.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら、ルナが集中していたところを邪魔できたんですの？　それは崖の功名ですわ」
+亾v_ufj0038亂尤希尔亃「哎呀，我是在露娜正要集中精力的时候打扰了的说吗？这还真是打歪正着的说呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
-[voice storage="data1/ボイス/v_lun0086.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「怪我、な。怪我の功名だ」
+亾v_lun0086亂樱小路露娜亃「是歪打，歪打正着」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_ufj0039.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「毛が？　毛がなんですの？　ルナが毛の処理でも怠ってボーボーですの？　はしたない女ですわね。まるで日本の白ウサギですわ、オホホホ」
+亾v_ufj0039亂尤希尔亃「歪打正毛？你的毛怎么了的说？露娜对体毛的处理也是焦头烂额吗？真是个下流粗俗的女人的啊。简直就像只日本白兔呢，哦呵呵呵（注：日语里“歪打正着”的前两个字发音和“是毛”相同）」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_07.png"]
-[voice storage="data1/ボイス/v_lun0087.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああん？　誰がジャパニーズホワイトだ。私が白ウサギなら君は黄猿だ。髪も肌も私より黄色だからな。金毛の、黄色い肌の、猿だ」
+亾v_lun0087亂樱小路露娜亃「啥？谁是日本白兔啊。如果我是白兔你就是黄猴子，谁让你的头发和皮肤都比我黄。金毛的，黄皮的，猴子」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_ufj0040.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「黄猿っ！？　ヰヰヰヰヰエローマンキーということですの？　祖国では我が国花のように白いと言われた肌を持つ私に向かって黄猿！？」
+亾v_ufj0040亂尤希尔亃「黄猴子！？你是说黄黄黄黄黄黄色的猴子的说？竟然说被称赞为肌肤洁白如雪绒花的我是黄猴子！？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -568,51 +490,45 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_09.png"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
-[voice storage="data1/ボイス/v_ufj0041.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私よりも肌が白いとはいえ許せませんわ！　サーシャ、今すぐ絵の具を用意しなさい。ルナの肌をキャンバス代わりにして、悍ましいエイリアンの皮表のようなボディペイントを施してやりますわ！」
+亾v_ufj0041亂尤希尔亃「竟然说皮肤比我白，不可原谅！萨莎，现在马上给我准备画具。我要用露娜的皮肤作为画布，在她的身上画出令人作呕的仿佛外星人皮肤一样的图案！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
 [cm]
-あ……ルナ様の肌をネタにして言い争うのは、できればやめて欲しい。あれ？　でもルナ様は笑ってる？
+啊……用露娜大人的肤色作为梗来吵架，可以的话还是请您快点停下。哎呀？但是露娜大人在笑？
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_miz0032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「二人はいつも楽しそうですね。たまには私も混ぜてください」
+亾v_miz0032亂花之宫瑞穗亃「你们两个总是很开心呢，偶尔也请让我加入进来」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_02.png"]
-[voice storage="data1/ボイス/v_lun0088.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いいのか、わかった、言うぞ。瑞穂なんか奇族だ。奇異な貴族と書いて奇族だ」
+亾v_lun0088亂樱小路露娜亃「可以吗，我知道了，那我就说了哦。瑞穗总觉得是个奇族啊，写成奇异的贵族那个奇族」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_ufj0042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「では私も。瑞穂の蛮族。欧州以外の地域に住む者たちなんてみんな蛮族。オホホホ」
+亾v_ufj0042亂尤希尔亃「那我也来，瑞穗你这蛮族，住在欧洲以外地方的人所有的都是蛮族。哦呵呵呵」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
-[voice storage="data1/ボイス/v_miz0033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日さん……ぐすっ、私、悪口を言われてしまいました。そうだルナ。私、こちらの朝日さんと仲良くしたいと思っていて。今日は彼女をお借りして、二人で一緒に寝ても良い？」
+亾v_miz0033亂花之宫瑞穗亃「朝日小姐……呜呜，我被说了很过分的话。对了露娜，我要想和那边的朝日小姐加深友情。今天能把她借给我，让我和她一起睡吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_06.png"]
-[voice storage="data1/ボイス/v_lun0089.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん？　なんだ、朝日と仲良くなったのか？　瑞穂がここへ着いてから、それほど時間は経ってないはずだが何があった？」
+亾v_lun0089亂樱小路露娜亃「嗯？怎么了，和朝日变成朋友了吗？瑞穗明明才到这里，还没过多久吧，怎么回事？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -620,15 +536,14 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_00.png"]
-[voice storage="data11/ボイス/v_asa0130.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それは……ユルシュール様の件も含めて説明いたします」
+亾v_asa0130亂小仓朝日亃「这个……我会带上尤希尔大人的事一起对您说明的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_5_0_04.png"]
 [cm]
-ルナ様と二人のお嬢様は、挨拶もそこそこに、ただの使用人の僕を中心に話を始めた。その間にサーシャさんと北斗さんは、八千代さんに案内されて、それぞれの主人の荷物を彼女たちの部屋へ運んでいった。
+露娜大人和两位大小姐草草寒暄了几句，却围绕着区区一介佣人的我展开了话题。在这段时间里萨莎小姐和北斗小姐在八千代小姐的带领下，各自将主人的行李送去了她们的房间。
 [p]
 [cm]
 [cm]
@@ -657,153 +572,120 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_01.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-[voice storage="data1/ボイス/v_lun0090.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なるほど、うちの使用人は瑞穂に助けられ、ユーシェは汚してやったのか。よくやった、誉めてやる」
+亾v_lun0090亂樱小路露娜亃「原来如此，我家的佣人被瑞穗帮助后，又被尤希玷污了吗。做得很好，我要夸你几句」
 [p]
 [cm]
-[voice storage="data1/ボイス/v_ufj0043.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「どこで話が食い違いましたの。違いますわ、私も彼女を助けたのですわ」
+亾v_ufj0043亂尤希尔亃「你把哪里理解错了吧。不是这样的，我也帮助了她的说啊」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
 [cm]
-明るい表情のルナ様は、苦々しい顔のユルシュール様をにやにやと見つめながら僕を誉めた。二人は隣りあって座っているから、仲が悪いわけじゃないみたいだけど。ところで僕の隣に座る瑞穂様は、肩がくっつきそうなほど近い位置に座っているのですが、これは何故でしょう。
+神清气爽的露娜大人，一边笑嘻嘻地看着一脸忧郁的尤希尔大人，一边称赞了我。不过她们两个挨在一起坐着，看起来并不像关系很差的样子。顺便，我旁边的瑞穗大人就坐在近得几乎能碰到我肩膀的位置，这又是为什么呢。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_04.png"]
-[voice storage="data1/ボイス/v_ufj0044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「まあ朝日を助けた後は、文字通り飼い犬に手を……いえ、スカートを噛まれた状態になったのですわ」
+亾v_ufj0044亂尤希尔亃「总之在帮助了朝日之后，就变成了跟字面意思一样地『被自己养的狗咬了手』……不，咬住了裙子的情况的呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_01.png"]
-[voice storage="data1/ボイス/v_lun0091.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「飼い犬……ほう、モトカレも日本に連れてきたのか。久しぶりに会いたいな。あの子は小さい頃から知っているし、とても愛着があるんだ。名付け親としては」
+亾v_lun0091亂樱小路露娜亃「你养的狗……哦，莫特卡雷也被你带到日本来了啊，好久不见还怪想见的呢。那孩子还小的时候我就认识了，我可是非常疼爱它的呢。作为赐予它名字的人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
 [cm]
-モトカレと名付けたのはルナ様でしたか。ユルシュール様が付けるには、おかしな名前だなと思ってはいました。
-[p]
-[voice storage="data1/ボイス/v_ufj0045.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「オホホ、調べても辞書には載っていなかったのですが『モ・トカレ』の響きが気に入ったのですわ。ルナが付けてくれたと話したら、お父様やお母様も大変お喜びになっておられましたの」
+给莫特卡雷起名的是露娜大人吗，之前就觉得如果这是尤希尔大人起的名字，实在是太奇怪了。亾v_ufj0045亂尤希尔亃「哦呵呵，虽然查了字典也没找到这个词，不过我很喜欢『莫·特卡雷』这个发音的哦。提到这是露娜起的名字之后，父亲大人和母亲大人也非常高兴呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
 [cm]
-ああ。とんでもない単語を旧伯爵家の一族に使わせてしまってごめんなさい。主人に代わってお詫びいたします。心の中で。
-[p]
-[voice storage="data1/ボイス/v_miz0034.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「『モトカレ』という言葉は私も知らなかった。ルナは物知りだから」
+啊啊。让前伯爵一族用了这种滑稽可笑的名字非常抱歉。我代替主人向你们道歉，在心中（注：在日语中“莫特卡雷”音同“前男友”）。亾v_miz0034亂花之宫瑞穗亃「『莫特卡雷』这个词我也不知道，因为露娜很博学呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_00.png"]
-[voice storage="data1/ボイス/v_lun0092.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「他ならぬユーシェのためだからな、良い名前を考えてやるのも友人の努めだ。『モトカレ』は日本の女性がとても執着する良い単語だぞ。チワワの『ネトラレ』も元気か？　猫の『ボテバラ』にも会いたいな」
+亾v_lun0092亂樱小路露娜亃「既然是为了尤希，作为朋友当然要尽力想出一个好名字来。『莫特卡雷』是一个让日本的女性极为执着的好词哦。叫『奈特拉雷』的那只吉娃娃还好吗？我还想见见叫『波提瓦拉』的那只猫呢（注：在日语中“奈特拉雷”音同NTR，“波提瓦拉”音同“大肚子”）」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data1/ボイス/v_ufj0046.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「さすがに何匹も連れてきては迷惑かと思って『モトカレ』以外は実家へ残してきましたの。『ネトラレ』は元気がありすぎて悪戯に困っているくらいですわ。『ボテバラ』は先月、子どもを産んで親になりましたの」
+亾v_ufj0046亂尤希尔亃「把这几只都带过来太麻烦了，所以除了『莫特卡雷』外，其它的都留在家里了。『奈特拉雷』精神过头了，搞恶作剧到了令人抓狂的程度的说。『波提瓦拉』上个月生了小猫，现在已经是妈妈了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_08.png"]
-[voice storage="data1/ボイス/v_lun0093.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうか、子どもが産まれたのか。では新しい名前を考えてあげなくてはな」
+亾v_lun0093亂樱小路露娜亃「是吗，生了小猫啊。那么必须要再想几个新名字了呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_09.png"]
 [cm]
-あああ。あああああ。ごめんなさいユルシュール様、真実を告げる勇気のない僕を許してください。というよりもルナ様、それはもう嫌がらせを通りこして、訴えられたら負けるレベルではないでしょうか！
-[p]
-[voice storage="data1/ボイス/v_ufj0047.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「オホホホ、ルナは意地悪ですけど、日本語については本当に頼りになりますわね」
+啊啊啊，啊啊啊啊啊，非常抱歉尤希尔大人，请原谅我没有勇气把真相告诉你。比起这个来，露娜大人已经超过了怄人生气的程度了，如此这般地步，您就算被起诉也会输的啊！亾v_ufj0047亂尤希尔亃「哦呵呵呵，露娜虽然有些坏心眼，不过在日语方面还是很可靠的呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
-[voice storage="data1/ボイス/v_lun0094.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「友人だからな。当然のことだ」
+亾v_lun0094亂樱小路露娜亃「因为我们是朋友啊，这是理所应当的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_09.png"]
-[voice storage="data1/ボイス/v_ufj0048.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いま私がこうして不自由なく日本語を使えているのも、半分はルナが教えてくれたからですものね、オーッホッホッホ！」
+亾v_ufj0048亂尤希尔亃「现在我能像这样口齿伶俐地使用日语，也有一半是因为露娜的教导呢，哦——呵呵呵！」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0095.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや、私が教えたことなんて僅かなものだ。いまの言葉遣いは、全てユーシェ本人の努力の賜物だ。『ですわ』も『オホホ』もよく身に付けたな」
+亾v_lun0095亂樱小路露娜亃「不，我教的东西不过是沧海一粟。现在的说话方式，全部都是尤希自己努力的结果。『的哦』也好『哦呵呵』也好，都掌握得很不错啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [playse storage="data5/効果音/se149.ogg" channel="1"]
 [cm]
-身に付ける！？　え、じゃあ言葉尻に「ですわ」「ですの」と付けたり「オホホ」って笑い声は、ルナ様が教えたんですか！どうりで個性的な笑い声だとは思ってました……意識して「オホホ」と言っていたんですね、ユルシュール様。これは本当のことを教えてあげるべきだろうか……。
-[p]
-[voice storage="data1/ボイス/v_lun0096.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日。何を考えているのかはわかるが、それを口にしたら君が『ボテバラ』になるぞククク」
+掌握！？诶，那么在句末加上「的哦」「的啊」还有「哦呵呵」这种笑声，都是露娜大人教她的吗！怪不得之前觉得这笑声很有个性……是下意识地去说「哦呵呵」的吧，尤希尔大人。这样是不是应该把真实的情况告诉她啊……亾v_lun0096亂樱小路露娜亃「朝日，我知道你在想什么，要是敢说出来的话我就让你变成『大肚子』哦嘻嘻嘻」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_09.png"]
 [stopse channel="1"]
 [cm]
-男なのでそうはなりません！　でも言ってることは超怖いです！
+因为我是男人，所以不可能！不过说出来的话超可怕啊！！
 [p]
 [playse storage="data5/効果音/se809.ogg" channel="1"]
-[voice storage="data1/ボイス/v_lun0097.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「さてそれでは次の名前をどうしようか……ここはやはり最近流行りの『イシュカン』でいくか」
+亾v_lun0097亂樱小路露娜亃「那么接下来的名字怎么起好呢……果然还是要用最近很流行的『伊修卡恩』吧（注：日语中“伊修卡恩”音同“异种奸”，是拔作里的重口play之一）」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[voice storage="data1/ボイス/v_ufj0049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら、とても良い響きですわ。『イッシュ・カン』だなんて、随分と洒落ていますわね。さすがはルナ――」
+亾v_ufj0049亂尤希尔亃「哎呀，这个发音真不错的说。『伊修·卡恩』这样，感觉很潇洒呢。不愧是露娜――」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
 [playse storage="data5/効果音/se1009.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0131.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そおゆえばわたくし、皆様にお尋ねしたいことがありまして！」
+亾v_asa0131亂小仓朝日亃「这么说来，我有事想问各位！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_07.png"]
 [layopt layer=4 page=fore visible=false]
 [cm]
-このままでは生まれてきた子猫が不憫すぎるから、思わず話を遮った。ええと話題、何か話題を探さないと……。
-[p]
-[voice storage="data11/ボイス/v_asa0132.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「欧州からお見えになられたと聞いておりますが、ユルシュール様のご実家はどちらなのですか？」
+再继续下去的话，刚出生的小猫就太可怜了，我忍不住把她的话盖了过去。那个话题，如果不找点什么话题的话……亾v_asa0132亂小仓朝日亃「我听说尤希尔大人出身于欧洲，请问您的故乡在哪个国家呢？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -811,299 +693,236 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_lun0098.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「モンゴルだ。三匹の羊と共に暮らす遊牧民で、ゲルと呼ばれる移動式家屋の中で暮らしている。彼女の特技はモンゴル相撲、必殺技はモンゴリアンクロスチョップだ」
+亾v_lun0098亂樱小路露娜亃「是蒙古。她是和三头羊共同生活的游牧民，住在被称为蒙古包的移动式住宅里。她的特技是蒙古摔跤，必杀技是蒙古十字交叉手刀」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_ufj0050.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「スイスですわ！　国旗は歴史ある白十字、国花は純潔を表すエーデルワイス。その伝統ある国の中でも、一際世界に名立たる国際都市、ジュネーヴで生まれ育ちましたの」
+亾v_ufj0050亂尤希尔亃「是瑞士的说！国旗是历史悠久的白十字，国花是象征着纯洁的雪绒花。生我养我的地方，就是在这个古老的国家中举世闻名的国际都市日内瓦」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
 [playse storage="data5/効果音/se315.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0133.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「フランス語圏のお生まれなのですね。ジュネーヴには憧れます。私も一度は訪れてみたいと思っています。歴史ある芸術の都、素敵ですよね」
+亾v_asa0133亂小仓朝日亃「您出生在法语区啊。我很憧憬日内瓦，也想去那里旅行一次啊。历史悠久的艺术之都，很了不起呢」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_ufj0051.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら、中々にものをわかっているメイドですわね。故郷を誉められて悪い気はしませんわ」
+亾v_ufj0051亂尤希尔亃「哎呀，是个相当识货的女仆的说。听到故乡被称赞的感觉真不坏哦」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
-[voice storage="data1/ボイス/v_ufj0052.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですがルナの味方なのでしょう？　騙されませんわよ！」
+亾v_ufj0052亂尤希尔亃「不过你是露娜的同伴对吧？才不会被你们骗到！」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
 [playse storage="data5/効果音/se143.ogg" channel="1"]
 [cm]
-騙したりはいたしませんと言いたいけど、ルナ様がペットにヘンな名前を付けたりしてるみたいだからなあ。厳密には騙してるわけじゃないけど、黙っているだけで心が痛むのはどうしてだろう。
-[p]
-[voice storage="data1/ボイス/v_miz0035.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私は京都の生まれです。花之宮家は八百年の歴史を持つ家で、私はその分家筋になります。桜小路家と我が家は旧華族の縁で繋がっていて、ルナとは幼い頃に紹介されて以来の仲なんです」
+虽然我很想说我们没有骗您，不过露娜大人好像已经给您的宠物起了些奇怪的名字了啊。虽然不是严格意义上的欺骗，但只要我保持沉默良心就隐隐作痛，这是怎么回事呢。亾v_miz0035亂花之宫瑞穗亃「我出生在京都。花之宫家有着八百年的历史，我来自其中的旁系。樱小路家和我们一族同是旧贵族且互有来往，我和露娜从小就被相互介绍认识，之后就一直是朋友了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_0_00.png"]
-[voice storage="data1/ボイス/v_lun0099.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「瑞穂はすごいぞ。家柄も良いし才能もある。実績という意味では私たちの中で一番だ。昨年『きもの創造コンクール・ジュニアの部』で文部科学大臣賞を受賞してる」
+亾v_lun0099亂樱小路露娜亃「瑞穗很厉害的，出身好，又有才能。按实际成绩来算，她是我们中的第一名。她去年在『和服设计大赛·青少年组』上获得了文部科学大臣奖」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data11/ボイス/v_asa0134.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ！？　文部科学大臣賞って実質的な最優秀賞じゃないですか。同世代の中で一番評価されたということですよね、凄いです」
+亾v_asa0134亂小仓朝日亃「诶！？文部科学大臣奖不就是实际上的最优秀奖吗，也就是说在同龄人中得到了最高的评价啊，真了不起」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [cm]
-着物のデザインはノーチェックだった。服のデザインという括りなら同ジャンルだけど、その世界も学ぶ内容もまるで違うから。
+和服的设计是相对自由的。虽然概括来说和时装设计属于同一类，但圈子和学习的内容都是截然不同的。
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_01.png"]
-[voice storage="data1/ボイス/v_miz0036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日さんに誉められると嬉しい」
+亾v_miz0036亂花之宫瑞穗亃「能被朝日小姐称赞，我很开心」
 [p]
-[fx kind="effect" file="effect/effect01" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_04.png"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
 [cm]
-手を握られた。それはもうしっかりと。
-[p]
-[voice storage="data1/ボイス/v_miz0037.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「受賞できたことがより喜ばしく感じられます。ありがとう、朝日さん」
+手被握住了，而且更有力道。亾v_miz0037亂花之宫瑞穗亃「感觉比得奖本身还要开心呢。谢谢你，朝日小姐」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_00.png"]
 [cm]
-僕も嬉しいですけど、どうして彼女にこれほど気に入られてるんだろう。心当たりがないなあ。
-[p]
-[voice storage="data1/ボイス/v_lun0100.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日。友人だと言われて戸惑っているみたいだが、いま瑞穂は友情に餓えている時期なんだ」
+虽然我也很开心，不过她为什么会这么喜欢我呢，完全没有头绪啊。亾v_lun0100亂樱小路露娜亃「朝日。虽然你好像因为被当成朋友而感到很困惑，不过现在瑞穗正处于对友情非常饥渴的时期」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
 [cm]
-あ、こっちに心当たりがなくても、瑞穂様には僕を選んだ理由があるんだ。
+啊，虽说我没想明白，但瑞穗大人选择我原来是有理由的啊。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun0101.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「公私のけじめはつけてもらわないと困るが、仲良くしてあげて欲しい」
+亾v_lun0101亂樱小路露娜亃「虽然公私不分会让我有些麻烦，不过希望你能和她好好相处」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data11/ボイス/v_asa0135.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、はい。そのように接していただけるなら光栄です。助けていただいた恩返しもしたいですし」
+亾v_asa0135亂小仓朝日亃「啊，好的。能被这样对待是我的荣幸，而且我也想要报答瑞穗大人对我的救助之恩」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_lun0102.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「しかし、男性嫌いの瑞穂が、よくもまあナンパを止めに入ることなんてできたな」
+亾v_lun0102亂樱小路露娜亃「不过，讨厌男人的瑞穗，竟然能过去阻止男人的搭讪啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 [cm]
-ナンパではなかったと思うけど、それを説明するのも面倒だし、カフェに連れていかれそうになったのは事実だから訂正はしないでおこう。
-[p]
-[voice storage="data1/ボイス/v_miz0038.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「本当、とても怖かった。でも、男性は朝日さんみたいなかわいくて清純な女の子を見たら、すぐに声を掛けるから。守ってあげたいと思って」
+虽然我觉得那并不算是搭讪，但要解释也很麻烦，而且也确实差点被带去咖啡厅了，所以还是不要去纠正了吧。亾v_miz0038亂花之宫瑞穗亃「真的非常可怕。不过，男人看到像朝日小姐这样可爱而清纯的女孩子，马上就会去搭话的。我想要保护她」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_06.png"]
-[voice storage="data11/ボイス/v_asa0136.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「どうして瑞穂様は男性がお嫌いなのですか？」
+亾v_asa0136亂小仓朝日亃「为什么瑞穗大人会讨厌男性呢？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_miz0039.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「嫌いというよりも苦手なんです。男性はすぐに嘘をついて、二人きりになろうとしたり、悪戯をしてきたりするでしょう？」
+亾v_miz0039亂花之宫瑞穗亃「与其说讨厌，不如说不会应付。男人很容易说谎，有时要和你两人独处，有时又会对你恶作剧对吧？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_0_03.png"]
 [cm]
-そ、そうなのかな？　あまり一概にそうは言えない気もするけど。瑞穂様の言う「男性」は、まるで小学生の男子を指しているみたいだ。
-[p]
-[voice storage="data11/ボイス/v_asa0137.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうですか……ただ、その割に北斗さんは意図的に男性らしくしているように見えます。瑞穂様の苦手な性別のように振る舞う理由は何ですか？　それとも心は男性だったり……？」
+是，是这样的吗？虽然我觉得不能这样一概而论。瑞穗大人所说的「男人」，指的简直就像是些上小学的男孩子。亾v_asa0137亂小仓朝日亃「是这样吗……不过出乎意料的是，北斗小姐好像是有意识地在做一些男性般的事。为什么要故意表现得像瑞穗大人不擅长应付男人那样呢？还是说您有一颗男性的心……？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [cm]
-だとすれば格好は女性で体と心は男の僕と近い立場だ。親近感が湧くかもしれない。
-[p]
-[voice storage="data1/ボイス/v_hok0013.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「私は女です。瑞穂様の男性嫌いを直すために、少しでも男性に慣れていただこうと」
+如果是这样，那就和外表女性但身心是男性的我的立场接近了，说不定是涌起了亲切感。亾v_hok0013亂杉村北斗亃「我是女性，这是为了纠正瑞穗大人讨厌男人的性格，以及想让她能对男性稍微习惯一点而已」
 [p]
 [layopt layer=5 page=fore visible=false]
-[voice storage="data11/ボイス/v_asa0138.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、そんな理由があったんですね。申し訳ありません、失礼なことを口にしました」
+亾v_asa0138亂小仓朝日亃「啊，原来如此。非常抱歉，我失礼了。」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [cm]
-うーん、残念。そうそう近い立場の人なんていないか。
-[p]
-[voice storage="data1/ボイス/v_hok0014.ogg"]
-[cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「いいえ、意図的に男性の格好をしているのですから。男性と見ていただかなければこちらが困ります」
+唔—嗯，真遗憾。不是那种和我立场接近的人啊。亾v_hok0014亂杉村北斗亃「不，我是故意表现出男性的样子的。如果您没有把我当成男性，我反而会有些困扰呢」
 [p]
 [layopt layer=5 page=fore visible=false]
 [cm]
-北斗さんは優しかった。中性的な外見も相まって、このひとは女性にモテそうだ。
-[p]
-[voice storage="data1/ボイス/v_miz0040.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私は男性に慣れるつもりもないから、女性の格好で良いと言っているのですけど……」
+北斗小姐真温柔，加上中性的外表，她在女性当中也会很受欢迎吧。亾v_miz0040亂花之宫瑞穗亃「我并没有想要习惯男性的打算，所以说过以女性的样子就可以了……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_0_06.png"]
-[voice storage="data1/ボイス/v_hok0015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【杉村北斗】[/font][r]「こればかりは旦那様のご命令なので。ご容赦ください」
+亾v_hok0015亂杉村北斗亃「只有这个是老爷的命令，所以没办法，请您原谅我」
 [p]
 [layopt layer=5 page=fore visible=false]
 [cm]
-穏やかな表情をしていた瑞穂様は、男性関連の話題の最中だけ、表情が僅かに沈んでいた。かなり苦手に思ってるのかな……。
-[p]
-[voice storage="data1/ボイス/v_miz0041.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「もう。男性のことなど考えたくありません。私は朝日さんみたいな可愛らしい女性と話している方が楽しいの。ルナ？　この方は清楚で素直で純真で、私の一番好きなタイプの女性だけど、どこで知りあったの？」
+表情平和的瑞穗大人，只要谈到男性的话题时，脸色就阴沉了下来。大概是相当不擅长应付男性吧……亾v_miz0041亂花之宫瑞穗亃「够了，我不想去考虑男性的事情，还是和像朝日小姐这样可爱的女孩子聊天更有趣。露娜？这位小姐既清秀又坦率纯真，是我最喜欢的一类女孩子，你是在哪里认识她的？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_05.png"]
 [layopt layer=5 page=fore visible=false]
-[voice storage="data1/ボイス/v_lun0103.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「知人の紹介だ。一日くらいなら貸してもいい」
+亾v_lun0103亂樱小路露娜亃「熟人介绍来的。一天的话，借给你也行」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
-[voice storage="data11/ボイス/v_asa0139.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ええっ！？」
+亾v_asa0139亂小仓朝日亃「诶诶！？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
-[voice storage="data1/ボイス/v_miz0042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「え、本当？　それなら今日は一緒に寝ても良い？　朝日さんと沢山の話がしたい」
+亾v_miz0042亂花之宫瑞穗亃「诶，真的？那么今天可以一起睡吗？我有很多话想对朝日小姐说」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_04.png"]
-[voice storage="data11/ボイス/v_asa0140.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……申し訳ありません。昼間に申しあげた通り、私はこの屋敷へ着いたばかりで、仕事も満足に覚えていません。明日の朝も早起きしなくてはなりませんので、夜更かしはご容赦ください」
+亾v_asa0140亂小仓朝日亃「啊……非常抱歉。正如中午所说的，我今天才来到这所公馆，对工作还不是很熟悉。明天早上必须要早起，所以请原谅我不能陪您彻夜长谈」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_miz0043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そうですか……仕方ありませんね。またの機会にしましょう。楽しみにしています」
+亾v_miz0043亂花之宫瑞穗亃「是这样啊……没办法了呢。下次有机会再说吧，我很期待」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_06.png"]
 [cm]
-残念そうに諦めつつ、瑞穂様はとうとう僕の腕を抱いて、ぴったりとくっついてきた。なんだかとても懐かれてしまったけど、これは絶対に正体がバレるわけにはいかなくなった、なあ……。
+瑞穗大人虽然一脸遗憾地放弃了，却抱住了我的胳膊，紧紧地贴了过来。虽然看起来她是对我很亲近的样子，但这样就绝对不能露馅了……呢……
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_l_2_1_06.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_lun0104.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「さて、そろそろ私はアトリエへ戻る。話の流れではあったが、新人の紹介もできたしな。これから三年間、この朝日が私付きのメイドとして同じ学校へ通う。よろしく頼む」
+亾v_lun0104亂樱小路露娜亃「那么，我差不多该回到工作室去了。聊天也聊过了，新人也介绍过了。这以后的三年里，这个朝日就将作为我的随从，和我们去同一所学校。请你们多关照」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
-[voice storage="data11/ボイス/v_asa0141.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ。もしかしてこの挨拶の場は、私の紹介も兼ねていたのですか」
+亾v_asa0141亂小仓朝日亃「诶。难道说这次的寒暄，也包括了将我介绍给大家吗」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_lun0105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「当然だろう。というよりも何も考えてなかったのか。私と同じ教室へ通う以上、この二人は学校でも共に過ごすんだ。君にとっての同級生でもあるんだぞ」
+亾v_lun0105亂樱小路露娜亃「理所当然的吧，不如说你居然什么都没想到么。既然要和我进入同一个班级，就要和这两人在学校共同生活了。对你来说她们就是同学了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data1/ボイス/v_lun0106.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ユーシェも瑞穂も、地元では天才と呼ばれている類の人種だ。朝日も高い目標を持って勉強をしたいのなら、共に高め合うにしても競争するとしても、素晴らしいパートナーとして見なした方がいい」
+亾v_lun0106亂樱小路露娜亃「尤希也好瑞穗也罢，都是在当地被称为天才的那一类人。如果朝日也是为了实现远大的目标而去学习的话，无论是共同提高也好，相互竞争也罢，把她们视为优秀的同伴是不会错的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data1/ボイス/v_lun0107.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それと八千代が言っていた、グループを作っての衣装制作。その時は少なからず朝日の手も借りることになる。チームワークを発揮するには、お互いのことをよく知っておく必要があるだろう？」
+亾v_lun0107亂樱小路露娜亃「而且八千代也说过了，要以小组为单位进行服装制作。到那时免不了需要借助朝日你的能力。对于发挥团队合作来说，也有要彼此好好了解的必要对吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[voice storage="data1/ボイス/v_lun0108.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「敬意を払って接するように。それと、普段は仲良くしても構わないが、デザインを競うことになった場合は慣れあうなよ」
+亾v_lun0108亂樱小路露娜亃「要对她们抱有敬意。还有，虽然平时和她们亲近一些也没关系，但在设计方面竞争的时候可不要抹不开面子哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
-[voice storage="data11/ボイス/v_asa0142.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……は、はい！」
+亾v_asa0142亂小仓朝日亃「啊……好，好的！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -1112,46 +931,38 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [cm]
-体を固くしたことが伝わったのか、僕の腕を抱く瑞穂様の力が柔らかくなった。その表情もふんわりとした笑顔で僕を見つめている。そう、性格も表情も優しい人だ。でもルナ様に言われた後で改めて見ると、瑞穂様の体から「もってる」人のオーラが見えはじめた。僕に懐いてくれてるこの女性は、デザインに関しての実績を持ってる人なんだ。それとユルシュール様も、プライドの高そうなルナ様が、腕は確かだと認めてる人だ。そう思うと、凡人の僕がこの中へ混ざってることに恐縮してきた。ルナ様のデザインはまだ見せてもらってないけど、やはり天才と呼ばれる類の人なのかな。
-[p]
-[voice storage="data11/ボイス/v_asa0143.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ご期待に添えるよう、精一杯の努力をいたします。よろしくお願いします」
+是感觉到我的身体有些僵硬了吗，瑞穗大人抱着我胳膊的力道放松了。她的表情也温柔起来，笑眯眯地看着我。对，无论性格还是表情都是很温柔的人。但是露娜大人对我说过她的事之后，再看看瑞穗大人，就能从她的身上看出「有才能」的人的气场。喜欢黏着我的这位女性，其实是在服饰设计方面有着出色成果的人。尤希尔大人也是，被自尊心极高的露娜大人，认为是有真材实料的人。这样一想，我对身为区区凡人的自己混在她们之中感到有些畏缩。虽然还没见到露娜大人的设计，不过她必然也属于被称为天才的那一类人吧。亾v_asa0143亂小仓朝日亃「为了回应您的期待，我会竭尽全力努力的。请多指教」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_ufj0053.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「オーッホッホッホ！　緊張しなくてもよろしくてよ。まあそうして私の才能に畏まられると、それなりに気分は良いですけど……それにルナが、私のことを天才ですって。大変気分が良いですわ」
+亾v_ufj0053亂尤希尔亃「哦—呵呵呵！你不用这么紧张。嘛，我的才能被如此敬畏，确实让人心情愉快……而且露娜，竟然说我是天才，心情实在是大好的说」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0109.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「『デザインの部分では』な。ユーシェが私にはない発想を生みだして、どんな驚かせ方を見せてくれるのかと思うと今から楽しみだ」
+亾v_lun0109亂樱小路露娜亃「『在服饰设计的方面』啊。尤希想到了我所没有的创意之后会让我多么惊讶，现在光想想就迫不及待了呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_09.png"]
-[voice storage="data1/ボイス/v_lun0110.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ早く授業が始まらないかな。いますぐにでもデザイン画を描きたくなってきた」
+亾v_lun0110亂樱小路露娜亃「啊啊，不能快点开始上课吗。我想现在就开始画设计图了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_lun0111.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「すまない、私は自分のアトリエに移動する。朝日、二人の案内は任せた。ユーシェに瑞穂、三年間よろしく頼む」
+亾v_lun0111亂樱小路露娜亃「抱歉，我要回自己的工作室了。朝日，给她们带路的工作就交给你了。尤希和瑞穗，这三年里拜托了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
 [layopt layer=1 page=fore visible=false]
 [cm]
-ルナ様は一度火が点くと我慢が効かないみたいだ。すぐに部屋から出ていってしまった。
+露娜大人好像一燃起灵感就跃跃欲试了，她很快离开了房间。
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
@@ -1168,7 +979,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_01.png"]
-[font size=20 color=0xffffff]【ユーシェ＆瑞穂】[/font][r]「…………」
+亂尤希＆瑞穗亃「…………」
 [p]
 [cm]
 [layopt layer=2 page=fore left=890 top=0]
@@ -1179,14 +990,13 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_01.png"]
-[voice storage="data11/ボイス/v_asa0144.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、それではお二人のお部屋へご案内いたします」
+亾v_asa0144亂小仓朝日亃「啊，那么我带二位去房间」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [cm]
-そして僕は二人を連れて部屋を出た。それといま思い出したけど、屋敷の間取りはさっき覚えたばかりだった。間違えないか緊張してきた……。
+然后我就带着两人离开了房间。另外才反应过来，公馆里的房间布局我是刚刚记下来的，会不会记错啊，心里好紧张……
 [p]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -1195,159 +1005,125 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg06a.png"]
 [stopbgm]
-この通路を左に曲がって……階段からすぐの……。
+这条路走廊向左拐……过了楼梯不远就到……
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm13.ogg"]
 [cm]
-僕は歩きながら、頭の中でユルシュール様の部屋の位置を何度も確認していた。とてもお客様を会話で楽しませるなんて余裕はなかった。八千代さんなら軽快なトークをしつつ、屋敷内の案内もするんだろうけど……ごめんなさい。駄目なメイドでごめんなさい。
-[p]
-[voice storage="data1/ボイス/v_ufj0054.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そういえば」
+我一边走着，一边在心里无数次确认着尤希尔大人的房间位置，完全没有余裕享受与客人的对话。换作八千代小姐就能一边轻松地交谈着，一边在公馆里做向导了吧……非常对不起，我是个无能的女仆，真是对不起。亾v_ufj0054亂尤希尔亃「这么说起来」
 [p]
 [layopt layer=1 page=fore left=640 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_02.png"]
-[voice storage="data11/ボイス/v_asa0145.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「曲がってすぐ……曲がってすぐ……」
+亾v_asa0145亂小仓朝日亃「拐弯后马上就到……拐弯后马上就到……」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_ufj0055.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日？　聞いていますの？」
+亾v_ufj0055亂尤希尔亃「朝日？你在听吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_01.png"]
-[voice storage="data11/ボイス/v_asa0146.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はいっ！」
+亾v_asa0146亂小仓朝日亃「是！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="振動" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [cm]
-いま、頭の中から屋敷内の間取りが飛びかけた……ごめんなさい、駄目なメイドでごめんなさい。
-[p]
-[voice storage="data1/ボイス/v_ufj0056.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「名前は紹介していただきましたが、朝日について、それ以外は何も教えていただいていませんわ」
+刚才，脑海里的公馆房间布局一不小心就从嘴里冒出来了……非常对不起，我是个无能的女仆，真是对不起。亾v_ufj0056亂尤希尔亃「虽然已经说了名字了，除此以外，关于朝日的事，你什么都没和我们说过呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_02.png"]
-[voice storage="data1/ボイス/v_ufj0057.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日はなぜ桜小路家へ仕えることにしたんですの？　こう言ってはなんですが、ルナが仕えにくい人だということは、彼女が一言目を発した時点でわかることでしょう？」
+亾v_ufj0057亂尤希尔亃「朝日为什么要到樱小路家工作的说？虽然说这话可能有点不合适，但露娜不是一开口就能让人知道她很不好伺候了吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_01.png"]
-[voice storage="data11/ボイス/v_asa0147.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんなことはありません。ルナ様には、お世話をさせてくださいと私からお願いしました」
+亾v_asa0147亂小仓朝日亃「并非如此，是我拜托露娜大人让我服侍她的」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_ufj0058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「では桜小路家を選んだ理由は？　求人誌で募集をしていたわけではないですわよね。知人からの紹介であれば、ルナが何度も面接に来た者を断っているという話は聞いているはずですわ」
+亾v_ufj0058亂尤希尔亃「那为什么选择了樱小路家呢？应该不是在打工杂志上看到了招聘的信息吧。如果是熟人介绍的话，我可是听说过露娜无数次赶走了前来面试的人的呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_01.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_ufj0059.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「それなりの理由がなければ、もっと安定した職場を求めますわよね？　金銭？　それとも誰かに頼まれたんですの？」
+亾v_ufj0059亂尤希尔亃「没有特殊的理由，一定会选择更加安定的职场吧？因为钱？还是说受谁所托的说？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_02.png"]
-[voice storage="data11/ボイス/v_asa0148.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえその……服飾学校で勉強できることが、大きな理由の一つです」
+亾v_asa0148亂小仓朝日亃「不，那个……一个很重要的理由是可以进入服装设计学校学习」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_ufj0060.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なるほど。ルナのメイドとしてなら、試験なしで入学できますわね。では服飾に関しては素人なんですの？」
+亾v_ufj0060亂尤希尔亃「原来如此。如果作为露娜的女仆，不需要考试就能入学了呢。那么关于服装设计，你是新手的说吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
-[voice storage="data11/ボイス/v_asa0149.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、素人ではありません。ドレスメーキングの基礎は数年間でひと通り学びました。皆様の足は引っ張らないようにいたします」
+亾v_asa0149亂小仓朝日亃「不，也不完全是新手。服装设计的基础我大致学习过几年，我敢说不会拖各位的后腿的」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_ufj0061.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「それなら一般受験をすれば良かったのではありませんの？　見たところ、私たちと同じか、それに近い歳ですわよね？」
+亾v_ufj0061亂尤希尔亃「这样的话，接受普通的入学考试不就可以了吗？看起来，你和我们也是同龄人，或者岁数相近的吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_01.png"]
 [cm]
-どうしよう。女性しか入学できないから変装して、なんて言えない。しかも僕がお兄様に嫌われてることまで言及しなくちゃいけなくなるし。困った。咄嗟に良い言い訳が思いつかない。
-[p]
-[voice storage="data11/ボイス/v_asa0150.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ええと、ルナ様のセンス……と言いますか、デザインに憧れてと言いますか」
+该怎么办呢。因为只有女性才能入学所以我男扮女装了，这种事说不出口啊，而且也不得不提到我被哥哥大人讨厌的事情。麻烦了，突然之间想不出好的理由。亾v_asa0150亂小仓朝日亃「那个，我憧憬着露娜大人的品味……或者说，露娜大人的设计吧」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_ufj0062.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「やはりそれが本当の理由なのですわね！」
+亾v_ufj0062亂尤希尔亃「果然这才是真正的理由的呢！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_08.png"]
-[voice storage="data11/ボイス/v_asa0151.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は」
+亾v_asa0151亂小仓朝日亃「哈」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [cm]
-良い言い訳が見つからず、なんとか口から出した僕の回答だったけど、それを聞いたユルシュール様は満足気だった。
-[p]
-[voice storage="data1/ボイス/v_ufj0063.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「どこで手に入れたのかは知りませんが、ルナのデザイン画を見れば、この道を目指す者ならば共に学びたいと思うのも納得ですわ」
+我因为找不到好借口，而随口乱诌的回答，尤希尔大人听到之后反而十分满意。亾v_ufj0063亂尤希尔亃「虽然不知道你是怎么拿到的，不过我能理解见到露娜的设计图之后，只要是以这条路为目标的人，都会产生向她学习的念头的说」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
 [cm]
-ごめんなさい、ルナ様のデザイン画はまだ見せていただいていません。なんだか嘘をついたみたいで心が引けるけど、ユルシュール様は納得してるし、性別のことは明かせないし、今はこれで通させてもらおう。ごめんなさい！
-[p]
-[voice storage="data1/ボイス/v_ufj0064.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「今まで、彼女に正式なデザインの授業を受けさせなかったことに、この国の服飾業界は何をしていたのかと疑問を覚えたほどですわ。よほど目がふしだらなのですわね」
+非常抱歉，我还没有拜见过露娜大人的设计图。虽然骗了她而心中有愧，不过尤希尔大人接受了这种说法，我的性别也没有被揭穿，那就先这么凑合下吧。非常抱歉！亾v_ufj0064亂尤希尔亃「直到现在，她都还没有上过任何正式的服装设计课程，搞得我都想问问这个国家的服装设计界到底在做些什么了。这些人，还真是妖艳无珠的啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_02.png"]
 [layopt layer=3 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz0045.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ユーシェ、役に立たない目は節穴」
+亾v_miz0045亂花之宫瑞穗亃「尤希，这叫有眼无珠」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -1360,34 +1136,31 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_13.png"]
-ルナ様もデザイン力があるんだ……もしかして僕が気付いていないだけで、彼女と席を並べて学べるということは、とてつもない幸運を掴んでいたのかもしれない。
+露娜大人在服饰设计方面也很有实力啊……难道说只有我没意识到吗，能与她同窗共读恐怕是出乎意料地撞大运了。
 [p]
 [cm]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_13.png"]
-[voice storage="data1/ボイス/v_miz0046.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ユーシェはヨーロッパの有名な服飾学校へ進学することもできたんです。それなのに、ルナがいるというだけで、この遥か遠い日本へ留学して来たんですよ」
+亾v_miz0046亂花之宫瑞穗亃「尤希也是有资格进入欧洲著名的服装设计学校学习的。即便如此，只因为露娜在这里，她就远渡重洋到日本来留学了哦」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_00.png"]
-[voice storage="data1/ボイス/v_ufj0065.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「日本へ来た理由の一つがルナであることは否定しませんわ。ま、あの強い鼻っ柱をへし折ってヘコませてやりたいというのが主な理由ですけど。私のセンスを高めるための競争相手として上等なのですわ」
+亾v_ufj0065亂尤希尔亃「不能否认我来日本的理由之一就是露娜在这里哦。嘛，不过主要的理由还是想要挫挫那家伙的锐气，让她在我面前乖乖低头。为了提高我的品味，那家伙可是一个绝妙的竞争对手的哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
-[voice storage="data1/ボイス/v_ufj0066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そして最後に華々しく散るライバルとしても、ルナ以上の適役はいませんわ！　私のデザインを見て、とても敵わないと泣き声で跪くルナの姿が今から楽しみ――」
+亾v_ufj0066亂尤希尔亃「而且也没有人比露娜更适合成为最后被我华丽击败的对手了哦！现在就开始期待着看到我的设计，哭喊着实在不是对手而跪倒在地的露娜的样子――」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[fx kind="effect" file="effect/effect01" motion="フラッシュ" speed="200"]
+[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏" speed="200"]
 [stopbgm]
 [playse storage="data5/効果音/se038.ogg" channel="1"]
 [cm]
@@ -1395,8 +1168,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
 [playse storage="data5/効果音/se039.ogg" channel="2"]
-[voice storage="data1/ボイス/v_ufj0067.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ＤＥＡＴＨわっ！？」
+亾v_ufj0067亂尤希尔亃「完了的说！？」
 [p]
 [cm]
 [font size="48:48"]
@@ -1404,64 +1176,58 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_07.png"]
-僕たち三人の時間が止まった。謎の発砲音と共に、高速の物体がユルシュール様の袖をかすめていったからだ。
+我们三个人的时间停滞了，伴随着不明的枪声，某个物体飞快地从尤希尔大人的袖子旁擦过。
 [p]
 [layopt layer=1 page=fore left=290 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
-[voice storage="data1/ボイス/v_lun0112.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「随分と大きな声だったな。下の階にまで聞こえてきたぞ？　日本へ来て楽しんでくれているようで何より」
+亾v_lun0112亂樱小路露娜亃「声音真够大的，在楼下都听得见哦？你来到日本好像很开心，真是太好了」
 [p]
 [layopt layer=2 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [cm]
-ルナ様だった。喋りながら次の銃弾の準備をしている。
+是露娜大人啊，边说边开始准备下一发子弹了。
 [p]
 [playse storage="data5/効果音/se037.ogg" channel="1"]
-[voice storage="data1/ボイス/v_lun0113.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まあ初日から飛ばしすぎないよう、ゴム弾でも食らって一度落ちつけ。ちなみにこの弾が当たると、とても痛い」
+亾v_lun0113亂樱小路露娜亃「哎呀，为了不让你从第一天开始就兴奋过头，就给你一枪橡皮子弹让你冷静点吧。顺便一提，被这个子弹打中很痛的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_04.png"]
-[voice storage="data1/ボイス/v_ufj0068.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「嫌ですわっ！」
+亾v_ufj0068亂尤希尔亃「我才不要的说！」
 [p]
 [cm]
-えっ、まさかユルシュール様を撃とうとしてる？　ありえないとは思うけど、万が一のために彼女の前へ立ち、その体を庇っておいた。
+诶，难道说她想对尤希尔大人开枪？虽然觉得不太可能，但为了以防万一，我还是站到尤希尔大人面前，把她挡在了身后。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_2_0_05.png"]
-[voice storage="data11/ボイス/v_asa0152.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様、いくらなんでもそれは冗談ですよねっ？　ただ、少しでも的が外れて本当に当たったりすると危ないので、どうかおやめください」
+亾v_asa0152亂小仓朝日亃「露娜大人，再怎么说这也是在开玩笑吧？只是，如果稍微射偏了一点真的大众人的话会很危险的，所以无论如何请您住手」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[fx kind="effect" file="effect/effect01" motion="フラッシュ" show="true" speed="200"]
+[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏" show="true" speed="200"]
 [playse storage="data5/効果音/se038.ogg" channel="1"]
-[fx kind="effect" file="effect/effect01" motion="振動" value0="500" value1="50" value2="50" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦" value0="500" value1="50" value2="50"]
 [playse storage="data5/効果音/se105.ogg" channel="2"]
-[voice storage="data11/ボイス/v_asa0153.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ゛いたあっ！」
+亾v_asa0153亂小仓朝日亃「啊好痛！」
 [p]
 [font size="36:36"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [font size="24:24"]
-[fx kind="effect" file="effect/effect01" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
 [playse storage="data5/効果音/se018.ogg" channel="1"]
-[voice storage="data1/ボイス/v_miz0047.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日さーん！」
+亾v_miz0047亂花之宫瑞穗亃「朝日小姐！」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -1470,35 +1236,30 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_2_1_08.png"]
-[voice storage="data1/ボイス/v_ufj0069.ogg"]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「でででですわ、ですですのですわ、ですわですわですわ……」
+亾v_ufj0069亂尤希尔亃「的的的的的说，的说的说的说，的说的说的说……」
 [p]
-[voice storage="data1/ボイス/v_lun0114.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ユーシェを後ろから押さえつけて、的を動かないようにするのかと思いきや……主人の私に注意し、あまつさえユーシェとの間に立って庇うだと？」
+亾v_lun0114亂樱小路露娜亃「我本以为你会从后面按住尤希，好让目标不要乱动的……竟然敢警告我这个主人，还站到我和尤希之间保护她，这是怎么回事？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_04.png"]
-[voice storage="data1/ボイス/v_lun0115.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なるほど、わかった、調教だ。もう一度尻を撃たれたくなければ、今すぐユーシェの足を押さえつけろ。ちなみに私は部屋の中で何度も射撃の練習をしたから、そうそう外しはしない。はい、装填完了ー」
+亾v_lun0115亂樱小路露娜亃「原来如此，我明白了，需要调教。不想被我再一次打中屁股的话，现在就马上按住尤希的腿。顺便一提，我在房间里练射击已经很多次了，基本不会射偏的。好了，装弹结束——」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_04.png"]
 [playse storage="data5/効果音/se037.ogg" channel="1"]
 [stopse channel="2"]
-[voice storage="data11/ボイス/v_asa0154.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様……逃げて……くださ……」
+亾v_asa0154亂小仓朝日亃「尤希尔大人……请您……快逃……」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_ufj0070.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「わわわ私の部屋は、先ほど朝日が呟いていた、曲がってすぐで良いのでしたわね？　あとは一人でも大丈夫ですわ、ごきげんようっ！」
+亾v_ufj0070亂尤希尔亃「我我我我的房间，就是刚才朝日念叨的，拐弯后马上就到对吧？接下来我一个人也没关系的说，多保重！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -1513,36 +1274,30 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_08.png" opacity=00]
 [playse storage="data5/効果音/se112.ogg" channel="1"]
-[fx kind="effect" motion="フラッシュ" speed="200"]
+[fx kind="effect" motion="僼儔僢僔儏" speed="200"]
 [playse storage="data5/効果音/se038.ogg" channel="2"]
-[voice storage="data1/ボイス/v_lun0116.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ちっ、逃がしたか……まあいい、この決着は授業で返す。朝日、二度目の裏切りは許さないからな」
+亾v_lun0116亂樱小路露娜亃「切，逃掉了吗……算了，这场胜负等到开课以后再算账。朝日，再敢背叛我可饶不了你哦」
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_1_04.png"]
 [cm]
-射撃なら僕も心得があるけど、まさか自分が撃たれるとは思わなかった……。ただ「ゴム弾」って言ってたから脅えたけど、これはゴムじゃなくてスポンジの一種だ。音は派手だけどそれほど痛くない。
-[p]
-[voice storage="data1/ボイス/v_miz0048.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ、朝日さん、大丈夫？　立てますか？　いま私の部屋で介抱してあげます。場所はどこですか？」
+射击的话，我倒是有些心得，只是没想到被瞄准的竟然会是自己……虽然露娜大人威胁我们说这是「橡胶弹」，但充其量是一种海绵而已。声音很吓人，可并不那么疼。亾v_miz0048亂花之宫瑞穗亃「朝、朝日小姐，没事吧？能站起来吗？现在就带你去我的房间帮你处理伤口。我的房间在哪里？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_0_06.png"]
-[voice storage="data11/ボイス/v_asa0155.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ありがとうございます……瑞穂様のお部屋は、この廊下の奥でございます」
+亾v_asa0155亂小仓朝日亃「非常感谢……瑞穗大人的房间，就在这条走廊深处」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [cm]
-さすがに寄りかかるわけにはいかないから、肩だけを貸してもらった。
+再怎么说也不能靠在她身上，于是我只是搭上了她的肩膀。
 [p]
-[fx kind="effect" file="effect/effect01" motion="縦衝撃" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_l_2_1_00.png"]
@@ -1563,126 +1318,98 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_0_03.png"]
-[voice storage="data1/ボイス/v_miz0049.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日さん、どうしたんですか？　そんなところに立っていては辛いでしょう？」
+亾v_miz0049亂花之宫瑞穗亃「朝日小姐，怎么了？站在那种地方很难受的吧？」
 [p]
 [cm]
 [playbgm storage="data1/音楽/bgm04.ogg"]
-[voice storage="data11/ボイス/v_asa0156.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ええ、痛い……のですが、座るともっと痛そうなので」
+亾v_asa0156亂小仓朝日亃「嗯，很疼……不过，坐下好像会更疼」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_miz0050.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「遠慮せずにベッドを使ってください。私たちは友達じゃありませんか」
+亾v_miz0050亂花之宫瑞穗亃「请别客气，用我的床吧。我们不是朋友吗」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_m_2_0_00.png"]
 [cm]
-確かにベッドの方が椅子よりも柔らかい分、座っても痛みは少ないだろうけど……。
-[p]
-[voice storage="data11/ボイス/v_asa0157.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、お客様のベッドを使用人が使うなど許されません。それも、まだ一度も使ったことのないものを……」
+确实床比椅子更加柔软，坐上去应该也不会那么疼，不过……亾v_asa0157亂小仓朝日亃「不行，身为佣人是不可以使用客人的床的。而且，这还是从来没用过的东西……」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_miz0051.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「では、これでいいですか？」
+亾v_miz0051亂花之宫瑞穗亃「那么，这样就可以了吧？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
 [cm]
-瑞穂様は縁へ腰掛けると、柔和に微笑んでくれた。遠慮する僕のためにベッドへ腰掛けて「一度使った」ことにしてくれた。身体の心配もしてくれて、瑞穂様はなんて優しい人なんだ。こんな人には、北斗さんじゃなくても一生尽くしたいと思っちゃうな。って、演技だったはずなのに、心の中が使用人モードになってる。男に戻れば瑞穂様と対等に話せる立場なんだから、一生尽くしたいなんてよくない。
-[p]
-[voice storage="data1/ボイス/v_miz0052.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「いま氷を水に入れて持ってきますね。痣になってしまう前に冷やしましょう」
+瑞穗大人坐到床沿上，朝我温柔地笑着。她看我有所顾虑就坐到了床上，这样床就变成了「用过了一次」的东西了，而且还担心我的身体状况，瑞穗大人真够温柔的。这样的人，即使我不是北斗小姐，也忍不住想要一辈子追随她了。呃，明明是演技，结果连内心都变成佣人模式了。恢复男性身份后，我就有能和瑞穗大人平等对话的立场了，想要一辈子追随她这种事实在不太好。亾v_miz0052亂花之宫瑞穗亃「我现在就去拿冰袋过来，在留下血瘀之前冷敷一下吧」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_00.png"]
-[voice storage="data11/ボイス/v_asa0158.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんな、お客様に氷嚢を用意させるなんて……え、冷やす？　この場で？　ですか？」
+亾v_asa0158亂小仓朝日亃「竟然让客人帮我准备冰袋，这种事……呃，冷敷？在这里？是吗？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_miz0053.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はい。治療ですから恥ずかしがらずに。お尻に青痣ができては困るでしょう？」
+亾v_miz0053亂花之宫瑞穗亃「是啊。因为是疗伤，所以请不要害羞。在屁股上留下青瘀的话会麻烦的，对吧？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
-[voice storage="data11/ボイス/v_asa0159.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いい、いえ、それはさすがに！　瑞穂様の前でお尻を出すなんて！」
+亾v_asa0159亂小仓朝日亃「不、不了，这个还是算了！在瑞穗大人面前露出屁股实在是！」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [playse storage="data5/効果音/se221.ogg" channel="1"]
-[voice storage="data1/ボイス/v_miz0054.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あっ。もう、二人きりの時は呼び捨てにしてと言ったでしょう？　恥ずかしいのなら丁度良い機会です。今後は忘れないようにする意味も込めて、観念してお尻を出してください。さ、大人しくこちらへ」
+亾v_miz0054亂花之宫瑞穗亃「啊，真是的，我说过两人独处时直呼姓名就可以了吧？如果觉得难为情的话正好，也为了让你从今以后都难以忘怀，请放弃抵抗把屁股露出来吧。来，老老实实地到这边来」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_05.png"]
 [cm]
-ややややそれは駄目です無理です、お客様ということを抜きにしても、女性の前でお尻を出すなんて、恥ずかしくて申し訳なくて気持ち的に無理です。
-[p]
-[voice storage="data1/ボイス/v_miz0055.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日さん？」
+啊啊啊啊这个不可以啊，做不到啊，抛开对方是客人的原因不谈，在女性面前露出屁股这种事，太难为情了。实在抱歉，从感情上无论如何都做不到啊。亾v_miz0055亂花之宫瑞穗亃「朝日小姐？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_01.png"]
-[voice storage="data11/ボイス/v_asa0160.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ごっ」
+亾v_asa0160亂小仓朝日亃「非」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [playse storage="data5/効果音/se234a.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0161.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ごめんなさい、やっぱり恥ずかしいです！　自分の部屋で冷やしてこようと思います！」
+亾v_asa0161亂小仓朝日亃「非常抱歉，我还是觉得太难为情了！我还是想回到自己的房间里去冷敷！」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [playse storage="data5/効果音/se111.ogg" channel="2"]
 [cm]
-主に恥ずかしさのあまり、火照ってしまった頭の方を！
-[p]
-[voice storage="data1/ボイス/v_miz0056.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「まあ」
+主要是想冷却一下因为太过难为情而变得滚烫的脑袋！亾v_miz0056亂花之宫瑞穗亃「哎呀」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_07.png"]
-[voice storage="data11/ボイス/v_asa0162.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お気遣いいただきありがとうございました！　どうぞゆっくりと旅の疲れを癒してください！」
+亾v_asa0162亂小仓朝日亃「非常感谢您如此关照我！舟车劳顿，请您慢慢休息！」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
-[voice storage="data1/ボイス/v_miz0057.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ありがとう。今日から三年間よろしくね、朝日さん」
+亾v_miz0057亂花之宫瑞穗亃「谢谢你。从今以后的三年，请多多指教了哦，朝日小姐」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -1698,19 +1425,19 @@
 [image layer=base page=fore storage="data2/画像/bg/bg06a.png"]
 [playse storage="data5/効果音/se235.ogg" channel="1"]
 [stopse channel="2"]
-微笑む瑞穂様に一礼して、部屋のドアを閉じた。ああ、まだ胸がドキドキする。
+对微笑着的瑞穗大人行礼之后，我关上了房间的门。啊啊，心还在扑通扑通地跳。
 [p]
 [cm]
-瑞穂様の優しさを無碍にして心が少し痛むけど、無理なものは無理なのでごめんなさい。きっとお互いの性別が明らかになれば、瑞穂様も僕にお尻を見せるのは無理だと思います。だから許してください。
+虽然拒绝了瑞穗大人的好意，胸口有些刺痛，不过做不到的事就是做不到，非常抱歉。如果能向她表明自己的性别的话，我想瑞穗大人也会觉得不能看我的屁股的，所以请原谅我。
 [p]
 [cm]
 [stopbgm]
 [stopse channel="1"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C03_01D.ks" target="*MAIN"]
+[jump storage="scenario/本編/c03_01d.ks" target="*MAIN"]

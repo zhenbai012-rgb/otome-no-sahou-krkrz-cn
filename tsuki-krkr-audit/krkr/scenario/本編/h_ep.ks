@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"未来への第一歩\"|\"エピローグ\""]
+[scenetitle arg="\"未来的第一歩\"|\"尾声\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -14,7 +14,7 @@
 [qlie tag="syssub" name="Avg_Create"]
 [cm]
 [qlie tag="syssub" name="Avg_Free"]
-[jump storage="scenario/本編/L07_01B.ks" target="*MAIN"]
+[jump storage="scenario/本編/l07_01b.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -32,48 +32,37 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg12a.png"]
 [playbgm storage="data1/音楽/bgm90.ogg"]
-――そして時は流れて……学院で迎える、二度目の春がやってきた。
+——接着时光流逝……学校迎来了第二年的春天。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-僕と瑞穂がどうしているかというと……フィリア学院の、春のコレクションに参加してる。前回のショーが評判になって、冬だけだったコレクションが春にも行われることになった。生徒たちは準備で悲鳴を上げてるけど、充実した日々を送ってる。ショーの舞台のバックヤードで、僕は瑞穂が準備を済ませるのを待っていた。着替えは終わっているけど、彼女は出番に向けて一人で意識を高めている。
+说到我和瑞穗怎么样了……我们参加了菲利亚学院的春季时装展。在上一次的菲利展中评判的、只在冬季举办的时装展，在春季也要举办了。学生们虽然在一片哀嚎中准备着，但每天都过得十分充实。在菲利展舞台的后台上，我等着瑞穗准备完毕。虽然已经换好了衣服，但她对于一个人出场这件事情太过于在意了。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-[voice storage="data1/ボイス/v_lun5306.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まったく……いいのか、本当に。他の女子も普通に着替えてるところで……」
+亾v_lun5306亂樱小路露娜亃「真是的……真的可以吗。其他的女孩子都换了衣服……」
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_ufj4392.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「お固いことはもう言いっこなしですわ。朝日は朝日として、卒業まで過ごすのですから」
+亾v_ufj4392亂尤希尔亃「你们就不要再说这些严肃的了，朝日会用自己的方式坚持到毕业的说」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/北斗/hok_m_0_0_18.png"]
-[voice storage="data11/ボイス/v_asa2350.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それはお兄様の今後次第でもありますけど……今のところ、大丈夫そうですね」
-[p]
-[voice storage="data1/ボイス/v_yat3218.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「彼はあくまで、スタンレーの代理ですから。スタンレー自身が小倉さんを認めたのですから、彼もこれ以上言うことはないでしょう」パタンナーとしての評価は、僕はフィリア女学院においては最高の位置にあった。もちろん、花形のデザインでは認められてないけれど、勉強は続けている。瑞穂と一緒に服を作るには、僕も凡才なりにセンスを磨かないといけないから。
-[p]
-[voice storage="data1/ボイス/v_min3485.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ……瑞穂、準備出来たみたい。朝日、行ってあげたら？」
+亾v_asa2350亂小仓朝日亃「那得看哥哥大人今后是怎样打算的了……不过现在没什么大事」亾v_yat3218亂山吹八千代亃「说到底，他只是史丹利的代理人。连史丹利都认同了朝日，他也不会再说些什么了吧」对于作为版型师的我的评价，那是菲利亚女子学院的最高荣誉。当然，虽然花朵的设计没能被认同，我还得继续努力学习。要和瑞穗大人一起做衣服，平凡的我也必须用自己的方式多多磨练自己的审美才是。亾v_min3485亂柳之濑凑亃「啊……瑞穗，好像准备完毕了。朝日，你去看看吧？」
 [p]
 [layopt layer=3 page=fore visible=false]
 [cm]
-控え室から瑞穂が出てきたところで、湊が教えてくれる。僕はステージの裾で出番を待つ瑞穂の元に向かった。
+就在瑞穗从等候室里出来的时候，凑告诉了我。我走向了在舞台下等候出场的瑞穗。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
@@ -82,58 +71,22 @@
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/miz13a.png"]
-春のコレクションでは、瑞穂は珍しく洋装のドレスをデザインした……場面に応じて、どちらのニーズにも答えていくのがデザイナーだと言って。
-[p]
-[voice storage="data1/ボイス/v_miz3624.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……今度こそ、朝日に出てもらおうと思ったのに。仕立て直す時間が足りなくて残念ね」
+在春季时装展上，瑞穗出乎意料地设计了洋装礼服……服装设计师就是要能够根据场面，面对怎样的新闻都能给予回应。亾v_miz3624亂花之宫瑞穗亃「……我还以为，这次终于能让朝日出场了呢。准备时间不够真遗憾啊」
 [p]
 [facehide]
 [cm]
-このドレスを僕に着せたい……なんて、瑞穂は思っていたんだけど。僕は瑞穂に着て欲しかったから、彼女のサイズに合わせて作ってしまった。
+希望我来穿这件礼服…… 虽然瑞穗是这么想的。但我还是希望由瑞穗来穿，因为都是按照她的尺寸做的。亾v_asa2351亂小仓朝日亃「这件礼服，我只想在我们独处的时候穿。因为这实在不能被大家看见」亾v_miz3625亂花之宫瑞穗亃「明明就没有那回事……因为这件礼服，本来就是为了你而设计的」亾v_asa2352亂小仓朝日亃「但是，也是为了瑞穗而做出来的……要是我穿的话，胸部就多余了哦」亾v_miz3626亂花之宫瑞穗亃「真是的……自己摆出那副模样。朝日坏心眼」瑞穗边说边笑了起来……我也是。如今不管说什么，都抑制不住心中的喜悦。
 [p]
-[voice storage="data11/ボイス/v_asa2351.ogg"]
+[playse storage="SE_攺庤_儂乕儖01" channel="1" loop="true"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私がそういった衣装を着るのは、ふたりだけの時にしたいです。皆さんには、とても見せられるものではないので」
-[p]
-[voice storage="data1/ボイス/v_miz3625.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そんなことないのに……これは、元はあなたのためにデザインしたものなんだから」
-[p]
-[voice storage="data11/ボイス/v_asa2352.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「けれど、瑞穂のために作ってあります……私が着たら、胸が余っちゃいますよ」
-[p]
-[voice storage="data1/ボイス/v_miz3626.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「もう……自分でそんなふうに作っておいて。朝日の意地悪」そう言いながら、瑞穂は笑ってる……僕だって。今はどんな話をしていたって、楽しくて笑いが耐えない。
-[p]
-[playse storage="data5/効果音/se_拍手_ホール01.ogg" channel="1" loop="true"]
-[cm]
-そのとき、会場の方から拍手が聞こえてきた……前回のショーで最高評価を取った、瑞穂のことを紹介するアナウンスが会場に響いている。
-[p]
-[voice storage="data11/ボイス/v_asa2353.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いよいよだね……めいっぱい楽しんできて」
-[p]
-[voice storage="data1/ボイス/v_miz3627.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん。朝日も見ていて、あとで思うところがあったら聞かせて」
+就在这时，我听见了从会场方向传来的掌声……在上次菲利展获得的最高评价，会场中回荡着关于瑞穗的介绍之词。亾v_asa2353亂小仓朝日亃「终于要开始了呢……好好享受一番吧」亾v_miz3627亂花之宫瑞穗亃「嗯。朝日也要看着，之后有什么想到的地方要告诉我」
 [p]
 [stopse channel="1"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/miz13b.png"]
 [cm]
-瑞穂の笑顔が、眩しくこの目に焼きつく。彼女はこれからも、その衣装と……モデルとしての完璧さで、輝かしい道を歩き続けるだろう。そうして辿りついた先には、きっと僕らのまだ知らない光景が待っている。僕は割れんばかりの拍手が響く会場に向けて……彼女の姿を待っている人たちのところへ、送り出す言葉をかけた。
-[p]
-[voice storage="data11/ボイス/v_asa2354.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「行ってらっしゃい、瑞穂」
-[p]
-[voice storage="data1/ボイス/v_miz3628.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はい。行ってきます！」
+瑞穗灿烂的笑容刺痛着我的双眼。她在这之后，也会以服装……与模特的这份完美，在这条闪耀的道路上一直走下去吧。并且，在到达的尽头之处，一定是我们不曾知晓的光景。我向着掌声雷鸣的会场……向着等待她出现的那群人，道出了送别的话。亾v_asa2354亂小仓朝日亃「一路走好，瑞穗」亾v_miz3628亂花之宫瑞穗亃「嗯。我去了！」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
@@ -187,4 +140,4 @@
 [layopt layer=10 page=fore visible=false]
 [savepoint arg="1"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L07_01B.ks" target="*MAIN"]
+[jump storage="scenario/本編/l07_01b.ks" target="*MAIN"]

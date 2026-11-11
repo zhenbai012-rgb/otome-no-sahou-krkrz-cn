@@ -4,7 +4,7 @@
 [eval exp='"Scenario\\RootApril.s"']
 [eval exp='"Scenario\\selectApril.s"']
 [savepoint arg="0"]
-[scenetitle arg="\"『衣遠兄様の華麗なる一日（２２時～）』\"|\"日付不定\""]
+[scenetitle arg="\"『衣远哥哥大人华丽的一天（22点～）』\"|\"日期不明\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -27,61 +27,52 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg15c.png"]
-[voice storage="data12/ボイス/ap_v_aeo0197.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「はっ」
+亾ap_v_aeo0197亂大藏衣远亃「哈」
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data12/ボイス/ap_v_aeo0198.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ここは……フィリア女学院か。うたた寝をしていたようだ……」
+亾ap_v_aeo0198亂大藏衣远亃「这里……是菲利亚女子学院么，看来是刚趴着睡着了呢……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0199.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だがはっきりと目が覚めた。どうやら今までの現は、一時の夢だったということか」
+亾ap_v_aeo0199亂大藏衣远亃「但是，我完全醒了。看来之前我所看到的，只是一时的梦而已啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0200.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「この俺としたことが、くだらない夢を見たものだ。クク、遊星を家族として愛するなどと馬鹿げている……覇道を進む上であってはならないことだ」
+亾ap_v_aeo0200亂大藏衣远亃「对于我来说，还真是做了个无聊的梦啊。哈哈，把游星当成家人来爱什么的，实在是荒谬透顶……既然要沿着霸道前进这就是绝对不能有的想法」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playbgm storage="data1/音楽/bgm34.ogg" time="10000"]
-[voice storage="data12/ボイス/ap_v_aeo0201.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「覇道とは鬼畜の所業。最も手に入れたいものを握りつぶしてこそ王者。夢幻郷の理想に惑わされ、覇道を踏みはずすわけにはいかない」
+亾ap_v_aeo0201亂大藏衣远亃「所谓霸道就是鬼畜的所为，能够把最想要的东西亲手捏碎才是王者。被梦幻乡的理想所迷惑，偏离了霸道是绝对不行的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0202.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「残念だったな遊星。あと一日分の悪夢があれば、この俺ですら陶酔の末に堕落させることができただろうよ。もはや俺が迷うことはない……クククク、クハアアァーッハッハッハ！」
+亾ap_v_aeo0202亂大藏衣远亃「真是遗憾啊游星。只要再有一天的恶梦，哪怕是我也会在陶醉中彻底堕落吧。但是我已经不会再迷茫了……哼哼哼哼，哈哈哈哈，哈哈哈哈哈哈哈哈！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0203.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クク……ハハハ」
+亾ap_v_aeo0203亂大藏衣远亃「哈哈……哈哈哈」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0203_a.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「……だが」
+亾ap_v_aeo0203_a亂大藏衣远亃「……但是」
 [p]
 [playbgm storage="data1/音楽/bgm40.ogg" time="10000"]
-[voice storage="data12/ボイス/ap_v_aeo0204.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だが、そうだな。夢の残り香に刹那の現として酔う程度なら、俺の歩む道にさほどの影響はあるまいよ」
+亾ap_v_aeo0204亂大藏衣远亃「但是，是啊。如果只是趁着梦的残香稍微陶醉那么一刹那的程度，应该不会对我所走的道路产生多大的影响吧」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
@@ -90,29 +81,25 @@
 [cm]
 [playse storage="data12/効果音/se641.ogg" channel="1" loop="2"]
 [playse storage="data5/効果音/se642.ogg" channel="1"]
-[voice storage="data12/ボイス/ap_v_aeo0205.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「もしもし、りそなか。俺だ、貴様の兄だ。もう夕食は済ませたか。今日は俺に付きあえ」
+亾ap_v_aeo0205亂大藏衣远亃「喂喂，里想奈么。是我，你的哥哥。已经吃过晚饭了么，今天来陪我一下」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0206.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クク、そう嫌がるな……今の俺に悪意や打算などない。貴様が用意した一食分の借りを返そう」
+亾ap_v_aeo0206亂大藏衣远亃「哼哼，不要那么讨厌……今天我没有恶意或者其他盘算，让我来还上你准备的那一顿饭的恩情吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0207.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「いや、こちらの話だ。イベリコ豚のとんかつが美味い、中々に良い店を知っている。今から支度を始めろ、すぐに向かう」
+亾ap_v_aeo0207亂大藏衣远亃「没什么，只是我自己的事。伊比利亚猪的猪排很美味，我知道家很不错的店。现在就开始做出门的准备吧，我马上去接你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0208.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クク……この俺が妹のために、か」
+亾ap_v_aeo0208亂大藏衣远亃「哼哼……没想到这样的我，也会为妹妹…么」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
@@ -188,7 +175,7 @@
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="motion/シャッター縦"]
+[image layer=11 page=fore storage="motion/僔儍僢僞乕廲"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg60as.png"]
@@ -218,36 +205,31 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_m_0_0_00.png"]
-[voice storage="ap_v_mer0001"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「こんばんはー！　動画をご覧の皆さん、お疲れ様でした」
+亾ap_v_mer0001亂メリル亃「こんばんはー！　動画をご覧の皆さん、お疲れ様でした」
 [p]
 [camera ax="-109" ay="22" zoomx="120" zoomy="120" time="500" move="outquart" texfilter="linear"]
 [cm]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_m_0_0_04.png"]
-[voice storage="ap_v_bnp0001"]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「ここまでお付き合いいただいてありがとうございまーす！　エイプリル動画はこれで一先ず終わりです」
+亾ap_v_bnp0001亂ブリュエット亃「ここまでお付き合いいただいてありがとうございまーす！　エイプリル動画はこれで一先ず終わりです」
 [p]
 [camera ax="120" ay="-29" time="300" move="outquart" texfilter="linear"]
 [cm]
-[voice storage="ap_v_mer0002"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「はい、終わりなんです。ではどうしてまだ動画が続いているかと言いますと？」
+亾ap_v_mer0002亂メリル亃「はい、終わりなんです。ではどうしてまだ動画が続いているかと言いますと？」
 [p]
 [camera time="300"]
 [cm]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_m_0_0_00.png"]
-[voice storage="ap_v_bnp0004"]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「もう少しだけお付きあいいただいて、新作の宣伝をさせていただこうと思ったんですね」
+亾ap_v_bnp0004亂ブリュエット亃「もう少しだけお付きあいいただいて、新作の宣伝をさせていただこうと思ったんですね」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_m_0_0_00.png"]
-[voice storage="ap_v_mer0006"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「[ruby text="ｓａｌｕｔ"]はじめまして、私たちが新作のキャラです。亜麻色の髪をした私がメリル・リンチです、よろしくお願いします」
+亾ap_v_mer0006亂メリル亃「[ruby text="ｓａｌｕｔ"]はじめまして、私たちが新作のキャラです。亜麻色の髪をした私がメリル?リンチです、よろしくお願いします」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -255,44 +237,38 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_00.png"]
-[voice storage="ap_v_bnp0005"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「[ruby text="Ｓａｌｕｔ"]こんばんは、オレンジブラウンの私がブリュエット・ニコレット・プランケットです。長いのでエッテと呼んでください」
+亾ap_v_bnp0005亂ブリュエット亃「[ruby text="Ｓａｌｕｔ"]こんばんは、オレンジブラウンの私がブリュエット?ニコレット?プランケットです。長いのでエッテと呼んでください」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_04.png"]
-[voice storage="ap_v_mer0007"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「えー、私たちは先月発表された『月に寄りそう乙女の作法』の続編『乙女理論とその周辺』のキャラなんですね」
+亾ap_v_mer0007亂メリル亃「えー、私たちは先月発表された『月に寄りそう乙女の作法』の続編『乙女理論とその周辺』のキャラなんですね」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_00.png"]
-[voice storage="ap_v_bnp0006"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「続編なんだ。ＦＤじゃないんだ」
+亾ap_v_bnp0006亂ブリュエット亃「続編なんだ。ＦＤじゃないんだ」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_02.png"]
-[voice storage="ap_v_mer0008"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「はい。舞台を一新するので、登場キャラもガラッと変わります」
+亾ap_v_mer0008亂メリル亃「はい。舞台を一新するので、登場キャラもガラッと変わります」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_02.png"]
-[voice storage="ap_v_bnp0007"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「なんで舞台もキャラも変えるの？　そのままのキャラじゃＦＤも出せないほど前作不評だったの？」
+亾ap_v_bnp0007亂ブリュエット亃「なんで舞台もキャラも変えるの？　そのままのキャラじゃＦＤも出せないほど前作不評だったの？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_01.png"]
-[voice storage="ap_v_mer0009"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「いいえ、前作『月に寄りそう乙女の作法』はお陰さまで大好評発売中です。ただせっかく好評だから、もっと広い世界の物語を見ていただこうと思ったんです」
+亾ap_v_mer0009亂メリル亃「いいえ、前作『月に寄りそう乙女の作法』はお陰さまで大好評発売中です。ただせっかく好評だから、もっと広い世界の物語を見ていただこうと思ったんです」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -301,36 +277,31 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_07.png"]
-[voice storage="ap_v_bnp0008"]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「なるほど、最近はＦＤよりも続編構成の方が流行ってことか！」
+亾ap_v_bnp0008亂ブリュエット亃「なるほど、最近はＦＤよりも続編構成の方が流行ってことか！」
 [p]
 [playse storage="data5/効果音/se131.ogg" channel="1"]
-[voice storage="ap_v_mer0010"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「ううん、そんな意味に取れる発言はしてないよ。世界を広げたいって言ったの」
+亾ap_v_mer0010亂メリル亃「ううん、そんな意味に取れる発言はしてないよ。世界を広げたいって言ったの」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_08.png"]
-[voice storage="ap_v_bnp0009"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「でも漠然と世界なんて言われたところで伝わってこなくて」
+亾ap_v_bnp0009亂ブリュエット亃「でも漠然と世界なんて言われたところで伝わってこなくて」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_08.png"]
-[voice storage="ap_v_mer0011"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「それをいまから説明するんだよ。はい、今回の舞台は日本ではありません。[ruby text="Ｐａｒｉｓ"]パリです」
+亾ap_v_mer0011亂メリル亃「それをいまから説明するんだよ。はい、今回の舞台は日本ではありません。[ruby text="Ｐａｒｉｓ"]パリです」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_00.png"]
-[fx kind="effect" motion="フラッシュ"]
+[fx kind="effect" motion="僼儔僢僔儏"]
 [playse storage="data5/効果音/se126.ogg" channel="1"]
-[voice storage="ap_v_bnp0010"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「パリってる？」
+亾ap_v_bnp0010亂ブリュエット亃「パリってる？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -339,8 +310,7 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_04.png"]
-[voice storage="ap_v_mer0012"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「それでは軽く舞台の紹介をいたしますね」
+亾ap_v_mer0012亂メリル亃「それでは軽く舞台の紹介をいたしますね」
 [p]
 [layopt layer=2 page=fore left=$left top=0]
 [layopt layer=2 page=fore visible=true]
@@ -350,16 +320,14 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_04.png"]
-[voice storage="ap_v_bnp0011"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「１０００年の歴史を持つバリ島は現地の言葉で[ruby text="Ｐｕｌａｕ"]プラウ・[ruby text="ｂａｌｉ"]バリと言います」
+亾ap_v_bnp0011亂ブリュエット亃「１０００年の歴史を持つバリ島は現地の言葉で[ruby text="Ｐｕｌａｕ"]プラウ?[ruby text="ｂａｌｉ"]バリと言います」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_00.png"]
-[voice storage="ap_v_mer0013"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「それ[ruby text="Ｉｎｄｏｎｅｓｉａ"]インドネシア」
+亾ap_v_mer0013亂メリル亃「それ[ruby text="Ｉｎｄｏｎｅｓｉａ"]インドネシア」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -367,8 +335,7 @@
 [playbgm storage="data1/音楽/bgm52.ogg" time="3000"]
 [camera ax="116" ay="-29" zoomx="120" zoomy="120" time="300" move="outquart" texfilter="linear"]
 [cm]
-[voice storage="ap_v_bnp0012"]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「バリ島には[ruby text="Ｋｉｎｔａｍａｎｉ"]キンタマーニという有名な高原があります」
+亾ap_v_bnp0012亂ブリュエット亃「バリ島には[ruby text="Ｋｉｎｔａｍａｎｉ"]キンタマーニという有名な高原があります」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -377,20 +344,17 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_03.png"]
-[voice storage="ap_v_mer0014"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「[ruby text="Ｂａｌｉ"]バリ島の説明必要ありません。[ruby text="Ｂａｌｉ"]バリじゃなくて[ruby text="Ｐａｒｉｓ"]パリです」
+亾ap_v_mer0014亂メリル亃「[ruby text="Ｂａｌｉ"]バリ島の説明必要ありません。[ruby text="Ｂａｌｉ"]バリじゃなくて[ruby text="Ｐａｒｉｓ"]パリです」
 [p]
-[voice storage="ap_v_bnp0013"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「パリってる？」
+亾ap_v_bnp0013亂ブリュエット亃「パリってる？」
 [p]
 [camera ax="219" ay="-61" zoomx="150" zoomy="150" time="300" move="outquart" texfilter="linear"]
 [cm]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_00.png"]
-[voice storage="ap_v_mer0015"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「そのネタは流行らないと思います。あと日本の先輩方は、作品の品性にとても気を使っていたので、なんとか高原とか低俗なネタはやめてください」
+亾ap_v_mer0015亂メリル亃「そのネタは流行らないと思います。あと日本の先輩方は、作品の品性にとても気を使っていたので、なんとか高原とか低俗なネタはやめてください」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -413,8 +377,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_18.png"]
-[voice storage="ap_v_bnp0014"]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「おやま何を想像したのかな？　私はただ地名を口にしただけだよクヒヒ」
+亾ap_v_bnp0014亂ブリュエット亃「おやま何を想像したのかな？　私はただ地名を口にしただけだよクヒヒ」
 [p]
 [cm]
 [layopt layer=3 page=fore left=$c_right top=0]
@@ -424,8 +387,7 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_02.png"]
-[voice storage="ap_v_mer0016"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「お下品ギャグもこなせるフランクなキャラでいくのはいいけど、この作品に求められるものはノーブルなイメージだと思うから、そのままだと発売前に人気が下がっちゃうよ」
+亾ap_v_mer0016亂メリル亃「お下品ギャグもこなせるフランクなキャラでいくのはいいけど、この作品に求められるものはノーブルなイメージだと思うから、そのままだと発売前に人気が下がっちゃうよ」
 [p]
 [layopt layer=2 page=fore left=$c_left top=0]
 [layopt layer=2 page=fore visible=true]
@@ -436,37 +398,32 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_09.png"]
 [playse storage="data5/効果音/se135.ogg" channel="2"]
-[voice storage="ap_v_bnp0015"]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「自己紹介の時に言いそびれましたが、私は前作に登場したジャンメール家の家格に劣らない欧州の旧貴族、プランケット家の出身です」
+亾ap_v_bnp0015亂ブリュエット亃「自己紹介の時に言いそびれましたが、私は前作に登場したジャンメール家の家格に劣らない欧州の旧貴族、プランケット家の出身です」
 [p]
 [camera time="300" move="outquart" texfilter="linear"]
 [cm]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_00.png"]
-[voice storage="ap_v_mer0017"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「うん、そういうお嬢様イメージの方がいいと思う。あ、私はブリュエット様に仕えるメイドなんです」
+亾ap_v_mer0017亂メリル亃「うん、そういうお嬢様イメージの方がいいと思う。あ、私はブリュエット様に仕えるメイドなんです」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_00.png"]
-[voice storage="ap_v_bnp0016"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「メイドっていうか幼なじみだけどね」
+亾ap_v_bnp0016亂ブリュエット亃「メイドっていうか幼なじみだけどね」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_02.png"]
-[voice storage="ap_v_mer0018"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「そうなんですけど、人前では立場を弁えたいと思います」
+亾ap_v_mer0018亂メリル亃「そうなんですけど、人前では立場を弁えたいと思います」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_02.png"]
-[voice storage="ap_v_bnp0017"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「よくできた娘だね。どこへ出しても恥ずかしい自慢のメイドだよ」
+亾ap_v_bnp0017亂ブリュエット亃「よくできた娘だね。どこへ出しても恥ずかしい自慢のメイドだよ」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -475,34 +432,29 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_05.png"]
-[voice storage="ap_v_mer0019"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「恥ずかしくないよ」
+亾ap_v_mer0019亂メリル亃「恥ずかしくないよ」
 [p]
-[voice storage="ap_v_bnp0018"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「いや今のは掴みだよ。ここで恥ずかしいポーズくらい決めてもらわないと」
+亾ap_v_bnp0018亂ブリュエット亃「いや今のは掴みだよ。ここで恥ずかしいポーズくらい決めてもらわないと」
 [p]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_02.png"]
-[voice storage="ap_v_mer0020"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「自己紹介に掴みなんていらないと思う」
+亾ap_v_mer0020亂メリル亃「自己紹介に掴みなんていらないと思う」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_05.png"]
-[voice storage="ap_v_bnp0019"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「じゃあ恥ずかしいポーズだけでも決めてもらわないと」
+亾ap_v_bnp0019亂ブリュエット亃「じゃあ恥ずかしいポーズだけでも決めてもらわないと」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_04.png"]
-[voice storage="ap_v_mer0021"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「絶対そんなポーズはしないけど、イベントシーンの画像は届いてるよ。この場で少し紹介させてもらおうよ」
+亾ap_v_mer0021亂メリル亃「絶対そんなポーズはしないけど、イベントシーンの画像は届いてるよ。この場で少し紹介させてもらおうよ」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -518,19 +470,13 @@
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=12 page=fore visible=false]
-[voice storage="ap_v_mer0022"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「ほら全然恥ずかしくない。これが私の登場シーンだよ」
+亾ap_v_mer0022亂メリル亃「ほら全然恥ずかしくない。これが私の登場シーンだよ」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_05.png"]
-[voice storage="ap_v_bnp0020"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「ほんとだ普通にかわいい。このシーンは早く見たいね」
-[p]
-[voice storage="ap_v_mer0023"]
-[cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「じゃあ次はブリュエット様の登場シーンどうぞ！」
+亾ap_v_bnp0020亂ブリュエット亃「ほんとだ普通にかわいい。このシーンは早く見たいね」亾ap_v_mer0023亂メリル亃「じゃあ次はブリュエット様の登場シーンどうぞ！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -543,16 +489,14 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data12/画像/ev/bnp01a.png"]
-[voice storage="ap_v_bnp0021"]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「これはたぶん何かを作ってるところだ。今作も服飾やるんだね」
+亾ap_v_bnp0021亂ブリュエット亃「これはたぶん何かを作ってるところだ。今作も服飾やるんだね」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_00.png"]
-[voice storage="ap_v_mer0024"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「はい。前作の世界を受け継ぎつつ、楽しい雰囲気はそのままにパリの『フィリア女学院』を体験してもらおうと思います」
+亾ap_v_mer0024亂メリル亃「はい。前作の世界を受け継ぎつつ、楽しい雰囲気はそのままにパリの『フィリア女学院』を体験してもらおうと思います」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -563,57 +507,49 @@
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopbgm]
-[voice storage="ap_v_mer0025"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「はい。それではいかがだったでしょうか。新作の紹介コーナーでした」
+亾ap_v_mer0025亂メリル亃「はい。それではいかがだったでしょうか。新作の紹介コーナーでした」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm51.ogg" time="1000"]
-[voice storage="ap_v_bnp0022"]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「今のは紹介として成立してたの？」
+亾ap_v_bnp0022亂ブリュエット亃「今のは紹介として成立してたの？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_08.png"]
-[voice storage="ap_v_mer0026"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「詳しい情報は作品ＨＰや、掲載されている各雑誌で公開しておりますのでそちらをご覧ください」
+亾ap_v_mer0026亂メリル亃「詳しい情報は作品ＨＰや、掲載されている各雑誌で公開しておりますのでそちらをご覧ください」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_05.png"]
-[voice storage="ap_v_bnp0023"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「最初からそれだけ紹介しとけば良かったって話だね」
+亾ap_v_bnp0023亂ブリュエット亃「最初からそれだけ紹介しとけば良かったって話だね」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_00.png"]
-[voice storage="ap_v_mer0027"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「花の都で皆さんと出会えるのを楽しみにしていまーす」
+亾ap_v_mer0027亂メリル亃「花の都で皆さんと出会えるのを楽しみにしていまーす」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_05.png"]
-[voice storage="ap_v_bnp0024"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「パリってる？」
+亾ap_v_bnp0024亂ブリュエット亃「パリってる？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_04.png"]
-[voice storage="ap_v_mer0028"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「ただいま全国の販売店様にて、大好評予約受付中です。それじゃブリュエット様、最後にタイトルの紹介をお願いします」
+亾ap_v_mer0028亂メリル亃「ただいま全国の販売店様にて、大好評予約受付中です。それじゃブリュエット様、最後にタイトルの紹介をお願いします」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_05.png"]
-[voice storage="ap_v_bnp0025"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「どこへ出しても恥ずかしい。新展開・決戦バリ島編『乙女理論とその周辺』乞うご期待！」
+亾ap_v_bnp0025亂ブリュエット亃「どこへ出しても恥ずかしい。新展開?決戦バリ島編『乙女理論とその周辺』乞うご期待！」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -625,8 +561,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_09.png"]
-[voice storage="ap_v_mer0030"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「もういいです」
+亾ap_v_mer0030亂メリル亃「もういいです」
 [p]
 [layopt layer=2 page=fore left=$center top=0]
 [layopt layer=2 page=fore visible=true]
@@ -640,9 +575,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_04.png"]
-[voice storage="ap_v_mer0031"]
-[voice storage="ap_v_bnp0026"]
-[font size=20 color=0xffffff]【メリル＠メリル＆エッテ】[/font][r]「ども、ありがとうございましたー」
+亾ap_v_mer0031亾ap_v_bnp0026亂メリル仐メリル＆エッテ亃「ども、ありがとうございましたー」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -651,36 +584,31 @@
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [stopbgm]
-[voice storage="ap_v_mer0032"]
-[font size=20 color=0xffffff]【メリル】[/font][r]「はー、台本難しかった。こういう場所で挨拶するのって大変だね」
+亾ap_v_mer0032亂メリル亃「はー、台本難しかった。こういう場所で挨拶するのって大変だね」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_05.png"]
-[voice storage="ap_v_bnp0027"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「うん。私たちこんなキャラじゃないしね。コントなんてしないし」
+亾ap_v_bnp0027亂ブリュエット亃「うん。私たちこんなキャラじゃないしね。コントなんてしないし」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_03.png"]
-[voice storage="ap_v_mer0033"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「あ、でもエッテは普段からそんな感じかも」
+亾ap_v_mer0033亂メリル亃「あ、でもエッテは普段からそんな感じかも」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/メリル/mer_s_0_0_05.png"]
-[voice storage="ap_v_bnp0028"]
 [cm]
-[font size=20 color=0xffffff]【ブリュエット】[/font][r]「私、シモネタなんて言わない。『パリってる？』　くらい」
+亾ap_v_bnp0028亂ブリュエット亃「私、シモネタなんて言わない。『パリってる？』　くらい」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/エッテ/bnp_s_0_0_02.png"]
-[voice storage="ap_v_mer0034"]
 [cm]
-[font size=20 color=0xffffff]【メリル】[/font][r]「流行らないと思うー」
+亾ap_v_mer0034亂メリル亃「流行らないと思うー」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -689,7 +617,7 @@
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="data12/画像/bg/乙女理論_告知画像.png"]
+[image layer=11 page=fore storage="bg/壋彈棟榑_崘抦夋憸"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]

@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"始まりの場所から\"|\"１１月下旬\""]
+[scenetitle arg="\"从原点出发\"|\"11月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/L12_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -30,287 +30,219 @@
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-[voice storage="data14/ボイス/v_yuu0492.ogg"]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「でもこうして肩に担がれながら青山を歩くっていうのも恥ずかしいですね」
-[p]
-[voice storage="data1/ボイス/v_sbj3046.ogg"]
-[cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ま、普通じゃないってのは見てわかると思うよ。後ろから黒服付いてきてるし」
+亾v_yuu0492亂大藏游星亃「不过，这样被你背着走在青山区的路上，也很丢人啊」亾v_sbj3046亂莎夏亃「嘛，我觉得别人一看就知道我们不一般哦，而且后面还有黑衣人跟着」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
 [cm]
-サーシャさん海外の人だしね。
-[p]
-[voice storage="data14/ボイス/v_yuu0493.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「このまま表参道を通って原宿まで行ったら、もっと恥ずかしいんだろうなあ」
+萨莎小姐是外国人呢。亾v_yuu0493亂大藏游星亃「继续这样下去，通过表参道走到原宿区的话，就更加丢人了吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_sbj3047.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「そうだね、その前にどこかで休みを取って、一人で歩けるくらいに回復できたらいいんだけど」
+亾v_sbj3047亂萨莎亃「没错啊，要不先找个地方休息一下，等你差不多自己能走就行了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
-[voice storage="data14/ボイス/v_yuu0494.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「じゃあ抱えてもらってる間に僕の話をしてしまいますね」
+亾v_yuu0494亂大藏游星亃「那么在此之前，我先说点事儿」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-ちらりと監視役の様子を見る。彼は僕の行動を目で見張るのが目的らしく、細かい会話まで気にする様子はなさそうだ。
-[p]
-[voice storage="data14/ボイス/v_yuu0495.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「僕はフィリコレに衣装を間に合わせるつもりです」
+瞥了一眼监视者的样子，他的目的好像只是盯着我的行动，对具体的说话内容貌似并不在意。亾v_yuu0495亂大藏游星亃「我打算在菲利展之前把衣服做起来」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_sbj3048.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「へえ。すごいね」
+亾v_sbj3048亂萨莎亃「嘿，厉害呀」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_03.png"]
-[voice storage="data14/ボイス/v_yuu0496.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「僕が作る衣装はその鞄の中に入っています。元々がルナ様のために用意しようと考えていたドレスだから、着られるのも彼女だけです」
+亾v_yuu0496亂大藏游星亃「我做的衣服就装在那个箱子里。本来就是为露娜大人准备的礼服，所以只有她能穿」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data14/ボイス/v_yuu0497.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「でも間に合うかどうかギリギリの時間です。だからショーの前日まで縫っていたいんです」
+亾v_yuu0497亂大藏游星亃「但是时间很紧张，不知道是否来得及，所以我想一直缝到展会的前一天」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_sbj3049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「君一人で？」
+亾v_sbj3049亂萨莎亃「你一个人？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_01.png"]
-[voice storage="data14/ボイス/v_yuu0498.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい」
+亾v_yuu0498亂大藏游星亃「是的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_sbj3050.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「デザインは見てないけど、この前まで作っていた衣装と同じ程度のものを、同じ美オリティで仕上げるのなら、まず間に合わないね」
+亾v_sbj3050亂萨莎亃「虽然没看到设计图，但如果和之前做的衣服是同样的水平，要做到同等质量的话，肯定来不及啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [cm]
-サーシャさんは指を折って計算していた。折って伸ばしてを三セット。数えて今日から三十日。
-[p]
-[voice storage="data14/ボイス/v_yuu0499.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「一からというわけではないんです。裁断まではもう済んでいて」
+萨莎小姐扳着指头计算，然后伸出了三个指头。从今天算起还剩三十天。亾v_yuu0499亂大藏游星亃「并非从零开始，剪裁已经完成了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_sbj3051.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「うん、それでも間にあわないよ。一人なんだよね？」
+亾v_sbj3051亂萨莎亃「嗯，就算这样也来不及哦，只有一个人对吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data14/ボイス/v_yuu0500.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい……」
+亾v_yuu0500亂大藏游星亃「是……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-囚われの身の僕には頼れるひとがいない。りそなは……手伝ってくれるかもしれないけど、ほとんど素人だ。
-[p]
-[voice storage="data14/ボイス/v_yuu0501.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「だから、一人でも手伝ってくれるひとはいないかと……外に出れば監視がいるし、面会が許されるかはわからないけど、僕の部屋でなら……」
+对于被囚禁的我来说，没有可以依赖的人。里想奈……或许愿意帮忙，但她几乎是个外行。亾v_yuu0501亂大藏游星亃「所以我想说，没有一个人愿意帮忙吗……外出有人监视，不知道是否允许会面，如果在我房间的话……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_sbj3052.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「みんなに聞いてはみるよ。だけど難しいかもね」
+亾v_sbj3052亂萨莎亃「我会问一下大家的，不过大概很难呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_01.png"]
-[voice storage="data14/ボイス/v_yuu0502.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい」
+亾v_yuu0502亂大藏游星亃「是」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_sbj3053.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ルナ様は来られないし、瑞穂様はまだ君を許せない。うちのお嬢様もああ見えて戸惑っていてさ。実はどうしていいか迷ってるんだ」
+亾v_sbj3053亂萨莎亃「露娜大人来不了，瑞穗大人还无法原谅你。我家的大小姐也看起来很困惑，实际上正在犹豫怎么办才好」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
-[voice storage="data1/ボイス/v_sbj3054a.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「可能性があるとすれば湊様くらいかな……それと彼女の従者」
+亾v_sbj3054a亂萨莎亃「存在可能性的只有凑大人吧……还有她的仆从」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data14/ボイス/v_yuu0503.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「サーシャさんは来られませんか？」
+亾v_yuu0503亂大藏游星亃「萨莎小姐来不了吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_sbj3055.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「これでも僕、プロなんだよ？　スタンレーと一緒に二年も服を作っていた時期があるんだよ。だから今までも、お嬢様のサポートに徹してたんだ」
+亾v_sbj3055亂萨莎亃「别看我这样，其实我也是专业人士，曾经和史丹利一起做过两年服装哦。所以到目前为止，我一直仅仅是给大小姐打下手而已」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_03.png"]
-[voice storage="data1/ボイス/v_sbj3056.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「学生の作品にプロが手を貸しては、曲がりなりにも、ショーに全力をかけている他の生徒たちに悪いじゃない？　だから、お嬢様が望んでもそれはできないなあ」
+亾v_sbj3056亂萨莎亃「专业人士在学生作品上帮忙的话，不但违反规定，而且对为了参展而全力以赴的其他学生也不好吧？所以就算是大小姐拜托我，那也是做不到的啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
-[voice storage="data14/ボイス/v_yuu0504.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そうですね、それは……いけませんね」
+亾v_yuu0504亂大藏游星亃「是这样啊，那个是……不行的呢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-本人の意思を無視して加わってもらっても、朝日班以外のひとに製作を任せるのと同じことだ。
-[p]
-[voice storage="data1/ボイス/v_sbj3057.ogg"]
-[cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「君がプロとしてやっていくなら、こういう場面はこの先何度もあると思う。企業に入っても、展示会の締め切りに終われて、普段は綺麗なお姉さんが企画室にすっぴんでクマ作って寝泊りしてるのなんてザラだしね」
+如果无视她本人的意思而强制把她加进来的话，就和把制作委托给朝日班以外的人没有区别了。亾v_sbj3057亂萨莎亃「你以专业人士的身份前进的话，这种场面以后还有很多。即使进入企业，当展会的截止期限到来时，平时很漂亮的大姐姐在企划室里素颜过夜什么的也很常见呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_sbj3058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「今回で言えば、見た目を重視にして全体の質は落とすことだよ。それができなければ間に合わない。リミットは延ばせないんだ。君の腕の見せ所だよ」
+亾v_sbj3058亂萨莎亃「这次的情况，要说的话，就是重视外表、降低整体质量哦，不这样就来不及，因为期限不会延长。这正是你最拿手的地方哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data14/ボイス/v_yuu0505.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい」
+亾v_yuu0505亂大藏游星亃「是」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-でもルナ様は僕の衣装を丁寧だと誉めてくれた。自分に対する誠意で満ちていると、縫い目の一つ一つまで確かめてくれた。その言葉を聞いてしまった僕が、しかも彼女の着る衣装を以前のものより妥協して、なんてできるのかな。ルナ様に自分の作ったものを愛してほしい。よくやったと誉めてもらいたい。今となっては彼女への気持ちが枷になった。
-[p]
-[voice storage="data1/ボイス/v_sbj3059.ogg"]
-[cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「だけどそれでも……間に合うかどうか分からないね」
+但是露娜大人表扬过我的衣服做得很仔细。我对她满怀诚意，每个针脚她都确认过了。听了这种话后的我，让把她穿的衣服做得比以前的衣服差，这怎么可能做得到啊。我希望露娜大人喜爱我做的东西，我想被她表扬「做得很好」。这个时候，我对她的感情却变成了枷锁。亾v_sbj3059亂萨莎亃「不过即使这样……是否来得及也不知道呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
-[voice storage="data14/ボイス/v_yuu0506.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「やります」
+亾v_yuu0506亂大藏游星亃「我会去做的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[voice storage="data1/ボイス/v_sbj3060.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「確証はできないよね？　その場合は別の衣装を使わなくちゃいけない。テーマやデザイン画を提出しなくちゃいけないから、リハーサルまでには間に合わせないといけない。大丈夫？」
+亾v_sbj3060亂萨莎亃「无法保证吧？那种情况下就不得不用别的衣服了。因为必须提交创作主题和服装设计图，在彩排之前做不完是不行的。没问题吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
-[voice storage="data14/ボイス/v_yuu0507.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「前日、引きとりに来てください。その日までに完成させておきます」
-[p]
-[voice storage="data1/ボイス/v_sbj3061.ogg"]
-[cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「直接的に言った方がいいのかな。期待させておいて『間に合わなかった』は彼女たちの信頼を粉々にするよ」
+亾v_yuu0507亂大藏游星亃「请在展会的前一天来取，我会在那天之前完成的」亾v_sbj3061亂萨莎亃「是不是说得直接一点比较好呢。先令人期待，到时候又说『没赶得上』，那会将她们的信赖砸得粉碎哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_sbj3062.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「間に合わせたものが、君たちの望むクオリティに達していなかった場合は、元の衣装が受賞の可能性が高かっただけに、選考に漏れると惨めな思いをするかもしれない」
+亾v_sbj3062亂萨莎亃「赶工完成的东西，如果没有达到你们期望的质量，那还是原来的衣服获奖的可能性比较高，落选之后会留下悲惨的回忆也说不定」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
-[voice storage="data1/ボイス/v_sbj3063.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「今回が駄目でも、長い人生、挽回の機会は何度か巡ってくるかもしれない。でも今回の結果が失望に終われば、君が彼女たちと仲直りするためには絶望的なダメージを受けることになる」
+亾v_sbj3063亂萨莎亃「即使这次没有完成，在漫长的人生中，挽回的机会也许还会到来多次。但是如果这次的结果以失望而告终的话，你想和她们恢复关系的愿望就会受到致命一击」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_sbj3064.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「それだけの覚悟はあるのかなと聞きたいんだ。残酷だけどね」
+亾v_sbj3064亂萨莎亃「我是想问你是否有这个思想准备，虽然很残酷」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [cm]
-サーシャさんの言ってることはもっともだ。きっと僕だけに限らず、この選択は誰もが一度は迫られる類のものだ。だけど今回は少し条件が違う。僕の夢は、彼女たちと同じ学校へ三年間通い、共に卒業すること。そしてルナ様の下で、この業界に居続けること。あまりにも時間がなさすぎる。選択権なんて最初からなかった。覚悟を決める時間すらない。
-[p]
-[voice storage="data14/ボイス/v_yuu0508.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「やります。最後まで諦めません」
-[p]
-[voice storage="data1/ボイス/v_sbj3065.ogg"]
-[cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「ウィ、ムッシュ。何も手の出せない僕を許してくれるかな」
+萨莎小姐说得很对。肯定不仅限于我，这种选择是谁也无法幸免的。但是这次的条件稍微有所不同。我的梦想是和她们在同一个学校上三年学、一起毕业。然后在露娜大人的麾下，在这个业内继续呆下去。时间真是太少了。选择权什么的从一开始就没有，就连做思想准备的时间都没有。亾v_yuu0508亂大藏游星亃「我会去做的，直到最后也不放弃」亾v_sbj3065亂萨莎亃「Oui，monsieur。可否原谅袖手旁观的我呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_sbj3066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【サーシャ】[/font][r]「せめて祈りだけでも。神のご加護を」
+亾v_sbj3066亂萨莎亃「至少为你祈祷吧，愿神保佑你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [cm]
-サーシャさんが神を信仰してるのは意外だった。自分の美しさしか信じてないと思ったのに。僕が祈りを捧げるとすれば、やっぱりルナ様かな。挫けそうなときは、どうか夢の中で叱ってくれますように、両手ぱんぱん！
+萨莎小姐居然信仰神，真是令人意外，我还以为她只信仰自己的美呢。我要献身祈祷的话，果然还是露娜大人吧。遇到挫折的时候，请在梦中训斥我，双手砰砰合十！
 [p]
-[playse storage="data5/効果音/se_拍手2回.ogg" channel="1"]
+[playse storage="SE_攺庤2夞" channel="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -318,23 +250,23 @@
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
 [stopse channel="1"]
-部屋へ戻ると、さすがに監視役のひとは消えてくれた。
+回到房间之后，监视者终于消失了。
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [cm]
-と言っても通信手段はなし。ネットはできるけど、どうせ全て管理されてるんだ。あの兄のことだから、全ての履歴を確認しないとも限らない。悔しいから、無駄に適当なページを見たり開いたりしておこう。えいえいえい。
+话虽如此，但还是没有通讯手段。虽然可以上网，但终究全部处于监控之下。那个哥哥就算是检查全部的历史记录也不足为奇。很不甘心，所以百无聊赖地打开一些适当的页面，哎哎哎……
 [p]
 [playse storage="data5/効果音/se673.ogg" channel="1"]
 [cm]
-りそなと連絡を取りたいけど、彼女も僕がいなくなるまでは通信が制限されているのだと思う。僕と彼女が繋がっていることは兄もわかっているはず。ルナ様に一ヵ月後のことが伝わっているかは、サーシャさんを信じよう。
+虽然想和里想奈取得联系，不过在我离开之前，估计她也受到通讯限制。我和她之间的关系，哥哥应该是知道的。是否会把一个月后的事情告诉露娜大人，只有相信萨莎小姐了。
 [p]
 [stopse channel="1"]
 [cm]
-それよりも今は自分のするべきことを。彼も言っていた通り、時間がどれほどあっても足りない。鞄を開く。そこには僕の最愛のひとに贈るための衣装がしまわれていた。……まだ、衣装なんてものじゃないか。今のままじゃ羽織ることもできない。ただの生地からドレスを作る。最初に完成させたひとは凄いと思う。何日かかったんだろう。僕は今から一ヵ月でそれをやる。りそなに頼むものは……大抵のものは揃ってるけど、ルナ様のボディだけがない。こればかりは自分ではどうしようもないし、本人どころか試着をしないでショーに出すのは無謀というより不可能だ。だから次にりそなと連絡が取れたときは、サイズをルナ様に合わせたボディの注文をしておいてもらおう。彼女のサイズなら頭に叩きこんである。やろう。まずは身頃の縫いあわせから。これからは一秒たりとも無駄にしないつもりで進もう。鞄の中から衣装を取りだすと、下にはメイド服や予備のウィッグも入っていた。思わず苦笑いした。気分は出るかもしれないけど、さすがにこれを着て作業をする気にはなれない。でも九ヵ月間を共に戦った戦友を見ていると、桜屋敷での自分の部屋を思いだすことはできた。やがてアイロンも温まり準備完了。ミシンの糸調子もきつ過ぎず緩過ぎず。そーれ、ダダダダッ。ダダダダッ。
+比起那个，还是先做自己该做的事情。正如她所言，时间就算再多也不够。打开箱子，送给我最爱的人的衣服就放在那里。……目前还不能称之为衣服，甚至无法披在身上。从一堆布料开始制作礼服，最早完成这项工作的人真是厉害啊，花了多少天呢。而我从现在开始要用一个月把它做出来。拜托里想奈准备的东西……大体上都凑齐了，只是没有露娜大人的人台。这个让我完全束手无策，没经过她本人试穿就在展会上展出，比起无谋，这根本就是不可能的。所以下次和里想奈取得联络的时候，要订购一个符合露娜大人尺寸的人台，她的尺寸我早已经熟记在心。搞起。先从大身开始缝合，今后一秒也不能浪费（注：大身，服装术语，指前后衣片，不包括袖、领等）。从箱子里取出衣服之后，下面放着女仆装和备用的假发。不假思索地苦笑了。虽然可以用来调节心情，但是穿着这个果然是没有心思干活的。不过看着九个月以来并肩作战的战友，就想起了自己在樱公馆的房间。熨斗的温度也终于合适了，缝纫机的线也松弛有度。正好，嗒嗒嗒嗒，嗒嗒嗒嗒。
 [p]
-[playse storage="data5/効果音/ミシン・電動.ogg" channel="1"]
+[playse storage="儈僔儞丒揹摦" channel="1"]
 [cm]
-毎日毎時間ミシンを走らせているひとからすると、いかに技術を高めるかだったり、時間をどれだけ早められるかだったり、それか心の無にすることを心掛けているかだったりするのかもしれない。でも僕はまだ感慨深さだったり、生地が縫いあわされていく喜びに無邪気でいられる段階だった。ずっとお屋敷でもやっていたけど、やっぱり衣装ができていくのは楽しい。ダダダダッと。ダダダダッ。
+对于每天几小时使用缝纫机的人来说，可能关心的是技术提高了多少、能够节省多少时间、应当变成无意识的事情是否还有所在意……但是我还处于感慨良深、看着布料缝合起来而感到高兴的天真无邪的阶段。虽然一直在樱公馆里干这个，但是做衣服果然很快乐。嗒嗒嗒嗒，嗒嗒嗒嗒。
 [p]
 [cm]
 [cm]
@@ -345,41 +277,35 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32c.png"]
-休憩の合間に入ったトイレで感心した。僕の立場は微妙だった。大蔵家の人間ではあるけど、所詮は傍流。しかも直系の末妹の世話係という位置まで落ちた僕には、使用人や家政婦などはいない。家事は全て己で行う。しかし傍流とは言え大蔵家の血族。嘲笑を愛想と見間違える歳ならともかく、成長した今となっては、兄の部下には面と向かって僕を雑に扱えるほど豪胆なひとはいない。つまりは、いかに監視役と言っても、少なくとも本人たちの目の前で、僕と同じ施設を使用するわけにはいかない。ましてや正統な血を引くりそなが使用したとなれば、たとえ膀胱がはち切れようと、彼らはドアを開けることすら許されない。その隙を付いた彼女からの手紙が、便座の上に置かれていた。部屋へ訪れることさえわかっていれば、同じ手を使って、今後はりそなとの秘密通信が可能になる。軽いスパイ気分に興奮を覚えたけど、手紙の内容自体は僕を落胆させるものだった。「オンライン上にいないかと思い探してみましたが、ルナちょむには会えませんでした。メッセンジャー上にもいないところを見ると、パソコンを立ちあげていないのかもしれません」「ネットカフェに寄ろうともしましたが、上の兄の部下に止められました」「明日、半年ぶりに学校へ行ってみようと思いますが、教師たちは上の兄の息のかかったひとばかりですから、あまり希望は持てません」「力になれなくてごめんなさい。明日はまたそちらへ伺いますから、上の兄に聞かれたくない連絡があるなら私と同じ方法で知らせてください」りそな……お願いしなくても、自分から動いてくれてたんだ。結果は惨敗。だけど仕方ない。これはりそながしてくれたこと。想定してたわけじゃない。時間はないけど、あまり派手な動きもできない。りそなには毎日ではなく、五日に一度くらいの割り合いで確認してもらおう。それとルナ様との連絡のことばかり考えていちゃいけない。衣装の製作だって時間がないんだ。やろう。再び机の前に座り、ミシンを走らせた。ダダダ　ダダダ　ダダダダダ
+休息时，进入厕所发现了一件令人佩服的事。我的立场比较微妙，虽然是大藏家的人，但毕竟是旁系。而且混到需要直系关系最末端的妹妹来照顾的份上，自然没有佣人和家庭主妇，家务事全部要自己做。不过就算是旁系，那也是大藏家的血脉，以前还在会把嘲笑误认为亲切的年龄也就罢了，现在长大了，哥哥的部下没人敢当着我的面把我像下人一样对待。也就是说，就算名义上是监视者，至少在我面前，他们不能使用和我相同的设施。倘若是流着正统血脉的里想奈使用过的，就算膀胱爆裂，他们连打开厕所门都不被允许。抓住这个漏洞，她把信放到了便座上。今后只要知道里想奈什么时候来我房间，使用同样的手段和她秘密通信就是可能的。虽然这种类似间谍的感觉让人有点兴奋，但是信本身的内容却让我失望了。「试着在网上寻找露娜酱但是没有见到，从Messenger不在线的情况来看，她可能根本没有开电脑」「想靠近网吧，但是被大哥的部下给阻止了」「明天，我想去阔别半年的学校看看，但是老师们大都是大哥认识的人，所以基本上不抱希望」「无能为力真是对不起。明天我会再次去你那里，如果有不想让大哥听到的事情，请用相同的方法告诉我」里想奈……即使没有拜托她，她自己也在行动。结果是惨败啊，这也是没办法的。这是里想奈为我做的事情，并不是我预想的。虽然时间紧迫，但是也搞不了什么大动作。和里想奈不是每天、而是大概五天见一面吧。而且光考虑和露娜大人联络的事也是不行的，因为做衣服也没有多少时间了。搞起。重新坐到桌子前，使用缝纫机。嗒嗒嗒，嗒嗒嗒，嗒嗒嗒嗒嗒。
 [p]
-[playse storage="data5/効果音/ミシン・電動.ogg" channel="1"]
+[playse storage="儈僔儞丒揹摦" channel="1"]
 [cm]
-ダダダ　ダダッ　ガキン！　ダダン　ダン
+嗒嗒嗒，嗒嗒，嘎青！嗒当、当。
 [p]
 [stopse channel="1"]
 [cm]
-糸調子がおかしくなった……やり直そう。
+线不太好……重做吧。
 [p]
 [stopbgm]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -387,11 +313,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_01a.ks" target="*MAIN"]

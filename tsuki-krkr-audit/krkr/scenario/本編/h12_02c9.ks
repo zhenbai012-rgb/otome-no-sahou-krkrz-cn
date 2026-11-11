@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"嘘をつかない部族\"|\"１２月下旬\""]
+[scenetitle arg="\"不会说谎的部落\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/H12_03A.ks" target="*MAIN"]
+[jump storage="scenario/本編/h12_03a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,174 +26,140 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-僕たちは交代でシャワーを浴びてから休むことにした。一緒に入らないのは、お屋敷の皆の手前もあるからだ。
-[p]
-[voice storage="data1/ボイス/v_miz0893.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日のこと、洗ってあげたかったんだけど……でも、もし見られたら心配だから」
+我们轮流沐浴后就休息了，由于大家都在身边的缘故，不能一起洗。亾v_miz0893亂花之宫瑞穗亃「……虽然我想帮朝日洗澡……不过，我担心要是被看到的话」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_13.png"]
 [cm]
-シャワーの後も、瑞穂は自分の部屋に帰らずに居てくれた……北斗さんは承諾済みだ。でも……僕と瑞穂が結ばれたことまでは知ってるだろうか。彼女もそういう話題に慣れてないところがあったから、ちょっと心配だ。
-[p]
-[voice storage="data11/ボイス/v_asa2162.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂、北斗さんは……その、僕らのことは知ってるの？」
+沐浴之后，瑞穗没有回自己的房间，而是和我待在一起……看来北斗小姐已经默许了。不过……她还不知道我和瑞穗已经做过了吧。我想她还没有习惯这种话题，有些担心。亾v_asa2162亂小仓朝日亃「瑞穗，北斗小姐她……那个，知道我的事情吗？」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz0894.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ううん、北斗に言ったりしたら気絶しちゃうから。でも、薄々と分かってはいるみたい」
+亾v_miz0894亂花之宫瑞穗亃「没有，要是都说了她绝对会晕倒的。不过，她好像隐约知道一些」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_10.png"]
-[voice storage="data11/ボイス/v_asa2163.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、そうなんだ……よく許してくれたね」
+亾v_asa2163亂小仓朝日亃「是、是那样么……居然还能放过我呢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz0895.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「それが……私が実家で啖呵を切った時から、北斗が前よりずっと言うことを聞いてくれるようになったの」
+亾v_miz0895亂花之宫瑞穗亃「那个因为……自从我在本家痛骂了一顿之后，北斗就比起以前更加偏向倾听我说的话了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_02.png"]
-[voice storage="data11/ボイス/v_asa2164.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「相当の迫力があったんだね……私も見てみたかったな」
+亾v_asa2164亂小仓朝日亃「看来真是相当有迫力呢……我也想见识见识呢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz0896.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……そんな、人ごとみたいに。朝日と結婚するって言って出てきたのよ？」
+亾v_miz0896亂花之宫瑞穗亃「……别说得像别人的事情。我可是说了要和朝日结婚这种话哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_12.png"]
-[voice storage="data11/ボイス/v_asa2165.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……うん。プロポーズは、時期を見て改めてするよ」
+亾v_asa2165亂小仓朝日亃「……嗯。求婚，就等时机到了重新来过吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-ためらいもなく答える。彼女がいなくなることなんて考えられない……僕の全部を捧げたい相手だから。
+我毫不犹豫地回答了。我无法想象没有她在身边的日子……因为她是让我愿意献出一切的那个人。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_14.png"]
-[voice storage="data1/ボイス/v_miz0897.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……その時は、もう一度言ってくれる？　私のこと……」
+亾v_miz0897亂花之宫瑞穗亃「……到那时，能够再说一遍吗？我……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_14.png"]
-[voice storage="data11/ボイス/v_asa2166.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん。瑞穂は、私のアイドル……ううん。僕のアイドルだよ」
+亾v_asa2166亂小仓朝日亃「嗯。瑞穗你是，[ruby text="私"]我的偶像……不，[ruby text="僕"]我的偶像哦」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz0898.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……あのね。私、必要なときが来たら……朝日を『遊星さん』って呼ぶこと、いやじゃないから」
+亾v_miz0898亂花之宫瑞穗亃「……那个呢。我，到必要的时候……并不讨厌称呼朝日为『游星』」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_12.png"]
-[voice storage="data1/ボイス/v_miz0899.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私はあなたのことを愛してる……男の人のかっこうでも、好きなようにしてね。最初は意識しちゃうと思うけど……」
+亾v_miz0899亂花之宫瑞穗亃「我爱你……即使是男人的样子，我也会去喜欢。虽然一开始我以为自己了解到了这一点……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_10.png"]
-[voice storage="data11/ボイス/v_asa2167.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「卒業してからは、元に戻ると思ってたけど……だんだん、女装を解く想像ができなくなってきてるんだ」
+亾v_asa2167亂小仓朝日亃「虽然我打算在毕业后恢复原貌……不过渐渐地，我无法想象自己卸下女装的样子了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz0900.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……考えてみたら、解いても顔はそのままだから……かつらを取っても平気かも」
+亾v_miz0900亂花之宫瑞穗亃「……仔细想想，就算卸去伪装，脸依然如此……或许把假发取下来也没关系」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_1_01.png"]
-[voice storage="data1/ボイス/v_miz0901.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「寝る時は取っていてもいいのよ。少し煩わしいかな、と思うから」
+亾v_miz0901亂花之宫瑞穗亃「睡觉的时候取下来也没关系哦，不然那样会很麻烦吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_00.png"]
 [cm]
-そうか……外していいのか。でも瑞穂と一緒に休む時にかつらを取らないのも、もうすっかり慣れてしまった。
-[p]
-[voice storage="data1/ボイス/v_miz0902.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……あっ。やっぱりだめ……お屋敷にいるうちは、男の人に戻るのは……」
+是么……取下来也没关系吗。不过和瑞穗一同休息的时候，已经习惯带着假发了。亾v_miz0902亂花之宫瑞穗亃「……啊。果然不行……在这座公馆里时恢复男儿身……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
-[voice storage="data1/ボイス/v_miz0903.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「間違えてみんなに見られちゃったら……遊星さんのこと、好きになっちゃいそうだから……」
+亾v_miz0903亂花之宫瑞穗亃「万一弄错了被大家看到的话……大家都会，喜欢上游星的……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_13.png"]
-[voice storage="data11/ボイス/v_asa2168.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ……そ、そうかな？」
+亾v_asa2168亂小仓朝日亃「诶……是、是那样吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz0904.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「例えば湊は感激して抱きつきそうだし……あ、もう聞いてるのよ。遊星さんが好きだったっていうこと」
+亾v_miz0904亂花之宫瑞穗亃「比如说会被凑感激地抱住……啊，我听说了哦。她曾经喜欢过游星的事情」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_11.png"]
-[fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="廲梙傟"]
 [playse storage="data5/効果音/se135.ogg" channel="1"]
 [cm]
-いつの間に……そうか、さっきお嬢様方でお風呂に入ってたからな。僕の知らないガールズトークがあったに違いない。
-[p]
-[voice storage="data1/ボイス/v_miz0905.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナだって、ユーシェだって……それに、うちの北斗だって朝日を意識してるみたいだし」
+究竟什么时候……对了，刚才大小姐们在入浴来着，一定是那种我不了解的女生会。亾v_miz0905亂花之宫瑞穗亃「露娜也好，尤希也好……而且，还有我家的北斗也好，看起来都很在意朝日的样子」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_18.png"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_asa2169.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、それは……」
+亾v_asa2169亂小仓朝日亃「那、那是……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz0906.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……北斗はね、裸を見られた相手と結婚しなきゃいけないって家訓があるのよ。もしかして、朝日……」
+亾v_miz0906亂花之宫瑞穗亃「……北斗她呢，有要和被看到裸体的对象结婚的家训哦。难道说，朝日……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -202,94 +168,74 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
-[fx kind="effect" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="墶梙傟"]
 [playse storage="data5/効果音/se138.ogg" channel="1"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
-だから北斗さん、あんなに動揺して……ただ恥ずかしがっているだけにしては、倒れたりするのは変だよな……言われてみれば。
-[p]
-[voice storage="data1/ボイス/v_miz0907.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……朝日？　人の話はちゃんと聞きなさい」
+所以北斗小姐那么动摇啊……如果只是害羞的话，晕倒就太奇怪了呢……这么一说的话。亾v_miz0907亂花之宫瑞穗亃「……朝日？认真听别人说话啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_asa2170.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あっ……う、うん。聞いてるよ？」
+亾v_asa2170亂小仓朝日亃「啊……唔、嗯。我在听哦？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[voice storage="data1/ボイス/v_miz0908.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「もう……ふらふらしてたら、さらわれていっちゃいそうだから。私が、傍についてないと」
+亾v_miz0908亂花之宫瑞穗亃「真是的……心不在焉的话，会被抢走的，当我不在你身边的时候」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_03.png"]
-[voice storage="data1/ボイス/v_miz0909.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……だから今日からは、一日おきくらいでいっしょに寝たいな。私の部屋に来てもいいし」
+亾v_miz0909亂花之宫瑞穗亃「……所以从今天开始，我想隔一天就两个人一起睡呢。反正也可以来我的房间」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_14.png"]
-[voice storage="data11/ボイス/v_asa2171.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あはは……一日おきなんだ」
-[p]
-[voice storage="data1/ボイス/v_miz0910.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナもみんなも、本当は気にしてると思うから……このお屋敷に住まわせてもらっているうちは、規律はある程度守ろうと思って」
+亾v_asa2171亂小仓朝日亃「啊、啊哈哈……隔一天吗」亾v_miz0910亂花之宫瑞穗亃「露娜和大家其实都是非常在意的……所以我想，只要还住在这座公馆里，就得遵守一定程度的约定」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_1_11.png"]
-[voice storage="data1/ボイス/v_miz0911.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……卒業して一緒に暮らせたら、その時は……ね？」
+亾v_miz0911亂花之宫瑞穗亃「……毕业后能够住在一起的话，到那时再……好吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_10.png"]
-[voice storage="data11/ボイス/v_asa2172.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……うん」
+亾v_asa2172亂小仓朝日亃「……嗯」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-もしかすれば、ルナ様のところでパタンナーとして雇用されて……ということもあるけど。何だかんだで、僕たちが桜屋敷から離れる日は、遠い未来の話になりそうだった。
+搞不好的话，还会被露娜大人雇用为版型师……不过无妨，距我们离开樱公馆的日子，还遥不可及呢。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -297,11 +243,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/H12_03A.ks" target="*MAIN"]
+[jump storage="scenario/本編/h12_03a.ks" target="*MAIN"]

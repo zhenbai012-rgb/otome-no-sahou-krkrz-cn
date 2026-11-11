@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"ミラクル☆ミナトン\"|\"３月中旬\""]
+[scenetitle arg="\"Miracle☆凑\"|\"3月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/C03_02C.ks" target="*MAIN"]
+[jump storage="scenario/本編/c03_02c.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -27,95 +27,74 @@
 [image layer=base page=fore storage="data2/画像/bg/bg27a.png"]
 [playbgm storage="data1/音楽/bgm10.ogg"]
 [playse storage="data5/効果音/se777.ogg" channel="1" vol="30" loop="true"]
-最近は買い物にも出なかったから、こうして人の集まる場所へ出るのは久しぶりだった。ルナ様が表に出ようとしないから、彼女付きの僕は自然と外出の機会が少なくなる。ただ、それを抜きにしても、買い物に行かされるのは出来るだけ避けてきた。男だとバレたら困るのが一番の理由だけど、女装したまま街を歩くのはかなり恥ずかしい。特にこういう人の集まる場所だと、心配になる。屋敷では今のところ奇跡的にバレてないけど、それはきっと「女だ」という先入観があるからだ。こんな街中だといつバレてもおかしくない。立ってるだけでスカートの中が冷や汗で凄いことに。膝もかくかく震えてる。ていうか泣きそう。実は横断歩道を待っているさっきから、後ろにいる肩から手首までタトゥーの入ったスキンヘッドの人が僕を見てることに気付いていて、とても怖い。その隣のいかつい体付きの坊主頭の人も見てる。その隣も。
+最近都没怎么出门买东西，已经很久没到这种人流集中的地方来了。因为露娜大人不怎么出门，所以服侍她的我自然也没有什么外出的机会。不过，抛开这一点不谈，我也在尽可能地回避被派出来买东西的工作。虽然首要理由是被认出是男人会很麻烦，但穿着女装走在大街上也很让我难为情。尤其是在这种人流集中的地方，我格外担心。在公馆内，迄今为止没被拆穿简直是奇迹，这一定是因为大家已经先入为主地认为我是「女性」了。在这样的大街上无论何时露馅都不足为奇，光站着短裙里就出了好多冷汗，膝盖也在不停发抖，话说好想哭啊。其实刚才在人行道口等待时，我就感觉有个纹着身的光头一直从背后盯着我，好可怕。他旁边那个身材壮硕的光头也在看我。旁边其他的人也是。
 [p]
 [stopse channel="1"]
 [cm]
-きっと女装癖のある男がキモくてムカついてるんですね。ごめんなさいごめんなさい。買い物したらすぐ帰るので、裏に連れていったり、この場で引きずり回して正体バラすとかはやめてください。女性も怖い。同性の振りをしてる偽物なんて一目で判別がつくかもしれないし。でも男性も怖い。人の目が怖い。お願いです。見ないでください。すごく恥ずかしい。
+一定是觉得有女装癖的男人令人作呕吧，非常抱歉非常抱歉。买完东西后马上就走，请不要把我带到小巷去，或者在这里戳穿我的身份拉着我四处游街啊。其他女人也好可怕，说不定她们一眼就能看出我是个冒牌货，可被其他男人盯着也一样。拜托了，请不要望着我，太难为情了。亾v_res0111亂女孩子亃「那个」亾v_asa0240亂小仓朝日亃「咿！」
 [p]
-[voice storage="data1/ボイス/v_res0111.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女の子】[/font][r]「あの」
-[p]
-[voice storage="data11/ボイス/v_asa0240.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ひっ！」
-[p]
-[fx kind="effect" file="effect/effect01" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
 [layopt layer=3 page=fore visible=false]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [cm]
-コココ声カケラレタ！？　ととととうとう僕の正体が白日の下に！　違うんです理由があるんですせめて訳を聞いてください！
-[p]
-[voice storage="data1/ボイス/v_res0112.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「何をそんなにビクついてるんですか。見てる妹の方が不安になりました」
+被被被被搭话了！？我的真实身份终终终终于要暴露在光天化日之下了！不是这样的，我有苦衷的，至少请听我解释啊！亾v_res0112亂大藏里想奈亃「你为什么害怕成这样啊，连妹妹我看着都感到不安了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_09.png"]
-[voice storage="data11/ボイス/v_asa0241.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え……りそな？」
+亾v_asa0241亂小仓朝日亃「呃……里想奈？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0113.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そんなにオドオドしてると、本日東京デビューの山奥から上京してきた女の子みたいですよ。まあ、田舎の学生にしてはレベルが高すぎますか」
+亾v_res0113亂大藏里想奈亃「看你提心吊胆成那样，简直就像是今天第一次走出山村来到东京的女孩子啊。嘛，作为乡下学生来说可能又太有姿色了吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
-[voice storage="data1/ボイス/v_res0114.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「まあそれはいいです。ただこのままだと、さっきから隙を窺っている男性陣に声を掛けられそうなので、妹が付き添ってあげます」
+亾v_res0114亂大藏里想奈亃「哎呀先不管这个。不过再这样下去，刚才一直在寻找可乘之机的男人们就要过来搭话了，所以妹妹我才过来陪着你的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_02.png"]
-[voice storage="data11/ボイス/v_asa0242.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「こ、声掛けられる！？　やっぱり目立ってた？」
+亾v_asa0242亂小仓朝日亃「被，被搭话！？果然很显眼吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_res0115.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「とても。あどけなさを残しつつも、泥臭さがないどころかハイソな空気が漂う、正統派美少女風の顔。見た目ハイレベルなのに、声を掛ければ少女漫画的なドラマが始まるのではないかと期待してしまう謎の純朴感」
+亾v_res0115亂大藏里想奈亃「很显眼。正统派美少女的脸上虽然带着一丝天真，但没有土里土气，反而很高贵。明明看着像高岭之花，可不知为何身上的淳朴感又让人忍不住期待。如果来搭话的话就会有一段少女漫画剧情般的开始了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_res0116.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「それなのに、同性から見ても、いっそ守ってあげたくなるような清潔さ。ここで信号待ちを始めてから、ハイエナたちが我も我もと集まってきたでしょう、雲霞の如く」
+亾v_res0116亂大藏里想奈亃「明明如此，从同性的角度来看，又纯洁得让人忍不住想要保护。从你在这里开始等信号灯时，野狗们就已经争先恐后地聚集过来了，人潮如云啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
-[voice storage="data11/ボイス/v_asa0243.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「よくわかんない。だって後ろなんて、怖くて振りむけないし」
+亾v_asa0243亂小仓朝日亃「我不知道啊，因为害怕所以根本不敢回头看」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0117.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「では妹が守ってあげます。さ、青になったから行きましょう。脇目もふらず直進しますよ」
+亾v_res0117亂大藏里想奈亃「那么就由妹妹我来守护你。来，信号灯变绿了，可以走了。别左顾右盼直接往前走」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data11/ボイス/v_asa0244.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え、えっ？　あれっ？」
+亾v_asa0244亂小仓朝日亃「诶，诶？哎呀？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_0_00.png"]
@@ -123,18 +102,17 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
 [cm]
-りそなは、ずんずんずんずん進んでいった。それに釣られて、僕もぐいぐいぐいぐい引っぱられていった。りそなの言葉が気になってちらりと後ろを振り返ったら、いかつい男の人たちが僕を見て微笑みかけてくれた。
+里想奈马不停蹄气势汹汹地往前走着，我也被她拉着一路小跑前进。因为在意里想奈的话，偷偷回头瞄了一眼，就发现那些可怕的男人都对我露出了微笑。
 [p]
-[fx kind="effect" file="effect/effect01" motion="横揺れ" shake="1" shake="1"]
-[voice storage="data1/ボイス/v_res0118.ogg"]
+[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「絶対に微笑み返さないでくださいね。手でも振ろうものなら、妹、ここへあなたを置いていきます」
+亾v_res0118亂大藏里想奈亃「请你绝对不要用微笑回应他们，要是朝他们挥手的话，妹妹我就把你扔在这里」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵りそな/res_l_0_0_05.png"]
 [cm]
-いま一人にされるのはとても困るから、僕はりそなに引きずられるまま歩きつづけた。
+现在一个人被丢在这里会很麻烦呢，我就任凭里想奈拉着自己继续前进。
 [p]
 [cm]
 [cm]
@@ -148,339 +126,242 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data1/ボイス/v_res0119.ogg"]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「それにしても、怖いほど女になってきましたね。もはや仕草や外見上では、判別が不可能なレベルです」
+亾v_res0119亂大藏里想奈亃「即使如此，你的女装已经完美到可怕的程度了。无论动作还是外表，都已经看不出是男扮女装了」
 [p]
 [cm]
-[voice storage="data11/ボイス/v_asa0245.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？」
+亾v_asa0245亂小仓朝日亃「诶？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0120.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「私から提案しておいてなんですが、怖いほどに作戦がハマりました。恐らくルナちょむの家でも、平穏な日々を過ごしていることでしょう」
+亾v_res0120亂大藏里想奈亃「虽然是我提出的建议，不过这个作战实在是太适合你了。恐怕你在露娜酱家的每一天也都是平安无事地度过的吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
-[voice storage="data11/ボイス/v_asa0246.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、うん。ルナ様はすごく良くしてくれてるよ。この分なら三年間、なんとかなるんじゃないかな」
+亾v_asa0246亂小仓朝日亃「啊，嗯，露娜大人对我很好。这样的话，在这三年里，大概还是能想办法应付过去的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0121.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……うわあ。自然にルナ様とか言いましたよ、今」
+亾v_res0121亂大藏里想奈亃「呜哇……你刚才很自然地就说出了露娜大人啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[voice storage="data11/ボイス/v_asa0247.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だって仕方ないよ。今はルナ様の元でメイドをやってるわけだし、ボロが出ないよう、自分の頭の中へ使用人であることを刷りこんだんだから。家でのんびりしてるりそなと違って、これでも色んな苦労があったんだよ？」
+亾v_asa0247亂小仓朝日亃「可是没办法啊，因为我现在是在露娜大人那里做女仆，为了不露馅，必须要把自己是佣人这件事印到脑海里。和在家里悠闲度日的里想奈不一样，我可是吃了各种各样的苦头喔？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0122.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「また無礼ですねこの兄。ええまあ、苦労はしたでしょうし、無事で何よりですが。無事なら妹にメールの一つでも送ってきたらどうですか」
+亾v_res0122亂大藏里想奈亃「又说了失礼的话啊，你这混帐哥哥。嗯，算啦，好像确实挺辛苦的，没事就好。不过至少给妹妹发一条短信也行啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
-[voice storage="data1/ボイス/v_res0123.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ルナちょむとは時々話すから近況は聞いていましたが、それでも少しは気を使いなさい」
+亾v_res0123亂大藏里想奈亃「虽然偶尔和露娜酱聊天时会问问你的近况，但还是希望你能上点心」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
-[voice storage="data11/ボイス/v_asa0248.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ご、ごめん。新人だから毎日が忙しくて。りそなのことを忘れてたわけじゃないよ。すごく感謝してる」
+亾v_asa0248亂小仓朝日亃「抱、抱歉。因为我是新来的，所以每天都很忙。我并没有忘记里想奈的事哦。非常感激你」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0124.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「言葉だけじゃなく、態度で返して欲しいものですね。ただ、今の兄を見ていると、重度のブラコンの妹ですら、自分の気持ちがわからなくなるレベルです」
+亾v_res0124亂大藏里想奈亃「不要只是嘴上说说，希望你能用态度表示一下啊。不过，看到现在的哥哥，作为重度兄控的妹妹我都已经有点搞不清自己的心情了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_02.png"]
-[voice storage="data11/ボイス/v_asa0249.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「気持ちがわからなくなる？　一緒に歩いてて気持ち悪いとか？」
+亾v_asa0249亂小仓朝日亃「搞不清自己的心情？是觉得和我一起走很恶心吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0125.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「逆です。こんな姉がいたらいいなと、兄が居ることを忘れてしまいそうになる不安感です。肉親の私が気持ち悪さを全く覚えない時点で、あなたの存在は非常に危ういです」
+亾v_res0125亂大藏里想奈亃「正好相反。我是因为想着『有个这样的姐姐真好呢』而几乎忘记你其实是我的哥哥，才感到不安的。连我这个亲生妹妹都完全不觉得恶心，你的存在已经非常危险了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
-[voice storage="data11/ボイス/v_asa0250.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うーん？　僕は自分のことだから、周りからどう見えるかまではわからないけど」
+亾v_asa0250亂小仓朝日亃「唔——嗯？因为这是我自己的事，所以不太清楚周围的人是怎么想的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0126.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「その顔で僕とか言わないでください。違和感アリアリです。兄をかわいいとは言いたくありませんが、目の前の朝日お姉ちゃんはかわいいんです」
+亾v_res0126亂大藏里想奈亃「请不要带着这张脸称呼自己是男性，太别扭了。虽然不想用可爱来描述哥哥，不过我面前的朝日姐姐实在太可爱了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_09.png"]
 [cm]
-僕も妹にかわいいなんて言われると違和感しかないよ。
-[p]
-[voice storage="data1/ボイス/v_res0127.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はあ。こうなってくると、兄への恋心のみで服飾の勉強を始めた妹のモチベが最底辺に……」
+被妹妹称赞可爱，我也觉得很别扭啊。亾v_res0127亂大藏里想奈亃「哈啊，竟然变成这样，妹妹只是因为爱哥哥才开始学习服装设计的啊。我的积极性已经跌到谷底了……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
-[voice storage="data11/ボイス/v_asa0251.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ん、服飾の勉強？　りそなが？」
+亾v_asa0251亂小仓朝日亃「嗯，学习服装设计？里想奈吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0128.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あ、そうです。来年は妹もフィリア女学院を受験しますから。まあ落ちたら、金の力でセレブ組へ入学しますが」
+亾v_res0128亂大藏里想奈亃「啊，是啊，来年妹妹我也要参加菲莉亚女子学院的考试。嘛，如果落榜的话，就花钱提供赞助入学吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_res0129.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「だから今日は勉強道具として、裁縫道具や生地を買いに来たんです。ルナちょむの用事もあると思いますが、買い物が終わるまでは妹に付きあってください」
+亾v_res0129亂大藏里想奈亃「所以我是来买学习时需要使用的缝纫器具和布料的，虽然你在露娜酱那边可能也有事要做，不过还是请陪着妹妹我买完东西」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data11/ボイス/v_asa0252.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、僕も最初からここへ来るつもりだったんだ。製図用紙のお使いを頼まれてて」
+亾v_asa0252亂小仓朝日亃「啊，我一开始也是打算来这里的，露娜大人打发我来买制图用纸」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0130.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あれま。それはまた偶然ですね」
+亾v_res0130亂大藏里想奈亃「哎呀，这还真是凑巧呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_07.png"]
-[voice storage="data11/ボイス/v_asa0253.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「りそなが買い物してる間に、こっちの用事も済ませておくよ。そのあと軽くお茶でもしよう」
+亾v_asa0253亂小仓朝日亃「在里想奈买东西的时候，我也把这边的工作做完好了，之后一起喝个茶吧」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_res0131.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「いいですね。ルナちょむには、しばらく朝日を借りますと私から連絡を入れておきます」
+亾v_res0131亂大藏里想奈亃「好呀。我会和露娜酱打个招呼，说要借用一下朝日的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
 [layopt layer=1 page=fore visible=false]
 [cm]
-各々の買い物を済ませるために、僕たちは一旦そこで別れた。まずは製図用紙を買ってからの方がいいかな。でも布屋へ来るのも久しぶりだし、ちょっと生地も見たい。しかもこの階、いい生地がある売り場だ。あ、このギャバ、質感がいいなあ。色もいい。これを使ってジャケット……いや、スカートを作りたいかも。お屋敷で着る女性ものの服が少ないし。こっちのフラノもいい。これはシャツかな。うーん、メーター２９８０円かあ。いい生地だなあ。買いたいなあ。でも欲しいなあ。だけど高いなあ。
-[p]
-[voice storage="data1/ボイス/v_x070001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【老店員】[/font][r]「あの、すみませんね。この生地出しますんで、ちょっとどいてもらってもいいですか」
-[p]
-[voice storage="data11/ボイス/v_asa0254.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、ごめんなさい」
+为了去买各自的东西，我们暂时在那里分开了。还是先买好制图用纸吧，可是也很久没去过布料店了，想稍微逛一会儿。这一层在卖很多好布料呢。啊，这种毛卡叽，质感真好，颜色也漂亮。好想用这个做夹克……不，做裙子说不定也不错。在公馆里没几件女性衣服可以穿呢。这边的法兰绒也很好，这个适合做衬衫吧。唔——嗯，每米2980日元吗，是块好料子呢。好想买啊，也很想要，不过太贵了。亾v_x070001亂老店员亃「那个，不好意思。我要把这块布料拿出来，能请您稍微让一下吗」亾v_asa0254亂小仓朝日亃「啊，不好意思」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
 [faceimg file="朝日/ASA_F_2_0_02"]
 [cm]
-僕が見てたギャバが、店員さんに取り出されて裁断台へ運ばれていった。色も欲しいと思ってた生地だ。いいなあ……僕も生地買いたいなあ。
-[p]
-[voice storage="data1/ボイス/v_x070002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【老店員】[/font][r]「はい、お嬢さんお待たせ」
-[p]
-[voice storage="data1/ボイス/v_min0001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「運んでもらっちゃってすみません。私、力なら自信あったんですけど。実家が運送会社やってるんです」
+我刚才看过的那块毛卡叽被店员拿出来放到了裁剪台上，我也看中了那块颜色的布料呢。真好啊……我也想买布料。亾v_x070002亂老店员亃「来，这位小姐久等了」亾v_min0001亂女顾客亃「麻烦您帮我拿过来了，其实我对自己的力气还是很有自信的。我家是开运输公司的」
 [p]
 [layopt layer=2 page=fore visible=false]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_00"]
-[voice storage="data1/ボイス/v_x070003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【老店員】[/font][r]「はは、お父さんの仕事が運送会社でも、君の力の強さには関係ないと思うなあ」
-[p]
-[voice storage="data1/ボイス/v_min0002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「ですよねー！」
+亾v_x070003亂老店员亃「哈哈，就算您父亲是开运输公司的，我也觉得这和您的力气没有关系啊」亾v_min0002亂女顾客亃「也是啊——！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_04"]
 [cm]
-元気な子だ。後ろ姿だと僕と同い年くらい？それなのにメーター３０００円近くする生地を買うなんて、金銭的に余裕のある家庭なのかもしれない。着てる服もよく聞くブランドのものだし、鞄もかわいい。なんて、お金を持ってるかどうかに目を付けるのは、僕が汚い大人になってしまったからなのかもしれない。気を付けよう。
-[p]
-[voice storage="data1/ボイス/v_x070004.ogg"]
-[cm]
-[font size=20 color=0xffffff]【老店員】[/font][r]「で、何ｍ切りましょうか？　うちは１０ｃｍから切りますよ」
-[p]
-[voice storage="data1/ボイス/v_min0003.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「えっと、何ｍだっけ……ちょっと待ってください、メモしてきたんです」
+好活泼的女孩，从背影看和我年龄差不多？不过竟然买了每米近3000日元的布料，说不定家里非常有钱。身穿名牌服装，背包也很可爱。竟然会去留意对方是不是有钱，我说不定已经变成肮脏的大人了啊，要小心了。亾v_x070004亂老店员亃「那么，你要买多少米？我们这里是从10厘米开始卖的」亾v_min0003亂女顾客亃「这个，买几米呢……请稍等一下，我好像记下来过」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_02"]
 [cm]
-学生さんっぽいな。どこかの服飾学校の生徒かな？
-[p]
-[voice storage="data1/ボイス/v_min0004.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「え、あの、ジャケットって裁断する時、何ｍくらいあれば足りますか？　えと、大体でいいんですけど」
+看起来像个学生呢，是某个服装设计学校的学生吧？亾v_min0004亂女顾客亃「诶，这个，用这块布做夹克的话，要多少米才够呢？那个，有个大概的数字就可以了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_03"]
 [layopt layer=2 page=fore visible=false]
-[voice storage="data1/ボイス/v_x070005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【老店員】[/font][r]「切る長さは作るジャケットのデザインによって変わるなあ。それとこれは、１５０ｃｍ巾だからね。長さだけじゃなくて、幅も間違えないようにね」
-[p]
-[voice storage="data1/ボイス/v_min0005.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「あああそっか、そうですよね。あ、メモ見つかりました。大丈夫です１６０ｃｍ巾って書いてあります。え？　１６０？　１０ｃｍ違う？　どど、どうしましょう。でも１０ｃｍくらいなら平気だったり？」
+亾v_x070005亂老店员亃「根据夹克的设计，需要的长度是不同的。而且，这匹布，是150厘米宽的。不仅要考虑长度，宽度也不能搞错哦」亾v_min0005亂女顾客亃「啊啊啊是吗，是这样啊。啊，找到笔记了，没事了。上面写着160厘米宽。诶？160？多了10厘米？怎怎，怎么办啊。但是只有10厘米的话没关系吧？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_07"]
-[voice storage="data1/ボイス/v_x070006a.ogg"]
 [cm]
-[font size=20 color=0xffffff]【老店員】[/font][r]「小さなパーツをとっていったりすると、ほんの１０ｃｍ幅がないだけでも生地が足りなかったりするよ。その時になってまた買いに来るのも面倒でしょう」
-[p]
-[voice storage="data1/ボイス/v_min0006.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「そっかそですね、わかりました。じゃあ決まりました。この布を３ｍ……あ、縫い代分入ってる？　これ？」
+亾v_x070006a亂老店员亃「考虑到一些小部件的话，虽然只差了10厘米，可布料也会不够的。到那时再来买也很麻烦对吧」亾v_min0006亂女顾客亃「是啊，是这样呢，我知道了。那么决定了。这种布买3米……啊，包括窝边在内吗？这个？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_04"]
-[voice storage="data1/ボイス/v_x070007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【老店員】[/font][r]「縫い代の部分が被って、ほんの少しだけ足りないなんてこともよくあるなあ」
-[p]
-[voice storage="data1/ボイス/v_min0007.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「ああああの、やっぱり３．２ｍでお願いします」
+亾v_x070007亂老店员亃「虽然包括了窝边部分，不过差一点点不够用也是常有的事」亾v_min0007亂女顾客亃「那那那那个，果然还是买3.2米吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_03"]
 [cm]
-はは。わかるなあ。僕も学校へ通ってた頃、どのくらい切ればいいのかわからなくて、何度も余分に生地を買った覚えがある。昔の自分を見てるようで微笑ましい。彼女は服飾を始めたばかりなんだと思う。それだけに、いきなり高い生地を買うなんて勇気あるなあとも思う。けっこう失敗するよ？
-[p]
-[voice storage="data1/ボイス/v_x070008.ogg"]
-[cm]
-[font size=20 color=0xffffff]【老店員】[/font][r]「はいじゃあこれ３．２ｍ。会計は一階のレジでしてね」
-[p]
-[voice storage="data1/ボイス/v_min0008.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「ありがとうございます。あ、でもその前に、生地を棚へ戻してきます」
+哈哈，我知道了。我记得自己上学时，也经常因为不知道该买多少比较好，好几次买了多余的布料。就像看到过去的自己一样，我忍不住笑了起来。我想她大概是刚刚开始学习服装设计吧。不过突然就敢买这么贵的布料，这也相当有勇气呢。很容易失败的哦？亾v_x070008亂老店员亃「好，那么这种布料3.2米。请到一楼的收银台交款」亾v_min0008亂女顾客亃「谢谢。啊，不过在这之前，要把布料放回架子上」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_04"]
-[voice storage="data1/ボイス/v_x070009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【老店員】[/font][r]「ああ、いいよいいよ。そこへ置いといてくれれば、私たちがやりますよ」
-[p]
-[voice storage="data1/ボイス/v_min0009.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「いやいや、任せてください！　私こう見えて、ものを運ぶのは得意です！　実家が運送会社なんです！」
+亾v_x070009亂老店员亃「啊啊，没关系没关系。我们会帮你放回那里的」亾v_min0009亂女顾客亃「不用不用，请交给我吧！别看我这样，我很擅长搬东西的！我家是开运输公司的！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_00"]
 [cm]
-実家の業種は、彼女の筋力に影響を与えないと思うなあ。なんてことを思いながら女の子の様子を見ていたら、彼女は何種類か生地を買っていたのか、ギャバの生地を肩に掛けつつ、二本の筒を持って歩きだした。ちなみに一本の筒に付き、まだまだ生地は残っていた。それを見た僕と店員のお爺さんは同時に駆けだした。だって、筒の長さは１５０ｃｍ。その重さは推定で２０ｋｇ以上ある。
+我觉得家里的业务种类应该不会影响到她的力气吧。我这样想的同时看向那个女孩子，发现她之前已经买了好几种布料，就把毛卡叽扛在肩上，手里拿着另外两筒，其中一筒布料上还挂着其它布料，就这么走着。看到这幅情景，我和店员老爷爷同时跑了过去。因为布料筒的长度是150厘米，重量估计会超过20公斤。
 [p]
 [stopbgm]
 [playse storage="data5/効果音/se220.ogg" channel="1"]
 [cm]
-そして僕と、恐らく店員さんも思いうかべた映像通りに、女の子の体は傾いた。もちろん後ろ側へ。
+然后正如我想象的那样，恐怕店员先生也想象到了，女孩子摔倒了，当然是向后倒去。亾v_asa0255亂小仓朝日亃「喂……这不行啊！？」
 [p]
-[voice storage="data11/ボイス/v_asa0255.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ちょっ……無理だよ！？」
-[p]
-[fx kind="effect" file="effect/effect01" motion="横衝撃" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
 [faceimg file="朝日/ASA_F_2_0_15"]
 [playbgm storage="data1/音楽/bgm21.ogg"]
-[voice storage="data1/ボイス/v_min0010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「え？　あ……えええっ！？　あっ、あれっ？　体傾いてるううぅ！」
+亾v_min0010亂女顾客亃「诶？啊……诶诶诶！？哎，哎呀？身体要倒了啊啊！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_07"]
 [cm]
-狭い店内でぐらりと傾く女の子。このままだと筒の重さに潰されて、頭を打ってしまうかもしれない。
-[p]
-[voice storage="data1/ボイス/v_min0011.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「あっ、ああっ、やばっ……このままじゃこけこけこけ――はっ！」
+女孩子突然倒在如此窄小的店内，弄不好她会被沉重的布筒压倒，说不定会撞到头的。亾v_min0011亂女顾客亃「啊，啊啊，不好……这样下去的话会摔倒摔倒摔倒——啊！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_05"]
-[voice storage="data1/ボイス/v_min0012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「そこの人ォォー！　私はいいから生地を抱きとめるんだ！　汚さないように！」
+亾v_min0012亂女顾客亃「那边的人——！别管我了，快抱住布料！不要弄脏了！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_05.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_2_05"]
 [playse storage="data5/効果音/se131.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa0256.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ」
+亾v_asa0256亂小仓朝日亃「呃」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -488,33 +369,30 @@
 [faceimg file="朝日/ASA_F_2_0_16"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [cm]
-こんな状況じゃ咄嗟に頭なんて回らない。だけど女の子の声のお陰で、彼女を抱きとめたら共倒れになる未来が見えた。だから言われたとおり――僕は必死に生地を抱きとめた！
+这种状态下没办法突然回头了，幸好有女孩子的提醒，我才预见到，如果抱住她的话，两个人大概会一起倒下的。所以就如她所说——我拼命地抱住了布料！
 [p]
 [cm]
 [cm]
-[fx kind="effect" file="effect/effect01" motion="フラッシュ" speed="300"]
+[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏" speed="300"]
 [playse storage="data5/効果音/se073.ogg" channel="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=base page=fore visible=false]
-[voice storage="data11/ボイス/v_asa0257.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「きゃっち！　成功！」
+亾v_asa0257亂小仓朝日亃「抓住了！成功！」
 [p]
 [cm]
 [font size="29:29"]
-[fx kind="effect" file="effect/effect01" motion="振動" value0="500" value1="50" value2="50" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦" value0="500" value1="50" value2="50"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
 [faceimg file="朝日/ASA_F_2_0_10"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
-[voice storage="data1/ボイス/v_x070010.ogg"]
-[font size=20 color=0xffffff]【老店員】[/font][r]「儂もじゃああー！」
+亾v_x070010亂老店员亃「我也来——！」
 [p]
 [font size="36:36"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「よくやったー！」
+亾v_min0013亂女顾客亃「干得好——！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -522,17 +400,16 @@
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_04"]
 [playse storage="data5/効果音/se204a.ogg" channel="1"]
 [cm]
-僕と店員さんは言われた使命を果たした。だけどそのせいで、当然のように床へ叩きつけられる小さなお尻。
+我和店员先生完成了她交代给我们的使命。不过，她小小的屁股理所当然地坐到了地板上。
 [p]
 [font size="24:24"]
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=base page=fore visible=false]
-[fx kind="effect" motion="振動" value0="500" value1="50" value2="50" shake="1" shake="1"]
+[fx kind="effect" motion="怳摦" value0="500" value1="50" value2="50"]
 [playse storage="data5/効果音/se018.ogg" channel="1"]
-[voice storage="data1/ボイス/v_min0014.ogg"]
-[font size=20 color=0xffffff]【女性客】[/font][r]「ぁいっっったああああ――ぃ！！」
+亾v_min0014亂女顾客亃「好疼疼疼疼疼——！！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -540,11 +417,7 @@
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_05"]
 [stopbgm]
 [cm]
-静かな店内で大きな騒ぎを起こした女の子は、大きな音を立てながらすっ転んで、大きな声で悲鳴をあげた。だけど生地の重さがなくなった分、彼女が後頭部を打つようなことはなかった。
-[p]
-[voice storage="data11/ボイス/v_asa0258.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だ、大丈夫ですか？」
+在安静的店内引起了很大骚动的女孩子，发出了巨大的响声摔倒在地，然后大声地惨叫起来。好在沉重的布料已经撤掉了，她的后脑勺并没有被撞到。亾v_asa0258亂小仓朝日亃「没，没事吧？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_16"]
 [cm]
@@ -557,75 +430,22 @@
 [image layer=11 page=fore storage="data2/画像/ev/min01a.png"]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
-[voice storage="data1/ボイス/v_min0015.ogg"]
-[font size=20 color=0xffffff]【女性客】[/font][r]「いやあ平気平気。生地が無事で良かった、たはは。たっはっは」
+亾v_min0015亂女顾客亃「哎呀没事没事。布料没事就好了，啊哈哈。啊·哈·哈」
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm02.ogg"]
 [stopse channel="1"]
 [cm]
-目の前で尻餅をついている女の子は、照れくさそうに笑っていた。正面から見ても、やっぱり年は僕と同じくらい。一見すると上品な、人好きのする顔を惜しげもなく崩して笑顔を浮かべてる。整った顔に愛嬌をたっぷり乗せた、見てる側の気持ちが温かくなるような顔をしていた。
-[p]
-[voice storage="data1/ボイス/v_min0016.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「喜ぼうよ」
-[p]
-[voice storage="data11/ボイス/v_asa0259.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？」
-[p]
-[voice storage="data1/ボイス/v_min0017.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「ぼーっとしてるから。もっと無事だったことを喜ぼうよ」
-[p]
-[voice storage="data11/ボイス/v_asa0260.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、無事……なのかな？　お尻打ったみたいだけど平気？」
-[p]
-[voice storage="data1/ボイス/v_min0018.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「平気！　私、小さい頃からよくすっ転んでたから、お尻は頑丈なんだ」何度打ってもお尻は頑丈にならないよ。そう思った瞬間、僕も釣られたように笑ってしまった。
-[p]
-[voice storage="data11/ボイス/v_asa0261.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そっか。大きな怪我がなくて良かったね」
-[p]
-[voice storage="data1/ボイス/v_min0019.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「うん良かった！　助けてくれてありがと！」いわゆる「日本的な女性らしさ」って言うと瑞穂様が思い浮かぶけど、この子の明るい表情も、とても女の子らしいと言える。全力で輝いてる笑顔だった。
-[p]
-[voice storage="data1/ボイス/v_min0020.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「キミかわいいね」
-[p]
-[voice storage="data11/ボイス/v_asa0262.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　かわいいって？」
-[p]
-[voice storage="data1/ボイス/v_min0021.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「うん。なんかすごく『ザ・おんなのこ！』って感じ。私もお尻打ってる場合じゃないや、見習わなきゃ」
-[p]
-[voice storage="data11/ボイス/v_asa0263.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え、逆だよ？　いまキミのこと見てて、女の子らしいと思ってた」
-[p]
-[voice storage="data1/ボイス/v_min0022.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「あはは、こんな美少女に女の子らしいって言われた。あ、いま何も考えずに言っちゃったけど、キミ相当に正統派美少女だと思うよ。可愛がりたい。手とか握りたい」
-[p]
-[voice storage="data1/ボイス/v_min0023.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「あ、そだ。悪いけど手、貸してもらっていい？」
+在我面前摔了个屁股蹲儿的女孩子，腼腆地笑了起来。从正面看，果然和我年龄差不多。我一看她，那张优雅大方而惹人喜爱的脸庞立刻毫不犹豫地泛起笑容。眉清目秀的脸上满是亲切之意，露出的表情让看到的人的心情都变得舒服起来。亾v_min0016亂女顾客亃「高兴一点嘛」亾v_asa0259亂小仓朝日亃「诶？」亾v_min0017亂女顾客亃「因为你在发呆，你应该为了我能平安无事而感到高兴」亾v_asa0260亂小仓朝日亃「啊，没事……吗？你的屁股好像摔到了，没关系吗？」亾v_min0018亂女顾客亃「没事！我从小就经常摔跤，所以屁股很结实的」不管摔倒多少次，屁股也不会变得结实啊。瞬间一想到这个，我也跟着笑了起来。亾v_asa0261亂小仓朝日亃「是吗。伤势不重，太好了」亾v_min0019亂女顾客亃「嗯太好了！谢谢你帮了我！」虽然说起所谓的「有日本风情的女性」就会想到瑞穗大人，不过这个女孩开朗的表情也可以说是很有女孩子的味道，那种全力以赴闪闪发光的笑容。亾v_min0020亂女顾客亃「你真可爱呀」亾v_asa0262亂小仓朝日亃「诶？你说可爱？」亾v_min0021亂女顾客亃「嗯，总觉得很有『这就是女孩子！』的感觉呢。如果我不是摔了个屁股蹲儿，也忍不住想向你学习呢」亾v_asa0263亂小仓朝日亃「诶，正好相反吧？看到刚才的你，感觉很有女孩味呢」亾v_min0022亂女顾客亃「啊哈哈，被这样的美少女称赞我很有女孩味了。啊，虽然刚才什么都没想就说出来了，不过我觉得你是相当正统派的美少女哦。好想疼爱你啊，好想和你握手啊」亾v_min0023亂女顾客亃「啊，对了。不好意思，能帮我一下吗？」
 [p]
 [cm]
-伸びてきた手をぎゅっと握る。そのとき目の前の女の子の顔を見ていたせいで、思わず全力で引っぱり上げてしまった。
+她紧紧地握住了我伸出来的手，因为一直看着面前这个女孩子的脸，这时我一不留神就用力把她拉了起来。
 [p]
 [msgshow]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min01b.png"]
-[fx kind="effect" file="effect/effect01" motion="振動" value0="500" value1="80" value2="80" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦" value0="500" value1="80" value2="80"]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -633,15 +453,13 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/朝日/asa_s_2_0_00.png"]
-[voice storage="data1/ボイス/v_min0024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「わっ！」
+亾v_min0024亂女顾客亃「哇！」
 [p]
 [font size="36:36"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_07"]
-[voice storage="data11/ボイス/v_asa0264.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うわっ」
+亾v_asa0264亂小仓朝日亃「呜哇」
 [p]
 [font size="24:24"]
 [layopt layer=3 page=fore visible=true]
@@ -649,224 +467,179 @@
 [image layer=3 page=fore storage="data3/立ち絵/朝日/asa_s_2_0_15.png"]
 [faceimg file="朝日/ASA_F_2_0_15"]
 [cm]
-間近まで迫った女の子の顔。頬の産毛が触れるほどの距離に少し驚いた。
-[p]
-[voice storage="data11/ボイス/v_asa0265.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……」
+女孩子的脸与我近在咫尺，近得几乎能碰到汗毛，害我差点吓了一跳。亾v_asa0265亂小仓朝日亃「啊……」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/朝日/asa_s_2_0_16.png"]
 [faceimg file="朝日/ASA_F_2_0_16"]
 [cm]
-あれ、なんだろう。この懐かしい感覚。この子、どこかで会ったこと……ある？
-[p]
-[voice storage="data1/ボイス/v_min0025.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「あれ？」
+哎呀，怎么回事。这种怀念的感觉。这女孩，我以前在哪里见过……吗？亾v_min0025亂女顾客亃「哎呀？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_1_01.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_1_01"]
-[voice storage="data11/ボイス/v_asa0266.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ？　な、なに？」
+亾v_asa0266亂小仓朝日亃「诶？怎，怎么？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/朝日/asa_s_2_0_01.png"]
 [faceimg file="朝日/ASA_F_2_0_01"]
-[voice storage="data1/ボイス/v_min0026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「いやキミ、すごくかわいいんだけど、なんだろう、美少女特有の近寄りがたさがない。ていうかむしろ親近感を覚える……ううんそれどころか、どこかで見たことあるような？」
+亾v_min0026亂女顾客亃「不，虽然觉得你很可爱，该怎么说呢，没有那种美少女特有的难以接近的感觉。倒不如说有种亲切感……不对，这种情况，好像是在哪里见过？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_1_03.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_1_03"]
-[voice storage="data1/ボイス/v_min0027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「私と会ったことある？」
+亾v_min0027亂女顾客亃「我们以前见过吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_1_01.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_1_01"]
 [cm]
-この子と……いや、記憶にない。だけど僕も懐かしい感じはした。もしかして一度くらい会話したことがあるのかもしれない。だけど少なくともここ最近ではないはずだ。これだけ顔が整っている子なら印象に残ると思う。最近じゃないってことは、昔に会ってるってことじゃ……昔の僕ってことは、つまり今と性別が違うわけで……。
-[p]
-[voice storage="data1/ボイス/v_res0132.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あ」
+和这女孩……不，我不记得。不过我也有种怀念的感觉。说不定我们可能曾经说过一次话，不过至少应该不是在最近。像这样容貌端正的女孩子我觉得自己一定会有印象的。如果不是最近的话，就是以前曾经见过了……说到以前的我，也就是说和现在的性别不同……亾v_res0132亂大藏里想奈亃「啊」
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data1/ボイス/v_min0028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【女性客】[/font][r]「ん？」
+亾v_min0028亂女顾客亃「嗯？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_2_1_02.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_1_02"]
 [cm]
-誰か僕たちの顔を覗きこんできたと思ったらりそなだった。女の子と抱きあってる僕を見て驚いてる。
+感觉有人在盯着我们的脸看，原来是里想奈。她一脸惊讶地看着我和女孩子抱在一起。
 [p]
 [layopt layer=2 page=fore left=$c_right top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_1_02.png"]
 [cm]
-でも、うん。兄が見ず知らずの女の子と抱きあってたら、それは驚くよね。でもこれには訳があって――
-[p]
-[voice storage="data1/ボイス/v_res0133.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ミナトン？」
+不过，嗯，看到哥哥和不认识的女孩子抱在一起，确实会惊讶吧。但这是有理由的——亾v_res0133亂大藏里想奈亃「小凑？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_min0029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ミナトン】[/font][r]「ん、ミナトン？　あれ……キミだれ？　ていうか、この子もどこかで見たことあるような？」
+亾v_min0029亂小凑？亃「嗯。小凑？哎呀……你是谁？顺便这孩子我好像也在哪里见过啊？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_2_1_03.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_1_03"]
-[voice storage="data1/ボイス/v_res0134.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あの、私です。大蔵りそなです」
+亾v_res0134亂大藏里想奈亃「那个，是我。大藏里想奈」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_min0030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ミナトン】[/font][r]「大蔵……あ、ああ！　あれ、りそな！？　うーわ、久しぶり！」
+亾v_min0030亂小凑亃「大藏……啊，啊啊！哎呀，里想奈！？呜——哇，好久不见！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_1_04"]
 [cm]
-えっ？　りそなは僕が抱きあってたことに驚いてるんじゃない？というより顔見知りっぽい。見たことある気がしたのは、りそなの友人として家に来たことがあったから？どちらにしても迂闊なことは喋れない。本当に会ったことがあるのか、りそなとはどういう関係なのか、しばらくは二人の会話を聞いて関係を見極めないと……。
-[p]
-[voice storage="data1/ボイス/v_min0031.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ミナトン】[/font][r]「こんなところでばったり会うなんてすごいね！」
+诶？里想奈不是因为我们抱在一起而惊讶的？这么一说确实好像是见过的人，会觉得见过就是因为她曾经作为里想奈的朋友来过家里吧？不管怎么样都不能随便说话。是不是真的曾经见过她，她和里想奈又是什么关系，只能暂时先听听这两个人的对话，然后再分析她们之间的关系了……亾v_min0031亂小凑亃「竟然能在这种地方邂逅，真是太巧了！」
 [p]
 [layopt layer=2 page=fore left=$c_right top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_04"]
-[voice storage="data1/ボイス/v_res0135.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「は、はい偶然ですが……それよりこの状況はなんですか？」
+亾v_res0135亂大藏里想奈亃「是、是很偶然……不过这是个什么状况？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_min0032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ミナトン】[/font][r]「ん、この状況？　ああこの子。軽く事故ったところを助けてもらったんだ」
+亾v_min0032亂小凑亃「嗯，这种状况？啊啊这女孩，发生了一点小事故，是她帮了我」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_00"]
-[voice storage="data1/ボイス/v_res0136.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「で、ではなく。ええと、つまり二人は初対面なのですね？」
+亾v_res0136亂大藏里想奈亃「不、不是吧。这个，也就是说你们两个是初次见面吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_min0033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ミナトン】[/font][r]「ん？　どゆこと？　もしかして、こっちの子はりそなの知りあい？」
+亾v_min0033亂小凑亃「嗯？你说什么？难道说，这女孩是里想奈的熟人？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_01.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_1_01"]
-[voice storage="data1/ボイス/v_res0137.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はいそうです。うちの使用人です」
+亾v_res0137亂大藏里想奈亃「啊是的。她是我家的佣人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
 [cm]
-あ、僕の扱いはそれでいいんだ。女装癖のある兄としてじゃなく、一使用人としてやり過ごせってことだね。
-[p]
-[voice storage="data11/ボイス/v_asa0267.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「りそな様のご友人でしたか。度重なる無礼をお許しください。私は先月までりそな様の下でメイドを務めておりました、小倉朝日と申します」
+啊，这么对待我就可以了。不是把我当作有女装癖的哥哥，而是一个佣人一带而过就好。亾v_asa0267亂小仓朝日亃「您是里想奈大人的朋友吗，请您原谅我再三的无礼。我是到上个月为止都在里想奈大人家担任女仆的小仓朝日」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/朝日/asa_s_2_0_06.png"]
 [faceimg file="朝日/ASA_F_2_0_06"]
-[voice storage="data1/ボイス/v_min0034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ミナトン】[/font][r]「小倉朝日ちゃん。私、りそなの友だちで柳ヶ瀬」
+亾v_min0034亂小凑亃「小仓朝日酱，我是里想奈的朋友柳之濑」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_0_04"]
-[voice storage="data11/ボイス/v_asa0268.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「柳ヶ瀬様。ご挨拶いただき、ありがとうございます」
+亾v_asa0268亂小仓朝日亃「柳之濑大人。非常感谢您的关照」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/朝日/asa_s_2_0_00.png"]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [cm]
-ん？　ていうかいま、覚えのある苗字が聞こえてきたよ？
-[p]
-[voice storage="data1/ボイス/v_min0035.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ま、りそなと会うのは超久しぶりなんだけどね！　あ、それで、下の名前が湊。だからミナトンでいいよ」
+嗯？话说刚才我好像听到了一个曾经听过的姓氏？亾v_min0035亂柳之濑凑亃「嘛，不过我好久好久都没见过里想奈了呢！啊，还有，我的名字是凑。所以叫我小凑就可以了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
-[voice storage="data11/ボイス/v_asa0269.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、今は別の主人に仕えているとは言え、りそな様のご友人をあだ名で呼ぶわけ、には……」
+亾v_asa0269亂小仓朝日亃「不行，虽说我现在的主人是其他人，用昵称称呼里想奈大人的友人，也是……」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/朝日/asa_s_2_0_04.png"]
 [faceimg file="朝日/ASA_F_2_0_04"]
 [cm]
-え、ミナト？　ヤナガセミナト？　柳ヶ瀬湊ってそれはもしかして……。すうっと血の気の引いていく僕の耳に、駆け寄ってきたりそなが小声で囁いてくれた。
+呃，凑？柳之濑凑？柳之濑凑的话，这个难道是说……里想奈跑过来，在突然血气上涌的我的耳边轻声说道。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data1/ボイス/v_res0138.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「間違いありません、ミナトンです。昔、日本へ来たときに私たちの家でホームステイしてた」
+亾v_res0138亂大藏里想奈亃「没错，这是小凑。以前你刚到日本的时候，她正在我们家作客」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
-[voice storage="data11/ボイス/v_asa0270.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「…………」
+亾v_asa0270亂小仓朝日亃「…………」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/朝日/asa_s_2_0_06.png"]
 [faceimg file="朝日/ASA_F_2_0_06"]
 [cm]
-とてもこの場で大きな声は出せず、笑顔を浮かべながら僕は心の中で悲鳴をあげた。きゃああああああああ――！！　ぼーくーのーしーりーあーいーだー！！
+因为在这里实在不能发出太大声音，我一边微笑着一边在心里悲鸣起来。呀啊啊啊啊啊啊啊啊——！！是——我——认——识——的——人——啊——！！
 [p]
 [playse storage="data5/効果音/se149.ogg" channel="1"]
 [cm]
@@ -874,7 +647,7 @@
 [stopse channel="1"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [faceimg file="none"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
@@ -882,4 +655,4 @@
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C03_02C.ks" target="*MAIN"]
+[jump storage="scenario/本編/c03_02c.ks" target="*MAIN"]

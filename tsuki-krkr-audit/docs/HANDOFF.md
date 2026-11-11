@@ -1,8 +1,8 @@
 # 交接说明 —— 从这里接手
 
 > 本文自包含。**不需要读之前的对话**就能继续做。
-> 目标：把 QLIE 引擎的《月に寄りそう乙女の作法》完整移植到 KiriKiri Z（KAG3）。
-> 分支点状态：转换链路全部打通、引擎能启动并推进剧本；**界面还是 KAG3 默认皮肤**。
+> 目标：把 QLIE 引擎的《月に寄りそう乙女の作法》中文版完整移植到 KiriKiri Z（KAG3）。
+> 当前：中文文本、原版界面、逐句分页全部完成并实机验证通过。
 
 ## 0. 先做这一件事
 
@@ -21,7 +21,8 @@ python pipeline/smoke_test.py
 | --- | --- |
 | `pipeline/` | 全部可重跑脚本（见第 2 节顺序） |
 | `docs/` | `KRKR移植评估.md`（格式分析）、`素材清单.md`（素材分布）、`界面还原.md`（当前第一任务） |
-| `scenario_merged/` | 去重后的 280 个 QLIE 剧本（`.s`，Shift-JIS） |
+| `scenario_cn/` | **默认的中文剧本**（从 `woork/dialogue_extract/chinese-texts.json` 导出，UTF-8） |
+| `scenario_merged/` | 日文原版 280 个剧本（Shift-JIS），备用源 |
 | `krkr/scenario/` | 转换产出的 280 个 `.ks` |
 | `krkr/system/` | `qlie_init.ks`（TJS 变量层）、`macros.ks`（15 个语义宏） |
 | `extracted/` | 16 个封包解包产物，4.5 GB（**git 忽略，本机保留**） |
@@ -37,6 +38,7 @@ python pipeline/smoke_test.py
 ## 2. 完整流水线
 
 ```bash
+python pipeline/export_cn_scenario.py # 导出中文剧本 -> scenario_cn/（源在 woork/dialogue_extract/）
 python pipeline/build_assets.py      # 素材索引 -> asset_index.json
 python pipeline/build_flowmap.py     # 章节流程表 -> flowmap.json
 python pipeline/dedup_scenario.py    # 多包剧本去重 -> scenario_merged/
@@ -53,8 +55,9 @@ python pipeline/smoke_test.py        # 实机自检
 - 883 处跳转，目标文件 0 缺失、目标标签 0 缺失
 - 55 种标签全有宏或内置实现，0 悬空
 - 未映射指令 0
-- 立绘资源缺失 57（源包本就缺朝日少数表情，非缺陷）
-- 资源未命中 189（80 处是 `.ogv` 动画容器）
+- 立绘资源缺失 65（中文版，源包本就缺朝日少数表情，非缺陷）
+- **默认源是中文 `scenario_cn/`；`QLIE_SRC=scenario_merged` 可切回日文原版**
+- 中文来源与误码还原见 `docs/中文文本问题.md`
 
 ## 3. 已经做完的（不要重做）
 

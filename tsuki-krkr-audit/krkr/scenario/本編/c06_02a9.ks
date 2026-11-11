@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"夜明けのモーニング緑茶\"|\"６月上旬\""]
+[scenetitle arg="\"黎明时的晨起绿茶\"|\"6月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/C07_01A0.ks" target="*MAIN"]
+[jump storage="scenario/本編/c07_01a0.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -26,7 +26,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07a.png"]
 [playse storage="data5/効果音/se768.ogg" channel="1" loop="true"]
-ん……。目が覚めた。この日のあたり具合から考えて、今は５時くらい……かな。でもなんだろう。いつもより肩がこってる。なんだか首の辺りがわしゃわしゃするし、何か寄りかかっているかのように体が重たい。
+嗯……我已经醒了。从天色的情况来看，现在大概是5点左右……吧。但是不知为什么，我的肩比平常更加酸痛，总觉得脖子周围感觉不对劲，就像是有什么东西在靠着我的身体一样沉重。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -37,11 +37,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04d.png"]
 [playbgm storage="data1/音楽/bgm04.ogg"]
-あ、気のせいじゃなかった……物理的に人が寄りかかってた。完全に抱きつかれているせいで、体の密着度がすごい。下半身なんて、お互いの足を挟みあってぴったりと絡みあってる。きのう話しこんだ後、そのまま寝ちゃったんだ。慌てはしたものの、瑞穂様を起こさないよう、そうっと自分の後頭部へ触れる。ピンの位置はずれてるけど、ウィッグそのものは外れてない。奇跡かも。だけど迂闊にも程がある。人生が懸かってるっていうのに。でもこれなら瑞穂様が夜中目覚めてたとしても気付かれないだろう。念のためブラの位置も確認。うん、ずれてない。ああ……とうとう男に戻る時間が一時間に満たないまま一日を過ごしてしまった……しかもナチュラルにブラの位置の確認なんて単語を思い浮かべた自分になんていうかもう。最近「ここまでは譲っちゃいけないライン」が日に日に後退してるんだけど、初日と比べてどの程度の位置まで下がってしまったんだろう。初日はブラを着けるのも嫌だったなあ。昨日は慌てていたから普通に急いで着けたなあ。そこに躊躇はなかったなあ。今日も線引きを下げよう。ブラを見られて恥ずかしいと思ったら自殺……うん、普通にありそう。色や形にこだわるようになったら自殺。これでいこう。
-[p]
-[voice storage="data1/ボイス/v_miz3103.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ん……」あ。ヘコんでる場合じゃなかった。瑞穂様が息を漏らしたのに気付いて、ウィッグを固定させるためにピンの位置を手早く直す。
+啊，并不是什么错觉……是有人靠着我。完全抱住了我，身体贴得非常紧。下半身则是双腿互相夹在一起紧紧地缠绕着。昨天聊天聊得太入神后，就那样睡了。虽然我很慌张，但是为了不让瑞穗大人醒来，悄悄地摸了下自己的后脑勺。发卡的位置没有动，假发也没有掉落，说不定这是奇迹。但是粗心大意也要有个限度，明明关系到自己的人生。不过瑞穗大人即使夜里醒了也不会注意到什么吧，以防万一也确认一下胸罩的位置。嗯，没有偏离。啊啊……结果变回男人的时间还不够一小时，这一天就结束了……而且我还自然地想到确认胸罩位置这样的词汇，我到底是怎么了。最近「以此为界不再让步」一天比一天退后，和第一天相比到底下降到了什么地步。第一天穿上胸罩的时候我还感觉很讨厌，昨天因为太慌张了所以习以为常地匆匆穿上了，我穿的时候完全没有犹豫啊。今天也降低一下底线吧。如果胸罩被看见的话我会不好意思想自杀的……嗯，平常似乎都会这样做。如果拘泥于胸罩的颜色和形状就去自杀，就这样做吧。亾v_miz3103亂花之宫瑞穗亃「嗯……」啊，现在不是要屈服的时候。我察觉到瑞穗大人的喘息后，为了让假发固定住，用手快速地摆正了发卡的位置。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -50,196 +46,154 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_08.png"]
-[voice storage="data1/ボイス/v_miz3104.ogg"]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ぉはよう朝日……私、朝日の部屋で寝ちゃって……」
-[p]
-[voice storage="data11/ボイス/v_asa1221.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「おはようございます、瑞穂様。お目覚めはいかがですか？」
+亾v_miz3104亂花之宫瑞穗亃「早安朝日……我在朝日的房间里睡着了……」亾v_asa1221亂小仓朝日亃「早上好瑞穗大人，醒来后感觉如何？」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz3105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん、起きたら朝日の顔があって……すごくいい気持ちで目が覚めた」
+亾v_miz3105亂花之宫瑞穗亃「嗯，起床后看到了朝日的脸……醒来后感觉非常不错」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_2_00.png"]
 [cm]
-瑞穂様の指が僕の頬へ触れて、くすぐるように何度か撫でていった。その感触が心地いい。
-[p]
-[voice storage="data1/ボイス/v_miz3106.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日と一晩、一緒に過ごしちゃった……お友達と二人で寝るのに憧れていたから、なんだか嬉しい。でもごめんなさい、ちゃんと部屋へ戻るって言ったのに」
+瑞穗大人用手指触摸着我的脸颊，像是要挠痒痒一样抚摸了很多次，这种感觉非常舒服。亾v_miz3106亂花之宫瑞穗亃「和朝日一起过了一晚上……我很向往和朋友两人一起睡，所以非常高兴。但是对不起，我明明说过要乖乖回自己房间的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_0_04.png"]
-[voice storage="data11/ボイス/v_asa1222.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、過ぎたことを謝っていただく必要はありません。楽しい夜を過ごせました、ありがとうございます」
+亾v_asa1222亂小仓朝日亃「不，没有必要为已经发生过的事而道歉。让我过了一个很快乐的夜晚，真是谢谢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_miz3107.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「もしルナや北斗に何か言われたら、私が説明するから」
+亾v_miz3107亂花之宫瑞穗亃「如果被露娜和北斗责问的话，我会来解释」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_00.png"]
 [cm]
-よかった。この様子なら、僕の性別に疑いを持たれた形跡は微塵もないみたいだ。でも油断していたことに変わりはないから、今後はもっと用心しよう。バレたら一巻の終わりなんだ。もっと慎重に、注意を払って。
-[p]
-[voice storage="data1/ボイス/v_miz3108.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日？　急に真面目な顔してる？」
+太好了。以这种情况来看，似乎一点都没有怀疑我的性别的迹象。但是为了不再发展成这种猝不及防的样子，今后要更加小心。如果露馅的话就全完了，小心驶得万年船。亾v_miz3108亂花之宫瑞穗亃「朝日？为什么突然摆出一脸认真的表情？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_01.png"]
-[voice storage="data11/ボイス/v_asa1223.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、申し訳ありません。少し考え事に耽っただけで、何の問題もありません」
+亾v_asa1223亂小仓朝日亃「啊，真是对不起。稍微埋头考虑点事情而已，没有任何问题」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_miz3109.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふふ。真面目な顔もかわいい。やっぱり朝日は向いてる……と思うなあ」
+亾v_miz3109亂花之宫瑞穗亃「呵呵，认真的表情也好可爱。果然朝日……很适合啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_0_04.png"]
 [cm]
-向いてるっていうのは、昨日少し話したアイドルの話かな？　でもごめんなさい。向き不向き以前に、性別的な問題があって無理なので。男性アイドルなら話は別だけど。
-[p]
-[voice storage="data1/ボイス/v_miz3110.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「実は夜中にも何度か起きて、しばらく朝日の寝顔を見つめたりしてた」
+很适合，是指昨天一带而过的偶像话题吗？但是对不起，在说适合与否之前，光是性别问题就已经不行了。如果是男偶像的话就要另起炉灶了。亾v_miz3110亂花之宫瑞穗亃「其实我在夜里醒了好几次，看了一会儿朝日的睡脸」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_04.png"]
 [cm]
-えっ……そ、それはなんて大変危険な状態に……ウィッグがずれなくて良かった……。
-[p]
-[voice storage="data1/ボイス/v_miz3111.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「その時にね、一度だけ寝言で私の名前を呼んでくれて。すごく嬉しかった」
+呃……在、在这极度危险的状态下……假发没有戴偏真是太好了……亾v_miz3111亂花之宫瑞穗亃「那个时候啊，虽然你只有一次在说梦话的时候叫着我的名字，可是我非常高兴」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_00.png"]
-[voice storage="data11/ボイス/v_asa1224.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　名前……呼んだ？」
+亾v_asa1224亂小仓朝日亃「诶？叫着……名字？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_miz3112.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん。『瑞穂様』って。私だけじゃなくて、湊やルナの名前も出てきたから、少しだけ残念だったけど。『ルナ様、湊様』って」
+亾v_miz3112亂花之宫瑞穗亃「嗯。叫了『瑞穗大人』。不光是我，因为凑和露娜的名字也出现了，所以稍微有点遗憾。叫的是『露娜大人、凑大人』」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_0_04.png"]
 [cm]
-愕然とした。
+我惊呆了。
 [p]
 [playse storage="data5/効果音/se1010.ogg" channel="1"]
 [cm]
-別に寝言を聞かれたことが恥ずかしかったんじゃない。いまショックを受けたのは、自分が睡眠時にも他人を「様付け」で呼んでいるという、心まで使用人に染まっているという事実だ。瑞穂様やルナ様は普段からその呼び方だから、まだ許容できるけど……湊は駄目だ。湊に様付けしちゃったら、完全にただの使用人だ。あああ……とうとう無意識下ですら心が使用人に……違うのに。今の立場は、あくまで演技なのに。ああ、あああ、あああぁ……。
+并不是因为说梦话被听到而感到不好意思。现在让我受到刺激的是，自己睡觉的时候称呼他人也要加上「大人」，打从心底里就受到了佣人的影响。因为瑞穗大人和露娜大人在平常就用的这种称呼，所以还能允许……但凑是不行的。如果也给凑加上大人的话，我就完全是个佣人了。啊啊啊……终于在无意识中连心都变成佣人的心了……不对，现在的立场终归是在演戏。啊啊、啊啊啊、啊啊啊啊……
 [p]
 [stopse channel="1"]
 [cm]
-僕が受けたそんな衝撃なんて露知らず、瑞穂様はにこにこと笑っている。
-[p]
-[voice storage="data1/ボイス/v_miz3113.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「寝てる朝日は天使みたいにかわいかった……ああ、写真に撮っておけばよかった」
+完全不知道我受到了什么刺激的瑞穗大人正在嘿嘿地笑着。亾v_miz3113亂花之宫瑞穗亃「睡着的朝日就像天使一样可爱……啊啊，要是拍下照片就好了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_2_00.png"]
-[voice storage="data1/ボイス/v_miz3114.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ただ、こんなにかわいいんだから、寝間着ももっとかわいいものを……あ、ごめんなさい。今のものが駄目って言ってるわけじゃなくて、もっと似合うものがあるかなって」
+亾v_miz3114亂花之宫瑞穗亃「只是，因为太可爱了，要是能穿上更加可爱的睡衣……啊，对不起。并不是说现在穿着的睡衣不行，只是感觉还有更加合适你的睡衣什么的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_03.png"]
-[voice storage="data11/ボイス/v_asa1225.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ？　あ、ありがとうございます」
+亾v_asa1225亂小仓朝日亃「哎？非、非常感谢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-動揺しているせいで、普段の通りに対応できない。言葉がすらすら出てこない。
-[p]
-[voice storage="data11/ボイス/v_asa1226.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え、ええと、せっかくですが、使用人が屋敷内で派手な寝間着を着るわけにはいきません」
+因为我还在摇摆不定，所以没办法像平常一样作出回应，话也说不利索。亾v_asa1226亂小仓朝日亃「那、那个，难得您一片好意，但是佣人在公馆内是不允许穿华丽的睡衣的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_miz3115.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう？　うん、そうかもね……でも下着くらいはかわいいものを着けていいかも？　今もずっと見えてるけど」
+亾v_miz3115亂花之宫瑞穗亃「是吗？嗯，可能是这样吧……但是只穿可爱的内衣应该是可以吧？我现在也一直都在看着」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_00.png"]
-[voice storage="data11/ボイス/v_asa1227.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ひゃっ」
+亾v_asa1227亂小仓朝日亃「哇啊」
 [p]
-[fx kind="effect" motion="横揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="墶梙傟"]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-あっ。うわあああああっ！　いま恥ずかしいと思っちゃったああああぁ！　モロじゃなくて、襟口から肩紐が見えてる程度なのに……。
+啊。唔哇啊啊啊啊！现在感觉好害羞啊啊啊啊啊！虽然直接看不到，但是能从领口看到肩带……
 [p]
 [playse storage="data5/効果音/se826.ogg" channel="1"]
 [cm]
-事前の線引きだと、この段階で自殺するところだった。男として譲っていいラインを少し下げといてよかった。しかもそれだけじゃなくて、とうとう悲鳴まで女用に作った声が先に出ちゃった……使用人であること、女性であることが潜在的に刷りこまれていく……。うう。既に一線は超えてしまった気がするけど、ここからさらにもう一線まで跨がなければ大丈夫……まだ大丈夫！　ここまでは本能的な行動だ。きっと生きるために仕方なかったんだ。自分から求めなければ大丈夫。それこそ、下着の色や形にこだわらなければ……そこを超えたら今度こそ自殺だ。
+根据事前的底线划分，在这个阶段是要自杀的。把作为男人可以让步的底线降低了，真是太好了。而且不光是这样，我连发出的悲鸣声都是女性的声线……作为佣人和作为女性的事被潜移默化地印上去了……呜呜。我感觉现在已经越过了第一道防线，如果从现在开始不敢越雷池一步的话还不要紧……还不要紧！到现在是出于本能而已。这一定是为了活下去，所以是没有办法的。是自己的需求就不要紧，真的。如果我拘泥于内衣的颜色形状的话……要是越过这条线的话，这次就真自杀了。
 [p]
 [stopse channel="1"]
-[voice storage="data1/ボイス/v_miz3116.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そうだ朝日、今度一緒に下着を見に行こう？　かわいいのを買ってあげるから。朝日もせっかくなら、かわいい下着を着けたいよね？」
+亾v_miz3116亂花之宫瑞穗亃「对了朝日，这次一起去看看内衣吧？我会给你买可爱的内衣，难得去次内衣店，朝日也很想穿可爱的内衣吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_04.png"]
-[voice storage="data11/ボイス/v_asa1228.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　あ、はい。かわいいの着けてみたいです」
+亾v_asa1228亂小仓朝日亃「诶？啊，是的，我想穿可爱的内衣」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-はい自殺ー！
+好，自杀吧！
 [p]
-[fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
+[fx kind="effect" motion="廲梙傟"]
 [playse storage="data5/効果音/se156.ogg" channel="1"]
 [cm]
 [stopbgm]
 [stopse channel="1"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/C07_01A0.ks" target="*MAIN"]
+[jump storage="scenario/本編/c07_01a0.ks" target="*MAIN"]

@@ -4,7 +4,7 @@
 [eval exp='"Scenario\\RootApril.s"']
 [eval exp='"Scenario\\selectApril.s"']
 [savepoint arg="0"]
-[scenetitle arg="\"『衣遠兄様の華麗なる一日（２１時～）』\"|\"日付不定\""]
+[scenetitle arg="\"『衣远哥哥大人华丽的一天（21点～）』\"|\"日期不明\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -12,7 +12,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/エイプリル/AEON2200.ks" target="*MAIN"]
+[jump storage="scenario/エイプリル/aeon2200.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -27,302 +27,260 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32d.png"]
 [cm]
-[voice storage="data12/ボイス/ap_v_aeo0174.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「フゥー……」
+亾ap_v_aeo0174亂大藏衣远亃「呼—……」
 [p]
 [layopt layer=1 page=fore visible=false]
-[voice storage="data12/ボイス/ap_v_aeo0175.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「さて、風呂も済み、後は意識を脳から切りはなすだけだが……ん？」
+亾ap_v_aeo0175亂大藏衣远亃「那么，澡也洗完了，剩下的就只有让意识离开大脑了……嗯？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0132.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「お兄様、就寝前に申し訳ありません。お話しする時間をいただきたいのですが」
+亾ap_v_asa0132亂小仓朝日仐大藏朝日亃「哥哥大人，非常抱歉在就寝前打扰您。能否请您空出一点时间跟我说说话呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_19.png"]
 [playbgm storage="data1/音楽/bgm41.ogg"]
-[voice storage="data12/ボイス/ap_v_aeo0176.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「構わない。俺もおまえに声を掛けるべきか考えていたところだ」
+亾ap_v_aeo0176亂大藏衣远亃「没关系，我也正好在考虑要不要向你搭话」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0133.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「お兄様も、ですか？」
+亾ap_v_asa0133亂小仓朝日仐大藏朝日亃「哥哥大人也是……吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_07.png"]
-[voice storage="data12/ボイス/ap_v_aeo0177.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そうだ。だがまずはおまえの話を聞こう。もう寝る時間のはずだが何の用だ」
+亾ap_v_aeo0177亂大藏衣远亃「是的。但是，首先来听听你想说什么吧。应该已经是睡觉的时间了，有什么事吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0134.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「はい。今日はお兄様が、ずっと気になることを口にしていたので……このまま朝が来れば、いなくなってしまうのではないかと心配になりました」
+亾ap_v_asa0134亂小仓朝日仐大藏朝日亃「是。因为今天的哥哥大人，一直在说一些让我很在意的话……所以我有些担心，要是像这样睡到第二天的话，哥哥大人会不会消失掉」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0178.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「それは俺にも判断がつかない。明晰夢には、次に俺がこの世界を訪れるまでの時間の経過があるのか。それとも文字通り泡沫の夢となるのか」
+亾ap_v_aeo0178亂大藏衣远亃「这个我也无法判断。清醒梦的话，在我下次访问这个世界之前时间会不会流逝呢。还是说，这是个如字面意思的泡影般的梦呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0179.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「これほどはっきりとした、長時間続く明晰夢の経験はかつてない。尤も、記憶がないだけで、普段からこの程度のものかもしれないが」
+亾ap_v_aeo0179亂大藏衣远亃「像这样清晰，而且延续时间如此之长的明晰梦我还从来没有遇到过。不过，也可能只是我现在不记得了，平常的情况就是这种程度也说不定」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0135.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「私には理解しかねますが、私が男性として存在する世界へお兄様が帰るということを仰りたいのですね」
+亾ap_v_asa0135亂小仓朝日仐大藏朝日亃「虽然对我来说很难理解，但您想要说的，是您要回到有男性的我存在的世界去吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_01.png"]
-[voice storage="data11/ボイス/v_asa0136.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「お兄様の仰ることを妄言などと思う気持ちはありません。ただひとつ気になるのは、今朝の言動から想像するに、男性としての私は、お兄様の愛を注がれていないように思えました」
+亾ap_v_asa0136亂小仓朝日仐大藏朝日亃「我一点不觉得哥哥大人是在胡说。但是有一点我很在意，从今早您的言行来看，男性的我，似乎没有得到哥哥大人的爱宠呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_00.png"]
-[voice storage="data11/ボイス/v_asa0137.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「できれば私がどのような姿であっても、お兄様からは愛されたいと思います」
+亾ap_v_asa0137亂小仓朝日仐大藏朝日亃「可以的话，不管我变成了什么样子，都想要被哥哥大人所爱」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_03.png"]
-[voice storage="data12/ボイス/ap_v_aeo0180.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「それはできない」
+亾ap_v_aeo0180亂大藏衣远亃「这个做不到」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0138.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「何故でしょう？」
+亾ap_v_asa0138亂小仓朝日仐大藏朝日亃「为什么呢？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_16.png"]
-[voice storage="data12/ボイス/ap_v_aeo0181.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「朝日……いや、遊星として語ろう。遊星、目の前に二つの宝があったとしよう。それが片方しか得られないとすればどうする」
+亾ap_v_aeo0181亂大藏衣远亃「朝日……不，把你当成是游星来交谈吧。游星，假设眼前有两个宝贝。但是，如果只能得到其中之一的话你会怎么做呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0139.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「得られるものにもよりますが……より欲するものを選ぶと思います」
+亾ap_v_asa0139亂小仓朝日仐大藏朝日亃「虽然具体要看能得到的东西是什么……但我想我应该会选自己更想要的东西」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_01.png"]
-[voice storage="data12/ボイス/ap_v_aeo0182.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「では具体的なものにしよう。両親……はいないのだったな。俺とりそな、二人が左右の崖にぶら下がり、どちらか片方しか助けられないのであればどうする」
+亾ap_v_aeo0182亂大藏衣远亃「那么就举个更具体的例子吧。双亲……已经不在了是吧。我和里想奈，两个人挂在你左右两边的悬崖上，只能救其中一个的时候，你怎么办」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0140.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「えっ」
+亾ap_v_asa0140亂小仓朝日仐大藏朝日亃「诶」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_16.png"]
-[voice storage="data12/ボイス/ap_v_aeo0183.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「大抵の人間は同時に助ける方法を探すと綺麗事を口にするだろう。だがそれは凡庸な生涯を送る者の使う言葉だ。何故ならその時点で選択肢の根本を放棄し、一度きりの機会を逃しているからだ」
+亾ap_v_aeo0183亂大藏衣远亃「一般人都会说些类似『寻找能够同时救助两个人的方法』的漂亮话吧。但是那是一生平庸的人才会说的话。要问为什么，那是因为在那么说的时点就放弃了选项的根本，让只有一次的机会溜走了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0184.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そして俺は凡庸なる人間だ。既に覇道を選んだにも関わらず、今なお貴様の存在を無視できずにいる」
+亾ap_v_aeo0184亂大藏衣远亃「而我，也是平庸的人。明明已经选择了沿着霸道前行，现在却依然不能无视你的存在」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0185.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「貴様に構う必要などなかった。だがあまりに危険だった。貴様の血液だけではない。表情、言動、本質、全てを俺の手の中に収めなければ、到底安心などできなかった」
+亾ap_v_aeo0185亂大藏衣远亃「本来没有必要去管你，但是你过于危险了。并不只是你的血统，你的表情、言动、本质，在这些全部尽收我手之前，到底还是无法安心」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0141.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「……言っていただければ、私ならお兄様に全てを捧げる覚悟はできるつもりです」
+亾ap_v_asa0141亂小仓朝日仐大藏朝日亃「……只要您一句话，我就会做好把一切都献给哥哥大人的觉悟」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_09.png"]
-[voice storage="data12/ボイス/ap_v_aeo0186.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クク……貴様が女であればな」
+亾ap_v_aeo0186亂大藏衣远亃「哼哼……你如果是女人的话的确如此」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0142.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「は？」
+亾ap_v_asa0142亂小仓朝日仐大藏朝日亃「哈？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_16.png"]
-[voice storage="data12/ボイス/ap_v_aeo0187.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「女であれば、肉体の交わりは強固な鎖となるだろうよ。兄妹ならば尚更、その秘密性から貴様を縛ることができる。その程度の矛盾は、覇道と愛憎を共に呑みこめるのであれば問題になどならない」
+亾ap_v_aeo0187亂大藏衣远亃「如果是女性的话，肉体的结合就会变成坚固的锁链。兄妹的话就更是如此，能用这种秘密性把你彻底束缚住。那种程度的矛盾，只要能把霸道和爱憎一同吞下的话就算不上问题了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0143.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「お兄様……」
+亾ap_v_asa0143亂小仓朝日仐大藏朝日亃「哥哥大人……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_34.png"]
-[voice storage="data11/ボイス/v_asa0144.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「そ、それはその、私と今夜……」
+亾ap_v_asa0144亂小仓朝日仐大藏朝日亃「那、那样的话，那个，今晚就和我……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_30.png"]
-[voice storage="data12/ボイス/ap_v_aeo0188.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だが忘れるな。俺の知る貴様は弟だ。言葉のみの鎖など、栄華や恐怖の前にはまるで無力。その硬度を俺は信じない」
+亾ap_v_aeo0188亂大藏衣远亃「但是不要忘了，我知道的你是弟弟。仅仅是言语上的锁链，在荣华或者恐惧面前是完全无力的，那种硬度我信不过」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0189.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「故にこれがたとえ夢の中であっても、俺が貴様を抱くことはない。己の弱さなどとうに自覚した。愛に溺れて覇道を捨てるのであれば、俺の生きる理由はその先に無い」
+亾ap_v_aeo0189亂大藏衣远亃「所以，哪怕这是在梦中，我也不会去抱你，自己的软弱我早就有自觉了。如果沉溺在爱之中舍弃掉霸道的话，我就没有继续活下去的理由了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="＋ap_v_asaXXXX"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「…………」
+亾亄ap_v_asaXXXX亂小仓朝日仐大藏朝日亃「…………」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_04.png"]
-[voice storage="data11/ボイス/v_asa0145.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「わかりました。お兄様をこれ以上困らせるわけにはいきません。私は――」
+亾ap_v_asa0145亂小仓朝日仐大藏朝日亃「我明白了，不能让哥哥大人继续困扰下去了。我——」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_03.png"]
-[voice storage="data12/ボイス/ap_v_aeo0190.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「――だが！」
+亾ap_v_aeo0190亂大藏衣远亃「——但是！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0191.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「空疎な愛であろうと、この夢はまさに俺の手にし得ないものだった。もし明日の朝の世界が今と同じ景色ならば、この甘さに耽るのも俺の人生だろうよ」
+亾ap_v_aeo0191亂大藏衣远亃「就算是空洞的爱，这个梦也可以说是我可望而不可即的东西了。如果明天早晨世界还和现在是同样景色的话，那么沉溺于这份甜蜜之中也就是我的人生了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0192.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「朝日」
+亾ap_v_aeo0192亂大藏衣远亃「朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0146.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「はい」
+亾ap_v_asa0146亂小仓朝日仐大藏朝日亃「在」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_19.png"]
-[voice storage="data12/ボイス/ap_v_aeo0193.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「俺はこの世界を信じない。故に溺れない。だが望みがあるのならば口にするがいい。何故ならそれは今の瞬間にしか存在しないからだ」
+亾ap_v_aeo0193亂大藏衣远亃「我不相信这个世界，所以不会沉溺其中。但是如果你有愿望的话，说出来就好。要问为什么的话，那是因为现在只会在现在这个瞬间存在」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data12/ボイス/ap_v_aeo0194.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「俺の望みは覇道。果たしてそれを一瞬でも忘れさせるものが俺と貴様の中にあるのか、みせてみろ」
+亾ap_v_aeo0194亂大藏衣远亃「我所期盼的是霸道。在我与你的心中，到底有没有哪怕是一瞬间能让我忘掉霸道的东西呢，让我看看吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[voice storage="data11/ボイス/v_asa0147.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「私は……」
+亾ap_v_asa0147亂小仓朝日仐大藏朝日亃「我……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_03.png"]
 [stopbgm]
-[voice storage="data11/ボイス/v_asa0148.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「私の望みは、お兄様から愛されることです」
+亾ap_v_asa0148亂小仓朝日仐大藏朝日亃「我想要的，是被哥哥大人所爱」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_27.png"]
 [playbgm storage="data1/音楽/bgm42.ogg"]
-[voice storage="data11/ボイス/v_asa0149.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「ですが、お兄様にはご自分の夢をかなえていただきたいと思います」
+亾ap_v_asa0149亂小仓朝日仐大藏朝日亃「但是，我认为哥哥大人有自己的梦想要去实现」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_00.png"]
-[voice storage="data12/ボイス/ap_v_asa0149a.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「どうか私が世界をこの目蓋で覆う間、私の夢が叶いませんように」
+亾ap_v_asa0149a亂小仓朝日仐大藏朝日亃「在我对世界合上双眼之时，愿我的梦想不会实现」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_06.png"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
+亂大蔵遊星亃「…………」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_4_1_03.png"]
-[voice storage="data12/ボイス/ap_v_aeo0195.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「朝日……」
+亾ap_v_aeo0195亂大藏衣远亃「朝日……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -342,47 +300,35 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-[voice storage="＋ap_v_asaXXXX"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「…………」
-[p]
-[voice storage="data11/ボイス/v_asa0150.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「あ、ところで一つだけ確認したいことが……妹でも抱けるのなら、お兄様はりそなでも良かったのでしょうか」
+亾亄ap_v_asaXXXX亂小仓朝日仐大藏朝日亃「…………」亾ap_v_asa0150亂小仓朝日仐大藏朝日亃「啊，话说回来有一件事想要确认……如果连妹妹都能抱的话，对哥哥大人来说里想奈也可以吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_l_4_1_02.png"]
-[voice storage="data12/ボイス/ap_v_aeo0196.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「黙れ、愚かなる白雪姫。あの妹に対しての愛情は、今日一日で芽生えた、とんかつ分の量しかない」
+亾ap_v_aeo0196亂大藏衣远亃「闭嘴，愚蠢的白雪公主。对那个妹妹的爱情，只有今天刚刚萌生的，猪排那么多的分量而已」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -390,11 +336,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/エイプリル/AEON2200.ks" target="*MAIN"]
+[jump storage="scenario/エイプリル/aeon2200.ks" target="*MAIN"]

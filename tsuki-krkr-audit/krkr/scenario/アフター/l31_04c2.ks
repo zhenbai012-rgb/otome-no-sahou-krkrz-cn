@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"そもそも僕は妹じゃない\"|\"１月下旬\""]
+[scenetitle arg="\"我本来就不是妹妹\"|\"1月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -64,39 +64,32 @@
 [cm]
 [endif]
 [eval exp="0"]
-普段ならいいけど、男兄弟の……それもお兄様の前で朝日を演じるのはちょっと辛い。ルナが悔しがるのはわかっているけど、彼女は話がわからない人ではないし、後できちんと謝って許してもらおう。
-[p]
-[voice storage="data13/ボイス/v_asa31400.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ごめんね、ルナ。やっぱりお兄様の前でメイドをするのは……」
+平时倒是可以，但是在男性亲人……而且是哥哥大人的面前扮演朝日就有点难堪了。虽然我知道露娜会感到不甘心，但是她也不是不明事理的人，后面再诚恳道歉请求她的原谅吧。亾v_asa31400亂小仓朝日仐大藏游星亃「抱歉啊，露娜。在哥哥大人面前当女仆果然有点……」
 [p]
 [layopt layer=6 page=fore visible=false]
-[voice storage="data12/ボイス/v_res31072.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「大変に気分がいい」
+亾v_res31072亂大藏里想奈亃「心情大好」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_0_04.png"]
 [stopbgm]
 [cm]
-わあ。
+哇。
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_0_04.png"]
-[voice storage="data12/ボイス/v_res31073.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「わほぅー！　わほぅー！　勝ーった、勝ったー！　ルナちょむに勝ったー！　いやっほーぅ！」
+亾v_res31073亂大藏里想奈亃「哇嚯——！哇嚯——！赢啦，赢啦！战胜露娜酱啦！呀嚯——！」
 [p]
 [font size="30:30"]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_1_04.png"]
 [playbgm storage="data1/音楽/bgm21.ogg"]
-[voice storage="data13/ボイス/v_asa31401.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ちょっ、りそな！？　勝ったとか負けたじゃないよ。それにどうしたのそんなにはしゃいで、りそならしくない――」
+亾v_asa31401亂小仓朝日仐大藏游星亃「等等，里想奈！？没有什么赢了输了的。还有你为什么那么欢呼雀跃，一点也不像里想奈——」
 [p]
 [font size="24:24"]
 [layopt layer=5 page=fore left=2000 top=0]
@@ -112,78 +105,67 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[voice storage="data12/ボイス/v_aeo31090.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「遊星、何を言っている？　大蔵家の選択には勝ちか負けかの二つしか存在しない！」
+亾v_aeo31090亂大藏衣远亃「游星，你在说什么？大藏家的选择只存在胜利或者失败这两种结果！」
 [p]
 [layopt layer=7 page=fore left=$center top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[voice storage="data13/ボイス/v_asa31402.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それは大蔵家が間違っていると思います」
+亾v_asa31402亂小仓朝日仐大藏游星亃「我认为那是大藏家的错误」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31091.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ククク、そのような軟弱なことを言っているようでは、大蔵家の男子足り得ぬぞ。我が家は常勝にして無敵！　相手を必ず打ち負かしてこそ大家！　今回に限り、りそなの行動は正しい！」
+亾v_aeo31091亂大藏衣远亃「哈哈哈哈哈，说那种软弱的话，可不像大藏家的男儿哦。我们家常胜无敌！势必打败对手，这才是大家！仅限这次，里想奈的行动是正确的！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_asa31403.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え、ええっ？　そうなの……ですか？」
+亾v_asa31403亂小仓朝日仐大藏游星亃「诶、诶？是那样……吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-普段なら愚かな真似をするなと、りそなを厳しく叱りつけそうなのに。
+明明平时总是严厉的斥责里想奈「别做蠢事」。
 [p]
 [layopt layer=5 page=fore left=$left top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_1_04.png"]
-[voice storage="data12/ボイス/v_aeo31092.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「その通りだ、遊星。りそなは理由もなく馬鹿の真似をしているわけではない」
+亾v_aeo31092亂大藏衣远亃「正是如此，游星。里想奈不可能没有任何理由就做出笨蛋一样的行为」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
-そうかなあ。
-[p]
-[voice storage="data12/ボイス/v_aeo31093.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「勝利とは相手を一度潰せばいいというものではない、目の前の敵の心を完膚無きにまで叩き折ってこそ勝利！　りそなは何をすれば桜小路が最も悔しがるか、それを理解した上で愚か者の振りを演じている」
+是吗。亾v_aeo31093亂大藏衣远亃「所谓胜利并不是一度击溃对手就行了，把眼前敌人的心打得体无完肤这才是胜利！里想奈理解了如何才能让樱小路最不甘心，在此之上才故意扮演愚者」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_aeo31094.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「見ろ、桜小路の表情を！　これが敗北を喫した人間の顔というものだ！」
+亾v_aeo31094亂大藏衣远亃「看看樱小路的表情！这就是人类遭受惨败后的表情！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_05.png"]
 [cm]
-[fx kind="effect" motion="フラッシュ点滅2"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/ルナ/lun_l_2_2_08.png"]
 [layopt layer=7 page=fore visible=false]
 [playse storage="data5/効果音/se127.ogg" channel="3"]
-[voice storage="data12/ボイス/v_lun31297.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「…………」
+亾v_lun31297亂樱小路露娜亃「…………」
 [p]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
 [cm]
-うわ、とっても機嫌が悪くなってる……。
+呜哇，心情越来越差……
 [p]
 [layopt layer=7 page=fore left=1090 top=0]
 [layopt layer=7 page=fore visible=true]
@@ -192,9 +174,8 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_08.png"]
-[voice storage="data12/ボイス/v_res31074.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「うぷぷぷぷぷぷぷぷかわいそうでちゅねえー。悔あしいいでちゅうかあー？　今度、聖剣グレタカリバーあげまちゅからねえー？」
+亾v_res31074亂大藏里想奈亃「呜噗噗噗噗噗噗噗噗太可怜了啊。很不甘心吧？下次给你圣剑Gretacalibur哦」
 [p]
 [cm]
 [layopt layer=5 page=fore left=$center top=0]
@@ -219,7 +200,7 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_1_04.png"]
-しかもりそなが、ルナの周りをターンを決めつつ何周もして神経を逆撫でしてる……どうすればいいんだろう。
+而且里想奈一边在露娜周围不停地转圈，一边触痛她的神经……我该怎么办才好呢。
 [p]
 [cm]
 [layopt layer=5 page=fore left=$left top=0]
@@ -227,124 +208,99 @@
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_1_04.png"]
 [stopse channel="1"]
-[voice storage="data12/ボイス/v_res31075.ogg"]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「べーろべろべろべろべろべろべろべろべろぶああああぁー！　楽しーい！　ルナちょむに勝つの嬉しーい！」
+亾v_res31075亂大藏里想奈亃「呗咯呗咯呗咯呗咯呗咯呗咯呗咯呗咯呗咯啊——！好愉——快！战胜露娜酱好开——心！」
 [p]
-[voice storage="data12/ボイス/v_aeo31095.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クハハハハ、ハーッハハハハハ！　所詮一学生が、この大蔵衣遠に勝負を挑むこと自体が無謀だったのだ！　これでショーの日の雪辱は果たしたぞ、桜小路ルナ！」
+亾v_aeo31095亂大藏衣远亃「哈哈哈哈、哈——哈哈哈哈哈！区区一个学生，竟敢挑战我大藏衣远，真是太无谋了！这样终于洗雪了时装展那天的耻辱啊，樱小路露娜！」
 [p]
 [layopt layer=7 page=fore left=1090 top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_05.png"]
-[voice storage="data12/ボイス/v_yat31075.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「雪辱ってことは、一度負けてるんじゃない。さっきの常勝って言葉はなんだったの」
+亾v_yat31075亂山吹八千代亃「雪耻意味着曾经输过一次不是吗？刚刚不是说常胜吗」
 [p]
 [layopt layer=8 page=fore visible=false]
-[voice storage="data12/ボイス/v_aeo31096.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「では！　今から夕食へ出向くとしよう、我が兄妹たちよ！　車は玄関に待たせてある、いくぞ遊星！　りそな！」
+亾v_aeo31096亂大藏衣远亃「那么！现在一起出去吃晚饭吧，我的弟弟妹妹！车在玄关等着，走吧，游星！里想奈！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
-普段あれだけ無気力なりそなと、僕たちの前で冗談なんて口にしたことのなかったお兄様が、これだけ楽しそうにしているのを見ているだけで、この二人は僕と同じくらいルナのことが好きなんだなと伝わってきた。それならせっかくだし、ルナと八千代さんも一緒に五人で食事をしたい。
-[p]
-[voice storage="data13/ボイス/v_asa31404.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あの、お兄様。遊星であることは選びましたが、今日のところはルナと八千代さんも誘って五人で食事を……」
+平时总是无精打采的里想奈，还有在我们面前从来不开玩笑的哥哥大人，现在竟然如此快乐，看到这一幕，我深感这两个人和我一样喜欢露娜。那么借此机会，不如叫上露娜和八千代小姐，五个人一起去吃饭。亾v_asa31404亂小仓朝日仐大藏游星亃「那个，哥哥大人。虽然我选择了游星的身份，不过今天能否邀请露娜和八千代小姐，五个人一起就餐……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31298.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いい」
+亾v_lun31298亂樱小路露娜亃「不用了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_05.png"]
-[voice storage="data13/ボイス/v_asa31405.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？」
+亾v_asa31405亂小仓朝日仐大藏游星亃「诶？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31299.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いい。私は遠慮する。いま君と話しても、私が大人げない対応しかできそうにない。今日は兄妹だけで食事を楽しんでくるといい」
+亾v_lun31299亂樱小路露娜亃「不用了。我谢绝邀请。现在就算和你说话，我也只能像个小孩子一样。今天你们兄妹一起享受晚餐就好」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
 [cm]
-わあ。ルナが大変怒ってる。
-[p]
-[voice storage="data13/ボイス/v_asa31406.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あの、ごめん」
+哇，露娜很生气。亾v_asa31406亂小仓朝日仐大藏游星亃「那个，对不起」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31300.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや構わないが？　君は私の従者ではなく、恋人としての立場を取ったのだから、お互いの意思は尊重されるべきじゃないか」
+亾v_lun31300亂樱小路露娜亃「不，没什么。既然你选择的不是我的仆从而是恋人的立场，那么我们不是应该尊重彼此的想法吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_04.png"]
-[voice storage="data12/ボイス/v_lun31301.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ただしこれだけは忘れないでもらいたい。本家はさておき、この桜小路ルナの選択にも、大蔵家と同じく勝ちか負けかの二つしかない」
+亾v_lun31301亂樱小路露娜亃「只是有一点希望你不要忘记。樱小路本家姑且不论，我樱小路露娜的选择和大藏家一样，只有胜利或者失败两种结果」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [cm]
-どうしてみんな、そんなに「勝ち」や「負け」って単語が好きなんだろう。しかもさっきの質問に、勝ち負けは存在しなかったと思うんだけどな。だけどこの場にいる五人中三人がそうだと言ってるんだから、僕が間違ってるのかなあ。
-[p]
-[voice storage="data12/ボイス/v_res31076.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「あー楽しかった。こんなに笑ったのは、小学校を卒業してから初めてかもしれません。また明日も勉強しに来ますね」
+为什么大家都喜欢「胜利」「失败」这种词语呢？而且我觉得刚才的选择题并不存在什么胜败之分啊。然而现在场上的五个人中有三个都这么说，说明是我错了吧。亾v_res31076亂大藏里想奈亃「啊，好开心。这么爽快的大笑，自从小学毕业以来还是第一次也说不定，明天还会再来学习哦」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/大蔵りそな/res_l_0_1_04.png"]
-[voice storage="data12/ボイス/v_aeo31097.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ククク、この俺が久々に勝利の感動を覚えて震えているとはな。桜小路、俺はしばらく日本に滞在する予定だ。時間ができればまた顔を出そう」
+亾v_aeo31097亂大藏衣远亃「库哈哈哈哈，我很久没有因为胜利的感动而颤抖了呢。樱小路，我预定在日本再停留一段时间，有空我会再来的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_yat31076.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「や、りそな様はいいけど、大蔵くんは来なくていいから」
+亾v_yat31076亂山吹八千代亃「不，里想奈大人倒是可以，大藏君就不用来了」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
-[image layer=8 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[voice storage="data12/ボイス/v_aeo31098.ogg"]
+[image layer=8 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_05.png"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そういえば山吹、君のデザインが単独でプラタハタ賞に入選した日、珍しくしたたかに酔った君は、アウデマンスの道端で前後不覚になり、普段の君からは想像もつかない格好で横たわった。あの日の紫は――」
+亾v_aeo31098亂大藏衣远亃「说起来山吹，还记得你的设计单独入选普拉塔哈塔奖的那天吗？难得喝得酩酊大醉的你，在奥德曼斯的路边不省人事，用平时根本不可想象的姿势横躺着。那天的紫色——（注：据考证，那天八千代穿着紫色的胖次）」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[voice storage="data12/ボイス/v_yat31077.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「さっさと出てけッッ！」
+亾v_yat31077亂山吹八千代亃「快点滚出去！」
 [p]
 [font size="48:48"]
-[fx kind="effect" file="effect/effect01" motion="振動" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦"]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
-[image layer=8 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=8 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_05.png"]
 [cm]
 [cm]
 [font size="none:none"]
@@ -359,7 +315,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01l.png"]
-「あの」八千代さんが「あの」お兄様に背後からタックルをかました。人間、やはり触れてはいけない扉の一つや二つはあるのだなとよくわかった。
+「那个」八千代小姐竟然把「那个」哥哥大人从背后强推了出去。我深深地体会到，人类果然都有一两扇不能碰触的门。
 [p]
 [cm]
 [stopbgm]
@@ -367,470 +323,388 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32c.png"]
-兄の勧めるとんかつ屋へ向かい、意外にも彼の学生時代の思い出話という、一般の兄妹「らしい」会話に終始した食事会ののち、僕たちはりそなの住むマンションへ戻ってきた。
+我们去了哥哥推荐的红烧排骨店，意外地聊起了他学生时代的往事，自始至终进行着这种类似一般兄妹之间的谈话。聚餐结束后，我们回到了里想奈居住的高级公寓。
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [cm]
-以前から考えていたものの、なかなか機会のなかった、ルナの衣装の型紙を取りに行きたかったためだ。あの軟禁状態にあった一ヵ月をここで過ごし、ショーの当日は、荷物をそのままにして学院へ駆けつけた。
+以前就在考虑这件事，却总是找不到机会，今天终于可以取回露娜的衣服纸样了。在这里被软禁了一个月，到了时装展当天，就那样丢下行李跑去学校了。
 [p]
 [layopt layer=7 page=fore left=$center top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
-そのまま桜屋敷で矢のように過ぎる日々を送っていたから、結局取りにくるまで一ヵ月もかかってしまった。今はりそなが自分の部屋へ荷物を置きにいっているため、兄と二人きりでその帰りを待っていた。
+然后一直在樱公馆过着光阴似箭的日子，结果再次回来取行李的时候已经过了一个月。现在里想奈去自己房间放东西了，于是我和哥哥两个人等待她归来。
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [cm]
-昔ならお兄様と二人きりなんて何を話せばいいのかわからなかったけど、今なら何気ない雑談をしても許されるんじゃないかな、なんてことをぼんやり考えて、でも適当な話題が見つからずに黙っていた。お兄様に聞きたかったこと、話したかったことは山ほどあるはずなのに……いざとなると思いうかばないものだな。
-[p]
-[voice storage="data12/ボイス/v_aeo31099.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「遊星」
+过去和哥哥大人独处的时候不知道说什么好，现在就算说一些无关紧要的杂谈也是允许的吧？我在心里这样稀里糊涂地想着，却因为找不到合适的话题而陷入沉默。明明想问哥哥的事情、想说的事情像山一样多……到了关键时刻却一片空白。亾v_aeo31099亂大藏衣远亃「游星」
 [p]
 [layopt layer=7 page=fore left=$center top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31407.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。なんでしょうお兄様」
+亾v_asa31407亂小仓朝日仐大藏游星亃「是。怎么了，哥哥大人」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-ぼうっとしていたと思われただろうか。兄から声を掛けさせてしまった。
-[p]
-[voice storage="data12/ボイス/v_aeo31100.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「妹が戻ってくるまでの間に尋ねる。おまえは俺を恨んでいるか」
+哥哥大人大概认为我在发呆吧，让哥哥主动向我搭话了。亾v_aeo31100亂大藏衣远亃「在妹妹回来之前问你一件事，你还在恨我吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31408.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「は？」
+亾v_asa31408亂小仓朝日仐大藏游星亃「哈？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31101.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「この場所で思うことは色々とあるだろう。己の受けた仕打ちを恨んでいるか」
+亾v_aeo31101亂大藏衣远亃「在这里会想到很多很多东西吧，还在憎恨自己所受到的苛刻待遇吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31409.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「いいえ」
+亾v_asa31409亂小仓朝日仐大藏游星亃「没有」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-首を横に振る僕を兄は冷静な目で見ていた。
-[p]
-[voice storage="data13/ボイス/v_asa31410.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「結果として、僕たちは最優秀賞を受賞することができました。ルナも一つの目標が叶い、あまり言葉には出しませんが喜んでいます」
+哥哥用冷静的目光看着摇头的我。亾v_asa31410亂小仓朝日仐大藏游星亃「从结果上看，我们获得了最优秀奖，露娜也实现了一个目标。虽然没怎么说过，但是心里很高兴」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31411.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「結果論ではありませんが、今はとても充実しています。過去にあった感情は顧みず、今日と明日のことを考えて生きていきたいと思います」
+亾v_asa31411亂小仓朝日仐大藏游星亃「这并不是结果论，现在我过得很充实，不再回顾过去的感情，只为今天和明天而活下去」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31102.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「おまえらしい返答だ」
+亾v_aeo31102亂大藏衣远亃「这回答真像你的风格」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [cm]
-僕らしい。兄から見た僕はどのような人間だろう。考えの甘い青二才だろうか。
-[p]
-[voice storage="data12/ボイス/v_aeo31103.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だがおまえが友人と呼ぶ連中は、俺の仕打ちを許してはいないようだ。仇を討ちたいと請われればどうする」
+像我的风格，在哥哥眼里我是什么样的人呢？大概是个思想单纯的小毛孩吧。亾v_aeo31103亂大藏衣远亃「但是被你称为朋友的那些人，好像没有原谅我的行径。如果她们说想报仇的话，你会怎么做」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31412.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それは……なんとか許しを願うと思います。僕自身、彼女たちを騙していたので、あまり多くを求められる立場でもないのですが」
+亾v_asa31412亂小仓朝日仐大藏游星亃「那个……我会想办法请求她们宽恕。不过我自己也骗过她们，可能没有脸面要求太多」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31413.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それでも僕の友人たちには、僕がお兄様の手で救われたことは伝えておきたいと思います。この出会いは、あなたがいなければなかったものだと知ってほしいと思います」
+亾v_asa31413亂小仓朝日仐大藏游星亃「即便如此，我还是想告诉我的朋友们，是哥哥大人拯救了我。如果没有您的话，我不可能遇见她们，我希望她们知道这一点」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31104.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そうか」
+亾v_aeo31104亂大藏衣远亃「是吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [cm]
-兄は僕が桜屋敷の中で、彼のしたことにより、身内として責められたことはないか心配してくれているのだろうか。そういえば、恨んでいるわけではないけど、一つだけ気になっていることはあった。せっかくの機会だし、聞いてみるべきだろうか。
-[p]
-[voice storage="data13/ボイス/v_asa31414.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お兄様」
+比起他自己做过的事情，哥哥大概更担心樱公馆中的我有没有受到责难吧。说起来，虽然不会憎恨，但是有一件事我很在意。机会难得，我应该问一下吗？亾v_asa31414亂小仓朝日仐大藏游星亃「哥哥大人」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「なんだ」
+亾v_aeo31105亂大藏衣远亃「怎么了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31415.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お兄様が僕にお怒りを覚えていたことは、この身に才能がなかったためと受けとめております」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31416.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ですが何度考えても解せない出来事があります。なぜお兄様はルナのデザインをコレクションに使ったのでしょうか」
+亾v_asa31415亂小仓朝日仐大藏游星亃「我知道哥哥大人对我生气的原因是我没有才能」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-ルナとも同じ話をしていたから、不快そうな反応があることは覚悟していた。だけど兄の表情は変わらなかった。この話をするつもりだったのだろうか。
+亾v_asa31416亂小仓朝日仐大藏游星亃「但是有件事我一直想不明白。为什么哥哥大人要在展览中使用露娜的设计呢？」
 [p]
-[voice storage="data12/ボイス/v_aeo31106.ogg"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「遊星。まず言っておくことは、おまえに対しての俺の感情は冷静ではなかった」
+因为和露娜也说过同样的话，所以我已经准备好了接受对方不愉快的反应。但是哥哥的表情没有变，他也打算说这件事吗？亾v_aeo31106亂大藏衣远亃「游星。首先要说的是，在面对你的时候，我的感情很不冷静」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
-[voice storage="data13/ボイス/v_asa31417.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？」
+亾v_asa31417亂小仓朝日仐大藏游星亃「诶？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31107.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「複雑な感情が絡みあっている。いずれ一つ一つ話す時が来るだろうが、たとえば大蔵家の中におけるおまえの立ち位置も関わっているし、俺の学院に姿を偽って侵入していたこともそうだ」
+亾v_aeo31107亂大藏衣远亃「纠缠着复杂的感情。迟早有一天会一个一个告诉你，比如这关系到你在大藏家的位置，以及伪装入侵我的学校的事」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31418.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「申し訳ありません」
+亾v_asa31418亂小仓朝日仐大藏游星亃「真是非常抱歉」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31108.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「少なくとも、俺はあらゆる面で怒りを覚えていた。そのためにおまえを光の届かぬ地の底へ落とそうとしたわけだが、果たして地の底とは何処だ」
+亾v_aeo31108亂大藏衣远亃「至少，我在所有方面都生气了。所以我才试图把你扔到黑暗的地底，结果地底又在那里呢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31419.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「は？」
+亾v_asa31419亂小仓朝日仐大藏游星亃「哈？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31109.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「人の底とはどこだろうか。たとえば桜小路は、才能に恵まれ、金銭的にも成功を得て、人から見れば幸福に見える」
+亾v_aeo31109亂大藏衣远亃「人的低谷在哪里呢？就拿樱小路来说，生来具有才能，在资金方面也取得了成功，看起来很幸福」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_aeo31110.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「しかし彼女が幸福である理由はそこではない。未来への意思があり、現実的に手の届く確固たる夢を抱いているからだ。違うだろうか」
+亾v_aeo31110亂大藏衣远亃「然后那并不是她幸福的原因，真正的原因是她对未来充满期待、抱着在现实中确实可以实现的梦想，不对吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data13/ボイス/v_asa31420.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「いえ、その通りだと思います。彼女が強く、折れないのは、余所見をせず、目指す一点のみを見ているからだと思います」
+亾v_asa31420亂小仓朝日仐大藏游星亃「不，我想正是如此。她能够坚强不屈，是因为她心无旁骛、一心一意」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31111.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「では遊星。おまえの夢はなんだ」
+亾v_aeo31111亂大藏衣远亃「那么游星，你的梦想是什么？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_asa31421.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕の夢ですか。今はルナのパタンナーとして、彼女の描くデザインを一着でも多く服にすることです」
+亾v_asa31421亂小仓朝日仐大藏游星亃「我的梦想吗？我现在梦想的是，作为露娜的版型师，把她画的服装设计图一件一件做成衣服」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31112.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「やはり服飾が関わっている。その服飾だが、馬鹿らしいと思わなかったか」
+亾v_aeo31112亂大藏衣远亃「果然是与服装有关，但是服装什么的，你不觉得很无聊吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31422.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「は？」
+亾v_asa31422亂小仓朝日仐大藏游星亃「哈？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31113.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「おまえに服飾を学ばせた人間であり、この業界のプロでもあるこの俺が、盗作などという行いをして、それがまかり通るのだ。馬鹿げているとは思わなかったか」
+亾v_aeo31113亂大藏衣远亃「让你学习服装的人、而且是业界专业人士的我，却做出了剽窃之类的行为，这就是现实。你不觉得很无聊吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
-[voice storage="data13/ボイス/v_asa31423.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「いえ……その頃はルナの衣装を作るのに必死で、服飾そのものへの疑問は抱きませんでした」
+亾v_asa31423亂小仓朝日仐大藏游星亃「不……那时候我在拼命地给露娜做衣服，对于服装本身并未抱有疑问」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31114.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そこが俺の計算違いとも言える。おまえが憧れると口にする服飾の世界が、いかにくだらないものかを教えてやれば、その純粋な夢は容易く折れるものだと考えていた」
+亾v_aeo31114亂大藏衣远亃「这里可以说是我的计算失误。我本来以为如果告诉你『你所憧憬的服装世界是多么无聊的东西』的话，就能轻易折断你那纯粹的梦想」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_aeo31115.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「今一度言うが、俺のおまえに対する怒りは冷静ではなかった。俺には大蔵家当主という絶対的な目的があるものの、それさえもおまえを打倒しなければ実現しえないと思えるほどの怒りを覚えていた」
+亾v_aeo31115亂大藏衣远亃「再说一遍，面对你的时候我的愤怒很不冷静。我有大藏家家主这个绝对的目的，不打倒你就无法实现——我对你的愤怒甚至包含了这种想法」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_aeo31116.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「それも桜小路という大きな光の側にいるとわかった時、必ずおまえの目を覆い、光の見えない場所へ突き落とさなければいけないと考えた」
+亾v_aeo31116亂大藏衣远亃「当我知道了你在樱小路这个巨大光源的身边时，我就在考虑必须遮蔽你的双眼、把你推下黑暗的深渊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
-[voice storage="data12/ボイス/v_aeo31117.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「それは俺の栄華など、ある針の一突きで、一瞬の内に打ちくだかれることと似ている」
+亾v_aeo31117亂大藏衣远亃「就像我的荣华被某个针刺了一下、一瞬间被打碎一样」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
-[voice storage="data12/ボイス/v_aeo31118.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「おまえの選んだ相手が、ジャンメール家や花之宮家の娘なら、俺は単に捻り潰すだけで済ませたかもしれない。だが桜小路は許されなかった。おまえの夢そのものをへし折る必要があった」
+亾v_aeo31118亂大藏衣远亃「假如你选择的对象是让梅尔家或者花之宫家的女儿，或许我只用轻轻捻碎就完了。但是选择樱小路是不可原谅的，必须把你的梦想用力折断」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_aeo31119.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だからこの世界が、いかに卑怯で、卑小なものかを教えてやるつもりだった。だがそれを正面から、大いなる勇気と輝きで打ちかえしたおまえたちに、俺は完敗した」
+亾v_aeo31119亂大藏衣远亃「所以我想告诉你这个世界是多么得卑鄙无耻，然而你们却用巨大的勇气和光芒给予正面还击，我输得一塌糊涂」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data12/ボイス/v_aeo31120.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「俺には俺の怒りがあり、それについては謝罪するつもりはない。だがおまえたちは悪そのものを消滅させたのだ。もはや大蔵衣遠は服飾界に存在しない」
+亾v_aeo31120亂大藏衣远亃「我有我的愤怒，关于这一点我不打算道歉。但是你们消灭了恶，大藏衣远已经不存在于服装界了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
-[voice storage="data12/ボイス/v_aeo31121.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「おまえは友人たちの衣装を台無しにされた仇を討った。誇るがいい」
+亾v_aeo31121亂大藏衣远亃「你已经报了朋友们的衣服被糟蹋的仇，你可以为之自豪」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_aeo31122.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そしてこれからは夢に向かって脇目もふらず進むのだろう。それなら俺も安心して我が覇道を行ける」
+亾v_aeo31122亂大藏衣远亃「以后也会向着梦想专心前进吧，那么我也能安心走上我的霸道了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_aeo31123.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「その道がおまえと交わることはないが、だからこそ今は兄弟として接しよう」
+亾v_aeo31123亂大藏衣远亃「那条道路和你没有交点，所以现在才像兄弟一样对待你」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_asa31424.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「では僕の憧れた、デザイナーとしてのお兄様はもういないのですね」
+亾v_asa31424亂小仓朝日仐大藏游星亃「那么我所憧憬的、作为设计师的哥哥大人已经不在了呢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31124.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「その卑怯だった男は死んだ。おまえと桜小路、そしてその仲間たちが倒した」
+亾v_aeo31124亂大藏衣远亃「那个卑鄙的男人已经死了，被你和樱小路、以及那些伙伴们打倒了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_asa31425.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕はてっきり、お兄様から、服飾の面で役に立てと言っていただけたのかと思っていました……それは別の意味だったのですね」
+亾v_asa31425亂小仓朝日仐大藏游星亃「我想着哥哥明确对我说过『在服装方面发挥作用吧』……原来那是别的意思呢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31125.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「これからこの兄は、本来の野望に向かって進んでいく。おまえの才能で、この俺を助けてくれ」
+亾v_aeo31125亂大藏衣远亃「以后我这个做哥哥的就要向着本来的野心前进了，用你的才能帮助我吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
-[voice storage="data13/ボイス/v_asa31426.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。この身で、役に立てることがあるのなら」
+亾v_asa31426亂小仓朝日仐大藏游星亃「是，如果我能帮上什么忙的话」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31126.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「期待している」
+亾v_aeo31126亂大藏衣远亃「我期待着」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [cm]
-その大きな手が伸びてきて、いつかのように頭をくしゃりと撫でられた。僕はそれをとても心地よく感じた。
+那个大手伸了过来，像曾几何时一样用力抚摸我的头，我感觉非常舒服。
 [p]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="0" gy1="10" gz1="0"]
 [playse storage="data5/効果音/se020.ogg" channel="1"]
-[voice storage="data12/ボイス/v_aeo31127.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「もっとも学院長代理の役は、本年度が終わるまで続けなくてはならないが……従って試験に容赦をするつもりはない。手を抜けばおまえとて入学は許さない」
+亾v_aeo31127亂大藏衣远亃「本来代理校长一职必须持续到本年度结束……所以我不会在考试上留情。要是敢偷懒的话，就算是你也不允许入学」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
-[voice storage="data13/ボイス/v_asa31427.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。心して挑みます」
+亾v_asa31427亂小仓朝日仐大藏游星亃「是，我会认真挑战的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-この人を失望させないためにも必ず受かろう。全力で挑もう。
-[p]
-[voice storage="data12/ボイス/v_aeo31128.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「それと遊星。先ほど『服飾の面で俺の役に立つ』と言ったが、桜小路のパタンナーを務めるのだから、我が社へ来るつもりなどなかったのだろう？」
+为了不让这个人失望就一定要接受，全力挑战吧。亾v_aeo31128亂大藏衣远亃「另外，游星，你以前说过『在服装方面为我效力』，但是做了樱小路的版型师以后，不打算到我公司来了吧？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data13/ボイス/v_asa31428.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そ、それは……その、それだけの実力があると認められたことが嬉しかったと申しますか」
+亾v_asa31428亂小仓朝日仐大藏游星亃「那、那个是……那个，我可以说『被您认为我有那种实力而感到很高兴』吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_aeo31129.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「フン、兄より恋愛を優先するか。まあそれもいいだろう」
+亾v_aeo31129亂大藏衣远亃「哼，比起哥哥还是优先对待恋爱吗？嘛，那样也好吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[voice storage="data13/ボイス/v_asa31429.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お許しください、お兄様。そのような意味ではないのです」
+亾v_asa31429亂小仓朝日仐大藏游星亃「请原谅，哥哥大人。我并不是那个意思」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-慌てて兄の腕を揺すってみたものの、彼は可笑しげに笑うだけだった。
+我慌慌张张地摇着哥哥的手臂，然而他只是滑稽地笑了。
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data12/ボイス/v_res31077.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「なんか男兄弟同士でじゃれ合ってる……きききキモい」
+亾v_res31077亂大藏里想奈亃「怎么哥哥弟弟在一起嬉戏玩闹……恶恶恶心」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/大蔵りそな/res_l_0_0_05.png"]
 [cm]
-そしてその光景をりそなに見られた。うん、ごめん。今まで家族の愛情に飢えてたから、ちょっと喜びすぎたね。
+然后这副情景被里想奈看到了，嗯，抱歉。因为我以前一直缺乏家人的爱，所以稍微有点高兴过度了呢。
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -838,15 +712,12 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 
 *SecneBack
 [qlie tag="branch1" arg=""]
 [qlie tag="branchjmp" arg=""]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L31_04C3.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_04c3.ks" target="*MAIN"]

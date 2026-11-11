@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"衣遠「我が校にいじめはありません」\"|\"９月中旬\""]
+[scenetitle arg="\"衣远「我校绝无欺凌」\"|\"9月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/Y10_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y10_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -27,15 +27,11 @@
 [layopt layer=base page=fore left=0 top=$centery]
 [image layer=base page=fore storage="data2/画像/bg/bg19a.png"]
 [playbgm storage="data1/音楽/bgm50.ogg"]
-今日はフィリア女学院文化祭。
+今天是举行菲利亚女子学院文化祭的日子。
 [p]
 [msgshow]
 [cm]
-僕らのクラスの出し物はコスプレ喫茶だ。みんなでコスプレ衣装に着替えてお客様をお迎えしたいのだけど──
-[p]
-[voice storage="data1/ボイス/v_lun6483.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「くだらん。誰がやるか」
+我们班的节目是Cosplay咖啡店。大家穿着Cosplay的衣服来迎接顾客们，只是这时──亾v_lun6483亂樱小路露娜亃「无聊。谁会穿这衣服啊？」
 [p]
 [layopt layer=1 page=fore left=$left top=0]
 [layopt layer=1 page=fore visible=true]
@@ -50,7 +46,7 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_05.png"]
 [cm]
-ルナ様は断固拒否した。
+露娜大人断然拒绝了。
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
@@ -61,43 +57,33 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_00.png"]
 [layopt layer=3 page=fore visible=false]
-[voice storage="data1/ボイス/v_miz6030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「男性のお客さまがいらっしゃるのでしょう？」
+亾v_miz6030亂花之宫瑞穗亃「男客人也会来的吧？」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_03.png"]
 [cm]
-瑞穂様は引き籠った。
+瑞穗大人躲在里面。
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore left=$center top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_00.png"]
-[voice storage="data1/ボイス/v_ufj6435.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「祭りでしたら私がスイスのお祭りの美しさを教えてあげますわ。待っていなさい、ホーホホホ」
+亾v_ufj6435亂尤希尔亃「祭典的话，就让我好好地把瑞士的祭典之美传授给你们。等着看吧，哦呵呵呵呵」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_04.png"]
 [cm]
-ユルシュール様はどこへともなく去った。
+尤希尔大人转眼就消失了。
 [p]
 [layopt layer=2 page=fore visible=false]
 [cm]
-うーん、残るは湊ぐらいなんだけど、どこへ行ったのかなあ。
-[p]
-[voice storage="data1/ボイス/v_min6281.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、あさひー」
-[p]
-[voice storage="data11/ボイス/v_asa4420.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？」
+嗯，剩下的只有凑了，去哪里了呢。亾v_min6281亂柳之濑凑亃「朝、朝日——」亾v_asa4420亂小仓朝日亃「诶？」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
 [cm]
@@ -109,99 +95,34 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min07a.png"]
 [playbgm storage="data1/音楽/bgm02.ogg"]
-[voice storage="data1/ボイス/v_min6282.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ち、チラシあげるぴょん」振りかえると、バニーガール姿の湊がいた。で、でもこれ、ずいぶん刺激的な格好だな。
-[p]
-[voice storage="data1/ボイス/v_min6283.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たはは、似合わないよね、私がこんなの……」
-[p]
-[voice storage="data11/ボイス/v_asa4421.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ううん、すごく似合う」
-[p]
-[voice storage="data1/ボイス/v_min6284.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えっ」
+亾v_min6282亂柳之濑凑亃「给、给你传单哟」转过头，看到了穿着兔女郎衣服的凑。但，但是这个，也太过刺激了。亾v_min6283亂柳之濑凑亃「啊哈哈，是不是不太合适，我这种……」亾v_asa4421亂小仓朝日亃「没这回事，很合适啊」亾v_min6284亂柳之濑凑亃「诶」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min07b.png"]
-[voice storage="data11/ボイス/v_asa4422.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だ、だから、あんまり他のひとに見せてほしくない……」
-[p]
-[voice storage="data1/ボイス/v_min6285.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ええっ！」なんて話していたら、背後から鋭い声がかけられた。
-[p]
-[voice storage="data1/ボイス/v_yat6018.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「な、何をやってるんです！」
+亾v_asa4422亂小仓朝日亃「所、所以，不太想给别人看到……」亾v_min6285亂柳之濑凑亃「诶诶！」正在说话时，背后传来了尖锐的声音。亾v_yat6018亂山吹八千代亃「你、你在干什么！」
 [p]
 [stopbgm]
-[voice storage="data1/ボイス/v_yat6019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「柳ヶ瀬さん……？」
-[p]
-[voice storage="data1/ボイス/v_yat6020.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「あなたのような素行の良い子が、神聖な学び舎で白昼堂々、なんて破廉恥な格好をしてるんです！」
-[p]
-[voice storage="data1/ボイス/v_min6286.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えっ」
+亾v_yat6019亂山吹八千代亃「柳之濑同学……？」亾v_yat6020亂山吹八千代亃「你这样品行端正的学生，光天化日下在神圣的学校里，怎能穿着如此寡廉鲜耻的衣服！」亾v_min6286亂柳之濑凑亃「诶」
 [p]
 [playbgm storage="data1/音楽/bgm31.ogg"]
-[voice storage="data1/ボイス/v_min6287.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いえ、これは、うちのクラスの模擬店の衣装で……」
-[p]
-[voice storage="data1/ボイス/v_yat6021.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いくら衣装とは言え、生徒の家族も来る文化祭で何事ですか！」
-[p]
-[voice storage="data1/ボイス/v_min6288.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「で、でも……事前に衣装をお見せして、学校側の許可をいただいてるんですけど……」
-[p]
-[voice storage="data1/ボイス/v_yat6022.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「そんな申請は出てませんし、出たところで学園が通すわけないでしょう」
-[p]
-[voice storage="data1/ボイス/v_min6289.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うそ！　そんなはずありません、うちの実行委員の子たちが申請してるはずです」
-[p]
-[voice storage="data1/ボイス/v_yat6023.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いいえ、受けとっていません」衆人環視の中、露出の高い道化じみたコスチュームで説教されている湊。通りすがるひとたちがくすくす笑って通り過ぎる
-[p]
-[voice storage="data1/ボイス/v_y016001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女生徒】[/font][r]「なんですの、あのはしたない格好」
-[p]
-[voice storage="data1/ボイス/v_y026002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【女生徒】[/font][r]「やっぱり庶民の方はこの学校に相応しくありませんわね」
-[p]
-[voice storage="data1/ボイス/v_min6290.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……っ」
+亾v_min6287亂柳之濑凑亃「不是，这是，我们班级的模拟店的服装……」亾v_yat6021亂山吹八千代亃「虽然是服装，但学生的家长也会来文化祭的，你这是搞什么！」亾v_min6288亂柳之濑凑亃「但，但是……服装提案事前给上面看过，学校也许可了的……」亾v_yat6022亂山吹八千代亃「没这样的申请，而且就算有，学校也不会通过的」亾v_min6289亂柳之濑凑亃「骗人！这不可能，班级里的执行委员们应该是申请过的」亾v_yat6023亂山吹八千代亃「不，没收到过」在众人的围观下，凑就像是掺杂于Cosplay小组中高度暴露的小丑般。路过的人们嗤之以鼻一笑而过。亾v_y016001亂女学生亃「什么的嘛，这样子」亾v_y026002亂女学生亃「果然庶民就是不适合在这个学校啊」亾v_min6290亂柳之濑凑亃「……呃」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min07c.png"]
 [cm]
-湊の顔が目に見えて真っ赤になった。僕たちはみんなで湊の周りを囲み、場所を変えて八千代さんに潔白を説明した。
+凑的脸很明显地变红了。我们围在凑的身边，换了个地方向八千代小姐说明她的清白。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-[voice storage="data1/ボイス/v_yat6024.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「そうだったの…」
+亾v_yat6024亂山吹八千代亃「这样啊…」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -215,22 +136,13 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_08.png"]
-[voice storage="data1/ボイス/v_yat6025.ogg"]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「これはゆゆしき問題ね。実行委員の生徒を呼びだして、なんらかの処置を取るべきかしら」
-[p]
-[voice storage="data1/ボイス/v_lun6484.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや……いまは待ってくれ。物的証拠がないことには、どうせ『うっかり忘れてた』『ごめんごめん』などと、のらりくらりかわすだろう」
+亾v_yat6025亂山吹八千代亃「这件事很严重啊，是该给执行委员的学生们一些处罚了」亾v_lun6484亂樱小路露娜亃「不……现在先等等。既然没有具体物证，就会被『啊不小心忘了』『抱歉抱歉』这种说完绕弯糊弄过去的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_05.png"]
 [cm]
-こういう問題は根が深い。僕たちは頭を抱えた。
-[p]
-[voice storage="data1/ボイス/v_ufj6436.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら？　どうなさったの皆さん、フェスティバルだと言うのに、お通夜のような雰囲気ですのね」
+这种问题很纠结，我们抱头烦恼着。亾v_ufj6436亂尤希尔亃「哎呀？大家怎么了，明明是节日，怎么像守灵的说啊」
 [p]
 [layopt layer=1 page=fore left=$left top=0]
 [layopt layer=1 page=fore visible=true]
@@ -246,20 +158,18 @@
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_02.png"]
 [stopbgm]
 [cm]
-天才的な間の悪さでユルシュール様も戻ってきた。
+在上天注定般的糟糕时机，尤希尔大人也回来了。
 [p]
 [playbgm storage="data1/音楽/bgm03.ogg"]
 [playse storage="data5/効果音/se826.ogg" channel="1"]
-[voice storage="data1/ボイス/v_ufj6437.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら湊！　その格好、素敵ですわね！　バニーガール、というのでしたわよね！」
+亾v_ufj6437亂尤希尔亃「哎呀凑！你这个打扮太棒了的说！兔女郎，是这么叫的吧！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_04.png"]
-[voice storage="data11/ボイス/v_asa4423.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユ、ユルシュールお嬢様！　どうかお静かに！」
+亾v_asa4423亂小仓朝日亃「尤、尤希尔大小姐！请小点声！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -269,26 +179,20 @@
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_06.png"]
 [faceimg file="朝日/ASA_F_1_0_09"]
 [cm]
-その話題はいま非常にデリケートな問題です！
-[p]
-[voice storage="data1/ボイス/v_ufj6438.ogg"]
-[cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ハア？　なに言ってますの朝日、湊はこんなにバニーガールが似合っていますのよ！」
+现在这是敏感话题啊！亾v_ufj6438亂尤希尔亃「哈？你在说什么啊朝日，凑明明这么适合穿兔女郎服的！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_05.png"]
-[voice storage="data1/ボイス/v_ufj6439.ogg"]
 [cm]
-[font size=20 color=0xffffff]【ユルシュール】[/font][r]「湊がバニーガールだなんて大胆ですわ！　でも湊ならバニーガールもよく似合っていてよ！　さぞかし多くの殿方をとりこにしたのでしょうね、なにしろ湊のバニーガールですもの！」
+亾v_ufj6439亂尤希尔亃「凑穿成兔女郎真大胆的说！但是凑是兔女郎也很适合！想必很多人会变成她的奴隶吧，因为是凑的兔女郎的说啊！」
 [p]
 [font size="28:28"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_04.png"]
-[voice storage="data1/ボイス/v_lun6485.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あいつは悪意がないときの方がよっぽどひどいな……」
+亾v_lun6485亂樱小路露娜亃「那家伙没有恶意的时候反而更过分啊……」
 [p]
 [font size="24:24"]
 [layopt layer=2 page=fore visible=true]
@@ -305,7 +209,7 @@
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
-その夜、僕は湊の部屋を訪れた。
+这天晚上，我去了凑的房间。
 [p]
 [cm]
 [cm]
@@ -316,43 +220,24 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min08a.png"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
-[voice storage="data1/ボイス/v_min6291.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ここまであからさまに嫌がらせされるとは思ってなかった」湊が初めて弱音を吐いた。
-[p]
-[voice storage="data1/ボイス/v_min6292.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私、やっぱり目に付くのかな…普通の学校へ行けばよかったのかな」
-[p]
-[voice storage="data11/ボイス/v_asa4424.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「この学校に湊が来てくれて、再会できて良かった」
-[p]
-[voice storage="data11/ボイス/v_asa4425.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「今は湊に男として惹かれ始めてる、もしかしたら恋かもしれない」
-[p]
-[voice storage="data1/ボイス/v_min6293.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え…」
+亾v_min6291亂柳之濑凑亃「没想到居然会这么被别人讨厌」凑第一次叫苦。亾v_min6292亂柳之濑凑亃「我，果然还是太碍眼了吧…去普通的学校更好吧」亾v_asa4424亂小仓朝日亃「凑能来到这个学校，能与你再会真的是太好了」亾v_asa4425亂小仓朝日亃「以男生而言，我已经迷上现在的凑了，大概这就是恋爱吧」亾v_min6293亂柳之濑凑亃「诶……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min08b.png"]
-[voice storage="data1/ボイス/v_min6294.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょがそんな風に言ってくれるなら、卒業までずっと頑張れる」
+亾v_min6294亂柳之濑凑亃「既然小游你这么说，我就一直能坚持到毕业」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min08c.png"]
 [cm]
-湊は笑った。そのときドアがノックされた。
+凑笑了。这个时候有人敲门了。
 [p]
 [stopbgm]
 [playse storage="data5/効果音/se227.ogg" channel="1"]
-[voice storage="data1/ボイス/v_miz6031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「湊、いる？」
+亾v_miz6031亂花之宫瑞穗亃「凑，在吗？」
 [p]
 [cm]
 [cm]
@@ -370,13 +255,12 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
-ドアを開けると瑞穂さまだった。
+打开门，是瑞穗大人。
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [playse storage="data5/効果音/se234.ogg" channel="1"]
-[voice storage="data1/ボイス/v_miz6032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「夜遅くにごめんね、急いで伝えた方がいいと思って……」
+亾v_miz6032亂花之宫瑞穗亃「这么晚了很抱歉，我觉得应该尽快告诉给你……」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
@@ -386,21 +270,18 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
-[voice storage="data1/ボイス/v_miz6033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あれ、朝日もいたの？」
+亾v_miz6033亂花之宫瑞穗亃「咦，朝日也在啊？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_0_01.png"]
-[voice storage="data11/ボイス/v_asa4426.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え、ええまあ、ちょっと……それで急用というのは？」
+亾v_asa4426亂小仓朝日亃「诶、诶诶啊，是……是什么急事呢？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_miz6034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん、あの、いいニュースではないのだけど……」
+亾v_miz6034亂花之宫瑞穗亃「嗯，那个，不是什么好的新闻……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -412,38 +293,25 @@
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
-瑞穂お嬢様の話はまさに凶報だった。
+瑞穗大小姐说的内容简直是晴天霹雳。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
-湊の実家──柳ヶ瀬運輸の経営状態が、いよいよの段階まで下がってきたという。
-[p]
-[voice storage="data1/ボイス/v_min6295.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「電話……するの恐いな……」
+凑的家──柳之濑运输的经营状态，已经到了一个糟糕的地步了。亾v_min6295亂柳之濑凑亃「电话……不敢打啊……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_0_06"]
 [cm]
-そう言いながらも湊は勇気を出して電話した。
-[p]
-[voice storage="data1/ボイス/v_min6296.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「もしもし、お姉ちゃん？　あ、あの……」
+话虽这么说，凑还是鼓起勇气打了电话。亾v_min6296亂柳之濑凑亃「喂，姐姐吗？啊，那个……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_0_00"]
-[voice storage="data1/ボイス/v_min6297.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、でも……」
+亾v_min6297亂柳之濑凑亃「嗯，但是……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_03"]
 [cm]
-電話の向こうで、なにか湊を諭しているみたいだった。
-[p]
-[voice storage="data1/ボイス/v_min6298.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ、切るけど……うん、なにかあったらすぐ報せてね……」
+电话的对面，似乎是在对凑诉说着什么。亾v_min6298亂柳之濑凑亃「那，我先挂了……嗯，如果发生了什么马上告诉我……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_03"]
 [cm]
@@ -451,7 +319,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-湊が電話を切ったあと、柳ヶ瀬の状態を聞いた。
+凑挂断电话后，我向她问及了柳之濑家的状况。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -463,45 +331,31 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
-おじさんもおばさんも全国の支店を回っているらしい。
-[p]
-[voice storage="data1/ボイス/v_min6299.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日も瑞穂もありがとね……だいじょうぶなんだって……へへ」
+大叔和大婶似乎在全国的分店来回奔走。亾v_min6299亂柳之濑凑亃「朝日和瑞穗，谢谢你们……说是没啥事……嘿嘿」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
 [cm]
-だけど湊の顔色は明らかに大丈夫じゃなかった。
-[p]
-[voice storage="data1/ボイス/v_miz6035.ogg"]
-[cm]
-[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「大変だとは思うけど……気をしっかりね。協力できることがあったらなんでも言って？」
+但是凑的脸色看上去明显不是没事的样子。亾v_miz6035亂花之宫瑞穗亃「虽然我觉得会很困难……打起精神来。如果要我帮助尽管说啊？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_3_2_01.png"]
-[voice storage="data1/ボイス/v_min6300.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、へーきへーき……今は頑張れるから大丈夫」
+亾v_min6300亂柳之濑凑亃「嗯，没事没事……现在还在努力，所以没事」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_04.png"]
-[voice storage="data1/ボイス/v_min6301.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん……ありがと……」
-[p]
-[voice storage="data1/ボイス/v_min6302.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん……」
+亾v_min6301亂柳之濑凑亃「嗯……谢谢……」亾v_min6302亂柳之濑凑亃「嗯……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_00.png"]
 [cm]
-湊は僕らの話をほとんど聞いていなかった。
+凑似乎并没有在听我们说的话。
 [p]
 [stopbgm]
 [cm]
@@ -509,26 +363,20 @@
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -536,11 +384,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/Y10_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y10_01a.ks" target="*MAIN"]

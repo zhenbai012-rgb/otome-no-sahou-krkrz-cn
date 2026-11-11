@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"はちみつ☆百合メイド\"|\"１１月下旬\""]
+[scenetitle arg="\"蜂蜜☆百合女仆\"|\"11月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -10,7 +10,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/本編/Y12_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y12_01a.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -28,188 +28,135 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_05.png"]
-[voice storage="data1/ボイス/v_min6875.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私は悟ったね――」
+亾v_min6875亂柳之濑凑亃「我已经领悟真谛了——」
 [p]
 [playbgm storage="data1/音楽/bgm53.ogg"]
 [cm]
-何故か湊は上級者ぶっていた。
-[p]
-[voice storage="data1/ボイス/v_min6876.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「エッチってのは楽しくやるべきだ！」
-[p]
-[voice storage="data11/ボイス/v_asa4556.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「その考え方自体に異論はないけど、どうして今それを？」
+不知怎么，凑似乎上位了。亾v_min6876亂柳之濑凑亃「H就应该开开心心的才是！」亾v_asa4556亂小仓朝日亃「这种想法本身我不反对，为什么现在突然说这事呢？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_min6877.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょをおちょくり、朝日を愛してみたいからだ！」
+亾v_min6877亂柳之濑凑亃「因为我想调戏小游，疼爱朝日！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_00.png"]
 [cm]
-まあこんな格好させられた時点で、こんな展開がわかってはいたけど。
-[p]
-[voice storage="data1/ボイス/v_min6878.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「というわけで今日はイメージプレイでいこう！　私！　秋葉原という土地を詳しく知らずに来てメイド喫茶に初めて入った性質の悪い強面のお兄さん！」
+嘛，在我穿着这身行头的时候，我就预想到这样的展开了。亾v_min6878亂柳之濑凑亃「所以今天就开始玩角色扮演吧！我！还对秋叶原这块土地的规矩一概不知，是第一次到女仆咖啡店来的性格恶劣的大哥混混！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
-[voice storage="data11/ボイス/v_asa4557.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「テンション高いなあ……」
+亾v_asa4557亂小仓朝日亃「情绪高涨啊……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_min6879.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日！　当店の人気ナンバー１メイド！　はいスタート！」
+亾v_min6879亂柳之濑凑亃「朝日！本店人气第一女仆！好开始！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_05.png"]
-[voice storage="data11/ボイス/v_asa4558.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「止めるどころか、異論を挟む余地もないんだね」
+亾v_asa4558亂小仓朝日亃「别说没法阻止，连说些意见的空隙都不给啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_min6880.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊＠強面】[/font][r]「おうおう姉チャン、メイドさんなンやってなあ。メイドさんちゅうたら何でも言うこと聞いてくれるんやろ」
+亾v_min6880亂柳之濑凑仐混混亃「喂喂大姐，你是叫女仆来着吧。女仆的话，那就是啥子要求都听从的呗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
-[voice storage="data1/ボイス/v_min6881.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊＠強面】[/font][r]「脱げや」
+亾v_min6881亂柳之濑凑仐混混亃「给我脱」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_05.png"]
-[voice storage="data11/ボイス/v_asa4559.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「店長、警察呼んでもらえますか――」
+亾v_asa4559亂小仓朝日亃「店长，要不要叫警察来——」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_min6882.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊＠弱面】[/font][r]「それをやったらイメージプレイ終了だよ！」
+亾v_min6882亂柳之濑凑仐不混了亃「这么一来角色扮演就结束了喂！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_06.png"]
 [cm]
-強面のお兄さんは慌てて僕を引きとめた。弱気な強面のお兄さんだ。
-[p]
-[voice storage="data1/ボイス/v_min6883.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょ？　こういうのはお互い入りこまないと楽しくないよね？　二人の協力の元に為されるべきことだと思うよ？　君は共同生活において――」
+混混大哥慌慌张张地拉住我，这混混大哥太不争气了。亾v_min6883亂柳之濑凑亃「小游？这种就是两个人都进角色才有意思啊？要两个人配合才做得成啊？你对于共同生活这件事——」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_02.png"]
 [cm]
-何故か僕は説教をされた。
-[p]
-[voice storage="data1/ボイス/v_min6884.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ設定を変えよう。私はシモネタ大好き風のレストランのエロ店長。朝日は当店の人気ナンバー１メイド。いいね？」
+不知为何我被说教了。亾v_min6884亂柳之濑凑亃「那就改一下设定吧。我是特喜欢下流词汇的饭店的工口店长。朝日是本店人气第一的女仆。这样行吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_00.png"]
-[voice storage="data11/ボイス/v_asa4560.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「人気ナンバー１っていうのは必要なの？」
+亾v_asa4560亂小仓朝日亃「人气第一是必要条件吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[voice storage="data1/ボイス/v_min6885.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「その方が萌えると思うんだ。はいそれじゃスタート！　あーおほんおほん。小倉君、ちょっといいかね」
+亾v_min6885亂柳之濑凑亃「因为这样才够萌啊。好了开始！啊嗯哼嗯哼。小仓君，能过来一下吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
-[voice storage="data11/ボイス/v_asa4561.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はいなんでしょう店長」
+亾v_asa4561亂小仓朝日亃「啊，店长有何吩咐」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [cm]
-とにかく湊が楽しそうにしているので、僕は付きあってみることにした。
-[p]
-[voice storage="data1/ボイス/v_min6886.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊＠店長】[/font][r]「君も当店のナンバー１になったことだし、自覚も出てきたと思う」
+看上去凑还很乐在其中，我试着配合她看看。亾v_min6886亂柳之濑凑仐店长亃「你成为本店的人气NO.1，而且自己也很清楚这一点」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_00.png"]
-[voice storage="data1/ボイス/v_min6887.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊＠店長】[/font][r]「人気が出るということは、それだけ覚悟がいるということだ。君も追われる立場として不安も多いことだろう。そこで閉店後に二人で特別レッスンをしたいと思うのだが」
+亾v_min6887亂柳之濑凑仐店长亃「既然有了人气，那也需要与之相当的觉悟才是。你一直被人追赶，估计就你的立场而言也有许多不安吧。所以我想打烊后给你准备特别的课程」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_01.png"]
-[voice storage="data11/ボイス/v_asa4562.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
+亾v_asa4562亂小仓朝日亃「明白」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
-[voice storage="data1/ボイス/v_min6888.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊＠店長】[/font][r]「迷惑な客が来た際の対処法についての勉強をしよう。一流のメイドは接客も一流。どんな難題が降りかかろうと、慌てず騒がず落ちついて対処するんだ」
+亾v_min6888亂柳之濑凑仐店长亃「学习内容是对待一些比较麻烦的客人的方法。一流的女仆需要一流的接客法。不管什么样的难题，都要从容不迫冷静对待」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_00.png"]
-[voice storage="data1/ボイス/v_min6889.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊＠店長】[/font][r]「というわけで、まずは俺が強面の兄ちゃん役をやろう」
-[p]
-[voice storage="data11/ボイス/v_asa4563.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「また強面だ！」
+亾v_min6889亂柳之濑凑仐店长亃「总而言之，我接下来要扮演一个小混混了」亾v_asa4563亂小仓朝日亃「又是混混！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_10"]
-[voice storage="data1/ボイス/v_min6890.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊＠強面】[/font][r]「脱げや」
+亾v_min6890亂柳之濑凑仐混混亃「给我脱」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_05.png"]
-[voice storage="data11/ボイス/v_asa4564.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「しかも言ってることさっきと同じ！」
+亾v_asa4564亂小仓朝日亃「而且说的话和刚才一个样！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_10"]
-[voice storage="data1/ボイス/v_min6891.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊＠強面】[/font][r]「この店のために俺が新メニュー考えたったから姉チャン作ってみいや」どうしても今日はこの展開をやりたいってことなんだろうな……僕は諦めて従うことにした。
-[p]
-[voice storage="data1/ボイス/v_min6892.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあはい、スカートめくって」
+亾v_min6891亂柳之濑凑仐混混亃「我为这个店想了个新的菜单，大姐能不能给我做个看呢」看来今天无论如何都逃不掉这样的展开了……我放弃抵抗，遵从她的意思。亾v_min6892亂柳之濑凑亃「那，把裙子掀起来」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
-[voice storage="data11/ボイス/v_asa4565.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え、ここから素……？　それは拒否権ないの？」
+亾v_asa4565亂小仓朝日亃「诶，现在开始就来真的……？而且连否决权都没有吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
-[voice storage="data1/ボイス/v_min6893.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「まあまあ私を信じて。気持ちよくしてあげるから、はい座って」とりあえず湊から勧められるまま椅子に座った。
+亾v_min6893亂柳之濑凑亃「嘛嘛，就听我的吧。我会让你舒服的，来坐下」总之，先在凑的劝说下坐在了椅子上。
 [p]
 [cm]
 [cm]
@@ -222,279 +169,74 @@
 [image layer=base page=fore storage="data2/画像/ev/min19a.png"]
 [stopbgm]
 [qlie tag="savefilter" arg="1"]
-[voice storage="data1/ボイス/v_min6894.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はいじゃあ、デコレーションします」
+亾v_min6894亂柳之濑凑亃「好了，那么，我装扮一下」
 [p]
 [playbgm storage="data1/音楽/bgm42.ogg"]
 [playse storage="data5/効果音/se137.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa4566.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なにしてるの！？」湊はどこかから持ってきた生クリームの入った絞り袋で、僕の身体の一部をデコレーションし始めた。
+亾v_asa4566亂小仓朝日亃「你在干啥！？」凑不知道从哪里拿出一个装有新鲜奶油的挤奶油袋，开始对我身体的一部分装扮起来。
 [p]
 [stopse channel="1"]
 [cm]
-しかも生クリームだけに留まらず、チョコペン、チョコスプレーまで装備しての完全遊ぶ気満々だ。
-[p]
-[voice storage="data1/ボイス/v_min6895.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「実は今日、知り合いのおばちゃんとこで大量にこの手のアイテムが余っちゃったらしくて。少しお裾分けもらってきた」
-[p]
-[voice storage="data11/ボイス/v_asa4567.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「やめようよ……食べ物粗末にしたら駄目だよ？」
-[p]
-[voice storage="data1/ボイス/v_min6896.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「粗末にしないよ、全部舐めとるから」
-[p]
-[voice storage="data11/ボイス/v_asa4568.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「…………」そういう問題なのかな、これ……。
+而且不仅是新鲜奶油，连巧克力笔，巧克力喷罐都准备齐全了，完全是一心玩到底的样子。亾v_min6895亂柳之濑凑亃「其实今天，我认识的一个大妈似乎因为买的材料太多了，所以分给我了一点」亾v_asa4567亂小仓朝日亃「不要啊……浪费食物可不好啊？」亾v_min6896亂柳之濑凑亃「不会浪费，我会全部都舔干净的」亾v_asa4568亂小仓朝日亃「…………」是这个问题吗，这……
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min19b.png"]
-[voice storage="data1/ボイス/v_min6897.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあいただきます。れろり」
+亾v_min6897亂柳之濑凑亃「好，我开动了，我舔」
 [p]
 [msgshow]
-[voice storage="data11/ボイス/v_asa4569.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「んっ」う……行為自体は誉められたものじゃないけど、舐めとられるのは気持ちいい……。
-[p]
-[voice storage="data1/ボイス/v_min6898.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いやこれナイスアイデアじゃない？　前からしょっぱくて舐めにくいとは思ってたんだよ！」
+亾v_asa4569亂小仓朝日亃「唔」嗯……虽然行为本身我不能太赞同，但被舔着真的很舒服……亾v_min6898亂柳之濑凑亃「呀，这主意还不错啊？我之前就一直觉得这玩意不怎么好舔来着！」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min19a.png"]
-[voice storage="data1/ボイス/v_min6899.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「これならガンガンいけちゃうね。はいそれじゃあもっかい付けてー」
-[p]
-[voice storage="data11/ボイス/v_asa4570.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うう、なんだろうこの背徳感。やっぱりやめよう……」
+亾v_min6899亂柳之濑凑亃「这么做的话大脑就会很兴奋吧。我再涂一次」亾v_asa4570亂小仓朝日亃「唔，这真不道德。还是不要了吧……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min19b.png"]
-[voice storage="data1/ボイス/v_min6900.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んー……れろっ」
-[p]
-[voice storage="data11/ボイス/v_asa4571.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「んっ」気持ちいい……。
-[p]
-[voice storage="data1/ボイス/v_min6901.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「れろ……ぴちゃ、れろっ……ん、ちゅう……れろっ、んっ、れろっ」
-[p]
-[voice storage="data1/ボイス/v_min6902.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うは、あまぁい……れろっ、れろ、ぺろっ……れろ、ちゅう……れろっ」
-[p]
-[voice storage="data1/ボイス/v_min6903.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んふふふ……最初はこのプレイに否定的だった朝日ちゃんも、随分と気持ちよそうな顔してるねえ？　ええ？」
-[p]
-[voice storage="data11/ボイス/v_asa4572.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「また新キャラ？　今度はなに？」
-[p]
-[voice storage="data1/ボイス/v_min6904.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「気持ちいいなら素直にそう言ってくれれば、もっとよくしてあげるよ？　ほらほら、ぺろりぺろり」
-[p]
-[voice storage="data11/ボイス/v_asa4573.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うっ……湊、上手になった？」
-[p]
-[voice storage="data1/ボイス/v_min6905.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「何度もしてるからね。ゆうちょの喜んでくれるツボはわかってきた。ん、れろっ……れろれろ、るろろぉ……れろっ」
-[p]
-[voice storage="data1/ボイス/v_min6906.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「れろん、れろっ……れろ、るろぉ……れろぉ、れろっ、んっ、れろっ……生クリーム、足りなくなってきた」
-[p]
-[voice storage="data11/ボイス/v_asa4574.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……じゃあこのアブノーマルなのは終わり？」よかった……ちょっと気持ちよかったけど、あんまり普通じゃないことをやりすぎて癖になるのも……。まあ生クリームなんてそうそう用意できないか。
+亾v_min6900亂柳之濑凑亃「嗯……舔」亾v_asa4571亂小仓朝日亃「嗯」好舒服……亾v_min6901亂柳之濑凑亃「唉喽……噼加，唉喽……嗯，啾唔……唉喽，嗯，唉喽」亾v_min6902亂柳之濑凑亃「哇哈，好甜……唉喽，唉喽，呸咯……唉喽，啾唔……唉喽」亾v_min6903亂柳之濑凑亃「嗯哼哼……最初否定这种玩法的朝日酱，露出很舒服的表情了啊？是不是？」亾v_asa4572亂小仓朝日亃「又是新角色？这次是啥？」亾v_min6904亂柳之濑凑亃「如果舒服就老老实实说出来，这样我会让你更舒服的哦？来吧，呸喽呸喽」亾v_asa4573亂小仓朝日亃「唔……凑是不是熟练了？」亾v_min6905亂柳之濑凑亃「因为我做了好多次了啊。小游感到舒服的地方也都知道了。嗯，唉喽……唉喽唉喽，噜喽喽……唉喽」亾v_min6906亂柳之濑凑亃「唉喽嗯，唉喽……唉喽，噜喽喽……唉喽，唉喽，嗯，唉喽……鲜奶油，好像不够用了」亾v_asa4574亂小仓朝日亃「啊……那现在已经是普通玩法了？」太好了……虽然很舒服，但一直都玩些不正常的可能会上瘾的……嘛生奶油这种容易变质的食物也不是一直都能备着的。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min19c.png"]
-[voice storage="data1/ボイス/v_min6907.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ次ははちみつ祭りの開催だ！　ヒャッハー！」
+亾v_min6907亂柳之濑凑亃「好，接下来是蜂蜜嘉年华了！噼哈——！」
 [p]
 [msgshow]
 [playse storage="data5/効果音/se137.ogg" channel="1"]
-[voice storage="data11/ボイス/v_asa4575.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ちょっと！？」今度は僕の身体の一部が飴色に覆われた。
+亾v_asa4575亂小仓朝日亃「喂喂！？」这次我身体的一部分被糖色盖住了。
 [p]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_asa4576.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「や、やめようよ、はちみつ祭りとかそういうのいいから……」
-[p]
-[voice storage="data1/ボイス/v_min6908.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ハニー・サンライズ・フェスティバルの開催だあ！」
-[p]
-[voice storage="data11/ボイス/v_asa4577.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「英語もいいから……」
-[p]
-[voice storage="data1/ボイス/v_min6909.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょの性欲はどこにあるの？　なにをすれば喜んでくれるの？　はちみつだよ？　普通考えなくない？　喜ぶべきだよ？」
-[p]
-[voice storage="data11/ボイス/v_asa4578.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「普通がいい」
+亾v_asa4576亂小仓朝日亃「不，不要啊，蜂蜜嘉年华这种就算了吧……」亾v_min6908亂柳之濑凑亃「Honey——Sunrise·Festival的开场！」亾v_asa4577亂小仓朝日亃「不要说英语了……」亾v_min6909亂柳之濑凑亃「小游的性欲到底在哪里？到底做什么才好呢？应该是蜂蜜吧？一般都是这个吧？应该会高兴的吧？」亾v_asa4578亂小仓朝日亃「一般的就行了」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min19d.png"]
-[voice storage="data1/ボイス/v_min6910.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「れろん」
+亾v_min6910亂柳之濑凑亃「唉喽嗯」
 [p]
 [cm]
-[voice storage="data11/ボイス/v_asa4579.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うわっ……」ローションのような液体に包まれての舌の感触は滑らかだった。
-[p]
-[voice storage="data1/ボイス/v_min6911.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「れろ……れろぉ、ちゅぷ……あはは、あまーい。れろぉ……んむ、れろっ……」
-[p]
-[voice storage="data1/ボイス/v_min6912.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ぺろ、れろっ……んちゅう……れろっ、れりゅ、れろっ……ちゅぷぅ」
-[p]
-[voice storage="data11/ボイス/v_asa4580.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ……う、ぅ……気持ちいい、けど……」
-[p]
-[voice storage="data1/ボイス/v_min6913.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「しかもはちみつ効果でお肌もすべすべに違いないかもだ」
-[p]
-[voice storage="data11/ボイス/v_asa4581.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「こんなところすべすべにしてどうするの……やめてよ」
-[p]
-[voice storage="data1/ボイス/v_min6914.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あははっ。ごめん、そんなかわいい顔でやめてって言われると、昔のゆうちょみたい」
+亾v_asa4579亂小仓朝日亃「哇啊……」像顺滑液一样的液体包裹着的舌头，这感觉很滑腻。亾v_min6911亂柳之濑凑亃「唉喽……唉喽哦，啾啵……啊哈哈，好甜啊。唉喽哦……嗯唔，唉喽……」亾v_min6912亂柳之濑凑亃「呸喽，唉喽……嗯啾唔……唉喽，唉喽，唉喽……啾啵」亾v_asa4580亂小仓朝日亃「哈……唔，唔……虽然，很舒服……」亾v_min6913亂柳之濑凑亃「而且因为是蜂蜜，所以还有让皮肤柔滑的效果」亾v_asa4581亂小仓朝日亃「这种地方皮肤柔滑有什么意义……停下来啊」亾v_min6914亂柳之濑凑亃「啊哈哈。抱歉，你用这么可爱的表情说停手，就像以前的小游一样」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min19c.png"]
-[voice storage="data1/ボイス/v_min6915.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だから逆効果なんだぜ。よけい可愛がってやりたくなっちゃうかもだ」またはちみつかけてる……もう全くやめる気ないこの子。
-[p]
-[voice storage="data11/ボイス/v_asa4582.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でも反応してる僕にも責任あるのかな。うん。わかった認めるよ。気持ちいい」
-[p]
-[voice storage="data1/ボイス/v_min6916.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「よっしゃゆうちょが乗ってきた！　じゃあたっぷり気持ちよくしたげるから、まあまあ楽しんでってよ」
+亾v_min6915亂柳之濑凑亃「所以起的是反效果啊。简直想让人更加疼爱你啊」又把蜂蜜浇上去了……这家伙完全没有停手的打算。亾v_asa4582亂小仓朝日亃「不过是不是做出反应的我也有责任啊。嗯。我明白了我承认。这很舒服」亾v_min6916亂柳之濑凑亃「太好了小游承认了！那我可得让你好好爽爽，期待一下吧」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min19d.png"]
-[voice storage="data1/ボイス/v_min6917.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「れろぉ……んっ、れろ……」
-[p]
-[voice storage="data11/ボイス/v_asa4583.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ん……気持ちいい」
-[p]
-[voice storage="data1/ボイス/v_min6918.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はっ、はあっ……れろ、れろっ……んちゅ、れろっ……れろぉ」
-[p]
-[voice storage="data1/ボイス/v_min6919.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちゅっ、ちゅ、れろぉ……れろ、れろっ……んむ、れろっ……はっ、はぁ……んちゅっ」
-[p]
-[voice storage="data1/ボイス/v_min6920.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「れろっ、ん、れろ、んんっ……おいし……あまぁい……へへ」
-[p]
-[voice storage="data11/ボイス/v_asa4584.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊はいっつも僕を楽しませようとがんばってるなあ」
-[p]
-[voice storage="data1/ボイス/v_min6921.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そう？　いっつもこんなもんだよ私」
-[p]
-[voice storage="data1/ボイス/v_min6922.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「別に深い考えとかあるわけじゃないし、せっかく一緒に暮らすなら楽しい方がいいもんね、毎日……」
-[p]
-[voice storage="data11/ボイス/v_asa4585.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん毎日」
-[p]
-[voice storage="data1/ボイス/v_min6923.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「毎日……これからずっと一緒だもんねえ。毎日楽しくしたいよね」
-[p]
-[voice storage="data1/ボイス/v_min6924.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ありがとねゆうちょ。私と一緒にいてくれてありがとうだよ。ほんとうに」それまでけらけら笑っていた湊の動きがぴたと止まった。
-[p]
-[voice storage="data1/ボイス/v_min6925.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あー……なんでちょっぴりメランコリックになるようなこと言うかなあ……って言ってないか。楽しく暮らそうって言っただけか」
-[p]
-[voice storage="data11/ボイス/v_asa4586.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そういえば僕も毎日楽しく暮らすのが夢だった」
-[p]
-[voice storage="data1/ボイス/v_min6926.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え？」
-[p]
-[voice storage="data11/ボイス/v_asa4587.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「もう遺書まで決まってるんだ。だから湊と一緒でよかった。本当、毎日が楽しくなるから」
-[p]
-[voice storage="data1/ボイス/v_min6927.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「おーい、はちみつ塗ったくられた状態でなにゆってんのこのひと」
-[p]
-[voice storage="data1/ボイス/v_min6928.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なんだよーしんみりさせて途中でやめさせようって魂胆かよう。ちっ、少し作戦に乗っちゃったよ。そんなにはちみつが嫌かい？」
-[p]
-[voice storage="data11/ボイス/v_asa4588.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん、普通に嫌だよ。湊にされるのは嫌じゃないけど、生クリームとかはちみつはもういい」
-[p]
-[voice storage="data1/ボイス/v_min6929.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「せっかくゆうちょはこういうの好きかなと思って用意したのに」
-[p]
-[voice storage="data11/ボイス/v_asa4589.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「どうして僕がはちみつ塗られるのが好きと思ったのか聞きたい……」
-[p]
-[voice storage="data1/ボイス/v_min6930.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「頭きた。これから本気でイジめてやっから覚悟するんだな！」湊ははちみつをポイ捨てして、もぞもぞと僕の足の間に潜りこんできた。最後までする気満々だ。ここまで来たら、僕も、うん、湊にしてもらおう。恋人が愛しいし。
+亾v_min6917亂柳之濑凑亃「嘞喽……嗯，嘞喽……」亾v_asa4583亂小仓朝日亃「嗯……好舒服」亾v_min6918亂柳之濑凑亃「哈，哈啊……嘞喽……嗯啾，嘞喽……嘞喽」亾v_min6919亂柳之濑凑亃「啾，啾，咯喽……咯喽，咯喽……嗯唔，咯喽……哈，哈……嗯啾」亾v_min6920亂柳之濑凑亃「唉喽，嗯，唉喽，嗯嗯……美味……好甜……嘿嘿」亾v_asa4584亂小仓朝日亃「凑一直都在努力让我开心的」亾v_min6921亂柳之濑凑亃「是吗？我一直都是这样的哦」亾v_min6922亂柳之濑凑亃「其实也没有想太多，既然已经住在一起了就开心地过每一天吧……」亾v_asa4585亂小仓朝日亃「嗯，每天」亾v_min6923亂柳之濑凑亃「每天……从此一直都在一起。每天都要过得开心点」亾v_min6924亂柳之濑凑亃「谢谢你小游。谢谢你和我在一起。真的」到刚才为止一直笑嘻嘻的凑突然停下来了。亾v_min6925亂柳之濑凑亃「啊……为啥说这些有些忧郁的话题呢……也不算是了。只是说每天都快乐的生活而已啊」亾v_asa4586亂小仓朝日亃「说起来我也曾梦想着每天快乐地生活的」亾v_min6926亂柳之濑凑亃「诶？」亾v_asa4587亂小仓朝日亃「本来遗书都写好了。能和凑在一起真的太好了。真的，每天都很快乐」亾v_min6927亂柳之濑凑亃「喂，身上吐了这么多蜂蜜在说些什么啊」亾v_min6928亂柳之濑凑亃「什么啊，你是计划缓和气氛让我中途停下来吧。切，差点就中你的计了。就这么讨厌蜂蜜吗？」亾v_asa4588亂小仓朝日亃「嗯，是不怎么喜欢。只是被凑弄上去的时候一点都不讨厌，不过鲜奶油和蜂蜜还是算了吧」亾v_min6929亂柳之濑凑亃「还亏我特地准备了以为小游会喜欢的东西」亾v_asa4589亂小仓朝日亃「我倒是想问问你怎么会觉得我喜欢这些东西的……」亾v_min6930亂柳之濑凑亃「我生气了。接下来我要认真欺负你你就看着吧！」凑把蜂蜜瓶子丢走，然后一点一点地钻到我两脚间。明显就是想做到最后。既然如此，我也，嗯，就让凑帮我做吧。我的恋人如此可爱。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -504,156 +246,37 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min20a.png"]
-今度は湊がはちみつの残りを舐めとるかのように、ぱくりと咥えこんだ。
+这次凑像是要把剩下的蜂蜜舔完一样，一口含了进去。
 [p]
 [msgshow]
 [cm]
-れろりと舌が絡みつく。さっきは冗談で言ったけど、本当に湊は上手くなってしまった。
-[p]
-[voice storage="data1/ボイス/v_min6931.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「れろ……ちゅ」
-[p]
-[voice storage="data1/ボイス/v_min6932.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んー、れろれろれろ……れろろ……ちゅう、ちゅぱっ」
-[p]
-[voice storage="data1/ボイス/v_min6933.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んむぅ……ちゅぱ、ちゅぷっ、ちゅぶっ……んちゅうぅ……ぷは」
-[p]
-[voice storage="data1/ボイス/v_min6934.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はあ……うんやっぱり甘い方が舐めたときに舌が絡みつく強さは違うよ？　我ながらナイスアイデアだと思ったんだけどなあ」
-[p]
-[voice storage="data11/ボイス/v_asa4590.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「絶対最初はそんな狙いなかったよね？　普通に遊んでただけだよね？」
-[p]
-[voice storage="data1/ボイス/v_min6935.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ヘン、なんだよぅゆうちょは。朝日みたいな顔ばかりしやがって」
-[p]
-[voice storage="data11/ボイス/v_asa4591.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「紛うことなく朝日だからね」
-[p]
-[voice storage="data1/ボイス/v_min6936.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「てかまだ正体知らなかった頃に、この子かわいいなあ、将来絶対素敵な彼氏見つけて幸せになるんだろうなあ、と思ってた自分が死にたい」
-[p]
-[voice storage="data11/ボイス/v_asa4592.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「自分ではそこまで言われるほどだと思ってなかったけど、そういうものなの？」
-[p]
-[voice storage="data1/ボイス/v_min6937.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だってこっち来ても男の子にモテてるんでしょ？　男の子に告白された数は？　女の子に告白された数は？」
-[p]
-[voice storage="data11/ボイス/v_asa4593.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「比較したくない……」客観的な事実として数字で比較されると一目瞭然だった。
-[p]
-[voice storage="data1/ボイス/v_min6938.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんな人気の女の子を独り占めできるなんて幸せ者だね私は。はいゆうちょ声出して」
-[p]
-[voice storage="data11/ボイス/v_asa4594.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「絶対ヤダ」
-[p]
-[voice storage="data1/ボイス/v_min6939.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ出させる。んむっ……ちゅぷ、ちゅうっ……」
-[p]
-[voice storage="data11/ボイス/v_asa4595.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う……ん、はあっ……」なんだかおかしな方向に誘導されたけど。声……はさすがに出ないよね？　湊はけっこう大きな声出す子だけど、正直、他のひとがどういう風にしてるのかわからないから、そもそも声を出すのが普通なのかどうかもわからない。
-[p]
-[voice storage="data1/ボイス/v_min6940.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちゅぶ、ちゅうっ、ちゅるるぅ……ちゅぱっ、んちゅ、ちゅっ……じゅる、じゅぱっ」
-[p]
-[voice storage="data1/ボイス/v_min6941.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅぱっ、じゅぽっ、んじゅるる……じゅぷ、じゅるっ、んじゅるぅ……じゅぽんっ！」
-[p]
-[voice storage="data11/ボイス/v_asa4596.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ぅ……」気持ちいい……さっきまで何度も舐められたのもあって、もう昂ぶってきた。
-[p]
-[voice storage="data1/ボイス/v_min6942.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うわあ……朝日の顔でそんな切ない顔されると、本当に女の子としてるみたい。レズとか百合ってこういう感覚なんだ」喋ってる間も、湊はがっしゅがっしゅと僕の身体の一部を擦っている。
-[p]
-[voice storage="data1/ボイス/v_min6943.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日のこういう顔、見たいと思ってる子いっぱいいるんだろうなあ」
-[p]
-[voice storage="data11/ボイス/v_asa4597.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「やめて……素で傷付くから」
-[p]
-[voice storage="data1/ボイス/v_min6944.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ああ、ごめんごめん。ちょっと私も感覚おかしくなってた。んじゃ、したげるね」再び口の中へ体の一部が呑みこまれ、僕はすぐ限界寸前まで追いこまれた。
-[p]
-[voice storage="data11/ボイス/v_asa4598.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ、はあっ……」
-[p]
-[voice storage="data1/ボイス/v_min6945.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んじゅっ！　じゅるっ！　じゅぽっ、んじゅっ……れろろろ……れろっ、れろ、じゅるうっ！」
-[p]
-[voice storage="data1/ボイス/v_min6946.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅっぷ、じゅぷ、んちゅっ！　んじゅううぅ……じゅぱ、じゅぽっ、んちゅっ！」
-[p]
-[voice storage="data1/ボイス/v_min6947.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちゅぱ、ちゅるっ……じゅぶっ！　ぢゅっ、ぢゅるっ、ちゅぱっ、じゅぽぽ……んじゅうっ！」
-[p]
-[voice storage="data11/ボイス/v_asa4599.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ、で、出ちゃっ……！」
-[p]
-[voice storage="data1/ボイス/v_min6948.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅぽ！　じゅぽっ！　ぢゅぽんっ！　ぢゅぶ、じゅぶるっ！　じゅぶんっ！」
+舌头缠绕舔舐。虽然刚才是开玩笑的，但凑真的很熟练。亾v_min6931亂柳之濑凑亃「唉喽……啾」亾v_min6932亂柳之濑凑亃「嗯——唉喽唉喽唉喽……唉喽……啾，啾啪」亾v_min6933亂柳之濑凑亃「嗯唔……啾啪，啾噗，啾噗……嗯啾……呼哈」亾v_min6934亂柳之濑凑亃「哈啊……嗯果然舔甜的东西的时候舌头的缠绕得更紧了吧？我觉得这是个好主意的」亾v_asa4590亂小仓朝日亃「你最开始绝对不是这么想的吧？只是带着玩玩的心态的吧？」亾v_min6935亂柳之濑凑亃「哼，小游你怎么了嘛。摆出一副朝日的样子」亾v_asa4591亂小仓朝日亃「我明明就是朝日啊」亾v_min6936亂柳之濑凑亃「在我还不知道这个人身份的时候，觉得这个人太可爱了，将来一定能找到优秀的对象的，现在想起来，真是羞愧得要死了」亾v_asa4592亂小仓朝日亃「我倒是没想到自己会被人这么想，有这回事？」亾v_min6937亂柳之濑凑亃「你看你来这里都这么受男生欢迎？被男生告白了多少次？被女孩子告白了多少次？」亾v_asa4593亂小仓朝日亃「真的不能比啊……」用客观的数字比较就一目了然。亾v_min6938亂柳之濑凑亃「能独占这么有人气的女孩子，我真是幸福。来小游，叫两声」亾v_asa4594亂小仓朝日亃「绝对不要」亾v_min6939亂柳之濑凑亃「那我就让你叫。阿姆……啾噗，啾……」亾v_asa4595亂小仓朝日亃「唔……嗯，哈啊……」总觉得被诱导到了奇怪的地方。声音……应该是不太发的吧？虽然凑经常叫得很响，但我不知道别人是不是这样，也不知道出声本身是不是正常。亾v_min6940亂柳之濑凑亃「啾呼，啾，啾噜噜……啾啪，嗯啾，啾……啾噜，啾啪」亾v_min6941亂柳之濑凑亃「啾啪，啵啾，嗯啾噜噜……啾噗，啾噜，嗯啾噜……啾噗嗯！」亾v_asa4596亂小仓朝日亃「唔……」好舒服……从刚才开始一直在被舔，已然兴奋起来了。亾v_min6942亂柳之濑凑亃「哇啊……朝日露出这么寂寞的表情，真的像是和女孩子做一样。原来蕾丝和百合是这样的感觉的啊」即使在说着话，凑也在用手上下摩擦着我身体的那里。亾v_min6943亂柳之濑凑亃「朝日这个表情，应该有很多人想看上一眼的吧」亾v_asa4597亂小仓朝日亃「不要说了……真的会伤心的」亾v_min6944亂柳之濑凑亃「啊啊，抱歉抱歉。我的倾向也有些奇怪了。那么，继续帮你做」再一次把我身体的那里含到嘴里，把我追逼到了高潮的临界点。亾v_asa4598亂小仓朝日亃「哈，哈啊……」亾v_min6945亂柳之濑凑亃「嗯啾！啾噜！啾啵，嗯啾……咯喽喽喽……咯喽喽喽，咯喽，啾噜！」亾v_min6946亂柳之濑凑亃「啾啵，啾啵，嗯啾！嗯啾呜呜……啾啪，啾啵，嗯啾！」亾v_min6947亂柳之濑凑亃「啾啪，啾噜……啾噗！啾，啾噜，啾啪，啾啵……嗯啾唔！」亾v_asa4599亂小仓朝日亃「啊，要，要射了……！」亾v_min6948亂柳之濑凑亃「啾啵！啾啵！啾啵嗯！啾啵，啾啵！啾啵嗯！」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
-[voice storage="data11/ボイス/v_asa4600.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「やっ――はああっ……んっ！」
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
+亾v_asa4600亂小仓朝日亃「呀——哈啊啊……唔！」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh.png"]
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min20b.png"]
-[voice storage="data11/ボイス/v_asa4601.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ふああっ……あああああっ……！」
-[p]
-[voice storage="data1/ボイス/v_min6949.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んぶっ！？　んむっ！　んむ、んむむっ……んぐ、ごくっ……ふはっ……ふぅ……」
+亾v_asa4601亂小仓朝日亃「呼啊啊啊……啊啊啊啊啊……！」亾v_min6949亂柳之濑凑亃「嗯姆！？嗯唔！嗯唔，嗯唔唔……嗯，咕嘟……呼哈……呼……」
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-[voice storage="data1/ボイス/v_min6950.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふふ……ふはははは……やってしまった……あっさり朝日に声を出させてしまった」
+亾v_min6950亂柳之濑凑亃「呼呼……哈哈哈哈……太棒了……一下子就让朝日发出叫声了」
 [p]
 [cm]
 [msgshow]
@@ -661,71 +284,51 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg21c.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_6_0_04"]
-湊は今世紀稀に見るドヤ顔で果てた僕の顔を眺めていた。それがあまりに悔しくて、僕はとても認めたくない気分になった。うんそう、声なんて出してない。
-[p]
-[voice storage="data11/ボイス/v_asa4602.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「違うよ。今のあれ、ただ目の前に蚊が飛んできたから驚いただけだし」
+凑就这样看着露出一脸享受的表情的我。因为太过丢脸，我真心是不愿意承认。没错，我刚没出过声。亾v_asa4602亂小仓朝日亃「不是哦。刚才，刚才只是面前有只蚊子飞过来有些惊讶了而已」
 [p]
 [faceimg file="朝日/ASA_F_5_0_20"]
-[voice storage="data1/ボイス/v_min6951.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え、うそ？」
+亾v_min6951亂柳之濑凑亃「诶，不是吧？」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_6_0_07"]
-[voice storage="data11/ボイス/v_asa4603.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「本当。湊にされたからとかじゃ、全然ないし」
+亾v_asa4603亂小仓朝日亃「真的。所以完全不是被凑弄出来的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [cm]
-僕はそっぽを向いた。これを認めることは、心が犯されたのと同義だと思った。
-[p]
-[voice storage="data1/ボイス/v_min6952.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ていうか、冬に蚊なんて飛んでるわけないよ？」
+我装傻否认着。承认这点的话，感觉就像是自己的心被侵犯一样。亾v_min6952亂柳之濑凑亃「话说，冬天根本不可能有蚊子啊？」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_6_0_05"]
-[voice storage="data11/ボイス/v_asa4604.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「飛ぶよ。一年に一回くらい。超高速でバヒューン！って」
+亾v_asa4604亂小仓朝日亃「有啊。一年就见一回。超高速飞的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
-[voice storage="data1/ボイス/v_min6953.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うわっ、朝日が生意気なこと言ってる……お屋敷じゃこんなこと絶対なかったのに」
+亾v_min6953亂柳之濑凑亃「哇啊，朝日居然说得这么一本正经……明明在公馆里绝对不会这么样子的」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_6_0_09"]
-[voice storage="data11/ボイス/v_asa4605.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「つーん」
+亾v_asa4605亂小仓朝日亃「哼——」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
 [cm]
-だけどそれは新たなる戦いの火種を投下しただけだった。
-[p]
-[voice storage="data1/ボイス/v_min6954.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「わかった……じゃあもう一回やる」
+但那也只是投下了新的战斗的火种而已。亾v_min6954亂柳之濑凑亃「明白了……那就再来一回」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_6_0_01"]
-[voice storage="data11/ボイス/v_asa4606.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ……」
+亾v_asa4606亂小仓朝日亃「诶……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
-[voice storage="data1/ボイス/v_min6955.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「もう一回やるよ。それで声出さなかったら朝日の勝ちでいいよ」
+亾v_min6955亂柳之濑凑亃「再来一回。如果这次朝日你不发声的话就算你赢」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_6_0_05"]
-[voice storage="data11/ボイス/v_asa4607.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「も……」
+亾v_asa4607亂小仓朝日亃「真是……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_35"]
 [cm]
-もう一回って。いま出したばかりで、敏感になってるのに。
+还来吗。明明刚射完，还很敏感呢。
 [p]
 [cm]
 [cm]
@@ -735,147 +338,37 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min20c.png"]
-[voice storage="data1/ボイス/v_min6956.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅぷっ！　じゅぽっ！　じゅるっ、んじゅっ！　じゅるっ、じゅるるっ！」
+亾v_min6956亂柳之濑凑亃「啾啵！啾啵！啾噜，嗯啾！啾噜，啾噜噜！」
 [p]
 [msgshow]
-[voice storage="data11/ボイス/v_asa4608.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ひっ！　だ、駄目だってば……やっ、湊、待って……んっ！　ふあ、あっ！」
-[p]
-[voice storage="data1/ボイス/v_min6957.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふうっ……じゅぶっ！　じゅぽ、じゅるっ！　んじゅっ、ちゅっ、はっ……んじゅるっ！　ちゅばっ！」
-[p]
-[voice storage="data11/ボイス/v_asa4609.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ご、ごめんっ、やっぱ無理っ……はっ、やっ……！　んくっ……ううっ」
-[p]
-[voice storage="data1/ボイス/v_min6958.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んふぅー……じゅぷじゅぷじゅぷっ！　んじゅっ、じゅるっ、ちゅぱっ！」
-[p]
-[voice storage="data11/ボイス/v_asa4610.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ、や、ごめんなさい、ごめんなさい……はっ、はあっ、んっ……やっ」
-[p]
-[voice storage="data1/ボイス/v_min6959.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅぶっ！　じゅぶ！　ちゅるっ……れろれろ……んちゅっ、ちゅうっ」
-[p]
-[voice storage="data1/ボイス/v_min6960.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅぽっ、じゅるっ、んちゅうぅ……ちゅばっ、ちゅぽっ、んちゅうっ」
-[p]
-[voice storage="data11/ボイス/v_asa4611.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「無理……声、出したから……だから、待って……」
+亾v_asa4608亂小仓朝日亃「咿！我、我说了不行……不要，凑，等等……唔！哇，啊！」亾v_min6957亂柳之濑凑亃「呼……啾噗！啾噗，啾喽！嗯啾，啾，哈……嗯啾喽！啾啪！」亾v_asa4609亂小仓朝日亃「抱，抱歉，还是不行……哈，不……！嗯要……嗯嗯」亾v_min6958亂柳之濑凑亃「嗯呼……啾啵啾啵啾啵！嗯啾，啾，啾啪！」亾v_asa4610亂小仓朝日亃「哈，不，抱歉，抱歉……哈，哈啊，嗯……啊」亾v_min6959亂柳之濑凑亃「啾噗！啾噗！啾噜……唉喽唉喽……嗯啾，啾」亾v_min6960亂柳之濑凑亃「啾啵，啾噜，嗯啾……啾啪，啾啵，嗯啾」亾v_asa4611亂小仓朝日亃「不行……声音停不下……所以，等等……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min20d.png"]
-[voice storage="data1/ボイス/v_min6961.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ん……ぷはっ、あれ降参？　朝日、参ったするのはやーい」
+亾v_min6961亂柳之濑凑亃「唔……呼啊，咦，投降了？朝日，居然投降了耶」
 [p]
 [msgshow]
-[voice storage="data11/ボイス/v_asa4612.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だってこれ、僕が負ける条件ははっきりしてるけど、湊には負ける要素ないよね……無理だよ、勝ち目ない……」体から力が抜け、僕がくてりと体をしならせると、湊の目がキラキラ輝きはじめた。え……うそ、参ったしたのに……？
-[p]
-[voice storage="data1/ボイス/v_min6962.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日はかわいいなあ……これはちょっと、女でも惚れそうになる。私、自分がノーマルだと思ってたけど、ちょっと怪しいなあ、たはは……」
-[p]
-[voice storage="data11/ボイス/v_asa4613.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「う、うん……惚れてくれるなら許して？」
-[p]
-[voice storage="data1/ボイス/v_min6963.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもほらさっき嘘を付いたお仕置きをしないと」
-[p]
-[voice storage="data1/ボイス/v_min6964.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「というわけで指を入れます」
-[p]
-[voice storage="data11/ボイス/v_asa4614.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「やめて！」だけど湊の動きは速かった。じわじわ殺すタイプではなく、瞬殺の動きで自分の唾液を僕の後ろに付着させる。
-[p]
-[voice storage="data1/ボイス/v_min6965.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ダイジョブダイジョブ、前は前でちゃんとしたげるから」
-[p]
-[voice storage="data11/ボイス/v_asa4615.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ、待って、だってされるとキツいからやめてもらったのに……んっ！」ぬぷり。湊の指が僕の体内へ侵入した。
-[p]
-[voice storage="data1/ボイス/v_min6966.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うわあ……ゆうちょの中、あったかい……」
-[p]
-[voice storage="data11/ボイス/v_asa4616.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ううっ、うっ……湊にこんなことされるとは思わなかった……」
-[p]
-[voice storage="data1/ボイス/v_min6967.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「や、ごめんね、朝日の顔見てたら目覚めちゃって。でも大丈夫、女の子と付きあうにしても朝日だけだから」
-[p]
-[voice storage="data11/ボイス/v_asa4617.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「男だよ」
-[p]
-[voice storage="data1/ボイス/v_min6968.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そっか、男の子か。じゃあこの中途半端なままじゃ朝日も困るだろうし、最後までしてあげるから」いやもう充分してもらったけど……と言っても「大丈夫大丈夫」としか言われない気がしたから、僕はもう抵抗するのをやめた。
+亾v_asa4612亂小仓朝日亃「但这，我输的条件很明显，凑输的要素却是没有的吧……不行，这根本赢不了……」身体使不上劲，我慢慢放弃抵抗的时候，凑眼睛突然闪闪发光。诶……不是吧，明明我都投降了……？亾v_min6962亂柳之濑凑亃「朝日真可爱啊……这可是，即使女的也会迷上你啊。我本来还以为自己是性取向正常的，有些怪啊，啊哈哈……」亾v_asa4613亂小仓朝日亃「呃，嗯……既然迷上我了就放过我行吗？」亾v_min6963亂柳之濑凑亃「但是刚才一直都在说谎，必须得惩罚一下」亾v_min6964亂柳之濑凑亃「所以现在我要把手指伸进去」亾v_asa4614亂小仓朝日亃「住手！」但是凑的行动非常快。不是那种拖拖拉拉让人欲罢不能的样子，而是秒杀的那种神速，把自己的唾液涂到了我的后面。亾v_min6965亂柳之濑凑亃「没关系没关系，放心前面也会给你弄的」亾v_asa4615亂小仓朝日亃「诶，等等，舔上去很紧的，所以明明让你住手的……嗯！」一滑。凑的手指侵入了我的体内。亾v_min6966亂柳之濑凑亃「呜哇……小游的里面，好暖和……」亾v_asa4616亂小仓朝日亃「呜呜，呜……从来没有想过会被凑做这种事情……」亾v_min6967亂柳之濑凑亃「呀，抱歉，看到朝日的脸不由得就觉醒了来着。但是没关系，我只给朝日做这种事情而已」亾v_asa4617亂小仓朝日亃「我是男的」亾v_min6968亂柳之濑凑亃「这样啊，男孩子吗。那半途而废，朝日应该也很不爽，我帮你做到最后吧」已经够了……但我觉得自己只能说「没关系没关系」，所以还是放弃了抵抗。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min20c.png"]
-[voice storage="data1/ボイス/v_min6969.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅぷっ！　んじゅっ、ちゅぱっ！　ちゅううぅ、んちゅっ……じゅぷ、んじゅるっ！」
-[p]
-[voice storage="data1/ボイス/v_min6970.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んじゅっ！　ちゅうぅ……ん？　ちゅぱっ、ちゅっ……んふふふー、ちょっとへこたれてたけど元気出た」
-[p]
-[voice storage="data1/ボイス/v_min6971.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅるっ、ちゅぱっ、ちゅうっ、んちゅっ……ちゅ、んちゅっ、ちゅば、ちゅばっ！」
-[p]
-[voice storage="data11/ボイス/v_asa4618.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ、はあっ……あ、ふあっ……ま、またっ……」込みあげてくる射精感。もう手にも力が入らず、僕は喘ぎ声をあげることしかできなかった。
-[p]
-[voice storage="data1/ボイス/v_min6972.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅぶっ！　じゅぽっ！　じゅるっ！　じゅるるっ……んじゅっ！」
-[p]
-[voice storage="data11/ボイス/v_asa4619.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ、やっ、無理っ……はっ、はあっ、んっ、くっ……！」
-[p]
-[voice storage="data1/ボイス/v_min6973.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちゅぱっ！　じゅばっ！　じゅぽっ、ちゅばっ、じゅるるぅ」
-[p]
-[voice storage="data1/ボイス/v_min6974.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゅぷっ！　じゅぶぶっ！　じゅるるっ！　ぢゅうううっ！」
+亾v_min6969亂柳之濑凑亃「啾啵！嗯啾，啾啪！啾呜呜，嗯啾……啾啵，嗯啾噜！」亾v_min6970亂柳之濑凑亃「嗯啾！啾呜呜……嗯？啾啪，啾……嗯呼呼，虽然有些累但是还是很带感啊」亾v_min6971亂柳之濑凑亃「啾噜，啾啪，啾唔，嗯啾……啾，嗯啾，啾叭，啾叭！」亾v_asa4618亂小仓朝日亃「哈，哈啊……啊，呼啊……又，又要……」慢慢渗上来的射精感。手已经使不上劲，我只能不断发出娇喘声。亾v_min6972亂柳之濑凑亃「啾噗！啾啵！啾噜！啾噜噜……嗯啾！」亾v_asa4619亂小仓朝日亃「哈，不，不行了……哈，哈啊，嗯，咕……！」亾v_min6973亂柳之濑凑亃「啾啪！啾啵！啾啪，啾啪，啾噜噜」亾v_min6974亂柳之濑凑亃「啾啵！啾噗噗！啾噜噜！啾唔唔！」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H2"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min20d.png"]
-[voice storage="data11/ボイス/v_asa4620.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「出っ、ちゃ……あ、ふあああああっ！」インパクトの瞬間、湊が僕の顔を今世紀稀に見るドヤ顔（二回目）で見ていたのが悔しかった。
+亾v_asa4620亂小仓朝日亃「射、射了……啊，呼啊啊啊啊啊！」冲击的瞬间，我懊悔自己（第二次）让凑看到了自己本世纪罕见的享受的表情。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
@@ -884,71 +377,50 @@
 [image layer=base page=fore storage="data2/画像/ev/min20e.png"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/フラッシュh.png"]
-[voice storage="data11/ボイス/v_asa4621.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「やっ、んっ！　んんっ、やあっ……！　あ、あああああああっ！」
-[p]
-[voice storage="data1/ボイス/v_min6975.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んぐっ……じゅるるっ……んぐっ！　んぐ、ごく……ごくん……ちゅうぅ……」湊は二度目の限界を超えた僕の部分を吸い、最後の一滴まで絞りつくした。
-[p]
-[voice storage="data1/ボイス/v_min6976.ogg"]
-[cm]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ぷは……朝日、今度は量が少ないよ？」
-[p]
-[voice storage="data11/ボイス/v_asa4622.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「当たり前だってば……もう無理……」
+[image layer=13 page=fore storage="effect/僼儔僢僔儏H"]
+亾v_asa4621亂小仓朝日亃「呀，嗯！嗯，呀啊……！啊，啊啊啊啊啊！」亾v_min6975亂柳之濑凑亃「咕嘟……啾噜噜……咕嘟！咕嘟，咕嘟……咕嘟嗯……啾……」凑吸吮已经第二次超过临界点的我的部分，直到把最后一滴抽了出来。亾v_min6976亂柳之濑凑亃「呼啊……朝日，这次量怎么这么少？」亾v_asa4622亂小仓朝日亃「这当然了……已经不行了……」
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-というよりしばらく無理……明日もし湊が誘ってくれたとしても、ごめんなさいしよう……。
+不如说一时半会不行了……即使明天凑要求再来，只能对不起了……
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg21c.png"]
 [qlie tag="savefilter" arg="0"]
-[voice storage="data1/ボイス/v_min6977.ogg"]
-[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日ー、私の彼女になってくれる？」
+亾v_min6977亂柳之濑凑亃「朝日，能做我的女朋友吗？」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_6_0_14"]
-[voice storage="data11/ボイス/v_asa4623.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様とはお友達です……」
+亾v_asa4623亂小仓朝日亃「凑大人一直都是我的朋友……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
 [cm]
-湊から人生三度目の告白もされたけど、今度はお断りさせてもらった。
+被凑做了人生第三次的告白，但这次我只能敬谢不敏了。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [cm]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/シャッター縦"]
-[cm]
+[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -956,11 +428,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/Y12_01A.ks" target="*MAIN"]
+[jump storage="scenario/本編/y12_01a.ks" target="*MAIN"]

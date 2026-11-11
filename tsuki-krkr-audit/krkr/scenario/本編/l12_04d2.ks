@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"王は楽しむ\"|\"１２月下旬\""]
+[scenetitle arg="\"国王寻乐（法国作家维克多·雨果同名作品）\"|\"12月下旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -47,65 +47,57 @@
 [playbgm storage="data1/音楽/bgm01.ogg" vol="100" loop="true" time="800" pan="50" voltype="bgm"]
 [endif]
 [eval exp="0"]
-ただ先月までのやり取りも楽しかったし、ルナには「ルナ様」でいてもらうのもいいのかな。
+前几个月的彼此交往也很开心，让露娜继续做「露娜大人」也挺好的吧。
 [p]
 [facehide]
-[voice storage="data14/ボイス/v_yuu0817.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「じゃあ主じゅ……」
+亾v_yuu0817亂大藏游星亃「那就主从……」
 [p]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data1/ボイス/v_lun4786.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうだ。主従関係でいくなら部屋へ道具を取りに戻らないとな」
+亾v_lun4786亂樱小路露娜亃「对了，以主从关系进行的话，我就必须回房间去取道具呢」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun11b.png"]
 [playse storage="data5/効果音/se809.ogg" channel="1"]
 [cm]
-道具ってなに！？
+道具是什么！？
 [p]
 [font size="29:29"]
 [cm]
-なんだかとてもよくない響きがする。絶対にひどいことになる未来が想像できる。
+我有一种非常不好的预感，可以想象到未来绝对会变得很悲惨。
 [p]
 [font size="24:24"]
 [stopse channel="1"]
 [cm]
-それでも主従関係を選んでいいのかな。
+即使这样也要选择主从关系吗。
 [p]
 
 *SecneBack
 [msgshow]
-[link target="*Qsel1_0"]やっぱり普通がいい[endlink]
-[link target="*Qsel1_1"]それでも主従がいい[endlink]
+[link target="*Qsel1_0"]果然还是普通点好[endlink]
+[link target="*Qsel1_1"]主人和仆从的关系好[endlink]
 [p]
 *Qseldone_1
 [cm]
 [layopt layer=13 page=fore visible=false]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [layopt layer=13 page=fore visible=false]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -113,14 +105,11 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/L12_04D3.ks" target="*MAIN"]
+[jump storage="scenario/本編/l12_04d3.ks" target="*MAIN"]
 
 *Qsel1_0
 [call storage="scenario/select.ks" target="*L12_04D2_sel1_0"]

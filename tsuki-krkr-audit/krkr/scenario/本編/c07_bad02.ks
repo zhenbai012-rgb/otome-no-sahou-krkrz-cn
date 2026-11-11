@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="0"]
-[scenetitle arg="\"俺の○○○になれ\"|\"７月中旬\""]
+[scenetitle arg="\"成为我的○○○吧\"|\"7月中旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -14,7 +14,7 @@
 [qlie tag="syssub" name="Avg_Create"]
 [cm]
 [qlie tag="syssub" name="Avg_Free"]
-[jump storage="scenario/本編/H07_01B.ks" target="*MAIN"]
+[jump storage="scenario/本編/h07_01b.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -28,11 +28,11 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg26d.png"]
-桜屋敷を追いだされた僕は、夜の青山をひた歩いた。とりあえずりそなの下へ帰りたいけど、桜小路家から貸与されていた携帯電話は取りあげられてしまった。元々使っていた携帯電話は充電が切れていて電源が入らなかった。
+被樱公馆赶出来的我，在夜晚的青山里一个人走着。目前想回到里想奈那里去，但是忘记借樱小路家的手机了。原来用的手机充电器的线断了，充不了电。
 [p]
 [playbgm storage="data1/音楽/bgm32.ogg" time="2000"]
 [cm]
-当然、お金なんてあるはずもなく。このままじゃいけない。夜中に大きな荷物を抱えて、こんな場所を一人で歩いていたんじゃ職務質問される。
+当然，身无分文。这样下去可不行。大晚上的拿着这么大的行李，一个人走在这种地方，会被警察盘问的。
 [p]
 [cm]
 [cm]
@@ -42,8 +42,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg25d.png"]
-[voice storage="data11/ボイス/v_yuu0235.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はあはあ」
+亾v_yuu0235亂小仓朝日仐大藏游星亃「哈哈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -54,12 +53,11 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg24d.png"]
-[voice storage="data11/ボイス/v_yuu0236.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はあはあ」
+亾v_yuu0236亂小仓朝日仐大藏游星亃「哈哈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [cm]
-駅前まで来ればなんとかなるかなと思ったけど、終電も過ぎてるこの時間じゃ……。僕は途方に暮れかかっていた。
+虽然想着到了车站前总会有办法的，但是这个时间末班车都走了……我不知如何是好。
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
@@ -68,16 +66,12 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-もしも警察のご厄介になり、兄が出迎えになんて来た日には……。
+要是警察多管闲事，让哥哥过来接我的话……
 [p]
 [cm]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
-それだけは、それだけは避けないといけない……そうだ。渋谷なら夜中でも人が多いし、一人でいてもそれほど怪しまれないかもしれない。
-[p]
-[voice storage="data11/ボイス/v_yuu0237.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そうだ渋谷、いこう」
+至少这个、至少这个必须得避免……是的。晚上的涩谷也有很多行人，就算我这样一个人走着也不会看上去很奇怪。亾v_yuu0237亂小仓朝日仐大藏游星亃「是啊，涩谷，走吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -88,118 +82,69 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg27d.png"]
-[voice storage="data11/ボイス/v_yuu0238.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はあはあ」
+亾v_yuu0238亂小仓朝日仐大藏游星亃「哈哈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [cm]
-渋谷には確かに沢山ひとがいた。今日から夏休みなのか、男のひとも女のひとも沢山いた。学生らしきひとも社会人のひとも大勢いた。でも大きな荷物を抱えているひとはそんなにいなかった。それも、こんなに疲れきった顔で――誰も彼も楽しそうにしているこの街で――――僕の居場所なんてどこにもなかった。
-[p]
-[voice storage="data1/ボイス/v_x023001.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「あんちゃん」煤けた肌のボロをまとったおじさんだけが僕に声を掛けてくれた。
-[p]
-[voice storage="data1/ボイス/v_x023002.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「兄ちゃん、電車代くれや」残念、たかり目当てだった。
-[p]
-[voice storage="data11/ボイス/v_yuu0239.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ごめんなさい……お金はないんです」
+涩谷确实有很多人。因为今天放暑假了，有很多男男女女，像学生和社会人士也有很多。但是拿着这么多行李的人也不是很多啊。而且，这么疲惫的面孔――在这条街上，无论谁都是很快乐的样子――――哪儿都没有属于我的地方。亾v_x023001亂中年男性仐无家的孩子亃「小哥」褐色皮肤，穿polo衫的大叔和我打了声招呼。亾v_x023002亂中年男性仐无家的孩子亃「小哥，要坐电车吗」真遗憾，碰到抢钱的无赖了。亾v_yuu0239亂小仓朝日仐大藏游星亃「不好意思……我没有钱」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
-[voice storage="data1/ボイス/v_x023003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「あ？　金ない？」
-[p]
-[voice storage="data1/ボイス/v_x023004.ogg"]
-[cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「ああもしかしてあんちゃん家出か」そんな幸せな選択ができればよかったのだけど、僕にはそもそも帰る家がない。またりそなのお世話係になり、今度は本当に目指すものもなく無為な毎日を過ごすくらいなら。
-[p]
-[voice storage="data11/ボイス/v_yuu0240.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
+亾v_x023003亂中年男性仐无家的孩子亃「啊？没钱？」亾v_x023004亂中年男性仐无家的孩子亃「啊啊，难道说小哥你离家出走」如果有这么好的选择的话就好了，但是我的确无家可归。又到我照顾里想奈了，这次我就试试啥也不做就混日子会怎么样。亾v_yuu0240亂大藏衣远亃「…………」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
-[voice storage="data1/ボイス/v_x023005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「なんだったら俺ンとこ来るか？　ダンボールだけどよ、ハハッ」
-[p]
-[voice storage="data11/ボイス/v_yuu0241.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい……」
+亾v_x023005亂中年男性仐无家的孩子亃「那样的话要不要跟我来啊？只有纸箱哟，哈哈」亾v_yuu0241亂小仓朝日仐大藏游星亃「好的……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
-[voice storage="data1/ボイス/v_x023006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「あ？」
-[p]
-[voice storage="data11/ボイス/v_yuu0242.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お願いします」
+亾v_x023006亂中年男性仐无家的孩子亃「啊？」亾v_yuu0242亂小仓朝日仐大藏游星亃「那就拜托了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
-誰かに仕えているのは楽しかった。自分にはそれが合っているのかもしれない。桜屋敷での毎日が楽しすぎて、失ってしまったら急に全てががらんどうになった。ごめんなさい。いつでも笑っているためにちょっと現実逃避というインターバルをください。
-[p]
-[voice storage="data11/ボイス/v_yuu0243.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕、こう見えて料理も家事も得意なんです。ちょっといい家にお仕えしてた時期もあったんですよ」
+侍奉什么人的话会很开心，或许我正适合干这种事。在樱公馆每天都太开心了，忽然失去了一切就变得很空虚。对不起，为了能保持微笑，请给我点逃避现实的空间。亾v_yuu0243亂小仓朝日仐大藏游星亃「我虽然看上去这副样子，但是很擅长料理和做家务。曾经有段时间在个很好的家庭做过仆人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
-[voice storage="data1/ボイス/v_x023007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「あそう。すごいな兄ちゃん。そういやいい匂いするわ」
-[p]
-[voice storage="data11/ボイス/v_yuu0244.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「誠心誠意お尽くししますから」
+亾v_x023007亂中年男性仐无家的孩子亃「啊是嘛，好厉害的小哥啊。这么说来，你好香啊」亾v_yuu0244亂小仓朝日仐大藏游星亃「我会全心全意为您服务的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
-[voice storage="data1/ボイス/v_x023008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「おおそっかそっか。ところで兄ちゃん、なんかかわいい顔してんな」ぽんと尻を叩かれた。このひとが今日から僕の新しいご主人様……。
+亾v_x023008亂中年男性仐无家的孩子亃「哦哦是嘛是嘛。可是小哥，你怎么这么可爱呢」啪地拍了下我的屁股。从今天起这个男人就是我的新主人……
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
 [stopbgm]
-[voice storage="data1/ボイス/v_aeo3019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「屑が何をしている」
-[p]
-[voice storage="data11/ボイス/v_yuu0245.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「えっ」
+亾v_aeo3019亂大藏衣远亃「混蛋你在干什么」亾v_yuu0245亂小仓朝日仐大藏游星亃「诶」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_16"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [cm]
-え。
+诶。
 [p]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
 [cm]
-えええ。
+诶诶诶。
 [p]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
 [cm]
-ええええええ。
+诶诶诶诶诶诶。
 [p]
 [playse storage="data5/効果音/se812.ogg" channel="1"]
 [cm]
-なんでこんなところにお兄様が。天はここまで僕に試練を与えるのか。
+为什么哥哥会在这儿，老天爷尽然要考验我到这种程度。
 [p]
 [playbgm storage="data1/音楽/bgm05.ogg"]
-[voice storage="data1/ボイス/v_aeo3020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「末端とはいえ大蔵家の人間がこんな場所で恥を晒すな……屑が！」
+亾v_aeo3020亂大藏衣远亃「尽管你在末端，但是好歹是个大藏家的人，竟敢在大庭广众之下出洋相……垃圾！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
-[voice storage="data1/ボイス/v_x023009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「なんだテメエ！　カワイ子ちゃんを苛めるとご主人様の俺が容赦しねえぞ！」
+亾v_x023009亂中年男性仐无家的孩子亃「你个混蛋干嘛！作为主人，我可不允许你斥责我这么可爱的孩子啊！」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
@@ -207,108 +152,90 @@
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="effect/集中線1"]
+[image layer=13 page=fore storage="effect/廤拞慄1"]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se031.ogg" channel="2"]
-[fx kind="effect" motion="フラッシュ点滅2"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_l_0_0_07.png"]
 [playse storage="data5/効果音/se071.ogg" channel="1"]
-[voice storage="data1/ボイス/v_aeo3021.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クズがアァ――ッ！」
+亾v_aeo3021亂大藏衣远亃「你个畜生――！」
 [p]
 [font size="36:36"]
 [cm]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" motion="フラッシュ点滅"]
+[fx kind="effect" motion="僼儔僢僔儏揰柵"]
 [playse storage="data5/効果音/se11_34.ogg" channel="1"]
 [stopse channel="2"]
-[voice storage="data1/ボイス/v_x023010.ogg"]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「ぎゃいん！」
-[p]
-[voice storage="data11/ボイス/v_yuu0246.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ああっ」
+亾v_x023010亂中年男性仐无家的孩子亃「呀啊啊！」亾v_yuu0246亂小仓朝日仐大藏游星亃「啊啊」
 [p]
 [font size="24:24"]
 [faceimg file="大蔵遊星/ASA_F_6_1_15"]
-[voice storage="data1/ボイス/v_x023011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「ぎゃいん！　ぎゃいん！」
+亾v_x023011亂中年男性仐无家的孩子亃「呀啊啊！呀啊啊！」
 [p]
 [playse storage="data5/効果音/se111.ogg" channel="1"]
 [cm]
-新しいご主人様は僕を置いて去ってしまった。
+新主人弃我而去了。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data1/ボイス/v_aeo3022.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふん、屑が……だが遊星、貴様も屑だ。そこまで堕ちたか、殴る価値もない屑め……」
+亾v_aeo3022亂大藏衣远亃「哼，畜生……游星，你也是个垃圾。都堕落到这种程度了，连打你的价值都没有了，混蛋……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
-[voice storage="data11/ボイス/v_yuu0247.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
+亾v_yuu0247亂大藏衣远亃「…………」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [stopse channel="1"]
-[voice storage="data11/ボイス/v_yuu0248.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい」
+亾v_yuu0248亂小仓朝日仐大藏游星亃「是」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
-[voice storage="data11/ボイス/v_yuu0249.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「この身は少し、現世を生きるのに疲れました」
+亾v_yuu0249亂小仓朝日仐大藏游星亃「这个身体也有点，觉得生在这个世界上，有些累了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
-[voice storage="data1/ボイス/v_aeo3023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ん？」
+亾v_aeo3023亂大藏衣远亃「嗯？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[voice storage="data11/ボイス/v_yuu0250.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「何か役目をいただけないでしょうか。今いた家は追いだされてしまいました」
+亾v_yuu0250亂小仓朝日仐大藏游星亃「有什么工作吗，刚找到收留我的人却被赶跑了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
-[voice storage="data1/ボイス/v_aeo3024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふん、なるほどな……いいだろう、貴様には屑なりに使い途がある。だがその辛気臭い面ではどうにも使い勝手が悪いな」
+亾v_aeo3024亂大藏衣远亃「哼，原来如此啊……也行啊，你作为废物还是有点用的。但是看看你这副德性，怎么样都不想用你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[voice storage="data11/ボイス/v_yuu0251.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「申し訳ありません。笑顔にも少し疲れました」
+亾v_yuu0251亂小仓朝日仐大藏游星亃「真是非常抱歉，一直保持微笑有点累了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
-[voice storage="data1/ボイス/v_aeo3025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ちっ……」
+亾v_aeo3025亂大藏衣远亃「切……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
-[voice storage="data1/ボイス/v_aeo3026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「まあいい、俺は一週間ほど日本に滞在する。その間の世話を貴様が務めろ」
+亾v_aeo3026亂大藏衣远亃「也好，我在日本要呆一个星期，这期间你就伺候我吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[voice storage="data11/ボイス/v_yuu0252.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。ありがとうございます」
+亾v_yuu0252亂小仓朝日仐大藏游星亃「是的，非常感谢」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [cm]
@@ -317,131 +244,32 @@
 [image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
-こうして僕は再び兄の下で飼われることになった。才能のない僕は、兄に見るのも嫌がられて、すぐにまた別の場所へ移動させられると思っていた。けど兄は、この一週間は側においてくれた。でもその少し安らいだ一週間も、もうすぐ終わる。
+就这样，我就再次成为哥哥的侍从了。我没有才能，哥哥见我也烦，所以我想他可能很快就到别的地方去了。但是哥哥他这一星期一直在我身旁。不过这个稍微平静的一星期，也很快就会结束了。
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz09a.png"]
 [playbgm storage="data1/音楽/bgm34.ogg"]
-[voice storage="data11/ボイス/v_yuu0253.ogg"]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「本日は鎌倉野菜を中心としたメニューになります。メインは鶏もも肉のグリルです」
-[p]
-[voice storage="data11/ボイス/v_yuu0254.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「皮は剥いでありますので、普通よりもさっぱりとお召し上がりいただけると思います」
-[p]
-[voice storage="data1/ボイス/v_aeo3027.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふン、相変わらず料理だけは人並みにできるな」
-[p]
-[voice storage="data11/ボイス/v_yuu0255.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。ありがとうございます」
-[p]
-[voice storage="data1/ボイス/v_aeo3028.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だが俺の舌にちょうど合う味にはまだまだ遠い。俺が好む完璧な味付けを覚えろ」
-[p]
-[voice storage="data11/ボイス/v_yuu0256.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい、かしこまり……覚える？」僕の仕事は今日で終わりでは？　という目を向けると、兄は鶏肉を頬張りながら眉間に皺を寄せた。
+亾v_yuu0253亂小仓朝日仐大藏游星亃「今天的菜单是以镰仓蔬菜为主。主要是直火鸡腿肉排（注：镰仓蔬菜，镰仓农家产的比较高级的蔬菜）」亾v_yuu0254亂小仓朝日仐大藏游星亃「已经把皮去了，我认为比平时吃起来更方面些」亾v_aeo3027亂大藏衣远亃「哼，还跟以前一样，只有饭菜做得比一般人好」亾v_yuu0255亂小仓朝日仐大藏游星亃「是，谢谢您的夸奖」亾v_aeo3028亂大藏衣远亃「但是离我舌头喜欢的味道还是差得远啊，给我记住，我喜欢的完美的味道」亾v_yuu0256亂小仓朝日仐大藏游星亃「是的，明白了……记住？」我的工作不是今天就结束了吗？边想边看过去，哥哥正皱着眉头努力地吃着鸡肉。
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz09b.png"]
-[voice storage="data1/ボイス/v_aeo3029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「先日まで付きそわせていた専属の料理人が逃げた。一度調理ミスをした故に鉄板を叩きつけたら、それが不満だったようだ」
-[p]
-[voice storage="data1/ボイス/v_aeo3030.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「これで専属料理人が変わるのも三度目だが、いい加減俺の好みを叩きこむのも面倒だ……だが遊星、おまえなら俺から逃げたりはできまいよ」
-[p]
-[voice storage="data1/ボイス/v_aeo3031.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「屑の貴様でも、俺の好みを把握すること程度ならできるだろう。今日から俺に従え」兄は再び鶏肉にかぶりついた。もっしゃもっしゃと咀嚼した。
-[p]
-[voice storage="data11/ボイス/v_yuu0257.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お味の方はいかがでしょうか」
-[p]
-[voice storage="data1/ボイス/v_aeo3032.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「今しがた言ったばかりだが。俺の好みにはまだ遠い」
-[p]
-[voice storage="data11/ボイス/v_yuu0258.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「その好みを今から学ぼうと思いました。濃い味付けが良いでしょうか。素材を生かした味付けが良いでしょうか」
-[p]
-[voice storage="data1/ボイス/v_aeo3033.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「濃くしろ。美食家の連中に付きあってはいるが、俺は本来味付けだけなら泥臭いものが好みだ」
-[p]
-[voice storage="data11/ボイス/v_yuu0259.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。かしこまりました」
+亾v_aeo3029亂大藏衣远亃「前天，一直照顾我的厨师跑了。因为一次料理失误的原因，我拿铁板敲他了，好像对此很不满」亾v_aeo3030亂大藏衣远亃「算上这次的话，专用厨师都换了三次了，况且再调教人适应我的喜好也麻烦……所以游星，你就别从我这儿逃跑哦」亾v_aeo3031亂大藏衣远亃「就算你是个废物，也能够把握我喜欢的食物吧，今天开始侍奉我吧」哥哥又狠狠地咬了口鸡肉，滋滋地咀嚼着。亾v_yuu0257亂小仓朝日仐大藏游星亃「请问味道如何啊」亾v_aeo3032亂大藏衣远亃「刚才不是说过了吗，距离我喜欢的还差得远呢」亾v_yuu0258亂小仓朝日仐大藏游星亃「那我就从现在起学习怎样做才会让您喜欢，是不是味道重一点比较好呢，还是说保持食材的原味会比较好呢」亾v_aeo3033亂大藏衣远亃「味道重一点，虽然和美食家那些家伙打过交道，但比起原味我更喜欢重口味的」亾v_yuu0259亂小仓朝日仐大藏游星亃「好的，我明白了」
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz09c.png"]
-[voice storage="data1/ボイス/v_aeo3034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「あまり回数をかけ過ぎるな――貴様、なぜ笑っている」
-[p]
-[voice storage="data11/ボイス/v_yuu0260.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「幼い頃より数えて、お兄様から直接物事を教えていただいたのは二度目だったと覚えております」
-[p]
-[voice storage="data11/ボイス/v_yuu0261.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それ故に幼い頃を思いだし、懐かしんでおりました。あの日の桜は美しかったと」
-[p]
-[voice storage="data1/ボイス/v_aeo3035.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふン、気色の悪いやつめ。だが久しぶりに笑ったな。その顔を続けろ」
-[p]
-[voice storage="data11/ボイス/v_yuu0262.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。ありがとうございます、お優しい衣遠兄様」
-[p]
-[voice storage="data1/ボイス/v_aeo3036.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「近い将来、貴様をどう使うか、それとも手元に残すかはその時の便利さで決める」
-[p]
-[voice storage="data11/ボイス/v_yuu0263.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「かしこまりました。お気の召すままにこの身をお使いください、衣遠兄様」ただ贅沢を申して良いのなら、懐かしき日々を思いだせるあなたの側が好ましく思います。だけど彼が鬱陶しがるのはわかっていたから、結局僕は何も口にしなかった。
-[p]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「…………」
-[p]
-[voice storage="data1/ボイス/v_aeo3037.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ところで遊星、貴様は雌犬と呼ばれた母親の顔を覚えているか」
-[p]
-[voice storage="data11/ボイス/v_yuu0264.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「母ですか？　最近、成長するにつれてぼんやりとして参りましたが、それでも輪郭がはっきりする程度には」
-[p]
-[voice storage="data1/ボイス/v_aeo3038.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そうか……ならば忘れそうなときは、己の顔を無理矢理にでも笑わせ、鏡の前に立つといい」
-[p]
-[voice storage="data11/ボイス/v_yuu0265.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「私が母に似てきたのでしょうか？」
-[p]
-[voice storage="data1/ボイス/v_aeo3039.ogg"]
-[cm]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「生き写しと呼べる程度には……な」兄が母のことを嫌っていたのは知っている。それは事実のはずだ。にも関わらず、苛立たしく歪んでいるはずの表情を見上げてみれば、お兄さまは思いがけず──
+亾v_aeo3034亂大藏衣远亃「不要老让我重复同样的话――你为什么笑」亾v_yuu0260亂小仓朝日仐大藏游星亃「小的时候，哥哥当面教过的事都会在第二次重复的时候让我记住」亾v_yuu0261亂小仓朝日仐大藏游星亃「因此想到小时候的事了，好怀念啊，那一天樱花好美啊」亾v_aeo3035亂大藏衣远亃「哼，好恶心。不过是久违的微笑啊，就这么保持吧」亾v_yuu0262亂小仓朝日仐大藏游星亃「好的。非常感谢，温柔的衣远哥哥」亾v_aeo3036亂大藏衣远亃「将来的日子，怎么使唤你，或者说是否留在我身边，就看到时候是什么情况了」亾v_yuu0263亂小仓朝日仐大藏游星亃「明白了。这个身体将任由您差遣，衣远哥哥」说这是奢望也无所谓，能待在让我想起那怀念的日子的您的身边，真是太好了。但是我知道他对此感到不爽，结果我什么都没说出口。亂大藏衣远亃「…………」亾v_aeo3037亂大藏衣远亃「对了游星，你那个被叫做母狗的母亲的脸还记得吗」亾v_yuu0264亂小仓朝日仐大藏游星亃「母亲吗？最近随着成长，已经模模糊糊记不太清楚了，但是脸的轮廓却记得很清楚」亾v_aeo3038亂大藏衣远亃「是吗……那当你快忘记的时候，就算勉强，你也要笑着站到镜子前，这就能看到了」亾v_yuu0265亂小仓朝日仐大藏游星亃「我很像我的母亲吗？」亾v_aeo3039亂大藏衣远亃「可以说是一模一样啊……」我知道哥哥很讨厌我的母亲，这是个事实。但是，又不能让人看出焦躁而歪曲的表情，哥哥肯定这么想的──
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
-[voice storage="data1/ボイス/v_aeo3040.ogg"]
-[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふン。懐かしき日々……か」
+亾v_aeo3040亂大藏衣远亃「哼，令人怀念的日子……吗」
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
@@ -449,13 +277,12 @@
 [image layer=11 page=fore storage="data2/画像/bg/bg33c.png"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="data2/画像/effect/回想_白枠.png"]
+[image layer=13 page=fore storage="effect/夞憐_敀榞"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_3_0_06.png"]
-[voice storage="data1/ボイス/v_y090036.ogg"]
 [cm]
-「──────」
+亾v_y090036「──────」
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -506,4 +333,4 @@
 [layopt layer=10 page=fore visible=false]
 [savepoint arg="1"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/本編/H07_01B.ks" target="*MAIN"]
+[jump storage="scenario/本編/h07_01b.ks" target="*MAIN"]

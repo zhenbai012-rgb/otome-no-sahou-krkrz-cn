@@ -5,7 +5,7 @@
 [eval exp='"Scenario\\selectAfter.s"']
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
-[scenetitle arg="\"先輩朝日ちゃん失敗するの巻\"|\"１月上旬\""]
+[scenetitle arg="\"前辈朝日酱失败之卷\"|\"1月上旬\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -13,7 +13,7 @@
 [if exp="Q.ResultInt==1"]
 [qlie tag="syssub" name="SceneSkipMenu"]
 [if exp="Q.ResultBtnInt[0]==1"]
-[jump storage="scenario/アフター/L31_02E0.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02e0.ks" target="*MAIN"]
 [endif]
 [endif]
 [cm]
@@ -33,7 +33,7 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/cutin/cut015.png"]
 [playbgm storage="data1/音楽/bgm50.ogg"]
-１１時になったので、僕は紅葉さんと一緒にアトリエを出て、八十島さんに声を掛けてからキッチンへ向かった。樅山さんに家事をさせるなとルナは言っていたけど、何がどこまでできるかは知っておきたい。野菜の皮を剥いたり、皿洗い程度のことはできるはずだ。メイドなんだから、何もせずに他人の作った昼食を食べるなんて駄目だ。僕は鬼教官小倉朝日を目指して、厳しい先輩を心掛けることにした。
+到了11点，我和枞山小姐一起走出了工作室，叫上八十岛小姐去厨房。虽然露娜说过不要让枞山小姐做家务，但是我想了解一下她究竟能做哪些事。野菜剥皮、洗盘子这种小事应该能做吧。身为一个女仆，不能什么都不干就享用别人做好的午餐。我以魔鬼教官小仓朝日为目标，牢记着要做一个严厉的前辈。
 [p]
 [layopt layer=11 page=fore visible=false]
 [cm]
@@ -48,7 +48,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-ちなみに八十島さんの方は、僕とルナの小さな危惧を吹きとばすかのように、手抜きとは到底思えないレベルの掃除を一人で済ませていた。文句の付けようのない浴槽に仕上がっていた。今日の夜はこのお風呂に入れるのかと思うと気持ちが明るくなってくる。
+顺便说一下八十岛小姐那边，就像是要打消我和露娜的小小顾虑一般，毫无偷懒的迹象，一个人完成了扫除。浴槽清洗得让人无可挑剔，一想到今晚可以在这里泡澡就觉得心情愉快起来。
 [p]
 [cm]
 [cm]
@@ -59,153 +59,125 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg31a.png"]
-ただ、その日の最後にゆっくり入れるという恩恵はなくしてしまった。八十島さんがそれでいいなら、掃除は僕がするから代わってもらおうかなあ。
+只是，每天最后享受悠闲入浴的恩惠没有了。假如八十岛小姐同意的话，扫除由我来做，不知道能否和她交换顺序。
 [p]
 [layopt layer=7 page=fore left=$c_right top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_iyo31040.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「小倉先輩？　うっとりとした表情を浮かべてどうしたんですか？」
+亾v_iyo31040亂八十岛壹与亃「小仓前辈？一副神情恍惚的样子，您怎么了？」
 [p]
 [layopt layer=8 page=fore left=$c_left top=0]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_08.png"]
 [layopt layer=7 page=fore visible=false]
-[voice storage="data13/ボイス/v_asa31080.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ。あ、ご、ごめんなさい。それでは三人でお嬢様方の昼食を作りましょう」
+亾v_asa31080亂小仓朝日亃「哈。啊，对、对不起。那么我们三个人一起去给大小姐们做午餐吧」
 [p]
 [layopt layer=6 page=fore visible=false]
-[voice storage="data12/ボイス/v_iyo31041.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「料理は一番の得意科目……いよいよ、いよいよの本格的な出番が来たようね……」
+亾v_iyo31041亂八十岛壹与亃「做饭是我最拿手的科目……终于，壹与（终于）真正的出场机会到来了呢……（译注：“壹与”和“终于”同音）」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
 [cm]
-自分のあだ名を副詞と掛けましたか。お手軽でいいな。僕もそういうの欲しいなあ。
-[p]
-[voice storage="data13/ボイス/v_asa31081.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「今日のメニューはルナ様の希望もあって、ラム肉のソテーを作ります。野菜も欲しいので、ラタトゥイユとサラダも用意します」
+把自己的昵称用作副词吗？这么方便真好啊，我也想这样啊。亾v_asa31081亂小仓朝日亃「按照露娜大人的希望，今天的菜单以炒羊肉为主，因为她还想吃点蔬菜，所以我们也需要准备炖菜和沙拉」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31082.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「八十島さんはこれらの料理を作った経験がありますか？」
+亾v_asa31082亂小仓朝日亃「八十岛小姐有做过这些菜的经验吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「お嬢様の好みにもよりますが、自信はあります」
+亾v_iyo31042亂八十岛壹与亃「既然大小姐也喜欢这个，我很有自信」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31083.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「頼もしいですね。期待しています」
+亾v_asa31083亂小仓朝日亃「真是可靠呢，期待你的表现」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「先輩、質問です」
+亾v_mom31019亂枞山红叶亃「前辈，我有个问题」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_06.png"]
-[voice storage="data13/ボイス/v_asa31084.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「樅山さん。なんでしょう」
+亾v_asa31084亂小仓朝日亃「枞山小姐，什么问题」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ソテーやラタ、ト、ト、トゥイユってなんですか」
+亾v_mom31020亂枞山红叶亃「炒羊肉还有炖、炖、炖菜是什么呀」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_09.png"]
 [cm]
-まずそこからですか。
-[p]
-[voice storage="data12/ボイス/v_mom31021.ogg"]
-[cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ごめんなさい。精一杯お手伝いしますが、私の家庭科技術は、中学校の授業でしか包丁を握ったことがないレベルなんです」
+首先从那里开始吗？亾v_mom31021亂枞山红叶亃「对不起。虽然我也想尽全力帮忙，但是我的家务技术仅限于在中学课堂上握过菜刀的水平而已」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_08.png"]
-[voice storage="data12/ボイス/v_mom31022.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「知ってて当たり前のことがわからないんです。もうほんと女として許してください」
+亾v_mom31022亂枞山红叶亃「很多常识性的东西我都不知道，请原谅我这样的女生吧」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_16.png"]
 [cm]
-アトリエでは穏やかだったのに、気の毒なほど萎縮してる。どうやら彼女は自分の苦手分野を任されると、気持ちが逸ってしまう性格みたいだ。
+明明在工作室里很稳重，现在却可怜地退缩了。看起来她好像是那种遇到自己不擅长的任务就会手足无措的性格。
 [p]
 [cm]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_18.png"]
-[voice storage="data12/ボイス/v_mom31023.ogg"]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「こっふ……こぉーっふ……」
+亾v_mom31023亂枞山红叶亃「咳噗……咳——噗……」
 [p]
 [cm]
-その上で責任感はとても強いみたいだ。息が詰まりかけてる。
-[p]
-[voice storage="data13/ボイス/v_asa31085.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「樅山さん、いいんです。最初からひとつの料理を任せるつもりはありません。まずは補助的な役割を果たしてもらいます」
+尽管如此，她的责任感似乎非常强，但是被呛得难以呼吸。亾v_asa31085亂小仓朝日亃「枞山小姐，别担心，我一开始就没打算让你负责一道菜。首先完成一些打下手的工作吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ありがとうございます……ひたすらありがとうございます……」
+亾v_mom31024亂枞山红叶亃「非常感谢……真的非常感谢……」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_16.png"]
-[voice storage="data13/ボイス/v_asa31086.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんな萎縮せずに。できることしかお願いしませんから、もっと堂々としてください」
+亾v_asa31086亂小仓朝日亃「别害怕，我不会强人所难的，请再堂堂正正一点」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「そうそう、誰だって経験を積んで成長乙女になるものだから安心して。私も、モミモミをサポートするから」
+亾v_iyo31043亂八十岛壹与亃「对对，无论是谁都要积累一定的经验才能成长为少女，所以安心吧，我也会支持揉揉的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31087.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「モミモミ？」
+亾v_asa31087亂小仓朝日亃「揉揉？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「あ、ごめんなさい。私たちすぐに仲良くなっちゃって、お互いをあだ名で呼びあってるんです。私はイヨイヨ。この子は『もみ』山『もみ』葉で『モミモミ』です」
+亾v_iyo31044亂八十岛壹与亃「啊，对不起。我们很快就变得要好起来，互相之间以绰号相称。我是壹与壹与。她是『枞（揉）』山『红（揉）』叶，简称『揉揉』（注：“枞”和“红”的发音与“揉”相同）」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
@@ -213,9 +185,8 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_iyo31045.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「さ、モミモミ。自分の胸でも、もみもみして。なんだったら私の胸でも、もみもみして」
+亾v_iyo31045亂八十岛壹与亃「来吧，揉揉。揉一揉自己的胸部，或者揉一揉我的胸部」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -228,25 +199,19 @@
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_16.png"]
-[voice storage="data12/ボイス/v_mom31025.ogg"]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「イヨイヨ、ありがとう。いいよ、いいよ……イヨイヨをもみもみするの、すごくいいよ……」
+亾v_mom31025亂枞山红叶亃「壹与壹与，谢谢。太好了，太好了……揉着壹与壹与的感觉，真是太好了……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_iyo31046.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「あふっ、あふん！　モミモミは思ったより荒ぶり乙女ね……この野獣！　私と並べば美女と野獣！」
+亾v_iyo31046亂八十岛壹与亃「啊呜，啊嗯！揉揉是个比想象中更粗暴的少女呢……这个野兽！和我并列为美女与野兽！」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_04.png"]
 [cm]
-わあ、すごく仲良さそうで羨ましい。いいな！　同期っていいな！
-[p]
-[voice storage="data12/ボイス/v_yat31013.ogg"]
-[cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「あの、なんだか騒がしいようですが、真面目にやっていますか？」
+哇，看起来关系非常好，真让人羡慕。真好啊！同一届真好啊！亾v_yat31013亂山吹八千代亃「那个，好像有点吵闹，你们在认真工作吗？」
 [p]
 [layopt layer=9 page=fore visible=false]
 [cm]
@@ -259,8 +224,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31088.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、八千代さん。少し雑談が膨らんでしまいまして」
+亾v_asa31088亂小仓朝日亃「啊，八千代小姐。我们聊得有点过头了」
 [p]
 [layopt layer=8 page=fore left=$left top=0]
 [layopt layer=8 page=fore visible=true]
@@ -270,53 +234,44 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_yat31014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「美女と野獣という言葉が聞こえましたが」
+亾v_yat31014亂山吹八千代亃「我好像听到了美女与野兽这个词语」
 [p]
 [cm]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data12/ボイス/v_iyo31047.ogg"]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「はい。私が美女です」
+[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_02.png"]
+亾v_iyo31047亂八十岛壹与亃「是的，我是美女」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_mom31026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「私が野獣です」
+亾v_mom31026亂枞山红叶亃「我是野兽」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
-[voice storage="data12/ボイス/v_yat31015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「……？」
+亾v_yat31015亂山吹八千代亃「……？」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
+[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [cm]
-八千代さんは不思議そうな表情で顔を傾かせた。だけどそれも少しのこと、すぐにメイド長としての自分を取りもどした。
+八千代小姐带着不可思议的表情歪了歪头，不过也只有一瞬间，她马上就变回了作为女仆长的自己。
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data12/ボイス/v_yat31016.ogg"]
+[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_01.png"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「仲良くするのは結構ですが、業務中の私語はできるだけ慎むようにしてください」
-[p]
-[voice storage="data13/ボイス/v_asa31089.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありませんでした」
+亾v_yat31016亂山吹八千代亃「关系好没问题，但是在工作中少说悄悄话」亾v_asa31089亂小仓朝日亃「真是非常抱歉」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-僕が謝るのを見て、新人二人も頭を下げた。八千代さんはその眼ヂカラだけで緩んだ空気を引きしめるから凄い。さすがはこの屋敷に長く仕える最古参だ。
+看到我道歉，两位新人也低下了头。八千代小姐只用眼力就把松缓的气氛给绷紧了，真是厉害，不愧是这个公馆里工作最久的元老。
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
@@ -324,156 +279,137 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_yat31017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「なんだかいま、失礼なことを考えませんでした？」
+亾v_yat31017亂山吹八千代亃「总觉得你刚才是不是想了一些失礼的事情？」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data13/ボイス/v_asa31090.ogg"]
+[image layer=9 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いいえ。一番の古株で、しっかりしている八千代さんを見習わなければと思っただけです。本当です」
+亾v_asa31090亂小仓朝日亃「没有，我只是在想我必须向资历最老、工作认真的八千代小姐学习，真的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_yat31018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「私はまだ二十代です」
+亾v_yat31018亂山吹八千代亃「我才不过二十多岁」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data13/ボイス/v_asa31091.ogg"]
+[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_03.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「よく知っているつもりです」
+亾v_asa31091亂小仓朝日亃「我很清楚」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_yat31019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「よく知らなくて良いことです。他人の年齢を気にするのはやめてください。何故なら、この話をして得をするひとは誰もいないからです」
+亾v_yat31019亂山吹八千代亃「不用很清楚也可以。请不要过于关注他人的年龄，因为这种事情说了之后对谁也没有好处」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
+[image layer=9 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
 [cm]
-僕と二人の新人は再びすみませんと頭を下げた。
+我和两位新人再次低下了头。
 [p]
-[voice storage="data12/ボイス/v_yat31020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「樅山さんがここにいることをお嬢様はご存知なのですか？」
+亾v_yat31020亂山吹八千代亃「大小姐知道枞山小姐在这里吗？」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data13/ボイス/v_asa31092.ogg"]
+[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_02.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　あ、いえ、八十島さんや他の先輩方が昼食の準備をするのに、樅山さんだけ何もしないのも食事がしづらいかと思い……私が連れてきました」
+亾v_asa31092亂小仓朝日亃「诶？啊，不，我想着八十岛小姐以及其他前辈都在准备午餐，只有枞山小姐什么也不做的话，会不好意思吃饭的……我就把她也带来了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_yat31021.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「樅山さんに勉強をさせなくても良いのですか？　お嬢様は最初にそう仰っていたと思いますが」
+亾v_yat31021亂山吹八千代亃「不让枞山小姐学习也行吗？我记得大小姐最初是那样安排的」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data13/ボイス/v_asa31093.ogg"]
+[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_01.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「初日なのもあって、一度くらいは料理の現場も見ていただいた方がいいのではと思いました」
+亾v_asa31093亂小仓朝日亃「今天是第一天，我觉得至少在厨房观摩一次比较好」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31094.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「良くなかったでしょうか」
+亾v_asa31094亂小仓朝日亃「这样不好吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_yat31022.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いえ、小倉さんがそう判断したのなら、本日はそのやり方で進めてください」
+亾v_yat31022亂山吹八千代亃「不，既然小仓小姐如此判断，今天就请这样继续吧」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data12/ボイス/v_yat31023.ogg"]
+[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_00.png"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「小倉さんも今日から先輩です。私にあれやこれやと決めつけられては、やりにくい部分もあるでしょう。何かあれば、メイド長である私が責任の半分を持ちます」
+亾v_yat31023亂山吹八千代亃「小仓小姐从今天开始也是前辈了，如果这个那个都让我决定的话，有些事情也不好做吧。如果有什么事，作为女仆长我也会承担一半责任的」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data12/ボイス/v_yat31024.ogg"]
+[image layer=9 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ではこれから学院へ行ってきます。小倉さん、桜小路家のメイドとして恥ずかしくないように、二人を成長させてください」
+亾v_yat31024亂山吹八千代亃「那么我要去学校了。小仓小姐，为了不给樱小路家女仆蒙羞，让她们两个好好成长吧」
 [p]
 [layopt layer=9 page=fore visible=true]
 [layopt layer=9 page=fore visible=true]
-[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
-[voice storage="data13/ボイス/v_asa31095.ogg"]
+[image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_00.png"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
+亾v_asa31095亂小仓朝日亃「是」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[layopt layer=9 page=fore visible=false]
+[cm]
+久经沙场的强者说的话就是不一样。就像她曾经培养我一样，我也要把眼前的后辈们好好地培养起来。
+[p]
+[cm]
 [layopt layer=8 page=fore left=$c_left top=0]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_01.png"]
-[layopt layer=9 page=fore visible=false]
 [layopt layer=7 page=fore left=$c_right top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[cm]
-やはり歴戦の強者は言葉の重みが違う。彼女が僕を育ててくれたように、僕も目の前の後輩たちを立派に育ててみせよう。
-[p]
-[voice storage="data13/ボイス/v_asa31096.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「では改めて料理に戻りましょう。樅山さんはニンジンの皮を剥いてください」
+亾v_asa31096亂小仓朝日亃「那么重新回到做饭上吧，请枞山小姐剥一下胡萝卜皮」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「はい」
+亾v_mom31027亂枞山红叶亃「好的」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_05.png"]
-[voice storage="data13/ボイス/v_asa31097.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「八十島さんにはメインのソテーをお願いします。私は八十島さんの料理を見つつ、どの程度のものが作れるか確かめたいと思います」
+亾v_asa31097亂小仓朝日亃「请八十岛小姐炒一下主菜，我想看看你的烹饪水平，同时确认一下你能做到什么程度」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31048.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「よろしくお願いします」
+亾v_iyo31048亂八十岛壹与亃「请多关照」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31098.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「では始めましょう。道具の場所は今から説明します」
+亾v_asa31098亂小仓朝日亃「那么开始吧。我先说明一下各个厨具放的地方」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-他人の料理を桜屋敷で食べるのは久しぶりだ。良い出来を期待してもいいのかな？
+很久没在樱公馆吃过别人做的菜了，可以期待个好结果吧？
 [p]
 [cm]
 [cm]
@@ -489,147 +425,111 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31099.ogg"]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「おいしい！」
+亾v_asa31099亂小仓朝日亃「好吃！」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-八十島さんの料理は、豪快な火の使い方と繊細な手捌きが絶妙だった。
-[p]
-[voice storage="data13/ボイス/v_asa31100.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は[ruby text="ヴァンルージュ"]赤ワインのソースを作ろうと思っていたのですが、バジルのソースも良いですね。これはどこで学んだのですか？」
+八十岛小姐做的菜非常好吃，适当的火候和细腻的手法都堪称绝妙。亾v_asa31100亂小仓朝日亃「我本来想做红酒沙司，但是罗勒沙司也很不错呢，这是在哪儿学到的？（注：罗勒又名兰香，是一类可用于烹调的香草）」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「女性修行の時に、親切な料理人から教えてもらいました。その時に幾人もの男性から声を掛けられた話……聞きたいですか？」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31101.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「調理法は聞きたいのですが、雑談は八千代さんから怒られるので、また今度にしましょう」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31050.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「フフフ、小倉先輩ったら意地悪乙女……」
+亾v_iyo31049亂八十岛壹与亃「在做女孩子修行的时候，一个亲切的厨师教的。那时候有好几个男性向我搭讪……您想听吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
 [cm]
-もう一度味見してみると本当に美味しい。これなら僕が側につく必要は全くなさそうだ。八十島さんはいつまでルナ様にお仕えするつもりなんだろう。もし本人が希望するなら、お兄様に紹介しても良いくらいだ。
-[p]
-[voice storage="data13/ボイス/v_asa31102.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ではソテーはお任せしますね。一ヵ月の間はできるだけ私が側で見ていようと思いましたが、お嬢様方に希望された料理を全てこのレベルでこなせるのなら、キッチンそのものを任せてしまって良いかもしれません」
+亾v_asa31101亂小仓朝日亃「我想听做菜的方法，闲聊会被八千代小姐训斥的，下次再说吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_iyo31051.ogg"]
 [cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「いよいよ嬉しいけれど、私は料理人ではなくメイドが希望ですから……色々なことを命じてくださいね、先輩」
+亾v_iyo31050亂八十岛壹与亃「呵呵呵，小仓小姐真会戏弄人……」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
+[cm]
+又品尝了一次，真的很美味。这样一来我就完全没有必要贴在旁边了。八十岛小姐打算侍奉露娜大人到什么时候呢，如果她本人希望的话，把她介绍给哥哥大人也没问题。亾v_asa31102亂小仓朝日亃「那就把炒肉交给你了哦。本来打算这一个月内尽量在旁边看着，不过如果能把大小姐们想吃的饭菜全部做到这种水平的话，把这个厨房交给你看来也没问题」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_iyo31051亂八十岛壹与亃「虽然壹与壹与很高兴，但是我的志愿不是厨师而是女仆……请命令我做各种各样的事情吧，前辈」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
 [layopt layer=7 page=fore visible=false]
 [cm]
-本当に頼もしいひとが桜小路家へ来てくれた。これは後でルナに報告しないと。ただ、料理は専門じゃないと言っても、樅山さんの方は……。
+樱小路家真的来了个很靠谱的人，之后一定要把这件事报告给露娜。不过，尽管说了烹饪不是她的专业，枞山小姐那边……
 [p]
-[layopt layer=8 page=fore left=$center top=0]
-[layopt layer=8 page=fore visible=true]
-[layopt layer=8 page=fore visible=true]
-[image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_05.png"]
-[layopt layer=8 page=fore visible=true]
-[layopt layer=8 page=fore visible=true]
-[image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_18.png"]
-[voice storage="data12/ボイス/v_mom31028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ううっ、うっ、ううっ……うう、涙が……」
-[p]
+[cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/zzz39a.png"]
-[layopt layer=8 page=fore visible=false]
-[voice storage="data13/ボイス/v_asa31103.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「樅山さん、大丈夫ですか？　そんなに泣かないで」
+[facehide]
+亾v_mom31028亂枞山红叶亃「呜呜、呜、呜呜……呜呜，眼泪……」亾v_asa31103亂小仓朝日亃「枞山小姐，不要紧吧？别哭了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「私の目蓋を玉ねぎパウダーが霧のように覆って……ううっ、涙が止まりません……」
-[p]
-[voice storage="data13/ボイス/v_asa31104.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「こうして体を斜めにして切ります。そうすれば玉ねぎパウダーのダメージは比較的少量で済みます」
+亾v_mom31029亂枞山红叶亃「我的眼皮被雾一样的洋葱粉末覆盖了……呜呜，不停地流泪……」亾v_asa31104亂小仓朝日亃「这样斜着身子切，洋葱粉末的伤害就会比较少一点」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ぐすっ、あ、本当だ。ちょっとよくなったかもしれません」
+亾v_mom31030亂枞山红叶亃「咕嘶，啊，真的。可能稍微好一点了」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_09.png"]
-[voice storage="data13/ボイス/v_asa31105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「後は慣れるまでゴーグルをするという手もあります。そうすれば目に染みません」
+亾v_asa31105亂小仓朝日亃「以后在习惯之前还可以戴上护目镜，那样就不会进入眼睛了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data13/ボイス/v_asa31106.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ただこの場合の問題は、微塵切りが粗くなってしまったことですね……恐らく押しつぶすように包丁を動かしているので、べちょっとした仕上がりになったのだと思います」
+亾v_asa31106亂小仓朝日亃「不过现在的问题是，碎末切得太粗暴了……我觉得恐怕是因为用菜刀的动作是向下压的，才导致了不太好的结果」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ごめんなさい……慣れてなくてごめんなさい……ううう」
+亾v_mom31031亂枞山红叶亃「对不起……对不起我不习惯做这个……呜呜呜」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_06.png"]
-[voice storage="data13/ボイス/v_asa31107.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あれ？　半身にしても目に染みますか？」
+亾v_asa31107亂小仓朝日亃「哎呀？斜着身体也会进入眼睛吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_mom31032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「これは自分の不甲斐なさに思わず零した涙です……へっくしょ」
+亾v_mom31032亂枞山红叶亃「这是对自己的不中用情不自禁流下的眼泪……嘿、咳咻」
 [p]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_08.png"]
 [playse storage="data5/効果音/se141.ogg" channel="1"]
-[voice storage="data13/ボイス/v_asa31108.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あっ」
+亾v_asa31108亂小仓朝日亃「啊」
 [p]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="0" gy1="10" gz1="0"]
 [cm]
-[fx kind="ef01" file="effect/フラッシュ"]
+[fx kind="ef01" file="effect/僼儔僢僔儏"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -637,54 +537,43 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg31a.png"]
-くしゃみの直撃を受けて、微塵切りにした玉ねぎがとんでもないことになった。見た目的にも拡散という意味でも。
-[p]
-[voice storage="data12/ボイス/v_iyo31052.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「あら大変。お掃除して、もう一度切らなくちゃ」
+[faceimg show="true"]
+受到喷嚏的直击，切成碎末的洋葱惨遭毒手，不但面目全非而且四处飘散。亾v_iyo31052亂八十岛壹与亃「哎呀不好，必须打扫干净，再重新切一遍了」
 [p]
 [layopt layer=7 page=fore left=$c_right top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[cm]
 [layopt layer=8 page=fore left=$c_left top=0]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_16.png"]
-[voice storage="data12/ボイス/v_mom31033.ogg"]
-[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「本当に家事が苦手でごめんなさい。すぐに片付けます」
-[p]
-[voice storage="data13/ボイス/v_asa31109.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、いいですよ。掃除は私がしますから、樅山さんは新しい玉ねぎを――」
+亾v_mom31033亂枞山红叶亃「对不起我真的不擅长家务，马上收拾」亾v_asa31109亂小仓朝日亃「啊，没关系哦。我来打扫吧，枞山小姐拿个新的洋葱——」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君は何をしている」
+亾v_lun31043亂樱小路露娜亃「你在干什么」
 [p]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se234.ogg" channel="2"]
-[voice storage="data13/ボイス/v_asa31110.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あたっ」
+亾v_asa31110亂小仓朝日亃「新——」
 [p]
-[fx kind="effect" file="effect/effect01" motion="振動" shake="1" shake="1"]
+[fx kind="effect" file="effect/effect01" motion="怳摦"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [playse storage="data5/効果音/se107.ogg" channel="1"]
 [cm]
-らしい玉ねぎを出そうとしたら、突然後頭部からはたかれた。ルナだった。手には定規。キッチンへ来るとは思ってなかったから、完全に不意打ちだった。樅山さんと八十島さんも軽い驚き顔だ。
+的洋葱刚想拿出来，突然脑袋后面被敲了一下。原来是露娜，手里拿着直尺。没想到她会来厨房，结果完全被偷袭了。枞山小姐和八十岛小姐也略带惊讶。
 [p]
 [fx kind="effect" show="false"]
 [stopse channel="1"]
-[voice storage="data12/ボイス/v_lun31044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「アトリエに様子を見に行ってみれば二人がいないから、ここかとは思ったが……正解だったようだな」
+亾v_lun31044亂樱小路露娜亃「我去工作室察看的时候发现你们两个不在，就想是不是在这里……看来果然没错」
 [p]
 [camera gmode1="none"]
 [cm]
@@ -698,8 +587,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_lun31045.ogg"]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は紅葉に家事をさせなくていいと言ったはずだが」
+亾v_lun31045亂樱小路露娜亃「我应该说过不要让红叶做家务吧」
 [p]
 [layopt layer=1 page=fore left=$left top=0]
 [layopt layer=1 page=fore visible=true]
@@ -713,106 +601,86 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data13/ボイス/v_asa31111.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。ですが、だからといって何もさせないのも良くないと思い、どの程度のことができるのかの判断も含めて、補助的に私の手伝いをしていただきました」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31046.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「確かに教育は君に任せると言ったものの、それよりも大前提にある、私が決めた条件を無視されては困る」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31047.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「紅葉は今日から当家へ来て、明日には授業が始まるんだ。今は予習のための時間が一分でも惜しい」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31048.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「メイドとしての君に教育の方針があるのもわかるが、屋敷の家事と私の勉強と、どちらが大切か言ってみろ」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31112.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様の勉強です」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31049.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それでも君は自分がしたことを正しいと思うのか」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31113.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありませんでした。せめてルナ様に確認をしてからにするべきでした」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31050.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「わかればいい。後輩が出来たせいで、妙な責任感が生まれて、気持ちも浮付いているようだな」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data12/ボイス/v_lun31051.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今日の夜、メイドとしての仕事をひと通り終えたら、私の部屋へ来るように。久しぶりに朝日を叱る」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31114.ogg"]
-[cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「畏まりました」
+亾v_asa31111亂小仓朝日亃「是。不过就算这么说，我觉得什么都不做也不好，再加上为了检验她能做到什么程度，所以就让她帮我打下手了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-怒られてしまった。そういえば、ルナにからかわれることはあったけど、叱られるのは久しぶりかもしれない。うーん、ちょっと反省しないと……少し自信は付いてきたものの、僕は下から三番目の新人。まだ桜屋敷へ来て一年も経っていない。
-[p]
-[voice storage="data12/ボイス/v_lun31052.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「よし、じゃあ紅葉は私と一緒にアトリエへ来い。朝日と壱与は料理を続けて……」
+亾v_lun31046亂樱小路露娜亃「虽然我的确说过让你负责教育新人，但是比起那个来，还有个大前提是我决定的条件，无视这一点可真麻烦啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [cm]
-キッチンを出ようとしたルナが足を止めた。ラム肉のソテーが載った皿を見ている。
-[p]
-[voice storage="data12/ボイス/v_lun31053.ogg"]
-[cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ん、いい匂いだ。これを作ったのはどちらだ？」
+亾v_lun31047亂樱小路露娜亃「红叶今天来到这里，明天就要开始上课了，现在为了预习，即使一分钟也非常宝贵」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31115.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「この料理は八十島さんが作ったものです」
+亾v_lun31048亂樱小路露娜亃「我知道作为女仆，你有你的教育方针，但是公馆的家务和我的学习相比，哪个更重要，你说」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31112亂小仓朝日亃「露娜大人的学习」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31054.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうか。ふうん、見た目も美しいな。初日から大した腕前を見せてくれるじゃないか。壱与、誉める。いい出来だ」
+亾v_lun31049亂樱小路露娜亃「这样你还觉得自己的所作所为是正确的吗」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31113亂小仓朝日亃「真是非常抱歉，我至少应该先跟露娜大人确认一下」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31050亂樱小路露娜亃「知道就好。因为有了后辈的缘故而产生了奇怪的责任感，心情好像也有点忘乎所以了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_lun31051亂樱小路露娜亃「今天晚上，女仆的工作完成之后，到我房间里来。好久没有训斥朝日了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31114亂小仓朝日亃「明白了」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+被骂了一顿。说起来，虽然经常被露娜揶揄，但是好像很久没有被训斥过了。嗯，要稍微反省一下了……虽然多少有了点自信，但我也只不过是倒数第三低下的新人，来到樱公馆还不到一年。亾v_lun31052亂樱小路露娜亃「好，那么红叶和我一起去工作室，朝日和壹与继续做饭……」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+刚准备离开厨房，露娜忽然停下脚步，看着碟子里的炒羊肉。亾v_lun31053亂樱小路露娜亃「嗯，好香。这个是谁做的？」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
+亾v_asa31115亂小仓朝日亃「这道菜是八十岛小姐做的」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
+亾v_lun31054亂樱小路露娜亃「是吗。嗯，看着也不错呢。第一天就露了一手啊，壹与，我表扬你，做得不错」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -821,27 +689,23 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
-[voice storage="data12/ボイス/v_iyo31053.ogg"]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「やだ嬉しい。ルナ様に誉められてときめき乙女！」
+亾v_iyo31053亂八十岛壹与亃「啊，好开心。我是被露娜大人表扬的心跳少女！」
 [p]
 [playse storage="data5/効果音/se038.ogg" channel="1"]
-[voice storage="data12/ボイス/v_lun31055.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だが、朝日も料理の腕は一流だ」
+亾v_lun31055亂樱小路露娜亃「不过，朝日的厨艺也是一流的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[voice storage="data13/ボイス/v_asa31116.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は？」
+亾v_asa31116亂小仓朝日亃「哈？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
-[voice storage="data12/ボイス/v_lun31056.ogg"]
 [cm]
-[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「壱与も彼女を見習うといい。私は朝日の料理が大好きなんだ。今日の昼食は楽しみにしてる」
+亾v_lun31056亂樱小路露娜亃「壹与也可以向她学习，我很喜欢朝日做的菜。期待今天的午餐」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -849,43 +713,33 @@
 [layopt layer=1 page=fore visible=false]
 [layopt layer=8 page=fore visible=false]
 [cm]
-最後にそう言い残して、ルナは紅葉さんを連れていった。二人の前で叱った手前、フォローをしてくれたのか、ルナは僕の体面を仕事の内容で守ってくれた。主人としてルナに誉めてもらえるのは、恋人として喜んでもらえた時と、別の嬉しさがあった。今からでも、より愛情を込めて料理を作りたい。ただ……。八十島さんみたいな料理が上手な人に「僕を見習え」なんて言われると……プレッシャーがすごいよ、ルナ……。
-[p]
-[voice storage="data12/ボイス/v_iyo31054.ogg"]
-[cm]
-[font size=20 color=0xffffff]【八十島壱与】[/font][r]「きゃーっ！　恋の熱でこっちが焼け焦げ禿げそう！　伝わってくる二人の愛情素敵イイイィ！」
+露娜最后留下这句话之后，就带着红叶小姐走了。刚刚在二人面前训斥了我，然后又给我安慰吗？露娜在工作方面给了我面子。能得到作为主人的露娜的表扬，与作为恋人的她高兴的时候相比，这种快乐是不一样的。现在为时未晚，我要做出更加饱含爱意的饭菜，只是……对八十岛小姐这样的厨艺高手说了「要向我学习」之后……压力倍增啊，露娜……亾v_iyo31054亂八十岛壹与亃「呀！恋爱的热火都快把我烤成秃子了！厨房里洋溢着二人的爱情太美好了——！」
 [p]
 [layopt layer=7 page=fore left=$center top=0]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/伊代/iyo_s_0_0_02.png"]
 [cm]
-しかも惚気みたいな気持ちもバレてる。とても恥ずかしい。
+而且打情骂俏般的心情也暴露了，真是太丢人了。
 [p]
 [cm]
-[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
 [faceimg file="none"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 [fx kind="ef02" show="true"]
-[cm]
 [qlie tag="format" arg="clear:def"]
 [cm]
-[font size="24:24"]
-[fx kind="textani" clear="def"]
-[camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
+[layopt layer=12 page=fore visible=false]
+[layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]
+[qop name="env" arg="clear:def"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -893,11 +747,8 @@
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[layopt layer=8 page=fore visible=false]
-[layopt layer=9 page=fore visible=false]
-[layopt layer=10 page=fore visible=false]
+[stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
-[stopse channel="3"]
 ; engine include skipped: AVG/footer.s
-[jump storage="scenario/アフター/L31_02E0.ks" target="*MAIN"]
+[jump storage="scenario/アフター/l31_02e0.ks" target="*MAIN"]
