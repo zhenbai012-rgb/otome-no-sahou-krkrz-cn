@@ -18,313 +18,403 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=360 top=0]
 [image layer=base page=fore storage="data2/画像/bg/bg16a.png"]
 [playbgm storage="data1/音楽/bgm03.ogg"]
-亾v_asa4136亂小仓朝日亃「好棒！」
+[playse buf=0 storage="data11/ボイス/v_asa4136.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好棒！」
 [p]
 [layopt layer=1 page=fore visible=false]
+[playse buf=0 storage="data11/ボイス/v_asa4137.ogg"]
 [cm]
-亾v_asa4137亂小仓朝日亃「……很厉害哦？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……很厉害哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/朝日/asa_s_0_0_05.png"]
 [cm]
-改口了，因为一不小心用平常男性的声音说了出来。亾v_ufj4253亂尤希尔亃「当然的说……这种程度，一点问题都没有！」
+改口了，因为一不小心用平常男性的声音说了出来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4253.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「当然的说……这种程度，一点问题都没有！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_09.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_09.png"]
 [cm]
-句尾变成了「的说」。从这点就能明白，她已经相当努力了。想必现在心脏仍然跳得飞快，整个人都筋疲力尽了，辛苦了。休息室内，有的人庆祝出场结束，有的人互相大笑，也有的人如同尤希一样精疲力尽正在休息，现场呈现一种不能让对女子学校抱有幻想的男人看到的混沌（混乱）状态。其中，尤希……看上去根本不像在不久前如同纯白的天使一般登台亮相的人。为了便于行走，她和萨莎小姐一起把那个装饰品和易坏的部件全部卸了下来。尤希一边筋疲力尽地靠在椅子上，一边接过递过来的矿泉水喝了起来，是瑞士产的。亾v_ufj4254亂尤希尔亃「呼，真是的……这种、程度，交给、我、的话……根、根、根本，不在话下呢！」哆嗦着。亾v_asa4138亂小仓朝日亃「我还以为尤希习惯在人前接受欢呼声，听说在当地是个非常优秀的学生」
+句尾变成了「的说」。从这点就能明白，她已经相当努力了。想必现在心脏仍然跳得飞快，整个人都筋疲力尽了，辛苦了。休息室内，有的人庆祝出场结束，有的人互相大笑，也有的人如同尤希一样精疲力尽正在休息，现场呈现一种不能让对女子学校抱有幻想的男人看到的混沌（混乱）状态。其中，尤希……看上去根本不像在不久前如同纯白的天使一般登台亮相的人。为了便于行走，她和萨莎小姐一起把那个装饰品和易坏的部件全部卸了下来。尤希一边筋疲力尽地靠在椅子上，一边接过递过来的矿泉水喝了起来，是瑞士产的。
 [p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4254.ogg"]
 [cm]
-亾v_ufj4255亂尤希尔亃「你这说法，我对这种程度……怎么好像是我在回应你的说法一般呢……」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呼，真是的……这种、程度，交给、我、的话……根、根、根本，不在话下呢！」哆嗦着。
 [p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4138.ogg"]
 [cm]
-嗯。的确在哆嗦。亾v_ufj4256亂尤希尔亃「嘛，虽然我完全没有回应你的说法……但当模特还是第一次，应该是这样的吧」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_09.png"]
-[cm]
-啊，又改口了。亾v_ufj4257亂尤希尔亃「之后观看录像再研究如何改进吧，如果下次有机会应该还能做得更好。谁都无法第一次就游刃有余，这也是没有办法的」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
-[cm]
-亾v_ufj4258亂尤希尔亃「……就是稍微有那么一点点紧张」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_12.png"]
-[cm]
-亾v_asa4139亂小仓朝日亃「嗯，感觉不像是紧张呢，尤希你啊，倒像是感觉有点压力」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我还以为尤希习惯在人前接受欢呼声，听说在当地是个非常优秀的学生」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/朝日/asa_s_0_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4255.ogg"]
 [cm]
-亾v_asa4140亂小仓朝日亃「不是因为要面对观众而紧张，而是想着至今为止的种种努力想得太多而紧张，这样如何？」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
-[cm]
-亾v_ufj4259亂尤希尔亃「我不记得自己有过陷入多愁善感的感觉。嘛，假设，就算有那么一点点……」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「你这说法，我对这种程度……怎么好像是我在回应你的说法一般呢……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[cm]
+嗯。的确在哆嗦。
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4256.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嘛，虽然我完全没有回应你的说法……但当模特还是第一次，应该是这样的吧」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_09.png"]
+[cm]
+啊，又改口了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4257.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「之后观看录像再研究如何改进吧，如果下次有机会应该还能做得更好。谁都无法第一次就游刃有余，这也是没有办法的」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4258.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「……就是稍微有那么一点点紧张」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_12.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4139.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯，感觉不像是紧张呢，尤希你啊，倒像是感觉有点压力」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4140.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不是因为要面对观众而紧张，而是想着至今为止的种种努力想得太多而紧张，这样如何？」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_07.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4259.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我不记得自己有过陷入多愁善感的感觉。嘛，假设，就算有那么一点点……」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_00.png"]
 [cm]
 尤希对我微微招了下手，我以为有什么事，就把脸凑了过去。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_6_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_6_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4260.ogg"]
 [cm]
-亾v_ufj4260亂尤希尔亃「这里不方便说，之后在房间里说吧？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「这里不方便说，之后在房间里说吧？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_6_0_08.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_6_0_08.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4141.ogg"]
 [cm]
-亾v_asa4141亂小仓朝日亃「尤希」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「尤希」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [cm]
-即使尤希用美貌魅惑了众多男性，她依然是希望向我撒娇的恋人。亾v_lun5261亂樱小路露娜亃「尤希……呜哇，这家伙怎么了，一副软绵绵的样子」
+即使尤希用美貌魅惑了众多男性，她依然是希望向我撒娇的恋人。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun5261.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「尤希……呜哇，这家伙怎么了，一副软绵绵的样子」
 [p]
 [layopt layer=3 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_ufj4261.ogg"]
 [cm]
-亾v_ufj4261亂尤希尔亃「才没有」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「才没有」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_6_0_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_6_0_05.png"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [cm]
-不愧是尤希，虽说露娜大人差不多摸清尤希的本性了，但该装腔作势时还是会装腔作势，虽然只有一瞬间。亾v_lun5262亂樱小路露娜亃「首先恭喜你，听欢呼声，反响很不错」
+不愧是尤希，虽说露娜大人差不多摸清尤希的本性了，但该装腔作势时还是会装腔作势，虽然只有一瞬间。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun5262.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「首先恭喜你，听欢呼声，反响很不错」
 [p]
 [layopt layer=2 page=fore left=$c_right top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_05.png"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4262.ogg"]
 [cm]
-亾v_ufj4262亂尤希尔亃「你们那边也是，表现得非常抢眼。如果没有我的话，想必稳拿第一了吧」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「你们那边也是，表现得非常抢眼。如果没有我的话，想必稳拿第一了吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5263.ogg"]
 [cm]
-亾v_lun5263亂樱小路露娜亃「这么说来，尤希露出下流的双脚让观众一饱眼福从而获得欢呼声，这点倒是做得蛮成功的嘛」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「这么说来，尤希露出下流的双脚让观众一饱眼福从而获得欢呼声，这点倒是做得蛮成功的嘛」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4263.ogg"]
 [cm]
-亾v_ufj4263亂尤希尔亃「才不是！那只不过是一种姿势罢了！而且这本身根本不下流！」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「才不是！那只不过是一种姿势罢了！而且这本身根本不下流！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5264.ogg"]
 [cm]
-亾v_lun5264亂樱小路露娜亃「不不，说不定多亏了那双脚才能获得这全场最热烈的欢呼声，嘛，虽然只有那一瞬间。观众自始至终都在沸腾的也就只有看到我的服装时」
-[p]
-[layopt layer=3 page=fore visible=true]
-[layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
-[cm]
-亾v_ufj4264亂尤希尔亃「是啊，作为打前战的算是表现得不错。我很理解你想带热舞台气氛的苦心」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
-[cm]
-其他正在休息的学生们，一边用认真担心的眼神注意着事态的走向，一边看着我们。大家，对不起。这场面在我们班里可说是家常便饭。亾v_lun5265亂樱小路露娜亃「真是的，难得人家前来慰问……你在比赛之后也一成不变呢」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不不，说不定多亏了那双脚才能获得这全场最热烈的欢呼声，嘛，虽然只有那一瞬间。观众自始至终都在沸腾的也就只有看到我的服装时」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4264.ogg"]
 [cm]
-亾v_ufj4265亂尤希尔亃「如果是前来慰问的话，一开始直说不就好了」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「是啊，作为打前战的算是表现得不错。我很理解你想带热舞台气氛的苦心」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
 [cm]
-亾v_asa4142亂小仓朝日亃「露娜大人一开始就说了，说『恭喜您』。最先找茬的是尤希尔大人」
+其他正在休息的学生们，一边用认真担心的眼神注意着事态的走向，一边看着我们。大家，对不起。这场面在我们班里可说是家常便饭。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun5265.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「真是的，难得人家前来慰问……你在比赛之后也一成不变呢」
+[p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4265.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「如果是前来慰问的话，一开始直说不就好了」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4142.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人一开始就说了，说『恭喜您』。最先找茬的是尤希尔大人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/朝日/asa_s_0_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4266.ogg"]
 [cm]
-亾v_ufj4266亂尤希尔亃「朝日……你归根结底还是露娜的女仆啊，根本无法相信你」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「朝日……你归根结底还是露娜的女仆啊，根本无法相信你」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4267.ogg"]
 [cm]
-亾v_ufj4267亂尤希尔亃「……说到底，你不是快成为我的囊中之物了吗？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「……说到底，你不是快成为我的囊中之物了吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_00.png"]
 [cm]
-尤希的自信仍未崩溃，「获得最优秀奖的话就把朝日给我」，她把露娜大人曾说过的话摆在了她眼前。亾v_lun5266亂樱小路露娜亃「……最优秀奖是我的，这点是绝对不会让步的」
+尤希的自信仍未崩溃，「获得最优秀奖的话就把朝日给我」，她把露娜大人曾说过的话摆在了她眼前。
 [p]
-[layopt layer=3 page=fore visible=true]
-[layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5266.ogg"]
 [cm]
-露娜大人毫不动摇，微微呼出一口气。不过之后，她的脸上露出了少有的爽朗微笑。亾v_lun5267亂樱小路露娜亃「最优秀奖是我的，但是尤希很开心，有种久违的拼尽全力玩耍的感觉」
-[p]
-[layopt layer=3 page=fore visible=true]
-[layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
-[cm]
-亾v_ufj4268亂尤希尔亃「才不是玩耍，这次是玩真的」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_05.png"]
-[cm]
-亾v_lun5268亂樱小路露娜亃「我也是认真的，但是很少能遇见可以认真对决的对手呢」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……最优秀奖是我的，这点是绝对不会让步的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [cm]
-亾v_lun5269亂樱小路露娜亃「能有你这样的对手也是我的运气。我就只限在这里说说，当你对我说要离开瑞士来这里留学的时候，作为一起学习服装的对手，我认为没有人比你更值得信赖了」
+露娜大人毫不动摇，微微呼出一口气。不过之后，她的脸上露出了少有的爽朗微笑。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun5267.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「最优秀奖是我的，但是尤希很开心，有种久违的拼尽全力玩耍的感觉」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4268.ogg"]
 [cm]
-亾v_ufj4269亂尤希尔亃「什……什么嘛？说得我好像就要死了似的，为我送上最后的问候……还是说露娜你要死了？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「才不是玩耍，这次是玩真的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5268.ogg"]
 [cm]
-亾v_lun5270亂樱小路露娜亃「不是，有感而发而已。感动到自己也不禁认真起来了，而且尤希的服装非常棒」
-[p]
-[layopt layer=3 page=fore visible=true]
-[layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
-[cm]
-亾v_ufj4270亂尤希尔亃「是这样吗？」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_01.png"]
-[cm]
-亾v_lun5271亂樱小路露娜亃「啊啊，果然是我的前辈呢，值得竞争的对手」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我也是认真的，但是很少能遇见可以认真对决的对手呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5269.ogg"]
 [cm]
-被露娜大人赞赏，现在的尤希是什么样的心情呢。内心肯定非常复杂吧，明明把对方看得比自己高，但对方却以平等的立场对待自己。亾v_lun5272亂樱小路露娜亃「今后也一起制作优秀的服装吧」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「能有你这样的对手也是我的运气。我就只限在这里说说，当你对我说要离开瑞士来这里留学的时候，作为一起学习服装的对手，我认为没有人比你更值得信赖了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4269.ogg"]
 [cm]
-亾v_ufj4271亂尤希尔亃「当然」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「什……什么嘛？说得我好像就要死了似的，为我送上最后的问候……还是说露娜你要死了？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5270.ogg"]
 [cm]
-尤希就这样沉默了几秒。虽然我认为不会再说下去了，露娜大人也正返回瑞穗大人身边，但……亂尤希尔亃「…………」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_01.png"]
-[cm]
-亾v_ufj4272亂尤希尔亃「那、那个，露娜」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
-[cm]
-亾v_lun5273亂樱小路露娜亃「嗯？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不是，有感而发而已。感动到自己也不禁认真起来了，而且尤希的服装非常棒」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4270.ogg"]
 [cm]
-正准备回去的露娜大人听到挽留声而停下了脚步，但是发出那声音的主人，视线却在飘忽不定。亾v_ufj4273亂尤希尔亃「以前，你给我看过的……那个服装设计图的事」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「是这样吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_06.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5271.ogg"]
 [cm]
-亾v_lun5274亂樱小路露娜亃「嗯？啊啊，那个啊，真怀念。为什么现在提起这个？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊啊，果然是我的前辈呢，值得竞争的对手」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [cm]
-亾v_ufj4274亂尤希尔亃「我稍微想起来了一点，真的就只想起来了一点点……我认为老师们的评价都很高」
+被露娜大人赞赏，现在的尤希是什么样的心情呢。内心肯定非常复杂吧，明明把对方看得比自己高，但对方却以平等的立场对待自己。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun5272.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「今后也一起制作优秀的服装吧」
+[p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4271.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「当然」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_00.png"]
+[cm]
+尤希就这样沉默了几秒。虽然我认为不会再说下去了，露娜大人也正返回瑞穗大人身边，但……
+[p]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「…………」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4272.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那、那个，露娜」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5273.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？」
+[p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[cm]
+正准备回去的露娜大人听到挽留声而停下了脚步，但是发出那声音的主人，视线却在飘忽不定。
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4273.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「以前，你给我看过的……那个服装设计图的事」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5274.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？啊啊，那个啊，真怀念。为什么现在提起这个？」
+[p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4274.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我稍微想起来了一点，真的就只想起来了一点点……我认为老师们的评价都很高」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_05.png"]
 [cm]
 明明应该是第一次听说自己的服装设计图被拿去给瑞士学校的老师们看了，但她却一副镇定自如的样子。
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4275.ogg"]
 [cm]
-亾v_ufj4275亂尤希尔亃「他们没看走眼呢，因为成长后的露娜，现在掌握了不少能够画出优秀设计的实力」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「他们没看走眼呢，因为成长后的露娜，现在掌握了不少能够画出优秀设计的实力」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_08.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5275.ogg"]
 [cm]
-亾v_lun5275亂樱小路露娜亃「嗯，是吗，真怀念呢……有点害羞了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯，是吗，真怀念呢……有点害羞了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [cm]
-这些话就是尤希对露娜大人感觉低人一等的契机。然而现在大家都把话挑明了，说不定尤希会感到和露娜大人平等了一些。亾v_lun5276亂樱小路露娜亃「嗯。真有点不好意思啊，拿去请他们看的东西被表扬了，还是很高兴呢」
+这些话就是尤希对露娜大人感觉低人一等的契机。然而现在大家都把话挑明了，说不定尤希会感到和露娜大人平等了一些。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun5276.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯。真有点不好意思啊，拿去请他们看的东西被表扬了，还是很高兴呢」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_lun5277.ogg"]
 [cm]
-亾v_lun5277亂樱小路露娜亃「谢谢，那么接下来就该发表结果了。根据准备的情况，瑞穗先过去了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「谢谢，那么接下来就该发表结果了。根据准备的情况，瑞穗先过去了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4276.ogg"]
 [cm]
-亾v_ufj4276亂尤希尔亃「嗯，我也马上去舞台那边」一脸害羞的尤希，也对露娜大人露出了会心的微笑。
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嗯，我也马上去舞台那边」一脸害羞的尤希，也对露娜大人露出了会心的微笑。
 [p]
 [layopt layer=3 page=fore visible=false]
 [cm]
@@ -332,14 +422,14 @@
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
 [cm]
 围绕着尤希的所有状况都在向着积极的方向发展。
 [p]
 [layopt layer=2 page=fore left=640 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
 [cm]
 在登上舞台之前发生了许多，但就算是勉强参加了，也真是太好了。剩下的就是发表结果了。既然都走到这一步了，我希望尤希能获得优胜。在我心中最耀眼的毫无疑问是尤希，对我而言，这个事实是不容置疑的。不过就算如此，我还是希望她能获得更多的荣耀和称赞。
 [p]
@@ -355,264 +445,359 @@
 [playbgm storage="data1/音楽/bgm54.ogg"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [cm]
-站在她们前面的是举世闻名的时装设计师大藏衣远。不知是否因为这次的场合不是很严肃，所以女生的声援比较多，观众对此也抱有很高的期待。亾v_aeo3325亂大藏衣远亃「诸位学生，今天真是令我非常开心——老实说，我本来并没有抱有什么期待」
+站在她们前面的是举世闻名的时装设计师大藏衣远。不知是否因为这次的场合不是很严肃，所以女生的声援比较多，观众对此也抱有很高的期待。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3325.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「诸位学生，今天真是令我非常开心——老实说，我本来并没有抱有什么期待」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3326.ogg"]
 [cm]
-亾v_aeo3326亂大藏衣远亃「但是，这其中确有令人大开眼界的作品！但愿今后还能诞生出这样的作品！对于有才能的人，我希望能营造出一个在世界上比较容易脱颖而出的环境——那么」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「但是，这其中确有令人大开眼界的作品！但愿今后还能诞生出这样的作品！对于有才能的人，我希望能营造出一个在世界上比较容易脱颖而出的环境——那么」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [cm]
-哥哥拿着麦克风，准备发表结果。亾v_aeo3327亂大藏衣远亃「这次所有观众的票与我们评委的票放一起统计，通过独特的计算方法得出总分。当然，我们评委的分数更为重要，这点希望诸位谅解」
+哥哥拿着麦克风，准备发表结果。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3327.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「这次所有观众的票与我们评委的票放一起统计，通过独特的计算方法得出总分。当然，我们评委的分数更为重要，这点希望诸位谅解」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3328.ogg"]
 [cm]
-亾v_aeo3328亂大藏衣远亃「第一名和第二名作品的得票差别很细小，甚至可以并列第一，在我看来是场气势恢宏的对决。实际上各位观众都有相同的想法吧」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「第一名和第二名作品的得票差别很细小，甚至可以并列第一，在我看来是场气势恢宏的对决。实际上各位观众都有相同的想法吧」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3329.ogg"]
 [cm]
-亾v_aeo3329亂大藏衣远亃「因为最后票数并列，我的一票将会决定最后的优胜者」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「因为最后票数并列，我的一票将会决定最后的优胜者」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [cm]
 啊……
 [p]
 [stopbgm]
-[playse storage="data5/効果音/se134.ogg" channel="1"]
+[playse storage="data5/効果音/se134.ogg" buf="1"]
 [cm]
-这可不行，哥哥会把票投给谁，我早就知道了。一旦变为现实果然还是很可怕，伴随着音乐的响起，憧憬的三年学校生活开始逐渐崩溃。亾v_aeo3330亂大藏衣远亃「菲利亚·圣诞节·时装展，第一年的最优秀作品是——」
+这可不行，哥哥会把票投给谁，我早就知道了。一旦变为现实果然还是很可怕，伴随着音乐的响起，憧憬的三年学校生活开始逐渐崩溃。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3330.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「菲利亚·圣诞节·时装展，第一年的最优秀作品是——」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [cm]
-哥哥将手逐渐抬高，高高举起的手，以迅雷不及掩耳之势向下甩去。亾v_aeo3331亂大藏衣远亃「尤希尔·弗洛·让梅尔！你的作品！」
+哥哥将手逐渐抬高，高高举起的手，以迅雷不及掩耳之势向下甩去。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3331.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「尤希尔·弗洛·让梅尔！你的作品！」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [playbgm storage="data1/音楽/bgm54.ogg"]
-[playse storage="data5/効果音/se204.ogg" channel="1"]
+[playse storage="data5/効果音/se204.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_ufj4277.ogg"]
 [cm]
-亾v_ufj4277亂尤希尔亃「诶……」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「诶……」
 [p]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 [cm]
 尤希本人听到哥哥的票将会决出胜负，好像也做好了觉悟，一脸摸不着头脑的表情。
 [p]
+[playse buf=0 storage="data1/ボイス/v_ufj4278.ogg"]
 [cm]
-亾v_ufj4278亂尤希尔亃「呃……诶？」亾v_aeo3332亂大藏衣远亃「你在干什么，你获胜了，赶紧过来领奖状」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呃……诶？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3332.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「你在干什么，你获胜了，赶紧过来领奖状」
 [p]
 [layopt layer=4 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_ufj4279.ogg"]
 [cm]
-亾v_ufj4279亂尤希尔亃「是……」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「是……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
 [cm]
 让人无法相信这是刚才大胆地用竞走步伐登上舞台的模特一般，尤希安静地走上了领奖台。不久便来到了哥哥的面前，看着眼前的奖状不断眨着眼睛。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3333.ogg"]
 [cm]
-亾v_aeo3333亂大藏衣远亃「怎么了，收下啊。没什么丢人的，你是获胜者」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「怎么了，收下啊。没什么丢人的，你是获胜者」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3334.ogg"]
 [cm]
-亾v_aeo3334亂大藏衣远亃「有才能的人有权利获得胜利，你凭借这个才能赢得了荣耀，这是大家都认可的结果，并非是不被承认的胜利」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「有才能的人有权利获得胜利，你凭借这个才能赢得了荣耀，这是大家都认可的结果，并非是不被承认的胜利」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3335.ogg"]
 [cm]
-亾v_aeo3335亂大藏衣远亃「骄傲吧！那是一件非常优秀的服装！」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「骄傲吧！那是一件非常优秀的服装！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[playse storage="data5/効果音/se204.ogg" channel="1"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse storage="data5/効果音/se204.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_ufj4280.ogg"]
 [cm]
-亾v_ufj4280亂尤希尔亃「谢……」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「谢……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=2 page=fore left=0 top=1700]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_04.png"]
 [stopbgm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/ufj10a.png"]
-[stopse channel="1"]
-亾v_ufj4281亂尤希尔亃「非常……感谢」
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_ufj4281.ogg"]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「非常……感谢」
 [p]
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [cm]
 尤希没有逞强。在这么重要的场合，在众目睽睽之下，说出了心里话。我的女朋友是个喜欢撒娇的爱哭鬼，现在却露出了少女般坦率的表情。
 [p]
 [layopt layer=base page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_ufj4282.ogg"]
 [cm]
-亾v_ufj4282亂尤希尔亃「非常感谢……我感到非常光荣」在很厌恶的哥哥面前流泪，想必非常后悔在讨厌的哥哥面前落泪吧。在露娜大人、凑、瑞穗大人和其他从未见过她眼泪的人面前，不停地擦拭，也依旧有大颗大颗的眼泪落下。虽然本想让大家看到从容的举止，但是无法抑制对大家的感谢之情，尤希用手遮住了自己的脸。亾v_ufj4283亂尤希尔亃「呜咕，咕……非常、抱歉……请、稍等一下」亾v_aeo3336亂大藏衣远亃「切，虽然你很有才，但精神方面仍需成长。我讨厌流眼泪的女人」亾v_aeo3337亂大藏衣远亃「今天也有其它很优秀的服装，而你的衣服是其中最优秀的，不被这感动的家伙，我可不会认可他的优秀」亾v_aeo3338亂大藏衣远亃「只限今天让我以这样的姿势等待你的感动停止吧！这是我对才能的敬意！」亾v_ufj4284亂尤希尔亃「唔……呜，唔……非常、感谢……！」好奇怪啊，我想看到的是闪耀着荣耀的光辉、展现出最棒的笑容、微笑着的尤希。但是，我觉现在的尤希也是最美丽的。不过……哭完之后，我希望她能在那个时刻再度绽放笑容。
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「非常感谢……我感到非常光荣」在很厌恶的哥哥面前流泪，想必非常后悔在讨厌的哥哥面前落泪吧。在露娜大人、凑、瑞穗大人和其他从未见过她眼泪的人面前，不停地擦拭，也依旧有大颗大颗的眼泪落下。虽然本想让大家看到从容的举止，但是无法抑制对大家的感谢之情，尤希用手遮住了自己的脸。
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4283.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呜咕，咕……非常、抱歉……请、稍等一下」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3336.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「切，虽然你很有才，但精神方面仍需成长。我讨厌流眼泪的女人」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3337.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「今天也有其它很优秀的服装，而你的衣服是其中最优秀的，不被这感动的家伙，我可不会认可他的优秀」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3338.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「只限今天让我以这样的姿势等待你的感动停止吧！这是我对才能的敬意！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4284.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「唔……呜，唔……非常、感谢……！」好奇怪啊，我想看到的是闪耀着荣耀的光辉、展现出最棒的笑容、微笑着的尤希。但是，我觉现在的尤希也是最美丽的。不过……哭完之后，我希望她能在那个时刻再度绽放笑容。
 [p]
 [cm]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [stopbgm]
-[playse storage="data5/効果音/se204.ogg" channel="1"]
+[playse storage="data5/効果音/se204.ogg" buf="1"]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_08.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_08.png"]
 没过一会，虽然眼泪仍不断涌出，但已经慢慢停了下来，尤希终于接下了奖状。
 [p]
 [playbgm storage="data1/音楽/bgm54.ogg"]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
-哥哥收到了老师提示时间的表示，鼻子里哼了一声，再次拿起麦克风。亾v_aeo3339亂大藏衣远亃「让梅尔家的小妹妹，拥有才能的少女，我有个事想问你」
+哥哥收到了老师提示时间的表示，鼻子里哼了一声，再次拿起麦克风。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3339.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「让梅尔家的小妹妹，拥有才能的少女，我有个事想问你」
 [p]
 [layopt layer=4 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_ufj4285.ogg"]
 [cm]
-亾v_ufj4285亂尤希尔亃「诶？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「诶？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_07.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_07.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3340.ogg"]
 [cm]
-亾v_aeo3340亂大藏衣远亃「老实说，我很中意你的设计，但最初仍没打算把票投给你」亾v_aeo3341亂大藏衣远亃「但是这花……虽然这么一会儿就枯萎了」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「老实说，我很中意你的设计，但最初仍没打算把票投给你」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3341.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「但是这花……虽然这么一会儿就枯萎了」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
 哥哥把比赛途中落到地板上的花瓣拿给尤希看，指尖夹着在一瞬间光芒四射之后就枯萎掉的白色之花。
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore left=1600 top=0]
-[image layer=12 page=fore storage="data12/画像/cutin/cut001.png"]
+[image layer=12 page=fore storage="dpng_fixed/data12/画像/cutin/cut001.png"]
 [layopt layer=12 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_aeo3342.ogg"]
 [cm]
-亾v_aeo3342亂大藏衣远亃「这是瑞士的国花，雪绒花吧」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「这是瑞士的国花，雪绒花吧」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [layopt layer=12 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_aeo3343.ogg"]
 [cm]
-亾v_aeo3343亂大藏衣远亃「可能有些人不同意把花当作服装，但我不是。世界上的万物，如果人类可以穿得上，那就应该把它当作服装」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「可能有些人不同意把花当作服装，但我不是。世界上的万物，如果人类可以穿得上，那就应该把它当作服装」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3344.ogg"]
 [cm]
-亾v_aeo3344亂大藏衣远亃「何况这个花很美。如果是假花，想必我也不会感动吧。这是真正的鲜花，绽放出了光彩夺目的生命力」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「何况这个花很美。如果是假花，想必我也不会感动吧。这是真正的鲜花，绽放出了光彩夺目的生命力」
 [p]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
 尤希很困惑，听着哥哥的话，用一副很为难的表情点着头。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3345.ogg"]
 [cm]
-亾v_aeo3345亂大藏衣远亃「但这是夏季的花，你是怎么得到的？有认识的科学家吗」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「但这是夏季的花，你是怎么得到的？有认识的科学家吗」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj4286.ogg"]
 [cm]
-亾v_ufj4286亂尤希尔亃「那是……」尤希的目光飘向了观众席，哥哥也好像察觉到了，和她一样迅速望向周围。亾v_aeo3346亂大藏衣远亃「小仓朝日，是你吧，给我出来」叫我上去，我只是一个在幕后打下手的，可以登上这么华丽的舞台吗。亾v_aeo3347亂大藏衣远亃「你在干什么，时间紧迫，赶紧过来」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那是……」尤希的目光飘向了观众席，哥哥也好像察觉到了，和她一样迅速望向周围。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3346.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「小仓朝日，是你吧，给我出来」叫我上去，我只是一个在幕后打下手的，可以登上这么华丽的舞台吗。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3347.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「你在干什么，时间紧迫，赶紧过来」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
-结果哥哥发飙了，惹毛他可是很吓人的，我战战兢兢地登上了领奖台。亾v_aeo3348亂大藏衣远亃「刚才的话你也听到了吧，你替让梅尔家的小妹妹，给我解释下」
+结果哥哥发飙了，惹毛他可是很吓人的，我战战兢兢地登上了领奖台。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3348.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「刚才的话你也听到了吧，你替让梅尔家的小妹妹，给我解释下」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4143.ogg"]
 [cm]
-亾v_asa4143亂小仓朝日亃「是」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
 而且，全场观众都在倾听……所以必须得用麦克风进行说明吧。
 [p]
-[playse storage="data5/効果音/se608.ogg" channel="1"]
+[playse storage="data5/効果音/se608.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4144.ogg"]
 [cm]
-亾v_asa4144亂小仓朝日亃「首先，作为前提，这个花是『西洋薄雪草』……并不是大家普遍称呼的『雪绒花』」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「首先，作为前提，这个花是『西洋薄雪草』……并不是大家普遍称呼的『雪绒花』」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
-观众席骚动了起来，只有一个人例外——没有听我说明就看穿的尤希，一脸困扰的样子。亾v_asa4145亂小仓朝日亃「这花是与它属同种科目的名为『薄雪草』的花，只要在高山地区，除了瑞士，其它地方也会盛开，包括日本。只是，因为都在夏天盛开，所以是从同为高山地带，但是季节相反的南美邮寄过来的」
+观众席骚动了起来，只有一个人例外——没有听我说明就看穿的尤希，一脸困扰的样子。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4145.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这花是与它属同种科目的名为『薄雪草』的花，只要在高山地区，除了瑞士，其它地方也会盛开，包括日本。只是，因为都在夏天盛开，所以是从同为高山地带，但是季节相反的南美邮寄过来的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [cm]
-观众席又进一步骚动了起来，只有哥哥一人明白了。亾v_asa4146亂小仓朝日亃「不过是前一天……不，就是数分钟之前的事，用它能够使人联想到雪绒花，所以我觉得她很适合这个」
+观众席又进一步骚动了起来，只有哥哥一人明白了。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4146.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不过是前一天……不，就是数分钟之前的事，用它能够使人联想到雪绒花，所以我觉得她很适合这个」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3349.ogg"]
 [cm]
-亾v_aeo3349亂大藏衣远亃「原来如此，我明白了，就认可你花的功夫吧」亾v_aeo3350亂大藏衣远亃「但是为了以防万一，我先说在前头。可能这个点子会被照抄过去，能引发这种感动，是因为让梅尔家小妹妹的设计非常优秀的原因。其他人即使照猫画虎也只不过是小孩子玩过家家而已」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「原来如此，我明白了，就认可你花的功夫吧」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3350.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「但是为了以防万一，我先说在前头。可能这个点子会被照抄过去，能引发这种感动，是因为让梅尔家小妹妹的设计非常优秀的原因。其他人即使照猫画虎也只不过是小孩子玩过家家而已」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
 无法做到如出一辙，这是他想说的大部分意思，因为哥哥就是那样子，所以直到最后都没有注意到观众们内心的声音。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 我的说明结束之后，仪式照旧进行，哥哥继续发言。虽然我很迷茫是否应该继续站在这里，不过哥哥说在舞台侧面等着，所以我按他所说的站在这里。
 [p]
 [cm]
 [layopt layer=11 page=fore visible=false]
-亾v_aeo3351亂大藏衣远亃「那么最后请最优秀奖获得者发表感想，尤希尔·弗洛·让梅尔，向前一步走」
+[playse buf=0 storage="data1/ボイス/v_aeo3351.ogg"]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「那么最后请最优秀奖获得者发表感想，尤希尔·弗洛·让梅尔，向前一步走」
 [p]
 [layopt layer=4 page=fore visible=false]
 [cm]
@@ -620,7 +805,7 @@
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_6_0_08.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_6_0_08.png"]
 [cm]
 哥哥来到了我的旁边，虽然很害怕会受到什么惩罚，但现在感觉不到哥哥任何的压迫感。
 [p]
@@ -628,9 +813,10 @@
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=2 page=fore visible=false]
-亾v_aeo3352亂大藏衣远亃「游星」
+[playse buf=0 storage="data1/ボイス/v_aeo3352.ogg"]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「游星」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
@@ -638,156 +824,201 @@
 [image layer=11 page=fore storage="data2/画像/bg/bg20b.png"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-亾v_asa4147亂小仓朝日亃「呀」
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4147.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呀」
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-哥哥毫不留情地叫了我的本名。虽说舞台侧面没其他人，但还是好可怕。亾v_asa4148亂小仓朝日亃「是，什么事」
+哥哥毫不留情地叫了我的本名。虽说舞台侧面没其他人，但还是好可怕。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4148.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是，什么事」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3353.ogg"]
 [cm]
-亾v_aeo3353亂大藏衣远亃「关于胜负的那件事。这样吧，我同意你在这个学校上三年学；如果被周围的人发现的话……我会把它压下去，所以要尽快联系我」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「关于胜负的那件事。这样吧，我同意你在这个学校上三年学；如果被周围的人发现的话……我会把它压下去，所以要尽快联系我」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4149.ogg"]
 [cm]
-亾v_asa4149亂小仓朝日亃「是，非常感谢」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是，非常感谢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
 [cm]
-这到底是吹了什么风呢，哥哥的好意反而让我更觉得可怕了。亂大藏衣远亃「…………」
+这到底是吹了什么风呢，哥哥的好意反而让我更觉得可怕了。
 [p]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
-亾v_asa4150亂小仓朝日亃「…………」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
-[cm]
-亾v_asa4151亂小仓朝日亃「那个，衣远哥哥大人」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
-[cm]
-亾v_aeo3354亂大藏衣远亃「什么事」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「…………」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4150.ogg"]
 [cm]
-亾v_asa4152亂小仓朝日亃「能允许我问一个问题吗」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4151.ogg"]
 [cm]
-亾v_aeo3355亂大藏衣远亃「如果不是鸡毛蒜皮的小事，就当作胜利者的奖赏回答你吧」
-[p]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[cm]
-亾v_asa4153亂小仓朝日亃「好的，哥哥曾说过不会把票投给尤希吧」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个，衣远哥哥大人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3354.ogg"]
 [cm]
-亾v_asa4154亂小仓朝日亃「为什么会改变心意呢？」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「什么事」
+[p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4152.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「能允许我问一个问题吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3355.ogg"]
 [cm]
-亾v_aeo3356亂大藏衣远亃「哼，这种程度都不明白吗。弟弟啊，理由有三个，其一是看到了你的小聪明，真心实意地被感动到了」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「如果不是鸡毛蒜皮的小事，就当作胜利者的奖赏回答你吧」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4153.ogg"]
 [cm]
-亾v_asa4155亂小仓朝日亃「是」亾v_aeo3357亂大藏衣远亃「其二，来自各地担当评委的部分嘉宾，即使认可了让梅尔家的小妹妹，仍旧把票投给了『身为日本人』的樱小路。我讨厌局限在国籍上之类的愚蠢之人」
-[p]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[cm]
-原来还有这种事。那么真正算的话，得票还会更高一些……好厉害，尤希。亾v_aeo3358亂大藏衣远亃「最后一点，实际上这服装真的很不错，如果没有这一点，我明确表示会把票投给樱小路」
-[p]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[cm]
-亾v_asa4156亂小仓朝日亃「是，非常感谢，善良的衣远哥哥大人」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好的，哥哥曾说过不会把票投给尤希吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4154.ogg"]
 [cm]
-不过我认为结果就到此为止了，因为尤希的服装太漂亮了，这才是真正的理由。亾v_aeo3359亂大藏衣远亃「那个缝制我可以当作是你弄的吧？纸样像你的风格呢」
-[p]
-[layopt layer=4 page=fore visible=true]
-[layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[cm]
-亾v_asa4157亂小仓朝日亃「啊，是」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「为什么会改变心意呢？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3356.ogg"]
 [cm]
-亾v_aeo3360亂大藏衣远亃「还不赖。即使毕业后要用到你，也得先把你纳入视野中吧。为了这个，你就好好在这个学校拓展才能吧」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「哼，这种程度都不明白吗。弟弟啊，理由有三个，其一是看到了你的小聪明，真心实意地被感动到了」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4155.ogg"]
 [cm]
-亾v_asa4158亂小仓朝日亃「在哥哥大人底下……？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是」
 [p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
-[playse storage="data5/効果音/se134.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_aeo3357.ogg"]
 [cm]
-真是意外的提案，一度被舍弃的我将会被再次使用。亾v_asa4159亂小仓朝日亃「是。我很高兴能被衣远哥哥大人所认可」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
-[cm]
-亾v_aeo3361亂大藏衣远亃「哼，才不是认可，你就好好磨练你的手腕吧」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「其二，来自各地担当评委的部分嘉宾，即使认可了让梅尔家的小妹妹，仍旧把票投给了『身为日本人』的樱小路。我讨厌局限在国籍上之类的愚蠢之人」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
-[stopse channel="1"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
-即便如此，哥哥却不曾站在我的身边，虽然不能说出来，但现在这样我却很高兴。亾v_aeo3362亂大藏衣远亃「也有把你送到让梅尔家，使两家更紧密地结合在一起的方法呢」
+原来还有这种事。那么真正算的话，得票还会更高一些……好厉害，尤希。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3358.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「最后一点，实际上这服装真的很不错，如果没有这一点，我明确表示会把票投给樱小路」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4156.ogg"]
 [cm]
-亾v_asa4160亂小仓朝日亃「那个，这、这个……那个，尤希正准备说些什么，请听她讲话」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是，非常感谢，善良的衣远哥哥大人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[cm]
+不过我认为结果就到此为止了，因为尤希的服装太漂亮了，这才是真正的理由。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3359.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「那个缝制我可以当作是你弄的吧？纸样像你的风格呢」
+[p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4157.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，是」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3360.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「还不赖。即使毕业后要用到你，也得先把你纳入视野中吧。为了这个，你就好好在这个学校拓展才能吧」
+[p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4158.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「在哥哥大人底下……？」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse storage="data5/効果音/se134.ogg" buf="1"]
+[cm]
+真是意外的提案，一度被舍弃的我将会被再次使用。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4159.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是。我很高兴能被衣远哥哥大人所认可」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3361.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「哼，才不是认可，你就好好磨练你的手腕吧」
+[p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[stopse buf="1"]
+[cm]
+即便如此，哥哥却不曾站在我的身边，虽然不能说出来，但现在这样我却很高兴。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3362.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「也有把你送到让梅尔家，使两家更紧密地结合在一起的方法呢」
+[p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4160.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个，这、这个……那个，尤希正准备说些什么，请听她讲话」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_03.png"]
 [stopbgm]
 [cm]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 台上的尤希握着麦克风，准备在观众席前进行演讲。
@@ -797,7 +1028,7 @@
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 尤希，稍稍有点害羞，但又很兴高采烈。
 [p]
 [cm]
@@ -805,47 +1036,50 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/ufj10b.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
-至今为止一直憧憬着的荣耀舞台。她站在那个中心，笔直地看向前方。亾v_ufj4287亂尤希尔亃「能够获得最优秀奖，非常感谢大家，现在仍然感动不已」亾v_ufj4288亂尤希尔亃「能够获得这个奖，靠的当然不是我一个人的力量，还有大家的支持。对此我衷心地表示感谢」观众席响起了口哨声和欢呼声。尤希有着靓丽的外表，貌似很有人气。
+至今为止一直憧憬着的荣耀舞台。她站在那个中心，笔直地看向前方。
 [p]
-[playse storage="SE_僔儑乕_戝攺庤01" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_ufj4287.ogg"]
 [cm]
-亾v_ufj4289亂尤希尔亃「但是，可能会对难得的获奖泼冷水，我并不是如校长所说的那样，是个有才能的人」虽然这发言好像会刺激到旁边的那位，多少有点害怕，但哥哥依然在洗耳恭听。亾v_ufj4290亂尤希尔亃「我有一个旗鼓相当的对手，我和她比过数次，一次都不曾获胜。那个人开始被大家所认可的时候，被扔在一边的我也曾感到非常不安」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「能够获得最优秀奖，非常感谢大家，现在仍然感动不已」
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data1/ボイス/v_ufj4288.ogg"]
 [cm]
-亾v_ufj4291亂尤希尔亃「但是今天，比起她的服装来，我的服装第一次更加被人所认可，我相信自己的做法是正确的」亾v_ufj4291a亂尤希尔亃「这样我也能觉得自己和她站在了相同的舞台之上了。我的对手是位多才多艺的人，我想从今以后，她也会不断创作出很棒的设计，让我一直惊叹不已吧」亾v_ufj4292亂尤希尔亃「没有才能的我，会不断向她发起挑战，想必每次都会有不甘心的回忆吧，但我仍会不断去画设计，这就是人们所谓的努力，我会一直坚持下去」亾v_ufj4293亂尤希尔亃「这才是没有才能的我，能够如此闪耀的唯一理由」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「能够获得这个奖，靠的当然不是我一个人的力量，还有大家的支持。对此我衷心地表示感谢」观众席响起了口哨声和欢呼声。尤希有着靓丽的外表，貌似很有人气。
+[p]
+[playse storage="SE_僔儑ー_戝攺庤01" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_ufj4289.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「但是，可能会对难得的获奖泼冷水，我并不是如校长所说的那样，是个有才能的人」虽然这发言好像会刺激到旁边的那位，多少有点害怕，但哥哥依然在洗耳恭听。
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4290.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我有一个旗鼓相当的对手，我和她比过数次，一次都不曾获胜。那个人开始被大家所认可的时候，被扔在一边的我也曾感到非常不安」
+[p]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_ufj4291.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「但是今天，比起她的服装来，我的服装第一次更加被人所认可，我相信自己的做法是正确的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4291a.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「这样我也能觉得自己和她站在了相同的舞台之上了。我的对手是位多才多艺的人，我想从今以后，她也会不断创作出很棒的设计，让我一直惊叹不已吧」
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4292.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「没有才能的我，会不断向她发起挑战，想必每次都会有不甘心的回忆吧，但我仍会不断去画设计，这就是人们所谓的努力，我会一直坚持下去」
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj4293.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「这才是没有才能的我，能够如此闪耀的唯一理由」
 [p]
 [cm]
 [cm]
 [stopbgm]
-[playse storage="SE_攺庤_儂乕儖01" channel="1"]
+[playse storage="SE_攺庤_儂ー儖01" buf="1"]
 [layopt layer=13 page=fore visible=false]
-[stopse channel="1"]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/u12_02d.ks" target="*MAIN"]

@@ -18,16 +18,14 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
+[layopt layer=base page=fore visible=false]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="bg/寧愗傝懼傢傝夋柺_11寧"]
-[layopt layer=base page=fore visible=true]
-[layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
@@ -38,7 +36,7 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 因为在同一张床上，有凑睡在身旁……身边恋人的温存感，比什么都让人感到温暖。
 [p]
 [cm]
@@ -46,20 +44,33 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07a.png"]
-[playse storage="data5/効果音/se211.ogg" channel="1"]
-夜里互相玩弄，用嘴帮我做……这类事情，基本不是一天就结束了的，最近连续几天在继续着。昨天夜里认真地学习预习后睡觉了……然后到了早上。亾v_min6527亂柳之濑凑亃「哇……果然。小游，我还想他为什么从来都不朝这边睡……」
+[playse storage="data5/効果音/se211.ogg" buf="1"]
+夜里互相玩弄，用嘴帮我做……这类事情，基本不是一天就结束了的，最近连续几天在继续着。昨天夜里认真地学习预习后睡觉了……然后到了早上。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6527.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哇……果然。小游，我还想他为什么从来都不朝这边睡……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_03"]
+[playse buf=0 storage="data11/ボイス/v_asa4519.ogg"]
 [cm]
-亾v_asa4519亂小仓朝日亃「唔……唔嗯……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「唔……唔嗯……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_13"]
 [cm]
-被子被慢慢地剥走……还有些冷。闹钟还没有响，还想再在被子里……亾v_min6528亂柳之濑凑亃「……普普通通地把他叫起来应该也该腻了。带着这样的借口……诶，好大……」
+被子被慢慢地剥走……还有些冷。闹钟还没有响，还想再在被子里……
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6528.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……普普通通地把他叫起来应该也该腻了。带着这样的借口……诶，好大……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_11"]
 [cm]
-总觉得自己下半身凉凉的……早晨那个部分充血，说舒服倒是蛮舒服的。亾v_asa4520亂小仓朝日亃「……啊！凑、凑你……你在干什么？」
+总觉得自己下半身凉凉的……早晨那个部分充血，说舒服倒是蛮舒服的。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4520.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……啊！凑、凑你……你在干什么？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_35"]
 [stopbgm]
@@ -67,22 +78,68 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min13e.png"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [qlie tag="savefilter" arg="1"]
-亾v_min6529亂柳之濑凑亃「……你睡着就行了。这个？我让你舒畅一点哦？」
+[playse buf=0 storage="data1/ボイス/v_min6529.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……你睡着就行了。这个？我让你舒畅一点哦？」
 [p]
 [msgshow]
+[playse buf=0 storage="data11/ボイス/v_asa4521.ogg"]
 [cm]
-亾v_asa4521亂小仓朝日亃「舒，舒畅……这，一大早就……」亾v_min6530亂柳之濑凑亃「因为起得早了点，只要冲个澡就不会暴露的……啊呜」凑突然张开大口，把我的那个一半含在嘴里。温暖湿润的感觉包裹上来，产生的快感让我差点叫出来。亾v_min6531亂柳之濑凑亃「咕……嗯。如果每天不好好疼爱一下小游，就会不满足……啾」亾v_asa4522亂小仓朝日亃「这、这虽然……让我很高兴啊……呃，唔……呃」最近集中做了一生中最厉害的H的事情……射精的次数，也因为凑一直在帮我做，两只手都数不过来了。有时候大小姐们会对女仆同事们说『变憔悴了点啊』……凑就是如此好奇心旺盛。但她喜欢我的心意都传达给我了……被爱抚的时候，感到苦闷的同时，我也喜欢凑。亾v_min6532亂柳之濑凑亃「小游，这个圆滚滚的东西能吃吗？像糯米团子一样好好吃的样子……啊呜」亾v_asa4523亂小仓朝日亃「这、这不是吃的东西……哎呀……！」凑啊呜啊呜地用柔软的嘴唇爱抚着我的精囊，用柔韧的手撸动着肉棒。第一次时候的笨拙已经完全看不到了。亾v_min6533亂柳之濑凑亃「嗯唔……不要把我想得太H啊。是一直在让我着急的小游你的错啊」亾v_asa4524亂小仓朝日亃「呃……凑、凑你……太厉害了……哇……要、要去了……」亾v_min6534亂柳之濑凑亃「诶，这么快？最近总是只射一回就萎了。你要挺住啊」凑对我温柔地喝道，一把握住肉棒。我已经要射了，抓住床单后仰不断地颤抖着。亾v_asa4525亂小仓朝日亃「啊……啊……不、不行了……忍不住啊……这种……」亾v_min6535亂柳之濑凑亃「是吗……那，再射一次吧。快射吧，我挠我挠我挠」亾v_asa4526亂小仓朝日亃「呃……哇啊啊啊……！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「舒，舒畅……这，一大早就……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6530.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「因为起得早了点，只要冲个澡就不会暴露的……啊呜」凑突然张开大口，把我的那个一半含在嘴里。温暖湿润的感觉包裹上来，产生的快感让我差点叫出来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6531.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「咕……嗯。如果每天不好好疼爱一下小游，就会不满足……啾」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4522.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这、这虽然……让我很高兴啊……呃，唔……呃」最近集中做了一生中最厉害的H的事情……射精的次数，也因为凑一直在帮我做，两只手都数不过来了。有时候大小姐们会对女仆同事们说『变憔悴了点啊』……凑就是如此好奇心旺盛。但她喜欢我的心意都传达给我了……被爱抚的时候，感到苦闷的同时，我也喜欢凑。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6532.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「小游，这个圆滚滚的东西能吃吗？像糯米团子一样好好吃的样子……啊呜」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4523.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这、这不是吃的东西……哎呀……！」凑啊呜啊呜地用柔软的嘴唇爱抚着我的精囊，用柔韧的手撸动着肉棒。第一次时候的笨拙已经完全看不到了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6533.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯唔……不要把我想得太H啊。是一直在让我着急的小游你的错啊」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4524.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呃……凑、凑你……太厉害了……哇……要、要去了……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6534.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶，这么快？最近总是只射一回就萎了。你要挺住啊」凑对我温柔地喝道，一把握住肉棒。我已经要射了，抓住床单后仰不断地颤抖着。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4525.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……啊……不、不行了……忍不住啊……这种……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6535.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「是吗……那，再射一次吧。快射吧，我挠我挠我挠」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4526.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呃……哇啊啊啊……！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
@@ -90,44 +147,21 @@
 成为恋人，早上就给我做这种事情……这理所当然是幸福的，如同到了天国般名副其实的舒服。
 [p]
 [cm]
-亾v_min6536亂柳之濑凑亃「嗯……小游的萎下来了。为了让你快点变大，我含住吧。啊姆……啾噗……」
+[playse buf=0 storage="data1/ボイス/v_min6536.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯……小游的萎下来了。为了让你快点变大，我含住吧。啊姆……啾噗……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_15"]
+[playse buf=0 storage="data11/ボイス/v_asa4527.ogg"]
 [cm]
-亾v_asa4527亂小仓朝日亃「凑、凑……稍等一下，这么做自然……啊……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑、凑……稍等一下，这么做自然……啊……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_33"]
 [cm]
 ……被人爱着的时候，确实相当需要体力。我摸着凑的头，用爱抚表达自己感谢之情的同时，在混沌的意识中如此想到。
 [p]
-[qlie tag="format" arg="clear:def"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[cm]
-[layopt layer=13 page=fore visible=true]
-[layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/y11_02a.ks" target="*MAIN"]

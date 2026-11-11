@@ -22,9 +22,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [eval exp="1"]
 [jump target="*SecneBack"]
 [endif]
@@ -34,127 +34,232 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg58as.png"]
-[playse storage="data9/効果音/se727.ogg" channel="1" loop="infinity"]
-亾v_aeo31222亂大藏衣远亃「呀，今天好像相当热闹啊，平时的人品可以略窥一二」
+[playse storage="data9/効果音/se727.ogg" buf="1" loop="infinity"]
+[playse buf=0 storage="data12/ボイス/v_aeo31222.ogg"]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「呀，今天好像相当热闹啊，平时的人品可以略窥一二」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playbgm storage="data1/音楽/bgm34.ogg"]
+[playse buf=0 storage="data13/ボイス/v_x2831001.ogg"]
 [cm]
-亾v_x2831001亂露娜的父亲亃「嗯，大藏先生。今日没有委派代理，而是长子衣远大人亲自莅临，真是不胜荣幸」亾v_x2831002亂露娜的父亲亃「虽然给我出了各种各样的难题，但是今后我想和您构筑密切的关系。请别再给我强加太过离谱的要求了好吗」亾v_aeo31223亂大藏衣远亃「我弟弟的事情吗？正因为我想让关系更加密切，才把族人作为女婿送给你们家对吧。有什么不方便的地方吗」
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「嗯，大藏先生。今日没有委派代理，而是长子衣远大人亲自莅临，真是不胜荣幸」
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2831002.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「虽然给我出了各种各样的难题，但是今后我想和您构筑密切的关系。请别再给我强加太过离谱的要求了好吗」
+[p]
+[playse buf=0 storage="data12/ボイス/v_aeo31223.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「我弟弟的事情吗？正因为我想让关系更加密切，才把族人作为女婿送给你们家对吧。有什么不方便的地方吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[playse buf=0 storage="data13/ボイス/v_x2831003.ogg"]
 [cm]
-亾v_x2831003亂露娜的父亲亃「不，能够将『那个』大藏家的一员迎入我们家族，那是无上的光荣……但是在『级别』上鄙家的小女怎么看都不相称」亾v_x2831004亂露娜的父亲亃「把丑女硬塞给对我们有大恩的大藏家的话，当然会感到自卑吧。真是惭愧之至」
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「不，能够将『那个』大藏家的一员迎入我们家族，那是无上的光荣……但是在『级别』上鄙家的小女怎么看都不相称」
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data13/ボイス/v_x2831004.ogg"]
 [cm]
-亾v_aeo31224亂大藏衣远亃「嚯。你女儿是我的学生，她无论作为设计师还是模特，我对其才能评价很高。把我授予本学院最优秀奖的学生称作丑女，就好比说我没有看人的眼光一样，让我非常困扰」
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「把丑女硬塞给对我们有大恩的大藏家的话，当然会感到自卑吧。真是惭愧之至」
 [p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[stopse buf="1"]
+[playse buf=0 storage="data12/ボイス/v_aeo31224.ogg"]
 [cm]
-亾v_x2831005亂露娜的父亲亃「我内心也在思索，您为什么偏偏选中那个孩子。不，在这个高兴的日子就别说那种话了。我准备了自己最得意的好酒，希望您能谅解」亾v_x2831006亂露娜的父亲亃「这是我的内人。因为体弱多病的缘故，基本上没参加过这个赏樱会。我想她和衣远大人是初次见面，机会难得，请让她和您打个招呼」亾v_y3631001亂露娜的母亲亃「初次见面，前几天和您商量了女儿的事，真是非常感谢」亾v_y3631002亂露娜的母亲亃「我听说女儿要和正在照顾她的大藏家人订婚。我对于那个女儿进入一流家族后会不会因为样貌的原因受人蔑视而感到可怜……恳请您给予她温暖的守护」亾v_aeo31225亂大藏衣远亃「你说可怜，我从来没有用可怜的目光看过那么才貌双全的女性」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
-[cm]
-亾v_y3631003亂露娜的母亲亃「即便如此，她还是和其他人有所不同。在大藏家中会遭受何种对待，光是想想就觉得非常可怕……恳请您理解我作为母亲的心。那孩子太可怜了，我没有办法」亾v_aeo31226亂大藏衣远亃「哈哈……哈哈哈哈！原来如此，我终于理解了。那么在大藏家中，我会尽我所能地帮助她」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「嚯。你女儿是我的学生，她无论作为设计师还是模特，我对其才能评价很高。把我授予本学院最优秀奖的学生称作丑女，就好比说我没有看人的眼光一样，让我非常困扰」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data13/ボイス/v_x2831005.ogg"]
 [cm]
-亾v_y3631004亂露娜的母亲亃「非常感谢……我恳求您了。只要那孩子活着能够多得到一点普通人的幸福……我至今仍在祈祷」亾v_x2831007亂露娜的父亲亃「非常抱歉，内人又在说这种话……这件事到此为止。别让衣远大人感到不快」亾v_aeo31227亂大藏衣远亃「不，我这边还没有打算结束谈话」
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「我内心也在思索，您为什么偏偏选中那个孩子。不，在这个高兴的日子就别说那种话了。我准备了自己最得意的好酒，希望您能谅解」
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2831006.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「这是我的内人。因为体弱多病的缘故，基本上没参加过这个赏樱会。我想她和衣远大人是初次见面，机会难得，请让她和您打个招呼」
+[p]
+[playse buf=0 storage="data13/ボイス/v_y3631001.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的母亲】[resetfont][r]「初次见面，前几天和您商量了女儿的事，真是非常感谢」
+[p]
+[playse buf=0 storage="data13/ボイス/v_y3631002.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的母亲】[resetfont][r]「我听说女儿要和正在照顾她的大藏家人订婚。我对于那个女儿进入一流家族后会不会因为样貌的原因受人蔑视而感到可怜……恳请您给予她温暖的守护」
+[p]
+[playse buf=0 storage="data12/ボイス/v_aeo31225.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「你说可怜，我从来没有用可怜的目光看过那么才貌双全的女性」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[playse buf=0 storage="data13/ボイス/v_y3631003.ogg"]
 [cm]
-亾v_x2831008亂露娜的父亲亃「嗯？」亾v_aeo31228亂大藏衣远亃「实际上刚才一直在附近等候窥探介绍的时机。正如刚才的约定，我要尽我所能地帮助她」
+[font size=20 color=0xffffff]【露娜的母亲】[resetfont][r]「即便如此，她还是和其他人有所不同。在大藏家中会遭受何种对待，光是想想就觉得非常可怕……恳请您理解我作为母亲的心。那孩子太可怜了，我没有办法」
+[p]
+[playse buf=0 storage="data12/ボイス/v_aeo31226.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「哈哈……哈哈哈哈！原来如此，我终于理解了。那么在大藏家中，我会尽我所能地帮助她」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[playse buf=0 storage="data13/ボイス/v_y3631004.ogg"]
 [cm]
-亾v_aeo31229亂大藏衣远亃「游星，已经可以出来了。和樱小路的父母打个招呼」
+[font size=20 color=0xffffff]【露娜的母亲】[resetfont][r]「非常感谢……我恳求您了。只要那孩子活着能够多得到一点普通人的幸福……我至今仍在祈祷」
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2831007.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「非常抱歉，内人又在说这种话……这件事到此为止。别让衣远大人感到不快」
+[p]
+[playse buf=0 storage="data12/ボイス/v_aeo31227.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「不，我这边还没有打算结束谈话」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data13/ボイス/v_x2831008.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「嗯？」
+[p]
+[playse buf=0 storage="data12/ボイス/v_aeo31228.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「实际上刚才一直在附近等候窥探介绍的时机。正如刚才的约定，我要尽我所能地帮助她」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
+[playse buf=0 storage="data12/ボイス/v_aeo31229.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「游星，已经可以出来了。和樱小路的父母打个招呼」
 [p]
 [layopt layer=7 page=fore visible=false]
+[playse buf=0 storage="data13/ボイス/v_asa31735.ogg"]
 [cm]
-亾v_asa31735亂小仓朝日仐大藏游星亃「是。非常感谢您为我准备这个机会，衣远哥哥大人。然后，初次拜见，樱小路的家主大人以及尊夫人」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是。非常感谢您为我准备这个机会，衣远哥哥大人。然后，初次拜见，樱小路的家主大人以及尊夫人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_6_0_00.png"]
 [layopt layer=6 page=fore visible=false]
+[playse buf=0 storage="data13/ボイス/v_y3631005.ogg"]
 [cm]
-亾v_y3631005亂露娜的母亲亃「啊……」在还没打过招呼的父母面前，和恋人肌肤相亲会不会失礼呢。但我还是在挽着露娜胳膊的同时向他们致以问候，因为我想让露娜的父母更简单地明白我们的关系。亾v_asa31736亂小仓朝日仐大藏游星亃「我是大藏家的次子游星。我和露娜小姐将从今年起在同一所学校上学，在此之前一直以学习服装技术的学生身份交往着」
+[font size=20 color=0xffffff]【露娜的母亲】[resetfont][r]「啊……」在还没打过招呼的父母面前，和恋人肌肤相亲会不会失礼呢。但我还是在挽着露娜胳膊的同时向他们致以问候，因为我想让露娜的父母更简单地明白我们的关系。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa31736.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我是大藏家的次子游星。我和露娜小姐将从今年起在同一所学校上学，在此之前一直以学习服装技术的学生身份交往着」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
+[playse buf=0 storage="data13/ボイス/v_asa31737.ogg"]
 [cm]
-亾v_asa31737亂小仓朝日仐大藏游星亃「她才貌双全，包括性格，所以我提出了交往的请求，而她也给了我回应。为了同时得到父母的认可，我们今天过来问候了」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「她才貌双全，包括性格，所以我提出了交往的请求，而她也给了我回应。为了同时得到父母的认可，我们今天过来问候了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
+[playse buf=0 storage="data12/ボイス/v_lun31593.ogg"]
 [cm]
-亾v_lun31593亂樱小路露娜亃「父亲大人，母亲大人，很久没有这样直接见面了呢。我是露娜」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「父亲大人，母亲大人，很久没有这样直接见面了呢。我是露娜」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_6_0_01.png"]
+[playse buf=0 storage="data12/ボイス/v_lun31594.ogg"]
 [cm]
-亾v_lun31594亂樱小路露娜亃「这个人就是我选择的好人。前几天，我们提前一步去曼彻斯特和她的母亲大人打了招呼，那边也认可了我们的关系」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「这个人就是我选择的好人。前几天，我们提前一步去曼彻斯特和她的母亲大人打了招呼，那边也认可了我们的关系」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_6_0_00.png"]
 [cm]
-真是堂堂正正的说法呢，明明我的母亲大人一句话也没有说。不过我也觉得母亲大人肯定会认可的，既然我们都这样决定了，那就是事实。亾v_lun31595亂樱小路露娜亃「恳请父亲大人，以及母亲大人，请同意我们的关系」
+真是堂堂正正的说法呢，明明我的母亲大人一句话也没有说。不过我也觉得母亲大人肯定会认可的，既然我们都这样决定了，那就是事实。
+[p]
+[playse buf=0 storage="data12/ボイス/v_lun31595.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「恳请父亲大人，以及母亲大人，请同意我们的关系」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_6_0_01.png"]
+[playse buf=0 storage="data13/ボイス/v_x2831009.ogg"]
 [cm]
-亾v_x2831009亂露娜的父亲亃「我无所谓，不会反对的。但是，叫做游星君吗，你呢……和这个女儿结婚之后，你不会后悔吗，我很担心这个」亾v_x2831010亂露娜的父亲亃「如你所见，我女儿的发色、眼睛的颜色和你不同。只要和这个女儿走在一起，你将在多少人的注视下生活……」亾v_asa31738亂小仓朝日仐大藏游星亃「是的。被很多人守望着，受到同样数量的祝福，我想这样活下去」
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「我无所谓，不会反对的。但是，叫做游星君吗，你呢……和这个女儿结婚之后，你不会后悔吗，我很担心这个」
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2831010.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「如你所见，我女儿的发色、眼睛的颜色和你不同。只要和这个女儿走在一起，你将在多少人的注视下生活……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa31738.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的。被很多人守望着，受到同样数量的祝福，我想这样活下去」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [cm]
-听了我的回答之后，今后要叫父亲的这个人，目瞪口呆。当女儿找到恋人之后，做父亲的肯定会一直伤心。但是对不起，身为你女儿的这个优秀女性，我收下了。亾v_aeo31230亂大藏衣远亃「看来好像没有异议了呢。那么过一会儿，就以书面形式写下将来的婚约……嗯？」
+听了我的回答之后，今后要叫父亲的这个人，目瞪口呆。当女儿找到恋人之后，做父亲的肯定会一直伤心。但是对不起，身为你女儿的这个优秀女性，我收下了。
+[p]
+[playse buf=0 storage="data12/ボイス/v_aeo31230.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「看来好像没有异议了呢。那么过一会儿，就以书面形式写下将来的婚约……嗯？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[playse buf=0 storage="data13/ボイス/v_x2931001.ogg"]
 [cm]
-亾v_x2931001亂露娜的哥哥亃「露娜？是露娜吗？好久不见了，你怎么在这里？」亾v_lun31596亂樱小路露娜亃「哥哥大人，好久不见，自从我搬到樱公馆以后就没见过了对吧。今天为了向父亲大人介绍我的恋人而前来拜访」
+[font size=20 color=0xffffff]【露娜的哥哥】[resetfont][r]「露娜？是露娜吗？好久不见了，你怎么在这里？」
+[p]
+[playse buf=0 storage="data12/ボイス/v_lun31596.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哥哥大人，好久不见，自从我搬到樱公馆以后就没见过了对吧。今天为了向父亲大人介绍我的恋人而前来拜访」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_6_0_00.png"]
 [cm]
-啊，露娜的哥哥……虽然听说过，但是第一次见面。可以很干脆地说是个美男子，一副爽朗面容的好青年。亾v_x2931002亂露娜的哥哥亃「是吗，找了恋人了吗，是个相当优秀的人。另外，露娜的那个衣服呢？真是件非常漂亮的礼服！」亾v_lun31597亂樱小路露娜亃「是的。是我的恋人缝制的，是他把我的设计做成了礼服」
+啊，露娜的哥哥……虽然听说过，但是第一次见面。可以很干脆地说是个美男子，一副爽朗面容的好青年。
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2931002.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的哥哥】[resetfont][r]「是吗，找了恋人了吗，是个相当优秀的人。另外，露娜的那个衣服呢？真是件非常漂亮的礼服！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_lun31597.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「是的。是我的恋人缝制的，是他把我的设计做成了礼服」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_6_0_04.png"]
+[playse buf=0 storage="data13/ボイス/v_x2931003.ogg"]
 [cm]
-亾v_x2931003亂露娜的哥哥亃「大家从刚才就一直在看露娜哦，即使从远处看也非常显眼」亾v_x2831011亂露娜的父亲亃「什么？你看吧，这孩子的这样子果然很显眼，他们将会如何看待我呢——」亾v_x2931004亂露娜的哥哥亃「不是那样，父亲大人，你再仔细看看比较好。大家看到露娜穿着礼服的样子都非常向往」亾v_y3631006亂露娜的母亲亃「诶」
+[font size=20 color=0xffffff]【露娜的哥哥】[resetfont][r]「大家从刚才就一直在看露娜哦，即使从远处看也非常显眼」
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2831011.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「什么？你看吧，这孩子的这样子果然很显眼，他们将会如何看待我呢——」
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2931004.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的哥哥】[resetfont][r]「不是那样，父亲大人，你再仔细看看比较好。大家看到露娜穿着礼服的样子都非常向往」
+[p]
+[playse buf=0 storage="data13/ボイス/v_y3631006.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的母亲】[resetfont][r]「诶」
 [p]
 [stopbgm]
 [cm]
@@ -162,48 +267,76 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_6_0_00.png"]
+[playse buf=0 storage="data13/ボイス/v_x2431001.ogg"]
 [cm]
-亾v_x2431001亂青年男性A仐男客人亃「了不起！」
+[font size=20 color=0xffffff]【青年男性A＠男客人】[resetfont][r]「了不起！」
 [p]
 [playbgm storage="data1/音楽/bgm90.ogg"]
+[playse buf=0 storage="data13/ボイス/v_y3231002.ogg"]
 [cm]
-亾v_y3231002亂青年女性A仐女客人亃「好漂亮！」亾v_x2931005亂露娜的哥哥亃「多么优美啊！」看到这件衣服的话，无论谁都会变成这样。除了这对父母，其他人全部一目了然。「这件衣服太美了」还有「和这么漂亮的衣服相适的她本身更出色」等等。听到周围感动赞许的声音，露娜的父母无话可说了。露娜的哥哥走到颓然失去力气的父亲跟前向他搭话。亾v_x2931006亂露娜的哥哥亃「父亲大人，肯定是我们错了。不，我从很久以前就意识到了哦，所以早早地离开这个家开始一个人生活」亾v_x2931007亂露娜的哥哥亃「这么漂亮的女儿找到了恋人，父亲大人应该已经无憾了吧。在今天这个会场里面，她不是最闪耀的吗」亾v_x2831011a亂露娜的父亲亃「…………」亾v_y3631007亂露娜的母亲亃「露娜是……最闪耀的？超过任何人……在今天这个会场……」不，不只是今天。我的恋人从今以后也会更加璀璨夺目。但是作为恋人说那种话有点自鸣得意的感觉，我用力抱紧露娜的胳膊，仅仅向她一个人表达了我的心情。她的父母还是说不出话来，即便如此，看着他们就会明白，露娜现在已经不会被曾经长期禁闭她的人们觉得可怜了。或许是因为看到这个之后觉得已经足够了，我的哥哥捡起了手边的麦克风。亾v_aeo31231亂大藏衣远亃「聚集在这里的诸位，可以暂时配合一下我的余兴节目吗？实际上今天，为了向樱小露家的三女儿露娜小姐请求交往，我大藏衣远带着弟弟过来了」
+[font size=20 color=0xffffff]【青年女性A＠女客人】[resetfont][r]「好漂亮！」
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2931005.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的哥哥】[resetfont][r]「多么优美啊！」看到这件衣服的话，无论谁都会变成这样。除了这对父母，其他人全部一目了然。「这件衣服太美了」还有「和这么漂亮的衣服相适的她本身更出色」等等。听到周围感动赞许的声音，露娜的父母无话可说了。露娜的哥哥走到颓然失去力气的父亲跟前向他搭话。
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2931006.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的哥哥】[resetfont][r]「父亲大人，肯定是我们错了。不，我从很久以前就意识到了哦，所以早早地离开这个家开始一个人生活」
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2931007.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的哥哥】[resetfont][r]「这么漂亮的女儿找到了恋人，父亲大人应该已经无憾了吧。在今天这个会场里面，她不是最闪耀的吗」
+[p]
+[playse buf=0 storage="data13/ボイス/v_x2831011a.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的父亲】[resetfont][r]「…………」
+[p]
+[playse buf=0 storage="data13/ボイス/v_y3631007.ogg"]
+[cm]
+[font size=20 color=0xffffff]【露娜的母亲】[resetfont][r]「露娜是……最闪耀的？超过任何人……在今天这个会场……」不，不只是今天。我的恋人从今以后也会更加璀璨夺目。但是作为恋人说那种话有点自鸣得意的感觉，我用力抱紧露娜的胳膊，仅仅向她一个人表达了我的心情。她的父母还是说不出话来，即便如此，看着他们就会明白，露娜现在已经不会被曾经长期禁闭她的人们觉得可怜了。或许是因为看到这个之后觉得已经足够了，我的哥哥捡起了手边的麦克风。
+[p]
+[playse buf=0 storage="data12/ボイス/v_aeo31231.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「聚集在这里的诸位，可以暂时配合一下我的余兴节目吗？实际上今天，为了向樱小露家的三女儿露娜小姐请求交往，我大藏衣远带着弟弟过来了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
+[playse buf=0 storage="data12/ボイス/v_aeo31232.ogg"]
 [cm]
-亾v_aeo31232亂大藏衣远亃「借这个场合介绍一下，这是我的弟弟游星，以及弟弟一心向往的、为了和这个人结婚而找我商量的对象……露娜小姐」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「借这个场合介绍一下，这是我的弟弟游星，以及弟弟一心向往的、为了和这个人结婚而找我商量的对象……露娜小姐」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_6_0_07.png"]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [cm]
 总感觉现在正受到非常难为情的对待。我虽然很想低下头，但是又不能妨碍哥哥的厚意，只好在感受浑身发热的同时忍耐着这份难为情。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_6_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_6_0_03.png"]
+[playse buf=0 storage="data12/ボイス/v_aeo31233.ogg"]
 [cm]
-亾v_aeo31233亂大藏衣远亃「结果如大家所见，他们有了幸福的结局。为了给今日的赏樱会增光添彩，请诸位给予这两个年轻人的交往致以温馨的祝福」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「结果如大家所见，他们有了幸福的结局。为了给今日的赏樱会增光添彩，请诸位给予这两个年轻人的交往致以温馨的祝福」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
 在哥哥夸张的演技带领下，听众们也夸张地沸腾起来。我感觉真的就连站着也非常难受，没办法，很想逃走。
 [p]
-[playse storage="攺庤丒懙偭偨" channel="1"]
+[playse storage="攺庤・懙偭偨" buf="1"]
 [cm]
 「露娜现在怎么样呢」，我这么想着转头看她，结果她正笑眯眯地看着我的脸。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/ルナ/lun_m_6_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/ルナ/lun_m_6_0_04.png"]
 [cm]
 看来比起自己的难为情，她似乎更喜欢欣赏我困扰的表情，女人真强。
 [p]
@@ -212,32 +345,9 @@
 [qlie tag="branch1" arg=""]
 [qlie tag="branchjmp" arg=""]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [fx kind="ef02" show="true"]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/l33_02c1.ks" target="*MAIN"]

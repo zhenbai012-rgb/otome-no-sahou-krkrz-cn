@@ -18,9 +18,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -28,35 +28,54 @@
 [playbgm storage="data1/音楽/bgm22.ogg"]
 我现在，站在人生的十字路口上。露娜大人不在身边。本来时刻都必须在她身边的我，现在却离开教室而单独行动着。这是有原因的。我想去厕所……！
 [p]
-[playse storage="data5/効果音/se811.ogg" channel="1"]
+[playse storage="data5/効果音/se811.ogg" buf="1"]
 [cm]
 为什么说这是人生的十字路口呢，因为这是女校。虽然我想过不会到那种地步吧，但教室所在的楼层确实只有女厕所。虽然去教员室估计会有男厕所，但以这姿态进去很危险。虽说可以的话，我是尽可能想去找个没什么人去的男厕所，可实际上现在时间已经迫在眉睫了。量尺寸之前就已经有一波大浪袭来，让我都要哭出来了。要是现在开始在各个楼层寻找，结果怎么都找不到的话……又或者，在别的楼层，有更多女性的话……在教室里，露娜大人她们还在等我一起回家，总之不管是时间方面还是身体状况方面，都快到极限了。现在这层楼的厕所谁都不在……呜、呜呜呜呜……！只能丢车保帅了。我一边践踏着自己做为男性的尊严一边迈步进入了女厕所。
 [p]
-[playse storage="data5/効果音/se711.ogg" channel="1"]
+[playse storage="data5/効果音/se711.ogg" buf="1"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [stopbgm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/asa03a.png"]
-亾v_y010006亂女学生A亃「这个学校的厕所真漂亮啊。不愧是新建的，而且还很豪华哦」
+[playse buf=0 storage="data1/ボイス/v_y010006.ogg"]
+[font size=20 color=0xffffff]【女学生A】[resetfont][r]「这个学校的厕所真漂亮啊。不愧是新建的，而且还很豪华哦」
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm23.ogg"]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_y020007.ogg"]
 [cm]
-亾v_y020007亂女学生B亃「这个学校的建筑，江里口金属也参加了吧？真厉害呢，我们成松重工集团也分到了工程」亾v_y010007亂女学生A亃「这么一想就觉得用起来更顺手了呢，哦呵呵」为什么会变成这样……！
+[font size=20 color=0xffffff]【女学生B】[resetfont][r]「这个学校的建筑，江里口金属也参加了吧？真厉害呢，我们成松重工集团也分到了工程」
 [p]
-[playse storage="data5/効果音/se811.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_y010007.ogg"]
+[cm]
+[font size=20 color=0xffffff]【女学生A】[resetfont][r]「这么一想就觉得用起来更顺手了呢，哦呵呵」为什么会变成这样……！
+[p]
+[playse storage="data5/効果音/se811.ogg" buf="1"]
 [cm]
 进来的时候就只有我一个人。但当我把单间门关上之后，马上就有人接踵而来，两边的单间也都有人了，在洗手台边的两个女学生也闲聊得非常开心。呜呜呜……虽说这里是密室，只要沉浸在自己的世界里就可以了，但这个地方已经不只是让人觉得待着尴尬的程度了。用一句话来说就是害羞。明明是男的……却在女厕所……而且，要是在这里露馅的话……出去的时候要怎么办。女孩子是要擦一下的吧？即便是假装，弄出点声响会比较好吧。啊啊怎么办啊，脸好烫，已经什么都不知道了。我想赶紧解决完早点出去……拜托了大家，请留我一个人在这里吧。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_y010008.ogg"]
 [cm]
-亾v_y010008亂女学生A亃「哈，话说回来，好累啊。那个樱小路怎么回事，稍稍有那么点钱和才能就一副高人一等的样子么？」嗯？亾v_y020008亂女学生B亃「真是的。明明人家在跟她打招呼却一点都不热情，连一句寒暄都不会说吗？还是说是不打算与我们友好相处么？」亾v_y010009亂女学生A亃「哈～啊，不知道我的父亲能不能再努力一下，把那骄傲自大的樱小路家收作部下呢。嘛，即便是那样，我也可以和她友好相处哦？」亾v_y020009亂女学生B亃「不愧是江里口同学，真是温柔啊。也请和我友好相处吧，这三年间请多多指教了呢」
+[font size=20 color=0xffffff]【女学生A】[resetfont][r]「哈，话说回来，好累啊。那个樱小路怎么回事，稍稍有那么点钱和才能就一副高人一等的样子么？」嗯？
+[p]
+[playse buf=0 storage="data1/ボイス/v_y020008.ogg"]
+[cm]
+[font size=20 color=0xffffff]【女学生B】[resetfont][r]「真是的。明明人家在跟她打招呼却一点都不热情，连一句寒暄都不会说吗？还是说是不打算与我们友好相处么？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_y010009.ogg"]
+[cm]
+[font size=20 color=0xffffff]【女学生A】[resetfont][r]「哈～啊，不知道我的父亲能不能再努力一下，把那骄傲自大的樱小路家收作部下呢。嘛，即便是那样，我也可以和她友好相处哦？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_y020009.ogg"]
+[cm]
+[font size=20 color=0xffffff]【女学生B】[resetfont][r]「不愧是江里口同学，真是温柔啊。也请和我友好相处吧，这三年间请多多指教了呢」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=true]
@@ -66,18 +85,36 @@
 [p]
 [msgshow]
 [cm]
-那声音，是在教室里最先和露娜大人打招呼的……这种事不管在哪个世界都有，本来我觉得并不需要特别去在意。但是，如此明显的嫉妒，就有些考验我的忍耐力了。要是冲着自己来的话倒无所谓，但对象如果是自己所仰慕的人的话，原来会这么让人难过啊……亾v_y040001亂女学生D亃「话说，那少白头算什么嘛。还有那皮肤，很像个幽灵吧？眼睛又红，像个兔子似的！」亾v_y050001亂女学生E亃「感觉好像没朋友哦？像是那种把周围都用自己人填满的感觉？一个人逞什么强嘛，啊哈哈」…………露娜大人……我，没有办法说出自己能保护您这样的大话。但是，我发誓我很喜欢露娜大人。只要在您的身边，我一定是您的伙伴。真想尽快见到露娜大人，现在不是害羞的时候了，赶紧回去吧。亾v_y040002亂女学生D亃「但是那个佣人真是不妙啊，那么高的素质是怎么回事，简直像是偶像啊，那孩子绝对很受欢迎。男人就喜欢那种言听计从的类型嘛，我要是男人的话都想侵犯她了」亾v_y050002亂女学生E亃「啊，那种才糟糕吧。越是那种外表纯洁的人，内在才越像婊子啊。绝对是个把男人们吃干抹净的肉食系，20人对她来说是小菜一碟吧。如果她不是腹黑而是原装处女的话，那我实在是差的太远，干脆别做女人了」…………那个，对不起，我是处女。不如说，我根本不想失去自己的处女，一生都不想。但是请放心，我是男的，本来就不在女性社会之中，所以跟你们没什么女性阶级差距啦。…………呼……好想回到露娜大人的身边……亾v_lun0382亂樱小路露娜亃「朝日在吗？要让我等到什么时候，已经过了20分钟了哦。算了，我就在这儿等你！」哇啊啊啊啊啊，本人来了！
+那声音，是在教室里最先和露娜大人打招呼的……这种事不管在哪个世界都有，本来我觉得并不需要特别去在意。但是，如此明显的嫉妒，就有些考验我的忍耐力了。要是冲着自己来的话倒无所谓，但对象如果是自己所仰慕的人的话，原来会这么让人难过啊……
 [p]
-[playse storage="data5/効果音/se812.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_y040001.ogg"]
+[cm]
+[font size=20 color=0xffffff]【女学生D】[resetfont][r]「话说，那少白头算什么嘛。还有那皮肤，很像个幽灵吧？眼睛又红，像个兔子似的！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_y050001.ogg"]
+[cm]
+[font size=20 color=0xffffff]【女学生E】[resetfont][r]「感觉好像没朋友哦？像是那种把周围都用自己人填满的感觉？一个人逞什么强嘛，啊哈哈」…………露娜大人……我，没有办法说出自己能保护您这样的大话。但是，我发誓我很喜欢露娜大人。只要在您的身边，我一定是您的伙伴。真想尽快见到露娜大人，现在不是害羞的时候了，赶紧回去吧。
+[p]
+[playse buf=0 storage="data1/ボイス/v_y040002.ogg"]
+[cm]
+[font size=20 color=0xffffff]【女学生D】[resetfont][r]「但是那个佣人真是不妙啊，那么高的素质是怎么回事，简直像是偶像啊，那孩子绝对很受欢迎。男人就喜欢那种言听计从的类型嘛，我要是男人的话都想侵犯她了」
+[p]
+[playse buf=0 storage="data1/ボイス/v_y050002.ogg"]
+[cm]
+[font size=20 color=0xffffff]【女学生E】[resetfont][r]「啊，那种才糟糕吧。越是那种外表纯洁的人，内在才越像婊子啊。绝对是个把男人们吃干抹净的肉食系，20人对她来说是小菜一碟吧。如果她不是腹黑而是原装处女的话，那我实在是差的太远，干脆别做女人了」…………那个，对不起，我是处女。不如说，我根本不想失去自己的处女，一生都不想。但是请放心，我是男的，本来就不在女性社会之中，所以跟你们没什么女性阶级差距啦。…………呼……好想回到露娜大人的身边……
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0382.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日在吗？要让我等到什么时候，已经过了20分钟了哦。算了，我就在这儿等你！」哇啊啊啊啊啊，本人来了！
+[p]
+[playse storage="data5/効果音/se812.ogg" buf="1"]
 [cm]
 果然暂时还不想见面！总觉得你在身旁会很不好意思！
 [p]
 [cm]
 [stopbgm]
-[stopse channel="1"]
-[layopt layer=13 page=fore visible=true]
-[layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
+[stopse buf="1"]
+[layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=13 page=fore visible=false]

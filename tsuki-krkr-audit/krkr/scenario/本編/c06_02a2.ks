@@ -21,9 +21,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -32,13 +32,40 @@
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [endif]
 [eval exp="0"]
-亾v_asa1217亂小仓朝日亃「真是对不起，我果然还是对偶像没有兴趣」亾v_miz3099亂花之宫瑞穗亃「是吗？」我虽然有想让瑞穗大人高兴的想法，但是刚刚知道她讨厌撒谎，所以我还是老实回答了。亾v_asa1218亂小仓朝日亃「但是作为从事服装行业的人，我对衣服构造、表现手法，还有颜色的用法很有兴趣」亾v_miz3100亂花之宫瑞穗亃「啊，朝日是从那种角度来看的啊……嗯，那种享受的方式感觉也很有意思呢」亾v_asa1219亂小仓朝日亃「没错。所以，我虽然无法想象自己载歌载舞的场面，但是试着设计那样的服装的想法还是有的。最近做纸样的想法可能也有一点吧？」亾v_miz3101亂花之宫瑞穗亃「嗯，真有朝日风格呢。不过做衣服的话，朝日说不定也有可能去试穿吧？」亾v_asa1220亂小仓朝日亃「说的也是呢……虽然偶像的服装是很特殊的，不过若以此为主题制作服装的话，说不定会有试穿的机会」亾v_miz3102亂花之宫瑞穗亃「那么我期待着那一时刻的到来」在那之后瑞穗大人不知道是不是有什么顾虑，总之没有继续聊偶像的话题了。取而代之地，她问我了些关于憧憬的恋爱和过去的恋爱经历之类的事，这让我有些为难。因为我两方面都没有经验，所以没法回答。
+[playse buf=0 storage="data11/ボイス/v_asa1217.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真是对不起，我果然还是对偶像没有兴趣」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3099.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「是吗？」我虽然有想让瑞穗大人高兴的想法，但是刚刚知道她讨厌撒谎，所以我还是老实回答了。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1218.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「但是作为从事服装行业的人，我对衣服构造、表现手法，还有颜色的用法很有兴趣」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3100.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊，朝日是从那种角度来看的啊……嗯，那种享受的方式感觉也很有意思呢」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1219.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没错。所以，我虽然无法想象自己载歌载舞的场面，但是试着设计那样的服装的想法还是有的。最近做纸样的想法可能也有一点吧？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3101.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「嗯，真有朝日风格呢。不过做衣服的话，朝日说不定也有可能去试穿吧？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1220.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「说的也是呢……虽然偶像的服装是很特殊的，不过若以此为主题制作服装的话，说不定会有试穿的机会」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3102.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「那么我期待着那一时刻的到来」在那之后瑞穗大人不知道是不是有什么顾虑，总之没有继续聊偶像的话题了。取而代之地，她问我了些关于憧憬的恋爱和过去的恋爱经历之类的事，这让我有些为难。因为我两方面都没有经验，所以没法回答。
 [p]
 [cm]
 [stopbgm]
-[layopt layer=13 page=fore visible=true]
-[layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
+[layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 ; engine include skipped: AVG/footer.s

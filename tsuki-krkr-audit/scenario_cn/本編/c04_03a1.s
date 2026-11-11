@@ -26,7 +26,7 @@
 
 
 
-\sub,@@!SceneSkipMenu,,__SSText,"bg/BG13a","嶗彫楬ルナ乛柳ヶ瀬湊乛名波七愛"
+\sub,@@!SceneSkipMenu,,__SSText,"bg/BG13a","嶗彫楬ルナ／柳ヶ瀬湊／名波七愛"
 \if,ResultBtnInt[0]==1\then
 	\cal,AVG_SceneOnSkip=0
 	\sub,@@!FilejumpName,self,SelfFileName
@@ -72,7 +72,7 @@
 ^music01,file:BGM12,loop:infinity,vol:100,pan:50,time:1000,delay:0,seek:0,voltype:bgm
 ^se01,file:none,loop:false,vol:100,pan:50,time:0,delay:0,seek:0,voltype:se
 ^se02,file:none,loop:false,vol:100,pan:50,time:0,delay:0,seek:0,voltype:se
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲:$4,wait:click:300,pri:990,bgcolor:$000000,autowait:true
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲:$4,wait:click:300,pri:990,bgcolor:$000000,autowait:true
 
 
 
@@ -137,8 +137,8 @@
 
 
 
-亾v_asa0505
-亂小仓朝日亃
+％v_asa0505
+【小仓朝日】
 「凑大人。我决定留在教室」
 ^chara07,file5:00
 
@@ -155,16 +155,16 @@
 
 
 
-亾v_lun0393
-亂樱小路露娜亃
+％v_lun0393
+【樱小路露娜】
 「笨蛋」
 ^chara01,file2:L_,file5:05
 
 
 
 
-亾v_asa0506
-亂小仓朝日亃
+％v_asa0506
+【小仓朝日】
 「好疼」
 ^chara07,file5:17
 
@@ -181,8 +181,8 @@
 
 
 
-亾v_lun0394
-亂樱小路露娜亃
+％v_lun0394
+【樱小路露娜】
 「不准」
 ^chara01,file5:08
 ^chara02,file5:07
@@ -191,8 +191,8 @@
 
 
 
-亾v_asa0507
-亂小仓朝日亃
+％v_asa0507
+【小仓朝日】
 「啊」
 ^chara07,file5:12
 
@@ -209,16 +209,16 @@
 
 
 
-亾v_lun0395
-亂樱小路露娜亃
+％v_lun0395
+【樱小路露娜】
 「这么说」
 ^chara01,file4:0_
 
 
 
 
-亾v_asa0508
-亂小仓朝日亃
+％v_asa0508
+【小仓朝日】
 「呀！」
 ^chara07,file5:14
 
@@ -232,8 +232,8 @@
 
 
 
-亾v_lun0396
-亂樱小路露娜亃
+％v_lun0396
+【樱小路露娜】
 「朝日，你的主人是谁。而那主人，又是怎么对你说的」
 ^chara01,file2:S_,file4:2_,file5:05
 ^chara04,file5:02
@@ -241,8 +241,8 @@
 
 
 
-亾v_asa0509
-亂小仓朝日亃
+％v_asa0509
+【小仓朝日】
 「真是非常抱歉。但是为防露娜大人身边万一发生什么事，所以不想离开您的身边」
 ^chara07,file5:04
 ^se01,file:none
@@ -251,16 +251,16 @@
 
 
 
-亾v_lun0397
-亂樱小路露娜亃
+％v_lun0397
+【樱小路露娜】
 「我是小孩子吗。行了，我命令你，与凑和七爱两人一起进行市场调查。你就把自己想象成我，代我完成原创报告吧」
 ^chara01,file4:0_,file5:01
 
 
 
 
-亾v_asa0510
-亂小仓朝日亃
+％v_asa0510
+【小仓朝日】
 「谨遵吩咐」
 ^chara07,file5:03
 
@@ -275,8 +275,8 @@
 
 
 
-亾v_lun0398
-亂樱小路露娜亃
+％v_lun0398
+【樱小路露娜】
 「抱歉了，凑，拜托你了」
 ^chara01,file5:00
 
@@ -284,8 +284,8 @@
 
 
 
-亾v_min0340
-亂柳之濑凑亃
+％v_min0340
+【柳之濑凑】
 「嗯，朝日的话完全没关系。对吧，七爱」
 ^chara02,file4:2_,file5:04
 
@@ -299,8 +299,8 @@
 
 
 
-亾v_nan0036
-亂名波七爱亃
+％v_nan0036
+【名波七爱】
 「…………」
 ^chara04,file5:08
 
@@ -308,8 +308,8 @@
 
 
 
-亾v_min0341
-亂柳之濑凑亃
+％v_min0341
+【柳之濑凑】
 「那么出发吧！」
 ^message,fontsize:29:29
 ^chara02,file2:M_,file4:0_
@@ -348,16 +348,16 @@
 
 
 
-亾v_lun0399
-亂樱小路露娜亃
+％v_lun0399
+【樱小路露娜】
 「啊……对了朝日。有件事忘记说了」
 ^chara01,x:640,ay:0,time:200
 
 
 
 
-亾v_asa0511
-亂小仓朝日亃
+％v_asa0511
+【小仓朝日】
 「是」
 ^chara07,file5:00
 
@@ -370,8 +370,8 @@
 
 
 
-亾v_asa0512
-亂小仓朝日亃
+％v_asa0512
+【小仓朝日】
 「什么事，露娜大人」
 ^chara07,file5:06
 
@@ -379,8 +379,8 @@
 
 
 
-亾v_lun0400
-亂樱小路露娜亃
+％v_lun0400
+【樱小路露娜】
 「虽然戳着你的鼻子说了刻薄的话，但朝日的关心我还是很开心的」
 ^chara01,file5:01
 
@@ -388,16 +388,16 @@
 
 
 
-亾v_lun0401
-亂樱小路露娜亃
+％v_lun0401
+【樱小路露娜】
 「比起守护，更多的是因为不想留我独自一人，所以才打算留下来的吧？但是有八千代在，我也并不会觉得寂寞不安」
 ^chara01,file4:0_,file5:00
 
 
 
 
-亾v_asa0513
-亂小仓朝日亃
+％v_asa0513
+【小仓朝日】
 「啊……是」
 ^chara07,file5:01
 
@@ -405,16 +405,16 @@
 
 
 
-亾v_lun0402
-亂樱小路露娜亃
+％v_lun0402
+【樱小路露娜】
 「我是没法到外面去的，所以拜托你了」
 ^chara01,file4:2_,file5:01
 
 
 
 
-亾v_asa0514
-亂小仓朝日亃
+％v_asa0514
+【小仓朝日】
 「是、是的。为了回应您的期待，我会努力的。谢谢您，温柔的露娜大人」
 ^chara01,file0:none
 ^chara07,file5:08
@@ -459,7 +459,7 @@
 
 
 ^sentence,fade:cut,wait:click:2000
-^bg04,file:motion/僔儍僢僞乕廲,rep0:bg/EC01
+^bg04,file:motion/僔儍僢僞ー廲,rep0:bg/EC01
 
 
 

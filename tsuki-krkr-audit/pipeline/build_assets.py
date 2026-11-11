@@ -65,6 +65,14 @@ def main():
                     index["sprite"].setdefault(
                         (ch + "/" + f).lower(), f"{d}/立ち絵/{ch}/{f}")
 
+    # DPNG 容器 KAG3 读不了，索引改指向 fix_dpng.py 生成的标准 PNG 副本
+    dpmap_path = ROOT / "dpng_map.json"
+    if dpmap_path.exists():
+        dpmap = json.loads(dpmap_path.read_text(encoding="utf-8"))
+        for kind in ("img", "music", "se", "voice", "sprite"):
+            index[kind] = {k: dpmap.get(v, v) for k, v in index[kind].items()}
+        print(f"DPNG 索引改写：{len(dpmap)} 个可用副本")
+
     for k, v in index.items():
         print(f"{k:8} {len(v):6} 条")
 

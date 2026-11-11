@@ -26,6 +26,7 @@ VALUES = {
     # --- 层数 ---
     "numCharacterLayers": "16",
     "numMessageLayers":   "4",
+    "numSEBuffers":       "6",   # buf0=语音, buf1-3=SE
 
     # --- 消息窗框体 ---
     "frameGraphic": '"msgframe"',

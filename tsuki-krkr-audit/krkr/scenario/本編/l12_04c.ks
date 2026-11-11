@@ -18,9 +18,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -28,401 +28,468 @@
 [layopt layer=1 page=fore left=480 top=740]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_0_00.png"]
 [layopt layer=2 page=fore left=760 top=740]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_0_00.png"]
 [layopt layer=3 page=fore left=$right top=0]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
 [layopt layer=4 page=fore left=$left top=0]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm13.ogg"]
-亾v_asa3354亂小仓朝日亃「嗯，嗯……那么恭喜朝日班获得最优秀奖」
+[playse buf=0 storage="data11/ボイス/v_asa3354.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯，嗯……那么恭喜朝日班获得最优秀奖」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_miz3301.ogg"]
 [cm]
-亾v_miz3301亂花之宫瑞穗亃「恭喜获奖」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「恭喜获奖」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_min3343.ogg"]
 [cm]
-亾v_min3343亂柳之濑凑亃「恭喜获奖」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「恭喜获奖」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3355.ogg"]
 [cm]
-亾v_asa3355亂小仓朝日亃「感谢各位的齐心协力！干杯！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「感谢各位的齐心协力！干杯！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_miz3302.ogg"]
 [cm]
-亾v_miz3302亂花之宫瑞穗亃「干杯！」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「干杯！」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
-[playse storage="data5/効果音/se204.ogg" channel="2"]
-[playse storage="data5/効果音/se025.ogg" channel="1" loop="2"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[playse storage="data5/効果音/se204.ogg" buf="2"]
+[playse storage="data5/効果音/se025.ogg" buf="1" loop="2"]
+[playse buf=0 storage="data1/ボイス/v_ufj3381.ogg"]
 [cm]
-亾v_ufj3381亂尤希尔亃「干败！」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「干败！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
+[playse buf=0 storage="data1/ボイス/v_min3344.ogg"]
 [cm]
-亾v_min3344亂柳之濑凑亃「刚才尤希的发音是不是有点奇怪？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「刚才尤希的发音是不是有点奇怪？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
-[playse storage="data5/効果音/se665.ogg" channel="1"]
+[playse storage="data5/効果音/se665.ogg" buf="1"]
 [cm]
 大家纷纷与身旁的人举杯致意，觥筹交错，融为一体。
 [p]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_ufj3382.ogg"]
 [cm]
-亾v_ufj3382亂尤希尔亃「哎呀，这时候没有香槟吗？为什么是乌龙茶的说？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哎呀，这时候没有香槟吗？为什么是乌龙茶的说？」
 [p]
+[playse buf=0 storage="data1/ボイス/v_min3345.ogg"]
 [cm]
-亾v_min3345亂柳之濑凑亃「啊，喝麦茶比较好吗？最近虽然是冬天，但麦茶也还是很好喝啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊，喝麦茶比较好吗？最近虽然是冬天，但麦茶也还是很好喝啊」
 [p]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
+[playse buf=0 storage="data1/ボイス/v_ufj3383.ogg"]
 [cm]
-亾v_ufj3383亂尤希尔亃「不，不是茶……这种时候连碳酸饮料都没有吗？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「不，不是茶……这种时候连碳酸饮料都没有吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
+[playse buf=0 storage="data1/ボイス/v_min3346.ogg"]
 [cm]
-亾v_min3346亂柳之濑凑亃「那么我把放了碳酸饮料的红茶倒给你吧，虽然是好几年前的产物，不过到了现在评价还是一般」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「那么我把放了碳酸饮料的红茶倒给你吧，虽然是好几年前的产物，不过到了现在评价还是一般」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj3384.ogg"]
 [cm]
-亾v_ufj3384亂尤希尔亃「并不是这个意思……啊、啊呀呀呀干什么的说？这里倒出来的东西我是一定要喝完吗？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「并不是这个意思……啊、啊呀呀呀干什么的说？这里倒出来的东西我是一定要喝完吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
-[playse storage="data5/効果音/se652.ogg" channel="1"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_1_04.png"]
+[playse storage="data5/効果音/se652.ogg" buf="1"]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 [cm]
 不合日本人口味的东西似乎也不会合欧美人的口味。尤希尔大人露出了难以入口一脸苦涩的样子，之后她喝了浓浓的乌龙茶，不过依然浮现出了苦涩的表情。
 [p]
 [layopt layer=3 page=fore visible=false]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz3303.ogg"]
 [cm]
-亾v_miz3303亂花之宫瑞穗亃「朝日想喝什么？我来帮你拿」亾v_asa3356亂小仓朝日亃「啊，不，瑞穗大人。身为客人的瑞穗大人不可以为了身为佣人的我而起身。请交给我来做」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日想喝什么？我来帮你拿」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3356.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，不，瑞穗大人。身为客人的瑞穗大人不可以为了身为佣人的我而起身。请交给我来做」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_miz3304.ogg"]
 [cm]
-亾v_miz3304亂花之宫瑞穗亃「但是朝日不是大藏家的人吗？这样的话，你就和我站在同一立场上了」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「但是朝日不是大藏家的人吗？这样的话，你就和我站在同一立场上了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3357.ogg"]
 [cm]
-亾v_asa3357亂小仓朝日亃「那个说的是大藏游星，现在的我是小仓朝日，那个」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个说的是大藏游星，现在的我是小仓朝日，那个」
 [p]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
-亾v_min3347亂柳之濑凑亃「是这样啊啊啊！」
+[playse buf=0 storage="data1/ボイス/v_min3347.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「是这样啊啊啊！」
 [p]
+[playse buf=0 storage="data11/ボイス/v_asa3358.ogg"]
 [cm]
-亾v_asa3358亂小仓朝日亃「哇」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_miz3305.ogg"]
 [cm]
-亾v_miz3305亂花之宫瑞穗亃「啊」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊」
 [p]
 [layopt layer=3 page=fore left=890 top=0]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
 [cm]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
-亾v_min3348亂柳之濑凑亃「小游？小游在哪！？为什么是朝日的装扮！？」
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_min3348.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「小游？小游在哪！？为什么是朝日的装扮！？」
 [p]
+[playse buf=0 storage="data1/ボイス/v_miz3306.ogg"]
 [cm]
-亾v_miz3306亂花之宫瑞穗亃「凑，不要说什么装扮，朝日是朝日。凑所说的小游先生现在休息了」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「凑，不要说什么装扮，朝日是朝日。凑所说的小游先生现在休息了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
 [cm]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
-亾v_min3349亂柳之濑凑亃「不，可是，我和小游已经很久没见了吧？刚才不是出现在展会的会场了吗，我想和小游说话！」
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_min3349.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不，可是，我和小游已经很久没见了吧？刚才不是出现在展会的会场了吗，我想和小游说话！」
 [p]
+[playse buf=0 storage="data1/ボイス/v_miz3307.ogg"]
 [cm]
-亾v_miz3307亂花之宫瑞穗亃「不行。我还没有原谅大藏……这样会不会容易和妹妹混淆在一起？还没有原谅游星先生」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不行。我还没有原谅大藏……这样会不会容易和妹妹混淆在一起？还没有原谅游星先生」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[playse buf=0 storage="data1/ボイス/v_min3350.ogg"]
 [cm]
-亾v_min3350亂柳之濑凑亃「不，可是，在那的是穿着朝日装扮的小游……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不，可是，在那的是穿着朝日装扮的小游……」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_miz3308.ogg"]
 [cm]
-亾v_miz3308亂花之宫瑞穗亃「唔嗯，在那里的是朝日，我的朋友朝日。不这样的话，还不能在一起，所以不保持这样的话是不行的」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「唔嗯，在那里的是朝日，我的朋友朝日。不这样的话，还不能在一起，所以不保持这样的话是不行的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
 [cm]
-真是不可思议，瑞穗大人在我是朝日的时候，和我说话以及触摸我似乎都没有问题。露娜和凑也说过这件事，人的意识真是了不起。我想这正是让所说过的：如果改变了自己的看法，整个世界都会发生改变。话虽如此，不过还是有不肯改变看法的人在，接触过多的话，北斗小姐的眼神会变得很恐怖。亾v_miz3309亂花之宫瑞穗亃「请，这是特地给朝日的麦茶，我来给朝日倒茶」
+真是不可思议，瑞穗大人在我是朝日的时候，和我说话以及触摸我似乎都没有问题。露娜和凑也说过这件事，人的意识真是了不起。我想这正是让所说过的：如果改变了自己的看法，整个世界都会发生改变。话虽如此，不过还是有不肯改变看法的人在，接触过多的话，北斗小姐的眼神会变得很恐怖。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3309.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「请，这是特地给朝日的麦茶，我来给朝日倒茶」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
-[playse storage="data5/効果音/se103.ogg" channel="1"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[playse storage="data5/効果音/se103.ogg" buf="1"]
 [cm]
 紧紧贴在了一起，因为有五花八门的含义，所以我觉得不可以这样。
 [p]
 [cm]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
-亾v_min3351亂柳之濑凑亃「不、不、不、这样做是不行，瑞穗。你看啊，朝日啊？这、这个，和露娜啊？现在啊？正、正在交往啊？」
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_min3351.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不、不、不、这样做是不行，瑞穗。你看啊，朝日啊？这、这个，和露娜啊？现在啊？正、正在交往啊？」
 [p]
+[playse buf=0 storage="data1/ボイス/v_miz3310.ogg"]
 [cm]
-亾v_miz3310亂花之宫瑞穗亃「露娜不喜欢吗？」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「露娜不喜欢吗？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4668.ogg"]
 [cm]
-亾v_lun4668亂樱小路露娜亃「没什么，同为女生互相抱在一起，所以我不担心什么」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「没什么，同为女生互相抱在一起，所以我不担心什么」
 [p]
 [faceimg file="ルナ/LUN_F_2_0_09"]
+[playse buf=0 storage="data1/ボイス/v_miz3311.ogg"]
 [cm]
-亾v_miz3311亂花之宫瑞穗亃「你看」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「你看」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
 [cm]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
-[playse storage="data5/効果音/se149.ogg" channel="1"]
-亾v_min3352亂柳之濑凑亃「不要紧吗！？不，这不是同为女生……吧？」
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse storage="data5/効果音/se149.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min3352.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不要紧吗！？不，这不是同为女生……吧？」
 [p]
+[playse buf=0 storage="data1/ボイス/v_lun4669.ogg"]
 [cm]
-亾v_lun4669亂樱小路露娜亃「凑说了一件很有意思的事啊，朝日是女性这件事还用说吗」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「凑说了一件很有意思的事啊，朝日是女性这件事还用说吗」
 [p]
 [faceimg file="ルナ/LUN_F_2_0_04"]
+[playse buf=0 storage="data1/ボイス/v_miz3312.ogg"]
 [cm]
-亾v_miz3312亂花之宫瑞穗亃「我是也那么想的，把朝日当成男性对待真是太过分了」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我是也那么想的，把朝日当成男性对待真是太过分了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[playse buf=0 storage="data1/ボイス/v_min3353.ogg"]
 [cm]
-亾v_min3353亂柳之濑凑亃「之前也发生过类似的事啊。因为我平时都是吃普通的冰棍冰激凌，但是他们一直都是吃300元以上的冰激凌杯，所以我反而被当成了吃奇怪的冰激凌的家伙。还真是会扭曲常识啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「之前也发生过类似的事啊。因为我平时都是吃普通的冰棍冰激凌，但是他们一直都是吃300元以上的冰激凌杯，所以我反而被当成了吃奇怪的冰激凌的家伙。还真是会扭曲常识啊」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_min3354.ogg"]
 [cm]
-亾v_min3354亂柳之濑凑亃「话说小游……你难道想做朝日吗？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「话说小游……你难道想做朝日吗？」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3359.ogg"]
 [cm]
-亾v_asa3359亂小仓朝日亃「瑞穗大人说了，如果今天一天保持朝日的样子的话，就会原谅至今为止发生的所有的事……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「瑞穗大人说了，如果今天一天保持朝日的样子的话，就会原谅至今为止发生的所有的事……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_min3355.ogg"]
 [cm]
-亾v_min3355亂柳之濑凑亃「原、原来如此。这样的话就没办法了……嘛，只要一天的话」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「原、原来如此。这样的话就没办法了……嘛，只要一天的话」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_miz3313.ogg"]
 [cm]
-亾v_miz3313亂花之宫瑞穗亃「朝日明天也要保持朝日的样子，如果你能在到今天为止同样长的时间里保持这个样子，我就原谅你」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日明天也要保持朝日的样子，如果你能在到今天为止同样长的时间里保持这个样子，我就原谅你」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
 [cm]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
-亾v_min3356亂柳之濑凑亃「哎呀呀！要求的内容有点过火了吧！」
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_min3356.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哎呀呀！要求的内容有点过火了吧！」
 [p]
-[playse storage="data5/効果音/se809.ogg" channel="1"]
+[playse storage="data5/効果音/se809.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_hok3046.ogg"]
 [cm]
-亾v_hok3046亂杉村北斗亃「比起这些，我这边允许的最低条件是，在大小姐说好之前，只要在这个公馆内就一定要以小仓朝日的身份生活」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「比起这些，我这边允许的最低条件是，在大小姐说好之前，只要在这个公馆内就一定要以小仓朝日的身份生活」
 [p]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 [faceimg file="北斗/HOK_F_0_0_01"]
+[playse buf=0 storage="data11/ボイス/v_asa3360.ogg"]
 [cm]
-亾v_asa3360亂小仓朝日亃「北、北斗小姐……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「北、北斗小姐……」
 [p]
 [layopt layer=5 page=fore left=390 top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_01.png"]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
 北斗小姐的眼神变得犀利的起来，她还完全没有说过要原谅我的话。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_sbj3067.ogg"]
 [cm]
-亾v_sbj3067亂萨莎亃「哎呀，到哪都要扯上女人，真是没有男子气概啊」
+[font size=20 color=0xffffff]【萨莎】[resetfont][r]「哎呀，到哪都要扯上女人，真是没有男子气概啊」
 [p]
 [layopt layer=6 page=fore left=890 top=0]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
+[image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3361.ogg"]
 [cm]
-亾v_asa3361亂小仓朝日亃「啊，萨莎小姐……这次真是太感谢您了」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，萨莎小姐……这次真是太感谢您了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_sbj3068.ogg"]
 [cm]
-亾v_sbj3068亂萨莎亃「已经足够了，你也承受着痛苦的经历并努力了。明明知道这件事，那个女人还是啰啰嗦嗦地认同来认同去」
+[font size=20 color=0xffffff]【萨莎】[resetfont][r]「已经足够了，你也承受着痛苦的经历并努力了。明明知道这件事，那个女人还是啰啰嗦嗦地认同来认同去」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_04.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/サーシャ/sbj_s_1_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_hok3047.ogg"]
 [cm]
-亾v_hok3047亂杉村北斗亃「其实本来我不想认同他的。但是瑞穗大小姐说出那样的提案，还有，不管怎样我都想治好大小姐的男性恐惧症，这样说不定有头绪，所以我就容许了」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「其实本来我不想认同他的。但是瑞穗大小姐说出那样的提案，还有，不管怎样我都想治好大小姐的男性恐惧症，这样说不定有头绪，所以我就容许了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_02.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_hok3048.ogg"]
 [cm]
-亾v_hok3048亂杉村北斗亃「虽然感觉有点像烈性药，不过只要方法得当，就算是毒药也是可以当疗伤药用的。大小姐的男性恐惧症已经根深蒂固了，如果不具备小仓小姐那种条件的话，恐怕连说话都不能行吧」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「虽然感觉有点像烈性药，不过只要方法得当，就算是毒药也是可以当疗伤药用的。大小姐的男性恐惧症已经根深蒂固了，如果不具备小仓小姐那种条件的话，恐怕连说话都不能行吧」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_hok3049.ogg"]
 [cm]
-亾v_hok3049亂杉村北斗亃「大小姐男性恐惧症治好的时候我才会第一次原谅你吧，千万别做坏事」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「大小姐男性恐惧症治好的时候我才会第一次原谅你吧，千万别做坏事」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_05.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_05.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3362.ogg"]
 [cm]
-亾v_asa3362亂小仓朝日亃「啊，是。我铭记在心」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，是。我铭记在心」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_sbj3069.ogg"]
 [cm]
-亾v_sbj3069亂萨莎亃「一副了不起的样子」
+[font size=20 color=0xffffff]【萨莎】[resetfont][r]「一副了不起的样子」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_08.png"]
+[image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_1_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_miz3314.ogg"]
 [cm]
-亾v_miz3314亂花之宫瑞穗亃「北斗有点严厉过头了。我听说还打了朝日，好好地道过歉了吗？还没有的话现在就道歉」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「北斗有点严厉过头了。我听说还打了朝日，好好地道过歉了吗？还没有的话现在就道歉」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_2_1_05"]
+[playse buf=0 storage="data1/ボイス/v_hok3050.ogg"]
 [cm]
-亾v_hok3050亂杉村北斗亃「我对自己因愤怒而做出的过于野蛮的举动表示歉意，请原谅我」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「我对自己因愤怒而做出的过于野蛮的举动表示歉意，请原谅我」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3363.ogg"]
 [cm]
-亾v_asa3363亂小仓朝日亃「不，不用，这样就够了。哪里，需要道歉的是我这边才对，瑞穗大人也是」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不，不用，这样就够了。哪里，需要道歉的是我这边才对，瑞穗大人也是」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_miz3315.ogg"]
 [cm]
-亾v_miz3315亂花之宫瑞穗亃「我明白了，今后我会花时间慢慢地听你的故事的」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我明白了，今后我会花时间慢慢地听你的故事的」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_2_0_04"]
 [cm]
-虽然我不知道瑞穗大人伤心到了什么程度，不过今天瑞穗大人用笑容接待了我。就像她说的那样，今后会花时间慢慢地原谅我。亾v_hok3051亂杉村北斗亃「我虽然也说过不会原谅你，不过并非如此。只要平时让我看到你的诚意的话，今后我也会想和你搞好关系的」
+虽然我不知道瑞穗大人伤心到了什么程度，不过今天瑞穗大人用笑容接待了我。就像她说的那样，今后会花时间慢慢地原谅我。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok3051.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「我虽然也说过不会原谅你，不过并非如此。只要平时让我看到你的诚意的话，今后我也会想和你搞好关系的」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
+[image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_hok3052.ogg"]
 [cm]
-亾v_hok3052亂杉村北斗亃「我送给小仓小姐一段话吧。『上风者为战士，故能不受敌矢而退；下风者为猎人，故可闻牛之气。不以风为友者，蠢人也。』」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「我送给小仓小姐一段话吧。『上风者为战士，故能不受敌矢而退；下风者为猎人，故可闻牛之气。不以风为友者，蠢人也。』」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
+[image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/北斗/hok_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3364.ogg"]
 [cm]
-亾v_asa3364亂小仓朝日亃「真是绝妙的一段话啊」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真是绝妙的一段话啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
 恐怕这是作为战士的心得吧，似乎和我没什么关系，所以这里就这样过去吧。
 [p]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_min3357.ogg"]
 [cm]
-亾v_min3357亂柳之濑凑亃「唔嗯嗯，是吗……露娜允许我们和朝日紧紧地抱在一起吗……不，这样的话不是在让自己受伤吗……但是但是，唔唔唔唔……！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「唔嗯嗯，是吗……露娜允许我们和朝日紧紧地抱在一起吗……不，这样的话不是在让自己受伤吗……但是但是，唔唔唔唔……！」
 [p]
 [cm]
 凑纠结了起来，我觉得她是否需要北斗小姐的那段话。
 [p]
+[playse buf=0 storage="data1/ボイス/v_nan3046.ogg"]
 [cm]
-亾v_nan3046亂名波七爱亃「可恶，早知道不去帮那家伙就好了。为什么要打扮成女人回来。你明明就是男人吧白痴。即使你再怎么道歉，男人就是男人。想要当女人的话就去摩洛哥，令人倍感恶心的渣渣」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「可恶，早知道不去帮那家伙就好了。为什么要打扮成女人回来。你明明就是男人吧白痴。即使你再怎么道歉，男人就是男人。想要当女人的话就去摩洛哥，令人倍感恶心的渣渣」
 [p]
 [font size="2:24"]
 [layopt layer=5 page=fore left=1270 top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [cm]
 名波小姐状态超好，无论如何也不可以和她对上眼，我默默地喝着麦茶。
 [p]
@@ -430,148 +497,180 @@
 [layopt layer=1 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_lun4670.ogg"]
 [cm]
-亾v_lun4670亂樱小路露娜亃「那么……差不多到时候了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么……差不多到时候了」
 [p]
 [cm]
-最吵闹的就是我们这一片，露娜瞅准我们话音刚落就站了出来。亾v_lun4671亂樱小路露娜亃「虽然看到大家热热闹闹地享受我很高兴，不过在这个场合果然还是要认真地道谢才行。诸位，这次为了我真是太感谢了」
+最吵闹的就是我们这一片，露娜瞅准我们话音刚落就站了出来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4671.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「虽然看到大家热热闹闹地享受我很高兴，不过在这个场合果然还是要认真地道谢才行。诸位，这次为了我真是太感谢了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj3385.ogg"]
 [cm]
-亾v_ufj3385亂尤希尔亃「为什么要用好像是只为了露娜一个人的说法来说？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「为什么要用好像是只为了露娜一个人的说法来说？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 露娜正要认真讲话的时候，尤希尔大人打断了她。
 [p]
 [layopt layer=1 page=fore left=390 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4672.ogg"]
 [cm]
-亾v_lun4672亂樱小路露娜亃「嗯，说得不够详细吗。各位，这次你们就像是马车上的马蹄铁一样，诚心实意地在尽力帮助我，真的谢谢，我从心底感谢你们」亾v_ufj3386亂尤希尔亃「不是为了露娜。我是为了我们全体小组才帮忙的说」尤希尔大人用像要是扎到什么里面一样的声音遮住了露娜的话。我感受到了只有这一点不能妥协的强烈意志。亾v_lun4673亂樱小路露娜亃「怎么了尤希。我想要帮助我的恋人然后低头拜托你帮忙的时候，你不是说了『如果可以的话请尽我所能，别在意』这种非常可靠的话吗」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯，说得不够详细吗。各位，这次你们就像是马车上的马蹄铁一样，诚心实意地在尽力帮助我，真的谢谢，我从心底感谢你们」
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj3386.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「不是为了露娜。我是为了我们全体小组才帮忙的说」尤希尔大人用像要是扎到什么里面一样的声音遮住了露娜的话。我感受到了只有这一点不能妥协的强烈意志。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4673.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「怎么了尤希。我想要帮助我的恋人然后低头拜托你帮忙的时候，你不是说了『如果可以的话请尽我所能，别在意』这种非常可靠的话吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 [cm]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data9/立ち絵/ユルシュール/ufj_s_2_1_15.png"]
-亾v_ufj3387亂尤希尔亃「这、这是，朋友有难时，这是应该的说！我希望现在你不要说这样的话的说！」
+[image layer=2 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_s_2_1_15.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj3387.ogg"]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「这、这是，朋友有难时，这是应该的说！我希望现在你不要说这样的话的说！」
 [p]
+[playse buf=0 storage="data1/ボイス/v_lun4674.ogg"]
 [cm]
-亾v_lun4674亂樱小路露娜亃「我今天穿的衣服是由原本预定做好的三件成品所获得的经验完成的。换言之，那件衣服是我们大家一起做出来的」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
-[cm]
-亾v_lun4675亂樱小路露娜亃「谢谢你尤希，你能有这样的心意让我很高兴，我能有你这样的朋友很幸福，非常感谢」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我今天穿的衣服是由原本预定做好的三件成品所获得的经验完成的。换言之，那件衣服是我们大家一起做出来的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4675.ogg"]
 [cm]
-亾v_ufj3388亂尤希尔亃「怎、怎么会，真是心满意足的说。能听到这样坦率的话语的话……哦呵呵呵，嘛，即使是去帮你也没啥的说」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「谢谢你尤希，你能有这样的心意让我很高兴，我能有你这样的朋友很幸福，非常感谢」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj3388.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「怎、怎么会，真是心满意足的说。能听到这样坦率的话语的话……哦呵呵呵，嘛，即使是去帮你也没啥的说」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_19.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_1_19.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4676.ogg"]
 [cm]
-亾v_lun4676亂樱小路露娜亃「所以，这次的奖是我with我的神队友们一起获得的。嘛，虽然从整体功绩来看，我占5分，其他人共占5分，不过你们把自己渺小的力量献给了我，我打心底感谢你们」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「所以，这次的奖是我with我的神队友们一起获得的。嘛，虽然从整体功绩来看，我占5分，其他人共占5分，不过你们把自己渺小的力量献给了我，我打心底感谢你们」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 [layopt layer=5 page=fore visible=false]
 [cm]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
-亾v_ufj3389亂尤希尔亃「果然我感觉还是不能接受啊！」
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj3389.ogg"]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「果然我感觉还是不能接受啊！」
 [p]
 [cm]
 [layopt layer=2 page=fore left=740 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png" opacity=$00]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_0_05.png" opacity=$00]
 [layopt layer=2 page=fore left=890 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png" opacity=$FF]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_0_05.png" opacity=$FF]
 [layopt layer=2 page=fore left=1040 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png" opacity=$00]
-[playse storage="data5/効果音/se106.ogg" channel="1"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_0_05.png" opacity=$00]
+[playse storage="data5/効果音/se106.ogg" buf="1"]
 [layopt layer=2 page=fore left=890 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_05.png" opacity=$FF]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_0_05.png" opacity=$FF]
 尤希尔大人猛然一回头，头上的毛发直戳萨莎小姐，好像很疼。
 [p]
 [layopt layer=5 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_ufj3390.ogg"]
 [cm]
-亾v_ufj3390亂尤希尔亃「结果，最后完成的衣服没有被用上……」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「结果，最后完成的衣服没有被用上……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_06.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_1_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4677.ogg"]
 [cm]
-亾v_lun4677亂樱小路露娜亃「嗯，抱歉。虽然很难开口，其实我考虑过要道歉的，牺牲睡眠时间帮我做出的衣服在展会上也没用到，真是抱歉」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯，抱歉。虽然很难开口，其实我考虑过要道歉的，牺牲睡眠时间帮我做出的衣服在展会上也没用到，真是抱歉」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj3391.ogg"]
 [cm]
-亾v_ufj3391亂尤希尔亃「哎、哎呀，这就够了的说。如果与朝日做出的衣服相比，哪边更加优秀的确一目了然的说」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哎、哎呀，这就够了的说。如果与朝日做出的衣服相比，哪边更加优秀的确一目了然的说」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
 [cm]
 那件衣服还没有给我看过，因为四人说了「给朝日看有点不好意思」，所以被蒙混过去了。
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [cm]
-希望有一天能得到大家的允许，那样就能看了。我的设计究竟变成了什么样的衣服。亾v_lun4678亂樱小路露娜亃「所以，为了报答你们的努力，多少想给你们一些谢礼。有想要的东西的话，请不要客气，我希望你们能说出来」
+希望有一天能得到大家的允许，那样就能看了。我的设计究竟变成了什么样的衣服。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4678.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「所以，为了报答你们的努力，多少想给你们一些谢礼。有想要的东西的话，请不要客气，我希望你们能说出来」
 [p]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [faceimg file="ルナ/LUN_F_2_2_00"]
 [layopt layer=4 page=fore visible=false]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz3316.ogg"]
 [cm]
-亾v_miz3316亂花之宫瑞穗亃「朝日」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日」
 [p]
+[playse buf=0 storage="data1/ボイス/v_ufj3392.ogg"]
 [cm]
-亾v_ufj3392亂尤希尔亃「大藏游星先生」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「大藏游星先生」
 [p]
+[playse buf=0 storage="data1/ボイス/v_min3358.ogg"]
 [cm]
-亾v_min3358亂柳之濑凑亃「小游」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「小游」
 [p]
+[playse buf=0 storage="data1/ボイス/v_lun4679.ogg"]
 [cm]
-亾v_lun4679亂樱小路露娜亃「有想要的东西的话，日后请不要客气地说出来。以上，感谢的话到此为止了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「有想要的东西的话，日后请不要客气地说出来。以上，感谢的话到此为止了」
 [p]
 [faceimg file="ルナ/LUN_F_2_2_02"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
 [cm]
 要给谢礼是露娜自己说的，知道这些都是乱来的要求后，马上就切断了话题。不愧是一企之主，不会接受不利的交涉。
 [p]
@@ -581,38 +680,47 @@
 [layopt layer=6 page=fore left=$c_right top=0]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3083.ogg"]
 [cm]
-亾v_res3083亂大藏里想奈亃「那么……我有一个」其中那个举手的人是我的妹妹，今天来到樱公馆和我们一起庆祝，还很怕生。亾v_lun4680亂樱小路露娜亃「怎么了兄控妹妹，你的要求是什么，我很容易就能想出来。要把大藏游星借给你几天才行，三分钟的话可以成交」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「那么……我有一个」其中那个举手的人是我的妹妹，今天来到樱公馆和我们一起庆祝，还很怕生。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4680.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「怎么了兄控妹妹，你的要求是什么，我很容易就能想出来。要把大藏游星借给你几天才行，三分钟的话可以成交」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_res3084.ogg"]
 [cm]
-亾v_res3084亂大藏里想奈亃「到正月和盂兰盆会的时候能强行带回老家就够了。比起这个，我这边抱有他的死活问题」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「到正月和盂兰盆会的时候能强行带回老家就够了。比起这个，我这边抱有他的死活问题」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_09.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_09.png"]
+[playse buf=0 storage="data1/ボイス/v_res3085.ogg"]
 [cm]
-亾v_res3085亂大藏里想奈亃「如果惦记照看二哥的话……难道说，被你们耍了的大哥会想方设法整回来，但是我不认为你们会这么老老实实地屈服……」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「如果惦记照看二哥的话……难道说，被你们耍了的大哥会想方设法整回来，但是我不认为你们会这么老老实实地屈服……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_res3086.ogg"]
 [cm]
-亾v_res3086亂大藏里想奈亃「我的能力充其量也只是和一般报考者差不多的程度……要是给我出了和二哥一样的考题……我要怎么样才能合格啊……」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「我的能力充其量也只是和一般报考者差不多的程度……要是给我出了和二哥一样的考题……我要怎么样才能合格啊……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3365.ogg"]
 [cm]
-亾v_asa3365亂小仓朝日亃「这个……抱歉」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这个……抱歉」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
 里想奈的悲叹是当然的。展会结束后，作为代价，和我一起顶撞哥哥的她陷入了困境中。也就是这么回事。
 [p]
@@ -622,7 +730,7 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=base page=fore visible=true]
@@ -635,307 +743,403 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=0 top=360]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [cm]
 [layopt layer=base page=fore visible=false]
 [playbgm storage="data1/音楽/bgm34.ogg"]
-亾v_aeo3219亂大藏衣远亃「游星？你这家伙，为什么来这了」
+[playse buf=0 storage="data1/ボイス/v_aeo3219.ogg"]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「游星？你这家伙，为什么来这了」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg20b.png"]
-亾v_yuu0683亂大藏游星亃「是。我来是为了和衣远哥哥大人好好谈谈，为此我带上了监视的人，并同意我外出」
+[playse buf=0 storage="data14/ボイス/v_yuu0683.ogg"]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是。我来是为了和衣远哥哥大人好好谈谈，为此我带上了监视的人，并同意我外出」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3220.ogg"]
 [cm]
-亾v_aeo3220亂大藏衣远亃「今天不是你这种被退学的家伙能来的，不要给这华丽的展览会上泼污水。快给我滚！」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「今天不是你这种被退学的家伙能来的，不要给这华丽的展览会上泼污水。快给我滚！」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0684.ogg"]
 [cm]
-亾v_yuu0684亂大藏游星亃「哥哥大人对露娜的衣服，哪方面进行了评价？」我无视了哥哥所说的话，然后突然直插正题。这应该更合他的口味，完全没有说废话的余地，我这边也是抱着必死的决心。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人对露娜的衣服，哪方面进行了评价？」我无视了哥哥所说的话，然后突然直插正题。这应该更合他的口味，完全没有说废话的余地，我这边也是抱着必死的决心。
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
 这个态度，一般人说不定会感到毛躁，不过哥哥却反而来了兴趣，所以停下了走向出口的步伐。
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4681.ogg"]
 [cm]
-亾v_lun4681亂樱小路露娜亃「我也很想听听你的评价」露娜站在了我的身旁，光明正大地直面哥哥。亾v_lun4682亂樱小路露娜亃「作为这所学校的学生，能够听到最具有发言资格的审查员的感想，应该会关系到今后的成长。你没有拒绝的理由吧？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我也很想听听你的评价」露娜站在了我的身旁，光明正大地直面哥哥。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4682.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「作为这所学校的学生，能够听到最具有发言资格的审查员的感想，应该会关系到今后的成长。你没有拒绝的理由吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4683.ogg"]
 [cm]
-亾v_lun4683亂樱小路露娜亃「认同你做今年的学年代表的人，就是在表示想要提升自己的实力。我希望你能告诉我，我的衣服哪点比其他人的更优秀」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「认同你做今年的学年代表的人，就是在表示想要提升自己的实力。我希望你能告诉我，我的衣服哪点比其他人的更优秀」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3221.ogg"]
 [cm]
-亾v_aeo3221亂大藏衣远亃「过几天，其他审查员的短评会和我的评价部分一同送上。在此之前不能等等吗？」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[cm]
-亾v_lun4684亂樱小路露娜亃「不能等，而且到了明天，他也会被你带走」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
-[cm]
-亾v_aeo3222亂大藏衣远亃「哼，我可不认同这种理由。等到新年吧，那时才会发布你的评价」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「过几天，其他审查员的短评会和我的评价部分一同送上。在此之前不能等等吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4684.ogg"]
 [cm]
-我的话虽然让哥哥停下了步伐，不过哥哥的态度非常刻薄。但我已经知道哥哥想要说什么了，「想要和我说话的话，就让我看看能够引起我兴趣的题材吧」。亾v_yuu0685亂大藏游星亃「哥哥大人！」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不能等，而且到了明天，他也会被你带走」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3222.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「哼，我可不认同这种理由。等到新年吧，那时才会发布你的评价」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[cm]
+我的话虽然让哥哥停下了步伐，不过哥哥的态度非常刻薄。但我已经知道哥哥想要说什么了，「想要和我说话的话，就让我看看能够引起我兴趣的题材吧」。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0685.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人！」
 [p]
 [layopt layer=5 page=fore visible=false]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3087.ogg"]
 [cm]
-亾v_res3087亂大藏里想奈亃「衣远哥哥大人，我这边也拜托你了」亾v_aeo3223亂大藏衣远亃「你这家伙……难道是无能的妹妹打算给我意见吗？你只不过是继承了和我同样的血统，无才的你除了嫁给对我大藏家有益的男人外一无是处。想被束缚着过日子吗？」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「衣远哥哥大人，我这边也拜托你了」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3223.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「你这家伙……难道是无能的妹妹打算给我意见吗？你只不过是继承了和我同样的血统，无才的你除了嫁给对我大藏家有益的男人外一无是处。想被束缚着过日子吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
 感受到了哥哥强烈的视线，里想奈害怕了。她跟我说话时还很亲切，但是到了哥哥面前就如同被蛇盯住的青蛙。
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4685.ogg"]
 [cm]
-亾v_lun4685亂樱小路露娜亃「无论如何都不能在这里回答吗？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「无论如何都不能在这里回答吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3224.ogg"]
 [cm]
-亾v_aeo3224亂大藏衣远亃「啰嗦，我没有这个打算」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[cm]
-亾v_lun4686亂樱小路露娜亃「那么如果我说，这件衣服的版型师是由他来担任的，会怎样？」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
-[cm]
-亾v_aeo3225亂大藏衣远亃「什么？」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「啰嗦，我没有这个打算」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4686.ogg"]
 [cm]
-哥哥发出了质疑的声音。但是他的表情并没有什么大变化，这表示他不认为这是件什么大事吗，或者说已经察觉到了……？亾v_lun4687亂樱小路露娜亃「代理校长先生认同了获得最优秀奖的他所制作出的衣服，现在再否定其才能应该不合理吧？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么如果我说，这件衣服的版型师是由他来担任的，会怎样？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3225.ogg"]
 [cm]
-亾v_lun4688亂樱小路露娜亃「你曾说过会认同有才能的人，他学习的服装相关技术很符合你的主张」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_02.png"]
-[cm]
-亾v_lun4689亂樱小路露娜亃「即使这样，你还是打算对这才能见死不救吗？要是这样，那就是在否定你自己所秉持的才能至上主义」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
-[cm]
-露娜也拼命了，她向哥哥举起的大旗发出了质疑，拼命地寻找突破口。平常很冷淡的露娜，如今却变成大声喊叫的拼命模样。亾v_lun4690亂樱小路露娜亃「代理校长先生，你作为老师能够站在这里，是因为你有着那虽说是极端但也像钢铁之心一般富有内涵的思维方式。失去了这个原则的你，已经没有了在这里的价值！」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_05.png"]
-[cm]
-亾v_aeo3226亂大藏衣远亃「樱小路……」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「什么？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-哥哥发出了近似呻吟的声音。听到这声音，有好几位老师走了过来。他们知道露娜过去好几次与哥哥发生过争执。露娜去过校长室，在教室里也发生过口角。对这些事有了戒心的老师们是为了以防万一马上去阻止露娜才走近的吧。哥哥直接把手臂横在他们身前 阻止了他们来妨碍谈话。就算明显地表现出了不愉快，但哥哥还是会认真对待和自己所认同的对手的谈话。亾v_aeo3227亂大藏衣远亃「那么就在这里让我看看吧」亾v_yuu0686亂大藏游星亃「诶？」
+哥哥发出了质疑的声音。但是他的表情并没有什么大变化，这表示他不认为这是件什么大事吗，或者说已经察觉到了……？
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4687.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「代理校长先生认同了获得最优秀奖的他所制作出的衣服，现在再否定其才能应该不合理吧？」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4688.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你曾说过会认同有才能的人，他学习的服装相关技术很符合你的主张」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4689.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「即使这样，你还是打算对这才能见死不救吗？要是这样，那就是在否定你自己所秉持的才能至上主义」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[cm]
+露娜也拼命了，她向哥哥举起的大旗发出了质疑，拼命地寻找突破口。平常很冷淡的露娜，如今却变成大声喊叫的拼命模样。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4690.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「代理校长先生，你作为老师能够站在这里，是因为你有着那虽说是极端但也像钢铁之心一般富有内涵的思维方式。失去了这个原则的你，已经没有了在这里的价值！」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3226.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「樱小路……」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[cm]
+哥哥发出了近似呻吟的声音。听到这声音，有好几位老师走了过来。他们知道露娜过去好几次与哥哥发生过争执。露娜去过校长室，在教室里也发生过口角。对这些事有了戒心的老师们是为了以防万一马上去阻止露娜才走近的吧。哥哥直接把手臂横在他们身前 阻止了他们来妨碍谈话。就算明显地表现出了不愉快，但哥哥还是会认真对待和自己所认同的对手的谈话。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3227.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「那么就在这里让我看看吧」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0686.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_15"]
+[playse buf=0 storage="data1/ボイス/v_aeo3228.ogg"]
 [cm]
-亾v_aeo3228亂大藏衣远亃「让我看看能够证明这件衣服是这个男人做出来的证据吧」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「让我看看能够证明这件衣服是这个男人做出来的证据吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3229.ogg"]
 [cm]
-亾v_aeo3229亂大藏衣远亃「三天后，这个男人被带到父亲那里的话，一切就会结束，如果算上准备和出发的时间，能给你们用来证明的时间只有现在而已」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「三天后，这个男人被带到父亲那里的话，一切就会结束，如果算上准备和出发的时间，能给你们用来证明的时间只有现在而已」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3230.ogg"]
 [cm]
-亾v_aeo3230亂大藏衣远亃「让我看看你的能力吧，我愚蠢的弟弟。如果能把你的才能证明出来，我就取消让你去英国的决定」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「让我看看你的能力吧，我愚蠢的弟弟。如果能把你的才能证明出来，我就取消让你去英国的决定」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3088.ogg"]
 [cm]
-亾v_res3088亂大藏里想奈亃「这种离谱的事即使不说……」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「这种离谱的事即使不说……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [cm]
 现在在这里？在哥哥的面前即兴把看到的衣服纸样画出来就行了吗。但是只能如此了，我只能想到这种程度了。在我考虑要回头前往教室的瞬间，露娜用力抓住了我的手腕。
 [p]
 [fx kind="effect" motion="墶徴寕"]
+[playse buf=0 storage="data1/ボイス/v_lun4691a.ogg"]
 [cm]
-亾v_lun4691a亂樱小路露娜亃「没必要在这里做什么，证据嘛，已经从史丹利理事长那得到了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「没必要在这里做什么，证据嘛，已经从史丹利理事长那得到了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3231.ogg"]
 [cm]
-亾v_aeo3231亂大藏衣远亃「什么？」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「什么？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4692.ogg"]
 [cm]
-亾v_lun4692亂樱小路露娜亃「在这」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「在这」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [cm]
 露娜把抱在手中的奖状摊开，然后用手指指向姓名栏。
 [p]
 [stopbgm]
-[playse storage="data5/効果音/se661.ogg" channel="1"]
+[playse storage="data5/効果音/se661.ogg" buf="1"]
 [cm]
-哥哥也看向了露娜所指的地方，里想奈也一起望了过去，当然我也一样。在那上面原本就写有露娜的名字，此外还有一段不工整的日语和露娜的名字并列写在了一起。「樱小路露娜和游星君的愉快伙伴们」亾v_yuu0687亂大藏游星亃「让……？」
+哥哥也看向了露娜所指的地方，里想奈也一起望了过去，当然我也一样。在那上面原本就写有露娜的名字，此外还有一段不工整的日语和露娜的名字并列写在了一起。「樱小路露娜和游星君的愉快伙伴们」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0687.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「让……？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [cm]
 我马上就明白了是谁写的，只有他才是会干这种事的人。
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[stopse channel="1"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[stopse buf="1"]
 [cm]
-只是我没有想到他能记住我的名字，而且参加比赛的不应该是男生。亾v_lun4693亂樱小路露娜亃「如果他没有敢改这张奖状的自信，就不会像这样去改写奖状上的名字」
+只是我没有想到他能记住我的名字，而且参加比赛的不应该是男生。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4693.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「如果他没有敢改这张奖状的自信，就不会像这样去改写奖状上的名字」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0688.ogg"]
 [cm]
-亾v_yuu0688亂大藏游星亃「为什么……让会？知道我的事……为什么？」这里最不知所措的应该是哥哥，最信赖的伙伴居然认可了自己所否定的弟弟。因为让的认可，哥哥自己也不得不认可我了。但是看到我呆若木鸡，哥哥冷静了下来。他咂了下嘴，然后慢慢吐了一口气说道。亾v_aeo3232亂大藏衣远亃「从你四月入学开始，那家伙就注意到了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「为什么……让会？知道我的事……为什么？」这里最不知所措的应该是哥哥，最信赖的伙伴居然认可了自己所否定的弟弟。因为让的认可，哥哥自己也不得不认可我了。但是看到我呆若木鸡，哥哥冷静了下来。他咂了下嘴，然后慢慢吐了一口气说道。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3232.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「从你四月入学开始，那家伙就注意到了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0689.ogg"]
 [cm]
-亾v_yuu0689亂大藏游星亃「诶？」亾v_aeo3233亂大藏游星亃「我们之间有关你的谈话，那还是在Quartz奖察觉到你的存在，也就是六月份之后的事情了。那时还被嘲笑发现得太晚了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3233.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我们之间有关你的谈话，那还是在Quartz奖察觉到你的存在，也就是六月份之后的事情了。那时还被嘲笑发现得太晚了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3234.ogg"]
 [cm]
-亾v_aeo3234亂大藏衣远亃「他说了『虽然我不知道为什么他会男扮女装，不过和以前一样，是个很有趣的小子啊』」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「他说了『虽然我不知道为什么他会男扮女装，不过和以前一样，是个很有趣的小子啊』」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3235.ogg"]
 [cm]
-亾v_aeo3235亂大藏衣远亃「这家伙的作风是装作不知道，然后会调查到你入学时用的什么名字的程度」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「这家伙的作风是装作不知道，然后会调查到你入学时用的什么名字的程度」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3236.ogg"]
 [cm]
-亾v_aeo3236亂大藏衣远亃「在你说『朝日班』这个名字的时候，那家伙应该就已经知道那件衣服是你做的」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「在你说『朝日班』这个名字的时候，那家伙应该就已经知道那件衣服是你做的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0690.ogg"]
 [cm]
-亾v_yuu0690亂大藏游星亃「…………」让他……他还记得我的事，而且还认同了我踏入和他同样的世界……？我所憧憬的人……认同了我。亾v_lun4694亂樱小路露娜亃「这样的话，你就能允许他留在日本了吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」让他……他还记得我的事，而且还认同了我踏入和他同样的世界……？我所憧憬的人……认同了我。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4694.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「这样的话，你就能允许他留在日本了吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3237.ogg"]
 [cm]
-亾v_aeo3237亂大藏衣远亃「啧」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「啧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-哥哥不厌烦地咂了下嘴。表面上已经一目了然，是不是真心的都无所谓了。亾v_aeo3238亂大藏衣远亃「如果一开始你就让我看到那份才能的话，也就不会有这些麻烦事了」
+哥哥不厌烦地咂了下嘴。表面上已经一目了然，是不是真心的都无所谓了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3238.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「如果一开始你就让我看到那份才能的话，也就不会有这些麻烦事了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
 哥哥说的话依旧尖酸刻薄，但是为什么呢，我完全感觉不到害怕了。
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3239.ogg"]
 [cm]
-亾v_aeo3239亂大藏衣远亃「觉醒得太迟了，你这慢性子」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「觉醒得太迟了，你这慢性子」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0691.ogg"]
 [cm]
-亾v_yuu0691亂大藏游星亃「真是对不起……」亾v_lun4695亂樱小路露娜亃「不用道歉也可以，他的才能觉醒得太晚？恰恰相反」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真是对不起……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4695.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不用道歉也可以，他的才能觉醒得太晚？恰恰相反」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3240.ogg"]
 [cm]
-亾v_aeo3240亂大藏衣远亃「什么」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「什么」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4696.ogg"]
 [cm]
-亾v_lun4696亂樱小路露娜亃「我不认为是他太晚了，而是你没有伯乐的眼光。要问为什么的话，他在我做服装纸样的时候就已经有了精湛的技艺」亾v_lun4697亂樱小路露娜亃「恐怕代理校长先生只顾着为现有的课程准备教材，所以没有发现他的能力吧？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我不认为是他太晚了，而是你没有伯乐的眼光。要问为什么的话，他在我做服装纸样的时候就已经有了精湛的技艺」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4697.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「恐怕代理校长先生只顾着为现有的课程准备教材，所以没有发现他的能力吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4698.ogg"]
 [cm]
-亾v_lun4698亂樱小路露娜亃「版型师所必备的能力是，无论这个设计与躯体再怎么合不来，都要对这个设计做纸样。不过我和他都很年轻。如果我们被给予了喜欢的事物、有魅力的事物，就会充满干劲全力以赴」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「版型师所必备的能力是，无论这个设计与躯体再怎么合不来，都要对这个设计做纸样。不过我和他都很年轻。如果我们被给予了喜欢的事物、有魅力的事物，就会充满干劲全力以赴」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_01.png"]
 [cm]
 露娜所说的话全部都只是揣测。但是为什么呢，这些揣测刺激了我的回忆。
 [p]
@@ -943,7 +1147,7 @@
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
-[image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=12 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=4 page=fore visible=false]
 没错，那个时候我想要被哥哥所认同，为了被认同我每天都会看哥哥的设计，不知不觉我热爱上了这份才能。
 [p]
@@ -954,44 +1158,55 @@
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
-[image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=12 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=4 page=fore visible=false]
-亾v_lun4699亂樱小路露娜亃「恐怕那就是他当时最期望的事，要是能为哥哥你所设计的衣服做纸样，你不就可以早点注意到他的才能了吗？」
+[playse buf=0 storage="data1/ボイス/v_lun4699.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「恐怕那就是他当时最期望的事，要是能为哥哥你所设计的衣服做纸样，你不就可以早点注意到他的才能了吗？」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_08.png"]
-亾v_aeo3241亂大藏衣远亃「耍小聪明。区区一介学生，想对身为校长的我进行说教吗，你以为你是谁」
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3241.ogg"]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「耍小聪明。区区一介学生，想对身为校长的我进行说教吗，你以为你是谁」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0692.ogg"]
 [cm]
-亾v_yuu0692亂大藏游星亃「可是」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「可是」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
-我插了嘴，因为这里有部分我不想否认。亾v_yuu0693亂大藏游星亃「即使是现在，我也希望哥哥大人能够对我委以重任」
+我插了嘴，因为这里有部分我不想否认。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0693.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「即使是现在，我也希望哥哥大人能够对我委以重任」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0694.ogg"]
 [cm]
-亾v_yuu0694亂大藏游星亃「我还期待着能让哥哥大人高兴地对我说，你做得很好」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我还期待着能让哥哥大人高兴地对我说，你做得很好」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
-这份期待并没有得到过回报，我真是不中用。不知何时，对哥哥的愧疚，正是让我内心崩溃的元凶。亂大藏衣远亃「…………」
+这份期待并没有得到过回报，我真是不中用。不知何时，对哥哥的愧疚，正是让我内心崩溃的元凶。
+[p]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「…………」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [stopbgm]
 [cm]
 我没有看哥哥的脸，不是因为害怕，也不是因为内疚。
@@ -1004,238 +1219,316 @@
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[playse storage="data5/効果音/se023.ogg" channel="1"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse storage="data5/効果音/se023.ogg" buf="1"]
+[playse buf=0 storage="data14/ボイス/v_yuu0695.ogg"]
 [cm]
-亾v_yuu0695亂大藏游星亃「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [fx kind="effect" motion="廲梙傟"]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[playse storage="data5/効果音/se020.ogg" channel="2"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse storage="data5/効果音/se020.ogg" buf="2"]
 [cm]
 哥哥就抚摸了我的头。
 [p]
 [playbgm storage="data1/音楽/bgm14.ogg"]
+[playse buf=0 storage="data1/ボイス/v_aeo3242.ogg"]
 [cm]
-亾v_aeo3242亂大藏衣远亃「游星」亾v_yuu0696亂大藏游星亃「啊，是」亾v_aeo3243亂大藏衣远亃「这次穿在樱小路身上的衣服非常不错——」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「游星」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0696.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，是」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3243.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「这次穿在樱小路身上的衣服非常不错——」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[stopse channel="1"]
-[stopse channel="2"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[stopse buf="1"]
+[stopse buf="2"]
 [cm]
-非常不错……这句话是露娜获得Quartz奖的时候哥哥说的。亾v_aeo3244亂大藏衣远亃「——如果那是你的才能，那么它会帮助我。今后你就算是要抛开一切，都要去保持这份才能」
+非常不错……这句话是露娜获得Quartz奖的时候哥哥说的。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3244.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「——如果那是你的才能，那么它会帮助我。今后你就算是要抛开一切，都要去保持这份才能」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3245.ogg"]
 [cm]
-亾v_aeo3245亂大藏衣远亃「干得漂亮」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「干得漂亮」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0697.ogg"]
 [cm]
-亾v_yuu0697亂大藏游星亃「哥哥……大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥……大人」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [fx kind="effect" motion="墶梙傟"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[playse storage="data5/効果音/se217.ogg" channel="1"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse storage="data5/効果音/se217.ogg" buf="1"]
 [cm]
-下一个瞬间，哥哥把我拉到了自己的胸前。我没有反抗这不算很使劲的腕力，于是就这样被紧紧抱住了。亾v_lun4700亂樱小路露娜亃「唔」亾v_res3089亂大藏里想奈亃「啊」
+下一个瞬间，哥哥把我拉到了自己的胸前。我没有反抗这不算很使劲的腕力，于是就这样被紧紧抱住了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4700.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「唔」
+[p]
+[playse buf=0 storage="data1/ボイス/v_res3089.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「啊」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3246.ogg"]
 [cm]
-亾v_aeo3246亂大藏衣远亃「你做得很好，我认同你做为大藏家的男人，做为我的弟弟，干得很不错」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「你做得很好，我认同你做为大藏家的男人，做为我的弟弟，干得很不错」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[stopse channel="1"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[stopse buf="1"]
+[playse buf=0 storage="data14/ボイス/v_yuu0698.ogg"]
 [cm]
-亾v_yuu0698亂大藏游星亃「哥哥大人……」不知何时，哥哥改而向我投来了温柔的目光。脑袋被粗鲁地揉来揉去，而我却深深地眷恋这种感觉。亾v_yuu0699亂大藏游星亃「真是非常感谢……今后我也会更加努力的……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人……」不知何时，哥哥改而向我投来了温柔的目光。脑袋被粗鲁地揉来揉去，而我却深深地眷恋这种感觉。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0699.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真是非常感谢……今后我也会更加努力的……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3247.ogg"]
 [cm]
-亾v_aeo3247亂大藏衣远亃「不要哭游星，哭出来的话你就是女人，我会像对待大藏家女人的方式来对待你的」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「不要哭游星，哭出来的话你就是女人，我会像对待大藏家女人的方式来对待你的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4701.ogg"]
 [cm]
-亾v_lun4701亂樱小路露娜亃「无药可救了，代理校长先生是怎么了，难道和这个妹妹一样都是兄弟控吗」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「无药可救了，代理校长先生是怎么了，难道和这个妹妹一样都是兄弟控吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_res3090.ogg"]
 [cm]
-亾v_res3090亂大藏里想奈亃「没、没错。这样做，我觉得是不行的」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「没、没错。这样做，我觉得是不行的」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3248.ogg"]
 [cm]
-亾v_aeo3248亂大藏衣远亃「你在发什么疯。再说这种无聊的话，愚蠢的妹妹哟，我不会饶过你的」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「你在发什么疯。再说这种无聊的话，愚蠢的妹妹哟，我不会饶过你的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3091.ogg"]
 [cm]
-亾v_res3091亂大藏里想奈亃「真、真是对不起……」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「真、真是对不起……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [cm]
 我听到从自己头上传来了深深的叹息声，哥哥把我从自己的胸前推开。
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-温柔的眼神已经没了，现在衣远哥哥大人的眼神恢复了往常的样子。亾v_aeo3249亂大藏衣远亃「游星，我虽然说过已经认同了你，但是来年想要一起同校，进入这所学校的话，就要给我接受考试，不会给你开任何小灶」亾v_yuu0700亂大藏游星亃「是」
+温柔的眼神已经没了，现在衣远哥哥大人的眼神恢复了往常的样子。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3249.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「游星，我虽然说过已经认同了你，但是来年想要一起同校，进入这所学校的话，就要给我接受考试，不会给你开任何小灶」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0700.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3250.ogg"]
 [cm]
-亾v_aeo3250亂大藏衣远亃「你虽然明白了，不过校长的弟弟不能表现得比其他人差。因此，我会给你特别的考试试题。当然，难度应该会很高」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「你虽然明白了，不过校长的弟弟不能表现得比其他人差。因此，我会给你特别的考试试题。当然，难度应该会很高」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0701.ogg"]
 [cm]
-亾v_yuu0701亂大藏游星亃「是。哥哥大人能这样对待我，我很骄傲」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是。哥哥大人能这样对待我，我很骄傲」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
 呼，一阵轻风拂过，哥哥从我身边离开了。他看着手表确认了下时间，看来预定计划被打乱了，所以皱起了眉头。
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3251.ogg"]
 [cm]
-亾v_aeo3251亂大藏衣远亃「再见了游星，下次再访问日本的时候，我会去看你的」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「再见了游星，下次再访问日本的时候，我会去看你的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4702.ogg"]
 [cm]
-亾v_lun4702亂樱小路露娜亃「不来也没关系。他住在我家，所以否决权在我这边」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
-[cm]
-亾v_aeo3252亂大藏衣远亃「住口。游星，为了成为我的力量，你只要活着就连一瞬间都不能松懈」
-[p]
-[layopt layer=6 page=fore visible=true]
-[layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
-[cm]
-亾v_lun4703亂樱小路露娜亃「他将来已经预定了会和我并肩前行的」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不来也没关系。他住在我家，所以否决权在我这边」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3252.ogg"]
 [cm]
-亾v_aeo3253亂大藏衣远亃「住口」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「住口。游星，为了成为我的力量，你只要活着就连一瞬间都不能松懈」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4703.ogg"]
 [cm]
-哥哥用焦急的语调回了头。但是哥哥最后似乎是想起了什么，只用一半的脸朝向这边然后用细长而清秀的眼看着我。亾v_aeo3254亂大藏衣远亃「还有游星，你和你的母亲长得真像啊」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「他将来已经预定了会和我并肩前行的」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3253.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「住口」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-亾v_yuu0702亂大藏游星亃「哈……是、是这样吗」
+哥哥用焦急的语调回了头。但是哥哥最后似乎是想起了什么，只用一半的脸朝向这边然后用细长而清秀的眼看着我。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3254.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「还有游星，你和你的母亲长得真像啊」
+[p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0702.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈……是、是这样吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3255.ogg"]
 [cm]
-亾v_aeo3255亂大藏衣远亃「真是一模一样。这张脸千万别被父亲看到，他会把你变成笼中鸟的」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「真是一模一样。这张脸千万别被父亲看到，他会把你变成笼中鸟的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-这是大同小异的意思吗。不管怎么说这应该不可能，按字面意思去理解有点太恐怖了。亾v_aeo3256亂大藏衣远亃「原本我也是这么打算把你带到英国去的，不过……」
+这是大同小异的意思吗。不管怎么说这应该不可能，按字面意思去理解有点太恐怖了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3256.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「原本我也是这么打算把你带到英国去的，不过……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3257.ogg"]
 [cm]
-亾v_aeo3257亂大藏衣远亃「我和那家伙的约定已经过时了，多少会遭到他的抱怨。嘛，就这样吧，毕竟我获得了额外的收获」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「我和那家伙的约定已经过时了，多少会遭到他的抱怨。嘛，就这样吧，毕竟我获得了额外的收获」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4704.ogg"]
 [cm]
-亾v_lun4704亂樱小路露娜亃「你们全家都是些兄弟控。不对，因为控的都是游星，所以该叫游控吗？稍微有点恶心啊」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你们全家都是些兄弟控。不对，因为控的都是游星，所以该叫游控吗？稍微有点恶心啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0703.ogg"]
 [cm]
-亾v_yuu0703亂大藏游星亃「露、露娜。哥哥大人正在说正经话，所以不要开玩笑过头」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露、露娜。哥哥大人正在说正经话，所以不要开玩笑过头」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
-因为得到了哥哥的谅解，所以我想好好感谢哥哥。露娜现在还在为被好友出卖的事而怒不可遏吗，看来对哥哥相当冷漠。幸好哥哥大人还没有生气……亾v_aeo3258亂大藏衣远亃「……那么说来」
+因为得到了哥哥的谅解，所以我想好好感谢哥哥。露娜现在还在为被好友出卖的事而怒不可遏吗，看来对哥哥相当冷漠。幸好哥哥大人还没有生气……
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3258.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「……那么说来」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-时间不够了。因为被露娜戏弄，似乎积攒了不少的牢骚，哥哥发出了今天一天中最可怕的声音。亾v_aeo3259亂大藏衣远亃「里想奈」
+时间不够了。因为被露娜戏弄，似乎积攒了不少的牢骚，哥哥发出了今天一天中最可怕的声音。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3259.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「里想奈」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_res3092.ogg"]
 [cm]
-亾v_res3092亂大藏里想奈亃「是！」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「是！」
 [p]
 [cm]
-啊啊，可怜的里想奈。注意到自己被盯上了，她紧张得让人感到可怜。亾v_aeo3260亂大藏衣远亃「你这家伙明年也要来接受考试吗？和刚才对游星说的一样，你既然是我的妹妹，也要给我接受同样的试题」
+啊啊，可怜的里想奈。注意到自己被盯上了，她紧张得让人感到可怜。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3260.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「你这家伙明年也要来接受考试吗？和刚才对游星说的一样，你既然是我的妹妹，也要给我接受同样的试题」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
-[image layer=6 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3093.ogg"]
 [cm]
-亾v_res3093亂大藏里想奈亃「呃」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「呃」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_res3094.ogg"]
 [cm]
-亾v_res3094亂大藏里想奈亃「诶诶诶……」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「诶诶诶……」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [cm]
 令人绝望的宣言，里想奈和我不同，她可是没有基础的。真是无情，哥哥连听里想奈说话的时间都不给，他就这样去了英国。
 [p]
@@ -1245,7 +1538,7 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
 [layopt layer=base page=fore visible=true]
@@ -1254,192 +1547,212 @@
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_0_00.png"]
 [layopt layer=5 page=fore left=$c_right top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [playbgm storage="data1/音楽/bgm13.ogg"]
-亾v_res3095亂大藏里想奈亃「太过分了……为什么我非接受那样的考试不可……」亾v_yuu0704亂小仓朝日仐大藏游星亃「那个抱歉，里想奈。我会试着拜托哥哥大人稍微对你放宽点」
+[playse buf=0 storage="data1/ボイス/v_res3095.ogg"]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「太过分了……为什么我非接受那样的考试不可……」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0704.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个抱歉，里想奈。我会试着拜托哥哥大人稍微对你放宽点」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3096.ogg"]
 [cm]
-亾v_res3096亂大藏里想奈亃「虽然我不认为大哥能够原谅我……不过还是万分感谢。那就拜托你了」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「虽然我不认为大哥能够原谅我……不过还是万分感谢。那就拜托你了」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4705.ogg"]
 [cm]
-亾v_lun4705亂樱小路露娜亃「嗯。我也帮忙吧。感觉我也有一部分责任，这让我有些痛心」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
-[cm]
-亾v_res3097亂大藏里想奈亃「什么一部分，露娜酱你就是罪魁祸首吧？」
-[p]
-[layopt layer=5 page=fore visible=true]
-[layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
-[cm]
-亾v_lun4706亂樱小路露娜亃「详细说的话，就是我在闲暇时会去看着你学习。我都把自己宝贵的时间匀了出来，希望你能好好感谢我」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯。我也帮忙吧。感觉我也有一部分责任，这让我有些痛心」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_res3097.ogg"]
 [cm]
-亾v_res3098亂大藏里想奈亃「二哥你为何要和露娜酱交往啊……这简直不就像是女版的大哥吗」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「什么一部分，露娜酱你就是罪魁祸首吧？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4706.ogg"]
 [cm]
-亾v_yuu0705亂小仓朝日仐大藏游星亃「露娜非常优秀，里想奈要和她好好相处哦」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「详细说的话，就是我在闲暇时会去看着你学习。我都把自己宝贵的时间匀了出来，希望你能好好感谢我」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_09.png"]
+[playse buf=0 storage="data1/ボイス/v_res3098.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「二哥你为何要和露娜酱交往啊……这简直不就像是女版的大哥吗」
+[p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0705.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜非常优秀，里想奈要和她好好相处哦」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun4707.ogg"]
 [cm]
-亾v_lun4707亂樱小路露娜亃「话说里想奈。关于我的学费，我想用[ruby text="Wing·Quest·Portable"]W·Q·P的『圣剑Gretacalibur』来解决。整整一个月我因为太忙所以完全没有去做这个。我打算拿几个你的稀有道具来抵学费哦呵呵呵」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「话说里想奈。关于我的学费，我想用[ruby text="Wing·Quest·Portable"]W·Q·P的『圣剑Gretacalibur』来解决。整整一个月我因为太忙所以完全没有去做这个。我打算拿几个你的稀有道具来抵学费哦呵呵呵」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_04.png"]
 [cm]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
-亾v_res3099亂大藏里想奈亃「真是坏透了，我知道了！」
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_res3099.ogg"]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「真是坏透了，我知道了！」
 [p]
+[playse buf=0 storage="data1/ボイス/v_lun4708.ogg"]
 [cm]
-亾v_lun4708亂樱小路露娜亃「顺便我会带上同伴的，包括现在的老师八千代也会一起带上」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「顺便我会带上同伴的，包括现在的老师八千代也会一起带上」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3182.ogg"]
 [cm]
-亾v_yat3182亂山吹八千代亃「不，请不要随便把我带上。我还有家务及学校这两份兼职，很忙的」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「不，请不要随便把我带上。我还有家务及学校这两份兼职，很忙的」
 [p]
 [faceimg file="山吹八千代/YAT_F_0_0_08"]
+[playse buf=0 storage="data1/ボイス/v_min3359.ogg"]
 [cm]
-亾v_min3359亂柳之濑凑亃「比起这个，我认为和小游一起学习会比较好！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「比起这个，我认为和小游一起学习会比较好！」
 [p]
 [layopt layer=4 page=fore visible=false]
+[playse buf=0 storage="data14/ボイス/v_yuu0706.ogg"]
 [cm]
-亾v_yuu0706亂小仓朝日仐大藏游星亃「啊，但是，因为我会学习到很晚的，所以让里想奈和我一样应该不可能吧？」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，但是，因为我会学习到很晚的，所以让里想奈和我一样应该不可能吧？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3100.ogg"]
 [cm]
-亾v_res3100亂大藏里想奈亃「为什么会学到那么晚？你放学后都在做些什么？」
-[p]
-[layopt layer=5 page=fore visible=true]
-[layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
-[cm]
-亾v_yuu0707亂小仓朝日仐大藏游星亃「呃，家务。而且还必须要照顾露娜」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[cm]
-亾v_res3101亂大藏里想奈亃「哈？还要继续做女仆吗？像平常一样回家不行吗？」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「为什么会学到那么晚？你放学后都在做些什么？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0707.ogg"]
 [cm]
-亾v_yuu0708亂小仓朝日仐大藏游星亃「但是，我喜欢樱公馆。加上住在这还要解决瑞穗大人的事，所以不穿这身衣服不行」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃，家务。而且还必须要照顾露娜」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3101.ogg"]
 [cm]
-亾v_miz3317亂花之宫瑞穗亃「我好高兴，朝日要好好保持朝日现在这副样子哦」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「哈？还要继续做女仆吗？像平常一样回家不行吗？」
+[p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0708.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，我喜欢樱公馆。加上住在这还要解决瑞穗大人的事，所以不穿这身衣服不行」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_miz3317.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我好高兴，朝日要好好保持朝日现在这副样子哦」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_2_0_14"]
+[playse buf=0 storage="data1/ボイス/v_min3360.ogg"]
 [cm]
-亾v_min3360亂柳之濑凑亃「哇，什么时候才能见到平常的小游要啊，要忍到明年的四月吗，啊啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哇，什么时候才能见到平常的小游要啊，要忍到明年的四月吗，啊啊」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_2_2_09"]
+[playse buf=0 storage="data1/ボイス/v_res3102.ogg"]
 [cm]
-亾v_res3102亂大藏里想奈亃「诶诶～？好好回家不行吗，好好回家不行吗」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「诶诶～？好好回家不行吗，好好回家不行吗」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj3393.ogg"]
 [cm]
-亾v_ufj3393亂尤希尔亃「能来瑞士就好了的说，就能来瑞士就好了的说」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「能来瑞士就好了的说，就能来瑞士就好了的说」
 [p]
 [faceimg file="ユルシュール/UFJ_F_2_1_04"]
+[playse buf=0 storage="data14/ボイス/v_yuu0709.ogg"]
 [cm]
-亾v_yuu0709亂小仓朝日仐大藏游星亃「但是其他的女仆们也都对我说让我回樱公馆……啊，大家也都来了」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是其他的女仆们也都对我说让我回樱公馆……啊，大家也都来了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_y123035.ogg"]
 [cm]
-亾v_y123035亂女仆A亃「好啊，欢迎回来，朝日」
+[font size=20 color=0xffffff]【女仆A】[resetfont][r]「好啊，欢迎回来，朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_01.png"]
+[playse buf=0 storage="data1/ボイス/v_y133025.ogg"]
 [cm]
-亾v_y133025亂女仆B亃「明天开始要继续一起工作啊，太好了太好了」亾v_asa3366亂小仓朝日亃「给各位添麻烦了，真是对不起，今后请继续多多指教」
+[font size=20 color=0xffffff]【女仆B】[resetfont][r]「明天开始要继续一起工作啊，太好了太好了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3366.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「给各位添麻烦了，真是对不起，今后请继续多多指教」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_y123036.ogg"]
 [cm]
-亾v_y123036亂女仆A亃「八千代小姐也觉得朝日回来很好吧」亾v_yat3183亂山吹八千代亃「不过，我还是很期待你的战斗力。我比较担心会搞出很多像这次一样的问题」
+[font size=20 color=0xffffff]【女仆A】[resetfont][r]「八千代小姐也觉得朝日回来很好吧」
+[p]
+[playse buf=0 storage="data1/ボイス/v_yat3183.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「不过，我还是很期待你的战斗力。我比较担心会搞出很多像这次一样的问题」
 [p]
 [faceimg file="山吹八千代/YAT_F_0_0_04"]
+[playse buf=0 storage="data1/ボイス/v_y133026.ogg"]
 [cm]
-亾v_y133026亂女仆B亃「又来了又来了，明明都承认过朝日可以值得信赖，老实说高兴不就好了吗」亾v_asa3367亂小仓朝日亃「八千代小姐如此信任我，感觉有点害羞啊」
+[font size=20 color=0xffffff]【女仆B】[resetfont][r]「又来了又来了，明明都承认过朝日可以值得信赖，老实说高兴不就好了吗」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3367.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「八千代小姐如此信任我，感觉有点害羞啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3103.ogg"]
 [cm]
-亾v_res3103亂大藏里想奈亃「我熟识的哥哥怎么了，不对，是姐姐？我已经受够了」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「我熟识的哥哥怎么了，不对，是姐姐？我已经受够了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/l12_04d0.ks" target="*MAIN"]

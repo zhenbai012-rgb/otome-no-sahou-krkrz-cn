@@ -18,9 +18,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
@@ -31,28 +31,119 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min10a.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
-亾v_min6697亂柳之濑凑亃「明天开始就要工作了。小游，一起加油吧。我会早起做便当给你的」
+[playse buf=0 storage="data1/ボイス/v_min6697.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「明天开始就要工作了。小游，一起加油吧。我会早起做便当给你的」
 [p]
 [msgshow]
+[playse buf=0 storage="data14/ボイス/v_yuu1489.ogg"]
 [cm]
-亾v_yuu1489亂小仓朝日仐大藏游星亃「我也一起做。既然是两个人住一起，家务也全部分摊吧」亾v_min6698亂柳之濑凑亃「虽然你这么说了……小游估计会在我迷迷糊糊的时候全部都解决掉的」亾v_yuu1490亂小仓朝日仐大藏游星亃「公馆的生活习惯已经依附在身上了啊。扫除、洗衣、购物、做饭一直都在脑海中」亾v_min6699亂柳之濑凑亃「呵呵……小游曾是超级正宗的女仆啊。七爱和我两个人在一起时也说过很佩服你」名波小姐在我面前是那种态度，从来没有给过好脸色……虽然也许是凑为了照顾我的心情，但这种夸奖真的让我很高兴。说到公馆的话题，凑略带歉意。现在这时候，也可以理解她如此这般的理由。亾v_min6700亂柳之濑凑亃「把你牵扯进来真的很抱歉……小游，本来可以和大家一起继续学习的」亾v_yuu1491亂小仓朝日仐大藏游星亃「不。我一点都不后悔，将来也不会后悔」我摸着凑的头说着，总是坚强的她现在显露出孩子般的不安。亾v_yuu1492亂小仓朝日仐大藏游星亃「工作，尽全力努力吧。虽然会很困难，一起加油吧」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也一起做。既然是两个人住一起，家务也全部分摊吧」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6698.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「虽然你这么说了……小游估计会在我迷迷糊糊的时候全部都解决掉的」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1490.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「公馆的生活习惯已经依附在身上了啊。扫除、洗衣、购物、做饭一直都在脑海中」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6699.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「呵呵……小游曾是超级正宗的女仆啊。七爱和我两个人在一起时也说过很佩服你」名波小姐在我面前是那种态度，从来没有给过好脸色……虽然也许是凑为了照顾我的心情，但这种夸奖真的让我很高兴。说到公馆的话题，凑略带歉意。现在这时候，也可以理解她如此这般的理由。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6700.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「把你牵扯进来真的很抱歉……小游，本来可以和大家一起继续学习的」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1491.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不。我一点都不后悔，将来也不会后悔」我摸着凑的头说着，总是坚强的她现在显露出孩子般的不安。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1492.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「工作，尽全力努力吧。虽然会很困难，一起加油吧」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min10b.png"]
+[playse buf=0 storage="data1/ボイス/v_min6701.ogg"]
 [cm]
-亾v_min6701亂柳之濑凑亃「……小游。谢谢」借助大藏的力量，也有几个更好的赚钱的办法……但是，现在需要的，我和凑两人能自食其力。亾v_yuu1493亂小仓朝日仐大藏游星亃「我……就算房间这么小，我也很高兴能有自己的城堡」亾v_yuu1494亂小仓朝日仐大藏游星亃「受益于曾经的优越环境，我有些太过安逸了。作为男人要给予凑幸福，但现在还不是能挺胸说这句话的状态」亾v_yuu1495亂小仓朝日仐大藏游星亃「像这样的二人生活，也多亏了露娜大人的援助……而不是我的力量。所以要偿还从她那得到的资金，除此之外还得有结余」亾v_min6702亂柳之濑凑亃「就这样还要攒钱啊……两个人的工资加起来都没这么多哦？」亾v_yuu1496亂小仓朝日仐大藏游星亃「我并不是说要勉强度日。这个城镇的人对我们很亲切，我希望能不依赖他们而独立生活」亾v_min6703亂柳之濑凑亃「嗯……我也这么想。即便小镇的人们再怎么敬慕父亲，我们也不能一直依赖着他们啊」亾v_yuu1497亂小仓朝日仐大藏游星亃「总有一天不得不独立的。虽然毕业前已经不能继续学习服装了，但将来也会有机会的」亾v_yuu1498亂小仓朝日仐大藏游星亃「……不管是怎样的形式，让我下决心离开庇护的生活，都是凑的功劳。谢谢你」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……小游。谢谢」借助大藏的力量，也有几个更好的赚钱的办法……但是，现在需要的，我和凑两人能自食其力。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1493.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我……就算房间这么小，我也很高兴能有自己的城堡」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1494.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「受益于曾经的优越环境，我有些太过安逸了。作为男人要给予凑幸福，但现在还不是能挺胸说这句话的状态」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1495.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「像这样的二人生活，也多亏了露娜大人的援助……而不是我的力量。所以要偿还从她那得到的资金，除此之外还得有结余」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6702.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「就这样还要攒钱啊……两个人的工资加起来都没这么多哦？」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1496.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我并不是说要勉强度日。这个城镇的人对我们很亲切，我希望能不依赖他们而独立生活」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6703.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯……我也这么想。即便小镇的人们再怎么敬慕父亲，我们也不能一直依赖着他们啊」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1497.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「总有一天不得不独立的。虽然毕业前已经不能继续学习服装了，但将来也会有机会的」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1498.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……不管是怎样的形式，让我下决心离开庇护的生活，都是凑的功劳。谢谢你」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min10c.png"]
 [cm]
-我一直都说着感谢的话语……一句句积累起来，不安感随之慢慢退去了。泪水划过凑的脸颊。她拭去眼角的泪水，从心底吐露着心声。亾v_min6704亂柳之濑凑亃「嗯……我才要谢谢你。不，光是谢谢还不够」亾v_min6705亂柳之濑凑亃「……我，会让小游幸福的。为了让你能够幸福，我会努力的」亾v_min6706亂柳之濑凑亃「虽然这时候说这话不太合适……但如果小游不幸福，就没有在一起的意义了」亾v_yuu1499亂小仓朝日仐大藏游星亃「我只要凑在身边，就是幸福的了。无论发生什么，我都不会忘记这一点的」亾v_min6707亂柳之濑凑亃「……嗯。我也只要有小游在我身边的话……呼啊……」亾v_yuu1500亂小仓朝日仐大藏游星亃「啊哈哈……我有些困了。晚安，凑」亾v_min6708亂柳之濑凑亃「听了小游的话，好安心……看来能睡个好觉……」亾v_min6709亂柳之濑凑亃「……晚安……咝……」
+我一直都说着感谢的话语……一句句积累起来，不安感随之慢慢退去了。泪水划过凑的脸颊。她拭去眼角的泪水，从心底吐露着心声。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6704.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯……我才要谢谢你。不，光是谢谢还不够」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6705.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……我，会让小游幸福的。为了让你能够幸福，我会努力的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6706.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「虽然这时候说这话不太合适……但如果小游不幸福，就没有在一起的意义了」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1499.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我只要凑在身边，就是幸福的了。无论发生什么，我都不会忘记这一点的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6707.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……嗯。我也只要有小游在我身边的话……呼啊……」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1500.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……我有些困了。晚安，凑」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6708.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「听了小游的话，好安心……看来能睡个好觉……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6709.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……晚安……咝……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -67,115 +158,130 @@
 拿起枕边的手机，在不吵醒凑的情况下打开了短信……结果一下子就跳出来超过了十条。其中的一个『听说哥哥离家出走了』为名的里想奈的短信……写了些什么事情，大概都能想象到。
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
+[playse buf=0 storage="data1/ボイス/v_res6001.ogg"]
 [cm]
-亾v_res6001亂大藏里想奈亃「离开露娜酱家是什么意思？连真实身份都暴露了，结果我被露娜酱各种刺耳的话冷嘲热讽，已经成了插针篓子了」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「离开露娜酱家是什么意思？连真实身份都暴露了，结果我被露娜酱各种刺耳的话冷嘲热讽，已经成了插针篓子了」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_05"]
+[playse buf=0 storage="data1/ボイス/v_res6002.ogg"]
 [cm]
-亾v_res6002亂大藏里想奈亃「说起来，和哥哥一起做了针插。我这样已经完全做好了入学的准备了。结果这是什么意外的展开啊」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「说起来，和哥哥一起做了针插。我这样已经完全做好了入学的准备了。结果这是什么意外的展开啊」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_00"]
+[playse buf=0 storage="data1/ボイス/v_res6003.ogg"]
 [cm]
-亾v_res6003亂大藏里想奈亃「和小凑成为恋人离开家什么的，怎么能瞒着我呢，哥哥你没有把我当成你妹妹吗？我的意思是你还有没有作为人的本性啊」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「和小凑成为恋人离开家什么的，怎么能瞒着我呢，哥哥你没有把我当成你妹妹吗？我的意思是你还有没有作为人的本性啊」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_09"]
 [cm]
-耳朵好疼……不如说，我对妹妹做的事完全不合情理。让她觉得我薄情到了让人吃惊的程度也是情有可原……明天给她打电话道歉吧。亾v_res6004亂大藏里想奈亃「但是听说你只是休学，我就放心了。如果是退学的话，就不能和哥哥进入同一所学校了」
+耳朵好疼……不如说，我对妹妹做的事完全不合情理。让她觉得我薄情到了让人吃惊的程度也是情有可原……明天给她打电话道歉吧。
+[p]
+[playse buf=0 storage="data1/ボイス/v_res6004.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「但是听说你只是休学，我就放心了。如果是退学的话，就不能和哥哥进入同一所学校了」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_02"]
+[playse buf=0 storage="data1/ボイス/v_res6005.ogg"]
 [cm]
-亾v_res6005亂大藏里想奈亃「虽然不知道我能帮上什么忙……但如果缺钱，我会寄过来。生活安定下来告一段落时，希望你能来见我一面」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「虽然不知道我能帮上什么忙……但如果缺钱，我会寄过来。生活安定下来告一段落时，希望你能来见我一面」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_10"]
+[playse buf=0 storage="data1/ボイス/v_res6006.ogg"]
 [cm]
-亾v_res6006亂大藏里想奈亃「真的拜托了。不如说如果你私奔了，说实话我是无法接受的＼（｀Д′）／」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「真的拜托了。不如说如果你私奔了，说实话我是无法接受的＼（｀Д′）／」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_09"]
 [cm]
-顔文字无比愤怒……是啊，丢下里想奈一个人确实不太好。事已至此我还是不禁冷汗直流。亾v_res6007亂大藏里想奈亃「如果没事，请至少给我发一条短信吧，我差不多要厌烦一直守着手机的工作了。相信应该我的哥哥大人不是一个薄情之人」
+顔文字无比愤怒……是啊，丢下里想奈一个人确实不太好。事已至此我还是不禁冷汗直流。
+[p]
+[playse buf=0 storage="data1/ボイス/v_res6007.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「如果没事，请至少给我发一条短信吧，我差不多要厌烦一直守着手机的工作了。相信应该我的哥哥大人不是一个薄情之人」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_08"]
 [cm]
 只有这里用『哥哥大人』……我擦着自己的脸颊，开始回复。
 [p]
-[playse storage="data5/効果音/se649a.ogg" channel="1"]
+[playse storage="data5/効果音/se649a.ogg" buf="1"]
 [cm]
 而在这个过程中，又收到了一条短信……来到这里事情太多来不及回复。这么看来，要马上睡下还不太容易啊……
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
-我给里想奈回完短信后，然后打开了露娜大人的短信。亾v_lun6581亂樱小路露娜亃「喂，安全到达的话联系下我啊。我借给你的20万，可是要追债到你们连本带利都还清为止的啊」
+我给里想奈回完短信后，然后打开了露娜大人的短信。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6581.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「喂，安全到达的话联系下我啊。我借给你的20万，可是要追债到你们连本带利都还清为止的啊」
 [p]
 [faceimg file="ルナ/LUN_F_2_2_08"]
 [cm]
-居然不是作为工资发给我们的啊……嗯，露娜大人也确实如此。……当然不是，我希望这是露娜她的一片善意。但是现在，只能写『我们会还的』回信而已了。接下来是尤希尔大人。亾v_ufj6468亂尤希尔亃「朝日，凑，最近怎么样？我还是一如既往的美丽哦。我觉得，你们一定要一直保持着美丽的心啊──美希尔」
+居然不是作为工资发给我们的啊……嗯，露娜大人也确实如此。……当然不是，我希望这是露娜她的一片善意。但是现在，只能写『我们会还的』回信而已了。接下来是尤希尔大人。
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj6468.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「朝日，凑，最近怎么样？我还是一如既往的美丽哦。我觉得，你们一定要一直保持着美丽的心啊──美希尔」
 [p]
 [faceimg file="ユルシュール/UFJ_F_2_0_00"]
 [cm]
-……这是什么，总有种露娜大人搞恶作剧般的短信。只是从字面来看，大概是尤希尔口述，某人打上去的吧。非常感谢，尤希尔大人，也祝你健康，写了无伤大雅的文字后。然后是……瑞穗大人。亾v_miz6069亂花之宫瑞穗亃「拜启，最近还精神吗？我因为朝日不在了，就像失去了伴侣的鸳鸯那样萎靡不振」
+……这是什么，总有种露娜大人搞恶作剧般的短信。只是从字面来看，大概是尤希尔口述，某人打上去的吧。非常感谢，尤希尔大人，也祝你健康，写了无伤大雅的文字后。然后是……瑞穗大人。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz6069.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「拜启，最近还精神吗？我因为朝日不在了，就像失去了伴侣的鸳鸯那样萎靡不振」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_2_0_03"]
+[playse buf=0 storage="data1/ボイス/v_miz6070.ogg"]
 [cm]
-亾v_miz6070亂花之宫瑞穗亃「我一直想着你的事情，唉声叹气到玻璃上画出了画。↓像这样」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我一直想着你的事情，唉声叹气到玻璃上画出了画。↓像这样」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_2_1_02"]
 [cm]
-瑞穗大人……在玻璃窗上用雾气画出了山水画，实在是太有才了。亾v_miz6071亂花之宫瑞穗亃「总想挑个时间休假去你们那里，朝日如果能回来的话也随时来吧。对了，就这周星期天也行。一起去原宿偶像商店吧？」
+瑞穗大人……在玻璃窗上用雾气画出了山水画，实在是太有才了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz6071.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「总想挑个时间休假去你们那里，朝日如果能回来的话也随时来吧。对了，就这周星期天也行。一起去原宿偶像商店吧？」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_2_1_00"]
+[playse buf=0 storage="data1/ボイス/v_miz6072.ogg"]
 [cm]
-亾v_miz6072亂花之宫瑞穗亃「虽、虽然你是男人，在我面前如果不女装的话我会为难的。还请见谅」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「虽、虽然你是男人，在我面前如果不女装的话我会为难的。还请见谅」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_2_1_03"]
 [cm]
-……如果只是这样，我回到东京的时候就穿女装吧。当然，最先还是要考虑凑的想法。还有许多其他人的来信……忍痛割爱略过也不太好，打开了众多女仆当中的名波小姐的一条。虽然有些害怕，但是不看更加让人不安……拜托不要写些什么过激的内容啊。亾v_nan6154亂名波七爱亃「大藏游星，你知道关于蜘蛛丝的传说吗？」
+……如果只是这样，我回到东京的时候就穿女装吧。当然，最先还是要考虑凑的想法。还有许多其他人的来信……忍痛割爱略过也不太好，打开了众多女仆当中的名波小姐的一条。虽然有些害怕，但是不看更加让人不安……拜托不要写些什么过激的内容啊。
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6154.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「大藏游星，你知道关于蜘蛛丝的传说吗？」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_06"]
+[playse buf=0 storage="data1/ボイス/v_nan6155.ogg"]
 [cm]
-亾v_nan6155亂名波七爱亃「我把你吊在那个上面，在你向上爬的途中用剪刀剪断。你就这样掉下悬崖去吧」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「我把你吊在那个上面，在你向上爬的途中用剪刀剪断。你就这样掉下悬崖去吧」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_07"]
 [fx kind="effect" file="effect/effect01" motion="廲徴寕"]
-[playse storage="data5/効果音/se149.ogg" channel="1"]
+[playse storage="data5/効果音/se149.ogg" buf="1"]
 [cm]
-……也可能是我多虑了。但名波小姐可能凭女性的第六感察觉到了我和凑发展到了男女关系了……如此一想，这样的文字也是情有可原。但是这还没完，继续朝下滚动文字。然后出现的是……亾v_nan6156亂名波七爱亃「不要搞出孩子来啊，大小姐还年轻啊，和你不一样，是有未来的。因为大小姐的善良就做出半途而废的事情，我可是不会原谅你的」
+……也可能是我多虑了。但名波小姐可能凭女性的第六感察觉到了我和凑发展到了男女关系了……如此一想，这样的文字也是情有可原。但是这还没完，继续朝下滚动文字。然后出现的是……
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6156.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「不要搞出孩子来啊，大小姐还年轻啊，和你不一样，是有未来的。因为大小姐的善良就做出半途而废的事情，我可是不会原谅你的」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_08"]
 [fx kind="effect" file="effect/effect01" motion="墶徴寕"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 ……虽然希望名波小姐能承认我们……从为凑考虑的这层而言，我觉得我和她的心情是一样的。虽然现在才理解略有些迟，名波小姐还是讨厌我……这也是没有办法的。这可能是有生以来最厉害的一次，我为如何回信而烦恼着。
 [p]
 [fx kind="effect" file="none"]
-[stopse channel="1"]
-[qlie tag="format" arg="clear:def"]
+[stopse buf="1"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[cm]
-[layopt layer=13 page=fore visible=true]
-[layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/y11_05a.ks" target="*MAIN"]

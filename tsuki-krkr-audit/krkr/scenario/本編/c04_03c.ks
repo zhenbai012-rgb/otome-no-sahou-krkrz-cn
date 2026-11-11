@@ -19,9 +19,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -33,9 +33,10 @@
 洗了个澡，肉体上的疲劳是消除了……但是精神上的疲劳却一点也没消除。虽然凑不是故意的，但我因为一心要遮掩性别，结果更加疲惫不堪了。以后，这种事也会经常发生么。虽说是自己选择的道路，但还真是遍布荆棘啊。而且，因为必须经常留意性别的问题，以至于最重要的画服装设计图的体力都不够了。本来那边才是更需努力的。露娜大人和尤希尔大人每天都在坚持画画。我今天要怎么办……已经精疲力尽，很想倒头就睡啊。比那两位更没才能的我，可以用很忙、很累为借口，让自己休息吗。画吧……就算一张也行。榨取剩余的体力，猛地站起身走向桌子。伸展一下腰背，挺起平板的胸口打起精神来。嗯？平板？
 [p]
 [stopbgm]
-[playse storage="data5/効果音/se134.ogg" channel="1"]
+[playse storage="data5/効果音/se134.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_yuu0229.ogg"]
 [cm]
-亾v_yuu0229亂大藏游星亃「啊啊啊啊啊！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊啊啊啊啊！」
 [p]
 [font size="29:29"]
 [fx kind="effect" motion="怳摦" value0="300" value1="30" value2="-30"]
@@ -45,24 +46,28 @@
 胸罩忘在更衣室了！
 [p]
 [font size="24:24"]
-[playse storage="data5/効果音/se811.ogg" channel="2"]
+[playse storage="data5/効果音/se811.ogg" buf="2"]
 [cm]
 当然平常在房间里时是脱掉的，胸罩本身被人发现也没什么问题。只是，那个胸罩里，填充着可以把我平板的胸部变成C罩杯大小的胸垫。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
 如果只是被当成因为好面子而戴丰胸胸罩倒是无所谓――嗯，虽然有点害羞。但里面填充得过多才是问题所在。会引起别人怀疑的因素，就算只有一点，也想要尽可能地去消除。作为仆人的好处就在于平时要洗的衣物，自己的这一份一直都是分开晾干的。不得不交给他人洗时，就自己先拿回要洗的衣物，之后再悄悄地洗掉。
 [p]
-[stopse channel="2"]
+[stopse buf="2"]
 [cm]
 而且作为新人的另一个好处，就是我是最后一个入浴的人。所以平时不会有被发现的危险，但今天在我之后应该是凑在使用更衣室。自那之后过了一个小时。以凑的性格，如果被发现的话我觉得她会到我这里来跟我说……但是，她也有可能出于对我体型上的怜悯，并不直接来找我，而是直接把胸罩放在洗衣架上。
 [p]
-[playse storage="data5/効果音/se134a.ogg" channel="1" loop="true"]
+[playse storage="data5/効果音/se134a.ogg" buf="1" loop="true"]
 [cm]
-总、总之必须去拿回来――要出房间的话，就必须穿上替换的胸罩。亾v_yuu0230亂大藏游星亃「…………」
+总、总之必须去拿回来――要出房间的话，就必须穿上替换的胸罩。
+[p]
+[playse buf=0 storage="data11/ボイス/v_yuu0230.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_12"]
-[playse storage="data5/効果音/se137.ogg" channel="1"]
+[playse storage="data5/効果音/se137.ogg" buf="1"]
 [cm]
 终于开始自然而然地考虑起……「要穿胸罩」这种事了。身为男性的我的思路越来越奇怪了……
 [p]
@@ -70,74 +75,82 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-[stopse channel="1"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
+[stopse buf="1"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg23c.png"]
 没有……
 [p]
 [cm]
-[playse storage="data5/効果音/se826.ogg" channel="1"]
+[playse storage="data5/効果音/se826.ogg" buf="1"]
 我的胸罩……啊不对，朝日用的胸罩从更衣室里消失，而出现在了放置需要洗的衣物的架子上。被凑发现了……使用胸垫……啊，那个就算被发现了也无所谓。只是我的胸部是飞机场的事被发现了……
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg06d.png"]
 再怎么说也不能忽视，所以决定去一趟凑的房间。要感谢她帮自己把要洗的衣物拿了出去，同时拜托她帮我保守秘密。
 [p]
 [cm]
-[stopse channel="1"]
+[stopse buf="1"]
 凑看上去口风很紧，我想她不会带着好玩的想法向露娜大人打小报告的。这绝对不能被露娜大人发现，她有很在意自己体型的情结，被当成伙伴的话，总觉得在日常对话中会被欺负。而且这样的话，我的真实性别也会更容易被周围的人发现。想好要说的话，来到了凑的房间。好，要上了。
 [p]
 [stopbgm]
-[playse storage="data5/効果音/se227.ogg" channel="1"]
+[playse storage="data5/効果音/se227.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0565.ogg"]
 [cm]
-亾v_asa0565亂小仓朝日亃「凑大人，深夜来访非常抱歉。我是朝日……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑大人，深夜来访非常抱歉。我是朝日……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
 没有回应，难道已经睡了。
 [p]
-[playse storage="data5/効果音/se227.ogg" channel="1"]
+[playse storage="data5/効果音/se227.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0566.ogg"]
 [cm]
-亾v_asa0566亂小仓朝日亃「凑大人，我是朝日……我有些话想和您说……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑大人，我是朝日……我有些话想和您说……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [cm]
 果然没人，不知道屋子里有没有动静。虽然不抱什么希望，不过姑且耳朵贴着门听听看。
 [p]
-[playse storage="data5/効果音/se746.ogg" channel="1" vol="50"]
+[playse storage="data5/効果音/se746.ogg" buf="1" vol="50"]
 [cm]
 哎呀？房间里怎么会有风的声音？这么说来，确实印象今天的风很大。但这样的话，开着窗户睡觉就更奇怪了。隔着门都能听到的话，房间里应该相当吵，令人无法入睡才对。咔嗒，试着转动一下把手。门没锁。
 [p]
-[playse storage="data5/効果音/se235.ogg" channel="2"]
-[playse storage="data5/効果音/se227.ogg" channel="1"]
+[playse storage="data5/効果音/se235.ogg" buf="2"]
+[playse storage="data5/効果音/se227.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0567.ogg"]
 [cm]
-亾v_asa0567亂小仓朝日亃「凑大人……您在吗？我失礼了……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑大人……您在吗？我失礼了……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_02"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg09f.png"]
-[playse storage="data5/効果音/se234.ogg" channel="1"]
+[playse storage="data5/効果音/se234.ogg" buf="1"]
 凑的房间里谁都不在，电灯没有关，连窗户也打大开着没人管。
 [p]
 [playbgm storage="data1/音楽/bgm13.ogg"]
 [cm]
-呃……这是什么情况。就算是去厕所，也没理由这么一直开着窗户。就算凑那淘气少女的血液在沸腾，我相信她也不会去攀爬公馆的墙壁吧。这么说来，有东西在打开窗户时掉下去了……吗？一边怀着歉意擅自进入房间，一边试着走近就这么开着的窗户，大声向外喊道。亾v_asa0568亂小仓朝日亃「凑、凑大人！您在吗？」
+呃……这是什么情况。就算是去厕所，也没理由这么一直开着窗户。就算凑那淘气少女的血液在沸腾，我相信她也不会去攀爬公馆的墙壁吧。这么说来，有东西在打开窗户时掉下去了……吗？一边怀着歉意擅自进入房间，一边试着走近就这么开着的窗户，大声向外喊道。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0568.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑、凑大人！您在吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_10"]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
+[playse buf=0 storage="data1/ボイス/v_min0432.ogg"]
 [cm]
-亾v_min0432亂柳之濑凑亃「哎呀，朝日？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哎呀，朝日？」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_0_07"]
 [cm]
@@ -150,33 +163,82 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03c.png"]
 [playbgm storage="data1/音楽/bgm02.ogg"]
-亾v_min0433亂柳之濑凑亃「怎么了？来我房间有什么事吗？」
+[playse buf=0 storage="data1/ボイス/v_min0433.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「怎么了？来我房间有什么事吗？」
 [p]
 [msgshow]
 [cm]
-…………为什么应该身在外面的凑，会处在与我视线平行的位置上呢。亾v_asa0569亂小仓朝日亃「因为有话想说，所以便来凑大人的房间拜访，但是没人回答……」
+…………为什么应该身在外面的凑，会处在与我视线平行的位置上呢。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0569.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「因为有话想说，所以便来凑大人的房间拜访，但是没人回答……」
 [p]
 [cm]
-亾v_min0434亂柳之濑凑亃「啊，这样啊。抱歉，因为我在爬树」
+[playse buf=0 storage="data1/ボイス/v_min0434.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊，这样啊。抱歉，因为我在爬树」
 [p]
 [msgshow]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03a.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0570.ogg"]
 [cm]
-亾v_asa0570亂小仓朝日亃「爬树……那个，都这个时间了您在做什么啊，凑大人……」亾v_min0435亂柳之濑凑亃「嗯。跟朝日在浴室分开之后，一直到现在都在写信，然后觉得有点累了，就想放松休息一下」亾v_min0436亂柳之濑凑亃「于是就打开了窗户，可没想到风比想象中的要大。信被吹走了，挂在了这颗树上，又没有能够着的棍子，于是想直接来拿算了」亾v_asa0571亂小仓朝日亃「不行，很危险的，凑大人，请现在马上下来」亾v_min0437亂柳之濑凑亃「没事没事，我从很久以前开始就很擅长爬树。家里也是搞运输的，拿东西小菜一碟」亾v_asa0572亂小仓朝日亃「凑大人的攀爬能力与家里是做什么的毫无关系。总之请先下来，晚上爬树是很危险的，明天早上吩咐我们去做就行」亾v_min0438亂柳之濑凑亃「不、不，唯独这件事不行。因为交给别人去做绝对不放心，所以我才出手的，要是到了明早还下雨的话就不得了了」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「爬树……那个，都这个时间了您在做什么啊，凑大人……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0435.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯。跟朝日在浴室分开之后，一直到现在都在写信，然后觉得有点累了，就想放松休息一下」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0436.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「于是就打开了窗户，可没想到风比想象中的要大。信被吹走了，挂在了这颗树上，又没有能够着的棍子，于是想直接来拿算了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0571.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不行，很危险的，凑大人，请现在马上下来」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0437.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「没事没事，我从很久以前开始就很擅长爬树。家里也是搞运输的，拿东西小菜一碟」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0572.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑大人的攀爬能力与家里是做什么的毫无关系。总之请先下来，晚上爬树是很危险的，明天早上吩咐我们去做就行」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0438.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不、不，唯独这件事不行。因为交给别人去做绝对不放心，所以我才出手的，要是到了明早还下雨的话就不得了了」
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03c.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0573.ogg"]
 [cm]
-亾v_asa0573亂小仓朝日亃「不行啊，凑大人万一有个什么闪失的话。拜托了，请下来」亾v_min0439亂柳之濑凑亃「都说不可以啦。因为是朝日，所以我可以告诉你，这是我写给小游的信哦」亾v_asa0574亂小仓朝日亃「诶？」亾v_min0440亂柳之濑凑亃「迄今为止我都忍着不写信，可刚才听了朝日说的话之后，就有很多话想跟小游说……朝日好像现在也在给小游写信，所以想着让你一起帮我寄出去就好了」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不行啊，凑大人万一有个什么闪失的话。拜托了，请下来」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0439.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「都说不可以啦。因为是朝日，所以我可以告诉你，这是我写给小游的信哦」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0574.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0440.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「迄今为止我都忍着不写信，可刚才听了朝日说的话之后，就有很多话想跟小游说……朝日好像现在也在给小游写信，所以想着让你一起帮我寄出去就好了」
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03a.png"]
+[playse buf=0 storage="data1/ボイス/v_min0441.ogg"]
 [cm]
-亾v_min0441亂柳之濑凑亃「那是将我现在的心情，如实写下来的信。所以不想失去它，但同时又很害羞，不能被别人看到。还差一点就能够到了，请别阻止我，拜托了」亾v_asa0575亂小仓朝日亃「拜托什么的……明、明白了。总之我现在就去您那儿。所以请暂且先下来一下」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「那是将我现在的心情，如实写下来的信。所以不想失去它，但同时又很害羞，不能被别人看到。还差一点就能够到了，请别阻止我，拜托了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0575.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「拜托什么的……明、明白了。总之我现在就去您那儿。所以请暂且先下来一下」
 [p]
 [cm]
 [cm]
@@ -184,15 +246,15 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg06d.png"]
 [layopt layer=11 page=fore visible=false]
-[playse storage="data5/効果音/se235a.ogg" channel="1"]
-[playse storage="data5/効果音/se220.ogg" channel="2"]
+[playse storage="data5/効果音/se235a.ogg" buf="1"]
+[playse storage="data5/効果音/se220.ogg" buf="2"]
 不等凑的回答，我立刻飞奔出房间。虽然多次拜托她赶紧下来，但正因为是她，所以我很清楚她是绝对不会下来的。总之必须先赶到那边去。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 为了尊重凑的意愿，不被其他人注意到，所以不能弄得太大声，于是到玄关的门为止我只能蹑手蹑脚地跑着。
 [p]
 [cm]
@@ -203,24 +265,26 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-亾v_asa0576亂小仓朝日亃「凑大人！」
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0576.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑大人！」
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg02d.png"]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
 我已经做好凑不下来的觉悟了，但我仍然觉得，只要我低头恳求，肯定会有办法，但是我的想法还是太天真了。站在树底下，比从窗户距离凑的位置更远了。要注意不能吵醒其他住客所以没法太大声，而且还有凑一个劲向上看，根本看不到我的恶劣条件在。现在能做的，最多也就是尽可能地祈祷凑平安无事，如果发生意外的话就自己当肉垫吧。那棵树的高度比二层楼低一点，所以假设是5米……如果凑的体重不足50KG，接住凑要承受的冲击力约为500KG。撞到地面的话会骨折，最糟糕的情况下会酿成大惨剧。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-亾v_min0442亂柳之濑凑亃「唔、唔……还差一点点……」
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
+[playse buf=0 storage="data1/ボイス/v_min0442.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「唔、唔……还差一点点……」
 [p]
 [cm]
 [msgshow]
@@ -228,43 +292,59 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03b.png"]
 [fx kind="effect" motion="廲梙傟"]
-[playse storage="data5/効果音/se022.ogg" channel="1" loop="2"]
+[playse storage="data5/効果音/se022.ogg" buf="1" loop="2"]
 而且她还放开了一只手死命向前伸着！拜托了不要做危险的举动！
 [p]
-[playse storage="data5/効果音/se814.ogg" channel="2"]
+[playse storage="data5/効果音/se814.ogg" buf="2"]
+[playse buf=0 storage="data1/ボイス/v_min0443.ogg"]
 [cm]
-亾v_min0443亂柳之濑凑亃「嗨！呀！嘿咻！还差一点……就差，那么一点点而已！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗨！呀！嘿咻！还差一点……就差，那么一点点而已！」
 [p]
 [fx kind="effect" motion="墶梙傟"]
-[playse storage="data5/効果音/se023.ogg" channel="1" loop="2"]
+[playse storage="data5/効果音/se023.ogg" buf="1" loop="2"]
+[playse buf=0 storage="data11/ボイス/v_asa0577.ogg"]
 [cm]
-亾v_asa0577亂小仓朝日亃「凑大人，求您了快住手――」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑大人，求您了快住手――」
 [p]
-[stopse channel="2"]
+[stopse buf="2"]
+[playse buf=0 storage="data1/ボイス/v_min0444.ogg"]
 [cm]
-亾v_min0444亂柳之濑凑亃「啊！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊！」
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03c.png"]
 [fx kind="effect" motion="墶梙傟"]
-[playse storage="data5/効果音/se134.ogg" channel="1"]
+[playse storage="data5/効果音/se134.ogg" buf="1"]
 [cm]
-凑的手指轻轻一碰，一张信纸飘向空中。风吹之后，一度飞向高处，然后缓缓地、缓缓地落了下来。那就像是要亲自送给我似的，落到了我的手边。亾v_asa0578亂小仓朝日亃「啊……凑的信？是这个吗？」
+凑的手指轻轻一碰，一张信纸飘向空中。风吹之后，一度飞向高处，然后缓缓地、缓缓地落了下来。那就像是要亲自送给我似的，落到了我的手边。
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0578.ogg"]
 [cm]
-亾v_min0445亂柳之濑凑亃「朝日，接得好！我现在就下来！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……凑的信？是这个吗？」
+[p]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min0445.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「朝日，接得好！我现在就下来！」
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03a.png"]
 [cm]
-从头上飘来了令人安心的声音。也许是被她爽朗的声音所欺骗了，也许我也大意了，这导致了我明显的失策。亾v_asa0579亂小仓朝日亃「寄给我的信……」
+从头上飘来了令人安心的声音。也许是被她爽朗的声音所欺骗了，也许我也大意了，这导致了我明显的失策。
 [p]
-[playse storage="data5/効果音/se622.ogg" channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0579.ogg"]
 [cm]
-以为自己的声音不会被听见，信又恰好落到我的手上，想知道凑想对我说了些什么的好奇心也在蠢蠢欲动。这些因素加在一起，使我的目光转向了接住的信纸。开头的第一句映入眼帘。「好想再次见到你，小游」……亾v_min0446亂柳之濑凑亃「啊！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「寄给我的信……」
+[p]
+[playse storage="data5/効果音/se622.ogg" buf="1"]
+[cm]
+以为自己的声音不会被听见，信又恰好落到我的手上，想知道凑想对我说了些什么的好奇心也在蠢蠢欲动。这些因素加在一起，使我的目光转向了接住的信纸。开头的第一句映入眼帘。「好想再次见到你，小游」……
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0446.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊！」
 [p]
 [font size="36:36"]
 [layopt layer=11 page=fore visible=true]
@@ -274,51 +354,60 @@
 头上传来明显焦急不安的凑的声音，她手脚迅速移动，慌慌张张地想尽快从树上下来。
 [p]
 [font size="24:24"]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0580.ogg"]
 [cm]
-亾v_asa0580亂小仓朝日亃「诶？」亾v_min0447亂柳之濑凑亃「朝日，不可以看！至少也要先让我确认一遍里面的内容再――」凑一边说话，手一边不停挥舞着。头向下张望的她，看错了下一根要抓住的树枝的距离，身体顿时失去了平衡。
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0447.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「朝日，不可以看！至少也要先让我确认一遍里面的内容再――」凑一边说话，手一边不停挥舞着。头向下张望的她，看错了下一根要抓住的树枝的距离，身体顿时失去了平衡。
 [p]
 [fx kind="effect" motion="廲梙傟"]
-[playse storage="data5/効果音/se021.ogg" channel="2"]
+[playse storage="data5/効果音/se021.ogg" buf="2"]
 [fx kind="effect" motion="怳摦"]
 [stopbgm]
-[playse storage="data5/効果音/se625.ogg" channel="1"]
+[playse storage="data5/効果音/se625.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min0448.ogg"]
 [cm]
-亾v_min0448亂柳之濑凑亃「啊」注意到她手松开的瞬间，我跑向了她会摔下来的地方。双脚站稳张开双臂，准备接受凑掉落下来的冲击。
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊」注意到她手松开的瞬间，我跑向了她会摔下来的地方。双脚站稳张开双臂，准备接受凑掉落下来的冲击。
 [p]
 [playbgm storage="data1/音楽/bgm33.ogg"]
-[playse storage="data5/効果音/se706a.ogg" channel="2" vol="300"]
+[playse storage="data5/効果音/se706a.ogg" buf="2" vol="300"]
+[playse buf=0 storage="data1/ボイス/v_min0449.ogg"]
 [cm]
-亾v_min0449亂柳之濑凑亃「啊、啊啊！？呀啊啊啊啊啊啊啊――」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊、啊啊！？呀啊啊啊啊啊啊啊――」
 [p]
 [fx kind="effect" motion="怳摦宲懕" value1="10" value2="-10" value3="30"]
+[playse buf=0 storage="data11/ボイス/v_asa0581.ogg"]
 [cm]
-亾v_asa0581亂小仓朝日亃「凑！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑！」
 [p]
-[playse storage="data5/効果音/se017.ogg" channel="1"]
+[playse storage="data5/効果音/se017.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min0450.ogg"]
 [cm]
-亾v_min0450亂柳之濑凑亃「诶――？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶――？」
 [p]
 [cm]
 [cm]
 [layopt layer=11 page=fore visible=false]
 [fx kind="effect" motion="def"]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
 [fx kind="effect" motion="怳摦" value0="500" value1="50" value2="-50" value3="30"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-[playse storage="data5/効果音/se020.ogg" channel="1"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
+[playse storage="data5/効果音/se020.ogg" buf="1"]
 不知是因为做好了准备，还是因为我正好在凑松手的位置的正下方，随着一阵给两腕肌肉带来撕裂般痛楚的冲击力——我成功接住了她。
 [p]
 [cm]
@@ -327,17 +416,18 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
 [stopbgm]
-[stopse channel="1"]
+[stopse buf="1"]
 但是，接住的同时我也已无法站立。用手抱着凑的我，屁股着地滚了一下，重重地撞到了下半身。
 [p]
 [fx kind="effect" motion="廲梙傟"]
-[playse storage="data5/効果音/se018.ogg" channel="2"]
+[playse storage="data5/効果音/se018.ogg" buf="2"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-亾v_asa0582亂小仓朝日亃「疼，啧……」
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0582.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「疼，啧……」
 [p]
 [cm]
 [msgshow]
@@ -346,45 +436,95 @@
 [image layer=11 page=fore storage="data2/画像/ev/min04a.png"]
 虽然很疼，但却无法用手去揉。因为不能把支撑着凑的手拿开。
 [p]
-[stopse channel="2"]
+[stopse buf="2"]
 [cm]
-对了，凑！虽说是接住了，但后背和腰部应该承受了相当一部分的冲击，而且她双目紧闭。亾v_asa0583亂小仓朝日亃「凑！凑！」
+对了，凑！虽说是接住了，但后背和腰部应该承受了相当一部分的冲击，而且她双目紧闭。
 [p]
-[fx kind="effect" motion="桴偒俀"]
+[playse buf=0 storage="data11/ボイス/v_asa0583.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑！凑！」
+[p]
+[fx kind="effect" motion="桴偒２"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [cm]
-为了不让身体摇晃，我用力抱着她。该不会是死……这是不可能的，但无法判断她承受了多少冲击力。亾v_asa0584亂小仓朝日亃「凑！振作点！听得到吗！？」
+为了不让身体摇晃，我用力抱着她。该不会是死……这是不可能的，但无法判断她承受了多少冲击力。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0584.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑！振作点！听得到吗！？」
 [p]
 [fx kind="effect" motion="桴偒"]
+[playse buf=0 storage="data1/ボイス/v_min0451.ogg"]
 [cm]
-亾v_min0451亂柳之濑凑亃「…………」传出了一丝微弱的声音，把嘴贴近她的耳边，拼命呼喊着。亾v_asa0585亂小仓朝日亃「快张开眼……[ruby text="僕"]我就在你身边……」亾v_asa0586亂小仓朝日亃「直到你醒来为止，我一直会陪在你身边的……拜托了，一定要平安无事啊！」亾v_min0452亂柳之濑凑亃「唔……嗯」虽然如同呻吟一般，但我清楚地听到她发出了声音。说不定过一会儿意识就能恢复了。向自己那麻痹感还没有消退的双臂中，注入了能够控制的所有力量。亾v_asa0587亂小仓朝日亃「振作点凑！直到你醒来[ruby text="僕"]我都在你身边！等[ruby text="僕"]我的身体能动了，马上就抱你去治疗……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「…………」传出了一丝微弱的声音，把嘴贴近她的耳边，拼命呼喊着。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0585.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「快张开眼……[ruby text="僕"]我就在你身边……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0586.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「直到你醒来为止，我一直会陪在你身边的……拜托了，一定要平安无事啊！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0452.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「唔……嗯」虽然如同呻吟一般，但我清楚地听到她发出了声音。说不定过一会儿意识就能恢复了。向自己那麻痹感还没有消退的双臂中，注入了能够控制的所有力量。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0587.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「振作点凑！直到你醒来[ruby text="僕"]我都在你身边！等[ruby text="僕"]我的身体能动了，马上就抱你去治疗……」
 [p]
 [fx kind="effect" motion="桴偒"]
+[playse buf=0 storage="data1/ボイス/v_min0453.ogg"]
 [cm]
-亾v_min0453亂柳之濑凑亃「嗯……那……那，声音……」亾v_asa0588亂小仓朝日亃「啊……」亾v_asa0589亂小仓朝日亃「太、太好了！恢复意识了！凑，没事吧？身体有哪里不舒服吗？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯……那……那，声音……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0588.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0589.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「太、太好了！恢复意识了！凑，没事吧？身体有哪里不舒服吗？」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min04b.png"]
 [stopbgm]
-亾v_min0454亂柳之濑凑亃「哪里不舒……小游？」
+[playse buf=0 storage="data1/ボイス/v_min0454.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哪里不舒……小游？」
 [p]
 [msgshow]
+[playse buf=0 storage="data11/ボイス/v_asa0590.ogg"]
 [cm]
-亾v_asa0590亂小仓朝日亃「诶？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶？」
 [p]
-[playse storage="data5/効果音/se134.ogg" channel="1"]
+[playse storage="data5/効果音/se134.ogg" buf="1"]
 [cm]
-看着那微微张开的双眼，一瞬间头脑冷静了下来。刚才凑……是怎么称呼我的？亾v_min0455亂柳之濑凑亃「小游……」
+看着那微微张开的双眼，一瞬间头脑冷静了下来。刚才凑……是怎么称呼我的？
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0455.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「小游……」
 [p]
 [playbgm storage="data1/音楽/bgm40.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa0591.ogg"]
 [cm]
-亾v_asa0591亂小仓朝日亃「不、不是的，我是朝日。凑大人，请振作点，这里是樱公馆」亾v_min0456亂柳之濑凑亃「嗯，公馆……这点我知道。但在我眼前的是……小游？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不、不是的，我是朝日。凑大人，请振作点，这里是樱公馆」
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data1/ボイス/v_min0456.ogg"]
 [cm]
-亾v_asa0592亂小仓朝日亃「不是，我是朝日。是凑大人误会了」亾v_min0457亂柳之濑凑亃「但是刚才，小游呼唤了我……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯，公馆……这点我知道。但在我眼前的是……小游？」
+[p]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0592.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不是，我是朝日。是凑大人误会了」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0457.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「但是刚才，小游呼唤了我……」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=true]
@@ -393,16 +533,22 @@
 [fx kind="effect" motion="怳摦宲懕" value1="10" value2="-10"]
 [layopt layer=12 page=fore visible=false]
 [fx kind="effect" motion="def"]
-亾v_min0458亂柳之濑凑亃「想起来了……跟那个时候，一样的声音，对我说着一样的话……与我小时候从树上掉下来时一样呼唤着让我『张开眼』……『直到你醒来为止，我会一直陪在你身边』……」哎呀，这……莫非，是很不妙的情况吗。
+[playse buf=0 storage="data1/ボイス/v_min0458.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「想起来了……跟那个时候，一样的声音，对我说着一样的话……与我小时候从树上掉下来时一样呼唤着让我『张开眼』……『直到你醒来为止，我会一直陪在你身边』……」哎呀，这……莫非，是很不妙的情况吗。
 [p]
 [stopbgm]
-[playse storage="data5/効果音/se134a.ogg" channel="1" loop="true"]
+[playse storage="data5/効果音/se134a.ogg" buf="1" loop="true"]
 [cm]
-一身冷汗。在盯着我看的凑的面前，我拼命地摇着头。亾v_asa0593亂小仓朝日亃「凑大人，这是你失去意识所造成的，肯定是刚做梦了」
+一身冷汗。在盯着我看的凑的面前，我拼命地摇着头。
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0593.ogg"]
 [cm]
-亾v_min0459亂柳之濑凑亃「嗯，但在途中确实听到了……呼唤着我的小游的声音……不可能会忘记啊。因为那是，一直，都想听到的声音啊」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑大人，这是你失去意识所造成的，肯定是刚做梦了」
+[p]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min0459.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯，但在途中确实听到了……呼唤着我的小游的声音……不可能会忘记啊。因为那是，一直，都想听到的声音啊」
 [p]
 [playbgm storage="data1/音楽/bgm33.ogg"]
 [cm]
@@ -410,33 +556,59 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min04c.png"]
-亾v_min0460亂柳之濑凑亃「不是朝日的声音，是小游的声音！虽然跟朝日平时的声音很相似，但完全不一样……那是打心底在为我担心的真实声线！」
+[playse buf=0 storage="data1/ボイス/v_min0460.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不是朝日的声音，是小游的声音！虽然跟朝日平时的声音很相似，但完全不一样……那是打心底在为我担心的真实声线！」
 [p]
 [msgshow]
+[playse buf=0 storage="data11/ボイス/v_asa0594.ogg"]
 [cm]
-亾v_asa0594亂小仓朝日亃「不是……不是的」一瞬间，脑海中冒出让凑睡过去，自己为了去叫救护车而从这里离开的想法。但重重坐下的下半身仍然麻痹着，明明都这个节骨眼了，却连站都站不起来。亾v_min0461亂柳之濑凑亃「渐渐地……从树上掉下来的记忆浮现出来了。一直到眼睛睁开之前为止，朝日一直都称呼自己为『[ruby text="僕"]我』」亾v_asa0595亂小仓朝日亃「啊啊啊，那个那个，我以前一直憧憬着男孩子，偶尔会有第一人称用『[ruby text="僕"]我』的这个癖好」亾v_min0462亂柳之濑凑亃「那种事迄今为止都没听说过哦？还有称呼我时叫我『凑』！呼唤我的时候也是，我的手从树上松开的瞬间也是！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不是……不是的」一瞬间，脑海中冒出让凑睡过去，自己为了去叫救护车而从这里离开的想法。但重重坐下的下半身仍然麻痹着，明明都这个节骨眼了，却连站都站不起来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0461.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「渐渐地……从树上掉下来的记忆浮现出来了。一直到眼睛睁开之前为止，朝日一直都称呼自己为『[ruby text="僕"]我』」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0595.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊啊啊，那个那个，我以前一直憧憬着男孩子，偶尔会有第一人称用『[ruby text="僕"]我』的这个癖好」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0462.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「那种事迄今为止都没听说过哦？还有称呼我时叫我『凑』！呼唤我的时候也是，我的手从树上松开的瞬间也是！」
 [p]
 [fx kind="effect" motion="廲梙傟"]
+[playse buf=0 storage="data11/ボイス/v_asa0596.ogg"]
 [cm]
-亾v_asa0596亂小仓朝日亃「那是因为！情况万分危急，没多想就直呼姓名了！那个！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那是因为！情况万分危急，没多想就直呼姓名了！那个！」
 [p]
-[playse storage="data5/効果音/se134.ogg" channel="2"]
+[playse storage="data5/効果音/se134.ogg" buf="2"]
+[playse buf=0 storage="data1/ボイス/v_min0463.ogg"]
 [cm]
-亾v_min0463亂柳之濑凑亃「还有还有，我有姐妹这件事……我不记得我说过我只有姐妹！还有在更衣室看到的胸罩！那简直就像是为了让平板的胸口也能穿上一样，在里面塞满了胸垫！」亾v_asa0597亂小仓朝日亃「那、那个是因为，我是飞机场，羞于见人！所以想蒙混过去！真羞愧啊，啊哈，啊哈哈！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「还有还有，我有姐妹这件事……我不记得我说过我只有姐妹！还有在更衣室看到的胸罩！那简直就像是为了让平板的胸口也能穿上一样，在里面塞满了胸垫！」
 [p]
-[playse storage="data5/効果音/se021.ogg" channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0597.ogg"]
 [cm]
-亾v_min0464亂柳之濑凑亃「那么现在在这里让我摸一下」亾v_asa0598亂小仓朝日亃「不行」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那、那个是因为，我是飞机场，羞于见人！所以想蒙混过去！真羞愧啊，啊哈，啊哈哈！」
+[p]
+[playse storage="data5/効果音/se021.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min0464.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「那么现在在这里让我摸一下」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0598.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不行」
 [p]
 [fx kind="effect" motion="墶徴寕"]
-[playse storage="data5/効果音/se001.ogg" channel="2"]
+[playse storage="data5/効果音/se001.ogg" buf="2"]
 [cm]
 因为凑的手突然间伸出来想来触摸我的胸，所以在她即将触碰到的时候，被我啪地挥开了。这时，我由于下半身用不上力，身体的姿势很不稳，凑也一只手松开没有抓紧我，结果就这样抱着她失去了平衡。
 [p]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
+[playse buf=0 storage="data1/ボイス/v_min0465.ogg"]
 [cm]
-亾v_min0465亂柳之濑凑亃「哇，呜哇哇！？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哇，呜哇哇！？」
 [p]
 [fx kind="effect" motion="怳摦" value0="200" value1="30" value2="-30"]
 [cm]
@@ -451,29 +623,38 @@
 [p]
 [msgshow]
 [stopbgm]
-[playse storage="data5/効果音/se215.ogg" channel="2"]
-[playse storage="data5/効果音/se134a.ogg" channel="1" loop="true"]
+[playse storage="data5/効果音/se215.ogg" buf="2"]
+[playse storage="data5/効果音/se134a.ogg" buf="1" loop="true"]
+[playse buf=0 storage="data11/ボイス/v_yuu0231.ogg"]
 [cm]
-亾v_yuu0231亂大藏游星亃「啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……」
 [p]
 [playbgm storage="data1/音楽/bgm14.ogg"]
+[playse buf=0 storage="data1/ボイス/v_min0466.ogg"]
 [cm]
-亾v_min0466亂柳之濑凑亃「啊……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊……」
 [p]
 [fx kind="effect" motion="怳摦宲懕" value1="2" value2="-2" value3="10"]
-[stopse channel="2"]
+[stopse buf="2"]
+[playse buf=0 storage="data11/ボイス/v_yuu0232.ogg"]
 [cm]
-亾v_yuu0232亂大藏游星亃「啊啊啊啊……」亾v_min0467亂柳之濑凑亃「啊啊啊啊啊啊啊啊！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊啊啊啊……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min0467.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊啊啊啊啊啊啊啊！」
 [p]
 [fx kind="effect" motion="怳摦宲懕" value1="6" value2="-6" value3="20"]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_yuu0233.ogg"]
 [cm]
-亾v_yuu0233亂大藏游星亃「啊啊啊啊啊啊啊啊啊啊啊啊啊！！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊啊啊啊啊啊啊啊啊啊啊啊啊！！」
 [p]
 [font size="27:27"]
 [fx kind="effect" motion="怳摦宲懕" value1="10" value2="-10" value3="30"]
+[playse buf=0 storage="data1/ボイス/v_min0468.ogg"]
 [cm]
-亾v_min0468亂柳之濑凑亃「啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊――！！！！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊――！！！！」
 [p]
 [font size="30:30"]
 [cm]
@@ -485,7 +666,7 @@
 [stopbgm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
 [qlie tag="format" arg="clear:def"]
 [cm]
 [font size="24:24"]
@@ -508,8 +689,8 @@
 [layopt layer=9 page=fore visible=false]
 [layopt layer=10 page=fore visible=false]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/op_movie.ks" target="*MAIN"]

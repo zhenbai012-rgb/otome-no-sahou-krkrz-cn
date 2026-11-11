@@ -64,7 +64,7 @@
 
 
 
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 ^bg01,file:bg/BG07c,motion:0,show:true,x:640,y:360,z:0,ax:0,ay:0,az:0,scalex:100,scaley:100,scalez:100,rotx:0,roty:0,rotz:0,pri:0,addpri:0,align:center:center,time:0,move:linear,movepow:100,alpha:$FF,mulcolor:$FFFFFF,addcolor:$000000,blend:pass,texfilter:pass,speed:100,imgfilter:none,voltype:se,vol:100,dchannel:0
 ^bg02,file:none,motion:0,show:true,x:640,y:360,z:0,ax:0,ay:0,az:0,scalex:100,scaley:100,scalez:100,rotx:0,roty:0,rotz:0,pri:0,addpri:0,align:center:center,time:0,move:linear,movepow:100,alpha:$FF,mulcolor:$FFFFFF,addcolor:$000000,blend:pass,texfilter:pass,speed:100,imgfilter:none,voltype:se,vol:100,dchannel:0
 ^bg03,file:ev/LUN19D,motion:0,show:true,x:640,y:360,z:0,ax:0,ay:0,az:0,scalex:100,scaley:100,scalez:100,rotx:0,roty:0,rotz:0,pri:700,addpri:0,align:center:center,time:0,move:linear,movepow:100,alpha:$FF,mulcolor:$FFFFFF,addcolor:$000000,blend:pass,texfilter:pass,speed:100,imgfilter:none,voltype:se,vol:100,dchannel:0
@@ -173,8 +173,8 @@
 
 
 
-亾v_lun6335
-亂樱小路露娜亃
+％v_lun6335
+【樱小路露娜】
 「好啦好啦，可以射了哦，来吧来吧来吧」
 
 
@@ -192,30 +192,30 @@
 
 
 
-亾v_asa3470
-亂小仓朝日亃
+％v_asa3470
+【小仓朝日】
 「露娜大人……呜呜，我……」
 
 
 
 
 
-亾v_lun6336
-亂樱小路露娜亃
+％v_lun6336
+【樱小路露娜】
 「嗯？怎么啦？」
 
 
 
 
-亾v_asa3471
-亂小仓朝日亃
+％v_asa3471
+【小仓朝日】
 「我、喜欢、露娜大人」
 
 
 
 
 
-亂樱小路露娜亃
+【樱小路露娜】
 「…………」
 ^bg03,file:ev/LUN19C
 
@@ -223,8 +223,8 @@
 
 
 
-亾v_lun6337
-亂樱小路露娜亃
+％v_lun6337
+【樱小路露娜】
 「我都说了，这种状况下不用再说让我心神荡漾的话，我所能做的事情仅此而已」
 ^bg03,file:ev/LUN19D
 
@@ -238,38 +238,38 @@
 
 
 
-亾v_lun6338
-亂樱小路露娜亃
+％v_lun6338
+【樱小路露娜】
 「嘞咯，嗯，嘞咯……啾……嗯？」
 
 
 
 
-亾v_asa3472
-亂小仓朝日亃
+％v_asa3472
+【小仓朝日】
 「怎、怎么了？」
 
 
 
 
 
-亾v_lun6339
-亂樱小路露娜亃
+％v_lun6339
+【樱小路露娜】
 「说起来从刚才开始，这里一直在噗噜噗噜地跳动」
 
 
 
 
-亾v_asa3473
-亂小仓朝日亃
+％v_asa3473
+【小仓朝日】
 「诶……怎么回事……」
 
 
 
 
 
-亾v_lun6340
-亂樱小路露娜亃
+％v_lun6340
+【樱小路露娜】
 「这样如何……啊嗯姆」
 
 
@@ -287,24 +287,24 @@
 
 
 
-亾v_asa3474
-亂小仓朝日亃
+％v_asa3474
+【小仓朝日】
 「啊——……啊，啊嘿……啊！」
 
 
 
 
 
-亾v_lun6341
-亂樱小路露娜亃
+％v_lun6341
+【樱小路露娜】
 「嗯姆……嗯姆，嗯姆，噗哈……」
 
 
 
 
 
-亾v_lun6342
-亂樱小路露娜亃
+％v_lun6342
+【樱小路露娜】
 「哦哦……指头的压迫好厉害啊，感觉相当爽吧」
 
 
@@ -317,15 +317,15 @@
 
 
 
-亾v_lun6343
-亂樱小路露娜亃
+％v_lun6343
+【樱小路露娜】
 「那么这里用嘴，这边用手……今天就这样吧？」
 
 
 
 
-亾v_asa3475
-亂小仓朝日亃
+％v_asa3475
+【小仓朝日】
 「啊……好、好的……」
 
 
@@ -338,38 +338,38 @@
 
 
 
-亾v_lun6344
-亂樱小路露娜亃
+％v_lun6344
+【樱小路露娜】
 「嗯姆，嗯啾，嗯姆纽……嗯姆，嘞咯，嘞啦嘞啦嘞啦……嗯姆纽……」
 
 
 
 
-亾v_asa3476
-亂小仓朝日亃
+％v_asa3476
+【小仓朝日】
 「哈……哈，哈，哈……啊，啊，啊……」
 
 
 
 
 
-亾v_lun6345
-亂樱小路露娜亃
+％v_lun6345
+【樱小路露娜】
 「嗯姆啾，姆啾，嗯姆……啾呸咯，嗯啾，啾……嘞咯，嘞咯……嘞咯」
 
 
 
 
 
-亾v_lun6346
-亂樱小路露娜亃
+％v_lun6346
+【樱小路露娜】
 「嗯啾，啾啾叭，嘞咯嘞咯……嗯姆，啾，嗯，啾噗！」
 
 
 
 
-亾v_asa3477
-亂小仓朝日亃
+％v_asa3477
+【小仓朝日】
 「弗啊，啊，啊……露娜、大人……我、又、已经」
 
 
@@ -389,8 +389,8 @@
 
 
 
-亾v_asa3478
-亂小仓朝日亃
+％v_asa3478
+【小仓朝日】
 「啊，嘿，啊，啊，呀――！」
 
 
@@ -411,8 +411,8 @@
 
 
 
-亾v_asa3479
-亂小仓朝日亃
+％v_asa3479
+【小仓朝日】
 「啊，啊，啊，啊……啊——！」
 ^bg03,file:ev/LUN19E
 
@@ -426,8 +426,8 @@
 
 
 
-亾v_lun6347
-亂樱小路露娜亃
+％v_lun6347
+【樱小路露娜】
 「好、好、好」
 
 
@@ -440,15 +440,15 @@
 
 
 
-亾v_lun6348
-亂樱小路露娜亃
+％v_lun6348
+【樱小路露娜】
 「享受了很多快感吧？接下来差不多该上主菜了，朝日的初体验……」
 
 
 
 
-亾v_asa3480
-亂小仓朝日亃
+％v_asa3480
+【小仓朝日】
 「呜、呜呜……」
 
 
@@ -495,8 +495,8 @@
 
 
 
-亾v_asa3481
-亂小仓朝日亃
+％v_asa3481
+【小仓朝日】
 「但是不行……对不起」
 ^chara07,$faceonly_on,file0:朝日/,file1:ASA_,file2:S_,file3:0_,file4:0_,file5:32,show:false
 
@@ -511,16 +511,16 @@
 
 
 
-亾v_lun6349
-亂樱小路露娜亃
+％v_lun6349
+【樱小路露娜】
 「哈？」
 
 
 
 
 
-亾v_lun6350
-亂樱小路露娜亃
+％v_lun6350
+【樱小路露娜】
 「怎么能这样……朝、朝日！？轮到我的初体验呢！等等……朝日！？」
 ^chara01,file5:05
 
@@ -563,14 +563,14 @@
 
 
 ^sentence,fade:cut
-^bg04,$base_bg,file:motion/僔儍僢僞乕廲,show:false,pri:900,rep0:bg/EC02
+^bg04,$base_bg,file:motion/僔儍僢僞ー廲,show:false,pri:900,rep0:bg/EC02
 
 
 
 
 
 
-^include,僔儍僢僞乕僄儞僪
+^include,僔儍僢僞ー僄儞僪
 ^sentence,fade:cut,wait:click:2000
 ^bg04,show:true
 
@@ -579,7 +579,7 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪2
+^include,僔儍僢僞ー僄儞僪2
 
 
 

@@ -47,6 +47,26 @@ def build_mojibake_map():
             continue
         if bad and bad != real:
             mapping[bad] = real
+
+    # 图片文件名（effect/ 等）同样可能有误码
+    for img in (ROOT / "extracted").glob("data*/画像/*/*"):
+        if img.is_file() and img.suffix.lower() in (".png", ".jpg", ".bmp"):
+            names.add(img.stem)
+
+    # 关键：汉化版剧本里的语音标记 ％、名字括号 【】、标点等
+    # 沿用了原版 Shift-JIS 字节，早期按 GB18030 导出时被解成生僻汉字。
+    # 反推还原后，27k+ 处名字行与语音行才能被转换器正确识别。
+    # 全角 ASCII（＠ 尤其关键：QLIE 名字用【角色＠身份】格式）＋ 日文标点
+    syms = ("％【】「」『』、。！？…ー～・※♪"
+            "＠＃＄＆＊＋，－．／：；＜＝＞＼＾＿｜￣"
+            "＂＇（）０１２３４５６７８９")
+    for sym in syms:
+        try:
+            bad = sym.encode("cp932").decode("gb18030")
+        except Exception:
+            continue
+        if bad and bad != sym:
+            mapping[bad] = sym
     # 长串优先，避免短串先替换破坏长串
     return sorted(mapping.items(), key=lambda kv: -len(kv[0]))
 

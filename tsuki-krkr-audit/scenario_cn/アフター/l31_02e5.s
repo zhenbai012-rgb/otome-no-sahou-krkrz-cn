@@ -94,7 +94,7 @@
 
 
 
-\sub,@@!SceneSkipMenu,,__SSText,"bg/BG07c","彫憅朝日乛山吹八千代"
+\sub,@@!SceneSkipMenu,,__SSText,"bg/BG07c","彫憅朝日／山吹八千代"
 \if,ResultBtnInt[0]==1\then
 	\cal,AVG_SceneOnSkip=0
 	\sub,@@!FilejumpName,self,SelfFileName
@@ -192,7 +192,7 @@
 ^chara07,file0:名波七愛/,file1:NAN_,file2:S_,file3:0_,file4:0_,file5:09,show:false,x:890,pri:40,speed:200
 ^music01,file:BGM11
 ^se01,loop:false,vol:100,time:0
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 
 
 
@@ -326,7 +326,7 @@
 
 
 
-亂小仓朝日仐大藏游星亃
+【小仓朝日＠大藏游星】
 「…………」
 ^chara06,file0:朝日/,file1:ASA_,file2:S_,file3:5_,file4:0_,file5:14,show:false
 
@@ -448,7 +448,7 @@
 
 
 
-^sentence,$wipe_01,fade:anime:1000:傾僯儊乕僔儑儞/僔儍僢僞乕栭_廲
+^sentence,$wipe_01,fade:anime:1000:傾僯儊ー僔儑儞/僔儍僢僞ー栭_廲
 ^bg01,file:bg/BG23a
 
 
@@ -976,8 +976,8 @@
 
 
 
-亾v_asa31184
-亂小仓朝日仐大藏游星亃
+％v_asa31184
+【小仓朝日＠大藏游星】
 「哇！」
 ^camera,gmode1:random,gtarget1:position,gfade1:out,gtime1:500,gcycle1:25,gx1:10,gy1:10,gz1:0
 ^message,fontsize:30:30
@@ -1034,8 +1034,8 @@
 
 
 
-亾v_yat31047
-亂山吹八千代亃
+％v_yat31047
+【山吹八千代】
 「呜哇」
 
 
@@ -1053,8 +1053,8 @@
 
 
 
-亾v_yat31048
-亂山吹八千代亃
+％v_yat31048
+【山吹八千代】
 「希望你至少把假发摘掉」
 
 
@@ -1089,8 +1089,8 @@
 
 
 
-亾v_yat31049
-亂山吹八千代亃
+％v_yat31049
+【山吹八千代】
 「看来明天以后，每次见面就会想起……」
 
 
@@ -1255,7 +1255,7 @@
 
 
 ^sentence,fade:cut
-^ef02,$reset_ef,file:motion/僔儍僢僞乕廲,show:false,pri:950,rep0:bg/EC01
+^ef02,$reset_ef,file:motion/僔儍僢僞ー廲,show:false,pri:950,rep0:bg/EC01
 
 
 
@@ -1273,7 +1273,7 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪
+^include,僔儍僢僞ー僄儞僪
 ^sentence,fade:cut,wait:click:2000
 ^ef02,show:true
 
@@ -1293,7 +1293,7 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪2
+^include,僔儍僢僞ー僄儞僪2
 
 
 

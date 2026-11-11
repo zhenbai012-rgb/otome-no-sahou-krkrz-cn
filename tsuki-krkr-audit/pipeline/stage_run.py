@@ -103,6 +103,14 @@ def main():
             if link.is_dir():
                 print("  linked", d)
 
+    # DPNG 转换后的标准 PNG 副本
+    link = data / "dpng_fixed"
+    if not link.exists() and (ROOT / "dpng_fixed").is_dir():
+        subprocess.run(["cmd", "/c", "mklink", "/J", str(link),
+                        str(ROOT / "dpng_fixed")], capture_output=True)
+        if link.is_dir():
+            print("  linked dpng_fixed")
+
     cl = RUN / "savedata" / "krkr.console.log"
     if cl.exists():
         cl.unlink()

@@ -17,9 +17,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [eval exp="1"]
 [jump target="*SecneBack"]
 [endif]
@@ -37,9 +37,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [fx kind="effect" file="effect/effect01" motion="def" show="true" x="0" y="0" z="0" ax="0" ay="0" az="0" scalex="100" scaley="100" scalez="100" rotx="0" roty="0" rotz="0" pri="-10" addpri="0" align="left:top" time="0" move="linear" movepow="100" alpha="$FF" mulcolor="$FFFFFF" addcolor="$000000" blend="pass" texfilter="pass" speed="100" imgfilter="none" voltype="se" vol="100" dchannel="0"]
 [layopt layer=13 page=fore visible=true]
@@ -52,43 +52,70 @@
 [endif]
 [eval exp="0"]
 [qlie tag="savefilter" arg="1"]
-亾v_yuu0821亂大藏游星亃「只有这件事我想确定一下」
+[playse buf=0 storage="data14/ボイス/v_yuu0821.ogg"]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只有这件事我想确定一下」
 [p]
 [facehide]
+[playse buf=0 storage="data1/ボイス/v_lun6198.ogg"]
 [cm]
-亾v_lun6198亂樱小路露娜亃「什么」亾v_yuu0822亂大藏游星亃「不仅仅是朝日，对[ruby text="僕"]我也会更加喜欢吧？」亾v_lun6199亂樱小路露娜亃「真是个少女啊」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「什么」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0822.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不仅仅是朝日，对[ruby text="僕"]我也会更加喜欢吧？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6199.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「真是个少女啊」
 [p]
 [cm]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [faceimg show="true"]
-被说要夺走我的第一次的人这么说，真让人无语。亾v_lun6200亂樱小路露娜亃「当然了，我正是这个意思，我想爱你更深」
+被说要夺走我的第一次的人这么说，真让人无语。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6200.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「当然了，我正是这个意思，我想爱你更深」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data5/立ち絵/ルナ/lun_l_2_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data5/立ち絵/ルナ/lun_l_2_0_04.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0823.ogg"]
 [cm]
-亾v_yuu0823亂大藏游星亃「那么我要换衣服了，你先出去到外面等一下可以吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么我要换衣服了，你先出去到外面等一下可以吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [cm]
-我满足了露娜的愿望，而她的喜悦超出了我的想象。亾v_lun6201亂樱小路露娜亃「太好了。我一直很在意以前的约定，这样就终于可以实现我和朝日的誓言了」
+我满足了露娜的愿望，而她的喜悦超出了我的想象。
 [p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_2_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6201.ogg"]
 [cm]
-是露娜主动说出「想和我结合」时候的事情吗？如果是的话，我当时可就做了一个不得了的约定啊。但是既然她很高兴，那就没什么不好吧，我这么想过。当时没有太深入地考虑。亾v_lun6202亂樱小路露娜亃「那么我也回房间去做些准备。那个道具放在哪儿呢……毕竟是两个月前的事情了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「太好了。我一直很在意以前的约定，这样就终于可以实现我和朝日的誓言了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_2_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_2_0_00.png"]
 [cm]
-现在看来，如果当时想得更深一些就好了。亾v_lun6203亂樱小路露娜亃「啊，而且我和朝日的初吻是最美好的回忆。为了营造那天的气氛，穿上校服等着我」
+是露娜主动说出「想和我结合」时候的事情吗？如果是的话，我当时可就做了一个不得了的约定啊。但是既然她很高兴，那就没什么不好吧，我这么想过。当时没有太深入地考虑。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6202.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么我也回房间去做些准备。那个道具放在哪儿呢……毕竟是两个月前的事情了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_2_2_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_2_0_02.png"]
+[cm]
+现在看来，如果当时想得更深一些就好了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6203.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊，而且我和朝日的初吻是最美好的回忆。为了营造那天的气氛，穿上校服等着我」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_2_2_00.png"]
 [cm]
 而且要求越来越多了，我真的不要紧吗。
 [p]
@@ -97,158 +124,198 @@
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data5/立ち絵/ルナ/lun_l_0_2_01.png"]
-亾v_lun6204亂樱小路露娜亃「嘛，本来应该是夏季校服……脱了会很冷吧，这次就这样吧」
+[image layer=1 page=fore storage="dpng_fixed/data5/立ち絵/ルナ/lun_l_0_2_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6204.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嘛，本来应该是夏季校服……脱了会很冷吧，这次就这样吧」
 [p]
 [playbgm storage="data1/音楽/bgm42.ogg"]
 [cm]
-露娜大人总是很积极。她抱着胳膊威严地站立着，平时的干劲不足就像是骗人的一样，不过这样也挺帅气的。亾v_lun6205亂樱小路露娜亃「那么朝日」
+露娜大人总是很积极。她抱着胳膊威严地站立着，平时的干劲不足就像是骗人的一样，不过这样也挺帅气的。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6205.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_0_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3368.ogg"]
 [cm]
-亾v_asa3368亂小仓朝日亃「在」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「在」
 [p]
 [layopt layer=7 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_lun6206.ogg"]
 [cm]
-亾v_lun6206亂樱小路露娜亃「今天我作为主导的一方，可能会对你提出各种无理的要求，所以有言在先」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「今天我作为主导的一方，可能会对你提出各种无理的要求，所以有言在先」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_0_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3369.ogg"]
 [cm]
-亾v_asa3369亂小仓朝日亃「好的」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[cm]
-亾v_lun6207亂樱小路露娜亃「我喜欢你」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_0_0_04.png"]
-[cm]
-亾v_asa3370亂小仓朝日亃「是、是的」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6207.ogg"]
 [cm]
-亾v_lun6208亂樱小路露娜亃「要说有多喜欢的话，我可以对你奉献出超越当前的一切，所以我也希望你把一切都奉献给我」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我喜欢你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data5/立ち絵/ルナ/lun_l_0_2_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3370.ogg"]
 [cm]
-亾v_asa3371亂小仓朝日亃「好的。但是为什么现在要说这种话呢？」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[cm]
-亾v_lun6209亂樱小路露娜亃「因为我可能会做出一些稍微强迫你的事，但是，我爱你，只有这件事希望你不要怀疑，就是这个意思」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data5/立ち絵/ルナ/lun_l_0_2_01.png"]
-[cm]
-亾v_asa3372亂小仓朝日亃「好的」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是、是的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6208.ogg"]
 [cm]
-露娜大人真的很会操纵我的心情，现在我觉得除了疼痛以外无论什么我都能忍受。亾v_lun6210亂樱小路露娜亃「那么，首先是——」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「要说有多喜欢的话，我可以对你奉献出超越当前的一切，所以我也希望你把一切都奉献给我」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data5/立ち絵/ルナ/lun_l_0_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data5/立ち絵/ルナ/lun_l_0_2_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3371.ogg"]
 [cm]
-露娜大人瞥了一眼我的裙子。呜，突然有一种将要发生什么的预感。亾v_lun6211亂樱小路露娜亃「在这个状态下，把内衣脱到膝盖位置」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data5/立ち絵/ルナ/lun_l_0_2_01.png"]
-[cm]
-亾v_asa3373亂小仓朝日亃「一上来就很变态呢」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好的。但是为什么现在要说这种话呢？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6209.ogg"]
 [cm]
-反正都要被她脱掉，不是连裤袜而是过膝袜真是太好了。如果是连裤袜被脱掉的话，感觉变态度更高。亾v_lun6212亂樱小路露娜亃「我没有用牙齿帮你脱，你就应该谢天谢地了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「因为我可能会做出一些稍微强迫你的事，但是，我爱你，只有这件事希望你不要怀疑，就是这个意思」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data5/立ち絵/ルナ/lun_l_0_2_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3372.ogg"]
 [cm]
-亾v_asa3374亂小仓朝日亃「那个……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
-本来想拖延一下时间，但是露娜大人仍然是那副威严站立的姿态，似乎不太可能轻易放过我。不过她已经说了爱我，总之先老老实实地听从指示吧。我把手深进裙子里，把内衣脱到膝盖位置。亾v_lun6213亂樱小路露娜亃「这种动作也练习过吗？」
+露娜大人真的很会操纵我的心情，现在我觉得除了疼痛以外无论什么我都能忍受。
 [p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_0_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6210.ogg"]
 [cm]
-亾v_asa3375亂小仓朝日亃「姑且做过一些女性风格的走路练习，但是也仅此而已」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
-[cm]
-亾v_lun6214亂樱小路露娜亃「原来如此。接下来，坐到床上」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么，首先是——」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data5/立ち絵/ルナ/lun_l_0_2_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data5/立ち絵/ルナ/lun_l_0_2_02.png"]
 [cm]
-亾v_asa3376亂小仓朝日亃「好的。普通的坐姿可以吗？」
+露娜大人瞥了一眼我的裙子。呜，突然有一种将要发生什么的预感。
 [p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6211.ogg"]
 [cm]
-亾v_lun6215亂樱小路露娜亃「对。坐下之后，把裙子提起来」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「在这个状态下，把内衣脱到膝盖位置」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data5/立ち絵/ルナ/lun_l_0_2_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data5/立ち絵/ルナ/lun_l_0_2_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3373.ogg"]
 [cm]
-亾v_asa3377亂小仓朝日亃「怎、怎么感觉变态度增加了呢……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「一上来就很变态呢」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[cm]
+反正都要被她脱掉，不是连裤袜而是过膝袜真是太好了。如果是连裤袜被脱掉的话，感觉变态度更高。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6212.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我没有用牙齿帮你脱，你就应该谢天谢地了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3374.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个……」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[cm]
+本来想拖延一下时间，但是露娜大人仍然是那副威严站立的姿态，似乎不太可能轻易放过我。不过她已经说了爱我，总之先老老实实地听从指示吧。我把手深进裙子里，把内衣脱到膝盖位置。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6213.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「这种动作也练习过吗？」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_0_08.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3375.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「姑且做过一些女性风格的走路练习，但是也仅此而已」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6214.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「原来如此。接下来，坐到床上」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data5/立ち絵/ルナ/lun_l_0_2_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3376.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好的。普通的坐姿可以吗？」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6215.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「对。坐下之后，把裙子提起来」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data5/立ち絵/ルナ/lun_l_0_2_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3377.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「怎、怎么感觉变态度增加了呢……」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
 而且露娜大人在我的眼前蹲下，就在正前方。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_0_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3378.ogg"]
 [cm]
-亾v_asa3378亂小仓朝日亃「那个，这个距离太让人害臊了……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个，这个距离太让人害臊了……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6216.ogg"]
 [cm]
-亾v_lun6216亂樱小路露娜亃「那么，我和你第一次结合时衣服被脱掉就不觉得害臊吗？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么，我和你第一次结合时衣服被脱掉就不觉得害臊吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3379.ogg"]
 [cm]
-亾v_asa3379亂小仓朝日亃「是，是我给您脱的……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是，是我给您脱的……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
 对啊，这么说来这样就扯平了。自己干坏事的时候竟然没有罪恶感，虽然已经晚了，还是应当反省。
 [p]
@@ -259,211 +326,968 @@
 [image layer=12 page=fore storage="data2/画像/ev/lun18a.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-但是在她眼前这样，果然还是感到特别羞耻。亾v_asa3380亂小仓朝日亃「露娜大人」亾v_lun6217亂樱小路露娜亃「怎么了」亾v_asa3381亂小仓朝日亃「太羞耻了，请尽量不要看」亾v_lun6218亂樱小路露娜亃「你是少女吗」亾v_asa3382亂小仓朝日亃「比起那个，为什么还开着灯呢？太羞耻了，请把灯关掉吧」亾v_lun6219亂樱小路露娜亃「你是少女吗」她在一一吐槽之后，握住了手中的东西。一想到我正在被露娜大人触摸，就不可思议地硬了。亾v_lun4812a亂樱小路露娜亃「然而那一天，我很惊讶你竟然还长着这种东西，不过说老实话，当时的样子很萎靡……」亾v_asa3383亂小仓朝日亃「非常抱歉」亾v_lun6221亂樱小路露娜亃「不，这不需要道歉。只是觉得我自己还处于从容的状态，所以那并不是那么讨厌的东西」露娜大人把我重要的部位朝右朝左拨弄，太难为情了。亾v_lun6222亂樱小路露娜亃「啊，痛吗？抱歉」亾v_asa3384亂小仓朝日亃「不，不太……或者说完全没有。甚至，那个……」亾v_lun6223亂樱小路露娜亃「舒服吗？」我微微点头。既然被露娜大人掌握了主动权，说谎也没有意义。亾v_lun6224亂樱小路露娜亃「朝日，不得了了」亾v_asa3385亂小仓朝日亃「这、这次又怎么了」亾v_lun6225亂樱小路露娜亃「到刚才为止一直觉得『并不是那么讨厌的东西』，变成了『太可爱了没办法』的东西」亾v_asa3386亂小仓朝日亃「真是难以言喻的光荣」亾v_lun6226亂樱小路露娜亃「让喜欢的人感到舒服，真是非常开心的事……怎么感觉胸口一紧」露娜大人，您这句话让我也胸口一紧。亾v_lun6227亂樱小路露娜亃「话说，其实呢，我试着调查了一些引起快感的方法」亾v_asa3387亂小仓朝日亃「哈？」亾v_lun6228亂樱小路露娜亃「所以说，上次我们都太无知了对吧，应该怎么做好呢……我调查了一番」亾v_asa3388亂小仓朝日亃「如、如何调查的？」亾v_lun6229亂樱小路露娜亃「嘛，那个……在网络上」我愕然了。
+但是在她眼前这样，果然还是感到特别羞耻。
 [p]
-[playse storage="data5/効果音/se811.ogg" channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3380.ogg"]
 [cm]
-我高傲的主人，在网上……调查什么呢……亾v_lun6230亂樱小路露娜亃「朝日，不好了。渐渐萎了下去，这是我的责任吗？我的心情变得非常抱歉」亾v_asa3389亂小仓朝日亃「呜呜，不能这样，露娜大人……那个美丽高傲的露娜大人，竟然在因特网上打出中学生经常搜索的关键字，一想到这里，就想为自己的没用而落泪，我竟然让露娜大人去做那种事……」亾v_lun6231亂樱小路露娜亃「你……变成朝日之后真的很入戏啊，已经找不到一点游星同学的影子了哦」亾v_asa3390亂小仓朝日亃「非常抱歉，今天已经不行了……我的可爱的露娜大人竟然……搜索那种关键字……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人」
 [p]
-[playse storage="data5/効果音/se146.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_lun6217.ogg"]
 [cm]
-假如现在进入露娜大人的搜索引擎，在空的状态下点击之后会列出那些单词呢？只是想象一下就感到心里非常难受。亾v_lun6232亂樱小路露娜亃「啊……好像都是我的责任呢。知道了，是我不好。现在就用网上看到的方法让你舒服，期待吧。如果你不期待的话，我会伤心的」亾v_asa3391亂小仓朝日亃「露娜大人看了……这种动画呀、那种动画……」亾v_lun6233亂樱小路露娜亃「朝日不好的地方是一旦入戏之后就连我的话都不听了。也罢，我也很想疼爱朝日，实在没办法等待了。开始啰」我已经变成了无意识的、空虚的人偶，断了线的提线人偶。
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「怎么了」
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3381.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「太羞耻了，请尽量不要看」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6218.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你是少女吗」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3382.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「比起那个，为什么还开着灯呢？太羞耻了，请把灯关掉吧」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6219.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你是少女吗」她在一一吐槽之后，握住了手中的东西。一想到我正在被露娜大人触摸，就不可思议地硬了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4812a.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「然而那一天，我很惊讶你竟然还长着这种东西，不过说老实话，当时的样子很萎靡……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3383.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「非常抱歉」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6221.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不，这不需要道歉。只是觉得我自己还处于从容的状态，所以那并不是那么讨厌的东西」露娜大人把我重要的部位朝右朝左拨弄，太难为情了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6222.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊，痛吗？抱歉」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3384.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不，不太……或者说完全没有。甚至，那个……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6223.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「舒服吗？」我微微点头。既然被露娜大人掌握了主动权，说谎也没有意义。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6224.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日，不得了了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3385.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这、这次又怎么了」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6225.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「到刚才为止一直觉得『并不是那么讨厌的东西』，变成了『太可爱了没办法』的东西」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3386.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真是难以言喻的光荣」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6226.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「让喜欢的人感到舒服，真是非常开心的事……怎么感觉胸口一紧」露娜大人，您这句话让我也胸口一紧。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6227.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「话说，其实呢，我试着调查了一些引起快感的方法」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3387.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6228.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「所以说，上次我们都太无知了对吧，应该怎么做好呢……我调查了一番」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3388.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「如、如何调查的？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6229.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嘛，那个……在网络上」我愕然了。
+[p]
+[playse storage="data5/効果音/se811.ogg" buf="1"]
+[cm]
+我高傲的主人，在网上……调查什么呢……
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6230.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日，不好了。渐渐萎了下去，这是我的责任吗？我的心情变得非常抱歉」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3389.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呜呜，不能这样，露娜大人……那个美丽高傲的露娜大人，竟然在因特网上打出中学生经常搜索的关键字，一想到这里，就想为自己的没用而落泪，我竟然让露娜大人去做那种事……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6231.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你……变成朝日之后真的很入戏啊，已经找不到一点游星同学的影子了哦」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3390.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「非常抱歉，今天已经不行了……我的可爱的露娜大人竟然……搜索那种关键字……」
+[p]
+[playse storage="data5/効果音/se146.ogg" buf="1"]
+[cm]
+假如现在进入露娜大人的搜索引擎，在空的状态下点击之后会列出那些单词呢？只是想象一下就感到心里非常难受。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6232.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊……好像都是我的责任呢。知道了，是我不好。现在就用网上看到的方法让你舒服，期待吧。如果你不期待的话，我会伤心的」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3391.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人看了……这种动画呀、那种动画……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6233.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日不好的地方是一旦入戏之后就连我的话都不听了。也罢，我也很想疼爱朝日，实在没办法等待了。开始啰」我已经变成了无意识的、空虚的人偶，断了线的提线人偶。
+[p]
+[stopse buf="1"]
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18b.png"]
-但是那些线硬是被露娜大人给接上了，于是提线人偶又复活了。亾v_asa3392亂小仓朝日亃「呃……」亾v_lun6234亂樱小路露娜亃「啊姆……嗯姆，嗯——」亾v_asa3393亂小仓朝日亃「呃，诶！？诶——！？」
+但是那些线硬是被露娜大人给接上了，于是提线人偶又复活了。
 [p]
-[playse storage="data5/効果音/se809.ogg" channel="2"]
+[playse buf=0 storage="data11/ボイス/v_asa3392.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呃……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6234.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊姆……嗯姆，嗯——」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3393.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呃，诶！？诶——！？」
+[p]
+[playse storage="data5/効果音/se809.ogg" buf="2"]
 [cm]
 我吃了一惊。何止吃惊，甚至都要吓死了。露娜大人竟然？我的可爱的露娜大人竟然？做什么呢！？
 [p]
 [fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-[playse storage="data5/効果音/se127.ogg" channel="1"]
+[playse storage="data5/効果音/se127.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3394.ogg"]
 [cm]
-亾v_asa3394亂小仓朝日亃「您的脑袋被门挤了吗！？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「您的脑袋被门挤了吗！？」
 [p]
 [font size="29:29"]
 [cm]
 舔来舔去。
 [p]
 [font size="24:24"]
+[playse buf=0 storage="data11/ボイス/v_asa3395.ogg"]
 [cm]
-亾v_asa3395亂小仓朝日亃「嗯……！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯……！」
 [p]
 [fx kind="effect" motion="墶徴寕"]
 [cm]
 露娜大人的舌头紧贴着我的敏感部位。从未体验过的快感使我的芯不禁颤动起来。
 [p]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
+[playse buf=0 storage="data11/ボイス/v_asa3396.ogg"]
 [cm]
-亾v_asa3396亂小仓朝日亃「露、露娜大人，不可以……作为樱小路露娜大人」亾v_lun6235亂樱小路露娜亃「嗯姆……噗哈。我不是那么高大的人物哦」亾v_asa3397亂小仓朝日亃「但是露娜大人，怎么能，用嘴……嘴，那个……我的……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露、露娜大人，不可以……作为樱小路露娜大人」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6235.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆……噗哈。我不是那么高大的人物哦」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3397.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「但是露娜大人，怎么能，用嘴……嘴，那个……我的……」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18a.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6236.ogg"]
 [cm]
-亾v_lun6236亂樱小路露娜亃「受惊了吗」我不停地点头。露娜大人从心里感到满意似的微笑了。亾v_lun6237亂樱小路露娜亃「据说这样非常舒服，而且这是我这边可以掌握主导权的好方法」亾v_lun6238亂樱小路露娜亃「更进一步，考虑到从这里还可以观察朝日的表情……不好意思，我有点激动了」真是个抖S呢。亾v_lun6239亂樱小路露娜亃「我一直期待着对朝日做这种事，不要干扰嘛」亾v_asa3398亂小仓朝日亃「但、但是那个、脏……脏东西……」亾v_lun6240亂樱小路露娜亃「哼」哔唧！被她用指尖戳了一下。我的命根再次传过一阵颤抖。亾v_lun6241亂樱小路露娜亃「我也一样，其他人的东西就连想象都很讨厌。谁会去碰那种东西啊。要是暴露给我看的话，就把他放到断头台上砍掉」亾v_lun6242亂樱小路露娜亃「但是刚才也说了，朝日的小弟弟是这么的……可爱啊。一点也不脏，甚至可以说现在已经让人爱到无法自拔的程度了。啊……嗯」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「受惊了吗」我不停地点头。露娜大人从心里感到满意似的微笑了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6237.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「据说这样非常舒服，而且这是我这边可以掌握主导权的好方法」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6238.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「更进一步，考虑到从这里还可以观察朝日的表情……不好意思，我有点激动了」真是个抖S呢。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6239.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我一直期待着对朝日做这种事，不要干扰嘛」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3398.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「但、但是那个、脏……脏东西……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6240.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哼」哔唧！被她用指尖戳了一下。我的命根再次传过一阵颤抖。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6241.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我也一样，其他人的东西就连想象都很讨厌。谁会去碰那种东西啊。要是暴露给我看的话，就把他放到断头台上砍掉」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6242.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「但是刚才也说了，朝日的小弟弟是这么的……可爱啊。一点也不脏，甚至可以说现在已经让人爱到无法自拔的程度了。啊……嗯」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18b.png"]
 [cm]
-露娜大人再次把我身体的一部分吞进口中，涂上唾液。亾v_lun6243亂樱小路露娜亃「嗯姆……嗯姆，啾……嘞咯，嗯嘞噢……嘞咯，嘞咯……」亾v_lun6244亂樱小路露娜亃「嗯啾，啾，嗯姆，嘞咯……嗯噜噜……啾，嘞咯，嘞溜……嗯，啾」亾v_lun6245亂樱小路露娜亃「嗯弗弗……嗯啾，啾，嘞咯……嘞咯，嘞咯嗯……嘞噢，嘞，嘞咯……」亾v_asa3399亂小仓朝日亃「呜，呜哇……」根本没有想到。无法想象。现在发生的事情难以置信。那个露娜大人竟然做出这种事。自尊心很高的我的主人露娜大人正咬着我那肮脏的部位。从这个角度看去，露娜大人的样子妖艳得令人恐惧。虽然本来就是个带有妖气的人……今天的气氛特别蛊惑人心。亾v_lun6246亂樱小路露娜亃「嗯姆，啾，啾……嘞咯，嘞咯，嗯嘞咯……啾噜」亾v_lun6247亂樱小路露娜亃「嘞咯，啾啪，嗯啾……嘞咯，嗯姆，嘞咯，啾啪……嗯，嗯姆……啾」而且最可怕的是……受到如此待遇的我自己……现在非常舒服。被露娜大人咬着的部位逐渐变硬了，甚至涨得有点疼，也就是说我的真实想法是希望露娜大人进一步做下去。好舒服……但是如果说出这句话，就会变成请求露娜大人做出这种行为。亾v_lun6248亂樱小路露娜亃「嗯啾，啾，啾噗，嗯，嘞咯……嗯噗，啾，啾……啾叭，啾叭，啾噗」亾v_lun6249亂樱小路露娜亃「嗯啾噗，啾，啾噜……嘞咯嘞咯，嗯姆……嘞咯，咯嘞……嗯啾」在我心中处于神圣地位的人，为了我而做出这种事……我不知道怎么应对比较好。但是，我也不知道自己的渴求是否正确。怎么办…露娜大人，我感到、很爽……这时候，我不经意地看向露娜大人的脸，结果和正在窥视我表情的那双眼睛视线相撞。我不敢继续和她对视，只好把目光移开。见状之下，露娜大人发出了坏笑。亾v_lun6250亂樱小路露娜亃「噗哈……你，感到害羞吗？」
+露娜大人再次把我身体的一部分吞进口中，涂上唾液。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6243.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆……嗯姆，啾……嘞咯，嗯嘞噢……嘞咯，嘞咯……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6244.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯啾，啾，嗯姆，嘞咯……嗯噜噜……啾，嘞咯，嘞溜……嗯，啾」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6245.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯弗弗……嗯啾，啾，嘞咯……嘞咯，嘞咯嗯……嘞噢，嘞，嘞咯……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3399.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呜，呜哇……」根本没有想到。无法想象。现在发生的事情难以置信。那个露娜大人竟然做出这种事。自尊心很高的我的主人露娜大人正咬着我那肮脏的部位。从这个角度看去，露娜大人的样子妖艳得令人恐惧。虽然本来就是个带有妖气的人……今天的气氛特别蛊惑人心。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6246.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆，啾，啾……嘞咯，嘞咯，嗯嘞咯……啾噜」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6247.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嘞咯，啾啪，嗯啾……嘞咯，嗯姆，嘞咯，啾啪……嗯，嗯姆……啾」而且最可怕的是……受到如此待遇的我自己……现在非常舒服。被露娜大人咬着的部位逐渐变硬了，甚至涨得有点疼，也就是说我的真实想法是希望露娜大人进一步做下去。好舒服……但是如果说出这句话，就会变成请求露娜大人做出这种行为。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6248.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯啾，啾，啾噗，嗯，嘞咯……嗯噗，啾，啾……啾叭，啾叭，啾噗」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6249.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯啾噗，啾，啾噜……嘞咯嘞咯，嗯姆……嘞咯，咯嘞……嗯啾」在我心中处于神圣地位的人，为了我而做出这种事……我不知道怎么应对比较好。但是，我也不知道自己的渴求是否正确。怎么办…露娜大人，我感到、很爽……这时候，我不经意地看向露娜大人的脸，结果和正在窥视我表情的那双眼睛视线相撞。我不敢继续和她对视，只好把目光移开。见状之下，露娜大人发出了坏笑。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6250.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「噗哈……你，感到害羞吗？」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18a.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3400.ogg"]
 [cm]
-亾v_asa3400亂小仓朝日亃「…………」我默默地点头，心里有一种不好的预感。亾v_lun6251亂樱小路露娜亃「爽吗？」我再次默默地点头，结果被她用舌尖舔了一下。亾v_lun6252亂樱小路露娜亃「反应太小很无聊……」被她蹬了一眼。可是就算您这么说……亾v_lun6253亂樱小路露娜亃「朝日，这是命令，发出声音」亾v_asa3401亂小仓朝日亃「哈！？」不好的预感果然命中了，无理取闹的要求随即到来。亾v_lun6254亂樱小路露娜亃「有感觉的话就发出声音，不允许憋着。我知道的，因为你这里有反应」我像拨浪鼓一样摇头，而露娜大人很开心地看着这样的我。亾v_lun6255亂樱小路露娜亃「如果你敢憋着」露娜大人伸出手指，把指尖对着那个不能触摸的地方。
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「…………」我默默地点头，心里有一种不好的预感。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6251.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「爽吗？」我再次默默地点头，结果被她用舌尖舔了一下。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6252.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「反应太小很无聊……」被她蹬了一眼。可是就算您这么说……
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6253.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日，这是命令，发出声音」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3401.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈！？」不好的预感果然命中了，无理取闹的要求随即到来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6254.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「有感觉的话就发出声音，不允许憋着。我知道的，因为你这里有反应」我像拨浪鼓一样摇头，而露娜大人很开心地看着这样的我。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6255.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「如果你敢憋着」露娜大人伸出手指，把指尖对着那个不能触摸的地方。
 [p]
 [fx kind="effect" motion="僼儔僢僔儏"]
-[playse storage="data5/効果音/se860.ogg" channel="1"]
-[playse storage="data5/効果音/se132.ogg" channel="2"]
+[playse storage="data5/効果音/se860.ogg" buf="1"]
+[playse storage="data5/効果音/se132.ogg" buf="2"]
+[playse buf=0 storage="data1/ボイス/v_lun6256.ogg"]
 [cm]
-亾v_lun6256亂樱小路露娜亃「我就插进去」这个人是认真的……
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我就插进去」这个人是认真的……
 [p]
-[playse storage="data5/効果音/se826.ogg" channel="2"]
+[playse storage="data5/効果音/se826.ogg" buf="2"]
+[playse buf=0 storage="data1/ボイス/v_lun6257.ogg"]
 [cm]
-亾v_lun6257亂樱小路露娜亃「那么继续。啊……嘞咯嘞咯」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么继续。啊……嘞咯嘞咯」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18b.png"]
+[playse buf=0 storage="data11/ボイス/v_asa3402.ogg"]
 [cm]
-亾v_asa3402亂小仓朝日亃「嗯……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯……」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18c.png"]
-亾v_lun6258亂樱小路露娜亃「声音」露娜大人的食指前进了。我明白了。
+[playse buf=0 storage="data1/ボイス/v_lun6258.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「声音」露娜大人的食指前进了。我明白了。
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18b.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6259.ogg"]
 [cm]
-亾v_lun6259亂樱小路露娜亃「嗯姆……啾，啾噗……嘞咯，嘞，嘞噢……嗯啾，嗯噗……嘞咯嘞咯，嗯啾，啾」亾v_lun6260亂樱小路露娜亃「嘞咯，嗯啾，嗯啾……嘞咯，嗯，嗯姆，咕，嗯咕……嗯啾噗……嗯啾」亾v_asa3403亂小仓朝日亃「哈……」我预感到不出声就会被她杀掉。但是要发出声音，究竟发出什么样的声音好呢。经常在段子里听到的「啊」、「嗯」之类的可以吗。亾v_lun6261亂樱小路露娜亃「嗯啾噜噜，嘞咯嘞咯嘞咯，嗯噜噜噜……」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆……啾，啾噗……嘞咯，嘞，嘞噢……嗯啾，嗯噗……嘞咯嘞咯，嗯啾，啾」
 [p]
-[stopse channel="2"]
+[playse buf=0 storage="data1/ボイス/v_lun6260.ogg"]
 [cm]
-亾v_asa3404亂小仓朝日亃「啊哈，啊啊，啊啊」亾v_asa3405亂小仓朝日亃「啊啊——。啊——啊——。嗯嗯。嗯哼」插进去了！
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嘞咯，嗯啾，嗯啾……嘞咯，嗯，嗯姆，咕，嗯咕……嗯啾噗……嗯啾」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3403.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈……」我预感到不出声就会被她杀掉。但是要发出声音，究竟发出什么样的声音好呢。经常在段子里听到的「啊」、「嗯」之类的可以吗。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6261.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯啾噜噜，嘞咯嘞咯嘞咯，嗯噜噜噜……」
+[p]
+[stopse buf="2"]
+[playse buf=0 storage="data11/ボイス/v_asa3404.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊哈，啊啊，啊啊」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3405.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊啊——。啊——啊——。嗯嗯。嗯哼」插进去了！
 [p]
 [font size="36:36"]
 [fx kind="effect" motion="怳摦"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18c.png"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3406.ogg"]
 [cm]
-亾v_asa3406亂小仓朝日亃「……！！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……！！」
 [p]
 [font size="24:24"]
 [cm]
-恐怕插到第一关节的深度了。亾v_lun6262亂樱小路露娜亃「嗯啾，啾噗，嗯，噜嘞嘞嘞……嗯奴噜……啾噜，嗯，嘞咯」
+恐怕插到第一关节的深度了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6262.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯啾，啾噗，嗯，噜嘞嘞嘞……嗯奴噜……啾噜，嗯，嘞咯」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18b.png"]
 [cm]
-露娜大人已经不用语言警告了，仅仅把「敢开玩笑的话就插你」这种无言的威慑传达给我。可是就算您那么说……我真的不知道怎么做才好。亾v_lun6263亂樱小路露娜亃「嗯噗，嗯啾，啾噜……嗯啾，嗯啾噜……哈，啾啪，嗯姆……啾噗！啾噜」亾v_asa3407亂小仓朝日亃「啊，哈……啊，啊啊，呼……嗯」没办法，我只好试着表演那种感觉。第一关节以上不要再插入了。亾v_lun6264亂樱小路露娜亃「啾噜，啾哩，嗯啾噜……啾啪，啾噗，啾咆！啾噗！」亾v_lun6265亂樱小路露娜亃「嗯嘞，嘞咯，啾噜噜……噜嘞嘞嘞，啾……嘞咯嘞咯，嗯啾噜」亾v_asa3408亂小仓朝日亃「哈，哈啊，呼……啊，嗯，呼哈……嗯，啊」当我发出声音的时候，露娜大人抬起头盯着我看。
+露娜大人已经不用语言警告了，仅仅把「敢开玩笑的话就插你」这种无言的威慑传达给我。可是就算您那么说……我真的不知道怎么做才好。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6263.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯噗，嗯啾，啾噜……嗯啾，嗯啾噜……哈，啾啪，嗯姆……啾噗！啾噜」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3407.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，哈……啊，啊啊，呼……嗯」没办法，我只好试着表演那种感觉。第一关节以上不要再插入了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6264.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾噜，啾哩，嗯啾噜……啾啪，啾噗，啾咆！啾噗！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6265.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯嘞，嘞咯，啾噜噜……噜嘞嘞嘞，啾……嘞咯嘞咯，嗯啾噜」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3408.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈，哈啊，呼……啊，嗯，呼哈……嗯，啊」当我发出声音的时候，露娜大人抬起头盯着我看。
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18c.png"]
 [cm]
-她明显正在观察我嘴上的动作，好过分啊，我明明不想发出声音的。亾v_lun6266亂樱小路露娜亃「啾啪，啾噗，嗯啾，啾……啾！嗯啾，啾，啾！」亾v_asa3409亂小仓朝日亃「啊，呀，嗯……哈，嗯，啊……呀，哈……」亾v_lun6267亂樱小路露娜亃「嘞咯嘞咯……嗯啾！啾噗！啾噜嗯！嗯啾，啾，啾噜！」亾v_asa3410亂小仓朝日亃「呼，哈……啊，啊，嗯……呼啊，啊，什、么……啊」露娜大人的手指在我体内咕尼咕尼地乱动，恐怕意思是说「怎么了」。请别再用手指说话了。亾v_asa3411亂小仓朝日亃「那个、以前做的、时候的……快要出来、的感觉……」亾v_lun6268亂樱小路露娜亃「嗯啾！啾咆！啾噜嗯！啾咆！啾咆咆！啾咆嗯！」
+她明显正在观察我嘴上的动作，好过分啊，我明明不想发出声音的。
 [p]
-[playse storage="data5/効果音/se809.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_lun6266.ogg"]
 [cm]
-说了「快要出来」之后变得更加激烈了！到了这一步，露娜大人用手握住我的一部分，开始刮磨。亾v_asa3412亂小仓朝日亃「什……！那个、不行……求……求求您、了……！」亾v_lun6269亂樱小路露娜亃「啾咆！啾嘭！啾咆！啾噗噜！啾咆！啾咆！啾噗！」亾v_lun6270亂樱小路露娜亃「啾噜噜！啾嘭！啾咆！啾嘭！啾噗！啾噗噜！啾！啾嗯！」露娜大人好像根本不听我的请求。她摩挲着被唾液涂的黏滑的部位，把前端咬住，用手指抓住下面撸动。我已经忘了出声了。
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾啪，啾噗，嗯啾，啾……啾！嗯啾，啾，啾！」
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3409.ogg"]
 [cm]
-亾v_asa3413亂小仓朝日亃「哈，出了，啊，啊！呀，哈。啊，露娜、大人……呼啊，哈！」亾v_lun6271亂樱小路露娜亃「啾噗噜！啾噗啾咆，啾嘣！啾噜噜噜，嗯啾！啾，啾咆！」亾v_lun6272亂樱小路露娜亃「啾啪！啾噗啾噗，嗯啾！啾啪！啾噜，嗯啾！啾噜！」亾v_asa3414亂小仓朝日亃「啊，啊，嘿……！哈，啊，啊，出、出来了……所以、嘴……！」亾v_lun6273亂樱小路露娜亃「啾噗噜！啾嘣！啾噗噜，啾咆……啾噜！啾咕，嗯啾噜！」亾v_asa3415亂小仓朝日亃「所、所以说、要出来了――」我试图用手推开露娜大人。但是在那个瞬间，她的指头插入到第二关节深度，让想说话的我马上卡壳了。太过分了。
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，呀，嗯……哈，嗯，啊……呀，哈……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6267.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嘞咯嘞咯……嗯啾！啾噗！啾噜嗯！嗯啾，啾，啾噜！」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3410.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呼，哈……啊，啊，嗯……呼啊，啊，什、么……啊」露娜大人的手指在我体内咕尼咕尼地乱动，恐怕意思是说「怎么了」。请别再用手指说话了。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3411.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个、以前做的、时候的……快要出来、的感觉……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6268.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯啾！啾咆！啾噜嗯！啾咆！啾咆咆！啾咆嗯！」
+[p]
+[playse storage="data5/効果音/se809.ogg" buf="1"]
+[cm]
+说了「快要出来」之后变得更加激烈了！到了这一步，露娜大人用手握住我的一部分，开始刮磨。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3412.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「什……！那个、不行……求……求求您、了……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6269.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾咆！啾嘭！啾咆！啾噗噜！啾咆！啾咆！啾噗！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6270.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾噜噜！啾嘭！啾咆！啾嘭！啾噗！啾噗噜！啾！啾嗯！」露娜大人好像根本不听我的请求。她摩挲着被唾液涂的黏滑的部位，把前端咬住，用手指抓住下面撸动。我已经忘了出声了。
+[p]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3413.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈，出了，啊，啊！呀，哈。啊，露娜、大人……呼啊，哈！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6271.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾噗噜！啾噗啾咆，啾嘣！啾噜噜噜，嗯啾！啾，啾咆！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6272.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾啪！啾噗啾噗，嗯啾！啾啪！啾噜，嗯啾！啾噜！」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3414.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，啊，嘿……！哈，啊，啊，出、出来了……所以、嘴……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6273.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾噗噜！啾嘣！啾噗噜，啾咆……啾噜！啾咕，嗯啾噜！」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3415.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「所、所以说、要出来了――」我试图用手推开露娜大人。但是在那个瞬间，她的指头插入到第二关节深度，让想说话的我马上卡壳了。太过分了。
 [p]
 [fx kind="effect" motion="怳摦"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3416.ogg"]
 [cm]
-亾v_asa3416亂小仓朝日亃「啊呜——！？」亾v_lun6274亂樱小路露娜亃「啾噗噜！啾嘣！啾咆！啾噗噜，啾！啾噜！」亾v_lun6275亂樱小路露娜亃「啾咆，啾咆！啾嘭！啾噗噜，啾啪！啾咆！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊呜——！？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6274.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾噗噜！啾嘣！啾咆！啾噗噜，啾！啾噜！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6275.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾咆，啾咆！啾嘭！啾噗噜，啾啪！啾咆！」
 [p]
 [fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[playse buf=0 storage="data11/ボイス/v_asa3417.ogg"]
 [cm]
-亾v_asa3417亂小仓朝日亃「啊，啊，啊——！出、出来——！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，啊，啊——！出、出来——！」
 [p]
 [cm]
 [fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-[stopse channel="1"]
+[stopse buf="1"]
 [fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-亾v_asa3418亂小仓朝日亃「哈！啊！啊————！」
+[playse buf=0 storage="data11/ボイス/v_asa3418.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈！啊！啊————！」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18d.png"]
 [fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[playse buf=0 storage="data1/ボイス/v_lun6276.ogg"]
 [cm]
-亾v_lun6276亂樱小路露娜亃「嗯姆！？嗯姆，咕，嗯姆……！嗯姆……啾噜，啾噜……咕噜」亾v_lun6277亂樱小路露娜亃「啾，啾，啾……啾，啾姆，啾噜……咕噜」让我发射，然后把射出的东西全部喝下……此外还用力吮吸，真的被她全部喝掉了。亾v_asa3419亂小仓朝日亃「哈啊……哈，哈……哈」亾v_lun6278亂樱小路露娜亃「哈，哈啊，哈……哈哈，哈哈哈……好、好，你很努力……」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆！？嗯姆，咕，嗯姆……！嗯姆……啾噜，啾噜……咕噜」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6277.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾，啾，啾……啾，啾姆，啾噜……咕噜」让我发射，然后把射出的东西全部喝下……此外还用力吮吸，真的被她全部喝掉了。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3419.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈啊……哈，哈……哈」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6278.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哈，哈啊，哈……哈哈，哈哈哈……好、好，你很努力……」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18e.png"]
 [cm]
-在露娜大人心中，我的待遇就像受到演艺训练的小狗一样。亾v_asa3420亂小仓朝日亃「太过分……这种事情……一般、真的会做吗……？」亾v_lun6279亂樱小路露娜亃「爽了吗？」亾v_asa3421亂小仓朝日亃「…………」我沉默了。既然已经射了，就不能再找借口了。亾v_lun6280亂樱小路露娜亃「如果你感觉很爽，那么大家都会做吧，我看着也很开心」亾v_asa3422亂小仓朝日亃「不，这一次，是否有快感姑且不论……在露娜大人的、口……口中」亾v_lun6281亂樱小路露娜亃「嗯？」亾v_asa3423亂小仓朝日亃「射了出来……非常抱歉」虽然多次想提醒她，结果还是射到露娜大人嘴里了。被射了那种东西之后还不讨厌的人应该没有吧。亾v_lun6282亂樱小路露娜亃「非常难喝」亾v_asa3424亂小仓朝日亃「对不起……」亾v_lun6283亂樱小路露娜亃「但是特别可爱」亾v_asa3425亂小仓朝日亃「诶？」亾v_lun6284亂樱小路露娜亃「太可爱了完全停不下来。朝日，我喜欢你……你很可爱。对我来说，没有人比你更可爱了」亾v_lun6285亂樱小路露娜亃「所以我一点也不讨厌，甚至可以说我希望你射到嘴里，因此硬是想办法让你射了」被射了那种东西之后还不讨厌的人……有了……亾v_asa3426亂小仓朝日亃「但是果然太害羞了……而且我的心情也充满歉意」亾v_lun6286亂樱小路露娜亃「原谅我」露娜大人抱着我的下半身，在大腿内侧或大腿根、以及有时在萎靡的部位印上吻痕。看来那里似乎已经变得敏感，一旦被露娜大人的嘴唇碰到就会不由自主地颤抖。见此情形，露娜大人再次露出了坏笑。亾v_lun6287亂樱小路露娜亃「你真的很可爱啊。要不以后一直扮成朝日怎么样」亾v_asa3427亂小仓朝日亃「那个……我不要」亾v_lun6288亂樱小路露娜亃「嗯？莫非你其实并不愿意吗？那就不好意思了……我希望你实话实说」这是在捉弄我吗，还是说她真的这么天然……不过露娜大人确实对这种事情几乎一无所知。亾v_lun6289亂樱小路露娜亃「朝日？」亾v_asa3428亂小仓朝日亃「很、很爽……」亾v_lun6290亂樱小路露娜亃「嗯？」亾v_asa3429亂小仓朝日亃「爽到渴求露娜大人的程度……所以，我很害怕」亾v_asa3430亂小仓朝日亃「我不可能强求露娜大人『请为我做这种事吧』，所以请别太逼我了……」亾v_lun6291亂樱小路露娜亃「没有逼你。自然地提出请求也没什么不好吧，爽的话就跟我说」亾v_asa3431亂小仓朝日亃「不行，我无法对露娜大人说出『更加激烈一些』、『我希望这样做』、『我希望那样做』什么的」亾v_lun6292亂樱小路露娜亃「都说了这里不需要客气」亾v_asa3432亂小仓朝日亃「那、那么，露娜大人会听我的请求吗？」亾v_lun6293亂樱小路露娜亃「――啊？」亾v_asa3433亂小仓朝日亃「因为您上次非常害羞……我可以对您说『希望这样做』、『希望那样做』之类的吗？」被略显强迫地玩到最后，再加上羞耻心的作用，我使用了别扭的语气。结果当然是大失败。亾v_lun6294亂樱小路露娜亃「朝日……刚才明明那么可爱，竟然说出这种话……你好像还不明白，我和你之间有着所谓主人和仆从的区别，是你自己说过想要这种关系的」亾v_asa3434亂小仓朝日亃「是、是的」亾v_lun6295亂樱小路露娜亃「你还会听我的话吧？」亾v_asa3435亂小仓朝日亃「正有此意」亾v_lun6296亂樱小路露娜亃「那就稍微给你一点惩罚吧，而且还没达到最终目的呢」亾v_asa3436亂小仓朝日亃「最、最终目的……」对啊，露娜大人的目标在别的地方，我们正是为了实现那个目标而开始的。亾v_lun6297亂樱小路露娜亃「朝日，四脚朝地趴下」亾v_asa3437亂小仓朝日亃「哈？」亾v_lun6298亂樱小路露娜亃「四脚朝地趴下，不是开玩笑哦。来吧，快点」啊，我莫非……正在按下露娜大人的某个绝对不能触碰的开关？但是我也不可能违背她的命令，只好两手两膝着地，变成了像狗一样的姿态。
+在露娜大人心中，我的待遇就像受到演艺训练的小狗一样。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3420.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「太过分……这种事情……一般、真的会做吗……？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6279.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「爽了吗？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3421.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「…………」我沉默了。既然已经射了，就不能再找借口了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6280.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「如果你感觉很爽，那么大家都会做吧，我看着也很开心」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3422.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不，这一次，是否有快感姑且不论……在露娜大人的、口……口中」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6281.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3423.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「射了出来……非常抱歉」虽然多次想提醒她，结果还是射到露娜大人嘴里了。被射了那种东西之后还不讨厌的人应该没有吧。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6282.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「非常难喝」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3424.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「对不起……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6283.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「但是特别可爱」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3425.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6284.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「太可爱了完全停不下来。朝日，我喜欢你……你很可爱。对我来说，没有人比你更可爱了」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6285.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「所以我一点也不讨厌，甚至可以说我希望你射到嘴里，因此硬是想办法让你射了」被射了那种东西之后还不讨厌的人……有了……
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3426.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「但是果然太害羞了……而且我的心情也充满歉意」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6286.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「原谅我」露娜大人抱着我的下半身，在大腿内侧或大腿根、以及有时在萎靡的部位印上吻痕。看来那里似乎已经变得敏感，一旦被露娜大人的嘴唇碰到就会不由自主地颤抖。见此情形，露娜大人再次露出了坏笑。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6287.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你真的很可爱啊。要不以后一直扮成朝日怎么样」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3427.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个……我不要」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6288.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？莫非你其实并不愿意吗？那就不好意思了……我希望你实话实说」这是在捉弄我吗，还是说她真的这么天然……不过露娜大人确实对这种事情几乎一无所知。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6289.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3428.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「很、很爽……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6290.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3429.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「爽到渴求露娜大人的程度……所以，我很害怕」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3430.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我不可能强求露娜大人『请为我做这种事吧』，所以请别太逼我了……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6291.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「没有逼你。自然地提出请求也没什么不好吧，爽的话就跟我说」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3431.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不行，我无法对露娜大人说出『更加激烈一些』、『我希望这样做』、『我希望那样做』什么的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6292.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「都说了这里不需要客气」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3432.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那、那么，露娜大人会听我的请求吗？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6293.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「――啊？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3433.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「因为您上次非常害羞……我可以对您说『希望这样做』、『希望那样做』之类的吗？」被略显强迫地玩到最后，再加上羞耻心的作用，我使用了别扭的语气。结果当然是大失败。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6294.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日……刚才明明那么可爱，竟然说出这种话……你好像还不明白，我和你之间有着所谓主人和仆从的区别，是你自己说过想要这种关系的」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3434.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是、是的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6295.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你还会听我的话吧？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3435.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「正有此意」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6296.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那就稍微给你一点惩罚吧，而且还没达到最终目的呢」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3436.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「最、最终目的……」对啊，露娜大人的目标在别的地方，我们正是为了实现那个目标而开始的。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6297.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日，四脚朝地趴下」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3437.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6298.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「四脚朝地趴下，不是开玩笑哦。来吧，快点」啊，我莫非……正在按下露娜大人的某个绝对不能触碰的开关？但是我也不可能违背她的命令，只好两手两膝着地，变成了像狗一样的姿态。
 [p]
 [cm]
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19a.png"]
-亾v_lun6299亂樱小路露娜亃「这样真好啊」这超乎常理的情况使我浑身发抖。亾v_lun6300亂樱小路露娜亃「朝日重要的地方全都可以看到。支配感真是太棒了」我现在眼睛看着自己的床，可爱的主人并不在那里。露娜大人转到我的后面，把我脱掉内衣的下半身的裙子卷上去。也就是说我下面什么也没穿，自己最羞耻的部分正展示在露娜大人面前。我并非讨厌这样，但是太丢人了，被露娜大人看着，心里充满了所谓暴露狂的罪恶感。亾v_lun6301亂樱小路露娜亃「先从哪儿下手呢？」剥出的前端被抓住了，无法抵抗。亾v_asa3438亂小仓朝日亃「露、露娜大人」亾v_lun6302亂樱小路露娜亃「怎么了」亾v_asa3439亂小仓朝日亃「露娜大人不嫌弃吗」亾v_lun6303亂樱小路露娜亃「一点也不。刚才也说过了，只要是你的身体，无论哪个部分都非常可爱」啾，我听到了亲吻的声音。通常的做法应该听不见，她是故意发出声音的。亾v_lun6304亂樱小路露娜亃「那么继续吧，绝对不要逃避哦，敢逃避就插你」又要被插。亾v_lun6305亂樱小路露娜亃「那么……嘞咯」亾v_asa3440亂小仓朝日亃「――！！」在、舔、哪、里……！我的屁股中心袭来了诱惑的感触。一旦放松的话全身的力气都要消失了一样。亾v_asa3441亂小仓朝日亃「露、露娜、露娜露娜露娜、露娜大人……！」亾v_lun6306亂樱小路露娜亃「露娜露娜大人是谁。不明白我在做什么也没关系，继续吧」亾v_lun6307亂樱小路露娜亃「嗯……嘞咯，嘞咯……嘞咯嗯，嘞咯」亾v_asa3442亂小仓朝日亃「露娜大人，只有这个是……嘿呜，被可爱的、露娜大人……那样……」亾v_asa3443亂小仓朝日亃「最、脏的地方……嘿，呜呜……嘿呜！」亾v_lun6308亂樱小路露娜亃「迟也罢早也罢，我要用舌头爬过你身体的每一个地方」亾v_lun6309亂樱小路露娜亃「把你的身体变成我的指头和舌头无所不及的东西，你的一切都是我的」亾v_asa3444亂小仓朝日亃「露娜大人……我本来就打算把一切都奉献给您……」从告白「展会那天的晚上把一切都奉献给您」的时候开始。亾v_lun6310亂樱小路露娜亃「嘞咯，嘞咯，嘞啾……嗯啾，啾，嘞咯……」亾v_asa3445亂小仓朝日亃「哈，嘿，呜呜……啊，嘿啊，嗯……！」心爱的人正在舔我肮脏的部位，这种罪恶感和背德感使我的身体更加敏感了。亾v_lun6311亂樱小路露娜亃「嗯，嗯……啾，啾，嘞咯……差不多可以了吧」亾v_asa3446亂小仓朝日亃「诶……？」亾v_lun6312亂樱小路露娜亃「进入下个阶段。不要忘记最终目的哦」呜……到了这一步，我也不认为能够逃脱，接下来莫非是……
+[playse buf=0 storage="data1/ボイス/v_lun6299.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「这样真好啊」这超乎常理的情况使我浑身发抖。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6300.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日重要的地方全都可以看到。支配感真是太棒了」我现在眼睛看着自己的床，可爱的主人并不在那里。露娜大人转到我的后面，把我脱掉内衣的下半身的裙子卷上去。也就是说我下面什么也没穿，自己最羞耻的部分正展示在露娜大人面前。我并非讨厌这样，但是太丢人了，被露娜大人看着，心里充满了所谓暴露狂的罪恶感。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6301.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「先从哪儿下手呢？」剥出的前端被抓住了，无法抵抗。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3438.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露、露娜大人」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6302.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「怎么了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3439.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人不嫌弃吗」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6303.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「一点也不。刚才也说过了，只要是你的身体，无论哪个部分都非常可爱」啾，我听到了亲吻的声音。通常的做法应该听不见，她是故意发出声音的。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6304.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么继续吧，绝对不要逃避哦，敢逃避就插你」又要被插。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6305.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么……嘞咯」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3440.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「――！！」在、舔、哪、里……！我的屁股中心袭来了诱惑的感触。一旦放松的话全身的力气都要消失了一样。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3441.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露、露娜、露娜露娜露娜、露娜大人……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6306.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「露娜露娜大人是谁。不明白我在做什么也没关系，继续吧」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6307.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯……嘞咯，嘞咯……嘞咯嗯，嘞咯」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3442.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人，只有这个是……嘿呜，被可爱的、露娜大人……那样……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3443.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「最、脏的地方……嘿，呜呜……嘿呜！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6308.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「迟也罢早也罢，我要用舌头爬过你身体的每一个地方」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6309.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「把你的身体变成我的指头和舌头无所不及的东西，你的一切都是我的」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3444.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人……我本来就打算把一切都奉献给您……」从告白「展会那天的晚上把一切都奉献给您」的时候开始。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6310.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嘞咯，嘞咯，嘞啾……嗯啾，啾，嘞咯……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3445.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈，嘿，呜呜……啊，嘿啊，嗯……！」心爱的人正在舔我肮脏的部位，这种罪恶感和背德感使我的身体更加敏感了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6311.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯，嗯……啾，啾，嘞咯……差不多可以了吧」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3446.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶……？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6312.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「进入下个阶段。不要忘记最终目的哦」呜……到了这一步，我也不认为能够逃脱，接下来莫非是……
 [p]
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19b.png"]
-噜噗哩。亾v_asa3447亂小仓朝日亃「露娜大人――！？你说过逃避的话才会插我，我还没有逃避呢！？」
+噜噗哩。
 [p]
-[playse storage="data5/効果音/se149.ogg" channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3447.ogg"]
 [cm]
-亾v_lun6313亂樱小路露娜亃「不是，等等，冷静。要确定事实，不是应该先接受现实吗！」亾v_asa3448亂小仓朝日亃「现实是指什么！？」亾v_lun6314亂樱小路露娜亃「我说过让你看着前面吧。亲眼看到的东西才是真实的，不要怀疑你的主人」即使在说这些话的期间，露娜大人的指头仍然「呲噗哩」、「呲噗哩」地插了进来。亾v_asa3449亂小仓朝日亃「露娜、大人……等一下，很痛……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人――！？你说过逃避的话才会插我，我还没有逃避呢！？」
 [p]
-[stopse channel="1"]
+[playse storage="data5/効果音/se149.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_lun6313.ogg"]
 [cm]
-亾v_lun6315亂樱小路露娜亃「我知道。我最开始也很痛。体内插入异物还是很恐怖的吧」亾v_asa3450亂小仓朝日亃「呜呜……露娜大人，我相信您……」每次指头前进的时候，舌头也在附近舔拭，她在给我施加润滑油。而且侵入进来的指头像尺蠖一样活动着，感觉里面正在被扩大。亾v_asa3451亂小仓朝日亃「露娜大人……感觉、不太舒服……」亾v_lun6316亂樱小路露娜亃「嗯，是吗，好奇怪啊……也许还需要一点时间，稍等」露娜大人的手指还在「咕尼咕尼」地活动，但是她很快就发现那里实际上没有反应。露娜大人的手指活动逐渐缓慢下来。亾v_lun6317亂樱小路露娜亃「……好无聊啊」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不是，等等，冷静。要确定事实，不是应该先接受现实吗！」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3448.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「现实是指什么！？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6314.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我说过让你看着前面吧。亲眼看到的东西才是真实的，不要怀疑你的主人」即使在说这些话的期间，露娜大人的指头仍然「呲噗哩」、「呲噗哩」地插了进来。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3449.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜、大人……等一下，很痛……」
+[p]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_lun6315.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我知道。我最开始也很痛。体内插入异物还是很恐怖的吧」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3450.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呜呜……露娜大人，我相信您……」每次指头前进的时候，舌头也在附近舔拭，她在给我施加润滑油。而且侵入进来的指头像尺蠖一样活动着，感觉里面正在被扩大。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3451.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人……感觉、不太舒服……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6316.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯，是吗，好奇怪啊……也许还需要一点时间，稍等」露娜大人的手指还在「咕尼咕尼」地活动，但是她很快就发现那里实际上没有反应。露娜大人的手指活动逐渐缓慢下来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6317.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……好无聊啊」
 [p]
 [font size="18:18"]
+[playse buf=0 storage="data11/ボイス/v_asa3452.ogg"]
 [cm]
-亾v_asa3452亂小仓朝日亃「哈？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈？」
 [p]
 [font size="24:24"]
-[playse storage="data5/効果音/se826.ogg" channel="1"]
+[playse storage="data5/効果音/se826.ogg" buf="1"]
 [cm]
-听到了不得了的声音。亾v_asa3453亂小仓朝日亃「露娜大人……我刚才遭受了相当不得了的事情，您竟然说那个『好无聊』……」亾v_lun6318亂樱小路露娜亃「那么有什么能让你高兴的方法吗，告诉我啊」亾v_asa3454亂小仓朝日亃「不知道……非常抱歉，我也是第一次」亾v_lun6319亂樱小路露娜亃「是吗，是这样呢」露娜大人停止活动，开始定睛观察。
+听到了不得了的声音。
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3453.ogg"]
 [cm]
-我怎么觉得保持这个姿势待机好像有点傻……亾v_lun6320亂樱小路露娜亃「果然要抓住重点吗」亾v_asa3455亂小仓朝日亃「哈？」露娜大人用没有插入的另外一只手开始摩擦我身体的一部分。亾v_asa3456亂小仓朝日亃「什……？」亾v_lun6321亂樱小路露娜亃「这里确实很舒服吧」正在被「哇唏哇唏」地上下摩擦，而且用力很没有分寸。亾v_asa3457亂小仓朝日亃「什、什么，等……露娜大人……！？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人……我刚才遭受了相当不得了的事情，您竟然说那个『好无聊』……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6318.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么有什么能让你高兴的方法吗，告诉我啊」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3454.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不知道……非常抱歉，我也是第一次」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6319.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「是吗，是这样呢」露娜大人停止活动，开始定睛观察。
+[p]
+[stopse buf="1"]
+[cm]
+我怎么觉得保持这个姿势待机好像有点傻……
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6320.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「果然要抓住重点吗」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3455.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈？」露娜大人用没有插入的另外一只手开始摩擦我身体的一部分。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3456.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「什……？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6321.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「这里确实很舒服吧」正在被「哇唏哇唏」地上下摩擦，而且用力很没有分寸。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3457.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「什、什么，等……露娜大人……！？」
 [p]
 [fx kind="effect" motion="墶梙傟"]
+[playse buf=0 storage="data1/ボイス/v_lun6322.ogg"]
 [cm]
-亾v_lun6322亂樱小路露娜亃「朝日，叫出声来，这是命令」亾v_asa3458亂小仓朝日亃「呜呜……！」刷啦刷啦地上下活动的手，绵软绵软地在里面蠕动的手指。完全被露娜大人的手摆弄的感觉，虽然不算太悲惨，但是无可奈何的屈服感折磨着我。亾v_asa3459亂小仓朝日亃「哈，哈啊，哈……」亾v_asa3460亂小仓朝日亃「呀，咳……露娜大人，这个……要到什么时候……！」亾v_lun6323亂樱小路露娜亃「我的最终目的是你的第一次，已经说过了吧」亾v_asa3461亂小仓朝日亃「哈……！」而且令人可怕的是，被露娜大人的手玩弄的地方，刚刚射过一次却又变大变硬了。亾v_lun6324亂樱小路露娜亃「嗯？朝日，好像有反应了哦？或许变得有趣了」亾v_asa3462亂小仓朝日亃「哈，哈啊……露娜大人……那个，这种事情……！」亾v_lun6325亂樱小路露娜亃「插入第二根」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日，叫出声来，这是命令」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3458.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呜呜……！」刷啦刷啦地上下活动的手，绵软绵软地在里面蠕动的手指。完全被露娜大人的手摆弄的感觉，虽然不算太悲惨，但是无可奈何的屈服感折磨着我。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3459.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈，哈啊，哈……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3460.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呀，咳……露娜大人，这个……要到什么时候……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6323.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我的最终目的是你的第一次，已经说过了吧」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3461.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈……！」而且令人可怕的是，被露娜大人的手玩弄的地方，刚刚射过一次却又变大变硬了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6324.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？朝日，好像有反应了哦？或许变得有趣了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3462.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈，哈啊……露娜大人……那个，这种事情……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6325.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「插入第二根」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19c.png"]
-亾v_asa3463亂小仓朝日亃「呜呜……呜咕，嘿呜……！」亾v_lun6326亂樱小路露娜亃「朝日……太好玩了。你的身体正在做出反应，我终于懂了」亾v_asa3464亂小仓朝日亃「那种、事情……呜呜，通常都是、反过来的……！」亾v_lun6327亂樱小路露娜亃「是你自己选择了主从关系吧。我应该早就提醒过了，我会随心所欲地做各种事」无法反驳。露娜大人确实在事前有过提案，做出选择的是我。被刷啦刷啦地上下摩擦的地方感觉很舒服，一想到我正在被露娜大人那美丽纤细的手指抓着……亾v_lun6328亂樱小路露娜亃「啊，又变大了」亾v_asa3465亂小仓朝日亃「对不起……！」亾v_lun6329亂樱小路露娜亃「明明说了不用道歉……那我这样做的话你会怎么办？」亾v_lun6330亂樱小路露娜亃「舔……啾」亾v_asa3466亂小仓朝日亃「嘿……！」前端被舔了。那个唾液和粘膜的感触刺激着我的敏感部位。亾v_lun6331亂樱小路露娜亃「嘞咯，啾……嗯，又变大了，而且还在颤动」亾v_lun6332亂樱小路露娜亃「朝日，我一直很想看到这个反应。看上去很痛苦地、焦躁地在我手中跳动的你的身体，我一直很想玩弄，好可爱啊」此人是真正的S……事到如今我已经放弃了……！
+[playse buf=0 storage="data11/ボイス/v_asa3463.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呜呜……呜咕，嘿呜……！」
 [p]
-[playse storage="data5/効果音/se810.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_lun6326.ogg"]
 [cm]
-亾v_asa3467亂小仓朝日亃「露娜大人……」亾v_lun6333亂樱小路露娜亃「嗯？」亾v_asa3468亂小仓朝日亃「只要露娜大人高兴……那么我也会高兴的」亾v_lun6334亂樱小路露娜亃「朝日…………不，即使你那个样子让我心中一荡」啾，敏感部位再次被她亲吻了。
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日……太好玩了。你的身体正在做出反应，我终于懂了」
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3464.ogg"]
 [cm]
-亾v_asa3469亂小仓朝日亃「哈……哈，啊……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那种、事情……呜呜，通常都是、反过来的……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6327.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「是你自己选择了主从关系吧。我应该早就提醒过了，我会随心所欲地做各种事」无法反驳。露娜大人确实在事前有过提案，做出选择的是我。被刷啦刷啦地上下摩擦的地方感觉很舒服，一想到我正在被露娜大人那美丽纤细的手指抓着……
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6328.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊，又变大了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3465.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「对不起……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6329.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「明明说了不用道歉……那我这样做的话你会怎么办？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6330.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「舔……啾」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3466.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嘿……！」前端被舔了。那个唾液和粘膜的感触刺激着我的敏感部位。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6331.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嘞咯，啾……嗯，又变大了，而且还在颤动」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6332.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日，我一直很想看到这个反应。看上去很痛苦地、焦躁地在我手中跳动的你的身体，我一直很想玩弄，好可爱啊」此人是真正的S……事到如今我已经放弃了……！
+[p]
+[playse storage="data5/効果音/se810.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3467.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6333.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3468.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「只要露娜大人高兴……那么我也会高兴的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6334.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日…………不，即使你那个样子让我心中一荡」啾，敏感部位再次被她亲吻了。
+[p]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3469.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈……哈，啊……」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=true]
@@ -480,32 +1304,9 @@
 *Qseldone_1
 [cm]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/l12_04d6.ks" target="*MAIN"]
 

@@ -94,7 +94,7 @@
 
 
 
-\sub,@@!SceneSkipMenu,,__SSText,"bg/BG58aS","彫憅朝日乛嶗彫楬ルナ乛大蔵衣遠"
+\sub,@@!SceneSkipMenu,,__SSText,"bg/BG58aS","彫憅朝日／嶗彫楬ルナ／大蔵衣遠"
 \if,ResultBtnInt[0]==1\then
 	\cal,AVG_SceneOnSkip=0
 	\sub,@@!FilejumpName,self,SelfFileName
@@ -192,7 +192,7 @@
 ^chara06,file0:朝日/,file1:ASA_,file2:S_,file3:8_,file4:1_,file5:06,show:false
 ^chara07,file0:大蔵衣遠/,file1:AEO_,file2:S_,file3:0_,file4:0_,file5:04,show:false
 ^music01,file:BGM90
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 
 
 
@@ -404,8 +404,8 @@
 
 
 
-亾v_aeo31234
-亂大藏衣远亃
+％v_aeo31234
+【大藏衣远】
 「游星，好像正在播放献给你们二人的曲子」
 ^chara07,file0:大蔵衣遠/,file1:AEO_,file2:S_,file3:0_,file4:0_,file5:00,show:false
 
@@ -424,8 +424,8 @@
 
 
 
-亾v_asa31739
-亂小仓朝日仐大藏游星亃
+％v_asa31739
+【小仓朝日＠大藏游星】
 「诶，曲子……吗？」
 ^chara06,file0:朝日/,file1:ASA_,file2:S_,file3:8_,file4:1_,file5:16,show:false
 ^chara01,show:false
@@ -446,8 +446,8 @@
 
 
 
-亾v_aeo31235
-亂大藏衣远亃
+％v_aeo31235
+【大藏衣远】
 「没错，所以跳舞吧，大家都在注视你们。如果跳得很糟糕的话，接下来不管走到哪里都会被人耻笑哦」
 ^chara07,file5:03
 
@@ -501,8 +501,8 @@
 
 
 
-亾v_asa31740
-亂小仓朝日仐大藏游星亃
+％v_asa31740
+【小仓朝日＠大藏游星】
 「露娜，不要紧哦，我来引导」
 ^chara06,file5:07
 
@@ -521,8 +521,8 @@
 
 
 
-亾v_lun31598
-亂樱小路露娜亃
+％v_lun31598
+【樱小路露娜】
 「是比那更基础的问题，我连跳舞的跳字都不知道怎么写」
 ^chara01,file0:ルナ/,file1:LUN_,file2:S_,file3:6_,file4:0_,file5:06,show:True
 
@@ -575,8 +575,8 @@
 
 
 
-亾v_aeo31236
-亂大藏衣远亃
+％v_aeo31236
+【大藏衣远】
 「那么开始吧」
 ^chara07,file5:04
 
@@ -721,8 +721,8 @@
 
 
 
-亾v_asa31741
-亂小仓朝日仐大藏游星亃
+％v_asa31741
+【小仓朝日＠大藏游星】
 「今天真是不错的一天呢」
 
 
@@ -740,8 +740,8 @@
 
 
 
-亾v_lun31599
-亂樱小路露娜亃
+％v_lun31599
+【樱小路露娜】
 「啊，但是老公，虽然很难开口，但是有件很麻烦的事」
 
 
@@ -759,8 +759,8 @@
 
 
 
-亾v_asa31742
-亂小仓朝日仐大藏游星亃
+％v_asa31742
+【小仓朝日＠大藏游星】
 「嗯？是什么呢。不用在意，说说看」
 
 
@@ -778,8 +778,8 @@
 
 
 
-亾v_lun31600
-亂樱小路露娜亃
+％v_lun31600
+【樱小路露娜】
 「这件衣服，不是用来跳舞的，踩到裙摆就会撕破」
 
 
@@ -797,8 +797,8 @@
 
 
 
-亾v_asa31743
-亂小仓朝日仐大藏游星亃
+％v_asa31743
+【小仓朝日＠大藏游星】
 「呜哇，但是不要紧哦，我能补好」
 
 

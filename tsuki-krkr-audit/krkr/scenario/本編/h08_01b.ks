@@ -18,9 +18,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -28,9 +28,25 @@
 [playbgm storage="data1/音楽/bgm04.ogg"]
 之前大家一起去过的游泳池，瑞穗大人在同我们学习之前，已经预约了两小时的包场。
 [p]
-[playse storage="SE_僾乕儖偺娐嫬壒01" channel="1"]
+[playse storage="SE_僾ー儖偺娐嫬壒01" buf="1"]
 [cm]
-第二次的泳装……虽说已经习惯了，不过被别人注视着果然很不好意思。亾v_miz0374亂花之宫瑞穗亃「朝日，来这边。我来说明几个基本的Pose」亾v_asa1556亂小仓朝日亃「Pose……的话，果然是偶像的那种？」亾v_miz0375亂花之宫瑞穗亃「嗯，写真集之类的已经是常规内容的了，我想你应该看过吧」瑞穗大人边说边在泳池旁坐了下来。说实话，我已经无法直视了。倒不如说在我们公馆里，没有人能够平静地直视穿泳装的姿态，其中瑞穗大人……亾v_miz0376亂花之宫瑞穗亃「虽然……有些让人害羞，但这是偶像的基本。朝日等会也要做同样的动作哦」
+第二次的泳装……虽说已经习惯了，不过被别人注视着果然很不好意思。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0374.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日，来这边。我来说明几个基本的Pose」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1556.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「Pose……的话，果然是偶像的那种？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0375.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「嗯，写真集之类的已经是常规内容的了，我想你应该看过吧」瑞穗大人边说边在泳池旁坐了下来。说实话，我已经无法直视了。倒不如说在我们公馆里，没有人能够平静地直视穿泳装的姿态，其中瑞穗大人……
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0376.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「虽然……有些让人害羞，但这是偶像的基本。朝日等会也要做同样的动作哦」
 [p]
 [cm]
 [cm]
@@ -38,10 +54,8 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz05a.png"]
 [stopbgm]
-[layopt layer=11 page=fore visible=true]
-[layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="effect/敀壛嶼"]
-[playse storage="SE_僉儔僉儔" channel="2"]
+[layopt layer=11 page=fore visible=false]
+[playse storage="SE_僉儔僉儔" buf="2"]
 瑞穗大人咚地摆出女生的坐姿，面带微笑看着我。
 [p]
 [layopt layer=12 page=fore visible=true]
@@ -56,45 +70,110 @@
 [image layer=12 page=fore storage="data2/画像/ev/miz05a.png"]
 实在是过于耀眼了，有那么一瞬间我连思考都停滞了。拥有不输于真正偶像的容貌，水边的维纳斯就在此处。
 [p]
-[stopse channel="2"]
+[stopse buf="2"]
+[playse buf=0 storage="data1/ボイス/v_miz0377.ogg"]
 [cm]
-亾v_miz0377亂花之宫瑞穗亃「这种视线上移的姿态是固有的……怎么样？」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「这种视线上移的姿态是固有的……怎么样？」
 [p]
 [layopt layer=12 page=fore visible=false]
 [stopbgm]
+[playse buf=0 storage="data11/ボイス/v_asa1557.ogg"]
 [cm]
-亾v_asa1557亂小仓朝日亃「那、那个……那个……那个」人在感动不已时难以开口，想赞赏也找不到足够的词汇。
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那、那个……那个……那个」人在感动不已时难以开口，想赞赏也找不到足够的词汇。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0378.ogg"]
 [cm]
-亾v_miz0378亂花之宫瑞穗亃「我也是现学现卖……所以要是觉得奇怪的话，别笑话我哦」亾v_asa1558亂小仓朝日亃「不、不会。那个……比起我来，瑞穗更有偶像的天赋，就是那么的厉害」亾v_miz0379亂花之宫瑞穗亃「呵呵……谢谢，不对我用敬语」亾v_miz0380亂花之宫瑞穗亃「朝日也摆个同样的Pose看看？我们来研究怎么能看起来更可爱吧」在可爱之前……我为了能穿泳装，还有很多被束缚的地方。亾v_miz0381亂花之宫瑞穗亃「这种角度怎么样呢……有些害羞啊，不过不挑战下的话……」瑞穗大人一手拢着头发，然后咬住了发丝。我不敢直视她的双眼，将视线向下移去。而视线所及之处，则是露娜大人认为能够挑起情欲的凸起。从下颌到雪白的丘陵之处的曲线，优美得让人叹为观止。亾v_asa1559亂小仓朝日亃「唔……唔……」怎么也抑制不住身体上的变化……就算强制压抑着，也疼得快要蹲下了。亾v_miz0382亂花之宫瑞穗亃「朝日也在意吗……？」像是感受到了停在胸部的视线，瑞穗大人询问道。我条件反射般地移开了视线。亾v_miz0383亂花之宫瑞穗亃「不是那方面，那你指的是腰围吗。被尤希说了之后一直努力束腰，好不容易缩短了几厘米了哦」亾v_asa1560亂小仓朝日亃「啊……是、是。非常优美的曲线……不、不是，该怎么说好呢……」一想到来这里的目的就无法移开视线，但一旦将视线放在瑞穗大人身上，就会被她女性的那部分给吸引过去。亾v_miz0384亂花之宫瑞穗亃「我想尽可能地选些可爱的，但尺寸太少了……是不是有些普通呢？」亾v_asa1561亂小仓朝日亃「没、没有那回事。非常适合」亾v_miz0385亂花之宫瑞穗亃「是吗？谢谢你……朝日也很可爱哦，非常地」看着和我亲密交谈的瑞穗大人，我的胸口也隐隐作痛起来。
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我也是现学现卖……所以要是觉得奇怪的话，别笑话我哦」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1558.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不、不会。那个……比起我来，瑞穗更有偶像的天赋，就是那么的厉害」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0379.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「呵呵……谢谢，不对我用敬语」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0380.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日也摆个同样的Pose看看？我们来研究怎么能看起来更可爱吧」在可爱之前……我为了能穿泳装，还有很多被束缚的地方。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0381.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「这种角度怎么样呢……有些害羞啊，不过不挑战下的话……」瑞穗大人一手拢着头发，然后咬住了发丝。我不敢直视她的双眼，将视线向下移去。而视线所及之处，则是露娜大人认为能够挑起情欲的凸起。从下颌到雪白的丘陵之处的曲线，优美得让人叹为观止。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1559.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「唔……唔……」怎么也抑制不住身体上的变化……就算强制压抑着，也疼得快要蹲下了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0382.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日也在意吗……？」像是感受到了停在胸部的视线，瑞穗大人询问道。我条件反射般地移开了视线。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0383.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不是那方面，那你指的是腰围吗。被尤希说了之后一直努力束腰，好不容易缩短了几厘米了哦」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1560.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……是、是。非常优美的曲线……不、不是，该怎么说好呢……」一想到来这里的目的就无法移开视线，但一旦将视线放在瑞穗大人身上，就会被她女性的那部分给吸引过去。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0384.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我想尽可能地选些可爱的，但尺寸太少了……是不是有些普通呢？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1561.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没、没有那回事。非常适合」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0385.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「是吗？谢谢你……朝日也很可爱哦，非常地」看着和我亲密交谈的瑞穗大人，我的胸口也隐隐作痛起来。
 [p]
 [stopbgm]
-[playse storage="data5/効果音/se828.ogg" channel="1"]
+[playse storage="data5/効果音/se828.ogg" buf="1"]
 [cm]
-明明是挚友……可我却早已、深深地背叛了她……这样，真的好吗。瑞穗大人让我看到如此没有防备的姿态，都是源于对我的信任。再者说……这是多不符合学生的体型啊，胸部居然这么大……亾v_miz0386亂花之宫瑞穗亃「朝……朝日？你的脸好像很红啊……」亾v_asa1562亂小仓朝日亃「对、对不起……我还没有适应这种场景……虽说大家都是女生，但还是会感到害羞」亾v_miz0387亂花之宫瑞穗亃「是吗？朝日明明很完美……不用那么害羞哦？」对话有些微妙地跑题了……瑞穗大人以为我对穿泳装感到害羞吗。实际上，无法言语的疼痛向我袭来时，还得尽量保持心平气和。在这里暴露的话我就只有死路一条了……亾v_miz0388亂花之宫瑞穗亃「觉得热的话，还是到水里来比较好哦。我们一起进去吧」瑞穗大人直起身子，向我伸出手。那一瞬间，她那被比基尼包裹着的胸部，像是要弹开般啪啪啪地摇晃着。
+明明是挚友……可我却早已、深深地背叛了她……这样，真的好吗。瑞穗大人让我看到如此没有防备的姿态，都是源于对我的信任。再者说……这是多不符合学生的体型啊，胸部居然这么大……
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0386.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝……朝日？你的脸好像很红啊……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1562.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「对、对不起……我还没有适应这种场景……虽说大家都是女生，但还是会感到害羞」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0387.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「是吗？朝日明明很完美……不用那么害羞哦？」对话有些微妙地跑题了……瑞穗大人以为我对穿泳装感到害羞吗。实际上，无法言语的疼痛向我袭来时，还得尽量保持心平气和。在这里暴露的话我就只有死路一条了……
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0388.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「觉得热的话，还是到水里来比较好哦。我们一起进去吧」瑞穗大人直起身子，向我伸出手。那一瞬间，她那被比基尼包裹着的胸部，像是要弹开般啪啪啪地摇晃着。
+[p]
+[stopse buf="1"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/miz05b.png"]
-亾v_miz0389亂花之宫瑞穗亃「哎呀……！」
+[playse buf=0 storage="data1/ボイス/v_miz0389.ogg"]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「哎呀……！」
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=800 top=400]
 [image layer=11 page=fore storage="data2/画像/ev/miz05b.png"]
 [fx kind="effect" motion="怳摦"]
+[playse buf=0 storage="data11/ボイス/v_asa1563.ogg"]
 [cm]
-亾v_asa1563亂小仓朝日亃「（呀啊啊！）」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「（呀啊啊！）」
 [p]
 [fx kind="effect" motion="怳摦"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 发出女生般的悲鸣太失礼了，总算是咽了回去。脑海中一片空白的我，死死地盯着睁开眼后的景色。
 [p]
@@ -104,7 +183,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz05b.png"]
 [playbgm storage="data1/音楽/bgm20.ogg"]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
 居然，因为胸部过大导致比基尼脱落……无法想象。绷得太紧，包在里面富有弹力的胸部也会发生这种事情吗……
 [p]
@@ -112,35 +191,74 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz05c.png"]
-亾v_miz0390亂花之宫瑞穗亃「对、对不起……我没想到会这么突然脱落，明明系得很紧的……」亾v_asa1564亂小仓朝日亃「没、没关系！请请、请不要在意……不、不对」亾v_miz0391亂花之宫瑞穗亃「怎、怎么办呢……朝日，能帮我打个结吗？我得这么捂着它」亾v_asa1565亂小仓朝日亃「看看……看、看……」看到了……这种话说不出口。穿着女式泳装的痛苦，早就飞到九霄云外了。已经跨越了疼痛……只要度过这尴尬的窘境，就没有什么可怕的了。从各种方面来说，我迎来了最大的危机。亾v_miz0392亂花之宫瑞穗亃「怎、怎么了？怎么把身子弯得那么低……肚子疼吗？  」亾v_asa1566亂小仓朝日亃「抱歉，麻烦稍微等会……唔唔……」简直就是地狱之景……太悲惨了。映入视野的情色部位，深深地刻在了脑海里挥之不去。忍耐住，我现在是小仓朝日。我是女生所以不会疼，不存在的东西就不会疼。我是女生、女生、女生……女生！
+[playse buf=0 storage="data1/ボイス/v_miz0390.ogg"]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「对、对不起……我没想到会这么突然脱落，明明系得很紧的……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1564.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没、没关系！请请、请不要在意……不、不对」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0391.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「怎、怎么办呢……朝日，能帮我打个结吗？我得这么捂着它」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1565.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「看看……看、看……」看到了……这种话说不出口。穿着女式泳装的痛苦，早就飞到九霄云外了。已经跨越了疼痛……只要度过这尴尬的窘境，就没有什么可怕的了。从各种方面来说，我迎来了最大的危机。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0392.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「怎、怎么了？怎么把身子弯得那么低……肚子疼吗？  」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1566.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「抱歉，麻烦稍微等会……唔唔……」简直就是地狱之景……太悲惨了。映入视野的情色部位，深深地刻在了脑海里挥之不去。忍耐住，我现在是小仓朝日。我是女生所以不会疼，不存在的东西就不会疼。我是女生、女生、女生……女生！
 [p]
 [cm]
 [fx kind="effect" motion="僼儔僢僔儏"]
-[playse storage="data5/効果音/se131.ogg" channel="1"]
-亾v_asa1567亂小仓朝日亃「瑞穗，请别不动，我马上给你重新系好」
+[playse storage="data5/効果音/se131.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa1567.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「瑞穗，请别不动，我马上给你重新系好」
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0393.ogg"]
 [cm]
-亾v_miz0393亂花之宫瑞穗亃「拜、拜托了……虽然我想这么说，不过朝日，你的脸色好像很差。不用勉强，平静下来再来帮我吧」亾v_asa1568亂小仓朝日亃「不，必须尽快重新系好」自我催眠成功的我，使命感爆棚中。既然北斗小姐拜托我照顾好瑞穗大人，就不能说什么悲惨。
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「拜、拜托了……虽然我想这么说，不过朝日，你的脸色好像很差。不用勉强，平静下来再来帮我吧」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1568.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不，必须尽快重新系好」自我催眠成功的我，使命感爆棚中。既然北斗小姐拜托我照顾好瑞穗大人，就不能说什么悲惨。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-我绕到瑞穗大人的身后，握住泳装的松紧带后便闭上了双眼，开始重新系结。亾v_asa1569亂小仓朝日亃「蝴蝶结可以吧……我，很拿手的」亾v_miz0394亂花之宫瑞穗亃「嗯……再系紧些也没关系。不然，又会松开了」亾v_asa1570亂小仓朝日亃「是、是……这种程度就……」
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
+我绕到瑞穗大人的身后，握住泳装的松紧带后便闭上了双眼，开始重新系结。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1569.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「蝴蝶结可以吧……我，很拿手的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0394.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「嗯……再系紧些也没关系。不然，又会松开了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1570.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是、是……这种程度就……」
 [p]
 [cm]
-[playse storage="data5/効果音/se103.ogg" channel="1"]
-[stopse channel="1"]
+[playse storage="data5/効果音/se103.ogg" buf="1"]
+[stopse buf="1"]
 拉住泳装的松紧带，弹力间接地传了过来，这时我的理性已经出现了一丝崩裂。
 [p]
 [fx kind="effect" file="effect/effect01" motion="廲梙傟"]
-[playse storage="data5/効果音/se138.ogg" channel="1"]
+[playse storage="data5/効果音/se138.ogg" buf="1"]
 [cm]
 只要和瑞穗大人在一起，我都会无意识地想起自己的性别。变得像个女生什么的，简直是痴人说梦。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
 过度的紧张麻痹了我双手的触觉。我尽力活动着失去知觉的手指，总算是系好了蝴蝶结。
 [p]
@@ -150,310 +268,477 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz05a.png"]
-亾v_miz0395亂花之宫瑞穗亃「谢谢你，朝日。我想，这样的话就不会掉下来了」
+[playse buf=0 storage="data1/ボイス/v_miz0395.ogg"]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「谢谢你，朝日。我想，这样的话就不会掉下来了」
 [p]
 [playbgm storage="data1/音楽/bgm52.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa1571.ogg"]
 [cm]
-亾v_asa1571亂小仓朝日亃「不、不用谢……瑞穗，去海边的时候还是穿连衣裙比较好呢」亾v_miz0396亂花之宫瑞穗亃「本来在人多且不是特定的地方，我都不好意思穿泳装，有男性在的话就不用说了」这么害羞的瑞穗大人，为了指导我的偶像心得而献身……我究竟做了什么啊。说实在话……我是何等的幸福啊。不喜欢穿泳装的女生，这种男人不可能存在吧（破罐子破摔）。亾v_miz0397亂花之宫瑞穗亃「那么，朝日也来试试。就算感受到他人的视线，也不要让表情僵硬……偶像必须时刻面带微笑」亾v_asa1572亂小仓朝日亃「是、是……那么，容我失礼了，是这样吗」在瑞穗大人的面前，我准备摆出同样的Pose……但是女生的坐姿，以我的身形来说过于困难了。亾v_miz0398亂花之宫瑞穗亃「嘛……朝日的身体意外地很僵硬啊。今后每天和我一起做柔软体操吧」亾v_miz0399亂花之宫瑞穗亃「身体柔软些的话比较容易摆Pose，比较好哦，而且也不会容易受伤」亾v_asa1573亂小仓朝日亃「对不起，硬邦邦的……听说喝醋会对这种有所帮助，是真的吗」亾v_miz0400亂花之宫瑞穗亃「虽然饮醋有利于健康，不过并不会让身体直接变柔软哦，每天的积累很重要的」亾v_miz0401亂花之宫瑞穗亃「那么……事不宜迟，我们试着从基本的柔软体操开始吧。朝日，伸开双脚坐在那边」亾v_asa1574亂小仓朝日亃「伸开双脚……！？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不、不用谢……瑞穗，去海边的时候还是穿连衣裙比较好呢」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0396.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「本来在人多且不是特定的地方，我都不好意思穿泳装，有男性在的话就不用说了」这么害羞的瑞穗大人，为了指导我的偶像心得而献身……我究竟做了什么啊。说实在话……我是何等的幸福啊。不喜欢穿泳装的女生，这种男人不可能存在吧（破罐子破摔）。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0397.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「那么，朝日也来试试。就算感受到他人的视线，也不要让表情僵硬……偶像必须时刻面带微笑」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1572.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是、是……那么，容我失礼了，是这样吗」在瑞穗大人的面前，我准备摆出同样的Pose……但是女生的坐姿，以我的身形来说过于困难了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0398.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「嘛……朝日的身体意外地很僵硬啊。今后每天和我一起做柔软体操吧」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0399.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「身体柔软些的话比较容易摆Pose，比较好哦，而且也不会容易受伤」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1573.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「对不起，硬邦邦的……听说喝醋会对这种有所帮助，是真的吗」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0400.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「虽然饮醋有利于健康，不过并不会让身体直接变柔软哦，每天的积累很重要的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0401.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「那么……事不宜迟，我们试着从基本的柔软体操开始吧。朝日，伸开双脚坐在那边」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1574.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「伸开双脚……！？」
 [p]
 [fx kind="effect" file="effect/effect01" motion="廲徴寕"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 要是摆出那样的姿势，实在是……不管怎样，都已经是极限了吧。啊，我有点想哭了。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0402.ogg"]
 [cm]
-亾v_miz0402亂花之宫瑞穗亃「没关系啦，一点点地增加负重，不会让你觉得疼的」看到泪眼婆娑的我，瑞穗大人完全误会了。虽然那样会很疼，但是暴露真身会更疼。
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「没关系啦，一点点地增加负重，不会让你觉得疼的」看到泪眼婆娑的我，瑞穗大人完全误会了。虽然那样会很疼，但是暴露真身会更疼。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30a.png"]
-突然间，瑞穗大人站起身来，走到我的身后，接着推着我，让我撑开了双脚，摆出了劈叉的姿势。可双脚只能撑开到120度。亾v_asa1575亂小仓朝日亃「瑞、瑞穗……不行，再继续下去……不行了」
+突然间，瑞穗大人站起身来，走到我的身后，接着推着我，让我撑开了双脚，摆出了劈叉的姿势。可双脚只能撑开到120度。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1575.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「瑞、瑞穗……不行，再继续下去……不行了」
 [p]
 [fx kind="effect" motion="怳摦"]
-[playse storage="data5/効果音/se124.ogg" channel="1"]
+[playse storage="data5/効果音/se124.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0403.ogg"]
 [cm]
-亾v_miz0403亂花之宫瑞穗亃「这还没有完全撑开呢……再试着加把劲吧。慢慢来」瑞穗大人从我的身后，扶着我左右大腿的内侧慢慢地撑开了双腿。疼是当然的，不过这个姿势……亾v_asa1576亂小仓朝日亃「唔……啊，碰到了……碰到了，瑞穗，胸部……」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「这还没有完全撑开呢……再试着加把劲吧。慢慢来」瑞穗大人从我的身后，扶着我左右大腿的内侧慢慢地撑开了双腿。疼是当然的，不过这个姿势……
 [p]
-[playse storage="data5/効果音/se103.ogg" channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa1576.ogg"]
 [cm]
-亾v_miz0404亂花之宫瑞穗亃「因为是伸展运动，没办法嘛。再撑开一点，我们就结束吧」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「唔……啊，碰到了……碰到了，瑞穗，胸部……」
 [p]
-[stopse channel="1"]
+[playse storage="data5/効果音/se103.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0404.ogg"]
 [cm]
-亾v_asa1577亂小仓朝日亃「唔……唔……已……已经……」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「因为是伸展运动，没办法嘛。再撑开一点，我们就结束吧」
+[p]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa1577.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「唔……唔……已……已经……」
 [p]
 [fx kind="effect" motion="墶梙傟"]
-[playse storage="data5/効果音/se124.ogg" channel="1"]
+[playse storage="data5/効果音/se124.ogg" buf="1"]
 [cm]
-已经到极限了……胯关节发出了悲鸣，而且遮掩的部位也到了极限。达到顶点的时候，人会怎样呢，已经事不关己了。亾v_miz0405亂花之宫瑞穗亃「朝、朝日……你的身体在发抖啊，没事吗？还有一会，忍住哦……诶」
+已经到极限了……胯关节发出了悲鸣，而且遮掩的部位也到了极限。达到顶点的时候，人会怎样呢，已经事不关己了。
 [p]
-[playse storage="data5/効果音/se103.ogg" channel="1"]
-[stopse channel="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0405.ogg"]
 [cm]
-亾v_asa1578亂小仓朝日亃「咿……咿呀……」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝、朝日……你的身体在发抖啊，没事吗？还有一会，忍住哦……诶」
+[p]
+[playse storage="data5/効果音/se103.ogg" buf="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa1578.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「咿……咿呀……」
 [p]
 [fx kind="effect" motion="廲梙傟"]
-[playse storage="data5/効果音/se103.ogg" channel="1"]
+[playse storage="data5/効果音/se103.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0406.ogg"]
 [cm]
-亾v_miz0406亂花之宫瑞穗亃「咿呀？」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「咿呀？」
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa1579.ogg"]
 [cm]
-亾v_asa1579亂小仓朝日亃「……咿呀咿咿咿咿！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……咿呀咿咿咿咿！」
 [p]
 [fx kind="effect" file="effect/effect01" motion="廲徴寕"]
-[playse storage="data5/効果音/se027.ogg" channel="1"]
+[playse storage="data5/効果音/se027.ogg" buf="1"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
-[stopse channel="1"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
+[stopse buf="1"]
 [stopbgm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg02b.png"]
 [playbgm storage="data1/音楽/bgm11.ogg" vol="100"]
-那团柔软从后方压了过来，抵在背上。我因为前方被按住，胯部被撑开而疼得晕了过去。我做了那样的梦……不，不是梦。亾v_hok0088亂杉村北斗亃「朝日，你从回来之后一直都是这副模样……怎么了？」
+那团柔软从后方压了过来，抵在背上。我因为前方被按住，胯部被撑开而疼得晕了过去。我做了那样的梦……不，不是梦。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0088.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「朝日，你从回来之后一直都是这副模样……怎么了？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_05.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1580.ogg"]
 [cm]
-亾v_asa1580亂小仓朝日亃「啊……没、没事。瑞穗大人，怎么样了？」
-[p]
-[faceimg file="朝日/ASA_F_5_0_05"]
-[cm]
-我疼得晕了过去，所以记不太清楚了，但依稀地记得瑞穗大人温柔的模样。另外，总算以没有以暴露真身来结束一切。亾v_hok0089亂杉村北斗亃「没想到朝日的身体那么僵硬，想着逐渐让她变得柔软些……热情就燃起来了」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
-[cm]
-亾v_asa1581亂小仓朝日亃「是这样吗……对不起，给您添麻烦了」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……没、没事。瑞穗大人，怎么样了？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]
-亾v_hok0090亂杉村北斗亃「柔软也得看个人的体质的呢，瑞穗大人柔软到能够把腿笔直地抬起来，不过并没有经过专门的训练」亾v_asa1582亂小仓朝日亃「真厉害啊……我果然还是觉得瑞穗大人更适合当偶像」
+我疼得晕了过去，所以记不太清楚了，但依稀地记得瑞穗大人温柔的模样。另外，总算以没有以暴露真身来结束一切。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0089.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「没想到朝日的身体那么僵硬，想着逐渐让她变得柔软些……热情就燃起来了」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1581.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是这样吗……对不起，给您添麻烦了」
+[p]
+[faceimg file="朝日/ASA_F_5_0_05"]
+[playse buf=0 storage="data1/ボイス/v_hok0090.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「柔软也得看个人的体质的呢，瑞穗大人柔软到能够把腿笔直地抬起来，不过并没有经过专门的训练」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1582.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真厉害啊……我果然还是觉得瑞穗大人更适合当偶像」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_hok0091.ogg"]
 [cm]
-亾v_hok0091亂杉村北斗亃「花之宫属于秉承旧贵族血统的名门，所以让大小姐当偶像这种事情，按实际情况是不被允许的」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「花之宫属于秉承旧贵族血统的名门，所以让大小姐当偶像这种事情，按实际情况是不被允许的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_hok0092.ogg"]
 [cm]
-亾v_hok0092亂杉村北斗亃「就连瑞穗大人以这边的服装设计师学校为志愿，也因为对偶像抱有兴趣而遭到了父母的反对呢」亾v_asa1583亂小仓朝日亃「原来是这样啊……」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「就连瑞穗大人以这边的服装设计师学校为志愿，也因为对偶像抱有兴趣而遭到了父母的反对呢」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1583.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「原来是这样啊……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_11"]
 [cm]
-虽然我知道瑞穗大人对偶像的喜爱也属于兴趣的一环……但为此离家出走这种事情，的确是抱着不一般的觉悟。亾v_hok0093亂杉村北斗亃「瑞穗大人在偶像服装中加入了和服的要素，并且精彩地得了奖」亾v_hok0094亂杉村北斗亃「即便如此也没能够的到父母的理解，不要做有损花之宫名声的事情，他们对瑞穗大人如是说道」
+虽然我知道瑞穗大人对偶像的喜爱也属于兴趣的一环……但为此离家出走这种事情，的确是抱着不一般的觉悟。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0093.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「瑞穗大人在偶像服装中加入了和服的要素，并且精彩地得了奖」
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0094.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「即便如此也没能够的到父母的理解，不要做有损花之宫名声的事情，他们对瑞穗大人如是说道」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_05.png"]
 [cm]
-露娜大人也遭到了家里人的反对……对于时尚这种概念，保守的家庭很难理解吧。亾v_hok0095亂杉村北斗亃「瑞穗大人说，希望能够再给她一些时间，虽然最后还是会遵从家族的旨意，但希望在此之前能给她点时间」亾v_asa1584亂小仓朝日亃「是希望在校期间能得出些成果，来说服父母吗？」
+露娜大人也遭到了家里人的反对……对于时尚这种概念，保守的家庭很难理解吧。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0095.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「瑞穗大人说，希望能够再给她一些时间，虽然最后还是会遵从家族的旨意，但希望在此之前能给她点时间」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1584.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是希望在校期间能得出些成果，来说服父母吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
+[playse buf=0 storage="data1/ボイス/v_hok0096.ogg"]
 [cm]
-亾v_hok0096亂杉村北斗亃「我没有问到那种程度……我只是一介仆从罢了」亾v_hok0097亂杉村北斗亃「改变大小姐父母的想法是很难的。所谓传统，就是不能在一代人之间轻易改变的东西」家世悠久的花之宫家，瑞穗大人被给予厚望，去继承这些历史与传统。而且，她最后还是不会辜负那份期待吧，即使她的梦想已经不再是原来的梦想。亾v_hok0098亂杉村北斗亃「但是瑞穗大人的热情，或许总有一天会打动父母的心吧，人生总是变幻无常嘛」亾v_asa1585亂小仓朝日亃「北斗小姐……这该如何是好呢？虽然我知道这不合规矩，但请告诉我」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「我没有问到那种程度……我只是一介仆从罢了」
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0097.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「改变大小姐父母的想法是很难的。所谓传统，就是不能在一代人之间轻易改变的东西」家世悠久的花之宫家，瑞穗大人被给予厚望，去继承这些历史与传统。而且，她最后还是不会辜负那份期待吧，即使她的梦想已经不再是原来的梦想。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0098.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「但是瑞穗大人的热情，或许总有一天会打动父母的心吧，人生总是变幻无常嘛」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1585.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「北斗小姐……这该如何是好呢？虽然我知道这不合规矩，但请告诉我」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
+[playse buf=0 storage="data1/ボイス/v_hok0099.ogg"]
 [cm]
-亾v_hok0099亂杉村北斗亃「尝试全新的事物压力会很大……但如果是瑞穗大人的话，我相信她一定能渡过难关」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「尝试全新的事物压力会很大……但如果是瑞穗大人的话，我相信她一定能渡过难关」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1586.ogg"]
 [cm]
-亾v_asa1586亂小仓朝日亃「我也这么认为，因为瑞穗大人已经登上了第一层台阶」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我也这么认为，因为瑞穗大人已经登上了第一层台阶」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
+[playse buf=0 storage="data1/ボイス/v_hok0100.ogg"]
 [cm]
-亾v_hok0100亂杉村北斗亃「是的。从现在开始，还会和大家一同更上一层楼哦……至少，到12月的菲利展为止」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「是的。从现在开始，还会和大家一同更上一层楼哦……至少，到12月的菲利展为止」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/北斗/hok_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1587.ogg"]
 [cm]
-亾v_asa1587亂小仓朝日亃「是啊，已经不能再说自己没有信心这种话了呢」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是啊，已经不能再说自己没有信心这种话了呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_hok0101.ogg"]
 [cm]
-亾v_hok0101亂杉村北斗亃「就是这股劲头。举行菲利展的时候，电视台的人也会来，有可能会让你闻名全国的」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「就是这股劲头。举行菲利展的时候，电视台的人也会来，有可能会让你闻名全国的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_03.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1588.ogg"]
 [cm]
-亾v_asa1588亂小仓朝日亃「总、总而言之……我想让身体变得更柔软些，言谈举止也想更加端庄一些」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「总、总而言之……我想让身体变得更柔软些，言谈举止也想更加端庄一些」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
+[playse buf=0 storage="data1/ボイス/v_hok0102.ogg"]
 [cm]
-亾v_hok0102亂杉村北斗亃「角色性也是偶像的武器之一哦。怎么样？土著民系的偶像」亾v_asa1589亂小仓朝日亃「怎么办……日本有先例吗」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「角色性也是偶像的武器之一哦。怎么样？土著民系的偶像」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1589.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「怎么办……日本有先例吗」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
+[playse buf=0 storage="data1/ボイス/v_hok0103.ogg"]
 [cm]
-亾v_hok0103亂杉村北斗亃「不介意的话我可以去你房间打扰下，用一晚上的时间告诉你我们部落的事情哦。感觉和你说话，能聊个通宵呢」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「不介意的话我可以去你房间打扰下，用一晚上的时间告诉你我们部落的事情哦。感觉和你说话，能聊个通宵呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/北斗/hok_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1590.ogg"]
 [cm]
-亾v_asa1590亂小仓朝日亃「好、好的……北斗小姐有空的时候，请务必说给我听」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好、好的……北斗小姐有空的时候，请务必说给我听」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
+[playse buf=0 storage="data1/ボイス/v_hok0104.ogg"]
 [cm]
-亾v_hok0104亂杉村北斗亃「事不宜迟就让我教你一句吧，我们部落离别时的问候，Hakone！」亾v_asa1591亂小仓朝日亃「箱根？明明是外国部落，却说箱根吗？（注：箱根的发音即为hakone）」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「事不宜迟就让我教你一句吧，我们部落离别时的问候，Hakone！」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1591.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「箱根？明明是外国部落，却说箱根吗？（注：箱根的发音即为hakone）」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
+[playse buf=0 storage="data1/ボイス/v_hok0105.ogg"]
 [cm]
-亾v_hok0105亂杉村北斗亃「呵呵……我想要是你的话肯定会这么说。很巧嘛，与我国的箱根发音相同哦（注：箱根位于神奈川县西南部，距东京90千米，是日本的温泉之乡、疗养胜地）」不知到是不是对我的反应感到满意，北斗小姐看起来一副很愉快的样子，hakone么……亾v_asa1592亂小仓朝日亃「谢谢你教我这些，我也差不多该回到露娜大人那儿了呢，那个……Hakone！」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「呵呵……我想要是你的话肯定会这么说。很巧嘛，与我国的箱根发音相同哦（注：箱根位于神奈川县西南部，距东京90千米，是日本的温泉之乡、疗养胜地）」不知到是不是对我的反应感到满意，北斗小姐看起来一副很愉快的样子，hakone么……
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1592.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「谢谢你教我这些，我也差不多该回到露娜大人那儿了呢，那个……Hakone！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_23"]
+[playse buf=0 storage="data1/ボイス/v_hok0106.ogg"]
 [cm]
-亾v_hok0106亂杉村北斗亃「虽然还略显羞涩，不过能够感受到充分的荒野气息。就是这股劲头哦，朝日」不光是瑞穗大人，连北斗小姐也很顺利地混熟了啊……按这势头，一定会惹露娜大人生气的。
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「虽然还略显羞涩，不过能够感受到充分的荒野气息。就是这股劲头哦，朝日」不光是瑞穗大人，连北斗小姐也很顺利地混熟了啊……按这势头，一定会惹露娜大人生气的。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg08a.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-露娜大人好像正从公馆的窗户看着庭院这边，我和北斗小姐愉快地谈笑着的样子似乎被她看到了。亾v_lun0836亂樱小路露娜亃「今天从现在开始到晚餐为止我都要考虑设计图。朝日，脱衣服」
+露娜大人好像正从公馆的窗户看着庭院这边，我和北斗小姐愉快地谈笑着的样子似乎被她看到了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0836.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「今天从现在开始到晚餐为止我都要考虑设计图。朝日，脱衣服」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1593.ogg"]
 [cm]
-亾v_asa1593亂小仓朝日亃「什么？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「什么？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
+[playse buf=0 storage="data1/ボイス/v_lun0837.ogg"]
 [cm]
-亾v_lun0837亂樱小路露娜亃「用不着回答，快脱，现在立刻马上脱，就算害羞也给我脱，倒不如给我害羞点」亾v_asa1594亂小仓朝日亃「那、那种事情！这不是乱来吗！」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「用不着回答，快脱，现在立刻马上脱，就算害羞也给我脱，倒不如给我害羞点」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1594.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那、那种事情！这不是乱来吗！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_17"]
+[playse buf=0 storage="data1/ボイス/v_lun0838.ogg"]
 [cm]
-亾v_lun0838亂樱小路露娜亃「我说过我是正常人吗？几时几分几秒？回答不了的话就脱」亾v_lun0839亂樱小路露娜亃「瑞穗把你当做偶像调教过了吧，那就快点让我见见你脱衣服的女优范儿」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我说过我是正常人吗？几时几分几秒？回答不了的话就脱」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0839.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「瑞穗把你当做偶像调教过了吧，那就快点让我见见你脱衣服的女优范儿」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_09.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1595.ogg"]
 [cm]
-亾v_asa1595亂小仓朝日亃「虽、虽然偶像和女优看起来很接近，但不是只凭一朝一夕就能够学会的！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「虽、虽然偶像和女优看起来很接近，但不是只凭一朝一夕就能够学会的！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_17"]
+[playse buf=0 storage="data1/ボイス/v_lun0840.ogg"]
 [cm]
-亾v_lun0840亂樱小路露娜亃「还在嘴硬……我在心情不好的时候最讨厌听大道理了。够了，我亲自帮你脱」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「还在嘴硬……我在心情不好的时候最讨厌听大道理了。够了，我亲自帮你脱」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_2_05.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1596.ogg"]
 [cm]
-亾v_asa1596亂小仓朝日亃「为为、为什么想让我脱啊！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「为为、为什么想让我脱啊！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_3_2_05.png"]
 [faceimg file="朝日/ASA_F_5_0_17"]
+[playse buf=0 storage="data1/ボイス/v_lun0841.ogg"]
 [cm]
-亾v_lun0841亂樱小路露娜亃「当然是因为朝日你在啊，里想奈应该也说过吧」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「当然是因为朝日你在啊，里想奈应该也说过吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_2_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_3_2_09.png"]
 [cm]
-虽然我不知道露娜大人和里想奈互相给对方展示了怎样的本性……但里想奈的确也会说这种不讲道理的话。亾v_lun0842亂樱小路露娜亃「有件事情我很在意，你的胸部究竟比我大不大，因为外表看起来实在是有些微妙啊」亾v_asa1597亂小仓朝日亃「我、我、就算小，也和露娜大人的身材非常相配，平衡……」
+虽然我不知道露娜大人和里想奈互相给对方展示了怎样的本性……但里想奈的确也会说这种不讲道理的话。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0842.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「有件事情我很在意，你的胸部究竟比我大不大，因为外表看起来实在是有些微妙啊」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1597.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我、我、就算小，也和露娜大人的身材非常相配，平衡……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_15"]
+[playse buf=0 storage="data1/ボイス/v_lun0843.ogg"]
 [cm]
-亾v_lun0843亂樱小路露娜亃「你是想说符合身份吗，现在你不管说什么，都是在自掘坟墓哦」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你是想说符合身份吗，现在你不管说什么，都是在自掘坟墓哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_3_2_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_3_2_08.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1598.ogg"]
 [cm]
-亾v_asa1598亂小仓朝日亃「我说过那种话吗啊啊！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我说过那种话吗啊啊！」
 [p]
 [fx kind="effect" motion="墶徴寕"]
 [faceimg file="朝日/ASA_F_5_0_14"]
-[playse storage="data5/効果音/se136.ogg" channel="1"]
+[playse storage="data5/効果音/se136.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_lun0844.ogg"]
 [cm]
-亾v_lun0844亂樱小路露娜亃「哼……算了，我明白了。把裙边稍微掀起一点，露出大腿，让我进行设计」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哼……算了，我明白了。把裙边稍微掀起一点，露出大腿，让我进行设计」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1599.ogg"]
 [cm]
-亾v_asa1599亂小仓朝日亃「呜呜……我明白了，那种程度的话」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呜呜……我明白了，那种程度的话」
 [p]
 [faceimg file="朝日/ASA_F_5_0_22"]
+[playse buf=0 storage="data1/ボイス/v_lun0845.ogg"]
 [cm]
-亾v_lun0845亂樱小路露娜亃「给我看内裤还这点程度啊，你这个婊子，果然被瑞穗调教了吧？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「给我看内裤还这点程度啊，你这个婊子，果然被瑞穗调教了吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_05.png"]
-[stopse channel="1"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_05.png"]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa1600.ogg"]
 [cm]
-亾v_asa1600亂小仓朝日亃「您、您再这么说我就哭了哦！本来今天泪腺就很湿润！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「您、您再这么说我就哭了哦！本来今天泪腺就很湿润！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_14"]
+[playse buf=0 storage="data1/ボイス/v_lun0846.ogg"]
 [cm]
-亾v_lun0846亂樱小路露娜亃「真、真是……奇怪的威胁啊，发生了差点泪崩的事情了吗？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「真、真是……奇怪的威胁啊，发生了差点泪崩的事情了吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_07.png"]
 [cm]
 我想起了和瑞穗大人一同去泳池时发生的事情，太不好意思了……我真想挖个洞钻进去。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_2_08.png"]
+[playse buf=0 storage="data1/ボイス/v_lun0847.ogg"]
 [cm]
-亾v_lun0847亂樱小路露娜亃「我知道得很清楚了……别在那垂头丧气了，塞翁失马焉知非福，我安慰你算个什么事儿」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我知道得很清楚了……别在那垂头丧气了，塞翁失马焉知非福，我安慰你算个什么事儿」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_lun0848.ogg"]
 [cm]
-亾v_lun0848亂樱小路露娜亃「看起来你一副情绪不定的样子，总之你先回房间休息吧，还能准备晚餐吗？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「看起来你一副情绪不定的样子，总之你先回房间休息吧，还能准备晚餐吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_03.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1601.ogg"]
 [cm]
-亾v_asa1601亂小仓朝日亃「是的……没关系。我在考虑今天的菜单要不要做防中暑的超辣料理」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是的……没关系。我在考虑今天的菜单要不要做防中暑的超辣料理」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
+[playse buf=0 storage="data1/ボイス/v_lun0849.ogg"]
 [cm]
-亾v_lun0849亂樱小路露娜亃「就算情绪低落，和料理相关的事还是值得信赖嘛。说了那么多对不起了，你是个很优秀的女仆」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「就算情绪低落，和料理相关的事还是值得信赖嘛。说了那么多对不起了，你是个很优秀的女仆」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_00.png"]
 [cm]
 被露娜大人安慰后，我总算重新振作起来了。看来用晚餐时，我才能见到瑞穗大人……
 [p]
 [cm]
-[layopt layer=13 page=fore visible=true]
-[layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
-[stopse channel="1"]
+[layopt layer=13 page=fore visible=false]
+[stopse buf="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]

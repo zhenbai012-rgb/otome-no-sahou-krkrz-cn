@@ -77,7 +77,7 @@
 
 
 
-\sub,@@!SceneSkipMenu,,__SSText,"bg/BG32c","大蔵衣遠乛彫憅朝日乛大蔵りそな"
+\sub,@@!SceneSkipMenu,,__SSText,"bg/BG32c","大蔵衣遠／彫憅朝日／大蔵りそな"
 \if,ResultBtnInt[0]==1\then
 	\sub,@@!FilejumpName,self,SelfFileName
 	\jmp,ResultStr[0],_RouteFile
@@ -178,7 +178,7 @@
 ^bg01,file:bg/BG32c
 ^chara03,file0:大蔵りそな/,file1:RES_,file2:S_,file3:0_,file4:0_,file5:00,x:$center
 ^music01,file:BGM11
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 
 
 
@@ -212,8 +212,8 @@
 
 
 
-亾ap_v_res0038
-亂大藏里想奈亃
+％ap_v_res0038
+【大藏里想奈】
 「欢迎回来，还真是很悠闲的归途呢」
 
 
@@ -231,8 +231,8 @@
 
 
 
-亾ap_v_aeo0160
-亂大藏衣远亃
+％ap_v_aeo0160
+【大藏衣远】
 「哼，不管你们怎么说，这里都不是我熟知的世界。因此，从这个妹妹那里问了些情报出来。也因此花费了不少时间，仅此而已」
 ^chara01,file0:大蔵衣遠/,file1:AEO_,file2:S_,file3:0_,file4:0_,file5:03,show:false,x:$left
 
@@ -251,8 +251,8 @@
 
 
 
-亾ap_v_res0039
-亂大藏里想奈亃
+％ap_v_res0039
+【大藏里想奈】
 「嘴上这么说，其实不是在互相确认着对方的感情，谈了些像学生一样酸酸甜甜的话题么」
 ^chara03,file5:09
 
@@ -271,8 +271,8 @@
 
 
 
-亾ap_v_aeo0161
-亂大藏衣远亃
+％ap_v_aeo0161
+【大藏衣远】
 「别说这种无聊的话」
 ^chara01,file5:01
 
@@ -291,8 +291,8 @@
 
 
 
-亾ap_v_res0040
-亂大藏里想奈亃
+％ap_v_res0040
+【大藏里想奈】
 「反正，就是像这种——」
 ^chara03,file5:04
 
@@ -345,7 +345,7 @@
 
 
 
-^sentence,fade:anime:500:傾僯儊乕僔儑儞/3DTile,wait:click:500
+^sentence,fade:anime:500:傾僯儊ー僔儑儞/3DTile,wait:click:500
 ^message,show:false
 ^bg01,file:bg/BG28b
 ^bg02,file:bg/BG_wh
@@ -400,10 +400,10 @@
 
 
 
-亾ap_v_aeo0162
-亂大藏衣远亃
+％ap_v_aeo0162
+【大藏衣远】
 「你为什么拒绝了男生们的邀请？不是很有人气吗？」
-^sentence,fade:anime:500:傾僯儊乕僔儑儞/3DTile,wait:click:500
+^sentence,fade:anime:500:傾僯儊ー僔儑儞/3DTile,wait:click:500
 ^bg02,file:none
 ^chara01,file5:03,show:true,x:$c_right
 ^chara02,file0:朝日/,file1:ASA_,file2:S_,file3:1_,file4:1_,file5:00,id:朝日,x:$c_left
@@ -423,8 +423,8 @@
 
 
 
-亾ap_v_asa0123
-亂小仓朝日仐大藏朝日亃
+％ap_v_asa0123
+【小仓朝日＠大藏朝日】
 「不要捉弄我啦，我还没有想要和特定的对象交往的想法」
 ^chara02,file5:09
 
@@ -443,8 +443,8 @@
 
 
 
-亾ap_v_aeo0163
-亂大藏衣远亃
+％ap_v_aeo0163
+【大藏衣远】
 「但是，如果是自己抱有好意的对象的话，心里也会产生动摇吧。什么样的男人你会认可呢？」
 ^chara01,file5:00
 
@@ -463,8 +463,8 @@
 
 
 
-亾ap_v_asa0124
-亂小仓朝日仐大藏朝日亃
+％ap_v_asa0124
+【小仓朝日＠大藏朝日】
 「那、那个……兄妹平常不会讨论这种话题吧，而且哥哥大人还是我上学的老师。请放过我吧」
 ^chara02,file5:34
 
@@ -483,8 +483,8 @@
 
 
 
-亾ap_v_aeo0164
-亂大藏衣远亃
+％ap_v_aeo0164
+【大藏衣远】
 「那么，表现出老师的样子更好么？今天不会再以你哥哥的身份来对待你了」
 ^chara01,file5:04
 
@@ -503,8 +503,8 @@
 
 
 
-亾ap_v_asa0125
-亂小仓朝日仐大藏朝日亃
+％ap_v_asa0125
+【小仓朝日＠大藏朝日】
 「太、太过分了！但、但是我所喜欢的……就是连这种过分的地方都包含在内的，哥哥大人……」
 ^chara02,file5:22
 
@@ -523,8 +523,8 @@
 
 
 
-亾ap_v_aeo0165
-亂大藏衣远亃
+％ap_v_aeo0165
+【大藏衣远】
 「哼，心情倒是不差——」
 ^chara01,file5:13
 
@@ -544,7 +544,7 @@
 
 
 
-^sentence,fade:anime:500:傾僯儊乕僔儑儞/3DTile,wait:click:500
+^sentence,fade:anime:500:傾僯儊ー僔儑儞/3DTile,wait:click:500
 ^message,show:false
 ^bg02,file:bg/BG_wh
 ^chara01,show:false
@@ -582,7 +582,7 @@
 
 
 
-^sentence,fade:anime:500:傾僯儊乕僔儑儞/3DTile,wait:click:500
+^sentence,fade:anime:500:傾僯儊ー僔儑儞/3DTile,wait:click:500
 ^bg01,file:bg/BG32c,imgfilter:none
 ^bg02,file:none
 ^chara01,imgfilter:none
@@ -621,8 +621,8 @@
 
 
 
-亾ap_v_res0041
-亂大藏里想奈亃
+％ap_v_res0041
+【大藏里想奈】
 「是像这样，通过自己的话，逼得妹妹把自己的心情都坦白出来吧」
 
 
@@ -657,8 +657,8 @@
 
 
 
-亾ap_v_aeo0166
-亂大藏衣远亃
+％ap_v_aeo0166
+【大藏衣远】
 「想要从我这儿套话是白费功夫，这样的诱导询问对我是不管用的」
 ^chara01,file5:03,show:false
 
@@ -696,8 +696,8 @@
 
 
 
-亾ap_v_asa0126
-亂小仓朝日仐大藏朝日亃
+％ap_v_asa0126
+【小仓朝日＠大藏朝日】
 「怎，怎喵会！怎喵会知道这种事，你、你你你是在哪儿看到的！？」
 ^chara02,motion:傇傞傇傞塱媣,speed:200
 ^se01,file:SE221,loop:true
@@ -737,8 +737,8 @@
 
 
 
-亾ap_v_res0042
-亂大藏里想奈亃
+％ap_v_res0042
+【大藏里想奈】
 「没有在向哥哥套话，攻敌弱点是战场上的常识，要攻击的话当然是要瞄准姐姐啊」
 ^chara03,file5:09
 
@@ -757,8 +757,8 @@
 
 
 
-亾ap_v_aeo0167
-亂大藏衣远亃
+％ap_v_aeo0167
+【大藏衣远】
 「哼哼，妹妹哟……你好像变得比我所知道的更聪明些了啊。居然看穿了我的弱点」
 ^camera,$reset,time:300,move:outquart,texfilter:linear
 ^sentence,wait:click:300
@@ -779,8 +779,8 @@
 
 
 
-亾ap_v_aeo0168
-亂大藏衣远亃
+％ap_v_aeo0168
+【大藏衣远】
 「但是，你好像没有预想到我会因为怒火冲天，而使出暴力来对付你呢。头盖和下巴同时被打碎，还是鼻子和后脑同时被打烂，选一个自己喜欢的命运吧」
 ^chara01,file5:06
 
@@ -817,8 +817,8 @@
 
 
 
-亾ap_v_res0043
-亂大藏里想奈亃
+％ap_v_res0043
+【大藏里想奈】
 「等等啊。那与其说是怒火冲天，不如说只是在掩饰害羞吧。妹妹一个人准备好了晚餐等你们回来，所以就原谅我吧」
 ^chara03,motion:傇傞傇傞塱媣,speed:200
 ^se01,file:SE221,loop:true
@@ -874,8 +874,8 @@
 
 
 
-亾ap_v_asa0127
-亂小仓朝日仐大藏朝日亃
+％ap_v_asa0127
+【小仓朝日＠大藏朝日】
 「诶，晚餐？里想奈准备的？」
 ^chara02,motion:傉傞傉傞,speed:200
 
@@ -894,8 +894,8 @@
 
 
 
-亾ap_v_res0044
-亂大藏里想奈亃
+％ap_v_res0044
+【大藏里想奈】
 「是的。我做了充满爱情的伊比利亚猪排，还有加了滋贺蚬贝的味增汤。妹妹，虽然很少做料理，但是今天总觉得哥哥的样子很有趣，所以特地做了饭」
 ^chara03,file5:00
 
@@ -914,8 +914,8 @@
 
 
 
-亾ap_v_aeo0169
-亂大藏衣远亃
+％ap_v_aeo0169
+【大藏衣远】
 「哼哼……猪排啊，不坏」
 ^chara01,file5:03
 
@@ -934,8 +934,8 @@
 
 
 
-亾ap_v_asa0128
-亂小仓朝日仐大藏朝日亃
+％ap_v_asa0128
+【小仓朝日＠大藏朝日】
 「明明一直以来做晚饭都是我的职责……」
 ^chara02,file5:04
 
@@ -971,8 +971,8 @@
 
 
 
-亾ap_v_res0045
-亂大藏里想奈亃
+％ap_v_res0045
+【大藏里想奈】
 「因为，要是从现在开始做的话，等吃上饭的时候就已经21点了。是慢悠悠地走回来的姐姐不好」
 ^chara03,file5:05
 
@@ -1009,8 +1009,8 @@
 
 
 
-亾ap_v_asa0129
-亂小仓朝日仐大藏朝日亃
+％ap_v_asa0129
+【小仓朝日＠大藏朝日】
 「让我也来做点什么帮帮忙吧，哪怕是做一道菜也好」
 ^camera,ax:101,ay:-51,zoomx:120,zoomy:120,time:500,move:outquart,texfilter:linear
 ^sentence,wait:click:500
@@ -1031,8 +1031,8 @@
 
 
 
-亾ap_v_res0046
-亂大藏里想奈亃
+％ap_v_res0046
+【大藏里想奈】
 「随你便了。不过在你做的时候，我们的晚饭估计也吃完了」
 ^camera,ax:-111,ay:14,time:300,move:outquart,texfilter:linear
 ^sentence,wait:click:300
@@ -1053,8 +1053,8 @@
 
 
 
-亾ap_v_aeo0170
-亂大藏衣远亃
+％ap_v_aeo0170
+【大藏衣远】
 「我肚子饿了，现在马上就要吃饭」
 ^camera,$reset,time:300,move:outquart,texfilter:linear
 ^sentence,wait:click:300
@@ -1075,8 +1075,8 @@
 
 
 
-亾ap_v_asa0130
-亂小仓朝日仐大藏朝日亃
+％ap_v_asa0130
+【小仓朝日＠大藏朝日】
 「怎么会。呜呜，明明我今天也想大展身手好好做一顿饭来着」
 ^chara02,file5:12
 
@@ -1189,8 +1189,8 @@
 
 
 
-亾ap_v_aeo0171
-亂大藏衣远亃
+％ap_v_aeo0171
+【大藏衣远】
 「嚯，这倒是不坏。你居然也会做料理，稍微有些意外啊」
 ^chara01,file5:00
 
@@ -1209,8 +1209,8 @@
 
 
 
-亾ap_v_res0047
-亂大藏里想奈亃
+％ap_v_res0047
+【大藏里想奈】
 「对吧？妹妹想做的话也是能办得到的。不如说，我之前曾经偷偷地练习过呢，为了突然做出来让哥哥吓一跳」
 
 
@@ -1228,8 +1228,8 @@
 
 
 
-亾ap_v_aeo0172
-亂大藏衣远亃
+％ap_v_aeo0172
+【大藏衣远】
 「净做些无聊事的家伙，但是吃了一惊是事实，完全被你牵着鼻子走，遂了你的心愿了这点我是承认的。朝日，你也是吧？」
 ^chara01,file5:04
 
@@ -1248,8 +1248,8 @@
 
 
 
-亾ap_v_asa0131
-亂小仓朝日仐大藏朝日亃
+％ap_v_asa0131
+【小仓朝日＠大藏朝日】
 「是很好吃啦，哼——」
 ^camera,ax:203,ay:-62,zoomx:150,zoomy:150,time:300,move:outquart,texfilter:linear
 ^sentence,wait:click:300
@@ -1289,8 +1289,8 @@
 
 
 
-亾ap_v_res0048
-亂大藏里想奈亃
+％ap_v_res0048
+【大藏里想奈】
 「哇，这个姐姐是怎么了，感觉好恶心」
 ^camera,$reset,time:300,move:outquart,texfilter:linear
 ^sentence,wait:click:300
@@ -1311,8 +1311,8 @@
 
 
 
-亾ap_v_aeo0173
-亂大藏衣远亃
+％ap_v_aeo0173
+【大藏衣远】
 「哈哈……意外地是个气量狭小的家伙呢。原谅她吧」
 ^sentence,wait:click:6791
 ^chara01,file5:03
@@ -1386,7 +1386,7 @@
 
 
 ^sentence,fade:cut
-^ef02,$reset_ef,file:motion/僔儍僢僞乕廲,show:false,pri:950,rep0:bg/EC01
+^ef02,$reset_ef,file:motion/僔儍僢僞ー廲,show:false,pri:950,rep0:bg/EC01
 
 
 
@@ -1404,7 +1404,7 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪
+^include,僔儍僢僞ー僄儞僪
 ^sentence,fade:cut,wait:click:2000
 ^ef02,show:true
 
@@ -1424,7 +1424,7 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪2
+^include,僔儍僢僞ー僄儞僪2
 
 
 

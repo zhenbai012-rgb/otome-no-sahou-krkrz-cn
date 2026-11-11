@@ -19,9 +19,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
@@ -41,75 +41,93 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=0 top=$centery]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=0 top=$centery]
 [image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
-回到东京，我们二话不说……回到了这里。趁机向瑞穗大小姐致以谢意，也要与露娜大人，尤希尔大人打声招呼……还有所有的女仆们。但是上课是在白天，大家都不在公馆。我们已经做好心理准备也许又要重头再来了。亾v_min6998亂柳之濑凑亃「……啊……」
+回到东京，我们二话不说……回到了这里。趁机向瑞穗大小姐致以谢意，也要与露娜大人，尤希尔大人打声招呼……还有所有的女仆们。但是上课是在白天，大家都不在公馆。我们已经做好心理准备也许又要重头再来了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6998.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……啊……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_4_0_07"]
+[playse buf=0 storage="data14/ボイス/v_yuu1643.ogg"]
 [cm]
-亾v_yuu1643亂小仓朝日仐大藏游星亃「……大家……」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……大家……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
-大小姐们都出现在了玄关大门前，就像一直在等待着我们一样。亾v_lun6582亂樱小路露娜亃「真是的……为了准备菲利展正忙得不可开交呢。要回来的话，给我等到寒假再说啊」
+大小姐们都出现在了玄关大门前，就像一直在等待着我们一样。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6582.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「真是的……为了准备菲利展正忙得不可开交呢。要回来的话，给我等到寒假再说啊」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_01.png"]
 [layopt layer=2 page=fore left=$left top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_4_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_4_0_00.png"]
 [layopt layer=3 page=fore left=$right top=0]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_4_0_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_4_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj6469.ogg"]
 [cm]
-亾v_ufj6469亂尤希尔亃「你在说什么的啊。朝日……不，游星他们回来的时候，是谁说要大家请假一起迎接的」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「你在说什么的啊。朝日……不，游星他们回来的时候，是谁说要大家请假一起迎接的」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_4_0_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_4_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_miz6083.ogg"]
 [cm]
-亾v_miz6083亂花之宫瑞穗亃「朝日……太好了，很有精神。女仆咖啡店的店面看过了吗？」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日……太好了，很有精神。女仆咖啡店的店面看过了吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_4_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_4_0_04.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu1644.ogg"]
 [cm]
-亾v_yuu1644亂小仓朝日仐大藏游星亃「没有，我们到了后就立马过来了……能和大家再次见面，真的很高兴」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没有，我们到了后就立马过来了……能和大家再次见面，真的很高兴」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data1/ボイス/v_lun6583.ogg"]
 [cm]
-亾v_lun6583亂樱小路露娜亃「……嗯，辛苦了。不过我可没怎么担心你哦」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……嗯，辛苦了。不过我可没怎么担心你哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_yat6043.ogg"]
 [cm]
-亾v_yat6043亂山吹八千代亃「就算你这么口是心非也没有用的，露娜大人。这种时候，应该更诚实一点」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「就算你这么口是心非也没有用的，露娜大人。这种时候，应该更诚实一点」
 [p]
 [faceimg file="山吹八千代/YAT_F_0_0_04"]
+[playse buf=0 storage="data1/ボイス/v_lun6584.ogg"]
 [cm]
-亾v_lun6584亂樱小路露娜亃「那我就实话实说了。你这时候回来是什么打算，你都已经不是我的女仆了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那我就实话实说了。你这时候回来是什么打算，你都已经不是我的女仆了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_03.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu1645.ogg"]
 [cm]
-亾v_yuu1645亂小仓朝日仐大藏游星亃「露娜大人成全了我们的现在，那就是在露娜大人身边，作为女仆侍奉着您……」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人成全了我们的现在，那就是在露娜大人身边，作为女仆侍奉着您……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_11"]
+[playse buf=0 storage="data1/ボイス/v_min6999.ogg"]
 [cm]
-亾v_min6999亂柳之濑凑亃「我们现在生活一帆风顺。小游现在是女仆咖啡店的店员兼店长」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「我们现在生活一帆风顺。小游现在是女仆咖啡店的店员兼店长」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_4_0_04"]
+[playse buf=0 storage="data1/ボイス/v_sbj6053.ogg"]
 [cm]
-亾v_sbj6053亂萨莎亃「有了值得守护的东西果然不同凡响啊……朝日小姐，眼神与在这里时的完全不一样了」
+[font size=20 color=0xffffff]【萨莎】[resetfont][r]「有了值得守护的东西果然不同凡响啊……朝日小姐，眼神与在这里时的完全不一样了」
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
@@ -117,27 +135,34 @@
 [layopt layer=4 page=fore left=$c_left top=0]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
+[image layer=4 page=fore storage="dpng_fixed/data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
 [layopt layer=5 page=fore left=$c_right top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_hok6028.ogg"]
 [cm]
-亾v_hok6028亂杉村北斗亃「……穿着女装在女仆咖啡店当店长，这不是很厉害吗？」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「……穿着女装在女仆咖啡店当店长，这不是很厉害吗？」
 [p]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_miz6084.ogg"]
 [cm]
-亾v_miz6084亂花之宫瑞穗亃「朝日是女的，游星先生是男的。这点不要搞错」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日是女的，游星先生是男的。这点不要搞错」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_4_1_05"]
 [cm]
-瑞穂大小姐说完后，大家都很尴尬地笑了……她有些地方还是很较真的。亾v_min7000亂柳之濑凑亃「咦……七爱呢？」
+瑞穂大小姐说完后，大家都很尴尬地笑了……她有些地方还是很较真的。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7000.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「咦……七爱呢？」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_4_0_07"]
+[playse buf=0 storage="data1/ボイス/v_yat6044.ogg"]
 [cm]
-亾v_yat6044亂山吹八千代亃「刚刚还在这里的……那、那个……？在屋顶上的，难道是……」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「刚刚还在这里的……那、那个……？在屋顶上的，难道是……」
 [p]
 [faceimg file="山吹八千代/YAT_F_0_0_07"]
 [cm]
@@ -145,127 +170,164 @@
 [p]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_nan6157.ogg"]
 [cm]
-亾v_nan6157亂名波七爱亃「……两个月的孤独把我逼到绝望。就让我化作清风，来继续留在你们身边吧」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……两个月的孤独把我逼到绝望。就让我化作清风，来继续留在你们身边吧」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_08"]
 [cm]
-名波小姐取出身上的匕首。就在大家哑口无言的时候，凑朝屋顶的名波小姐喊了过去。亾v_min7001亂柳之濑凑亃「等、等等七爱！我们的店还很缺人手！」
+名波小姐取出身上的匕首。就在大家哑口无言的时候，凑朝屋顶的名波小姐喊了过去。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7001.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「等、等等七爱！我们的店还很缺人手！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_4_0_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_4_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6158.ogg"]
 [cm]
-亾v_nan6158亂名波七爱亃「……人手？」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……人手？」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_01"]
+[playse buf=0 storage="data1/ボイス/v_min7002.ogg"]
 [cm]
-亾v_min7002亂柳之濑凑亃「没错，过来一起工作吧！还不行的话，住一起也可以！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「没错，过来一起工作吧！还不行的话，住一起也可以！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_4_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_4_2_05.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6159.ogg"]
 [cm]
-亾v_nan6159亂名波七爱亃「…………」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「…………」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_06"]
 [cm]
-在考虑了一段时间后，名波小姐从屋顶消失了，然后从玄关门口若无其事地走了出来。亾v_nan6160亂名波七爱亃「……露娜大人，女仆长，承蒙你们如此照顾。我，转职了」
+在考虑了一段时间后，名波小姐从屋顶消失了，然后从玄关门口若无其事地走了出来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6160.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……露娜大人，女仆长，承蒙你们如此照顾。我，转职了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6585.ogg"]
 [cm]
-亾v_lun6585亂樱小路露娜亃「呵呵……这就来挖墙脚了吗。还真能干的出来啊，朝日，凑」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「呵呵……这就来挖墙脚了吗。还真能干的出来啊，朝日，凑」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6586.ogg"]
 [cm]
-亾v_lun6586亂樱小路露娜亃「既然你们这么傲慢，我是否考虑下把整个店都买下来……不过还是先静观其变吧」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「既然你们这么傲慢，我是否考虑下把整个店都买下来……不过还是先静观其变吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6587.ogg"]
 [cm]
-亾v_lun6587亂樱小路露娜亃「不过话说回来，我有件事要拜托你，朝日」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不过话说回来，我有件事要拜托你，朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4624.ogg"]
 [cm]
-亾v_asa4624亂小仓朝日亃「好、好的……有事吗？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好、好的……有事吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [cm]
-我恢复了往日露娜大人女仆的神情，露娜大人有些羞涩地把拿着的信封交给了我。看着写在上面的文字，我瞪大了眼睛。通过Quartz奖第一次审查的通知……亾v_asa4625亂小仓朝日亃「……啊，露娜大人，恭喜你！」
+我恢复了往日露娜大人女仆的神情，露娜大人有些羞涩地把拿着的信封交给了我。看着写在上面的文字，我瞪大了眼睛。通过Quartz奖第一次审查的通知……
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4625.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……啊，露娜大人，恭喜你！」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_08"]
+[playse buf=0 storage="data1/ボイス/v_ufj6470.ogg"]
 [cm]
-亾v_ufj6470亂尤希尔亃「真的让人羡慕嫉妒恨的说，本来还以为她失去仆人会动摇呢」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「真的让人羡慕嫉妒恨的说，本来还以为她失去仆人会动摇呢」
 [p]
 [faceimg file="ユルシュール/UFJ_F_4_1_03"]
+[playse buf=0 storage="data1/ボイス/v_lun6588.ogg"]
 [cm]
-亾v_lun6588亂樱小路露娜亃「因为通过第一次选拔了，我需要一个做纸样的人……朝日，拜托你了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「因为通过第一次选拔了，我需要一个做纸样的人……朝日，拜托你了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4626.ogg"]
 [cm]
-亾v_asa4626亂小仓朝日亃「露娜大人……但是，我……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人……但是，我……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
+[playse buf=0 storage="data1/ボイス/v_lun6589.ogg"]
 [cm]
-亾v_lun6589亂樱小路露娜亃「我知道你很忙。但即便如此也要拜托你……我能拜托的版型师只有你了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我知道你很忙。但即便如此也要拜托你……我能拜托的版型师只有你了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_2_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_2_04.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6590.ogg"]
 [cm]
-亾v_lun6590亂樱小路露娜亃「我从学校毕业后，你们两人能一起来我这里工作吗？女仆咖啡店不是一直能持续下去的工作啊」亾v_min7003亂柳之濑凑亃「……露娜……可以吗？我没有多少才能哦……？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我从学校毕业后，你们两人能一起来我这里工作吗？女仆咖啡店不是一直能持续下去的工作啊」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7003.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……露娜……可以吗？我没有多少才能哦……？」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_4_1_04"]
+[playse buf=0 storage="data1/ボイス/v_lun6591.ogg"]
 [cm]
-亾v_lun6591亂樱小路露娜亃「不是有句话叫因材施教吗。凑也有凑的才能……我觉得这也很有必要」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不是有句话叫因材施教吗。凑也有凑的才能……我觉得这也很有必要」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_yat6045.ogg"]
 [cm]
-亾v_yat6045亂山吹八千代亃「菲莉亚女子学院的学费虽然有些高……但是还有其他不少传授这类必备技术的学校的」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「菲莉亚女子学院的学费虽然有些高……但是还有其他不少传授这类必备技术的学校的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_yat6046.ogg"]
 [cm]
-亾v_yat6046亂山吹八千代亃「你们曾经很认真地学习做服装，应该还是希望继续学下去的吧？」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「你们曾经很认真地学习做服装，应该还是希望继续学下去的吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4627.ogg"]
 [cm]
-亾v_asa4627亂小仓朝日亃「嗯……什么都瞒不过八千代小姐。我们已经打算在别的学校继续上学了」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯……什么都瞒不过八千代小姐。我们已经打算在别的学校继续上学了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data1/ボイス/v_min7004.ogg"]
 [cm]
-亾v_min7004亂柳之濑凑亃「我想和小游一起继续上学。抱歉，露娜……我这么任性」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「我想和小游一起继续上学。抱歉，露娜……我这么任性」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_4_1_03"]
+[playse buf=0 storage="data1/ボイス/v_lun6592.ogg"]
 [cm]
-亾v_lun6592亂樱小路露娜亃「啊啊……没关系。凑喜欢游星，我已经非常清楚了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊啊……没关系。凑喜欢游星，我已经非常清楚了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6593.ogg"]
 [cm]
-亾v_lun6593亂樱小路露娜亃「所以，你们作为我将来建立的公司的员工，将由公司为你们举行婚礼。这是我作为你们友人的最诚挚的愿望」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「所以，你们作为我将来建立的公司的员工，将由公司为你们举行婚礼。这是我作为你们友人的最诚挚的愿望」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playbgm storage="data1/音楽/bgm90.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa4628.ogg"]
 [cm]
-亾v_asa4628亂小仓朝日亃「露娜大人……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [cm]
@@ -275,12 +337,29 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min21a.png"]
-亾v_min7005亂柳之濑凑亃「露娜……谢谢你……」凑发自心底地感谢道，从她的双眼啪嗒啪嗒地落下了透明的泪水。亾v_ufj6471亂尤希尔亃「到时候，我一定会出席嘲弄你们一番的，但是花束不要投给我哦」亾v_miz6085亂花之宫瑞穗亃「我也是。以后也要作为朝日的朋友，在身边守护你们……当然，凑也是」亾v_min7006亂柳之濑凑亃「尤希、瑞穗……谢谢你们。我，有大家在，真的太好了……」亾v_lun6594亂樱小路露娜亃「……不管怎样，你在婚礼上还是会哭的吧？现在哭可是会哭干的哦」说着这些话的露娜大人的红色眼睛变得更红了……在场的所有人，抱住凑开始痛哭起来。
+[playse buf=0 storage="data1/ボイス/v_min7005.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「露娜……谢谢你……」凑发自心底地感谢道，从她的双眼啪嗒啪嗒地落下了透明的泪水。
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj6471.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「到时候，我一定会出席嘲弄你们一番的，但是花束不要投给我哦」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz6085.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我也是。以后也要作为朝日的朋友，在身边守护你们……当然，凑也是」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7006.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「尤希、瑞穗……谢谢你们。我，有大家在，真的太好了……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6594.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……不管怎样，你在婚礼上还是会哭的吧？现在哭可是会哭干的哦」说着这些话的露娜大人的红色眼睛变得更红了……在场的所有人，抱住凑开始痛哭起来。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -310,7 +389,7 @@
 [layopt layer=9 page=fore visible=false]
 [layopt layer=10 page=fore visible=false]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/y_ep.ks" target="*MAIN"]

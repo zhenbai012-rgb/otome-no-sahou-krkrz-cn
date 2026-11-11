@@ -8,7 +8,7 @@
 
 
 ^checkpoint,1
-^savescene,"僆乕僾僯儞僌儉乕價乕","擔晅晄掕"
+^savescene,"僆ー僾僯儞僌儉ー價ー","擔晅晄掕"
 
 
 

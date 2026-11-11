@@ -18,9 +18,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -33,99 +33,144 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3056.ogg"]
 [cm]
-亾v_yat3056亂山吹八千代亃「小仓同学，大小姐……樱小路同学呢？」亾v_asa2724a亂小仓朝日亃「那个，刚才从教室出去了，还没有回来……」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「小仓同学，大小姐……樱小路同学呢？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2724a.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个，刚才从教室出去了，还没有回来……」
 [p]
 [layopt layer=7 page=fore visible=false]
 [layopt layer=2 page=fore left=390 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_1_2_03.png"]
+[playse buf=0 storage="data1/ボイス/v_min3233.ogg"]
 [cm]
-亾v_min3233亂柳之濑湊亃「稍微捉弄过头了吗？」
+[font size=20 color=0xffffff]【柳之濑湊】[resetfont][r]「稍微捉弄过头了吗？」
 [p]
 [cm]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 凑一脸反省的样子。距离我和露娜大人值班还有一段时间，先打个电话看看吧。我想她应该不会回到家里那个没信号的工作室去了吧。
 [p]
 [layopt layer=1 page=fore left=890 top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
+[playse buf=0 storage="data11/ボイス/v_asa2725.ogg"]
 [cm]
-亾v_asa2725亂小仓朝日亃「那个，我去找一下露娜大人」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个，我去找一下露娜大人」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [cm]
 给八千代小姐和凑留下这句话之后我就走出了教室。但是完全没有线索，这个学校也太大了，电话打不通就真的没办法找了，但是她应该也不会待在一个地方不动。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_1_2_01.png"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
-[playse storage="data5/効果音/se307.ogg" channel="1"]
+[playse storage="data5/効果音/se307.ogg" buf="1"]
 如果在校内发布寻人通知，露娜大人反而会回家吧……要不先发个短信「要用校园广播了哦？」吓唬一下她怎么样？但是如果做了那种威胁的事情，被她以「要不我用校园广播重金悬赏你的脑袋吧？」反过来威胁也是很有可能的。嗯，还是踏踏实实地到露娜大人可能去的地方找一下吧。更糟糕的是，现在客人也变多了，走廊里越来越难走路了……哎呀，那个女客人，正在看着我？
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_y143001.ogg"]
 [cm]
-亾v_y143001亂丸目仐女客人亃「打扰一下」亾v_asa2726亂小仓朝日亃「你好？」刚发现她正在看我，没想到还被她搭话了。诶，莫非以前在哪儿见过？但是从女装开始算起也不过半年，如果说过一次话，那我肯定能想起来的。并不是看过之后立刻就会忘记的相貌……粗看起来大概30多岁吧？而且也似乎很有素质，表情淡定，谈吐不凡，声音柔软。亾v_asa2727亂小仓朝日亃「有什么事吗？」
+[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「打扰一下」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2726.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「你好？」刚发现她正在看我，没想到还被她搭话了。诶，莫非以前在哪儿见过？但是从女装开始算起也不过半年，如果说过一次话，那我肯定能想起来的。并不是看过之后立刻就会忘记的相貌……粗看起来大概30多岁吧？而且也似乎很有素质，表情淡定，谈吐不凡，声音柔软。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2727.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「有什么事吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_y143002.ogg"]
 [cm]
-亾v_y143002亂丸目仐女客人亃「这间教室应该有一位樱小路同学吧」啊，太好了。怎么看都是第一次见面，姑且还是继续以礼相待。亾v_asa2728亂小仓朝日亃「您找露娜大人有何贵干？」
+[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「这间教室应该有一位樱小路同学吧」啊，太好了。怎么看都是第一次见面，姑且还是继续以礼相待。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2728.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「您找露娜大人有何贵干？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_y143003.ogg"]
 [cm]
-亾v_y143003亂丸目仐女客人亃「露娜大人？你是……？」亾v_asa2729亂小仓朝日亃「是的，我是陪同露娜大人的女仆，名叫小仓朝日」
+[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「露娜大人？你是……？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2729.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是的，我是陪同露娜大人的女仆，名叫小仓朝日」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_y143004.ogg"]
 [cm]
-亾v_y143004亂丸目仐女客人亃「陪同露娜大人……诶，是你吗？啊对了，现在是你了……那么你能把那孩子叫过来一下？」嗯？敬语消失了……还委婉地换成了命令的口吻？在此之上，还把露娜大人称为「那孩子」？似乎是露娜大人的熟人，莫非是樱小路家的人？不会是亲人吧……但也有可能完全相反，只是假装成熟人，其实是为了在私人场所来巴结露娜大人也说不定。无论哪种情况都有点棘手。亾v_asa2730亂小仓朝日亃「露娜大人很忙，可以的话就让我来带话吧」
+[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「陪同露娜大人……诶，是你吗？啊对了，现在是你了……那么你能把那孩子叫过来一下？」嗯？敬语消失了……还委婉地换成了命令的口吻？在此之上，还把露娜大人称为「那孩子」？似乎是露娜大人的熟人，莫非是樱小路家的人？不会是亲人吧……但也有可能完全相反，只是假装成熟人，其实是为了在私人场所来巴结露娜大人也说不定。无论哪种情况都有点棘手。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2730.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人很忙，可以的话就让我来带话吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_y143005.ogg"]
 [cm]
-亾v_y143005亂丸目仐女客人亃「陪同人员不行。把那孩子叫过来」亾v_asa2731亂小仓朝日亃「带话也是我的工作职责，请把您的名字和事情简单告诉我好吗」
+[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「陪同人员不行。把那孩子叫过来」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2731.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「带话也是我的工作职责，请把您的名字和事情简单告诉我好吗」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_y143006.ogg"]
 [cm]
-亾v_y143006亂丸目亃「你就说我是丸目，那孩子会明白的。她在教室里吗？」亾v_asa2732亂小仓朝日亃「啊，请等一下。现在不在教室里」
+[font size=20 color=0xffffff]【丸目】[resetfont][r]「你就说我是丸目，那孩子会明白的。她在教室里吗？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2732.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，请等一下。现在不在教室里」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [cm]
-虽然举止挺稳重的，却是个略微强硬的人。都说了不在了，却一副不肯离开这里的样子……啊，对了。如果是和露娜大人有关系的人，那么八千代小姐应该知道。假如是关系好的人，让她在教室里等待也可以；如果是麻烦的人，八千代小姐应该会给我暗示吧。亾v_asa2733亂小仓朝日亃「我现在去确认一下，请稍等」
+虽然举止挺稳重的，却是个略微强硬的人。都说了不在了，却一副不肯离开这里的样子……啊，对了。如果是和露娜大人有关系的人，那么八千代小姐应该知道。假如是关系好的人，让她在教室里等待也可以；如果是麻烦的人，八千代小姐应该会给我暗示吧。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2733.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我现在去确认一下，请稍等」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [cm]
 女人看起来稍微安心了些，但是对于我未能立刻带话的态度，可以看出她已经变得焦躁不安了。希望这个人不是樱小路本家的人，不然我可能后面会挨骂的。
 [p]
-[playse storage="data5/効果音/se305.ogg" channel="1"]
+[playse storage="data5/効果音/se305.ogg" buf="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -133,277 +178,367 @@
 教室里已经坐满客人了。有那些名门望族出生的大小姐们来服务，光这一点就可以抓住男人们的心了吧。虽然只有瑞穗大人没有从厨房出来，但是她和露娜大人不同，拥有「讨厌男性」这一正当理由，所以由北斗小姐代替她在大厅工作，好像被允许了。比起这些，必须赶快找到八千代小姐。
 [p]
 [layopt layer=1 page=fore visible=false]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_yat3057.ogg"]
 [cm]
-亾v_yat3057亂山吹八千代亃「小仓同学，找到樱小路同学了吗？」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「小仓同学，找到樱小路同学了吗？」
 [p]
+[playse buf=0 storage="data11/ボイス/v_asa2734.ogg"]
 [cm]
-亾v_asa2734亂小仓朝日亃「啊，没有。有个想见露娜大人的人向我搭话，她好像也没有打过电话。看上去有可能是露娜大人的熟人，但是我没有印象……我想山吹老师也许知道」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[cm]
-亾v_asa2735亂小仓朝日亃「本来应该由我来处理的，但是寻找露娜大人的事也不能耽搁，所以我来这里想请您帮忙」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，没有。有个想见露娜大人的人向我搭话，她好像也没有打过电话。看上去有可能是露娜大人的熟人，但是我没有印象……我想山吹老师也许知道」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data11/ボイス/v_asa2735.ogg"]
 [cm]
-亾v_yat3058亂山吹八千代亃「哈，是这样吗。是个什么样的人？」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[cm]
-亾v_asa2736亂小仓朝日亃「是个自称『丸目』的人。因为是个很少见的姓氏，如果真的是露娜大人的熟人，那么山吹老师应该知道一些吧」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「本来应该由我来处理的，但是寻找露娜大人的事也不能耽搁，所以我来这里想请您帮忙」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3058.ogg"]
 [cm]
-亾v_yat3059亂山吹八千代亃「丸目……」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「哈，是这样吗。是个什么样的人？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa2736.ogg"]
 [cm]
-八千代小姐把我说的名字在口中重复了几遍，侧着头想了一会儿。亾v_yat3060亂山吹八千代亃「丸目……！？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是个自称『丸目』的人。因为是个很少见的姓氏，如果真的是露娜大人的熟人，那么山吹老师应该知道一些吧」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3059.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「丸目……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
+八千代小姐把我说的名字在口中重复了几遍，侧着头想了一会儿。
+[p]
+[playse buf=0 storage="data1/ボイス/v_yat3060.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「丸目……！？」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [stopbgm]
 [cm]
-几秒之后好像想到了什么，瞪大眼睛惊讶不已。那个动摇的样子，甚至引起了周围人的注意。我慌忙作出窥探四周的样子，对八千代小姐表示「太引人注目了哦」。但是八千代小姐的气势无法被阻止，好像我就是那个人一样，用锐利的眼神看向我。亾v_yat3061亂山吹八千代亃「小仓小姐，她的外貌是什么样的？」
+几秒之后好像想到了什么，瞪大眼睛惊讶不已。那个动摇的样子，甚至引起了周围人的注意。我慌忙作出窥探四周的样子，对八千代小姐表示「太引人注目了哦」。但是八千代小姐的气势无法被阻止，好像我就是那个人一样，用锐利的眼神看向我。
+[p]
+[playse buf=0 storage="data1/ボイス/v_yat3061.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「小仓小姐，她的外貌是什么样的？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa2737.ogg"]
 [cm]
-亾v_asa2737亂小仓朝日亃「呃……大概30多岁，看起来挺稳重的……啊，戴着眼镜。长得挺漂亮的，身高和我差不多吧」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呃……大概30多岁，看起来挺稳重的……啊，戴着眼镜。长得挺漂亮的，身高和我差不多吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3062.ogg"]
 [cm]
-亾v_yat3062亂山吹八千代亃「看来没错了。请立刻把她赶走」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[cm]
-亾v_asa2738亂小仓朝日亃「呃？」
-[p]
-[layopt layer=7 page=fore visible=true]
-[layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[cm]
-亾v_yat3063亂山吹八千代亃「那个人，对大小姐来说有害而无利。立刻从走廊……不，从这个学校把她赶出去」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「看来没错了。请立刻把她赶走」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa2738.ogg"]
 [cm]
-在学校里称呼大小姐？虽然平时也经常会说错，但是现在八千代小姐的意识完全是露娜大人身边的女仆了。亾v_asa2739亂小仓朝日亃「把她赶出去，这样做好吗？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呃？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3063.ogg"]
 [cm]
-亾v_yat3064亂山吹八千代亃「我不想让她再次见到大小姐。她马上就到这里了吧？如果大小姐回到教室就会碰到她的。快去！」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「那个人，对大小姐来说有害而无利。立刻从走廊……不，从这个学校把她赶出去」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-亾v_asa2740亂小仓朝日亃「好、好的！」
+在学校里称呼大小姐？虽然平时也经常会说错，但是现在八千代小姐的意识完全是露娜大人身边的女仆了。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2739.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「把她赶出去，这样做好吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3064.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「我不想让她再次见到大小姐。她马上就到这里了吧？如果大小姐回到教室就会碰到她的。快去！」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa2740.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好、好的！」
+[p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [cm]
 最后一句是用不容分说的口吻命令的，我慌慌张张地折回走廊。
 [p]
 [layopt layer=1 page=fore visible=false]
-[playse storage="data5/効果音/se307.ogg" channel="1"]
+[playse storage="data5/効果音/se307.ogg" buf="1"]
 [cm]
 但是，说了请稍等却完全没有用，那个女人已经进了教室。好像很焦急的样子，眼睛滴溜溜地乱转。
 [p]
 [stopbgm]
 [cm]
-那双眼睛在捕捉到我之后终于停了下来……但是一看到前面的八千代小姐，就完全定住了。亾v_y143007亂丸目亃「八千代……！？你，为什么在这里？露娜的陪同人员，应该是那孩子……」
+那双眼睛在捕捉到我之后终于停了下来……但是一看到前面的八千代小姐，就完全定住了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_y143007.ogg"]
+[cm]
+[font size=20 color=0xffffff]【丸目】[resetfont][r]「八千代……！？你，为什么在这里？露娜的陪同人员，应该是那孩子……」
 [p]
 [playbgm storage="data1/音楽/bgm31.ogg"]
+[playse buf=0 storage="data1/ボイス/v_yat3065.ogg"]
 [cm]
-亾v_yat3065亂山吹八千代亃「请你出去，这里不是你来的地方」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「请你出去，这里不是你来的地方」
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
 八千代小姐把我推开，气势汹汹地给对方施压，真是了不起的迫力。
 [p]
 [fx kind="effect" motion="墶徴寕"]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
-不过，或许对方也早就料到了一切，通常应该退下的，结果却早有准备似的瞪了回来。亾v_y143008亂丸目亃「八千代！是你下达指示不给我接通电话的吧？你到底是什么意思！」亾v_yat3066亂山吹八千代亃「别问我是什么意思，你忘记自己做过的事了吗？我还想问你，到底发了什么神经，才出现在露娜大人附近的？」
+不过，或许对方也早就料到了一切，通常应该退下的，结果却早有准备似的瞪了回来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_y143008.ogg"]
+[cm]
+[font size=20 color=0xffffff]【丸目】[resetfont][r]「八千代！是你下达指示不给我接通电话的吧？你到底是什么意思！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_yat3066.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「别问我是什么意思，你忘记自己做过的事了吗？我还想问你，到底发了什么神经，才出现在露娜大人附近的？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_y143009.ogg"]
 [cm]
-亾v_y143009亂丸目亃「因为那个就不让我通话，你以为你是谁啊？啊啊，当上了樱小路露娜大人的女仆长，就变得目中无人了是吧！」亾v_yat3067亂山吹八千代亃「你说什么……」
+[font size=20 color=0xffffff]【丸目】[resetfont][r]「因为那个就不让我通话，你以为你是谁啊？啊啊，当上了樱小路露娜大人的女仆长，就变得目中无人了是吧！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_yat3067.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「你说什么……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_y013006.ogg"]
 [cm]
-亾v_y013006亂女学生A亃「老、老师，怎么了？」亾v_y143010亂丸目亃「老师？你在这里当讲师吗？哼，那可不能把外来的客人赶走吧」亾v_yat3068亂山吹八千代亃「咕……谁是客人……」
+[font size=20 color=0xffffff]【女学生A】[resetfont][r]「老、老师，怎么了？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_y143010.ogg"]
+[cm]
+[font size=20 color=0xffffff]【丸目】[resetfont][r]「老师？你在这里当讲师吗？哼，那可不能把外来的客人赶走吧」
+[p]
+[playse buf=0 storage="data1/ボイス/v_yat3068.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「咕……谁是客人……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa2741.ogg"]
 [cm]
-亾v_asa2741亂小仓朝日亃「这，这里是教室，而且还在举办文化祭……不能争吵」对方在强辞夺理，这地方和立场都对我们不利。这是露娜大人上课的教室，如果引起骚动的话只会给樱小路家带来耻辱。而且连八千代小姐是讲师的事情都暴露了。同学们的亲人可能就在旁边，在这个教室里继续争论的话，对我们的不利是压倒性的。对方也明白这一点，所以故意用大声引起骚动，这可以说是投诉者的常用手段。亾v_yat3069亂山吹八千代亃「……我会调查你从谁那里得到门票的。如果是通过金钱等不正当手段的话，那么我作为相关人员就可以把你赶出去」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这，这里是教室，而且还在举办文化祭……不能争吵」对方在强辞夺理，这地方和立场都对我们不利。这是露娜大人上课的教室，如果引起骚动的话只会给樱小路家带来耻辱。而且连八千代小姐是讲师的事情都暴露了。同学们的亲人可能就在旁边，在这个教室里继续争论的话，对我们的不利是压倒性的。对方也明白这一点，所以故意用大声引起骚动，这可以说是投诉者的常用手段。
+[p]
+[playse buf=0 storage="data1/ボイス/v_yat3069.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「……我会调查你从谁那里得到门票的。如果是通过金钱等不正当手段的话，那么我作为相关人员就可以把你赶出去」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
 如果是平时的八千代小姐，不管对手怎么样，大概都能像现在一样不动声色地处理。但是，连警卫赶到的一丁儿点时间也等不及，一定是出于想把她立刻从教室里赶出去这一感情上的理由。虽然我不知道内情，但是她想要回避的事态，她所害怕的事情，恐怕正好因为露娜大人回来的时间点而变成了现实。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [layopt layer=2 page=fore left=$left top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_07.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_07.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3627.ogg"]
 [cm]
-亾v_lun3627亂樱小路露娜亃「在吵什么呢？八千代……？」八千代小姐很焦急地踏出一步。但是，无论再怎么急，还是站在入口处的不速之客距离露娜大人比较近。
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「在吵什么呢？八千代……？」八千代小姐很焦急地踏出一步。但是，无论再怎么急，还是站在入口处的不速之客距离露娜大人比较近。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_y143011.ogg"]
 [cm]
-亾v_y143011亂丸目亃「露娜大人，好久不见！我是丸目，上次真是太失礼了。无论如何，请再最后一次听听我的话」亾v_lun3628亂樱小路露娜亃「你是……」露娜大人的视线从自动低下头的女性身上移开，在教室里环视一周。我，八千代小姐，正在当服务员的凑、尤希尔大人的面孔都映入了那双眼帘。
+[font size=20 color=0xffffff]【丸目】[resetfont][r]「露娜大人，好久不见！我是丸目，上次真是太失礼了。无论如何，请再最后一次听听我的话」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun3628.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你是……」露娜大人的视线从自动低下头的女性身上移开，在教室里环视一周。我，八千代小姐，正在当服务员的凑、尤希尔大人的面孔都映入了那双眼帘。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_02.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_02.png"]
 [cm]
 聪明的露娜大人只靠这些就把握了状况，视线固定回原来的位置后，用温柔的声音对那个女性说道。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3629.ogg"]
 [cm]
-亾v_lun3629亂樱小路露娜亃「和你说说话也没关系，不过我也有不方便的地方。如果是麻烦事，还是换个地方比较好吧。出去在走廊上等我一下」亾v_y143012亂丸目亃「不，恳请让我和您在一起，我已经片刻也不想离开露娜大人了。请发发慈悲……」那是因为，她在害怕不让说话就把她赶出去，这一点谁都能看出来。她能那么拼命地哀求，肯定是遇到了不得不纠缠露娜大人的事情。八千代小姐憎恶地盯着她。亾v_y143013亂丸目亃「求求您，求求您……」亾v_lun3630亂樱小路露娜亃「以我的名誉担保，我会遵守约定的。只是，如果无论如何也不放心的话……朝日」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「和你说说话也没关系，不过我也有不方便的地方。如果是麻烦事，还是换个地方比较好吧。出去在走廊上等我一下」
+[p]
+[playse buf=0 storage="data1/ボイス/v_y143012.ogg"]
+[cm]
+[font size=20 color=0xffffff]【丸目】[resetfont][r]「不，恳请让我和您在一起，我已经片刻也不想离开露娜大人了。请发发慈悲……」那是因为，她在害怕不让说话就把她赶出去，这一点谁都能看出来。她能那么拼命地哀求，肯定是遇到了不得不纠缠露娜大人的事情。八千代小姐憎恶地盯着她。
+[p]
+[playse buf=0 storage="data1/ボイス/v_y143013.ogg"]
+[cm]
+[font size=20 color=0xffffff]【丸目】[resetfont][r]「求求您，求求您……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun3630.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「以我的名誉担保，我会遵守约定的。只是，如果无论如何也不放心的话……朝日」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa2742.ogg"]
 [cm]
-亾v_asa2742亂小仓朝日亃「在？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「在？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3631.ogg"]
 [cm]
-亾v_lun3631亂樱小路露娜亃「把那个[ruby text="bless"]祝福还给我几分钟」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「把那个[ruby text="bless"]祝福还给我几分钟」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa2743.ogg"]
 [cm]
-亾v_asa2743亂小仓朝日亃「祝福……啊」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「祝福……啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3632.ogg"]
 [cm]
-亾v_lun3632亂樱小路露娜亃「不好意思，稍微借用一会儿。这是送给你的重要东西，我想把它作为约定的证明来使用」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不好意思，稍微借用一会儿。这是送给你的重要东西，我想把它作为约定的证明来使用」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa2744.ogg"]
 [cm]
-亾v_asa2744亂小仓朝日亃「好的，如果露娜大人这么说的话。请稍等」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好的，如果露娜大人这么说的话。请稍等」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore left=-320 top=0]
-[image layer=12 page=fore storage="data2/画像/cutin/cut013.png"]
+[image layer=12 page=fore storage="dpng_fixed/data2/画像/cutin/cut013.png"]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [layopt layer=12 page=fore visible=false]
 [cm]
 接过了从我手上取下来的手链，露娜大人把这个首饰递给了缠着她的女性。
 [p]
 [layopt layer=12 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_y143014.ogg"]
 [cm]
-亾v_y143014亂丸目亃「这个是……？」亾v_yat3070亂山吹八千代亃「那个是……」
+[font size=20 color=0xffffff]【丸目】[resetfont][r]「这个是……？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_yat3070.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「那个是……」
 [p]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3633.ogg"]
 [cm]
-亾v_lun3633亂樱小路露娜亃「虽然几天以前，我也没有特别看重这个……」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「虽然几天以前，我也没有特别看重这个……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_02.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_02.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3634.ogg"]
 [cm]
-亾v_lun3634亂樱小路露娜亃「现在它是我的重要物品，只要你拿着这个，我不但不会拒绝会话，而且就算你想逃走，我也会追上去把它取回的」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「现在它是我的重要物品，只要你拿着这个，我不但不会拒绝会话，而且就算你想逃走，我也会追上去把它取回的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3635.ogg"]
 [cm]
-亾v_lun3635亂樱小路露娜亃「作为约定的信物已经足够了吧，在走廊里等一下」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「作为约定的信物已经足够了吧，在走廊里等一下」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_01.png"]
 [cm]
 客气话都说到这份儿上了，已经不可能再让步了，露娜大人严肃地吩咐道。处于弱势立场的女性除了遵从外别无选择，她单手握住露娜大人的信物，勉勉强强地向走廊走去。
 [p]
-[playse storage="data5/効果音/se307.ogg" channel="1"]
+[playse storage="data5/効果音/se307.ogg" buf="1"]
 [cm]
 直到她离开教室为止，八千代小姐一直在用毫不掩饰的憎恶眼神瞪着她。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3636.ogg"]
 [cm]
-亾v_lun3636亂樱小路露娜亃「那么，接下来——」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么，接下来——」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_02.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_02.png"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [cm]
 露娜大人望了教室一圈，然后盯着在大厅服务的学生头上的猫耳看了一会儿。但果然还是有些抵触，只好放弃了那个，于是走到可以被教室里所有人听到声音的正中央。
 [p]
 [layopt layer=2 page=fore visible=false]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_lun3637.ogg"]
 [cm]
-亾v_lun3637亂樱小路露娜亃「引起骚乱，抱歉喵」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「引起骚乱，抱歉喵」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_04.png"]
 [cm]
 喵？
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [stopbgm]
 [cm]
 不仅是客人，包括同班同学，大家的头上都浮现出了问号。露娜大人说了喵？
@@ -412,29 +547,35 @@
 [layopt layer=2 page=fore left=640 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3638.ogg"]
 [cm]
-亾v_lun3638亂樱小路露娜亃「给各位客人添麻烦了。请忘记刚才发生的小事，好好享受我们班的模拟店吧」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「给各位客人添麻烦了。请忘记刚才发生的小事，好好享受我们班的模拟店吧」
 [p]
 [playbgm storage="data1/音楽/bgm13.ogg"]
+[playse buf=0 storage="data1/ボイス/v_lun3639.ogg"]
 [cm]
-亾v_lun3639亂樱小路露娜亃「大家也来吧，客人们的红茶都凉了，我全部买单，重新给客人们上茶」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「大家也来吧，客人们的红茶都凉了，我全部买单，重新给客人们上茶」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_04.png"]
 [cm]
 露娜大人的声音让在大厅服务的同学们从发呆中醒了过来。然后露娜大人还转到每位客人跟前说了「对不起了」「之后会再次道歉」，同时麻利地开始指挥接下来的行动。
 [p]
 [layopt layer=2 page=fore visible=false]
 [cm]
-这是在这间教室里，只有站在资本最顶端的露娜大人才能做到的力挽狂澜的回复之术。于是，我们的咖啡厅迅速恢复了热闹。亾v_lun3640亂樱小路露娜亃「那么，大致上已经指示完了，之后是……」
+这是在这间教室里，只有站在资本最顶端的露娜大人才能做到的力挽狂澜的回复之术。于是，我们的咖啡厅迅速恢复了热闹。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun3640.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么，大致上已经指示完了，之后是……」
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore left=140 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_02.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_02.png"]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
@@ -443,141 +584,178 @@
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3641.ogg"]
 [cm]
-亾v_lun3641亂樱小路露娜亃「虽然刚才把现场气氛搞得那么沉重，但是我现在需要一点单独行动的时间。现在借的必定会还，能和我换一下班吗。后面我会向全班同学再次充分道歉的」亾v_ufj3282亂尤希尔亃「只是换班的话倒是没关系……可是」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「虽然刚才把现场气氛搞得那么沉重，但是我现在需要一点单独行动的时间。现在借的必定会还，能和我换一下班吗。后面我会向全班同学再次充分道歉的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj3282.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「只是换班的话倒是没关系……可是」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_08.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_1_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3071.ogg"]
 [cm]
-亾v_yat3071亂山吹八千代亃「露娜大人，您打算一个人和那个女人说话吗？」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「露娜大人，您打算一个人和那个女人说话吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
-八千代小姐打断了尤希尔大人的话，向露娜大人问道。今天的八千代小姐真的很有侵略性。亾v_yat3072亂山吹八千代亃「我不赞成」
+八千代小姐打断了尤希尔大人的话，向露娜大人问道。今天的八千代小姐真的很有侵略性。
+[p]
+[playse buf=0 storage="data1/ボイス/v_yat3072.ogg"]
+[cm]
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「我不赞成」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3642.ogg"]
 [cm]
-亾v_lun3642亂樱小路露娜亃「那就和监护人同伴一起去？山吹老师，你打算跟过来吗？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那就和监护人同伴一起去？山吹老师，你打算跟过来吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_02.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_02.png"]
 [cm]
 一方是完全变回露娜大人的佣人的八千代小姐，另一方是至多只需贯彻学校内立场的露娜大人。这个场合下，哪一方的意见更有分量，早已显而易见。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3643.ogg"]
 [cm]
-亾v_lun3643亂樱小路露娜亃「你的心情我很感谢，但是你忘记自己的职责了吗。你是这个班的班主任吧，不能只顾着我」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你的心情我很感谢，但是你忘记自己的职责了吗。你是这个班的班主任吧，不能只顾着我」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3073.ogg"]
 [cm]
-亾v_yat3073亂山吹八千代亃「那么作为班主任，如果我说不允许离开这个地方呢？」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「那么作为班主任，如果我说不允许离开这个地方呢？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3644.ogg"]
 [cm]
-亾v_lun3644亂樱小路露娜亃「我已经和对方约定了，就算按旷课处理，或者扣学分，甚至更严厉的惩罚我也接受，只是要说退学的话就有点麻烦了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我已经和对方约定了，就算按旷课处理，或者扣学分，甚至更严厉的惩罚我也接受，只是要说退学的话就有点麻烦了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_02.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_02.png"]
 [cm]
-亂山吹八千代亃「…………」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
 八千代小姐无力地垂下了头，自己的主人并没有使用巧妙的借口，而是很不灵活地晒出了自己的觉悟，这就表示在这里不会听她的话了吧。但好像想到了什么，她用取回力量的眼睛看向我。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3074.ogg"]
 [cm]
-亾v_yat3074亂山吹八千代亃「我不行的话，请把小仓小姐带上」亾v_asa2745亂小仓朝日亃「呃」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「我不行的话，请把小仓小姐带上」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa2745.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呃」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3075.ogg"]
 [cm]
-亾v_yat3075亂山吹八千代亃「小仓小姐的话，露娜大人在身边应该就能安下心来」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「小仓小姐的话，露娜大人在身边应该就能安下心来」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_01.png"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_08.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_1_0_08.png"]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
-[image layer=5 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_01.png"]
+[image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3645.ogg"]
 [cm]
-亾v_lun3645亂樱小路露娜亃「朝日吗……是啊，朝日对我很温柔，有她在身边的话，我大概会比较有把握」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日吗……是啊，朝日对我很温柔，有她在身边的话，我大概会比较有把握」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_00.png"]
 [cm]
-我当然会对露娜大人温柔的……虽然想这么说，但是看到比我更温柔的她的红瞳，一瞬间却发不出声音。亾v_lun3646亂樱小路露娜亃「不过我呢，自己的事情无论被说什么都无所谓，但是如果朝日受到伤害，那我可能就无法冷静了」
+我当然会对露娜大人温柔的……虽然想这么说，但是看到比我更温柔的她的红瞳，一瞬间却发不出声音。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun3646.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不过我呢，自己的事情无论被说什么都无所谓，但是如果朝日受到伤害，那我可能就无法冷静了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_yat3076.ogg"]
 [cm]
-亾v_yat3076亂山吹八千代亃「啊……」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「啊……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3647.ogg"]
 [cm]
-亾v_lun3647亂樱小路露娜亃「我不想制造一个弱点」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我不想制造一个弱点」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_02.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_02.png"]
 [cm]
 呃，弱点？
 [p]
-[playse storage="data5/効果音/se134a.ogg" channel="1"]
+[playse storage="data5/効果音/se134a.ogg" buf="1"]
 [cm]
-自从被那个女人搭话以来，我一直把这件事当成别人的事情来听，露娜大人现在说的话，让我第一次感到自己也是当事人。我是，露娜大人的弱点……？亾v_lun3648亂樱小路露娜亃「而且，从看到她在这里开始，我就打算一个人和她说话。这是我的问题，我打算自己来和她做个了断」
+自从被那个女人搭话以来，我一直把这件事当成别人的事情来听，露娜大人现在说的话，让我第一次感到自己也是当事人。我是，露娜大人的弱点……？
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun3648.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「而且，从看到她在这里开始，我就打算一个人和她说话。这是我的问题，我打算自己来和她做个了断」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
-[stopse channel="1"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_ufj3283.ogg"]
 [cm]
-亾v_ufj3283亂尤希尔亃「那么我们的力量也不需要的说？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那么我们的力量也不需要的说？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_08.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_1_0_08.png"]
+[playse buf=0 storage="data1/ボイス/v_lun3649a.ogg"]
 [cm]
-亾v_lun3649a亂樱小路露娜亃「你在说什么呢。我不戴猫耳就能蒙混过关，是因为你们代替我在大厅里招呼客人，我很感谢」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你在说什么呢。我不戴猫耳就能蒙混过关，是因为你们代替我在大厅里招呼客人，我很感谢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_00.png"]
 [cm]
-展示了下可以讲轻笑话的从容，露娜大人露出了一丝微笑。亾v_lun3650亂樱小路露娜亃「我去了」
+展示了下可以讲轻笑话的从容，露娜大人露出了一丝微笑。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun3650.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我去了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_04.png"]
 [cm]
 我们默默地目送走了开赴战场一般英姿飒爽的露娜大人。
 [p]
@@ -588,31 +766,8 @@
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/l09_02d.ks" target="*MAIN"]

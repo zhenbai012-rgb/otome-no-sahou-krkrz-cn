@@ -196,7 +196,7 @@
 ^chara07,file0:名波七愛/,file1:NAN_,file2:S_,file3:0_,file4:0_,file5:09,show:false,x:890,pri:40,speed:200
 ^music01,file:BGM11
 ^se01,loop:false,vol:100,time:0
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 
 
 
@@ -314,7 +314,7 @@
 
 
 
-亂小仓朝日仐大藏游星亃
+【小仓朝日＠大藏游星】
 「…………」
 ^chara06,file0:朝日/,file1:ASA_,file2:S_,file3:5_,file4:0_,file5:06,show:false
 
@@ -478,7 +478,7 @@
 
 
 ^sentence,fade:cut
-^ef02,$reset_ef,file:motion/僔儍僢僞乕廲,show:false,pri:950,rep0:bg/EC01
+^ef02,$reset_ef,file:motion/僔儍僢僞ー廲,show:false,pri:950,rep0:bg/EC01
 
 
 
@@ -496,7 +496,7 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪
+^include,僔儍僢僞ー僄儞僪
 ^sentence,fade:cut,wait:click:2000
 ^ef02,show:true
 
@@ -516,7 +516,7 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪2
+^include,僔儍僢僞ー僄儞僪2
 
 
 

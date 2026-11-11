@@ -121,7 +121,7 @@
 
 
 ^bg01,file:bg/BG07c
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 
 
 
@@ -239,16 +239,16 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪
+^include,僔儍僢僞ー僄儞僪
 ^sentence,fade:cut,wait:click:2000
-^bg04,file:motion/僔儍僢僞乕廲,rep0:bg/EC02
+^bg04,file:motion/僔儍僢僞ー廲,rep0:bg/EC02
 
 
 
 
 
 
-^include,僔儍僢僞乕僄儞僪2
+^include,僔儍僢僞ー僄儞僪2
 
 
 

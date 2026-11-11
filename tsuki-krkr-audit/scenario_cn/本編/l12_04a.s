@@ -132,7 +132,7 @@
 
 
 
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 ^bg01,file:bg/BG32a
 
 
@@ -275,16 +275,16 @@
 
 
 
-亾v_yuu0669
-亂大藏游星亃
+％v_yuu0669
+【大藏游星】
 「现在我要出门，如果觉得有监视我的必要就请一起来吧。」
 ^chara07,$faceonly_on,file0:大蔵遊星/,file1:ASA_,file2:S_,file3:6_,file4:1_,file5:01,show:false
 
 
 
 
-亾v_yuu0670
-亂大藏游星亃
+％v_yuu0670
+【大藏游星】
 「哥哥今天应该已经来到日本了，所以我现在要去学校。」
 ^chara07,file5:09
 

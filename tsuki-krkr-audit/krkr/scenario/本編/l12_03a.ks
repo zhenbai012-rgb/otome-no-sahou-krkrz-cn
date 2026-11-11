@@ -18,13 +18,13 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
 前略。
 [p]
 [playbgm storage="data1/音楽/bgm34.ogg"]
@@ -42,8 +42,12 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-我想马上见到露娜大人！妈妈，谢谢您！我很幸福！所以无需掩饰，说出我最大的愿望。我想见她。我想见露娜大人。我想和我最喜欢的人再次相见。我最喜欢你了，我爱你。请让我梦见两个人再次展望未来的日子。舞台是世界，梦还是大一点比较好吧？就算取笑我也无所谓，我也要尽情大笑。我想要在你身边、和你一边欢笑、一边做出很多衣服，这样生活下去。我喜欢你。我喜欢露娜大人……我爱你……亾v_lun4354亂樱小路露娜仐　　　　亃「我也爱你」
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
+我想马上见到露娜大人！妈妈，谢谢您！我很幸福！所以无需掩饰，说出我最大的愿望。我想见她。我想见露娜大人。我想和我最喜欢的人再次相见。我最喜欢你了，我爱你。请让我梦见两个人再次展望未来的日子。舞台是世界，梦还是大一点比较好吧？就算取笑我也无所谓，我也要尽情大笑。我想要在你身边、和你一边欢笑、一边做出很多衣服，这样生活下去。我喜欢你。我喜欢露娜大人……我爱你……
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4354.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜＠】[resetfont][r]「我也爱你」
 [p]
 [stopbgm]
 [cm]
@@ -55,27 +59,210 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/lun09a.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
-亾v_yuu0538亂小仓朝日仐大藏游星亃「露娜大人……？」亾v_lun4355亂樱小路露娜亃「你看，又见面了吧？」亾v_lun4356亂樱小路露娜亃「我一直认为我们绝对还能再次相见。因为我们约好了嘛，我不会破坏和你之间的约定的」亾v_yuu0539亂小仓朝日仐大藏游星亃「露娜大人……」我的头枕在某种柔软的东西上面，这是露娜大人的身体……？亾v_lun4357亂樱小路露娜亃「但是你却破坏了一个约定。明明说了要保重身体，你怎么有点瘦了」露娜大人就像揶揄似地责备我。但是她的手非常温柔地抚摸着我的额头，真是舒服极了。亾v_yuu0540亂小仓朝日仐大藏游星亃「露娜大人……为什么在这里……」亾v_lun4358亂樱小路露娜亃「你不是说过在展会的前一天到这个房间来取衣服吗」亾v_yuu0541亂小仓朝日仐大藏游星亃「说过……但是，没想到露娜大人会亲自过来」亾v_lun4359亂樱小路露娜亃「除了我还能有谁来，而且你不是说了现在想马上见到我吗」亾v_yuu0542亂小仓朝日仐大藏游星亃「我说了……梦话吗？」亾v_lun4360亂樱小路露娜亃「你说了，还用令人害羞的话倾诉爱情」被她听到了。从自己口中说出这些话已经很震惊了，此外还被她本人听到了，真是非常丢人。好像说了无数次「我爱你」什么的……我因为害羞而暂时不知道该说什么了。露娜大人低头看着这样的我，似乎很开心的样子。但是羞耻之心使我的意识变得清醒，想起了现实世界中残留的重要问题。亾v_yuu0543亂小仓朝日仐大藏游星亃「啊……」亾v_lun4361亂樱小路露娜亃「怎么了？」亾v_yuu0544亂小仓朝日仐大藏游星亃「衣服……还没有完成。还剩下最后一项工作……我在途中睡着了……而且还是在缝到最中间的时候」千鸟缝的裙裾，因为选择了比暗缝更费工夫的千鸟缝，所以要让露娜大人等一会儿了。这不是一个小时就能完成的工作。亾v_lun4362亂樱小路露娜亃「完成了」亾v_yuu0545亂小仓朝日仐大藏游星亃「诶？」亾v_lun4363亂樱小路露娜亃「已经完成了。你睡了大概三个小时，在此期间我把最后的裙裾完成了」三个小时？我竟然睡了那么久，露娜大人在此期间为了不吵醒我而一直用手缝？亾v_yuu0546亂小仓朝日仐大藏游星亃「竟然让露娜大人做那么费时费力的事……」亾v_lun4364亂樱小路露娜亃「你是想自己做吧？而且你还想自己把它做完不是吗」亾v_lun4365a亂樱小路露娜亃「如果使用暗缝，裙摆被鞋子踩到的时候有可能会拉开，考虑到这一点，宁可自己多费点事也要先考虑到我，所以才选择了更加困难的千鸟缝吧？」亾v_lun4366亂樱小路露娜亃「在这种状况下还为穿的人……为我着想，而不嫌麻烦对吧？」露娜大人的手放在我的脸颊上，大拇指的指尖抚摸我的唇边。
+[playse buf=0 storage="data14/ボイス/v_yuu0538.ogg"]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4355.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你看，又见面了吧？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4356.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我一直认为我们绝对还能再次相见。因为我们约好了嘛，我不会破坏和你之间的约定的」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0539.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……」我的头枕在某种柔软的东西上面，这是露娜大人的身体……？
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4357.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「但是你却破坏了一个约定。明明说了要保重身体，你怎么有点瘦了」露娜大人就像揶揄似地责备我。但是她的手非常温柔地抚摸着我的额头，真是舒服极了。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0540.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……为什么在这里……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4358.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你不是说过在展会的前一天到这个房间来取衣服吗」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0541.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「说过……但是，没想到露娜大人会亲自过来」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4359.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「除了我还能有谁来，而且你不是说了现在想马上见到我吗」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0542.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我说了……梦话吗？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4360.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你说了，还用令人害羞的话倾诉爱情」被她听到了。从自己口中说出这些话已经很震惊了，此外还被她本人听到了，真是非常丢人。好像说了无数次「我爱你」什么的……我因为害羞而暂时不知道该说什么了。露娜大人低头看着这样的我，似乎很开心的样子。但是羞耻之心使我的意识变得清醒，想起了现实世界中残留的重要问题。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0543.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4361.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「怎么了？」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0544.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「衣服……还没有完成。还剩下最后一项工作……我在途中睡着了……而且还是在缝到最中间的时候」千鸟缝的裙裾，因为选择了比暗缝更费工夫的千鸟缝，所以要让露娜大人等一会儿了。这不是一个小时就能完成的工作。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4362.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「完成了」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0545.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4363.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「已经完成了。你睡了大概三个小时，在此期间我把最后的裙裾完成了」三个小时？我竟然睡了那么久，露娜大人在此期间为了不吵醒我而一直用手缝？
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0546.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「竟然让露娜大人做那么费时费力的事……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4364.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你是想自己做吧？而且你还想自己把它做完不是吗」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4365a.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「如果使用暗缝，裙摆被鞋子踩到的时候有可能会拉开，考虑到这一点，宁可自己多费点事也要先考虑到我，所以才选择了更加困难的千鸟缝吧？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4366.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「在这种状况下还为穿的人……为我着想，而不嫌麻烦对吧？」露娜大人的手放在我的脸颊上，大拇指的指尖抚摸我的唇边。
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/lun09b.png"]
-亾v_lun4367亂樱小路露娜亃「你还是一点都没变啊」亾v_lun4368亂樱小路露娜亃「为了我而绝不偷工减料，不知道妥协，不半途而废」亾v_lun4369亂樱小路露娜亃「只要一看你做的衣服就明白了。真的一点让人怀疑的余地都没有，饱含对我的诚意和爱情」亾v_yuu0547亂小仓朝日仐大藏游星亃「不，露娜大人才是……总是感谢我……需要着我」亾v_yuu0548亂小仓朝日仐大藏游星亃「虽然很想为您尽力，但是只要想起露娜大人高兴时的样子，再苦再累也值，结果却成了自私的行为」亾v_yuu0549亂小仓朝日仐大藏游星亃「这不是诚意，请让我为了露娜大人……更加尽力吧」亾v_lun4370亂樱小路露娜亃「你早晚会被自己的爱给击溃哦？」亾v_yuu0550亂小仓朝日仐大藏游星亃「不要紧，因为露娜大人很擅长控制我」亾v_lun4371亂樱小路露娜亃「哼」脸颊被拧了一下。不过好像不是故意的，只是手上单纯地用了点力而已。亾v_lun4372亂樱小路露娜亃「你真的很喜欢我啊」亾v_yuu0551亂小仓朝日仐大藏游星亃「是的，非常喜欢，我爱慕着您」亾v_lun4373亂樱小路露娜亃「我也喜欢你」亾v_yuu0552亂小仓朝日仐大藏游星亃「我爱您」亾v_lun4374亂樱小路露娜亃「我也爱你」亾v_lun4375亂樱小路露娜亃「想死你了」亾v_yuu0553亂小仓朝日仐大藏游星亃「我也是……仅仅一个月却好像分别了多年一样……」亾v_yuu0554亂小仓朝日仐大藏游星亃「明明知道还能再次相见……我一直不停地盼望着见到您……！」
+[playse buf=0 storage="data1/ボイス/v_lun4367.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你还是一点都没变啊」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4368.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「为了我而绝不偷工减料，不知道妥协，不半途而废」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4369.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「只要一看你做的衣服就明白了。真的一点让人怀疑的余地都没有，饱含对我的诚意和爱情」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0547.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，露娜大人才是……总是感谢我……需要着我」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0548.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然很想为您尽力，但是只要想起露娜大人高兴时的样子，再苦再累也值，结果却成了自私的行为」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0549.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这不是诚意，请让我为了露娜大人……更加尽力吧」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4370.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你早晚会被自己的爱给击溃哦？」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0550.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不要紧，因为露娜大人很擅长控制我」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4371.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哼」脸颊被拧了一下。不过好像不是故意的，只是手上单纯地用了点力而已。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4372.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你真的很喜欢我啊」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0551.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的，非常喜欢，我爱慕着您」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4373.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我也喜欢你」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0552.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我爱您」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4374.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我也爱你」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4375.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「想死你了」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0553.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也是……仅仅一个月却好像分别了多年一样……」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0554.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明明知道还能再次相见……我一直不停地盼望着见到您……！」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/lun09c.png"]
-亾v_lun4376亂樱小路露娜亃「谢谢……！」亾v_yuu0555亂小仓朝日仐大藏游星亃「露娜大人……！」我握住了她的手，她也回握了我的手。亾v_yuu0556亂小仓朝日仐大藏游星亃「因为知道还能相见……所以想微笑着度过这段日子，但是在想见您的时候却听不到您的声音，内心十分痛苦……」亾v_yuu0557亂小仓朝日仐大藏游星亃「见到您真是太幸福了……我喜欢您……！」亾v_lun4377亂樱小路露娜亃「我也喜欢你……最喜欢你了……希望你一直待在我身边……！」亾v_lun4378亂樱小路露娜亃「我爱你……因为我爱你……！」亾v_yuu0558亂小仓朝日仐大藏游星亃「露娜大人……！」亾v_lun4379亂樱小路露娜亃「现在……我不是你的主人，就这样爱我也可以……！」亾v_yuu0559亂小仓朝日仐大藏游星亃「露娜……」亾v_yuu0560亂小仓朝日仐大藏游星亃「露娜！」
+[playse buf=0 storage="data1/ボイス/v_lun4376.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「谢谢……！」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0555.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……！」我握住了她的手，她也回握了我的手。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0556.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为知道还能相见……所以想微笑着度过这段日子，但是在想见您的时候却听不到您的声音，内心十分痛苦……」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0557.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「见到您真是太幸福了……我喜欢您……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4377.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我也喜欢你……最喜欢你了……希望你一直待在我身边……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4378.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我爱你……因为我爱你……！」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0558.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun4379.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「现在……我不是你的主人，就这样爱我也可以……！」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0559.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜……」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0560.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜！」
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=11 page=fore visible=false]
-[playse storage="data5/効果音/se207.ogg" channel="1"]
+[playse storage="data5/効果音/se207.ogg" buf="1"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32d.png"]
@@ -83,33 +270,10 @@
 [p]
 [cm]
 [stopbgm]
-[stopse channel="1"]
+[stopse buf="1"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/l12_03b.ks" target="*MAIN"]

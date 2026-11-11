@@ -1,3 +1,5 @@
 {
- "stubs": []
+ "stubs": [
+  "scenario/AprilTitle/main.ks"
+ ]
 }

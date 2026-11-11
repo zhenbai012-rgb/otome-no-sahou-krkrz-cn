@@ -94,7 +94,7 @@
 
 
 
-\sub,@@!SceneSkipMenu,,__SSText,"bg/BG57cS","彫憅朝日乛嶗彫楬ルナ"
+\sub,@@!SceneSkipMenu,,__SSText,"bg/BG57cS","彫憅朝日／嶗彫楬ルナ"
 \if,ResultBtnInt[0]==1\then
 	\scp,sys	\lk,0
 	\sub,@@!Avg_Create
@@ -203,7 +203,7 @@
 
 
 
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 ^bg01,file:bg/BG57cS
 ^se01,file:SE717,loop:infinity
 
@@ -513,8 +513,8 @@
 
 
 
-亾v_lun31572
-亂樱小路露娜亃
+％v_lun31572
+【樱小路露娜】
 「……算了，完全交给你哥哥，也没有亲自去确认，所以我们也有失误」
 ^chara01,file0:ルナ/,file1:LUN_,file2:S_,file3:6_,file4:0_,file5:01,show:false
 
@@ -550,8 +550,8 @@
 
 
 
-亾v_lun31573
-亂樱小路露娜亃
+％v_lun31573
+【樱小路露娜】
 「回去吧，他已经表示认可我们的关系。与其把事情闹大，老实地退下对我们的未来比较好」
 ^chara01,file5:00
 
@@ -570,8 +570,8 @@
 
 
 
-亾v_lun31574
-亂樱小路露娜亃
+％v_lun31574
+【樱小路露娜】
 「与其在被人怨恨的情况下结合，我更想在和睦的气氛下使我们的关系得到认可。虽然对你和你的哥哥大人很抱歉，但是那也不要紧吧」
 ^chara01,file5:04
 
@@ -784,7 +784,7 @@
 
 
 ^sentence,fade:cut
-^ef02,$reset_ef,file:motion/僔儍僢僞乕廲,show:false,pri:950,rep0:bg/EC01
+^ef02,$reset_ef,file:motion/僔儍僢僞ー廲,show:false,pri:950,rep0:bg/EC01
 
 
 
@@ -802,7 +802,7 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪
+^include,僔儍僢僞ー僄儞僪
 ^sentence,fade:cut,wait:click:2000
 ^ef02,show:true
 
@@ -822,7 +822,7 @@
 
 
 
-^include,僔儍僢僞乕僄儞僪2
+^include,僔儍僢僞ー僄儞僪2
 
 
 

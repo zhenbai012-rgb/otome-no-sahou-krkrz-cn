@@ -18,9 +18,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -36,18 +36,19 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg04a.png"]
-亾v_asa4168亂小仓朝日亃「今天也好热啊……」
+[playse buf=0 storage="data11/ボイス/v_asa4168.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「今天也好热啊……」
 [p]
 [msgshow]
 [faceimg file="朝日/ASA_F_5_0_03"]
 [cm]
 为了避免空调吹过头，公馆里的通风还算改良得不错。也不知道吹进来的风是热的还是温的。
 [p]
-[playse storage="data5/効果音/se631.ogg" channel="1"]
+[playse storage="data5/効果音/se631.ogg" buf="1"]
 [cm]
 我准备好新的饮料，然后正要回到露娜大人身边。水瓶里的水和冰块，一起发出喀拉喀拉的响声。
 [p]
@@ -63,25 +64,26 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg04a.png"]
-[playse storage="data5/効果音/se631.ogg" channel="1"]
+[playse storage="data5/効果音/se631.ogg" buf="1"]
 好，下午要努力帮上露娜大人的忙，我也得重新打起精神来……
 [p]
 [msgshow]
-[playse storage="SE_儂乕僗悈" channel="1"]
+[playse storage="SE_儂ー僗悈" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4169.ogg"]
 [cm]
-亾v_asa4169亂小仓朝日亃「……咦？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……咦？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_02"]
 [cm]
 沙，听到了给植物浇水的声音……是谁在庭院里呢。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-[playse storage="data5/効果音/se234.ogg" channel="1"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
+[playse storage="data5/効果音/se234.ogg" buf="1"]
 我都没时间再把水瓶放回冰箱里，就顺着浇水声向庭院走去。
 [p]
 [msgshow]
@@ -90,347 +92,431 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg02a.png"]
-[playse storage="data5/効果音/gravel_65.ogg" channel="1" vol="200" loop="2"]
+[playse storage="data5/効果音/gravel_65.ogg" buf="1" vol="200" loop="2"]
 是哪个女仆在浇水呢……正在想时，那里出现了两个人的身影。
 [p]
 [msgshow]
+[playse buf=0 storage="data1/ボイス/v_min6001.ogg"]
 [cm]
-亾v_min6001亂柳之濑凑亃「哗啦——！七爱，偶尔这样凉快下也不错吧？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哗啦——！七爱，偶尔这样凉快下也不错吧？」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_2_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_3_2_04.png"]
 [layopt layer=2 page=fore left=$c_right top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
 [playbgm storage="data1/音楽/bgm02.ogg"]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_nan6001.ogg"]
 [cm]
-亾v_nan6001亂名波七爱亃「能和大小姐一起玩的话，我什么都愿意，嘿嘿」……还嘿嘿。总觉得名波小姐露出了比平常更年幼的、像少女般的神情啊。
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「能和大小姐一起玩的话，我什么都愿意，嘿嘿」……还嘿嘿。总觉得名波小姐露出了比平常更年幼的、像少女般的神情啊。
 [p]
 [cm]
-七爱和凑是同学，所以也不会不太自然……这是可以被我看见的样子吗。亾v_min6002亂柳之濑凑亃「啊，虽然空调设置的是28度，但是天这么热也是极限了啊。水蒸发的热量也不可小看啊」
+七爱和凑是同学，所以也不会不太自然……这是可以被我看见的样子吗。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6002.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊，虽然空调设置的是28度，但是天这么热也是极限了啊。水蒸发的热量也不可小看啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_0_03"]
+[playse buf=0 storage="data1/ボイス/v_nan6002.ogg"]
 [cm]
-亾v_nan6002亂名波七爱亃「……所以说啊，去二人泳池纳凉就好了，我已经建议过好多次了」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……所以说啊，去二人泳池纳凉就好了，我已经建议过好多次了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
+[playse buf=0 storage="data1/ボイス/v_min6003.ogg"]
 [cm]
-亾v_min6003亂柳之濑凑亃「如果七爱说这话时不会脸红的话，我会考虑的」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「如果七爱说这话时不会脸红的话，我会考虑的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_09.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6003.ogg"]
 [cm]
-亾v_nan6003亂名波七爱亃「如果是和小仓小姐的话，你会同意两个人一起去的吧……？」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「如果是和小仓小姐的话，你会同意两个人一起去的吧……？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_min6004.ogg"]
 [cm]
-亾v_min6004亂柳之濑凑亃「嗯，嘛，嘛……这是因为朝日，怎么说呢……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯，嘛，嘛……这是因为朝日，怎么说呢……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_17.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_17.png"]
 [cm]
 因为是男的啊……能否两个人去泳池这种事，对不知道我男儿身的名波小姐是很难说出口的。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_12.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_12.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6004.ogg"]
 [cm]
-亾v_nan6004亂名波七爱亃「……嗯。我感到了往这边看的视线……犯人在那里」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……嗯。我感到了往这边看的视线……犯人在那里」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_05.png"]
 [cm]
 边说着带点错误语法的话，名波小姐边用手指指向我这边。
-[p]
-[layopt layer=11 page=fore visible=true]
-[layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="effect/僼儔僢僔儏"]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_01.png"]
-[playse storage="data5/効果音/se125.ogg" channel="1"]
-[cm]
-亾v_asa4170亂小仓朝日亃「呃……对、对不起。因为听到了浇水声，所以过来看了看」
-[p]
-[faceimg file="朝日/ASA_F_5_0_15"]
-[stopse channel="1"]
-[cm]
-亾v_min6005亂柳之濑凑亃「哈啊？朝日，不待在露娜的身边好吗？告诉那孩子，当心别得空调病」
 [p]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_3_0_01.png"]
+[playse storage="data5/効果音/se125.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4170.ogg"]
 [cm]
-亾v_asa4171亂小仓朝日亃「没关系，这里的空调是最新式的，会自动调节为最适合大小姐的温度的」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呃……对、对不起。因为听到了浇水声，所以过来看了看」
+[p]
+[faceimg file="朝日/ASA_F_5_0_15"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min6005.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哈啊？朝日，不待在露娜的身边好吗？告诉那孩子，当心别得空调病」
+[p]
+[layopt layer=11 page=fore visible=false]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4171.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没关系，这里的空调是最新式的，会自动调节为最适合大小姐的温度的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min6006.ogg"]
 [cm]
-亾v_min6006亂柳之濑凑亃「如果自动调节到27以下我可受不了，关掉自动挡，要调成手动挡的」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「如果自动调节到27以下我可受不了，关掉自动挡，要调成手动挡的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_05.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6005.ogg"]
 [cm]
-亾v_nan6005亂名波七爱亃「……凑大小姐拿到驾照了吗？如果拿到的话，我和你一起去学校」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……凑大小姐拿到驾照了吗？如果拿到的话，我和你一起去学校」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_min6007.ogg"]
 [cm]
-亾v_min6007亂柳之濑凑亃「在我们老家，没车子跟没脚一样。那个嘛，想一想也觉得有那么回事」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「在我们老家，没车子跟没脚一样。那个嘛，想一想也觉得有那么回事」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_2_07.png"]
 [cm]
 凑都开始说老家的方言了……似乎是热得连改成普通话的力气都没了。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
 [cm]
-……如果是这样，真想让她打起精神呢。说起来，马上就是三伏了。亾v_asa4172亂小仓朝日亃「凑大小姐喜欢鳗鱼吗」
+……如果是这样，真想让她打起精神呢。说起来，马上就是三伏了。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4172.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑大小姐喜欢鳗鱼吗」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min6008.ogg"]
 [cm]
-亾v_min6008亂柳之濑凑亃「鳗、鳗鱼？诶，那是什么啊……难道说是晚上的点心？鳗鱼做的点心？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「鳗、鳗鱼？诶，那是什么啊……难道说是晚上的点心？鳗鱼做的点心？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_19.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_2_19.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6006.ogg"]
 [cm]
-亾v_nan6006亂名波七爱亃「……果然对小仓小姐，能让人看出来有特别重视的倾向啊。好可恨，好可恨」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……果然对小仓小姐，能让人看出来有特别重视的倾向啊。好可恨，好可恨」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4173.ogg"]
 [cm]
-亾v_asa4173亂小仓朝日亃「不、不是这个，是普通的鳗鱼饭之类的。不是说吃鳗鱼对抵抗夏季疲劳有好处的嘛」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不、不是这个，是普通的鳗鱼饭之类的。不是说吃鳗鱼对抵抗夏季疲劳有好处的嘛」
 [p]
 [faceimg file="朝日/ASA_F_5_0_19"]
+[playse buf=0 storage="data1/ボイス/v_min6009.ogg"]
 [cm]
-亾v_min6009亂柳之濑凑亃「什么啊，是这么回事啊。别弄出些让人丢脸的误会啊，都是因为你突然之间说鳗鱼什么的」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「什么啊，是这么回事啊。别弄出些让人丢脸的误会啊，都是因为你突然之间说鳗鱼什么的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_13.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_13.png"]
 [cm]
-若是本来的我的话，『鳗鱼这个词不至于脑补成那样』这种冒昧的话语……当然现在是说不出口的。亾v_nan6007亂名波七爱亃「把鳗鱼放进池子里，让小仓小姐去抓，然后让公馆的各位一起观赏，这主意怎么样……」
+若是本来的我的话，『鳗鱼这个词不至于脑补成那样』这种冒昧的话语……当然现在是说不出口的。
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6007.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「把鳗鱼放进池子里，让小仓小姐去抓，然后让公馆的各位一起观赏，这主意怎么样……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_07.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_07.png"]
+[playse buf=0 storage="data1/ボイス/v_min6010.ogg"]
 [cm]
-亾v_min6010亂柳之濑凑亃「呀啊，湿滑湿滑什么的。虽然这么说。朝日是我们公馆的偶像，大家肯定会拍手喝采的哦——」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「呀啊，湿滑湿滑什么的。虽然这么说。朝日是我们公馆的偶像，大家肯定会拍手喝采的哦——」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_3_0_04.png"]
 [cm]
-唔……有些感觉到了女孩子的连带感，然后我就是疏远感。还没完全成为女孩子的样子，没想到会在这时候体现出来……亾v_asa4174亂小仓朝日亃「那，那个……捉鳗鱼什么的先放一边，要不要喝点水？」
+唔……有些感觉到了女孩子的连带感，然后我就是疏远感。还没完全成为女孩子的样子，没想到会在这时候体现出来……
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4174.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那，那个……捉鳗鱼什么的先放一边，要不要喝点水？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_23"]
+[playse buf=0 storage="data1/ボイス/v_min6011.ogg"]
 [cm]
-亾v_min6011亂柳之濑凑亃「哦，真是贴心啊。但这个不是应该拿到露娜那去的吗？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哦，真是贴心啊。但这个不是应该拿到露娜那去的吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6008.ogg"]
 [cm]
-亾v_nan6008亂名波七爱亃「小仓小姐的话，会再换一次水的吧，冰都融化了」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「小仓小姐的话，会再换一次水的吧，冰都融化了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
 [cm]
-正如名波小姐所说，在这种高温下冰马上就融化了。水瓶里就只剩下些冰渣了。亾v_min6012亂柳之濑凑亃「我们也先休息一下再继续做作业吧，谢谢你来看我们」
+正如名波小姐所说，在这种高温下冰马上就融化了。水瓶里就只剩下些冰渣了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6012.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「我们也先休息一下再继续做作业吧，谢谢你来看我们」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_2_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_3_2_04.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6009.ogg"]
 [cm]
-亾v_nan6009亂名波七爱亃「……仅限这次，算你没来给我们添麻烦。你可要心存感激啊」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……仅限这次，算你没来给我们添麻烦。你可要心存感激啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4175.ogg"]
 [cm]
-亾v_asa4175亂小仓朝日亃「啊哈哈……非常感谢。是，请」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊哈哈……非常感谢。是，请」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
-[playse storage="data5/効果音/se652.ogg" channel="1"]
+[playse storage="data5/効果音/se652.ogg" buf="1"]
 [cm]
-我往两个玻璃杯倒入水，然后递给了凑和七爱。一只手拿着托盘还能这样做，看来还是有必要习惯的。亾v_nan6010亂名波七爱亃「嗯……好喝」
+我往两个玻璃杯倒入水，然后递给了凑和七爱。一只手拿着托盘还能这样做，看来还是有必要习惯的。
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6010.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「嗯……好喝」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
+[playse buf=0 storage="data1/ボイス/v_min6013.ogg"]
 [cm]
-亾v_min6013亂柳之濑凑亃「哈，水在夏天果然是个好东西。这是什么？有点酸啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哈，水在夏天果然是个好东西。这是什么？有点酸啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_14.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_14.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4176.ogg"]
 [cm]
-亾v_asa4176亂小仓朝日亃「稍微放了点盐渍柠檬在里面」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「稍微放了点盐渍柠檬在里面」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min6014.ogg"]
 [cm]
-亾v_min6014亂柳之濑凑亃「这样啊，因为今天流了不少汗啊。真不愧是是朝日，贴心到了一定境界了」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「这样啊，因为今天流了不少汗啊。真不愧是是朝日，贴心到了一定境界了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_10.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_10.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6011.ogg"]
 [cm]
-亾v_nan6011亂名波七爱亃「太过操心的话，脑袋会提前变秃的……不过评价还是认可的」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「太过操心的话，脑袋会提前变秃的……不过评价还是认可的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4177.ogg"]
 [cm]
-亾v_asa4177亂小仓朝日亃「啊、啊哈哈……因为别人说我头发还蛮多的，所以我觉得这种担心是多余的」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊、啊哈哈……因为别人说我头发还蛮多的，所以我觉得这种担心是多余的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]
-但是总戴着假发，还是有点担心啊……虽然不至于很闷热，灭却心头火自凉，但还是不停地流汗。凑和名波小姐连头颈里都是汗，头发粘在一起……这是只有在夏天才能看得到的、让人感到有女性的魅力的瞬间。亾v_min6015亂柳之濑凑亃「咕咕……呼啊。朝日，玻璃杯不够的话用我的……啊」
+但是总戴着假发，还是有点担心啊……虽然不至于很闷热，灭却心头火自凉，但还是不停地流汗。凑和名波小姐连头颈里都是汗，头发粘在一起……这是只有在夏天才能看得到的、让人感到有女性的魅力的瞬间。
 [p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_11.png"]
+[playse buf=0 storage="data1/ボイス/v_min6015.ogg"]
 [cm]
-亾v_asa4178亂小仓朝日亃「不，大小姐用过的玻璃杯，我不敢……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「咕咕……呼啊。朝日，玻璃杯不够的话用我的……啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_17.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_11.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4178.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不，大小姐用过的玻璃杯，我不敢……」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_17.png"]
 [faceimg file="朝日/ASA_F_5_0_18"]
+[playse buf=0 storage="data1/ボイス/v_nan6012.ogg"]
 [cm]
-亾v_nan6012亂名波七爱亃「凑大小姐都这么说了，婆婆妈妈实在是不可理喻。还是说你有这么讨厌吗？」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「凑大小姐都这么说了，婆婆妈妈实在是不可理喻。还是说你有这么讨厌吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_05.png"]
 [cm]
-名波小姐……如果你知道我是男孩子，一定会将这一提案的认可转为对我的怒火吧。正这么想的时候，名波小姐已经往凑的玻璃杯里倒了水了。亾v_min6016亂柳之濑凑亃「……可以哦？你喝吧。这种事太过在意的话反而显得奇怪」
+名波小姐……如果你知道我是男孩子，一定会将这一提案的认可转为对我的怒火吧。正这么想的时候，名波小姐已经往凑的玻璃杯里倒了水了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6016.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……可以哦？你喝吧。这种事太过在意的话反而显得奇怪」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_11.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_11.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4179.ogg"]
 [cm]
-亾v_asa4179亂小仓朝日亃「诶……那、那，我从这侧喝了」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶……那、那，我从这侧喝了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_19"]
 [cm]
-我从名波小姐那里接过托盘，正要在凑的嘴碰过的另一侧喝的时候……亾v_min6017亂柳之濑凑亃「……嘿」
+我从名波小姐那里接过托盘，正要在凑的嘴碰过的另一侧喝的时候……
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6017.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……嘿」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_3_0_15.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_3_0_15.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4180.ogg"]
 [cm]
-亾v_asa4180亂小仓朝日亃「啊……嗯、咕……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……嗯、咕……」
 [p]
 [fx kind="effect" file="effect/effect01" motion="桴偒"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_04.png"]
 [faceimg file="朝日/ASA_F_5_0_21"]
-[playse storage="data5/効果音/se244.ogg" channel="1"]
+[playse storage="data5/効果音/se244.ogg" buf="1"]
 [cm]
-凑在我要喝的一瞬间，把玻璃杯咕噜转了一下。然后，她的嘴唇碰过的地方，我也用嘴唇触碰了上去……凉水直接入喉。亾v_min6018亂柳之濑凑亃「……没、没什么大不了的。刻意从另一侧喝水，没必要这么小心谨慎的……」
+凑在我要喝的一瞬间，把玻璃杯咕噜转了一下。然后，她的嘴唇碰过的地方，我也用嘴唇触碰了上去……凉水直接入喉。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6018.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……没、没什么大不了的。刻意从另一侧喝水，没必要这么小心谨慎的……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_12.png"]
-[stopse channel="1"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_12.png"]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4181.ogg"]
 [cm]
-亾v_asa4181亂小仓朝日亃「是、是……真是非常抱歉，难得大小姐如此照顾……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是、是……真是非常抱歉，难得大小姐如此照顾……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_18"]
+[playse buf=0 storage="data1/ボイス/v_nan6013.ogg"]
 [cm]
-亾v_nan6013亂名波七爱亃「……然后大小姐用我的玻璃杯就完美了」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……然后大小姐用我的玻璃杯就完美了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
+[playse buf=0 storage="data1/ボイス/v_min6019.ogg"]
 [cm]
-亾v_min6019亂柳之濑凑亃「呃、嗯、这个……对了，等老家只剩下一瓶塑料矿泉水时再说吧」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「呃、嗯、这个……对了，等老家只剩下一瓶塑料矿泉水时再说吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_3_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6014.ogg"]
 [cm]
-亾v_nan6014亂名波七爱亃「……不用我嘴唇碰过的玻璃杯喝……虽然是理所当然的，但也感觉内心好空虚」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……不用我嘴唇碰过的玻璃杯喝……虽然是理所当然的，但也感觉内心好空虚」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_min6020.ogg"]
 [cm]
-亾v_min6020亂柳之濑凑亃「啊，朝日喝不就行了，和我间接接吻不就行了嘛」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊，朝日喝不就行了，和我间接接吻不就行了嘛」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_3_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4182.ogg"]
 [cm]
-亾v_asa4182亂小仓朝日亃「诶、那、那个……怎么……名波小姐的心情也要重视啊」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶、那、那个……怎么……名波小姐的心情也要重视啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_34"]
 [cm]
-名波小姐对我（朝日）的事情应该不怎么喜欢……虽然我是这么想的。只是这次，露出不怎么讨厌甚至是不错的表情来了。亾v_nan6015亂名波七爱亃「……不要把我排除在外啊」
+名波小姐对我（朝日）的事情应该不怎么喜欢……虽然我是这么想的。只是这次，露出不怎么讨厌甚至是不错的表情来了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6015.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……不要把我排除在外啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_04.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_04.png"]
 [fx kind="effect" file="effect/effect01" motion="廲徴寕"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 被这种眼神看着，我、我……可以吗。但是凑也没收回自己的话，现在还是友情重要。我用名波小姐嘴唇碰过的玻璃杯，下定决心后喝水……啊啊，做这种事情会原谅我吗。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4183.ogg"]
 [cm]
-亾v_asa4183亂小仓朝日亃「咕……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「咕……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_21"]
+[playse buf=0 storage="data1/ボイス/v_min6021.ogg"]
 [cm]
-亾v_min6021亂柳之濑凑亃「……好喝吗？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……好喝吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_17.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_17.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4184.ogg"]
 [cm]
-亾v_asa4184亂小仓朝日亃「是、是……非常好喝。感谢您，凑大人」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是、是……非常好喝。感谢您，凑大人」
 [p]
 [faceimg file="朝日/ASA_F_5_0_18"]
+[playse buf=0 storage="data1/ボイス/v_nan6016.ogg"]
 [cm]
-亾v_nan6016亂名波七爱亃「……凑大小姐露出了女孩子的表情。虽然本来就是女孩子，但我不是这个意思」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……凑大小姐露出了女孩子的表情。虽然本来就是女孩子，但我不是这个意思」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_11.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_11.png"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_15.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_15.png"]
+[playse buf=0 storage="data1/ボイス/v_min6022.ogg"]
 [cm]
-亾v_min6022亂柳之濑凑亃「没错啊，我这样很正常吧，对吧——朝日」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「没错啊，我这样很正常吧，对吧——朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
 [cm]
 虽这么说，但是凑的脸却微微发红……看上去也很高兴。我想起了和她在童年时相遇的事，还有那时她的天真烂漫，之后如何改变了我的事情。
 [p]
@@ -438,7 +524,7 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [faceimg file="none"]
@@ -450,52 +536,67 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg04a.png"]
-亾v_lun6397亂樱小路露娜亃「……好慢。我还想怎么慢，在玩什么这么开心啊」
+[playse buf=0 storage="data1/ボイス/v_lun6397.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……好慢。我还想怎么慢，在玩什么这么开心啊」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_2_05.png"]
 [playbgm storage="data1/音楽/bgm01.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa4185.ogg"]
 [cm]
-亾v_asa4185亂小仓朝日亃「啊……露、露娜大人，您来找我了吗？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……露、露娜大人，您来找我了吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_15"]
+[playse buf=0 storage="data1/ボイス/v_lun6398.ogg"]
 [cm]
-亾v_lun6398亂樱小路露娜亃「因为觉得我不能外出，所以就炫耀起来了吗……？胆子不小啊，不愧是我看上的女仆」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「因为觉得我不能外出，所以就炫耀起来了吗……？胆子不小啊，不愧是我看上的女仆」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_2_08.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4186.ogg"]
 [cm]
-亾v_asa4186亂小仓朝日亃「真是非常抱歉……我本来是想马上回去的，但是看见凑大人她们浇水的样子，觉得会很凉快」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真是非常抱歉……我本来是想马上回去的，但是看见凑大人她们浇水的样子，觉得会很凉快」
 [p]
 [faceimg file="朝日/ASA_F_5_0_11"]
 [cm]
-正如她所说，我是去玩了，所以确实没什么可辩解的……我低头表示谢罪。亾v_lun6399亂樱小路露娜亃「……并不是觉得我不能外出，所以故意炫耀给我看的吗」
+正如她所说，我是去玩了，所以确实没什么可辩解的……我低头表示谢罪。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6399.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……并不是觉得我不能外出，所以故意炫耀给我看的吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_08.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4187.ogg"]
 [cm]
-亾v_asa4187亂小仓朝日亃「不、不是。绝对没有如此之事！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不、不是。绝对没有如此之事！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
 [cm]
-用同样的话训斥两次……我不由自主地觉得似乎是对露娜做了非常过分的事，必须反省啊。亾v_lun6400亂樱小路露娜亃「是、是吗……啊，抱歉。朝日是不会干这么坏心眼的事情的」
+用同样的话训斥两次……我不由自主地觉得似乎是对露娜做了非常过分的事，必须反省啊。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6400.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「是、是吗……啊，抱歉。朝日是不会干这么坏心眼的事情的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_11.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_11.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6401.ogg"]
 [cm]
-亾v_lun6401亂樱小路露娜亃「……我是担心你会这样顺势到凑她们那里去了，你这混蛋」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……我是担心你会这样顺势到凑她们那里去了，你这混蛋」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_05.png"]
-[playse storage="data5/効果音/se828a.ogg" channel="1" vol="100"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_2_05.png"]
+[playse storage="data5/効果音/se828a.ogg" buf="1" vol="100"]
+[playse buf=0 storage="data11/ボイス/v_asa4188.ogg"]
 [cm]
-亾v_asa4188亂小仓朝日亃「唔……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「唔……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_19"]
 [cm]
@@ -503,106 +604,127 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_2_18.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_2_18.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6402.ogg"]
 [cm]
-亾v_lun6402亂樱小路露娜亃「啊，算了，既然我也出来了，那就稍微休息一下吧，等一会儿再回去就好了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊，算了，既然我也出来了，那就稍微休息一下吧，等一会儿再回去就好了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_3_0_00.png"]
-[stopse channel="1"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_00.png"]
+[stopse buf="1"]
 [cm]
 露娜大人边说边把我准备的水一口喝完，然后上了二楼，似乎是回房间休息去了。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-……怎么办，跟上去比较好吗。正在思考时……感觉头的右后方被什么东西粘住了。亾v_min6023亂柳之濑凑亃「小游，刚才对露娜动心了吧」
+……怎么办，跟上去比较好吗。正在思考时……感觉头的右后方被什么东西粘住了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6023.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「小游，刚才对露娜动心了吧」
 [p]
 [layopt layer=1 page=fore left=$right top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
 [stopbgm]
+[playse buf=0 storage="data11/ボイス/v_asa4189.ogg"]
 [cm]
-亾v_asa4189亂小仓朝日亃「诶……没、没这回事哦。凑，难道你一直在看吗？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶……没、没这回事哦。凑，难道你一直在看吗？」
 [p]
 [fx kind="effect" motion="墶梙傟"]
 [faceimg file="朝日/ASA_F_5_0_35"]
 [playbgm storage="data1/音楽/bgm20.ogg"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
-既然称呼我为小游，也就是说名波小姐不在这里……是先回房间了吗。亾v_min6024亂柳之濑凑亃「而且露娜很可爱，想继续跟着她是吧」
+既然称呼我为小游，也就是说名波小姐不在这里……是先回房间了吗。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6024.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「而且露娜很可爱，想继续跟着她是吧」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_05.png"]
-[stopse channel="1"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_05.png"]
+[stopse buf="1"]
 [fx kind="effect" file="effect/effect01" motion="廲徴寕"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4190.ogg"]
 [cm]
-亾v_asa4190亂小仓朝日亃「唔……并、并不是因为可爱啊。因为[ruby text="僕"]我是露娜大人的仆人啊……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「唔……并、并不是因为可爱啊。因为[ruby text="僕"]我是露娜大人的仆人啊……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_27"]
+[playse buf=0 storage="data1/ボイス/v_min6025.ogg"]
 [cm]
-亾v_min6025亂柳之濑凑亃「啊，你说了[ruby text="僕"]我了。如果让谁听到会暴露的哦？稍微注意点啊，小朝日」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊，你说了[ruby text="僕"]我了。如果让谁听到会暴露的哦？稍微注意点啊，小朝日」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_2_05.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4191.ogg"]
 [cm]
-亾v_asa4191亂小仓朝日亃「唔……怎么了凑，刚才心情还不错的」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「唔……怎么了凑，刚才心情还不错的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
 [faceimg file="朝日/ASA_F_5_0_12"]
 [cm]
 我问出口的时候，凑红着脸看向别处。回想起小的时候，她闹脾气也是这种感觉。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_12.png"]
-[stopse channel="1"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_12.png"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min6026.ogg"]
 [cm]
-亾v_min6026亂柳之濑凑亃「……如果想去露娜那里的话，就给我付心动税作为买路钱吧」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……如果想去露娜那里的话，就给我付心动税作为买路钱吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_11.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_11.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4192.ogg"]
 [cm]
-亾v_asa4192亂小仓朝日亃「心、心动税……税？这东西照什么标准征收的啊？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「心、心动税……税？这东西照什么标准征收的啊？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
+[playse buf=0 storage="data1/ボイス/v_min6027.ogg"]
 [cm]
-亾v_min6027亂柳之濑凑亃「被我看到露娜让你心动一次，就给我5分钱。消费税现在也收百分之5了，应该不算太高吧」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「被我看到露娜让你心动一次，就给我5分钱。消费税现在也收百分之5了，应该不算太高吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_12.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_12.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4193.ogg"]
 [cm]
-亾v_asa4193亂小仓朝日亃「5分……这应该没问题。露娜大人正在房间里休息呢」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「5分……这应该没问题。露娜大人正在房间里休息呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min6028.ogg"]
 [cm]
-亾v_min6028亂柳之濑凑亃「那、那……看看我的设计吧。因为还没完成，所以想要听一些建议什么的……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「那、那……看看我的设计吧。因为还没完成，所以想要听一些建议什么的……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_14.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_14.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4194.ogg"]
 [cm]
-亾v_asa4194亂小仓朝日亃「嗯，行啊。虽然我的建议或许比不过露娜大人她们……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯，行啊。虽然我的建议或许比不过露娜大人她们……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
+[playse buf=0 storage="data1/ボイス/v_min6029.ogg"]
 [cm]
-亾v_min6029亂柳之濑凑亃「……嗯嗯，还是算了。小游，到露娜那里去吧」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……嗯嗯，还是算了。小游，到露娜那里去吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
 [stopbgm]
+[playse buf=0 storage="data11/ボイス/v_asa4195.ogg"]
 [cm]
-亾v_asa4195亂小仓朝日亃「……凑，不需要我帮忙了吗？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……凑，不需要我帮忙了吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [cm]
@@ -610,215 +732,256 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
+[playse buf=0 storage="data1/ボイス/v_min6030.ogg"]
 [cm]
-亾v_min6030亂柳之濑凑亃「呀，现在才发现。我觉得这是一条真理……小游，你想听吗？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「呀，现在才发现。我觉得这是一条真理……小游，你想听吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_13.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_13.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa4196.ogg"]
 [cm]
-亾v_asa4196亂小仓朝日亃「嗯。什么真理？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯。什么真理？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
+[playse buf=0 storage="data1/ボイス/v_min6031.ogg"]
 [cm]
-亾v_min6031亂柳之濑凑亃「恋爱中的少女很烦人的，如果小游你觉得我烦人，我可是会受不少伤的哦」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「恋爱中的少女很烦人的，如果小游你觉得我烦人，我可是会受不少伤的哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_18.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_18.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4197.ogg"]
 [cm]
-亾v_asa4197亂小仓朝日亃「没、没这回事。我完全没这么想过……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没、没这回事。我完全没这么想过……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_10"]
+[playse buf=0 storage="data11/ボイス/v_asa4198.ogg"]
 [cm]
-亾v_asa4198亂小仓朝日亃「虽然我说过露娜很引人注目，那个……刚才凑的可爱，也是不输给她的」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「虽然我说过露娜很引人注目，那个……刚才凑的可爱，也是不输给她的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_20"]
+[playse buf=0 storage="data1/ボイス/v_min6032.ogg"]
 [cm]
-亾v_min6032亂柳之濑凑亃「哈哇啊！？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哈哇啊！？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_17.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_17.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4199.ogg"]
 [cm]
-亾v_asa4199亂小仓朝日亃「哈、哈哇啊？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈、哈哇啊？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
 [cm]
 凑的手按着胸前心脏的地方全身颤抖着……我刚才，说了什么不得了的话了吗。
 [p]
+[playse buf=0 storage="data1/ボイス/v_min6033.ogg"]
 [cm]
-亾v_min6033亂柳之濑凑亃「哈啊，哈啊……还，还以为会死了。小游，这话不要突然说出口啊。我会死的」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哈啊，哈啊……还，还以为会死了。小游，这话不要突然说出口啊。我会死的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_18.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_18.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4200.ogg"]
 [cm]
-亾v_asa4200亂小仓朝日亃「你、你可别死啊，深呼吸冷静一下」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「你、你可别死啊，深呼吸冷静一下」
 [p]
 [faceimg file="朝日/ASA_F_5_0_15"]
+[playse buf=0 storage="data1/ボイス/v_min6034.ogg"]
 [cm]
-亾v_min6034亂柳之濑凑亃「嘶……哈……那、那这就当成心动税吧。喂，再说一次吧？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嘶……哈……那、那这就当成心动税吧。喂，再说一次吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_11.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_11.png"]
 [cm]
-是不是……不是要死掉……而是高兴地要死掉啊。呃，我怎么会有这种自居高处的想法……这种事情真不好啊。亾v_asa4201亂小仓朝日亃「是、是这样吗……对不起，我刚意识到，这是很难为情的啊」
+是不是……不是要死掉……而是高兴地要死掉啊。呃，我怎么会有这种自居高处的想法……这种事情真不好啊。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4201.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是、是这样吗……对不起，我刚意识到，这是很难为情的啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_22"]
+[playse buf=0 storage="data1/ボイス/v_min6035.ogg"]
 [cm]
-亾v_min6035亂柳之濑凑亃「诶……刚那是没想太多就说的吗？那、对露娜大人也说这些没想太多的话吗。什么可爱啊，喜欢你啊，爱你啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶……刚那是没想太多就说的吗？那、对露娜大人也说这些没想太多的话吗。什么可爱啊，喜欢你啊，爱你啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_18.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_18.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4202.ogg"]
 [cm]
-亾v_asa4202亂小仓朝日亃「没、没说过没说过……啊，但是『喜欢你』好像说过吧」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没、没说过没说过……啊，但是『喜欢你』好像说过吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_31"]
+[playse buf=0 storage="data1/ボイス/v_min6036.ogg"]
 [cm]
-亾v_min6036亂柳之濑凑亃「……诶？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……诶？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_07.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4203.ogg"]
 [cm]
-亾v_asa4203亂小仓朝日亃「不、不是不是！不是你想的那个意思……那个，不是恋爱的意思……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不、不是不是！不是你想的那个意思……那个，不是恋爱的意思……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_33"]
+[playse buf=0 storage="data1/ボイス/v_min6037.ogg"]
 [cm]
-亾v_min6037亂柳之濑凑亃「诶……不是恋爱，也会说喜欢的吗。小游的喜欢原来这么不值钱啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶……不是恋爱，也会说喜欢的吗。小游的喜欢原来这么不值钱啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_15.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_15.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4204.ogg"]
 [cm]
-亾v_asa4204亂小仓朝日亃「嗯……凑不是也很喜欢露娜大人的吗？尤希尔大人和瑞穂大人也很喜欢吧」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯……凑不是也很喜欢露娜大人的吗？尤希尔大人和瑞穂大人也很喜欢吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_22"]
+[playse buf=0 storage="data1/ボイス/v_min6038.ogg"]
 [cm]
-亾v_min6038亂柳之濑凑亃「虽然是这样……啊。那，小游对我……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「虽然是这样……啊。那，小游对我……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_17.png"]
-[playse storage="data5/効果音/se828.ogg" channel="1" loop="true"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_17.png"]
+[playse storage="data5/効果音/se828.ogg" buf="1" loop="true"]
 [cm]
 这、这么说来我也不否定……根据这个流程，现在应该是『我也很是喜欢凑的啊』这种话吧……
 [p]
-[playse storage="拵丒僙儈02乮暋悢乯" channel="2" vol="25" loop="true"]
+[playse storage="拵・僙儈02（暋悢）" buf="2" vol="25" loop="true"]
 [cm]
-当我寻找合适的话语的时候，窗外传来了蝉鸣声。两人只是互相注视着时间在慢慢流逝。……事情变成了这样，契机是因为这件事吗。凑的瞳孔中映着我，我的瞳孔中同样映着她的样子……亾v_nan6017亂名波七爱亃「……凑大小姐，你在这里啊」
+当我寻找合适的话语的时候，窗外传来了蝉鸣声。两人只是互相注视着时间在慢慢流逝。……事情变成了这样，契机是因为这件事吗。凑的瞳孔中映着我，我的瞳孔中同样映着她的样子……
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6017.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……凑大小姐，你在这里啊」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_03"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
+[playse buf=0 storage="data1/ボイス/v_min6039.ogg"]
 [cm]
-亾v_min6039亂柳之濑凑亃「睫睫睫毛爆炸——！我弹！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「睫睫睫毛爆炸——！我弹！」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_l_3_0_18.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_3_0_18.png"]
 [playbgm storage="data1/音楽/bgm20.ogg"]
 [fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏揰柵2"]
-[stopse channel="2"]
-[playse storage="data5/効果音/se108.ogg" channel="1"]
+[stopse buf="2"]
+[playse storage="data5/効果音/se108.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4205.ogg"]
 [cm]
-亾v_asa4205亂小仓朝日亃「哈噗！凑、凑……大小姐，好痛啊……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈噗！凑、凑……大小姐，好痛啊……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_14"]
+[playse buf=0 storage="data1/ボイス/v_min6040.ogg"]
 [cm]
-亾v_min6040亂柳之濑凑亃「啊，抱歉抱歉，刚才想试试刚想出的新技能到底威力如何——」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊，抱歉抱歉，刚才想试试刚想出的新技能到底威力如何——」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
 [layopt layer=2 page=fore left=$right top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6018.ogg"]
 [cm]
-亾v_nan6018亂名波七爱亃「……睫睫睫毛爆炸——？」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……睫睫睫毛爆炸——？」
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_min6041.ogg"]
 [cm]
-亾v_min6041亂柳之濑凑亃「诶，这是……那个啦，朝日睫毛太长了，所以是抵抗心产生的招式……这样说明可以吗？」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_17.png"]
-[cm]
-亾v_nan6019亂名波七爱亃「大小姐这么说的话，七爱听从。只要大小姐说，乌龟就比兔子跑得快，蚱蜢就比蚂蚁工作还勤奋」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶，这是……那个啦，朝日睫毛太长了，所以是抵抗心产生的招式……这样说明可以吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_1_13.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_17.png"]
+[playse buf=0 storage="data1/ボイス/v_nan6019.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「大小姐这么说的话，七爱听从。只要大小姐说，乌龟就比兔子跑得快，蚱蜢就比蚂蚁工作还勤奋」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_1_13.png"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_05.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4206.ogg"]
 [cm]
-亾v_asa4206亂小仓朝日亃「我觉得凑大小姐的睫毛，也很长的啊」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我觉得凑大小姐的睫毛，也很长的啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
+[playse buf=0 storage="data1/ボイス/v_min6042.ogg"]
 [cm]
-亾v_min6042亂柳之濑凑亃「骗人，不用假睫毛根本比不过朝日。朝日，是天然的长长的翘睫毛啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「骗人，不用假睫毛根本比不过朝日。朝日，是天然的长长的翘睫毛啊」
 [p]
 [layopt layer=1 page=fore left=$c_left top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_05.png"]
 [cm]
-母亲的睫毛也很长，是能出演歌剧的美人……凑说的，不见得有什么不对。亾v_nan6020亂名波七爱亃「……小仓小姐穿一次男装试试？宝冢歌剧团里的男演员（注：宝冢歌剧团是1914年（大正三年）由日本阪急企业创始人小林一三创立的大型歌舞剧团，本部位于兵库县宝冢市的宝冢大剧场，团员全部为未婚的女性）」
+母亲的睫毛也很长，是能出演歌剧的美人……凑说的，不见得有什么不对。
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6020.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……小仓小姐穿一次男装试试？宝冢歌剧团里的男演员（注：宝冢歌剧团是1914年（大正三年）由日本阪急企业创始人小林一三创立的大型歌舞剧团，本部位于兵库县宝冢市的宝冢大剧场，团员全部为未婚的女性）」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
 [fx kind="effect" file="effect/effect01" motion="廲徴寕"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4207.ogg"]
 [cm]
-亾v_asa4207亂小仓朝日亃「诶……不不，不行啊我，这种完全不适合的啦」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶……不不，不行啊我，这种完全不适合的啦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_13.png"]
 [faceimg file="朝日/ASA_F_5_0_10"]
+[playse buf=0 storage="data1/ボイス/v_nan6021.ogg"]
 [cm]
-亾v_nan6021亂名波七爱亃「只是玩笑，不用这么动摇吧……没想到你如此讨厌男人啊」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「只是玩笑，不用这么动摇吧……没想到你如此讨厌男人啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_min6043.ogg"]
 [cm]
-亾v_min6043亂柳之濑凑亃「讨厌男人呢……嘛，大概是这么回事吧。你没有那方面兴趣的吧？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「讨厌男人呢……嘛，大概是这么回事吧。你没有那方面兴趣的吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_3_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_2_02.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4208.ogg"]
 [cm]
-亾v_asa4208亂小仓朝日亃「您、您所说的话的意思，我不太能……啊，太过分了。还笑」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「您、您所说的话的意思，我不太能……啊，太过分了。还笑」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_3_2_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_3_2_04.png"]
 [faceimg file="朝日/ASA_F_5_0_11"]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
 看着惊慌失措的我，凑开心地笑着……真是爱恶作剧的孩子。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_00.png"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [faceimg file="none"]
@@ -847,168 +1010,216 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg31c.png"]
-亾v_sbj6007亂萨莎亃「鳗鱼……第一眼看的时候真是不想吃，还是相当不错啊」
+[playse buf=0 storage="data1/ボイス/v_sbj6007.ogg"]
+[font size=20 color=0xffffff]【萨莎】[resetfont][r]「鳗鱼……第一眼看的时候真是不想吃，还是相当不错啊」
 [p]
 [msgshow]
 [faceimg file="サーシャ/SBJ_F_0_0_00"]
+[playse buf=0 storage="data1/ボイス/v_ufj6383.ogg"]
 [cm]
-亾v_ufj6383亂尤希尔亃「鳗鱼，到底是什么东西的说？身体这么长还扭来扭去的，无法相信这是魚啊」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「鳗鱼，到底是什么东西的说？身体这么长还扭来扭去的，无法相信这是魚啊」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_03"]
+[playse buf=0 storage="data1/ボイス/v_min6044.ogg"]
 [cm]
-亾v_min6044亂柳之濑凑亃「长长滑滑的东西别的还有好多哦？星鳗啊，泥鳅啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「长长滑滑的东西别的还有好多哦？星鳗啊，泥鳅啊」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_0_00"]
+[playse buf=0 storage="data1/ボイス/v_lun6403.ogg"]
 [cm]
-亾v_lun6403亂樱小路露娜亃「星鳗还勉强可以，泥鳅就算了……看上去就一股泥土臭」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「星鳗还勉强可以，泥鳅就算了……看上去就一股泥土臭」
 [p]
 [faceimg file="ルナ/LUN_F_3_0_08"]
+[playse buf=0 storage="data1/ボイス/v_miz6001.ogg"]
 [cm]
-亾v_miz6001亂花之宮瑞穂亃「虽然确实有这种感觉，但也不尽如此啊。很有营养啊，夏天不是最合适的时候吗」
+[font size=20 color=0xffffff]【花之宮瑞穂】[resetfont][r]「虽然确实有这种感觉，但也不尽如此啊。很有营养啊，夏天不是最合适的时候吗」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_3_2_04"]
+[playse buf=0 storage="data11/ボイス/v_asa4209.ogg"]
 [cm]
-亾v_asa4209亂小仓朝日亃「下次做个食材是泥鳅的柳川锅吧，因为要做尝试，所以会加其他的食材进去的」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「下次做个食材是泥鳅的柳川锅吧，因为要做尝试，所以会加其他的食材进去的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
+[playse buf=0 storage="data1/ボイス/v_yat6002.ogg"]
 [cm]
-亾v_yat6002亂山吹八千代亃「没错……露娜大人，不管怎样都不愿意享用，总不是个事吧」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「没错……露娜大人，不管怎样都不愿意享用，总不是个事吧」
 [p]
 [faceimg file="山吹八千代/YAT_F_0_0_00"]
 [layopt layer=4 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_ufj6384.ogg"]
 [cm]
-亾v_ufj6384亂尤希尔亃「也就是说，只要吃了这个叫柳川的东西就算我赢了的说吗。这样的话，那就无论如何也不能逃避了」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「也就是说，只要吃了这个叫柳川的东西就算我赢了的说吗。这样的话，那就无论如何也不能逃避了」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_1_05"]
+[playse buf=0 storage="data1/ボイス/v_lun6404.ogg"]
 [cm]
-亾v_lun6404亂樱小路露娜亃「只不过能吃一些奇怪的鱼就很了不起吗？那你就去吃臭咸干鱼和和鳐鱼吧」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「只不过能吃一些奇怪的鱼就很了不起吗？那你就去吃臭咸干鱼和和鳐鱼吧」
 [p]
 [faceimg file="ルナ/LUN_F_3_0_03"]
+[playse buf=0 storage="data1/ボイス/v_nan6022.ogg"]
 [cm]
-亾v_nan6022亂名波七爱亃「臭咸干鱼……只有那个是不推荐外国人吃的啊。您几位倒是还可以」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「臭咸干鱼……只有那个是不推荐外国人吃的啊。您几位倒是还可以」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_04"]
+[playse buf=0 storage="data1/ボイス/v_sbj6008.ogg"]
 [cm]
-亾v_sbj6008亂萨莎亃「我也是听说过的，是和蓝芝士一起被并称为臭食物的代表的吧？放进嘴里可是需要勇气的哦（蓝芝士：一种利用霉菌将奶酪发酵而制成的食品，因有漂亮的蓝色花纹而得名）」
+[font size=20 color=0xffffff]【萨莎】[resetfont][r]「我也是听说过的，是和蓝芝士一起被并称为臭食物的代表的吧？放进嘴里可是需要勇气的哦（蓝芝士：一种利用霉菌将奶酪发酵而制成的食品，因有漂亮的蓝色花纹而得名）」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_00"]
+[playse buf=0 storage="data1/ボイス/v_hok6001.ogg"]
 [cm]
-亾v_hok6001亂杉村北斗亃「只有发酵食品，我周游了世界也没法接受……特别是加拿大的爱斯基摩人做的基维雅克这种食物……呃，对于吃不了的自己表示很丢脸（注：基维亚克，一种将小海雀放入海豹皮中发酵而成的食物）」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「只有发酵食品，我周游了世界也没法接受……特别是加拿大的爱斯基摩人做的基维雅克这种食物……呃，对于吃不了的自己表示很丢脸（注：基维亚克，一种将小海雀放入海豹皮中发酵而成的食物）」
 [p]
 [faceimg file="北斗/HOK_F_0_0_05"]
+[playse buf=0 storage="data11/ボイス/v_asa4210.ogg"]
 [cm]
-亾v_asa4210亂小仓朝日亃「发酵食物的保存效果很好，什么都能吃的话应该没什么不好。非常时期吃不了Marmite（马麦酱）可是性命攸关的啊」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「发酵食物的保存效果很好，什么都能吃的话应该没什么不好。非常时期吃不了Marmite（马麦酱）可是性命攸关的啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_lun6405.ogg"]
 [cm]
-亾v_lun6405亂樱小路露娜亃「……倒是很自然地出现了没听过的单词呢，什么东西？Marmite？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……倒是很自然地出现了没听过的单词呢，什么东西？Marmite？」
 [p]
 [faceimg file="ルナ/LUN_F_3_0_02"]
 [fx kind="effect" file="effect/effect01" motion="墶徴寕"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
-啊……对、对了，大家都不知道Marmite吧……很有特色的发酵食品，不过是涂在面包上吃的。（注：Marmite，马麦酱，一种产自英国的用酵母菌发酵而成的酱类食品）亾v_sbj6009亂萨莎亃「……似乎是经历了相当波澜壮阔的人生啊，朝日小姐。嘛，这些话还是以后再听你叙述吧」
+啊……对、对了，大家都不知道Marmite吧……很有特色的发酵食品，不过是涂在面包上吃的。（注：Marmite，马麦酱，一种产自英国的用酵母菌发酵而成的酱类食品）
+[p]
+[playse buf=0 storage="data1/ボイス/v_sbj6009.ogg"]
+[cm]
+[font size=20 color=0xffffff]【萨莎】[resetfont][r]「……似乎是经历了相当波澜壮阔的人生啊，朝日小姐。嘛，这些话还是以后再听你叙述吧」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_03"]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4211.ogg"]
 [cm]
-亾v_asa4211亂小仓朝日亃「是、是……维生素丰富，对健康非常好」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是、是……维生素丰富，对健康非常好」
 [p]
 [faceimg file="朝日/ASA_F_5_0_20"]
+[playse buf=0 storage="data1/ボイス/v_lun6406.ogg"]
 [cm]
-亾v_lun6406亂樱小路露娜亃「吃鳗鱼不就够了吗？维生素A丰富，对于缓解视疲劳很有用啊」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「吃鳗鱼不就够了吗？维生素A丰富，对于缓解视疲劳很有用啊」
 [p]
 [faceimg file="ルナ/LUN_F_3_0_03"]
+[playse buf=0 storage="data1/ボイス/v_min6045.ogg"]
 [cm]
-亾v_min6045亂柳之濑凑亃「是吗，你都想到这里了吗……为了能拜见明日的朝日，也多亏了这鳗鱼大人了啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「是吗，你都想到这里了吗……为了能拜见明日的朝日，也多亏了这鳗鱼大人了啊」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_2_04"]
+[playse buf=0 storage="data1/ボイス/v_nan6023.ogg"]
 [cm]
-亾v_nan6023亂名波七爱亃「……不要一语双关地说拜见小仓朝日」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……不要一语双关地说拜见小仓朝日」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_04"]
 [cm]
-名波小姐这么说的时候，我注意到凑发着怪腔，朝向我作揖……好害羞啊。亾v_ufj6385亂尤希尔亃「在我们忙于自己的设计的时候，朝日和凑的友情也加深了啊……」
+名波小姐这么说的时候，我注意到凑发着怪腔，朝向我作揖……好害羞啊。
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj6385.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「在我们忙于自己的设计的时候，朝日和凑的友情也加深了啊……」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_1_01"]
+[playse buf=0 storage="data1/ボイス/v_lun6407.ogg"]
 [cm]
-亾v_lun6407亂樱小路露娜亃「真的啊。我注意到的时候，在庭院里互相泼水呀呀呜呼地玩耍着不是吗」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「真的啊。我注意到的时候，在庭院里互相泼水呀呀呜呼地玩耍着不是吗」
 [p]
 [faceimg file="ルナ/LUN_F_3_0_01"]
+[playse buf=0 storage="data1/ボイス/v_nan6024.ogg"]
 [cm]
-亾v_nan6024亂名波七爱亃「小仓小姐没做这种事情。泼水玩的，是我和凑大小姐」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「小仓小姐没做这种事情。泼水玩的，是我和凑大小姐」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_07"]
+[playse buf=0 storage="data1/ボイス/v_min6046.ogg"]
 [cm]
-亾v_min6046亂柳之濑凑亃「今天这么热，唤起童心互相泼水还是可以原谅的吧。刚泼上水也很快就干了的」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「今天这么热，唤起童心互相泼水还是可以原谅的吧。刚泼上水也很快就干了的」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_0_00"]
+[playse buf=0 storage="data1/ボイス/v_yat6003.ogg"]
 [cm]
-亾v_yat6003亂山吹八千代亃「多亏大小姐们，午后开始变凉快了。其他的女仆也不知不觉开始互相推荐说要洒水了」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「多亏大小姐们，午后开始变凉快了。其他的女仆也不知不觉开始互相推荐说要洒水了」
 [p]
 [faceimg file="山吹八千代/YAT_F_0_0_04"]
+[playse buf=0 storage="data1/ボイス/v_yat6004.ogg"]
 [cm]
-亾v_yat6004亂山吹八千代亃「……话说回来，小仓小姐，有什么能代替鳗鱼的吗？尤希尔大人的食盒都空了」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「……话说回来，小仓小姐，有什么能代替鳗鱼的吗？尤希尔大人的食盒都空了」
 [p]
 [faceimg file="山吹八千代/YAT_F_0_0_00"]
+[playse buf=0 storage="data1/ボイス/v_ufj6386.ogg"]
 [cm]
-亾v_ufj6386亂尤希尔亃「好久没有这么有食欲了……这就是鳗鱼的魔力的说吗。不愧是能成为电影题材的东西啊」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「好久没有这么有食欲了……这就是鳗鱼的魔力的说吗。不愧是能成为电影题材的东西啊」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_1_05"]
 [cm]
-是啊……的确如此，有带这名字的电影在戛纳电影节获过奖，不过是在我懂事之前的事了。（注：1997年日本导演今村昌平执导的电影《鳗鱼》荣获了第50届戛纳电影节的金棕榈奖）亾v_ufj6387亂尤希尔亃「然后……还有别的吗？我寄宿这里，下道菜你可以慢慢来」
+是啊……的确如此，有带这名字的电影在戛纳电影节获过奖，不过是在我懂事之前的事了。（注：1997年日本导演今村昌平执导的电影《鳗鱼》荣获了第50届戛纳电影节的金棕榈奖）
+[p]
+[playse buf=0 storage="data1/ボイス/v_ufj6387.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「然后……还有别的吗？我寄宿这里，下道菜你可以慢慢来」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_00"]
+[playse buf=0 storage="data1/ボイス/v_miz6002.ogg"]
 [cm]
-亾v_miz6002亂花之宮瑞穂亃「嘛啊……尤希，已经习惯用日本的客套话了。日语说得如此流利，何时归化日本都没问题的」
+[font size=20 color=0xffffff]【花之宮瑞穂】[resetfont][r]「嘛啊……尤希，已经习惯用日本的客套话了。日语说得如此流利，何时归化日本都没问题的」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_3_1_04"]
+[playse buf=0 storage="data1/ボイス/v_sbj6010.ogg"]
 [cm]
-亾v_sbj6010亂萨莎亃「如果大小姐归化的话，那时就需要有个日本名字了……」
+[font size=20 color=0xffffff]【萨莎】[resetfont][r]「如果大小姐归化的话，那时就需要有个日本名字了……」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_00"]
+[playse buf=0 storage="data1/ボイス/v_lun6408.ogg"]
 [cm]
-亾v_lun6408亂樱小路露娜亃「古川百合子不就行了吗。尤希的名字，百合的印象很强啊」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「古川百合子不就行了吗。尤希的名字，百合的印象很强啊」
 [p]
 [faceimg file="ルナ/LUN_F_3_2_09"]
+[playse buf=0 storage="data1/ボイス/v_ufj6388.ogg"]
 [cm]
-亾v_ufj6388亂尤希尔亃「想不到提了一个普通的名字啊……没有特别引人注目的地方啊，没有更加华丽点的名字吗？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「想不到提了一个普通的名字啊……没有特别引人注目的地方啊，没有更加华丽点的名字吗？」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_08"]
+[playse buf=0 storage="data1/ボイス/v_min6047.ogg"]
 [cm]
-亾v_min6047亂柳之濑凑亃「……我想了想，古川百合子不是很好吗？很适合尤希的名字啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……我想了想，古川百合子不是很好吗？很适合尤希的名字啊」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_0_03"]
+[playse buf=0 storage="data1/ボイス/v_nan6025.ogg"]
 [cm]
-亾v_nan6025亂名波七爱亃「很像是彻底无视瑞士人的露娜大人的样子」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「很像是彻底无视瑞士人的露娜大人的样子」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_00"]
+[playse buf=0 storage="data1/ボイス/v_yat6005.ogg"]
 [cm]
-亾v_yat6005亂山吹八千代亃「『彻底无视』之类的话请不要说了，请别让我感觉到存在这样的代沟」
+[font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「『彻底无视』之类的话请不要说了，请别让我感觉到存在这样的代沟」
 [p]
 [faceimg file="山吹八千代/YAT_F_0_0_06"]
+[playse buf=0 storage="data1/ボイス/v_hok6002.ogg"]
 [cm]
-亾v_hok6002亂杉村北斗亃「女仆长的意思我很清楚，我不久前走在路上，也被年轻人乱用词语搅得头痛」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「女仆长的意思我很清楚，我不久前走在路上，也被年轻人乱用词语搅得头痛」
 [p]
 [faceimg file="北斗/HOK_F_0_0_06"]
+[playse buf=0 storage="data1/ボイス/v_ufj6389.ogg"]
 [cm]
-亾v_ufj6389亂尤希尔亃「嘛，虽然日语很在行，但是没有归化日本的计划。找到了好的日本人的话，就另当别论了」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嘛，虽然日语很在行，但是没有归化日本的计划。找到了好的日本人的话，就另当别论了」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_1_01"]
+[playse buf=0 storage="data1/ボイス/v_miz6003.ogg"]
 [cm]
-亾v_miz6003亂花之宮瑞穂亃「说的也是，忽然说了这些真是抱歉。瑞士也是很不错的国家啊」
+[font size=20 color=0xffffff]【花之宮瑞穂】[resetfont][r]「说的也是，忽然说了这些真是抱歉。瑞士也是很不错的国家啊」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_3_0_03"]
+[playse buf=0 storage="data1/ボイス/v_min6048.ogg"]
 [cm]
-亾v_min6048亂柳之濑凑亃「虽然说老家那里，大家一起去可能会有点不好意思，可还是想去一次。因为是尤希的国家」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「虽然说老家那里，大家一起去可能会有点不好意思，可还是想去一次。因为是尤希的国家」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_0_04"]
+[playse buf=0 storage="data1/ボイス/v_ufj6390.ogg"]
 [cm]
-亾v_ufj6390亂尤希尔亃「……你这么说的话，说不定哪天就去了呢。不是到我的老家，而是当成观光旅游怎么样」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「……你这么说的话，说不定哪天就去了呢。不是到我的老家，而是当成观光旅游怎么样」
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_00"]
 [cm]
@@ -1023,38 +1234,43 @@
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm01.ogg"]
+[playse buf=0 storage="data1/ボイス/v_lun6409.ogg"]
 [cm]
-亾v_lun6409亂樱小路露娜亃「你差不多可以回去了，因为我要琢磨到让自己满意为止」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你差不多可以回去了，因为我要琢磨到让自己满意为止」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4212.ogg"]
 [cm]
-亾v_asa4212亂小仓朝日亃「不……恕我提出过分的请求，主人做重要决定之时，如果不在身边是很寂寞的」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不……恕我提出过分的请求，主人做重要决定之时，如果不在身边是很寂寞的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
+[playse buf=0 storage="data1/ボイス/v_lun6410.ogg"]
 [cm]
-亾v_lun6410亂樱小路露娜亃「还真不是女仆会说的话啊……呵呵。算了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「还真不是女仆会说的话啊……呵呵。算了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6411.ogg"]
 [cm]
-亾v_lun6411亂樱小路露娜亃「……去重新泡杯红茶。不要加冰块，不然身体会冷的」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……去重新泡杯红茶。不要加冰块，不然身体会冷的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4213.ogg"]
 [cm]
-亾v_asa4213亂小仓朝日亃「遵命」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「遵命」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -1063,105 +1279,131 @@
 [p]
 [msgshow]
 [cm]
-当然这样太烫了，有必要晾凉了后再拿去。如果泡太久的话，咖啡因会太浓导致失眠，必须要在边上看着。亾v_min6049亂柳之濑凑亃「我还在想怎么会有红茶的香味……朝日，还没睡吗？在露娜的房间里帮忙？」
+当然这样太烫了，有必要晾凉了后再拿去。如果泡太久的话，咖啡因会太浓导致失眠，必须要在边上看着。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6049.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「我还在想怎么会有红茶的香味……朝日，还没睡吗？在露娜的房间里帮忙？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_2_00.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa4214.ogg"]
 [cm]
-亾v_asa4214亂小仓朝日亃「嗯，距离比赛的时间不多了。露娜大人已经决定选哪幅画了，正在上色中」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯，距离比赛的时间不多了。露娜大人已经决定选哪幅画了，正在上色中」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min6050.ogg"]
 [cm]
-亾v_min6050亂柳之濑凑亃「这样啊……虽然我觉得已经力所能及了。果然是那个啊，学习得还不够」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「这样啊……虽然我觉得已经力所能及了。果然是那个啊，学习得还不够」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_min6051.ogg"]
 [cm]
-亾v_min6051亂柳之濑凑亃「事先说了这种话，我觉得实在是不好意思……啊。对不起」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「事先说了这种话，我觉得实在是不好意思……啊。对不起」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_2_03.png"]
 [cm]
 凑本来就没打算这么说吧……但是，看见我就脱口而出了。总是很精神的她，现在稍微有点消沉。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
 [cm]
-我也是看到露娜大人她们的作品……只能『哇啊』地赞叹一下。因为，这是与我所憧憬的设计毫不逊色的作品。亾v_asa4215亂小仓朝日亃「凑已经很努力了，在这么多经验丰富的人之中，真亏你没有倒下，而是坚持努力着」
+我也是看到露娜大人她们的作品……只能『哇啊』地赞叹一下。因为，这是与我所憧憬的设计毫不逊色的作品。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4215.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑已经很努力了，在这么多经验丰富的人之中，真亏你没有倒下，而是坚持努力着」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data11/ボイス/v_asa4216.ogg"]
 [cm]
-亾v_asa4216亂小仓朝日亃「我是上过一次学校的，虽然知道很任性……一想到没有经验就想哭鼻子」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我是上过一次学校的，虽然知道很任性……一想到没有经验就想哭鼻子」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_17.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_0_17.png"]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]
-男儿有泪不轻弹，哭鼻子虽然很难为情……但是遮掩这件事的话，这份心情也是没法传达给凑的。亾v_min6052亂柳之濑凑亃「……我一直在努力，这当然有想成为设计师的愿望因素。现在，小游在这里也是很大的原因啊」
+男儿有泪不轻弹，哭鼻子虽然很难为情……但是遮掩这件事的话，这份心情也是没法传达给凑的。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6052.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……我一直在努力，这当然有想成为设计师的愿望因素。现在，小游在这里也是很大的原因啊」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
+[playse buf=0 storage="data1/ボイス/v_min6053.ogg"]
 [cm]
-亾v_min6053亂柳之濑凑亃「而且，大家都在这里。虽然和不能相提并论的强劲对手住在一起……每天都会灰心丧气，但相对的也很快乐」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「而且，大家都在这里。虽然和不能相提并论的强劲对手住在一起……每天都会灰心丧气，但相对的也很快乐」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_min6054.ogg"]
 [cm]
-亾v_min6054亂柳之濑凑亃「真是，说了些超M的话。把刚才的话在编辑的时候裁剪掉吧」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「真是，说了些超M的话。把刚才的话在编辑的时候裁剪掉吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
 [cm]
 凑用手指摆成剪刀状，咔嚓地比划着笑了出来。我也笑了……目光转向茶叶已经停止翻滚了的茶壶。
 [p]
+[playse buf=0 storage="data1/ボイス/v_min6055.ogg"]
 [cm]
-亾v_min6055亂柳之濑凑亃「红茶是用茶壶喝的吗。空调吹得都有些冷了，差不多了吧」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「红茶是用茶壶喝的吗。空调吹得都有些冷了，差不多了吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4217.ogg"]
 [cm]
-亾v_asa4217亂小仓朝日亃「嗯。喝红茶对视力有好处，凑喝吗？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯。喝红茶对视力有好处，凑喝吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min6056.ogg"]
 [cm]
-亾v_min6056亂柳之濑凑亃「可以吗？不是为了露娜才泡的吗……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「可以吗？不是为了露娜才泡的吗……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4218.ogg"]
 [cm]
-亾v_asa4218亂小仓朝日亃「虽然茶壶里有不少，但露娜大人通常只喝一杯而已」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「虽然茶壶里有不少，但露娜大人通常只喝一杯而已」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
+[playse buf=0 storage="data1/ボイス/v_min6057.ogg"]
 [cm]
-亾v_min6057亂柳之濑凑亃「这样啊……那，我就要一杯吧。等一下，我去拿杯子」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「这样啊……那，我就要一杯吧。等一下，我去拿杯子」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4219.ogg"]
 [cm]
-亾v_asa4219亂小仓朝日亃「用我的就行了。真是，这种事情没必要介意的吧？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「用我的就行了。真是，这种事情没必要介意的吧？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min6058.ogg"]
 [cm]
-亾v_min6058亂柳之濑凑亃「……和露娜换着用杯子，还是注意一下为好。她和我这种大大咧咧的人是不同的」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……和露娜换着用杯子，还是注意一下为好。她和我这种大大咧咧的人是不同的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_12.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_12.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4220.ogg"]
 [cm]
-亾v_asa4220亂小仓朝日亃「没这回事。凑足够……不，是非常有女人味的人啊」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没这回事。凑足够……不，是非常有女人味的人啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [cm]
@@ -1169,117 +1411,139 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_11.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_11.png"]
 [cm]
-……看见凑玩耍的样子，想起了过去的事情了吧。对于她，我比以前更加关注了。亾v_min6059亂柳之濑凑亃「怎、怎么那么……突然对我这么好？小游，吃坏东西了吗？」
+……看见凑玩耍的样子，想起了过去的事情了吧。对于她，我比以前更加关注了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min6059.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「怎、怎么那么……突然对我这么好？小游，吃坏东西了吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_12.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_0_12.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4221.ogg"]
 [cm]
-亾v_asa4221亂小仓朝日亃「食物没什么奇怪的啊。啊，如果吃了鳗鱼馅饼可能会变奇怪吧」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「食物没什么奇怪的啊。啊，如果吃了鳗鱼馅饼可能会变奇怪吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
+[playse buf=0 storage="data1/ボイス/v_min6060.ogg"]
 [cm]
-亾v_min6060亂柳之濑凑亃「感觉说的事情好讨厌啊……小游，难道你是暑假就开放了的类型？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「感觉说的事情好讨厌啊……小游，难道你是暑假就开放了的类型？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_15.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_2_15.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4222.ogg"]
 [cm]
-亾v_asa4222亂小仓朝日亃「嗯……不清楚啊。现在很兴奋，大概是这么回事吧」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯……不清楚啊。现在很兴奋，大概是这么回事吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min6061.ogg"]
 [cm]
-亾v_min6061亂柳之濑凑亃「……那、那么。既然开放了，顺便那个……我，到盂兰盆节的时候……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……那、那么。既然开放了，顺便那个……我，到盂兰盆节的时候……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_11.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_2_11.png"]
 [layopt layer=2 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_lun6412.ogg"]
 [cm]
-亾v_lun6412亂樱小路露娜亃「……我还在想怎么又这么慢，原来在这里偷懒。先前说想看我选择设计，难道就这种程度的草率心情吗？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……我还在想怎么又这么慢，原来在这里偷懒。先前说想看我选择设计，难道就这种程度的草率心情吗？」
 [p]
 [layopt layer=1 page=fore left=$c_right top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
 [layopt layer=2 page=fore left=$c_left top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_05.png"]
 [fx kind="effect" file="effect/effect01" motion="墶徴寕"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_07.png"]
-[playse storage="data5/効果音/se135.ogg" channel="1"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_0_07.png"]
+[playse storage="data5/効果音/se135.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4223.ogg"]
 [cm]
-亾v_asa4223亂小仓朝日亃「啊……露、露娜大人，不是这样的，现在正打算去露娜大人的房间……」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……露、露娜大人，不是这样的，现在正打算去露娜大人的房间……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_17"]
+[playse buf=0 storage="data1/ボイス/v_lun6413.ogg"]
 [cm]
-亾v_lun6413亂樱小路露娜亃「行了，我一个人决定吧，红茶也免了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「行了，我一个人决定吧，红茶也免了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_05.png"]
-[stopse channel="1"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_05.png"]
+[stopse buf="1"]
 [layopt layer=2 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_min6062.ogg"]
 [cm]
-亾v_min6062亂柳之濑凑亃「啊，等下，露娜发脾气了！朝日，快去！从后面抱摔拦住她！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊，等下，露娜发脾气了！朝日，快去！从后面抱摔拦住她！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_0_05.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4224.ogg"]
 [cm]
-亾v_asa4224亂小仓朝日亃「虽然不会抱摔她，但我去了！凑大小姐，刚才的话题后续，改日再谈！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「虽然不会抱摔她，但我去了！凑大小姐，刚才的话题后续，改日再谈！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_10"]
 [cm]
 我变回『朝日』，追向了露娜大人……虽然似乎没听见，但刚才还是很危险。
 [p]
 [layopt layer=1 page=fore visible=false]
-[playse storage="data5/効果音/se708.ogg" channel="1"]
+[playse storage="data5/効果音/se708.ogg" buf="1"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [stopbgm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg03c.png"]
-[stopse channel="1"]
-亾v_asa4225亂小仓朝日亃「露娜大人！」
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4225.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人！」
 [p]
 [msgshow]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
-我一边反省着自己太过放松，一边在露娜大人上楼的时候追上了她。她停了下来，就在那里等着我。亾v_lun6414亂樱小路露娜亃「……还、还是要有红茶。都怪你迟到了，能重新帮我泡吗」
+我一边反省着自己太过放松，一边在露娜大人上楼的时候追上了她。她停了下来，就在那里等着我。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6414.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……还、还是要有红茶。都怪你迟到了，能重新帮我泡吗」
 [p]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_12.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_12.png"]
 [playbgm storage="data1/音楽/bgm01.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa4226.ogg"]
 [cm]
-亾v_asa4226亂小仓朝日亃「是，明白了。太好了……能得到露娜大人的谅解」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是，明白了。太好了……能得到露娜大人的谅解」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
+[playse buf=0 storage="data1/ボイス/v_lun6415.ogg"]
 [cm]
-亾v_lun6415亂樱小路露娜亃「虽然凑说我发脾气了……其实不是这么回事啊。只是让我走去了一楼，这点让我不能接受」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「虽然凑说我发脾气了……其实不是这么回事啊。只是让我走去了一楼，这点让我不能接受」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_12.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_12.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6416.ogg"]
 [cm]
-亾v_lun6416亂樱小路露娜亃「不要觉得是因为你没回来所以没耐心了。如果你这么觉得了，我就让你穿迷你裙」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不要觉得是因为你没回来所以没耐心了。如果你这么觉得了，我就让你穿迷你裙」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_05.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4227.ogg"]
 [cm]
-亾v_asa4227亂小仓朝日亃「这、这可是……抱歉，以后我会注意的。凑大小姐也拜托我向你道歉」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这、这可是……抱歉，以后我会注意的。凑大小姐也拜托我向你道歉」
 [p]
 [faceimg file="朝日/ASA_F_5_0_21"]
 [cm]
@@ -1287,64 +1551,46 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_13.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_13.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6417.ogg"]
 [cm]
-亾v_lun6417亂樱小路露娜亃「……别这么说。朋友之间不必如此客气」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……别这么说。朋友之间不必如此客气」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_02.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4228.ogg"]
 [cm]
-亾v_asa4228亂小仓朝日亃「非……非常感谢，露娜大人」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「非……非常感谢，露娜大人」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
+[playse buf=0 storage="data1/ボイス/v_lun6418.ogg"]
 [cm]
-亾v_lun6418亂樱小路露娜亃「行了快去倒茶。下次再被凑抓住而迟到的话，那时可得让你穿上些特难为情的东西，是你最讨厌的cosplay」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「行了快去倒茶。下次再被凑抓住而迟到的话，那时可得让你穿上些特难为情的东西，是你最讨厌的cosplay」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_05.png"]
+[playse buf=0 storage="data11/ボイス/v_asa4229.ogg"]
 [cm]
-亾v_asa4229亂小仓朝日亃「这，这个还请放过我把……我并不适合可爱的装扮啊」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这，这个还请放过我把……我并不适合可爱的装扮啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_17"]
+[playse buf=0 storage="data1/ボイス/v_lun6419.ogg"]
 [cm]
-亾v_lun6419亂樱小路露娜亃「不许反驳。我先回自己房间了，10分钟内过来」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不许反驳。我先回自己房间了，10分钟内过来」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_01.png"]
 [layopt layer=1 page=fore visible=false]
 [cm]
 给我留了充裕的时间泡红茶后，露娜大人便回自己房间去了。看见我这副样子的凑，略带歉意地羞涩一笑。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [qjump from="ResultStr[0]" root="_RouteFile"]

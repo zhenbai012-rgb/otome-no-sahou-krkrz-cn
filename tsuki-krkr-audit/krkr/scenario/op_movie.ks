@@ -2,7 +2,7 @@
 
 *MAIN
 [savepoint arg="1"]
-[scenetitle arg="\"僆乕僾僯儞僌儉乕價乕\"|\"擔晅晄掕\""]
+[scenetitle arg="\"僆ー僾僯儞僌儉ー價ー\"|\"擔晅晄掕\""]
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']

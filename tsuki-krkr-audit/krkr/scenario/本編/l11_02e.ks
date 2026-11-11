@@ -18,63 +18,74 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32a.png"]
-[playse storage="data5/効果音/se230.ogg" channel="1"]
-亾v_aeo3182亂大藏衣远亃「快点进去」
+[playse storage="data5/効果音/se230.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_aeo3182.ogg"]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「快点进去」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [cm]
 哥哥心情烦躁地打开门，我被他从背后一推，朝前踉跄了好几步。
 [p]
 [fx kind="effect" motion="廲徴寕"]
-[playse storage="data5/効果音/se006.ogg" channel="2"]
+[playse storage="data5/効果音/se006.ogg" buf="2"]
+[playse buf=0 storage="data1/ボイス/v_aeo3183.ogg"]
 [cm]
-亾v_aeo3183亂大藏衣远亃「从今天开始，这里又是你的房间了，不用出去也可以，每天吃了睡睡了吃，像猪一样生活吧」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「从今天开始，这里又是你的房间了，不用出去也可以，每天吃了睡睡了吃，像猪一样生活吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [cm]
-哥哥似乎心情很差，从校长室出来之后一直这样。亾v_aeo3184亂大藏衣远亃「游星，我马上要去欧洲，接下来一个月都回不了日本」
+哥哥似乎心情很差，从校长室出来之后一直这样。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3184.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「游星，我马上要去欧洲，接下来一个月都回不了日本」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3185.ogg"]
 [cm]
-亾v_aeo3185亂大藏衣远亃「在此期间，我会去一趟本家和父亲谈话，让那家伙饲养你。这么像那只母狗的话，就算是儿子，他也会沉迷于你的」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「在此期间，我会去一趟本家和父亲谈话，让那家伙饲养你。这么像那只母狗的话，就算是儿子，他也会沉迷于你的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[stopse channel="1"]
-[stopse channel="2"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[stopse buf="1"]
+[stopse buf="2"]
+[playse buf=0 storage="data1/ボイス/v_aeo3186.ogg"]
 [cm]
-亾v_aeo3186亂大藏衣远亃「像孙子一样撒娇吧，让那家伙迷失自我吧，大藏家的财产由我来继承，你只要照顾好变成窝囊废的父亲就行了，等他死了以后我就给你自由」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「像孙子一样撒娇吧，让那家伙迷失自我吧，大藏家的财产由我来继承，你只要照顾好变成窝囊废的父亲就行了，等他死了以后我就给你自由」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0418.ogg"]
 [cm]
-亾v_yuu0418亂小仓朝日仐大藏游星亃「……哥哥大人」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……哥哥大人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
+[playse buf=0 storage="data1/ボイス/v_aeo3187.ogg"]
 [cm]
-亾v_aeo3187亂大藏衣远亃「怎么了？」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「怎么了？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0419.ogg"]
 [cm]
-亾v_yuu0419亂小仓朝日仐大藏游星亃「如果我有才能的话，您会认可我吗？」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果我有才能的话，您会认可我吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -82,43 +93,51 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0420.ogg"]
 [cm]
-亾v_yuu0420亂小仓朝日仐大藏游星亃「来日本之前，您说过要试验我身上的才能，那句话还有效吗」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「来日本之前，您说过要试验我身上的才能，那句话还有效吗」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
+[playse buf=0 storage="data1/ボイス/v_aeo3188.ogg"]
 [cm]
-亾v_aeo3188亂大藏衣远亃「你没有才能。把我给你的机会浪费掉的时候，我应该已经告诉过你了吧」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「你没有才能。把我给你的机会浪费掉的时候，我应该已经告诉过你了吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3189.ogg"]
 [cm]
-亾v_aeo3189亂大藏衣远亃「别想多余的事。无能的人喜欢做无用的幻想，所以更加无能。切断思路，闭上嘴巴服从我」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「别想多余的事。无能的人喜欢做无用的幻想，所以更加无能。切断思路，闭上嘴巴服从我」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0421.ogg"]
 [cm]
-亾v_yuu0421亂小仓朝日仐大藏游星亃「我一直希望成为一个对别人有用的大人」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我一直希望成为一个对别人有用的大人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
+[playse buf=0 storage="data1/ボイス/v_aeo3190.ogg"]
 [cm]
-亾v_aeo3190亂大藏衣远亃「那就保持现状也没问题，为我而活吧」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「那就保持现状也没问题，为我而活吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0422.ogg"]
 [cm]
-亾v_yuu0422亂小仓朝日仐大藏游星亃「但是与此同时，我也想一直微笑着快乐地生活下去」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是与此同时，我也想一直微笑着快乐地生活下去」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
+[playse buf=0 storage="data14/ボイス/v_yuu0423.ogg"]
 [cm]
-亾v_yuu0423亂小仓朝日仐大藏游星亃「给别人带去幸福的同时，自己也会变得幸福，我发现这才是最重要的」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「给别人带去幸福的同时，自己也会变得幸福，我发现这才是最重要的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
+[playse buf=0 storage="data14/ボイス/v_yuu0424.ogg"]
 [cm]
-亾v_yuu0424亂小仓朝日仐大藏游星亃「如果我能为哥哥大人派上用场的话，希望你也能够爱我」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果我能为哥哥大人派上用场的话，希望你也能够爱我」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [cm]
@@ -126,15 +145,15 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_08.png"]
 [stopbgm]
 [fx kind="effect" motion="僼儔僢僔儏揰柵2"]
 [layopt layer=1 page=fore visible=false]
-[playse storage="data5/効果音/se015.ogg" channel="1"]
+[playse storage="data5/効果音/se015.ogg" buf="1"]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
-[image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [fx kind="effect" motion="僼儔僢僔儏揰柵"]
 他没有用语言，而是直接用身体表达了愤怒。用手抓住我的脖子，然后顺势用重量将我推倒在地板上。
 [p]
@@ -145,147 +164,194 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_l_0_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_l_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3191.ogg"]
 [cm]
-亾v_aeo3191亂大藏衣远亃「别得寸进尺了，母狗的儿子！我爱你？就算天地逆转那也是不可能的！」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「别得寸进尺了，母狗的儿子！我爱你？就算天地逆转那也是不可能的！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_l_0_0_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_l_0_0_07.png"]
 [playbgm storage="data1/音楽/bgm31.ogg"]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_aeo3192.ogg"]
 [cm]
-亾v_aeo3192亂大藏衣远亃「我只是把你这家伙握在手里而已！你这家伙根本没有任何能给我的东西，只有我单方面地施舍你罢了！」亾v_yuu0425亂小仓朝日仐大藏游星亃「呜……咳咳」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「我只是把你这家伙握在手里而已！你这家伙根本没有任何能给我的东西，只有我单方面地施舍你罢了！」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0425.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呜……咳咳」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
+[playse buf=0 storage="data1/ボイス/v_aeo3193.ogg"]
 [cm]
-亾v_aeo3193亂大藏衣远亃「虽然也考虑过让你施展才能，但是你果然是母狗的儿子，除了和你母亲有相同的用法之外就一无是处！不是被人所爱，而是被人榨取着生活下去！」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「虽然也考虑过让你施展才能，但是你果然是母狗的儿子，除了和你母亲有相同的用法之外就一无是处！不是被人所爱，而是被人榨取着生活下去！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_l_0_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_l_0_0_06.png"]
 [cm]
-哥哥看见我呼吸困难，又过了一会儿，知道我不会抵抗后，才失去兴趣站了起来。亾v_aeo3194亂大藏衣远亃「用这个声音和这张脸说什么想要被爱……简直和那条母狗一模一样」
+哥哥看见我呼吸困难，又过了一会儿，知道我不会抵抗后，才失去兴趣站了起来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3194.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「用这个声音和这张脸说什么想要被爱……简直和那条母狗一模一样」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
 [cm]
-哥哥一边整理自己的衣服一边调整呼吸。亾v_aeo3195亂大藏衣远亃「我再说一遍，你什么也别想，这一个月就老老实实地待在房间里」
+哥哥一边整理自己的衣服一边调整呼吸。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3195.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「我再说一遍，你什么也别想，这一个月就老老实实地待在房间里」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3196.ogg"]
 [cm]
-亾v_aeo3196亂大藏衣远亃「如果再次离开我的眼皮底下，樱小路家的……所谓樱公馆吗，如果逃到那个家里或者别的地方去的话，我就把那个女人开除掉」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「如果再次离开我的眼皮底下，樱小路家的……所谓樱公馆吗，如果逃到那个家里或者别的地方去的话，我就把那个女人开除掉」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3197.ogg"]
 [cm]
-亾v_aeo3197亂大藏衣远亃「也别以为其他人会没事。不想那样的话就安静地待在这里」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「也别以为其他人会没事。不想那样的话就安静地待在这里」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0426.ogg"]
 [cm]
-亾v_yuu0426亂小仓朝日仐大藏游星亃「哥哥大人」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
+[playse buf=0 storage="data1/ボイス/v_aeo3198.ogg"]
 [cm]
-亾v_aeo3198亂大藏衣远亃「怎么了」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「怎么了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0427.ogg"]
 [cm]
-亾v_yuu0427亂小仓朝日仐大藏游星亃「我只是去樱公馆取回我的行李可以吗？那个箱子是母亲的遗物」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我只是去樱公馆取回我的行李可以吗？那个箱子是母亲的遗物」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
+[playse buf=0 storage="data1/ボイス/v_aeo3199.ogg"]
 [cm]
-亾v_aeo3199亂大藏衣远亃「遗物……？」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「遗物……？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_08.png"]
 [cm]
 哥哥把头扭向一边，大概在想有那种东西吗。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [cm]
-这么认真地考虑真是让人困扰啊，因为遗物什么的是骗他的。亾v_aeo3200亂大藏衣远亃「……你没有必要回去取，我会派手下人去取的，你别靠近那个公馆」
+这么认真地考虑真是让人困扰啊，因为遗物什么的是骗他的。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3200.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「……你没有必要回去取，我会派手下人去取的，你别靠近那个公馆」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0428.ogg"]
 [cm]
-亾v_yuu0428亂小仓朝日仐大藏游星亃「仅此一次，求您了。我不会做多余的事情的，恳请您让我去取回箱子吧，我不想让别人碰到母亲的遗物」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「仅此一次，求您了。我不会做多余的事情的，恳请您让我去取回箱子吧，我不想让别人碰到母亲的遗物」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
+[playse buf=0 storage="data1/ボイス/v_aeo3201.ogg"]
 [cm]
-亾v_aeo3201亂大藏衣远亃「……你觉得以你现在的立场可以提那么多要求吗」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「……你觉得以你现在的立场可以提那么多要求吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
 [cm]
-警戒的神色越来越重。但是我也不能放弃，所以就算是死缠烂打也必须让他同意我的请求。亾v_yuu0429亂小仓朝日仐大藏游星亃「今后，我想抱着对母亲的怀念生活下去」
+警戒的神色越来越重。但是我也不能放弃，所以就算是死缠烂打也必须让他同意我的请求。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0429.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「今后，我想抱着对母亲的怀念生活下去」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [cm]
-亂大藏衣远亃「…………」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [cm]
-虽然我不认为亲情之类的东西对他有效，但是已经没有其他办法，我只能继续低下头。然后，正想着他大概不会对我说的话感到怜悯时——亾v_aeo3202亂大藏衣远亃「好吧，愚蠢的弟弟啊」
+虽然我不认为亲情之类的东西对他有效，但是已经没有其他办法，我只能继续低下头。然后，正想着他大概不会对我说的话感到怜悯时——
 [p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3202.ogg"]
 [cm]
-——哥哥奇迹般地同意了。亾v_aeo3203亂大藏衣远亃「但是，今后你外出的时候，我的部下会监视你。另外，只是去那个公馆而已，今晚之前就能回来吧，一定要用这个房间的电话联络我」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「好吧，愚蠢的弟弟啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [cm]
-亾v_aeo3204亂大藏衣远亃「而且仅此一次。今后，只要你靠近樱公馆，我就认为你有什么企图」
+——哥哥奇迹般地同意了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3203.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「但是，今后你外出的时候，我的部下会监视你。另外，只是去那个公馆而已，今晚之前就能回来吧，一定要用这个房间的电话联络我」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3204.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「而且仅此一次。今后，只要你靠近樱公馆，我就认为你有什么企图」
+[p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [cm]
 哥哥的视线向着房间里电脑所在的位置移动。正确来说，是它周围的配线。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3205.ogg"]
 [cm]
-亾v_aeo3205亂大藏衣远亃「游星，有了樱小路做人质，我不觉得你还有什么手段，但是别考虑无聊的事情」亾v_aeo3206亂大藏衣远亃「我会检查你的所有通信记录。记住，这一个月内如果你做了什么奇怪的事情我会立刻知道的」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「游星，有了樱小路做人质，我不觉得你还有什么手段，但是别考虑无聊的事情」
+[p]
+[playse buf=0 storage="data1/ボイス/v_aeo3206.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「我会检查你的所有通信记录。记住，这一个月内如果你做了什么奇怪的事情我会立刻知道的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_aeo3207.ogg"]
 [cm]
-亾v_aeo3207亂大藏衣远亃「如果想回到樱小路身边的话，我会立刻考虑开除那个女人」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「如果想回到樱小路身边的话，我会立刻考虑开除那个女人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [cm]
 哥哥拿起东西走向门口。
 [p]
 [layopt layer=1 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_aeo3208.ogg"]
 [cm]
-亾v_aeo3208亂大藏衣远亃「更何况，对那个女人低下头以后，我不觉得她还能接受你」
+[font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「更何况，对那个女人低下头以后，我不觉得她还能接受你」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [layopt layer=1 page=fore visible=false]
 [cm]
 最后留下嘲笑之后，哥哥离开了房间。
@@ -300,42 +366,78 @@
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-从被子里钻出来的是妹妹，眼睛通红，非常落魄。但是在那里一动不动，也不跟我说话，我只好向她那边走去。亾v_yuu0430亂小仓朝日仐大藏游星亃「里想奈……？」
+从被子里钻出来的是妹妹，眼睛通红，非常落魄。但是在那里一动不动，也不跟我说话，我只好向她那边走去。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0430.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈……？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
-没有回应。应该不会听不见吧……走近之后，在能够看清她表情的地方，终于发现了。里想奈的嘴唇翕动着。她并不是不跟我说话，而是声音很小。亾v_res3040亂大藏里想奈亃「对不起……」
+没有回应。应该不会听不见吧……走近之后，在能够看清她表情的地方，终于发现了。里想奈的嘴唇翕动着。她并不是不跟我说话，而是声音很小。
+[p]
+[playse buf=0 storage="data1/ボイス/v_res3040.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「对不起……」
 [p]
 [font size="18:18"]
+[playse buf=0 storage="data1/ボイス/v_res3041.ogg"]
 [cm]
-亾v_res3041亂大藏里想奈亃「对不起，对不起，对不起……对不起」亾v_yuu0431亂小仓朝日仐大藏游星亃「里想奈，我不要紧的」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「对不起，对不起，对不起……对不起」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0431.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈，我不要紧的」
 [p]
 [font size="24:24"]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [cm]
-砰地敲了一下肩膀，她的身体也颤抖了一下，看来吓坏了。亾v_yuu0432亂小仓朝日仐大藏游星亃「里想奈，我真的不要紧的。对不起，本来只有我被发现也就罢了，没想到连累你了」
+砰地敲了一下肩膀，她的身体也颤抖了一下，看来吓坏了。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0432.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈，我真的不要紧的。对不起，本来只有我被发现也就罢了，没想到连累你了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data1/ボイス/v_res3042.ogg"]
 [cm]
-亾v_res3042亂大藏里想奈亃「大哥突然跑过来……手机也被夺走了，说『竟敢瞒着我肆意妄为』……」亾v_res3043亂大藏里想奈亃「还问了事情的来龙去脉和二哥的联系方式……他说『敢反抗的话，就让你下地狱』……于是只能任听摆布」亾v_yuu0433亂小仓朝日仐大藏游星亃「没办法啊，在大藏家没人能够反抗他」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「大哥突然跑过来……手机也被夺走了，说『竟敢瞒着我肆意妄为』……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_res3043.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「还问了事情的来龙去脉和二哥的联系方式……他说『敢反抗的话，就让你下地狱』……于是只能任听摆布」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0433.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没办法啊，在大藏家没人能够反抗他」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
+[playse buf=0 storage="data1/ボイス/v_res3044.ogg"]
 [cm]
-亾v_res3044亂大藏里想奈亃「对不起……我很害怕，已经尽力求他不要虐待你」亾v_res3045亂大藏里想奈亃「他让我老实待着……说会把二哥带回来，让我监视你今后不能外出，还让我给你做饭」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「对不起……我很害怕，已经尽力求他不要虐待你」
+[p]
+[playse buf=0 storage="data1/ボイス/v_res3045.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「他让我老实待着……说会把二哥带回来，让我监视你今后不能外出，还让我给你做饭」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_res3046.ogg"]
 [cm]
-亾v_res3046亂大藏里想奈亃「手机也不还给我……通信也暂时受到了管制」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「手机也不还给我……通信也暂时受到了管制」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
+[image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [cm]
-所以我给里想奈打电话的时候一直无法接通……亾v_yuu0434亂小仓朝日仐大藏游星亃「你当时试图保护我吧？就算没在场我也明白，很害怕吧。谢谢你，里想奈」
+所以我给里想奈打电话的时候一直无法接通……
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0434.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你当时试图保护我吧？就算没在场我也明白，很害怕吧。谢谢你，里想奈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -343,208 +445,273 @@
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
-[playse storage="data5/効果音/se122.ogg" channel="1"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
+[playse storage="data5/効果音/se122.ogg" buf="1"]
 [cm]
-即使是里想奈招供出来的，但是在那之后她也一直无偿地帮助我。我有点犹豫了，妹妹已经受到这么严重的惊吓，在此之上还请求她帮忙，这样好吗。但是只要今后我的行动受到某种程度的限制，那么里想奈的协助就是必不可少的。我除了向这个妹妹低头恳求之外别无他法。亾v_yuu0435亂小仓朝日仐大藏游星亃「里想奈」
+即使是里想奈招供出来的，但是在那之后她也一直无偿地帮助我。我有点犹豫了，妹妹已经受到这么严重的惊吓，在此之上还请求她帮忙，这样好吗。但是只要今后我的行动受到某种程度的限制，那么里想奈的协助就是必不可少的。我除了向这个妹妹低头恳求之外别无他法。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0435.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_res3047.ogg"]
 [cm]
-亾v_res3047亂大藏里想奈亃「怎么了」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「怎么了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0436.ogg"]
 [cm]
-亾v_yuu0436亂小仓朝日仐大藏游星亃「对哭泣的里想奈说这种话，连我自己也觉得很过分，但是我……还有事情想请里想奈帮忙」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对哭泣的里想奈说这种话，连我自己也觉得很过分，但是我……还有事情想请里想奈帮忙」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
+[playse buf=0 storage="data1/ボイス/v_res3048.ogg"]
 [cm]
-亾v_res3048亂大藏里想奈亃「…………」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「…………」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_07.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_07.png"]
 [cm]
-里想奈睁大眼睛仰视着我。亾v_yuu0437亂小仓朝日仐大藏游星亃「我现在还想回到樱公馆去。虽然衣远哥哥大人很可怕，但是比起被他带到不想去的地方，我还是想和可以追求相同梦想的伙伴们在一起」
+里想奈睁大眼睛仰视着我。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0437.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我现在还想回到樱公馆去。虽然衣远哥哥大人很可怕，但是比起被他带到不想去的地方，我还是想和可以追求相同梦想的伙伴们在一起」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
+[playse buf=0 storage="data14/ボイス/v_yuu0438.ogg"]
 [cm]
-亾v_yuu0438亂小仓朝日仐大藏游星亃「我想回到露娜大人身边，我需要里想奈的协助」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我想回到露娜大人身边，我需要里想奈的协助」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_03"]
+[playse buf=0 storage="data1/ボイス/v_res3049.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「协助……需要我做什么？」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0439.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为我如果出入太频繁就会被发现，所以我想拜托你帮我购物和联络」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data1/ボイス/v_res3050.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「发现？购物？那是怎么回事？」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_05.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0440.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我从哥哥大人身边逃走，然后藏起来，是因为我知道自己无法得到他的认可」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_03"]
+[playse buf=0 storage="data14/ボイス/v_yuu0441.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是呢，我终于有了可以从正面面对他的自信。虽然哥哥大人说我没有才能，但是露娜大人和其他伙伴们，现在已经认可我了」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data1/ボイス/v_res3051.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「认可你了……从正面面对他？和大哥？你还有什么打算吗……？」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
+[cm]
+里想奈的恐惧一目了然。我们两兄妹，一直被哥哥狠狠地骂作无能。正面面对什么的，一年前的我们连想都不敢想。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0442.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在十二月的展会上展出我做的衣服，在哥哥大人眼前拿到最优秀奖」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_01"]
+[playse buf=0 storage="data14/ボイス/v_yuu0443.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然是露娜大人设计的，但是负责纸样的是我，如果那个作品达到了哥哥大人认可的基准，那么我就有可能得到以后继续学习服装专业的许可」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data14/ボイス/v_yuu0444.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果得到最优秀奖的露娜大人，告诉哥哥我做了什么的话……」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_03"]
+[playse buf=0 storage="data14/ボイス/v_yuu0445.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为那个人只尊敬有才之人」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data1/ボイス/v_res3052.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「但是」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
+[cm]
+里想奈低下了头。不过，虽然知道很难说出口，她还是告诉了我现实。
+[p]
+[playse buf=0 storage="data1/ボイス/v_res3053.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「就像你自己说的，你不是被大哥说了没有才能吗」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
+[cm]
+是的。我让哥哥失望了，所以这八个月才隐瞒身份去上学，但是。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0446.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，露娜大人的设计提高了我的实力」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_01"]
+[playse buf=0 storage="data14/ボイス/v_yuu0447.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「当她需要我的时候，我打心底想成为她的力量，我真的努力了。那时候本来还想做设计，为了她而转型做了版型师……虽然也没有考虑过别的道路」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_03"]
+[playse buf=0 storage="data14/ボイス/v_yuu0448.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「和抱着其他目的学习的时候相比，真的想成为那个人的翅膀，为此而挑战自我，完成的作品已经不可同日而语了」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_01"]
+[playse buf=0 storage="data14/ボイス/v_yuu0449.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「于是我就有了那方面的才能。现在做的东西如果让哥哥看到的话，我有自信能让他点头」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_06"]
+[playse buf=0 storage="data1/ボイス/v_res3054.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「但是，如果还是得不到认可的话……」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
+[cm]
+嗯。比起第一次，应该会尝到更大的挫折吧。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu0450.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是那个严厉的露娜大人承认了我的能力」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data1/ボイス/v_res3055.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「诶？」
+[p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_07.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0451.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果觉得我在说谎的话，希望你看一下我做的衣服，在那之后再决定是否协助也可以」
+[p]
+[faceimg file="大蔵遊星/ASA_F_6_1_01"]
+[playse buf=0 storage="data14/ボイス/v_yuu0452.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，如果逃跑，或者不用看他的脸色而堂堂正正地挑战都不行的话，即使受到挫折，我也不会放弃的。既然如此，我早晚还要再挑战一次的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [cm]
-亾v_res3049亂大藏里想奈亃「协助……需要我做什么？」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「…………」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
 [cm]
-亾v_yuu0439亂小仓朝日仐大藏游星亃「因为我如果出入太频繁就会被发现，所以我想拜托你帮我购物和联络」
+里想奈看起来很困扰。挑战那个哥哥什么的，对刚刚被恐吓过的这个妹妹而言，连想都不敢想吧。但我还是盼望那双颤抖的手能够向我伸出可以依靠的力量……
 [p]
-[faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data1/ボイス/v_res3056.ogg"]
 [cm]
-亾v_res3050亂大藏里想奈亃「发现？购物？那是怎么回事？」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_05.png"]
-[cm]
-亾v_yuu0440亂小仓朝日仐大藏游星亃「我从哥哥大人身边逃走，然后藏起来，是因为我知道自己无法得到他的认可」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_03"]
-[cm]
-亾v_yuu0441亂小仓朝日仐大藏游星亃「但是呢，我终于有了可以从正面面对他的自信。虽然哥哥大人说我没有才能，但是露娜大人和其他伙伴们，现在已经认可我了」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[cm]
-亾v_res3051亂大藏里想奈亃「认可你了……从正面面对他？和大哥？你还有什么打算吗……？」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「……根本，就是不可能的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_09.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0453.ogg"]
 [cm]
-里想奈的恐惧一目了然。我们两兄妹，一直被哥哥狠狠地骂作无能。正面面对什么的，一年前的我们连想都不敢想。亾v_yuu0442亂小仓朝日仐大藏游星亃「在十二月的展会上展出我做的衣服，在哥哥大人眼前拿到最优秀奖」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[cm]
-亾v_yuu0443亂小仓朝日仐大藏游星亃「虽然是露娜大人设计的，但是负责纸样的是我，如果那个作品达到了哥哥大人认可的基准，那么我就有可能得到以后继续学习服装专业的许可」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[cm]
-亾v_yuu0444亂小仓朝日仐大藏游星亃「如果得到最优秀奖的露娜大人，告诉哥哥我做了什么的话……」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_03"]
-[cm]
-亾v_yuu0445亂小仓朝日仐大藏游星亃「因为那个人只尊敬有才之人」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[cm]
-亾v_res3052亂大藏里想奈亃「但是」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
-[cm]
-里想奈低下了头。不过，虽然知道很难说出口，她还是告诉了我现实。亾v_res3053亂大藏里想奈亃「就像你自己说的，你不是被大哥说了没有才能吗」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
-[cm]
-是的。我让哥哥失望了，所以这八个月才隐瞒身份去上学，但是。亾v_yuu0446亂小仓朝日仐大藏游星亃「但是，露娜大人的设计提高了我的实力」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[cm]
-亾v_yuu0447亂小仓朝日仐大藏游星亃「当她需要我的时候，我打心底想成为她的力量，我真的努力了。那时候本来还想做设计，为了她而转型做了版型师……虽然也没有考虑过别的道路」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_03"]
-[cm]
-亾v_yuu0448亂小仓朝日仐大藏游星亃「和抱着其他目的学习的时候相比，真的想成为那个人的翅膀，为此而挑战自我，完成的作品已经不可同日而语了」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[cm]
-亾v_yuu0449亂小仓朝日仐大藏游星亃「于是我就有了那方面的才能。现在做的东西如果让哥哥看到的话，我有自信能让他点头」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然你可能会这么想，但是这次我很有自信」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [cm]
-亾v_res3054亂大藏里想奈亃「但是，如果还是得不到认可的话……」
+因为我做出了那么好的东西。如果没有从那些完成的服装上积累的自信，我在那个哥哥的威压面前早就被压扁了吧。
+[p]
+[playse buf=0 storage="data1/ボイス/v_res3057.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「……不对，我不是那个意思」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0454.ogg"]
 [cm]
-嗯。比起第一次，应该会尝到更大的挫折吧。亾v_yuu0450亂小仓朝日仐大藏游星亃「但是那个严厉的露娜大人承认了我的能力」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_00"]
-[cm]
-亾v_res3055亂大藏里想奈亃「诶？」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_07.png"]
-[cm]
-亾v_yuu0451亂小仓朝日仐大藏游星亃「如果觉得我在说谎的话，希望你看一下我做的衣服，在那之后再决定是否协助也可以」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_01"]
-[cm]
-亾v_yuu0452亂小仓朝日仐大藏游星亃「但是，如果逃跑，或者不用看他的脸色而堂堂正正地挑战都不行的话，即使受到挫折，我也不会放弃的。既然如此，我早晚还要再挑战一次的」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_03"]
-[cm]
-亂大藏里想奈亃「…………」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
-[cm]
-里想奈看起来很困扰。挑战那个哥哥什么的，对刚刚被恐吓过的这个妹妹而言，连想都不敢想吧。但我还是盼望那双颤抖的手能够向我伸出可以依靠的力量……亾v_res3056亂大藏里想奈亃「……根本，就是不可能的」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_09.png"]
-[cm]
-亾v_yuu0453亂小仓朝日仐大藏游星亃「虽然你可能会这么想，但是这次我很有自信」
-[p]
-[faceimg file="大蔵遊星/ASA_F_6_1_06"]
-[cm]
-因为我做出了那么好的东西。如果没有从那些完成的服装上积累的自信，我在那个哥哥的威压面前早就被压扁了吧。亾v_res3057亂大藏里想奈亃「……不对，我不是那个意思」
-[p]
-[layopt layer=2 page=fore visible=true]
-[layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
-[cm]
-亾v_yuu0454亂小仓朝日仐大藏游星亃「诶？那你说不可能是指？」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？那你说不可能是指？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_16"]
+[playse buf=0 storage="data1/ボイス/v_res3058.ogg"]
 [cm]
-亾v_res3058亂大藏里想奈亃「建议男扮女装入学的时候，还有给露娜酱介绍你的时候，主动前进的并不是我」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「建议男扮女装入学的时候，还有给露娜酱介绍你的时候，主动前进的并不是我」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_05.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_res3059.ogg"]
 [cm]
-亾v_res3059亂大藏里想奈亃「哥哥拜托我什么的，也就只在小时候拜托过我介绍日本而已」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「哥哥拜托我什么的，也就只在小时候拜托过我介绍日本而已」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_res3060.ogg"]
 [cm]
-亾v_res3060亂大藏里想奈亃「这么努力的哥哥对我说『希望协助』，妹妹我就算膝盖像筛糠一样哆嗦也不能拒绝哦」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「这么努力的哥哥对我说『希望协助』，妹妹我就算膝盖像筛糠一样哆嗦也不能拒绝哦」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_01.png"]
 [cm]
-说出这种话的时候，里想奈的身体早就不颤抖了。第一人称也很有平时的感觉，里想奈似乎回应了我的热情。亾v_res3061亂大藏里想奈亃「而且被大哥威胁着说出全部时，我感到很愧疚」
+说出这种话的时候，里想奈的身体早就不颤抖了。第一人称也很有平时的感觉，里想奈似乎回应了我的热情。
+[p]
+[playse buf=0 storage="data1/ボイス/v_res3061.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「而且被大哥威胁着说出全部时，我感到很愧疚」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0455.ogg"]
 [cm]
-亾v_yuu0455亂小仓朝日仐大藏游星亃「那个已经没关系了。换成是我的话，在那种状况下被逼迫着，也没办法隐瞒下去。我才是，让里想奈一个人面对哥哥大人，很过意不去哦」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个已经没关系了。换成是我的话，在那种状况下被逼迫着，也没办法隐瞒下去。我才是，让里想奈一个人面对哥哥大人，很过意不去哦」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
+[playse buf=0 storage="data1/ボイス/v_res3062.ogg"]
 [cm]
-亾v_res3062亂大藏里想奈亃「那就和我结婚吧。你看刚才也说到了过去的事，顺便把那时候向我求婚的对话也回想起来吧」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「那就和我结婚吧。你看刚才也说到了过去的事，顺便把那时候向我求婚的对话也回想起来吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_00.png"]
+[playse buf=0 storage="data14/ボイス/v_yuu0456.ogg"]
 [cm]
-亾v_yuu0456亂小仓朝日仐大藏游星亃「啊，抱歉……我现在是露娜大人的恋人」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，抱歉……我现在是露娜大人的恋人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_07.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_07.png"]
 [cm]
 哎呀？应该是主从关系吗？但是至今以来一直是主从关系，还这么说的话，就表达不出那种微妙的差异了。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/大蔵りそな/res_m_0_0_09.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_09.png"]
 [cm]
 之后一段时间，里想奈都在闹别扭，要让她恢复心情很不容易。
 [p]
@@ -552,31 +719,8 @@
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/l11_02f.ks" target="*MAIN"]

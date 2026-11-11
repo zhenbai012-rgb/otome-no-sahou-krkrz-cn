@@ -21,9 +21,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=640 top=360]
@@ -36,17 +36,23 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg13a.png"]
-嗯。果然还是得由我来担任露娜大人的模特。亾v_asa0687亂小仓朝日亃「尤希尔大人，难得您指名我来担任模特，但非常抱歉，我果然还是想以露娜大人的女仆的身份来完成自己的职责」
+嗯。果然还是得由我来担任露娜大人的模特。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0687.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「尤希尔大人，难得您指名我来担任模特，但非常抱歉，我果然还是想以露娜大人的女仆的身份来完成自己的职责」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
+[playse buf=0 storage="data1/ボイス/v_ufj0293.ogg"]
 [cm]
-亾v_ufj0293亂尤希尔亃「哎呀，是的吗。我不管是朝日还是萨莎都无所谓哦。只是，你能说服那二人的说吗？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哎呀，是的吗。我不管是朝日还是萨莎都无所谓哦。只是，你能说服那二人的说吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0688.ogg"]
 [cm]
-亾v_asa0688亂小仓朝日亃「我试试」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我试试」
 [p]
 [faceimg file="朝日/ASA_F_0_0_02"]
 [cm]
@@ -58,146 +64,169 @@
 [layopt layer=3 page=fore left=1670 top=0]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [layopt layer=4 page=fore left=2170 top=950]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_19.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_0_0_19.png"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=2 page=fore left=-640 top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_01.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_01.png"]
 [layopt layer=3 page=fore left=390 top=0]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [layopt layer=4 page=fore left=890 top=0]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
-[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_19.png"]
+[image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_0_0_19.png"]
 走近已经开始发号施令的露娜大人的身边。萨莎小姐一边在她的脚边横躺着，一边露出古风的微笑。
 [p]
 [cm]
 [playbgm storage="data1/音楽/bgm01.ogg"]
-亾v_asa0689亂小仓朝日亃「露娜大人」
+[playse buf=0 storage="data11/ボイス/v_asa0689.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人」
 [p]
 [layopt layer=2 page=fore visible=false]
 [faceimg file="朝日/ASA_F_0_0_06"]
+[playse buf=0 storage="data1/ボイス/v_lun0429.ogg"]
 [cm]
-亾v_lun0429亂樱小路露娜亃「嗯？怎么了朝日。你不是担任尤希的模特去了吗？没必要勉强自己摆出讨厌的姿势嘛」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？怎么了朝日。你不是担任尤希的模特去了吗？没必要勉强自己摆出讨厌的姿势嘛」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_09.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_09.png"]
 [cm]
 在我上前搭话之时，就已经输了一半了，露娜大人欺负人。
 [p]
+[playse buf=0 storage="data11/ボイス/v_asa0690.ogg"]
 [cm]
-亾v_asa0690亂小仓朝日亃「那个，虽然全裸做不到，但不管是戈雅的、格列柯的还是委拉斯凯兹的画，我都会摆出露娜大人希望看到的姿势。所以请让我担任您的模特」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个，虽然全裸做不到，但不管是戈雅的、格列柯的还是委拉斯凯兹的画，我都会摆出露娜大人希望看到的姿势。所以请让我担任您的模特」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
+[playse buf=0 storage="data1/ボイス/v_lun0430.ogg"]
 [cm]
-亾v_lun0430亂樱小路露娜亃「心情大好」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「心情大好」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [cm]
 岂止是认输，我都要投降了，接受了这样的我所说话，露娜大人露出了温柔的微笑。
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [layopt layer=4 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_lun0431.ogg"]
 [cm]
-亾v_lun0431亂樱小路露娜亃「放心吧。我一开始就没有打算让自己的仆从把肌肤暴露给陌生人看」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「放心吧。我一开始就没有打算让自己的仆从把肌肤暴露给陌生人看」
 [p]
 [layopt layer=base page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore left=640 top=0]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0691.ogg"]
 [cm]
-亾v_asa0691亂小仓朝日亃「谢谢您，温柔的露娜大人」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「谢谢您，温柔的露娜大人」
 [p]
 [faceimg file="朝日/ASA_F_0_0_06"]
+[playse buf=0 storage="data1/ボイス/v_lun0432.ogg"]
 [cm]
-亾v_lun0432亂樱小路露娜亃「但是我想看朝日困扰的表情，所以，露个大腿我就妥协」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「但是我想看朝日困扰的表情，所以，露个大腿我就妥协」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0692.ogg"]
 [cm]
-亾v_asa0692亂小仓朝日亃「这……种感觉吗」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这……种感觉吗」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [cm]
 跟以前做过的一样，试着把裙子提到勉强看不到内裤的位置。一部分的女生发出了「呀」的尖叫声。
 [p]
-[playse storage="data5/効果音/se207.ogg" channel="1"]
+[playse storage="data5/効果音/se207.ogg" buf="1"]
 [cm]
 啊，但是，虽说现在人不在无所谓，但下周开始就必须在凑的面前摆这个姿势了啊，直到露娜大人的素描完成。事到如今已无路可退，只能保持这个姿势画下去。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0150.ogg"]
 [cm]
-亾v_miz0150亂花之宫瑞穗亃「哇啊朝日，好可爱，就像是偶像写真集中的一页一般」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「哇啊朝日，好可爱，就像是偶像写真集中的一页一般」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_0_1_19"]
+[playse buf=0 storage="data1/ボイス/v_ufj0294.ogg"]
 [cm]
-亾v_ufj0294亂尤希尔亃「让、让朝日把裙子提起来，打算在学校里做什么的说，这两人」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「让、让朝日把裙子提起来，打算在学校里做什么的说，这两人」
 [p]
 [faceimg file="ユルシュール/UFJ_F_0_0_03"]
+[playse buf=0 storage="data1/ボイス/v_lun0433.ogg"]
 [cm]
-亾v_lun0433亂樱小路露娜亃「我只是想让朝日感到害羞而已，我对百合没兴趣，对男性更无爱。也就是说我对恋爱没兴趣」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我只是想让朝日感到害羞而已，我对百合没兴趣，对男性更无爱。也就是说我对恋爱没兴趣」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_02.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_02.png"]
+[playse buf=0 storage="data1/ボイス/v_lun0434.ogg"]
 [cm]
-亾v_lun0434亂樱小路露娜亃「只是，朝日困扰的表情，可以刺激我的创作欲，这一点非常重要。对于追求创造性思维的我而言，这是刺激每日活力所必须的东西」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「只是，朝日困扰的表情，可以刺激我的创作欲，这一点非常重要。对于追求创造性思维的我而言，这是刺激每日活力所必须的东西」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_ufj0295.ogg"]
 [cm]
-亾v_ufj0295亂尤希尔亃「就算你添上了正当理由，你们看上去就像是变态的事实也无法改变哦」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「就算你添上了正当理由，你们看上去就像是变态的事实也无法改变哦」
 [p]
 [faceimg file="ユルシュール/UFJ_F_0_0_03"]
+[playse buf=0 storage="data1/ボイス/v_lun0435.ogg"]
 [cm]
-亾v_lun0435亂樱小路露娜亃「我想你们那边也半斤八两。从现在起，尤希就要以到达涅槃境界的萨莎为模特进行素描哦？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我想你们那边也半斤八两。从现在起，尤希就要以到达涅槃境界的萨莎为模特进行素描哦？」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[playse buf=0 storage="data1/ボイス/v_sbj0041.ogg"]
 [cm]
-亾v_sbj0041亂萨莎亃「唔。请把我画得美丽点哦，大小姐」
+[font size=20 color=0xffffff]【萨莎】[resetfont][r]「唔。请把我画得美丽点哦，大小姐」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_05"]
+[playse buf=0 storage="data1/ボイス/v_ufj0296.ogg"]
 [cm]
-亾v_ufj0296亂尤希尔亃「诶，要我画这个佛像般半裸横躺着的萨莎的说？要我画这……变态姿势？」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「诶，要我画这个佛像般半裸横躺着的萨莎的说？要我画这……变态姿势？」
 [p]
 [faceimg file="ユルシュール/UFJ_F_0_1_03"]
 [cm]
-尤希尔大人看着横卧的萨莎小姐，一时之间不知如何是好。就如同露娜大人所言，比起提起裙子的我，半裸的萨莎小姐看上去更有问题。亾v_lun0436亂樱小路露娜亃「那么，我们就开始吧」
+尤希尔大人看着横卧的萨莎小姐，一时之间不知如何是好。就如同露娜大人所言，比起提起裙子的我，半裸的萨莎小姐看上去更有问题。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0436.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么，我们就开始吧」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_00.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0693.ogg"]
 [cm]
-亾v_asa0693亂小仓朝日亃「那个，果然还是要以这个姿势吗？一直提着裙子比想象中还要重……一不小心手松开的话，我担心是否会对露娜大人的素描造成影响」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个，果然还是要以这个姿势吗？一直提着裙子比想象中还要重……一不小心手松开的话，我担心是否会对露娜大人的素描造成影响」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
+[playse buf=0 storage="data1/ボイス/v_lun0437.ogg"]
 [cm]
-亾v_lun0437亂樱小路露娜亃「只要在我画下半身的时候提起来就好了」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「只要在我画下半身的时候提起来就好了」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_01.png"]
+[image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_01.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0694.ogg"]
 [cm]
-亾v_asa0694亂小仓朝日亃「是」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [cm]
@@ -213,99 +242,178 @@
 但是仔细想想的话，像这样一直被盯着看非常危险也说不定。虽说这是课程所需，这也是没办法的事。
 [p]
 [cm]
-反倒是直到现在仍未被发现才真的不可思议。无论如何我可是男生啊，像这样被观察着的话，也许会在意想不到的地方露出马脚也说不定。被露娜大人那颜色非常有特点的双眸注视着，感觉好像全部被看穿了一般，非常恐怖……亾v_lun0438亂樱小路露娜亃「朝日，不要露出那么不安的表情。我对自己的素描有自信，绝不会画得比实物更丑的」误解了不安的理由……虽说误解了对我更好，反倒帮大忙了就是了。亾v_lun0439亂樱小路露娜亃「因为我以前就是个不能在外面抛头露面的孩子，于是想找些即使是一个人也能做的事，结果有一个时期就迷上了素描。把房间里的东西当参照物什么都画。孤独也不光有不好的一面啊」亾v_asa0695亂小仓朝日亃「阿嚏」
+反倒是直到现在仍未被发现才真的不可思议。无论如何我可是男生啊，像这样被观察着的话，也许会在意想不到的地方露出马脚也说不定。被露娜大人那颜色非常有特点的双眸注视着，感觉好像全部被看穿了一般，非常恐怖……
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0438.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「朝日，不要露出那么不安的表情。我对自己的素描有自信，绝不会画得比实物更丑的」误解了不安的理由……虽说误解了对我更好，反倒帮大忙了就是了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0439.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「因为我以前就是个不能在外面抛头露面的孩子，于是想找些即使是一个人也能做的事，结果有一个时期就迷上了素描。把房间里的东西当参照物什么都画。孤独也不光有不好的一面啊」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0695.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「阿嚏」
 [p]
 [fx kind="effect" motion="墶徴寕" mulcolor="$FFFFFF"]
+[playse buf=0 storage="data1/ボイス/v_lun0440.ogg"]
 [cm]
-亾v_lun0440亂樱小路露娜亃「你这家伙，人家好不容易沉浸在回忆之中说些往事，别打喷嚏破坏气氛啊」亾v_asa0696亂小仓朝日亃「非常抱歉。但是，由于把裙子提起来了感觉很冷，请原谅我的生理现象」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你这家伙，人家好不容易沉浸在回忆之中说些往事，别打喷嚏破坏气氛啊」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0696.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「非常抱歉。但是，由于把裙子提起来了感觉很冷，请原谅我的生理现象」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/lun04b.png"]
-亾v_lun0441亂樱小路露娜亃「我生气了，给你添上鼻毛」
+[playse buf=0 storage="data1/ボイス/v_lun0441.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我生气了，给你添上鼻毛」
 [p]
 [cm]
-亾v_asa0697亂小仓朝日亃「请饶了我，阿嚏」
+[playse buf=0 storage="data11/ボイス/v_asa0697.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「请饶了我，阿嚏」
 [p]
 [fx kind="effect" motion="墶徴寕"]
+[playse buf=0 storage="data1/ボイス/v_lun0442.ogg"]
 [cm]
-亾v_lun0442亂樱小路露娜亃「可恶，又是喷嚏……！」露娜大人的笔法开始粗暴起来，说不定在精神面上是个容易失去控制的人啊。亾v_asa0698亂小仓朝日亃「啊，接着刚才的话题，您当时是以什么样的东西为参照物画素描的呢？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「可恶，又是喷嚏……！」露娜大人的笔法开始粗暴起来，说不定在精神面上是个容易失去控制的人啊。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0698.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，接着刚才的话题，您当时是以什么样的东西为参照物画素描的呢？」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/lun04a.png"]
+[playse buf=0 storage="data1/ボイス/v_lun0443.ogg"]
 [cm]
-亾v_lun0443亂樱小路露娜亃「嗯？是啊，房间里所有的东西都来拿素描过了。如果有想要的玩具一般都能得到，闲暇时间也多，也买过与自己年龄相衬的布偶，也有像游戏机这种机械类的东西」亾v_lun0444亂樱小路露娜亃「只是，基本上没有画过生物。因为不可以让我的皮肤受伤，所以也就没养过宠物。当然了，人的话，自小就几乎没有什么接触的机会」亾v_asa0699亂小仓朝日亃「露娜大人……如果那个时候我在的话」亾v_lun0445亂樱小路露娜亃「不要说得那么感伤，而且我想说的也不是这种事，我只是在炫耀自己还是多少有些素描能力的」亾v_lun0446亂樱小路露娜亃「只是，嘛，怎么说呢。要问画人还是画静物……我还是更擅长画静物，但比起画静物，人物的表情经常在变化，所以很有趣。呼呼，谢谢你朝日」亾v_asa0700亂小仓朝日亃「阿嚏」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？是啊，房间里所有的东西都来拿素描过了。如果有想要的玩具一般都能得到，闲暇时间也多，也买过与自己年龄相衬的布偶，也有像游戏机这种机械类的东西」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0444.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「只是，基本上没有画过生物。因为不可以让我的皮肤受伤，所以也就没养过宠物。当然了，人的话，自小就几乎没有什么接触的机会」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0699.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人……如果那个时候我在的话」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0445.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不要说得那么感伤，而且我想说的也不是这种事，我只是在炫耀自己还是多少有些素描能力的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0446.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「只是，嘛，怎么说呢。要问画人还是画静物……我还是更擅长画静物，但比起画静物，人物的表情经常在变化，所以很有趣。呼呼，谢谢你朝日」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0700.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「阿嚏」
 [p]
 [fx kind="effect" motion="墶徴寕"]
+[playse buf=0 storage="data1/ボイス/v_lun0447.ogg"]
 [cm]
-亾v_lun0447亂樱小路露娜亃「你啊。我确实说过不要讲得如此沉重，但在我道谢之后又打喷嚏是不是太不合适了啊。为什么今天的你这么有挑衅性呢，明明平常更加老实的啊」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你啊。我确实说过不要讲得如此沉重，但在我道谢之后又打喷嚏是不是太不合适了啊。为什么今天的你这么有挑衅性呢，明明平常更加老实的啊」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/lun04b.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0701.ogg"]
 [cm]
-亾v_asa0701亂小仓朝日亃「所以说了生理现象是不会挑场合的……阿嚏。因为把腿露了出来，所以皮肤很冷」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「所以说了生理现象是不会挑场合的……阿嚏。因为把腿露了出来，所以皮肤很冷」
 [p]
 [fx kind="effect" motion="墶徴寕"]
+[playse buf=0 storage="data1/ボイス/v_lun0448.ogg"]
 [cm]
-亾v_lun0448亂樱小路露娜亃「明白了，行了，把裙子放下来，这样下去连话都没法说了」亾v_asa0702亂小仓朝日亃「谢谢您，温柔的露娜大人」虽然裙子不是特别长的那种，但放下与提着时的温差可不是一般的大，总算是松了一口气。亾v_asa0703亂小仓朝日亃「刚刚非常抱歉。不会再打断您了，请继续刚才的话题」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「明白了，行了，把裙子放下来，这样下去连话都没法说了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0702.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「谢谢您，温柔的露娜大人」虽然裙子不是特别长的那种，但放下与提着时的温差可不是一般的大，总算是松了一口气。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0703.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「刚刚非常抱歉。不会再打断您了，请继续刚才的话题」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/lun04a.png"]
+[playse buf=0 storage="data1/ボイス/v_lun0449.ogg"]
 [cm]
-亾v_lun0449亂樱小路露娜亃「行了，我不想聊了。还不如说聊的时间已经太长了，再不集中精神就赶不上提交的时间了，安安静静让我画完」亾v_asa0704亂小仓朝日亃「是。请多指教」从那之后，露娜大人一直一言不发地画着。虽然因为害怕会被看穿还是有些心虚，但和露娜大人说话打消了我的紧张感。使我在后半段能放松下来担任着模特。
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「行了，我不想聊了。还不如说聊的时间已经太长了，再不集中精神就赶不上提交的时间了，安安静静让我画完」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0704.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是。请多指教」从那之后，露娜大人一直一言不发地画着。虽然因为害怕会被看穿还是有些心虚，但和露娜大人说话打消了我的紧张感。使我在后半段能放松下来担任着模特。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/lun04a.png"]
-亾v_lun0450亂樱小路露娜亃「完成了」
+[playse buf=0 storage="data1/ボイス/v_lun0450.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「完成了」
 [p]
 [cm]
-距离铃响还有4、5分钟。而且下下周才是提交的期限，现在实在是太早了。亾v_asa0705亂小仓朝日亃「已经完成了吗？下周的课程将会变得很闲呢」亾v_lun0451亂樱小路露娜亃「因为我省略了多余的部分，而且，也并不是看着朝日画的」亾v_asa0706亂小仓朝日亃「您是，什么意思？」既然说完成了，那我动一下也不要紧吧。试着走到露娜大人的身边，偷偷看了一眼素描簿。
+距离铃响还有4、5分钟。而且下下周才是提交的期限，现在实在是太早了。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0705.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「已经完成了吗？下周的课程将会变得很闲呢」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun0451.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「因为我省略了多余的部分，而且，也并不是看着朝日画的」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0706.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「您是，什么意思？」既然说完成了，那我动一下也不要紧吧。试着走到露娜大人的身边，偷偷看了一眼素描簿。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/lun04c.png"]
-亾v_lun0452亂樱小路露娜亃「因为朝日有点太自大了，所以就试着把你扒光了。自脸以下是全凭想象画出来的，我自认为画得相当不错」
+[playse buf=0 storage="data1/ボイス/v_lun0452.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「因为朝日有点太自大了，所以就试着把你扒光了。自脸以下是全凭想象画出来的，我自认为画得相当不错」
 [p]
 [cm]
 呜哇哇——！脸是我的，但胸部却波涛汹涌，总觉得自己的身体完全变成了女人的——！
 [p]
 [fx kind="effect" motion="怳摦"]
-[playse storage="data5/効果音/se812.ogg" channel="1"]
+[playse storage="data5/効果音/se812.ogg" buf="1"]
 [cm]
 正因为是自己的身体才这么说，露娜大人的素描能力非常高。相比较而言，自己完全变成女孩子的这幅画，与现在身穿女装的状况相辅相成，令我不能直视。看过这幅画之后，觉得自己完全失去了作为男性的自信。但是觉得胸画的有点小了，这是错觉吗……
 [p]
 [layopt layer=1 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_lun0453.ogg"]
 [cm]
-亾v_lun0453亂樱小路露娜亃「嗯，相当失落呀。是性质太过恶劣了么，或者说是做得过头了吧。抱歉，我立刻擦掉，请原谅我」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯，相当失落呀。是性质太过恶劣了么，或者说是做得过头了吧。抱歉，我立刻擦掉，请原谅我」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg13a.png"]
-[stopse channel="1"]
-亾v_asa0707亂小仓朝日亃「阿嚏」
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0707.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「阿嚏」
 [p]
 [fx kind="effect" motion="墶徴寕"]
 [faceimg file="朝日/ASA_F_0_0_03"]
+[playse buf=0 storage="data1/ボイス/v_lun0454.ogg"]
 [cm]
-亾v_lun0454亂樱小路露娜亃「你这家伙。算了，把身体调整一下，营造出更撩人的氛围吧」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你这家伙。算了，把身体调整一下，营造出更撩人的氛围吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_09.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0708.ogg"]
 [cm]
-亾v_asa0708亂小仓朝日亃「对不起对不起！但是生理现象是没办法的！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「对不起对不起！但是生理现象是没办法的！」
 [p]
 [faceimg file="朝日/ASA_F_0_0_05"]
 [cm]
@@ -313,26 +421,26 @@
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_09.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0709.ogg"]
 [cm]
-亾v_asa0709亂小仓朝日亃「阿嚏」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「阿嚏」
 [p]
 [fx kind="effect" motion="墶徴寕"]
 [faceimg file="朝日/ASA_F_0_0_03"]
+[playse buf=0 storage="data1/ボイス/v_lun0455.ogg"]
 [cm]
-亾v_lun0455亂樱小路露娜亃「可恶，还来……！」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「可恶，还来……！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_09.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_09.png"]
 [cm]
 对不起。因为是生理现象，所以请原谅我。
 [p]
 [cm]
 [stopbgm]
-[layopt layer=13 page=fore visible=true]
-[layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
+[layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]

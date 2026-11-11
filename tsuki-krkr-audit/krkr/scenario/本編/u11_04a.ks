@@ -18,138 +18,178 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-亾v_min3455亂柳之濑凑亃「那么，事实上变得怎么样了？」亾v_yuu1170亂小仓朝日仐大藏游星亃「指什么？」
+[playse buf=0 storage="data1/ボイス/v_min3455.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「那么，事实上变得怎么样了？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_yuu1170.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「指什么？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [cm]
-突然前来拜访的凑在没有说明主语的情况下担心起我们来了。因为向哥哥发出了一决胜负的挑战，服装制作也陷入了危机之中。本来人手不足就已经很赶了，现在紧张感也增加了。所以最近的我，除了吃饭和洗澡以外都把自己关在房间里闭门不出。面对到访的凑的提问，我光动嘴回答，手上的活一刻也没停下来。亾v_min3456亂柳之濑凑亃「因为这肯定很奇怪啊，哥哥和小游约会又能得到什么呢？」
+突然前来拜访的凑在没有说明主语的情况下担心起我们来了。因为向哥哥发出了一决胜负的挑战，服装制作也陷入了危机之中。本来人手不足就已经很赶了，现在紧张感也增加了。所以最近的我，除了吃饭和洗澡以外都把自己关在房间里闭门不出。面对到访的凑的提问，我光动嘴回答，手上的活一刻也没停下来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min3456.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「因为这肯定很奇怪啊，哥哥和小游约会又能得到什么呢？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_05.png"]
+[playse buf=0 storage="data11/ボイス/v_yuu1171.ogg"]
 [cm]
-亾v_yuu1171亂小仓朝日仐大藏游星亃「嗯。是啊」
-[p]
-[faceimg file="朝日/ASA_F_2_0_03"]
-[cm]
-上周哥哥说明了参赛的条件。知道我的男性身份，也知道我和哥哥有着血缘关系的凑不可能不觉得奇怪。亾v_min3457亂柳之濑凑亃「那个时候以为你们有着某种苦衷，所以我保持了沉默，难道说发生了很不得了的事？」
-[p]
-[layopt layer=1 page=fore visible=true]
-[layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
-[cm]
-亾v_yuu1172亂小仓朝日仐大藏游星亃「嗯……比如输了就搬出公馆之类的感觉」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。是啊」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [cm]
+上周哥哥说明了参赛的条件。知道我的男性身份，也知道我和哥哥有着血缘关系的凑不可能不觉得奇怪。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min3457.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「那个时候以为你们有着某种苦衷，所以我保持了沉默，难道说发生了很不得了的事？」
+[p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
-亾v_min3458亂柳之濑凑亃「诶诶——！这可不行！」
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
+[playse buf=0 storage="data11/ボイス/v_yuu1172.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……比如输了就搬出公馆之类的感觉」
+[p]
+[faceimg file="朝日/ASA_F_2_0_03"]
+[cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
+[playse buf=0 storage="data1/ボイス/v_min3458.ogg"]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶诶——！这可不行！」
 [p]
 [cm]
-凑把头摇得跟拨浪鼓似的，扎好的头发前后左右晃动着。亾v_yuu1173亂小仓朝日仐大藏游星亃「虽然我也觉得不好，但只有这一个选项。相反，如果能获得最优秀奖的话，说是可以一直待到毕业为止」
+凑把头摇得跟拨浪鼓似的，扎好的头发前后左右晃动着。
+[p]
+[playse buf=0 storage="data11/ボイス/v_yuu1173.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然我也觉得不好，但只有这一个选项。相反，如果能获得最优秀奖的话，说是可以一直待到毕业为止」
 [p]
 [faceimg file="朝日/ASA_F_2_0_04"]
+[playse buf=0 storage="data1/ボイス/v_min3459.ogg"]
 [cm]
-亾v_min3459亂柳之濑凑亃「诶——那么跟露娜商量一下比较好吧？比如说让她故意输掉之类的……」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶——那么跟露娜商量一下比较好吧？比如说让她故意输掉之类的……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
+[playse buf=0 storage="data11/ボイス/v_yuu1174.ogg"]
 [cm]
-亾v_yuu1174亂小仓朝日仐大藏游星亃「这种事办不到的啦。而且换成露娜大人的话，我认为她是不会去修改服装，故意放水的哦？」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这种事办不到的啦。而且换成露娜大人的话，我认为她是不会去修改服装，故意放水的哦？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
+[playse buf=0 storage="data1/ボイス/v_min3460.ogg"]
 [cm]
-亾v_min3460亂柳之濑凑亃「就算是这样！但是但是，我也不愿意小游离开这里！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「就算是这样！但是但是，我也不愿意小游离开这里！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
+[playse buf=0 storage="data11/ボイス/v_yuu1175.ogg"]
 [cm]
-亾v_yuu1175亂小仓朝日仐大藏游星亃「啊，但是，我不会和大家失去联系的哦。只是多少隐居一下，用目前赚来的钱一个人生活下去之类的」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，但是，我不会和大家失去联系的哦。只是多少隐居一下，用目前赚来的钱一个人生活下去之类的」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min3461.ogg"]
 [cm]
-亾v_min3461亂柳之濑凑亃「嗯？一个人生活？小游吗？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯？一个人生活？小游吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
+[playse buf=0 storage="data11/ボイス/v_yuu1176.ogg"]
 [cm]
-亾v_yuu1176亂小仓朝日仐大藏游星亃「是的。反正当我是男生这点被发现的时候，就注定了要退学的，那样的话还不如自由地生活下去」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的。反正当我是男生这点被发现的时候，就注定了要退学的，那样的话还不如自由地生活下去」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
+[playse buf=0 storage="data11/ボイス/v_yuu1177.ogg"]
 [cm]
-亾v_yuu1177亂小仓朝日仐大藏游星亃「只是，在事情的余波平息之前，必须让哥哥无法找到我，要不就去关西吧？」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只是，在事情的余波平息之前，必须让哥哥无法找到我，要不就去关西吧？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [cm]
-亂柳之濑凑亃「…………」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_min3462.ogg"]
 [cm]
-亾v_min3462亂柳之濑凑亃「在尤希不在的期间强势上位……看来可以啊」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「在尤希不在的期间强势上位……看来可以啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
 [cm]
-凑不断点着头领会了什么。亾v_yuu1178亂小仓朝日仐大藏游星亃「啊，我并不觉得自己会输哦，我会拼尽全力赢得胜利的」
+凑不断点着头领会了什么。
+[p]
+[playse buf=0 storage="data11/ボイス/v_yuu1178.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，我并不觉得自己会输哦，我会拼尽全力赢得胜利的」
 [p]
 [faceimg file="朝日/ASA_F_2_0_09"]
+[playse buf=0 storage="data1/ボイス/v_min3463.ogg"]
 [cm]
-亾v_min3463亂柳之濑凑亃「你现在正在做的就是尤希的服装吧？嗯，确实很可爱！我觉得能明白小游为什么这么自信了」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「你现在正在做的就是尤希的服装吧？嗯，确实很可爱！我觉得能明白小游为什么这么自信了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_yuu1179.ogg"]
 [cm]
-亾v_yuu1179亂小仓朝日仐大藏游星亃「老实说，感觉怎么样？如果让看过双方服装的凑当评委的话，是会把票投给露娜大人呢，还是尤希的服装呢？」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「老实说，感觉怎么样？如果让看过双方服装的凑当评委的话，是会把票投给露娜大人呢，还是尤希的服装呢？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min3464.ogg"]
 [cm]
-亾v_min3464亂柳之濑凑亃「诶？我、我吗？怎怎怎么办。心里也想为尤希打气，可能会选……尤希吧？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶？我、我吗？怎怎怎么办。心里也想为尤希打气，可能会选……尤希吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
+[playse buf=0 storage="data1/ボイス/v_min3465.ogg"]
 [cm]
-亾v_min3465亂柳之濑凑亃「但心情不同，也可能会选露娜。不管哪件都真的好可爱！」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「但心情不同，也可能会选露娜。不管哪件都真的好可爱！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
+[playse buf=0 storage="data11/ボイス/v_yuu1180.ogg"]
 [cm]
-亾v_yuu1180亂小仓朝日仐大藏游星亃「感谢你的宝贵意见，能得到差不多的评价就足以使人放心了」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「感谢你的宝贵意见，能得到差不多的评价就足以使人放心了」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
+[playse buf=0 storage="data11/ボイス/v_yuu1181.ogg"]
 [cm]
-亾v_yuu1181亂小仓朝日仐大藏游星亃「因为尤希的设计真的很不错，我还担心如果自己缝制得不够好，结果糟蹋了尤希的设计要怎么办才好呢」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为尤希的设计真的很不错，我还担心如果自己缝制得不够好，结果糟蹋了尤希的设计要怎么办才好呢」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
+[playse buf=0 storage="data1/ボイス/v_min3466.ogg"]
 [cm]
-亾v_min3466亂柳之濑凑亃「没有的事哦，顺便问一句，这个的主题是什么？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「没有的事哦，顺便问一句，这个的主题是什么？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
+[playse buf=0 storage="data11/ボイス/v_yuu1182.ogg"]
 [cm]
-亾v_yuu1182亂小仓朝日仐大藏游星亃「啊，主题是――」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，主题是――」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [layopt layer=1 page=fore visible=false]
@@ -159,47 +199,64 @@
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [cm]
-虽然为她在我着担心而感到很高兴，但能够得到宝贵的意见比任何事都要开心。单从凑的印象来看，反响果然不一般，我想对尤希说恭喜。但是与我的想法如出一辙，凑给出的感想也是「两件差不多好」。即使这样也不能稳操胜券，当然胜负本身就是变化莫测的，没有绝对可言，如果势均力敌的话，这边有一个很不利的因素。就是——哥哥是评委之一。他明确表示会支持露娜大人。虽然不知道会造成多大的影响，如果是以投票表决的话，那就已经确定失去一票了。评委是十人，不，五人……如果是三个人的话，一票之差犹如天上地下。哪里还能再下点工夫呢……这是从一周前就开始烦恼的问题。纸样已经做好，服装本身已经没有任何可以修改的地方了，所以想在装饰品上下点工夫。话虽如此，但要制作装饰品的话又很花时间……如果能有既不花时间又能提升服装档次的方法的话……又要切合作品的主题………………一旦下定了决心，我便着手用电脑开始搜索。但是并不如我想象的那样顺利。期间我也试过其他各种各样的办法，但看来也都行不通。都那么不切实际。真的让人惊艳的创意确实能打动一个人的心……特别是哥哥还特别好这口。我需要的是钱还有别的什么东西……钱的话，至今我侍奉露娜大人得到的工资还一分钱都没用。九个月的工资已经膨胀到了很大的数字。那个除钱以外的东西，必须是一个脱离一般人的常识，能帮我实现不切实际的愿望的东西……在我看来，离这个标准最接近的就是「大藏家」。去拜托一下吧，试着拨通了家里唯一的伙伴，妹妹的手机。亾v_res3104亂大藏里想奈亃「喂喂，我是妹妹，请来救我」
+虽然为她在我着担心而感到很高兴，但能够得到宝贵的意见比任何事都要开心。单从凑的印象来看，反响果然不一般，我想对尤希说恭喜。但是与我的想法如出一辙，凑给出的感想也是「两件差不多好」。即使这样也不能稳操胜券，当然胜负本身就是变化莫测的，没有绝对可言，如果势均力敌的话，这边有一个很不利的因素。就是——哥哥是评委之一。他明确表示会支持露娜大人。虽然不知道会造成多大的影响，如果是以投票表决的话，那就已经确定失去一票了。评委是十人，不，五人……如果是三个人的话，一票之差犹如天上地下。哪里还能再下点工夫呢……这是从一周前就开始烦恼的问题。纸样已经做好，服装本身已经没有任何可以修改的地方了，所以想在装饰品上下点工夫。话虽如此，但要制作装饰品的话又很花时间……如果能有既不花时间又能提升服装档次的方法的话……又要切合作品的主题………………一旦下定了决心，我便着手用电脑开始搜索。但是并不如我想象的那样顺利。期间我也试过其他各种各样的办法，但看来也都行不通。都那么不切实际。真的让人惊艳的创意确实能打动一个人的心……特别是哥哥还特别好这口。我需要的是钱还有别的什么东西……钱的话，至今我侍奉露娜大人得到的工资还一分钱都没用。九个月的工资已经膨胀到了很大的数字。那个除钱以外的东西，必须是一个脱离一般人的常识，能帮我实现不切实际的愿望的东西……在我看来，离这个标准最接近的就是「大藏家」。去拜托一下吧，试着拨通了家里唯一的伙伴，妹妹的手机。
+[p]
+[playse buf=0 storage="data1/ボイス/v_res3104.ogg"]
+[cm]
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「喂喂，我是妹妹，请来救我」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
+[playse buf=0 storage="data11/ボイス/v_yuu1183.ogg"]
 [cm]
-亾v_yuu1183亂小仓朝日仐大藏游星亃「喂喂，上个星期真对不起。我是哥哥，怎么了？」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「喂喂，上个星期真对不起。我是哥哥，怎么了？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
+[playse buf=0 storage="data1/ボイス/v_res3105.ogg"]
 [cm]
-亾v_res3105亂大藏里想奈亃「大哥在日本逗留的这段期间会和我住在同一个公寓里……万一撞上的话，估计要死翘翘了」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「大哥在日本逗留的这段期间会和我住在同一个公寓里……万一撞上的话，估计要死翘翘了」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_06"]
+[playse buf=0 storage="data11/ボイス/v_yuu1184.ogg"]
 [cm]
-亾v_yuu1184亂小仓朝日仐大藏游星亃「那个是……因为帮助我上学的原因吧，真的对不起」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个是……因为帮助我上学的原因吧，真的对不起」
 [p]
 [faceimg file="朝日/ASA_F_2_0_13"]
 [cm]
-与里想奈取得联系，是自上周性别被哥哥发现以来的第一次。虽然里想奈嘴上说「没事啦，本来也是我提出来的」，但想必被骂得很惨吧，而且对方还是那个哥哥。亾v_yuu1185亂小仓朝日仐大藏游星亃「最近没被哥哥说过什么吧？」
+与里想奈取得联系，是自上周性别被哥哥发现以来的第一次。虽然里想奈嘴上说「没事啦，本来也是我提出来的」，但想必被骂得很惨吧，而且对方还是那个哥哥。
+[p]
+[playse buf=0 storage="data11/ボイス/v_yuu1185.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「最近没被哥哥说过什么吧？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_04"]
+[playse buf=0 storage="data1/ボイス/v_res3106.ogg"]
 [cm]
-亾v_res3106亂大藏里想奈亃「没呢，他似乎对我没什么兴趣。倒是对二哥你的事情很在意的样子」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「没呢，他似乎对我没什么兴趣。倒是对二哥你的事情很在意的样子」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
+[playse buf=0 storage="data1/ボイス/v_res3107.ogg"]
 [cm]
-亾v_res3107亂大藏里想奈亃「好像还高兴地说什么要把谁带回英国，这是真的吗？你不要紧吧？」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「好像还高兴地说什么要把谁带回英国，这是真的吗？你不要紧吧？」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_01"]
+[playse buf=0 storage="data11/ボイス/v_yuu1186.ogg"]
 [cm]
-亾v_yuu1186亂小仓朝日仐大藏游星亃「是啊，其实我现在确实很困扰，根据哥哥大人开出的条件，我很有可能会被带回英国老家的阁楼」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是啊，其实我现在确实很困扰，根据哥哥大人开出的条件，我很有可能会被带回英国老家的阁楼」
 [p]
 [faceimg file="朝日/ASA_F_2_0_13"]
+[playse buf=0 storage="data1/ボイス/v_res3108.ogg"]
 [cm]
-亾v_res3108亂大藏里想奈亃「这、这样我才不干呢。有什么妹妹我可以帮得上的」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「这、这样我才不干呢。有什么妹妹我可以帮得上的」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_07"]
+[playse buf=0 storage="data11/ボイス/v_yuu1187.ogg"]
 [cm]
-亾v_yuu1187亂小仓朝日仐大藏游星亃「嗯，其实我也正好有事拜托。希望你能跟大藏家旗下的某家贸易公司提一个非分之请……嗯」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，其实我也正好有事拜托。希望你能跟大藏家旗下的某家贸易公司提一个非分之请……嗯」
 [p]
 [faceimg file="朝日/ASA_F_2_0_09"]
+[playse buf=0 storage="data1/ボイス/v_res3109.ogg"]
 [cm]
-亾v_res3109亂大藏里想奈亃「这、感觉真的会是个非常非分的要求……这样真的好吗？要我做无用功也不能这么乱来啊」
+[font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「这、感觉真的会是个非常非分的要求……这样真的好吗？要我做无用功也不能这么乱来啊」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_06"]
 [cm]
@@ -208,31 +265,8 @@
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/u12_01a.ks" target="*MAIN"]

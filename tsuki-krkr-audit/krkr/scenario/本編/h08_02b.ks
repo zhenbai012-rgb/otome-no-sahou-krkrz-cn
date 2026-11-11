@@ -18,251 +18,426 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-我替晕过去的北斗小姐擦拭干净身体后，替她穿好了衣服……无处可去的话，只好先来我的房间了。亾v_hok0121亂杉村北斗亃「嘶……嘶……」我拿出扇子不停地扇风，北斗小姐脸上的红晕也渐渐消退了。平静下来应该就没事了……可是，我的真身暴露了。要是北斗小姐问起的话，我……只能实话实说了。因为太兴奋了，就算反省也已经无济于事。亾v_hok0122亂杉村北斗亃「嗯……嗯嗯……」从床上坐起来后，北斗小姐愣了一会便看向我。
+我替晕过去的北斗小姐擦拭干净身体后，替她穿好了衣服……无处可去的话，只好先来我的房间了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0121.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「嘶……嘶……」我拿出扇子不停地扇风，北斗小姐脸上的红晕也渐渐消退了。平静下来应该就没事了……可是，我的真身暴露了。要是北斗小姐问起的话，我……只能实话实说了。因为太兴奋了，就算反省也已经无济于事。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0122.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「嗯……嗯嗯……」从床上坐起来后，北斗小姐愣了一会便看向我。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_08.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_08.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1637.ogg"]
 [cm]
-亾v_asa1637亂小仓朝日亃「北斗小姐，太好了……感觉怎么样？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「北斗小姐，太好了……感觉怎么样？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_07"]
+[playse buf=0 storage="data1/ボイス/v_hok0123.ogg"]
 [cm]
-亾v_hok0123亂杉村北斗亃「……朝日？我究竟是……」亾v_hok0124亂杉村北斗亃「我决定泡澡泡到朝日来为止，结果依稀记得过了1个小时……」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「……朝日？我究竟是……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0124.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「我决定泡澡泡到朝日来为止，结果依稀记得过了1个小时……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_06.png"]
 [cm]
-1个小时……这是怎样的忍耐力啊，看来晕倒也有这方面的原因呢。亾v_hok0125亂杉村北斗亃「朝日的房间里没有任何回应时，我就应该放弃的。虽然我想模仿瑞穗大人，想赤身裸体坦诚相待来加深友谊」亾v_asa1638亂小仓朝日亃「对不起，我一直都没出来」
+1个小时……这是怎样的忍耐力啊，看来晕倒也有这方面的原因呢。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0125.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「朝日的房间里没有任何回应时，我就应该放弃的。虽然我想模仿瑞穗大人，想赤身裸体坦诚相待来加深友谊」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1638.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「对不起，我一直都没出来」
 [p]
 [faceimg file="朝日/ASA_F_4_0_11"]
+[playse buf=0 storage="data1/ボイス/v_hok0126.ogg"]
 [cm]
-亾v_hok0126亂杉村北斗亃「不……我只是一时玩心大起在等着而已，没必要在意」亾v_asa1639亂小仓朝日亃「那个……刚才的事情……我知道就算我道歉，也无济于事了」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「不……我只是一时玩心大起在等着而已，没必要在意」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1639.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个……刚才的事情……我知道就算我道歉，也无济于事了」
 [p]
 [faceimg file="朝日/ASA_F_4_0_30"]
 [cm]
-我深深地低下头，如今只有这个办法了。亾v_hok0127亂杉村北斗亃「不、不……不用在意啊，我才应该向你道谢才对」
+我深深地低下头，如今只有这个办法了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0127.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「不、不……不用在意啊，我才应该向你道谢才对」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_07.png"]
+[playse buf=0 storage="data1/ボイス/v_hok0128.ogg"]
 [cm]
-亾v_hok0128亂杉村北斗亃「救了泡晕过去的我……潜藏在你那纤细手腕里的力量，可以和战士媲美了」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「救了泡晕过去的我……潜藏在你那纤细手腕里的力量，可以和战士媲美了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data12/立ち絵/北斗/hok_s_1_0_04.png"]
+[image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/北斗/hok_s_1_0_04.png"]
 [cm]
-北斗小姐一边笑着一边向我道谢。从她的表情和言语中，我并没有感觉到一丝阴暗。难不成……有这么好的事情吗。像里想奈说的那样，发生了奇迹吗。亾v_asa1640亂小仓朝日亃「你没有……生我的气吗？」
+北斗小姐一边笑着一边向我道谢。从她的表情和言语中，我并没有感觉到一丝阴暗。难不成……有这么好的事情吗。像里想奈说的那样，发生了奇迹吗。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1640.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「你没有……生我的气吗？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_04"]
+[playse buf=0 storage="data1/ボイス/v_hok0129.ogg"]
 [cm]
-亾v_hok0129亂杉村北斗亃「我应该向你道谢，怎么会生气呢。我看起来就那么蛮不讲理吗」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「我应该向你道谢，怎么会生气呢。我看起来就那么蛮不讲理吗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_07.png"]
 [cm]
 这是……居然会是这样子啊。我都已经想象到自己被赶出这间公馆的样子了……
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1641.ogg"]
 [cm]
-亾v_asa1641亂小仓朝日亃「太好了……真的」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「太好了……真的」
 [p]
 [faceimg file="朝日/ASA_F_4_0_03"]
 [cm]
-膝盖一瞬间软了下来，紧绷的那根弦啪地断开了，一股安心的情绪在全身扩散开来。亾v_hok0130亂杉村北斗亃「不过……怎么回事呢。像是咒语般的话语残留在脑海中……『神之短发朝日』这句话」
+膝盖一瞬间软了下来，紧绷的那根弦啪地断开了，一股安心的情绪在全身扩散开来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_hok0130.ogg"]
+[cm]
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「不过……怎么回事呢。像是咒语般的话语残留在脑海中……『神之短发朝日』这句话」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_06.png"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
+[playse buf=0 storage="data1/ボイス/v_hok0131.ogg"]
 [cm]
-亾v_hok0131亂杉村北斗亃「神在短时间内带走了朝日……这有很深的寓意呢，难道我获得预言术的技能了吗」亾v_asa1642亂小仓朝日亃「北斗小姐……你真的不记得了吗？」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「神在短时间内带走了朝日……这有很深的寓意呢，难道我获得预言术的技能了吗」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1642.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「北斗小姐……你真的不记得了吗？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_16"]
+[playse buf=0 storage="data1/ボイス/v_hok0132.ogg"]
 [cm]
-亾v_hok0132亂杉村北斗亃「除了这句话以外……是的，作为战士的荣誉……印第安战斧、枪、羽毛装饰……唔，头好痛」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「除了这句话以外……是的，作为战士的荣誉……印第安战斧、枪、羽毛装饰……唔，头好痛」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_05.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1643.ogg"]
 [cm]
-亾v_asa1643亂小仓朝日亃「还、还是不要想起来为好，有些事情忘掉会轻松点」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「还、还是不要想起来为好，有些事情忘掉会轻松点」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_06.png"]
 [faceimg file="朝日/ASA_F_4_0_15"]
+[playse buf=0 storage="data1/ボイス/v_hok0133.ogg"]
 [cm]
-亾v_hok0133亂杉村北斗亃「救了泡晕过去的我……也就是说，让朝日看到了我丢脸的一面呢」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「救了泡晕过去的我……也就是说，让朝日看到了我丢脸的一面呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_06.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_06.png"]
+[playse buf=0 storage="data1/ボイス/v_hok0134.ogg"]
 [cm]
-亾v_hok0134亂杉村北斗亃「能忘记那些吗，或者，请埋藏在朝日的心里」亾v_asa1644亂小仓朝日亃「好、好的……我明白了。我不会对任何人说的」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「能忘记那些吗，或者，请埋藏在朝日的心里」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1644.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好、好的……我明白了。我不会对任何人说的」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [cm]
 要是想起来的话，我会原地被北斗小姐……实在是太可怕了，还是别去想了。
 [p]
 [cm]
-[playse storage="data5/効果音/se227.ogg" channel="1"]
-亾v_miz0407亂花之宫瑞穗亃「朝日……还没起来吗？北斗不在房间里啊」
+[playse storage="data5/効果音/se227.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0407.ogg"]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日……还没起来吗？北斗不在房间里啊」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_5_0_01"]
+[playse buf=0 storage="data1/ボイス/v_hok0135.ogg"]
 [cm]
-亾v_hok0135亂杉村北斗亃「哈……小姐，请稍等。现在就来开门」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「哈……小姐，请稍等。现在就来开门」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
-[stopse channel="1"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_00.png"]
+[stopse buf="1"]
 [cm]
 北斗小姐大声地回答道，然后将瑞穗大人迎了进来。看到那幅样子后，北斗笑而不语。
 [p]
-[playse storage="data5/効果音/se234.ogg" channel="1"]
+[playse storage="data5/効果音/se234.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0408.ogg"]
 [cm]
-亾v_miz0408亂花之宫瑞穗亃「北斗……这么晚了怎么回事？难道说，你也和朝日……？」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「北斗……这么晚了怎么回事？难道说，你也和朝日……？」
 [p]
 [layopt layer=1 page=fore left=$c_right top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [layopt layer=2 page=fore left=$c_left top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_2_08.png"]
-[stopse channel="1"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_2_08.png"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_hok0136.ogg"]
 [cm]
-亾v_hok0136亂杉村北斗亃「真是非常抱歉，我还有些事必须得处理，就先告退了」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「真是非常抱歉，我还有些事必须得处理，就先告退了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/北斗/hok_s_1_0_01.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_01.png"]
+[playse buf=0 storage="data1/ボイス/v_miz0409.ogg"]
 [cm]
-亾v_miz0409亂花之宫瑞穗亃「啊……等等北斗，话还没……」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊……等等北斗，话还没……」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=1600 top=560]
-[image layer=11 page=fore storage="data2/画像/cutin/cut007.png"]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/cutin/cut007.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore left=$center top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_07.png"]
-[playse storage="data5/効果音/se235.ogg" channel="1"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_07.png"]
+[playse storage="data5/効果音/se235.ogg" buf="1"]
 即使瑞穗大人喊着让北斗小姐停下来，但北斗小姐还是出去了。被留下的瑞穗大人，给我看了看放在身后的枕头。
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=640 top=0]
-[image layer=11 page=fore storage="data2/画像/cutin/cut014.png"]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/cutin/cut014.png"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0410.ogg"]
 [cm]
-亾v_miz0410亂花之宫瑞穗亃「对不起，你们在谈话吗？」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「对不起，你们在谈话吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1645.ogg"]
 [cm]
-亾v_asa1645亂小仓朝日亃「没事，正好和北斗小姐说完了」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没事，正好和北斗小姐说完了」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
+[playse buf=0 storage="data1/ボイス/v_miz0411.ogg"]
 [cm]
-亾v_miz0411亂花之宫瑞穗亃「太好了。没有给朝日添麻烦……还能在一起睡觉吗？」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「太好了。没有给朝日添麻烦……还能在一起睡觉吗？」
 [p]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_0_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_00.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1646.ogg"]
 [cm]
-亾v_asa1646亂小仓朝日亃「好、好的……为了这个，才这么晚还起来的吗？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好、好的……为了这个，才这么晚还起来的吗？」
 [p]
 [layopt layer=11 page=fore visible=false]
 [faceimg file="朝日/ASA_F_4_0_00"]
+[playse buf=0 storage="data1/ボイス/v_miz0412.ogg"]
 [cm]
-亾v_miz0412亂花之宫瑞穗亃「这样才有价值嘛，因为睡在朝日的身边很安心」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「这样才有价值嘛，因为睡在朝日的身边很安心」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_1_00.png"]
+[playse buf=0 storage="data1/ボイス/v_miz0413.ogg"]
 [cm]
-亾v_miz0413亂花之宫瑞穗亃「才不是一个人……就睡不着哦？」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「才不是一个人……就睡不着哦？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_1_11.png"]
+[image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_5_1_11.png"]
 [cm]
 说出这种话的瑞穗大人，让我觉得有些可爱……不过我还是努力地不露声色，悄悄埋在心中。这一天发生的事可真多，还好都平安无事……以我现在的心境，就算一起睡也无法平静下来吧。
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_5_1_00.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_1_00.png"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=2 page=fore visible=false]
 [stopbgm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04a.png"]
 [playbgm storage="data1/音楽/bgm41.ogg" vol="100"]
-瑞穗大人兴高采烈地钻进了我的被窝。看着完美的面容靠得越来越近，我的内心躁动起来……亾v_miz0414亂花之宫瑞穗亃「我很担心……从泳池回来之后，朝日一直都没什么精神」
+瑞穗大人兴高采烈地钻进了我的被窝。看着完美的面容靠得越来越近，我的内心躁动起来……
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0414.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我很担心……从泳池回来之后，朝日一直都没什么精神」
 [p]
 [facehide]
+[playse buf=0 storage="data1/ボイス/v_miz0415.ogg"]
 [cm]
-亾v_miz0415亂花之宫瑞穗亃「但是，你没讨厌我，真是太好了……毕竟我们才刚刚成为挚友呢」亾v_asa1647亂小仓朝日亃「嗯。我讨厌瑞穗这种事怎么会发生呢，你过虑了」亾v_miz0416亂花之宫瑞穗亃「每次朝日那样称呼我的时候……我都会喜欢上自己的名字，真是不可思议呢」可是我，还在心中叫着『瑞穗大人』……其他人在场的时候就不能直呼姓名了。特别是对身份意识强烈的尤希尔大人，身为女仆的我如果对瑞穗大人直呼姓名的话，就算是挚友关系也会被责骂吧。亾v_miz0417亂花之宫瑞穗亃「我呢，因为要比大家迟些天回老家，所以很高兴。这样就有更多的时间和朝日待在一起了」亾v_miz0418亂花之宫瑞穗亃「要是和大家这么说，就太对不起大家了……所以请替我保密」亾v_asa1648亂小仓朝日亃「好的。可是，大家都不在，不会感到无聊吗？」亾v_miz0419亂花之宫瑞穗亃「和大家在一起的时候，那是和大家在一起的我。和朝日在一起的时候，又是另一个我……不就是这么回事吗？」亾v_miz0420亂花之宫瑞穗亃「和你在一起的时间，对我来说很特别。虽然与露娜、尤希尔、或是凑在一起的时间也很快乐」我又一次对做了不该做的事情产生了罪恶感……但看见她笑容而感到的喜悦却更胜一筹。亾v_asa1649亂小仓朝日亃「我和瑞穗在一起也很高兴，今天在泳池的时候也好，现在这样也好」亾v_miz0421亂花之宫瑞穗亃「虽然有些害羞……不过是一段很美好的回忆呢。下次会不会轮到我帮助朝日呢」要是泳装掉下来的话，到那时就是真正的Game Over了……所以，我不能穿有松紧带的泳装。亾v_asa1650亂小仓朝日亃「第一次见面的时候，瑞穗大人就帮了我。仿佛就在昨天，到现在也是记忆犹新」亾v_miz0422亂花之宫瑞穗亃「朝日会觉得……我是个奇怪的人吗？突然说出做朋友吧这种话」亾v_asa1651亂小仓朝日亃「没那回事哦，虽然有些吃惊……」亾v_asa1652亂小仓朝日亃「我的朋友很少……所以很开心。有人需要我的话，真的很棒呢」亾v_miz0423亂花之宫瑞穗亃「真的从一开始就这么想吗……？明明你大吃一惊的」亾v_asa1653亂小仓朝日亃「那、那个是……那个，顺其自然就习惯了……」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「但是，你没讨厌我，真是太好了……毕竟我们才刚刚成为挚友呢」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1647.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯。我讨厌瑞穗这种事怎么会发生呢，你过虑了」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0416.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「每次朝日那样称呼我的时候……我都会喜欢上自己的名字，真是不可思议呢」可是我，还在心中叫着『瑞穗大人』……其他人在场的时候就不能直呼姓名了。特别是对身份意识强烈的尤希尔大人，身为女仆的我如果对瑞穗大人直呼姓名的话，就算是挚友关系也会被责骂吧。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0417.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我呢，因为要比大家迟些天回老家，所以很高兴。这样就有更多的时间和朝日待在一起了」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0418.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「要是和大家这么说，就太对不起大家了……所以请替我保密」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1648.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好的。可是，大家都不在，不会感到无聊吗？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0419.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「和大家在一起的时候，那是和大家在一起的我。和朝日在一起的时候，又是另一个我……不就是这么回事吗？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0420.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「和你在一起的时间，对我来说很特别。虽然与露娜、尤希尔、或是凑在一起的时间也很快乐」我又一次对做了不该做的事情产生了罪恶感……但看见她笑容而感到的喜悦却更胜一筹。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1649.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我和瑞穗在一起也很高兴，今天在泳池的时候也好，现在这样也好」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0421.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「虽然有些害羞……不过是一段很美好的回忆呢。下次会不会轮到我帮助朝日呢」要是泳装掉下来的话，到那时就是真正的Game Over了……所以，我不能穿有松紧带的泳装。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1650.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「第一次见面的时候，瑞穗大人就帮了我。仿佛就在昨天，到现在也是记忆犹新」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0422.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日会觉得……我是个奇怪的人吗？突然说出做朋友吧这种话」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1651.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没那回事哦，虽然有些吃惊……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1652.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我的朋友很少……所以很开心。有人需要我的话，真的很棒呢」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0423.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「真的从一开始就这么想吗……？明明你大吃一惊的」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1653.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那、那个是……那个，顺其自然就习惯了……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04c.png"]
+[playse buf=0 storage="data1/ボイス/v_miz0424.ogg"]
 [cm]
-亾v_miz0424亂花之宫瑞穗亃「鼓起勇气说出来感觉好多了，如果我不说的话，这份心意就无法传达给你了」亾v_asa1654亂小仓朝日亃「我也曾想过……要是有那样的勇气就好了」亾v_miz0425亂花之宫瑞穗亃「朝日也有想说什么却开不了口的事情吗？」亾v_asa1655亂小仓朝日亃「那个……是无法说出口的事情，所以不能说」亾v_miz0426亂花之宫瑞穗亃「这么使坏……就告诉我一个人嘛，我一定会保守秘密的」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「鼓起勇气说出来感觉好多了，如果我不说的话，这份心意就无法传达给你了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1654.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我也曾想过……要是有那样的勇气就好了」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0425.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日也有想说什么却开不了口的事情吗？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1655.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个……是无法说出口的事情，所以不能说」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0426.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「这么使坏……就告诉我一个人嘛，我一定会保守秘密的」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04b.png"]
+[playse buf=0 storage="data11/ボイス/v_asa1656.ogg"]
 [cm]
-亾v_asa1656亂小仓朝日亃「不、不行……只有那一件事是不行的。真是非常抱歉」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不、不行……只有那一件事是不行的。真是非常抱歉」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04a.png"]
+[playse buf=0 storage="data1/ボイス/v_miz0427.ogg"]
 [cm]
-亾v_miz0427亂花之宫瑞穗亃「既然都说到这个份上了，我就不再过问了。但是，总有一天要告诉我哦」亾v_asa1657亂小仓朝日亃「那、那可说不好……」亾v_miz0428亂花之宫瑞穗亃「那么重要的秘密吗……？不过也是呢，人总会有不希望别人触碰的部分……」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「既然都说到这个份上了，我就不再过问了。但是，总有一天要告诉我哦」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1657.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那、那可说不好……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0428.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「那么重要的秘密吗……？不过也是呢，人总会有不希望别人触碰的部分……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04a.png"]
+[playse buf=0 storage="data1/ボイス/v_miz0429.ogg"]
 [cm]
-亾v_miz0429亂花之宫瑞穗亃「好想成为，能够让朝日想说出来的出色的人呢……」亾v_asa1658亂小仓朝日亃「不……我还不够成熟，所以不行。所以说……」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「好想成为，能够让朝日想说出来的出色的人呢……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1658.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不……我还不够成熟，所以不行。所以说……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04d.png"]
 [cm]
-希望能够等到我可以开口的那个时候……这话开不了口啊。正在我犹豫的时候，瑞穗大人闭上了眼睛。亾v_miz0430亂花之宫瑞穗亃「晚安……朝日……」一直在强忍睡意吗，眼睛都没有睁开。看着这副绝美的睡脸，瑞穗大人已经发出了微弱的呼吸声。亾v_miz0431亂花之宫瑞穗亃「……嘶……嘶……」亾v_asa1659亂小仓朝日亃「晚安，瑞穗」
+希望能够等到我可以开口的那个时候……这话开不了口啊。正在我犹豫的时候，瑞穗大人闭上了眼睛。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0430.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「晚安……朝日……」一直在强忍睡意吗，眼睛都没有睁开。看着这副绝美的睡脸，瑞穗大人已经发出了微弱的呼吸声。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0431.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「……嘶……嘶……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1659.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「晚安，瑞穗」
 [p]
 [cm]
 [cm]
@@ -273,10 +448,8 @@
 [p]
 [cm]
 [cm]
-[layopt layer=13 page=fore visible=true]
-[layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
-[stopse channel="1"]
+[layopt layer=13 page=fore visible=false]
+[stopse buf="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [fx kind="effect" clear="def"]

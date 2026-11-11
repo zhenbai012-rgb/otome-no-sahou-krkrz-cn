@@ -21,9 +21,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [qlie tag="format" arg="vol:100,pan:50,log:stack,trans:mute"]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -34,43 +34,49 @@
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm50.ogg" vol="100" loop="true" time="800" pan="50" voltype="bgm"]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
 [endif]
 [eval exp="0"]
-亾v_asa0441亂小仓朝日亃「两位如果觉得这样也没关系的话，我就帮瑞穗大人量尺寸了」
+[playse buf=0 storage="data11/ボイス/v_asa0441.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「两位如果觉得这样也没关系的话，我就帮瑞穗大人量尺寸了」
 [p]
 [layopt layer=7 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_miz0118.ogg"]
 [cm]
-亾v_miz0118亂花之宫瑞穗亃「哇，好高兴。那么露娜、尤希，朝日就先借我一下啦」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「哇，好高兴。那么露娜、尤希，朝日就先借我一下啦」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
-[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_0_0_04.png"]
+[image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_0_0_04.png"]
+[playse buf=0 storage="data11/ボイス/v_asa0442.ogg"]
 [cm]
-亾v_asa0442亂小仓朝日亃「但是那个，北斗小姐没关系吗？」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「但是那个，北斗小姐没关系吗？」
 [p]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_04.png"]
+[image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/朝日/asa_s_0_0_04.png"]
+[playse buf=0 storage="data1/ボイス/v_hok0023.ogg"]
 [cm]
-亾v_hok0023亂杉村北斗亃「是，没关系。在我们部落有这样一句话：『汝等且观日于水中，切勿举目相望，直视必灼其目』」
+[font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「是，没关系。在我们部落有这样一句话：『汝等且观日于水中，切勿举目相望，直视必灼其目』」
 [p]
 [layopt layer=4 page=fore visible=false]
+[playse buf=0 storage="data11/ボイス/v_asa0443.ogg"]
 [cm]
-亾v_asa0443亂小仓朝日亃「非常棒的话呀」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「非常棒的话呀」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
-[image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [cm]
 但是貌似与现状并没有什么关系，所以就没听其继续解说。
 [p]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
+[playse buf=0 storage="data1/ボイス/v_miz0119.ogg"]
 [cm]
-亾v_miz0119亂花之宫瑞穗亃「朝日，我准备好了，拜托你了」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日，我准备好了，拜托你了」
 [p]
 [layopt layer=2 page=fore visible=false]
 [cm]
@@ -78,53 +84,122 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz02a.png"]
-亾v_miz0120亂花之宫瑞穗亃「量尺寸什么的，从去年的身体测定以来，还是第一次……能稍稍有点成长就好了」
+[playse buf=0 storage="data1/ボイス/v_miz0120.ogg"]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「量尺寸什么的，从去年的身体测定以来，还是第一次……能稍稍有点成长就好了」
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm04.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa0444.ogg"]
 [cm]
-亾v_asa0444亂小仓朝日亃「瑞穗大人的身材很好，腰上稍微再长点肉不也是挺好的吗」亾v_miz0121亂花之宫瑞穗亃「朝日？作为女性，我认为没人会想胖的。别看这样，我在休息日时也会去做骑马、射箭之类的运动，一直都是在努力着哦？」亾v_asa0445亂小仓朝日亃「马术和弓道吗，真是很棒的爱好呢」亾v_miz0122亂花之宫瑞穗亃「不，是骑射」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「瑞穗大人的身材很好，腰上稍微再长点肉不也是挺好的吗」
 [p]
-[playse storage="data5/効果音/se814.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0121.ogg"]
 [cm]
-亾v_asa0446亂小仓朝日亃「骑射！」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日？作为女性，我认为没人会想胖的。别看这样，我在休息日时也会去做骑马、射箭之类的运动，一直都是在努力着哦？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0445.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「马术和弓道吗，真是很棒的爱好呢」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0122.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不，是骑射」
+[p]
+[playse storage="data5/効果音/se814.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa0446.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「骑射！」
 [p]
 [font size="29:29"]
+[playse buf=0 storage="data1/ボイス/v_miz0123.ogg"]
 [cm]
-亾v_miz0123亂花之宫瑞穗亃「当然啦，虽然也喜欢平常的马术和弓道，但来了关东之后，偶然遇到了学习骑射的机会。这是很难得能体验到的东西啊，不是吗？」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「当然啦，虽然也喜欢平常的马术和弓道，但来了关东之后，偶然遇到了学习骑射的机会。这是很难得能体验到的东西啊，不是吗？」
 [p]
 [font size="24:24"]
+[playse buf=0 storage="data11/ボイス/v_asa0447.ogg"]
 [cm]
-亾v_asa0447亂小仓朝日亃「啊，并不是日常进行的项目啊，太好了……」亾v_miz0124亂花之宫瑞穗亃「不要说日常了，真的是非常偶然……老师是东北那一带的人，是偶尔有事来东京才被我抓住的。下周就要回青森了，没法再获得指导我正觉得可惜呢」亾v_asa0448亂小仓朝日亃「那位老师是女性吗？」亾v_miz0125亂花之宫瑞穗亃「是啊。东北有着仅限女性参加的日本里唯一的骑射大赛，如果不局限于女性的话，还有其它教导骑射的俱乐部，不过呢……」亾v_asa0449亂小仓朝日亃「讨厌被男性指导吗？」亾v_miz0126亂花之宫瑞穗亃「讨厌。与其那么说，最近令人讨厌的回忆又增加了。虽然是上上个星期的事了，由于老师当天来不了，于是作为代替，安排了一位男性来指导，但……」亾v_miz0127亂花之宫瑞穗亃「想着不能浪费老师的好意，努力忍耐着接受指导的中途，那个老师边看着我的身体边说道：『你的胸部太大，不太适合射箭啊』」哇啊，踩到地雷了。
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，并不是日常进行的项目啊，太好了……」
 [p]
-[playse storage="data5/効果音/se028.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0124.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不要说日常了，真的是非常偶然……老师是东北那一带的人，是偶尔有事来东京才被我抓住的。下周就要回青森了，没法再获得指导我正觉得可惜呢」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0448.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那位老师是女性吗？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0125.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「是啊。东北有着仅限女性参加的日本里唯一的骑射大赛，如果不局限于女性的话，还有其它教导骑射的俱乐部，不过呢……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0449.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「讨厌被男性指导吗？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0126.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「讨厌。与其那么说，最近令人讨厌的回忆又增加了。虽然是上上个星期的事了，由于老师当天来不了，于是作为代替，安排了一位男性来指导，但……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0127.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「想着不能浪费老师的好意，努力忍耐着接受指导的中途，那个老师边看着我的身体边说道：『你的胸部太大，不太适合射箭啊』」哇啊，踩到地雷了。
+[p]
+[playse storage="data5/効果音/se028.ogg" buf="1"]
 [cm]
 我想那老师也是出于好意才开口提的，虽然不知道那人多少岁，不过我觉得如果是作为长辈，对方又是和自己孙子相仿的年龄的话，大概在说话时是不会去留意这种纤细的感情问题的。
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
-虽说不知者无罪，但说话的对象实在是太不凑巧了。就算是再怎么正经的事，当着不擅长应对男性的瑞穗大人的面指摘她的身体特征，那就如同往火里扔氢弹一样……亾v_miz0128亂花之宫瑞穗亃「这对胸部妨碍我拉弓射箭，在它成长的时候我就很清楚了。可到现在还会被男性说，不觉得会很伤心吗？」亾v_miz0129亂花之宫瑞穗亃「为什么男性，总是没见面多久就只盯着我的身体看呢」我想这是因为你的大小比其他人更加醒目。亾v_miz0130亂花之宫瑞穗亃「你不觉得这样很讨厌吗？朝日也有类似的经历吧？」亾v_asa0450亂小仓朝日亃「感觉好像……有，又好像没有」不仅限于男性，现在我正处于不想因为外貌引起别人注目的时期，因而如果被人盯着看的话，比起讨厌，应该说更多的是困扰。而作为男性的我，正直视着瑞穗大人的胸部，实在是对不起。我用颤抖的手将卷尺收紧。
+虽说不知者无罪，但说话的对象实在是太不凑巧了。就算是再怎么正经的事，当着不擅长应对男性的瑞穗大人的面指摘她的身体特征，那就如同往火里扔氢弹一样……
 [p]
-[playse storage="data5/効果音/se124.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0128.ogg"]
 [cm]
-亾v_miz0131亂花之宫瑞穗亃「啊……」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「这对胸部妨碍我拉弓射箭，在它成长的时候我就很清楚了。可到现在还会被男性说，不觉得会很伤心吗？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0129.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「为什么男性，总是没见面多久就只盯着我的身体看呢」我想这是因为你的大小比其他人更加醒目。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0130.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「你不觉得这样很讨厌吗？朝日也有类似的经历吧？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0450.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「感觉好像……有，又好像没有」不仅限于男性，现在我正处于不想因为外貌引起别人注目的时期，因而如果被人盯着看的话，比起讨厌，应该说更多的是困扰。而作为男性的我，正直视着瑞穗大人的胸部，实在是对不起。我用颤抖的手将卷尺收紧。
+[p]
+[playse storage="data5/効果音/se124.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0131.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz02b.png"]
-[stopse channel="1"]
-亾v_miz0132亂花之宫瑞穗亃「不，不知道为什么，像这样被人在跟前盯着看有点害羞……好难为情」
+[stopse buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz0132.ogg"]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不，不知道为什么，像这样被人在跟前盯着看有点害羞……好难为情」
 [p]
 [msgshow]
 [cm]
-女性就可以吗……亾v_miz0133亂花之宫瑞穗亃「朝日，不会这么想吗？同为女性，一般来说应该不会吧。也许是我很奇怪吧」亾v_asa0451亂小仓朝日亃「就算同为女性也是会害羞的，而且瑞穗大人身材又很好」亾v_miz0134亂花之宫瑞穗亃「朝日这么说我很开心」瑞穗大人，不要紧吗……来到女校，不要真的觉醒了奇怪的兴趣就好了。还有胸部的尺寸是90，与周围的比起来，特别的大。
+女性就可以吗……
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0133.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日，不会这么想吗？同为女性，一般来说应该不会吧。也许是我很奇怪吧」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa0451.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「就算同为女性也是会害羞的，而且瑞穗大人身材又很好」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz0134.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日这么说我很开心」瑞穗大人，不要紧吗……来到女校，不要真的觉醒了奇怪的兴趣就好了。还有胸部的尺寸是90，与周围的比起来，特别的大。
 [p]
 [cm]
 [stopbgm]
-[layopt layer=13 page=fore visible=true]
-[layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
+[layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 ; engine include skipped: AVG/footer.s

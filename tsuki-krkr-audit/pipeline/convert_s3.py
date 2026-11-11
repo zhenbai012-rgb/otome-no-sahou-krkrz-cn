@@ -199,6 +199,16 @@ def convert_text(line):
 
 class Converter:
     def __init__(self, assets, includes, flow=None, selidx=None, res=None):
+        # 立绘索引是独立扫 extracted/ 建的，同样要换成可加载的 DPNG 副本
+        dpmap_path = ROOT / "dpng_map.json"
+        if dpmap_path.exists():
+            dpmap = json.loads(dpmap_path.read_text(encoding="utf-8"))
+            assets = {k: dpmap.get(v, v) for k, v in assets.items()}
+        # 立绘索引是独立扫 extracted/ 建的，同样要换成可加载的 DPNG 副本
+        dpmap_path = ROOT / "dpng_map.json"
+        if dpmap_path.exists():
+            dpmap = json.loads(dpmap_path.read_text(encoding="utf-8"))
+            assets = {k: dpmap.get(v, v) for k, v in assets.items()}
         self.assets = assets
         self.includes = includes
         self.flow = {k.lower(): v for k, v in (flow or {}).items()}
@@ -258,8 +268,19 @@ class Converter:
             name = ("".join(st[f"file{i}"] for i in range(6)) + ".png").lower()
             real = self.assets.get(name)
             if real is None:
-                self.missing.append(name)
-            else:
+                # 汉化版引用了源包里没有的差分；退到同角色、同服装前缀的最接近一张，
+                # 比回退到「该层上一张」（可能是别的角色）更不容易穿帮。
+                parts = name.split("/")
+                if len(parts) == 2:
+                    prefix = parts[0].lower() + "/" + parts[1][:6].lower()
+                    cand = sorted(v for k, v in self.assets.items()
+                                  if k.startswith(prefix))
+                    if cand:
+                        real = cand[0]
+                        self.bump("chara_fuzzy")
+                if real is None:
+                    self.missing.append(name)
+            if real is not None:
                 storage = real
                 self.last_storage[layer] = real
         if storage is None:
@@ -292,7 +313,11 @@ class Converter:
             return
         img, ok = resolve(self.res, "img", kv["file"])
         if not ok:
+            # 不输出 [image]：KAG3 加载不存在的文件会抛异常中断脚本
             self.miss("img", kv["file"])
+            out.append(f'[layopt layer={kag_layer} page={page} visible=false]')
+            self.bump("bg_missing")
+            return
         out.append(f'[layopt layer={kag_layer} page={page} visible=true]')
         out.append(f'[layopt layer={kag_layer} page={page} visible=true]')
         attrs = [f'layer={kag_layer}', f'page={page}', f'storage="{esc(img)}"']
@@ -369,7 +394,7 @@ class Converter:
                     vp, vok = resolve(self.res, "voice", vn)
                     if not vok:
                         self.miss("voice", vn)
-                    out.append(f'[voice storage="{esc(vp)}"]')
+                    out.append(f'[playse buf=0 storage="{esc(vp)}"]')
                     self.bump("voice")
                     continue
                 nm = NAME_RE.match(s)
@@ -378,7 +403,7 @@ class Converter:
                     flush()
                     block_open = False
                     pending.append(
-                        f'[font size=20 color=0xffffff]【{nm.group(1).strip()}】[/font][r]')
+                        f'[font size=20 color=0xffffff]【{nm.group(1).strip()}】[resetfont][r]')
                     self.bump("speaker")
                     continue
                 t, page = convert_text(s)
@@ -405,14 +430,14 @@ class Converter:
                     aud, ok = resolve(self.res, "se", f)
                     if not ok:
                         self.miss("se", f)
-                    attrs = [f'storage="{esc(aud)}"', f'channel="{ch}"']
+                    attrs = [f'storage="{esc(aud)}"', f'buf="{ch}"']
                     for k in ("vol", "loop", "time", "delay", "pan", "voltype", "seek"):
                         if k in kv:
                             attrs.append(f'{k}="{esc(kv[k])}"')
                     out.append("[playse " + " ".join(attrs) + "]")
                     self.bump("se")
                 else:
-                    out.append(f'[stopse channel="{ch}"]')
+                    out.append(f'[stopse buf="{ch}"]')
                     self.bump("se_stop")
             elif name == "sentence":
                 emit_cm()

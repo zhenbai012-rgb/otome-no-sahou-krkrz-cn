@@ -1374,7 +1374,7 @@
 
 
 @@L33_02C1_end
-\sub,@@TOP,"Scenario\AfterED_Movie.s","ルナ俙俥俁俈"
+\sub,@@TOP,"Scenario\AfterED_Movie.s","ルナ俙俥３７"
 \jmp,@@L33_02C1_end_skip
 
 

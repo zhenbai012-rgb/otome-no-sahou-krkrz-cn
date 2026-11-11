@@ -21,9 +21,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -32,31 +32,72 @@
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [endif]
 [eval exp="0"]
-亾v_asa1212亂小仓朝日亃「兴趣还是有的」亾v_miz3091亂花之宫瑞穗亃「真的？」亾v_asa1213亂小仓朝日亃「但是我的立场是佣人，而且更重要的是我还有想在服装界获得成功的梦想，所以我不想朝着偶像这条路发展」我没有否定瑞穗大人的喜好，并以自己的立场为根据作出了现实的回答。我想这是最圆滑的回答方式了。亾v_miz3092亂花之宫瑞穗亃「那么我是不是可以理解成，比如想要穿之前说的那件衣服呢？」啊。失算了。如果我现在回答Yes的话，虽然不知会在何时，但我能够预见到在不远的将来她肯定会让我穿上那种叫『偶像服装』的玩意儿的。不过若是否定的话，可能会伤害到讨厌表里不一的人的瑞穗大人。我微微点头，表示出「是的，我想要穿上试试」的意思。亾v_miz3093亂花之宫瑞穗亃「哇哈，肯定……不，绝对会很合适。方格花纹的服装也很可爱，礼服式的好像也很合适。什么样的服装会让朝日高兴呢，真是期待」已经在决定让我穿些什么了！
+[playse buf=0 storage="data11/ボイス/v_asa1212.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「兴趣还是有的」
 [p]
-[playse storage="data5/効果音/se811.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_miz3091.ogg"]
 [cm]
-亾v_miz3094亂花之宫瑞穗亃「制服式的衣服设计也很不错，泳装似乎也很合适，朝日也有这方面的想法实在是太好了」制服和泳衣与其说是服装，倒不如说只是单纯的Cosplay了……事情说不定会变得有点麻烦啊？我正在这么想时，瑞穗大人好像注意到了我正一言不发，欢快的声音顿时停了下来。亾v_miz3095亂花之宫瑞穗亃「啊」亾v_miz3096亂花之宫瑞穗亃「对、对不起。我一个人在那儿瞎起劲……这是我的坏习惯」
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「真的？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1213.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「但是我的立场是佣人，而且更重要的是我还有想在服装界获得成功的梦想，所以我不想朝着偶像这条路发展」我没有否定瑞穗大人的喜好，并以自己的立场为根据作出了现实的回答。我想这是最圆滑的回答方式了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3092.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「那么我是不是可以理解成，比如想要穿之前说的那件衣服呢？」啊。失算了。如果我现在回答Yes的话，虽然不知会在何时，但我能够预见到在不远的将来她肯定会让我穿上那种叫『偶像服装』的玩意儿的。不过若是否定的话，可能会伤害到讨厌表里不一的人的瑞穗大人。我微微点头，表示出「是的，我想要穿上试试」的意思。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3093.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「哇哈，肯定……不，绝对会很合适。方格花纹的服装也很可爱，礼服式的好像也很合适。什么样的服装会让朝日高兴呢，真是期待」已经在决定让我穿些什么了！
+[p]
+[playse storage="data5/効果音/se811.ogg" buf="1"]
+[playse buf=0 storage="data1/ボイス/v_miz3094.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「制服式的衣服设计也很不错，泳装似乎也很合适，朝日也有这方面的想法实在是太好了」制服和泳衣与其说是服装，倒不如说只是单纯的Cosplay了……事情说不定会变得有点麻烦啊？我正在这么想时，瑞穗大人好像注意到了我正一言不发，欢快的声音顿时停了下来。
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3095.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3096.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「对、对不起。我一个人在那儿瞎起劲……这是我的坏习惯」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04c.png"]
 [cm]
-虽然我觉得自己一直保持着笑容，但是瑞穗大人好像认为我在生气，所以开始用敬语向我道歉。亾v_miz3097亂花之宫瑞穗亃「完全没有去考虑朝日的想法……真是对不起」亾v_asa1214亂小仓朝日亃「啊啊，不是！没必要道歉啊。啊、啊啊那个，我刚刚的表情看起来是觉得很无聊的样子吗？完全没有那回事呀？啊啊，都是这张容易让人误会的脸不好！」
+虽然我觉得自己一直保持着笑容，但是瑞穗大人好像认为我在生气，所以开始用敬语向我道歉。
 [p]
-[playse storage="data5/効果音/se001.ogg" channel="1" loop="2"]
+[playse buf=0 storage="data1/ボイス/v_miz3097.ogg"]
 [cm]
-亾v_asa1215亂小仓朝日亃「让瑞穗大人不安的就是这张脸吗！这张脸吗！」亾v_miz3098亂花之宫瑞穗亃「啊啊怎么会，不要打如此漂亮的脸啊。但是感觉稍微有点好玩呢，哈哈」亾v_asa1216亂小仓朝日亃「真的吗？太好了」不过在那之后，瑞穗大人没有继续偶像服装的话题。她的表情看起来稍微有点不安，是在想些什么呢？
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「完全没有去考虑朝日的想法……真是对不起」
 [p]
-[stopse channel="1"]
+[playse buf=0 storage="data11/ボイス/v_asa1214.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊啊，不是！没必要道歉啊。啊、啊啊那个，我刚刚的表情看起来是觉得很无聊的样子吗？完全没有那回事呀？啊啊，都是这张容易让人误会的脸不好！」
+[p]
+[playse storage="data5/効果音/se001.ogg" buf="1" loop="2"]
+[playse buf=0 storage="data11/ボイス/v_asa1215.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「让瑞穗大人不安的就是这张脸吗！这张脸吗！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_miz3098.ogg"]
+[cm]
+[font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊啊怎么会，不要打如此漂亮的脸啊。但是感觉稍微有点好玩呢，哈哈」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa1216.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真的吗？太好了」不过在那之后，瑞穗大人没有继续偶像服装的话题。她的表情看起来稍微有点不安，是在想些什么呢？
+[p]
+[stopse buf="1"]
 [cm]
 但是我也不能去问理由，所以为了让瑞穗大人再次露出笑脸，我尽可能地把话题往明朗的方向转移。
 [p]
 [cm]
 [stopbgm]
-[layopt layer=13 page=fore visible=true]
-[layopt layer=13 page=fore visible=true]
-[image layer=13 page=fore storage="motion/僔儍僢僞乕廲"]
+[layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 ; engine include skipped: AVG/footer.s

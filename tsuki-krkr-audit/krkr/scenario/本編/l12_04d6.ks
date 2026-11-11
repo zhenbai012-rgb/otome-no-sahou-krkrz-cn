@@ -22,9 +22,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -46,38 +46,132 @@
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm42.ogg" vol="100" loop="true" time="800" pan="50" voltype="bgm"]
-[stopse channel="2"]
+[stopse buf="2"]
 [endif]
 [eval exp="0"]
 [qlie tag="savefilter" arg="1"]
-嗯，到此为止已经足矣，之后就如她所愿把身体交给她吧。亾v_lun6335亂樱小路露娜亃「好啦好啦，可以射了哦，来吧来吧来吧」还在被她的手哇唏哇唏地摩擦着。这种下流的姿态……被喜欢的人注视着。现在最痛苦的是，看不到露娜大人的脸，也无法握住她的手，只是单方面地被她玩弄而已。亾v_asa3470亂小仓朝日亃「露娜大人……呜呜，我……」亾v_lun6336亂樱小路露娜亃「嗯？怎么啦？」亾v_asa3471亂小仓朝日亃「我、喜欢、露娜大人」亂樱小路露娜亃「…………」
+嗯，到此为止已经足矣，之后就如她所愿把身体交给她吧。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6335.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「好啦好啦，可以射了哦，来吧来吧来吧」还在被她的手哇唏哇唏地摩擦着。这种下流的姿态……被喜欢的人注视着。现在最痛苦的是，看不到露娜大人的脸，也无法握住她的手，只是单方面地被她玩弄而已。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3470.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人……呜呜，我……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6336.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？怎么啦？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3471.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我、喜欢、露娜大人」
+[p]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「…………」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19c.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6337.ogg"]
 [cm]
-亾v_lun6337亂樱小路露娜亃「我都说了，这种状况下不用再说让我心神荡漾的话，我所能做的事情仅此而已」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我都说了，这种状况下不用再说让我心神荡漾的话，我所能做的事情仅此而已」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19d.png"]
 [cm]
-再次感觉到前端被她舔了。在现在心情难受的状态下，身体却不由自主地做出敏感的反应。亾v_lun6338亂樱小路露娜亃「嘞咯，嗯，嘞咯……啾……嗯？」亾v_asa3472亂小仓朝日亃「怎、怎么了？」亾v_lun6339亂樱小路露娜亃「说起来从刚才开始，这里一直在噗噜噗噜地跳动」亾v_asa3473亂小仓朝日亃「诶……怎么回事……」亾v_lun6340亂樱小路露娜亃「这样如何……啊嗯姆」露娜大人咬住的是我的前端和指头插入点之间的某个东西。敏感地收缩了的那个东西，被她完全含进口中，能让人硬直的巨大快感袭遍全身。亾v_asa3474亂小仓朝日亃「啊——……啊，啊嘿……啊！」亾v_lun6341亂樱小路露娜亃「嗯姆……嗯姆，嗯姆，噗哈……」亾v_lun6342亂樱小路露娜亃「哦哦……指头的压迫好厉害啊，感觉相当爽吧」特别难以回答。因为根本不用说话，身体已经做出反应了。亾v_lun6343亂樱小路露娜亃「那么这里用嘴，这边用手……今天就这样吧？」亾v_asa3475亂小仓朝日亃「啊……好、好的……」露娜大人再次用嘴把我身体的膨胀完全吞进去，手上依然重复着最后的上下运动。亾v_lun6344亂樱小路露娜亃「嗯姆，嗯啾，嗯姆纽……嗯姆，嘞咯，嘞啦嘞啦嘞啦……嗯姆纽……」亾v_asa3476亂小仓朝日亃「哈……哈，哈，哈……啊，啊，啊……」亾v_lun6345亂樱小路露娜亃「嗯姆啾，姆啾，嗯姆……啾呸咯，嗯啾，啾……嘞咯，嘞咯……嘞咯」亾v_lun6346亂樱小路露娜亃「嗯啾，啾啾叭，嘞咯嘞咯……嗯姆，啾，嗯，啾噗！」亾v_asa3477亂小仓朝日亃「弗啊，啊，啊……露娜、大人……我、又、已经」手指的摩擦运动最大限度地榨出了快感，给我的前端带来了急速的射精感。
+再次感觉到前端被她舔了。在现在心情难受的状态下，身体却不由自主地做出敏感的反应。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6338.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嘞咯，嗯，嘞咯……啾……嗯？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3472.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「怎、怎么了？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6339.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「说起来从刚才开始，这里一直在噗噜噗噜地跳动」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3473.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶……怎么回事……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6340.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「这样如何……啊嗯姆」露娜大人咬住的是我的前端和指头插入点之间的某个东西。敏感地收缩了的那个东西，被她完全含进口中，能让人硬直的巨大快感袭遍全身。
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3474.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊——……啊，啊嘿……啊！」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6341.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆……嗯姆，嗯姆，噗哈……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6342.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哦哦……指头的压迫好厉害啊，感觉相当爽吧」特别难以回答。因为根本不用说话，身体已经做出反应了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6343.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么这里用嘴，这边用手……今天就这样吧？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3475.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……好、好的……」露娜大人再次用嘴把我身体的膨胀完全吞进去，手上依然重复着最后的上下运动。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6344.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆，嗯啾，嗯姆纽……嗯姆，嘞咯，嘞啦嘞啦嘞啦……嗯姆纽……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3476.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈……哈，哈，哈……啊，啊，啊……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6345.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆啾，姆啾，嗯姆……啾呸咯，嗯啾，啾……嘞咯，嘞咯……嘞咯」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6346.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯啾，啾啾叭，嘞咯嘞咯……嗯姆，啾，嗯，啾噗！」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3477.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「弗啊，啊，啊……露娜、大人……我、又、已经」手指的摩擦运动最大限度地榨出了快感，给我的前端带来了急速的射精感。
 [p]
 [fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[playse buf=0 storage="data11/ボイス/v_asa3478.ogg"]
 [cm]
-亾v_asa3478亂小仓朝日亃「啊，嘿，啊，啊，呀――！」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，嘿，啊，啊，呀――！」
 [p]
 [cm]
 [fx kind="effect" motion="僼儔僢僔儏揰柵2"]
 [fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-亾v_asa3479亂小仓朝日亃「啊，啊，啊，啊……啊——！」
+[playse buf=0 storage="data11/ボイス/v_asa3479.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，啊，啊，啊……啊——！」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19e.png"]
 [cm]
-我的精液像奶牛一样被榨出来，滴答滴答地垂落到床上。亾v_lun6347亂樱小路露娜亃「好、好、好」而且连待遇也和牛一样了。亾v_lun6348亂樱小路露娜亃「享受了很多快感吧？接下来差不多该上主菜了，朝日的初体验……」亾v_asa3480亂小仓朝日亃「呜、呜呜……」我想回应。我想回应她的期待。正是为了这个目的而做到这一步的，在这里倒下的话，此前的行为就变得毫无意义了。
+我的精液像奶牛一样被榨出来，滴答滴答地垂落到床上。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6347.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「好、好、好」而且连待遇也和牛一样了。
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6348.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「享受了很多快感吧？接下来差不多该上主菜了，朝日的初体验……」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa3480.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呜、呜呜……」我想回应。我想回应她的期待。正是为了这个目的而做到这一步的，在这里倒下的话，此前的行为就变得毫无意义了。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -86,23 +180,29 @@
 [layopt layer=12 page=fore visible=false]
 [fx kind="effect" motion="廲梙傟"]
 [faceimg show="true"]
-[playse storage="data5/効果音/se018.ogg" channel="1"]
-亾v_asa3481亂小仓朝日亃「但是不行……对不起」
+[playse storage="data5/効果音/se018.ogg" buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa3481.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「但是不行……对不起」
 [p]
 [layopt layer=7 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_07.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_07.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6349.ogg"]
 [cm]
-亾v_lun6349亂樱小路露娜亃「哈？」亾v_lun6350亂樱小路露娜亃「怎么能这样……朝、朝日！？轮到我的初体验呢！等等……朝日！？」
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哈？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6350.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「怎么能这样……朝、朝日！？轮到我的初体验呢！等等……朝日！？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_05.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_05.png"]
 [cm]
 都怪露娜大人玩得太过了……
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
 [cm]
 即使被露娜大人反复摇摆，身体已经再也动弹不得了。真是非常抱歉，严厉的露娜大人。
 [p]
@@ -110,31 +210,8 @@
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [layopt layer=13 page=fore visible=false]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/l12_04d7.ks" target="*MAIN"]

@@ -26,7 +26,7 @@
 
 
 
-\sub,@@!SceneSkipMenu,,__SSText,"bg/BG13a","嶗彫楬ルナ乛柳ヶ瀬湊乛名波七愛"
+\sub,@@!SceneSkipMenu,,__SSText,"bg/BG13a","嶗彫楬ルナ／柳ヶ瀬湊／名波七愛"
 \if,ResultBtnInt[0]==1\then
 	\cal,AVG_SceneOnSkip=0
 	\sub,@@!FilejumpName,self,SelfFileName
@@ -62,7 +62,7 @@
 
 
 
-^sentence,fade:anime:$fadefast:傾僯儊乕僔儑儞/僔儍僢僞乕僆乕僾儞廲:$4,wait:click:300:0,pri:990,bgcolor:$000000,autowait:true
+^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲:$4,wait:click:300:0,pri:990,bgcolor:$000000,autowait:true
 ^bg01,file:bg/BG13a,motion:0,show:true,x:640,y:360,z:0,ax:0,ay:0,az:0,scalex:100,scaley:100,scalez:100,rotx:0,roty:0,rotz:0,pri:0,addpri:0,align:center:center,time:0,move:linear,movepow:100,alpha:$FF,mulcolor:$FFFFFF,addcolor:$000000,blend:pass,texfilter:pass,speed:100,imgfilter:none,voltype:se,vol:100,dchannel:0,value0:none,value1:none,value2:none,value3:none,value4:none,value5:none,value6:none,value7:none
 ^bg02,clear:def,file:none,motion:0,show:true,x:640,y:360,z:0,ax:0,ay:0,az:0,scalex:100,scaley:100,scalez:100,rotx:0,roty:0,rotz:0,pri:0,addpri:0,align:center:center,time:100,move:linear,movepow:100,alpha:$FF,mulcolor:$FFFFFF,addcolor:$000000,blend:pass,texfilter:pass,speed:100,imgfilter:none,voltype:se,vol:100,dchannel:0,rep0:none,rep1:none,rep2:none,rep3:none,value0:none,value1:none,value2:none,value3:none,value4:none,value5:none,value6:none,value7:none
 ^bg03,clear:def,file:none,motion:0,show:true,x:640,y:360,z:0,ax:0,ay:0,az:0,scalex:100,scaley:100,scalez:100,rotx:0,roty:0,rotz:0,pri:700,addpri:0,align:center:center,time:0,move:linear,movepow:100,alpha:$FF,mulcolor:$FFFFFF,addcolor:$000000,blend:pass,texfilter:pass,speed:100,imgfilter:none,voltype:se,vol:100,dchannel:0,rep0:none,rep1:none,rep2:none,rep3:none,value0:none,value1:none,value2:none,value3:none,value4:none,value5:none,value6:none,value7:none
@@ -142,8 +142,8 @@
 
 
 
-亾v_asa0515
-亂小仓朝日亃
+％v_asa0515
+【小仓朝日】
 「明白了。就请凑大人允许我同行，一起去店里看看吧」
 ^chara07,file5:00
 
@@ -151,8 +151,8 @@
 
 
 
-亾v_lun0403
-亂樱小路露娜亃
+％v_lun0403
+【樱小路露娜】
 「嗯，就这样吧。拜托你了」
 ^chara01,file5:00
 
@@ -175,16 +175,16 @@
 
 
 
-亾v_min0342
-亂柳之濑凑亃
+％v_min0342
+【柳之濑凑】
 「好，出发吧！我的好友朝日！」
 ^chara02,motion:桴偔,file2:M_,file5:04
 
 
 
 
-亾v_asa0516
-亂小仓朝日亃
+％v_asa0516
+【小仓朝日】
 「是。拜托您多多指教了」
 ^chara07,file5:06
 ^se01,file:none
@@ -200,8 +200,8 @@
 
 
 
-亾v_nan0037
-亂名波七爱亃
+％v_nan0037
+【名波七爱】
 「七爱不想被拜托」
 ^chara04,x:890,time:300
 
@@ -209,8 +209,8 @@
 
 
 
-亾v_min0343
-亂柳之濑凑亃
+％v_min0343
+【柳之濑凑】
 「喂喂，七爱！你也差不多该与朝日好好相处了！」
 ^chara02,file2:S_,file4:2_,file5:05
 
@@ -232,16 +232,16 @@
 
 
 
-亾v_nan0038
-亂名波七爱亃
+％v_nan0038
+【名波七爱】
 「大小姐……即使是现在这样，七爱其实也已经在心中想要尽力与她友好相处了……对，就像是犬与猿般的友好程度（注：日语中“犬猿之交”形容势同水火，不共戴天）」
 ^chara04,file5:03
 
 
 
 
-亾v_asa0517
-亂小仓朝日亃
+％v_asa0517
+【小仓朝日】
 「嗯，犬猿之交么。但以我们的情况来看，七爱小姐具有压倒性的强大，应该说是像眼镜蛇与獴（食蛇兽）吧」
 ^chara07,file5:13
 
@@ -249,16 +249,16 @@
 
 
 
-亾v_min0344
-亂柳之濑凑亃
+％v_min0344
+【柳之濑凑】
 「啊，有趣。朝日，刚刚那个好好笑好有趣」
 ^chara02,file5:04
 
 
 
 
-亾v_asa0518
-亂小仓朝日亃
+％v_asa0518
+【小仓朝日】
 「啊、啊哈」
 ^chara04,file5:05
 ^chara07,file5:08
@@ -283,8 +283,8 @@
 
 
 
-亾v_nan0039
-亂名波七爱亃
+％v_nan0039
+【名波七爱】
 「哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼哼」
 ^message,fontsize:9:9
 ^chara04,file5:08
@@ -301,8 +301,8 @@
 
 
 
-亾v_min0345
-亂柳之濑凑亃
+％v_min0345
+【柳之濑凑】
 「诶，刚那个好有趣的哦。那么七爱也说点什么有趣的来听听吧」
 ^chara02,file4:0_
 
@@ -310,8 +310,8 @@
 
 
 
-亾v_nan0040
-亂名波七爱亃
+％v_nan0040
+【名波七爱】
 「非常抱歉，说有趣的话，这个我最不擅长了……请原谅不能逗您一笑的七爱……七爱是个派不上用场的无聊女人……」
 ^chara04,file5:06
 
@@ -362,8 +362,8 @@
 
 
 
-亾v_min0346
-亂柳之濑凑亃
+％v_min0346
+【柳之濑凑】
 「不、不，对不起，我不是这个意思哦！没关系没关系，我非常喜欢七爱的！不用勉强去说什么有趣的话也没事的哦！」
 ^chara02,x:390,time:100
 
@@ -378,16 +378,16 @@
 
 
 
-亾v_nan0041
-亂名波七爱亃
+％v_nan0041
+【名波七爱】
 「哈啊……被凑大小姐说『喜欢』了……那至少也要努力说出比那边的小仓小姐更有趣的东西……『眼镜蛇与獴』」
 ^chara04,file5:07
 
 
 
 
-亾v_asa0519
-亂小仓朝日亃
+％v_asa0519
+【小仓朝日】
 「对不起！我说的不好，请让我更正！」
 ^chara07,file5:10
 
@@ -395,16 +395,16 @@
 
 
 
-亾v_nan0042
-亂名波七爱亃
+％v_nan0042
+【名波七爱】
 「『眼镜蛇与獴』嗯嗯嗯？很有趣哦？啊哈哈！」
 ^chara04,file5:08
 
 
 
 
-亾v_asa0520
-亂小仓朝日亃
+％v_asa0520
+【小仓朝日】
 「呜呜呜呜……！」
 ^chara07,file5:32
 
@@ -418,8 +418,8 @@
 
 
 
-亾v_min0347
-亂柳之濑凑亃
+％v_min0347
+【柳之濑凑】
 「顺带问一句，獴是什么目什么科？」
 ^chara02,file4:0_,file5:00
 
@@ -427,16 +427,16 @@
 
 
 
-亾v_nan0043
-亂名波七爱亃
+％v_nan0043
+【名波七爱】
 「什么目什么科？」
 ^chara04,file5:02
 
 
 
 
-亾v_asa0521
-亂小仓朝日亃
+％v_asa0521
+【小仓朝日】
 「猫，猫目獴科」
 ^chara07,file5:00
 
@@ -444,8 +444,8 @@
 
 
 
-亾v_min0348
-亂柳之濑凑亃
+％v_min0348
+【柳之濑凑】
 「那么朝日是什么目什么科？」
 ^chara02,file4:2_,file5:01
 
@@ -459,8 +459,8 @@
 
 
 
-亾v_nan0044
-亂名波七爱亃
+％v_nan0044
+【名波七爱】
 「什么目什么科？」
 ^chara04,file5:04
 
@@ -481,8 +481,8 @@
 
 
 
-亾v_asa0522
-亂小仓朝日亃
+％v_asa0522
+【小仓朝日】
 「水，水金地火目（木），土天冥科（海）（注：这是个涉及太阳系原九大行星的谐音冷笑话）」
 ^message,fontsize:18:18
 ^chara07,file5:08
@@ -505,8 +505,8 @@
 
 
 
-亾v_nan0045
-亂名波七爱亃
+％v_nan0045
+【名波七爱】
 「诶？诶！？什么？什么什么！？」
 ^chara04,motion:傇傞傇傞塱媣,speed:200
 
@@ -520,16 +520,16 @@
 
 
 
-亾v_nan0046
-亂名波七爱亃
+％v_nan0046
+【名波七爱】
 「七爱没听清楚！再说一遍！」
 ^chara04,file2:L_
 
 
 
 
-亾v_asa0523
-亂小仓朝日亃
+％v_asa0523
+【小仓朝日】
 「对不起起起起！」
 ^message,fontsize:29:29
 ^effect,motion:怳摦宲懕,value1:10,value2:0,value3:30
@@ -570,7 +570,7 @@
 
 
 ^sentence,fade:cut,wait:click:2000
-^bg04,file:motion/僔儍僢僞乕廲,rep0:bg/EC01
+^bg04,file:motion/僔儍僢僞ー廲,rep0:bg/EC01
 
 
 

@@ -22,9 +22,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30a.png"]
@@ -35,32 +35,107 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min11a.png"]
 [playbgm storage="data1/音楽/bgm02.ogg"]
-亾v_x036006亂青年男性仐男客人亃「不好意思，可以点菜吗？」亾v_min7007亂柳之濑凑亃「嗯，马上来！七爱，你去收拾一下5号桌」亾v_nan6161亂名波七爱亃「是，马上就去。店长？」亾v_asa4629亂小仓朝日亃「我吗？好的，马上就去……啊，那请名波小姐你负责收下钱」亾v_nan6162亂名波七爱亃「……切。久等了，一共3500日元」名波小姐虽然有点像学校里的问题学生，但她的这种冷酷相当有人气，在这家店保持着第三名的位置。我、凑、名波小姐，还有几个打工女孩子的六人小店……还算经营得不错。亾v_min7008亂柳之濑凑亃「七爱小姐，请您去12号桌写番茄酱文字」亾v_nan6163亂名波七爱亃「……失礼了，主人。可以让我随便写点什么吗……怨念」亾v_x036007亂青年男性仐男客人亃「嗯，另外，虽然不好意思，可以骂我是一个废物吗」亾v_nan6164亂名波七爱亃「……你这没有上进心的笨蛋」亾v_x036008亂青年男性仐男客人亃「啊啊……要死了……这位女仆，你的话让我有活着的感觉了」名波小姐点了点头后走过这里时，嘴里念叨了一句『你这屎壳郎』……有特殊性癖的人，似乎会喜欢这种谩骂。也有人怀疑这是否健全，但这出奇得很受欢迎，因为大家都有不同层次的追随者。而且名波小姐这样个性鲜明的角色，可以说是我们店里不可或缺的元素。和广桥先生联系了以后，他说那边也马上雇了一个负责谩骂的人。亾v_min7009亂柳之濑凑亃「久等了，请点菜吧……啊，是、是要『啊——』着吃泡芙吗？」亾v_min7010亂柳之濑凑亃「这个，虽然不能喂你吃，但是可以让大家看着你然后说『啊——』的」亾v_nan6165亂名波七爱亃「……这才1000日元简直太良心了」亾v_asa4630亂小仓朝日亃「我们的宗旨是提供优质的服务……这位客人，啊——」我也完全已经适应了……不管男女老幼，都能以女仆的姿态笑脸相迎。
+[playse buf=0 storage="data1/ボイス/v_x036006.ogg"]
+[font size=20 color=0xffffff]【青年男性＠男客人】[resetfont][r]「不好意思，可以点菜吗？」
 [p]
-[playse storage="data5/効果音/se615.ogg" channel="1"]
+[playse buf=0 storage="data1/ボイス/v_min7007.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯，马上来！七爱，你去收拾一下5号桌」
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6161.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「是，马上就去。店长？」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4629.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我吗？好的，马上就去……啊，那请名波小姐你负责收下钱」
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6162.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……切。久等了，一共3500日元」名波小姐虽然有点像学校里的问题学生，但她的这种冷酷相当有人气，在这家店保持着第三名的位置。我、凑、名波小姐，还有几个打工女孩子的六人小店……还算经营得不错。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7008.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「七爱小姐，请您去12号桌写番茄酱文字」
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6163.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……失礼了，主人。可以让我随便写点什么吗……怨念」
+[p]
+[playse buf=0 storage="data1/ボイス/v_x036007.ogg"]
+[cm]
+[font size=20 color=0xffffff]【青年男性＠男客人】[resetfont][r]「嗯，另外，虽然不好意思，可以骂我是一个废物吗」
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6164.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……你这没有上进心的笨蛋」
+[p]
+[playse buf=0 storage="data1/ボイス/v_x036008.ogg"]
+[cm]
+[font size=20 color=0xffffff]【青年男性＠男客人】[resetfont][r]「啊啊……要死了……这位女仆，你的话让我有活着的感觉了」名波小姐点了点头后走过这里时，嘴里念叨了一句『你这屎壳郎』……有特殊性癖的人，似乎会喜欢这种谩骂。也有人怀疑这是否健全，但这出奇得很受欢迎，因为大家都有不同层次的追随者。而且名波小姐这样个性鲜明的角色，可以说是我们店里不可或缺的元素。和广桥先生联系了以后，他说那边也马上雇了一个负责谩骂的人。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7009.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「久等了，请点菜吧……啊，是、是要『啊——』着吃泡芙吗？」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7010.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「这个，虽然不能喂你吃，但是可以让大家看着你然后说『啊——』的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6165.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……这才1000日元简直太良心了」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4630.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我们的宗旨是提供优质的服务……这位客人，啊——」我也完全已经适应了……不管男女老幼，都能以女仆的姿态笑脸相迎。
+[p]
+[playse storage="data5/効果音/se615.ogg" buf="1"]
 [cm]
 这个时候，又同时来了两组客人……因为座位已满，而且等候室也没地方了。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min11b.png"]
+[playse buf=0 storage="data1/ボイス/v_min7011.ogg"]
 [cm]
-亾v_min7011亂柳之濑凑亃「非常抱歉，现在满员了……呃，可以在外面等吗？」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「非常抱歉，现在满员了……呃，可以在外面等吗？」
 [p]
-[stopse channel="1"]
+[stopse buf="1"]
+[playse buf=0 storage="data11/ボイス/v_asa4631.ogg"]
 [cm]
-亾v_asa4631亂小仓朝日亃「非常感谢！有空座位的时候就马上邀请你，请稍等片刻」亾v_nan6166亂名波七爱亃「……给等待着的你们表演一个特殊节目，七爱特色魔术。在这里有一本合上的书，没有任何手脚」名波小姐为了取乐凑，学会了不少个人魔术……现在这也成了她人气的一部分。
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「非常感谢！有空座位的时候就马上邀请你，请稍等片刻」
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6166.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……给等待着的你们表演一个特殊节目，七爱特色魔术。在这里有一本合上的书，没有任何手脚」名波小姐为了取乐凑，学会了不少个人魔术……现在这也成了她人气的一部分。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min11c.png"]
 [cm]
-就像这样，我们店没有遇见任何麻烦……每天都快快乐乐地经营至今。亾v_min7012亂柳之濑凑亃「谢谢惠顾！祝您一路顺风，大小姐！」凑热情地打着招呼……只有在女仆咖啡厅，才会用对主人说话的语气说『祝您一路顺风』来送客。亾v_nan6167亂名波七爱亃「……老爷，夫人，欢迎回来。请由我为您们带路」亾v_asa4632亂小仓朝日亃「柳之濑，帮我把这份料理送给5号桌的主人」亾v_min7013亂柳之濑凑亃「是，遵命，女仆长！让您久等了，这是您的季节水果豪华蛋糕！」
+就像这样，我们店没有遇见任何麻烦……每天都快快乐乐地经营至今。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7012.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「谢谢惠顾！祝您一路顺风，大小姐！」凑热情地打着招呼……只有在女仆咖啡厅，才会用对主人说话的语气说『祝您一路顺风』来送客。
+[p]
+[playse buf=0 storage="data1/ボイス/v_nan6167.ogg"]
+[cm]
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……老爷，夫人，欢迎回来。请由我为您们带路」
+[p]
+[playse buf=0 storage="data11/ボイス/v_asa4632.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「柳之濑，帮我把这份料理送给5号桌的主人」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7013.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「是，遵命，女仆长！让您久等了，这是您的季节水果豪华蛋糕！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 因为像是门店一样特色齐全，所以客人越来越多，店铺经营完全步入正轨了。
 [p]
 [cm]
@@ -80,16 +155,19 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
+[playse buf=0 storage="data11/ボイス/v_asa4633.ogg"]
 [cm]
-亾v_asa4633亂小仓朝日亃「大家今天也辛苦了」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「大家今天也辛苦了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
+[playse buf=0 storage="data1/ボイス/v_nan6168.ogg"]
 [cm]
-亾v_nan6168亂名波七爱亃「……辛苦了。凑大小姐，明天见」
+[font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……辛苦了。凑大小姐，明天见」
 [p]
 [faceimg file="名波七愛/NAN_F_1_0_00"]
+[playse buf=0 storage="data1/ボイス/v_min7014.ogg"]
 [cm]
-亾v_min7014亂柳之濑凑亃「嗯，你也辛苦了」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯，你也辛苦了」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_4_0_00"]
 [cm]
@@ -99,26 +177,59 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min22a.png"]
 [cm]
-冬天的夜晚虽然很寒冷，但两人并肩前行，就不觉得冷了。我走出店的时候，小心翼翼地把女装脱掉。虽然我是这个样子，但是在店里还是很有人气的……亾v_yuu1646亂小仓朝日仐大藏游星亃「这样可以了吗……？我明明是男的，是不是到了收手转向幕后去的时候了呢」亾v_min7015亂柳之濑凑亃「你说什么呢，比我还有人气啊。这之后要作为一届精英继续活跃哦」亾v_yuu1647亂小仓朝日仐大藏游星亃「如果开始上学的话，我就不能一直在店里工作了……」亾v_min7016亂柳之濑凑亃「没关系，有七爱在。七爱已经对这个店了如指掌了……即使当店长也能很好地教会别人的」亾v_min7017亂柳之濑凑亃「我们就调成夜班吧，上完课以后可以继续工作」同时兼顾学习和工作会很幸苦……露娜大人这样说道。
+冬天的夜晚虽然很寒冷，但两人并肩前行，就不觉得冷了。我走出店的时候，小心翼翼地把女装脱掉。虽然我是这个样子，但是在店里还是很有人气的……
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1646.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样可以了吗……？我明明是男的，是不是到了收手转向幕后去的时候了呢」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7015.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「你说什么呢，比我还有人气啊。这之后要作为一届精英继续活跃哦」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1647.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果开始上学的话，我就不能一直在店里工作了……」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7016.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「没关系，有七爱在。七爱已经对这个店了如指掌了……即使当店长也能很好地教会别人的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7017.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「我们就调成夜班吧，上完课以后可以继续工作」同时兼顾学习和工作会很幸苦……露娜大人这样说道。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
-亾v_lun6595亂樱小路露娜亃「其实，你们要住在公馆也可以哦。你们的房间在你们走之后就没有动过」
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
+[playse buf=0 storage="data1/ボイス/v_lun6595.ogg"]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「其实，你们要住在公馆也可以哦。你们的房间在你们走之后就没有动过」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg04a.png"]
-虽然露娜提出的房租相当便宜，但在我们已经无法当公馆女仆的情况下，实在是有些不好意思。亾v_yuu1648亂小仓朝日仐大藏游星亃「要看店，还是住附近吧。正因为有了这家店铺，我们才有了在东京自给自足的生活」亾v_min7018亂柳之濑凑亃「露娜……为我们考虑那么多，谢谢你。真的很感谢你，我们两人也会尽可能努力的」亾v_lun6596亂樱小路露娜亃「是吗……明白了。但是朝日，凑，别忘了你们将来要当我的社员哦」
+虽然露娜提出的房租相当便宜，但在我们已经无法当公馆女仆的情况下，实在是有些不好意思。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1648.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「要看店，还是住附近吧。正因为有了这家店铺，我们才有了在东京自给自足的生活」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7018.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「露娜……为我们考虑那么多，谢谢你。真的很感谢你，我们两人也会尽可能努力的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_lun6596.ogg"]
+[cm]
+[font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「是吗……明白了。但是朝日，凑，别忘了你们将来要当我的社员哦」
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [stopbgm]
 我能再一次为露娜大人的服装制作纸样……关门打烊后，或者在休息日也会多少继续进行。
 [p]
@@ -127,7 +238,39 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min22a.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
-果然，我喜欢做服装……何况是露娜大人如此才华横溢的设计。但是把这当做我的职业这事，还是先推迟一段时间。在完成学业以后开始也不算晚。亾v_min7019亂柳之濑凑亃「……小游，买了什么礼物吗？」马上就是圣诞节了……所以我们都偷偷地买好了礼物，而且也不知道送对方什么。亾v_yuu1649亂小仓朝日仐大藏游星亃「我只是选了凑可能会喜欢的东西……不过不好意思，也有可能是你不喜欢的」亾v_min7020亂柳之濑凑亃「不会啊，什么都行。只要是小游给我的东西，我都喜欢」本来真的有些忐忑不安……但是，我希望能把无形的誓言变成有形。和凑的诞生石相配的戒指……我还没有我的那一份，但我打算把结婚戒指送给她。这样做，也是因为凑的父亲曾经说过。凑的父亲送给我们的时候，曾经这样说过……请给我们的女儿买个戒指吧，我自己这里已经没事了……亾v_min7021亂柳之濑凑亃「……圣诞节，说是会下雪，会有积雪吗？」亾v_yuu1650亂小仓朝日仐大藏游星亃「不知道啊……如果有积雪的话，去樱公馆玩吧。大家一起打雪仗」亾v_min7022亂柳之濑凑亃「啊哈哈，这也不错啊。但是如果是圣诞节，还是希望两人单独过啊」亾v_yuu1651亂小仓朝日仐大藏游星亃「……嗯」我感受着依偎着我的凑的体温回答道……然后，凑露出了微笑。亾v_min7023亂柳之濑凑亃「小游，我最喜欢你了。今后我们一直都要在一起」从相遇至今，经过了多久呢……我突然想起了这件事。……比起没有在一起的时间，比起没有意识到她的心情。在我们面前的时间，还很长。所以，我再也不会放手了……因为我终于找到了，不可替代的人的温暖。
+果然，我喜欢做服装……何况是露娜大人如此才华横溢的设计。但是把这当做我的职业这事，还是先推迟一段时间。在完成学业以后开始也不算晚。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7019.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……小游，买了什么礼物吗？」马上就是圣诞节了……所以我们都偷偷地买好了礼物，而且也不知道送对方什么。
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1649.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我只是选了凑可能会喜欢的东西……不过不好意思，也有可能是你不喜欢的」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7020.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不会啊，什么都行。只要是小游给我的东西，我都喜欢」本来真的有些忐忑不安……但是，我希望能把无形的誓言变成有形。和凑的诞生石相配的戒指……我还没有我的那一份，但我打算把结婚戒指送给她。这样做，也是因为凑的父亲曾经说过。凑的父亲送给我们的时候，曾经这样说过……请给我们的女儿买个戒指吧，我自己这里已经没事了……
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7021.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……圣诞节，说是会下雪，会有积雪吗？」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1650.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不知道啊……如果有积雪的话，去樱公馆玩吧。大家一起打雪仗」
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7022.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊哈哈，这也不错啊。但是如果是圣诞节，还是希望两人单独过啊」
+[p]
+[playse buf=0 storage="data14/ボイス/v_yuu1651.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……嗯」我感受着依偎着我的凑的体温回答道……然后，凑露出了微笑。
+[p]
+[playse buf=0 storage="data1/ボイス/v_min7023.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「小游，我最喜欢你了。今后我们一直都要在一起」从相遇至今，经过了多久呢……我突然想起了这件事。……比起没有在一起的时间，比起没有意识到她的心情。在我们面前的时间，还很长。所以，我再也不会放手了……因为我终于找到了，不可替代的人的温暖。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -151,10 +294,10 @@
 [layopt layer=10 page=fore visible=false]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
 [qlie tag="format" arg="clear:def"]
 [cm]
 [font size="24:24"]

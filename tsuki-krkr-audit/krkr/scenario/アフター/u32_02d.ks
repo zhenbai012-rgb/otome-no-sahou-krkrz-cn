@@ -21,44 +21,62 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [playbgm storage="data1/音楽/bgm42.ogg"]
 [layopt layer=2 page=fore visible=false]
-亾v_ufj33303亂尤希尔亃「那么王子，给我老实待着别动」亾v_asa33304亂小仓朝日仐大藏游星亃「老实待着？」
+[playse buf=0 storage="data12/ボイス/v_ufj33303.ogg"]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那么王子，给我老实待着别动」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33304.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「老实待着？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
+[playse buf=0 storage="data12/ボイス/v_ufj33304.ogg"]
 [cm]
-亾v_ufj33304亂尤希尔亃「我平常就觉得了，游星总是在考虑要取悦我，考虑让自己获得愉悦的意识很淡薄」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我平常就觉得了，游星总是在考虑要取悦我，考虑让自己获得愉悦的意识很淡薄」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data9/立ち絵/ユルシュール/ufj_l_5_0_08.png"]
+[image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/ユルシュール/ufj_l_1_0_03.png"]
+[playse buf=0 storage="data13/ボイス/v_asa33305.ogg"]
 [cm]
-亾v_asa33305亂小仓朝日仐大藏游星亃「我记得以前好像也说过，没有这回事哦。但是，我的愉悦是建立在对方能够开心的基础上的，这是事实」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我记得以前好像也说过，没有这回事哦。但是，我的愉悦是建立在对方能够开心的基础上的，这是事实」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_04"]
+[playse buf=0 storage="data12/ボイス/v_ufj33305.ogg"]
 [cm]
-亾v_ufj33305亂尤希尔亃「那么，如果我告诉你无视我也可以呢？」亾v_asa33306亂小仓朝日仐大藏游星亃「唔嗯……」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那么，如果我告诉你无视我也可以呢？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33306.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔嗯……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_03"]
 [cm]
-如果不用考虑为尤希服务的话……亾v_asa33307亂小仓朝日仐大藏游星亃「咦？好像没什么特别想做的事了呢？」
+如果不用考虑为尤希服务的话……
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33307.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「咦？好像没什么特别想做的事了呢？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
+[playse buf=0 storage="data12/ボイス/v_ufj33306.ogg"]
 [cm]
-亾v_ufj33306亂尤希尔亃「果然会变成这样啊，那就让我强行使你产生感觉吧」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「果然会变成这样啊，那就让我强行使你产生感觉吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
-[image layer=2 page=fore storage="data9/立ち絵/ユルシュール/ufj_l_5_0_08.png"]
+[image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_5_0_03.png"]
+[playse buf=0 storage="data13/ボイス/v_asa33308.ogg"]
 [cm]
-亾v_asa33308亂小仓朝日仐大藏游星亃「哇」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哇」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_15"]
 [cm]
@@ -70,51 +88,194 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj34a.png"]
-亾v_ufj33307亂尤希尔亃「我想要游星变得会去主动渴求我的身体」不如说，这个怎么看都是我被袭击了啊。亾v_ufj33308亂尤希尔亃「如果我碰到哪儿让你觉得舒服的话，就一点不漏地告诉我吧。我不是对你说不要跟我客气，我是在命令你必须要告诉我」尤希捏住我的乳头开始不断玩弄起来。亾v_asa33309亂小仓朝日仐大藏游星亃「那个……与其说客气，如果我说停手的话你会听吗？」亾v_ufj33309亂尤希尔亃「如果是『痛』的话我会停下，但如果是『害羞』的话我是不会停的」亾v_asa33310亂小仓朝日仐大藏游星亃「不知不觉已经被尤希主动进攻了……？」亾v_ufj33310亂尤希尔亃「不是这样的，只是在开发游星而已。最终目的是让变得像野兽一样的游星来忘我地主动贪求我的身体」会变成那样么……野兽。亾v_asa33311亂小仓朝日仐大藏游星亃「什么都不做的我，与其说是野兽，不如说是树懒呢」
+[playse buf=0 storage="data12/ボイス/v_ufj33307.ogg"]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我想要游星变得会去主动渴求我的身体」不如说，这个怎么看都是我被袭击了啊。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33308.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「如果我碰到哪儿让你觉得舒服的话，就一点不漏地告诉我吧。我不是对你说不要跟我客气，我是在命令你必须要告诉我」尤希捏住我的乳头开始不断玩弄起来。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33309.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个……与其说客气，如果我说停手的话你会听吗？」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33309.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「如果是『痛』的话我会停下，但如果是『害羞』的话我是不会停的」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33310.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不知不觉已经被尤希主动进攻了……？」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33310.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「不是这样的，只是在开发游星而已。最终目的是让变得像野兽一样的游星来忘我地主动贪求我的身体」会变成那样么……野兽。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33311.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「什么都不做的我，与其说是野兽，不如说是树懒呢」
 [p]
 [fx kind="effect" motion="僼儔僢僔儏"]
+[playse buf=0 storage="data13/ボイス/v_asa33312.ogg"]
 [cm]
-亾v_asa33312亂小仓朝日仐大藏游星亃「啊！」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊！」
 [p]
 [font size="30:30"]
 [cm]
 她用手指握住了我重要部位的敏感尖端。
 [p]
 [font size="24:24"]
+[playse buf=0 storage="data12/ボイス/v_ufj33311.ogg"]
 [cm]
-亾v_ufj33311亂尤希尔亃「感觉舒服吗……？」亾v_asa33313亂小仓朝日仐大藏游星亃「比起舒服，不如说好痒啊……是那种不想被人多次触摸的感觉……」亾v_asa33314亂小仓朝日仐大藏游星亃「啊！不，等等！」
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「感觉舒服吗……？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33313.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「比起舒服，不如说好痒啊……是那种不想被人多次触摸的感觉……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33314.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊！不，等等！」
 [p]
 [font size="30:30"]
 [cm]
 「不想被人多次触摸」的话刚一说完，她的手像是摩擦一般地抚摸起我的命根，从未有过的难忍感触向我袭来。
 [p]
 [font size="24:24"]
+[playse buf=0 storage="data13/ボイス/v_asa33315.ogg"]
 [cm]
-亾v_asa33315亂小仓朝日仐大藏游星亃「尤希，这个我不喜欢啊。这并不是『舒服』，而是『难以忍受』啊」亾v_ufj33312亂尤希尔亃「痒吗？还是说疼呢？」亾v_asa33316亂小仓朝日仐大藏游星亃「哪个都不是，打个比方的话，就是从来没有暴露于外的娇柔肌肤被握住了的感觉」亾v_ufj33313亂尤希尔亃「这和舒服有什么区别？这么摩擦的话，你的身体也会颤抖，被我握住的地方也会变大，你的气息也会变得凌乱」亾v_asa33317亂小仓朝日仐大藏游星亃「但是，并没有像平常那样的有什么要射出来的感觉哦，有的只是无论如何都难以忍耐的感觉」亾v_ufj33314亂尤希尔亃「那么，把这个难以忍耐的感觉一直忍耐下去的话会怎么样呢？」听到尤希残忍的质问，我不停地用力摇着头。虽然应该不是想要欺负我，但尤希正用探究真伪似的表情看着我的脸。但是，如果真的被做了那样的事的话，只要我的身体没被固定，就一定会挣扎吧。亾v_ufj33315亂尤希尔亃「干着的话确实是难以忍耐呢，但是只要抹上些唾液什么的就没问题了吧？」亾v_asa33318亂小仓朝日仐大藏游星亃「别说没问题了，那反而会在其他意义上让我忍不住了。说不定很快就会射出来了」亾v_ufj33316亂尤希尔亃「那可不行。我要做到还差一点的时候就收手，让你着急，最终让你忍耐不住，主动来渴求我的身体」亾v_asa33319亂小仓朝日仐大藏游星亃「正常地来就好啊，正常地来的话，我觉得自己应该也是会想要和尤希结合的哦？」亾v_ufj33317亂尤希尔亃「所以说，我想看到的不是像这样冷静思考的状态，而是你欲火攻心的脸啊」尤希将唾液滴在了自己的手上。明白接下来自己将会被怎么对待，虽然我很想阻止，但考虑到这个行为的最终目的，又让我很难去开口拒绝。
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希，这个我不喜欢啊。这并不是『舒服』，而是『难以忍受』啊」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33312.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「痒吗？还是说疼呢？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33316.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哪个都不是，打个比方的话，就是从来没有暴露于外的娇柔肌肤被握住了的感觉」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33313.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「这和舒服有什么区别？这么摩擦的话，你的身体也会颤抖，被我握住的地方也会变大，你的气息也会变得凌乱」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33317.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，并没有像平常那样的有什么要射出来的感觉哦，有的只是无论如何都难以忍耐的感觉」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33314.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那么，把这个难以忍耐的感觉一直忍耐下去的话会怎么样呢？」听到尤希残忍的质问，我不停地用力摇着头。虽然应该不是想要欺负我，但尤希正用探究真伪似的表情看着我的脸。但是，如果真的被做了那样的事的话，只要我的身体没被固定，就一定会挣扎吧。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33315.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「干着的话确实是难以忍耐呢，但是只要抹上些唾液什么的就没问题了吧？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33318.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「别说没问题了，那反而会在其他意义上让我忍不住了。说不定很快就会射出来了」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33316.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那可不行。我要做到还差一点的时候就收手，让你着急，最终让你忍耐不住，主动来渴求我的身体」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33319.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「正常地来就好啊，正常地来的话，我觉得自己应该也是会想要和尤希结合的哦？」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33317.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「所以说，我想看到的不是像这样冷静思考的状态，而是你欲火攻心的脸啊」尤希将唾液滴在了自己的手上。明白接下来自己将会被怎么对待，虽然我很想阻止，但考虑到这个行为的最终目的，又让我很难去开口拒绝。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj34b.png"]
-尤希沾着温暖粘液的手，包裹住了我敏感的尖端，有种粘湿而淫靡的感觉亾v_asa33320亂小仓朝日仐大藏游星亃「呜……很舒服，哦？」亾v_ufj33318亂尤希尔亃「我还没动呢，接下来才是舒服的时候」伴随着尤希的手的上下动作，不论是视觉也好，听觉也好，触觉也好，都能感觉到我的尖端正被粘液所缠绕。代替润滑油的唾液的粘滑感触，让这个行为变得淫靡起来，手掌的摩擦也逐渐变得充满官能色彩。润滑油不够用了的话，尤希会马上用另一侧的手带来新的唾液补给。顺便，我胸部的凸起也被附着上了同样的东西。亾v_asa33321亂小仓朝日仐大藏游星亃「哈……嗯，啊……」亾v_ufj33319亂尤希尔亃「表情开始变得迷乱起来了……这是有感觉的证据。想要用我的身体的话，随时说出来也没关系哦？」亾v_asa33322亂小仓朝日仐大藏游星亃「那，让我用用吧……尤希的身体」亾v_ufj33320亂尤希尔亃「你想要怎么做呢？」亾v_asa33323亂小仓朝日仐大藏游星亃「这个倒是还没想好……」亾v_asa33324亂小仓朝日仐大藏游星亃「啊！等等等等，呀，要射了……那里，很敏感……！」我的东西被她上下高速地摩擦着，似乎是不能原谅我刚刚的敷衍。不久，她的食指伸向了我那部分的中心线，以我最敏感的地方为对象，用爱抚的手势动了起来。那明显是看穿了我的快感点的刺激，正时缓时急地动着，有意让我着急。亾v_asa33325亂小仓朝日仐大藏游星亃「唔，呜呜……那种，让我着急的动作……啊……嗯……」亾v_ufj33321亂尤希尔亃「呼呼，能感觉到我的手中在一跳一跳的呢。我每次做的时候，也不是什么都没有考虑的哦？」亾v_ufj33322亂尤希尔亃「像这样充分润滑之后，就能明白到底要用多大程度的力气才好了」尤希改变了手握的方法。从之前的以上下摩擦为主的姿势，变成了稍微留出点缝隙，手腕九十度弯曲反复的姿势。她的手一下下地回转着，手中握着我的尖端。亾v_ufj33323亂尤希尔亃「这种激烈的，已经！」
+尤希沾着温暖粘液的手，包裹住了我敏感的尖端，有种粘湿而淫靡的感觉
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33320.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呜……很舒服，哦？」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33318.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我还没动呢，接下来才是舒服的时候」伴随着尤希的手的上下动作，不论是视觉也好，听觉也好，触觉也好，都能感觉到我的尖端正被粘液所缠绕。代替润滑油的唾液的粘滑感触，让这个行为变得淫靡起来，手掌的摩擦也逐渐变得充满官能色彩。润滑油不够用了的话，尤希会马上用另一侧的手带来新的唾液补给。顺便，我胸部的凸起也被附着上了同样的东西。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33321.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈……嗯，啊……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33319.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「表情开始变得迷乱起来了……这是有感觉的证据。想要用我的身体的话，随时说出来也没关系哦？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33322.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那，让我用用吧……尤希的身体」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33320.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「你想要怎么做呢？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33323.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个倒是还没想好……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33324.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊！等等等等，呀，要射了……那里，很敏感……！」我的东西被她上下高速地摩擦着，似乎是不能原谅我刚刚的敷衍。不久，她的食指伸向了我那部分的中心线，以我最敏感的地方为对象，用爱抚的手势动了起来。那明显是看穿了我的快感点的刺激，正时缓时急地动着，有意让我着急。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33325.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔，呜呜……那种，让我着急的动作……啊……嗯……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33321.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呼呼，能感觉到我的手中在一跳一跳的呢。我每次做的时候，也不是什么都没有考虑的哦？」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33322.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「像这样充分润滑之后，就能明白到底要用多大程度的力气才好了」尤希改变了手握的方法。从之前的以上下摩擦为主的姿势，变成了稍微留出点缝隙，手腕九十度弯曲反复的姿势。她的手一下下地回转着，手中握着我的尖端。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33323.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「这种激烈的，已经！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj34c.png"]
-亾v_asa33326亂小仓朝日仐大藏游星亃「呀啊啊！」那是让我下意识把脚都打开了的强烈快感。今天尤希的目的我终于明白了。她并不是想要刺激本体部分来压榨我，而是想要通过执拗地刺激尖端，让我的大脑被快感充满。
+[playse buf=0 storage="data13/ボイス/v_asa33326.ogg"]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呀啊啊！」那是让我下意识把脚都打开了的强烈快感。今天尤希的目的我终于明白了。她并不是想要刺激本体部分来压榨我，而是想要通过执拗地刺激尖端，让我的大脑被快感充满。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj34b.png"]
+[playse buf=0 storage="data13/ボイス/v_asa33327.ogg"]
 [cm]
-亾v_asa33327亂小仓朝日仐大藏游星亃「哈，哈……哈……尤，尤希……是想让我更有男子汉气概，还是想让我屈服，到底是哪边……」亾v_ufj33324亂尤希尔亃「没有男子汉气概也没关系。我想让你变成像是一心向你索吻时的我一样的，满脑子都是恋爱的笨蛋」亾v_asa33328亂小仓朝日仐大藏游星亃「那个，不要」亾v_ufj33325亂尤希尔亃「那我就要，这么做了！」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈，哈……哈……尤，尤希……是想让我更有男子汉气概，还是想让我屈服，到底是哪边……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33324.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「没有男子汉气概也没关系。我想让你变成像是一心向你索吻时的我一样的，满脑子都是恋爱的笨蛋」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33328.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个，不要」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33325.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那我就要，这么做了！」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj34c.png"]
+[playse buf=0 storage="data13/ボイス/v_asa33329.ogg"]
 [cm]
-亾v_asa33329亂小仓朝日仐大藏游星亃「呀啊啊啊！」又被做了舒服的事。这样持续下去的话，就会像尤希说的那样沉醉其中了。而且尤希又开始施展起新的技巧了。她的手一边回转一边向上移动，用手掌轻拔着我的尖端。那个动作就像是握住鳗鱼的尾巴，开始用手往前挤一样。在她往前挤弄的瞬间，一阵像是高潮后的尖端被用手捻了一样的快感传来，令人难以忍耐。这时，胸口的突起也被捏住，到底是身体的哪里舒服，我已经搞不清楚了。亾v_ufj33326亂尤希尔亃「这样做……会露出很舒服的表情呢？」
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呀啊啊啊！」又被做了舒服的事。这样持续下去的话，就会像尤希说的那样沉醉其中了。而且尤希又开始施展起新的技巧了。她的手一边回转一边向上移动，用手掌轻拔着我的尖端。那个动作就像是握住鳗鱼的尾巴，开始用手往前挤一样。在她往前挤弄的瞬间，一阵像是高潮后的尖端被用手捻了一样的快感传来，令人难以忍耐。这时，胸口的突起也被捏住，到底是身体的哪里舒服，我已经搞不清楚了。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33326.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「这样做……会露出很舒服的表情呢？」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -126,29 +287,258 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj34c.png"]
 [cm]
-那之后被尤希挤弄了很多次。布满唾液的我的尖端，在尤希手的挤弄下，发出咕啾咕啾的响声。虽然每次我都用尽全身力气去抵抗快感，但不知为何并不奏效，射精的感觉也完全没有。我仅仅是一味地被注入快感，一点要射出来的迹象都没有。亾v_asa33330亂小仓朝日仐大藏游星亃「啊、啊、呀……呜！呀，呼啊、哇……」亾v_asa33331亂小仓朝日仐大藏游星亃「啊，不要……啊，啊啊！呀！嗯，咕……嗯、咕，啊，呀啊！」亾v_ufj33327亂尤希尔亃「呼呼，好可爱……再迷乱一些也可以哦？是这里想被玩弄吗？」亾v_asa33332亂小仓朝日仐大藏游星亃「嗯！」连平常不怎么敏感的乳头都变得敏感起来了。被尤希握住之后，那仿佛让我身体最深处都颤抖起来的感觉，使我的大脑变得迷迷糊糊的。这种的，不要……简直，就像是我自己一个人被弄得有感觉了一样……。亾v_asa33333亂小仓朝日仐大藏游星亃「嗯，呼……哈，呀……尤希……！」融化了，大脑快要融化了。想要高潮，想要更有感觉，想要和眼前的人痴缠在一起。亲吻，想要亲吻。不是仅有嘴唇相接的吻，而是想要舌头搅在一起，相互交换唾液的深度的吻。亾v_asa33334亂小仓朝日仐大藏游星亃「喜欢……」亾v_ufj33328亂尤希尔亃「诶？」亾v_asa33335亂小仓朝日仐大藏游星亃「喜欢……我喜欢尤希……所以，想接吻」亾v_ufj33329亂尤希尔亃「游星你想要？」亾v_asa33336亂小仓朝日仐大藏游星亃「嗯。想要，接吻……想要和尤希，尽情接吻」亾v_ufj33330亂尤希尔亃「一直在等着你对我说这种话……一直以来的忍耐终于有回报了」亾v_asa33337亂小仓朝日仐大藏游星亃「嗯唔……」
+那之后被尤希挤弄了很多次。布满唾液的我的尖端，在尤希手的挤弄下，发出咕啾咕啾的响声。虽然每次我都用尽全身力气去抵抗快感，但不知为何并不奏效，射精的感觉也完全没有。我仅仅是一味地被注入快感，一点要射出来的迹象都没有。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33330.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊、啊、呀……呜！呀，呼啊、哇……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33331.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，不要……啊，啊啊！呀！嗯，咕……嗯、咕，啊，呀啊！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33327.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呼呼，好可爱……再迷乱一些也可以哦？是这里想被玩弄吗？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33332.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯！」连平常不怎么敏感的乳头都变得敏感起来了。被尤希握住之后，那仿佛让我身体最深处都颤抖起来的感觉，使我的大脑变得迷迷糊糊的。这种的，不要……简直，就像是我自己一个人被弄得有感觉了一样……。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33333.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，呼……哈，呀……尤希……！」融化了，大脑快要融化了。想要高潮，想要更有感觉，想要和眼前的人痴缠在一起。亲吻，想要亲吻。不是仅有嘴唇相接的吻，而是想要舌头搅在一起，相互交换唾液的深度的吻。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33334.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「喜欢……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33328.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「诶？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33335.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「喜欢……我喜欢尤希……所以，想接吻」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33329.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「游星你想要？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33336.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。想要，接吻……想要和尤希，尽情接吻」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33330.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「一直在等着你对我说这种话……一直以来的忍耐终于有回报了」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33337.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯唔……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj34d.png"]
-我主动吸住了尤希的嘴唇，那泛着艳光的桃色肌肤被我用力夺走。平常会主动把舌头伸过来的尤希什么也没做。无论如何都想要去索取的我，将自己的舌头插入她的口内，把自己的唾液送了过去。尽情地舔着尤希口中的各个角落。这个动作，也让她玩弄我尖端的手，变得更加激烈起来。想要被做更多的事，想要去做更多，也想让尤希来渴求我。比平常更激烈地搅动着舌头。迄今为止都只认为是义务动作的深吻，居然是这么舒服的事，我今天终于明白了。亾v_asa33338亂小仓朝日仐大藏游星亃「嗯啾……嗯，啾，啾……啾，啾，啾……」亾v_ufj33331亂尤希尔亃「嗯，唔……啾，啾，啪……哈，嗯……嗯啾，啾……」亾v_asa33339亂小仓朝日仐大藏游星亃「哈……啾，啾……稍微，有点能明白尤希的心情了，也说不定……嗯」亾v_ufj33332亂尤希尔亃「嗯，啾，就……啾，啾……我的心情……吗？」亾v_asa33340亂小仓朝日仐大藏游星亃「嗯……自己想要去索取的时候，也希望对方能够来向自己索取……感觉能明白这种心情了。刚刚非常想要将舌头交缠在一起……所以也希望尤希能这么做」亾v_ufj33333亂尤希尔亃「你终于能明白了吗……？我之前一直都是这种心情。当然，你想要为我努力我也很高兴，但是刚接吻的时候，那种非常努力地想要索取的心情也传达过来了……呼呼」亾v_asa33341亂小仓朝日仐大藏游星亃「对不起。但是现在，非常想要接吻」亾v_ufj33334亂尤希尔亃「只是接吻而已吗？」尤希的手再次握住我的尖端，咕噜咕噜地回转起来。身体不由自主地颤抖，下意识地漏出了甘美的呻吟。除了向快感屈服，我已经别无手段了。亾v_asa33342亂小仓朝日仐大藏游星亃「想要和尤希做……想要插进尤希的身体里」亾v_ufj33335亂尤希尔亃「我想要你说得更清楚一些」亾v_asa33343亂小仓朝日仐大藏游星亃「想要在尤希的身体……在尤希的身体里，一直做到最后射出来」亾v_ufj33336亂尤希尔亃「以怎么样的方式？」亾v_asa33344亂小仓朝日仐大藏游星亃「想要用能和尤希贴得最紧的体位……在肌肤的密着中连为一体」亾v_ufj33337亂尤希尔亃「好吧。我满意了」尤希开始脱掉内衣。因为是我自己说出口的愿望，所以我也一样。
+我主动吸住了尤希的嘴唇，那泛着艳光的桃色肌肤被我用力夺走。平常会主动把舌头伸过来的尤希什么也没做。无论如何都想要去索取的我，将自己的舌头插入她的口内，把自己的唾液送了过去。尽情地舔着尤希口中的各个角落。这个动作，也让她玩弄我尖端的手，变得更加激烈起来。想要被做更多的事，想要去做更多，也想让尤希来渴求我。比平常更激烈地搅动着舌头。迄今为止都只认为是义务动作的深吻，居然是这么舒服的事，我今天终于明白了。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33338.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯啾……嗯，啾，啾……啾，啾，啾……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33331.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嗯，唔……啾，啾，啪……哈，嗯……嗯啾，啾……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33339.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈……啾，啾……稍微，有点能明白尤希的心情了，也说不定……嗯」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33332.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嗯，啾，就……啾，啾……我的心情……吗？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33340.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……自己想要去索取的时候，也希望对方能够来向自己索取……感觉能明白这种心情了。刚刚非常想要将舌头交缠在一起……所以也希望尤希能这么做」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33333.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「你终于能明白了吗……？我之前一直都是这种心情。当然，你想要为我努力我也很高兴，但是刚接吻的时候，那种非常努力地想要索取的心情也传达过来了……呼呼」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33341.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对不起。但是现在，非常想要接吻」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33334.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「只是接吻而已吗？」尤希的手再次握住我的尖端，咕噜咕噜地回转起来。身体不由自主地颤抖，下意识地漏出了甘美的呻吟。除了向快感屈服，我已经别无手段了。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33342.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「想要和尤希做……想要插进尤希的身体里」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33335.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我想要你说得更清楚一些」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33343.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「想要在尤希的身体……在尤希的身体里，一直做到最后射出来」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33336.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「以怎么样的方式？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33344.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「想要用能和尤希贴得最紧的体位……在肌肤的密着中连为一体」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33337.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「好吧。我满意了」尤希开始脱掉内衣。因为是我自己说出口的愿望，所以我也一样。
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj35a.png"]
-将尤希放在膝上，把自己的一部分埋进她的身体之中。亾v_ufj33338亂尤希尔亃「嗯……嗯，呼……呼呼，很舒服……啊，我好像也已经兴奋了呢……」亾v_asa33345亂小仓朝日仐大藏游星亃「我也是……好舒服，因为一直被尤希用手爱抚……」亾v_ufj33339亂尤希尔亃「呼呼，刚一直在敏感地反应着，非常可爱呢……嗯！　嗯嗯……哈，哈，嗯嗯……」亾v_asa33346亂小仓朝日仐大藏游星亃「哈，哈哇……哇，舒服得好像马上就要射出来一样呢……」亾v_ufj33340亂尤希尔亃「在任何你喜欢的时候射出来都可以……因为我们两个的结合，已经是决定好的了呢」这是……要我就这样射在尤希体内的意思吗。如果可以什么都不去考虑，将这股快感在喜欢的时间释放出来的话，就可以尽情地贪求自己的欲望。我一反常态地激烈动着腰，虽然并不想变成野兽，但是一想到尤希的身体正紧紧地裹缠着我，理性就似乎在一点点地崩溃。亾v_ufj33341亂尤希尔亃「嗯！呼，哇，啊啊……嗯，嗯嗯，……嗯，不要，啊……啊啊」亾v_ufj33342亂尤希尔亃「再，再来……再多让我看看这样的你……嗯，嗯嗯，哈……」亾v_ufj33343亂尤希尔亃「喜欢……最喜欢你了，再抱紧些……用力……喜欢……啊，哈……啊啊，啊嗯！」尤希手臂的力量变得更强。被她紧紧抱住的我，没办法去做自己想要的接吻，只能吻上了陶醉之中的尤希的脖颈。亾v_ufj33344亂尤希尔亃「哈，啊，啊……嗯！嗯唔，呼，哈、嗯……嗯嗯，嗯！嗯嗯！呀！」亾v_ufj33345亂尤希尔亃「啊啊，啊，啊啊……啊啊，啊，嗯……嗯，咕，啊……呀……呀」亾v_ufj33346亂尤希尔亃「像这样赤裸身体的话……看起来真的只是个男孩子呢……变装成女性时的样子，几乎都看不出来了……」亾v_asa33347亂小仓朝日仐大藏游星亃「嗯……因为，现在我是尤希的恋人……」亾v_ufj33347亂尤希尔亃「是的……是我，深爱的人……是今后，我要一生相伴的人……喜欢，喜欢你，我爱你……」亾v_ufj33348亂尤希尔亃「啊啊，今天，已经，不知道为何……啊，呼啊，啊……感觉好舒服……感觉太舒服了……嗯！」被紧紧裹缠的我的身体的某个部分，开始产生一种并非快感，而像是被压榨般的感触。
+将尤希放在膝上，把自己的一部分埋进她的身体之中。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33338.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嗯……嗯，呼……呼呼，很舒服……啊，我好像也已经兴奋了呢……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33345.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也是……好舒服，因为一直被尤希用手爱抚……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33339.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呼呼，刚一直在敏感地反应着，非常可爱呢……嗯！　嗯嗯……哈，哈，嗯嗯……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33346.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈，哈哇……哇，舒服得好像马上就要射出来一样呢……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33340.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「在任何你喜欢的时候射出来都可以……因为我们两个的结合，已经是决定好的了呢」这是……要我就这样射在尤希体内的意思吗。如果可以什么都不去考虑，将这股快感在喜欢的时间释放出来的话，就可以尽情地贪求自己的欲望。我一反常态地激烈动着腰，虽然并不想变成野兽，但是一想到尤希的身体正紧紧地裹缠着我，理性就似乎在一点点地崩溃。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33341.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嗯！呼，哇，啊啊……嗯，嗯嗯，……嗯，不要，啊……啊啊」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33342.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「再，再来……再多让我看看这样的你……嗯，嗯嗯，哈……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33343.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「喜欢……最喜欢你了，再抱紧些……用力……喜欢……啊，哈……啊啊，啊嗯！」尤希手臂的力量变得更强。被她紧紧抱住的我，没办法去做自己想要的接吻，只能吻上了陶醉之中的尤希的脖颈。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33344.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哈，啊，啊……嗯！嗯唔，呼，哈、嗯……嗯嗯，嗯！嗯嗯！呀！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33345.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊，啊，啊啊……啊啊，啊，嗯……嗯，咕，啊……呀……呀」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33346.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「像这样赤裸身体的话……看起来真的只是个男孩子呢……变装成女性时的样子，几乎都看不出来了……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33347.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……因为，现在我是尤希的恋人……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33347.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「是的……是我，深爱的人……是今后，我要一生相伴的人……喜欢，喜欢你，我爱你……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33348.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊，今天，已经，不知道为何……啊，呼啊，啊……感觉好舒服……感觉太舒服了……嗯！」被紧紧裹缠的我的身体的某个部分，开始产生一种并非快感，而像是被压榨般的感触。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj35b.png"]
-亾v_ufj33349亂尤希尔亃「啊啊，啊，啊，嗯，咕……嗯嗯！嗯，呀，哈……啊啊！啊啊啊啊！」亾v_ufj33350亂尤希尔亃「感觉……好，舒服……！啊，啊，啊啊啊……呀！嗯，咕，啊啊！」亾v_ufj33351亂尤希尔亃「哈……呜，啊……嗯嗯……我的身体就这么好……让你能够如此得入迷吗……？」亾v_asa33348亂小仓朝日仐大藏游星亃「嗯……能够用喜欢的人的身体尽情地追求快感太好了……虽然胸口都兴奋得觉得痛了……」亾v_ufj33352亂尤希尔亃「我、我也是一样……」亾v_asa33349亂小仓朝日仐大藏游星亃「诶……？」亾v_ufj33353亂尤希尔亃「我也，我也想要追求快感……想要两个人一起沉浸在这种行为中……」亾v_ufj33354亂尤希尔亃「接吻的时候我不也说过吗？不是哪边单方面地享受，而是两个人一起……不是两个人一起就没有意义了……嗯！」亾v_ufj33355亂尤希尔亃「因为你不是佣人，而是我深爱的恋人呢……哈，啊啊……啊啊！」亾v_asa33350亂小仓朝日仐大藏游星亃「嗯……我明白了，会试着去沉醉在尤希的身体里的……！」想要和最喜欢的人拥有同样的感情。为此，我开始了最后的抽插。亾v_ufj33356亂尤希尔亃「嗯咕！咕，嗯嗯，哈，啊啊啊……啊，啊啊，啊，啊啊啊啊……！」亾v_ufj33357亂尤希尔亃「啊、啊啊、哈，啊啊……嗯！咕，嗯，嗯呜……啊啊啊啊，呀，啊啊啊！」亾v_asa33351亂小仓朝日仐大藏游星亃「哈，哈，哈……马，马上就要，射了……！」亾v_ufj33358亂尤希尔亃「好的……请直到最后，都一直看着我吧……！」腰部的撞击是如此激烈，连接合部粘液发出的水声都能听到。前所未有的快感狂潮，完全支配了我的大脑。亾v_ufj33359亂尤希尔亃「啊啊！啊！啊啊啊啊！啊！哈，啊啊啊、嗯嗯，啊，啊啊啊啊！」亾v_ufj33360亂尤希尔亃「啊，呀，啊……啊啊啊！呀……啊，啊啊，要来了，哈，啊啊啊啊，啊啊啊啊啊啊！」亾v_ufj33361亂尤希尔亃「啊，啊啊啊啊，啊……啊嗯！啊啊，啊嗯！哈，呼，啊啊，啊，啊啊啊啊，啊啊啊啊啊啊啊！」亾v_asa33352亂小仓朝日仐大藏游星亃「要射了……抱歉，要射了……啊，射了……！」被各种玩弄摩擦，已经充血到极限的尖端突然膨胀，我将仿佛是热量的化身的那个从尤希身体里抽出，然后爆发出来。
+[playse buf=0 storage="data12/ボイス/v_ufj33349.ogg"]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊，啊，啊，嗯，咕……嗯嗯！嗯，呀，哈……啊啊！啊啊啊啊！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33350.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「感觉……好，舒服……！啊，啊，啊啊啊……呀！嗯，咕，啊啊！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33351.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哈……呜，啊……嗯嗯……我的身体就这么好……让你能够如此得入迷吗……？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33348.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……能够用喜欢的人的身体尽情地追求快感太好了……虽然胸口都兴奋得觉得痛了……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33352.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我、我也是一样……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33349.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶……？」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33353.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我也，我也想要追求快感……想要两个人一起沉浸在这种行为中……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33354.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「接吻的时候我不也说过吗？不是哪边单方面地享受，而是两个人一起……不是两个人一起就没有意义了……嗯！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33355.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「因为你不是佣人，而是我深爱的恋人呢……哈，啊啊……啊啊！」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33350.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……我明白了，会试着去沉醉在尤希的身体里的……！」想要和最喜欢的人拥有同样的感情。为此，我开始了最后的抽插。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33356.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嗯咕！咕，嗯嗯，哈，啊啊啊……啊，啊啊，啊，啊啊啊啊……！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33357.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊、啊啊、哈，啊啊……嗯！咕，嗯，嗯呜……啊啊啊啊，呀，啊啊啊！」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33351.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈，哈，哈……马，马上就要，射了……！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33358.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「好的……请直到最后，都一直看着我吧……！」腰部的撞击是如此激烈，连接合部粘液发出的水声都能听到。前所未有的快感狂潮，完全支配了我的大脑。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33359.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊！啊！啊啊啊啊！啊！哈，啊啊啊、嗯嗯，啊，啊啊啊啊！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33360.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊，呀，啊……啊啊啊！呀……啊，啊啊，要来了，哈，啊啊啊啊，啊啊啊啊啊啊！」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33361.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊，啊啊啊啊，啊……啊嗯！啊啊，啊嗯！哈，呼，啊啊，啊，啊啊啊啊，啊啊啊啊啊啊啊！」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33352.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「要射了……抱歉，要射了……啊，射了……！」被各种玩弄摩擦，已经充血到极限的尖端突然膨胀，我将仿佛是热量的化身的那个从尤希身体里抽出，然后爆发出来。
 [p]
 [cm]
 [cm]
@@ -156,25 +546,108 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj35c.png"]
 [fx kind="ef01" file="effect/僼儔僢僔儏H"]
-亾v_ufj33362亂尤希尔亃「啊！啊啊啊啊！啊啊啊啊啊啊啊啊——！啊啊啊……」亾v_ufj33363亂尤希尔亃「啊啊，啊啊啊啊啊啊……」亾v_ufj33364亂尤希尔亃「啊啊……」在发出一波高声的娇呼之后，尤希的声音和抱着我的手臂都逐渐失去了力量，瘫软地靠在了我的身上。用力地抱住那个身体，我也相当疲劳了，但是真的很舒服……亾v_ufj33365亂尤希尔亃「游星……」尤希用精疲力尽的虚弱声音，对我说道。亾v_asa33353亂小仓朝日仐大藏游星亃「怎么了？刚才非常舒服，我一直到最后都在贪求着尤希哦」亾v_ufj33366亂尤希尔亃「那实在是太好了，但要是那样的话……」亾v_asa33354亂小仓朝日仐大藏游星亃「诶？」
+[playse buf=0 storage="data12/ボイス/v_ufj33362.ogg"]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊！啊啊啊啊！啊啊啊啊啊啊啊啊——！啊啊啊……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33363.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊，啊啊啊啊啊啊……」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33364.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊……」在发出一波高声的娇呼之后，尤希的声音和抱着我的手臂都逐渐失去了力量，瘫软地靠在了我的身上。用力地抱住那个身体，我也相当疲劳了，但是真的很舒服……
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33365.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「游星……」尤希用精疲力尽的虚弱声音，对我说道。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33353.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「怎么了？刚才非常舒服，我一直到最后都在贪求着尤希哦」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33366.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那实在是太好了，但要是那样的话……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33354.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj35d.png"]
-亾v_ufj33367亂尤希尔亃「要是那样的话，为什么不顺势射到我的身体里呢？」被瞪了，这对我来说真是出乎预料。亾v_asa33355亂小仓朝日仐大藏游星亃「诶……要问为什么，现在怀上孩子的话还是会很伤脑筋吧」亾v_ufj33368亂尤希尔亃「又是这种理性……明明说过那种东西不需要了嘛！」亾v_asa33356亂小仓朝日仐大藏游星亃「不、不，那是另外的问题啊！毕竟是刚刚才定下婚约，马上就有孩子的话，给家人的印象会变得多糟糕啊……」亾v_asa33357亂小仓朝日仐大藏游星亃「而且，今后一年半还要在学校度过呢。这个，嗯。不是理性，而是本能地回避开了也说不定」亾v_ufj33369亂尤希尔亃「不用哄我了，我本来是想要用身体来承受游星忍耐不住时射出来的东西的」亾v_asa33358亂小仓朝日仐大藏游星亃「那个还是等到一年半以后吧，肯定很快就会到来的。有了只属于我们两个人的寝室之后，肯定每天都会去向尤希索取的」亾v_ufj33370亂尤希尔亃「……真的吗？」亾v_asa33359亂小仓朝日仐大藏游星亃「嗯。真的」亾v_ufj33371亂尤希尔亃「嗯……这样的话，让我忍一年半也可以」会不会做到最后就是另外一回事了，接吻的话每天都去做吧。亾v_ufj33372亂尤希尔亃「但是，今天还完全没有接过吻呢」亾v_asa33360亂小仓朝日仐大藏游星亃「毕竟之前都在尽情地拥抱呢，现在开始来做吧」
+[playse buf=0 storage="data12/ボイス/v_ufj33367.ogg"]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「要是那样的话，为什么不顺势射到我的身体里呢？」被瞪了，这对我来说真是出乎预料。
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33355.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶……要问为什么，现在怀上孩子的话还是会很伤脑筋吧」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33368.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「又是这种理性……明明说过那种东西不需要了嘛！」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33356.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不、不，那是另外的问题啊！毕竟是刚刚才定下婚约，马上就有孩子的话，给家人的印象会变得多糟糕啊……」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33357.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「而且，今后一年半还要在学校度过呢。这个，嗯。不是理性，而是本能地回避开了也说不定」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33369.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「不用哄我了，我本来是想要用身体来承受游星忍耐不住时射出来的东西的」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33358.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个还是等到一年半以后吧，肯定很快就会到来的。有了只属于我们两个人的寝室之后，肯定每天都会去向尤希索取的」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33370.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「……真的吗？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33359.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。真的」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33371.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嗯……这样的话，让我忍一年半也可以」会不会做到最后就是另外一回事了，接吻的话每天都去做吧。
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33372.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「但是，今天还完全没有接过吻呢」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33360.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「毕竟之前都在尽情地拥抱呢，现在开始来做吧」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj35e.png"]
-亾v_ufj33373亂尤希尔亃「诶？游星要主动来吻我吗？」亾v_asa33361亂小仓朝日仐大藏游星亃「嗯。因为觉得现在的尤希非常惹人怜爱呢」亾v_ufj33374亂尤希尔亃「真的吗？这样的话我就全部原谅你。快点接吻、吻我吧、想要马上接吻、接吻、接吻接吻、接吻吧」亾v_asa33362亂小仓朝日仐大藏游星亃「啊哈哈。等等，我是想要主动去吻你呢，不要像这样伸长了嘴唇来闹我啊」
+[playse buf=0 storage="data12/ボイス/v_ufj33373.ogg"]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「诶？游星要主动来吻我吗？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33361.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。因为觉得现在的尤希非常惹人怜爱呢」
+[p]
+[playse buf=0 storage="data12/ボイス/v_ufj33374.ogg"]
+[cm]
+[font size=20 color=0xffffff]【尤希尔】[resetfont][r]「真的吗？这样的话我就全部原谅你。快点接吻、吻我吧、想要马上接吻、接吻、接吻接吻、接吻吧」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa33362.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈。等等，我是想要主动去吻你呢，不要像这样伸长了嘴唇来闹我啊」
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [faceimg show="true"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -183,32 +656,9 @@
 [p]
 [cm]
 [qlie tag="savefilter" arg="0"]
-[fx kind="ef02" file="motion/僔儍僢僞乕廲" show="false" pri="950" rep0="bg/EC01"]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[faceimg file="none"]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [fx kind="ef02" show="true"]
-[qlie tag="format" arg="clear:def"]
-[cm]
-[facehide]
-[layopt layer=base page=fore visible=false]
-[layopt layer=11 page=fore visible=false]
-[layopt layer=12 page=fore visible=false]
-[layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
-[qop name="env" arg="clear:def"]
-[layopt layer=1 page=fore visible=false]
-[layopt layer=2 page=fore visible=false]
-[layopt layer=3 page=fore visible=false]
-[layopt layer=4 page=fore visible=false]
-[layopt layer=5 page=fore visible=false]
-[layopt layer=6 page=fore visible=false]
-[layopt layer=7 page=fore visible=false]
-[stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/u32_02e.ks" target="*MAIN"]

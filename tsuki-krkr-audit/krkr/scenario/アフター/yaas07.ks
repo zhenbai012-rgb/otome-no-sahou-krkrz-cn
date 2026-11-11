@@ -22,9 +22,9 @@
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
-[stopse channel="3"]
+[stopse buf="1"]
+[stopse buf="2"]
+[stopse buf="3"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -35,7 +35,7 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg12a.png"]
@@ -45,34 +45,50 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/min38a.png"]
 [facehide]
-亾v_asa32376亂小仓朝日亃「我从今年开始，在学院里就是凑的女仆了。接下来就要和湊一起同甘共苦了」
+[playse buf=0 storage="data13/ボイス/v_asa32376.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我从今年开始，在学院里就是凑的女仆了。接下来就要和湊一起同甘共苦了」
 [p]
 [layopt layer=1 page=fore visible=false]
+[playse buf=0 storage="data13/ボイス/v_min32348.ogg"]
 [cm]
-亾v_min32348亂柳之濑凑亃「诶嘿嘿……谢谢。对了，现在得称呼你朝日了呢。话说回来，哥哥居然还真能原谅你穿女装的事啊」亾v_asa32377亂小仓朝日亃「嗯……真要说起来，我还以为做下这件事会让我与哥哥大人从此形同陌路呢」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶嘿嘿……谢谢。对了，现在得称呼你朝日了呢。话说回来，哥哥居然还真能原谅你穿女装的事啊」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa32377.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯……真要说起来，我还以为做下这件事会让我与哥哥大人从此形同陌路呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[playse buf=0 storage="data13/ボイス/v_asa32378.ogg"]
 [cm]
-亾v_asa32378亂小仓朝日亃「我觉得哥哥大人并非是宽恕了我……而是宽恕了与我形象重叠的某个人。虽然只是偶然在某些方面重叠了而已」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我觉得哥哥大人并非是宽恕了我……而是宽恕了与我形象重叠的某个人。虽然只是偶然在某些方面重叠了而已」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[playse buf=0 storage="data13/ボイス/v_min32349.ogg"]
 [cm]
-亾v_min32349亂柳之濑凑亃「嚯……这样啊。也不知道该说朝日的哥哥的是个可怕的人呢，还是个温柔的人呢」亾v_asa32379亂小仓朝日亃「他如此严格也是有缘由的，我现在已经能够理解了」亾v_min32350亂柳之濑凑亃「这差不多半年里，我们还真是各种事揉成一堆呢。每个礼拜还有两次打工，再不加把劲可不行了」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嚯……这样啊。也不知道该说朝日的哥哥的是个可怕的人呢，还是个温柔的人呢」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa32379.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「他如此严格也是有缘由的，我现在已经能够理解了」
+[p]
+[playse buf=0 storage="data13/ボイス/v_min32350.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「这差不多半年里，我们还真是各种事揉成一堆呢。每个礼拜还有两次打工，再不加把劲可不行了」
 [p]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg61as.png"]
@@ -82,21 +98,27 @@
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/min38a.png"]
-亾v_asa32380亂小仓朝日亃「从今年开始，就可以和高年级的人进行交流，再去做衣服了。真令人期待啊」
+[playse buf=0 storage="data13/ボイス/v_asa32380.ogg"]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「从今年开始，就可以和高年级的人进行交流，再去做衣服了。真令人期待啊」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[playse buf=0 storage="data13/ボイス/v_min32351.ogg"]
 [cm]
-亾v_min32351亂柳之濑凑亃「到了那时候，就可以大摇大摆地去帮露娜的忙了呢。好啦，从现在开始要好好期待。果然，我虽然没什么天赋，但就是喜欢和大家在一起热热闹闹的」亾v_asa32381亂小仓朝日亃「不……这一次，我们已经知道凑擅长的是什么了。也把那些包含在里面，做出各种尝试吧」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「到了那时候，就可以大摇大摆地去帮露娜的忙了呢。好啦，从现在开始要好好期待。果然，我虽然没什么天赋，但就是喜欢和大家在一起热热闹闹的」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa32381.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不……这一次，我们已经知道凑擅长的是什么了。也把那些包含在里面，做出各种尝试吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
 虽说有些令人吃惊，不过哥哥大人最近似乎听说了我在和凑交往的事情。得知店内的装饰是出自凑的手笔，还说了『在那里还有点用嘛』这样的令人高兴的话。据说认同了我和凑的交往，似乎有利于隐藏我和大藏本家之间的关系。这是我们和哥哥大人之间，利害完全一致的一点。
 [p]
@@ -104,31 +126,58 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/min38b.png"]
 [cm]
-无论哪方面都进行得很顺利。虽然这是托了哥哥的福……他能够对我和凑的事情伸以援手，这简直让我恍如梦中。然而如今，我们确实是身处这如梦似幻般的现实之中。而且，还踏上了追寻新的梦想的道路。亾v_min32352亂柳之濑凑亃「朝日你变得开朗了呢。变得可以神采飞扬地说起这些梦想啦、希望啦之类的话题了呢」亾v_min32353亂柳之濑凑亃「你知道每当看到这样的朝日的时候，我是怎么想的吗？」亾v_asa32382亂小仓朝日亃「有关您的想法吗？　请您告诉我吧，凑大小姐」
+无论哪方面都进行得很顺利。虽然这是托了哥哥的福……他能够对我和凑的事情伸以援手，这简直让我恍如梦中。然而如今，我们确实是身处这如梦似幻般的现实之中。而且，还踏上了追寻新的梦想的道路。
+[p]
+[playse buf=0 storage="data13/ボイス/v_min32352.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「朝日你变得开朗了呢。变得可以神采飞扬地说起这些梦想啦、希望啦之类的话题了呢」
+[p]
+[playse buf=0 storage="data13/ボイス/v_min32353.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「你知道每当看到这样的朝日的时候，我是怎么想的吗？」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa32382.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「有关您的想法吗？　请您告诉我吧，凑大小姐」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
-我以她的女仆的口吻应答。凑一边很乐在其中地笑着，一边轻轻推了我的肩膀一下，继续说了下去。亾v_min32354亂柳之濑凑亃「我想，能喜欢上你真的是太好了。我一直在担心，担心选了我这样的人，会给朝日带来不幸」亾v_asa32383亂小仓朝日亃「我……能和凑在一起，无论何时都是非常开心的。当你笑起来的时候，我也会变得想要一起笑」
+我以她的女仆的口吻应答。凑一边很乐在其中地笑着，一边轻轻推了我的肩膀一下，继续说了下去。
+[p]
+[playse buf=0 storage="data13/ボイス/v_min32354.ogg"]
+[cm]
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「我想，能喜欢上你真的是太好了。我一直在担心，担心选了我这样的人，会给朝日带来不幸」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa32383.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我……能和凑在一起，无论何时都是非常开心的。当你笑起来的时候，我也会变得想要一起笑」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[playse buf=0 storage="data13/ボイス/v_asa32384.ogg"]
 [cm]
-亾v_asa32384亂小仓朝日亃「我认为，人生的价值是可以衡量的，那就是和自己所爱之人一起获得了多少欢笑」
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我认为，人生的价值是可以衡量的，那就是和自己所爱之人一起获得了多少欢笑」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[playse buf=0 storage="data13/ボイス/v_min32355.ogg"]
 [cm]
-亾v_min32355亂柳之濑凑亃「嗯……谢谢。从今往后，我也要努力给你带来更多的欢笑。露娜也好七爱也好，也需要时常借助大家的力量」亾v_asa32385亂小仓朝日亃「是的呢。接下来要……像露娜大人之前说过的那样，为了获得雇佣而磨练自己的技术吧。因为凑的手指很灵巧，也有一些事是只有凑才能做到的哟」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯……谢谢。从今往后，我也要努力给你带来更多的欢笑。露娜也好七爱也好，也需要时常借助大家的力量」
+[p]
+[playse buf=0 storage="data13/ボイス/v_asa32385.ogg"]
+[cm]
+[font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是的呢。接下来要……像露娜大人之前说过的那样，为了获得雇佣而磨练自己的技术吧。因为凑的手指很灵巧，也有一些事是只有凑才能做到的哟」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
-[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[playse buf=0 storage="data13/ボイス/v_min32356.ogg"]
 [cm]
-亾v_min32356亂柳之濑凑亃「那样的话就太好了。不对，应该是为了做到那样要努力。只要小游给我鼓劲，我也是能一飞冲天的哟」
+[font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「那样的话就太好了。不对，应该是为了做到那样要努力。只要小游给我鼓劲，我也是能一飞冲天的哟」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -158,10 +207,10 @@
 [layopt layer=10 page=fore visible=false]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
-[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [stopbgm]
-[stopse channel="1"]
-[stopse channel="2"]
+[stopse buf="1"]
+[stopse buf="2"]
 [qlie tag="format" arg="clear:def"]
 [cm]
 [font size="24:24"]

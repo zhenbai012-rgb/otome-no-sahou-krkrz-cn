@@ -2,7 +2,7 @@
  "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
  "branch_point": "2026-11-11T22:27:00+08:00",
  "status": "conversion_pipeline_complete_runtime_verified_ui_pending",
- "headline": "中文文本 + 原版界面 + 逐句分页全部完成，实机验证通过",
+ "headline": "中文+界面+分页全部完成；暂停时仅剩 1 个深度翻页 SE 异常待修",
  "entry_point": "docs/HANDOFF.md",
  "first_command": "python pipeline/smoke_test.py",
  "runtime_command": "python pipeline/run_game.py",
@@ -133,5 +133,19 @@
   "pipeline": "pipeline/export_cn_scenario.py"
  },
  "language": "简体中文（KID Fans Club 汉化版），QLIE_SRC=scenario_merged 可切日文",
- "default_source": "scenario_cn"
+ "default_source": "scenario_cn",
+ "paused_at": "2026-11-12T00:30:00+08:00",
+ "pending": [
+  {
+   "item": "SE 名误码导致 playse 找不到文件",
+   "file": "pipeline/convert_s3.py SE 分支",
+   "doc": "docs/暂停点待办.md",
+   "fix": "resolve 未命中时不输出 [playse]（照 emit_bg 的缺图保护）"
+  }
+ ],
+ "deep_run": {
+  "clicks": 110,
+  "exceptions": 1,
+  "note": "仅 c00_01a.ks 第155行 SE 误码"
+ }
 }
