@@ -17,7 +17,7 @@
 [endif]
 [if exp="Q.AVG_SceneOnSkip==1"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -26,8 +26,10 @@
 [stopse channel="3"]
 [qlie tag="format" arg="vol:100,pan:50,log:stack,trans:mute"]
 [cm]
-[position layer=0 page=back left=640 top=360]
-[image layer=0 page=back storage="data2/画像/bg/bg13f.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=640 top=360]
+[image layer=base page=fore storage="data2/画像/bg/bg13f.png"]
 [fx kind="effect" file="effect/effect01" show="true" x="0" y="0" z="0" ax="0" ay="0" az="0" scalex="100" scaley="100" scalez="100" rotx="0" roty="0" rotz="0" pri="-10" addpri="0" align="left:top" time="0" move="linear" movepow="100" alpha="$FF" mulcolor="$FFFFFF" addcolor="$000000" blend="pass" texfilter="pass" speed="100" imgfilter="none" voltype="se" vol="100" dchannel="0" rep0="none" rep1="none" rep2="none" rep3="none" value0="none" value1="none" value2="none" value3="none" value4="none" value5="none" value6="none" value7="none"]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -37,37 +39,47 @@
 [endif]
 [eval exp="0"]
 [voice storage="data11/ボイス/v_asa0435.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「サーシャさんの代わりということですので、ユルシュール様をお助けするのが筋かと……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「サーシャさんの代わりということですので、ユルシュール様をお助けするのが筋かと……」
 [p]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data1/ボイス/v_miz0117.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「そうなのですか？　朝日は真面目なのですね」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そうなのですか？　朝日は真面目なのですね」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_0_2_04.png"]
 [voice storage="data1/ボイス/v_ufj0186.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ま、私に奉仕したいという気持ちは理解できますわ。朝日は貴族の立場から見ても良いメイドですわね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ま、私に奉仕したいという気持ちは理解できますわ。朝日は貴族の立場から見ても良いメイドですわね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_00.png"]
 [voice storage="data1/ボイス/v_lun0374.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「朝日、ユーシェなんて首回りを測る時にメジャーで首をきゅっと絞めて……ひゃっ！　ややや八千代っ！？　自分で脱ぐから余計な真似をするなっ！」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日、ユーシェなんて首回りを測る時にメジャーで首をきゅっと絞めて……ひゃっ！　ややや八千代っ！？　自分で脱ぐから余計な真似をするなっ！」
 [p]
 [layopt layer=4 page=fore visible=false]
+[cm]
 ルナ様は八千代さんにガーターベルトを引っぱられてもがいていた。どのみち脱ぐことには変わりないんだけど、自分で脱ぐのと八千代さんに脱がされるのでは、意味が大きく違うように思う。
 [p]
 [voice storage="data1/ボイス/v_ufj0187.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「オーッホッホッホ、相変わらずルナは貧相な身体ですわね。それでは朝日、よろしく頼みますよね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「オーッホッホッホ、相変わらずルナは貧相な身体ですわね。それでは朝日、よろしく頼みますよね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_04.png"]
+[cm]
 日本語変です。そして勢いの良い脱ぎっぷりだった。サーシャさんはナルシストらしいけど、もしかしたら彼だけではなく、この主従は似た者同士なんじゃないだろうか。
 [p]
 [layopt layer=2 page=fore visible=false]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
 [cm]
 [stopbgm]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/ufj02a.png"]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
@@ -77,215 +89,268 @@
 [msgshow]
 [playbgm storage="data1/音楽/bgm03.ogg"]
 [stopse channel="1"]
+[cm]
 それと、ルナ様は事情があるから別にしても、肌の白さの質がやはり日本人と違う。その透きとおるような色に見とれかけた。
 [p]
 [voice storage="data1/ボイス/v_ufj0188.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「朝日、よろしくてよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日、よろしくてよ」
 [p]
 [voice storage="data11/ボイス/v_asa0436.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「え？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？」
 [p]
 [voice storage="data1/ボイス/v_ufj0189.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「以前から、朝日は使用人にしては堂々としていて、サーシャや北斗とは別の類の落ちつき方……そう、まるで貴族のような余裕があると思っていたのですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「以前から、朝日は使用人にしては堂々としていて、サーシャや北斗とは別の類の落ちつき方……そう、まるで貴族のような余裕があると思っていたのですわ」
 [p]
 [playse storage="data5/効果音/se159a.ogg" channel="1"]
+[cm]
 う。使用人でないことは確かです。でも他のメイドさんとそれほど差はないと思っていたのに。ユルシュール様の目から見れば違うとわかってしまうんだ……気を付けないと。
 [p]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_ufj0190a.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「今日の朝日は良い目をしていますわ。貴族を見る時の平民の目はそうでなければ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「今日の朝日は良い目をしていますわ。貴族を見る時の平民の目はそうでなければ」
 [p]
 [voice storage="data1/ボイス/v_ufj0190b.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「私を敬うのは良いことです。オーッホッホッホ」敬ってる表情に見えたんだ。ユルシュール様の肌に見とれていたからかな？　この人は、自信を口にするだけのものを持っているし。過去にデッサンの練習でヌードモデルの人も見たことがあるけど、それとも違う。芸術とも性的ともまた違う女性の魅力が……うーん？
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私を敬うのは良いことです。オーッホッホッホ」敬ってる表情に見えたんだ。ユルシュール様の肌に見とれていたからかな？　この人は、自信を口にするだけのものを持っているし。過去にデッサンの練習でヌードモデルの人も見たことがあるけど、それとも違う。芸術とも性的ともまた違う女性の魅力が……うーん？
 [p]
 [voice storage="data1/ボイス/v_ufj0191.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「いいでしょう。朝日の態度は気に入りました」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いいでしょう。朝日の態度は気に入りました」
 [p]
 [voice storage="data1/ボイス/v_ufj0192.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「貴女でしたらいつでも雇ってあげます。ルナに愛想を尽かして桜小路家から離れたときは、当家を頼ってスイスへ来るといいですわ」それなりの立場にある人だから、肌ひとつ取っても、本人の言うとおり貴族の品格みたいなものが備わってるのかもしれない。
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「貴女でしたらいつでも雇ってあげます。ルナに愛想を尽かして桜小路家から離れたときは、当家を頼ってスイスへ来るといいですわ」それなりの立場にある人だから、肌ひとつ取っても、本人の言うとおり貴族の品格みたいなものが備わってるのかもしれない。
 [p]
 [fx kind="effect" motion="横衝撃" shake="1" shake="1"]
 [voice storage="data1/ボイス/v_ufj0193.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「朝日？　先ほどから返事がありませんけど、私の話を聞いてますの？　というより、ちょっと胸がきつ……締め付けられて痛いのですけど」その時、ふと自分の芸術が閃いた。メジャーが紐のようになり、この美しい肌へ食いこむ様には独特の美しさがある。
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日？　先ほどから返事がありませんけど、私の話を聞いてますの？　というより、ちょっと胸がきつ……締め付けられて痛いのですけど」その時、ふと自分の芸術が閃いた。メジャーが紐のようになり、この美しい肌へ食いこむ様には独特の美しさがある。
 [p]
 [fx kind="effect" motion="横揺れ" shake="1" shake="1"]
 [cm]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/ufj02b.png"]
 [voice storage="data1/ボイス/v_ufj0194.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「あた、あいたたたたたっ！　ちょ、あのっ！　痛いですわよっ！？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あた、あいたたたたたっ！　ちょ、あのっ！　痛いですわよっ！？」
 [p]
 [msgshow]
 [fx kind="effect" motion="振動継続" value1="10" value2="0" value3="30" shake="1" shake="1"]
 [playse storage="data5/効果音/se124.ogg" channel="1" loop="true"]
 [voice storage="data1/ボイス/v_ufj0195.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「なんですの痛いですわ苦しいですわっ！　ちょ、手の力を緩めて……イタタタタタ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なんですの痛いですわ苦しいですわっ！　ちょ、手の力を緩めて……イタタタタタ」
 [p]
 [voice storage="data11/ボイス/v_asa0437.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はっ。あ……ももも申し訳ありません！　ええと８８です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ。あ……ももも申し訳ありません！　ええと８８です」
 [p]
 [fx kind="effect" motion="def"]
 [stopse channel="1"]
+[cm]
 他人の肌で新しい芸術を発見してる場合じゃない。僕は咄嗟にサイズを測るために仕方なくといった風を装った。それにしても、痛いときでも日本語なんだ……体に染みつかせてきたんだな。
 [p]
 [voice storage="data1/ボイス/v_ufj0196.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「くっ、一度は私を油断させるために敬愛の眼差しを見せておきながら……最後に締めつけて苦しめようとするなんて、やはりルナの使用人ということですわですわですわ！」あ、怒ると「ですわ」の回数が増えることもあるんだ……。
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「くっ、一度は私を油断させるために敬愛の眼差しを見せておきながら……最後に締めつけて苦しめようとするなんて、やはりルナの使用人ということですわですわですわ！」あ、怒ると「ですわ」の回数が増えることもあるんだ……。
 [p]
 [voice storage="data1/ボイス/v_ufj0197.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「どうせ、その８８という数字も嘘なのですわよね。本当は８９……いいえ、９０台に載っていてもおかしくありませんわ。ルナに自慢するため、スイスではブラウン種の牛乳を毎日飲んでいましたのよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「どうせ、その８８という数字も嘘なのですわよね。本当は８９……いいえ、９０台に載っていてもおかしくありませんわ。ルナに自慢するため、スイスではブラウン種の牛乳を毎日飲んでいましたのよ」
 [p]
 [voice storage="data11/ボイス/v_asa0438.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いえ、下着の上からで８８です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、下着の上からで８８です」
 [p]
 [voice storage="data1/ボイス/v_ufj0198.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「お黙るなさい！」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「お黙るなさい！」
 [p]
 [font size="29:29"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa0439.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ユルシュール様、連用形をお使いください。黙ら黙り黙るです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様、連用形をお使いください。黙ら黙り黙るです」
 [p]
 [font size="24:24"]
 [voice storage="data1/ボイス/v_ufj0199.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「お黙らない！」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「お黙らない！」
 [p]
 [font size="29:29"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
+[cm]
 もしかして間違った日本語を覚えた理由は、ルナ様のせいだけじゃないのかな？
 [p]
 [font size="24:24"]
 [voice storage="data1/ボイス/v_ufj0200.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「私が８９と言えば、朝日は黙って言われた通りの数字を採寸表へ書けば良いのですわ。おかわり？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私が８９と言えば、朝日は黙って言われた通りの数字を採寸表へ書けば良いのですわ。おかわり？」
 [p]
 [voice storage="data1/ボイス/v_yat0109.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「おわかりません。正しい数字を書きなさい」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「おわかりません。正しい数字を書きなさい」
 [p]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_ufj0201.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですわ」
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg13f.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg13f.png"]
 [layopt layer=12 page=fore visible=false]
 八千代さんに見つかってしまったから、僕は正しい数字を書きこんだ。ウエストの数字が彼女の納得のいくものでなかったことは、僕が水増しをしたと非難された。
 [p]
 [cm]
 [voice storage="data1/ボイス/v_ufj0202.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「全く、これだからルナのメイドは卑怯ですわ。そんなことをしても、あの女の数字が増えるわけではないのですわよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「全く、これだからルナのメイドは卑怯ですわ。そんなことをしても、あの女の数字が増えるわけではないのですわよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_05.png"]
 [voice storage="data1/ボイス/v_lun0375.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「別に胸の大きさで人間の価値が決まるわけではないだろう。その程度でプライドを保てるなどと、よく臆面も無く言えたものだ。その浅はかな充足感をせいぜい満たせばいい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「別に胸の大きさで人間の価値が決まるわけではないだろう。その程度でプライドを保てるなどと、よく臆面も無く言えたものだ。その浅はかな充足感をせいぜい満たせばいい」
 [p]
-[position layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_ufj0203.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ええ満足ですわ。他の方ならともかく、ルナに数字という絶対的な指標で勝つと大変に気持ちいいですわ。いつもの屁理屈もこねられないでしょう？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ええ満足ですわ。他の方ならともかく、ルナに数字という絶対的な指標で勝つと大変に気持ちいいですわ。いつもの屁理屈もこねられないでしょう？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_00.png"]
 [voice storage="data1/ボイス/v_lun0376.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「だから私は悔しくないと言ってるだろう」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だから私は悔しくないと言ってるだろう」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_08.png"]
 [voice storage="data1/ボイス/v_ufj0204.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「自己満足で構いませんの。オーッホッホッホ！」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「自己満足で構いませんの。オーッホッホッホ！」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_04.png"]
 [voice storage="data1/ボイス/v_lun0377.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「…………」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「…………」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
 [voice storage="data1/ボイス/v_lun0378.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「どれ、そこまで言うなら採寸表を見せてみろ。勝負してやろう。私が勝ったら、二度と胸の大きさなど話題にするな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どれ、そこまで言うなら採寸表を見せてみろ。勝負してやろう。私が勝ったら、二度と胸の大きさなど話題にするな」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[cm]
 「勝負してやろう」の辺りで、数人の同級生がおったまげた顔でルナ様とユルシュール様の体を見比べた。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_07.png"]
 [voice storage="data1/ボイス/v_ufj0205.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「え……あの、何の根拠を持って、その貧相な胸で数字の勝負を挑んだんですの……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「え……あの、何の根拠を持って、その貧相な胸で数字の勝負を挑んだんですの……」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_03.png"]
 [voice storage="data11/ボイス/v_asa0440.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様、数字は絶対的なものです。現実から目を逸らすのはおやめください。台東区とスイスの国土面積を比べるようなものではありませんか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様、数字は絶対的なものです。現実から目を逸らすのはおやめください。台東区とスイスの国土面積を比べるようなものではありませんか」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_04.png"]
 [voice storage="data1/ボイス/v_lun0379.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「誰が台東区だ。せめて２３区と言え馬鹿者、君の主人は誰だ。もういいしばらく黙れ、これは命令だ。ほらユーシェ、私の採寸表だ。君のもよこせ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「誰が台東区だ。せめて２３区と言え馬鹿者、君の主人は誰だ。もういいしばらく黙れ、これは命令だ。ほらユーシェ、私の採寸表だ。君のもよこせ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_08.png"]
 [cm]
-[position layer=3 page=fore left=540 top=0]
+[layopt layer=3 page=fore left=540 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_08.png"]
 [voice storage="data1/ボイス/v_ufj0206.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「か、構いませんけど、本当に良いんですの？　手加減はしなくていいんですの？　あの、私の数字を半分にしても良いですわよ？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「か、構いませんけど、本当に良いんですの？　手加減はしなくていいんですの？　あの、私の数字を半分にしても良いですわよ？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_03.png"]
 [cm]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_08.png"]
 [voice storage="data1/ボイス/v_lun0380.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ふざけるな馬鹿、真顔で言うな。同い年で胸囲が半分って、どれだけ私は不健康児なんだ。それだけのことを言うからには、ユーシェの身体はさぞかしご大層な数字なんだろうな！　８８、５４、８０……ご大層だな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ふざけるな馬鹿、真顔で言うな。同い年で胸囲が半分って、どれだけ私は不健康児なんだ。それだけのことを言うからには、ユーシェの身体はさぞかしご大層な数字なんだろうな！　８８、５４、８０……ご大層だな」
 [p]
-[position layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_08.png"]
+[cm]
 ルナ様の声が聞こえた生徒全員が目を丸くしていた。規格外の数字だった。
 [p]
 [voice storage="data1/ボイス/v_ufj0207.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ではルナの採寸表も読みあげますわよ。１７２、４９、１７４……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ではルナの採寸表も読みあげますわよ。１７２、４９、１７４……」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_ufj0208.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「何をナチュラルに一桁追加してるんですの……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「何をナチュラルに一桁追加してるんですの……」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_lun0381.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「なんだその目は。八千代が嘘の数字を書きこんだとでも言いたいのか。仮にも教職にあるものが、そのような真似をするはずないだろう。それともユーシェは私の数字をその目で見て確かめたのか？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なんだその目は。八千代が嘘の数字を書きこんだとでも言いたいのか。仮にも教職にあるものが、そのような真似をするはずないだろう。それともユーシェは私の数字をその目で見て確かめたのか？」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_08.png"]
 [voice storage="data1/ボイス/v_yat0110.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「桜小路さん……いえルナ様、ズルはいけません」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「桜小路さん……いえルナ様、ズルはいけません」
 [p]
 [layopt layer=6 page=fore visible=false]
+[cm]
 結局ルナ様の採寸表は書きなおされていた。でもユルシュール様が数字を半分にしてもいいと言ったので、ルナ様的には負けてないと言い張っていたけど負けですルナ様。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
 [cm]
 [stopbgm]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="motion/シャッター縦"]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]

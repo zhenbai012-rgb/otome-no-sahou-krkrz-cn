@@ -14,7 +14,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -22,610 +22,838 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg01a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg01a.png"]
 [playbgm storage="data1/音楽/bgm10.ogg"]
 [playse storage="data5/効果音/se768.ogg" channel="1"]
 出し物を決めた次の日から、学院はだんだんと文化祭モードに変わっていった。僕らも着々と準備を進めている……といっても、瑞穂は結局、接客するときのための衣装を、一度も僕らに見せてはくれなかった。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg31a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg31a.png"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_lun0961.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「まさか私の屋敷で、ここまで鉄壁の情報統制をされるとはな……盗聴器を仕掛けておけばよかったか」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まさか私の屋敷で、ここまで鉄壁の情報統制をされるとはな……盗聴器を仕掛けておけばよかったか」
 [p]
-[position layer=1 page=fore left=500 top=0]
+[layopt layer=1 page=fore left=500 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_02.png"]
 [voice storage="data1/ボイス/v_hok0159.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「もしそのようなものが存在していても、私が事前に発見します。電磁波には敏感ですので」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「もしそのようなものが存在していても、私が事前に発見します。電磁波には敏感ですので」
 [p]
-[position layer=5 page=fore left=200 top=0]
+[layopt layer=5 page=fore left=200 top=0]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_ufj0546.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「瑞穂、ウェイトコントロールは完璧に出来ていて？　コスプレーとはいえ、自作の衣装を着る晴れ舞台に違いはなくてよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「瑞穂、ウェイトコントロールは完璧に出来ていて？　コスプレーとはいえ、自作の衣装を着る晴れ舞台に違いはなくてよ」
 [p]
-[position layer=2 page=fore left=1100 top=0]
+[layopt layer=2 page=fore left=1100 top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_min0909.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そういう発音すると、シルブプレーみたいな感じだよね。サバ？　みたいな」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そういう発音すると、シルブプレーみたいな感じだよね。サバ？　みたいな」
 [p]
-[position layer=3 page=fore left=800 top=0]
+[layopt layer=3 page=fore left=800 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_sbj0092.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「私たちの国の言葉を勉強してくれたのね。もう一つ教えてあげるわ、手紙を書く時に最後につける言葉よ……ジュ・タンブラス」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「私たちの国の言葉を勉強してくれたのね。もう一つ教えてあげるわ、手紙を書く時に最後につける言葉よ……ジュ・タンブラス」
 [p]
 [layopt layer=5 page=fore visible=false]
-[position layer=6 page=fore left=200 top=0]
+[layopt layer=6 page=fore left=200 top=0]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_05.png"]
 [voice storage="data1/ボイス/v_min0910.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「絨毯？　なんか多いよね、フランス語ってそういうの。充填とか、ジュネスとか」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「絨毯？　なんか多いよね、フランス語ってそういうの。充填とか、ジュネスとか」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_07.png"]
+[cm]
 充填……ジュテームとかのことかな。意味を初めて知った時はちょっと恥ずかしかった……『愛してる』だから。
 [p]
 [voice storage="data1/ボイス/v_yat0224.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「フランス語で、ジュは『私は』という意味ですからね」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「フランス語で、ジュは『私は』という意味ですからね」
 [p]
 [faceimg file="山吹八千代/YAT_F_0_0_00"]
 [voice storage="data1/ボイス/v_min0911.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「なるほどー。とりあえず、大事な手紙の最後にジュータンブラスって付ければいいんですね」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なるほどー。とりあえず、大事な手紙の最後にジュータンブラスって付ければいいんですね」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
 [voice storage="data1/ボイス/v_nan0144.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……危険な予感がする。そこの変態メイド、意味を詳しく教えなさい」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……危険な予感がする。そこの変態メイド、意味を詳しく教えなさい」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_05"]
 [voice storage="data1/ボイス/v_sbj0093.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「あなたを愛していますっていう意味よ。日本人でも、手紙の最後にディアって付ける場合があるでしょう？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「あなたを愛していますっていう意味よ。日本人でも、手紙の最後にディアって付ける場合があるでしょう？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_00.png"]
 [voice storage="data1/ボイス/v_min0912.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「女の子同士で手紙を出す時だけにしよう！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「女の子同士で手紙を出す時だけにしよう！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_08.png"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
+[cm]
 ああ、僕に出してくれるつもりだったのかな……って自惚れ過ぎかな。いや、湊が僕をじっと何か言いたげに見つめてるし……。
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_13.png"]
 [voice storage="data1/ボイス/v_lun0962.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「瑞穂、どうした？　さっきから一言も喋ってないし、漬物ばかり食べてると身体に悪いぞ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「瑞穂、どうした？　さっきから一言も喋ってないし、漬物ばかり食べてると身体に悪いぞ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_07.png"]
 [voice storage="data1/ボイス/v_miz0569.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「あっ……そ、そうよね。ごめんなさい、ぼーっとしてて……そうよね、お味噌汁も飲まないと」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あっ……そ、そうよね。ごめんなさい、ぼーっとしてて……そうよね、お味噌汁も飲まないと」
 [p]
-[position layer=1 page=fore left=200 top=0]
+[layopt layer=1 page=fore left=200 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_07.png"]
-[position layer=3 page=fore left=500 top=0]
+[layopt layer=3 page=fore left=500 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_13.png"]
-[position layer=4 page=fore left=800 top=0]
+[layopt layer=4 page=fore left=800 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_13.png"]
 [layopt layer=6 page=fore visible=false]
 [voice storage="data1/ボイス/v_hok0160.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「瑞穂様、それは私の……いえ、私のものは全て瑞穂様の所有物ではありますが」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「瑞穂様、それは私の……いえ、私のものは全て瑞穂様の所有物ではありますが」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_07.png"]
 [faceimg file="北斗/HOK_F_0_0_07"]
 [voice storage="data1/ボイス/v_miz0570.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「はっ……ご、ごめんなさい。あんまり美味しかったものだから、上の空で……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はっ……ご、ごめんなさい。あんまり美味しかったものだから、上の空で……」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_07.png"]
 [voice storage="data1/ボイス/v_min0913.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あはは……私、今更だけどジャンケン負けてあげたら良かったかな」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あはは……私、今更だけどジャンケン負けてあげたら良かったかな」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_ufj0547.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「勝負に情けは無用と言いたいところですが……さすがの私も、これ以上鞭を打つ気にはなれませんわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「勝負に情けは無用と言いたいところですが……さすがの私も、これ以上鞭を打つ気にはなれませんわ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [voice storage="data1/ボイス/v_miz0571.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「み、湊、ユーシェ。私なら大丈夫、ちゃんと心の準備は出来てる……から……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「み、湊、ユーシェ。私なら大丈夫、ちゃんと心の準備は出来てる……から……」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_09.png"]
 [voice storage="data1/ボイス/v_lun0963.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「出来てなさそうだな……朝日、瑞穂がトラウマを残したら慰めてやれ。許可する」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「出来てなさそうだな……朝日、瑞穂がトラウマを残したら慰めてやれ。許可する」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_06.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_06.png"]
 [voice storage="data11/ボイス/v_asa1797.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「トラウマということは無いと思います。瑞穂様ならきっと、すごくお似合いになりますし」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「トラウマということは無いと思います。瑞穂様ならきっと、すごくお似合いになりますし」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
 [voice storage="data1/ボイス/v_miz0572.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ありがとう、朝日……そう言ってくれると、気分が楽になります」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ありがとう、朝日……そう言ってくれると、気分が楽になります」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_00.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_00.png"]
+[cm]
 微笑んでみせる瑞穂だけど、可哀想に、いつもより少しほっそりして見えた……いや、いつもふっくらしてるということではないけど。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_hok0161.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「お嬢様の衣装替えは、後ほどお披露目ということで……ご容赦のほど、よろしくお願い致します」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「お嬢様の衣装替えは、後ほどお披露目ということで……ご容赦のほど、よろしくお願い致します」
 [p]
 [faceimg file="北斗/HOK_F_0_0_00"]
 [voice storage="data1/ボイス/v_min0914.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あいあい。私も裏方を頑張るぞー、ユーシェとルナも一緒にー」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あいあい。私も裏方を頑張るぞー、ユーシェとルナも一緒にー」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_00.png"]
 [voice storage="data1/ボイス/v_ufj0548.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「私には裏方という言葉は似合いませんけれど。ＴＤＰをわきまえて、何も言いませんわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私には裏方という言葉は似合いませんけれど。ＴＤＰをわきまえて、何も言いませんわ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_04.png"]
+[cm]
 ＴＤＰ……たぶんＴＰＯと言いたかったんだろうけど、みんな分かってるみたいなので言わないでおこう。
 [p]
 [voice storage="data1/ボイス/v_lun0964.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「朝日が料理をするなら、私はふんぞり返って居れば済みそうだな。まあ、最低限は働くが」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日が料理をするなら、私はふんぞり返って居れば済みそうだな。まあ、最低限は働くが」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_03.png"]
 [voice storage="data11/ボイス/v_asa1798.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい、屋敷と同じように働かせていただきます……いえ、今日は特別に頑張ります」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、屋敷と同じように働かせていただきます……いえ、今日は特別に頑張ります」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
 [voice storage="data1/ボイス/v_min0915.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「考えてみれば、主にあさぱんのご飯で私たちの血肉が作られてるんだよね。や、なんか身体がムズムズしてきた」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「考えてみれば、主にあさぱんのご飯で私たちの血肉が作られてるんだよね。や、なんか身体がムズムズしてきた」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_13.png"]
 [voice storage="data1/ボイス/v_ufj0549.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「想像力が豊かすぎますわ……そんなことを言われたら、私までそわそわするではありませんか」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「想像力が豊かすぎますわ……そんなことを言われたら、私までそわそわするではありませんか」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_12.png"]
 [voice storage="data1/ボイス/v_nan0145.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……小倉さん、何か湊お嬢様を誘惑するものを混入して……？」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……小倉さん、何か湊お嬢様を誘惑するものを混入して……？」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_05"]
 [voice storage="data1/ボイス/v_sbj0094.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「まっ……私たちに媚薬を？　けれど私には無毒のようね、元からあなたの美しさを認めているから」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「まっ……私たちに媚薬を？　けれど私には無毒のようね、元からあなたの美しさを認めているから」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_05"]
 [voice storage="data1/ボイス/v_hok0162.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「何を言っているんだ君たちは……朝日がそんなことをするわけがないだろう」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「何を言っているんだ君たちは……朝日がそんなことをするわけがないだろう」
 [p]
 [faceimg file="北斗/HOK_F_0_0_05"]
+[cm]
 北斗さんはそう言ってから、僕のほうをじっと見やる。僕は北斗さんが味方だと思って、微笑みを返した。
 [p]
 [voice storage="data1/ボイス/v_hok0163.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「……あ、あまり見ないでくれないか。少し前から、朝日を見ると……何か、胸が……」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……あ、あまり見ないでくれないか。少し前から、朝日を見ると……何か、胸が……」
 [p]
 [faceimg file="北斗/HOK_F_0_0_12"]
 [voice storage="data1/ボイス/v_miz0573.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ほ、北斗……もしかして、男性として朝日に惹かれているとか……？
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ほ、北斗……もしかして、男性として朝日に惹かれているとか……？
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_03.png"]
 [voice storage="data11/ボイス/v_asa1799.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「えっ、ええっ……そ、そんなことありませんよね？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ、ええっ……そ、そんなことありませんよね？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_07.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_1_07.png"]
 [faceimg file="朝日/ASA_F_1_0_15"]
+[cm]
 というか北斗さんは男装してるわけだから、中身は女性で、僕の正体は男性で……あれ、問題ないのかな。
 [p]
 [playse storage="data5/効果音/se136.ogg" channel="1"]
+[cm]
 いやいや違う大有りだ！　性別の問題じゃなくて、北斗さんが僕に好意を持つなんて、そんなこと……。
 [p]
 [fx kind="effect" file="effect/effect01" motion="縦衝撃" shake="1" shake="1"]
 [voice storage="data1/ボイス/v_hok0164.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「い、いえ……何と言いますか。朝日を見ていると、不思議な気分になるのです……浮ついたことを言って、申し訳ありません」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「い、いえ……何と言いますか。朝日を見ていると、不思議な気分になるのです……浮ついたことを言って、申し訳ありません」
 [p]
 [faceimg file="北斗/HOK_F_0_0_16"]
 [stopse channel="1"]
+[cm]
 前にお風呂で鉢合わせときはバレなかったはずだ。バレてないと思いたい。バレないでいてほしい（懇願）。
 [p]
 [voice storage="data1/ボイス/v_lun0965.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「主人も従者もそこまで入れこむか……ここまで来ると、何かあるのかと思えてくるな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「主人も従者もそこまで入れこむか……ここまで来ると、何かあるのかと思えてくるな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_06.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_1_12.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_12.png"]
 [voice storage="data11/ボイス/v_asa1800.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、あのっ、ルナ様。そろそろお食事を切り上げませんと、お時間が……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あのっ、ルナ様。そろそろお食事を切り上げませんと、お時間が……」
 [p]
 [faceimg file="朝日/ASA_F_1_0_05"]
 [voice storage="data1/ボイス/v_sbj0095.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「あら、いけない。つい、女同士の会話に華を咲かせてしまったわね」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「あら、いけない。つい、女同士の会話に華を咲かせてしまったわね」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_07"]
 [voice storage="data1/ボイス/v_nan0146.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……ツッコミも疲れたから、何も言わない。ふと、変態メイドが手術してるかどうかが気になった」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……ツッコミも疲れたから、何も言わない。ふと、変態メイドが手術してるかどうかが気になった」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_05"]
 [voice storage="data1/ボイス/v_min0916.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「こ、工事とかそういう生々しいこと言わない。ねえ、朝日」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「こ、工事とかそういう生々しいこと言わない。ねえ、朝日」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_1_09.png"]
+[cm]
 そこで僕に振られても……今のところボク自身は工事する可能性はゼロかな、と内心で返答するしかなかった。
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
+[cm]
 サーシャさんは微笑みつつ髪をくるくると指に巻きつけている……どっちなんだろう、結局。
 [p]
-[position layer=6 page=fore left=$center top=0]
+[layopt layer=6 page=fore left=$center top=0]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_03.png"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=6 page=fore visible=false]
 [stopbgm]
-[position layer=0 page=back left=0 top=0]
-[image layer=0 page=back storage="data2/画像/bg/bg12a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=0 top=0]
+[image layer=base page=fore storage="data2/画像/bg/bg12a.png"]
 [playbgm storage="data1/音楽/bgm13.ogg"]
 ――そして僕らは食事を終えたあと、揃って学園にやってきた。学園の周囲には、いつもより多くの車が行き来している……娘の晴れ姿を見に来た保護者の方々でいっぱいになっていた。
 [p]
 [cm]
-[position layer=0 page=back left=0 top=$centery]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=0 top=$centery]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg19a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg19a.png"]
 教室も文化祭モードに切り替わり、クラスメイトたちが比較的真剣に衣装合わせをしている。
 [p]
 [voice storage="data1/ボイス/v_y010017.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ａ[/font][r]「……な、何だか丈が短くありませんか？　足がこんなに出てしまっては、父に怒られてしまいます」
+[font size=20 color=0xffffff]【女生徒Ａ】[/font][r]「……な、何だか丈が短くありませんか？　足がこんなに出てしまっては、父に怒られてしまいます」
 [p]
 [voice storage="data1/ボイス/v_y020015.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ｂ[/font][r]「それくらいしないと他のクラスと比べて目立てない、っていうことじゃなかった？」
+[font size=20 color=0xffffff]【女生徒Ｂ】[/font][r]「それくらいしないと他のクラスと比べて目立てない、っていうことじゃなかった？」
 [p]
 [voice storage="data1/ボイス/v_y030011.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ｃ[/font][r]「ちょっともう時間ないよ？　膝くらい、ストッキング穿いてごまかしときなよ」
+[font size=20 color=0xffffff]【女生徒Ｃ】[/font][r]「ちょっともう時間ないよ？　膝くらい、ストッキング穿いてごまかしときなよ」
 [p]
 [voice storage="data1/ボイス/v_y040010.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ｄ[/font][r]「ちょ、替えの黒ストとか用意してないんですけど。メイドってまぢめんどいね」出し物の喫茶店を開店する前に、早くも問題が発生してる……八千代さんは眉間を押さえてから、僕のほうに歩いてきた。
+[font size=20 color=0xffffff]【女生徒Ｄ】[/font][r]「ちょ、替えの黒ストとか用意してないんですけど。メイドってまぢめんどいね」出し物の喫茶店を開店する前に、早くも問題が発生してる……八千代さんは眉間を押さえてから、僕のほうに歩いてきた。
 [p]
 [voice storage="data1/ボイス/v_yat0225.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「小倉さんのグループの衣装はどうですか？」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「小倉さんのグループの衣装はどうですか？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_04.png"]
 [voice storage="data11/ボイス/v_asa1801.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「瑞穂様は私たちに見せてはくれませんが、しっかり完成していると思います」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂様は私たちに見せてはくれませんが、しっかり完成していると思います」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
 [voice storage="data1/ボイス/v_ufj0550.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「当日になってばたばたするなんて、優雅じゃありませんわね……まあ、困った時はお互い様ですけれど」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「当日になってばたばたするなんて、優雅じゃありませんわね……まあ、困った時はお互い様ですけれど」
 [p]
-[position layer=2 page=fore left=$right top=0]
+[layopt layer=2 page=fore left=$right top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
 [voice storage="data1/ボイス/v_lun0966.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「実際にアクシデントが起きた時のために、リスクコントロールの良い予行演習になるか」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「実際にアクシデントが起きた時のために、リスクコントロールの良い予行演習になるか」
 [p]
-[position layer=1 page=fore left=$left top=0]
+[layopt layer=1 page=fore left=$left top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
 [voice storage="data1/ボイス/v_sbj0096.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「素直に助け舟を出すと言わないあたりが、あなたの主人らしいわね」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「素直に助け舟を出すと言わないあたりが、あなたの主人らしいわね」
 [p]
-[position layer=1 page=fore left=$center top=0]
+[layopt layer=1 page=fore left=$center top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
-[position layer=6 page=fore left=$left top=0]
+[layopt layer=6 page=fore left=$left top=0]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_05.png"]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data11/ボイス/v_asa1802.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私はどちらかというと、そういうところを尊敬しています」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私はどちらかというと、そういうところを尊敬しています」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
 [voice storage="data1/ボイス/v_lun0967.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「……ん？　瑞穂はどうしたんだ、更衣室に行くと言って戻ってこないな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……ん？　瑞穂はどうしたんだ、更衣室に行くと言って戻ってこないな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_03.png"]
 [voice storage="data1/ボイス/v_min0917.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ、出番が来るまで精神統一するって。開会式には出るから、安心してとも言ってたよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、出番が来るまで精神統一するって。開会式には出るから、安心してとも言ってたよ」
 [p]
-[position layer=1 page=fore left=800 top=0]
+[layopt layer=1 page=fore left=800 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_03.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_07.png"]
-[position layer=6 page=fore left=200 top=0]
+[layopt layer=6 page=fore left=200 top=0]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_05.png"]
+[cm]
 大丈夫かな……様子を見に行きたいな。でもうちのクラス、他のグループが全体的にばたばたしてるし……。
 [p]
 [voice storage="data1/ボイス/v_ufj0551.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「開会式が始まる前に、とりあえず一番手の衣装をチェックしておきましょう。足が隠れればいいんですのね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「開会式が始まる前に、とりあえず一番手の衣装をチェックしておきましょう。足が隠れればいいんですのね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_00.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_00.png"]
 [voice storage="data1/ボイス/v_sbj0097.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「こんなこともあろうかと、ストッキングとタイツはあらゆる種類を準備しています」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「こんなこともあろうかと、ストッキングとタイツはあらゆる種類を準備しています」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_00.png"]
 [voice storage="data11/ボイス/v_asa1803.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そうですね……このスカートの色なら、焦げ茶のストッキングがいいでしょうか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうですね……このスカートの色なら、焦げ茶のストッキングがいいでしょうか」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
 [voice storage="data1/ボイス/v_lun0968.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「どうせなら破いておいて、さらに父親にショックを与えてやれ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どうせなら破いておいて、さらに父親にショックを与えてやれ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_09.png"]
 [voice storage="data1/ボイス/v_y010018.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ａ[/font][r]「る、ルナさま……そういったご趣味があったのですか？　江里口金属です」江里口さんもちゃっかりしているな……彼女の名前を聞いた回数がそろそろ２ケタに突入しそうだ。
+[font size=20 color=0xffffff]【女生徒Ａ】[/font][r]「る、ルナさま……そういったご趣味があったのですか？　江里口金属です」江里口さんもちゃっかりしているな……彼女の名前を聞いた回数がそろそろ２ケタに突入しそうだ。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_00.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg17a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg17a.png"]
 文化祭の開会の挨拶をするはずだったお兄様は、急用で運営を他の先生方に任せていた。大蔵の長男であるお兄様に、ぜひ挨拶をと思っていた父兄の方々は多いみたいだ……そんな会話が聞こえてくる。
 [p]
 [voice storage="data1/ボイス/v_yat0226.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「本日は抜けるような晴天に恵まれ、このような吉日に、第一回フィリア女学院文化祭を開催できますことを喜ばしく思います」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「本日は抜けるような晴天に恵まれ、このような吉日に、第一回フィリア女学院文化祭を開催できますことを喜ばしく思います」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_00.png"]
+[cm]
 ジャンに一目置かれている八千代さんは、先生の中でも重要なところにいるんだろう。壇上で挨拶していることを見て、改めてそう思う。
 [p]
 [voice storage="data1/ボイス/v_min0918.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「……安心した顔してる？」隣に座っていた湊が、僕の様子をうかがう。僕は確かに、お兄様の顔を見ただけで畏まってしまうところがある……だから、否定はできない。
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……安心した顔してる？」隣に座っていた湊が、僕の様子をうかがう。僕は確かに、お兄様の顔を見ただけで畏まってしまうところがある……だから、否定はできない。
 [p]
 [voice storage="data11/ボイス/v_asa1804.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「……正直を言えば。そんなことではいけないと、分かってはいます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……正直を言えば。そんなことではいけないと、分かってはいます」
 [p]
 [faceimg file="朝日/ASA_F_1_0_04"]
 [voice storage="data1/ボイス/v_min0919.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「うん。私から言うのもなんだけど……そう思ってたら、十分だと思うよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん。私から言うのもなんだけど……そう思ってたら、十分だと思うよ」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_1_0_12"]
 [voice storage="data1/ボイス/v_yat0227.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「父兄の皆様方におきましては、お嬢様方がどのように学院生活を送られているかをご覧になり……」八千代さんの話は続いている。父兄も一緒だからか、生徒たちにほどよく緊張感があって新鮮に感じられた。
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「父兄の皆様方におきましては、お嬢様方がどのように学院生活を送られているかをご覧になり……」八千代さんの話は続いている。父兄も一緒だからか、生徒たちにほどよく緊張感があって新鮮に感じられた。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=7 page=fore visible=false]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg12a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg12a.png"]
 [playse storage="data5/効果音/se_喧騒01.ogg" channel="1" loop="true"]
 文化祭が始まる。僕らはまず、他のクラスの出し物を見て回った。賑やかで活気に満ち溢れた学園内を歩いていると、気分が昂揚してくる。これが文化祭か……デザイナー学院だから、普通とはまた少し違うけれど。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg14a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
 [voice storage="data1/ボイス/v_ufj0552.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「……瑞穂？　まだ固まっていますの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「……瑞穂？　まだ固まっていますの？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_miz0574.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……えっ？　ユーシェ、何か言った？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……えっ？　ユーシェ、何か言った？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_06.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_07.png"]
 [voice storage="data1/ボイス/v_lun0969.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「本当に重症だな……気休めを言っておくと、祭りの時ならどんな格好でも許されると思うぞ。他人ごとだが」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「本当に重症だな……気休めを言っておくと、祭りの時ならどんな格好でも許されると思うぞ。他人ごとだが」
 [p]
-[position layer=1 page=fore left=500 top=0]
+[layopt layer=1 page=fore left=500 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_03.png"]
 [voice storage="data1/ボイス/v_min0920.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あぁぁ、最後の付け加えなくていいから。瑞穂、私がついてるよ！　みんなで一緒に恥をかこう！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あぁぁ、最後の付け加えなくていいから。瑞穂、私がついてるよ！　みんなで一緒に恥をかこう！」
 [p]
-[position layer=3 page=fore left=200 top=0]
+[layopt layer=3 page=fore left=200 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_miz0575.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……恥というか……アイドルという職業は、やっぱり凄いなと改めて認識しているところです」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……恥というか……アイドルという職業は、やっぱり凄いなと改めて認識しているところです」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_06.png"]
+[cm]
 今朝から瑞穂の口調が固いな……緊張すると敬語になりがちとか、そういうことみたいだ。僕たちだけじゃなくて、いっぱいお客様がいるっていうこともあるけど。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_03.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
 [voice storage="data1/ボイス/v_ufj0553.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「アイドル……そんなに愛らしい格好をするのですか？　それとも、殿方の目を扇情的に惹くような……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「アイドル……そんなに愛らしい格好をするのですか？　それとも、殿方の目を扇情的に惹くような……」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_08.png"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_miz0576.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「男性のお客様が来たら、私は逃げます。接客を放棄していると見なされても逃げます」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「男性のお客様が来たら、私は逃げます。接客を放棄していると見なされても逃げます」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_lun0970.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「そんなことでは、和風メイド喫茶『みずほ』を開くことは不可能じゃないか？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そんなことでは、和風メイド喫茶『みずほ』を開くことは不可能じゃないか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
 [voice storage="data1/ボイス/v_miz0577.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「そんな店名を認めた覚えはありませんっ！」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そんな店名を認めた覚えはありませんっ！」
 [p]
 [fx kind="effect" motion="def"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_05.png"]
 [playse storage="data5/効果音/se107.ogg" channel="1"]
 [voice storage="data1/ボイス/v_min0921.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「お、ちょっと元気出てきたね。もう怒りでもなんでもいいから、エネルギーに変えちゃおうよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「お、ちょっと元気出てきたね。もう怒りでもなんでもいいから、エネルギーに変えちゃおうよ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_07.png"]
 [voice storage="data1/ボイス/v_ufj0554.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「……くん。そこらじゅうからいい匂いがしてきますわね。他のクラスも食べ物を売っているんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「……くん。そこらじゅうからいい匂いがしてきますわね。他のクラスも食べ物を売っているんですの？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_00.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_03.png"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_sbj0098.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「お嬢様、鼻をきかせるのはノンですよ。またトリュフの件を言われてしまいます」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「お嬢様、鼻をきかせるのはノンですよ。またトリュフの件を言われてしまいます」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_05"]
 [voice storage="data1/ボイス/v_ufj0555.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あえて話題に出しているのはあなたじゃありませんこと……？　それって不敬罪っていうんですのよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あえて話題に出しているのはあなたじゃありませんこと……？　それって不敬罪っていうんですのよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_05.png"]
+[cm]
 ユルシュール様はサーシャさんを伴って、他のクラスの出店で食べ物を買ってくる。けれど歩きながら食べるのは、まだ気がとがめるみたいだった。
 [p]
 [layopt layer=2 page=fore visible=false]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_lun0971.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「後先考えずに食べ物を買うんじゃない。それになんだ、チョコバナナって」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「後先考えずに食べ物を買うんじゃない。それになんだ、チョコバナナって」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_05.png"]
 [voice storage="data1/ボイス/v_min0922.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「庶民の文化を理解するとかいうコンセプトでやってるとこがあるんだよ。なんだ、結局お嬢様ってゆったってりんごあめとか食べたいんじゃん」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「庶民の文化を理解するとかいうコンセプトでやってるとこがあるんだよ。なんだ、結局お嬢様ってゆったってりんごあめとか食べたいんじゃん」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_ufj0556.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「……何を見てるんですの？　朝日。あげませんわよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「……何を見てるんですの？　朝日。あげませんわよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_07.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_03.png"]
 [voice storage="data11/ボイス/v_asa1805.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「い、いえ……口の周りを汚さないよう、お気をつけください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「い、いえ……口の周りを汚さないよう、お気をつけください」
 [p]
 [faceimg file="朝日/ASA_F_1_0_05"]
 [voice storage="data1/ボイス/v_sbj0099.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「目のつけどころがときどきシャープね、朝日。お嬢様が食べるところをじっと見ていてはだめよ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「目のつけどころがときどきシャープね、朝日。お嬢様が食べるところをじっと見ていてはだめよ」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_00"]
+[cm]
 サーシャさんに考えてることを見抜かれて、顔がかぁっと熱くなる……今の僕は乙女とはとてもいえない。
 [p]
 [voice storage="data1/ボイス/v_lun0972.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ユーシェ、教えてやろう。それはな、チョコレートだけ舐めるのが作法だぞ。かぶりつくのはマナー違反だ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ユーシェ、教えてやろう。それはな、チョコレートだけ舐めるのが作法だぞ。かぶりつくのはマナー違反だ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_09.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_ufj0557.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「順番に食べるのなら、なぜチョコレートを付けるんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「順番に食べるのなら、なぜチョコレートを付けるんですの？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_nan0147.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……ルナお嬢様は、時々高度なことを言う。実は……すごい？」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……ルナお嬢様は、時々高度なことを言う。実は……すごい？」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_05"]
 [voice storage="data1/ボイス/v_min0923.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「え、チョコレート舐めるのがなんでダメなの？　手についたりしたら舐めるよね、普通」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え、チョコレート舐めるのがなんでダメなの？　手についたりしたら舐めるよね、普通」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_07.png"]
+[cm]
 湊が無邪気に言うと、名波さんは胸を抑えて後ろを向いてしまう……妄想してるんだな、今まさに。
 [p]
 [voice storage="data1/ボイス/v_hok0165.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「お嬢様にそのようなことをさせるわけには……チョコレートは鬼門ですね。夏場のジェラートも然りです」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「お嬢様にそのようなことをさせるわけには……チョコレートは鬼門ですね。夏場のジェラートも然りです」
 [p]
 [faceimg file="北斗/HOK_F_0_0_01"]
 [voice storage="data1/ボイス/v_miz0578.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「どこか落ち着いて食べられるところに行きましょうか。ユーシェもずっと持っていると大変でしょう？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「どこか落ち着いて食べられるところに行きましょうか。ユーシェもずっと持っていると大変でしょう？」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_00.png"]
 [voice storage="data1/ボイス/v_ufj0558.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「さすが瑞穂、食べ物に反応して一気に落ち着きましたわね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「さすが瑞穂、食べ物に反応して一気に落ち着きましたわね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_04.png"]
 [voice storage="data1/ボイス/v_miz0579.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ところでそれの食べ方なんだけど、スイスから来た人はルナの言うことに従わないと逮捕されるそうよ？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ところでそれの食べ方なんだけど、スイスから来た人はルナの言うことに従わないと逮捕されるそうよ？」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_1_1_01.png"]
 [voice storage="data1/ボイス/v_ufj0559.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「た、逮捕……おやつの食べ方一つで。チョンマゲなんてヘアスタイルを考えつく国は、法律も意味不明ですわね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「た、逮捕……おやつの食べ方一つで。チョンマゲなんてヘアスタイルを考えつく国は、法律も意味不明ですわね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_07.png"]
 [voice storage="data1/ボイス/v_lun0973.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「くくっ……なかなか言うようになったな、瑞穂。その方が私の好みだ、どんどん言ってやれ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「くくっ……なかなか言うようになったな、瑞穂。その方が私の好みだ、どんどん言ってやれ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_09.png"]
 [voice storage="data1/ボイス/v_min0924.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「煽らない煽らない。瑞穂はこう、優しくてお淑やかでいてくれないと私の目標がなくなっちゃうよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「煽らない煽らない。瑞穂はこう、優しくてお淑やかでいてくれないと私の目標がなくなっちゃうよ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_nan0148.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……湊お嬢様は変わらなくていい。一秒ごとに一番綺麗」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……湊お嬢様は変わらなくていい。一秒ごとに一番綺麗」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_17"]
 [voice storage="data1/ボイス/v_min0925.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「や、私なんてまだまだっしょ。ポリシーとか結構簡単に崩したくなる方だから。例えば髪を下ろしてみようかなとか」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「や、私なんてまだまだっしょ。ポリシーとか結構簡単に崩したくなる方だから。例えば髪を下ろしてみようかなとか」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_11.png"]
 [voice storage="data1/ボイス/v_nan0149.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……あっ。立ちくらみが」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……あっ。立ちくらみが」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_16"]
 [layopt layer=1 page=fore visible=false]
@@ -635,618 +863,788 @@
 [playse storage="data5/効果音/se215.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa1806.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ど、どうしたんですか名波さん……貧血ですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ど、どうしたんですか名波さん……貧血ですか？」
 [p]
 [fx kind="effect" file="effect/effect01" motion="縦衝撃" shake="1" shake="1"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_l_0_0_16.png"]
 [voice storage="data1/ボイス/v_nan0150.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……髪を下ろして、指を艶やかに舐めるお嬢さまを想像して……というか離して。触らないで」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……髪を下ろして、指を艶やかに舐めるお嬢さまを想像して……というか離して。触らないで」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_l_0_0_17.png"]
 [stopse channel="1"]
+[cm]
 思わず傍にいたので抱きとめてしまったけど、名波さんはぐいぐい押して離れる……貧血どころか凄く元気だ。
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_18.png"]
 [voice storage="data1/ボイス/v_min0926.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ま、また、朝日に助けてもらっておいてそんな邪険にして……その上抱きしめてもらうとか……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ま、また、朝日に助けてもらっておいてそんな邪険にして……その上抱きしめてもらうとか……」
 [p]
-[position layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_08.png"]
-[position layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_18.png"]
 [voice storage="data1/ボイス/v_nan0151.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……もらう？」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……もらう？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_03.png"]
 [voice storage="data1/ボイス/v_min0927.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「いい言ってません、全然言ってません。分かった七愛、ちょっと校舎裏に来なさい。女同士で腹を割った話をしようじゃないの」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いい言ってません、全然言ってません。分かった七愛、ちょっと校舎裏に来なさい。女同士で腹を割った話をしようじゃないの」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_nan0152.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……お嬢様、目がちょっと怖い」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……お嬢様、目がちょっと怖い」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_1_05.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
+[cm]
 珍しく湊の迫力に押されている名波さん。そのまま二人は連れ立って歩いていってしまった。
 [p]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data1/ボイス/v_ufj0560.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「まだ私たちの出番までは時間がありますし……湊なら、時間までに戻ってくるでしょう。どこかでゆっくりしたいですわね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「まだ私たちの出番までは時間がありますし……湊なら、時間までに戻ってくるでしょう。どこかでゆっくりしたいですわね」
 [p]
-[position layer=2 page=fore left=$c_right top=0]
+[layopt layer=2 page=fore left=$c_right top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_lun0974.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「そうだな。ふぁぁ……既に眠くなってきたぞ。文化祭って退屈だな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうだな。ふぁぁ……既に眠くなってきたぞ。文化祭って退屈だな」
 [p]
-[position layer=1 page=fore left=$c_left top=0]
+[layopt layer=1 page=fore left=$c_left top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[cm]
 二人が話しながらサロンの方へと歩いていく。それを見ていた瑞穂が、楽しそうに口元を隠して笑った。
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [voice storage="data1/ボイス/v_miz0580.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ふふっ……みんなを見ているうちに、少し緊張がほぐれてきたみたい」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふふっ……みんなを見ているうちに、少し緊張がほぐれてきたみたい」
 [p]
-[position layer=4 page=fore left=$center top=0]
+[layopt layer=4 page=fore left=$center top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_1_1_04.png"]
 [voice storage="data11/ボイス/v_asa1807.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「良かった……私たちでは、代わることの出来ない役目ですから」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「良かった……私たちでは、代わることの出来ない役目ですから」
 [p]
 [faceimg file="朝日/ASA_F_1_0_06"]
 [voice storage="data1/ボイス/v_miz0581.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……私はまだ諦めてないのよ、朝日にも可愛い衣装を着せること。でも私の衣装だと、サイズが……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……私はまだ諦めてないのよ、朝日にも可愛い衣装を着せること。でも私の衣装だと、サイズが……」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_03.png"]
 [voice storage="data1/ボイス/v_hok0166.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「ウェストではなく……こ、こほん。朝日、察してください」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「ウェストではなく……こ、こほん。朝日、察してください」
 [p]
-[position layer=4 page=fore left=$c_right top=0]
+[layopt layer=4 page=fore left=$c_right top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_03.png"]
-[position layer=5 page=fore left=$c_left top=0]
+[layopt layer=5 page=fore left=$c_left top=0]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_02.png"]
 [voice storage="data1/ボイス/v_miz0582.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「はぁ……また恥ずかしくなってきました。今日一日が終わるまではどうしようも無さそう」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はぁ……また恥ずかしくなってきました。今日一日が終わるまではどうしようも無さそう」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_16.png"]
 [voice storage="data11/ボイス/v_asa1808.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「元気を出してください、瑞穂様。一緒に出し物を成功させましょう」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「元気を出してください、瑞穂様。一緒に出し物を成功させましょう」
 [p]
 [faceimg file="朝日/ASA_F_1_0_07"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
 [stopbgm]
-[image layer=0 page=back storage="data2/画像/bg/bg18a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg18a.png"]
 [playbgm storage="data1/音楽/bgm50.ogg"]
 ルナ様が「歩きまわると出番が来る前に疲れる」というので、僕らはお昼までほとんどサロンで過ごした。
 [p]
 [voice storage="data1/ボイス/v_ufj0561.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「全て見て回るのは骨が砕けますわね。興味を惹くものだけ見てもくたびれましたわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「全て見て回るのは骨が砕けますわね。興味を惹くものだけ見てもくたびれましたわ」
 [p]
-[position layer=2 page=fore left=800 top=0]
+[layopt layer=2 page=fore left=800 top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_09.png"]
 [voice storage="data1/ボイス/v_lun0975.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「砕くのはやりすぎだ、折れるくらいにしておけ。複雑骨折か」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「砕くのはやりすぎだ、折れるくらいにしておけ。複雑骨折か」
 [p]
-[position layer=1 page=fore left=500 top=0]
+[layopt layer=1 page=fore left=500 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_sbj0100.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ユルシュールお嬢様は、見物客に配慮して階段で移動されましたゆえ。まさに骨が砕けんというありさまです」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ユルシュールお嬢様は、見物客に配慮して階段で移動されましたゆえ。まさに骨が砕けんというありさまです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_00.png"]
-[position layer=6 page=fore left=200 top=0]
+[layopt layer=6 page=fore left=200 top=0]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_05.png"]
 [voice storage="data1/ボイス/v_ufj0562.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「まあ、帰ったあとに朝日にお願いすれば骨も元に戻りますわ。私の疲れを取って、同時に忠義も鞍替えしてくださいまし」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「まあ、帰ったあとに朝日にお願いすれば骨も元に戻りますわ。私の疲れを取って、同時に忠義も鞍替えしてくださいまし」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_04.png"]
 [voice storage="data11/ボイス/v_asa1809.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あはは……鞍替えはできませんが、私に出来る限りでご奉仕いたします」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あはは……鞍替えはできませんが、私に出来る限りでご奉仕いたします」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_05.png"]
 [faceimg file="朝日/ASA_F_1_0_05"]
 [voice storage="data1/ボイス/v_ufj0563.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「つまらないですわー。お祭りの時くらいガードを緩めてくれればいいのに」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「つまらないですわー。お祭りの時くらいガードを緩めてくれればいいのに」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_03.png"]
+[cm]
 ユルシュール様は不満そうに言って、買ってきた食べ物に手をつけはじめた。おでんか……僕もちょっと食べてみたい。イベントの時は違う味がするっていうし。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_00.png"]
 [voice storage="data1/ボイス/v_lun0976.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「学生の出し物より、今ホールでやっている芸能人のイベントの方が人手が多いというのもどうかとは思うが」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「学生の出し物より、今ホールでやっている芸能人のイベントの方が人手が多いというのもどうかとは思うが」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
 [playse storage="data5/効果音/se_拍手歓声01.ogg" channel="1"]
+[cm]
 そういうイベントもあるから、学院には多くの報道陣が取材に来ていた。中には、生中継を行なっている局もあるみたいだ。
 [p]
 [voice storage="data1/ボイス/v_ufj0564.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「少し歩くと放送局の取材が来て大変ですわ。営業スマイルしないと、学院の評判が落ちかねませんし」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「少し歩くと放送局の取材が来て大変ですわ。営業スマイルしないと、学院の評判が落ちかねませんし」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [voice storage="data1/ボイス/v_min0928.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ほんとほんとー。でも校舎裏だったらガラガラだし、心置きなく話ができたよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ほんとほんとー。でも校舎裏だったらガラガラだし、心置きなく話ができたよ」
 [p]
-[position layer=3 page=fore left=1100 top=0]
+[layopt layer=3 page=fore left=1100 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_nan0153.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「改めて姉妹の契りを結んできた」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「改めて姉妹の契りを結んできた」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_17"]
 [voice storage="data1/ボイス/v_sbj0101.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「あら、麗しいこと。私はジャパニーズ・ヤンキー式の洗礼でも受けているのかと思っていたわ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「あら、麗しいこと。私はジャパニーズ・ヤンキー式の洗礼でも受けているのかと思っていたわ」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
 [voice storage="data1/ボイス/v_min0929.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「え、私グレたこととかないし。七愛は舎弟じゃなくて、大事な私の友だちだよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え、私グレたこととかないし。七愛は舎弟じゃなくて、大事な私の友だちだよ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_07.png"]
 [voice storage="data1/ボイス/v_nan0154.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……友達だけじゃ……と言っていたらきりがない。時間が来た」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……友達だけじゃ……と言っていたらきりがない。時間が来た」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_01"]
 [voice storage="data11/ボイス/v_asa1810.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私たちも行きましょう、瑞穂様が準備を済ませているころですし」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私たちも行きましょう、瑞穂様が準備を済ませているころですし」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
 [voice storage="data1/ボイス/v_lun0977.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「済んでいるといいがな。瑞穂のあの感じでは、おそらく……」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「済んでいるといいがな。瑞穂のあの感じでは、おそらく……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_02.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_00.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_00.png"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_00.png"]
+[cm]
 僕らは午後の部の最初から店番をすることになっている。瑞穂は一足先に教室に行って、着替えを済ませてるはず……なんだけど。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg14a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
 [playse storage="data5/効果音/se_喧騒01.ogg" channel="1" loop="true"]
 どこかで予想していた通りの光景がそこにあった。北斗さんが、教室の扉の前で仁王立ちしている。
 [p]
 [voice storage="data1/ボイス/v_hok0167.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「お嬢様はまだ、準備ができておりません。しばらくお待ちください」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「お嬢様はまだ、準備ができておりません。しばらくお待ちください」
 [p]
-[position layer=5 page=fore left=$center top=0]
+[layopt layer=5 page=fore left=$center top=0]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_lun0978.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「だからといって締め出しをされても困るな。私たちも準備があるんだが？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だからといって締め出しをされても困るな。私たちも準備があるんだが？」
 [p]
-[position layer=1 page=fore left=$center top=0]
+[layopt layer=1 page=fore left=$center top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_02.png"]
-[position layer=5 page=fore left=$right top=0]
+[layopt layer=5 page=fore left=$right top=0]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_sbj0102.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「乙女の心を開くには、最愛の友の言葉が一番よ。朝日、お願いしていい？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「乙女の心を開くには、最愛の友の言葉が一番よ。朝日、お願いしていい？」
 [p]
-[position layer=6 page=fore left=$left top=0]
+[layopt layer=6 page=fore left=$left top=0]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_03.png"]
 [voice storage="data11/ボイス/v_asa1811.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「は、はい……分かりました。北斗さん、私一人なら入っても良いですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい……分かりました。北斗さん、私一人なら入っても良いですか？」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
 [voice storage="data1/ボイス/v_hok0168.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「朝日もお嬢様の衣装は、まだ見ていないのでしょう？」そう……瑞穂は、僕にも内緒で衣装を作っていた。彼女は僕のことになると元気だけど、自分のことになると途端に引っ込み思案になってしまう。
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「朝日もお嬢様の衣装は、まだ見ていないのでしょう？」そう……瑞穂は、僕にも内緒で衣装を作っていた。彼女は僕のことになると元気だけど、自分のことになると途端に引っ込み思案になってしまう。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
 [voice storage="data1/ボイス/v_hok0169.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「……実を言うと、私も見せてもらっていないのです。お嬢様は、衣装合わせも一人でされて」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……実を言うと、私も見せてもらっていないのです。お嬢様は、衣装合わせも一人でされて」
 [p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_06.png"]
 [voice storage="data11/ボイス/v_asa1812.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そうだったんですか……やっぱり皆の前に出る前に、見ておいた方がいいですね。３６０度から」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうだったんですか……やっぱり皆の前に出る前に、見ておいた方がいいですね。３６０度から」
 [p]
 [faceimg file="朝日/ASA_F_1_0_11"]
 [voice storage="data1/ボイス/v_hok0170.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「瑞穂様……あなたの親友を行かせます。どうか、心を開かれますよう」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「瑞穂様……あなたの親友を行かせます。どうか、心を開かれますよう」
 [p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_08.png"]
+[cm]
 北斗さんは祈るように言って、扉を開けてくれる。僕はこくりと息を飲んで、部屋の中に足を踏み入れた。
 [p]
 [stopse channel="1"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [stopbgm]
-[image layer=0 page=back storage="data2/画像/bg/bg19a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg19a.png"]
 [playse storage="data5/効果音/se305.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa1813.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「……失礼します。瑞穂お嬢様、朝日です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……失礼します。瑞穂お嬢様、朝日です」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
+[cm]
 外にはみんなが居るので、敬称をつけて呼ぶ。けれど、瑞穂の姿は……、
 [p]
 [stopse channel="1"]
 [voice storage="data11/ボイス/v_asa1814.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、あれ……？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あれ……？」
 [p]
 [faceimg file="朝日/ASA_F_1_0_04"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/ev/miz08a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/miz08a.png"]
 [facehide]
 [playbgm storage="data1/音楽/bgm04.ogg"]
 [voice storage="data1/ボイス/v_miz0583.ogg"]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……私はここにいませんよ？」カーテンの後ろに隠れて、瑞穂が顔だけ出してこっちを見てる……真っ赤な顔で、お茶目なことを言ってる。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……私はここにいませんよ？」カーテンの後ろに隠れて、瑞穂が顔だけ出してこっちを見てる……真っ赤な顔で、お茶目なことを言ってる。
 [p]
 [voice storage="data11/ボイス/v_asa1815.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「……ふふっ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……ふふっ」
 [p]
 [voice storage="data1/ボイス/v_miz0584.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「あ、ああっ……笑った。そうなるって分かっていましたけど、傷つきます」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ、ああっ……笑った。そうなるって分かっていましたけど、傷つきます」
 [p]
 [voice storage="data11/ボイス/v_asa1816.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ごめんなさい……でも、あんまり瑞穂が可愛かったから」何か、懐かしい気持ちになる……りそなも、そうやって拗ねて隠れたりしてたことがあったな。大きくなるにつれて、人前で泣いたり、我がままを言ったり……そういう気持ちを隠していく。僕はそうなるのが早かったというか、子供の頃のほうが冷静だった気がするけれど。だから、今の瑞穂を見ていると純粋に羨ましいと思う……温かい気持ちになる。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ごめんなさい……でも、あんまり瑞穂が可愛かったから」何か、懐かしい気持ちになる……りそなも、そうやって拗ねて隠れたりしてたことがあったな。大きくなるにつれて、人前で泣いたり、我がままを言ったり……そういう気持ちを隠していく。僕はそうなるのが早かったというか、子供の頃のほうが冷静だった気がするけれど。だから、今の瑞穂を見ていると純粋に羨ましいと思う……温かい気持ちになる。
 [p]
 [voice storage="data1/ボイス/v_miz0585.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……そんな目で見ないでください。自分でも子供っぽいことをしてるって、分かってるんですから」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……そんな目で見ないでください。自分でも子供っぽいことをしてるって、分かってるんですから」
 [p]
 [voice storage="data11/ボイス/v_asa1817.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「もう少しで開店です。だから、私に見せて慣れておきませんか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「もう少しで開店です。だから、私に見せて慣れておきませんか？」
 [p]
 [voice storage="data1/ボイス/v_miz0586.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……あぅ」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……あぅ」
 [p]
 [voice storage="data1/ボイス/v_miz0587.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「あっ……す、すみません。緊張しすぎて変な声が出て……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あっ……す、すみません。緊張しすぎて変な声が出て……」
 [p]
 [voice storage="data11/ボイス/v_asa1818.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そんなに気にしないでください。私は可愛いと思います……えぅ、っていうのも」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんなに気にしないでください。私は可愛いと思います……えぅ、っていうのも」
 [p]
 [voice storage="data1/ボイス/v_miz0588.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「そ、そう？　家ではすごく怒られる癖だったんだけど……」瑞穂が見せてくれる仕草なら、何でも僕は好きだ。言葉に出来なくても、そう思わずにはいられない。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そ、そう？　家ではすごく怒られる癖だったんだけど……」瑞穂が見せてくれる仕草なら、何でも僕は好きだ。言葉に出来なくても、そう思わずにはいられない。
 [p]
 [stopbgm]
+[cm]
 ……僕は卑怯なんだろうか。口に出して言わないと決めているのに、彼女をどんどん好きになっていってしまう。
 [p]
 [playbgm storage="data1/音楽/bgm41.ogg"]
 [voice storage="data11/ボイス/v_asa1819.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「……みんな、瑞穂を待ってます。瑞穂がいないと成り立たないんですから」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……みんな、瑞穂を待ってます。瑞穂がいないと成り立たないんですから」
 [p]
 [voice storage="data11/ボイス/v_asa1820.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「仮装喫茶の看板娘って、アイドルみたいなものだと思うし……だから私に、お手本を見せて欲しいな」敬語をやめて言うと、瑞穂が潤んだ目をぱちぱちと瞬く……少し、卑怯な言い方だったかな。ルナ様がいたずらっぽく話してたことを思い出す。あまり驚くとまずます瑞穂が恥ずかしがるので、僕は途中で言葉を抑える。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「仮装喫茶の看板娘って、アイドルみたいなものだと思うし……だから私に、お手本を見せて欲しいな」敬語をやめて言うと、瑞穂が潤んだ目をぱちぱちと瞬く……少し、卑怯な言い方だったかな。ルナ様がいたずらっぽく話してたことを思い出す。あまり驚くとまずます瑞穂が恥ずかしがるので、僕は途中で言葉を抑える。
 [p]
 [voice storage="data1/ボイス/v_miz0590.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……情けないところばかり見せて……ううん、迷ってる場合じゃなかった……」そう言って、瑞穂はカーテンを引く手を揺らす。そして……。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……情けないところばかり見せて……ううん、迷ってる場合じゃなかった……」そう言って、瑞穂はカーテンを引く手を揺らす。そして……。
 [p]
-[image layer=0 page=back storage="data2/画像/ev/miz08b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/miz08b.png"]
+[cm]
 隠れるのをやめて、瑞穂が僕の目の前に出てくる。その衣装は……仮装の案として上がっていたうちの一つの、ナース服だった。
 [p]
 [voice storage="data1/ボイス/v_miz0591.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……看護士さんになりたいわけでもないのに、こんなかっこう……変だよね。でも、私たちの班はナースっていうことになっていたから……」瑞穂は凄く恥ずかしがってるけど……こんな可愛い姿を見られるのなら。この衣装になったのは、全然悪いことじゃないと思ってしまう。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……看護士さんになりたいわけでもないのに、こんなかっこう……変だよね。でも、私たちの班はナースっていうことになっていたから……」瑞穂は凄く恥ずかしがってるけど……こんな可愛い姿を見られるのなら。この衣装になったのは、全然悪いことじゃないと思ってしまう。
 [p]
 [voice storage="data11/ボイス/v_asa1821.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「似合ってます……って言うと、逆に恥ずかしい？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「似合ってます……って言うと、逆に恥ずかしい？」
 [p]
 [voice storage="data1/ボイス/v_miz0592.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……恥ずかしいんだけど……良かった、かも。変だったら、みんなに迷惑をかけるし……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……恥ずかしいんだけど……良かった、かも。変だったら、みんなに迷惑をかけるし……」
 [p]
 [voice storage="data11/ボイス/v_asa1822.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「それなら、みんな可愛いって言ってくれるよ。瑞穂のご両親は来るの？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それなら、みんな可愛いって言ってくれるよ。瑞穂のご両親は来るの？」
 [p]
 [voice storage="data1/ボイス/v_miz0593.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「両親が来ないから、自由にした部分もあって……一回作り始めると、色々凝りたくなって……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「両親が来ないから、自由にした部分もあって……一回作り始めると、色々凝りたくなって……」
 [p]
 [voice storage="data11/ボイス/v_asa1823.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「それで、そんなに本格的なナース服を作ったの？」あのとき出た案はネコミミづくしだったけど、そればかりは一線を越えられなかったのかな……。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それで、そんなに本格的なナース服を作ったの？」あのとき出た案はネコミミづくしだったけど、そればかりは一線を越えられなかったのかな……。
 [p]
 [voice storage="data1/ボイス/v_miz0595.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……語尾に『にゃ』をつけるっていう話もあったんだけど……それはさすがに……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……語尾に『にゃ』をつけるっていう話もあったんだけど……それはさすがに……」
 [p]
 [voice storage="data11/ボイス/v_asa1824.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「凄く可愛いね。普段は恥ずかしくて、なかなか出来ないことだけど」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「凄く可愛いね。普段は恥ずかしくて、なかなか出来ないことだけど」
 [p]
 [voice storage="data1/ボイス/v_miz0596.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……普段じゃないから、いいのかな？　ハレの日だから」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……普段じゃないから、いいのかな？　ハレの日だから」
 [p]
 [voice storage="data11/ボイス/v_asa1825.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「うん。恥ずかしがるより、堂々としたほうがいいよ。それだけ似合ってるから、誰も変だと思わない」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん。恥ずかしがるより、堂々としたほうがいいよ。それだけ似合ってるから、誰も変だと思わない」
 [p]
 [voice storage="data1/ボイス/v_miz0597.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「うん……でも男の人が来たら、朝日が接客を代わってくれる？」そこは瑞穂にとって譲れないところかな……僕はキッチンに入りつつ、店内の様子にも気を配ろう。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「うん……でも男の人が来たら、朝日が接客を代わってくれる？」そこは瑞穂にとって譲れないところかな……僕はキッチンに入りつつ、店内の様子にも気を配ろう。
 [p]
 [stopbgm]
 [cm]
 [playbgm storage="data1/音楽/bgm33.ogg" vol="100"]
 [playse storage="data5/効果音/se_警報01.ogg" channel="1" loop="false"]
-[image layer=0 page=back storage="data2/画像/ev/miz08c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/miz08c.png"]
 [voice storage="data11/ボイス/v_asa1826.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「……っ！？」あとはみんなで準備をして、午後からの開店を待つだけ……そう思った矢先、けたたましい警報音が聞こえてきた。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……っ！？」あとはみんなで準備をして、午後からの開店を待つだけ……そう思った矢先、けたたましい警報音が聞こえてきた。
 [p]
 [stopse channel="1"]
 [playse storage="data5/効果音/se_喧騒02.ogg" channel="1" loop="true"]
+[cm]
 校舎全体が騒然としている気配が伝わってくる。そして、教室のスピーカーが小さくノイズの音を立てる。
 [p]
 [voice storage="data1/ボイス/v_y080001.ogg"]
 [cm]
-[font color="#99ccff"]先生[/font][r]「あ、あー。ただいま学園の火災報知器が鳴りましたが、原因は調査中です。皆さん、落ち着いて続報を……」――そんなこと言ってる場合じゃない。もし校舎のどこかで火災があったなら、早く避難しないと。避難訓練なんて春先にやって以来だし、文化祭に向けて訓練したわけでもない。外で待っていたルナ様たちにも動揺が走っていた。
+[font size=20 color=0xffffff]【先生】[/font][r]「あ、あー。ただいま学園の火災報知器が鳴りましたが、原因は調査中です。皆さん、落ち着いて続報を……」――そんなこと言ってる場合じゃない。もし校舎のどこかで火災があったなら、早く避難しないと。避難訓練なんて春先にやって以来だし、文化祭に向けて訓練したわけでもない。外で待っていたルナ様たちにも動揺が走っていた。
 [p]
 [playse storage="data5/効果音/se307.ogg" channel="2"]
 [voice storage="data1/ボイス/v_sbj0103.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「まずいわね……火が出た場所が分からないって、警備はどうなってるのよ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「まずいわね……火が出た場所が分からないって、警備はどうなってるのよ」
 [p]
 [voice storage="data1/ボイス/v_nan0155.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……クレームがあって、学園内の監視カメラは最小限に減らされた。教室の中は原則的に映してないらしい」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……クレームがあって、学園内の監視カメラは最小限に減らされた。教室の中は原則的に映してないらしい」
 [p]
 [stopse channel="2"]
 [voice storage="data1/ボイス/v_hok0171.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「階段に人が殺到している。このままでは……」従者のみんなも、不測の事態に動揺している……このままパニックが続けば、惨事にもなりかねない。
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「階段に人が殺到している。このままでは……」従者のみんなも、不測の事態に動揺している……このままパニックが続けば、惨事にもなりかねない。
 [p]
 [voice storage="data11/ボイス/v_asa1827.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「瑞穂……私たちも外に出ましょう。避難経路は幾つか用意してあるはずです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂……私たちも外に出ましょう。避難経路は幾つか用意してあるはずです」
 [p]
 [voice storage="data1/ボイス/v_miz0598.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……いえ。私は逃げないわ、朝日」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……いえ。私は逃げないわ、朝日」
 [p]
 [stopse channel="1"]
 [cm]
-[image layer=0 page=back storage="data2/画像/ev/miz08d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/miz08d.png"]
 [voice storage="data1/ボイス/v_miz0599.ogg"]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「北斗、私の声が聞こえますか！」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「北斗、私の声が聞こえますか！」
 [p]
 [fx kind="effect" motion="振動" shake="1" shake="1"]
+[cm]
 瑞穂が突然、大音声で声を張る……その声は、警報とどよめきの中でも、この階全体に響き渡りそうなほど大きかった。
 [p]
 [voice storage="data1/ボイス/v_hok0172.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「はっ、ここに居りますお嬢様っ！」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「はっ、ここに居りますお嬢様っ！」
 [p]
 [voice storage="data1/ボイス/v_miz0600.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「避難経路を確保して、皆さんを誘導しなさい！　私も外に出て声をかけます！」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「避難経路を確保して、皆さんを誘導しなさい！　私も外に出て声をかけます！」
 [p]
 [voice storage="data1/ボイス/v_hok0173.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「承知いたしましたっ！　皆様方、どうか落ち着いてくださいっ！　慌てては怪我をするやもしれません！」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「承知いたしましたっ！　皆様方、どうか落ち着いてくださいっ！　慌てては怪我をするやもしれません！」
 [p]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_sbj0104.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「私たちも行くわよ。この学院の存続に関わる問題……みすみす事故なんて起こさせてなるもんですか」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「私たちも行くわよ。この学院の存続に関わる問題……みすみす事故なんて起こさせてなるもんですか」
 [p]
 [voice storage="data1/ボイス/v_nan0156.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「私はお嬢様たちを誘導する。どうぞこちらへ」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「私はお嬢様たちを誘導する。どうぞこちらへ」
 [p]
 [voice storage="data1/ボイス/v_min0930.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「っ……あんまり人数多くてもダメなのかな。分かった、うちら下の方で声掛けするから！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「っ……あんまり人数多くてもダメなのかな。分かった、うちら下の方で声掛けするから！」
 [p]
 [voice storage="data1/ボイス/v_lun0979.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「こらユーシェ、腰を抜かしてるんじゃない！　肩を貸してやるから走れ！」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「こらユーシェ、腰を抜かしてるんじゃない！　肩を貸してやるから走れ！」
 [p]
 [voice storage="data1/ボイス/v_ufj0565.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「い、いきなり大きな音がしたものですから……大丈夫ですわ、一人で走れます」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「い、いきなり大きな音がしたものですから……大丈夫ですわ、一人で走れます」
 [p]
 [voice storage="data1/ボイス/v_miz0601.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「朝日、ルナたちのことはお願いしました！　私は北斗と共に行きます！」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日、ルナたちのことはお願いしました！　私は北斗と共に行きます！」
 [p]
-[image layer=0 page=back storage="data2/画像/ev/miz08c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/miz08c.png"]
+[cm]
 瑞穂の決意は固い……教職員の人に任せようと言っても、きっと聞かないだろう。それなら。瑞穂がみんなを助けたいのなら……僕が北斗さんと一緒に、瑞穂を守る。
 [p]
 [voice storage="data11/ボイス/v_asa1828.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私も一緒に行きます……ダメだと言われても、ついていきます！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私も一緒に行きます……ダメだと言われても、ついていきます！」
 [p]
 [voice storage="data1/ボイス/v_miz0602.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……わかりました。でも、何か危ないことがあったら、その時は何をおいても逃げて」そのときは、瑞穂のことも連れて行く……それを言葉にはせずに、僕は瑞穂に頷きを返した。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……わかりました。でも、何か危ないことがあったら、その時は何をおいても逃げて」そのときは、瑞穂のことも連れて行く……それを言葉にはせずに、僕は瑞穂に頷きを返した。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg30a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg30a.png"]
 [voice storage="data1/ボイス/v_miz0603.ogg"]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「経路は２つあります！　こちらの経路は、ゆっくり行かなければならない方を優先してくださいっ！」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「経路は２つあります！　こちらの経路は、ゆっくり行かなければならない方を優先してくださいっ！」
 [p]
 [voice storage="data1/ボイス/v_hok0174.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「エレベーターは停止しています！　落ち着いて階段に回ってください！」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「エレベーターは停止しています！　落ち着いて階段に回ってください！」
 [p]
 [faceimg file="北斗/HOK_F_0_0_01"]
 [voice storage="data11/ボイス/v_asa1829.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「連れの方は下に降りて、避難してから探してください！　各階で誘導を行なっているので、上階にはもう誰もいません！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「連れの方は下に降りて、避難してから探してください！　各階で誘導を行なっているので、上階にはもう誰もいません！」
 [p]
 [faceimg file="朝日/ASA_F_1_0_10"]
+[cm]
 混乱する人たちに向けて声を張り続ける。その甲斐あって、僕らと同じ階、それより上の階にいた人たちは全員が避難を完了した。
 [p]
 [voice storage="data1/ボイス/v_miz0604.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「煙は出ていないみたいで良かった……朝日、北斗。私たちも急ぎましょう」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「煙は出ていないみたいで良かった……朝日、北斗。私たちも急ぎましょう」
 [p]
 [voice storage="data11/ボイス/v_asa1830.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はいっ！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はいっ！」
 [p]
 [faceimg file="朝日/ASA_F_1_0_10"]
 [voice storage="data1/ボイス/v_hok0175.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「はいっ！」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「はいっ！」
 [p]
 [faceimg file="北斗/HOK_F_0_0_01"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [stopbgm]
 [stopse channel="1"]
-[image layer=0 page=back storage="data2/画像/bg/bg12b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg12b.png"]
 [playse storage="data5/効果音/se777.ogg" channel="1"]
 避難を終えて一時間もすると、警報が鳴った原因が明らかになった。ある教室の照明の配置が、警報機に近すぎて……熱で反応してしまったらしい。火が出なかったので、スプリンクラーまでは起動しなかった。勿論、文化祭はそこで中断になってしまったけど……みんな無事だと知らせを聞いて、生徒も教職員の皆さんにも笑顔が戻ってきた。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopbgm]
 [stopse channel="1"]
-[image layer=0 page=back storage="data2/画像/bg/bg19b.png"]
-[position layer=1 page=fore left=500 top=0]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg19b.png"]
+[layopt layer=1 page=fore left=500 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
 [faceimg show="true"]
 [playbgm storage="data1/音楽/bgm11.ogg" vol="100"]
 [voice storage="data1/ボイス/v_lun0980.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「何も無かったからいいが……下手をしたら、学院の存続に関わるところだったな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「何も無かったからいいが……下手をしたら、学院の存続に関わるところだったな」
 [p]
 [faceimg show="true"]
 [voice storage="data1/ボイス/v_ufj0566.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「本当に。ですが保護者が来ている時に、こういうことがあったのは荒療治になったかもしれませんわね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「本当に。ですが保護者が来ている時に、こういうことがあったのは荒療治になったかもしれませんわね」
 [p]
-[position layer=2 page=fore left=1100 top=0]
+[layopt layer=2 page=fore left=1100 top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_min0931.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「学院長代理も出先から戻ってきたみたいだし、改めて話があると思うよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「学院長代理も出先から戻ってきたみたいだし、改めて話があると思うよ」
 [p]
-[position layer=3 page=fore left=200 top=0]
+[layopt layer=3 page=fore left=200 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_miz0605.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「そうね……こういったことがあった以上、保護者への説明は早い内に必要だと思うわ」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そうね……こういったことがあった以上、保護者への説明は早い内に必要だと思うわ」
 [p]
-[position layer=4 page=fore left=800 top=0]
+[layopt layer=4 page=fore left=800 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_06.png"]
+[cm]
 瑞穂が言うと、彼女にみんなの視線が集中する。瑞穂はどういうことかと目をぱちぱちと瞬いていた。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_00.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_07.png"]
 [voice storage="data1/ボイス/v_min0932.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「瑞穂、凄かったね……いきなり物凄い大きい声出して。あれでパニックになってた人、みんなびっくりして止まってたもん」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「瑞穂、凄かったね……いきなり物凄い大きい声出して。あれでパニックになってた人、みんなびっくりして止まってたもん」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_02.png"]
 [voice storage="data1/ボイス/v_lun0981.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「花之宮の演説といえば、知る人ぞ知る名物だからな。さすが、いい声をしている」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「花之宮の演説といえば、知る人ぞ知る名物だからな。さすが、いい声をしている」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
 [voice storage="data1/ボイス/v_ufj0567.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「私もびっくりしましたわ、部屋の中から凄い声がするんですもの。気付けにはいい薬でしたけれど」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私もびっくりしましたわ、部屋の中から凄い声がするんですもの。気付けにはいい薬でしたけれど」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_08.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_13.png"]
 [voice storage="data1/ボイス/v_sbj0105.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「実に勇ましいお姿でした。瑞穂お嬢様の勇気に敬意を表します」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「実に勇ましいお姿でした。瑞穂お嬢様の勇気に敬意を表します」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_05"]
 [voice storage="data1/ボイス/v_nan0157.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……小倉さんと北斗も。三人ともまだ校舎に残ってると聞いた時は、みんなショックで気絶しかかった」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……小倉さんと北斗も。三人ともまだ校舎に残ってると聞いた時は、みんなショックで気絶しかかった」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_02"]
 [voice storage="data1/ボイス/v_lun0982.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「……私は落ち着いていたぞ。うちのメイドはしぶといと分かっているからな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……私は落ち着いていたぞ。うちのメイドはしぶといと分かっているからな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_12.png"]
 [voice storage="data1/ボイス/v_min0933.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あはは……私とか一番ショック受けてたかも」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あはは……私とか一番ショック受けてたかも」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_13.png"]
+[cm]
 僕が学園から出てきた時、湊が飛びついて抱きしめてくれたからな……思わず涙が出そうになった。
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_10.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_1_02.png"]
 [voice storage="data1/ボイス/v_miz0606.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「…………」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「…………」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_08.png"]
 [voice storage="data1/ボイス/v_hok0176.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「……お嬢様、いかがなさいました？」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「……お嬢様、いかがなさいました？」
 [p]
 [faceimg file="北斗/HOK_F_0_0_00"]
 [voice storage="data1/ボイス/v_miz0607.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「い、いえ。何でもないわ、大丈夫」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「い、いえ。何でもないわ、大丈夫」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_05.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_07.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_09.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
@@ -1255,87 +1653,117 @@
 [playse storage="data5/効果音/se305.ogg" channel="1"]
 [voice storage="data1/ボイス/v_yat0228.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「皆さん、ここでしたか……すみません、肝心の時についていることが出来なくて」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「皆さん、ここでしたか……すみません、肝心の時についていることが出来なくて」
 [p]
-[position layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_lun0983.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「気にしないでください、先生。私たちも、自分たちだけで何も出来ないほど子供ではありません」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「気にしないでください、先生。私たちも、自分たちだけで何も出来ないほど子供ではありません」
 [p]
-[position layer=1 page=fore left=$c_left top=0]
+[layopt layer=1 page=fore left=$c_left top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_00.png"]
+[cm]
 ルナ様は他のクラスメイトも居る手前、敬語を使う。八千代さんの方が、どうするか躊躇しているように見えた。
 [p]
 [stopse channel="1"]
+[cm]
 ……ルナ様のことがすごく心配だったに違いない。彼女は目もとをハンカチで抑えて涙を隠す。
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_lun0984.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「……無事で何よりだ、お互いに」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……無事で何よりだ、お互いに」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_yat0229.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「はい……はぁ、情けないところを見せてしまいましたね。教師としてしっかりしなければ……」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「はい……はぁ、情けないところを見せてしまいましたね。教師としてしっかりしなければ……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_yat0230.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「これから、集会が行われます。大蔵学院長代理から保護者の方々への謝罪と、閉会の挨拶があるそうです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「これから、集会が行われます。大蔵学院長代理から保護者の方々への謝罪と、閉会の挨拶があるそうです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_lun0985.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「……報道陣が来ていたから、被害がないとはいえ外部に知れてしまった。正式な説明は必要だろうな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……報道陣が来ていたから、被害がないとはいえ外部に知れてしまった。正式な説明は必要だろうな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[cm]
 あのお兄様が謝罪……容易に想像がつかない。僕は自分のことのように緊張を覚えながら、みんなと一緒に教室を後にした。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg17a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg17a.png"]
 ホールに集まった人たちは、朝と比べると目減りしていた。用事があって出られない人も多いんだろう。それでも生徒のほとんどは残っているし、保護者の半分も彼女たちに付き添っている……お兄様の話次第では、学院の危機管理へのクレームがより具体化するだろう。着席して待っていると、お兄様が姿を見せた。壇上のマイクを手に取って、話し始める。
 [p]
 [voice storage="data1/ボイス/v_aeo0067.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「本日は、フィリア女学院文化祭にご出席いただきありがとうございます。学院長代理の大蔵衣遠と申します」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「本日は、フィリア女学院文化祭にご出席いただきありがとうございます。学院長代理の大蔵衣遠と申します」
 [p]
-[position layer=1 page=fore left=$center top=0]
+[layopt layer=1 page=fore left=$center top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_aeo0068.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「緊急避難を行うような事態があったと報告を受け、出先からすぐに戻って参りました。催事の日に留守にしていたことを、まずお詫びいたします」……お兄様が頭を下げている。威風堂々とした彼が頭を垂れると、保護者の方々もそれに倣っていた。上に立つ人間は頭を下げてはならない……それが大蔵で僕が叩きこまれた帝王学だった。けれどそれが最良の解にならないことを、お兄様も僕らも今は理解している。
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「緊急避難を行うような事態があったと報告を受け、出先からすぐに戻って参りました。催事の日に留守にしていたことを、まずお詫びいたします」……お兄様が頭を下げている。威風堂々とした彼が頭を垂れると、保護者の方々もそれに倣っていた。上に立つ人間は頭を下げてはならない……それが大蔵で僕が叩きこまれた帝王学だった。けれどそれが最良の解にならないことを、お兄様も僕らも今は理解している。
 [p]
 [stopbgm]
+[cm]
 けれど……顔を上げる時の瞳の怜悧な輝きが消えていない。お兄様は必要だと判断したから、ためらいなく頭を下げたんだ……。
 [p]
 [voice storage="data1/ボイス/v_aeo0069.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「学院の警備は、生徒の皆さんを迎えるにあたって、必要最低限のものに削減していました」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「学院の警備は、生徒の皆さんを迎えるにあたって、必要最低限のものに削減していました」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
 [voice storage="data1/ボイス/v_aeo0070.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「学ぶ上で、煩わしいことは全て取り去る……それは学院の存在意義を、最も忠実に表す指針です」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「学ぶ上で、煩わしいことは全て取り去る……それは学院の存在意義を、最も忠実に表す指針です」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_aeo0071.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「しかし……生徒たちの要望を受け入れすぎたがゆえに、今日のような事態を招いた。そのあたり、今後の学院を運営していくゆえでの反省としたい」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「しかし……生徒たちの要望を受け入れすぎたがゆえに、今日のような事態を招いた。そのあたり、今後の学院を運営していくゆえでの反省としたい」
 [p]
 [voice storage="data1/ボイス/v_aeo0072.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「削減していた避難訓練は、一学期に一度ずつ実施。学院内の警備設備の点検、警備員の人件費にも予算を当てさせていただきます」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「削減していた避難訓練は、一学期に一度ずつ実施。学院内の警備設備の点検、警備員の人件費にも予算を当てさせていただきます」
 [p]
 [voice storage="data1/ボイス/v_aeo0073.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「それも、生徒の安全を思ってのこと。ご令嬢の輝かしい将来のために、保護者の方々にはご理解を頂きたい」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「それも、生徒の安全を思ってのこと。ご令嬢の輝かしい将来のために、保護者の方々にはご理解を頂きたい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse storage="data5/効果音/se_拍手_ホール01.ogg" channel="1"]
 [cm]
@@ -1343,50 +1771,56 @@
 [p]
 [layopt layer=1 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm05.ogg"]
+[cm]
 はじめに頭を下げて……それから娘の安全のためにと言われれば、反論する親はいないだろう。もちろん、学院のこれまでの体制に疑問を持ってる人も見受けられる……けれど場の空気はもう、お兄様に支配されている。
 [p]
 [voice storage="data1/ボイス/v_lun0986.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「……食えないやつだ。頭を下げっぱなしでは終われない、ただの意地にも思えるが」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……食えないやつだ。頭を下げっぱなしでは終われない、ただの意地にも思えるが」
 [p]
 [faceimg file="ルナ/LUN_F_1_0_01"]
 [stopbgm]
 [voice storage="data1/ボイス/v_min0934.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「うぅ～、なんかすっきりしなーい。でもこの場を丸く収めないと、学院の存続にも関わるし……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うぅ～、なんかすっきりしなーい。でもこの場を丸く収めないと、学院の存続にも関わるし……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_1_0_06"]
 [voice storage="data1/ボイス/v_ufj0568.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「警報ひとつで、大げさなことになるとも思えませんが。休校になってもつまらないですし……しかしまあ、腑に落ちないことは否めませんわね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「警報ひとつで、大げさなことになるとも思えませんが。休校になってもつまらないですし……しかしまあ、腑に落ちないことは否めませんわね」
 [p]
 [faceimg file="ユルシュール/UFJ_F_1_0_03"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_miz0608.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「みんなが無事なら、それでいいんじゃないかしら。ね、朝日」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「みんなが無事なら、それでいいんじゃないかしら。ね、朝日」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_1_0_00"]
 [voice storage="data11/ボイス/v_asa1831.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい。私も、そう思います」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。私も、そう思います」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
+[cm]
 あれほど傲岸不遜なところを見せていたお兄様が頭を下げた。頭を下げない人っていうのは得だ……だって、一回だけで凄く深く謝ってるように見える。……そんな、ひねたことを考えていちゃいけない。これは、文化祭の幕引きをする式でもあるんだから。
 [p]
 [voice storage="data1/ボイス/v_aeo0074.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「これで、文化祭は閉会とさせていだたきますが……その前に」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「これで、文化祭は閉会とさせていだたきますが……その前に」
 [p]
 [voice storage="data1/ボイス/v_aeo0075.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「校舎の上層階から、避難を誘導してくれた生徒がいた。何でも……看護士の格好をしていたそうだが。まあ、仮装か何かだったのでしょう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「校舎の上層階から、避難を誘導してくれた生徒がいた。何でも……看護士の格好をしていたそうだが。まあ、仮装か何かだったのでしょう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_aeo0076.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「パニックを起こした生徒の中で冷静さを失わず、皆の避難を誘導してくれた。生徒、教職員を代表して、私から謝辞を述べさせていただきたい」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「パニックを起こした生徒の中で冷静さを失わず、皆の避難を誘導してくれた。生徒、教職員を代表して、私から謝辞を述べさせていただきたい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
@@ -1395,81 +1829,86 @@
 [p]
 [playbgm storage="data1/音楽/bgm04.ogg"]
 [playse storage="data5/効果音/se_拍手_ホール01.ogg" channel="1"]
+[cm]
 僕も彼女に拍手を送る。ルナ様もユルシュール様も、みんなタイミングは別々だけと手を叩き始めた。
 [p]
 [voice storage="data1/ボイス/v_miz0609.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……恥ずかしい。私は無我夢中だっただけなのに……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……恥ずかしい。私は無我夢中だっただけなのに……」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_1_0_13"]
+[cm]
 お兄様は壇上からもう居なくなっている。お兄様も素直に人を褒めることがある……名前の分からない相手でも。
 [p]
 [voice storage="data1/ボイス/v_lun0987.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「場の空気を明るくして、文化祭を締めるためか……いや。野暮は言うべきじゃないな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「場の空気を明るくして、文化祭を締めるためか……いや。野暮は言うべきじゃないな」
 [p]
 [faceimg file="ルナ/LUN_F_1_0_06"]
 [voice storage="data1/ボイス/v_ufj0569.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「このまま行くと、文化祭のＭＶＰは瑞穂に決まりですわね。まさにナイチンゲールですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「このまま行くと、文化祭のＭＶＰは瑞穂に決まりですわね。まさにナイチンゲールですわ」
 [p]
 [faceimg file="ユルシュール/UFJ_F_1_0_00"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_miz0610.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「そ、そのことは……非常時だからできただけで……もう、言わないでください」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そ、そのことは……非常時だからできただけで……もう、言わないでください」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_1_0_17"]
 [voice storage="data1/ボイス/v_nan0158.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「……報道クラブの子が、写真を撮ってた。文化祭のことを載せる学内紙に載ると思う」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「……報道クラブの子が、写真を撮ってた。文化祭のことを載せる学内紙に載ると思う」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_00"]
 [voice storage="data1/ボイス/v_hok0177.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「そのような新聞を長い間掲示させるわけにはいかないな……３０分掲示したあと、全て片付けさせます」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「そのような新聞を長い間掲示させるわけにはいかないな……３０分掲示したあと、全て片付けさせます」
 [p]
 [faceimg file="北斗/HOK_F_0_0_02"]
 [voice storage="data1/ボイス/v_sbj0106.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ふふっ……その時は私も手伝うわよ。一人じゃ手が足りないでしょう」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ふふっ……その時は私も手伝うわよ。一人じゃ手が足りないでしょう」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_00"]
+[cm]
 文化祭限定の仮装を、ずっと掲示されていたら困るしな……瑞穂のことを褒められるのは嬉しいけど。
 [p]
 [voice storage="data1/ボイス/v_yat0231.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「これを持ちまして、第一回フィリア女学院文化祭を終了させていただきます。後方の出口よりご退席ください」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「これを持ちまして、第一回フィリア女学院文化祭を終了させていただきます。後方の出口よりご退席ください」
 [p]
 [faceimg file="山吹八千代/YAT_F_1_0_00"]
+[cm]
 八千代さんが改めて締めの挨拶をすると、皆が席を立って移動を始める。
 [p]
 [playse storage="data5/効果音/se_喧騒01.ogg" channel="1" loop="true"]
 [voice storage="data1/ボイス/v_lun0988.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「……何だかんだで長い一日だったな。帰るぞ、朝日」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……何だかんだで長い一日だったな。帰るぞ、朝日」
 [p]
 [faceimg file="ルナ/LUN_F_1_0_01"]
 [voice storage="data1/ボイス/v_ufj0570.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「来年は平和に済むといいですわね。今年とは違う出し物もやってみたいですし」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「来年は平和に済むといいですわね。今年とは違う出し物もやってみたいですし」
 [p]
 [faceimg file="ユルシュール/UFJ_F_1_0_04"]
 [voice storage="data1/ボイス/v_min0936.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「演劇とかやりたいな。あのクラスの一体感っていうか、そういうのも青くさくて良くない？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「演劇とかやりたいな。あのクラスの一体感っていうか、そういうのも青くさくて良くない？」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_1_0_04"]
 [voice storage="data1/ボイス/v_miz0611.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「演劇……ますます朝日に期待がかかってきますね。演技も練習しておきましょうか、私の家の劇場で」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「演劇……ますます朝日に期待がかかってきますね。演技も練習しておきましょうか、私の家の劇場で」
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_1_1_09"]
 [voice storage="data11/ボイス/v_asa1832.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、あはは……少しずつ段階を経て、大きなところで練習したいです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あはは……少しずつ段階を経て、大きなところで練習したいです」
 [p]
 [faceimg file="朝日/ASA_F_1_0_05"]
+[cm]
 そう言いつつも、女装がまだバレていない僕は演技力があったりするのかな……なんて考えていた。文化祭が無事に済んだからといって、気楽にも程があるけど。
 [p]
 [qlie tag="format" arg="clear:def"]
@@ -1482,6 +1921,8 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="motion/シャッター縦"]
 [cm]
 [qlie tag="format" arg="clear:def"]
@@ -1490,7 +1931,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

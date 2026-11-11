@@ -14,7 +14,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -22,32 +22,45 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg07c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [voice storage="data11/ボイス/v_yuu0219.ogg"]
-[font color="#99ccff"]大蔵遊星[/font][r]「疲れたっ！」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「疲れたっ！」
 [p]
 [font size="29:29"]
 [faceimg file="大蔵遊星/ASA_F_4_1_08"]
 [playse storage="data5/効果音/se122.ogg" channel="1" vol="400"]
+[cm]
 もう疲れた。今日は動けない。
 [p]
 [font size="24:24"]
+[cm]
 本当はやらなくちゃいけない家事が沢山あるのに、初日だからと先輩たちが交代してくれた。皆さんいい人ばかりだから、今日は甘えさせてもらった。
 [p]
 [stopse channel="1"]
+[cm]
 実際のところ、体の疲れはそれほどでもない。問題は精神的な疲労だから。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 まさか兄が学院長になるなんて思わなかった……ジャンと仲がいいのは知ってたけど、学院の手伝いもするなんて。
 [p]
 [cm]
-[position layer=11 page=fore left=0 top=540]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore left=0 top=540]
 [image layer=11 page=fore storage="data2/画像/bg/bg17a.png"]
-[position layer=1 page=fore left=940 top=0]
+[layopt layer=1 page=fore left=940 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
-[position layer=2 page=fore left=340 top=0]
+[layopt layer=2 page=fore left=340 top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/スタンレー/sta_s_1_0_00.png"]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
@@ -55,143 +68,195 @@
 見つかったら破滅なんだ……誰か、相談できる人もいないし。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg07c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 ……あ、居た。
 [p]
 [playse storage="data5/効果音/se131.ogg" channel="1"]
+[cm]
 僕はケータイを手に取ると、自分の事情と家庭の事情、両方を知ってる人のもとへ電話を掛けてみることにした。
 [p]
 [playse storage="data5/効果音/se649b.ogg" channel="1" loop="3"]
 [voice storage="data1/ボイス/v_res0179.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「こんばんは。兄から電話を掛けてくるなんて珍しいですね。フフ、妹の大切さがようやくわかりましたか？」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「こんばんは。兄から電話を掛けてくるなんて珍しいですね。フフ、妹の大切さがようやくわかりましたか？」
 [p]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se649b.ogg" channel="1"]
 [voice storage="data11/ボイス/v_yuu0220.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「りそな、それが大変なんだ。実はお兄様が、フィリア女学院日本校の学院長代理を務めることになって」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「りそな、それが大変なんだ。実はお兄様が、フィリア女学院日本校の学院長代理を務めることになって」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_04"]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data1/ボイス/v_res0180.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「え……」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「え……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[cm]
 りそなの素の声だった。自分は関係ないにも関わらず、兄の名前が出ただけでショックを受けたみたいだ。
 [p]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_res0181.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「冗談にしては性質が悪いですね。でも嘘だと言ってくれた時の解放感を考えれば、一度だけ冗談でも許します。そう言ってください」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「冗談にしては性質が悪いですね。でも嘘だと言ってくれた時の解放感を考えれば、一度だけ冗談でも許します。そう言ってください」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_yuu0221.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「ごめん、本当なんだ……入学式で見た瞬間、目の前が真っ暗になった。見つからないか自分の席で耐えてる間、本当に辛かった」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ごめん、本当なんだ……入学式で見た瞬間、目の前が真っ暗になった。見つからないか自分の席で耐えてる間、本当に辛かった」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_13"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_res0182.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「そう、ですか……心中お察しします。その場に居ない私ですら、胃が重くなりましたから」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そう、ですか……心中お察しします。その場に居ない私ですら、胃が重くなりましたから」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[cm]
 嫌な気持ちにさせて申し訳ないとは思う。でも事実は伝えておかないと。
 [p]
 [voice storage="data1/ボイス/v_res0183.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「……で、どうしますか。ルナちょむの家を出て、こっちへ帰ってきますか？」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「……で、どうしますか。ルナちょむの家を出て、こっちへ帰ってきますか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_yuu0222.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「うん、そのことも考えた。でもお兄様はほとんど学校に居ないんだって。実際、あの人は身の回りが忙しすぎて、学院長代理として割けるだけの時間はほとんど無いと思う」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うん、そのことも考えた。でもお兄様はほとんど学校に居ないんだって。実際、あの人は身の回りが忙しすぎて、学院長代理として割けるだけの時間はほとんど無いと思う」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_01"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 それでも生徒のデザイン画を全てチェックすると言ってるんだから、人材育成に情熱はあるんだろうけど。
 [p]
 [voice storage="data11/ボイス/v_yuu0223.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「僕たちにも興味もないだろうから、実家の方へ帰ることもないだろうし、このまま学院に居続けることは出来ると思う。今のところ、教室で女装のことは周りにバレてないんだ」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「僕たちにも興味もないだろうから、実家の方へ帰ることもないだろうし、このまま学院に居続けることは出来ると思う。今のところ、教室で女装のことは周りにバレてないんだ」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_res0184.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「このまま無事だといいですが」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「このまま無事だといいですが」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_yuu0224.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「うん、今でも少し怖い……んだけど、服飾の勉強がもう一度できるのはすごく嬉しい。ジャンにも会えたし、何よりルナ様とその周りにいる人たちと同じ教室で過ごせることに感動してて」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「うん、今でも少し怖い……んだけど、服飾の勉強がもう一度できるのはすごく嬉しい。ジャンにも会えたし、何よりルナ様とその周りにいる人たちと同じ教室で過ごせることに感動してて」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_03"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data11/ボイス/v_yuu0225.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「この道を諦めかけはしたけど、もう一度挑んでみたい気持ちになってるんだ」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「この道を諦めかけはしたけど、もう一度挑んでみたい気持ちになってるんだ」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_res0185.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「…………」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「…………」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[cm]
 以前までは、とにかくお兄様に認められなくちゃいけない、そうでないと服飾業界に居られないと必死だった。でも結局は力が及ばなかった。天才である兄と比較される重圧に苦しみつづけた結果、無能の烙印を押されて捨てられた。与えられる愛情はなくても、恐れながらではあったけど、それでもその才能や輝きを敬愛していた兄。彼を失望させてしまったという申し訳なさは、僕の夢を簡単に押しつぶした。でも今は……すぐ隣にお兄様と同じく天才と呼べるルナ様がいるのに、全く重圧を感じることがない。それどころか一緒にいたい。共に学びたいという気持ちが強い。ルナ様の才能は疑うべくもないけど、彼女は周りを気にしない。たとえ劣ってる人間が近くにいても、自分には関係ないと考えて興味そのものがない。ただ自分とだけ向きあってる。それが兄との違いだった。彼は才能の無い人間が側にいることを嫌う。普通なら関わらなければいいだけの話だけど、僕と彼は兄弟。逃げることができない。それに比べてルナ様はマイペースだ。彼女のストイックな姿勢には、不思議な魅力があった。本人に言ったら嫌がられるだろうけど、まさに侍。超男らしい。……まあこんなことをりそなに語ったところで「キモいです」と一蹴されそうだから、心の中へ留めておこう。
 [p]
 [voice storage="data11/ボイス/v_yuu0226.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「三年間学ぶつもりでがんばってみるよ」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「三年間学ぶつもりでがんばってみるよ」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_06"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_res0186.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「わかりました。兄がそうすると決めたのなら、妹は協力します。元々私から提案したことですし」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「わかりました。兄がそうすると決めたのなら、妹は協力します。元々私から提案したことですし」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_yuu0227.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「ありがとう。誰かに聞いてもらうだけでも、気が楽になるかなと思って電話したんだ。それなのに、協力してくれるとまで言ってくれて心強かった」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ありがとう。誰かに聞いてもらうだけでも、気が楽になるかなと思って電話したんだ。それなのに、協力してくれるとまで言ってくれて心強かった」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_res0187.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「じゃあ将来付きあってくれてもいいですよ。少し調べたんですが、結婚はできなくても一緒に暮らすことで事実婚という――」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「じゃあ将来付きあってくれてもいいですよ。少し調べたんですが、結婚はできなくても一緒に暮らすことで事実婚という――」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_yuu0228.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「僕は近親恋愛に反対だな」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「僕は近親恋愛に反対だな」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_02"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 その後はりそなの愚痴を聞かされた。でも「疲れてるでしょうから」と適度な時間で解放してもらえた。みんな優しい。はあ。でも誰かに自分の気持ちを聞いてもらえて良かった。楽になったし、自分が学校に居たい理由も確認できた。
 [p]
 [playse storage="data5/効果音/se649b.ogg" channel="1"]
+[cm]
 さて、それじゃ寝よう……っと。お腹鳴った。
 [p]
 [playse storage="data5/効果音/se201.ogg" channel="2"]
+[cm]
 夕ごはんは食べたんだけど、すっきりしたら小腹が空いたみたいだ。時間を見ると、０時。つまみ食いは禁止されてるけど、今日はルナ様や先輩方が優しいから、見つかっても許してもらえそうな気がする。冷蔵庫になにかないか確かめてこよっと。もしなにかあれば作っちゃおーっと。っとと、ウィッグは着けておかないと。服は適当に……制服でいいや。
 [p]
 [stopse channel="2"]
 [stopse channel="1"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg31d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg31d.png"]
 [playse storage="data5/効果音/se250.ogg" channel="1"]
 趣味と実益を兼ねて僕は部屋を出た。チャーハンが食べたい。
 [p]
 [stopse channel="1"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg31d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg31d.png"]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/cutin/cut015.png"]
 凝っちゃった。
 [p]
@@ -201,454 +266,602 @@
 [layopt layer=11 page=fore visible=false]
 [voice storage="data1/ボイス/v_ufj0209.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あら？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら？」
 [p]
 [layopt layer=11 page=fore visible=false]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [playbgm storage="data1/音楽/bgm03.ogg"]
 [voice storage="data11/ボイス/v_asa0452.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ……ユルシュール様」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……ユルシュール様」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 見つかった。もしお客様の誰かと会ったときに寝間着じゃ失礼かなと思って、着替えておいて正解だった。ユルシュール様は手に紙きれを一枚持っている。あれって……？
 [p]
 [voice storage="data1/ボイス/v_ufj0210.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「お夜食？　ルナのかしら？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「お夜食？　ルナのかしら？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0453.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いえ自分の夜食です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ自分の夜食です」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data11/ボイス/v_asa0454.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、内緒にしてください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、内緒にしてください」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 考え事の最中に声を掛けられたから正直に答えてしまった。ユルシュール様から目を逸らすと、くすりと可愛らしい息が漏れた。
 [p]
 [voice storage="data1/ボイス/v_ufj0211.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「八千代さんに話したりはしませんわ。私も似たようなものですの」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「八千代さんに話したりはしませんわ。私も似たようなものですの」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[cm]
 あ、呼び捨てじゃなくなってる……八千代さんは担任になったから「ルナのメイド長」よりも扱いがよくなったのかな。その手には紅茶のカップが握られていた。寝る前にハーブティーを飲んで、リラックスしようとしたのかな？
 [p]
 [voice storage="data11/ボイス/v_asa0455.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「その紅茶はユルシュール様がご自身で？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「その紅茶はユルシュール様がご自身で？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0212.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「いえ、紅茶を淹れてくれたのはサーシャですわ。今は買い物へ行かせているから、自分で砂糖を探しに来たところですの」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いえ、紅茶を淹れてくれたのはサーシャですわ。今は買い物へ行かせているから、自分で砂糖を探しに来たところですの」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0456.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、お砂糖ですね。少々お待ちください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、お砂糖ですね。少々お待ちください」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 シュガーポットを棚から取りだしながら、あれ？と疑問が浮かんだ。
 [p]
 [voice storage="data11/ボイス/v_asa0457.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「サーシャさんは、この時間に買い物ですか？　もし当家にあるものでしたらご用意いたします」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「サーシャさんは、この時間に買い物ですか？　もし当家にあるものでしたらご用意いたします」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0213.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「え……ええ、急に何でもいいから故郷のお菓子が食べたくなりましたの。ですから探しに行かせましたか？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「え……ええ、急に何でもいいから故郷のお菓子が食べたくなりましたの。ですから探しに行かせましたか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0458.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ユルシュール様、私に聞かれても困ります。そこは疑問形を使うべきではありません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様、私に聞かれても困ります。そこは疑問形を使うべきではありません」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 サーシャさん、こんな深夜に買い物へ行かされたんだ……このあたりなら２４時間営業していて、品質もそれなりに期待できるスーパーがあるにはあるけど。だけどそれ以前に、スイスのお菓子を売ってるお店が昼間ですら少ないのだから、まず見つからないと思う。思いつきで探しに行かされたんじゃサーシャさんも大変だ。
 [p]
 [voice storage="data11/ボイス/v_asa0459.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「申し訳ありません。スイスのお菓子の買い置きには心当たりが……もし強くご所望でしたら、材料さえあれば、私が作れるものもあるかと思います」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありません。スイスのお菓子の買い置きには心当たりが……もし強くご所望でしたら、材料さえあれば、私が作れるものもあるかと思います」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0214.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「なければないで構いませんの。お気持ちだけいただいておきますわ。それより朝日はお腹が空いているのでしょう？　冷めない内に、その夜食をお部屋で食べた方がいいのではないかしら？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なければないで構いませんの。お気持ちだけいただいておきますわ。それより朝日はお腹が空いているのでしょう？　冷めない内に、その夜食をお部屋で食べた方がいいのではないかしら？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0460.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、いえ。当家では、主人か客人の希望があった場合、または私物を除いて、リビング、ダイニング、キッチン以外の場所へメイドが食器を持ち出すのは禁止されています」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、いえ。当家では、主人か客人の希望があった場合、または私物を除いて、リビング、ダイニング、キッチン以外の場所へメイドが食器を持ち出すのは禁止されています」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data11/ボイス/v_asa0461.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「どのみち見つかれば怒られるのですが、つまみ食いが一時間の説教で済むとすれば、食器の持ち出しは解雇にも繋がります。ですからリビングで食べようと考えていました」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「どのみち見つかれば怒られるのですが、つまみ食いが一時間の説教で済むとすれば、食器の持ち出しは解雇にも繋がります。ですからリビングで食べようと考えていました」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0215.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「そ、そう。ではご一緒しましょうか」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そ、そう。ではご一緒しましょうか」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0462.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「え？　ユルシュール様はお部屋へお戻りになられるのでは？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　ユルシュール様はお部屋へお戻りになられるのでは？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0216.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「サーシャが戻ってくるまでの時間つぶしに、数ヵ月前のデザイン画を見ていましたの」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「サーシャが戻ってくるまでの時間つぶしに、数ヵ月前のデザイン画を見ていましたの」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0463.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「えっ、デザイン画！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ、デザイン画！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [playse storage="data5/効果音/se132.ogg" channel="1"]
 [voice storage="data1/ボイス/v_ufj0217.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「な、なんですの？　時間が経ってから見直すと、得られるものがあるかもしれないと思ったのですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「な、なんですの？　時間が経ってから見直すと、得られるものがあるかもしれないと思ったのですわ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0464.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あの、もし差し支えなければ、私が拝見してもよろしいでしょうか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの、もし差し支えなければ、私が拝見してもよろしいでしょうか」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_ufj0218.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「えっ、これですの？　そ、そうですわね……そんなに見たいんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「えっ、これですの？　そ、そうですわね……そんなに見たいんですの？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0465.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい。ユルシュール様のデザインを見るのは楽しみです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。ユルシュール様のデザインを見るのは楽しみです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0219.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ええまあ……そこまで言うなら構いませんけど。でも数ヵ月前のものですわよ？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ええまあ……そこまで言うなら構いませんけど。でも数ヵ月前のものですわよ？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0466.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい。楽しみです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。楽しみです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 ユルシュール様は少し困った顔をしていたけど、見せてくれると言った後は、率先してリビングへ進んでいった。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg04c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg04c.png"]
 リビングへ行くと、テーブルの上に数枚の紙が載せてあった。これがユルシュール様のデザイン画かと思うと宝石みたいに輝いて見える。確認して、手にとらせてもらった。
 [p]
 [cm]
 [voice storage="data1/ボイス/v_ufj0220.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「まあデザイン画とは言っても、落書き程度のものですから……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「まあデザイン画とは言っても、落書き程度のものですから……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_09.png"]
 [voice storage="data11/ボイス/v_asa0467.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「わあ、すごい！　素晴らしい作品ですね！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わあ、すごい！　素晴らしい作品ですね！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [playse storage="data5/効果音/se622.ogg" channel="1"]
 [voice storage="data1/ボイス/v_ufj0221.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですの？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_07.png"]
 [voice storage="data11/ボイス/v_asa0468.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「スカートが炎で上半身が雪ですか？　ユルシュール様は迫力のあるデザイン画を描かれるんですね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「スカートが炎で上半身が雪ですか？　ユルシュール様は迫力のあるデザイン画を描かれるんですね」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data11/ボイス/v_asa0469.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「もし衣装にするとすれば、オーガンジーのスカートに刺繍で模様を付けて、ごわっとした雰囲気を出したいですね。上半身に積もる雪はファージャケットにすればそれっぽくなるかな？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「もし衣装にするとすれば、オーガンジーのスカートに刺繍で模様を付けて、ごわっとした雰囲気を出したいですね。上半身に積もる雪はファージャケットにすればそれっぽくなるかな？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0222.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ま、まあ落書きですけど」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ま、まあ落書きですけど」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_09.png"]
 [voice storage="data11/ボイス/v_asa0470.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「落書きでこれだけ綺麗なデザイン画が描けるんですか？　すごいなあ……あ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「落書きでこれだけ綺麗なデザイン画が描けるんですか？　すごいなあ……あ」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [playse storage="data5/効果音/se622.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa0471.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「こっちは一転してアーティスティックなデザイン画ですね。エアリーな線と幻想的な色使いがとても素敵です。妖精さんみたいですね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「こっちは一転してアーティスティックなデザイン画ですね。エアリーな線と幻想的な色使いがとても素敵です。妖精さんみたいですね」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data11/ボイス/v_asa0472.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ユルシュール様はダイナミックな絵も繊細な絵も描けて凄いなあ……あ、こっちのもいいですね。あ、これもかっこいいです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様はダイナミックな絵も繊細な絵も描けて凄いなあ……あ、こっちのもいいですね。あ、これもかっこいいです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0223.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「その程度ですごいと連呼されては困りますわ。私の本気はこんなものではありませんわよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「その程度ですごいと連呼されては困りますわ。私の本気はこんなものではありませんわよ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_09.png"]
 [stopse channel="1"]
 [voice storage="data11/ボイス/v_asa0473.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、そうですね、失礼しました。でも本当に良いデザインだなと思ったんです。私にもこのくらい才能があれば……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、そうですね、失礼しました。でも本当に良いデザインだなと思ったんです。私にもこのくらい才能があれば……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0224.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あら？　朝日はデザイナー志望だったんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら？　朝日はデザイナー志望だったんですの？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_07.png"]
 [voice storage="data11/ボイス/v_asa0474.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい、少し前までは。その、今でもデザインをしたいと思ってはいるんです。でも勉強すればするほど、自分には上を目指せるだけの才能がないのもわかってしまって……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、少し前までは。その、今でもデザインをしたいと思ってはいるんです。でも勉強すればするほど、自分には上を目指せるだけの才能がないのもわかってしまって……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data11/ボイス/v_asa0475.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私は身近に天才と呼ばれてる人がいて。彼の側にいると、いま自分がどの辺の位置にいるのかわからなくなったり、どれだけ努力しても追いつけないんじゃないか、なんて色々と不安になってしまって」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は身近に天才と呼ばれてる人がいて。彼の側にいると、いま自分がどの辺の位置にいるのかわからなくなったり、どれだけ努力しても追いつけないんじゃないか、なんて色々と不安になってしまって」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0225.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「だからと言って、描くのをやめてしまっては自分で出した問いの答えもわかりませんわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「だからと言って、描くのをやめてしまっては自分で出した問いの答えもわかりませんわ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_05.png"]
 [voice storage="data11/ボイス/v_asa0476.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ですね。はい、だからフィリア女学院で勉強したいと思います。ルナ様のお世話もありますけど、懸命に学ぶことを精一杯努力しようと思います」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ですね。はい、だからフィリア女学院で勉強したいと思います。ルナ様のお世話もありますけど、懸命に学ぶことを精一杯努力しようと思います」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0226.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ええ、お互いに頑張りましょう」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ええ、お互いに頑張りましょう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_04.png"]
 [voice storage="data11/ボイス/v_asa0477.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「がんばる？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「がんばる？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0227.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「え？　なんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「え？　なんですの？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_01.png"]
 [voice storage="data11/ボイス/v_asa0478.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いえ、ユルシュール様が『がんばる』という単語を口にされるとは思わなかったもので。これだけのものを簡単に描けてしまう才能をお持ちなのに」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、ユルシュール様が『がんばる』という単語を口にされるとは思わなかったもので。これだけのものを簡単に描けてしまう才能をお持ちなのに」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_03.png"]
 [voice storage="data1/ボイス/v_ufj0228.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「うっ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「うっ」
 [p]
+[cm]
 あれ？　もしかして、天才には天才の苦労があるのかな。よく考えてみれば、ルナ様だって毎日デザイン画を描いてるんだ。才能があれば努力をしなくてもいい、なんてことはありえないか。
 [p]
 [voice storage="data1/ボイス/v_ufj0229.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「たっ、たとえ私でも、９９％の才能に加えて１％程度の努力は必要なのですわ！」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「たっ、たとえ私でも、９９％の才能に加えて１％程度の努力は必要なのですわ！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_05.png"]
 [voice storage="data11/ボイス/v_asa0479.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい、申し訳ありません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、申し訳ありません」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0230.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「なんですの、人の言葉汁を」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なんですの、人の言葉汁を」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_05.png"]
 [voice storage="data11/ボイス/v_asa0480.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「言葉尻です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「言葉尻です」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0231.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「言葉尻を掴まえただけで微笑ましそうなその表情。とても憎たらしいですわ、頭にきたから朝日の夜食を全部食べてやりますわ！」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「言葉尻を掴まえただけで微笑ましそうなその表情。とても憎たらしいですわ、頭にきたから朝日の夜食を全部食べてやりますわ！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_05.png"]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se119.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa0481.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「わーっ！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わーっ！」
 [p]
 [font size="29:29"]
 [fx kind="effect" motion="振動" shake="1" shake="1"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 途中で返してもらったけど、半分以上食べられてしまった。うぅ、とても悲しい。
 [p]
 [font size="24:24"]
 [voice storage="data1/ボイス/v_ufj0232.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「…………」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「…………」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_02.png"]
 [voice storage="data1/ボイス/v_ufj0233.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あの」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あの」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_01.png"]
 [voice storage="data11/ボイス/v_asa0482.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい？　なんでしょう」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい？　なんでしょう」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_ufj0234.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「いえ、あの……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いえ、あの……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_02.png"]
 [voice storage="data11/ボイス/v_asa0483.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0235.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「首がこりましたわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「首がこりましたわ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_05.png"]
 [voice storage="data11/ボイス/v_asa0484.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「……首？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……首？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 向こうだと、首や肩が凝るひとは少ないイメージだったのに。ユルシュール様の体質なのかな？
 [p]
 [voice storage="data1/ボイス/v_ufj0236.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ルナの使用人風情がよくも私を辱めてくれたわね。罰として私に奉仕なさい」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ルナの使用人風情がよくも私を辱めてくれたわね。罰として私に奉仕なさい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_05.png"]
 [voice storage="data11/ボイス/v_asa0485.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「言葉汁のことですか？　そんな、ユルシュール様をからかったつもりは……奉仕？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「言葉汁のことですか？　そんな、ユルシュール様をからかったつもりは……奉仕？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_ufj0237.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ええ。サーシャは女性から見て無害ですが、生物学的には男性でしょう？　精神的な性別にあまり理解のないお父様からの言い付けもあって、体には触れさせられませんの」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ええ。サーシャは女性から見て無害ですが、生物学的には男性でしょう？　精神的な性別にあまり理解のないお父様からの言い付けもあって、体には触れさせられませんの」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_00.png"]
 [voice storage="data1/ボイス/v_ufj0238.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「体が固くなっているから肩を揉みなさい。ルナ付きのメイドを私がこき使ってやりますわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「体が固くなっているから肩を揉みなさい。ルナ付きのメイドを私がこき使ってやりますわ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_09.png"]
 [voice storage="data11/ボイス/v_asa0486.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい、もちろん構いません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、もちろん構いません」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 ……構いませんけど、サーシャさんでも駄目なら、僕が触れたことをユルシュール様のお父様が聞いたら、とても怒るのではないでしょうか。女の格好でごめんなさい。
 [p]
 [cm]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/ufj03a.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data11/ボイス/v_asa0487.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「では始めます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「では始めます」
 [p]
 [msgshow]
 [voice storage="data1/ボイス/v_ufj0239.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「首ですわ。首を重点的にやりなさい」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「首ですわ。首を重点的にやりなさい」
 [p]
 [voice storage="data11/ボイス/v_asa0488.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「これは……全力で力を込めれば折れてしまいそうなほど細い首ですね。とても美しいです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「これは……全力で力を込めれば折れてしまいそうなほど細い首ですね。とても美しいです」
 [p]
 [voice storage="data1/ボイス/v_ufj0240.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「オーッホッホッホ！　気分がいいですわ、もっと誉めなさい」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「オーッホッホッホ！　気分がいいですわ、もっと誉めなさい」
 [p]
 [voice storage="data11/ボイス/v_asa0489.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「美しいものを見ていると、いま見ているままの姿で永遠に留めておきたいあまりに、破壊願望が生じてしまいますよね。これは人間特有のものなのでしょうか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「美しいものを見ていると、いま見ているままの姿で永遠に留めておきたいあまりに、破壊願望が生じてしまいますよね。これは人間特有のものなのでしょうか」
 [p]
 [voice storage="data1/ボイス/v_ufj0241.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あ、あの。もしかして朝日は、大人しい顔をしているのにＳっ気があるんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あ、あの。もしかして朝日は、大人しい顔をしているのにＳっ気があるんですの？」
 [p]
 [voice storage="data11/ボイス/v_asa0490.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そんなことはありません、冗談です。では一思いに……いきます！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんなことはありません、冗談です。では一思いに……いきます！」
 [p]
 [voice storage="data1/ボイス/v_ufj0242.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ですわーっ！？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですわーっ！？」
 [p]
 [fx kind="effect" motion="振動" value0="500" value1="50" value2="0" value3="50" shake="1" shake="1"]
 [voice storage="data11/ボイス/v_asa0491.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「肩甲骨からいきます。えいえい」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「肩甲骨からいきます。えいえい」
 [p]
 [playse storage="data5/効果音/se102.ogg" channel="1"]
 [cm]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/ufj03b.png"]
 [voice storage="data1/ボイス/v_ufj0243.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「あ、気持ちいいですわ……中々に上手いですわね、天国へ行けそうですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あ、気持ちいいですわ……中々に上手いですわね、天国へ行けそうですわ」
 [p]
 [msgshow]
 [voice storage="data11/ボイス/v_asa0492.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「では今度こそ一思いに……いきます！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「では今度こそ一思いに……いきます！」
 [p]
 [voice storage="data1/ボイス/v_ufj0244.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ですのーっ！？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですのーっ！？」
 [p]
 [fx kind="effect" motion="振動" value0="500" value1="50" value2="0" value3="50" shake="1" shake="1"]
 [voice storage="data11/ボイス/v_asa0493.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「腰のマッサージを。首がこる場合、腰が原因になっていることも多いですから」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「腰のマッサージを。首がこる場合、腰が原因になっていることも多いですから」
 [p]
 [playse storage="data5/効果音/se102.ogg" channel="1"]
 [voice storage="data1/ボイス/v_ufj0245.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あ、いい感じですわ……体の張りが消えていくようですわ……」ユルシュール様は天然でからかい甲斐があって面白いなあ。でも本人は気分良くない（気持ち良さそうだけど）だろうし、普通にしよう。
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あ、いい感じですわ……体の張りが消えていくようですわ……」ユルシュール様は天然でからかい甲斐があって面白いなあ。でも本人は気分良くない（気持ち良さそうだけど）だろうし、普通にしよう。
 [p]
 [voice storage="data11/ボイス/v_asa0494.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「でも随分と……硬くなっている場所もありますね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でも随分と……硬くなっている場所もありますね」
 [p]
 [voice storage="data1/ボイス/v_ufj0246.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「そうですの？　まあ日本へ来てからは、土地勘もなくて、良いマッサージ師を探すこともできなかったのですわ。体をほぐす機会が中々なかったんですの」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そうですの？　まあ日本へ来てからは、土地勘もなくて、良いマッサージ師を探すこともできなかったのですわ。体をほぐす機会が中々なかったんですの」
 [p]
 [voice storage="data1/ボイス/v_ufj0247.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「朝日は腕がいいですわね。なんなら私が雇ってさしあげますから、ルナの下を離れてもいいですわよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日は腕がいいですわね。なんなら私が雇ってさしあげますから、ルナの下を離れてもいいですわよ」
 [p]
 [voice storage="data11/ボイス/v_asa0495.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ユルシュール様には、サーシャさんがいるじゃないですか。私にできて、あの人にできないことなどありません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様には、サーシャさんがいるじゃないですか。私にできて、あの人にできないことなどありません」
 [p]
 [voice storage="data1/ボイス/v_ufj0248.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「最初に言いましたけど、サーシャは私にマッサージができませんわよ。たとえば私に触れたことを父が知ったら、サーシャの額がサーベルで貫かれるかもしれませんわ。ええ、男性が私の体を揉んだりすれば」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「最初に言いましたけど、サーシャは私にマッサージができませんわよ。たとえば私に触れたことを父が知ったら、サーシャの額がサーベルで貫かれるかもしれませんわ。ええ、男性が私の体を揉んだりすれば」
 [p]
 [cm]
 [cm]
@@ -657,108 +870,141 @@
 [playse storage="data5/効果音/se041.ogg" channel="1"]
 [playse storage="data5/効果音/se10_79.ogg" channel="2"]
 [fx kind="effect" motion="フラッシュ点滅"]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/ufj03c.png"]
 [playse storage="data5/効果音/se804.ogg" channel="2"]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/bg/bg_bl.png"]
-[position layer=13 page=fore left=840 top=480]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore left=840 top=480]
 [image layer=13 page=fore storage="data2/画像/ev/ufj03c.png"]
 [fx kind="effect" motion="振動継続" value1="20" value2="-20" value3="30" shake="1" shake="1"]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/bg/bg_wh.png"]
 [fx kind="effect" motion="def"]
-[position layer=13 page=fore left=1280 top=800]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore left=1280 top=800]
 [image layer=13 page=fore storage="data2/画像/ev/ufj03c.png"]
 [fx kind="effect" motion="振動継続" value1="30" value2="0" value3="50" shake="1" shake="1"]
-[position layer=13 page=fore left=640 top=360]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore left=640 top=360]
 [image layer=13 page=fore storage="data2/画像/bg/bg_bl.png"]
 [fx kind="effect" motion="def"]
 [layopt layer=13 page=fore visible=false]
 [voice storage="data1/ボイス/v_ufj0249.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「ですわっ！？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですわっ！？」
 [p]
 [font size="48:48"]
 [msgshow]
 [playse storage="data5/効果音/se811.ogg" channel="2"]
+[cm]
 はっ！　ユルシュール様のお父さんにこの光景がバレた場面を想像して、恐怖のあまり手に余計な力が入ってしまった！
 [p]
 [font size="24:24"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa0496.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「もももも申し訳ありませんユルシュール様！　故意ではないんです！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「もももも申し訳ありませんユルシュール様！　故意ではないんです！」
 [p]
 [playbgm storage="data1/音楽/bgm20.ogg"]
 [cm]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/ufj03d.png"]
 [voice storage="data1/ボイス/v_ufj0250.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「油断させてからのギロチンのような攻撃……うう、私としたことが、ルナの使用人を信用したのが間違いでしたわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「油断させてからのギロチンのような攻撃……うう、私としたことが、ルナの使用人を信用したのが間違いでしたわ」
 [p]
 [msgshow]
 [stopse channel="1"]
 [stopse channel="2"]
 [voice storage="data11/ボイス/v_asa0497.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「い、痛かったですよね。申し訳ありません、このお詫びはきちんと最後まで続けることで……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「い、痛かったですよね。申し訳ありません、このお詫びはきちんと最後まで続けることで……」
 [p]
 [voice storage="data1/ボイス/v_ufj0251.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「朝日の一撃で、びっくりして……お尻から内ももまでが、つったようになっていますの……痛いから撫でて欲しいですわ……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日の一撃で、びっくりして……お尻から内ももまでが、つったようになっていますの……痛いから撫でて欲しいですわ……」
 [p]
 [voice storage="data11/ボイス/v_asa0498.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「畏まりました」女性から見てかなり男性に触れられたくない場所だろうけど……今は僕を女だと認識してるはずだし、こちらとしても、女性相手に按摩術の訓練をしたから抵抗も興奮もない。言われてからよく見れば、彼女がお尻に不必要な力を入れているのがわかる。撫でて回復するわけじゃないけど、気持ち的に痛みが和らぐなら。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「畏まりました」女性から見てかなり男性に触れられたくない場所だろうけど……今は僕を女だと認識してるはずだし、こちらとしても、女性相手に按摩術の訓練をしたから抵抗も興奮もない。言われてからよく見れば、彼女がお尻に不必要な力を入れているのがわかる。撫でて回復するわけじゃないけど、気持ち的に痛みが和らぐなら。
 [p]
 [voice storage="data1/ボイス/v_sbj0019.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ただいま戻りましたー……」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ただいま戻りましたー……」
 [p]
 [cm]
 [cm]
 [layopt layer=12 page=fore visible=false]
-[position layer=1 page=fore left=390 top=0]
+[layopt layer=1 page=fore left=390 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_06.png"]
-[position layer=2 page=fore left=890 top=0]
+[layopt layer=2 page=fore left=890 top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_sbj0020.ogg"]
-[font color="#99ccff"]サーシャ[/font][r]「はっ！　お嬢様の太ももの上に朝日さんがのって、しかもお尻に手を！？　おやおや、いくら女の子同士でも、それはまだ早いんじゃない？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「はっ！　お嬢様の太ももの上に朝日さんがのって、しかもお尻に手を！？　おやおや、いくら女の子同士でも、それはまだ早いんじゃない？」
 [p]
 [cm]
 [playse storage="data5/効果音/se131.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa0499.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「あの、マッサージしてるだけです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの、マッサージしてるだけです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_04.png"]
 [voice storage="data1/ボイス/v_sbj0021.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ああ、僕の代わりにお嬢様の疲れを癒してくれていたんだね……ありがとう朝日さん。でもお嬢様のお顔が、フルラウンドを戦い終えたボクサーのように、ぐったりした表情をしているのだけど？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ああ、僕の代わりにお嬢様の疲れを癒してくれていたんだね……ありがとう朝日さん。でもお嬢様のお顔が、フルラウンドを戦い終えたボクサーのように、ぐったりした表情をしているのだけど？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_ufj0252.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「腰に……後ろから腰に突き刺されましたの……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「腰に……後ろから腰に突き刺されましたの……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_06.png"]
 [voice storage="data11/ボイス/v_asa0500.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「『腕を』です！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「『腕を』です！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_10.png"]
 [playse storage="data5/効果音/se814.ogg" channel="1"]
 [voice storage="data1/ボイス/v_ufj0253.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「刺さったショックで、強張った体が痛くて……今から撫でてもらおうと……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「刺さったショックで、強張った体が痛くて……今から撫でてもらおうと……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_06.png"]
 [voice storage="data11/ボイス/v_asa0501.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「『治療として』です！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「『治療として』です！」
 [p]
 [playse storage="data5/効果音/se815.ogg" channel="1"]
 [voice storage="data1/ボイス/v_sbj0022.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「大丈夫。ストレートもレズビアンも、僕の前では等しくお遊戯なんだ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「大丈夫。ストレートもレズビアンも、僕の前では等しくお遊戯なんだ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [cm]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [playse storage="data5/効果音/se804.ogg" channel="2"]
 [fx kind="effect" motion="フラッシュ" time="100"]
@@ -767,42 +1013,57 @@
 [p]
 [voice storage="data1/ボイス/v_ufj0254.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ところでサーシャ、買い物はできましたの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ところでサーシャ、買い物はできましたの？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_03.png"]
 [voice storage="data1/ボイス/v_sbj0023.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「申し訳ございません、目的のものはどこにも売っていませんでした」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「申し訳ございません、目的のものはどこにも売っていませんでした」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_04.png"]
 [voice storage="data1/ボイス/v_ufj0255.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「踏んだり蹴ったりですわ……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「踏んだり蹴ったりですわ……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_06.png"]
 [voice storage="data1/ボイス/v_sbj0024.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「お嬢様、それを言うなら『挿れたり出したり』ですよ？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「お嬢様、それを言うなら『挿れたり出したり』ですよ？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [stopse channel="1"]
 [stopse channel="2"]
+[cm]
 違います。ユルシュール様に間違った日本語を仕込んでいたのは、ルナ様だけじゃなかったんだ。というより大人向けのネタはサーシャさんが教えたんじゃ……。
 [p]
 [voice storage="data1/ボイス/v_ufj0256a.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「挿れたり出したりですわ……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「挿れたり出したりですわ……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_0_06.png"]
 [voice storage="data1/ボイス/v_sbj0025.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「後ろから前からとも言います」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「後ろから前からとも言います」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_04.png"]
 [cm]
 [stopbgm]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="motion/シャッター縦"]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]

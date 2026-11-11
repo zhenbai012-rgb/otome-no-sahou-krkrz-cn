@@ -59,6 +59,14 @@ python pipeline/check_jumps.py       # 校验跳转
 python pipeline/stage_run.py         # 装配到 runtime/run
 ```
 
+## 运行（界面已还原）
+
+```bash
+python pipeline/run_game.py       # 自动把窗口撑到原版 1280x720 并启动
+```
+
+界面效果见 `docs/界面效果图.png`。中文文本现状见 `docs/中文文本问题.md`。
+
 ## 运行
 
 ```bash

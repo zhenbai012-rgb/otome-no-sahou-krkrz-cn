@@ -14,7 +14,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -22,122 +22,143 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="bg/月切り替わり画面_11月"]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg01k.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="bg/月切り替わり画面_11月"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
 １１月に入ってから、少し肌寒くなってきた……けれど朝起きるのが、一人の時よりつらくない。
 [p]
 [playbgm storage="data1/音楽/bgm00.ogg"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 一緒のベッドに、湊が眠っているから……恋人の温もりがそばにあると、何よりも暖かく感じる。
 [p]
 [cm]
 [msgshow]
-[image layer=0 page=back storage="data2/画像/bg/bg07a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg07a.png"]
 [playse storage="data5/効果音/se211.ogg" channel="1"]
 夜はじゃれ合ったり、口でしてもらったり……ということが、ほとんど一日もおかずに、ここ最近は数日連続で続いていた。きのうの夜は真面目に授業の予習をして寝た……そして朝を迎えて。
 [p]
 [voice storage="data1/ボイス/v_min6527.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「わ……やっぱり。ゆうちょ、朝こっち向かないと思ったら……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「わ……やっぱり。ゆうちょ、朝こっち向かないと思ったら……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_03"]
 [voice storage="data11/ボイス/v_asa4519.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ん……んん……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ん……んん……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_13"]
+[cm]
 布団がそろそろと剥がされている……まだちょっと寒い。まだ目覚ましは鳴ってないし、もう少しだけ布団の中で……、
 [p]
 [voice storage="data1/ボイス/v_min6528.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「……普通に起こすのもそろそろ飽きてきたし。とか言い訳しつつ……ひぇぇ、おっきい……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……普通に起こすのもそろそろ飽きてきたし。とか言い訳しつつ……ひぇぇ、おっきい……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_11"]
+[cm]
 何だか下半身がスースーする……朝はその部分に血が集まっているから、心地よいといえばそうなんだけど。
 [p]
 [voice storage="data11/ボイス/v_asa4520.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「……っ！　み、湊っ……何してるの？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……っ！　み、湊っ……何してるの？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_35"]
 [stopbgm]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/ev/min13e.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/min13e.png"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [qlie tag="savefilter" arg="1"]
 [voice storage="data1/ボイス/v_min6529.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「……寝てればいいのに。これ、すっきりさせといてあげるよ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「……寝てればいいのに。これ、すっきりさせといてあげるよ？」
 [p]
 [msgshow]
 [voice storage="data11/ボイス/v_asa4521.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「す、すっきりって……こんな、朝から……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「す、すっきりって……こんな、朝から……」
 [p]
 [voice storage="data1/ボイス/v_min6530.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ちょっと早めに起きたから、シャワー浴びればばれないよ……はむっ」いきなり湊が口をいっぱいに開けて、僕のものを口に半ばまで含む。温かく濡れた感触に包みこまれて、声を上げそうなほどの快楽が生まれる。
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ちょっと早めに起きたから、シャワー浴びればばれないよ……はむっ」いきなり湊が口をいっぱいに開けて、僕のものを口に半ばまで含む。温かく濡れた感触に包みこまれて、声を上げそうなほどの快楽が生まれる。
 [p]
 [voice storage="data1/ボイス/v_min6531.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「んぐっ……んん。ゆうちょのを一日に一回可愛がってあげないと、物足りなくなっちゃって……ちゅっ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んぐっ……んん。ゆうちょのを一日に一回可愛がってあげないと、物足りなくなっちゃって……ちゅっ」
 [p]
 [voice storage="data11/ボイス/v_asa4522.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そ、それは……嬉しいんだけど……っ、くぅ……っ」ここ最近で、生涯で一番エッチなことを集中的にしてる……射精した回数も、湊にしてもらってから既に両手で足りないくらいだ。たまにお嬢様方や、同僚のメイドさんに『やつれましたか』と言われるくらい……湊はそれくらい好奇心が旺盛だった。けれど、僕のことが大好きだっていう気持ちが伝わってくるから……愛撫されるたびに悶え苦しむほど感じて、そのたびに湊を好きになっていた。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、それは……嬉しいんだけど……っ、くぅ……っ」ここ最近で、生涯で一番エッチなことを集中的にしてる……射精した回数も、湊にしてもらってから既に両手で足りないくらいだ。たまにお嬢様方や、同僚のメイドさんに『やつれましたか』と言われるくらい……湊はそれくらい好奇心が旺盛だった。けれど、僕のことが大好きだっていう気持ちが伝わってくるから……愛撫されるたびに悶え苦しむほど感じて、そのたびに湊を好きになっていた。
 [p]
 [voice storage="data1/ボイス/v_min6532.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ゆうちょ、このぷよぷよしてるの食べちゃっていい？　白玉みたいでおいしそう……あむっ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょ、このぷよぷよしてるの食べちゃっていい？　白玉みたいでおいしそう……あむっ」
 [p]
 [voice storage="data11/ボイス/v_asa4523.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そ、それは食べ物じゃなくて……ひぎぃっ……！」湊がやわらかい唇で精嚢をあむあむと愛撫しながら、肉棒をしなやかな手つきでしごいてくる。もはや、初めての時のつたなさはどこにもなかった。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、それは食べ物じゃなくて……ひぎぃっ……！」湊がやわらかい唇で精嚢をあむあむと愛撫しながら、肉棒をしなやかな手つきでしごいてくる。もはや、初めての時のつたなさはどこにもなかった。
 [p]
 [voice storage="data1/ボイス/v_min6533.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「んむ……私のこと、エッチだなんて思わないでよね。いっぱい焦らしたゆうちょのせいなんだから」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んむ……私のこと、エッチだなんて思わないでよね。いっぱい焦らしたゆうちょのせいなんだから」
 [p]
 [voice storage="data11/ボイス/v_asa4524.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「くぅぅ……み、湊には……かなわない……うぁぁっ……い、いく……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「くぅぅ……み、湊には……かなわない……うぁぁっ……い、いく……」
 [p]
 [voice storage="data1/ボイス/v_min6534.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「えー、もう？　最近一回いっちゃうとくにゃってなっちゃうじゃん。しっかりしなさいっ」湊は僕に優しく喝を入れつつ、ぎゅっ、と肉棒を握る。僕はほぼいきそうになって、シーツを掴んでのけぞってふるふると震える。
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えー、もう？　最近一回いっちゃうとくにゃってなっちゃうじゃん。しっかりしなさいっ」湊は僕に優しく喝を入れつつ、ぎゅっ、と肉棒を握る。僕はほぼいきそうになって、シーツを掴んでのけぞってふるふると震える。
 [p]
 [voice storage="data11/ボイス/v_asa4525.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ……あぁ……だ、ダメだよ……耐えられない……こんなのっ……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……あぁ……だ、ダメだよ……耐えられない……こんなのっ……」
 [p]
 [voice storage="data1/ボイス/v_min6535.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そっか……じゃあ、二回出しちゃおう。もういっちゃえ、こちょこちょこちょ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そっか……じゃあ、二回出しちゃおう。もういっちゃえ、こちょこちょこちょ」
 [p]
 [voice storage="data11/ボイス/v_asa4526.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「っ……ふぁぁぁっ……！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「っ……ふぁぁぁっ……！」
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg30f.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
 [qlie tag="savefilter" arg="0"]
 恋人になって、朝からこんなことしていられる……それは紛れもない幸せで、文字通り天国にいきそうなほど気持ちも良かったけれど。
 [p]
 [cm]
 [voice storage="data1/ボイス/v_min6536.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「むー……ゆうちょの、ぐったりしてる。早くおっきくなるようにくわえてよっと。あむっ……ちゅぷっ……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「むー……ゆうちょの、ぐったりしてる。早くおっきくなるようにくわえてよっと。あむっ……ちゅぷっ……」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_1_15"]
 [voice storage="data11/ボイス/v_asa4527.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「み、湊……もうちょっと待って、そしたら自然に……あぁ……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「み、湊……もうちょっと待って、そしたら自然に……あぁ……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_33"]
+[cm]
 ……愛されるっていうのは、体力が必要だ。湊の頭を撫でて愛撫への感謝を伝えながら、まったりした意識の中でそんなことを考えていた。
 [p]
 [qlie tag="format" arg="clear:def"]
@@ -150,6 +171,8 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="motion/シャッター縦"]
 [cm]
 [qlie tag="format" arg="clear:def"]
@@ -158,7 +181,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

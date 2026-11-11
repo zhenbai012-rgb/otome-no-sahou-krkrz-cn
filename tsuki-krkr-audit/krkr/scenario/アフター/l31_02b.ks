@@ -17,7 +17,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -26,146 +26,218 @@
 [stopse channel="3"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg04a.png"]
-[position layer=2 page=fore left=$c_right top=0]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg04a.png"]
+[layopt layer=2 page=fore left=$c_right top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data9/立ち絵/花之宮瑞穂/miz_s_2_2_07.png"]
-[position layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_01.png"]
-[position layer=8 page=fore left=1140 top=0]
+[layopt layer=8 page=fore left=1140 top=0]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
-[position layer=9 page=fore left=140 top=0]
+[layopt layer=9 page=fore left=140 top=0]
+[layopt layer=9 page=fore visible=true]
+[layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [playbgm storage="data1/音楽/bgm50.ogg"]
 [voice storage="data13/ボイス/v_asa31040.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「というわけで、一番メインの仕事となる皆さまのお世話について教えるため、ご挨拶をしに伺いました」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「というわけで、一番メインの仕事となる皆さまのお世話について教えるため、ご挨拶をしに伺いました」
 [p]
 [layopt layer=6 page=fore visible=false]
 [voice storage="data12/ボイス/v_iyo31006.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「八十島壱与です。よろしくお願いします」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「八十島壱与です。よろしくお願いします」
 [p]
 [layopt layer=7 page=fore visible=false]
+[layopt layer=9 page=fore visible=true]
+[layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_09.png"]
+[cm]
 まずは難易度を低めに、優しいお客様のもとへ挨拶に行くのがいいだろうと思って、瑞穂様を探した。
 [p]
+[layopt layer=9 page=fore visible=true]
+[layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_19.png"]
+[cm]
 そして彼女はすぐに見付けられたものの、言葉の辛辣さではルナにも劣らないユルシュール様も一緒だった。果たして大丈夫かな。
 [p]
 [voice storage="data12/ボイス/v_miz31006.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「八十島さん……でいいんだよね。私は花之宮家の人間で、瑞穂っていうの。生まれは京都。よろしくね」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「八十島さん……でいいんだよね。私は花之宮家の人間で、瑞穂っていうの。生まれは京都。よろしくね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_00.png"]
 [voice storage="data12/ボイス/v_iyo31007.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「はい。花之宮家の名は聞き及んでおります。ご用の向きがあれば、これからは小倉先輩に代えて、私へお申しつけください」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「はい。花之宮家の名は聞き及んでおります。ご用の向きがあれば、これからは小倉先輩に代えて、私へお申しつけください」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31008.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「小倉先輩ほどの器量はありませんが、何事にも真剣に取りくませていただきます」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「小倉先輩ほどの器量はありませんが、何事にも真剣に取りくませていただきます」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_miz31007.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「そう、ありがとう。これからお世話になるね」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう、ありがとう。これからお世話になるね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
+[cm]
 さすがは瑞穂様。新人を怖がらせないよう、萎縮させないよう、柔らかい挨拶で返してくれた。僕もこの笑顔に何度助けられたかわからない。
 [p]
 [voice storage="data12/ボイス/v_miz31008.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ただ、私と朝日は親友だから、ちょっとした用事は彼女に頼んでしまう機会が何度かあると思うの。そんな時は、私と朝日の仲が良いだけだから気にしないでね。私と朝日は本当に、心からの友人なだけだから」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ただ、私と朝日は親友だから、ちょっとした用事は彼女に頼んでしまう機会が何度かあると思うの。そんな時は、私と朝日の仲が良いだけだから気にしないでね。私と朝日は本当に、心からの友人なだけだから」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_03.png"]
+[cm]
 瑞穂様は和解して二週間程度しか経ってないにも関わらず、僕……というより「朝日」を親友として扱ってくれていた。そのやや過剰な具合は以前のままだ。
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_02.png"]
 [voice storage="data12/ボイス/v_miz31009.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「私と朝日は辛い思いをしたこともあったけど、今はわかりあえて、以前よりいっそう絆が深まったと思ってるの。あ、八十島さんはこの話聞きたい？　お茶でも飲む？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私と朝日は辛い思いをしたこともあったけど、今はわかりあえて、以前よりいっそう絆が深まったと思ってるの。あ、八十島さんはこの話聞きたい？　お茶でも飲む？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
+[cm]
 瑞穂様は二つのカップにこぽぽと紅茶を注ぎはじめた。こういう場合は一杯分いただいてから、仕事へ戻ってくださいと八十島さんに教えてあげた。
 [p]
 [voice storage="data12/ボイス/v_ufj31011.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「その新人さんは男性ですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「その新人さんは男性ですの？」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
+[cm]
 そんな中、誰もが口にしづらかったであろうことにユルシュール様が突っこんだ。さすが欧州、遠慮しない。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data9/立ち絵/花之宮瑞穂/miz_s_2_2_07.png"]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31009.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「ルナ様からお名前を伺っております。はじめましてユルシュール様、私は女性です」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ルナ様からお名前を伺っております。はじめましてユルシュール様、私は女性です」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31010.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「ええ。まだ、はしたないところがあるから、些細な仕草がちょっぴり男性のように見えてしまうかもしれませんね」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ええ。まだ、はしたないところがあるから、些細な仕草がちょっぴり男性のように見えてしまうかもしれませんね」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_ufj31012.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「いえ、外見ですわ。随分と逞しい体をしていらっしゃいますわね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いえ、外見ですわ。随分と逞しい体をしていらっしゃいますわね」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
 [voice storage="data12/ボイス/v_hok31001.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「ええ、まるで屈強な戦士のようです。ですが、私とは鍛えてある筋肉の種類が違いますね。恐らくは格闘技などではなく、ボディビルのような『魅せる』ための筋肉でしょう」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「ええ、まるで屈強な戦士のようです。ですが、私とは鍛えてある筋肉の種類が違いますね。恐らくは格闘技などではなく、ボディビルのような『魅せる』ための筋肉でしょう」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [cm]
+[layopt layer=9 page=fore visible=true]
+[layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
 [voice storage="data12/ボイス/v_sbj31001.ogg"]
-[font color="#99ccff"]サーシャ[/font][r]「あなたたちにはあの筋肉の美しさが美からないの！？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「あなたたちにはあの筋肉の美しさが美からないの！？」
 [p]
 [cm]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_03.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_01.png"]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
 サーシャさんは絶叫のような声をあげた。その美しさがわからなかった僕たちは、全員で頷いた。
 [p]
 [voice storage="data12/ボイス/v_sbj31002.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「トレ美アン……なんて美しい体付きなのよ。私とは目指す美方向性が違うけれど、カポディモンテ美術館にあるヘラクレス像のように美しいわよ！」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「トレ美アン……なんて美しい体付きなのよ。私とは目指す美方向性が違うけれど、カポディモンテ美術館にあるヘラクレス像のように美しいわよ！」
 [p]
+[layopt layer=9 page=fore visible=true]
+[layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_19.png"]
 [voice storage="data12/ボイス/v_ufj31013.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ヘラクレス、男ですわよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ヘラクレス、男ですわよ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
 [voice storage="data12/ボイス/v_sbj31003.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「美しい筋肉に性別が関係あると思って！？　ジャンメール伯の孫娘ともあろう美方が、何を些細で瑣末で他愛のない重箱の隅を突くが如く器の小さいことを美っているの！？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「美しい筋肉に性別が関係あると思って！？　ジャンメール伯の孫娘ともあろう美方が、何を些細で瑣末で他愛のない重箱の隅を突くが如く器の小さいことを美っているの！？」
 [p]
+[layopt layer=9 page=fore visible=true]
+[layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data9/立ち絵/サーシャ/sbj_s_0_0_12.png"]
 [voice storage="data12/ボイス/v_hok31002.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「君はそういうが、私にはそれほど美しいとは思えないな。筋肉とは生活の必要に応じて鍛えられるべきもので、見世物にするようなものじゃない」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「君はそういうが、私にはそれほど美しいとは思えないな。筋肉とは生活の必要に応じて鍛えられるべきもので、見世物にするようなものじゃない」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_02.png"]
 [cm]
+[layopt layer=9 page=fore visible=true]
+[layopt layer=9 page=fore visible=true]
 [image layer=9 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
 [voice storage="data12/ボイス/v_sbj31004.ogg"]
-[font color="#99ccff"]サーシャ[/font][r]「あらやだ！　これだから原始人は困るのよね！　機能だけにこだわるのなら、あなたの美族の体や武器に付ける飾りは何のために付けるの？　美しいからじゃないの？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「あらやだ！　これだから原始人は困るのよね！　機能だけにこだわるのなら、あなたの美族の体や武器に付ける飾りは何のために付けるの？　美しいからじゃないの？」
 [p]
 [voice storage="data12/ボイス/v_hok31003.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「我々の装飾には祈りと力が込められている。大地・大空・太陽と交信するためのものだ。ただの飾りなどとふざけたことを言うな、文明に踊らされし悲しき旅人め」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「我々の装飾には祈りと力が込められている。大地・大空・太陽と交信するためのものだ。ただの飾りなどとふざけたことを言うな、文明に踊らされし悲しき旅人め」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_05.png"]
 [voice storage="data12/ボイス/v_sbj31005.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「んまーっ、なんて腹立たしい！　ちょっと表出なさいよ！」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「んまーっ、なんて腹立たしい！　ちょっと表出なさいよ！」
 [p]
 [cm]
 [cm]
-[position layer=11 page=fore left=-640 top=0]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore left=-640 top=0]
 [image layer=11 page=fore storage="data2/画像/ev/zzz06a.png"]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
@@ -179,344 +251,491 @@
 [cm]
 [layopt layer=11 page=fore visible=false]
 [voice storage="data12/ボイス/v_iyo31011.ogg"]
-[font color="#99ccff"]八十島壱与[/font][r]「私の筋肉を誉めてくれるとは嬉しいですね。私は学生の頃にウェイトリフティング部の部長を務めていて、ボディビル選手権の学生部門で全国優勝の経験があるんです」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私の筋肉を誉めてくれるとは嬉しいですね。私は学生の頃にウェイトリフティング部の部長を務めていて、ボディビル選手権の学生部門で全国優勝の経験があるんです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_00.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_01.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [stopse channel="1"]
 [voice storage="data12/ボイス/v_miz31010.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「えっ、すごい！　じゃあ本格的に取りくんでたんだ？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「えっ、すごい！　じゃあ本格的に取りくんでたんだ？」
 [p]
 [layopt layer=11 page=fore visible=false]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
 [layopt layer=9 page=fore visible=false]
 [voice storage="data12/ボイス/v_ufj31014.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あら、ただの飾りじゃありませんのね。サーシャの審美眼はさすがですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら、ただの飾りじゃありませんのね。サーシャの審美眼はさすがですわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
 [voice storage="data13/ボイス/v_asa31041.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「それはすごいですね。でもどうして、その経験を活かせる仕事を選ばなかったのですか？　なぜ使用人の道へ？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それはすごいですね。でもどうして、その経験を活かせる仕事を選ばなかったのですか？　なぜ使用人の道へ？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_iyo31012.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「フフ小倉先輩……話せば長くなるけれど、よくぞ聞いてくれました」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「フフ小倉先輩……話せば長くなるけれど、よくぞ聞いてくれました」
 [p]
 [voice storage="data12/ボイス/v_miz31011.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「あれ？　最初は私と朝日が親友になるまでの道のりを話すはずだったのに、いつの間にか話題が変わって……？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あれ？　最初は私と朝日が親友になるまでの道のりを話すはずだったのに、いつの間にか話題が変わって……？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_03.png"]
 [voice storage="data12/ボイス/v_iyo31013.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「私はボディビル選手権で優勝したその日の夜に、当時焦がれていた男性に告白しました……」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私はボディビル選手権で優勝したその日の夜に、当時焦がれていた男性に告白しました……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
+[cm]
 八十島さんの話は止まりそうになかった。こういう時はお嬢様の話を聞いてあげてくださいと後で伝えなくちゃいけない。
 [p]
 [voice storage="data12/ボイス/v_iyo31014.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「精一杯の勇気を振りしぼり乙女でした……ですがその想い人はこう言ったのです。『僕は女性らしい人が好きだ』と……」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「精一杯の勇気を振りしぼり乙女でした……ですがその想い人はこう言ったのです。『僕は女性らしい人が好きだ』と……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31015.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「悔しかった……本気で好きだったのに……自分に足りないものは何か気付かされ乙女でした……！」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「悔しかった……本気で好きだったのに……自分に足りないものは何か気付かされ乙女でした……！」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_0_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_01.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
+[cm]
 熱が入ってきたから止めた方がいいのかな、とも思ったけど、瑞穂様とユルシュール様が思いの外聞きいっているから、長くなりすぎないようなら最後まで聞いてみることにした。
 [p]
 [voice storage="data12/ボイス/v_iyo31016.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「私は一晩泣いて過ごし、やがて日が昇る頃に決意して、ウェイトリフティングを退部しました……泣いて引きとめてくれる部員たちを残して……」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私は一晩泣いて過ごし、やがて日が昇る頃に決意して、ウェイトリフティングを退部しました……泣いて引きとめてくれる部員たちを残して……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31017.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「それも全ては愛のため……女性らしさを身に付けるために、家事の修行を行い、自分の技術を徹底的に磨いたのです……」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「それも全ては愛のため……女性らしさを身に付けるために、家事の修行を行い、自分の技術を徹底的に磨いたのです……」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_08.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_08.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_miz31012.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「愛のためにこの道を選んだんだ。それはとても素敵なことだと思う」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「愛のためにこの道を選んだんだ。それはとても素敵なことだと思う」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_2_10.png"]
 [voice storage="data12/ボイス/v_ufj31015.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「少し羨ましいですわ。私の前にも人生を捧げられるほどの男性が現れて欲しいものですわ。私、きっと恋には情熱を燃やすタイプなんですの、オホホホホ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「少し羨ましいですわ。私の前にも人生を捧げられるほどの男性が現れて欲しいものですわ。私、きっと恋には情熱を燃やすタイプなんですの、オホホホホ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_00.png"]
+[cm]
 ユルシュール様の恋人になる方はどんな男性だろう。彼女の相手が務まる程となると、外見も中身も王子様のような人なんだろうな。
 [p]
 [voice storage="data12/ボイス/v_iyo31018.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「私も人生を尽くしたいほどに想っていましたが、彼は早々に学生結婚してしまい、今では手の届かないひとになってしまいました……その幸せを邪魔するつもりはありません」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私も人生を尽くしたいほどに想っていましたが、彼は早々に学生結婚してしまい、今では手の届かないひとになってしまいました……その幸せを邪魔するつもりはありません」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31019.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「ですが、再び彼と会った時に『女性らしくなったね』と言われたくて……未練はなくても、そう言ってもらえた時に初めて、次の恋に移れる気がするんです」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ですが、再び彼と会った時に『女性らしくなったね』と言われたくて……未練はなくても、そう言ってもらえた時に初めて、次の恋に移れる気がするんです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_miz31013.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「いい話じゃない。相手が男性でさえなければ」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「いい話じゃない。相手が男性でさえなければ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_2_04.png"]
+[cm]
 瑞穂様は軽く感動したご様子。八十島さんを応援する側に回っていた。
 [p]
 [voice storage="data12/ボイス/v_ufj31016.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ええ。愛の為にそれまでの自分を捨てるなんて、中々できることではありませんわ。私も家事の一つでも身に付けてみようかと思わされましたわ、オホホホホ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ええ。愛の為にそれまでの自分を捨てるなんて、中々できることではありませんわ。私も家事の一つでも身に付けてみようかと思わされましたわ、オホホホホ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_04.png"]
 [voice storage="data12/ボイス/v_iyo31020.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「ふふ、私は二年間の修行を続けて、ようやく家事に自信が付いてきたんですよ。これで少しは女性らしくなれただろうかと思っているんです……」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ふふ、私は二年間の修行を続けて、ようやく家事に自信が付いてきたんですよ。これで少しは女性らしくなれただろうかと思っているんです……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31021.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「これでしばらく中断していたウェイトリフティングも本格的に再開できそうです。最近は多くても一日二時間しかやっていなかったから楽しみ乙女です」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「これでしばらく中断していたウェイトリフティングも本格的に再開できそうです。最近は多くても一日二時間しかやっていなかったから楽しみ乙女です」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_ufj31017.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「お待ちになって。ウェイトリフティングは続けてるんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「お待ちになって。ウェイトリフティングは続けてるんですの？」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
 [voice storage="data12/ボイス/v_iyo31022.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「え？　はい。だってウェイトリフティングは私のライフワークですから。部活は辞めても、筋トレそのものはやめませんよ」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「え？　はい。だってウェイトリフティングは私のライフワークですから。部活は辞めても、筋トレそのものはやめませんよ」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_ufj31018.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「いえ、あの……女性らしくなりたいのなら、まず何よりも先にトレーニングをやめるべきだと思いますわよ？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いえ、あの……女性らしくなりたいのなら、まず何よりも先にトレーニングをやめるべきだと思いますわよ？」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_09.png"]
 [voice storage="data12/ボイス/v_iyo31023.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「え、どうしてです？　女性らしさと筋肉は関係ありませんよね？」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「え、どうしてです？　女性らしさと筋肉は関係ありませんよね？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_ufj31019.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ありますわよ。というよりも、あなたの想い人はそれを一番気にしていたと思いますわよ？　はっきり言ってしまえば外見が問題なんじゃありませんの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ありますわよ。というよりも、あなたの想い人はそれを一番気にしていたと思いますわよ？　はっきり言ってしまえば外見が問題なんじゃありませんの？」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
 [voice storage="data12/ボイス/v_iyo31024.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「フフ『女性らしさ』とは己の内面から滲みでるもの……家事を完璧に身に付けさえすれば、筋肉の鎧なんて、ちょっとしたお化粧程度にしか思わなくなるはずです」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「フフ『女性らしさ』とは己の内面から滲みでるもの……家事を完璧に身に付けさえすれば、筋肉の鎧なんて、ちょっとしたお化粧程度にしか思わなくなるはずです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_ufj31020.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「そう……なんですの？　でしたら、私が申しあげることは何もありませんです？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「そう……なんですの？　でしたら、私が申しあげることは何もありませんです？」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_03.png"]
 [voice storage="data13/ボイス/v_asa31042.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ユルシュール様、語尾が普段と少し違っております。『ありませんわよね？』と仰りたかったのですね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様、語尾が普段と少し違っております。『ありませんわよね？』と仰りたかったのですね」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_miz31014.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「がんばって。私は応援してるから。男性との恋なんて、早く吹っ切っちゃって」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「がんばって。私は応援してるから。男性との恋なんて、早く吹っ切っちゃって」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_0_04.png"]
 [voice storage="data12/ボイス/v_iyo31025.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「なんて心優しき乙女……！　私は桜屋敷へ来て、瑞穂様と出会えて良かった……！」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「なんて心優しき乙女……！　私は桜屋敷へ来て、瑞穂様と出会えて良かった……！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
+[cm]
 そこでカップが空になったので、僕は二人に挨拶をして、メイドの仕事へ戻ることにした。どこかで手を借りたい先輩はいないかな？
 [p]
 [playbgm storage="data1/音楽/bgm13.ogg"]
 [playse storage="data5/効果音/se510.ogg" channel="1"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg23b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg23b.png"]
 [voice storage="data13/ボイス/v_asa31043.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「すごい……！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「すごい……！」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
+[cm]
 ルナが誉めるだけあって、風呂掃除については、文句の付けようがない出来だった。その掃除は、まるで力強いタンゴを観ているようにパワフル。申し訳ないことに、自分の手を止めて数秒ほど見とれてしまった。その巨体から繰りだされるモップ掛けはそれだけで一見の価値があるし、雑巾を使って浴槽を擦るだけでも迫力がある。それでいて仕事は繊細だった。その筋肉から生まれるパワーは疑うべくもないけど、何をする場合でも力任せではなく、床や壁を傷付けないよう丁寧に擦っている。だからしつこい汚れも完璧に落ちる。僕は男だから、他の女性のメイドの先輩と比べて力がある方で、風呂掃除を終えたときはいつも「朝日の仕事は完璧だね」と誉めてもらえたものだ。だけど八十島さんの掃除のあとでは、誉められたのが恥ずかしくなるくらいだ。上には上がいる。この道は深い。
 [p]
 [voice storage="data13/ボイス/v_asa31044.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「すごいじゃないですか。素晴らしい出来栄えですね、これなら私が教えられることは何もありません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「すごいじゃないですか。素晴らしい出来栄えですね、これなら私が教えられることは何もありません」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_iyo31026.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「ありがとうございます、感激です。これからも自分を高められるように努力します」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ありがとうございます、感激です。これからも自分を高められるように努力します」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
+[cm]
 しかも謙虚だった。この分なら料理やその他の仕事も期待していいのかな。安心して勉強に打ちこめる。
 [p]
 [voice storage="data13/ボイス/v_asa31045.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ええと、それではこのお風呂場の掃除は任せてしまっても良いですか？　私はルナ様に呼ばれているので、アトリエへ向かおうと思います」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ええと、それではこのお風呂場の掃除は任せてしまっても良いですか？　私はルナ様に呼ばれているので、アトリエへ向かおうと思います」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_asa31046.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「昼食の準備が始まる頃になったら呼びにきます。それまでに終わらせることを目標に頑張ってください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「昼食の準備が始まる頃になったら呼びにきます。それまでに終わらせることを目標に頑張ってください」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_iyo31027.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「はい！　憧れの小倉先輩の期待に応えられるように力を尽くします！」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「はい！　憧れの小倉先輩の期待に応えられるように力を尽くします！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31047.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「憧れですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「憧れですか？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 似たような言葉を仕事へ入る前にも言われた気がする。僕の話をどこで聞いたんだろう。小倉朝日の存在を知っているひとが、この世の中にそれほどいるとは思えない。
 [p]
 [voice storage="data13/ボイス/v_asa31048.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私のどこに憧れたのでしょう？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私のどこに憧れたのでしょう？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_iyo31028.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「はい。ルナ様からお聞きしています。小倉先輩は男性なんですよね？」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「はい。ルナ様からお聞きしています。小倉先輩は男性なんですよね？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [voice storage="data13/ボイス/v_asa31049.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「えっ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 当然と言えば当然のことだけど知ってたんだ。ここまで彼女から聞かれなかったし、僕の性別を気にする素振りも見せなかったから、男性だと伝わってることに気付けなかった。
 [p]
 [voice storage="data13/ボイス/v_asa31050.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい……そうですね、私は男です。心が女性というわけでもないのに、こんな格好でメイドとして仕事をして、中途半端なのだと思います」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい……そうですね、私は男です。心が女性というわけでもないのに、こんな格好でメイドとして仕事をして、中途半端なのだと思います」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [stopse channel="1"]
 [voice storage="data12/ボイス/v_iyo31029.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「いいえ。その女性らしさには見習う部分が多いです。数時間側にいるだけでも『男性の思う女性らしい女性像』が伝わってきます。『本物とは別種の本物らしさ』を見事にこなしているのだと思います」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「いいえ。その女性らしさには見習う部分が多いです。数時間側にいるだけでも『男性の思う女性らしい女性像』が伝わってきます。『本物とは別種の本物らしさ』を見事にこなしているのだと思います」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31051.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ……そんな、感じでしたか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……そんな、感じでしたか」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_iyo31030.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「はい。小倉先輩のような女性が普通にいたら、よく出来過ぎていて逆に怖いです。男性に好かれる女性とはこういうものなのだと思いました」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「はい。小倉先輩のような女性が普通にいたら、よく出来過ぎていて逆に怖いです。男性に好かれる女性とはこういうものなのだと思いました」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31052.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「だ、男性からは、友情以外の意味では好かれたくないですね……」最初から男性だと知っているせいかもしれないけど、そんな風に見えてたんだ。今まで誤魔化せていたのは「メイド」や「お嬢様のお付き」フィルターがかかっていたのかもしれない。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「だ、男性からは、友情以外の意味では好かれたくないですね……」最初から男性だと知っているせいかもしれないけど、そんな風に見えてたんだ。今まで誤魔化せていたのは「メイド」や「お嬢様のお付き」フィルターがかかっていたのかもしれない。
 [p]
 [voice storage="data13/ボイス/v_asa31053.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「でもそれはこのお屋敷へ来てから感じたことですよね？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でもそれはこのお屋敷へ来てから感じたことですよね？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_iyo31031.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「そうですね、私が小倉先輩に憧れたのは、ルナ様との面接です。私も樅山さんも、面接は二回に分けて行われたんです」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「そうですね、私が小倉先輩に憧れたのは、ルナ様との面接です。私も樅山さんも、面接は二回に分けて行われたんです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31054.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「二度ですか？　私の時は一度でしたが……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「二度ですか？　私の時は一度でしたが……」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_iyo31032.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「恐らく、一度目は私たちを見る面接で、ある程度信用できると踏んだ相手にのみ、小倉先輩のことを話したのだと思います。『当家には女装している男性のメイドがいる』と聞かされました」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「恐らく、一度目は私たちを見る面接で、ある程度信用できると踏んだ相手にのみ、小倉先輩のことを話したのだと思います。『当家には女装している男性のメイドがいる』と聞かされました」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
+[cm]
 あ……。ルナが朝礼の時に言ってた「僕との兼ね合いを考慮した人選」って言うのは、このことだったんだ。
 [p]
 [voice storage="data12/ボイス/v_iyo31033.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「私は最初から気にしなかったのですが、ルナ様がなぜ男性を付き人としているのかと、少し嬉しそうに話すので、思わず質問をしてしまいました。その方はルナ様の恋人の方ですか、と」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「私は最初から気にしなかったのですが、ルナ様がなぜ男性を付き人としているのかと、少し嬉しそうに話すので、思わず質問をしてしまいました。その方はルナ様の恋人の方ですか、と」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31055.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「わあ。踏みこみましたね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わあ。踏みこみましたね」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_iyo31034.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「でもルナ様は軽く微笑みながら『そうだ』と答えてくれましたよ。その笑顔を見て、私はルナ様がかわいいなと思いました。私のご主人超かわいい」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「でもルナ様は軽く微笑みながら『そうだ』と答えてくれましたよ。その笑顔を見て、私はルナ様がかわいいなと思いました。私のご主人超かわいい」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31035.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「そして恋人のために、恐らく何かの事情を抱えつつ、メイドとして過ごす小倉先輩……その愛の強さに心を打たれました」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「そして恋人のために、恐らく何かの事情を抱えつつ、メイドとして過ごす小倉先輩……その愛の強さに心を打たれました」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31036.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「ああ、愛！　愛です、素敵！　小倉先輩とルナ様は、心の底から愛しあっている……そんな気持ちが、言葉にしなくても伝わってきましたから！　だから私は小倉先輩に憧れ乙女なのです！」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「ああ、愛！　愛です、素敵！　小倉先輩とルナ様は、心の底から愛しあっている……そんな気持ちが、言葉にしなくても伝わってきましたから！　だから私は小倉先輩に憧れ乙女なのです！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31056.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ど、どうも。少し、恥ずかしいですね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ど、どうも。少し、恥ずかしいですね」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_iyo31037.ogg"]
 [cm]
-[font color="#99ccff"]八十島壱与[/font][r]「恥ずかしがらないでください。性別を変えた格好をしてまで、側にいたいと思える相手は中々いないと思います。お二人の関係は素敵……支えたい、その恋心。冬」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「恥ずかしがらないでください。性別を変えた格好をしてまで、側にいたいと思える相手は中々いないと思います。お二人の関係は素敵……支えたい、その恋心。冬」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31057.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「わかりました。では私も、憧れの先輩でいられるように努力します」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わかりました。では私も、憧れの先輩でいられるように努力します」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31038.ogg"]
-[font color="#99ccff"]八十島壱与[/font][r]「素敵イイイィ！　小倉先輩、先輩さえ良ければ、私のことは親しみを込めて『いよいよ』って呼んでね！」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「素敵イイイィ！　小倉先輩、先輩さえ良ければ、私のことは親しみを込めて『いよいよ』って呼んでね！」
 [p]
 [voice storage="data13/ボイス/v_asa31058.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「検討しておきます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「検討しておきます」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_iyo31039.ogg"]
-[font color="#99ccff"]八十島壱与[/font][r]「いよいよ素敵イイイィ！」
+[font size=20 color=0xffffff]【八十島壱与】[/font][r]「いよいよ素敵イイイィ！」
 [p]
 [layopt layer=7 page=fore visible=false]
+[cm]
 そうなんだ。ルナは僕のことを考えて、正体を知っても偏見を持たないひとを後輩に選んでくれた。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg03a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg03a.png"]
 そんな思いやりが嬉しい。今すぐ顔が見たくなったから、掃除は後輩に任せて、ルナのアトリエに急いだ。
 [p]
 [cm]
@@ -538,7 +757,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

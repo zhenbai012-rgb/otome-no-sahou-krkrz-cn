@@ -17,7 +17,7 @@
 [endif]
 [if exp="Q.AVG_SceneOnSkip==1"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -25,199 +25,284 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg04c.png"]
-[position layer=1 page=fore left=140 top=0]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg04c.png"]
+[layopt layer=1 page=fore left=140 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_01.png"]
-[position layer=3 page=fore left=1140 top=0]
+[layopt layer=3 page=fore left=1140 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_05.png"]
-[position layer=4 page=fore left=465 top=0]
+[layopt layer=4 page=fore left=465 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
-[position layer=5 page=fore left=815 top=0]
+[layopt layer=5 page=fore left=815 top=0]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data9/立ち絵/花之宮瑞穂/miz_s_5_0_09.png"]
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm13.ogg"]
 [endif]
 [eval exp="0"]
 [voice storage="data11/ボイス/v_asa0996.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「本格的な五月病ですと明日の授業にも関わりますし、今日は湊様のお話を聞きます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「本格的な五月病ですと明日の授業にも関わりますし、今日は湊様のお話を聞きます」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
 [cm]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_04.png"]
 [voice storage="data1/ボイス/v_min0721.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「やたっ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「やたっ」
 [p]
 [voice storage="data1/ボイス/v_ufj0438.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「話が早く済んだら、私の部屋を訪ねてくるといいですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「話が早く済んだら、私の部屋を訪ねてくるといいですわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_5_1_04.png"]
 [voice storage="data1/ボイス/v_miz0219.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「その後、私の部屋で夜通しお話するのも楽しいと思う」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「その後、私の部屋で夜通しお話するのも楽しいと思う」
 [p]
+[layopt layer=5 page=fore visible=true]
+[layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_0_04.png"]
 [voice storage="data1/ボイス/v_lun0680.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「朝日の時間を無駄に奪うな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日の時間を無駄に奪うな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_5_2_05.png"]
+[cm]
 三人はこの後も雑談するみたいだ。僕は湊と二人でその場から離れた。
 [p]
 [layopt layer=4 page=fore visible=false]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
 [stopbgm]
-[image layer=0 page=back storage="data2/画像/bg/bg09c.png"]
-[position layer=1 page=fore left=640 top=0]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg09c.png"]
+[layopt layer=1 page=fore left=640 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
 [playbgm storage="data1/音楽/bgm02.ogg"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
 [voice storage="data11/ボイス/v_asa0997.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「よく考えたら、ボディとシーチングがないと、立体裁断は教えられない……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「よく考えたら、ボディとシーチングがないと、立体裁断は教えられない……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_min0722.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「たはは。まあ仕方ない」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たはは。まあ仕方ない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
+[cm]
 ボディはリビングに置いてきたし、シーチングは僕の部屋か生地置き場だ。
 [p]
 [voice storage="data11/ボイス/v_asa0998.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「取りに行ってくる」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「取りに行ってくる」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_min0723.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ、ちょい待って。教材がないなら今日は仕方ない。うん、普通にお話ししよう」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、ちょい待って。教材がないなら今日は仕方ない。うん、普通にお話ししよう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
 [voice storage="data11/ボイス/v_asa0999.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「え？　立体裁断の勉強がしたかったんじゃ？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　立体裁断の勉強がしたかったんじゃ？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_min0724.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「うん、それもお願いしたいけど。たまにはこう、二人で話す時間も欲しいなって？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、それもお願いしたいけど。たまにはこう、二人で話す時間も欲しいなって？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_04.png"]
 [voice storage="data11/ボイス/v_asa1000.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「五月病は……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「五月病は……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_min0725.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「治った。ままいいから、そこ座って」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「治った。ままいいから、そこ座って」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_01.png"]
+[cm]
 湊が慌ててクッションを探しはじめた。僕も同じくらい慌てて湊を止めた。
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_01.png"]
 [voice storage="data11/ボイス/v_asa1001.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「い、いいよ、湊はお客さんなんだし、僕が探すから」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「い、いいよ、湊はお客さんなんだし、僕が探すから」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_min0726.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「なんで。私の部屋のものがどこにあるかは、私が一番知ってるに決まってるって。てかお客さんはゆうちょの方だからね？　座ってってば」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なんで。私の部屋のものがどこにあるかは、私が一番知ってるに決まってるって。てかお客さんはゆうちょの方だからね？　座ってってば」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_2_05.png"]
 [voice storage="data11/ボイス/v_asa1002.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「でも、僕はルナ様の使用人で、湊は――」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でも、僕はルナ様の使用人で、湊は――」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_0_05.png"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
 [voice storage="data1/ボイス/v_min0727.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「それっ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それっ！」
 [p]
+[cm]
 湊にズビしと指を突きつけられた。身長１０ｃｍ差。目の前というよりは鼻の先。
 [p]
 [voice storage="data1/ボイス/v_min0728.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「リビングで話してた時も気になってたけど！　ゆうちょがルナの使用人してるのって演技なんだよね？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「リビングで話してた時も気になってたけど！　ゆうちょがルナの使用人してるのって演技なんだよね？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
 [voice storage="data11/ボイス/v_asa1003.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「え？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_min0729.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ルナのために型紙がんばるとか言ったり、一生使ってやるとか言われて喜んでたり……今だって、私相手に使用人の演技する必要ないよ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ルナのために型紙がんばるとか言ったり、一生使ってやるとか言われて喜んでたり……今だって、私相手に使用人の演技する必要ないよ？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_03.png"]
 [voice storage="data1/ボイス/v_min0730.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「まさかとは思うけど、ゆうちょ、本気で自分のこと使用人だと思ってないよね？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「まさかとは思うけど、ゆうちょ、本気で自分のこと使用人だと思ってないよね？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
 [stopse channel="1"]
+[cm]
 えっ……。
 [p]
 [playse storage="data5/効果音/se134a.ogg" channel="1"]
 [voice storage="data1/ボイス/v_min0731.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ゆうちょは大蔵家の人間で、桜小路家の使用人じゃないんだよ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょは大蔵家の人間で、桜小路家の使用人じゃないんだよ？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_03.png"]
+[cm]
 そんなつもりはないし、湊からそう見えてたなんて驚きだけど……あれ？　でも言われてみれば、ルナ様から期待されて喜んでた？や、や、それは違う！　期待されて喜んだのは、新しい自分の可能性を見つけたってだけで、そんな、身も心も使用人なんてことはない。
 [p]
 [voice storage="data11/ボイス/v_asa1004.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「違うよ、型紙に関しては、自分の技術を誉められたのが嬉しかっただけで。それと湊の前で使用人みたいなことを言ったのは、演技の延長っていうか、勢いでつい」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「違うよ、型紙に関しては、自分の技術を誉められたのが嬉しかっただけで。それと湊の前で使用人みたいなことを言ったのは、演技の延長っていうか、勢いでつい」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_min0732.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ふうん？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふうん？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
+[cm]
 湊にじっと睨まれた。目を逸らしちゃいけないと思って、真っ向から受けとめた。
 [p]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_min0733.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ま、ゆうちょがわかってるならいっか！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ま、ゆうちょがわかってるならいっか！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
 [layopt layer=1 page=fore visible=false]
+[cm]
 そして数秒見つめあっていたら、湊はすぐに納得してくれた。クッション探しを再開する。でもどっちかって言うと、しこりが残ったのは僕の方だ。使用人的な考えにはならないよう、今まで何度も否定してきたつもりだったのに。ルナ様から認められた時、すごく嬉しかった。でもそれは、自分の居場所を見つけたからで、ルナ様に使ってもらえることを喜んだんじゃないはずだ。そうだ。僕は大丈夫。大蔵遊星だ。小倉朝日じゃない。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
 [voice storage="data1/ボイス/v_min0734.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「はいゆうちょ、クッション」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はいゆうちょ、クッション」
 [p]
 [voice storage="data11/ボイス/v_asa1005.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ。ありがとうございます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ。ありがとうございます」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_m_5_0_05.png"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
 [voice storage="data1/ボイス/v_min0735.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「敬語だ――！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「敬語だ――！」
 [p]
 [voice storage="data11/ボイス/v_asa1006.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「違うよ！　今のは本当にうっかりだよ！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「違うよ！　今のは本当にうっかりだよ！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
+[cm]
 き、気を付けないと……。
 [p]
 [stopse channel="1"]
@@ -240,7 +325,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

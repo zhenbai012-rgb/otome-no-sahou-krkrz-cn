@@ -18,7 +18,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -26,123 +26,166 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg13a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg13a.png"]
 [playbgm storage="data1/音楽/bgm50.ogg"]
 [voice storage="data12/ボイス/v_min33070.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「やる気ー……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「やる気ー……」
 [p]
 [layopt layer=3 page=fore visible=false]
 [voice storage="data12/ボイス/v_res33053.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「出ませんねー……」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「出ませんねー……」
 [p]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data12/ボイス/v_lun33150.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「うわ、なんだこの死体」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「うわ、なんだこの死体」
 [p]
-[position layer=1 page=fore left=$center top=0]
+[layopt layer=1 page=fore left=$center top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_08.png"]
-土曜日のうららかの午後。その[ruby text="のどか"]長閑[/ruby]さに似付かわしくない女性の遺体が、二つほど机にもたれかかっていた。
+[cm]
+土曜日のうららかの午後。その[ruby text="のどか"]長閑さに似付かわしくない女性の遺体が、二つほど机にもたれかかっていた。
 [p]
 [voice storage="data12/ボイス/v_lun33151.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「こちらの気力まで削がれそうだ……はっ。これは私の班のやる気を奪うための[ruby text="マインドトラップ"]精神攻撃[/ruby]か」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「こちらの気力まで削がれそうだ……はっ。これは私の班のやる気を奪うための[ruby text="マインドトラップ"]精神攻撃か」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_03.png"]
 [voice storage="data12/ボイス/v_min33071.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「うへへー。ルナもだらけてしまうといいぜー」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うへへー。ルナもだらけてしまうといいぜー」
 [p]
-[position layer=3 page=fore left=$right top=0]
+[layopt layer=3 page=fore left=$right top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
-[position layer=7 page=fore left=$left top=0]
+[layopt layer=7 page=fore left=$left top=0]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/大蔵りそな/res_s_2_0_09.png"]
 [voice storage="data12/ボイス/v_res33054.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「だらけ最高ですねー……もうこのまま溶けてしまいたいです」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「だらけ最高ですねー……もうこのまま溶けてしまいたいです」
 [p]
 [voice storage="data12/ボイス/v_lun33152.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「怠惰は唾棄すべき感情だ。朝日、この二つの死体を今すぐ廊下へ捨ててきて欲しい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「怠惰は唾棄すべき感情だ。朝日、この二つの死体を今すぐ廊下へ捨ててきて欲しい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
 [voice storage="data13/ボイス/v_asa33403.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「それが、休日にも関わらず付きあっていただいているため、乱暴に扱うわけにもいかず……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それが、休日にも関わらず付きあっていただいているため、乱暴に扱うわけにもいかず……」
 [p]
 [faceimg file="朝日/ASA_F_1_0_04"]
 [voice storage="data12/ボイス/v_nan33003.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「お嬢様を粗略に扱うのは七愛が許さない許さない許さない……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様を粗略に扱うのは七愛が許さない許さない許さない……」
 [p]
 [font size="8:8"]
 [layopt layer=6 page=fore visible=false]
 [voice storage="data12/ボイス/v_lun33153.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「七愛、私の頼みだ。この二人を廊下、もしくはサロンへ連れていけ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「七愛、私の頼みだ。この二人を廊下、もしくはサロンへ連れていけ」
 [p]
 [font size="24:24"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_05.png"]
 [voice storage="data12/ボイス/v_nan33004.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「湊お嬢様。さ、立ちあがって教室の外へ向かいましょう。もしくは二人でルナ様の靴を舌で磨きましょう」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「湊お嬢様。さ、立ちあがって教室の外へ向かいましょう。もしくは二人でルナ様の靴を舌で磨きましょう」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_01.png"]
 [playse storage="data5/効果音/se310.ogg" channel="1"]
+[cm]
 名波さんはルナ様に逆らわなかった。忠誠は湊にあれど、逆らってはいけない相手をよく知っている。
 [p]
 [voice storage="data12/ボイス/v_min33072.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「こちとらやる気がないんじゃーい。ルナがなんぼのもんじゃーい」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「こちとらやる気がないんじゃーい。ルナがなんぼのもんじゃーい」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
 [voice storage="data12/ボイス/v_lun33154.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ほう。これはこれは面白いことを仰る。朝日、湊の今夜の夕食には、必ず食用蜘蛛を混ぜること。カニのような味がするらしいから、うまくごまかせ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ほう。これはこれは面白いことを仰る。朝日、湊の今夜の夕食には、必ず食用蜘蛛を混ぜること。カニのような味がするらしいから、うまくごまかせ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_09.png"]
 [cm]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
 [voice storage="data12/ボイス/v_min33073.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ごごごごごめんなさい。そういうの無理です。イナゴはいいけどクモを食べるのは無理です」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ごごごごごめんなさい。そういうの無理です。イナゴはいいけどクモを食べるのは無理です」
 [p]
+[cm]
 湊にしては珍しい、敬語を使ってしまうほどの謝罪っぷりだった。
 [p]
 [voice storage="data12/ボイス/v_min33074.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「でもさー。私たちはいまちょっぴり傷心気味なわけだよ。だから一日くらい死んでても見逃して」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもさー。私たちはいまちょっぴり傷心気味なわけだよ。だから一日くらい死んでても見逃して」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
 [voice storage="data12/ボイス/v_res33055.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「まあここ一週間くらいずっと死んでますけどね、私たち」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「まあここ一週間くらいずっと死んでますけどね、私たち」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/大蔵りそな/res_s_2_0_09.png"]
 [voice storage="data12/ボイス/v_lun33155.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「それならどうして休日に登校してきた。私たちのように、コンクールやフィリコレの衣装を作るためでもないだろう？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それならどうして休日に登校してきた。私たちのように、コンクールやフィリコレの衣装を作るためでもないだろう？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[cm]
 ルナ様からその単語が出ると、それまでぐったりしていた湊とりそなはたちまち嬉しそうな表情を浮かべた。
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/大蔵りそな/res_s_2_0_09.png"]
 [voice storage="data12/ボイス/v_min33075.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ところがそういうわけでもなくてね」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ところがそういうわけでもなくてね」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
 [voice storage="data12/ボイス/v_res33056.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「はい。今日中にデザインを仕上げるというので見届けにきたんです」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はい。今日中にデザインを仕上げるというので見届けにきたんです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/大蔵りそな/res_s_2_0_09.png"]
 [voice storage="data12/ボイス/v_lun33156.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ほう。どうりでツッコミどころ満載の会話をしているのに、まるで加わってこないほど集中しているはずだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ほう。どうりでツッコミどころ満載の会話をしているのに、まるで加わってこないほど集中しているはずだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
+[cm]
 ルナ様がちらりと視線を向けた。そのタイミングと、彼女がペンを置いたのは、ほぼ同時だった。
 [p]
 [layopt layer=1 page=fore visible=false]
@@ -151,142 +194,157 @@
 [playse storage="data5/効果音/se1012.ogg" channel="2"]
 [voice storage="data12/ボイス/v_ufj33413.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「できました」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「できました」
 [p]
 [layopt layer=2 page=fore visible=false]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [facehide]
 [stopbgm]
-[image layer=0 page=back storage="data12/画像/ev_after/ufj38a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/ufj38a.png"]
 [playbgm storage="data1/音楽/bgm90.ogg"]
 [voice storage="data12/ボイス/v_ufj33414.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「今年一番の自信作です」ユーシェは描きあがったばかりのデザイン画を両手でつまんで僕たちに披露した。
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「今年一番の自信作です」ユーシェは描きあがったばかりのデザイン画を両手でつまんで僕たちに披露した。
 [p]
 [voice storage="data12/ボイス/v_lun33157.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ほう」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ほう」
 [p]
 [voice storage="data12/ボイス/v_min33076.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「おお！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「おお！」
 [p]
 [font size="30:30"]
 [voice storage="data12/ボイス/v_res33057.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「おおおー」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「おおおー」
 [p]
 [font size="24:24"]
+[cm]
 湊とりそなは、これまで待たされた嫌味をちょっぴり口にしたかったのかもしれない。だけど見せられたデザインの素晴らしさに、彼女を認めるしかなくなった。それはライバルであるルナ様も、もちろん恋人である僕だって。
 [p]
 [voice storage="data12/ボイス/v_min33077.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「いいねいいね！　なんかこう、見てるだけで元気の出る、いい色使いだね！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いいねいいね！　なんかこう、見てるだけで元気の出る、いい色使いだね！」
 [p]
 [voice storage="data12/ボイス/v_res33058.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「だけどまたディテールの多い、ドレスなんか描いて……作る私たちも大変ですよ？　まあ気に入ったから手伝ってあげますけど」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「だけどまたディテールの多い、ドレスなんか描いて……作る私たちも大変ですよ？　まあ気に入ったから手伝ってあげますけど」
 [p]
 [voice storage="data12/ボイス/v_miz33033.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ルナ、どうしよう？　こんなに素敵なデザインだと、私たち負けちゃうかも」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ルナ、どうしよう？　こんなに素敵なデザインだと、私たち負けちゃうかも」
 [p]
 [voice storage="data12/ボイス/v_lun33158.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「それはない。だけど私と勝負になる相手がいなくてもつまらないからな。完成するのを楽しみにしておいてやろう」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それはない。だけど私と勝負になる相手がいなくてもつまらないからな。完成するのを楽しみにしておいてやろう」
 [p]
 [voice storage="data12/ボイス/v_ufj33415.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「素晴らしいと思ったのなら、素直に言えばいいんです。いま想う私の最大の愛をデザインに込めました」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「素晴らしいと思ったのなら、素直に言えばいいんです。いま想う私の最大の愛をデザインに込めました」
 [p]
 [cm]
-[image layer=0 page=back storage="data12/画像/ev_after/ufj38b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/ufj38b.png"]
 [voice storage="data12/ボイス/v_ufj33416.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「この世で最も尊い感情を知らないルナの衣装に、美しく深い愛を表す私のデザインが負けるはずありません！　オーッホッホッホ！」ユーシェは絶好調だ。先月まで生みの苦しさにもがいて、どん底まで落ちこんでいたことなんて忘れてる。だけど彼女はこれでいいんだと思う。いつでも笑顔でいさせてあげたい。その為には、彼女のやりたいこと、行きたい場所、してほしいことを叶えてあげなくちゃいけない。それは恋人兼パートナーである僕の役目だ。愛を与えてあげればあげるだけ、素晴らしいものを生みだしてくれる。彼女は愛を求める。僕は見返りにデザインを求める。そして良いデザインが生まれる。なんて素敵な恋人同士だろう。
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「この世で最も尊い感情を知らないルナの衣装に、美しく深い愛を表す私のデザインが負けるはずありません！　オーッホッホッホ！」ユーシェは絶好調だ。先月まで生みの苦しさにもがいて、どん底まで落ちこんでいたことなんて忘れてる。だけど彼女はこれでいいんだと思う。いつでも笑顔でいさせてあげたい。その為には、彼女のやりたいこと、行きたい場所、してほしいことを叶えてあげなくちゃいけない。それは恋人兼パートナーである僕の役目だ。愛を与えてあげればあげるだけ、素晴らしいものを生みだしてくれる。彼女は愛を求める。僕は見返りにデザインを求める。そして良いデザインが生まれる。なんて素敵な恋人同士だろう。
 [p]
 [voice storage="data12/ボイス/v_ufj33417.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「良いものが評価されるのは当然のことですけど、やはり皆さんに理解していただけると嬉しいものです」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「良いものが評価されるのは当然のことですけど、やはり皆さんに理解していただけると嬉しいものです」
 [p]
 [voice storage="data12/ボイス/v_ufj33418.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「この衣装の出来が良ければ、来るべき私の結婚式の披露宴のドレスにしましょう！　その為にも丁寧かつ最高の縫製をお願いしますね！」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「この衣装の出来が良ければ、来るべき私の結婚式の披露宴のドレスにしましょう！　その為にも丁寧かつ最高の縫製をお願いしますね！」
 [p]
 [voice storage="data12/ボイス/v_min33078.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ、なんか急にやる気なくなってきた。私、裁断だけ手伝うね」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、なんか急にやる気なくなってきた。私、裁断だけ手伝うね」
 [p]
 [playse storage="data9/効果音/se821.ogg" channel="2"]
 [voice storage="data12/ボイス/v_res33059.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「こちらもです。私、生地にチャコを引くのだけやります。チャコ貸してください」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「こちらもです。私、生地にチャコを引くのだけやります。チャコ貸してください」
 [p]
 [playse storage="data9/効果音/se821.ogg" channel="2"]
 [voice storage="data12/ボイス/v_sbj33043.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「私もレズビアン・パーティーの準美で忙しいのよねえ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「私もレズビアン・パーティーの準美で忙しいのよねえ」
 [p]
 [playse storage="data5/効果音/se820.ogg" channel="2"]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="0" gy1="40" gz1="0"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data12/画像/ev_after/ufj38c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/ufj38c.png"]
 [playse storage="data5/効果音/se149.ogg" channel="1" vol="50"]
 [camera zoomx="300" zoomy="300" time="300" move="inquart" texfilter="linear"]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [fx kind="ef02" file="ev_after/UFJ38C" scalex="300" scaley="300" time="500" alpha="$00"]
 [playse storage="data5/効果音/se811.ogg" channel="3"]
 [voice storage="data12/ボイス/v_ufj33419.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「ですわ！？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですわ！？」
 [p]
 [camera zoomx="100" zoomy="100" time="300" move="outquart" texfilter="linear"]
 [font size="30:50"]
 [fx kind="ef02" file="none"]
+[cm]
 ただグループ製作の時は、周りに少し気を使った方がいいなとは思った。
 [p]
 [font size="24:24"]
 [voice storage="data12/ボイス/v_min33079.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「なーんて嘘だよ！　せっかくの良いデザインなんだから、精一杯手伝うよ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なーんて嘘だよ！　せっかくの良いデザインなんだから、精一杯手伝うよ！」
 [p]
 [voice storage="data12/ボイス/v_res33060.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「はい。納得できない完成度ならやる気出なかったかもしれませんが、このデザインなら本気を出して手伝う甲斐があります」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はい。納得できない完成度ならやる気出なかったかもしれませんが、このデザインなら本気を出して手伝う甲斐があります」
 [p]
-[image layer=0 page=back storage="data12/画像/ev_after/ufj38a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/ufj38a.png"]
 [stopse channel="1"]
 [voice storage="data12/ボイス/v_ufj33420.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「よ、よかった……皆さん、ありがとうございます。本当に感謝します。今後は作業を遅らせて、迷惑を掛けるようなことはしません」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「よ、よかった……皆さん、ありがとうございます。本当に感謝します。今後は作業を遅らせて、迷惑を掛けるようなことはしません」
 [p]
 [voice storage="data13/ボイス/v_asa33404.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「良い友人に恵まれてよかったですね、ユルシュール様。私も昨年同様、この衣装が完成するまでは、自分の全てを捧げます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「良い友人に恵まれてよかったですね、ユルシュール様。私も昨年同様、この衣装が完成するまでは、自分の全てを捧げます」
 [p]
 [fx kind="ef02" scalex="100" scaley="100" time="0" alpha="$FF"]
 [voice storage="data12/ボイス/v_ufj33421.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「はい！　とても期待しています！　私も縫製がんばります！」彼女が笑顔なら、きっと素晴らしい衣装ができる予感がする。ただこんなに笑っていてくれるなら、次のデザインも進めてもらった方がいいのかな？　なんて期待も浮かぶ。
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「はい！　とても期待しています！　私も縫製がんばります！」彼女が笑顔なら、きっと素晴らしい衣装ができる予感がする。ただこんなに笑っていてくれるなら、次のデザインも進めてもらった方がいいのかな？　なんて期待も浮かぶ。
 [p]
 [voice storage="data12/ボイス/v_ufj33422.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「オーッホッホッホ！　これだけ頼りになる仲間と天才的な私がいれば、フィリコレで優勝した結果、業界のお偉方から声を掛けられてしまうかもしれませんね！」だけどこれだけ素晴らしいデザインを生みだしたにも関わらず、すぐ調子に乗って、何故か不安な気持ちにさせられるのも、ユーシェらしいなあと僕は思った。
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「オーッホッホッホ！　これだけ頼りになる仲間と天才的な私がいれば、フィリコレで優勝した結果、業界のお偉方から声を掛けられてしまうかもしれませんね！」だけどこれだけ素晴らしいデザインを生みだしたにも関わらず、すぐ調子に乗って、何故か不安な気持ちにさせられるのも、ユーシェらしいなあと僕は思った。
 [p]
 [voice storage="data12/ボイス/v_sbj33044.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「えっ、みんな本気出して手伝う感じ？　私、適当に流して自分のドレス作るつもりだったのに。あらやだ、ど、どうしましょう」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「えっ、みんな本気出して手伝う感じ？　私、適当に流して自分のドレス作るつもりだったのに。あらやだ、ど、どうしましょう」
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data12/画像/ev_after/ufj38d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/ufj38d.png"]
 [fx kind="ef02" file="ev_after/UFJ38D"]
 [fx kind="ef02" scalex="300" scaley="300" time="300" alpha="$00"]
 [playse storage="data5/効果音/se027.ogg" channel="3"]
 [voice storage="data12/ボイス/v_ufj33423.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「本来なら、あなたが一番私に尽くさなくてはいけないんですっ！」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「本来なら、あなたが一番私に尽くさなくてはいけないんですっ！」
 [p]
 [playse storage="data5/効果音/se107.ogg" channel="1"]
+[cm]
 ユーシェは、うん。少し周りからイジられる、このくらいでちょうどいいのかもしれない。顔を真っ赤にして頬を膨らませる僕の恋人を中心にして、みんなが笑った。
 [p]
 [qlie tag="format" arg="clear:def"]
@@ -309,7 +367,9 @@
 [layopt layer=8 page=fore visible=false]
 [layopt layer=9 page=fore visible=false]
 [layopt layer=10 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
@@ -319,7 +379,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

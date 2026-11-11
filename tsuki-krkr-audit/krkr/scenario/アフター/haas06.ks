@@ -18,7 +18,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -28,119 +28,139 @@
 [cm]
 [facehide]
 [playbgm storage="data1/音楽/bgm91.ogg"]
-[image layer=0 page=back storage="data2/画像/bg/bg01k.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
 僕は大蔵遊星であると素性を明かしながら、小倉朝日として学院に在籍し続けることを許された。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/ev/miz13a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/miz13a.png"]
 そして、瑞穂は春のコレクションでも結果を残すことになる。春コレはチャリティの意味合いが強くて、作った服をオークションに出して収益を寄付することになった。自分たちが着て良さを競うだけでなく、目は外に向いていく。これからは、顧客を想定して服を作ることが多くなりそうだった。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data12/画像/bg/bg01f.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg01f.png"]
 新しい春が来て、桜が舞い散り始めたころ。僕と瑞穂は空いた時間に作り続けていた服を、皆の前に披露する機会を得た。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data12/画像/ev_after/miz34a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/miz34a.png"]
 冬のクリスマス・コレクション、春のチャリティコレクション。その次に僕と瑞穂が作った三つ目の服は……日舞の衣装、振袖だった。桜屋敷でお花見をすることになって、瑞穂は出し物として日舞を見せることになった。みんな興味があって、どういうものか一度見てみたかったんだという。日陰で見られる場所と、特設の舞台を作る……花之宮家の協力があれば、それはさほど難しいことじゃない。
 [p]
 [voice storage="data12/ボイス/v_lun34074.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ふぅん……ほんとに踊れるんだな、瑞穂。なかなか風流じゃないか」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ふぅん……ほんとに踊れるんだな、瑞穂。なかなか風流じゃないか」
 [p]
 [voice storage="data12/ボイス/v_yat34029.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「ええ……素敵ですね。私もこういう艶姿というのでしょうか、それを身につければ……」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ええ……素敵ですね。私もこういう艶姿というのでしょうか、それを身につければ……」
 [p]
 [voice storage="data12/ボイス/v_sbj34042.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「そんなに焦らなくてもいいんじゃない？　メイド長。モテるために習い事なんて、映画の話みたいだし」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「そんなに焦らなくてもいいんじゃない？　メイド長。モテるために習い事なんて、映画の話みたいだし」
 [p]
 [voice storage="data12/ボイス/v_yat34030.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「私はまだ二十代ですので、全く焦っていません」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「私はまだ二十代ですので、全く焦っていません」
 [p]
 [voice storage="data12/ボイス/v_ufj34043.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「これがジャパニーズ・お着物……重たくて動きにくそうですけれど。瑞穂くらい鍛えていると、全然平気ですのね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「これがジャパニーズ・お着物……重たくて動きにくそうですけれど。瑞穂くらい鍛えていると、全然平気ですのね」
 [p]
 [voice storage="data12/ボイス/v_hok34164.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「お嬢様は物心づく前からお稽古をされていますので、着物は身体の一部なのですよ」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「お嬢様は物心づく前からお稽古をされていますので、着物は身体の一部なのですよ」
 [p]
 [voice storage="data12/ボイス/v_nan34018.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「意外にいい。全員で外に出て花の散り際を眺めるなんて、どうしようもなく面倒で憂鬱だったけど」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「意外にいい。全員で外に出て花の散り際を眺めるなんて、どうしようもなく面倒で憂鬱だったけど」
 [p]
 [voice storage="data12/ボイス/v_min34040.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「たまにはこういうのもいいよねえ。あ、飲み物に花びらが入っちゃった。ほら朝日、風流風流」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たまにはこういうのもいいよねえ。あ、飲み物に花びらが入っちゃった。ほら朝日、風流風流」
 [p]
 [voice storage="data13/ボイス/v_asa34336.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「うん、風流だね……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん、風流だね……」
 [p]
 [voice storage="data12/ボイス/v_min34041.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ああっ、見とれちゃってる……いいけどね。私も教えてもらおうかな、瑞穂に」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ああっ、見とれちゃってる……いいけどね。私も教えてもらおうかな、瑞穂に」
 [p]
 [voice storage="data12/ボイス/v_lun34075.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ああ、それはいいかもな。私もちょっとくらいは、室内で習う運動をしてみたいと思っていたんだ。ほんの少しだけな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ、それはいいかもな。私もちょっとくらいは、室内で習う運動をしてみたいと思っていたんだ。ほんの少しだけな」
 [p]
 [voice storage="data12/ボイス/v_ufj34044.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「いいですわね。身体を動かすことなら、私はルナには負けませんし。デザイン以外で勝負というのも、なかなか面白そうですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「いいですわね。身体を動かすことなら、私はルナには負けませんし。デザイン以外で勝負というのも、なかなか面白そうですわ」
 [p]
 [voice storage="data12/ボイス/v_sbj34043.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「あらあら……美しさを競うっていうの？　そういうことなら、私も黙っていられないわね」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「あらあら……美しさを競うっていうの？　そういうことなら、私も黙っていられないわね」
 [p]
 [voice storage="data12/ボイス/v_hok34165.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「ははは……やっぱりみんな、負けず嫌いだね。瑞穂お嬢様に、良きライバルが多くて何よりだ」北斗さんが言うと、みんなは話すのを一旦やめて、瑞穂の日舞を鑑賞する。ひとつひとつの基本動作が組み合わさり、視線の送り方一つでも、瑞穂がすると胸に響くものがある。――北斗さんはああ言ったけれど、僕は知ってる。みんな負けず嫌いだって言うけれど……それは、彼女だって同じだ。
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「ははは……やっぱりみんな、負けず嫌いだね。瑞穂お嬢様に、良きライバルが多くて何よりだ」北斗さんが言うと、みんなは話すのを一旦やめて、瑞穂の日舞を鑑賞する。ひとつひとつの基本動作が組み合わさり、視線の送り方一つでも、瑞穂がすると胸に響くものがある。――北斗さんはああ言ったけれど、僕は知ってる。みんな負けず嫌いだって言うけれど……それは、彼女だって同じだ。
 [p]
 [cm]
-[image layer=0 page=back storage="data12/画像/ev_after/miz34b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/miz34b.png"]
 ずっと集中していた瑞穂が、僕にウィンクを送る。目を合わせるだけで、彼女の言いたいことがわかる。
 [p]
 [voice storage="data12/ボイス/v_miz34446.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「（遊星さんのことにおいては、私が一番だから……みんなには、負けてあげられない）」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「（遊星さんのことにおいては、私が一番だから……みんなには、負けてあげられない）」
 [p]
 [voice storage="data13/ボイス/v_asa34337.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「（……うん。今日はとても綺麗だよ、瑞穂）」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「（……うん。今日はとても綺麗だよ、瑞穂）」
 [p]
 [voice storage="data12/ボイス/v_miz34447.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「（……今日は？）」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「（……今日は？）」
 [p]
 [voice storage="data13/ボイス/v_asa34338.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「（今日だけじゃなくて、ずっと。瑞穂は、私の……）」どんなことでも出来てしまい、それでいて気取ることなく、いつも自然体でいる彼女。――そして、僕のことをいつでも、誰よりも可愛いと言ってくれる……アイドルだと言ってくれる、そんな彼女こそが。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「（今日だけじゃなくて、ずっと。瑞穂は、私の……）」どんなことでも出来てしまい、それでいて気取ることなく、いつも自然体でいる彼女。――そして、僕のことをいつでも、誰よりも可愛いと言ってくれる……アイドルだと言ってくれる、そんな彼女こそが。
 [p]
 [voice storage="data13/ボイス/v_asa34339.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「（瑞穂が、私のアイドルだから。これからも、そのまま輝いていて）」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「（瑞穂が、私のアイドルだから。これからも、そのまま輝いていて）」
 [p]
 [voice storage="data12/ボイス/v_miz34448.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「（ええ……精一杯頑張る。あなたがよそ見したりしないように……だから、見ていて）」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「（ええ……精一杯頑張る。あなたがよそ見したりしないように……だから、見ていて）」
 [p]
 [voice storage="data12/ボイス/v_miz34449.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「（私、もっと素敵な女性になるから……あなたが選んで良かったと、思ってくれるくらいに）」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「（私、もっと素敵な女性になるから……あなたが選んで良かったと、思ってくれるくらいに）」
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data12/画像/bg/bg01f.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg01f.png"]
 降り注ぐ桜の雨の中で、瑞穂は扇を翻して優雅に舞う。みんなはそれを、もはや言葉もなく見つめ続ける。それは、ある晴れた日のこと。新しい学年の始まりを控えた、穏やかな春の午後。今年はどんなことが起こるだろう。光さす未来に思いを馳せながら、今は散りゆく花を惜しみ、僕らは同じ景色を目に焼き付けていた。
 [p]
 [qlie tag="format" arg="clear:def"]
@@ -163,7 +183,9 @@
 [layopt layer=8 page=fore visible=false]
 [layopt layer=9 page=fore visible=false]
 [layopt layer=10 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
@@ -173,7 +195,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

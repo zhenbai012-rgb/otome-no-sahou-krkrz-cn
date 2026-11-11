@@ -15,7 +15,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -23,50 +23,63 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg07c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 部屋へ戻ってすぐベッドに寝転がった。
 [p]
 [playbgm storage="data1/音楽/bgm00.ogg"]
+[cm]
 お風呂に入って肉体的な疲れは取れた……んだけど、精神的な疲れはプラマイゼロの気がする。湊は悪くないけど、性別を隠すのに気を使ってくたくたになった。これからも、こういうことが何度かあるのかな。自分で選んだ道とは言え、中々にしんどい。それに性別のことばかりに気を使うと、肝心のデザイン画を描く体力が残らない。本来はそっちを頑張らないといけないのに。ルナ様やユルシュール様は毎日描きつづけてると言っていた。今日はどうしよう……くたくたになったし、すぐに寝ようと思っていたけど。二人よりも才能の劣る僕が、たとえ忙しい、疲れたという理由でも休んでいいものだろうか。……やろう。一枚だけでも。残っている気力を搾りだし、がばりと体を起こして机に向かう。背筋を伸ばし、真っ平らな胸を張って気合いを入れた。ん？　真っ平ら？
 [p]
 [stopbgm]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
 [voice storage="data11/ボイス/v_yuu0229.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「あああああああああ！」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「あああああああああ！」
 [p]
 [font size="29:29"]
 [fx kind="effect" motion="振動" value0="300" value1="30" value2="-30" shake="1" shake="1"]
 [faceimg file="大蔵遊星/ASA_F_4_1_15"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
+[cm]
 ブラジャー脱衣所に置いてきた！
 [p]
 [font size="24:24"]
 [playse storage="data5/効果音/se811.ogg" channel="2"]
+[cm]
 もちろん部屋にいるときは普段から外してるし、ブラそのものが見つかっても問題はない。ただ、あのブラには、僕の真っ平らな胸がＣカップまで膨らむほどのパッドが詰めてある。
 [p]
 [stopse channel="1"]
+[cm]
 見栄を張って厚めのブラをしてると思われる対面的な問題は別にいいけど――うん、ちょっと恥ずかしいけど、それよりもあまりに詰めすぎてることが問題だ。疑われる要素は少しでも削りたい。普段の洗濯物は、下っ端なのをいいことに、自分の分はいつも別に干している。他の人に任せなくちゃいけない時は、洗濯物を回収して、後から自分でこっそり洗ってる。
 [p]
 [stopse channel="2"]
+[cm]
 そして新人のもう一つの恩恵として、お風呂に入るのも僕が一番最後。だから普段なら見つかる恐れはないんだけど、今日に限って言えば僕の後で湊が脱衣所を使ってるはずだ。あれから一時間は経過してる。湊の性格上、もし見つけたら僕のところへ報告しに来ると思う……けど、体型的なものを哀れんで、黙って洗濯物の棚へ出してくれてるかもしれない。
 [p]
 [playse storage="data5/効果音/se134a.ogg" channel="1" loop="true"]
+[cm]
 と、とにかく回収しにいかないと――とと、部屋の外へ出るなら、代わりのブラは着けていかなくちゃ。
 [p]
 [voice storage="data11/ボイス/v_yuu0230.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「…………」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_12"]
 [playse storage="data5/効果音/se137.ogg" channel="1"]
+[cm]
 ……とうとう「ブラを着けて」なんて言葉をナチュラルに……考えた。男性として自分の思考回路がおかしくなってる……。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopse channel="1"]
-[image layer=0 page=back storage="data2/画像/bg/bg23c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg23c.png"]
 なかった……。
 [p]
 [cm]
@@ -75,8 +88,12 @@
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg06d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg06d.png"]
 とりあえず無視するわけにもいかないので、湊の部屋を訪ねることにした。洗濯物を出してくれたことへのお礼と、皆には内緒にしてくださいというお願い。
 [p]
 [cm]
@@ -87,129 +104,147 @@
 [playse storage="data5/効果音/se227.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa0565.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「湊様、夜遅くに申し訳ありません。朝日です……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様、夜遅くに申し訳ありません。朝日です……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
+[cm]
 返事がない。もう寝ちゃったのかな。
 [p]
 [playse storage="data5/効果音/se227.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa0566.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「湊様、朝日です……お話ししたいことが……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様、朝日です……お話ししたいことが……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
+[cm]
 やっぱり返事がない。部屋の中に動きがないか、ダメもとでドアに耳を付けて確かめてみた。
 [p]
 [playse storage="data5/効果音/se746.ogg" channel="1" vol="50"]
+[cm]
 あれ？　部屋の中なのに風の音がする？そういえば今日は風が強かった気がする。でもそれなら、窓を開けたまま寝てるのはおかしい。ドア越しにでも聞こえるなら、部屋の中はうるさくて、とても眠れないはずだ。ノブをかちゃりと回してみる。鍵はかかっていなかった。
 [p]
 [playse storage="data5/効果音/se235.ogg" channel="2"]
 [playse storage="data5/効果音/se227.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa0567.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「湊様……よろしいですか？　失礼いたします……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様……よろしいですか？　失礼いたします……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_02"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg09f.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg09f.png"]
 [playse storage="data5/効果音/se234.ogg" channel="1"]
 湊の部屋の中には誰もいなかった。ただし、電気は点きっ放し。そして窓も開きっぱなしだ。
 [p]
 [playbgm storage="data1/音楽/bgm13.ogg"]
+[cm]
 え……なんだろう、この状況は。トイレに行ったとしても、窓を開け放しにする理由がない。いくら湊のわんぱく少女の血が騒いだとしても、屋敷の壁でクライミングはしないと信じたい。てことは、窓を開けた拍子に落としものをした……とか？勝手に部屋に入るのは申し訳ないと思いつつ、開け放しの窓へ近付いてみた。やや大きな声で外に呼びかける。
 [p]
 [voice storage="data11/ボイス/v_asa0568.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「み、湊様ー！　いらっしゃいますか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「み、湊様ー！　いらっしゃいますか？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_10"]
 [stopse channel="1"]
 [stopse channel="2"]
 [voice storage="data1/ボイス/v_min0432.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あれ朝日？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あれ朝日？」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_0_07"]
+[cm]
 返事があった……本当に外で何かしてたんだ。コンビニにでも出かけようとしたのかな？だけど状況は僕が考えていたような甘いものじゃなかった。
 [p]
 [stopbgm]
 [cm]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03c.png"]
 [playbgm storage="data1/音楽/bgm02.ogg"]
 [voice storage="data1/ボイス/v_min0433.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「どしたの？　私の部屋で何してるの？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「どしたの？　私の部屋で何してるの？」
 [p]
 [msgshow]
+[cm]
 …………。どうして外にいるはずの湊が、僕と同じ目線の位置にいるんだろう。
 [p]
 [voice storage="data11/ボイス/v_asa0569.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お話があって湊様の部屋を訪ねたのですが、返事がなかったもので……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お話があって湊様の部屋を訪ねたのですが、返事がなかったもので……」
 [p]
 [cm]
 [voice storage="data1/ボイス/v_min0434.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ、そーなんだ。ごめんね、木登りしてたから」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、そーなんだ。ごめんね、木登りしてたから」
 [p]
 [msgshow]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03a.png"]
 [voice storage="data11/ボイス/v_asa0570.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「木登り……あの、こんな時間に何をしているんですか、湊様……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「木登り……あの、こんな時間に何をしているんですか、湊様……」
 [p]
 [voice storage="data1/ボイス/v_min0435.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「うん。朝日とお風呂場で別れてから、今まで部屋で手紙書いてたんだ。で、疲れたからちょっと休憩しようと思ったわけさ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん。朝日とお風呂場で別れてから、今まで部屋で手紙書いてたんだ。で、疲れたからちょっと休憩しようと思ったわけさ」
 [p]
 [voice storage="data1/ボイス/v_min0436.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「それで窓開けたら、思ったより風が強くて。手紙が飛ばされちゃって、この木に引っかかちゃったんだ。届くような棒もないし、だったら直接取りに行こうと思って」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それで窓開けたら、思ったより風が強くて。手紙が飛ばされちゃって、この木に引っかかちゃったんだ。届くような棒もないし、だったら直接取りに行こうと思って」
 [p]
 [voice storage="data11/ボイス/v_asa0571.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いけません。危険です湊様、今すぐ下りてください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いけません。危険です湊様、今すぐ下りてください」
 [p]
 [voice storage="data1/ボイス/v_min0437.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「へーき、へーき。私、昔から木登り得意なんだ。実家も運送屋だから、ものを取りに行くのも得意だし」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「へーき、へーき。私、昔から木登り得意なんだ。実家も運送屋だから、ものを取りに行くのも得意だし」
 [p]
 [voice storage="data11/ボイス/v_asa0572.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「湊様のクライミング能力とご実家の職種は全く関係ありません。とにかく下りてください、夜に木登りなんて危険です。明日の朝、私たちに言いつけてください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様のクライミング能力とご実家の職種は全く関係ありません。とにかく下りてください、夜に木登りなんて危険です。明日の朝、私たちに言いつけてください」
 [p]
 [voice storage="data1/ボイス/v_min0438.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「や、や、それだけは駄目だから。他の人には絶対任せられないから私がやってるの。それに明日の朝までに雨でも降ったら大変だし」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「や、や、それだけは駄目だから。他の人には絶対任せられないから私がやってるの。それに明日の朝までに雨でも降ったら大変だし」
 [p]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03c.png"]
 [voice storage="data11/ボイス/v_asa0573.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「大変なのは、湊様のお身体に万が一のことがあった場合です。お願いします、下りてください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「大変なのは、湊様のお身体に万が一のことがあった場合です。お願いします、下りてください」
 [p]
 [voice storage="data1/ボイス/v_min0439.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「駄目だってば。朝日だから言えるけど、私が書いたのはゆうちょへの手紙なんだよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「駄目だってば。朝日だから言えるけど、私が書いたのはゆうちょへの手紙なんだよ」
 [p]
 [voice storage="data11/ボイス/v_asa0574.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「えっ？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ？」
 [p]
 [voice storage="data1/ボイス/v_min0440.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「今までは手紙も我慢してたけど、さっき朝日の話を聞いてたら、ゆうちょに私の言葉を伝えたくなっちゃって……朝日は今でもゆうちょに手紙を出してるみたいだし、一緒にお願いできればと思って」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「今までは手紙も我慢してたけど、さっき朝日の話を聞いてたら、ゆうちょに私の言葉を伝えたくなっちゃって……朝日は今でもゆうちょに手紙を出してるみたいだし、一緒にお願いできればと思って」
 [p]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03a.png"]
 [voice storage="data1/ボイス/v_min0441.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「いま思ってる気持ちをそのまま、ありのまま書いたんだ。だからなくしたくないし、他の人にも恥ずかしくて見せられない。もうちょっとで手が届くから止めないで。お願い」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いま思ってる気持ちをそのまま、ありのまま書いたんだ。だからなくしたくないし、他の人にも恥ずかしくて見せられない。もうちょっとで手が届くから止めないで。お願い」
 [p]
 [voice storage="data11/ボイス/v_asa0575.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お願いって……わ、わかりました。とにかく今からそこへ行きます。だから一度下りてください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お願いって……わ、わかりました。とにかく今からそこへ行きます。だから一度下りてください」
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg06d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg06d.png"]
 [layopt layer=11 page=fore visible=false]
 [playse storage="data5/効果音/se235a.ogg" channel="1"]
 [playse storage="data5/効果音/se220.ogg" channel="2"]
@@ -217,32 +252,44 @@
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 しかも湊の意思を尊重すると、他の住人に気付かれたりできないから、大きな音を立てられない。玄関のドアまで、摺り足気味に廊下を走った。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg03d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg03d.png"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data11/ボイス/v_asa0576.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「湊様！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様！」
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg02d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg02d.png"]
 [stopse channel="1"]
 [stopse channel="2"]
 湊が下りてないのは覚悟してた。それでも頭を下げてお願いすればと思ってたけど、僕の考えが甘かった。木の根本からだと、部屋の窓よりも湊の位置が遠い。まだ他の住人を起こさないために遠慮をしているから大声は出せないし、湊は上を向いてるから僕の姿が見えないという悪条件。ここから出来ることは、せいぜい湊が無事に下りてくることを祈るか、万が一の場合に下敷きになることくらいだ。あの木の高さが二階の少し下にあるから５ｍだと仮定して……湊の体重が５０ｋｇ弱だとすれば、受けとめた場合の衝撃は約５００ｋｇ。地面にぶつかれば骨折、最悪の場合は大惨事だ。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data1/ボイス/v_min0442.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「うー、うー……あと少し……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うー、うー……あと少し……」
 [p]
 [cm]
 [msgshow]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03b.png"]
 [fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
 [playse storage="data5/効果音/se022.ogg" channel="1" loop="2"]
@@ -251,60 +298,70 @@
 [playse storage="data5/効果音/se814.ogg" channel="2"]
 [voice storage="data1/ボイス/v_min0443.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ていっ！　りゃっ！　よいしょっ！　あと少し……ちょっと、あとちょっとなのにぃ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ていっ！　りゃっ！　よいしょっ！　あと少し……ちょっと、あとちょっとなのにぃ！」
 [p]
 [fx kind="effect" motion="横揺れ" shake="1" shake="1"]
 [playse storage="data5/効果音/se023.ogg" channel="1" loop="2"]
 [voice storage="data11/ボイス/v_asa0577.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「湊様、お願いですからやめてくださ――」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様、お願いですからやめてくださ――」
 [p]
 [stopse channel="2"]
 [voice storage="data1/ボイス/v_min0444.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あっ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あっ！」
 [p]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03c.png"]
 [fx kind="effect" motion="横揺れ" shake="1" shake="1"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
+[cm]
 湊の手の先がかすり、一枚の便箋が宙へ浮いた。突風に晒されて一度は舞い上がったものの、ひらり、ひらりと落ちてくる。それはまるで運ばれてきたかのように、僕の手元へ落ちてきた。
 [p]
 [voice storage="data11/ボイス/v_asa0578.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ……湊の手紙？　これが？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……湊の手紙？　これが？」
 [p]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_min0445.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「朝日、ナイスキャッチ！　今から下りるね！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日、ナイスキャッチ！　今から下りるね！」
 [p]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03a.png"]
+[cm]
 頭上から安堵の声が降ってきた。その明るさに釣られて、僕も油断したのかもしれない。明らかに失敗だった。
 [p]
 [voice storage="data11/ボイス/v_asa0579.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「僕宛の手紙……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「僕宛の手紙……」
 [p]
 [playse storage="data5/効果音/se622.ogg" channel="1"]
+[cm]
 自分の声は届かないと思っていたこと。あまりに都合よく手の中へ落ちてきたこと。そして湊が自分に対して何を伝えようとしてくれていたのか好奇心が働いたこと。それらが重なって、受けとめた便箋に顔を向けてしまった。最初の一文が目に入る。「ゆうちょにまた会いたい」……。
 [p]
 [voice storage="data1/ボイス/v_min0446.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ！」
 [p]
 [font size="36:36"]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03c.png"]
+[cm]
 頭上から聞こえた、明らかに焦っているとわかる湊の声。彼女は手足を素早く動かして、慌てて樹上から離れようとした。
 [p]
 [font size="24:24"]
 [stopse channel="1"]
 [voice storage="data11/ボイス/v_asa0580.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「えっ？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ？」
 [p]
 [voice storage="data1/ボイス/v_min0447.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「朝日、見ちゃ駄目だってば！　せめて一度、私が内容を確認してから――」喋っている途中で、湊の手は空振りしていた。顔を下へ向けていた彼女は、次に握るべき枝の距離感を間違えて、体のバランスを大きく崩した。
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日、見ちゃ駄目だってば！　せめて一度、私が内容を確認してから――」喋っている途中で、湊の手は空振りしていた。顔を下へ向けていた彼女は、次に握るべき枝の距離感を間違えて、体のバランスを大きく崩した。
 [p]
 [fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
 [playse storage="data5/効果音/se021.ogg" channel="2"]
@@ -313,23 +370,23 @@
 [playse storage="data5/効果音/se625.ogg" channel="1"]
 [voice storage="data1/ボイス/v_min0448.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あっ」手が離れたと気付いた瞬間、僕は落下地点と思われる場所まで走っていた。足を踏ん張って腕を広げ、落下の衝撃に備える。
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あっ」手が離れたと気付いた瞬間、僕は落下地点と思われる場所まで走っていた。足を踏ん張って腕を広げ、落下の衝撃に備える。
 [p]
 [playbgm storage="data1/音楽/bgm33.ogg"]
 [playse storage="data5/効果音/se706a.ogg" channel="2" vol="300"]
 [voice storage="data1/ボイス/v_min0449.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ、ああっ！？　やああああああああ――」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、ああっ！？　やああああああああ――」
 [p]
 [fx kind="effect" motion="振動継続" value1="10" value2="-10" value3="30" shake="1" shake="1"]
 [voice storage="data11/ボイス/v_asa0581.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「湊！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊！」
 [p]
 [playse storage="data5/効果音/se017.ogg" channel="1"]
 [voice storage="data1/ボイス/v_min0450.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「――えっ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「――えっ？」
 [p]
 [cm]
 [cm]
@@ -337,17 +394,27 @@
 [fx kind="effect" motion="def"]
 [stopse channel="1"]
 [stopse channel="2"]
-[image layer=0 page=back storage="data2/画像/bg/bg30c.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg30c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
 [fx kind="effect" motion="振動" value0="500" value1="50" value2="-50" value3="30" shake="1" shake="1"]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [playse storage="data5/効果音/se020.ogg" channel="1"]
 あらかじめ準備が出来ていたからか、湊の手を離した位置が下の方だったからか、両腕の筋肉がちぎれるんじゃないかと勘違いするほどの衝撃と共に――僕は彼女を受けとめることができた。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg30c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
 [stopbgm]
 [stopse channel="1"]
 だけど、受けとめた時に立っていることはできなかった。腕の中に湊を抱えた僕は、尻餅を付くようにして転び、強く下半身を打ってしまった。
@@ -356,183 +423,201 @@
 [playse storage="data5/効果音/se018.ogg" channel="2"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data11/ボイス/v_asa0582.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「いっつぅ……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いっつぅ……」
 [p]
 [cm]
 [msgshow]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min04a.png"]
 痛いけど、お尻をさすることもできない。湊を支える腕を離すわけにはいかなかったからだ。
 [p]
 [stopse channel="2"]
+[cm]
 そうだ、湊！　僕が受けとめたとはいえ、背中や腰に相当のダメージがあったはず。まだ目も閉じたままだ。
 [p]
 [voice storage="data11/ボイス/v_asa0583.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「湊！　湊っ！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊！　湊っ！」
 [p]
 [fx kind="effect" motion="頷き２"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
+[cm]
 体を揺すらないようにして、強く抱きしめる。まさか死……なんてことはないだろうけど、どのくらいの衝撃が彼女を襲ったのかは見当もつかない。
 [p]
 [voice storage="data11/ボイス/v_asa0584.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「湊！　しっかりして！　聞こえる！？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊！　しっかりして！　聞こえる！？」
 [p]
 [fx kind="effect" motion="頷き"]
 [voice storage="data1/ボイス/v_min0451.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「…………」微かに息が漏れた。耳元へ口を近付け、懸命に呼びかける。
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「…………」微かに息が漏れた。耳元へ口を近付け、懸命に呼びかける。
 [p]
 [voice storage="data11/ボイス/v_asa0585.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「目を覚まして……僕が側にいるから……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「目を覚まして……僕が側にいるから……」
 [p]
 [voice storage="data11/ボイス/v_asa0586.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「目を覚ますまで、ずっと側にいてあげるから……お願いだから無事でいて！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「目を覚ますまで、ずっと側にいてあげるから……お願いだから無事でいて！」
 [p]
 [voice storage="data1/ボイス/v_min0452.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ぅ……んっ」呻くような、だけどはっきりとした声が聞こえた。あと少しで意識が戻るかもしれない。まだ痺れの取れない自分の両腕に、言うことを聞いてくれる限りの力を込める。
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ぅ……んっ」呻くような、だけどはっきりとした声が聞こえた。あと少しで意識が戻るかもしれない。まだ痺れの取れない自分の両腕に、言うことを聞いてくれる限りの力を込める。
 [p]
 [voice storage="data11/ボイス/v_asa0587.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「しっかりして湊！　目を覚ますまで側にいるから！　僕の体が動くようになったら、すぐに運んであげるから……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「しっかりして湊！　目を覚ますまで側にいるから！　僕の体が動くようになったら、すぐに運んであげるから……」
 [p]
 [fx kind="effect" motion="頷き"]
 [voice storage="data1/ボイス/v_min0453.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「んっ……ぅ……その、声……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「んっ……ぅ……その、声……」
 [p]
 [voice storage="data11/ボイス/v_asa0588.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あっ……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あっ……」
 [p]
 [voice storage="data11/ボイス/v_asa0589.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「よ、良かった！　意識が戻った！　湊、大丈夫？　何があったのかわかる？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「よ、良かった！　意識が戻った！　湊、大丈夫？　何があったのかわかる？」
 [p]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min04b.png"]
 [stopbgm]
 [voice storage="data1/ボイス/v_min0454.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「何があったって……ゆうちょ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「何があったって……ゆうちょ？」
 [p]
 [msgshow]
 [voice storage="data11/ボイス/v_asa0590.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「え？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？」
 [p]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
+[cm]
 薄く開いた二つの目を見て、一瞬で頭が冷えた。いま湊は……僕のことをなんて呼んだ？
 [p]
 [voice storage="data1/ボイス/v_min0455.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ゆうちょ……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょ……」
 [p]
 [playbgm storage="data1/音楽/bgm40.ogg"]
 [voice storage="data11/ボイス/v_asa0591.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ち、違います、朝日です。湊様、しっかりしてください。ここはお屋敷です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ち、違います、朝日です。湊様、しっかりしてください。ここはお屋敷です」
 [p]
 [voice storage="data1/ボイス/v_min0456.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「うん、お屋敷……それはわかる。でも目の前にいるのは……ゆうちょ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、お屋敷……それはわかる。でも目の前にいるのは……ゆうちょ？」
 [p]
 [stopse channel="1"]
 [voice storage="data11/ボイス/v_asa0592.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「違います、朝日です。湊様は勘違いをされてます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「違います、朝日です。湊様は勘違いをされてます」
 [p]
 [voice storage="data1/ボイス/v_min0457.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「だってさっき、ゆうちょが私のこと呼んでた……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だってさっき、ゆうちょが私のこと呼んでた……」
 [p]
 [cm]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/min02a.png"]
 [fx kind="effect" motion="振動継続" value1="10" value2="-10" shake="1" shake="1"]
 [layopt layer=12 page=fore visible=false]
 [fx kind="effect" motion="def"]
 [voice storage="data1/ボイス/v_min0458.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「思いだした……あの時と、同じ声で、同じことを言ってくれてた……私が小さい頃に木から落ちた時と同じように『目を覚まして』って……『目が覚めるまで、僕がずっと側にいるから』って……」あれ、これは……もしかして、とても良くない状況なんじゃないだろうか。
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「思いだした……あの時と、同じ声で、同じことを言ってくれてた……私が小さい頃に木から落ちた時と同じように『目を覚まして』って……『目が覚めるまで、僕がずっと側にいるから』って……」あれ、これは……もしかして、とても良くない状況なんじゃないだろうか。
 [p]
 [stopbgm]
 [playse storage="data5/効果音/se134a.ogg" channel="1" loop="true"]
+[cm]
 冷や汗が出てきた。今ではしっかりと僕を見る湊の前で、懸命なまでに首を左右に振る。
 [p]
 [voice storage="data11/ボイス/v_asa0593.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「湊様、それは意識を失っていたからです。きっと、夢を見ていたんです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様、それは意識を失っていたからです。きっと、夢を見ていたんです」
 [p]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_min0459.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ううん、途中からしっかり聞こえてた……私を呼んでくれるゆうちょの声……忘れるわけないよ。だって、ずっと、思いだそうとしてた声だもん」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ううん、途中からしっかり聞こえてた……私を呼んでくれるゆうちょの声……忘れるわけないよ。だって、ずっと、思いだそうとしてた声だもん」
 [p]
 [playbgm storage="data1/音楽/bgm33.ogg"]
 [cm]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min04c.png"]
 [voice storage="data1/ボイス/v_min0460.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「朝日の声じゃなかった、ゆうちょの声だった！　普段の朝日と似てるけど全然違う……心から私を心配してくれてる素の声だった！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日の声じゃなかった、ゆうちょの声だった！　普段の朝日と似てるけど全然違う……心から私を心配してくれてる素の声だった！」
 [p]
 [msgshow]
 [voice storage="data11/ボイス/v_asa0594.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「違います……違うんです」一瞬、湊をゆっくりと寝かせて、救急車を呼ぶためにこの場を離れようかと思った。だけど強く打った下半身がまだ痺れていて、こんな時なのに立ちあがることすらできない。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「違います……違うんです」一瞬、湊をゆっくりと寝かせて、救急車を呼ぶためにこの場を離れようかと思った。だけど強く打った下半身がまだ痺れていて、こんな時なのに立ちあがることすらできない。
 [p]
 [voice storage="data1/ボイス/v_min0461.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「だんだん……木から落ちた後の記憶が浮かんできた。目が覚める直前まで、朝日が自分のこと『僕』って言ってた」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だんだん……木から落ちた後の記憶が浮かんできた。目が覚める直前まで、朝日が自分のこと『僕』って言ってた」
 [p]
 [voice storage="data11/ボイス/v_asa0595.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あああ、あのあの、私って昔は男の子に憧れてて、たまに一人称を『僕』って言う癖があるんです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あああ、あのあの、私って昔は男の子に憧れてて、たまに一人称を『僕』って言う癖があるんです」
 [p]
 [voice storage="data1/ボイス/v_min0462.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そんなの今まで聞いたことないよ？　あと私のこと『湊』って呼んでた！　呼びかけてくれた時も、私が木から手を離した瞬間も！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんなの今まで聞いたことないよ？　あと私のこと『湊』って呼んでた！　呼びかけてくれた時も、私が木から手を離した瞬間も！」
 [p]
 [fx kind="effect" motion="縦揺れ" shake="1" shake="1"]
 [voice storage="data11/ボイス/v_asa0596.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「それはその！　緊急事態だったので、思わず呼び捨てにしてしまったと言いますか！　あのっ！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それはその！　緊急事態だったので、思わず呼び捨てにしてしまったと言いますか！　あのっ！」
 [p]
 [playse storage="data5/効果音/se134.ogg" channel="2"]
 [voice storage="data1/ボイス/v_min0463.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あとあと、私に姉妹がいるってことも……姉妹しかいないってことも話した覚えない！　それと更衣室で見たブラ！　まるで真っ平らな胸に着けるためみたいにパッドが詰まってた！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あとあと、私に姉妹がいるってことも……姉妹しかいないってことも話した覚えない！　それと更衣室で見たブラ！　まるで真っ平らな胸に着けるためみたいにパッドが詰まってた！」
 [p]
 [voice storage="data11/ボイス/v_asa0597.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、あの私、胸がないから恥ずかしくて！　それでごまかしてただけなんです！　恥ずかしいですね、あは、あははっ！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あの私、胸がないから恥ずかしくて！　それでごまかしてただけなんです！　恥ずかしいですね、あは、あははっ！」
 [p]
 [playse storage="data5/効果音/se021.ogg" channel="1"]
 [voice storage="data1/ボイス/v_min0464.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「じゃあ今ここで触らせて」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ今ここで触らせて」
 [p]
 [voice storage="data11/ボイス/v_asa0598.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「駄目です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「駄目です」
 [p]
 [fx kind="effect" motion="横衝撃" shake="1" shake="1"]
 [playse storage="data5/効果音/se001.ogg" channel="2"]
+[cm]
 湊の手がにゅっと伸びてきて僕の胸を掴もうとしたから、寸前でぺちりと横に払った。その時、僕は下半身に力が入らず体勢が不安定で、湊も片手を離してしっかり掴まれていなかったから、抱えられていた彼女のバランスが大きく崩れた。
 [p]
 [stopse channel="1"]
 [stopse channel="2"]
 [voice storage="data1/ボイス/v_min0465.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「わ、うわわっ！？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「わ、うわわっ！？」
 [p]
 [fx kind="effect" motion="振動" value0="200" value1="30" value2="-30" shake="1" shake="1"]
+[cm]
 その手が自分の体を支えるために、何かに掴まろうと手近にあるものを握った。具体的に言えば僕のウィッグだ。
 [p]
 [cm]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min04d.png"]
 それなりの強さで固定してあるウィッグだけど、人間一人の重さには耐えきれず、無惨にもずるりと斜め方向へずれた。
 [p]
@@ -542,34 +627,34 @@
 [playse storage="data5/効果音/se134a.ogg" channel="1" loop="true"]
 [voice storage="data11/ボイス/v_yuu0231.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「……あ」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「……あ」
 [p]
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [voice storage="data1/ボイス/v_min0466.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ……」
 [p]
 [fx kind="effect" motion="振動継続" value1="2" value2="-2" value3="10" shake="1" shake="1"]
 [stopse channel="2"]
 [voice storage="data11/ボイス/v_yuu0232.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「ああああ……」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ああああ……」
 [p]
 [voice storage="data1/ボイス/v_min0467.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ああああああああ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ああああああああ！」
 [p]
 [fx kind="effect" motion="振動継続" value1="6" value2="-6" value3="20" shake="1" shake="1"]
 [stopse channel="1"]
 [voice storage="data11/ボイス/v_yuu0233.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「あああああああああああああ！！」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「あああああああああああああ！！」
 [p]
 [font size="27:27"]
 [fx kind="effect" motion="振動継続" value1="10" value2="-10" value3="30" shake="1" shake="1"]
 [voice storage="data1/ボイス/v_min0468.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ああああああああああああああああ――ッッッ！！！！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ああああああああああああああああ――ッッッ！！！！」
 [p]
 [font size="30:30"]
 [cm]
@@ -577,16 +662,18 @@
 [font size="24:24"]
 [fx kind="effect" motion="def"]
 [layopt layer=11 page=fore visible=false]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [stopbgm]
-[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [qlie tag="format" arg="clear:def"]
 [cm]
 [font size="24:24"]
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

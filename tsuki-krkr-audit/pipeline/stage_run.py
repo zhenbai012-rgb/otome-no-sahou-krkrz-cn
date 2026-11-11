@@ -63,14 +63,18 @@ def main():
             shutil.copy2(src, data / "system" / f)
 
     # 5) 入口
-    (scen / "first.ks").write_text(
-        '; TsukiOtome 移植工程入口\n'
-        '[loadplugin module="wuvorbis.dll"]\n'
-        '[call storage="system/qlie_init.ks"]\n'
-        '[call storage="system/macros.ks"]\n'
-
-        '[call storage="scenario/本編/c00_01a.ks" target="*MAIN"]\n',
-        encoding="utf-8")
+    entry = "\n".join([
+        "; TsukiOtome 移植工程入口（原版 UI 皮肤）",
+        '[loadplugin module="wuvorbis.dll"]',
+        '[title name="月に寄りそう乙女の作法"]',
+        "[eval exp='kag.setInnerSize(1280, 720)']",
+        '[call storage="system/qlie_init.ks"]',
+        '[call storage="system/macros.ks"]',
+        '[call storage="scenario/ui_init.ks"]',
+        '[call storage="scenario/本編/c00_01a.ks" target="*MAIN"]',
+        "",
+    ])
+    (scen / "first.ks").write_text(entry, encoding="utf-8")
 
     # KAG3 默认层数太少（character 3 / message 2），立绘要 1~10、bg02~04 用 11~13
     cfg = data / "system" / "Config.tjs"
@@ -102,6 +106,13 @@ def main():
     cl = RUN / "savedata" / "krkr.console.log"
     if cl.exists():
         cl.unlink()
+    # 生成原版 UI 皮肤资源并改写 KAG3 Config.tjs（必须在拷贝模板之后）
+    sys.path.insert(0, str(ROOT / "pipeline"))
+    import build_ui_assets, apply_ui_skin
+    build_ui_assets.main()
+    apply_ui_skin.apply()
+    print("UI 皮肤已应用")
+
     print("装配完成:", RUN)
     for p in sorted(RUN.iterdir()):
         print("  ", p.name)

@@ -13,7 +13,7 @@
 [eval exp='Q.copy(Q, "sys", "\\lk,0")']
 [qlie tag="syssub" name="Avg_Create"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -25,7 +25,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -33,268 +33,338 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg13a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg13a.png"]
 [playbgm storage="data1/音楽/bgm50.ogg"]
 午前中の授業がデッサンだったことは、僕としては非常に助かった。昨日の夜は性別がバレて、今朝も大切な話をしたりして精神的に疲労していた。パターンメーキングのような頭を使う授業よりも、何も考えずに手だけ動かす「ふり」のできる内容の方がいい。少なくとも自分のペースで描けるのは非常にありがたい。自分のペースというより、主人のペースだけど。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data1/ボイス/v_lun0412.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「こういう時に私は朝日を付き人に選んで良かったと思う」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「こういう時に私は朝日を付き人に選んで良かったと思う」
 [p]
 [voice storage="data11/ボイス/v_asa0673.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい？　それは何故でしょう」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい？　それは何故でしょう」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [voice storage="data1/ボイス/v_lun0413.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「顔が描きやすい。整ってるから楽だ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「顔が描きやすい。整ってるから楽だ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_00.png"]
 [voice storage="data11/ボイス/v_asa0674.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「わ、ルナ様に誉めていただきました。嬉しいです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わ、ルナ様に誉めていただきました。嬉しいです」
 [p]
 [faceimg file="朝日/ASA_F_0_0_08"]
 [voice storage="data1/ボイス/v_lun0414.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ただ面白味に欠けることは否めないな。そうだいいことを思いつい――」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ただ面白味に欠けることは否めないな。そうだいいことを思いつい――」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_01.png"]
 [voice storage="data11/ボイス/v_asa0675.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お許しください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お許しください」
 [p]
 [faceimg file="朝日/ASA_F_0_0_13"]
 [voice storage="data1/ボイス/v_lun0415.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「どうして頭を下げる、まだ何も言ってない。それとも君は私が理不尽な要求でもすると思っているのか。頭にきた、身に付けているものを全て脱いで下着を被れ。タイトルは『理不尽な貴婦人は鉄壁の布陣』」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どうして頭を下げる、まだ何も言ってない。それとも君は私が理不尽な要求でもすると思っているのか。頭にきた、身に付けているものを全て脱いで下着を被れ。タイトルは『理不尽な貴婦人は鉄壁の布陣』」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_08.png"]
 [voice storage="data11/ボイス/v_asa0676.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お許しください！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お許しください！」
 [p]
 [faceimg file="朝日/ASA_F_0_0_10"]
 [voice storage="data1/ボイス/v_lun0416.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「今回、先に私を挑発したのは君だ。何もしていないのに突然謝りだされたら私だって戸惑うだろう」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今回、先に私を挑発したのは君だ。何もしていないのに突然謝りだされたら私だって戸惑うだろう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_01.png"]
 [voice storage="data11/ボイス/v_asa0677.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お言葉ですが『いいことを思いついた』と言った時のルナ様の顔は、理不尽な要求をする算段が表情に満ち満ちと出ていました」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お言葉ですが『いいことを思いついた』と言った時のルナ様の顔は、理不尽な要求をする算段が表情に満ち満ちと出ていました」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [voice storage="data1/ボイス/v_lun0417.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「そんなことはない。デッサンに面白味を加えるため、全裸にさせて顔に落書きしようと思いついただけなんだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そんなことはない。デッサンに面白味を加えるため、全裸にさせて顔に落書きしようと思いついただけなんだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_asa0678.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「嫌です。お許しください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「嫌です。お許しください」
 [p]
 [faceimg file="朝日/ASA_F_0_0_13"]
 [voice storage="data1/ボイス/v_lun0418.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「うーん、これ以上のことを求めると理不尽にも程があるしな……仕方ない、どんな面白味を加えるかは、全裸にしてから考えよう」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「うーん、これ以上のことを求めると理不尽にも程があるしな……仕方ない、どんな面白味を加えるかは、全裸にしてから考えよう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_02.png"]
 [voice storage="data11/ボイス/v_asa0679.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「全裸は絶対条件ということですか……そこさえクリアすれば、多少のことは受けいれたいのですが」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「全裸は絶対条件ということですか……そこさえクリアすれば、多少のことは受けいれたいのですが」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [voice storage="data1/ボイス/v_lun0419.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「嫌だ、芸術だ。朝日は『オランピア』という絵画を知っているか？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「嫌だ、芸術だ。朝日は『オランピア』という絵画を知っているか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
 [voice storage="data11/ボイス/v_asa0680.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「エドワード・マネによる名画ですね。全裸です。嫌です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「エドワード・マネによる名画ですね。全裸です。嫌です」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [voice storage="data1/ボイス/v_lun0420.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ではジョルジョーネの『眠れるヴィーナス』は？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ではジョルジョーネの『眠れるヴィーナス』は？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [voice storage="data11/ボイス/v_asa0681.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「全裸です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「全裸です」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [voice storage="data1/ボイス/v_lun0421.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ゴヤの『裸のマハ』？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ゴヤの『裸のマハ』？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data11/ボイス/v_asa0682.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「もうタイトルからして全裸です！　お許しください！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「もうタイトルからして全裸です！　お許しください！」
 [p]
 [faceimg file="朝日/ASA_F_0_0_10"]
 [voice storage="data1/ボイス/v_lun0422.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「うーん、仕方ない。同じゴヤでも『着衣のマハ』で妥協しよう。あのポーズでよろしく頼む」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「うーん、仕方ない。同じゴヤでも『着衣のマハ』で妥協しよう。あのポーズでよろしく頼む」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_06.png"]
+[cm]
 その程度で良ければ喜んでよろしく頼まれます。お礼を言うのに納得はいかなかったけど、僕は仕える立場だから、ありがとうございますと頭を下げた。
 [p]
-[position layer=2 page=fore left=$c_right top=0]
+[layopt layer=2 page=fore left=$c_right top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_00.png"]
 [voice storage="data1/ボイス/v_ufj0285.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あら、楽しそうですわね。あなたたちもゴヤの絵と同じポーズでデッサンするんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら、楽しそうですわね。あなたたちもゴヤの絵と同じポーズでデッサンするんですの？」
 [p]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data11/ボイス/v_asa0683.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「ユルシュール様。『も』ということはサーシャさんも？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ユルシュール様。『も』ということはサーシャさんも？」
 [p]
-[position layer=1 page=fore left=$c_left top=0]
+[layopt layer=1 page=fore left=$c_left top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [faceimg file="朝日/ASA_F_0_0_00"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [voice storage="data1/ボイス/v_ufj0286.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ええ。勝手に『裸のマハ』のポーズを取ろうとするから、困っていたところですの」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ええ。勝手に『裸のマハ』のポーズを取ろうとするから、困っていたところですの」
 [p]
 [voice storage="data11/ボイス/v_asa0684.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、裸の方を選んじゃったんですね……私の方はたったいま拒否したばかりなのですが」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、裸の方を選んじゃったんですね……私の方はたったいま拒否したばかりなのですが」
 [p]
 [faceimg file="朝日/ASA_F_0_0_05"]
 [voice storage="data1/ボイス/v_ufj0287.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「しかも命令されてやっているわけではありませんわよ。サーシャは嫌々ではなく、自ら進んでやろうとしているのですわよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「しかも命令されてやっているわけではありませんわよ。サーシャは嫌々ではなく、自ら進んでやろうとしているのですわよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_03.png"]
+[cm]
 先ほどルナ様が挙げた絵画ですら、最初の二つは局部を隠してるからまだ良心的だった。『裸のマハ』は全てが見えてしまうのですが。
 [p]
 [voice storage="data1/ボイス/v_sbj0035.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ダ美デ像の方がよかった？　それともミュロンの円盤投げの方が美しい？　さあユルシュール様……私を描いて！　他の皆さんも見惚れていいのよ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ダ美デ像の方がよかった？　それともミュロンの円盤投げの方が美しい？　さあユルシュール様……私を描いて！　他の皆さんも見惚れていいのよ」
 [p]
 [layopt layer=3 page=fore visible=false]
 [voice storage="data1/ボイス/v_ufj0288.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「お待ちあそばせ。まだ全てを脱ぐには早いですわ。皆さん、止めるのを手伝ってくださらない？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「お待ちあそばせ。まだ全てを脱ぐには早いですわ。皆さん、止めるのを手伝ってくださらない？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_05.png"]
 [voice storage="data1/ボイス/v_lun0423.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「なぜ止める必要がある。面白いじゃないか、このまま見届けよう」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なぜ止める必要がある。面白いじゃないか、このまま見届けよう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[cm]
 あ……ルナ様の心に火が点いた。興味をそそられてる。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [voice storage="data11/ボイス/v_asa0685.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様、面白いというだけで愉快なポーズをとらせてはいけません。何卒ご理解ください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様、面白いというだけで愉快なポーズをとらせてはいけません。何卒ご理解ください」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [voice storage="data1/ボイス/v_lun0424.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ふうん、朝日はそう思うのか。なあユーシェ、そちらに問題がなければ、私の付き人とモデルを交代しても構わないぞ。サーシャ、せっかくだからもう一つ上の段階へ進む気はないか」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ふうん、朝日はそう思うのか。なあユーシェ、そちらに問題がなければ、私の付き人とモデルを交代しても構わないぞ。サーシャ、せっかくだからもう一つ上の段階へ進む気はないか」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_02.png"]
 [voice storage="data1/ボイス/v_sbj0036.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ひとつ上？　ウフフ、ルナ様ともあろうお方が面白いことを言うのね。ダ美デ像のポーズもキメたことのある私に、これ以上のポージングがあるとでも？　有名彫刻のポーズの大体は制覇しているわよ？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ひとつ上？　ウフフ、ルナ様ともあろうお方が面白いことを言うのね。ダ美デ像のポーズもキメたことのある私に、これ以上のポージングがあるとでも？　有名彫刻のポーズの大体は制覇しているわよ？」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_0_0_03.png"]
 [voice storage="data1/ボイス/v_lun0425.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「しかしさっきから聞いていれば、君の口から出てくるのは西洋美術ばかりじゃないか。エスニック、オリエンタル、東洋美術の美しさを忘れてはいないか？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「しかしさっきから聞いていれば、君の口から出てくるのは西洋美術ばかりじゃないか。エスニック、オリエンタル、東洋美術の美しさを忘れてはいないか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_01.png"]
 [fx kind="effect" motion="フラッシュ点滅" mulcolor="$ffff00"]
 [stopbgm]
 [playse storage="data5/効果音/se744.ogg" channel="1"]
 [voice storage="data1/ボイス/v_sbj0037.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「はッ！？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「はッ！？」
 [p]
-[position layer=3 page=fore left=140 top=0]
+[layopt layer=3 page=fore left=140 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_0_0_03.png"]
 [playse storage="data5/効果音/se132.ogg" channel="2"]
+[cm]
 サーシャさんが口に手を当てて大きな反応を示した。僕たちには見えない「気付き」があったんだと思う。
 [p]
 [voice storage="data1/ボイス/v_lun0426.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「日本の仏像もいいが、タイの寝仏などもエキゾチックな色気に溢れているだろう。君はその道を素通りして、本当に色気を極めたと言えるのか？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「日本の仏像もいいが、タイの寝仏などもエキゾチックな色気に溢れているだろう。君はその道を素通りして、本当に色気を極めたと言えるのか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_09.png"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [stopse channel="1"]
 [stopse channel="2"]
 [voice storage="data1/ボイス/v_sbj0038.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「あ、ああ、ルナ様。私、何かに目覚めてしまいそう……今より高次元の世界へ……私を『高み』へ誘ってちょうだい……」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「あ、ああ、ルナ様。私、何かに目覚めてしまいそう……今より高次元の世界へ……私を『高み』へ誘ってちょうだい……」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_0_0_03.png"]
+[cm]
 サーシャさんは涎を垂らしそうな顔でルナ様の足元へひれ伏した。重大な背信行為にユルシュール様がさぞかし怒ってるだろうと思って様子を見れば、呆れた目付きで二人を眺めているだけだった。
 [p]
 [layopt layer=1 page=fore visible=false]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_02.png"]
 [layopt layer=3 page=fore visible=false]
 [voice storage="data1/ボイス/v_ufj0289.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「サーシャは美の追求を餌にされると理性が保てませんわね……まあいいですわ。後で三日間ポージング禁止の罰を与えておきますわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「サーシャは美の追求を餌にされると理性が保てませんわね……まあいいですわ。後で三日間ポージング禁止の罰を与えておきますわ」
 [p]
 [voice storage="data1/ボイス/v_ufj0290.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「とはいえ、このまま授業を始めないわけにもいきませんわ。朝日、私はあなたを描きますわよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「とはいえ、このまま授業を始めないわけにもいきませんわ。朝日、私はあなたを描きますわよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_03.png"]
 [voice storage="data11/ボイス/v_asa0686.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「えっ？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ？」
 [p]
 [faceimg file="朝日/ASA_F_0_0_16"]
 [cm]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_07.png"]
 [voice storage="data1/ボイス/v_ufj0291.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「なにを不思議そうな顔をしてますの？　サーシャをルナに取られたら、私には朝日しかいませんわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なにを不思議そうな顔をしてますの？　サーシャをルナに取られたら、私には朝日しかいませんわ」
 [p]
-[position layer=2 page=fore left=$center top=0]
+[layopt layer=2 page=fore left=$center top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_07.png"]
 [voice storage="data1/ボイス/v_ufj0292.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「それとも朝日がルナを説得するんですの？　あの二人、かなり盛りあがっていますわよ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「それとも朝日がルナを説得するんですの？　あの二人、かなり盛りあがっていますわよ」
 [p]
-[position layer=2 page=fore left=$center top=0]
+[layopt layer=2 page=fore left=$center top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_01.png"]
+[cm]
 どうしよう。確かにルナ様のモデルを務めるとなれば、疲れるポーズを取らされるのは目に見えてるし……。
 [p]
 [voice storage="data1/ボイス/v_sbj0039.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ルナ様……さあ私を美しくして！　まだ見ぬ新しい境地へ連れていって！」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ルナ様……さあ私を美しくして！　まだ見ぬ新しい境地へ連れていって！」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_15"]
 [voice storage="data1/ボイス/v_lun0427.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「よーし、よし。今から餌をやる。今しばらくはラオコーンのポーズで待つんだぞ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「よーし、よし。今から餌をやる。今しばらくはラオコーンのポーズで待つんだぞ」
 [p]
 [faceimg file="ルナ/LUN_F_0_0_04"]
 [voice storage="data1/ボイス/v_sbj0040.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ハッ、ハッ、ハッ、ハッ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ハッ、ハッ、ハッ、ハッ」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_19"]
 [voice storage="data1/ボイス/v_lun0428.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「授業中にもこうして面白い遊びをしなければな。単調では飽きがくる。サーシャ、君は良いメイドだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「授業中にもこうして面白い遊びをしなければな。単調では飽きがくる。サーシャ、君は良いメイドだ」
 [p]
 [faceimg file="ルナ/LUN_F_0_0_09"]
+[cm]
 むむ。ルナ様のモデルが大変なのはわかってる……だけどデッサンの授業は一日じゃ終わらないから、何週間かはいま決めたペアで組むことになる。ルナ様が他のメイドばかり気に入ってるっていうのも……。
 [p]
 [playse storage="data5/効果音/se131.ogg" channel="1"]
+[cm]
 授業の役に立たないんじゃ、この学院へ通わせてもらうための条件を全うしてないことになる。うーん、どうしよう？
 [p]
 [stopse channel="1"]
@@ -311,7 +381,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

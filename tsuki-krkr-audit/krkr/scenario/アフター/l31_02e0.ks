@@ -18,7 +18,7 @@
 [eval exp='"Scenario\\RootAfter.s"']
 [eval exp='"Scenario\\selectAfter.s"']
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -30,7 +30,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -39,463 +39,647 @@
 [stopse channel="3"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg07c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [voice storage="data12/ボイス/v_min31011.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「新人さん二人が大活躍だって？」受験勉強を終えようと一息ついたところに、ちょうど湊がやってきた。ノートを閉じた直後にドアの音が聞こえた。キリも良かったし、僕は湊と話してから浴室へ向かうことにした。話題は新人二人のこと。
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「新人さん二人が大活躍だって？」受験勉強を終えようと一息ついたところに、ちょうど湊がやってきた。ノートを閉じた直後にドアの音が聞こえた。キリも良かったし、僕は湊と話してから浴室へ向かうことにした。話題は新人二人のこと。
 [p]
 [voice storage="data12/ボイス/v_min31012.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「モミモミもイヨイヨも、二人ともデキる人たちなんだ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「モミモミもイヨイヨも、二人ともデキる人たちなんだ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
+[cm]
 もうあだ名が馴染んでる。
 [p]
 [voice storage="data13/ボイス/v_asa31117.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「樅山さんは話していて服飾の経験ある人だなって伝わってきたし、八十島さんの料理の腕は今日の夕食の味を思いだせばわかるよね？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「樅山さんは話していて服飾の経験ある人だなって伝わってきたし、八十島さんの料理の腕は今日の夕食の味を思いだせばわかるよね？」
 [p]
 [layopt layer=6 page=fore visible=false]
 [voice storage="data12/ボイス/v_min31013.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「え！　今日のロブスターのあれ、ゆうちょが作ったんじゃなかったの！？　あんまり美味しいから、相変わらず料理上手だなーって思ってたよ。イヨイヨだったんだ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え！　今日のロブスターのあれ、ゆうちょが作ったんじゃなかったの！？　あんまり美味しいから、相変わらず料理上手だなーって思ってたよ。イヨイヨだったんだ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
 [voice storage="data12/ボイス/v_min31014.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あれ美味しかったよね～！　ね、七愛？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あれ美味しかったよね～！　ね、七愛？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [voice storage="data12/ボイス/v_nan31001.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「あの化け物が作った料理だったのかよ……ああクソ、あの顔思いだしたら吐き気がしてきた。料理作る人間は身嗜みにも気を付けろっつんだよデカブツ、生まれ持った顔だから死ぬまで見た目は治ンねえけどな屑が」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「あの化け物が作った料理だったのかよ……ああクソ、あの顔思いだしたら吐き気がしてきた。料理作る人間は身嗜みにも気を付けろっつんだよデカブツ、生まれ持った顔だから死ぬまで見た目は治ンねえけどな屑が」
 [p]
 [font size="4:4"]
-[position layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [cm]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_05.png"]
 [voice storage="data12/ボイス/v_min31015.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「こ、こら七愛！　そういう喋り方しちゃ駄目って言ったのに！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「こ、こら七愛！　そういう喋り方しちゃ駄目って言ったのに！」
 [p]
-[position layer=2 page=fore left=$c_left top=0]
+[layopt layer=2 page=fore left=$c_left top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_05.png"]
+[cm]
 名波さんは湊の注意に目を逸らしていた。最近の彼女は僕と湊の前では、割と素の自分を見せている。
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
 [voice storage="data12/ボイス/v_min31016.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あれ？　そういえば二人の部屋は？　ここ、隣に部屋ないよね？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あれ？　そういえば二人の部屋は？　ここ、隣に部屋ないよね？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_07.png"]
 [voice storage="data13/ボイス/v_asa31118.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お屋敷の北側だよ。僕の部屋からぐるっと回って反対側」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お屋敷の北側だよ。僕の部屋からぐるっと回って反対側」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_min31017.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「なるほど……てことは、ここでどれだけいちゃついても、誰にも声は聞こえないわけか」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なるほど……てことは、ここでどれだけいちゃついても、誰にも声は聞こえないわけか」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_09.png"]
 [voice storage="data13/ボイス/v_asa31119.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ルナはそんなことで部屋の割り当てを決めないと思う。というより考えもしてないんじゃないかな」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナはそんなことで部屋の割り当てを決めないと思う。というより考えもしてないんじゃないかな」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 ……考えてないよね？
 [p]
 [voice storage="data12/ボイス/v_min31018.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「で、どう？　仲良くやれそう？　ゆうちょなら誰とでも仲良くできそうだけど」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「で、どう？　仲良くやれそう？　ゆうちょなら誰とでも仲良くできそうだけど」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [voice storage="data13/ボイス/v_asa31120.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん、二人とも素直だから上手くやっていけそうだよ。何故かはわからないけど、僕のことを先輩として慕ってくれてるみたいなんだ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、二人とも素直だから上手くやっていけそうだよ。何故かはわからないけど、僕のことを先輩として慕ってくれてるみたいなんだ」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_min31019.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「何故かって、ゆうちょは周りみんなから慕われてると思うよ？　ユーシェも瑞穂も、もちろん私も。他のメイドさんもそうだよね？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「何故かって、ゆうちょは周りみんなから慕われてると思うよ？　ユーシェも瑞穂も、もちろん私も。他のメイドさんもそうだよね？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [voice storage="data13/ボイス/v_asa31121.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん、それは……謙遜、できなくなっちゃったかも」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、それは……謙遜、できなくなっちゃったかも」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 僕がお屋敷に居られなくなった時に、必要だと言ってくれたのだから。
 [p]
 [voice storage="data12/ボイス/v_nan31002.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「ちっ、愛される側の人間め。『七愛は絶対に人から愛されないことを信じていた』」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「ちっ、愛される側の人間め。『七愛は絶対に人から愛されないことを信じていた』」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [voice storage="data12/ボイス/v_min31020.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「私は七愛のこと好きだよ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私は七愛のこと好きだよ！」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
 [voice storage="data13/ボイス/v_asa31122.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「僕もです。僕の部屋まで来てくれた時はありがとうございました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕もです。僕の部屋まで来てくれた時はありがとうございました」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_nan31003.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「お嬢様にお願いされたことだから……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様にお願いされたことだから……」
 [p]
 [font size="14:14"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
+[cm]
 あの叱咤のような激励は、お願いされただけのひとの口からは出てこないと思うんだけどな。言ったら怒られそうだから言えないけど。
 [p]
 [font size="24:24"]
 [voice storage="data12/ボイス/v_min31021.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「七愛はどう？　仲良くできそう？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「七愛はどう？　仲良くできそう？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [voice storage="data12/ボイス/v_nan31004.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「ルナ様の付き人ですから、仲良くせざるを得ません……まだ好きも嫌いもありませんが、私の目から見ると、あの二人は明るくて前向きで、私とは反対側の人間です……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「ルナ様の付き人ですから、仲良くせざるを得ません……まだ好きも嫌いもありませんが、私の目から見ると、あの二人は明るくて前向きで、私とは反対側の人間です……」
 [p]
 [font size="12:12"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [voice storage="data12/ボイス/v_min31022.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そっか、じゃあ仲良くできそうだ！　人は自分と逆のタイプに憧れるっていうもんね！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そっか、じゃあ仲良くできそうだ！　人は自分と逆のタイプに憧れるっていうもんね！」
 [p]
 [font size="24:24"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
+[cm]
 なるほど。湊に憧れてる名波さんに対しては説得力のありそうな言葉だ。それを認めたくないのか、名波さんは溜息を吐きつつ、横目でちらりと僕を見た。
 [p]
 [voice storage="data12/ボイス/v_nan31005.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「明るくて前向きな者同士、日向で生活していればいい……毎日が楽しそうで良かったじゃねえか」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「明るくて前向きな者同士、日向で生活していればいい……毎日が楽しそうで良かったじゃねえか」
 [p]
 [font size="8:8"]
 [voice storage="data13/ボイス/v_asa31123.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はい。初日としては上出来でした」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。初日としては上出来でした」
 [p]
 [font size="24:24"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_min31023.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「新人さんとの初セッションには問題なしだ。よかったね、ゆうちょ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「新人さんとの初セッションには問題なしだ。よかったね、ゆうちょ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
+[cm]
 湊は自分のことのように微笑んでくれた。その顔を見てると安心できる。
 [p]
 [voice storage="data12/ボイス/v_min31024.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「たださ。でもだけど、ルナの隣をモミモミに取られて、ちょっと寂しいとかは思ってる？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たださ。でもだけど、ルナの隣をモミモミに取られて、ちょっと寂しいとかは思ってる？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
 [voice storage="data13/ボイス/v_asa31124.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ぜんぜん？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ぜんぜん？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_nan31006.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「嘘だ」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「嘘だ」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
 [voice storage="data12/ボイス/v_min31025.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「嘘だね」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「嘘だね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_09.png"]
 [voice storage="data13/ボイス/v_asa31125.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「なんで？　僕が通えなくなるのは当然のことなんだから、寂しくなんてないよ？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「なんで？　僕が通えなくなるのは当然のことなんだから、寂しくなんてないよ？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_nan31007.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「ちっ、面倒くさい……私が湊お嬢様の付き人の任を他の誰かに奪われようものなら、悶え、悶えて、苦しみのあまりに壁を掻き毟り、やがて爪が剥がれた頃に真の発狂を始める……とまで言える」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「ちっ、面倒くさい……私が湊お嬢様の付き人の任を他の誰かに奪われようものなら、悶え、悶えて、苦しみのあまりに壁を掻き毟り、やがて爪が剥がれた頃に真の発狂を始める……とまで言える」
 [p]
 [font size="8:8"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [voice storage="data13/ボイス/v_asa31126.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「でもそれが自分の都合によるものだとすればどうでしょう？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「でもそれが自分の都合によるものだとすればどうでしょう？」
 [p]
 [font size="24:24"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_nan31008.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「だから本人にはぶつけてない……七愛の落ち度もなくそんなことになれば、旦那様の足がふやけるまで舐めまわり、それでも駄目なら、お嬢様のいないところで相手と直談判をしに行く……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「だから本人にはぶつけてない……七愛の落ち度もなくそんなことになれば、旦那様の足がふやけるまで舐めまわり、それでも駄目なら、お嬢様のいないところで相手と直談判をしに行く……」
 [p]
 [font size="12:12"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
 [voice storage="data12/ボイス/v_min31026.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「たーははは！　安心しな！　私も七愛を一番頼りにしてるから、他の付き人を頼むつもりはないね！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「たーははは！　安心しな！　私も七愛を一番頼りにしてるから、他の付き人を頼むつもりはないね！」
 [p]
 [font size="24:24"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [voice storage="data12/ボイス/v_nan31009.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「おおお、お嬢様あああ……ありがたやありがたや。『七愛は感情の諧和と幸福を感じた』。そして『生きようと七愛は思った』」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「おおお、お嬢様あああ……ありがたやありがたや。『七愛は感情の諧和と幸福を感じた』。そして『生きようと七愛は思った』」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
 [voice storage="data12/ボイス/v_nan31010.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「つまりは……事情と感情は別のもの……あなたとルナ様の関係を知っていれば、側を離れたくないはずだなんて、誰が見たってわかること……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「つまりは……事情と感情は別のもの……あなたとルナ様の関係を知っていれば、側を離れたくないはずだなんて、誰が見たってわかること……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
 [voice storage="data12/ボイス/v_nan31011.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「七愛は相手に見透かされるのが大嫌い……内心をテメエ勝手に推測されるくらいなら、疑いようのない事実を告げる……七愛は湊お嬢様の側を誰にも譲りたくない、それが本心」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「七愛は相手に見透かされるのが大嫌い……内心をテメエ勝手に推測されるくらいなら、疑いようのない事実を告げる……七愛は湊お嬢様の側を誰にも譲りたくない、それが本心」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
+[cm]
 強いなあ。名波さんの、周囲の目と相手への気遣いを無視してでも本音を訴えられる心は、本当に強いと思う。
 [p]
 [voice storage="data13/ボイス/v_asa31127.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「……はい、名波さんの仰るとおりかもしれません。僕はたぶん、少し寂しいと思っています」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「……はい、名波さんの仰るとおりかもしれません。僕はたぶん、少し寂しいと思っています」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 湊はほうと頷き、名波さんは勝ち誇ったようにフンと鼻を鳴らした。でも僕の感情を否定するような表情ではなかった。
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_04.png"]
 [voice storage="data13/ボイス/v_asa31128.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ですが、その寂しいという気持ちを表へ出すつもりはありません。僕にも、ルナにも、樅山さんにも、誰にとっても良い結果にならないからです」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ですが、その寂しいという気持ちを表へ出すつもりはありません。僕にも、ルナにも、樅山さんにも、誰にとっても良い結果にならないからです」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 それはもうわかっていることだ。だから僕は全ての本音を晒した。
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
+[cm]
 少し恥ずかしいけど、元から気持ちを隠さない名波さんの前では、友人の前で本音を口にできない自分が滑稽に思える。だから恥ずかしながら、年頃の友人のような告白をした。それは恐らく否定されることはないだろう。社会的に間違っているとは思えないからだ。だけど湊は口端を自虐的に歪めつつ、にやけた顔で首を横に振った。
 [p]
 [voice storage="data12/ボイス/v_min31027.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ゆうちょ、それは違うと思うよ。ゆうちょとモミモミのためなら、ルナの側を離れて寂しい、なんて言わない方がいいかもだけどさ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ゆうちょ、それは違うと思うよ。ゆうちょとモミモミのためなら、ルナの側を離れて寂しい、なんて言わない方がいいかもだけどさ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [voice storage="data12/ボイス/v_min31028.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「でもルナは違うんじゃない？　むしろ言ってあげた方が気持ちは伝わるよ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもルナは違うんじゃない？　むしろ言ってあげた方が気持ちは伝わるよ？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [voice storage="data13/ボイス/v_asa31129.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「雇用主を困らせるだけだよ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「雇用主を困らせるだけだよ」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_min31029.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「やー、そっちじゃなくて。ゆうちょとルナの関係は『雇用者』『被雇用者』だけじゃないよね？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「やー、そっちじゃなくて。ゆうちょとルナの関係は『雇用者』『被雇用者』だけじゃないよね？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
+[cm]
 それは……なんだか湊の前では口に出しづらい言葉だ。遠慮ではなく、照れくさい方の意味で。
 [p]
 [voice storage="data12/ボイス/v_min31030.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「私は側にいられないと寂しいって言われたら嬉しいなあ。きゅんとくる」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私は側にいられないと寂しいって言われたら嬉しいなあ。きゅんとくる」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [voice storage="data12/ボイス/v_nan31012.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「七愛はいつでも湊お嬢様の側に……一時、離れているだけで、胸が締めつけられます……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「七愛はいつでも湊お嬢様の側に……一時、離れているだけで、胸が締めつけられます……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
 [voice storage="data12/ボイス/v_min31031.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ほら、なんか嬉しい」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ほら、なんか嬉しい」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
+[cm]
 湊が名波さんと目を合わせないんだけど、嬉しいのは本当？
 [p]
 [voice storage="data13/ボイス/v_asa31130.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うーん、でもルナも照れ屋なところあるからなあ。けど、そうだね。機会があれば言ってみる」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うーん、でもルナも照れ屋なところあるからなあ。けど、そうだね。機会があれば言ってみる」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_min31032.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「はは、そうすれば本当に寂しくなくなるよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はは、そうすれば本当に寂しくなくなるよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
+[cm]
 なんてことを口にする湊の表情は、ちょっと、やっぱり、ほんの少し寂しそうだった。
 [p]
 [voice storage="data12/ボイス/v_nan31013.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「お嬢様の顔に一欠片とはいえ翳を落としやがって、この鯛の糞を食うプランクトンの周りにゴミが固まったような矮小な存在がァ。やっぱりあの時こいつの頭に鞄を落としておけばよかった」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様の顔に一欠片とはいえ翳を落としやがって、この鯛の糞を食うプランクトンの周りにゴミが固まったような矮小な存在がァ。やっぱりあの時こいつの頭に鞄を落としておけばよかった」
 [p]
 [font size="10:10"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [voice storage="data12/ボイス/v_nan31014.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「いやよく考えたら、今ここにあの時と全く同じ鞄があるじゃねえか。いっそここで脳天に落としてやろうか女男。落とすだけじゃ許さない、頭蓋骨が割れるまで何度も何度も叩いてやる」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「いやよく考えたら、今ここにあの時と全く同じ鞄があるじゃねえか。いっそここで脳天に落としてやろうか女男。落とすだけじゃ許さない、頭蓋骨が割れるまで何度も何度も叩いてやる」
 [p]
 [font size="4:4"]
 [voice storage="data12/ボイス/v_min31033.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「七愛？　ゆうちょに酷いこと言っちゃ駄目だよ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「七愛？　ゆうちょに酷いこと言っちゃ駄目だよ？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_05.png"]
+[cm]
 おふざけの範囲を超えたと思ったのか、湊は厳しめに注意した。
 [p]
 [voice storage="data13/ボイス/v_asa31131.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「あ、悪口は困るけど、喋り方自体はそのままでいいよ。名波さんが僕に素を見せてくれてると思うと嬉しい」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、悪口は困るけど、喋り方自体はそのままでいいよ。名波さんが僕に素を見せてくれてると思うと嬉しい」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_nan31015.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「あァ！？」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「あァ！？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_09.png"]
+[cm]
 名波さんがぎょろりと見開いた目を僕に向けた。殺意のこもった目とはこういうものだ。
 [p]
 [voice storage="data12/ボイス/v_nan31016.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「オォ～イオィオィオィなに勘違いしてんだよこの女男。七愛が大蔵遊星に殺意を抱いてることは、今ではお嬢様に隠してない……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「オォ～イオィオィオィなに勘違いしてんだよこの女男。七愛が大蔵遊星に殺意を抱いてることは、今ではお嬢様に隠してない……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/名波七愛/nan_m_0_0_09.png"]
 [voice storage="data12/ボイス/v_min31034.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「いや隠さなくてもいいけど許してねって言ったよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「いや隠さなくてもいいけど許してねって言ったよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_03.png"]
 [voice storage="data12/ボイス/v_nan31017.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「お嬢様、それだけは……本人が目の前にいないときは我慢できたものの、こんなナイフの届く位置にいられると……七愛はいつでもクチュッとやれる。勘違いしてんじゃねーゾ、ウワァー！」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様、それだけは……本人が目の前にいないときは我慢できたものの、こんなナイフの届く位置にいられると……七愛はいつでもクチュッとやれる。勘違いしてんじゃねーゾ、ウワァー！」
 [p]
 [font size="4:4"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_m_0_0_08.png"]
 [voice storage="data12/ボイス/v_min31035.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「七愛！　ほんと、怒るよ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「七愛！　ほんと、怒るよ！」
 [p]
 [font size="30:30"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_05.png"]
+[cm]
 珍しいといえる語気の強い湊の声は、あの名波さんですら我に返らせた。怖いもの知らずの彼女が身を小さくして縮こまる。
 [p]
 [font size="24:24"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [voice storage="data12/ボイス/v_nan31018.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「申し訳ありません……以後、気を付けます」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「申し訳ありません……以後、気を付けます」
 [p]
 [font size="12:12"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
 [voice storage="data13/ボイス/v_asa31132.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「湊、本当にいいよ。以前は僕の目を見てくれなかった名波さんが、最近は視線を合わせてくれるようになったんだ。すごく嬉しい」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「湊、本当にいいよ。以前は僕の目を見てくれなかった名波さんが、最近は視線を合わせてくれるようになったんだ。すごく嬉しい」
 [p]
 [font size="24:24"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_asa31133.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「だから遠慮して、余計なフィルターをかけるようになって欲しくないんだ。対等な友だちになって欲しい」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「だから遠慮して、余計なフィルターをかけるようになって欲しくないんだ。対等な友だちになって欲しい」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_nan31019.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「友だち！？」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「友だち！？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_09.png"]
 [voice storage="data12/ボイス/v_min31036.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「なれるよね？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「なれるよね？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
 [cm]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 再びの湊の強めな声に、名波さんは首をこくりと縦に動かした。
 [p]
 [voice storage="data12/ボイス/v_nan31020.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「『人間はみんなそうやって相棒を探すもんさ』」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「『人間はみんなそうやって相棒を探すもんさ』」
 [p]
 [font size="4:4"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
+[cm]
 不貞腐れた様子を含みつつ、それでも三島由紀夫の言葉を借りながら彼女は呟いた。
 [p]
 [font size="24:24"]
 [voice storage="data13/ボイス/v_asa31134.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「その調子で樅山さんや八十島さんとも仲良くしてあげてください」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「その調子で樅山さんや八十島さんとも仲良くしてあげてください」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_min31037.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「この調子でいいの？　言っておくけど、クチュッとやれるとか言われて、好意的に受けとめられるのは私とゆうちょくらいだからね？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「この調子でいいの？　言っておくけど、クチュッとやれるとか言われて、好意的に受けとめられるのは私とゆうちょくらいだからね？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [voice storage="data12/ボイス/v_nan31021.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「湊お嬢様は昔からそうだった……七愛が朝に悪し様な口を利こうと、その日の夕方には自分から遊びに誘ってくださった……『お嬢様ほど美しいものは此世にない』」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「湊お嬢様は昔からそうだった……七愛が朝に悪し様な口を利こうと、その日の夕方には自分から遊びに誘ってくださった……『お嬢様ほど美しいものは此世にない』」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_07.png"]
 [voice storage="data12/ボイス/v_min31038.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「それ、ゆうちょもだよ。今だって七愛と友だちになりたいって言ってくれたし」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「それ、ゆうちょもだよ。今だって七愛と友だちになりたいって言ってくれたし」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [voice storage="data12/ボイス/v_nan31022.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「それでもッ……それでもこの男だけはッ……！」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「それでもッ……それでもこの男だけはッ……！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [voice storage="data12/ボイス/v_min31039a.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「はあ。仕方ないな、あんま言いたくなかったけど、ゆうちょ聞いて。七愛がこうやって面と向かって怒ったりするのも、ゆうちょくらいなんだよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「はあ。仕方ないな、あんま言いたくなかったけど、ゆうちょ聞いて。七愛がこうやって面と向かって怒ったりするのも、ゆうちょくらいなんだよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_06.png"]
 [voice storage="data13/ボイス/v_asa31135.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「そうなの？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そうなの？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_min31040.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そうだよ。だから敬語じゃなくてもいいのに。てかどして七愛に敬語使うの？　私、あんまり主従がどうとか思わないけど、ゆうちょが使うのはおかしい気がする。だって七愛は普通の言葉なんだよ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そうだよ。だから敬語じゃなくてもいいのに。てかどして七愛に敬語使うの？　私、あんまり主従がどうとか思わないけど、ゆうちょが使うのはおかしい気がする。だって七愛は普通の言葉なんだよ？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [voice storage="data13/ボイス/v_asa31136.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うーん……そこはまだ弁えたいというか、次第に慣れていきたいというか……たぶんルナの前でこの喋り方をしたら名波さんにも被害が及びかねないから、その時は普通に話すけど」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うーん……そこはまだ弁えたいというか、次第に慣れていきたいというか……たぶんルナの前でこの喋り方をしたら名波さんにも被害が及びかねないから、その時は普通に話すけど」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_min31041.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「七愛は怒んないから私と同じ感覚で喋っていいって。ね、七愛も普通の言葉使ってるもんね？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「七愛は怒んないから私と同じ感覚で喋っていいって。ね、七愛も普通の言葉使ってるもんね？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [cm]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_09.png"]
 [voice storage="data12/ボイス/v_nan31023.ogg"]
-[font color="#99ccff"]名波七愛[/font][r]「それは憎しみのあまりです、湊お嬢様ァー！　ウワァー！」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「それは憎しみのあまりです、湊お嬢様ァー！　ウワァー！」
 [p]
 [voice storage="data13/ボイス/v_asa31137.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「わっ、名波さん落ちついて。湊、あんまり騒ぐと、上の階の北斗さんに怒られるかもだよ？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「わっ、名波さん落ちついて。湊、あんまり騒ぐと、上の階の北斗さんに怒られるかもだよ？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 彼女が怒るとメンゴの一言じゃ済まないと思ったのか、湊は名波さんの口を押さえながら廊下へ出た。
 [p]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data12/ボイス/v_min31042.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「じゃあねゆうちょ、また明日の朝」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあねゆうちょ、また明日の朝」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [voice storage="data13/ボイス/v_asa31138.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん、おやすみ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、おやすみ」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [playse storage="data5/効果音/se246.ogg" channel="1"]
+[cm]
 二人とも話し好きだから、いなくなると途端に部屋が静かだ。そろそろお風呂に入ってこようかなー……と思う。ルナはメイドとしての仕事が全て終わったら、自分の部屋へ来いと言った。となると僕の一日の一番好きな時間。お風呂タイムからお掃除まで。本来なら樅山さんと八十島さんに交代で頼むべきことだった。なのに僕はずるいことをした。「男性だから」を理由に、間違いが起こることや、後から入るひとが男性のあとでは嫌がるんじゃないかという話を八千代さんにして、順番を最後にしてもらった。もしかすると、二人も最後のお風呂が良かったのかもしれない。でもゆっくり浸かって最後に掃除。これがどうしても好きなんです。許してください、僕は酷い先輩です。その掃除が済んだら、ルナのもとへ行きたいけど……。僕はパジャマを手に取った。着替えるべきかじっと見つめる。ルナと二人で過ごしたあの二度目の夜……僕は究極の選択を迫られた。恋人関係と主従関係。ルナを好きにするか、ルナから好きにされるか。その選択だ。あの時、僕が選んだのは……？
 [p]
 [stopse channel="1"]
@@ -525,7 +709,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

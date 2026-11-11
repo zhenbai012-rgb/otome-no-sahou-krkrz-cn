@@ -14,7 +14,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -22,220 +22,324 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[position layer=0 page=back left=0 top=180]
-[image layer=0 page=back storage="data2/画像/bg/bg17a.png"]
-[position layer=1 page=fore left=290 top=0]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=0 top=180]
+[image layer=base page=fore storage="data2/画像/bg/bg17a.png"]
+[layopt layer=1 page=fore left=290 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
-[position layer=2 page=fore left=1040 top=0]
+[layopt layer=2 page=fore left=1040 top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_05.png"]
-[position layer=3 page=fore left=790 top=0]
+[layopt layer=3 page=fore left=790 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_0_0_01.png"]
 [playbgm storage="data1/音楽/bgm13.ogg"]
 [voice storage="data1/ボイス/v_lun0328.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「全員、遅い」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「全員、遅い」
 [p]
 [cm]
 [voice storage="data1/ボイス/v_ufj0158.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「あなたが私たちを置いて、単独行動したんですのよ。謝るべきはルナの方ではないかしら？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あなたが私たちを置いて、単独行動したんですのよ。謝るべきはルナの方ではないかしら？」
 [p]
 [voice storage="data1/ボイス/v_hok0017.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「でしたら皆様に黙ってお送りした私に責があります。連絡をするのは主ではなく使用人の務め。大変申し訳ありません」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「でしたら皆様に黙ってお送りした私に責があります。連絡をするのは主ではなく使用人の務め。大変申し訳ありません」
 [p]
-[position layer=4 page=fore left=90 top=0]
+[layopt layer=4 page=fore left=90 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_lun0329.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「北斗、謝るな。どうせ誰がいるかも確かめずに、この女が一人で勝手にずんずん先へ進んでいったんだろう」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「北斗、謝るな。どうせ誰がいるかも確かめずに、この女が一人で勝手にずんずん先へ進んでいったんだろう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_ufj0159.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あなた見てましたの？　どうして知っているんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あなた見てましたの？　どうして知っているんですの？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_07.png"]
 [voice storage="data1/ボイス/v_lun0330.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ほら見ろ、謝り損だ。おいユーシェ、君如きに頭を下げた北斗に謝れ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ほら見ろ、謝り損だ。おいユーシェ、君如きに頭を下げた北斗に謝れ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_08.png"]
 [cm]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_0_05.png"]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
 [voice storage="data1/ボイス/v_ufj0160.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「ですの！？　如きってなんですの！？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですの！？　如きってなんですの！？」
 [p]
 [voice storage="data1/ボイス/v_lun0331.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「北斗は優秀だな。寡黙に淡々と職務をこなし……だが意見を求められるタイミングは見逃さない。駐車場に止まっている自動車が誰の持ち物か予測したり、退屈しない話題を振ってくれた」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「北斗は優秀だな。寡黙に淡々と職務をこなし……だが意見を求められるタイミングは見逃さない。駐車場に止まっている自動車が誰の持ち物か予測したり、退屈しない話題を振ってくれた」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [voice storage="data1/ボイス/v_miz0105.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「はい。自慢の付き人です」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はい。自慢の付き人です」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_0_0_04.png"]
 [voice storage="data1/ボイス/v_hok0018.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「…………」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「…………」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_02.png"]
 [voice storage="data1/ボイス/v_hok0019.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「ルナ様、皆様が揃いましたので、私は瑞穂様の側へ戻ります。またご用の折は、なんなりとお申し付けください」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「ルナ様、皆様が揃いましたので、私は瑞穂様の側へ戻ります。またご用の折は、なんなりとお申し付けください」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [voice storage="data1/ボイス/v_hok0020.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「それと私よりも可愛らしいメイドさんが、寂しそうな目でルナ様を見ていますよ」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「それと私よりも可愛らしいメイドさんが、寂しそうな目でルナ様を見ていますよ」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png"]
 [cm]
-[position layer=4 page=fore left=640 top=0]
+[layopt layer=4 page=fore left=640 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/北斗/hok_s_0_0_04.png" opacity=$00]
 [voice storage="data11/ボイス/v_asa0409.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「えっ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「えっ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_0_0_01.png"]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
+[cm]
 全員の目が一斉にこっちを向いた。僕自身は、話を振られたのが突然だったせいで、付いていけてなかった。
 [p]
 [voice storage="data1/ボイス/v_lun0332.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「あ……もしかして、私の隣を北斗に奪われて寂しかったのか？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あ……もしかして、私の隣を北斗に奪われて寂しかったのか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_09.png"]
 [fx kind="effect" motion="フラッシュ" mulcolor="$cc0000"]
 [playse storage="data5/効果音/se141.ogg" channel="1"]
 [playse storage="data5/効果音/se142.ogg" channel="2"]
+[cm]
 ルナ様から指摘された瞬間、赤くなったと自分でわかるほど顔が熱くなった。え？　え？　なんで？　僕は別に、寂しいとか悔しいだなんて思ってないはずだよ？　だってそもそも本当の使用人じゃないわけだし、ルナ様の隣の座を奪われても、それは当然のことで……。でもどうして胸がもやもやするんだろう。もしかして自分でも気付かない内に「ルナ様から一番頼りにされてるのは僕だ」なんて思っていたんだろうか。
 [p]
 [voice storage="data1/ボイス/v_min0313.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「え、そうなの？　わ、すごい。朝日ってば超従順な純情」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え、そうなの？　わ、すごい。朝日ってば超従順な純情」
 [p]
-[position layer=4 page=fore left=465 top=0]
+[layopt layer=4 page=fore left=465 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_0_0_07.png" opacity=$FF]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_0_1_06.png"]
-[position layer=1 page=fore left=215 top=0]
+[layopt layer=1 page=fore left=215 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [voice storage="data1/ボイス/v_miz0106.ogg"]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ああ……せっかく朝日を私の付き人にできたと喜んでいたけど、ルナが相手では叶わないなんて」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ああ……せっかく朝日を私の付き人にできたと喜んでいたけど、ルナが相手では叶わないなんて」
 [p]
 [cm]
-[position layer=1 page=fore left=140 top=0]
+[layopt layer=1 page=fore left=140 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
-[position layer=2 page=fore left=1140 top=0]
+[layopt layer=2 page=fore left=1140 top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
-[position layer=3 page=fore left=815 top=0]
+[layopt layer=3 page=fore left=815 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_0_1_06.png"]
 [voice storage="data11/ボイス/v_asa0410.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「ちちちがっ、違いますよ？　ちょっぴりその、居場所に困っただけで、あの」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ちちちがっ、違いますよ？　ちょっぴりその、居場所に困っただけで、あの」
 [p]
 [fx kind="effect" motion="横揺れ" mulcolor="$FFFFFF" shake="1" shake="1"]
 [playse storage="data5/効果音/se221.ogg" channel="1"]
 [stopse channel="2"]
 [cm]
-[position layer=1 page=fore left=190 top=0]
+[layopt layer=1 page=fore left=190 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_00.png"]
 [voice storage="data1/ボイス/v_lun0333.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「安心しろ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「安心しろ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_0_0_00.png"]
+[cm]
 言い訳しようとしたら、ルナ様が目の前まで近付いてきた。その手が伸びて僕の頬へ触れる。
 [p]
-[position layer=3 page=fore left=890 top=0]
+[layopt layer=3 page=fore left=890 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_0_1_06.png"]
-[position layer=4 page=fore left=640 top=0]
+[layopt layer=4 page=fore left=640 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_0_0_07.png"]
 [voice storage="data1/ボイス/v_lun0334.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「朝日は私のものだ。自慢のメイドだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日は私のものだ。自慢のメイドだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_l_0_0_04.png"]
 [fx kind="effect" motion="フラッシュ" mulcolor="$cc0000"]
 [playse storage="data5/効果音/se141.ogg" channel="1"]
+[cm]
 やばっ！　鼓動が早くなった！
 [p]
 [font size="29:29"]
 [playse storage="data5/効果音/se142.ogg" channel="2"]
+[cm]
 そそ、そんな。これじゃ他人に仕えることを心から喜びとする、使用人の中の使用人・パーフェクトメイドさんだ。違う違う。僕は大蔵遊星で、小倉朝日じゃないんだ。
 [p]
 [font size="24:24"]
 [playse storage="data5/効果音/se134a.ogg" channel="1" loop="true"]
 [voice storage="data11/ボイス/v_asa0411.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あああの、それは嬉しいのですが、私はそもそも寂しがっていません――」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あああの、それは嬉しいのですが、私はそもそも寂しがっていません――」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_5_0_04.png"]
 [voice storage="data1/ボイス/v_y110003.ogg"]
 [cm]
-[font color="#99ccff"]中年女性＠教員Ａ[/font][r]「あなたたち、もう式が始まるから静かに。特に場所は決まってないから、空いてる席があったらすぐに座りなさい」
+[font size=20 color=0xffffff]【中年女性＠教員Ａ】[/font][r]「あなたたち、もう式が始まるから静かに。特に場所は決まってないから、空いてる席があったらすぐに座りなさい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_02.png"]
 [voice storage="data1/ボイス/v_lun0335.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「私は知らない奴の隣に座りたくない。端を取るから、朝日はその隣に座れ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は知らない奴の隣に座りたくない。端を取るから、朝日はその隣に座れ」
 [p]
-[position layer=1 page=fore left=140 top=0]
+[layopt layer=1 page=fore left=140 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_02.png"]
 [stopse channel="2"]
 [voice storage="data11/ボイス/v_asa0412.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、あのっ、まだ話の途中――」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あのっ、まだ話の途中――」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_5_0_04.png"]
 [stopse channel="1"]
 [cm]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_0_1_04.png"]
 [voice storage="data1/ボイス/v_miz0107.ogg"]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「それなら私は朝日の反対隣に」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「それなら私は朝日の反対隣に」
 [p]
-[position layer=3 page=fore left=465 top=0]
+[layopt layer=3 page=fore left=465 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_0_1_04.png"]
 [voice storage="data1/ボイス/v_hok0021.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「では私は当然、瑞穂様の隣へ」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「では私は当然、瑞穂様の隣へ」
 [p]
 [layopt layer=5 page=fore visible=false]
 [cm]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_00.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_04.png"]
 [voice storage="data1/ボイス/v_min0314.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「じゃあ私その隣――」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ私その隣――」
 [p]
-[position layer=4 page=fore left=815 top=0]
+[layopt layer=4 page=fore left=815 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_04.png"]
+[cm]
 そんな感じで同じ屋敷に住む面子で並んで座ったら、あっという間に席は埋まった。端が取れたルナ様は満足そうにしていた。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_00.png"]
 [voice storage="data11/ボイス/v_asa0413.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「でもあの、私の話が終わってないんです……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でもあの、私の話が終わってないんです……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_5_0_04.png"]
 [voice storage="data1/ボイス/v_lun0336.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「静かにしろ。もし朝日が注意されれば、それは主人の失点。私に恥をかかせる気か」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「静かにしろ。もし朝日が注意されれば、それは主人の失点。私に恥をかかせる気か」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_05.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_0_1_00.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_0_0_00.png"]
+[cm]
 ルナ様の恥になると言われては、黙らざるを得なかった。困ったことに、今はどうしてもミスをしたくない気持ちになっているから。うぅ、誉められたいと思ってる自分をなくしたい。ちらりと隣を窺えば、ルナ様はまっすぐに舞台の上を見つめている。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[cm]
 これ以上言い訳をしようと考えるのは女々しいな……気持ちを切り替えて、入学式に集中しよう。とは言っても、まだ胸が熱い。この火照りを残したまま、静かに行儀よくしているのは大変かもしれない……。今は気持ちを落ちつけることが第一だと思い、心の中で便利な呪文を暗唱した。昔、僕の憧れた人が教えてくれた言葉。着る服一つで世界は変わる。そう、落ちついて……落ちつける。もうすぐ、落ちつける。目を閉じてみると火照りが僅かに冷めはじめた。
 [p]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_bl.png"]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -248,40 +352,49 @@
 [p]
 [voice storage="data1/ボイス/v_y110004.ogg"]
 [cm]
-[font color="#99ccff"]中年女性＠教員Ａ[/font][r]「始めに、学院長告辞及び、理事長からの祝辞をいただきます」学院長……及び理事長！？
+[font size=20 color=0xffffff]【中年女性＠教員Ａ】[/font][r]「始めに、学院長告辞及び、理事長からの祝辞をいただきます」学院長……及び理事長！？
 [p]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
+[cm]
 まだ完全に消えてなかった胸の火照りが、風で煽られたように燃えさかりはじめた。ホールへ着いてから、今の今まで頭から抜けていたけど、ジャンがこの会場へ来ているかもしれないんだ。いや、可能性どころじゃない。理事長と言えば彼のことだ。もうすぐ憧れの人が舞台へ出てくる。雑誌やテレビで何度か顔は見ているけど、生の姿、生の声と接するのは、実に久しぶりだ。興奮しないはずがない。膝を強く握らなければ気持ちを抑えきれないほど、心がざわめき立っていた。
 [p]
 [stopse channel="1"]
+[cm]
 いけない。息が荒くなる。隣のルナ様にバレないよう、目を閉じてなんとか冷静になろうとした。
 [p]
 [voice storage="data1/ボイス/v_sta0088.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー＠声[/font][r]「あー……」あ――き、来た！
+[font size=20 color=0xffffff]【スタンレー＠声】[/font][r]「あー……」あ――き、来た！
 [p]
 [playse storage="data5/効果音/se134a.ogg" channel="1" loop="true"]
+[cm]
 しばらく目を伏せていようとしたのに出来なかった。一際高くなったハウリングの音を聞いて、僕は舞台に意識を奪われた。もう抑えきれない。体中が興奮してる。
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [playse storage="data5/効果音/se608.ogg" channel="2"]
 [stopse channel="1"]
+[cm]
 本物のジャンだ！　ああ、本当に久しぶり――えっ？
 [p]
 [stopbgm]
+[cm]
 壇上に居たのは一人だけじゃなかった。デザイナーとしてだけではなく、モデルも務まりそうなほどバランスの取れた体躯の脇に、僕の知っている人が立っている。
 [p]
 [playbgm storage="data1/音楽/bgm34.ogg"]
+[cm]
 その男性は、ジャンと同じ程の背丈で並び、その細くも逞しい首の上に中性的な容姿を備えている。まるで日本人ではないような……いや、僕の家族ではないような外見をしていた。血は繋がっているはずなのに！僕にデザイナーという希望を与えてくれたのがジャンだとすれば、その希望を叩き壊してどん底へ突きおとした人物が瞳に映る。彼の名は大蔵衣遠――僕の兄だ。
 [p]
 [stopse channel="2"]
+[cm]
 即座に顔を伏せた。見つかったらヤバい。僕がこんなことをしてると知ったら、あの人は容赦なく壇上へ引きずり出して「なんだこいつは、女装している男がいるぞ」と晒し者にする人だ。
 [p]
 [fx kind="effect" motion="縦衝撃" mulcolor="$FFFFFF" shake="1" shake="1"]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
 [cm]
-[position layer=11 page=fore left=0 top=180]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore left=0 top=180]
 [image layer=11 page=fore storage="data2/画像/bg/bg33a.png"]
 [fx kind="effect" motion="振動継続" shake="1" shake="1"]
 [layopt layer=1 page=fore visible=false]
@@ -295,265 +408,375 @@
 [p]
 [voice storage="data1/ボイス/v_sta0089.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「こんにちは、日本人」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「こんにちは、日本人」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[cm]
 どこか不自由な日本語で、ジャンは僕たちへの祝辞を読みはじめた。
 [p]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_sta0090.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「自分で学校作っといてなんだけど、俺さ、人に言葉でもの教えるのって得意じゃなくてね」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「自分で学校作っといてなんだけど、俺さ、人に言葉でもの教えるのって得意じゃなくてね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_sta0091.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「特に日本は十数年離れてたから、言葉もほとんど忘れちゃってるしさ。そんな俺が居ても、まあ意味ないよな」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「特に日本は十数年離れてたから、言葉もほとんど忘れちゃってるしさ。そんな俺が居ても、まあ意味ないよな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_sta0092.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「だから、うん。日本校は別の奴に任せることにした。彼も忙しい身ではあるんだけど、快く引き受けてくれるって言うからさ」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「だから、うん。日本校は別の奴に任せることにした。彼も忙しい身ではあるんだけど、快く引き受けてくれるって言うからさ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[cm]
 えっ。
 [p]
 [voice storage="data1/ボイス/v_sta0093.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「何かよほど面白そうなデザインがあれば、仕事の合間にでも見に来るよ。けっこう期待してるから頑張って」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「何かよほど面白そうなデザインがあれば、仕事の合間にでも見に来るよ。けっこう期待してるから頑張って」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[cm]
 絶望的な宣言だった。僕が憧れた人はこの学校から去り、何よりも恐れている人が学院長に就任する。
 [p]
 [voice storage="data1/ボイス/v_aeo0024.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「スタンレーから紹介を受けた大蔵衣遠だ。いま話した通り、日本校は実質上俺が仕切る。全てを俺のやり方に染める」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「スタンレーから紹介を受けた大蔵衣遠だ。いま話した通り、日本校は実質上俺が仕切る。全てを俺のやり方に染める」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
+[cm]
 ホールの一箇所で、歓声に近い女性の声が上がった。それは追っかけをしているアイドルを道端で見かけた際のものに近い。何故なら兄は、デザイナーとしての実力が世間で認められているだけではなく、その容姿も俳優と間違われるほどに整っている。しかも有数の資産家である大蔵家の出自で、青年実業家でもある。メディアに頻繁に顔を出すわけではないから、知る人ぞ知るという類の人気ではあるけど、熱狂的に信奉している人がいてもおかしくはない。そして、その手の浮ついた好意を向けられることが何よりも嫌いな人だ。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0025.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「いま下品な声をあげた生徒は退学だ。式にも参加しなくていい。今すぐ出て行け凡俗め」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「いま下品な声をあげた生徒は退学だ。式にも参加しなくていい。今すぐ出て行け凡俗め」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0026.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「最初に言っておくと、お前たちは期待されていない。この学院はパリ、ローマ、そしてニューヨークに分校を建てたが、スタンレーは日本校を作るつもりはなかった」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「最初に言っておくと、お前たちは期待されていない。この学院はパリ、ローマ、そしてニューヨークに分校を建てたが、スタンレーは日本校を作るつもりはなかった」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0027.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ここ数年、世界の舞台に著名な日本人デザイナーがほとんど登場していないことを見ればわかるように、この分野において我が国は後進国と化している。スタンレーはもう日本人に興味がない」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ここ数年、世界の舞台に著名な日本人デザイナーがほとんど登場していないことを見ればわかるように、この分野において我が国は後進国と化している。スタンレーはもう日本人に興味がない」
 [p]
 [voice storage="data1/ボイス/v_sta0094.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「そんなこと言ってないよ。けっこう期待してるって言ったじゃん」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「そんなこと言ってないよ。けっこう期待してるって言ったじゃん」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_aeo0028.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「その適当さの方が、どうでもいいと思ってることがよく伝わってくるんだよ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「その適当さの方が、どうでもいいと思ってることがよく伝わってくるんだよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
+[cm]
 兄とジャンはまるで気心の知れた仲のように……いや、事実友人であり、ビジネスパートナーなんだ。兄弟の僕ですら聞いたことのないお兄様の気安い声。あの兄は僕よりも憧れの人と近い場所にいる。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0029.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ああ、本気で期待されてると思っていた生徒は、もう少し社会というものをよく学んだ方がいいぞ。こいつはそんなこと微塵も思ってないからな」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ああ、本気で期待されてると思っていた生徒は、もう少し社会というものをよく学んだ方がいいぞ。こいつはそんなこと微塵も思ってないからな」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0030.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「スタンレーは年に一度も顔を出すつもりはないだろう。ならどうしてこの東京の中でも一等地に、これほどのビルを建てたのか？　その理由の一つは俺が日本人だからだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「スタンレーは年に一度も顔を出すつもりはないだろう。ならどうしてこの東京の中でも一等地に、これほどのビルを建てたのか？　その理由の一つは俺が日本人だからだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0031.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「スタンレーは俺の掛け替えのない親友だが、その関係の理由はお互いに実力を認めあっているからだ。こいつが日本人の中で認めているのは俺だけだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「スタンレーは俺の掛け替えのない親友だが、その関係の理由はお互いに実力を認めあっているからだ。こいつが日本人の中で認めているのは俺だけだ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0032.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「その俺は、自らの生まれたこの国が、服飾の後進国として廃れていくことに悲しみを禁じえない！　だからスタンレーと交渉し、この日本校を創立するための資金の半分を負担した！」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「その俺は、自らの生まれたこの国が、服飾の後進国として廃れていくことに悲しみを禁じえない！　だからスタンレーと交渉し、この日本校を創立するための資金の半分を負担した！」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0033.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「つまり俺には優秀なデザイナーを育てる義務がある！　志の無い人間は必要ない！　ただこの学校を卒業したというブランドネームだけが欲しい輩は、才能ある者に不味い空気を吸わせないため、教室の隅で生きろ！」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「つまり俺には優秀なデザイナーを育てる義務がある！　志の無い人間は必要ない！　ただこの学校を卒業したというブランドネームだけが欲しい輩は、才能ある者に不味い空気を吸わせないため、教室の隅で生きろ！」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0034.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「もっとも教育機関を創るほどの大事業になれば、運用資金獲得のために、付き人の同伴を含めた才能が凡俗な生徒の入学も許可した」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「もっとも教育機関を創るほどの大事業になれば、運用資金獲得のために、付き人の同伴を含めた才能が凡俗な生徒の入学も許可した」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0035.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「だがそれも一年だ。能力のない者は、はっきりとわかる形で区別する。この初年度はあくまで実力を選別するための期間だと思え。来年以降は試験の結果で学ぶ教室を分ける」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だがそれも一年だ。能力のない者は、はっきりとわかる形で区別する。この初年度はあくまで実力を選別するための期間だと思え。来年以降は試験の結果で学ぶ教室を分ける」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_sta0095.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「これを素で言っちゃうイオンは面白いよなあ。でも日本校の皆さん、俺は彼に好きにしていいって言っちゃったから、この方針で頑張ってもらうことになるよ。まあほんと、頑張ってよ。具体的にはどんな感じだっけ？」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「これを素で言っちゃうイオンは面白いよなあ。でも日本校の皆さん、俺は彼に好きにしていいって言っちゃったから、この方針で頑張ってもらうことになるよ。まあほんと、頑張ってよ。具体的にはどんな感じだっけ？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_aeo0036.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「十二月に校内で行うファッションショーが年度末の試験代わりだ。この場で我々を認めさせるだけの作品を提出できた者は、最高の環境での教育を約束しよう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「十二月に校内で行うファッションショーが年度末の試験代わりだ。この場で我々を認めさせるだけの作品を提出できた者は、最高の環境での教育を約束しよう」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0037.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ただしそれとは逆に、見込みなしと判断された者は卒業をするためだけに残り二年間を費やせ。安心しろ、最低限の教育は施そう。その代わり間違っても豚小屋から出て来るな」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ただしそれとは逆に、見込みなしと判断された者は卒業をするためだけに残り二年間を費やせ。安心しろ、最低限の教育は施そう。その代わり間違っても豚小屋から出て来るな」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_sta0096.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「はは、豚小屋だって。君らも笑うところだぞ、これ」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「はは、豚小屋だって。君らも笑うところだぞ、これ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[cm]
 ジャンは笑っていたけど、誰一人声を立てる生徒は居なかった。当たり前だ。みんなどん引いてる。でも僕は、あの兄が真剣なことを心から知っている。彼は通常では考えられないほどの努力をして、実際にこれだけの発言をしても許されるだけの実績と資産を手に入れている。兄は変わっていなかった。そのことが、僕の気持ちをより憂鬱にさせた。そして彼への恐怖と劣等感は、僕の心の中の問題だけではなく、実際に言葉となって襲いかかってきた。
 [p]
 [voice storage="data1/ボイス/v_aeo0038.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「一人、俺の知っている凡俗な屑の話をしよう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「一人、俺の知っている凡俗な屑の話をしよう」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0039.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「俺には弟がいた。俺と同じくデザイナーを目指していた男だが、奴は凡俗で才能がなかった」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「俺には弟がいた。俺と同じくデザイナーを目指していた男だが、奴は凡俗で才能がなかった」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [cm]
-[position layer=11 page=fore left=0 top=90]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore left=0 top=90]
 [image layer=11 page=fore storage="data2/画像/bg/bg33a.png"]
 [fx kind="effect" motion="振動継続" shake="1" shake="1"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="effect" motion="def"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 思考回路が切断されかけた。そのお陰で体の震えは止まったけど、頭の中の色彩が渦を巻いたようにうねり始めて意識が飛びかけた。単純なことならかろうじて理解できる。そう、彼の言う屑でもわかること。兄は僕の話をしているんだ。
 [p]
 [voice storage="data1/ボイス/v_aeo0040.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「才能がない奴が良いものを作りたいなら努力で補うしかない。俺が一枚のデザイン画を描く間に、奴は十枚の量を描くべきだ。俺が寝る間も惜しんで服を縫うのなら、奴は体が動く限りミシンを走らせるべきだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「才能がない奴が良いものを作りたいなら努力で補うしかない。俺が一枚のデザイン画を描く間に、奴は十枚の量を描くべきだ。俺が寝る間も惜しんで服を縫うのなら、奴は体が動く限りミシンを走らせるべきだ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0041.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「だが奴は普通の生活の範囲内でしか努力をしなかった。少なくとも、食事の間は味のことを考え、風呂へ入る間は心を癒し、就寝時は柔らかいベッドの上で微睡んでいた」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だが奴は普通の生活の範囲内でしか努力をしなかった。少なくとも、食事の間は味のことを考え、風呂へ入る間は心を癒し、就寝時は柔らかいベッドの上で微睡んでいた」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0042.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「人生で一度の発想がたったいま生まれたかもしれない。その可能性も考えず、通り一辺倒の口上を並べて、奴は妥協した」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「人生で一度の発想がたったいま生まれたかもしれない。その可能性も考えず、通り一辺倒の口上を並べて、奴は妥協した」
 [p]
 [voice storage="data1/ボイス/v_aeo0043.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「人より優れている作品を生みだしたいのなら無理をしろ！　生活を捨てろ！　何も犠牲にせず秀でた発想を生みだせるのは、世界で数人の天才だけだ！　自分を特別だと思う退屈な日常を捨てろ！」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「人より優れている作品を生みだしたいのなら無理をしろ！　生活を捨てろ！　何も犠牲にせず秀でた発想を生みだせるのは、世界で数人の天才だけだ！　自分を特別だと思う退屈な日常を捨てろ！」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0044.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「それが出来ずに、俺の弟だった男はデザインの道を諦めた。だから俺は奴を屑だと思い見限った」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「それが出来ずに、俺の弟だった男はデザインの道を諦めた。だから俺は奴を屑だと思い見限った」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0045.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「あんな奴は生きているだけで不愉快だが、失敗作だからと言って殺すわけにもいかない。今後、俺の前に一切現れることなく消えてくれれば良いと思う」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「あんな奴は生きているだけで不愉快だが、失敗作だからと言って殺すわけにもいかない。今後、俺の前に一切現れることなく消えてくれれば良いと思う」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [voice storage="data1/ボイス/v_aeo0046.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「君たちはいま話した屑のようにならないで欲しい。彼はいま俺の部屋で家畜のようにして飼っている。反面教師として見ておきたい生徒は言ってくれ。檻の中の動物と同じ程度の役には立つだろう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「君たちはいま話した屑のようにならないで欲しい。彼はいま俺の部屋で家畜のようにして飼っている。反面教師として見ておきたい生徒は言ってくれ。檻の中の動物と同じ程度の役には立つだろう」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
+[cm]
 これは公開処刑だ。この中には大蔵衣遠の弟を見たことがある生徒はいるかもしれない。三つ隣の席に座る湊は、膝の上で揃えた手を震えるほど固く握ってくれていた。
 [p]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 そして死刑囚にも等しい僕自身は、心が挫けて今日一日すら持ちそうにない。今にも涙がこぼれてしまいそうだ。悔しいけど、この場から逃げ出したいほどに苦しい――
 [p]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data1/ボイス/v_lun0337.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「どうした？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どうした？」
 [p]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
 [layopt layer=11 page=fore visible=false]
+[cm]
 手に心地良い圧迫が加わり、ふと我に返った。何かと思って目を向けると、ルナ様が僕の手を握ってくれている。とても、温かい。
 [p]
+[cm]
 僕の主人は、僕と同じ角度まで顔を俯かせ、小声で囁いてくれた。
 [p]
 [playbgm storage="data1/音楽/bgm01.ogg"]
 [voice storage="data1/ボイス/v_lun0338.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「舞台上の男はなんだかご大層なことを言っているようだが、あの程度で脅えるな。君の主人は誰だ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「舞台上の男はなんだかご大層なことを言っているようだが、あの程度で脅えるな。君の主人は誰だ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_lun0339.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「才能があれば認めると言ってるんだ。私といれば問題ない。自分を捧げて私に尽くせ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「才能があれば認めると言ってるんだ。私といれば問題ない。自分を捧げて私に尽くせ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[cm]
 かろうじて聞きとれる音量と速さで、ルナ様の言葉は僕の心をこの場へ繋ぎとめてくれた。驚いた顔をした僕が隣を見たとき、ルナ様はもう顔を舞台へ向けていた。しっかりと正面を見据える自分の主人を見ていると、不思議と不安が消えていく。
 [p]
 [layopt layer=1 page=fore visible=false]
+[cm]
 あれほど怖かった兄の声よりも、ルナ様が口にしてくれた言葉が勝った。自分の中に小倉朝日としての意識が戻っていく。そうだ。せっかく女装しているのだから、いっそ生まれ変わった気持ちになろう。お兄様に処刑されたのなら、むしろ好都合だ。今の僕は彼のいう屑の弟じゃない。憧れの人が言っていた。着る服ひとつで世界は変わる。ルナ様の隣にいる僕は、小倉朝日だ。
 [p]
 [playbgm storage="data1/音楽/bgm00.ogg"]
+[cm]
 ルナ様の手を握りかえす。二人の間に、僅かな温かみが加わった気がした。この温かみは頼もしい。これは世間でいう、勇気ってやつだ。勇気さえあれば顔を伏せる必要もない。映像も言葉もある世界へ戻ってきたときには、舞台上のジャンが大蔵遊星のフォローをしてくれていた。
 [p]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [voice storage="data1/ボイス/v_sta0097.ogg"]
-[font color="#99ccff"]スタンレー[/font][r]「はは、怖いなイオンは。大げさだよ、彼はそれなりに普通の良い子だったと思うよ」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「はは、怖いなイオンは。大げさだよ、彼はそれなりに普通の良い子だったと思うよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
+[cm]
 あ……ジャンが僕のことを覚えてくれている？兄の声に絶望していたら、こんな大切なことを聞きのがすところだった。ルナ様には感謝しなくちゃいけない。もう大丈夫、完全に立ちなおった。頼もしい人と憧れの人は僕と同じ世界の中にいる。
 [p]
 [voice storage="data1/ボイス/v_sta0098.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「――ただまあ、普通の良い子なら普通の学校へ通った方がいいのは確かかな」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「――ただまあ、普通の良い子なら普通の学校へ通った方がいいのは確かかな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_sta0099.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「イオンは忙しい奴だし、半年に一度くらいしか学校へは来られないだろうけど、俺と違って恐ろしいほど真面目なんだ。学院長になった以上、作品には全て目を通すだろうね」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「イオンは忙しい奴だし、半年に一度くらいしか学校へは来られないだろうけど、俺と違って恐ろしいほど真面目なんだ。学院長になった以上、作品には全て目を通すだろうね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_sta0100.ogg"]
 [cm]
-[font color="#99ccff"]スタンレー[/font][r]「優しい言葉なんてのは期待できないと思うよ。ま、そこんとこ他の先生方はどう思ってるのか知らないけど、適当に上手いことやってよ。俺いまから、えーとアルゼンチン行くんだ。じゃ、また来年」
+[font size=20 color=0xffffff]【スタンレー】[/font][r]「優しい言葉なんてのは期待できないと思うよ。ま、そこんとこ他の先生方はどう思ってるのか知らないけど、適当に上手いことやってよ。俺いまから、えーとアルゼンチン行くんだ。じゃ、また来年」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[cm]
 リハーサルと違う部分があるのか、片手を上げて帰っていくジャンを見て、司会の教員は数秒ほどぽかんとしていた。
 [p]
 [layopt layer=1 page=fore visible=false]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
+[cm]
 やがて彼を追うように兄が壇上から姿を消し、そこでようやく式は進行を始めた。
 [p]
 [layopt layer=2 page=fore visible=false]
+[cm]
 空白の間があったとはいえ、司会を務める教員を責めようという人は誰もいないだろう。何しろ彼女は回復が早い方だった。まだ生徒の半分以上が、非常識な理事長と学院長の挨拶に目を丸くしたままだったからだ。
 [p]
 [cm]
 [stopbgm]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="motion/シャッター縦"]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [faceimg file="none"]
 ; engine include skipped: AVG/footer.s

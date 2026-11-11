@@ -20,7 +20,7 @@
 [endif]
 [if exp="Q.AVG_SceneOnSkip==1"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -28,7 +28,9 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [msgshow]
-[image layer=0 page=back storage="data12/画像/bg/bg57cs.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg57cs.png"]
 [layopt layer=1 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [playse storage="data5/効果音/se717.ogg" channel="1" vol="0" loop="infinity" time="1200"]
@@ -36,119 +38,152 @@
 [endif]
 [eval exp="0"]
 [voice storage="data13/ボイス/v_asa31704.ogg"]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ルナ、ごめん」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ、ごめん」
 [p]
 [layopt layer=6 page=fore visible=false]
 [stopbgm]
+[cm]
 僕は謝った。こんなことをすれば彼女は喜ばないとわかっているからだ。
 [p]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se401.ogg" channel="1"]
+[cm]
 だけどこのままにはしておけない。驚いた顔のルナに止められるまでもなく、僕は車外へ出て、桜小路本家のメイドの前に立った。
 [p]
 [voice storage="data13/ボイス/v_y3531001.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「な、なんでしょうか。私はただ、主人より仰せつかったことを申し上げただけです」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「な、なんでしょうか。私はただ、主人より仰せつかったことを申し上げただけです」
 [p]
 [voice storage="data13/ボイス/v_asa31705.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「聞いていました。ですが私は今の話を承服できません。すぐに門を開いて、私たちを通してください」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「聞いていました。ですが私は今の話を承服できません。すぐに門を開いて、私たちを通してください」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [playbgm storage="data12/音楽/bgm36.ogg"]
 [stopse channel="1"]
 [voice storage="data13/ボイス/v_y3531002.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「主人の命がなければできません」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「主人の命がなければできません」
 [p]
 [voice storage="data13/ボイス/v_asa31706.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「私は大蔵家次男、遊星です。あなたが逆らうのならば、私が大蔵家の力を使ってできる最大限の報復をあなた自身の身柄において覚悟してください」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「私は大蔵家次男、遊星です。あなたが逆らうのならば、私が大蔵家の力を使ってできる最大限の報復をあなた自身の身柄において覚悟してください」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_y3531003.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「そ、そんな理不尽な話がありますか！　一体どういうつもりで……脅迫じゃないですか！　それでも大蔵家の人間なのですか？」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「そ、そんな理不尽な話がありますか！　一体どういうつもりで……脅迫じゃないですか！　それでも大蔵家の人間なのですか？」
 [p]
 [voice storage="data13/ボイス/v_asa31707.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「私はいま本気で怒っています。この後で多くの人に頭を下げることになっても、目の前のことが許せないと考えています」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「私はいま本気で怒っています。この後で多くの人に頭を下げることになっても、目の前のことが許せないと考えています」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_asa31708.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「それを受け止めるだけの覚悟があなたにありますか」一歩詰め寄ると、目の前のメイドはごくりと唾を飲んだ。それでも後に下がらないのは、それなりに肝が据わっているのか。
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それを受け止めるだけの覚悟があなたにありますか」一歩詰め寄ると、目の前のメイドはごくりと唾を飲んだ。それでも後に下がらないのは、それなりに肝が据わっているのか。
 [p]
 [voice storage="data13/ボイス/v_y3531004.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「で、では主人に確認してきます。それまでお待ちください」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「で、では主人に確認してきます。それまでお待ちください」
 [p]
 [voice storage="data13/ボイス/v_asa31709.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「その時間は充分に待ちました。今すぐ入れて欲しいと言っています」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「その時間は充分に待ちました。今すぐ入れて欲しいと言っています」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_y3531005.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「それはできません。この家に仕える人間として、主人の命もなく、門を開けることだけはできません」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「それはできません。この家に仕える人間として、主人の命もなく、門を開けることだけはできません」
 [p]
 [voice storage="data13/ボイス/v_asa31710.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「では名前を教えてください。嘘をついても、山吹メイド長がいるのだから後でわかることです。その名前は忘れません」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「では名前を教えてください。嘘をついても、山吹メイド長がいるのだから後でわかることです。その名前は忘れません」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「…………」彼女はやがて、観念したようかのように警備員の下へ行って何事かを告げた。
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「…………」彼女はやがて、観念したようかのように警備員の下へ行って何事かを告げた。
 [p]
 [stopbgm]
 [playse storage="data12/効果音/se239.ogg" channel="1"]
-[image layer=0 page=back storage="data12/画像/bg/bg57fs.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg57fs.png"]
+[cm]
 すぐに自動で門が開いた。かわいそうな被害者のメイドには、後で正式な謝罪をすることを告げて、僕たちが乗ってきた車の、自分が降りた側とは反対のドアへ回った。
 [p]
 [voice storage="data13/ボイス/v_asa31711.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ルナ、開いたよ。行こう」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ、開いたよ。行こう」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31575.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「君は怒ると意外にも大人気ない真似をするな……まるであの義兄みたいだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君は怒ると意外にも大人気ない真似をするな……まるであの義兄みたいだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [playbgm storage="data1/音楽/bgm01.ogg"]
 [voice storage="data13/ボイス/v_asa31712.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「お兄様ほど迫力もないし、威圧感も足りないよ。身長だって僕の方が低いし」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お兄様ほど迫力もないし、威圧感も足りないよ。身長だって僕の方が低いし」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31576.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「私はもう、君を怒らせたりはできないな。ああ怖い怖い」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私はもう、君を怒らせたりはできないな。ああ怖い怖い」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data13/ボイス/v_asa31713.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「え？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「え？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 それまで少し責めるような口調だったにも関わらず、急にルナはおどけた声を出して車を降りた。そして僕の前に立って、気持ちの良い笑顔を見せてくれた。
 [p]
 [voice storage="data12/ボイス/v_lun31577.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「だけど大変に気分がいい。少なからずすっきりした」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だけど大変に気分がいい。少なからずすっきりした」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data12/ボイス/v_lun31578.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ここまで来たら君に身体を預ける。日和見主義な私に代わって、好きなようにやってくれ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ここまで来たら君に身体を預ける。日和見主義な私に代わって、好きなようにやってくれ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data13/ボイス/v_asa31714.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん。行こう！」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん。行こう！」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [layopt layer=1 page=fore visible=false]
+[cm]
 屋敷の中へ入っていく僕たちを八千代さんは微笑ましそうに眺めてくれていた。もし迷惑が掛かったらごめんなさい。後から死ぬほどごめんなさいします。左手でルナの手を握り、右手はスマホを使いながら会場へ入った。途中でお兄様と連絡を付け、彼に指定される場所へ早足で向かった。
 [p]
 [cm]
@@ -170,7 +205,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

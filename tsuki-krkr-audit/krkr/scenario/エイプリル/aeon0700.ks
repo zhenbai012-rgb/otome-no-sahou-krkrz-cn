@@ -16,354 +16,496 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
 [stopse channel="3"]
-[image layer=0 page=back storage="data2/画像/bg/bg32a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg32a.png"]
 [cm]
 [voice storage="data1/ボイス/v_aeo0058.ogg"]
-[font color="#99ccff"]大蔵衣遠[/font][r]「遊星」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「遊星」
 [p]
 [layopt layer=1 page=fore visible=false]
 [voice storage="＋ap_v_asa0042"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「…………」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「…………」
 [p]
 [layopt layer=2 page=fore visible=false]
 [voice storage="data1/ボイス/v_aeo0059.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「遊星、俺が呼んでいる。返事をしろ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「遊星、俺が呼んでいる。返事をしろ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0042.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「どうぞ、本日の朝食の準備ができました。それから私は朝日です。この名前でお呼びください」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「どうぞ、本日の朝食の準備ができました。それから私は朝日です。この名前でお呼びください」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [playbgm storage="data1/音楽/bgm00.ogg"]
 [voice storage="data1/ボイス/v_aeo0060.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ちっ。まあ名前はいい、それよりも貴様の身体のことだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ちっ。まあ名前はいい、それよりも貴様の身体のことだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data1/ボイス/v_aeo0061.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「脇を確認したが、肌には一片の傷もなかった。手術の後はない。その身体は一切手の加えられていない、生まれたままの状態と思っていいだろう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「脇を確認したが、肌には一片の傷もなかった。手術の後はない。その身体は一切手の加えられていない、生まれたままの状態と思っていいだろう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0043.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「はい……恥ずかしさのあまり、死ぬかと思いました。今後はもうお許しください」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「はい……恥ずかしさのあまり、死ぬかと思いました。今後はもうお許しください」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0062.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「現状は理解した。いまの貴様はたしかに女のようだ。だがしかし、俺は目の前にあるものすべてを、そこにあるというだけで無条件に受けいれるほど愚かではない」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「現状は理解した。いまの貴様はたしかに女のようだ。だがしかし、俺は目の前にあるものすべてを、そこにあるというだけで無条件に受けいれるほど愚かではない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data1/ボイス/v_aeo0063.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「あさ……ちっ、やはり抵抗はあるがやむを得まい。朝日、貴様は『胡蝶の夢』の話を知っているか」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「あさ……ちっ、やはり抵抗はあるがやむを得まい。朝日、貴様は『胡蝶の夢』の話を知っているか」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0044.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「あ……はい。たしか『夢か現かの境は、自己の認識によるものでしかない』という話だったように記憶していますが」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「あ……はい。たしか『夢か現かの境は、自己の認識によるものでしかない』という話だったように記憶していますが」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0064.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふむ、現状の解釈としてはそれで十分だ。そして、なるほどこの世界は『そういうもの』だと俺は認識した」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふむ、現状の解釈としてはそれで十分だ。そして、なるほどこの世界は『そういうもの』だと俺は認識した」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data1/ボイス/v_aeo0065.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「つまり、貴様は俺の弟ではなく妹だという結果、それがこの世界における現実だ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「つまり、貴様は俺の弟ではなく妹だという結果、それがこの世界における現実だ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0045.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「ようやく信じていただけたのですね」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「ようやく信じていただけたのですね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0066.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふン、どうやら忌々しいことに、これ以上否定していても事態は変わらんようだからな。理由は分からんが、なぜか俺の大脳皮質はいま『そういうもの』と誤認しているのだろうよ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふン、どうやら忌々しいことに、これ以上否定していても事態は変わらんようだからな。理由は分からんが、なぜか俺の大脳皮質はいま『そういうもの』と誤認しているのだろうよ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data1/ボイス/v_aeo0067.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ならば、いっそ怪我の光明だ。夢を現と認識することで、俺の意識ないし無意識下に新たな構造領域が開かれ、これまでにない発想が生まれるやもしれない。ゆえに、いま俺はこの現実を受けいれよう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ならば、いっそ怪我の光明だ。夢を現と認識することで、俺の意識ないし無意識下に新たな構造領域が開かれ、これまでにない発想が生まれるやもしれない。ゆえに、いま俺はこの現実を受けいれよう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0046.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「それはもしかして、お兄様が今朝方うなされていたことと関係があるのでしょうか」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「それはもしかして、お兄様が今朝方うなされていたことと関係があるのでしょうか」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0068.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「この俺が悪夢ごときに屈服して、その忌むべき空想に呑みこまれたとでも言いたいのか？　そう思うなら思っているがいい」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「この俺が悪夢ごときに屈服して、その忌むべき空想に呑みこまれたとでも言いたいのか？　そう思うなら思っているがいい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data1/ボイス/v_aeo0069.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「だが、貴様の知らぬ世界において、貴様は妹ではなく弟だった。これは事実だ。そしてやつは俺のもとを離れ、他の才能に寄生しておこぼれの夢を啜ろうと企んでいた」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だが、貴様の知らぬ世界において、貴様は妹ではなく弟だった。これは事実だ。そしてやつは俺のもとを離れ、他の才能に寄生しておこぼれの夢を啜ろうと企んでいた」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0047.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「『私は男として育ち、お兄様の側にいることを自ら放棄した』という夢を見た、と考えればよいでしょうか」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「『私は男として育ち、お兄様の側にいることを自ら放棄した』という夢を見た、と考えればよいでしょうか」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0070.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ああ……どちらが夢やら現やら、だがな」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ああ……どちらが夢やら現やら、だがな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0048.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「お兄様がそのように考えていらっしゃることを前提に、今後は接したいと存じます」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「お兄様がそのように考えていらっしゃることを前提に、今後は接したいと存じます」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data11/ボイス/v_asa0049.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「それでは、私の知る衣遠兄様を御説明いたします。衣遠兄様はその才能を活かして企業を起こし、両親のいない私たち三兄妹の年長者として、一家の生活を支えてくださっています」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「それでは、私の知る衣遠兄様を御説明いたします。衣遠兄様はその才能を活かして企業を起こし、両親のいない私たち三兄妹の年長者として、一家の生活を支えてくださっています」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg33a.png"]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=2 page=fore visible=false]
 [voice storage="data1/ボイス/v_aeo0071.ogg"]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ハッ、あの両親がいないだと？　それは随分と都合の良い世界だ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ハッ、あの両親がいないだと？　それは随分と都合の良い世界だ」
 [p]
 [layopt layer=12 page=fore visible=false]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
 [layopt layer=11 page=fore visible=false]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data1/ボイス/v_aeo0072.ogg"]
-[font color="#99ccff"]大蔵衣遠[/font][r]「だがそれならば、貴様たちを粗略に扱う必要もなくなるな。この明晰夢は理にかなっている」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だがそれならば、貴様たちを粗略に扱う必要もなくなるな。この明晰夢は理にかなっている」
 [p]
 [layopt layer=12 page=fore visible=false]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0050.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「明晰夢……とは、たしか、夢の中で『これは夢だ』と自覚している夢……のことでしたか」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「明晰夢……とは、たしか、夢の中で『これは夢だ』と自覚している夢……のことでしたか」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0073.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「うむ。しかし明晰夢については、心理学を学んだ折に少なからずかじったつもりだが──」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「うむ。しかし明晰夢については、心理学を学んだ折に少なからずかじったつもりだが──」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data1/ボイス/v_aeo0074.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「──意識がある状態とは言っても、それは所詮夢だ。あまりに思考を働かせれば大脳が覚醒してしまう、すなわち夢から覚めてしまうはず。今回のようなケースは珍しい……」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「──意識がある状態とは言っても、それは所詮夢だ。あまりに思考を働かせれば大脳が覚醒してしまう、すなわち夢から覚めてしまうはず。今回のようなケースは珍しい……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data1/ボイス/v_aeo0075.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「……いや、それはいい。話の途中だったな。貴様の知る大蔵衣遠の説明を続けろ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「……いや、それはいい。話の途中だったな。貴様の知る大蔵衣遠の説明を続けろ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
-[position layer=11 page=fore left=0 top=540]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore left=0 top=540]
 [image layer=11 page=fore storage="data2/画像/bg/bg12a.png"]
 [layopt layer=2 page=fore visible=false]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data11/ボイス/v_asa0051.ogg"]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「はい。衣遠兄様は企業の経営を行う傍ら、以前より熱望されていた服飾専修機関『フィリア学院』を創設し、同院の学院長として内外から多くの尊敬を集めています」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「はい。衣遠兄様は企業の経営を行う傍ら、以前より熱望されていた服飾専修機関『フィリア学院』を創設し、同院の学院長として内外から多くの尊敬を集めています」
 [p]
 [camera ax="0" ay="0" zoomx="50" zoomy="50" time="10000" move="outquart" texfilter="linear"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [layopt layer=12 page=fore visible=false]
 [voice storage="data11/ボイス/v_asa0052.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「私もそんなお兄様に憧れ、その下で勉強をしたいと我儘を言って受験を許可していただき、昨年合格して、現在はあなたの生徒として学院へ通っています」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「私もそんなお兄様に憧れ、その下で勉強をしたいと我儘を言って受験を許可していただき、昨年合格して、現在はあなたの生徒として学院へ通っています」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [camera ax="0" ay="0" az="0" zoomx="100" zoomy="100" rotz="0" time="0"]
 [cm]
 [layopt layer=11 page=fore visible=false]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data1/ボイス/v_aeo0076.ogg"]
-[font color="#99ccff"]大蔵衣遠[/font][r]「理解した。大体は俺の知っている世界と変わらない。大きく異なるのはふたつ。不肖の子に対する大蔵家の束縛がないこと、そして貴様の性別ぐらいだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「理解した。大体は俺の知っている世界と変わらない。大きく異なるのはふたつ。不肖の子に対する大蔵家の束縛がないこと、そして貴様の性別ぐらいだ」
 [p]
 [layopt layer=12 page=fore visible=false]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data12/ボイス/ap_v_asa0052a.ogg"]
 [cm]
-[font color="#99ccff"]大蔵朝日[/font][r]「…………」
+[font size=20 color=0xffffff]【大蔵朝日】[/font][r]「…………」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0077.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「なんだ？」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「なんだ？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0053.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「いえ……お兄様に男だと思われている自分は、どのような気持ちになるのだろうと想像しておりました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「いえ……お兄様に男だと思われている自分は、どのような気持ちになるのだろうと想像しておりました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data11/ボイス/v_asa0054.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「私の知る衣遠兄様は、厳しさの裏に優しさを隠した、器の大きなお方です。弟であれ妹であれ、きっと変わらぬ愛情を注いでくださることでしょう」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「私の知る衣遠兄様は、厳しさの裏に優しさを隠した、器の大きなお方です。弟であれ妹であれ、きっと変わらぬ愛情を注いでくださることでしょう」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data11/ボイス/v_asa0055.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「ですが、やはり私は今のままが好ましいと思います。兄妹である以上、結果は変わらないのだとしても、いまより自分の気持ちを届けられない姿になるのでは耐えられません」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「ですが、やはり私は今のままが好ましいと思います。兄妹である以上、結果は変わらないのだとしても、いまより自分の気持ちを届けられない姿になるのでは耐えられません」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0078.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふん？　家族の愛情が欲しいということか。確かに、俺の知る貴様もそれを欲していた」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふん？　家族の愛情が欲しいということか。確かに、俺の知る貴様もそれを欲していた」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0056.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「いえ……」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「いえ……」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data11/ボイス/v_asa0057.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「お兄様の知る世界と今の私の認識が、もしも本当に異なるのであれば、何故いっそのこと肉親ではない関係にならなかったのかと……」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「お兄様の知る世界と今の私の認識が、もしも本当に異なるのであれば、何故いっそのこと肉親ではない関係にならなかったのかと……」
 [p]
 [voice storage="data1/ボイス/v_aeo0079.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「クク、やはりそういうことではないか。本心では俺を家族などと呼んで敬愛したくないのであろう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クク、やはりそういうことではないか。本心では俺を家族などと呼んで敬愛したくないのであろう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0058.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「違います。お兄様はそこにばかり考えを巡らせ、べ、別の観点からの想像を怠っておいでです」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「違います。お兄様はそこにばかり考えを巡らせ、べ、別の観点からの想像を怠っておいでです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0080.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「別の観点？」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「別の観点？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0059.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「少し悲しく思います。この話はもうやめても良いでしょうか」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「少し悲しく思います。この話はもうやめても良いでしょうか」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0081.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「いや駄目だ。貴様の言わんとしていることを最後まで説明しろ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「いや駄目だ。貴様の言わんとしていることを最後まで説明しろ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0060.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「今さらになって恥ずかしく思うようになりました。どうか朝食の話題などに変えさせてください」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「今さらになって恥ずかしく思うようになりました。どうか朝食の話題などに変えさせてください」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0082.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「駄目だ。俺が納得をしていない内に話を終わらせるな」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「駄目だ。俺が納得をしていない内に話を終わらせるな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0061.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「ど、どうかお許しください。お兄様も、相手への気持ちを全て晒せと言われては困ると思います」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「ど、どうかお許しください。お兄様も、相手への気持ちを全て晒せと言われては困ると思います」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0083.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふん……たしかに、今の貴様に対する俺の感情は、複雑をきわめる。言語化するには多少厄介だ。わかった、これ以上の追及はするまいよ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふん……たしかに、今の貴様に対する俺の感情は、複雑をきわめる。言語化するには多少厄介だ。わかった、これ以上の追及はするまいよ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0062.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「ありがとうございます、お優しい衣遠兄様。おかわりはいかがでしょうか」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「ありがとうございます、お優しい衣遠兄様。おかわりはいかがでしょうか」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0084.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「盛ってよこせ。俺の知っている貴様も、料理はそこそこできる奴だった」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「盛ってよこせ。俺の知っている貴様も、料理はそこそこできる奴だった」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0063.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「それは誉めていただけたのでしょうか。では、たんと召しあがってください」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「それは誉めていただけたのでしょうか。では、たんと召しあがってください」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0085.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「だからと言ってそこまで盛るな。朝は八分目で充分だ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だからと言ってそこまで盛るな。朝は八分目で充分だ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0064.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「あ……申し訳ありません。嬉しさのあまり、つい、よそいすぎてしまいました。お兄様から何気なく認めていただけるとは思っていなかったもので。ふふ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「あ……申し訳ありません。嬉しさのあまり、つい、よそいすぎてしまいました。お兄様から何気なく認めていただけるとは思っていなかったもので。ふふ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0086.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ちっ、そんな笑い方をするな。まるで女だ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ちっ、そんな笑い方をするな。まるで女だ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data11/ボイス/v_asa0065.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「はい、お兄様の妹です」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「はい、お兄様の妹です」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0087.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふん、世話役としては便利だ。今の段階では俺の妹として認めよう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふん、世話役としては便利だ。今の段階では俺の妹として認めよう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data1/ボイス/v_res0005.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「ほほほ、妹として光栄です」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「ほほほ、妹として光栄です」
 [p]
 [cm]
-[position layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore left=$c_left top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_04.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_aeo0088.ogg"]
-[font color="#99ccff"]大蔵衣遠[/font][r]「黙れ、[ruby text="アヒル"]家鴨[/ruby]の子」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「黙れ、[ruby text="アヒル"]家鴨の子」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[position layer=2 page=fore left=$c_right top=0]
+[layopt layer=2 page=fore left=$c_right top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [voice storage="data1/ボイス/v_res0006.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「何でしょう、この扱いの差。いたのかよ的なツッコミすらもらえないなんて」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「何でしょう、この扱いの差。いたのかよ的なツッコミすらもらえないなんて」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
 [voice storage="data11/ボイス/v_asa0066.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵朝日[/font][r]「お兄様、おかずは足りていますか。[ruby text="ゆうべ"]昨晩[/ruby]のおかずがまだ残っています」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵朝日】[/font][r]「お兄様、おかずは足りていますか。[ruby text="ゆうべ"]昨晩のおかずがまだ残っています」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [cm]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
 [voice storage="data1/ボイス/v_res0007.ogg"]
-[font color="#99ccff"]大蔵りそな[/font][r]「妹、もらいます。肉じゃがください。お肉多め」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「妹、もらいます。肉じゃがください。お肉多め」
 [p]
-[position layer=3 page=fore left=480 top=0]
+[layopt layer=3 page=fore left=480 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
 [voice storage="data1/ボイス/v_aeo0089.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「黙れ、愚かなる家鴨の子。貴様が口にしていい肉じゃがの具は、玉葱のみだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「黙れ、愚かなる家鴨の子。貴様が口にしていい肉じゃがの具は、玉葱のみだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data1/ボイス/v_res0008.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「なるほど。下の妹は、剥いても剥いても中身がないという意味ですね。なんですかこの妹格差」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「なるほど。下の妹は、剥いても剥いても中身がないという意味ですね。なんですかこの妹格差」
 [p]
 [camera ax="-74" ay="24" zoomx="120" zoomy="120" time="500" move="outquart" texfilter="linear"]
 [cm]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/朝日/asa_s_6_1_09.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/大蔵りそな/res_s_0_0_09.png"]
 [cm]
 [fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
@@ -384,7 +526,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

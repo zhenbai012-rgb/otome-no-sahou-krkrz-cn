@@ -21,7 +21,7 @@
 [if exp="Q.AVG_SceneOnSkip==1"]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -30,254 +30,351 @@
 [stopse channel="3"]
 [eval exp="0"]
 [playbgm storage="data1/音楽/bgm00.ogg"]
-[image layer=0 page=back storage="data2/画像/bg/bg07c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [cm]
 [voice storage="data13/ボイス/v_asa31430.ogg"]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「あれ？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あれ？」
 [p]
 [layopt layer=6 page=fore visible=false]
+[cm]
 途中で瑞穂様との約束のために着替えもしたので、桜屋敷への帰宅は少し遅くなった。ただ遅くはなっても、ルナが起きているなら謝りにいかないと――と思っていたら、ベッドの上に彼女からの手紙、それと箱が置いてあった。なんだろう、プレゼント？　とりあえずその箱を開ける前に、ルナからの手紙を読んでみた。あまり怒ってないといいのだけど。
 [p]
 [voice storage="data12/ボイス/v_lun31302.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ＠朝日へ[/font][r]「朝日へ。この筆を取るまで、少しでもこの腕の戦慄きを抑えようと最善は尽くした――が、その努力の甲斐なく、私はいま烈火の如き怒りに打ち震えながらこの手紙を書いている」
+[font size=20 color=0xffffff]【桜小路ルナ＠朝日へ】[/font][r]「朝日へ。この筆を取るまで、少しでもこの腕の戦慄きを抑えようと最善は尽くした――が、その努力の甲斐なく、私はいま烈火の如き怒りに打ち震えながらこの手紙を書いている」
 [p]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
 [playse storage="data5/効果音/se812.ogg" channel="1"]
+[cm]
 めっちゃ怒ってる！
 [p]
 [font size="34:34"]
 [voice storage="data12/ボイス/v_lun31303.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ＠朝日へ[/font][r]「君が実に家族想いで、とりわけ兄妹を大切にしていることは知っている。しかし君は恋人ではなく、私に主従の関係を求めたのではなかっただろうか。これは重大なる背徳行為だと見做している」
+[font size=20 color=0xffffff]【桜小路ルナ＠朝日へ】[/font][r]「君が実に家族想いで、とりわけ兄妹を大切にしていることは知っている。しかし君は恋人ではなく、私に主従の関係を求めたのではなかっただろうか。これは重大なる背徳行為だと見做している」
 [p]
 [font size="24:24"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [playbgm storage="data1/音楽/bgm22.ogg"]
+[cm]
 あわ、あわわわわ……ルナは全然怒りが収まらなかったんだ。優しくて懐の広いひとだけど、それでも今回の件だけはどうしても許せなかったみたいだ。
 [p]
 [stopse channel="1"]
 [voice storage="data12/ボイス/v_lun31304.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ＠朝日へ[/font][r]「本音を言えば、君の裏切りよりも、りそなの行為に対して激しい怒りを覚えている。だがそれは八つ当たりでしかないので、別の機を窺って本人にぶつけるものとする」
+[font size=20 color=0xffffff]【桜小路ルナ＠朝日へ】[/font][r]「本音を言えば、君の裏切りよりも、りそなの行為に対して激しい怒りを覚えている。だがそれは八つ当たりでしかないので、別の機を窺って本人にぶつけるものとする」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
+[cm]
 はい。あれは怒って当然だと思います。というか、りそなが普段は見せない表情をしていたから、あの場ではつい見逃してしまったけど、あとで僕からも注意しておきます。
 [p]
 [voice storage="data12/ボイス/v_lun31305.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ＠朝日へ[/font][r]「しかし私自身、この怒りを君にぶつけようものなら、どのようなことになるか保証ができない（主に君の身体について）」
+[font size=20 color=0xffffff]【桜小路ルナ＠朝日へ】[/font][r]「しかし私自身、この怒りを君にぶつけようものなら、どのようなことになるか保証ができない（主に君の身体について）」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data12/ボイス/v_lun31306.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ＠朝日へ[/font][r]「その箱の中身をよく確かめ、君自身の判断で私の部屋を訪れてもらいたい。日が変わるまで待つ。今日中に来なかった場合は、明日から一週間、湯船禁止だ。シャワーだけで過ごせ」
+[font size=20 color=0xffffff]【桜小路ルナ＠朝日へ】[/font][r]「その箱の中身をよく確かめ、君自身の判断で私の部屋を訪れてもらいたい。日が変わるまで待つ。今日中に来なかった場合は、明日から一週間、湯船禁止だ。シャワーだけで過ごせ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
+[cm]
 ああ、僕の楽しみをよく知ってる……そんな罰がなくても、ルナの部屋へ謝りに行くつもりだったけど。箱の中身ってなんだろう？　何にしてもこれを確かめないと、判断のしようがない。
 [p]
 [voice storage="data13/ボイス/v_asa31431.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「…………」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「…………」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [playse storage="data5/効果音/se826.ogg" channel="1"]
+[cm]
 これは……本気なんだろうか。確かにちょっとキツめのお仕置きが想像できるなあ……痛くはなさそうだけど、恥ずかしい系だ。
 [p]
 [voice storage="data12/ボイス/v_lun31307.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ＠朝日へ[/font][r]「ちなみに『普通じゃ駄目ですか？』という妥協案は一切受けつけない。来るなら最後まで覚悟してくるように」
+[font size=20 color=0xffffff]【桜小路ルナ＠朝日へ】[/font][r]「ちなみに『普通じゃ駄目ですか？』という妥協案は一切受けつけない。来るなら最後まで覚悟してくるように」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
+[cm]
 どうやらルナは本気みたいだ。無茶を聞くのが従者の務めではないけど、自分にも反省すべき点はあるから、箱の中身を抱えて彼女の部屋へ向かうことにした。あ、でもシャワーだけは浴びないと……今日も汗はかいたから。浴室へ向かう前に、メールだけは打っておいた。「シャワーを浴びたいので、３０分後にお伺いします　（’－’ゝ」と……。すぐに返事がきた。いわく「夏服がいい　(ｎ’∀’)η」。ルナは相変わらず僕の夏服が好きだな、と思いつつ、必要な道具を持って浴室へ向かった。
 [p]
 [cm]
 [stopbgm]
-[image layer=0 page=back storage="data2/画像/bg/bg08c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg08c.png"]
 [voice storage="data13/ボイス/v_asa31432.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「お待たせいたしました。遅くなりまして申し訳ありません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お待たせいたしました。遅くなりまして申し訳ありません」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [playbgm storage="data1/音楽/bgm01.ogg"]
 [voice storage="data12/ボイス/v_lun31308.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「おかえり。いや、いいんだ。今は期待感に満ちていて、どんな怒りも私を動じさせることはない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「おかえり。いや、いいんだ。今は期待感に満ちていて、どんな怒りも私を動じさせることはない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
+[cm]
 本当に嬉しそうな顔をしていた。溢れるサドっ気を隠そうともしていない。
 [p]
 [voice storage="data13/ボイス/v_asa31433.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「先に、夕方のことを謝っておこうかと……ルナ様のお気持ちも察せず、従者として失格でした。お許しください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「先に、夕方のことを謝っておこうかと……ルナ様のお気持ちも察せず、従者として失格でした。お許しください」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31309.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ああそうだな。まさか主従の契りを交わした君が、人前とは言え、朝日であることを放棄するとは思わなかった」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああそうだな。まさか主従の契りを交わした君が、人前とは言え、朝日であることを放棄するとは思わなかった」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data13/ボイス/v_asa31434.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「申し訳ありません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありません」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31310.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「謝っているが、今後はどうするんだ？　同じことがあれば、また私の願いは無視するのか？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「謝っているが、今後はどうするんだ？　同じことがあれば、また私の願いは無視するのか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data13/ボイス/v_asa31435.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いいえ、今後はルナ様の望む時に朝日としてお応えいたします。二度とお求めを無視するようなことはいたしません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いいえ、今後はルナ様の望む時に朝日としてお応えいたします。二度とお求めを無視するようなことはいたしません」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31311.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「大変に気分がいい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「大変に気分がいい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
+[cm]
 ルナ様の指が僕の首筋をなぞった。思わず熱い息を漏らしてしまった。
 [p]
 [voice storage="data13/ボイス/v_asa31436.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あの……今日は積極的なのですね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの……今日は積極的なのですね」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31312.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「私は君が困った顔をしていると、どうしようもなく創作意欲が湧いてくるんだ。既に抑えきれないほどの興奮が私を襲っている。こんなにテンションが上がったのはいつ以来だろうか」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は君が困った顔をしていると、どうしようもなく創作意欲が湧いてくるんだ。既に抑えきれないほどの興奮が私を襲っている。こんなにテンションが上がったのはいつ以来だろうか」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data12/ボイス/v_lun31313.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「いくら私でも、理由もなしに私基準のレベル５以上に酷いことはできないからな。それは愛のない行為だ。私が君に酷いことをする時は、君がそれだけの失敗を犯した時でなくてはいけない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いくら私でも、理由もなしに私基準のレベル５以上に酷いことはできないからな。それは愛のない行為だ。私が君に酷いことをする時は、君がそれだけの失敗を犯した時でなくてはいけない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data12/ボイス/v_lun31314.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「だがここのところ、朝日は大きな失敗をしてくれなかったじゃないか。何か仕出かさないかと思っていた矢先に今回のこれだ。とても気分がいい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だがここのところ、朝日は大きな失敗をしてくれなかったじゃないか。何か仕出かさないかと思っていた矢先に今回のこれだ。とても気分がいい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data12/ボイス/v_lun31315.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「君が朝日として応えてくれなかった時、私は本当に悲しい思いをしたんだ。悲しみのあまり、周りを跳ねていた黒い物体の顔面にざるそばをぶつけるところだった」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君が朝日として応えてくれなかった時、私は本当に悲しい思いをしたんだ。悲しみのあまり、周りを跳ねていた黒い物体の顔面にざるそばをぶつけるところだった」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data12/ボイス/v_lun31316.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「その時の悲しみを思いだせば、心置きなく、君に酷いことができる。非常に楽しみだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その時の悲しみを思いだせば、心置きなく、君に酷いことができる。非常に楽しみだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data13/ボイス/v_asa31437.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、あまり怖がらせないでください。覚悟はしているのですが、その……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あまり怖がらせないでください。覚悟はしているのですが、その……」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31317.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ああ、すまない。脅えさせるつもりはちょこっとしかなかった。許してくれ、私の可愛い朝日」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ、すまない。脅えさせるつもりはちょこっとしかなかった。許してくれ、私の可愛い朝日」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
+[cm]
 優しく僕の頬を撫でるその手は、とてもこれから酷いこととやらをするようには思えなかった。
 [p]
 [playse storage="data5/効果音/se826.ogg" channel="1"]
+[cm]
 だけどベッドの上にも色々な道具がスタンバイしてるし、許されることはないんだろうなあ。
 [p]
 [voice storage="data12/ボイス/v_lun31318.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「君ほどの清楚で美しい顔が、乱れつつ悶えつつ、最後には幸せを感じてくれるのかと思うと、私の興奮が天井知らずでうなぎのぼりしていく」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君ほどの清楚で美しい顔が、乱れつつ悶えつつ、最後には幸せを感じてくれるのかと思うと、私の興奮が天井知らずでうなぎのぼりしていく」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
+[cm]
 ドＳですね。
 [p]
 [voice storage="data12/ボイス/v_lun31319.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「そんな君の姿は私だけが独り占めできるんだ。こんな贅沢は他にない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そんな君の姿は私だけが独り占めできるんだ。こんな贅沢は他にない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [stopse channel="1"]
 [voice storage="data13/ボイス/v_asa31438.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「は、はい。私は元よりルナ様だけのものです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい。私は元よりルナ様だけのものです」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31320.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「本当か？　君を信じてはいるが、言葉にして聞かせて欲しい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「本当か？　君を信じてはいるが、言葉にして聞かせて欲しい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data13/ボイス/v_asa31439.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「身も心もルナ様一人だけに捧げます。私の全てをあなたの意志で好きに扱ってください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「身も心もルナ様一人だけに捧げます。私の全てをあなたの意志で好きに扱ってください」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31321.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「んくッ……す、すまない朝日！　気分を壊して申し訳ないが、ちょっとだけ時間が欲しい！」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「んくッ……す、すまない朝日！　気分を壊して申し訳ないが、ちょっとだけ時間が欲しい！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data13/ボイス/v_asa31440.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se111.ogg" channel="1"]
+[cm]
 ルナ様は、彼女にしては珍しく、ばたばたと慌てた様子で机と椅子に飛びついた。普段の流れるように静かな手の動きとは違う、ダイナミックな筆運びだ。ものの５分足らずで、出来上がったそれを渡す時、彼女は肩で息をしていた。
 [p]
 [voice storage="data13/ボイス/v_asa31441.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「す……すごい！　普段のルナ様のデザインとは異なりますが、こんなにもアバンギャルドに攻めているのに、コケティッシュでとても洗練されていて……見ていて色気を感じるデザインですね！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「す……すごい！　普段のルナ様のデザインとは異なりますが、こんなにもアバンギャルドに攻めているのに、コケティッシュでとても洗練されていて……見ていて色気を感じるデザインですね！」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31322.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「いや、これでは色気が前面に出過ぎている……見る人間によっては、たとえばスタンレーなら、私がどのような気持ちでこれを描いたかわかってしまうはずだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いや、これでは色気が前面に出過ぎている……見る人間によっては、たとえばスタンレーなら、私がどのような気持ちでこれを描いたかわかってしまうはずだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data13/ボイス/v_asa31442.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ええっ！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ええっ！」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 そ、それはいけない。ジャンにそんなことでイジられたらまともに話せなくなるし、何より八千代さんや、他のお嬢様方に見透かされたら……！
 [p]
 [voice storage="data12/ボイス/v_lun31323.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「だがこの通り、抑えきれない創作意欲が爆発するほど、私はいまモチベーションが高まっている。君の言葉でこれほど昂ぶっているのに、最高の表情を見ることができれば、より画期的なデザインが生まれそうだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だがこの通り、抑えきれない創作意欲が爆発するほど、私はいまモチベーションが高まっている。君の言葉でこれほど昂ぶっているのに、最高の表情を見ることができれば、より画期的なデザインが生まれそうだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data13/ボイス/v_asa31443.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「は、恥ずかしいですが、ルナ様のデザインのためになるのなら、なんでもします。どんなことでも受けいれてみせます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、恥ずかしいですが、ルナ様のデザインのためになるのなら、なんでもします。どんなことでも受けいれてみせます」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_asa31444.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様のしたいようにしてください。この羞恥心すらも、あなたに捧げたいと思います」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様のしたいようにしてください。この羞恥心すらも、あなたに捧げたいと思います」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31324.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「朝日、私もいま、一晩中抱きしめていたいほど君が愛おしい。しかし同時に、これほど純情な愛しい人を自分の手で乱してしまいたい欲求にも抗えずにいる……今すぐ理性を抑えきれずに求める君が見たい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日、私もいま、一晩中抱きしめていたいほど君が愛おしい。しかし同時に、これほど純情な愛しい人を自分の手で乱してしまいたい欲求にも抗えずにいる……今すぐ理性を抑えきれずに求める君が見たい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data12/ボイス/v_lun31325.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「さ、私の手でどこでも触れられるようにしゃがんでくれ。今から君を愛する」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「さ、私の手でどこでも触れられるようにしゃがんでくれ。今から君を愛する」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [voice storage="data13/ボイス/v_asa31445.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「は、はい……ただ、あの、ルナ様からお預かりしたものが、私一人では身に付けられないので……今のうちにルナ様のお手をお借りしてもいいでしょうか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい……ただ、あの、ルナ様からお預かりしたものが、私一人では身に付けられないので……今のうちにルナ様のお手をお借りしてもいいでしょうか」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31326.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「構わない。君を好きにしていいのかと思うとぞくぞくする」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「構わない。君を好きにしていいのかと思うとぞくぞくする」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
+[cm]
 こうして僕は自ら身を捧げて、ルナ様のものになった。尊敬する主人の才能のために、愛する恋人の好きにされるのかと思うと、少しドキドキしてる自分が怖い。
 [p]
 [cm]
@@ -299,7 +396,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

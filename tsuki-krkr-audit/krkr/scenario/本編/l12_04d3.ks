@@ -13,7 +13,7 @@
 [eval exp='Q.copy(Q, "sys", "\\lk,0")']
 [qlie tag="syssub" name="Avg_Create"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -27,7 +27,7 @@
 [endif]
 [if exp="Q.AVG_SceneOnSkip==1"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -35,9 +35,13 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[position layer=0 page=back left=640 top=360]
-[image layer=0 page=back storage="data2/画像/bg/bg07c.png" opacity=$FF]
-[position layer=13 page=fore left=640 top=360]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=640 top=360]
+[image layer=base page=fore storage="data2/画像/bg/bg07c.png" opacity=$FF]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore left=640 top=360]
 [image layer=13 page=fore storage="data2/画像/ev/lun11b.png" opacity=$FF]
 [fx kind="effect" file="effect/effect01" motion="def" show="true" x="0" y="0" z="0" ax="0" ay="0" az="0" scalex="100" scaley="100" scalez="100" rotx="0" roty="0" rotz="0" pri="-10" addpri="0" align="left:top" time="0" move="linear" movepow="100" alpha="$FF" mulcolor="$FFFFFF" addcolor="$000000" blend="pass" texfilter="pass" speed="100" imgfilter="none" voltype="se" vol="100" dchannel="0"]
 [playbgm storage="data1/音楽/bgm01.ogg" vol="100" loop="true" time="800" pan="50" voltype="bgm"]
@@ -46,34 +50,41 @@
 ……まあ、でも。ルナも今は昔ほどやんちゃしないし、そこまでひどいことにはならないだろう。
 [p]
 [facehide]
+[cm]
 そうだよ。今はこんなに優しいし、ちょっとからかわれる程度かも。
 [p]
 [voice storage="data14/ボイス/v_yuu0818.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「じゃあやっぱり主じゅ……」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「じゃあやっぱり主じゅ……」
 [p]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data1/ボイス/v_lun4787.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「そうだ今の内にパソコンを起動させておいてくれ。ある画像を参考にしたいんだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そうだ今の内にパソコンを起動させておいてくれ。ある画像を参考にしたいんだ」
 [p]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun11a.png"]
 [fx kind="effect" motion="振動" shake="1" shake="1"]
 [playse storage="data5/効果音/se809.ogg" channel="1"]
+[cm]
 ロクでもない画像の予感がする！
 [p]
 [font size="32:32"]
 [voice storage="data14/ボイス/v_yuu0819.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「え、画像ってなに？　それは僕が見てもいいの？」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「え、画像ってなに？　それは僕が見てもいいの？」
 [p]
 [font size="24:24"]
 [voice storage="data1/ボイス/v_lun4788.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「なにを言っている、健全なお子様には見せられない。君は黙って私の言うことに従うんだ。主従関係を選んだ場合はな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「なにを言っている、健全なお子様には見せられない。君は黙って私の言うことに従うんだ。主従関係を選んだ場合はな」
 [p]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun11c.png"]
 [stopse channel="1"]
+[cm]
 す、すごくいやらしい顔で笑ってる。これはもう一度だけ考え直した方がよさそうだ。どうしよう……。
 [p]
 
@@ -102,7 +113,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

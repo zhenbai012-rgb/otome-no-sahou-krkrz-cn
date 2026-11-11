@@ -14,7 +14,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -22,252 +22,337 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="bg/月切り替わり画面_12月"]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="bg/月切り替わり画面_12月"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [playbgm storage="data1/音楽/bgm40.ogg"]
 大好きなひとができました。そのひとは素敵なひとです。最近はそのひとのことばかり考えてしまいます。少し意地っ張りだけど、とても優しいひとです。辛い過去を抱えていますが、ぼくと出会ったいまは幸せだと言ってくれました。そのひととはしばらく会っていません。しばらくと言ってもたった一週間なのですが、一日三秋とでも申しましょうか、いまのぼくにとっては一つの季節を無為に過ごしたも同然に感じてしまうほどです。それでも寂しいと感じないのは、会えない日の切なさよりも、次に対面したときの喜びを期待しているからでしょう。彼女とは再会の約束を交わしています。贈り物も用意しました。気障に思われないか少し心配ですが、ぼくはどうしても、このボールガウンを着た彼女が華やかな舞台に立つところを見たいのです。彼女は綺麗なひとですが、恥ずかしがり屋な面もあるから、このようなローブデコルテの衣装は着られないと仰るかもしれません。でもぼくは彼女に脚光を浴びてほしいのです。輝かんばかりの才能を持ちながらも長い時間を籠の中で過ごしてきた彼女には、それが定まった事項から外れていても、幸せになる機会が与えられて然るべきだと思うのです。その瞬間の彼女の笑顔を思うだけで、ぼくがどれほどの幸せな想いを抱くかおわかりでしょうか。だから一週間や一ヵ月ぽっち会えなくてもちっとも寂しくなんてないのです。ただひとつ寂しいと思うことがあるとすれば、ぼくが彼女を愛しすぎるあまりに、あなたから愛された日々を忘れてしまわないかということです。ですから彼女と次に出かける機会があれば、あなたと過ごした故郷を訪れ墓参りに伺います。長らく不義理をいたしました。久方ぶりの挨拶が恋人の紹介ですから照れる気持ちもありますが、彼女は美人で、何よりも心の綺麗なひとですからきっと喜んでもらえると思うのです。あなたがその日を心待ちにしてくれると、ぼくはとても嬉しいです。最近のぼくはそんなことを考えながらまいにち服を縫っています。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopbgm]
-[image layer=0 page=back storage="data2/画像/bg/bg32a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg32a.png"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_nan3023.ogg"]
-[font color="#99ccff"]名波七愛[/font][r]「手伝いには誰も来られない」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「手伝いには誰も来られない」
 [p]
 [voice storage="data14/ボイス/v_yuu0509.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「そうですか」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そうですか」
 [p]
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [voice storage="data1/ボイス/v_nan3024.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「かわいそうだな、とは思うけど」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「かわいそうだな、とは思うけど」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
+[cm]
 全員の使いとして来てくれたのは名波さんだった。表向きは、桜屋敷の僕の部屋に残っていた私物を持ってきてくれたとのことだった。取り次ぎは困って兄に確認をしたものの、持ってきたものの内容を全て確認しろと兄に無茶ぶりをされたらしい。僕の私物の大半は洋書だ。
 [p]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
+[cm]
 かわいそうな取り次ぎのひとは、名波さんから「おまえが盗らないか見張る」とさらなる酷い扱いを受けた。さらに名波さんが来たことに気付いたりそなが、上の階からひょこひょこと僕の部屋へやってきて、そのことを教えてくれた。みんなの近況だけでも聞かせてくださいと兄に頼みこむと、なんとか部屋の中へ来てもらうことまでは成功した。見張りの黒服はいたけど、名波さんが突然服を脱ぎだし「セックスするから出てけ」と言ったため、混乱した黒服はすぐ兄に連絡を始めた。そのお陰で、いま僅かだけど会話する時間を得た。
 [p]
 [playse storage="data5/効果音/se207.ogg" channel="1"]
+[cm]
 名波さんは手段を選ばないひとだ。でもなんでサーシャさんじゃなくて彼女が来たのかわかった。サーシャさんが同じことを言いだしたら大変なことになっていた。
 [p]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
+[cm]
 だけど名波さんとの会話の内容自体は、以前のりそなの手紙と同じく明るいニュースにはならなかった。
 [p]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_nan3025.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「ルナ様は……最近は部屋に篭りがちで、みんなといてもあまり喋らなくなった」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「ルナ様は……最近は部屋に篭りがちで、みんなといてもあまり喋らなくなった」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [voice storage="data14/ボイス/v_yuu0510.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「そう、ですか……」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そう、ですか……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_nan3026.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「『小倉朝日』の代わりのお付きは、探しているということにはなってるけど、実際にはまるで探そうとしてない……ルナ様も見つけるつもりはないと思う」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「『小倉朝日』の代わりのお付きは、探しているということにはなってるけど、実際にはまるで探そうとしてない……ルナ様も見つけるつもりはないと思う」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_nan3027.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「外出を伴う授業も、日傘と車を駆使して参加してる……私たちがレポートを渡すと言っても聞かない……『朝日』がやってきたことは全て自分がやるって」ルナ様……。
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「外出を伴う授業も、日傘と車を駆使して参加してる……私たちがレポートを渡すと言っても聞かない……『朝日』がやってきたことは全て自分がやるって」ルナ様……。
 [p]
 [voice storage="data1/ボイス/v_nan3028.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「山吹メイド長は表向き態度を変えないように振るまってる……明らかに溜め息は増えたけど。お屋敷の中も決して明るい雰囲気じゃない……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「山吹メイド長は表向き態度を変えないように振るまってる……明らかに溜め息は増えたけど。お屋敷の中も決して明るい雰囲気じゃない……」
 [p]
 [voice storage="data1/ボイス/v_nan3029.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「スイス人もルナ様に合わせてあまり喋らなくなった……あのひとも従者と部屋に閉じこもる時間が多くなった。花之宮様もそう……あまり笑わなくなった……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「スイス人もルナ様に合わせてあまり喋らなくなった……あのひとも従者と部屋に閉じこもる時間が多くなった。花之宮様もそう……あまり笑わなくなった……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_nan3030.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「だから湊お嬢様は来られない……いまは湊お嬢様だけが全員のムードメーカーだから……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「だから湊お嬢様は来られない……いまは湊お嬢様だけが全員のムードメーカーだから……」
 [p]
 [voice storage="data1/ボイス/v_nan3031.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「あのひとだけが、一週間前までの桜屋敷の明るさが完全に消えないようにしてる……いま湊お嬢様がいなくなれば、二度とあの日の空気は戻らない」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「あのひとだけが、一週間前までの桜屋敷の明るさが完全に消えないようにしてる……いま湊お嬢様がいなくなれば、二度とあの日の空気は戻らない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
 [voice storage="data14/ボイス/v_yuu0511.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「湊が……ありがとう。やっぱり湊は強いな」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「湊が……ありがとう。やっぱり湊は強いな」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_nan3032.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「そう、お嬢様は強い……だけどいま、教室内はあなたがいなくなったことで、他の生徒たちは面白がって……ルナ様を始め、私たちの班は陰口や嘲笑の中に晒されてる……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「そう、お嬢様は強い……だけどいま、教室内はあなたがいなくなったことで、他の生徒たちは面白がって……ルナ様を始め、私たちの班は陰口や嘲笑の中に晒されてる……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_nan3033.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「その声からルナ様を守ろうとして、湊お嬢様は余計な失笑を浴びてでも無理をして笑ってる……だから七愛も来られない……いまあのひとを支えられるのは七愛だけだから……湊お嬢様だって、本当はぼろぼろで……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「その声からルナ様を守ろうとして、湊お嬢様は余計な失笑を浴びてでも無理をして笑ってる……だから七愛も来られない……いまあのひとを支えられるのは七愛だけだから……湊お嬢様だって、本当はぼろぼろで……」
 [p]
 [voice storage="data14/ボイス/v_yuu0512.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「…………」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[cm]
 僕のせいで、みんなが傷付いてる。想像するだけで辛い。でもその思いはすぐ名波さんに看破された。
 [p]
 [voice storage="data1/ボイス/v_nan3034.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「おい『自分のせいだ』なんて悲劇のヒロイズムに浸ってんじゃねえぞ」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「おい『自分のせいだ』なんて悲劇のヒロイズムに浸ってんじゃねえぞ」
 [p]
 [font size="8:8"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_nan3035.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「おまえのせいだなんて言うまでもなくわかりきってんだよボケ。泣き言並べるなら最初から目の届かないところに消えろよ。ここで私の話を聞いてるからにはやれることがあるんだろ。さっさと始めろよクソが」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「おまえのせいだなんて言うまでもなくわかりきってんだよボケ。泣き言並べるなら最初から目の届かないところに消えろよ。ここで私の話を聞いてるからにはやれることがあるんだろ。さっさと始めろよクソが」
 [p]
 [font size="9:9"]
+[cm]
 相変わらずのぶつぶつ口調ではあるけど、名波さんは思ってることを伝えてくれた。よそ見なんてせずまっすぐに僕を見てる。
 [p]
 [font size="24:24"]
 [voice storage="data14/ボイス/v_yuu0513.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「はい。わかっているつもりです、やります」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい。わかっているつもりです、やります」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[cm]
 名波さんに睨まれてやる気が湧いてきた。今は鞄の中に隠してある衣装のことを思いうかべた。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [voice storage="data14/ボイス/v_yuu0514.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「弱音は吐かないで続けます。湊が以前の空気を繋いでくれてるならなおさら」一ヵ月だけ頑張ってほしい。それだけにいい加減なものは作れないという思いが強くなった。
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「弱音は吐かないで続けます。湊が以前の空気を繋いでくれてるならなおさら」一ヵ月だけ頑張ってほしい。それだけにいい加減なものは作れないという思いが強くなった。
 [p]
 [voice storage="data14/ボイス/v_yuu0515.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「それでも、もし手伝ってもらえるなら、靴や装飾品の用意だけはお屋敷の方でお願いできると……この部屋だとパーツも用意できなくて、どうしても準備できないんです」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「それでも、もし手伝ってもらえるなら、靴や装飾品の用意だけはお屋敷の方でお願いできると……この部屋だとパーツも用意できなくて、どうしても準備できないんです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「…………」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「…………」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_03.png"]
 [voice storage="data14/ボイス/v_yuu0516.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「デザイン画はルナ様が持っているはずですから……名波さん？」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「デザイン画はルナ様が持っているはずですから……名波さん？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_nan3036.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「お嬢様はここへ来たいと言ってた……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様はここへ来たいと言ってた……」
 [p]
 [voice storage="data14/ボイス/v_yuu0517.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「え？」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「え？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_nan3037.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「お屋敷にいなくちゃいけないとしても、一分でも、一時間でも手伝いをしたいと言ってた……でも七愛が湊お嬢様を止めた」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「お屋敷にいなくちゃいけないとしても、一分でも、一時間でも手伝いをしたいと言ってた……でも七愛が湊お嬢様を止めた」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
 [playbgm storage="data1/音楽/bgm32.ogg"]
 [voice storage="data14/ボイス/v_yuu0518.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「それは……どうしてですか？」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「それは……どうしてですか？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_nan3038.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「お嬢様はまだ恋する気持ちを吹っ切れてなくて……大蔵遊星も傷付いている今は、縋るものがあれば甘えてしまいそうだから……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「お嬢様はまだ恋する気持ちを吹っ切れてなくて……大蔵遊星も傷付いている今は、縋るものがあれば甘えてしまいそうだから……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_nan3039.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「お互いに傷の舐めあいだけで付きあってしまう可能性があるから……それは七愛が許さない」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「お互いに傷の舐めあいだけで付きあってしまう可能性があるから……それは七愛が許さない」
 [p]
 [voice storage="data14/ボイス/v_yuu0519.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「そんなことはしません」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そんなことはしません」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[cm]
 即座に答えた。でも、そうは言ったものの――
 [p]
 [voice storage="data14/ボイス/v_yuu0520.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「でも、ありがとうございます」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「でも、ありがとうございます」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[cm]
 ――名波さんの言葉はもっともだとも思っていた。本音を言えば、この一週間だけでも相当に辛かった。兄への恐怖、有限の時間、ルナ様や皆の心配、万が一兄や誰かが確かめに来たときのための警戒……神経をそれなりに磨りへらした。そして精神のダメージは体の弱っているときが一番表に出やすい。誰も管理してくれない中で、毎日遅くまで一人でミシンを走らせ、次の日も早起きするのは一種の戦いだった。そんな時に「もういいよ」と言ってくれるひとが側にいたら、余程強靭な精神があるひとでも甘えてしまうだろう。追われている意識と緊張感。この二つを自分の中から消してはいけない。
 [p]
 [voice storage="data14/ボイス/v_yuu0521.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「みんなの状況を聞いたら、甘えていられないことがよくわかりました。一日も気を緩めずにいます」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「みんなの状況を聞いたら、甘えていられないことがよくわかりました。一日も気を緩めずにいます」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data14/ボイス/v_yuu0522.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「今日は来てくれてありがとうございました。その、また来られる機会があれば話を……」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「今日は来てくれてありがとうございました。その、また来られる機会があれば話を……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_nan3040.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「警戒されなければ」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「警戒されなければ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_01.png"]
+[cm]
 名波さんがちらりと見張りのひとに視線を向けた。彼は電話が終わったらしく、こちらへ戻ってくるところだった。
 [p]
 [voice storage="data1/ボイス/v_nan3041.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「もう話をする時間もないから……最後にひとつだけ。自分でプレッシャーをかけておいてなんだけど……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「もう話をする時間もないから……最後にひとつだけ。自分でプレッシャーをかけておいてなんだけど……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [voice storage="data14/ボイス/v_yuu0523.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「え？」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「え？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_nan3042.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「ここへ来て一目でわかった。明らかに体力の限界……そんな顔じゃ、何かしてることが監視の人間に気付かれてもおかしくない……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「ここへ来て一目でわかった。明らかに体力の限界……そんな顔じゃ、何かしてることが監視の人間に気付かれてもおかしくない……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_nan3043.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「休んだ方がいい」名波さんに心配されるなんて……なんて冗談を挟もうと思えないほど、彼女の表情は真顔だった。心配しているというよりも、純粋にこれはいけないと思っている目だ。たった一週間で、僕はそれほどやつれてしまったんだろうか。
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「休んだ方がいい」名波さんに心配されるなんて……なんて冗談を挟もうと思えないほど、彼女の表情は真顔だった。心配しているというよりも、純粋にこれはいけないと思っている目だ。たった一週間で、僕はそれほどやつれてしまったんだろうか。
 [p]
 [voice storage="data14/ボイス/v_yuu0524.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「ご忠告ありがとうございます」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「ご忠告ありがとうございます」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_nan3044.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「スイス人の従者からも、あなたが無理をしていないか、衣装を見て確かめてきてと言われていたけど……七愛は縫製にそれほど詳しくないから……」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「スイス人の従者からも、あなたが無理をしていないか、衣装を見て確かめてきてと言われていたけど……七愛は縫製にそれほど詳しくないから……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_x023012.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠黒服[/font][r]「ンンッ、衣遠社長からの連絡が入った。セックスは男女間、それと性欲処理のみの愛人に限り認めると……」
+[font size=20 color=0xffffff]【中年男性＠黒服】[/font][r]「ンンッ、衣遠社長からの連絡が入った。セックスは男女間、それと性欲処理のみの愛人に限り認めると……」
 [p]
 [voice storage="data1/ボイス/v_nan3045.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「その必要はない、もう断られた」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「その必要はない、もう断られた」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/名波七愛/nan_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_x023013.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠黒服[/font][r]「マジで？」
+[font size=20 color=0xffffff]【中年男性＠黒服】[/font][r]「マジで？」
 [p]
 [playse storage="data5/効果音/se130.ogg" channel="1"]
 [layopt layer=1 page=fore visible=false]
+[cm]
 名波さんはその言葉を最後に帰っていった。性欲処理の愛人……ってことにしておけば、密会もできるし、部屋へ来てもらうこともできるのか、なあ……僕の立場じゃ無理か。
 [p]
 [stopse channel="1"]
+[cm]
 ただ、そんなことを考えるのに割く時間もあまり無い。サーシャさんの危惧が当たっているからだ。やっぱり僕は縫製のクオリティを以前より下げることができなかった。足りない時間は……睡眠を削ることで補った。
 [p]
 [playse storage="data5/効果音/ミシン・電動.ogg" channel="1"]
+[cm]
 今日も見張りのひとがいなくなってから、すぐにミシンを走らせた。誤魔化しや張子の虎じゃいけない。あの兄は衣装の完成度まで確かめるんだ。丁寧に、以前と同じものを。針で一山掬うなら正確に。失敗しても腐らずに。ミシンで縫うときは曲がらずに。一針、一針に僕の未来が繋がっていると信じて。ここから桜屋敷までは、どれほどの距離を縫えば辿りつけるだろうか。
 [p]
 [stopse channel="1"]
@@ -291,7 +376,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

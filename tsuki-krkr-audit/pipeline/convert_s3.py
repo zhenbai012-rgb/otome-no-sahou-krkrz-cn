@@ -179,7 +179,7 @@ def convert_text(line):
             rest = body[3:]
             if "," in rest:
                 base, ruby = rest.split(",", 1)
-                return f'[ruby text="{esc(ruby)}"]{base}[/ruby]'
+                return f'[ruby text="{esc(ruby)}"]{base}'
         return m.group(0)
 
     return BRACKET_RE.sub(repl, line).strip(), page
@@ -256,8 +256,10 @@ class Converter:
             self.bump("chara_skipped")
             return
         if "x" in kv or "y" in kv:
-            out.append(f'[position layer={layer} page=fore '
+            out.append(f'[layopt layer={layer} page=fore '
                        f'left={kv.get("x", 0)} top={kv.get("y", 0)}]')
+        out.append(f'[layopt layer={layer} page=fore visible=true]')
+        out.append(f'[layopt layer={layer} page=fore visible=true]')
         attrs = [f'layer={layer}', 'page=fore', f'storage="{esc(storage)}"']
         if "alpha" in kv:
             attrs.append(f'opacity={kv["alpha"]}')
@@ -267,8 +269,8 @@ class Converter:
     def emit_bg(self, layer, kv, flags, out):
         # KAG3 没有 [bg]；背景 = base 层(layer=0) 的 back 页
         # bg02~04 用 11~13 号层，避免和立绘 1~10 冲突
-        kag_layer = 0 if layer == 1 else layer + 9
-        page = "back" if layer == 1 else "fore"
+        kag_layer = "base" if layer == 1 else layer + 9
+        page = "fore"
         hide = (kv.get("clear") == "def"
                 or kv.get("show", "").lower() == "false"
                 or not kv.get("file") or str(kv.get("file")).lower() == "none")
@@ -279,11 +281,13 @@ class Converter:
         img, ok = resolve(self.res, "img", kv["file"])
         if not ok:
             self.miss("img", kv["file"])
+        out.append(f'[layopt layer={kag_layer} page={page} visible=true]')
+        out.append(f'[layopt layer={kag_layer} page={page} visible=true]')
         attrs = [f'layer={kag_layer}', f'page={page}', f'storage="{esc(img)}"']
         if "x" in kv or "y" in kv:
             px = kv.get("x", 0)
             py = kv.get("y", 0)
-            out.append(f'[position layer={kag_layer} page={page} left={px} top={py}]')
+            out.append(f'[layopt layer={kag_layer} page={page} left={px} top={py}]')
         if "alpha" in kv:
             attrs.append(f'opacity={kv["alpha"]}')
         out.append("[image " + " ".join(attrs) + "]")
@@ -307,19 +311,19 @@ class Converter:
                 return
             buf = "".join(pending)
             pending.clear()
-            if not block_open:
-                emit_cm()
-                block_open = True
+            block_open = True
+            # QLIE 的 [n] 是「清屏翻页」；KAG3 的 [p] 只等待点击，
+            # 必须显式 [cm] 清屏，否则多页文字会全部堆在一个消息层里。
             segs = buf.split(MARK)
-            for i, seg in enumerate(segs):
-                seg = seg.strip()
-                if seg:
-                    out.append(seg)
-                    state["last"] = "text"
-                if i < len(segs) - 1:
-                    out.append("[p]")
-                    state["last"] = "[p]"
             if len(segs) == 1:
+                segs = [buf]
+            for seg in segs:
+                seg = seg.strip()
+                if not seg:
+                    continue
+                emit_cm()
+                out.append(seg)
+                state["last"] = "text"
                 out.append("[p]")
                 state["last"] = "[p]"
 
@@ -362,7 +366,7 @@ class Converter:
                     flush()
                     block_open = False
                     pending.append(
-                        f'[font color="#99ccff"]{nm.group(1).strip()}[/font][r]')
+                        f'[font size=20 color=0xffffff]【{nm.group(1).strip()}】[/font][r]')
                     self.bump("speaker")
                     continue
                 t, page = convert_text(s)

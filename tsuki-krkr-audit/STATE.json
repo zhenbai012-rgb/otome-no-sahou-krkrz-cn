@@ -2,10 +2,10 @@
  "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
  "branch_point": "2026-11-11T22:27:00+08:00",
  "status": "conversion_pipeline_complete_runtime_verified_ui_pending",
- "headline": "转换链路与实机启动全部打通；界面仍是 KAG3 默认皮肤，是当前第一任务",
+ "headline": "界面已还原到原版（1280x720/框体/按钮/逐句分页）；中文文本仍待解决",
  "entry_point": "docs/HANDOFF.md",
  "first_command": "python pipeline/smoke_test.py",
- "runtime_command": "cd runtime/run && ./tvpwin32.exe",
+ "runtime_command": "python pipeline/run_game.py",
  "engine": "krkrz 1.4.0r2 / KAG 3.32 stable rev.2 / Kirikiri 1.4.0.8",
  "static_checks": {
   "scenario_files": 280,
@@ -115,6 +115,27 @@
    "logs/",
    "archive/",
    "krkr/data*/"
+  ]
+ },
+ "ui_restored": true,
+ "ui_details": [
+  "1280x720 客户区（run_game.py 自动撑窗口）",
+  "原版深紫消息框+四角蝴蝶花纹",
+  "9 个原版按钮连续一排",
+  "逐句分页：每页一句",
+  "隐藏 KAG3 默认菜单",
+  "窗口标题=游戏名"
+ ],
+ "chinese_issue": {
+  "status": "未解决",
+  "reason": "中文文本加密内嵌在汉化补丁 EXE 的 6.1MB overlay 中，解包素材只有日文",
+  "doc": "docs/中文文本问题.md",
+  "options": [
+   "运行时内存提取",
+   "逆向 overlay",
+   "机器翻译",
+   "用户提供文本表",
+   "保持日文"
   ]
  }
 }

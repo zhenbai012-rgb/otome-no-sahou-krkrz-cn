@@ -18,39 +18,55 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
 [stopse channel="3"]
-[image layer=0 page=back storage="data2/画像/bg/bg26d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg26d.png"]
 桜屋敷を追いだされた僕は、夜の青山をひた歩いた。とりあえずりそなの下へ帰りたいけど、桜小路家から貸与されていた携帯電話は取りあげられてしまった。元々使っていた携帯電話は充電が切れていて電源が入らなかった。
 [p]
 [playbgm storage="data1/音楽/bgm32.ogg" time="2000"]
+[cm]
 当然、お金なんてあるはずもなく。このままじゃいけない。夜中に大きな荷物を抱えて、こんな場所を一人で歩いていたんじゃ職務質問される。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg25d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg25d.png"]
 [voice storage="data11/ボイス/v_yuu0235.ogg"]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はあはあ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はあはあ」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg24d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg24d.png"]
 [voice storage="data11/ボイス/v_yuu0236.ogg"]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はあはあ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はあはあ」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
+[cm]
 駅前まで来ればなんとかなるかなと思ったけど、終電も過ぎてるこの時間じゃ……。僕は途方に暮れかかっていた。
 [p]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 もしも警察のご厄介になり、兄が出迎えになんて来た日には……。
 [p]
@@ -61,127 +77,147 @@
 [p]
 [voice storage="data11/ボイス/v_yuu0237.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「そうだ渋谷、いこう」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そうだ渋谷、いこう」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg27d.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg27d.png"]
 [voice storage="data11/ボイス/v_yuu0238.ogg"]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はあはあ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はあはあ」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
+[cm]
 渋谷には確かに沢山ひとがいた。今日から夏休みなのか、男のひとも女のひとも沢山いた。学生らしきひとも社会人のひとも大勢いた。でも大きな荷物を抱えているひとはそんなにいなかった。それも、こんなに疲れきった顔で――誰も彼も楽しそうにしているこの街で――――僕の居場所なんてどこにもなかった。
 [p]
 [voice storage="data1/ボイス/v_x023001.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「あんちゃん」煤けた肌のボロをまとったおじさんだけが僕に声を掛けてくれた。
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「あんちゃん」煤けた肌のボロをまとったおじさんだけが僕に声を掛けてくれた。
 [p]
 [voice storage="data1/ボイス/v_x023002.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「兄ちゃん、電車代くれや」残念、たかり目当てだった。
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「兄ちゃん、電車代くれや」残念、たかり目当てだった。
 [p]
 [voice storage="data11/ボイス/v_yuu0239.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ごめんなさい……お金はないんです」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ごめんなさい……お金はないんです」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [voice storage="data1/ボイス/v_x023003.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「あ？　金ない？」
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「あ？　金ない？」
 [p]
 [voice storage="data1/ボイス/v_x023004.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「ああもしかしてあんちゃん家出か」そんな幸せな選択ができればよかったのだけど、僕にはそもそも帰る家がない。またりそなのお世話係になり、今度は本当に目指すものもなく無為な毎日を過ごすくらいなら。
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「ああもしかしてあんちゃん家出か」そんな幸せな選択ができればよかったのだけど、僕にはそもそも帰る家がない。またりそなのお世話係になり、今度は本当に目指すものもなく無為な毎日を過ごすくらいなら。
 [p]
 [voice storage="data11/ボイス/v_yuu0240.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「…………」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [voice storage="data1/ボイス/v_x023005.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「なんだったら俺ンとこ来るか？　ダンボールだけどよ、ハハッ」
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「なんだったら俺ンとこ来るか？　ダンボールだけどよ、ハハッ」
 [p]
 [voice storage="data11/ボイス/v_yuu0241.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はい……」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [voice storage="data1/ボイス/v_x023006.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「あ？」
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「あ？」
 [p]
 [voice storage="data11/ボイス/v_yuu0242.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「お願いします」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お願いします」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
+[cm]
 誰かに仕えているのは楽しかった。自分にはそれが合っているのかもしれない。桜屋敷での毎日が楽しすぎて、失ってしまったら急に全てががらんどうになった。ごめんなさい。いつでも笑っているためにちょっと現実逃避というインターバルをください。
 [p]
 [voice storage="data11/ボイス/v_yuu0243.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「僕、こう見えて料理も家事も得意なんです。ちょっといい家にお仕えしてた時期もあったんですよ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕、こう見えて料理も家事も得意なんです。ちょっといい家にお仕えしてた時期もあったんですよ」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [voice storage="data1/ボイス/v_x023007.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「あそう。すごいな兄ちゃん。そういやいい匂いするわ」
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「あそう。すごいな兄ちゃん。そういやいい匂いするわ」
 [p]
 [voice storage="data11/ボイス/v_yuu0244.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「誠心誠意お尽くししますから」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「誠心誠意お尽くししますから」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [voice storage="data1/ボイス/v_x023008.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「おおそっかそっか。ところで兄ちゃん、なんかかわいい顔してんな」ぽんと尻を叩かれた。このひとが今日から僕の新しいご主人様……。
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「おおそっかそっか。ところで兄ちゃん、なんかかわいい顔してんな」ぽんと尻を叩かれた。このひとが今日から僕の新しいご主人様……。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
 [stopbgm]
 [voice storage="data1/ボイス/v_aeo3019.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「屑が何をしている」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「屑が何をしている」
 [p]
 [voice storage="data11/ボイス/v_yuu0245.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「えっ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「えっ」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_16"]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
+[cm]
 え。
 [p]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
+[cm]
 えええ。
 [p]
 [playse storage="data5/効果音/se811.ogg" channel="1"]
+[cm]
 ええええええ。
 [p]
 [playse storage="data5/効果音/se812.ogg" channel="1"]
+[cm]
 なんでこんなところにお兄様が。天はここまで僕に試練を与えるのか。
 [p]
 [playbgm storage="data1/音楽/bgm05.ogg"]
 [voice storage="data1/ボイス/v_aeo3020.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「末端とはいえ大蔵家の人間がこんな場所で恥を晒すな……屑が！」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「末端とはいえ大蔵家の人間がこんな場所で恥を晒すな……屑が！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
 [voice storage="data1/ボイス/v_x023009.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「なんだテメエ！　カワイ子ちゃんを苛めるとご主人様の俺が容赦しねえぞ！」
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「なんだテメエ！　カワイ子ちゃんを苛めるとご主人様の俺が容赦しねえぞ！」
 [p]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="effect/集中線1"]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se031.ogg" channel="2"]
 [fx kind="effect" motion="フラッシュ点滅2"]
 [layopt layer=11 page=fore visible=false]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_l_0_0_07.png"]
 [playse storage="data5/効果音/se071.ogg" channel="1"]
 [voice storage="data1/ボイス/v_aeo3021.ogg"]
-[font color="#99ccff"]大蔵衣遠[/font][r]「クズがアァ――ッ！」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「クズがアァ――ッ！」
 [p]
 [font size="36:36"]
 [cm]
@@ -190,205 +226,235 @@
 [playse storage="data5/効果音/se11_34.ogg" channel="1"]
 [stopse channel="2"]
 [voice storage="data1/ボイス/v_x023010.ogg"]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「ぎゃいん！」
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「ぎゃいん！」
 [p]
 [voice storage="data11/ボイス/v_yuu0246.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ああっ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ああっ」
 [p]
 [font size="24:24"]
 [faceimg file="大蔵遊星/ASA_F_6_1_15"]
 [voice storage="data1/ボイス/v_x023011.ogg"]
 [cm]
-[font color="#99ccff"]中年男性＠家なき子[/font][r]「ぎゃいん！　ぎゃいん！」
+[font size=20 color=0xffffff]【中年男性＠家なき子】[/font][r]「ぎゃいん！　ぎゃいん！」
 [p]
 [playse storage="data5/効果音/se111.ogg" channel="1"]
+[cm]
 新しいご主人様は僕を置いて去ってしまった。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_aeo3022.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふん、屑が……だが遊星、貴様も屑だ。そこまで堕ちたか、殴る価値もない屑め……」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふん、屑が……だが遊星、貴様も屑だ。そこまで堕ちたか、殴る価値もない屑め……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [voice storage="data11/ボイス/v_yuu0247.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「…………」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「…………」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [stopse channel="1"]
 [voice storage="data11/ボイス/v_yuu0248.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はい」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [voice storage="data11/ボイス/v_yuu0249.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「この身は少し、現世を生きるのに疲れました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「この身は少し、現世を生きるのに疲れました」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [voice storage="data1/ボイス/v_aeo3023.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ん？」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ん？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [voice storage="data11/ボイス/v_yuu0250.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「何か役目をいただけないでしょうか。今いた家は追いだされてしまいました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「何か役目をいただけないでしょうか。今いた家は追いだされてしまいました」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [voice storage="data1/ボイス/v_aeo3024.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふん、なるほどな……いいだろう、貴様には屑なりに使い途がある。だがその辛気臭い面ではどうにも使い勝手が悪いな」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふん、なるほどな……いいだろう、貴様には屑なりに使い途がある。だがその辛気臭い面ではどうにも使い勝手が悪いな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [voice storage="data11/ボイス/v_yuu0251.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「申し訳ありません。笑顔にも少し疲れました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「申し訳ありません。笑顔にも少し疲れました」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [voice storage="data1/ボイス/v_aeo3025.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ちっ……」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ちっ……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_aeo3026.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「まあいい、俺は一週間ほど日本に滞在する。その間の世話を貴様が務めろ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「まあいい、俺は一週間ほど日本に滞在する。その間の世話を貴様が務めろ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [voice storage="data11/ボイス/v_yuu0252.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はい。ありがとうございます」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。ありがとうございます」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
 こうして僕は再び兄の下で飼われることになった。才能のない僕は、兄に見るのも嫌がられて、すぐにまた別の場所へ移動させられると思っていた。けど兄は、この一週間は側においてくれた。でもその少し安らいだ一週間も、もうすぐ終わる。
 [p]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz09a.png"]
 [playbgm storage="data1/音楽/bgm34.ogg"]
 [voice storage="data11/ボイス/v_yuu0253.ogg"]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「本日は鎌倉野菜を中心としたメニューになります。メインは鶏もも肉のグリルです」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「本日は鎌倉野菜を中心としたメニューになります。メインは鶏もも肉のグリルです」
 [p]
 [voice storage="data11/ボイス/v_yuu0254.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「皮は剥いでありますので、普通よりもさっぱりとお召し上がりいただけると思います」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「皮は剥いでありますので、普通よりもさっぱりとお召し上がりいただけると思います」
 [p]
 [voice storage="data1/ボイス/v_aeo3027.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふン、相変わらず料理だけは人並みにできるな」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふン、相変わらず料理だけは人並みにできるな」
 [p]
 [voice storage="data11/ボイス/v_yuu0255.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はい。ありがとうございます」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。ありがとうございます」
 [p]
 [voice storage="data1/ボイス/v_aeo3028.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「だが俺の舌にちょうど合う味にはまだまだ遠い。俺が好む完璧な味付けを覚えろ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「だが俺の舌にちょうど合う味にはまだまだ遠い。俺が好む完璧な味付けを覚えろ」
 [p]
 [voice storage="data11/ボイス/v_yuu0256.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はい、かしこまり……覚える？」僕の仕事は今日で終わりでは？　という目を向けると、兄は鶏肉を頬張りながら眉間に皺を寄せた。
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい、かしこまり……覚える？」僕の仕事は今日で終わりでは？　という目を向けると、兄は鶏肉を頬張りながら眉間に皺を寄せた。
 [p]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz09b.png"]
 [voice storage="data1/ボイス/v_aeo3029.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「先日まで付きそわせていた専属の料理人が逃げた。一度調理ミスをした故に鉄板を叩きつけたら、それが不満だったようだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「先日まで付きそわせていた専属の料理人が逃げた。一度調理ミスをした故に鉄板を叩きつけたら、それが不満だったようだ」
 [p]
 [voice storage="data1/ボイス/v_aeo3030.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「これで専属料理人が変わるのも三度目だが、いい加減俺の好みを叩きこむのも面倒だ……だが遊星、おまえなら俺から逃げたりはできまいよ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「これで専属料理人が変わるのも三度目だが、いい加減俺の好みを叩きこむのも面倒だ……だが遊星、おまえなら俺から逃げたりはできまいよ」
 [p]
 [voice storage="data1/ボイス/v_aeo3031.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「屑の貴様でも、俺の好みを把握すること程度ならできるだろう。今日から俺に従え」兄は再び鶏肉にかぶりついた。もっしゃもっしゃと咀嚼した。
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「屑の貴様でも、俺の好みを把握すること程度ならできるだろう。今日から俺に従え」兄は再び鶏肉にかぶりついた。もっしゃもっしゃと咀嚼した。
 [p]
 [voice storage="data11/ボイス/v_yuu0257.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「お味の方はいかがでしょうか」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お味の方はいかがでしょうか」
 [p]
 [voice storage="data1/ボイス/v_aeo3032.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「今しがた言ったばかりだが。俺の好みにはまだ遠い」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「今しがた言ったばかりだが。俺の好みにはまだ遠い」
 [p]
 [voice storage="data11/ボイス/v_yuu0258.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「その好みを今から学ぼうと思いました。濃い味付けが良いでしょうか。素材を生かした味付けが良いでしょうか」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「その好みを今から学ぼうと思いました。濃い味付けが良いでしょうか。素材を生かした味付けが良いでしょうか」
 [p]
 [voice storage="data1/ボイス/v_aeo3033.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「濃くしろ。美食家の連中に付きあってはいるが、俺は本来味付けだけなら泥臭いものが好みだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「濃くしろ。美食家の連中に付きあってはいるが、俺は本来味付けだけなら泥臭いものが好みだ」
 [p]
 [voice storage="data11/ボイス/v_yuu0259.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はい。かしこまりました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。かしこまりました」
 [p]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz09c.png"]
 [voice storage="data1/ボイス/v_aeo3034.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「あまり回数をかけ過ぎるな――貴様、なぜ笑っている」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「あまり回数をかけ過ぎるな――貴様、なぜ笑っている」
 [p]
 [voice storage="data11/ボイス/v_yuu0260.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「幼い頃より数えて、お兄様から直接物事を教えていただいたのは二度目だったと覚えております」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「幼い頃より数えて、お兄様から直接物事を教えていただいたのは二度目だったと覚えております」
 [p]
 [voice storage="data11/ボイス/v_yuu0261.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「それ故に幼い頃を思いだし、懐かしんでおりました。あの日の桜は美しかったと」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それ故に幼い頃を思いだし、懐かしんでおりました。あの日の桜は美しかったと」
 [p]
 [voice storage="data1/ボイス/v_aeo3035.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふン、気色の悪いやつめ。だが久しぶりに笑ったな。その顔を続けろ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふン、気色の悪いやつめ。だが久しぶりに笑ったな。その顔を続けろ」
 [p]
 [voice storage="data11/ボイス/v_yuu0262.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はい。ありがとうございます、お優しい衣遠兄様」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。ありがとうございます、お優しい衣遠兄様」
 [p]
 [voice storage="data1/ボイス/v_aeo3036.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「近い将来、貴様をどう使うか、それとも手元に残すかはその時の便利さで決める」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「近い将来、貴様をどう使うか、それとも手元に残すかはその時の便利さで決める」
 [p]
 [voice storage="data11/ボイス/v_yuu0263.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「かしこまりました。お気の召すままにこの身をお使いください、衣遠兄様」ただ贅沢を申して良いのなら、懐かしき日々を思いだせるあなたの側が好ましく思います。だけど彼が鬱陶しがるのはわかっていたから、結局僕は何も口にしなかった。
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「かしこまりました。お気の召すままにこの身をお使いください、衣遠兄様」ただ贅沢を申して良いのなら、懐かしき日々を思いだせるあなたの側が好ましく思います。だけど彼が鬱陶しがるのはわかっていたから、結局僕は何も口にしなかった。
 [p]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「…………」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「…………」
 [p]
 [voice storage="data1/ボイス/v_aeo3037.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ところで遊星、貴様は雌犬と呼ばれた母親の顔を覚えているか」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ところで遊星、貴様は雌犬と呼ばれた母親の顔を覚えているか」
 [p]
 [voice storage="data11/ボイス/v_yuu0264.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「母ですか？　最近、成長するにつれてぼんやりとして参りましたが、それでも輪郭がはっきりする程度には」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「母ですか？　最近、成長するにつれてぼんやりとして参りましたが、それでも輪郭がはっきりする程度には」
 [p]
 [voice storage="data1/ボイス/v_aeo3038.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「そうか……ならば忘れそうなときは、己の顔を無理矢理にでも笑わせ、鏡の前に立つといい」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そうか……ならば忘れそうなときは、己の顔を無理矢理にでも笑わせ、鏡の前に立つといい」
 [p]
 [voice storage="data11/ボイス/v_yuu0265.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「私が母に似てきたのでしょうか？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「私が母に似てきたのでしょうか？」
 [p]
 [voice storage="data1/ボイス/v_aeo3039.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「生き写しと呼べる程度には……な」兄が母のことを嫌っていたのは知っている。それは事実のはずだ。にも関わらず、苛立たしく歪んでいるはずの表情を見上げてみれば、お兄さまは思いがけず──
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「生き写しと呼べる程度には……な」兄が母のことを嫌っていたのは知っている。それは事実のはずだ。にも関わらず、苛立たしく歪んでいるはずの表情を見上げてみれば、お兄さまは思いがけず──
 [p]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data1/ボイス/v_aeo3040.ogg"]
-[font color="#99ccff"]大蔵衣遠[/font][r]「ふン。懐かしき日々……か」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「ふン。懐かしき日々……か」
 [p]
-[position layer=11 page=fore left=0 top=256]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore left=0 top=256]
 [image layer=11 page=fore storage="data2/画像/bg/bg33c.png"]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/effect/回想_白枠.png"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/朝日/asa_s_3_0_06.png"]
 [voice storage="data1/ボイス/v_y090036.ogg"]
+[cm]
 「──────」
 [p]
 [qlie tag="format" arg="clear:def"]
@@ -411,7 +477,9 @@
 [layopt layer=8 page=fore visible=false]
 [layopt layer=9 page=fore visible=false]
 [layopt layer=10 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
@@ -421,7 +489,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

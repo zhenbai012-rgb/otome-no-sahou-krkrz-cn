@@ -20,7 +20,7 @@
 [endif]
 [if exp="Q.AVG_SceneOnSkip==1"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -28,7 +28,9 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [msgshow]
-[image layer=0 page=back storage="data12/画像/bg/bg57cs.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg57cs.png"]
 [layopt layer=1 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [playse storage="data5/効果音/se717.ogg" channel="1" vol="0" loop="infinity" time="1200"]
@@ -36,341 +38,454 @@
 [endif]
 [eval exp="0"]
 [voice storage="data13/ボイス/v_asa31715.ogg"]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ごめんなさい八千代さん、一度引きかえしてもらえますか」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ごめんなさい八千代さん、一度引きかえしてもらえますか」
 [p]
 [layopt layer=6 page=fore visible=false]
 [voice storage="data12/ボイス/v_yat31125.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「一度？」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「一度？」
 [p]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data13/ボイス/v_asa31716.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「はい。一度、車内で着替えても目立たない場所まで移動してください」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「はい。一度、車内で着替えても目立たない場所まで移動してください」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31579.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「車内？　それと着替え？　君は何を言って――わっ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「車内？　それと着替え？　君は何を言って――わっ」
 [p]
 [layopt layer=1 page=fore visible=false]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="20" gy1="0" gz1="0"]
 [playse storage="data5/効果音/se402.ogg" channel="1"]
+[cm]
 僕の言葉に何かを感じ取ってくれたのか、八千代さんは急発進してその場から離れた。それを桜小路家のメイドは含み笑いのような顔で見送っている。本当は八千代さんも言いかえしたいはずなのに、我慢させてしまってごめんなさい。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg30h.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
 [stopse channel="1"]
 やがて桜小路のお屋敷とは離れた場所で八千代さんは停車した。周囲は閑静な住宅街並ぶ脇道へ入り、なるほど、ここなら着替える程度の時間は見つかりそうもない。
 [p]
 [voice storage="data12/ボイス/v_lun31580.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「何もこんな場所へ来なくても……桜屋敷へ帰るんじゃないのか？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「何もこんな場所へ来なくても……桜屋敷へ帰るんじゃないのか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data13/ボイス/v_asa31717.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いえ、このままでは帰れません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いえ、このままでは帰れません」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [playse storage="data5/効果音/se215.ogg" channel="2"]
 [voice storage="data12/ボイス/v_lun31581.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「わっ。どうしてウィッグを着けてるんだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「わっ。どうしてウィッグを着けてるんだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data13/ボイス/v_asa31718.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「これからさらにメイド服にまで着替えるので、後ろを向いていてください。申し訳ありません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「これからさらにメイド服にまで着替えるので、後ろを向いていてください。申し訳ありません」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31582.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「君の考えていることが読めないんだが……」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君の考えていることが読めないんだが……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[cm]
 文句を言いつつも、ルナ様は僕のいる側とは反対側の窓の外へ視線を向けてくれた。でも窓にけっこう映ってるから、実はあんまり意味がない。
 [p]
 [playse storage="data9/効果音/se212.ogg" channel="1" loop="5"]
 [voice storage="data13/ボイス/v_asa31719.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私は恋人か主従かで従者を選びました。それはルナ様との約束です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は恋人か主従かで従者を選びました。それはルナ様との約束です」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31583.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「待て。八千代もいるこの場所で、そんなとんでもないことを話すな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「待て。八千代もいるこの場所で、そんなとんでもないことを話すな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data13/ボイス/v_asa31720.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「申し訳ありません。ですが従者としての私は、どうしても先ほどの対応が許せなかったのです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありません。ですが従者としての私は、どうしても先ほどの対応が許せなかったのです」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31584.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「許せなかった……って、本家での出来事のことか？」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「許せなかった……って、本家での出来事のことか？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data13/ボイス/v_asa31721.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい。私の親愛なる主人を辱め、追い返そうとしたことは、たとえルナ様のご両親の為さることでも看過できません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。私の親愛なる主人を辱め、追い返そうとしたことは、たとえルナ様のご両親の為さることでも看過できません」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_asa31722.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ですから抗議します。ですが遊星ではなく、ルナ様との誓いに懸けて、桜小路家のメイドとしての立場で抗議をいたします」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ですから抗議します。ですが遊星ではなく、ルナ様との誓いに懸けて、桜小路家のメイドとしての立場で抗議をいたします」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31585.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「それだけの理由で、わざわざメイド服に着替えたのか」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それだけの理由で、わざわざメイド服に着替えたのか」
 [p]
 [voice storage="data13/ボイス/v_asa31723.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「この車の窓はスモークフィルムです。外からは私の顔を見られてはいません。先ほどの彼女には朝日として抗議ができます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「この車の窓はスモークフィルムです。外からは私の顔を見られてはいません。先ほどの彼女には朝日として抗議ができます」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 理由も話して着替えも完了した。あとはもう一度あの場所へ戻るだけだ。だけどルナは否定的だった。そんなことはいけないという表情で首を振る。
 [p]
 [voice storage="data12/ボイス/v_lun31586.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「夫……いや朝日。気持ちは嬉しいが、当家のメイドとして抗議するということが、未だ新人扱いである君に許されるはずがないだろう」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「夫……いや朝日。気持ちは嬉しいが、当家のメイドとして抗議するということが、未だ新人扱いである君に許されるはずがないだろう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[cm]
 それはもっともだ。僕の一存で出来るとは思ってない。だからお願いする必要があった。運の良いことに、当家のメイド長はここにいる。彼女の了解のもと、僕は戦う必要があった。
 [p]
 [voice storage="data13/ボイス/v_asa31724.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「八千代さん。後で迷惑が掛かることは承知しています。ですがこれは、桜屋敷のメイド全員のプライドが懸かっていると考えます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「八千代さん。後で迷惑が掛かることは承知しています。ですがこれは、桜屋敷のメイド全員のプライドが懸かっていると考えます」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_asa31725.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様が不毛な争いを好まないことは知っていますが、どうか今回だけは――」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様が不毛な争いを好まないことは知っていますが、どうか今回だけは――」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_yat31126.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「いいえ」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いいえ」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_09.png"]
+[cm]
 鬼の声がした。
 [p]
 [stopbgm]
+[cm]
 もしかすると厳しく駄目だと言われるかもしれないと覚悟はしていた。断固として許されなければ、どんなに悔しくても諦めるしかないと思っていた。だけど今回ばかりは、普段は一番冷静な彼女が、誰よりも怒りを表に出していた。
 [p]
 [voice storage="data12/ボイス/v_yat31127.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「迷惑が掛かるなどということはありません。何故なら私も不毛な争いだろうと、こうなってしまえばどんとこいと思っているからです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「迷惑が掛かるなどということはありません。何故なら私も不毛な争いだろうと、こうなってしまえばどんとこいと思っているからです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_09.png"]
+[cm]
 むしろ嬉しそうなほどだった。眉毛をひくつかせながら精一杯の我慢で笑顔をこしらえ、八千代さんは喧嘩をする気満々だった。
 [p]
 [voice storage="data12/ボイス/v_yat31128.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「小倉さん、責任はメイド長である私が取ります。暴力以外の手段であの屋敷の中へ入れるのなら、どんな方法を用いても構いません」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「小倉さん、責任はメイド長である私が取ります。暴力以外の手段であの屋敷の中へ入れるのなら、どんな方法を用いても構いません」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_09.png"]
 [voice storage="data12/ボイス/v_lun31587.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「まっ、待て待て。構わなくない、二人とも落ちつけ。後から必ず面倒なことになるのはわかっている」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まっ、待て待て。構わなくない、二人とも落ちつけ。後から必ず面倒なことになるのはわかっている」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data12/ボイス/v_yat31129.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「面倒なことになっても構いません、いざとなったら私の首を切ってお父様に差しだしてください！」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「面倒なことになっても構いません、いざとなったら私の首を切ってお父様に差しだしてください！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_09.png"]
 [voice storage="data12/ボイス/v_lun31588.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「いやそれは首を切るの意味が違うだろう。物理的に頭部を差しだしてどうする、殺人などしようものなら私が逮捕され――」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「いやそれは首を切るの意味が違うだろう。物理的に頭部を差しだしてどうする、殺人などしようものなら私が逮捕され――」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [playse storage="data5/効果音/se402.ogg" channel="1"]
 [voice storage="data12/ボイス/v_lun31589.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「――うわあっ！」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「――うわあっ！」
 [p]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="30" gy1="0" gz1="0"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data12/ボイス/v_yat31130.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「度重なる当家、そしてルナ様への侮辱、もはや我慢の限界です！　シートベルトを着けてください、いきますよ小倉さん！」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「度重なる当家、そしてルナ様への侮辱、もはや我慢の限界です！　シートベルトを着けてください、いきますよ小倉さん！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_09.png"]
 [playbgm storage="data1/音楽/bgm33.ogg"]
 [voice storage="data13/ボイス/v_asa31726.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「やる気マンゴスチンです！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「やる気マンゴスチンです！」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31590.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「八千代と朝日が……脳筋に……」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「八千代と朝日が……脳筋に……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[cm]
 八千代さんは柄にもなく荒い運転で桜小路のお屋敷へ引きかえした。その頃には他の来場者は完全に会場へ入った様子だった。これで朝日の姿を見るのは、さっきのメイドさん一人。
 [p]
 [stopse channel="1"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data12/画像/bg/bg57cs.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg57cs.png"]
 [voice storage="data13/ボイス/v_asa31727.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「すみません、桜屋敷から来た者ですが」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「すみません、桜屋敷から来た者ですが」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_y3531006.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「桜屋敷の？　見ない顔だけど、新人？」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「桜屋敷の？　見ない顔だけど、新人？」
 [p]
 [voice storage="data13/ボイス/v_asa31728.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい、そうです。まだ勤めて一年目の小倉朝日と申します」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、そうです。まだ勤めて一年目の小倉朝日と申します」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_y3531007.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「その新人が何の用なの？　言っておくけど、無礼な真似をしたらお屋敷同士の問題になるからね。あなたみたいな下っ端が感情でものを言おうものなら、どんなことになっても知らないわよ」メイドさんは見下しながらの敵意を隠そうともしなかった。だけどこちらも八千代さんの許可を得た以上、引くつもりは一切ない。
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「その新人が何の用なの？　言っておくけど、無礼な真似をしたらお屋敷同士の問題になるからね。あなたみたいな下っ端が感情でものを言おうものなら、どんなことになっても知らないわよ」メイドさんは見下しながらの敵意を隠そうともしなかった。だけどこちらも八千代さんの許可を得た以上、引くつもりは一切ない。
 [p]
 [voice storage="data13/ボイス/v_asa31729.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お屋敷同士の問題というのなら、こちらも後ろ盾を出します。今回は大蔵衣遠様から話が通っているはずですが、それでも会場入りを許可しないつもりですか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お屋敷同士の問題というのなら、こちらも後ろ盾を出します。今回は大蔵衣遠様から話が通っているはずですが、それでも会場入りを許可しないつもりですか」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_y3531008.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「それでは主人に確認して参りますので、少々お待ちください」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「それでは主人に確認して参りますので、少々お待ちください」
 [p]
 [voice storage="data13/ボイス/v_asa31730.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「その戻ってくるのを待っていたら、観桜会が終わってしまいます。この電話が衣遠様と繋がっていますから、直接話をしてください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「その戻ってくるのを待っていたら、観桜会が終わってしまいます。この電話が衣遠様と繋がっていますから、直接話をしてください」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data13/ボイス/v_y3531009.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「はああ？　主人に確認すると言っているのに、どうして他家の方と話をする必要が――」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「はああ？　主人に確認すると言っているのに、どうして他家の方と話をする必要が――」
 [p]
 [voice storage="data12/ボイス/v_aeo31213.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「いや、話をしてもらわなくては困るが？　大蔵衣遠だ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「いや、話をしてもらわなくては困るが？　大蔵衣遠だ」
 [p]
 [layopt layer=8 page=fore visible=false]
 [stopbgm]
 [voice storage="data13/ボイス/v_y3531010.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「大蔵衣遠様？　どんなお方のどんなご用件でも、私は桜小路家のメイドである以上、勝手な真似をすることはできません」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「大蔵衣遠様？　どんなお方のどんなご用件でも、私は桜小路家のメイドである以上、勝手な真似をすることはできません」
 [p]
 [playbgm storage="data1/音楽/bgm05.ogg"]
 [voice storage="data12/ボイス/v_aeo31214.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「口の利き方に気を付けろ。来年度から桜小路の息の掛かった機関への寄付金を全て打ち切られたいのか」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「口の利き方に気を付けろ。来年度から桜小路の息の掛かった機関への寄付金を全て打ち切られたいのか」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_m_0_0_00.png"]
 [voice storage="data13/ボイス/v_y3531011.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「そっ……な、なんて傲慢な」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「そっ……な、なんて傲慢な」
 [p]
 [voice storage="data12/ボイス/v_aeo31215.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「口の利き方に気を付けろと言っている。本年度の寄付金を億単位で上乗せしたのは誰の口添えだと思っている？　桜小路ルナの実家故に、この俺が便宜を計ってやったのだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「口の利き方に気を付けろと言っている。本年度の寄付金を億単位で上乗せしたのは誰の口添えだと思っている？　桜小路ルナの実家故に、この俺が便宜を計ってやったのだ」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_m_0_0_00.png"]
 [voice storage="data12/ボイス/v_aeo31216.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「これより俺の言葉に逆らえば、一言に付き、来年度の寄付金の額を一億下げてやろう。いいか、おまえの一言につき一億だ。黙秘は認めない」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「これより俺の言葉に逆らえば、一言に付き、来年度の寄付金の額を一億下げてやろう。いいか、おまえの一言につき一億だ。黙秘は認めない」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_m_0_0_00.png"]
 [voice storage="data13/ボイス/v_y3531012.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「ひっ……そ、そんな」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「ひっ……そ、そんな」
 [p]
 [voice storage="data12/ボイス/v_aeo31217.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「『そんな』だと？　否定の意味に聞こえたが。よしマイナス一億だ。」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「『そんな』だと？　否定の意味に聞こえたが。よしマイナス一億だ。」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_m_0_0_00.png"]
 [voice storage="data13/ボイス/v_y3531013.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「ひいいいいっ！　お許しください！　お許しください！」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「ひいいいいっ！　お許しください！　お許しください！」
 [p]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="30" gy1="0" gz1="0"]
 [voice storage="data12/ボイス/v_aeo31218.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「認めない。では次だ。桜小路ルナを通すために門を開けてもらおう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「認めない。では次だ。桜小路ルナを通すために門を開けてもらおう」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_m_0_0_00.png"]
 [voice storage="data13/ボイス/v_y3531014.ogg"]
 [cm]
-[font color="#99ccff"]桜小路家メイド[/font][r]「は、はい、ただいま……ですからお許しください……」
+[font size=20 color=0xffffff]【桜小路家メイド】[/font][r]「は、はい、ただいま……ですからお許しください……」
 [p]
 [stopbgm]
 [playse storage="data12/効果音/se239.ogg" channel="1"]
-[image layer=0 page=back storage="data12/画像/bg/bg57fs.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg57fs.png"]
 [voice storage="data12/ボイス/v_aeo31219.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「許すかどうかはそこにいるメイドが決める。言っておくが、そのメイドを怒らせるとは余程のことだ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「許すかどうかはそこにいるメイドが決める。言っておくが、そのメイドを怒らせるとは余程のことだ」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_m_0_0_00.png"]
 [playbgm storage="data1/音楽/bgm20.ogg"]
 [voice storage="data13/ボイス/v_asa31731.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私はルナ様が会場へ入ることができればそれで構いません。どうか寛大な処置をお願いいたします、お優しい衣遠兄様」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私はルナ様が会場へ入ることができればそれで構いません。どうか寛大な処置をお願いいたします、お優しい衣遠兄様」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_aeo31220.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「フン、山吹に代われ。奴の口から感謝の言葉が聞きたい」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「フン、山吹に代われ。奴の口から感謝の言葉が聞きたい」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_m_0_0_00.png"]
 [voice storage="data12/ボイス/v_yat31131.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「大蔵くんもたまには使えるじゃない」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「大蔵くんもたまには使えるじゃない」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_09.png"]
 [voice storage="data12/ボイス/v_aeo31221.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「貴様。俺は学院長代理でもあるはずだが」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「貴様。俺は学院長代理でもあるはずだが」
 [p]
+[layopt layer=8 page=fore visible=true]
+[layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="data12/立ち絵/紅葉/mom_m_0_0_00.png"]
 [voice storage="data12/ボイス/v_yat31132.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「だってもうすぐ辞めるんでしょ？」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「だってもうすぐ辞めるんでしょ？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_09.png"]
+[cm]
 ちなみに山吹メイド長は大蔵衣遠様の同級生ですと教えてあげた。桜小路家のメイドさんには割とショッキングな出来事だったらしく、何も言えなくなってしまっていた。
 [p]
 [voice storage="data13/ボイス/v_asa31732.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様、行きましょう。私は屋敷の一室を借りて着替えを済ませます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様、行きましょう。私は屋敷の一室を借りて着替えを済ませます」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31591.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「君があの義兄の力を借りるとは思わなかったな。それも、あんな強引な手段で」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君があの義兄の力を借りるとは思わなかったな。それも、あんな強引な手段で」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data13/ボイス/v_asa31733.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい。これほどルナ様を虚仮にされたのは初めてだったので、ついあの人に甘えてしまいました」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。これほどルナ様を虚仮にされたのは初めてだったので、ついあの人に甘えてしまいました」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31592.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「まあこの世界にいる以上、私も綺麗事を言うつもりはない。でもできれば君は純粋なままでいてくれよ、朝日」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「まあこの世界にいる以上、私も綺麗事を言うつもりはない。でもできれば君は純粋なままでいてくれよ、朝日」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data13/ボイス/v_asa31734.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい、今後は気を付けます。申し訳ありません、お優しいルナ様」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、今後は気を付けます。申し訳ありません、お優しいルナ様」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 僕たちは屋敷の中へ入り、兄のいる場所へ向かった。
 [p]
 [layopt layer=1 page=fore visible=false]
+[cm]
 お兄様にも後でお礼を言わなくちゃいけない。それと本当に寄付金を減らしたりはしないようにお願いしないと。
 [p]
 [cm]
@@ -392,7 +507,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

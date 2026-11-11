@@ -17,7 +17,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -26,343 +26,484 @@
 [stopse channel="3"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg03a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg03a.png"]
 [voice storage="data13/ボイス/v_asa31059.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様、お待たせいたしました。朝日です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様、お待たせいたしました。朝日です」
 [p]
 [layopt layer=6 page=fore visible=false]
 [voice storage="data12/ボイス/v_lun31026.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「朝日か。入っていい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日か。入っていい」
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 実のところ、僕はルナから未だにアトリエの鍵を預っている。でも後輩のメイドが側にいるだろうから、ルナのデザインの邪魔をすることは絶対の禁忌だと覚えてもらうまではと思い、あえて今回は使わなかった。僕が許可も取らず勝手に入っていっては、そういうものだと思われてしまう。ここはルナの……僕にとっても神聖な場所なんだと思いつつ扉を開けた。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg05a.png"]
-[position layer=7 page=fore left=$c_right top=0]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg05a.png"]
+[layopt layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
 [playse storage="data5/効果音/se237.ogg" channel="1"]
 [voice storage="data12/ボイス/v_lun31027.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ご苦労。思ったより早かった」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ご苦労。思ったより早かった」
 [p]
 [playbgm storage="data1/音楽/bgm01.ogg"]
 [voice storage="data13/ボイス/v_asa31060.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい。八十島さんは本当に優秀な女性ですね。私よりも綺麗に掃除をするので、任せてきてしまいました」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。八十島さんは本当に優秀な女性ですね。私よりも綺麗に掃除をするので、任せてきてしまいました」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31028.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「話をした限りでは大丈夫だと思うが、君が居ないときに手を抜いたりしないか、後でよく確認しておくように」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「話をした限りでは大丈夫だと思うが、君が居ないときに手を抜いたりしないか、後でよく確認しておくように」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [stopse channel="1"]
 [voice storage="data13/ボイス/v_asa31061.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい。畏まりました」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。畏まりました」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 当家では一人の場合でも手抜きは許しませんよと、樅山さんに聞かせる意味もあるんだろう。真面目な顔で頷いておいた。その樅山さんは、机の前に立ってパターンノートを開いている。今までの授業で教わった、型紙の引き方をまとめてあるルナのノートだ。その視線に気付いたのか、ルナは「ああ」と呟きを漏らした。
 [p]
 [voice storage="data12/ボイス/v_lun31029.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「君に頼むつもりだったのはそれだ。授業で私の代わりにやってもらうことを説明していた」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「君に頼むつもりだったのはそれだ。授業で私の代わりにやってもらうことを説明していた」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data12/ボイス/v_lun31030.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「[ruby text="パターン"]型紙[/ruby]については、私も昨年末に自分の未熟さをよくよく反省させられたからな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「[ruby text="パターン"]型紙については、私も昨年末に自分の未熟さをよくよく反省させられたからな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
 あ。これはきっと、僕のデザインを衣装にしてくれようとした時のことを話してるんだ。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/ev/lun10a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/lun10a.png"]
 ルナとのあの会話を思いだすと嬉しいと共に懐かしい。まだほんの二週間前のことなのに。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg05a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg05a.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_01.png"]
 [voice storage="data12/ボイス/v_lun31031.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「今後は自分でも技術を身に付けるつもりだが、当然いきなりは無理だ。だから紅葉に教わりながらになるため、こうして去年の授業の成果を見てもらっていた」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今後は自分でも技術を身に付けるつもりだが、当然いきなりは無理だ。だから紅葉に教わりながらになるため、こうして去年の授業の成果を見てもらっていた」
 [p]
 [voice storage="data12/ボイス/v_lun31032.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「[ruby text="パターン"]型紙[/ruby]は教える人間によって引き方が全く変わってくるだろう？　彼女の知識は父親から教わったものらしい。今もうちの学院の型紙の引き方を見て、いちいち感心をしているみたいだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「[ruby text="パターン"]型紙は教える人間によって引き方が全く変わってくるだろう？　彼女の知識は父親から教わったものらしい。今もうちの学院の型紙の引き方を見て、いちいち感心をしているみたいだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data12/ボイス/v_mom31005.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「はい。勉強になります。ノートを見ているだけで楽しいです」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「はい。勉強になります。ノートを見ているだけで楽しいです」
 [p]
-[position layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_03.png"]
 [voice storage="data13/ボイス/v_asa31062.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、わかります。私も入学したての頃は同じことを思いました」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、わかります。私も入学したての頃は同じことを思いました」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31033.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「それなら彼女の気持ちもよく理解できるだろう。昼食の準備が始まるまで、彼女の授業は朝日に任せた。君の方が知識は豊富だし、ノートだって私のものより綺麗だ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それなら彼女の気持ちもよく理解できるだろう。昼食の準備が始まるまで、彼女の授業は朝日に任せた。君の方が知識は豊富だし、ノートだって私のものより綺麗だ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data12/ボイス/v_lun31034.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「私はここで予習をしている。気にせず始めろ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私はここで予習をしている。気にせず始めろ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data13/ボイス/v_asa31063.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様はお部屋へ戻られないのですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様はお部屋へ戻られないのですか？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31035.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ああ。私も型紙の勉強をすると言っただろう。今日はデザイン画ではなく、そっちを進める。私もわからないことがあれば君に聞く」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ。私も型紙の勉強をすると言っただろう。今日はデザイン画ではなく、そっちを進める。私もわからないことがあれば君に聞く」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data13/ボイス/v_asa31064.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、そういうことでしたら。私に答えられることであれば、いつでも聞いてください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、そういうことでしたら。私に答えられることであれば、いつでも聞いてください」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [layopt layer=1 page=fore visible=false]
+[cm]
 ルナと一緒に勉強できるのは嬉しいな。二人の生徒を抱えつつ、授業を始めることになった。
 [p]
 [cm]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
 [voice storage="data12/ボイス/v_mom31006.ogg"]
-[font color="#99ccff"]樅山紅葉[/font][r]「ご指導ご鞭撻のほどをよろしくお願いします、先輩」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ご指導ご鞭撻のほどをよろしくお願いします、先輩」
 [p]
-[position layer=7 page=fore left=$center top=0]
+[layopt layer=7 page=fore left=$center top=0]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
 [voice storage="data13/ボイス/v_asa31065.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いいえ、こちらこそ。学院の授業のペースは速いと思いますが、頑張ってください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いいえ、こちらこそ。学院の授業のペースは速いと思いますが、頑張ってください」
 [p]
 [voice storage="data12/ボイス/v_mom31007.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「ペースが速いんですね。が、学校で服飾の勉強をするのは初めてですが、がんばります」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ペースが速いんですね。が、学校で服飾の勉強をするのは初めてですが、がんばります」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_07.png"]
+[cm]
 樅山さんは丁寧に頭を下げてくれた。八十島さんといい、素直でいい子そうだ。僕が男子部への進学を決めてから二週間、短期間でこんな良い人材が見つかったことを嬉しく思う。
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_05.png"]
+[cm]
 でも服飾の技術に関しては少し厳しめに見よう。ルナや八千代さんがそうだったからだ。すぐそこにルナもいるんだ。僕だって桜小路家のやり方に合わせられることを見てもらわないと。
 [p]
 [voice storage="data12/ボイス/v_mom31008.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「それでは今まで使っていたこのノートは、ルナ様にお返ししてきますね」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「それでは今まで使っていたこのノートは、ルナ様にお返ししてきますね」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31066.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、そうですね。私も自分のノートを一度取りに戻ります……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、そうですね。私も自分のノートを一度取りに戻ります……」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 ルナのノート？僕にはあまり見せてくれないものだった。その才能と比べた場合、型紙の成績が決して芳しくないルナは、僕に自分のノートを見せたくないみたいだ。というわけで、せっかくの機会だし見たい。だけどルナがそこにいるから言いだせない。黙って見ようとしたら、多分定規が飛んでくる。
 [p]
 [layopt layer=7 page=fore visible=false]
+[cm]
 言いだせずにいたら、樅山さんはルナのもとへ届けに行ってしまった。いいなあ。僕もルナのノート見たかったなあ。見せてもらえていいなあ。それどころかルナ自らの授業を受けられていいなあ。ルナのことだから人に技術を教えるのは下手なんだろうなあ。理不尽に叱られたりしたのかなあ。いいなあ。僕もルナに型紙教わりたいなあ。理解できたときに誉めてもらったりしたいなあ。
 [p]
 [voice storage="data12/ボイス/v_mom31009.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「ルナ様、ありがとうございました。とても丁寧に教えていただけたのでわかりやすかったです」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ルナ様、ありがとうございました。とても丁寧に教えていただけたのでわかりやすかったです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_03.png"]
 [playse storage="data5/効果音/se814.ogg" channel="1"]
+[cm]
 とても丁寧に！
 [p]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="10" gy1="0" gz1="0"]
+[cm]
 ルナが丁寧……新人さんだから気を使ったのかな。それとも樅山さんは、八千代さんが言うところの「ルナ様がＳっ気をそそられない相手」で、淡々と授業をしたのかな。いいなあ。やっぱり僕もルナから色々なことを教わりたいなあ。だけど型紙に関して教わることは現状ないしなあ。
 [p]
 [stopse channel="1"]
 [voice storage="data12/ボイス/v_mom31010.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「先輩、お待たせしました。それではよろしくお願いします」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「先輩、お待たせしました。それではよろしくお願いします」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
 [voice storage="data13/ボイス/v_asa31067.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい、お願いします」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、お願いします」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
+[cm]
 だけど面と向かって「いいなあ」なんてことは言えない僕だった。ルナにも聞こえるし。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=7 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg05a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg05a.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31068.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「……フィリア女学院の場合だと、ここはタック代を１／３に展開する形になります。私の型紙で言えばこのくらいの大きさですね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……フィリア女学院の場合だと、ここはタック代を１／３に展開する形になります。私の型紙で言えばこのくらいの大きさですね」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_mom31011.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「私の場合は決まった数字で取ってました……それだと体型によっては対応できないですもんね」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「私の場合は決まった数字で取ってました……それだと体型によっては対応できないですもんね」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_02.png"]
 [voice storage="data13/ボイス/v_asa31069.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「このページ内は他に質問がありますか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「このページ内は他に質問がありますか？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_mom31012.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「いえ、大丈夫です」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「いえ、大丈夫です」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
+[cm]
 ほぼ一年に匹敵する授業の量を一気に説明できるはずがない。だから今は、ざっとノートを見てもらい、特に気になった点を挙げてもらっていた。楽しい。困ったことに楽しい。人に服飾の勉強を教えるのが、こんなに楽しいとは思わなかった。自分の受験もあるから、明日以降は他人に勉強を教えてる余裕なんてない。でも自分の好きなものを他人に伝えるという行為は、なんて素敵なんだろうと思わされた。相手もそれを望んでくれている。好きなものについて、好きなだけ語ることができるんだ。僕の抱える知識を全て吐きだしたい。それがルナの役に立つのだと思えば尚さらだ。
 [p]
 [voice storage="data12/ボイス/v_mom31013.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「先輩、質問です」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「先輩、質問です」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_01.png"]
 [voice storage="data13/ボイス/v_asa31070.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい、なんでしょう」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい、なんでしょう」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_mom31014.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「袖線から胸にかけて、０．５ｃｍの『くり』を取るのはどうしてでしょう」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「袖線から胸にかけて、０．５ｃｍの『くり』を取るのはどうしてでしょう」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_02.png"]
 [voice storage="data13/ボイス/v_asa31071.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「それはキャミソールという服の性質上、体に密着することになるためです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それはキャミソールという服の性質上、体に密着することになるためです」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_mom31015.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「ごもっともでした」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「ごもっともでした」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_00.png"]
 [layopt layer=7 page=fore visible=false]
+[cm]
 ああ楽しい。
 [p]
 [playse storage="data10/効果音/se807.ogg" channel="1"]
+[cm]
 これほど目の前のひとの役に立っていると実感できる行為を僕は他に知らない。掃除も洗濯も料理もその人のためにはなるのだけど、それは生活に必要なものであって、よりよくしたいという気持ちはあるにしても、根本的には僕そのものが必要なわけじゃない。それと比べて、教育は自分の知識を相手に伝える。つまりこれまで僕が得たものを全て相手のために注ぐことができる。人から人へ。僕の人生が感謝に変わる。なんて素晴らしい出来事なんだろう。ジャンやお兄様が教育機関に求めたものはこれだったんだろうか。だとすれば理解ができる。僕や僕の人生が必要とされていて、それどころか感謝まで贈られる。やっぱりお母様の言葉は間違ってなかったんだ。僕に厳しく教育をしてくれた皆々様のしてくれたことは、全てが僕の成長のためだったんだ。思いだせる全ての人々に感謝を。ありがとうございます！
 [p]
 [stopse channel="1"]
 [voice storage="data12/ボイス/v_mom31016.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「先輩？　先輩っ？」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「先輩？　先輩っ？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_02.png"]
 [playse storage="data5/効果音/se132.ogg" channel="1"]
 [voice storage="data13/ボイス/v_asa31072.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はっ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はっ」
 [p]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="10" gy1="0" gz1="0"]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_mom31017.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「どうしたんですか？　いま、何度呼びかけても返事がありませんでした」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「どうしたんですか？　いま、何度呼びかけても返事がありませんでした」
 [p]
 [voice storage="data13/ボイス/v_asa31073.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ご、ごめんなさい。ちょっと自分の世界に入ってしまって。これではいけませんね……え？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ご、ごめんなさい。ちょっと自分の世界に入ってしまって。これではいけませんね……え？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [stopse channel="1"]
+[cm]
 視界の隅に意外なものが過ぎった。型紙の練習をすると言っていたルナだ。
 [p]
 [layopt layer=7 page=fore visible=false]
+[cm]
 前屈みになりながら、手で顔を覆っている。しかも小刻みにぷるぷる震えてる。心持ち肌も赤い。
 [p]
 [voice storage="data13/ボイス/v_asa31074.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様？　どうされたのですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様？　どうされたのですか？」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data12/ボイス/v_lun31036.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「先輩として……先生として、朝日が張りきっている……」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「先輩として……先生として、朝日が張りきっている……」
 [p]
-[position layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore left=$c_right top=0]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_02.png"]
 [voice storage="data12/ボイス/v_lun31037.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「声が上擦って、普段より生き生きしている……頬もつやつやして……ぷっくくくくく……そんなに楽しいのか、服飾の勉強を教えるのが……くくくくくくっ……あーっはっはっはっは！」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「声が上擦って、普段より生き生きしている……頬もつやつやして……ぷっくくくくく……そんなに楽しいのか、服飾の勉強を教えるのが……くくくくくくっ……あーっはっはっはっは！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
 ルナは僕を観察して楽しんでいた。
 [p]
+[cm]
 そういえば忘れていた。このひとは恋愛関係を除けば、僕の心の中を読む天才だった。
 [p]
 [voice storage="data13/ボイス/v_asa31075.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ル、ルナ様……笑わないでください。これでも私は真剣です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ル、ルナ様……笑わないでください。これでも私は真剣です」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31038.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「すまないな？　その真剣な顔がいかにも嬉しそうだったから、ついこちらも楽しんでしまった。いや君には、教師としての素質があるんじゃないか」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「すまないな？　その真剣な顔がいかにも嬉しそうだったから、ついこちらも楽しんでしまった。いや君には、教師としての素質があるんじゃないか」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data12/ボイス/v_lun31039.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「あの朝日が……先輩ぶって、肌をつやつやさせながら先生をしている……ああ愉快だ。見ていてとても楽しい。大変に気分がいい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「あの朝日が……先輩ぶって、肌をつやつやさせながら先生をしている……ああ愉快だ。見ていてとても楽しい。大変に気分がいい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[cm]
 この時点で、僕は自分の顔が耳まで真っ赤になっていることを自覚した。だってだって、仕方ないじゃないか。今まで一番下っ端だった僕が教育係を任せられたんだから張りきるよ。そんな僕の気持ちを愉しむルナの意地が悪いんだ。
 [p]
 [voice storage="data13/ボイス/v_asa31076.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「なっ、なんですかあ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なっ、なんですかあ」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31040.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「別に？　私は誉めてあげただけのつもりだが？　ほらほら、後輩が質問をしているんだから、答えてあげなくちゃ駄目じゃないか。頑張れ、朝日先生。ぷーっ、くすくすくす」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「別に？　私は誉めてあげただけのつもりだが？　ほらほら、後輩が質問をしているんだから、答えてあげなくちゃ駄目じゃないか。頑張れ、朝日先生。ぷーっ、くすくすくす」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data13/ボイス/v_asa31077.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様、お願いいたします。樅山さんのために、お部屋へ戻ってデザイン画を描いていただけないでしょうか。ルナ様の視線が気になって、私が授業に集中できません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様、お願いいたします。樅山さんのために、お部屋へ戻ってデザイン画を描いていただけないでしょうか。ルナ様の視線が気になって、私が授業に集中できません」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31041.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「それは君の努力でなんとかなる範囲だ、私は関係ない。それといつから私の行動を決められる立場になった？　罰としてもっと恥ずかしい顔を私に晒せ。ああ可愛いなあ、朝日は可愛い」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それは君の努力でなんとかなる範囲だ、私は関係ない。それといつから私の行動を決められる立場になった？　罰としてもっと恥ずかしい顔を私に晒せ。ああ可愛いなあ、朝日は可愛い」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data13/ボイス/v_asa31078.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お願いですから部屋へお戻りください。どうかお聞きとげていただけないでしょうか、お優しいルナ様」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お願いですから部屋へお戻りください。どうかお聞きとげていただけないでしょうか、お優しいルナ様」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31042.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「そこまで言うなら、まあいいだろう。私も朝日の観察でまるで集中できないしな。ただしあと１０分は朝日の顔を見ていく。さあ痴態を晒せ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「そこまで言うなら、まあいいだろう。私も朝日の観察でまるで集中できないしな。ただしあと１０分は朝日の顔を見ていく。さあ痴態を晒せ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [voice storage="data13/ボイス/v_asa31079.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「うう……こんな先輩でごめんなさい、樅山さん」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うう……こんな先輩でごめんなさい、樅山さん」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_mom31018.ogg"]
 [cm]
-[font color="#99ccff"]樅山紅葉[/font][r]「いえいえ。ルナ様と小倉先輩の会話は、聞いていると明るい気持ちになれますよ？」
+[font size=20 color=0xffffff]【樅山紅葉】[/font][r]「いえいえ。ルナ様と小倉先輩の会話は、聞いていると明るい気持ちになれますよ？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/紅葉/mom_s_0_0_03.png"]
+[cm]
 樅山さんはにこにことして、本当に明るい表情をしていた。でもやっぱり頼りない先輩でごめんなさい。
 [p]
 [cm]
@@ -384,7 +525,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

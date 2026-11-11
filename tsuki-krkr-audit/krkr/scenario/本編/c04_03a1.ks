@@ -17,15 +17,17 @@
 [endif]
 [if exp="Q.AVG_SceneOnSkip==1"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
 [stopse channel="3"]
-[position layer=0 page=back left=640 top=360]
-[image layer=0 page=back storage="data2/画像/bg/bg13a.png" opacity=$FF]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=640 top=360]
+[image layer=base page=fore storage="data2/画像/bg/bg13a.png" opacity=$FF]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
@@ -44,159 +46,225 @@
 [endif]
 [eval exp="0"]
 [voice storage="data11/ボイス/v_asa0505.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「湊様。私は教室へ残ることにします」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「湊様。私は教室へ残ることにします」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [fx kind="effect" motion="横衝撃" shake="1" shake="1"]
 [playse storage="data5/効果音/se813.ogg" channel="1"]
 [voice storage="data1/ボイス/v_lun0393.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「馬鹿」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「馬鹿」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data11/ボイス/v_asa0506.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いたっ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いたっ」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [fx kind="effect" motion="横衝撃" shake="1" shake="1"]
 [playse storage="data5/効果音/se813.ogg" channel="1"]
 [voice storage="data1/ボイス/v_lun0394.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「言う」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「言う」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [voice storage="data11/ボイス/v_asa0507.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ひうっ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ひうっ」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [fx kind="effect" motion="横衝撃" shake="1" shake="1"]
 [playse storage="data5/効果音/se813.ogg" channel="1"]
 [voice storage="data1/ボイス/v_lun0395.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「な」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「な」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data11/ボイス/v_asa0508.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「きゃんっ！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「きゃんっ！」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
+[cm]
 ルナ様の人差し指が僕の鼻の頭を弾いた。出だしは女の子っぽい悲鳴を忘れていたから途中で修正した。
 [p]
 [voice storage="data1/ボイス/v_lun0396.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「朝日、君の主人は誰だ。そしてその主人は、君にどうしろと言った」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日、君の主人は誰だ。そしてその主人は、君にどうしろと言った」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [voice storage="data11/ボイス/v_asa0509.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「申し訳ありません。万が一ルナ様の身に何か起こってはいけないと、側を離れたくありませんでした」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「申し訳ありません。万が一ルナ様の身に何か起こってはいけないと、側を離れたくありませんでした」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_lun0397.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「私は子どもか。もういい、命令する。湊・七愛両名と共にマーケティングへ行け。私になったつもりで、オリジナルのレポートを作成しろ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は子どもか。もういい、命令する。湊・七愛両名と共にマーケティングへ行け。私になったつもりで、オリジナルのレポートを作成しろ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data11/ボイス/v_asa0510.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「畏まりました」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「畏まりました」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
+[cm]
 ルナ様にここまではっきりと言われては仕方ない。筆記用具とメモを鞄に入れて出かける準備を整えた。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
 [voice storage="data1/ボイス/v_lun0398.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「悪いな湊、よろしく頼む」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「悪いな湊、よろしく頼む」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_min0340.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「うん、朝日なら全然。ね、七愛」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん、朝日なら全然。ね、七愛」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
 [voice storage="data1/ボイス/v_nan0036.ogg"]
 [cm]
-[font color="#99ccff"]名波七愛[/font][r]「…………」
+[font size=20 color=0xffffff]【名波七愛】[/font][r]「…………」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [voice storage="data1/ボイス/v_min0341.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「じゃあ行こう！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「じゃあ行こう！」
 [p]
 [font size="29:29"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
 [playse storage="data5/効果音/se108.ogg" channel="1"]
 [font size="24:24"]
+[cm]
 湊は返事を求めたというよりも、名波さんに念を押しただけみたいだ。廊下に向けて先陣を切った。
 [p]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
-[position layer=1 page=fore left=515 top=0]
+[layopt layer=1 page=fore left=515 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_lun0399.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「……あ、そうだ朝日。言いわすれたことがあった」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……あ、そうだ朝日。言いわすれたことがあった」
 [p]
-[position layer=1 page=fore left=640 top=0]
+[layopt layer=1 page=fore left=640 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data11/ボイス/v_asa0511.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
+[cm]
 殿を務めていた僕にしか聞こえなかったのか、湊と名波さんは振り返らずに廊下へ向かってしまった。
 [p]
 [voice storage="data11/ボイス/v_asa0512.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「なんでしょう、ルナ様」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なんでしょう、ルナ様」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_lun0400.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「鼻をつついて邪険にしてしまったが、朝日の心遣いは嬉しかった」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「鼻をつついて邪険にしてしまったが、朝日の心遣いは嬉しかった」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data1/ボイス/v_lun0401.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「守るというよりも、私を一人にさせないため、残ろうとしたんだろう？　だが八千代もいるし心細くはない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「守るというよりも、私を一人にさせないため、残ろうとしたんだろう？　だが八千代もいるし心細くはない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data11/ボイス/v_asa0513.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ……はい」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……はい」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
 [voice storage="data1/ボイス/v_lun0402.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「私は外へ出られないからな。頼む」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私は外へ出られないからな。頼む」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_2_01.png"]
 [voice storage="data11/ボイス/v_asa0514.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「は、はい。ご期待に添えるよう努力いたします。ありがとうございます、お優しいルナ様」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい。ご期待に添えるよう努力いたします。ありがとうございます、お優しいルナ様」
 [p]
 [layopt layer=1 page=fore visible=false]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_01.png"]
+[cm]
 ルナ様は優しい……最後に僕のフォローまでしてくれるなんて。
 [p]
 [layopt layer=7 page=fore visible=false]
+[cm]
 ルナ様のために彼女の納得のいくレポートを作りたい。ルナ様のために尽くしたい。そう思わされた。反省しつつ廊下へ向かう途中で振りかえると、ルナ様は自分の席で、ぽつんとデザイン画を描きはじめていた。
 [p]
 [playse storage="data5/効果音/se305.ogg" channel="1"]
 [cm]
 [stopbgm]
 [stopse channel="1"]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="motion/シャッター縦"]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/C04_03A2.ks" target="*MAIN"]

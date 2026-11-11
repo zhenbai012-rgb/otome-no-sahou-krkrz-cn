@@ -18,7 +18,7 @@
 [eval exp='"Scenario\\RootAfter.s"']
 [eval exp='"Scenario\\selectAfter.s"']
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -30,7 +30,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -38,33 +38,43 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data12/画像/bg/bg57cs.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg57cs.png"]
 [playse storage="data5/効果音/se717.ogg" channel="1" loop="infinity"]
 兄から教えられた受付時間通りに行くと、多くの車が停まっている駐車場へ案内された。が、こちらがルナの家の人間で、案内状もないと分かると、僕たちは駐車を拒否された。八千代さんは兄の名前を出して抗議したものの、桜小路家のメイドは「確認してきます」と答えたきり、他の招待客が入場し終えるまで戻って来なかった。やむを得ず兄に電話をしよう……と僕がスマホを取りだしたところで、ようやく戻ってきた。そのメイドがルナの父親の言葉を代弁して、曰く。
 [p]
 [stopse channel="1"]
+[cm]
 「大蔵衣遠氏から会談の話は聞いている。しかし今日でなければいけないとは聞いていない」
 [p]
 [playbgm storage="data1/音楽/bgm30.ogg"]
+[cm]
 「あらかじめ連絡をしなかったのはこちらの落ち度だが、会談は別の日に設定するので今日は帰ってもらいたい」「『他の客の目もあり、娘に会わせたくない母もいる』。どうかお引き取り願いたい」と告げられた。話を聞いている間、八千代さんは黙って肩を震わせていた。僕と同じ考えに行き着いたのだろう。ルナのお父さんは兄の依頼を断れなかった。この件は兄にとっても生命線であり、拒否すればルナの両親であろうと本気で潰すつもりでいただろう。その脅迫の前に、屈さざるを得なかった。だけどその屈辱に加え、まかり間違えば（兄にその気は全くないにしても）桜小路家を僕に乗っ取られる可能性が生まれるという受け入れがたい要求の前に、なんとか一矢報いたかったのだろう。無茶な要求を拒むこともなく、後日に会談の機会は設けるのだから、ルナを他の招待客に見せない程度のことは我慢しろと暗に示している。確かに破断になるわけではないから、無駄足を踏まされるという子どものような嫌がらせに、僕たちが我慢すれば済む話だ。ルナの父親からすれば「何でも言うことを聞くわけではない。最後の一線においてだけは桜小路家を守ってみせる」という意味を込めて、どうしても兄とルナの顔に泥を塗っておきたいのだろう。そこに考えが至った時「悲しい」とは感じなかった。ただぼんやりと「残念だ」と思った。普段なら、こんな不実を許せないはずの八千代さんも耐えている。ルナの判断を待っているんだろう。ルナ自身もこんな真似を嫌う人だ。その気になれば兄と連絡を取り、力尽くで捻じ伏せることも僕たちにはできるだろう。
 [p]
 [voice storage="data12/ボイス/v_lun31572.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「……まあ、君の兄に任せきりのまま、自分たちで確認を取らなかった私たちにも落ち度はある」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「……まあ、君の兄に任せきりのまま、自分たちで確認を取らなかった私たちにも落ち度はある」
 [p]
 [layopt layer=1 page=fore visible=false]
+[cm]
 それでもルナは大人だった。
 [p]
 [voice storage="data12/ボイス/v_lun31573.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「帰ろう。私たちの関係は認めてくれると言っているんだ。事を荒立てるよりも、素直に引いた方が私たちの未来のためになる」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「帰ろう。私たちの関係は認めてくれると言っているんだ。事を荒立てるよりも、素直に引いた方が私たちの未来のためになる」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [voice storage="data12/ボイス/v_lun31574.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「恨まれながら結ばれるよりも、穏便の内に君との関係を認められたい。君と、君のお兄様には申し訳ないが、それでいいだろうか」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「恨まれながら結ばれるよりも、穏便の内に君との関係を認められたい。君と、君のお兄様には申し訳ないが、それでいいだろうか」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_0_0_04.png"]
+[cm]
 それは両親への気遣いだろうか。それともこの程度は受けいれる余裕を見せたかったのだろうか。いや違う。彼女は僕と描くこの先の未来だけを見ている。この瞬間に泥を塗られようと、その先まで汚されることがなければ、それでいいと考えているんだ。僕はこの恋人を尊敬する。僕との未来を何より優先してくれることに感謝を覚える。この人に仕えたことを心から誇りだと考える。だからこそ、自分の恋人の気持ちがわかっていても、それが望まれていないとわかってはいても、僕はまだ彼女ほど大人にはなれなかった。たとえ誰かに笑われようと。怒るのがみっともないことだとわかっていても。この美しい衣装を着た恋人を侮辱されるのだけは許せない。この人を見た時の感動を、共に歩いた幸福を、送りだされた時の祝福を思いだして、両の拳に力を込めた。
 [p]
 
@@ -90,7 +100,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

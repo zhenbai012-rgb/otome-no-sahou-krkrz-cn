@@ -31,3 +31,6 @@ _*.py.bak
 tools/msg-tool/
 tools/ref_filepack31.txt
 pipeline/_patch_direct.py
+
+# 界面验证截图作为文档证据保留
+!docs/*.png

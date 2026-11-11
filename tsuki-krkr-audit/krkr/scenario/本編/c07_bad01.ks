@@ -14,7 +14,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -22,89 +22,102 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg23a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg23a.png"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 はあ。終業式から戻った夜更け。今日も一日最後の癒しの時間を満喫していた。楽しみだなあフィリコレ。デザイナーの道は半ば諦めていたけど、このチャンスを生かしてがんばるぞ！今日の夜からばりばりデザイン画を描くつもりだ。大蔵遊星の最高のデザインを作りあげてみせるんだ！癒しを満喫しつつ、僕の体にはエネルギーが漲っていた。でもそんな情熱が内側で燃えていたから。
 [p]
 [stopbgm]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 僕はうっかりお風呂の中で眠ってしまった。今までの疲れもあったし、学期末ということで気も緩んでいたんだと思う。そんな油断をしたせいで――
 [p]
 [cm]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz08a.png"]
 自分が体にタオルを巻かずに入っていたことも忘れていた。
 [p]
 [voice storage="data1/ボイス/v_yat3040.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「あ……？」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「あ……？」
 [p]
 [voice storage="data11/ボイス/v_asa1374.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ……」時すでに遅し。目が覚めたときには全てが終わっていた。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ……」時すでに遅し。目が覚めたときには全てが終わっていた。
 [p]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [voice storage="data11/ボイス/v_asa1375.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、あああのこれは……その」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、あああのこれは……その」
 [p]
 [voice storage="data1/ボイス/v_yat3041.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「まさか……いやそんな馬鹿なとは思ったけど」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「まさか……いやそんな馬鹿なとは思ったけど」
 [p]
 [voice storage="data1/ボイス/v_yat3042.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「付いてんじゃん」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「付いてんじゃん」
 [p]
 [stopbgm]
+[cm]
 こちらはこちらでかなりの衝撃だったご様子。僕が聞いてきた中でも珍しい部類に入る八千代さんの日常言葉だった。
 [p]
 [voice storage="data1/ボイス/v_yat3043.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「ああもう。やっぱり最初の時点で採用を蹴っておけばよかった……」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ああもう。やっぱり最初の時点で採用を蹴っておけばよかった……」
 [p]
 [playbgm storage="data1/音楽/bgm22.ogg"]
+[cm]
 八千代さんがはあと深い溜め息を吐く。申し訳ありません。
 [p]
 [voice storage="data1/ボイス/v_yat3044.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「小倉さん」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「小倉さん」
 [p]
 [voice storage="data11/ボイス/v_asa1376.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
 [p]
 [voice storage="data1/ボイス/v_yat3045.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「警察には連絡しないから、出てって」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「警察には連絡しないから、出てって」
 [p]
 [voice storage="data1/ボイス/v_yat3046.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「温情なんてものは全くないけど、このことが公になれば、当家はお客様としてお越しいただいてる三家に言い訳ができないでしょ」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「温情なんてものは全くないけど、このことが公になれば、当家はお客様としてお越しいただいてる三家に言い訳ができないでしょ」
 [p]
 [voice storage="data1/ボイス/v_yat3047.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「皆さんには、小倉さんが激務のあまり病んでしまったと伝えておくから、今夜中に荷物まとめて出てって」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「皆さんには、小倉さんが激務のあまり病んでしまったと伝えておくから、今夜中に荷物まとめて出てって」
 [p]
 [voice storage="data11/ボイス/v_asa1377.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「は、はい。ただあの、最後になにかできることは――」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい。ただあの、最後になにかできることは――」
 [p]
 [stopbgm]
 [cm]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz08b.png"]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="effect/集中線1"]
 [fx kind="effect" motion="振動継続" shake="1" shake="1"]
 [playse storage="data5/効果音/se314.ogg" channel="2"]
 [voice storage="data1/ボイス/v_yat3048.ogg"]
-[font color="#99ccff"]山吹八千代[/font][r]「いいから出てけッッ！！！」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いいから出てけッッ！！！」
 [p]
 [font size="36:36"]
 [playbgm storage="data1/音楽/bgm21.ogg"]
 [playse storage="data5/効果音/se027.ogg" channel="1"]
+[cm]
 こうして僕の桜屋敷での生活はあっさりと幕を閉じた。
 [p]
 [cm]
@@ -117,6 +130,7 @@
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
+[cm]
 喜劇、大蔵遊星の夢。今度こそおしまい。この番組は大蔵グループの提供でお送りいたしました。
 [p]
 [playse storage="data5/効果音/se155.ogg" channel="1"]
@@ -140,7 +154,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

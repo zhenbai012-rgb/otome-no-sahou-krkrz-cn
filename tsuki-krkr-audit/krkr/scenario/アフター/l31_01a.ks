@@ -17,7 +17,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -25,212 +25,259 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [playbgm storage="data1/音楽/bgm40.ogg"]
 お母さま。親愛なるお母さま。身体のお加減はいかがでしょうか。あの空に光るお星様の上はいつも快適で、この身のある現世よりも遥かに居心地が良いものと、子供心に空想しがてら、お母さまの健やかなるを願っている次第です。
 [p]
-[position layer=0 page=back left=0 top=720]
-[image layer=0 page=back storage="data2/画像/bg/bg33a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=0 top=720]
+[image layer=base page=fore storage="data2/画像/bg/bg33a.png"]
 [fx kind="ef02" file="effect/回想_白枠"]
 [fx kind="ef01" file="effect/ノイズ_上乗"]
+[cm]
 ぼくのいるマンチェスターは、ここ一週間ほどの曇り空続き。本日も絶好のお天気、絵に描いたような墓参り日和です。親愛なるお母さま、いつぞやの約束は覚えておられるでしょうか。長らく不義理をいたしました。そのお詫びと言っては的外れも甚だしいのですが、ぼくのお付きあいしている方を紹介するとの約束です。いいえ。
 [p]
-[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
 [fx kind="ef02" file="none" show="false"]
 [fx kind="ef01" file="none" show="false"]
+[cm]
 覚えておられるはずがありません。何故ならぼくは、お母さまと話したわけではないのです。
 [p]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
+[cm]
 疲労困憊の末に意識を失い、愛しいひとの夢を見ました。その内容について詳しいことは申せませんが、ぼくの心の内を打ちあける大切な告白だったのです。
 [p]
-[position layer=0 page=back left=1280 top=0]
-[image layer=0 page=back storage="data2/画像/ev/lun09a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=1280 top=0]
+[image layer=base page=fore storage="data2/画像/ev/lun09a.png"]
+[cm]
 改めてご報告いたします。このぼくにも、恋人と呼べる方ができました。
 [p]
-[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_bl.png"]
+[cm]
 驚かれるのも当然です。まだ幼子だったあの日以来、あなたと会うのは久しぶりです。
 [p]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
+[cm]
 不肖の息子ではありますが、良い恋人に出会えました。惚気話にも等しいですが、最良の人と結ばれました。今日はその人と共に参りました。いまこの場へ来ています。ぼくからは名前のみを告げます。自分の口で馴れ初めを話したい気持ちもありますが、あなたには彼女の挨拶を聞いていただきたいのです。紹介します。彼女がぼくの恋人。この身を捧げて共に生きていくと誓った愛しいお方――――桜小路ルナさん。
 [p]
-[position layer=0 page=back left=0 top=640]
-[image layer=0 page=back storage="data2/画像/ev/lun09a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=0 top=640]
+[image layer=base page=fore storage="data2/画像/ev/lun09a.png"]
 [cm]
 [cm]
-[position layer=0 page=back left=640 top=360]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=640 top=360]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopbgm]
-[image layer=0 page=back storage="data12/画像/ev_after/lun31a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/lun31a.png"]
 [voice storage="data13/ボイス/v_asa31001.ogg"]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ルナ、大丈夫？　日差しはきつくない？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ、大丈夫？　日差しはきつくない？」
 [p]
 [voice storage="data12/ボイス/v_lun31001.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「日焼け止めのクリームは塗ったし、特注の日傘もある。それと今日は曇り空だ、一日程度なら問題ない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「日焼け止めのクリームは塗ったし、特注の日傘もある。それと今日は曇り空だ、一日程度なら問題ない」
 [p]
 [voice storage="data13/ボイス/v_asa31002.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「でも心配だよ。サングラスも外してるし」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「でも心配だよ。サングラスも外してるし」
 [p]
 [voice storage="data12/ボイス/v_lun31002.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「恋人の母親と初めて顔を合わせるのに、サングラスをかけて挨拶をするような真似ができるか。何事も第一印象が大切だ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「恋人の母親と初めて顔を合わせるのに、サングラスをかけて挨拶をするような真似ができるか。何事も第一印象が大切だ」
 [p]
 [voice storage="data13/ボイス/v_asa31003.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「あと寒くない？　それも心配なんだ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あと寒くない？　それも心配なんだ」
 [p]
 [voice storage="data12/ボイス/v_lun31003.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「冬が寒いのは当然だ。しかもここは東京より遥かに高緯度のマンチェスターなんだ、寒くないわけがない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「冬が寒いのは当然だ。しかもここは東京より遥かに高緯度のマンチェスターなんだ、寒くないわけがない」
 [p]
 [voice storage="data12/ボイス/v_lun31004.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「しかし寒いからと言って、私だけ温かくしてくれと頼んだところで、誰が気温を変えてくれる？　君も、君のお母様も寒い思いをしているのに、私だけ特別扱いして欲しいだなんて言うつもりはない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「しかし寒いからと言って、私だけ温かくしてくれと頼んだところで、誰が気温を変えてくれる？　君も、君のお母様も寒い思いをしているのに、私だけ特別扱いして欲しいだなんて言うつもりはない」
 [p]
 [voice storage="data12/ボイス/v_lun31005.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「自分の家族の都合だから、なんて言うなよ。君のお母様の話を聞いたときに、挨拶をしたいと言ったのは私の方だ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「自分の家族の都合だから、なんて言うなよ。君のお母様の話を聞いたときに、挨拶をしたいと言ったのは私の方だ」
 [p]
 [voice storage="data12/ボイス/v_lun31006.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「どんな都合があろうと、これだけは優先しなくてはいけない。私がそう思ったんだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「どんな都合があろうと、これだけは優先しなくてはいけない。私がそう思ったんだ」
 [p]
 [voice storage="data13/ボイス/v_asa31004.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん……ありがとう」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん……ありがとう」
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg30f.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
 僕は今、ルナと共に母の眠る故郷へ来ていた。
 [p]
 [playbgm storage="data1/音楽/bgm40.ogg"]
+[cm]
 年末年始のこの時期では、航空機のチケットを取るだけでも一苦労だった。だけど冬休みを逃せば次は春休みになると彼女は言い、持てる財力で全てを解決した（パスポートの取得を間に合わせるためには相当の金額を積んだらしい）。母の眠る場所はお兄様に尋ねた。「他の家族との面会はまだ認めない」ことを条件に、兄はこの場所を教えてくれると言った。今はそれで構わないと思ったから、僕は彼に礼を述べて地図を受けとった。その際に、兄は「この墓地は夜間の立ち入りを許可していない」と助言をくれた。ルナの身体を心配してくれたんだろう。僕も同じ気持ちで、彼女に繰りかえし確認した。だけどそれについてもルナは一顧だにしなかった。僕が母の話をした時から、自分は必ず彼女に逢いにいかなければならない、とルナは言ってくれた。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/ev/lun24c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/lun24c.png"]
 僕たちの願いが叶ったショーの日の夜、僕はルナと毛布に包まりながら母親の話をしたんだ。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg07c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 母と過ごした日のこと、母と別れた日のこと、母と永遠に別れた日のこと、僕が生まれ変わった日のこと、全てを彼女に打ちあけた。僕の話を最後まで聞いた彼女は、短い言葉でこう言ってくれた。「私は君と出会えて良かった」。その出会いの根源。僕の生まれた理由。それを祝福するために、彼女は僕の母に逢いたいと言ってくれた。陽の光を厭う彼女にとっては、無茶にも等しいこの願いを。彼女は迷うことなく自分から言いだしてくれた。僕と同じ願いを彼女が抱いてくれたことに、本当は感謝の気持ちが止まらなかった。でも恋人の前で泣くのはかっこ悪いことだと思ったから、僕は涙をこらえて礼を述べた。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data12/画像/ev_after/lun31a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/lun31a.png"]
 そして僕たちは、年も明けていない内からイングランドへ旅立ち、年を跨ぐ瞬間もマンチェスターで迎えた。天気の悪い日を選び、こうして母の眠る場所を訪れることができた。
 [p]
 [voice storage="data13/ボイス/v_asa31005.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ルナ、足下には気を付けて。日本と違って、本当に蛇が出るよ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ、足下には気を付けて。日本と違って、本当に蛇が出るよ」
 [p]
 [voice storage="data12/ボイス/v_lun31007.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「蛇だろうと鬼だろうと八千代だろうと、日本でも出るときは出る。それより君のお母様に挨拶をしたらどうだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「蛇だろうと鬼だろうと八千代だろうと、日本でも出るときは出る。それより君のお母様に挨拶をしたらどうだ」
 [p]
 [voice storage="data13/ボイス/v_asa31006.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「あ、そうだね――お母様、お久しぶりです。遊星です」それまで意識してなかった訳ではないのだけど、口から声として音を出すと、途端に彼女と別れてからの日々が頭をよぎった。これはいけない。話したい思い出は山ほどあるけど、今日はそれらを語るのが目的じゃない。目頭を熱くするのは一人で訪れたときにしたい。僕は恋人の前で涙をこぼすのが恥ずかしかった。
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、そうだね――お母様、お久しぶりです。遊星です」それまで意識してなかった訳ではないのだけど、口から声として音を出すと、途端に彼女と別れてからの日々が頭をよぎった。これはいけない。話したい思い出は山ほどあるけど、今日はそれらを語るのが目的じゃない。目頭を熱くするのは一人で訪れたときにしたい。僕は恋人の前で涙をこぼすのが恥ずかしかった。
 [p]
 [voice storage="data13/ボイス/v_asa31007.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「お母様、長らく親不孝をいたしましたが、久闊を詫びるより先に、紹介したい人がいます。喜んでください、この私に胸を張って素敵な方だと言える恋人ができました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「お母様、長らく親不孝をいたしましたが、久闊を詫びるより先に、紹介したい人がいます。喜んでください、この私に胸を張って素敵な方だと言える恋人ができました」
 [p]
 [voice storage="data13/ボイス/v_asa31008.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「日本の名家、桜小路家の生まれの方です。まだ向こうのご両親には挨拶を済ませてはいませんが、まずは私の大好きなお母様に会いたいと、こうしてはるばる日本から来てくださったのです」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「日本の名家、桜小路家の生まれの方です。まだ向こうのご両親には挨拶を済ませてはいませんが、まずは私の大好きなお母様に会いたいと、こうしてはるばる日本から来てくださったのです」
 [p]
 [voice storage="data13/ボイス/v_asa31009.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「彼女が僕の恋人、桜小路ルナさんです」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「彼女が僕の恋人、桜小路ルナさんです」
 [p]
 [cm]
-[image layer=0 page=back storage="data12/画像/ev_after/lun31b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/lun31b.png"]
 [voice storage="data12/ボイス/v_lun31008.ogg"]
-[font color="#99ccff"]桜小路ルナ[/font][r]「はじめまして。遊星さんから紹介いただいた、桜小路ルナです」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「はじめまして。遊星さんから紹介いただいた、桜小路ルナです」
 [p]
 [voice storage="data12/ボイス/v_lun31009.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「遊星さんとは出会って一年ほどになります。桜の蕾が膨らむ季節に、同じ学校へ通い、同じ夢を目指すために知りあいました」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「遊星さんとは出会って一年ほどになります。桜の蕾が膨らむ季節に、同じ学校へ通い、同じ夢を目指すために知りあいました」
 [p]
 [voice storage="data12/ボイス/v_lun31010.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「お母様は服を作ったことがおありでしょうか。私がデザインをし、遊星さんが形にします。衣装の型紙を引き、生地を裁断し、実際に自分たちの手で縫います」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「お母様は服を作ったことがおありでしょうか。私がデザインをし、遊星さんが形にします。衣装の型紙を引き、生地を裁断し、実際に自分たちの手で縫います」
 [p]
 [voice storage="data12/ボイス/v_lun31011.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「その私たちの作った服が、私たちが最初の目標としたコンクールでグランプリに輝きました。学院内のことではありますが、確かな自信と手応えを感じました」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「その私たちの作った服が、私たちが最初の目標としたコンクールでグランプリに輝きました。学院内のことではありますが、確かな自信と手応えを感じました」
 [p]
 [voice storage="data12/ボイス/v_lun31012.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「これからは、さらに大きな舞台で勝負をしたいと思います。遊星さんも私と同じ道を進むと言ってくれました。その時に目指す夢と気持ちを確かめあい、私たちは交際を始めました」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「これからは、さらに大きな舞台で勝負をしたいと思います。遊星さんも私と同じ道を進むと言ってくれました。その時に目指す夢と気持ちを確かめあい、私たちは交際を始めました」
 [p]
 [voice storage="data12/ボイス/v_lun31013.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「大きな苦労もあると思いますが、お互いに支えあい、助けあい、今の学院を卒業した後は、この道のプロとして生きていくつもりです」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「大きな苦労もあると思いますが、お互いに支えあい、助けあい、今の学院を卒業した後は、この道のプロとして生きていくつもりです」
 [p]
 [voice storage="data12/ボイス/v_lun31014.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「服飾業界は流行り廃りの大きな世界です。そうでなくとも、私はこの外見です」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「服飾業界は流行り廃りの大きな世界です。そうでなくとも、私はこの外見です」
 [p]
 [voice storage="data12/ボイス/v_lun31015.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「愛しい我が子の将来に不安を抱くのは当然のことだと思いますが、どうか私たちの交際を認め、この先を見守っていただきたいと――」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「愛しい我が子の将来に不安を抱くのは当然のことだと思いますが、どうか私たちの交際を認め、この先を見守っていただきたいと――」
 [p]
-[image layer=0 page=back storage="data12/画像/ev_after/lun31a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/lun31a.png"]
 [voice storage="data13/ボイス/v_asa31010.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「彼女には才能があります」ルナの挨拶の途中で、僕は割って入った。彼女が何を与えてくれたのかを伝えたかったからだ。
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「彼女には才能があります」ルナの挨拶の途中で、僕は割って入った。彼女が何を与えてくれたのかを伝えたかったからだ。
 [p]
 [voice storage="data13/ボイス/v_asa31011.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「誰もが認める才能があります。そんな彼女が僕のことを必要だと言ってくれました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「誰もが認める才能があります。そんな彼女が僕のことを必要だと言ってくれました」
 [p]
 [voice storage="data13/ボイス/v_asa31012.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「技術だけではありません。僕との出会いを喜び、過去を祝福し、未来を導いてくれました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「技術だけではありません。僕との出会いを喜び、過去を祝福し、未来を導いてくれました」
 [p]
 [voice storage="data13/ボイス/v_asa31013.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「誰かのためになりたいと願った僕に、側にいてくれてありがとうと言ってくれました。居場所を与えてくれただけではなく、何もかもが自由に選べる世界を教えてくれました」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「誰かのためになりたいと願った僕に、側にいてくれてありがとうと言ってくれました。居場所を与えてくれただけではなく、何もかもが自由に選べる世界を教えてくれました」
 [p]
 [voice storage="data13/ボイス/v_asa31014.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「だから僕は今もあなたに心から感謝できます。ありがとう、お母さん」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「だから僕は今もあなたに心から感謝できます。ありがとう、お母さん」
 [p]
 [voice storage="data13/ボイス/v_asa31015.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「僕はあのお屋敷に産まれて良かったです。ありがとうございます」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「僕はあのお屋敷に産まれて良かったです。ありがとうございます」
 [p]
 [voice storage="data13/ボイス/v_asa31016.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ぼくはお母さまの子に産まれて本当に良かったです。今までありがとうございました」僕は言えた。ずっと、ずっと、言えなかった言葉をいま口にできた。また目頭が熱くなる。でも今は大丈夫、泣いたりはしない。だって僕は、お母様に笑っている自分を見せたかったんだ。生きていて幸せですと見せてあげたかったんだ。あなたの与えてくれた生は、いまこんなにも祝福を受けていますと、胸を張ってお別れを告げに来たんだ。
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ぼくはお母さまの子に産まれて本当に良かったです。今までありがとうございました」僕は言えた。ずっと、ずっと、言えなかった言葉をいま口にできた。また目頭が熱くなる。でも今は大丈夫、泣いたりはしない。だって僕は、お母様に笑っている自分を見せたかったんだ。生きていて幸せですと見せてあげたかったんだ。あなたの与えてくれた生は、いまこんなにも祝福を受けていますと、胸を張ってお別れを告げに来たんだ。
 [p]
 [voice storage="data12/ボイス/v_lun31016.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「私が夢を掴むには彼が必要です。遊星さんが笑って過ごすためにも私が必要です」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私が夢を掴むには彼が必要です。遊星さんが笑って過ごすためにも私が必要です」
 [p]
 [voice storage="data13/ボイス/v_asa31017.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「だから僕は行きます。そしてまたこの場所を訪れ、その度に幸せですと告げます。もう過去を振りかえったりはしません。だから――」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「だから僕は行きます。そしてまたこの場所を訪れ、その度に幸せですと告げます。もう過去を振りかえったりはしません。だから――」
 [p]
 [cm]
-[image layer=0 page=back storage="data12/画像/ev_after/lun31c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/lun31c.png"]
 僕たちは目を閉じた。祝福と感謝を捧げるために。
 [p]
 [voice storage="data13/ボイス/v_asa31018.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「どうか安らかにお眠りください」これが別れというものなのですね。名残惜しいとは思いますが、いま初めて実感することができました。さようなら、お母様。僕はこの人と生きていきます。
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「どうか安らかにお眠りください」これが別れというものなのですね。名残惜しいとは思いますが、いま初めて実感することができました。さようなら、お母様。僕はこの人と生きていきます。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 いつまでもあなたに、深い、深い、感謝をするために。彼女と幸せに歩み続けることを誓います。
 [p]
 [cm]
@@ -252,7 +299,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

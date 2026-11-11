@@ -14,393 +14,491 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
 [stopse channel="3"]
-[image layer=0 page=back storage="data2/画像/bg/bg19a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg19a.png"]
 [cm]
 [playse storage="data9/効果音/se727.ogg" channel="2"]
 [voice storage="data1/ボイス/v_y013010.ogg"]
-[font color="#99ccff"]女生徒Ａ[/font][r]「あら成松さん、中々にメイドの格好が似合っていましてよ。やはり素材が良いと何を着ても光るものね」
+[font size=20 color=0xffffff]【女生徒Ａ】[/font][r]「あら成松さん、中々にメイドの格好が似合っていましてよ。やはり素材が良いと何を着ても光るものね」
 [p]
 [voice storage="data1/ボイス/v_y023008.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ｂ[/font][r]「そんな江里口さんこそ。たまにはこのような格好も面白いものですね、ホホホホ」僕たちのクラスの出し物、メイド喫茶。お嬢様方はそれなりに自分たちの格好を楽しんでいた。
+[font size=20 color=0xffffff]【女生徒Ｂ】[/font][r]「そんな江里口さんこそ。たまにはこのような格好も面白いものですね、ホホホホ」僕たちのクラスの出し物、メイド喫茶。お嬢様方はそれなりに自分たちの格好を楽しんでいた。
 [p]
 [playse storage="data5/効果音/se729.ogg" channel="1"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_09.png"]
 [playbgm storage="data1/音楽/bgm52.ogg"]
 [stopse channel="2"]
 [voice storage="data1/ボイス/v_lun5062.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「やあ君たち、当家の制服が気に入ってもらえたようで何より。各自の家の制服というのも面白かったが、やはり統一性を持たせた方が店舗としてはわかりやすいかと思ったんだ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「やあ君たち、当家の制服が気に入ってもらえたようで何より。各自の家の制服というのも面白かったが、やはり統一性を持たせた方が店舗としてはわかりやすいかと思ったんだ」
 [p]
 [voice storage="data1/ボイス/v_y013011.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ａ[/font][r]「さすがルナ様、私たちでは気付かないところに着眼されるのですね。全てルナ様の仰るとおりでございます。江里口金属です」
+[font size=20 color=0xffffff]【女生徒Ａ】[/font][r]「さすがルナ様、私たちでは気付かないところに着眼されるのですね。全てルナ様の仰るとおりでございます。江里口金属です」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
 [voice storage="data1/ボイス/v_y023009.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ｂ[/font][r]「本当、とても素敵な衣装だと、小倉さんを見ていて常々思っていたのです。でもこれだけ素敵な衣装だと、とても模擬店とは思えないかもしれませんね、品がありすぎて。成松重工でございます」
+[font size=20 color=0xffffff]【女生徒Ｂ】[/font][r]「本当、とても素敵な衣装だと、小倉さんを見ていて常々思っていたのです。でもこれだけ素敵な衣装だと、とても模擬店とは思えないかもしれませんね、品がありすぎて。成松重工でございます」
 [p]
 [voice storage="data1/ボイス/v_y013012.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ａ[/font][r]「本当、そこいらのメイド喫茶とは制服の質が違いますものね。ところでルナ様はお召にならないので？」
+[font size=20 color=0xffffff]【女生徒Ａ】[/font][r]「本当、そこいらのメイド喫茶とは制服の質が違いますものね。ところでルナ様はお召にならないので？」
 [p]
 [voice storage="data1/ボイス/v_lun5063.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ああ。私はこの髪もあって好奇の目に晒されることは避けたいんだ。今日は裏方に専念させてもらうことにした。代わりにクリーニング代は当家で負担するから許してもらいたい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ。私はこの髪もあって好奇の目に晒されることは避けたいんだ。今日は裏方に専念させてもらうことにした。代わりにクリーニング代は当家で負担するから許してもらいたい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
 [voice storage="data1/ボイス/v_y023010.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ｂ[/font][r]「そのような事情でしたら、私どもは一切気にいたしません。給仕の方はお任せください。成松重工でございます」
+[font size=20 color=0xffffff]【女生徒Ｂ】[/font][r]「そのような事情でしたら、私どもは一切気にいたしません。給仕の方はお任せください。成松重工でございます」
 [p]
 [voice storage="data1/ボイス/v_lun5064.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ありがとう、常子さんに勝子さん。この恩は忘れない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ありがとう、常子さんに勝子さん。この恩は忘れない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
 [voice storage="data1/ボイス/v_y013013.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ａ[/font][r]「いいえ、ルナ様のお役に立てて光栄です！　江里口金属でございます！」
+[font size=20 color=0xffffff]【女生徒Ａ】[/font][r]「いいえ、ルナ様のお役に立てて光栄です！　江里口金属でございます！」
 [p]
 [voice storage="data1/ボイス/v_y023011.ogg"]
 [cm]
-[font color="#99ccff"]女生徒Ｂ[/font][r]「成松重工もどうぞお忘れなく！」ルナ様だけは上手いこと言ってメイドの衣装から逃れていた。いやこの場合、避けたかったのは衣装そのものではなく、模擬店などを出す一般的な文化祭か。
+[font size=20 color=0xffffff]【女生徒Ｂ】[/font][r]「成松重工もどうぞお忘れなく！」ルナ様だけは上手いこと言ってメイドの衣装から逃れていた。いやこの場合、避けたかったのは衣装そのものではなく、模擬店などを出す一般的な文化祭か。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_lun5065.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「やはり私はこの手の騒ぎが苦手だ。生来、楽しむということが苦手なのかもしれないな。時々自分が情けなくなるが」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「やはり私はこの手の騒ぎが苦手だ。生来、楽しむということが苦手なのかもしれないな。時々自分が情けなくなるが」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_02.png"]
 [voice storage="data11/ボイス/v_asa3879.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「真面目で服飾にストイックな部分はルナ様の長所かと。その結果があのデザインだとすれば、それは天から与えられた選ばれし才能です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「真面目で服飾にストイックな部分はルナ様の長所かと。その結果があのデザインだとすれば、それは天から与えられた選ばれし才能です」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [voice storage="data1/ボイス/v_lun5066.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「大げさだが気分はいいから許す。しかしあれだな……朝日、ちょっと耳を」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「大げさだが気分はいいから許す。しかしあれだな……朝日、ちょっと耳を」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
 [voice storage="data11/ボイス/v_asa3880.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[cm]
 くいくいと指で招かれたので、ルナ様の口元へ耳を近付ける。僕の主人は悪戯っぽく笑いながら、小声で囁きかけてきた。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data9/立ち絵/ルナ/lun_l_1_2_01.png"]
 [playse storage="data5/効果音/se101.ogg" channel="1"]
 [voice storage="data1/ボイス/v_lun5067.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「みんなには悪いが、朝日ほど似合っている子は他にいないな」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「みんなには悪いが、朝日ほど似合っている子は他にいないな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data9/立ち絵/ルナ/lun_l_1_2_09.png"]
 [voice storage="data11/ボイス/v_asa3881.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そうでしょうか。皆様、とても可愛らしいと思いますが」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうでしょうか。皆様、とても可愛らしいと思いますが」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [voice storage="data1/ボイス/v_lun5068.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「朝日が一番だ。鼻が高い」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「朝日が一番だ。鼻が高い」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data9/立ち絵/ルナ/lun_l_1_2_00.png"]
+[cm]
 くすくすと笑うルナ様の声に、誇らしい心と照れくささを覚えた。いや誇らしくない！　照れくさくない！　メイド服が似合って可愛いと言われて喜ぶのはよくない！
 [p]
 [fx kind="effect" motion="横揺れ" shake="1" shake="1"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
 [playse storage="data5/効果音/se023.ogg" channel="1" loop="2"]
 [voice storage="data1/ボイス/v_lun5069.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「私たちは日頃、そうそう出会いなどないからな。今日は君も男性から声を掛けられる機会が多々あると思う。一応、言っておくが」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「私たちは日頃、そうそう出会いなどないからな。今日は君も男性から声を掛けられる機会が多々あると思う。一応、言っておくが」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_lun5070.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「『この人なら』と思う相手がいれば、恋愛をしても構わない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「『この人なら』と思う相手がいれば、恋愛をしても構わない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_09.png"]
 [voice storage="data1/ボイス/v_lun5071.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「今日一日くらい自由に行動しても構わないから、いつでも相談するように。朝日が好きになる男性などいたら見てみたい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「今日一日くらい自由に行動しても構わないから、いつでも相談するように。朝日が好きになる男性などいたら見てみたい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
 [voice storage="data11/ボイス/v_asa3882.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お心遣いありがとうございます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お心遣いありがとうございます」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
+[cm]
 でも１００％ないと思います。僕が男性と結ばれても、あちらもこちらも悲しい思いをする未来しかありませんので。
 [p]
 [voice storage="data11/ボイス/v_asa3883.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そういうルナ様は男性に興味がないのですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そういうルナ様は男性に興味がないのですか？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [voice storage="data1/ボイス/v_lun5072.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「不健全かもしれないが、全く無い。まあこの容姿を見て声を掛けてくる物好きもいないだろうが、万が一いたとしても現状では財産目当てとしか思えないから煩わしい」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「不健全かもしれないが、全く無い。まあこの容姿を見て声を掛けてくる物好きもいないだろうが、万が一いたとしても現状では財産目当てとしか思えないから煩わしい」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[cm]
 個人的にも、ルナ様がお付きあいするひとがいるとすれば、誰もが憧れるような男性であって欲しい。完全に僕の我儘だけど。
 [p]
 [voice storage="data11/ボイス/v_asa3884.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「でもいずれは考えなければいけないことですよ？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でもいずれは考えなければいけないことですよ？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [voice storage="data1/ボイス/v_lun5073.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「だったらいずれが自然に来たときでいい。私の場合は両親からの希望もないしな……ああそうだ、iＰＳ細胞。あれでいい。私の子孫は君に任せた」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「だったらいずれが自然に来たときでいい。私の場合は両親からの希望もないしな……ああそうだ、iＰＳ細胞。あれでいい。私の子孫は君に任せた」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_02.png"]
+[cm]
 ルナ様は明らかに適当な発言をしてから教室の外を覗いた。廊下に見慣れない顔がちらほらと見えはじめている。
 [p]
 [playse storage="data9/効果音/se731.ogg" channel="1"]
 [voice storage="data1/ボイス/v_lun5074.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「早速、客が来たな。このクラスの生徒を一人でも落とせれば玉の輿確定だからな、さぞかし大勢の客が集まるだろう」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「早速、客が来たな。このクラスの生徒を一人でも落とせれば玉の輿確定だからな、さぞかし大勢の客が集まるだろう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_lun5075.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「それじゃあ私は奥へ引っこんでいる。君は最初からシフトが入っていたな。こちらのことは気にしなくていいから、クラスのために全霊を尽くせ」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それじゃあ私は奥へ引っこんでいる。君は最初からシフトが入っていたな。こちらのことは気にしなくていいから、クラスのために全霊を尽くせ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_00.png"]
 [voice storage="data11/ボイス/v_asa3885.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい。桜小路家の恥とならないよう、真心を込めてお客様をお迎えいたします」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい。桜小路家の恥とならないよう、真心を込めてお客様をお迎えいたします」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [layopt layer=1 page=fore visible=false]
 [stopse channel="1"]
+[cm]
 ルナ様は教室の一部に作ったバックヤードへ入ってしまった。さて、僕はルナ様の分まで働かないと。でもちょっと怖いなあ。バレるのが怖いから、あんまり男のひととは話したくないなあ。
 [p]
 [voice storage="data1/ボイス/v_min3414.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「へい嬢ちゃん、おっぱい一丁特盛ねぎだくギョクで」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「へい嬢ちゃん、おっぱい一丁特盛ねぎだくギョクで」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_6_0_19"]
 [voice storage="data11/ボイス/v_asa3886.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「偽乳です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「偽乳です」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
 [voice storage="data1/ボイス/v_min3415.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「朝日はなにか注文ない？　私、ウェイトレスって自分の天職だと思うんだ。だってホラうちの実家配送業だから、ものを運ぶのが昔から得意で」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日はなにか注文ない？　私、ウェイトレスって自分の天職だと思うんだ。だってホラうちの実家配送業だから、ものを運ぶのが昔から得意で」
 [p]
-[position layer=2 page=fore left=$center top=0]
+[layopt layer=2 page=fore left=$center top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
 [playbgm storage="data1/音楽/bgm02.ogg" time="0"]
 [playse storage="data5/効果音/se615.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa3887.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「楽しそうですね、湊様。よくお似合いです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「楽しそうですね、湊様。よくお似合いです」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [voice storage="data1/ボイス/v_min3416.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「え、マジ？　そう？　たはは、そんな似合ってるとか自分じゃ思ってなかったけど、誉めてほしいひとに言われると嬉しいもんだね、たへへ、うへへへへ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え、マジ？　そう？　たはは、そんな似合ってるとか自分じゃ思ってなかったけど、誉めてほしいひとに言われると嬉しいもんだね、たへへ、うへへへへ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_13.png"]
+[cm]
 湊は鼻の下を伸ばしてでへでへしていた。メイドさんがそんな顔をしてはいけません。
 [p]
 [voice storage="data1/ボイス/v_min3417.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「やー、でも楽しいね！　私こういうの大好きなんだ。お祭り騒ぎとか、なんかみんなで楽しいことやるのとかさ。この学院にもこういうイベントがあって良かったよね！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「やー、でも楽しいね！　私こういうの大好きなんだ。お祭り騒ぎとか、なんかみんなで楽しいことやるのとかさ。この学院にもこういうイベントがあって良かったよね！」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
+[cm]
 湊はルナ様と対極の考え方をしていた。湊のこういうところが好きなんだろうな、ルナ様。
 [p]
 [voice storage="data1/ボイス/v_min3418.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「てかさなんかさ、朝日と同じ格好ってのがまた楽しいね。へへへ～、並んで写真撮りたいぜええ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「てかさなんかさ、朝日と同じ格好ってのがまた楽しいね。へへへ～、並んで写真撮りたいぜええ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_14.png"]
 [voice storage="data11/ボイス/v_asa3888.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「やだ……写真だけはやだ……ルナ様が写真嫌いだから本当に感謝してるくらい、写真はやだ……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「やだ……写真だけはやだ……ルナ様が写真嫌いだから本当に感謝してるくらい、写真はやだ……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_12"]
 [voice storage="data1/ボイス/v_min3419.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ、後世に記録を残したくないんだ？　そういえば二人でプリとかも撮ったことないよね。いつか一緒にゲーセンも行きたいんだけれども」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、後世に記録を残したくないんだ？　そういえば二人でプリとかも撮ったことないよね。いつか一緒にゲーセンも行きたいんだけれども」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_00.png"]
+[cm]
 どうして湊は僕の事情を知ってるのに、この姿で一緒に写真を撮りたいと思うんだろう。むしろ嫌じゃないのかな。
 [p]
 [voice storage="data1/ボイス/v_x103001.ogg"]
 [cm]
-[font color="#99ccff"]青年男性Ａ＠美容師風[/font][r]「ちょっといいですか。君たちと一緒に写真撮ってもいいかな」
+[font size=20 color=0xffffff]【青年男性Ａ＠美容師風】[/font][r]「ちょっといいですか。君たちと一緒に写真撮ってもいいかな」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_07.png"]
 [voice storage="data1/ボイス/v_min3420.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ、そういうサービスはやってませーん」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、そういうサービスはやってませーん」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_08.png"]
 [voice storage="data1/ボイス/v_min3421.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「すごいね朝日、モテるね人気だね。記念すべき声掛けられ一人目だよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「すごいね朝日、モテるね人気だね。記念すべき声掛けられ一人目だよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
 [voice storage="data11/ボイス/v_asa3889.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いや今の湊だと思うよ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いや今の湊だと思うよ」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [voice storage="data1/ボイス/v_min3422.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そう？　ま、どっちでもいいんだけど、なんか混みはじめてきたね」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そう？　ま、どっちでもいいんだけど、なんか混みはじめてきたね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_00.png"]
 [voice storage="data1/ボイス/v_x113001.ogg"]
 [cm]
-[font color="#99ccff"]青年男性Ｂ＠販売員風[/font][r]「ね、君たちクラブとか興味ない？　今度美容系とアクセ系のガッコの子も集めて、ファッションショーみたいなイベント開くんだけどさ。来てみない？」
+[font size=20 color=0xffffff]【青年男性Ｂ＠販売員風】[/font][r]「ね、君たちクラブとか興味ない？　今度美容系とアクセ系のガッコの子も集めて、ファッションショーみたいなイベント開くんだけどさ。来てみない？」
 [p]
 [voice storage="data1/ボイス/v_min3423.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あ、ナンパっぽいのはお断りさせていただいておりまーす」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あ、ナンパっぽいのはお断りさせていただいておりまーす」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_08.png"]
+[cm]
 湊は寄ってくる男子をばっさばっさ切りおとした。人気高いんだね。
 [p]
 [voice storage="data1/ボイス/v_min3424.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ういー、注文とは別のお誘いが多い。そりゃルナも瑞穂もバックヤードに引っこむよね」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ういー、注文とは別のお誘いが多い。そりゃルナも瑞穂もバックヤードに引っこむよね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_6_0_06.png"]
 [voice storage="data11/ボイス/v_asa3890.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「やっぱりそういう目的のひとが多いのかな？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「やっぱりそういう目的のひとが多いのかな？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [voice storage="data1/ボイス/v_min3425.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「どうなんだろう？　でもこの世界も広いわけじゃないから、知りあい関係も多いみたいだね。江里口さんとか成松さん、さっきから挨拶されっぱなしだし」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「どうなんだろう？　でもこの世界も広いわけじゃないから、知りあい関係も多いみたいだね。江里口さんとか成松さん、さっきから挨拶されっぱなしだし」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_02.png"]
+[cm]
 確かに、さっきから「お久しぶり」「お元気ですか」の声が多い。ときどきお誘いをしてる男の人もいるけど、そういう人は逆に「誰？」という感じで相手にされないみたいだ。もしかして湊がさっきから声を掛けられ続けてるのは、関西の出身だから、こっちではそれほど顔を知られてないからなのかな？　あ、六人目に声掛けられた。
 [p]
 [voice storage="data1/ボイス/v_x103002.ogg"]
 [cm]
-[font color="#99ccff"]青年男性Ａ＠セレブ風[/font][r]「ところで君、見たことないけど、どこかの家のメイド？　僕の家に来ないかい、君になら特別なお給金を出してもいいけど？」
+[font size=20 color=0xffffff]【青年男性Ａ＠セレブ風】[/font][r]「ところで君、見たことないけど、どこかの家のメイド？　僕の家に来ないかい、君になら特別なお給金を出してもいいけど？」
 [p]
 [voice storage="data11/ボイス/v_asa3891.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、申し訳ありません。私は桜小路家に仕えておりますので」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、申し訳ありません。私は桜小路家に仕えておりますので」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [voice storage="data1/ボイス/v_x103003.ogg"]
 [cm]
-[font color="#99ccff"]青年男性Ａ＠セレブ風[/font][r]「え、本物のメイドさん？」
+[font size=20 color=0xffffff]【青年男性Ａ＠セレブ風】[/font][r]「え、本物のメイドさん？」
 [p]
 [stopbgm]
 [voice storage="data11/ボイス/v_asa3892.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あれ？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あれ？」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_6_0_07.png"]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [playse storage="data9/効果音/se731.ogg" channel="2"]
+[cm]
 他の男性客まで集まってきて途端に囲まれた。どうしようこれ。
 [p]
 [voice storage="data1/ボイス/v_x103004.ogg"]
 [cm]
-[font color="#99ccff"]青年男性Ａ＠セレブ風[/font][r]「君の雇用主は誰？　ちょっと直にお話しさせてもらいたいんだけど？　ていうか使用人なんてやめて、若社長夫人として第二の人生歩んでみない？」
+[font size=20 color=0xffffff]【青年男性Ａ＠セレブ風】[/font][r]「君の雇用主は誰？　ちょっと直にお話しさせてもらいたいんだけど？　ていうか使用人なんてやめて、若社長夫人として第二の人生歩んでみない？」
 [p]
 [playbgm storage="data1/音楽/bgm22.ogg"]
 [voice storage="data1/ボイス/v_x113002.ogg"]
 [cm]
-[font color="#99ccff"]青年男性Ｂ＠坊っちゃん系[/font][r]「君、レベル高いねぇ～、僕と結婚すれば海外暮らしも夢じゃないよ？　お父様さえ死ねば財産全部転がりこんでくるんだ。まずは二人で遊び行こうよ」ああ。元が使用人なら浮気しても強気に出られるし、下手に権力ある家だと気を使って苦労するから愛人として便利なんですね。ところでここに集中されると、他のメイドさんとの兼ね合いが悪くなるからやめてください。主人同士の関係はさておき、これでも各家のメイド同士は仲良くやっているんです。
+[font size=20 color=0xffffff]【青年男性Ｂ＠坊っちゃん系】[/font][r]「君、レベル高いねぇ～、僕と結婚すれば海外暮らしも夢じゃないよ？　お父様さえ死ねば財産全部転がりこんでくるんだ。まずは二人で遊び行こうよ」ああ。元が使用人なら浮気しても強気に出られるし、下手に権力ある家だと気を使って苦労するから愛人として便利なんですね。ところでここに集中されると、他のメイドさんとの兼ね合いが悪くなるからやめてください。主人同士の関係はさておき、これでも各家のメイド同士は仲良くやっているんです。
 [p]
 [voice storage="data11/ボイス/v_asa3893.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あの、仕事がありますので。あの、そう。呼びこみがありますので。失礼します」人の間を縫ってこの場からの脱走を試みた。これじゃ仕事にならないので、仲の良いメイドの子にゴメンねと片手を立てて教室を出る。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの、仕事がありますので。あの、そう。呼びこみがありますので。失礼します」人の間を縫ってこの場からの脱走を試みた。これじゃ仕事にならないので、仲の良いメイドの子にゴメンねと片手を立てて教室を出る。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=2 page=fore visible=false]
 [stopse channel="2"]
 [playse storage="data5/効果音/se112.ogg" channel="1"]
-[image layer=0 page=back storage="data2/画像/bg/bg14a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
 というかこのフロアにはこの教室しかないのに、廊下にもひとが多い……。その視線がまたこちらに集まった。ちょっと勘違い風のひとみたいで嫌だけど、でもこのままだと、現実問題としてクラスに迷惑を掛けそうだ。ほとぼりが冷めるまでトイレにでも入って休憩することにした。が、その途中――
 [p]
-[image layer=0 page=back storage="data2/画像/ev/ufj06a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/ufj06a.png"]
 [playbgm storage="data1/音楽/bgm03.ogg" time="2000"]
 [playse storage="data9/効果音/se731.ogg" channel="2"]
+[cm]
 僕以外でも捕まっているひとがいるのを発見した。すぐに気付いた。ユーシェは海外のひとだから、こっちにはそれほど知りあいがいないんだ。ナンパ目的のひとなら掘り出し物を見つけた気分だろう。だってユーシェは僕なんかより遥かに綺麗で、明らかに特別で、見るからに「持っている」真性美人なんだから。
 [p]
 [voice storage="data1/ボイス/v_ufj3794.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「なんです？　なぜ私の前に人垣ができたんです？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「なんです？　なぜ私の前に人垣ができたんです？」
 [p]
 [voice storage="data1/ボイス/v_x103005.ogg"]
 [cm]
-[font color="#99ccff"]青年男性Ａ＠超セレブ風[/font][r]「おお……こんな天使は初めて見たよ。海外の有名なドールそのものじゃないか。君になら全財産を捧げてもいいよ」
+[font size=20 color=0xffffff]【青年男性Ａ＠超セレブ風】[/font][r]「おお……こんな天使は初めて見たよ。海外の有名なドールそのものじゃないか。君になら全財産を捧げてもいいよ」
 [p]
 [playse storage="data9/効果音/se730.ogg" channel="1"]
 [voice storage="data1/ボイス/v_x113003.ogg"]
 [cm]
-[font color="#99ccff"]青年男性Ｂ＠超坊っちゃん風[/font][r]「高貴な家の出の方だとお見受けします。この名刺を受けとっていただけませんか。よろしければ、今度最高級の夜景が見えるレストランで食事をご一緒していただけませんか」
+[font size=20 color=0xffffff]【青年男性Ｂ＠超坊っちゃん風】[/font][r]「高貴な家の出の方だとお見受けします。この名刺を受けとっていただけませんか。よろしければ、今度最高級の夜景が見えるレストランで食事をご一緒していただけませんか」
 [p]
 [stopse channel="2"]
 [voice storage="data1/ボイス/v_x123001.ogg"]
 [cm]
-[font color="#99ccff"]ギャル男Ｊ＠超お兄風[/font][r]「チューかあ、ジブン法律とか関係ないんスけどぉ、今から国際結婚とかしてもらえねっスかあ？　あとなんスかその爆乳。マジ白人パネェんスけど、日本人とかもうどうでもよくなってきちゃったんですけど！？」
+[font size=20 color=0xffffff]【ギャル男Ｊ＠超お兄風】[/font][r]「チューかあ、ジブン法律とか関係ないんスけどぉ、今から国際結婚とかしてもらえねっスかあ？　あとなんスかその爆乳。マジ白人パネェんスけど、日本人とかもうどうでもよくなってきちゃったんですけど！？」
 [p]
 [voice storage="data1/ボイス/v_x103006.ogg"]
 [cm]
-[font color="#99ccff"]青年男性Ａ＠超魔王風[/font][r]「私はフォ……」
+[font size=20 color=0xffffff]【青年男性Ａ＠超魔王風】[/font][r]「私はフォ……」
 [p]
 [voice storage="data1/ボイス/v_ufj3795.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ああ、日本人にも積極的なひとがいるんですね。よろしいんじゃないです？　まあ以前なら、お断りするまでをワンセットにして、話だけはお聞きするのが礼儀だと思っていたんですけど」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ああ、日本人にも積極的なひとがいるんですね。よろしいんじゃないです？　まあ以前なら、お断りするまでをワンセットにして、話だけはお聞きするのが礼儀だと思っていたんですけど」
 [p]
-[image layer=0 page=back storage="data2/画像/ev/ufj06b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/ufj06b.png"]
 [voice storage="data1/ボイス/v_ufj3796.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ごめんなさい。今は気になっているひとがいますから、お話するのもご遠慮します。また来世でお声がけください」えっ。
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ごめんなさい。今は気になっているひとがいますから、お話するのもご遠慮します。また来世でお声がけください」えっ。
 [p]
 [playse storage="data5/効果音/se134.ogg" channel="1"]
+[cm]
 初耳だった。ユーシェに気になってるひといるんだ……でもここ最近で男のひとと話す機会なんてあったかな？…………。え、僕？　まさかね？
 [p]
 [voice storage="data1/ボイス/v_ufj3797.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「まあ、私に声を掛けるのなら、服飾の技術を身に付けていることは必須です。私、自分を高めてくれるひと以外と付きあうつもりはありません」服飾の技術……自分を高めて……って最近聞いたばかりのような。…………。僕！？
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「まあ、私に声を掛けるのなら、服飾の技術を身に付けていることは必須です。私、自分を高めてくれるひと以外と付きあうつもりはありません」服飾の技術……自分を高めて……って最近聞いたばかりのような。…………。僕！？
 [p]
 [font size="36:36"]
 [playse storage="data5/効果音/se812.ogg" channel="1"]
+[cm]
 いや。お断りする為の一環として口にしただけかもしれない。さすがに発想が大胆すぎる。
 [p]
 [font size="24:24"]
+[cm]
 だけどもしそうだったら、僕はどう応えよう。湊の時はそういった感情が持てなくてごめんなさいをした。でもユーシェに対しては少し戸惑うところがある。彼女とデザインをするのは楽しいし、目指す場所が一緒で、同じ悩みを抱えている者同士の連帯感みたいなものがある。それと何より、彼女の弱さを知っている数少ない人間として、その気丈な心でまっすぐに立っている細い身体を支えてあげたいと思う。僕にだけ見せてくれる表情は本当に愛らしくて、男として純粋に守ってあげたいという気持ちが強い。だけどその心を恋と結びつけるには、僕はあまりにひとと交わる経験が不足している。湊のこともあるし……困ったな、いまこんなことを考えさせられるのは。これから先も共に暮らして行かなくちゃいけなくて、まだまだ部屋にも通いたいのに。
 [p]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/bg/bg_bl.png" opacity=$50]
-[image layer=0 page=back storage="data2/画像/bg/bg19a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg19a.png"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
 [voice storage="data1/ボイス/v_lun5076.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「『この人なら』と思う相手がいれば、恋愛をしても構わない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「『この人なら』と思う相手がいれば、恋愛をしても構わない」
 [p]
 [stopbgm]
+[cm]
 何故かルナ様の言葉を思いだした。
 [p]
-[image layer=0 page=back storage="data2/画像/bg/bg14a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
 [layopt layer=13 page=fore visible=false]
 [fx kind="effect" file="none"]
 [layopt layer=1 page=fore visible=false]
+[cm]
 妙に落ちつかない。この格好をしてることがなんだか急に恥ずかしくなってきた。やっぱりトイレで一度頭を落ちつけよう。どうも心が焦っていけない。
 [p]
 [cm]
@@ -423,7 +521,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

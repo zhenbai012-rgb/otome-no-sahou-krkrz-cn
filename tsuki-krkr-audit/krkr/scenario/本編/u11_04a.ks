@@ -14,7 +14,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -22,208 +22,244 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg07c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
 [voice storage="data1/ボイス/v_min3455.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「てか実際のとこどうなの？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「てか実際のとこどうなの？」
 [p]
 [voice storage="data11/ボイス/v_yuu1170.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「なにが？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「なにが？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
+[cm]
 ふらりと訪ねてきた湊に主語のないまま心配された。兄に勝負を挑んでから、衣装製作は急ピッチになった。元々人員が少なくて急いでたのはあるけど、緊張感がさらに増した。だから最近の僕は、食事や入浴の時間を除いて部屋に閉じこもりきりだった。そこへやってきた湊から質問を受けた。口を動かしつつも手は止めない。
 [p]
 [voice storage="data1/ボイス/v_min3456.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「だっておかしいと思うに決まってるよ。お兄さんがゆうちょとデートして何の得があんの？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「だっておかしいと思うに決まってるよ。お兄さんがゆうちょとデートして何の得があんの？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_05.png"]
 [voice storage="data11/ボイス/v_yuu1171.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん。そうだよね」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん。そうだよね」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
+[cm]
 先週説明した、ショーへ参加する為の兄の条件。僕が男だと知っていて、兄と血が繋がってることも知っている湊が不自然に思わないはずがなかった。
 [p]
 [voice storage="data1/ボイス/v_min3457.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「あの時は事情あるのかなと思って黙ってたけど、もしかしてなんか大変なことになってたりする？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「あの時は事情あるのかなと思って黙ってたけど、もしかしてなんか大変なことになってたりする？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
 [voice storage="data11/ボイス/v_yuu1172.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん……負けたらお屋敷出るとかそんな感じ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん……負けたらお屋敷出るとかそんな感じ」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
 [voice storage="data1/ボイス/v_min3458.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ええー！　駄目だよそれ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ええー！　駄目だよそれ！」
 [p]
+[cm]
 湊はぶんがぶんがと首を振った。結んだ髪が前後左右に舞った。
 [p]
 [voice storage="data11/ボイス/v_yuu1173.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「駄目だとは思うけど、選択肢がそれしかなくて。逆に最優秀賞取れば卒業までいていい、って言うし」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「駄目だとは思うけど、選択肢がそれしかなくて。逆に最優秀賞取れば卒業までいていい、って言うし」
 [p]
 [faceimg file="朝日/ASA_F_2_0_04"]
 [voice storage="data1/ボイス/v_min3459.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「えー。じゃあルナに相談した方が良くない？　わざと負けてもらうとか……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えー。じゃあルナに相談した方が良くない？　わざと負けてもらうとか……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
 [voice storage="data11/ボイス/v_yuu1174.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「そんなことできないよ。それにルナ様に限って、衣装に手を加えたり、力を抜いたりは絶対しないと思うよ？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「そんなことできないよ。それにルナ様に限って、衣装に手を加えたり、力を抜いたりは絶対しないと思うよ？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [voice storage="data1/ボイス/v_min3460.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そォーだけども！　でもでもゆうちょが居なくなるなんてやだし！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そォーだけども！　でもでもゆうちょが居なくなるなんてやだし！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
 [voice storage="data11/ボイス/v_yuu1175.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「あ、でも、みんなと連絡取れなくなるなんてことはしないよ。ちょっと身を隠して、今までのお給金を使って一人暮らしでもしようかなって」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、でも、みんなと連絡取れなくなるなんてことはしないよ。ちょっと身を隠して、今までのお給金を使って一人暮らしでもしようかなって」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [voice storage="data1/ボイス/v_min3461.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ん？　一人暮らし？　ゆうちょが？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ん？　一人暮らし？　ゆうちょが？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
 [voice storage="data11/ボイス/v_yuu1176.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん。どのみち男だってバレた時点で、退学は決まってたようなものだし、それなら自由に生きてみようかと思って」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん。どのみち男だってバレた時点で、退学は決まってたようなものだし、それなら自由に生きてみようかと思って」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [voice storage="data11/ボイス/v_yuu1177.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ただ、兄に見つからないようにしないといけないから、ほとぼりが冷めるまでは関西にでも行こうかな？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ただ、兄に見つからないようにしないといけないから、ほとぼりが冷めるまでは関西にでも行こうかな？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「…………」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「…………」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_01.png"]
 [voice storage="data1/ボイス/v_min3462.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ユーシェの居ぬ間に押しかけ女房……アリだな」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ユーシェの居ぬ間に押しかけ女房……アリだな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
+[cm]
 湊はうんうんと頷いて納得してくれた。
 [p]
 [voice storage="data11/ボイス/v_yuu1178.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「あ、だけどもちろん負ける気はしないよ。全力で勝ちに行くつもり」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、だけどもちろん負ける気はしないよ。全力で勝ちに行くつもり」
 [p]
 [faceimg file="朝日/ASA_F_2_0_09"]
 [voice storage="data1/ボイス/v_min3463.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ユーシェの衣装っていま作ってるその服だよね？　うん、確かにかわいい！　ゆうちょが自信あるのもわかる気がする」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ユーシェの衣装っていま作ってるその服だよね？　うん、確かにかわいい！　ゆうちょが自信あるのもわかる気がする」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [voice storage="data11/ボイス/v_yuu1179.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「正直なところ、どう？　両方の衣装を見てる湊が審査員だったら、ルナ様とユーシェの衣装、どっちに票を入れる？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「正直なところ、どう？　両方の衣装を見てる湊が審査員だったら、ルナ様とユーシェの衣装、どっちに票を入れる？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [voice storage="data1/ボイス/v_min3464.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「え？　わ、私？　わわわどうしよう。ちょっと応援したい気持ちもあるし、ユーシェ……かな？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「え？　わ、私？　わわわどうしよう。ちょっと応援したい気持ちもあるし、ユーシェ……かな？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [voice storage="data1/ボイス/v_min3465.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「でも気分によってはルナにしちゃうかもしれない。どっちもかわいいよホントに！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でも気分によってはルナにしちゃうかもしれない。どっちもかわいいよホントに！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
 [voice storage="data11/ボイス/v_yuu1180.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「貴重な意見ありがとう。同じくらいだって言ってもらえて安心できたよ」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「貴重な意見ありがとう。同じくらいだって言ってもらえて安心できたよ」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [voice storage="data11/ボイス/v_yuu1181.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ユーシェのデザイン、本当に素敵だったから、僕が縫製で台無しにしちゃったらどうしようかと思ってた」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ユーシェのデザイン、本当に素敵だったから、僕が縫製で台無しにしちゃったらどうしようかと思ってた」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [voice storage="data1/ボイス/v_min3466.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そんなことないよ。ちなみにこれ、テーマとかあるの？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんなことないよ。ちなみにこれ、テーマとかあるの？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [voice storage="data11/ボイス/v_yuu1182.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「あ、テーマは――」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「あ、テーマは――」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
+[cm]
 その後、幾つかの言葉を交わして、湊は自分の部屋へ戻っていった。
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
+[cm]
 心配してくれたことも嬉しかったけど、貴重な意見をもらえたことが何より嬉しかった。湊の印象を見る限り、やっぱり反応は悪くない。ユーシェにおめでとうと言いたい。だけど僕もそう思っていたように、湊も「二着とも同じくらい良い」が感想だった。それだと確実とは言えない。もちろん勝負は水物だから絶対なんてものはないけど、互角だとすればこちらに不利な要素が一つある。兄が審査員の一人だということ。彼はルナ様の応援をはっきり表明している。どのくらいの影響があるのかわからないけど、投票形式だとすれば、一票が確実に失われることになる。審査員が十人や五人……三人なんてことになったら一票は大きい。何か工夫を……それは一週間前から悩んでいることだった。型紙もできて、衣装そのものにはもう手を加えられないから、何か装飾品で工夫をしたい。かと言ってアクセサリーだって作ろうとすれば時間が掛かるし……何か時間を掛けずに衣装のレベルを上げられるような方法があれば……。作品のテーマに合った……。…………。ふと思い立って、パソコンで調べ物をしてみる。でも中々思い通りにはいかず。色々な方法を模索してみるも、どうやっても無理がある。現実的じゃない。だけど意外性のある本物がひとの胸を打つのも確かで……特に兄はそういったものを好む節がある。必要なものは資金と……これは今までルナ様に仕えてから、一度も使ってない給料がある。九ヵ月分の金額はけっこう大きな数字にまで膨らんでいた。あとは非現実的なものを叶えてくれる不条理なもの……僕の考えられる上で、一番それに近いのは「大蔵家」。頼んでみよう。家庭内で唯一の味方である妹の携帯電話に連絡を入れてみた。
 [p]
 [voice storage="data1/ボイス/v_res3104.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「はいもしもし妹です。助けてください」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はいもしもし妹です。助けてください」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
 [voice storage="data11/ボイス/v_yuu1183.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「もしもし先週はごめん兄です。どうしたの？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「もしもし先週はごめん兄です。どうしたの？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [voice storage="data1/ボイス/v_res3105.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「上の兄が日本にいる間は同じマンションに住んでいて……ばったり出くわすと生きた心地がしません」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「上の兄が日本にいる間は同じマンションに住んでいて……ばったり出くわすと生きた心地がしません」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_06"]
 [voice storage="data11/ボイス/v_yuu1184.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「それは……僕が学校へ通うのに協力してくれたせいだよね。本当にごめん」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「それは……僕が学校へ通うのに協力してくれたせいだよね。本当にごめん」
 [p]
 [faceimg file="朝日/ASA_F_2_0_13"]
+[cm]
 りそなと連絡を取るのは、先週、兄に性別のことがバレて以来だった。りそなは「そもそも言いだしたのは自分だからいいです」と言ってくれたけど、相当こっぴどく責められてただろう。しかもあの兄に。
 [p]
 [voice storage="data11/ボイス/v_yuu1185.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「今はもう何も言われない？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「今はもう何も言われない？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_04"]
 [voice storage="data1/ボイス/v_res3106.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「はあ、あまり私のことには興味がないみたいですから。下の兄のことは気にしてるみたいですけど」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「はあ、あまり私のことには興味がないみたいですから。下の兄のことは気にしてるみたいですけど」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
 [voice storage="data1/ボイス/v_res3107.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「なんだかイギリスに連れて帰るとか、嬉しそうに上の兄が言ってましたけど本当なんですか？　大丈夫なんですか？」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「なんだかイギリスに連れて帰るとか、嬉しそうに上の兄が言ってましたけど本当なんですか？　大丈夫なんですか？」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_01"]
 [voice storage="data11/ボイス/v_yuu1186.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん。実はいま結構困ってて、お兄様から出された条件によっては実家の屋根裏部屋へ連れもどされる、なんて話もしたんだけど……」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん。実はいま結構困ってて、お兄様から出された条件によっては実家の屋根裏部屋へ連れもどされる、なんて話もしたんだけど……」
 [p]
 [faceimg file="朝日/ASA_F_2_0_13"]
 [voice storage="data1/ボイス/v_res3108.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「そ、それはいけません。妹にできることがあれば、何でも協力はしますが」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「そ、それはいけません。妹にできることがあれば、何でも協力はしますが」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_07"]
 [voice storage="data11/ボイス/v_yuu1187.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん、実はその言葉に甘えさせて欲しくて。大蔵家の傘下にある貿易会社に無理を言って欲しくて……うん」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん、実はその言葉に甘えさせて欲しくて。大蔵家の傘下にある貿易会社に無理を言って欲しくて……うん」
 [p]
 [faceimg file="朝日/ASA_F_2_0_09"]
 [voice storage="data1/ボイス/v_res3109.ogg"]
 [cm]
-[font color="#99ccff"]大蔵りそな[/font][r]「な、なんだかとんでもないことしますね……いいんですかこれ。無駄遣いにも程がありますよ」
+[font size=20 color=0xffffff]【大蔵りそな】[/font][r]「な、なんだかとんでもないことしますね……いいんですかこれ。無駄遣いにも程がありますよ」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_06"]
+[cm]
 それでも思い残すことはないようにしておきたい。兄との勝負に負けたら僕は退学になるんだから、やり残したことがあれば一生後悔する。これで敗れて一文無しになったら、四畳半のアパートで逃亡生活を送ろう。それでも、きっとすっきりして敗れたら笑って暮らせるはずだから。
 [p]
 [cm]
@@ -246,7 +282,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

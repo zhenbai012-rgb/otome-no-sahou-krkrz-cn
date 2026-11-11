@@ -18,16 +18,20 @@
 [endif]
 [if exp="Q.AVG_SceneOnSkip==1"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
 [stopse channel="3"]
-[position layer=0 page=back left=640 top=360]
-[image layer=0 page=back storage="data2/画像/bg/bg07d.png" opacity=$FF]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=640 top=360]
+[image layer=base page=fore storage="data2/画像/bg/bg07d.png" opacity=$FF]
 [layopt layer=11 page=fore visible=false]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz16c.png"]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
@@ -47,49 +51,57 @@
 [p]
 [voice storage="data1/ボイス/v_miz0889.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ふぁっ、あぁっ……くぅ……んっ、んぅっ……はぁぁっ……」あまり激しくしすぎるのは、『朝日』らしくない……だから僕は、最後のタガを外さずに動く。早く動いては、ゆっくりに抑えて……そうするうちに、瑞穂の中のぬるみが増して、全く抵抗を感じなくなっていた。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ふぁっ、あぁっ……くぅ……んっ、んぅっ……はぁぁっ……」あまり激しくしすぎるのは、『朝日』らしくない……だから僕は、最後のタガを外さずに動く。早く動いては、ゆっくりに抑えて……そうするうちに、瑞穂の中のぬるみが増して、全く抵抗を感じなくなっていた。
 [p]
 [voice storage="data11/ボイス/v_asa2158.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「瑞穂……っ、もう……いく……いくよ……っ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂……っ、もう……いく……いくよ……っ」
 [p]
 [faceimg file="none"]
 [voice storage="data1/ボイス/v_miz0890.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「はぁっ、あぁ……きて……朝日……ふぁっ、あぁ……くぅっ……うっ……うぅっ……」高い声が出そうになって、瑞穂は思い出したように抑え始める……けれどその方が感じるみたいで、膣内が断続的にぎゅうっと僕のものを締め始める。その中で数度動くと……痛いくらいの締め付けの中で、身体の芯から熱いものがせり上がってくる。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はぁっ、あぁ……きて……朝日……ふぁっ、あぁ……くぅっ……うっ……うぅっ……」高い声が出そうになって、瑞穂は思い出したように抑え始める……けれどその方が感じるみたいで、膣内が断続的にぎゅうっと僕のものを締め始める。その中で数度動くと……痛いくらいの締め付けの中で、身体の芯から熱いものがせり上がってくる。
 [p]
 [voice storage="data11/ボイス/v_asa2159.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「……く……うぅっ、いく……っ！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「……く……うぅっ、いく……っ！」
 [p]
 [faceimg file="none"]
+[cm]
 最後まで僕は腰を振り立てることはせず、瑞穂の白いお尻に優しく手を添えたまま、頂きに向かって膣奥まで肉棒を突き入れ……そして。
 [p]
 [cm]
 [cm]
 [layopt layer=13 page=fore visible=false]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/effect/フラッシュh.png"]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz16d.png"]
 [voice storage="data11/ボイス/v_asa2160.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「んんっ……く、ふぁっ……！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「んんっ……く、ふぁっ……！」
 [p]
 [faceimg file="none"]
+[cm]
 射精の前兆を感じたところで、僕はぐっと堪えて肉棒を引きぬく。そして、瑞穂のお尻に滑らせるように肉棒を押し当てた。
 [p]
 [cm]
 [layopt layer=13 page=fore visible=false]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/effect/フラッシュh2.png"]
 [voice storage="data1/ボイス/v_miz0891.ogg"]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「はぁっ……あっ、んんっ……くぅぅっ……」精液が迸り出て、瑞穂の白いお尻にかかる。そのたびに、瑞穂はため息のような声を出して身体を震わせる。……ふるふると動くお尻を見ていると、ものすごく誘惑される。けれど開いた膣口から赤い筋が伝って、僕はすぐに我に返った。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「はぁっ……あっ、んんっ……くぅぅっ……」精液が迸り出て、瑞穂の白いお尻にかかる。そのたびに、瑞穂はため息のような声を出して身体を震わせる。……ふるふると動くお尻を見ていると、ものすごく誘惑される。けれど開いた膣口から赤い筋が伝って、僕はすぐに我に返った。
 [p]
 [voice storage="data11/ボイス/v_asa2161.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「瑞穂……ありがとう、気持ちよかったよ……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂……ありがとう、気持ちよかったよ……」
 [p]
 [faceimg file="none"]
 [voice storage="data1/ボイス/v_miz0892.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「……私も……最後のほうは、気持ちよかった……」瑞穂は辛うじてベッドに倒れこまないように踏みとどまりながら、僕の言葉に答えてくれる……。彼女の言うとおりなら、次はもっと気持ちよくしてあげられる……そうしたい。僕だけがこんなに気持ち良くても、釣り合いが取れていないから。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「……私も……最後のほうは、気持ちよかった……」瑞穂は辛うじてベッドに倒れこまないように踏みとどまりながら、僕の言葉に答えてくれる……。彼女の言うとおりなら、次はもっと気持ちよくしてあげられる……そうしたい。僕だけがこんなに気持ち良くても、釣り合いが取れていないから。
 [p]
 [qlie tag="savefilter" arg="0"]
 [cm]
@@ -111,7 +123,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

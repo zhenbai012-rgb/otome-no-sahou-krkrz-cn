@@ -18,7 +18,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -26,122 +26,163 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data12/画像/bg/bg01f.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg01f.png"]
 [playbgm storage="data1/音楽/bgm90.ogg"]
 そして、新しい春が来た。僕と湊、そして名波さんは、ルナ様のご厚意もあって桜屋敷に戻ることになった。懐かしい部屋で、ルナ様のメイドとしてお務めをする……けれど、それは家の中だけでのこと。学院では、僕は湊のお付き。七愛さんはルナ様のお付きをすることになった。僕が湊の傍にいたいという希望を、ルナ様が汲んでくださった形だ。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data2/画像/bg/bg12a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg12a.png"]
 始業の日。僕と湊は久しぶりの学院を少しでも早く見たくて、みんなより早く家を出た。復学する僕らは、みんなと違う手続きもある。最初の日だけは、僕は湊とふたりで学院に向かった。名波さんも気を配ってくれて、僕らを二人にしてくれた。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data12/画像/ev_after/min38a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/min38a.png"]
 [facehide]
 [voice storage="data13/ボイス/v_asa32376.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「私は今年から、学院では湊のメイドだから。湊と一緒に、二人三脚で勉強したいな」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は今年から、学院では湊のメイドだから。湊と一緒に、二人三脚で勉強したいな」
 [p]
 [layopt layer=1 page=fore visible=false]
 [voice storage="data13/ボイス/v_min32348.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「えへへ……ありがと。そうだ、もう朝日って言わないとだね。それにしてもお兄ちゃん、よく女装のこと許してくれたね」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「えへへ……ありがと。そうだ、もう朝日って言わないとだね。それにしてもお兄ちゃん、よく女装のこと許してくれたね」
 [p]
 [voice storage="data13/ボイス/v_asa32377.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「うん……本当なら、私は二度とお兄様に顧みられないようなことをしたと思う」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「うん……本当なら、私は二度とお兄様に顧みられないようなことをしたと思う」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data13/ボイス/v_asa32378.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「お兄様は私を許したわけじゃなくて……私に重ねたひとを、許してくれたんだと思う。偶然が重なったようなところはあるけれどね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お兄様は私を許したわけじゃなくて……私に重ねたひとを、許してくれたんだと思う。偶然が重なったようなところはあるけれどね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data13/ボイス/v_min32349.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ふーん……そっか。朝日のお兄ちゃんって怖いのか、優しいのかわかんないね」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ふーん……そっか。朝日のお兄ちゃんって怖いのか、優しいのかわかんないね」
 [p]
 [voice storage="data13/ボイス/v_asa32379.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「厳しさにも理由があるんだってこと、私も今は分かるようになってきたよ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「厳しさにも理由があるんだってこと、私も今は分かるようになってきたよ」
 [p]
 [voice storage="data13/ボイス/v_min32350.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「この半年くらいで、私たちも色々揉まれたからね。週二回はバイトもあるし、頑張らないと」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「この半年くらいで、私たちも色々揉まれたからね。週二回はバイトもあるし、頑張らないと」
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data12/画像/bg/bg61as.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg61as.png"]
 僕と湊、名波さんは、ジュエリーティアーズ二号店の、通常スタッフになった。今では、オールタイムで出勤出来る天王寺さんが店長代理を務めている。宝井さんは進学したけれど、僕たちと同じように週二回は勤務を続けてくれていて、今ではトップクラスの人気を持っている。小泉さんは勉強と両立出来る範囲で、週三回勤務している。彼女は描いていたマンガを持ち込んで、今度編集者さんがついてくれることになったらしい……進路もみんな色々だ。キャロルさんは探偵業が暇だと言いつつ、お店に入り浸って手伝ったり手伝わなかったりらしい。彼女のスコーンが受けたので、広橋さんは食品通販にまで商売の幅を広げた。そして大阪からやってきた新しい店員さんたちも、熱心に勤めてファンを増やしている。三号店の話も出て、今は池袋でテナントを探しているそうだった。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
-[image layer=0 page=back storage="data12/画像/ev_after/min38a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/min38a.png"]
 [voice storage="data13/ボイス/v_asa32380.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「今年から、上の学年の人とも交流して服を作るんだよね。楽しみだな」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「今年から、上の学年の人とも交流して服を作るんだよね。楽しみだな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data13/ボイス/v_min32351.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そのときは、大手を振ってルナのこと手伝えるね。はー、今から楽しみ。やっぱり私、才能はないけどみんなとわいわいするのは好きだな」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そのときは、大手を振ってルナのこと手伝えるね。はー、今から楽しみ。やっぱり私、才能はないけどみんなとわいわいするのは好きだな」
 [p]
 [voice storage="data13/ボイス/v_asa32381.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いや……今度は、湊が何に向いてるか分かってるから。それも含めて、可能性を試していこう」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いや……今度は、湊が何に向いてるか分かってるから。それも含めて、可能性を試していこう」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[cm]
 驚くべきことだけど、お兄様も最近は、湊との交際について聞いてくるようになった。お店の内装を湊がやっていたと知って、そちらでは使えなくもない、なんて嬉しいことを言ってくれてた。湊と僕のことを認めるのは、僕のことを大蔵本家から隠しておくには都合がいいというのもあるらしい。それは僕たちとお兄様の間で、完全に利害が一致する点だった。
 [p]
-[image layer=0 page=back storage="data12/画像/ev_after/min38b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/min38b.png"]
+[cm]
 何もかもが上手くいっている。お兄様の力あってのことだけど……僕と湊のことを、後押ししてくれるなんて夢にも思ってなかった。けれど今、夢のようだと思っていた現実の中に、僕らはいる。そして、新しい夢へと続く道の上に立っている。
 [p]
 [voice storage="data13/ボイス/v_min32352.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「朝日、明るくなったね。そういう夢とか希望とか、すごくいい顔で言うようになった」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「朝日、明るくなったね。そういう夢とか希望とか、すごくいい顔で言うようになった」
 [p]
 [voice storage="data13/ボイス/v_min32353.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そんな朝日を見る度に、私がどう思ってるかわかる？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そんな朝日を見る度に、私がどう思ってるかわかる？」
 [p]
 [voice storage="data13/ボイス/v_asa32382.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「なんて思っていらっしゃるんですか？　教えてください、湊お嬢様」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「なんて思っていらっしゃるんですか？　教えてください、湊お嬢様」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
+[cm]
 僕は彼女のメイドとして言う。湊は楽しそうに笑いながら、僕の肩をつつきながら言った。
 [p]
 [voice storage="data13/ボイス/v_min32354.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「好きになって良かった、って。私なんかを選んで、朝日が不幸になっちゃったらって、ずっと心配だったんだ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「好きになって良かった、って。私なんかを選んで、朝日が不幸になっちゃったらって、ずっと心配だったんだ」
 [p]
 [voice storage="data13/ボイス/v_asa32383.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私は……湊と一緒にいると、いつも楽しい。湊が笑うと、私だって笑いたくなる」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は……湊と一緒にいると、いつも楽しい。湊が笑うと、私だって笑いたくなる」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data13/ボイス/v_asa32384.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「人生の価値は、大好きな人と一緒にどれだけ笑ったかで決まると思うんだ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「人生の価値は、大好きな人と一緒にどれだけ笑ったかで決まると思うんだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data13/ボイス/v_min32355.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「うん……ありがと。これからもいっぱい笑わせてあげられるように頑張るね。ルナや七愛や、みんなの力も時々借りたりしながら」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「うん……ありがと。これからもいっぱい笑わせてあげられるように頑張るね。ルナや七愛や、みんなの力も時々借りたりしながら」
 [p]
 [voice storage="data13/ボイス/v_asa32385.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そうだね。これからは……前にルナ様が言ってたように、雇ってもらえるように技術を磨こうか。湊は手先が器用だから、湊にしか出来ないこともあるよ」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そうだね。これからは……前にルナ様が言ってたように、雇ってもらえるように技術を磨こうか。湊は手先が器用だから、湊にしか出来ないこともあるよ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [voice storage="data13/ボイス/v_min32356.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そうだといいね。じゃなくて、そうなるように頑張る。ゆうちょがおだてたら、私は空だって飛べるよ」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そうだといいね。じゃなくて、そうなるように頑張る。ゆうちょがおだてたら、私は空だって飛べるよ」
 [p]
 [cm]
-[image layer=0 page=back storage="data12/画像/ev_after/min38c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/min38c.png"]
 僕たちは、他の人たちから見たら、少し遠回りをしたように見えるのかもしれない。けれど、何一つ無駄じゃなかった。幾つもの出会いが、経験がなければ、僕らはこんな気持ちで夢を見ることも、前を向くこともできていなかった。ルナ様、ユルシュール様、瑞穂様。色とりどりのきらびやかな才能を見ながら、僕も湊も、いつもコンプレックスを抱いていた。今は、違うように考えられる。誰でもひとつ、星のように輝く、その人にしか出来ないことを持っている。それを、ジュエリーティアーズの皆が教えてくれた。僕も湊も、まだ長い道を一緒に歩きはじめたばかりだけど。夢を夢のままで終わらせず、輝きを放ちたい。幾千の時を超えても色褪せることのない、宝石のような光を。
 [p]
 [qlie tag="format" arg="clear:def"]
@@ -164,7 +205,9 @@
 [layopt layer=8 page=fore visible=false]
 [layopt layer=9 page=fore visible=false]
 [layopt layer=10 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
@@ -174,7 +217,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

@@ -14,7 +14,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -22,793 +22,1126 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg19a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg19a.png"]
 [voice storage="data1/ボイス/v_x093001.ogg"]
-[font color="#99ccff"]二十代男性＠イケメン[/font][r]「はは、江里口さんも東京ゲイーズコレクション行ったんだ？　僕に言ってくれればゆっくり見られるスタッフ席を用意したのに。あ、ＶＩＰ席？　なんだ、僕も誘ってくれれば良かったのに」
+[font size=20 color=0xffffff]【二十代男性＠イケメン】[/font][r]「はは、江里口さんも東京ゲイーズコレクション行ったんだ？　僕に言ってくれればゆっくり見られるスタッフ席を用意したのに。あ、ＶＩＰ席？　なんだ、僕も誘ってくれれば良かったのに」
 [p]
 [playbgm storage="data1/音楽/bgm50.ogg"]
 [voice storage="data1/ボイス/v_x093002.ogg"]
 [cm]
-[font color="#99ccff"]二十代男性＠イケメン[/font][r]「成松さん、久しぶりだね。父親の口利きでね、それでも二浪したけど僕も来年から医大生だよ。君も困ったら僕の病院に……んん？　九州は遠い？　そう言わずに寂しいから遊びに来てよ」
+[font size=20 color=0xffffff]【二十代男性＠イケメン】[/font][r]「成松さん、久しぶりだね。父親の口利きでね、それでも二浪したけど僕も来年から医大生だよ。君も困ったら僕の病院に……んん？　九州は遠い？　そう言わずに寂しいから遊びに来てよ」
 [p]
 [voice storage="data1/ボイス/v_x093003.ogg"]
 [cm]
-[font color="#99ccff"]二十代男性＠イケメン[/font][r]「フゥー、全くレベルの高いクラスだな。服飾生なら見た目にこだわるかわいい子が多いはず、っていう僕の狙いは間違ってなかったみたいだ。しかも全員が有名企業の子女。最高だな、このクラス。フゥワァ～！」
+[font size=20 color=0xffffff]【二十代男性＠イケメン】[/font][r]「フゥー、全くレベルの高いクラスだな。服飾生なら見た目にこだわるかわいい子が多いはず、っていう僕の狙いは間違ってなかったみたいだ。しかも全員が有名企業の子女。最高だな、このクラス。フゥワァ～！」
 [p]
 [voice storage="data1/ボイス/v_x093004.ogg"]
 [cm]
-[font color="#99ccff"]二十代男性＠イケメン[/font][r]「おっと、あれはまた、とびきりかわいい子猫ちゃんがいたものだ。そこの君、注文をいいかな？」
+[font size=20 color=0xffffff]【二十代男性＠イケメン】[/font][r]「おっと、あれはまた、とびきりかわいい子猫ちゃんがいたものだ。そこの君、注文をいいかな？」
 [p]
 [voice storage="data11/ボイス/v_asa2746.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「はい」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「はい」
 [p]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data1/ボイス/v_x093005.ogg"]
 [cm]
-[font color="#99ccff"]二十代男性＠イケメン[/font][r]「コーヒーと……それとできれば君を一日注文したいな」
+[font size=20 color=0xffffff]【二十代男性＠イケメン】[/font][r]「コーヒーと……それとできれば君を一日注文したいな」
 [p]
 [voice storage="data11/ボイス/v_asa2747.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「コーヒーに弱味はお付けいたしますか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「コーヒーに弱味はお付けいたしますか」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_x093006.ogg"]
 [cm]
-[font color="#99ccff"]二十代男性＠イケメン[/font][r]「は？」
+[font size=20 color=0xffffff]【二十代男性＠イケメン】[/font][r]「は？」
 [p]
 [voice storage="data11/ボイス/v_asa2748.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「コーヒーに弱味と弱音はお付けいたしますか。それと私は役立たずなのでプライスレスです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「コーヒーに弱味と弱音はお付けいたしますか。それと私は役立たずなのでプライスレスです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_x093007.ogg"]
 [cm]
-[font color="#99ccff"]二十代男性＠イケメン[/font][r]「そう……あ、いいです。どんなにかわいくても、日本語通じない人はちょっと」なるほど。声を掛けられた場合に、一本ぶっ飛んじゃってる人の真似はありかも。ただ、それを抜きにしてもショックは大きい……ふう。最近はルナ様からかなり信頼をされてるだなんて、自惚れたりもしてたから。
+[font size=20 color=0xffffff]【二十代男性＠イケメン】[/font][r]「そう……あ、いいです。どんなにかわいくても、日本語通じない人はちょっと」なるほど。声を掛けられた場合に、一本ぶっ飛んじゃってる人の真似はありかも。ただ、それを抜きにしてもショックは大きい……ふう。最近はルナ様からかなり信頼をされてるだなんて、自惚れたりもしてたから。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_1_03.png"]
 [voice storage="data1/ボイス/v_min3234.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「てかあれだよ？　朝日はいま自由時間だから、ウェイトレスさんしなくてもいいんだよ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「てかあれだよ？　朝日はいま自由時間だから、ウェイトレスさんしなくてもいいんだよ？」
 [p]
 [voice storage="data11/ボイス/v_asa2749.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私も働いてるつもりはないのですが……ルナ様がいなくなってしまったので、居場所に困っていて」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私も働いてるつもりはないのですが……ルナ様がいなくなってしまったので、居場所に困っていて」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_min3235.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「とりあえずバックヤードきてよ。ユーシェと瑞穂の担当してるキッチンに余裕出てきたから、ようやくお屋敷のメンバーで話せるようになったとこ。八千代さ……山吹先生もいるから」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「とりあえずバックヤードきてよ。ユーシェと瑞穂の担当してるキッチンに余裕出てきたから、ようやくお屋敷のメンバーで話せるようになったとこ。八千代さ……山吹先生もいるから」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_00.png"]
-[position layer=2 page=fore left=$c_right top=0]
+[layopt layer=2 page=fore left=$c_right top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_2_04.png"]
 [voice storage="data11/ボイス/v_asa2750.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「あれ、山吹先生も……？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あれ、山吹先生も……？」
 [p]
-[position layer=1 page=fore left=390 top=0]
+[layopt layer=1 page=fore left=390 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_2_04.png"]
 [voice storage="data1/ボイス/v_yat3077.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「どうしてもお嬢様のことが気になって仕方がないもので。担任として失格ですけど、今は開きなおって、桜小路家のメイド長として小倉さんと話すことにします」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「どうしてもお嬢様のことが気になって仕方がないもので。担任として失格ですけど、今は開きなおって、桜小路家のメイド長として小倉さんと話すことにします」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_min3236.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「山吹先生、ルナのこと大好きだよね」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「山吹先生、ルナのこと大好きだよね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_00.png"]
 [voice storage="data1/ボイス/v_yat3078.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「はい。恐れながら、今では家族のようなお方だと」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「はい。恐れながら、今では家族のようなお方だと」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_min3237.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「母性ってやつかー」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「母性ってやつかー」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_2_04.png"]
 [voice storage="data1/ボイス/v_yat3079.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「姉妹愛ですが」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「姉妹愛ですが」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_yat3080.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「……とは言っても、やはり今の立場ではとれる行動に制限があります。本音では、今すぐにでもお嬢様のもとへ駆けつけたいのですが」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「……とは言っても、やはり今の立場ではとれる行動に制限があります。本音では、今すぐにでもお嬢様のもとへ駆けつけたいのですが」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
+[cm]
 それは多分、桜屋敷に住む全員が同じ気持ちだ。湊にユルシュール様、瑞穂様は、ルナ様自身が信頼しているほど親切な友人たちだ。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_01.png"]
+[cm]
 今ではもちろん自分もその中に加われている自信がある。ただ、この中で一番行動に自由のある僕が、ルナ様からはっきり「来ないように」と言われてしまっている。どうしよう。ルナ様のもとへ行かなくても、力になれる方法を考えないと……。
 [p]
 [voice storage="data1/ボイス/v_yat3081.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「私は学院の講師として、学院内にいる間は、自分の時間の全てをお嬢様のためだけに使うことはできません」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「私は学院の講師として、学院内にいる間は、自分の時間の全てをお嬢様のためだけに使うことはできません」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3082.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「ですから小倉さん、あなたが行ってください。お嬢様にはあなたが必要です」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ですから小倉さん、あなたが行ってください。お嬢様にはあなたが必要です」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [voice storage="data11/ボイス/v_asa2751.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「え？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
 僕はアフターフォローの方法を考えていた矢先だったから、八千代さんの言葉は意外だった。
 [p]
 [voice storage="data11/ボイス/v_asa2752.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私、ですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私、ですか？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3083.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「はい。ここ最近のお嬢様と小倉さんの仲が大変深まっていることは、傍から見ていてもわかるほどです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「はい。ここ最近のお嬢様と小倉さんの仲が大変深まっていることは、傍から見ていてもわかるほどです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data11/ボイス/v_asa2753.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そ、そうでしょうか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、そうでしょうか？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3084.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「正直、嫉妬しますよ。あんなに安心した顔のお嬢様を見ていると」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「正直、嫉妬しますよ。あんなに安心した顔のお嬢様を見ていると」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_yat3085.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「クワルツ賞のときに衣装製作を手伝ったことで、お嬢様から小倉さんへの信頼は格段に強くなりました。きっかけを得て、あなたの誠意を受けいれる体勢ができたんです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「クワルツ賞のときに衣装製作を手伝ったことで、お嬢様から小倉さんへの信頼は格段に強くなりました。きっかけを得て、あなたの誠意を受けいれる体勢ができたんです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3086.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「夏休み中は脇目も振らずにお嬢様の衣装製作に注力したんですよね？　そのことはお嬢様の心の奥へ誠意を感じさせるのには充分でした」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「夏休み中は脇目も振らずにお嬢様の衣装製作に注力したんですよね？　そのことはお嬢様の心の奥へ誠意を感じさせるのには充分でした」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_04.png"]
 [voice storage="data1/ボイス/v_yat3087.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「お嬢様を助けてあげるには、他の誰よりも、小倉さんの誠意が必要なんです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「お嬢様を助けてあげるには、他の誰よりも、小倉さんの誠意が必要なんです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data11/ボイス/v_asa2754.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ですが、八千代さんが同じことを言ったときは、ルナ様に認められませんでした。自分の弱味になるから、と……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ですが、八千代さんが同じことを言ったときは、ルナ様に認められませんでした。自分の弱味になるから、と……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data11/ボイス/v_asa2755.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ルナ様は、あの女性が私を攻撃すると思ったのでしょうか……たとえば口汚い罵声で」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ルナ様は、あの女性が私を攻撃すると思ったのでしょうか……たとえば口汚い罵声で」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data11/ボイス/v_asa2756.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「どんな言葉で叩かれようと、耐えられるつもりでいました。それを咄嗟に伝えられなかったこと、それとルナ様からそこまでの覚悟が認められていない間は……アフターフォローに回った方が良いのかと」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「どんな言葉で叩かれようと、耐えられるつもりでいました。それを咄嗟に伝えられなかったこと、それとルナ様からそこまでの覚悟が認められていない間は……アフターフォローに回った方が良いのかと」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
 無理に駆けつけて、けじめをつけると言っていたルナ様を動揺させるわけにもいかなかった。立ちむかうべき相手がどんな人かも僕は知らないからだ。だけど八千代さんに首を横に振った。
 [p]
 [voice storage="data1/ボイス/v_yat3088.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「いいえ、それではいけません。お嬢様が立ちなおったあとから声を掛けても、その頃には一人でいられる強さを回復させてしまいます」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いいえ、それではいけません。お嬢様が立ちなおったあとから声を掛けても、その頃には一人でいられる強さを回復させてしまいます」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_yat3089.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「一人でいるべきだと決めてしまえば、お嬢様は再び殻を閉ざしてしまいます。自分は誰も頼らずに生きていくべきだと意思を固めてしまうでしょう」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「一人でいるべきだと決めてしまえば、お嬢様は再び殻を閉ざしてしまいます。自分は誰も頼らずに生きていくべきだと意思を固めてしまうでしょう」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data11/ボイス/v_asa2757.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「す、少し話が大げさなのでは？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「す、少し話が大げさなのでは？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_ufj3284.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「大げさではありませんわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「大げさではありませんわ」
 [p]
-[position layer=3 page=fore left=$center top=0]
+[layopt layer=3 page=fore left=$center top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_03.png"]
-[position layer=4 page=fore left=140 top=0]
+[layopt layer=4 page=fore left=140 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_03.png"]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_02.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 キッチン側の手が空いたみたいだ。ユルシュール様と瑞穂様が持ち場を離れて話に加わってくれた。
 [p]
-[position layer=1 page=fore left=465 top=0]
+[layopt layer=1 page=fore left=465 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_02.png"]
-[position layer=2 page=fore left=1140 top=0]
+[layopt layer=2 page=fore left=1140 top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
-[position layer=3 page=fore left=815 top=0]
+[layopt layer=3 page=fore left=815 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_03.png"]
 [voice storage="data1/ボイス/v_ufj3285.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あの子は実際にそうして強く生きてきたのですわ。そのために必要な財力はありますもの」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あの子は実際にそうして強く生きてきたのですわ。そのために必要な財力はありますもの」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_05.png"]
 [voice storage="data1/ボイス/v_ufj3286.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ただこのままでは、いつまで経っても、あの桜屋敷で一人きりのまま生きていくことになりますわ。そろそろ誰かに弱音を吐いても良い時期だと思いますの」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ただこのままでは、いつまで経っても、あの桜屋敷で一人きりのまま生きていくことになりますわ。そろそろ誰かに弱音を吐いても良い時期だと思いますの」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [voice storage="data1/ボイス/v_ufj3287.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ま、ただ、私たちが相手では、あの子にも意地があるでしょうし……」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ま、ただ、私たちが相手では、あの子にも意地があるでしょうし……」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_00.png"]
 [voice storage="data1/ボイス/v_min3238.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「特にユーシェにはね！　絶対弱音とか言わないだろうね！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「特にユーシェにはね！　絶対弱音とか言わないだろうね！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_ufj3288.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「オホホホ、それほど誉められると照れてしまいますわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「オホホホ、それほど誉められると照れてしまいますわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_09.png"]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
 [voice storage="data1/ボイス/v_min3239.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「そもそも誉めてないからね！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「そもそも誉めてないからね！」
 [p]
 [voice storage="data1/ボイス/v_yat3090.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「今の小倉さんなら、お嬢様が頼るのに適任です」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「今の小倉さんなら、お嬢様が頼るのに適任です」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data11/ボイス/v_asa2758.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「でも、ですから私は、ルナ様から……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でも、ですから私は、ルナ様から……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3091.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「違います、お嬢様は小倉さんを認めなかったのではありません。自分のためにあなたが傷付くことを恐れたのです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「違います、お嬢様は小倉さんを認めなかったのではありません。自分のためにあなたが傷付くことを恐れたのです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
 [voice storage="data11/ボイス/v_asa2759.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「どんな心ない言葉を掛けられても、ルナ様のことを悪く言われるよりマシです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「どんな心ない言葉を掛けられても、ルナ様のことを悪く言われるよりマシです」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3092.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「罵声や悪口の類ではありません。あの女性がルナ様にしたことを知ったとき、小倉さんは必ず怒りますから」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「罵声や悪口の類ではありません。あの女性がルナ様にしたことを知ったとき、小倉さんは必ず怒りますから」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [voice storage="data11/ボイス/v_asa2760.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私が、怒る？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私が、怒る？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3093.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「そうです。お嬢様はそれを厭いました。自分のためにあなたが怒り、悲しみ、深く傷付くことを恐れたんです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「そうです。お嬢様はそれを厭いました。自分のためにあなたが怒り、悲しみ、深く傷付くことを恐れたんです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_yat3094.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「私たちの失敗は、お嬢様が何故いまのようなものの考え方をするようになったのか、小倉さんに話していなかったことです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「私たちの失敗は、お嬢様が何故いまのようなものの考え方をするようになったのか、小倉さんに話していなかったことです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
 [voice storage="data11/ボイス/v_asa2761.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いまのような？　ですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いまのような？　ですか？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_ufj3289.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「以前に言いましたわよね？　子どもの頃のルナは、今よりも遥かに素直で、明るい性格だったのですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「以前に言いましたわよね？　子どもの頃のルナは、今よりも遥かに素直で、明るい性格だったのですわ」
 [p]
 [voice storage="data1/ボイス/v_ufj3290.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「それを今の生意気で傲慢で不遜で口が悪くて人をすぐからかって高笑いする攻撃的な性格に変えたのは、あの女のせいなのですわ、ムッキー！」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「それを今の生意気で傲慢で不遜で口が悪くて人をすぐからかって高笑いする攻撃的な性格に変えたのは、あの女のせいなのですわ、ムッキー！」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_05.png"]
 [cm]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_05.png"]
 [voice storage="data1/ボイス/v_min3240.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「言いすぎ！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「言いすぎ！」
 [p]
-[position layer=1 page=fore left=640 top=0]
+[layopt layer=1 page=fore left=640 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_05.png"]
 [playse storage="data5/効果音/se107.ogg" channel="1"]
 [voice storage="data1/ボイス/v_ufj3291.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「痛いですわ！」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「痛いですわ！」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_05.png"]
 [cm]
-[position layer=1 page=fore left=690 top=0]
+[layopt layer=1 page=fore left=690 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_05.png"]
 [playse storage="data5/効果音/se107.ogg" channel="1"]
-[position layer=1 page=fore left=640 top=0]
+[layopt layer=1 page=fore left=640 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_05.png"]
-[position layer=1 page=fore left=690 top=0]
+[layopt layer=1 page=fore left=690 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_05.png"]
 [playse storage="data5/効果音/se107.ogg" channel="1"]
 [voice storage="data1/ボイス/v_min3241.ogg"]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「私は今のルナの性格も好きだよ！　根っこは優しいんだから！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「私は今のルナの性格も好きだよ！　根っこは優しいんだから！」
 [p]
-[position layer=1 page=fore left=640 top=0]
+[layopt layer=1 page=fore left=640 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_05.png"]
 [cm]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_15.png"]
 [voice storage="data1/ボイス/v_ufj3292.ogg"]
-[font color="#99ccff"]ユルシュール[/font][r]「痛いですわ！　どうして肩を叩くんですの！？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「痛いですわ！　どうして肩を叩くんですの！？」
 [p]
 [voice storage="data1/ボイス/v_miz3232.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「覚えておいて。それがジャパニーズ・クラシカル・ツッコミ」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「覚えておいて。それがジャパニーズ・クラシカル・ツッコミ」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_1_2_00.png"]
 [voice storage="data11/ボイス/v_asa2762.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あの、もしかして、それを今から私に話すつもりですか？　ルナ様のいない場所で聞いてしまっても良いのでしょうか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あの、もしかして、それを今から私に話すつもりですか？　ルナ様のいない場所で聞いてしまっても良いのでしょうか」
 [p]
-[position layer=1 page=fore left=465 top=0]
+[layopt layer=1 page=fore left=465 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_05.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_miz3233.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「昨日も言ったけど、本人は、朝日なら聞かれても話すつもりだと言ってた」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「昨日も言ったけど、本人は、朝日なら聞かれても話すつもりだと言ってた」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_01.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_01.png"]
 [voice storage="data1/ボイス/v_yat3095.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「私たちもこんな事態が起こるなんて想像もしてなかったんです。小倉さんとお嬢様はゆっくりと打ち解けて、自然と話す機会があるものだと思ってました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「私たちもこんな事態が起こるなんて想像もしてなかったんです。小倉さんとお嬢様はゆっくりと打ち解けて、自然と話す機会があるものだと思ってました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_yat3096.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「最初から知っていれば動揺する理由もなくなるでしょう？　小倉さんには知っていてもらうべきだったんです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「最初から知っていれば動揺する理由もなくなるでしょう？　小倉さんには知っていてもらうべきだったんです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_yat3097.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「だからこの話を聞いたあとは、一人で立ちなおってしまう前のお嬢様を探しに行ってください。お願いします」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「だからこの話を聞いたあとは、一人で立ちなおってしまう前のお嬢様を探しに行ってください。お願いします」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data11/ボイス/v_asa2763.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「は、はい」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「は、はい」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
 な、なんだかシリアスっぽい話の空気だぞ。しかもこの後、教室を出てルナ様を探しに行かないといけないんだ。よしがんばろう。
 [p]
 [voice storage="data1/ボイス/v_min3242.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「とりあえず、場所変えようかー……こそこそ話するにも限界があるし」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「とりあえず、場所変えようかー……こそこそ話するにも限界があるし」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
+[cm]
 人気のない場所っていうと、この状況だと……サロンかな。この面子の仕事が被らない時間は割と短い。穴埋めをしてくれてるサーシャさんや北斗さんにお礼をしつつ、少し駆け足気味に移動を始めた。
 [p]
 [cm]
 [stopbgm]
-[image layer=0 page=back storage="data2/画像/bg/bg18a.png"]
-[position layer=1 page=fore left=140 top=0]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg18a.png"]
+[layopt layer=1 page=fore left=140 top=0]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_01.png"]
-[position layer=2 page=fore left=690 top=0]
+[layopt layer=2 page=fore left=690 top=0]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
-[position layer=3 page=fore left=1040 top=0]
+[layopt layer=3 page=fore left=1040 top=0]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
-[position layer=4 page=fore left=420 top=0]
+[layopt layer=4 page=fore left=420 top=0]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3098.ogg"]
-[font color="#99ccff"]山吹八千代[/font][r]「時間もないので手短に言います。さっきここで私と言い争ったあの女性は、私の前にお嬢様の付き人を勤めていた人間です」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「時間もないので手短に言います。さっきここで私と言い争ったあの女性は、私の前にお嬢様の付き人を勤めていた人間です」
 [p]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [voice storage="data11/ボイス/v_asa2764.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「付き人……私と、八千代さんの前の？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「付き人……私と、八千代さんの前の？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3099.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「はい……もしかしたら私の前に数人いたかもしれませんが、私の番になるまで、定着したひとが誰もいなかったんだと思います」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「はい……もしかしたら私の前に数人いたかもしれませんが、私の番になるまで、定着したひとが誰もいなかったんだと思います」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_yat3100.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「ですから、私も実際に自分の目で見たわけでありません。今から話すのは、お嬢様から聞いた話と、本家のメイドたちの情報を総合してまとめたものです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ですから、私も実際に自分の目で見たわけでありません。今から話すのは、お嬢様から聞いた話と、本家のメイドたちの情報を総合してまとめたものです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
 一呼吸おきたかったのか、単純に喉が乾いたのか、八千代さんは紅茶を口に含んだ。
 [p]
 [voice storage="data1/ボイス/v_yat3101.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「……あの丸目というメイドですが、元は本家でそれなりに真面目な仕事をしていたそうです。その後に人が変わったのか、最初から猫を被っていたのかは知りませんが」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「……あの丸目というメイドですが、元は本家でそれなりに真面目な仕事をしていたそうです。その後に人が変わったのか、最初から猫を被っていたのかは知りませんが」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_yat3102.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「その地道な仕事ぶりが認められ、まだお嬢様が生まれていない内から、その世話係になることが決められたそうです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「その地道な仕事ぶりが認められ、まだお嬢様が生まれていない内から、その世話係になることが決められたそうです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_ufj3293.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あらまあ。きっと口先が器用だったのですわ。あんな女だと知っていれば、我が子の性格の形成に関わる、大切な世話係を任せるはずありませんわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あらまあ。きっと口先が器用だったのですわ。あんな女だと知っていれば、我が子の性格の形成に関わる、大切な世話係を任せるはずありませんわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_00.png"]
 [voice storage="data1/ボイス/v_miz3234.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「どうでしょう。でもきっと、当時、鼻が高かったことは確かでしょうね。ユーシェの言う通り、大切な役目を与えられたのもあるし……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「どうでしょう。でもきっと、当時、鼻が高かったことは確かでしょうね。ユーシェの言う通り、大切な役目を与えられたのもあるし……」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_02.png"]
 [voice storage="data1/ボイス/v_miz3235.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「十数年掛けて育てたその子が、大人になって良い家へ嫁げば、自分の華やかな暮らしにも繋がるから」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「十数年掛けて育てたその子が、大人になって良い家へ嫁げば、自分の華やかな暮らしにも繋がるから」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_01.png"]
 [voice storage="data1/ボイス/v_yat3103.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「はい。丸目も大いに期待したことでしょう。ですが、生まれてきたお嬢様は、その外見上の理由でお父上様から歓迎されませんでした」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「はい。丸目も大いに期待したことでしょう。ですが、生まれてきたお嬢様は、その外見上の理由でお父上様から歓迎されませんでした」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
+[cm]
 辛い、なあ。この話は一度聞いていても。
 [p]
 [voice storage="data1/ボイス/v_yat3104.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「恐らく落胆はしたでしょうが、それでも丸目は諦めませんでした。お父上様に、何度も外へ出る機会を申しこんだようです。この辺りの話は、本家のメイドから聞きました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「恐らく落胆はしたでしょうが、それでも丸目は諦めませんでした。お父上様に、何度も外へ出る機会を申しこんだようです。この辺りの話は、本家のメイドから聞きました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3105.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「それこそ『お嬢様は美しく育っています』『どこへ出しても恥ずかしくありません』と持ちあげること頻りだったそうです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「それこそ『お嬢様は美しく育っています』『どこへ出しても恥ずかしくありません』と持ちあげること頻りだったそうです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
+[cm]
 少なくともその頃は本音だったと信じたい……けど。
 [p]
 [voice storage="data1/ボイス/v_ufj3294.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「恐らく見栄ですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「恐らく見栄ですわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[cm]
 ユルシュール様はばっさり切りおとした。
 [p]
 [voice storage="data1/ボイス/v_ufj3295.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「女というものは、一度高くした鼻を低くすることはできない生き物ですわ。選ばれたときにさぞかし周りに自慢したでしょうし、立場が一転したときは、周りの噂、陰口に怯えていたのですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「女というものは、一度高くした鼻を低くすることはできない生き物ですわ。選ばれたときにさぞかし周りに自慢したでしょうし、立場が一転したときは、周りの噂、陰口に怯えていたのですわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_02.png"]
 [voice storage="data1/ボイス/v_ufj3296.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「ですから、逆転を狙ったのですわ。自分の見栄のためだけに、ですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「ですから、逆転を狙ったのですわ。自分の見栄のためだけに、ですわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_05.png"]
+[cm]
 八千代さんは黙ってユルシュール様の声を聞いていた。だけど場が静まりかえると、自然な流れのように話を再開する。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_yat3106.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「一方で部屋へ閉じこめられたお嬢様は、人前では騒がずに大人しくすること、最低限の挨拶以外は黙っていること、常に笑顔を浮かべて決してそれ以外の表情は浮かべないことを教えこまれていたそうです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「一方で部屋へ閉じこめられたお嬢様は、人前では騒がずに大人しくすること、最低限の挨拶以外は黙っていること、常に笑顔を浮かべて決してそれ以外の表情は浮かべないことを教えこまれていたそうです」
 [p]
 [voice storage="data1/ボイス/v_miz3236.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「でも私たちと会ったときのルナはとても楽しそうで……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「でも私たちと会ったときのルナはとても楽しそうで……」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_03.png"]
 [voice storage="data1/ボイス/v_ufj3297.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「……私は何も知らず、外にまで連れだしてしまいましたわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「……私は何も知らず、外にまで連れだしてしまいましたわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
+[cm]
 その気持ちは共有できる気がする。自分の部屋だけで完結していた世界が、どれだけ広いか知ったときの感動は、子どもの理性なんて簡単に吹き飛ばしてしまうから。
 [p]
 [voice storage="data1/ボイス/v_min3243.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「でもそんなの間違ってないよね！？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「でもそんなの間違ってないよね！？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_05.png"]
+[cm]
 うん、と僕は頷く。だけど他の頭は頷けない。この世界にはこの世界の過ごし方があるからだ。
 [p]
 [voice storage="data1/ボイス/v_min3244.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「間違ってないよ。うん、間違ってないのに……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「間違ってないよ。うん、間違ってないのに……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_06.png"]
 [stopbgm]
 [voice storage="data1/ボイス/v_yat3107.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「間違ってはいませんが、お父上様の目には、丸目の話とまるで違う姿に映ったのでしょう。お嬢様は再び本家の屋敷の一室で籠の中の鳥となりました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「間違ってはいませんが、お父上様の目には、丸目の話とまるで違う姿に映ったのでしょう。お嬢様は再び本家の屋敷の一室で籠の中の鳥となりました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playbgm storage="data1/音楽/bgm32.ogg"]
 [voice storage="data1/ボイス/v_yat3108.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「……それでも人前に出した以上、人からお嬢様のことを尋ねられる機会が増えたのでしょう」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「……それでも人前に出した以上、人からお嬢様のことを尋ねられる機会が増えたのでしょう」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_yat3109.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「いずれ表に出さざるを得ない日が来ることも考慮し、お父上様は月に一度ほど直々にお嬢様の教育をするようになりました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いずれ表に出さざるを得ない日が来ることも考慮し、お父上様は月に一度ほど直々にお嬢様の教育をするようになりました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data11/ボイス/v_asa2765.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「私は桜屋敷へ来て半年になりますが、まだルナ様のご両親とはお会いしたことがありません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「私は桜屋敷へ来て半年になりますが、まだルナ様のご両親とはお会いしたことがありません」
 [p]
 [voice storage="data1/ボイス/v_ufj3298.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「紳士的な方ですわよ。学校法人の理事長ですもの。人格者でなければ務まりませんわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「紳士的な方ですわよ。学校法人の理事長ですもの。人格者でなければ務まりませんわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_00.png"]
 [voice storage="data1/ボイス/v_ufj3299.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「私も考え方には頷けるところがありますの。自分の家族には『ひとの上に立つ者には相応の振る舞いが求められる』という教育を施しているようですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「私も考え方には頷けるところがありますの。自分の家族には『ひとの上に立つ者には相応の振る舞いが求められる』という教育を施しているようですわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[cm]
 それは……正しいかどうかはわからないけど、少なくとも間違ってはいない。僕の兄も近い考えを持っているだろうし、ユルシュール様だってそうだ。
 [p]
 [voice storage="data1/ボイス/v_yat3110.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「ただ……お父上様は、お嬢様に対して極端な接し方をしたのです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ただ……お父上様は、お嬢様に対して極端な接し方をしたのです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_yat3111.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「大人に対する口調と変わらない厳しい言葉が、大きな声で掛けられたようです。本家のメイドたちは、お父上様がお嬢様の部屋から出てきたあとは、その機嫌の悪さに苦労したそうです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「大人に対する口調と変わらない厳しい言葉が、大きな声で掛けられたようです。本家のメイドたちは、お父上様がお嬢様の部屋から出てきたあとは、その機嫌の悪さに苦労したそうです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_yat3112.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「それは愛情の問題もあったでしょうし、それまでの教育を丸目に任せていて、まるで自分とは違う考え方をしていたことも原因のようです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「それは愛情の問題もあったでしょうし、それまでの教育を丸目に任せていて、まるで自分とは違う考え方をしていたことも原因のようです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_yat3113.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「丸目は、お嬢様が自分の都合のいい存在に育つよう、正しい言葉で同じ内容を洗脳のように説きつづけていました。『お嬢様はひとに優しくあるべきです』と」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「丸目は、お嬢様が自分の都合のいい存在に育つよう、正しい言葉で同じ内容を洗脳のように説きつづけていました。『お嬢様はひとに優しくあるべきです』と」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
 [voice storage="data11/ボイス/v_asa2766.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「それも、間違ってはいないように思えますが」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それも、間違ってはいないように思えますが」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3114.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「ええ、間違ってはいません。ですが丸目のそれは、大人しく、口ごたえをしない存在、そして自分に甘い人格を作るだけの洗脳でした」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ええ、間違ってはいません。ですが丸目のそれは、大人しく、口ごたえをしない存在、そして自分に甘い人格を作るだけの洗脳でした」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_yat3115.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「どんな人間であろうと、外へ出られないお嬢様にとっては、実際の母上様よりも母親として頼っていたのだと思います。丸目の言葉を何でも受けいれようとしたのでしょう」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「どんな人間であろうと、外へ出られないお嬢様にとっては、実際の母上様よりも母親として頼っていたのだと思います。丸目の言葉を何でも受けいれようとしたのでしょう」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_03.png"]
+[cm]
 その頃、ルナ様の実際の母親はどうしていたんだろう？そんな疑問が湧いたものの、話の邪魔になるから今は黙っておいた。この世界では、乳母に世話を任せてしまうことはよく聞く話だ。
 [p]
 [voice storage="data1/ボイス/v_yat3116.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「お嬢様は、閉じこめられた部屋の中で幼いなりに考えたことと思います。自分はひとに優しくありたい、ひとを傷付けない人間になりたいと。それこそがひとの上に立つ人間のあるべき姿だと」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「お嬢様は、閉じこめられた部屋の中で幼いなりに考えたことと思います。自分はひとに優しくありたい、ひとを傷付けない人間になりたいと。それこそがひとの上に立つ人間のあるべき姿だと」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_yat3117.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「ですからお父上様がなぜ怒るのかも理解できず、その教えに逆らい続けたと言っていました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ですからお父上様がなぜ怒るのかも理解できず、その教えに逆らい続けたと言っていました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_yat3118.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「命令は口にできない、ひとに何かをしてもらうためには物事を頼むべきだと」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「命令は口にできない、ひとに何かをしてもらうためには物事を頼むべきだと」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3119.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「自分が全てを得ようとしてはいけない、裕福は全員で共有するものだと」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「自分が全てを得ようとしてはいけない、裕福は全員で共有するものだと」
 [p]
 [voice storage="data1/ボイス/v_yat3120.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「ひとの欠点を見つけるなんてことはできないと。短所は必ず長所にも成りうると幼いながらに信仰のように思いつづけたのだと思います」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ひとの欠点を見つけるなんてことはできないと。短所は必ず長所にも成りうると幼いながらに信仰のように思いつづけたのだと思います」
 [p]
 [voice storage="data11/ボイス/v_asa2767.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「それは、今も変わっていません。ルナ様はお優しい方です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それは、今も変わっていません。ルナ様はお優しい方です」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3121.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「はい。ルナ様の根底は変わっていません。ですがその優しさを逆手に取り、丸目はお嬢様を軽く扱いはじめました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「はい。ルナ様の根底は変わっていません。ですがその優しさを逆手に取り、丸目はお嬢様を軽く扱いはじめました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_yat3122.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「決死の思いで臨んだ披露の場で信用をなくし、教育の分野でもお父上様に介入され、丸目は完全に面目を潰された形になったのです。彼女は、お嬢様の成長にまるで期待をしなくなりました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「決死の思いで臨んだ披露の場で信用をなくし、教育の分野でもお父上様に介入され、丸目は完全に面目を潰された形になったのです。彼女は、お嬢様の成長にまるで期待をしなくなりました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_yat3123.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「諦観した丸目は仕事が雑になり、日々の家事ですら忘れることがありました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「諦観した丸目は仕事が雑になり、日々の家事ですら忘れることがありました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_yat3124.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「そんなことはすぐにお父上様のもとへ伝わります。それでもお嬢様は丸目を庇い、そのことがさらなる増長を招いているとも気付かず、ひたすら優しくあろうとしたのです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「そんなことはすぐにお父上様のもとへ伝わります。それでもお嬢様は丸目を庇い、そのことがさらなる増長を招いているとも気付かず、ひたすら優しくあろうとしたのです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [cm]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
-ふと思う。その純粋さは良いことだろうか。純は美しいと見做される場面が多いけど、裕福な少女が供も付けずに[ruby text="スラム"]貧民街[/ruby]へ赴き、施しを与えようとする行為は果たして美挙だろうか。
+ふと思う。その純粋さは良いことだろうか。純は美しいと見做される場面が多いけど、裕福な少女が供も付けずに[ruby text="スラム"]貧民街へ赴き、施しを与えようとする行為は果たして美挙だろうか。
 [p]
 [cm]
-[position layer=11 page=fore left=0 top=720]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore left=0 top=720]
 [image layer=11 page=fore storage="data2/画像/bg/bg33a.png"]
 そこで何も為せずに撃たれて死ねば、兄なら鼻で笑うだろう。それは現実を知らない籠の中の鳥が悪いのだと。だけど僕はそう思えない。正しく生きる術を誰からも教わらなかったルナ様は責められるべきじゃない。無知が罪だと言うなら、知を与えないのは誰の責任だ。
 [p]
 [cm]
 [cm]
-[position layer=11 page=fore left=0 top=360]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore left=0 top=360]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data1/ボイス/v_yat3125.ogg"]
-[font color="#99ccff"]山吹八千代[/font][r]「やがて、桜小路家に長く居られないと悟った丸目は、解雇される前に少しでも多く自分の益を得ようとしたのでしょう」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「やがて、桜小路家に長く居られないと悟った丸目は、解雇される前に少しでも多く自分の益を得ようとしたのでしょう」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=false]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playbgm storage="data1/音楽/bgm31.ogg" time="2000"]
 [voice storage="data1/ボイス/v_yat3126.ogg"]
-[font color="#99ccff"]山吹八千代[/font][r]「彼女はあることに目を付けました。お嬢様が外出できない以上、与える遊具や菓子は全て丸目が用意していたのです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「彼女はあることに目を付けました。お嬢様が外出できない以上、与える遊具や菓子は全て丸目が用意していたのです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_yat3127.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「あの女は、お嬢様のために使うべき遊具代や菓子代を着服し始めました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「あの女は、お嬢様のために使うべき遊具代や菓子代を着服し始めました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_ufj3300.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「犯罪、ですわね」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「犯罪、ですわね」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_05.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_06.png"]
+[cm]
 たとえ遊具や菓子代と言えど、高価なものばかりを集めれば月に何十万にもなるだろう。籠の中の鳥に不満を言わせぬ為の餌なら、桜小路家もある程度は許容したはずだ。
 [p]
 [voice storage="data1/ボイス/v_min3245.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「ルナは何も気付けないのに……酷い……」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「ルナは何も気付けないのに……酷い……」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_03.png"]
 [voice storage="data1/ボイス/v_yat3128.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「本来用意されるべき品々より質の落ちるものばかりが与えられ、それでもお嬢様は丸目にお礼を絶やしませんでした」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「本来用意されるべき品々より質の落ちるものばかりが与えられ、それでもお嬢様は丸目にお礼を絶やしませんでした」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3129.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「その爛漫さを愚かだと笑い、あの女の嘲りは日に日に増していき、やがてお嬢様の陰口を隠そうともせず他の使用人たちに話すようになったのです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「その爛漫さを愚かだと笑い、あの女の嘲りは日に日に増していき、やがてお嬢様の陰口を隠そうともせず他の使用人たちに話すようになったのです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_yat3130.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「私はその頃から桜小路家に出入りし始めましたから、実際にその言葉を耳にしています」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「私はその頃から桜小路家に出入りし始めましたから、実際にその言葉を耳にしています」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data1/ボイス/v_yat3131.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「決してお嬢様に好意的ではなかった本家のメイドたちも、彼女の陰口の[ruby text="たち"]質[/ruby]の悪さには顔をしかめるほどでした」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「決してお嬢様に好意的ではなかった本家のメイドたちも、彼女の陰口の[ruby text="たち"]質の悪さには顔をしかめるほどでした」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
+[cm]
 ん？
 [p]
 [voice storage="data1/ボイス/v_yat3132.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「今でも忘れません。あの女は、外にも出られず、部屋の中で一人過ごすお嬢様のことを――」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「今でも忘れません。あの女は、外にも出られず、部屋の中で一人過ごすお嬢様のことを――」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
+[cm]
 はっとした。しばらく話に聞き入っていた僕たちは、八千代さんが語気を荒くするまで、感情的になっていると気付けなかった。
 [p]
 [voice storage="data1/ボイス/v_yat3133.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「――あの女は、自分が与えた安物の菓子を嬉しそうに食べるお嬢様のことを……白い、ハツカネズミのようだとッ！」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「――あの女は、自分が与えた安物の菓子を嬉しそうに食べるお嬢様のことを……白い、ハツカネズミのようだとッ！」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_05.png"]
 [voice storage="data11/ボイス/v_asa2768.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いけません！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いけません！」
 [p]
 [font size="36:36"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [stopbgm]
+[cm]
 今度は八千代さんがはっとなった。廊下にまでは漏れないよう抑えたけど、僕の声は彼女の頭によく響いたみたいだ。
 [p]
 [font size="24:24"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_07.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_07.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_07.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_07.png"]
+[cm]
 ただ、気を付けないと。咄嗟だったから、地の声に近くなってしまった。
 [p]
 [voice storage="data11/ボイス/v_asa2769.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そんな言葉が聞きたいわけじゃありません。ルナ様の話を続けてください」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そんな言葉が聞きたいわけじゃありません。ルナ様の話を続けてください」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [stopbgm]
 [voice storage="data1/ボイス/v_yat3134.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「そ、そうでしたね。言わなくても良いことを……ごめんなさい」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「そ、そうでしたね。言わなくても良いことを……ごめんなさい」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
+[cm]
 八千代さんは今の告白をよほど悔いたのか、唇の奥を固く噛みしめていた。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_01.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_01.png"]
+[cm]
 だけど僕だって、自分の敬愛するひとをそんな風に……それも生の声として聞いたら、爆発していたかもしれない。だから八千代さんを責める気は全くなかった。
 [p]
 [voice storage="data1/ボイス/v_yat3135.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「……結果から言うと、丸目が口にした陰口の数々はお父上様の知るところとなり、彼女は解雇されました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「……結果から言うと、丸目が口にした陰口の数々はお父上様の知るところとなり、彼女は解雇されました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_yat3136.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「それでも着服の件が明るみになったのは、かなり後になってからのことでした。メイドたちは知っていましたが、お嬢様本人がそのことをお父上様に話さなかったからです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「それでも着服の件が明るみになったのは、かなり後になってからのことでした。メイドたちは知っていましたが、お嬢様本人がそのことをお父上様に話さなかったからです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3137.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「お嬢様は最後まで甘く……いえ、優しくあることを貫きました。それは彼女の意地だったのかもしれません」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「お嬢様は最後まで甘く……いえ、優しくあることを貫きました。それは彼女の意地だったのかもしれません」
 [p]
 [voice storage="data1/ボイス/v_yat3138.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「ですがあの女は最後の最後まで……家を出るときに、お嬢様の部屋から目ぼしい私物を持ちだし、それらを全て売りはらって金銭に変えたのです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「ですがあの女は最後の最後まで……家を出るときに、お嬢様の部屋から目ぼしい私物を持ちだし、それらを全て売りはらって金銭に変えたのです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_miz3237.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「そこまで……最低になれる人間がいるんですね」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そこまで……最低になれる人間がいるんですね」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_06.png"]
 [voice storage="data1/ボイス/v_yat3139.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「そのときお嬢様の心を折った決定打は、彼女が作った初めてのアクセサリーです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「そのときお嬢様の心を折った決定打は、彼女が作った初めてのアクセサリーです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_08.png"]
 [voice storage="data11/ボイス/v_asa2770.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「え？　アクセサリー？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「え？　アクセサリー？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3140.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「はい。お嬢様の生まれて初めての作品です。まだ丸目がお嬢様の教育に熱心だった頃に作った、ビーズのブレスレットがあったんです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「はい。お嬢様の生まれて初めての作品です。まだ丸目がお嬢様の教育に熱心だった頃に作った、ビーズのブレスレットがあったんです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
 思わず自分の腕に手を当てた。今は無いはずなのに、不思議と存在を感じる。
 [p]
 [voice storage="data1/ボイス/v_yat3141.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「その作品は丸目から過剰なほど誉められたそうです。『初の作品でこれだけ美しいものが作れるなら、お嬢様には才能がある。きっと将来は芸術の面で優れたお方になる』と言われたそうです」きっと幼いルナ様が、敬愛する父に見せるため拙い全力を注いだのだろう。当時の年齢を考えれば、賞賛に値する出来だったことは事実だ。
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「その作品は丸目から過剰なほど誉められたそうです。『初の作品でこれだけ美しいものが作れるなら、お嬢様には才能がある。きっと将来は芸術の面で優れたお方になる』と言われたそうです」きっと幼いルナ様が、敬愛する父に見せるため拙い全力を注いだのだろう。当時の年齢を考えれば、賞賛に値する出来だったことは事実だ。
 [p]
 [voice storage="data1/ボイス/v_yat3142.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「お嬢様はあまりの嬉しさに、そのブレスレットを丸目に与えたとのことでした。生涯の宝物にすると言われ、当時は非常に照れくさかったと自嘲気味に話していました」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「お嬢様はあまりの嬉しさに、そのブレスレットを丸目に与えたとのことでした。生涯の宝物にすると言われ、当時は非常に照れくさかったと自嘲気味に話していました」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_yat3143.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「その生涯の宝物は、彼女が私物を持ちさったあとの部屋で……ごみ箱に捨てられていたとのことです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「その生涯の宝物は、彼女が私物を持ちさったあとの部屋で……ごみ箱に捨てられていたとのことです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
 [cm]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
@@ -817,191 +1150,283 @@
 僕は手首を握りしめた。悔しい。そして痛い。
 [p]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg08a.png"]
 ルナ様があのブレスレットを部屋へ飾っていたのは、自分への戒めとして……簡単にひとを信じないようするためだったんだ。それを僕にくれたときの気持ちを思うと……。
 [p]
 [cm]
 [cm]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg_wh.png"]
 [voice storage="data1/ボイス/v_yat3144.ogg"]
-[font color="#99ccff"]山吹八千代[/font][r]「お嬢様は完全に意気を消沈し……お父上様の教えに、従うことにしたようです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「お嬢様は完全に意気を消沈し……お父上様の教えに、従うことにしたようです」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=false]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_06.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_05.png"]
 [voice storage="data1/ボイス/v_yat3145.ogg"]
-[font color="#99ccff"]山吹八千代[/font][r]「人前では決して弱味を見せず、対人関係においては威圧的な部分を前面へ出すようになったのは……そのときからなんです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「人前では決して弱味を見せず、対人関係においては威圧的な部分を前面へ出すようになったのは……そのときからなんです」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_03.png"]
 [voice storage="data11/ボイス/v_asa2771.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「それが、ルナ様が攻撃的になった理由ですか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「それが、ルナ様が攻撃的になった理由ですか」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
 それじゃあ……今でも心の奥では、誰が相手でも笑顔で、柔らかく接したいんじゃないだろうか。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_03.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_03.png"]
+[cm]
 時にひとを傷付ける自分の言葉を悔いて、それでも堂々としなければいけない立場を省みる日々が多かったんじゃないだろうか。
 [p]
 [voice storage="data1/ボイス/v_yat3146.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「今でもお嬢様は、心が弱りそうなときは荒らされた自分の部屋を思いだし、鋼鉄の鎧をまとった自分を前面に出すのだと思います」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「今でもお嬢様は、心が弱りそうなときは荒らされた自分の部屋を思いだし、鋼鉄の鎧をまとった自分を前面に出すのだと思います」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_ufj3301.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あの子はそれができる子なのですわ。弱気になっても、辛い思いをしても、一人で生きるために心を強く保てる性格に育ったのですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あの子はそれができる子なのですわ。弱気になっても、辛い思いをしても、一人で生きるために心を強く保てる性格に育ったのですわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [voice storage="data1/ボイス/v_yat3147.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「はい。今のお嬢様が彼女のスタンダードです。決してもう、人前ではしゃぐことようなことはないでしょうね」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「はい。今のお嬢様が彼女のスタンダードです。決してもう、人前ではしゃぐことようなことはないでしょうね」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_06.png"]
+[cm]
 いや……。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
 ある。
 [p]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/lun03b.png"]
+[cm]
 僕は一度だけルナ様の子どもみたいな笑顔を見たことがある。あの日の彼女は、本当に純粋な天使のようだった。そうか。僕は一度ルナ様の笑顔を見てるんだ。みんなはそのことを知らないだろうけど、期待される理由としては充分だ。
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=11 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg18a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg18a.png"]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 もしいま誰かが側にいて欲しいとルナ様が頼っているなら、僕が役に立てるかもしれない。
 [p]
 [voice storage="data1/ボイス/v_yat3148.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「きょう再び丸目と会って、お嬢様の心は浅くか深くかはわかりませんが、傷付いているはずです」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「きょう再び丸目と会って、お嬢様の心は浅くか深くかはわかりませんが、傷付いているはずです」
 [p]
 [voice storage="data1/ボイス/v_yat3149.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「傷は修復すればより固くなります。そうなると、小倉さんに開きかけたお嬢様の心は、再び閉ざされることになります」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「傷は修復すればより固くなります。そうなると、小倉さんに開きかけたお嬢様の心は、再び閉ざされることになります」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_02.png"]
 [voice storage="data11/ボイス/v_asa2772.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「わかりました、ルナ様を探しに行きます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「わかりました、ルナ様を探しに行きます」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[cm]
 もうやるべきことはわかった。僕はルナ様の信頼を手に入れる。そのために今すぐ会いたい。
 [p]
 [voice storage="data1/ボイス/v_yat3150.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「大丈夫ですか？　私はお嬢様と今の状態まで打ち解けるのに数年間かかりました。それをたった半年ですよ？　あっさり跳ねかえされるかもしれません」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「大丈夫ですか？　私はお嬢様と今の状態まで打ち解けるのに数年間かかりました。それをたった半年ですよ？　あっさり跳ねかえされるかもしれません」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data11/ボイス/v_asa2773.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あのブレスレット……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あのブレスレット……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [stopbgm]
+[cm]
 僕が呟くと、八千代さんは安心した顔を見せた。
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_00.png"]
 [voice storage="data11/ボイス/v_asa2774.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あのブレスレットは、私が欲しいと言ったら、ルナ様が与えてくれたんです」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あのブレスレットは、私が欲しいと言ったら、ルナ様が与えてくれたんです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playbgm storage="data1/音楽/bgm00.ogg"]
 [voice storage="data11/ボイス/v_asa2775.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そのときの気持ちを思いだしてもらえれば大丈夫です。過去は過去、今のルナ様には私たちが付いてます」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そのときの気持ちを思いだしてもらえれば大丈夫です。過去は過去、今のルナ様には私たちが付いてます」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_2_07.png"]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_07.png"]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_0_00.png"]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_yat3151.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「そうですね。私もあのブレスレットを小倉さんが持っているのを見て安心しました。小倉さんは何も知らない内から、お嬢様の心の中へ入りこんでいると」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「そうですね。私もあのブレスレットを小倉さんが持っているのを見て安心しました。小倉さんは何も知らない内から、お嬢様の心の中へ入りこんでいると」
 [p]
 [voice storage="data11/ボイス/v_asa2776.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「もし時間切れで、手遅れになって、ルナ様が最初にお会いしたときの感情に戻っていたとしても……それでもちょっとはルナ様の心に食いこんでみせます。これから先も仲良くできるように」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「もし時間切れで、手遅れになって、ルナ様が最初にお会いしたときの感情に戻っていたとしても……それでもちょっとはルナ様の心に食いこんでみせます。これから先も仲良くできるように」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_ufj3302.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「まだ例の女と話している最中かもしれませんわよ？　鉢合わせたらどうするんですの？」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「まだ例の女と話している最中かもしれませんわよ？　鉢合わせたらどうするんですの？」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_03.png"]
 [voice storage="data11/ボイス/v_asa2777.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「八千代さんから話を聞く前なら、熱くなっちゃったかもしれません。けど、もう大丈夫です」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「八千代さんから話を聞く前なら、熱くなっちゃったかもしれません。けど、もう大丈夫です」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_ufj3303.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「朝日は大人ですわね。私はいま会ったら平手打ちしてしまいますわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「朝日は大人ですわね。私はいま会ったら平手打ちしてしまいますわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_00.png"]
 [voice storage="data1/ボイス/v_miz3238.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「私も叩いてしまいそう。ルナから聞いてないことが沢山あったから……色々なことを知って頭に来ちゃった。八千代さんは教室で見かけたとき、よく我慢できましたね」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「私も叩いてしまいそう。ルナから聞いてないことが沢山あったから……色々なことを知って頭に来ちゃった。八千代さんは教室で見かけたとき、よく我慢できましたね」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_05.png"]
 [voice storage="data1/ボイス/v_yat3152.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「いいえ、熱くなってしまいました。自分の役目を忘れるくらいには。本当は私も平手打ちしたかったですよ」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「いいえ、熱くなってしまいました。自分の役目を忘れるくらいには。本当は私も平手打ちしたかったですよ」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_04.png"]
 [voice storage="data1/ボイス/v_min3246.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「みんな暴力は駄目だよ。叩いたりしたら捕まっちゃうよ？」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「みんな暴力は駄目だよ。叩いたりしたら捕まっちゃうよ？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_2_04.png"]
+[cm]
 いや、湊はブレーンバスターしそうなんだけど。
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/柳ヶ瀬湊/min_s_1_0_08.png"]
+[cm]
 だけど僕だってひとのことは言えない。もし過去を聞かされて、熱くなって、そこを刺激されてたら、平手打ちくらいはしてしまったかもしれない。もしそれを暴力だと過剰に騒がれてたら……ルナ様が不利な立場におかれる。ルナ様の言うとおりだった。みんなから話を聞き終えるまで、僕はまだ行くべきじゃなかったんだ。だけど、もう大丈夫。
 [p]
 [voice storage="data1/ボイス/v_miz3239.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ごめんね。一緒に行きたいし、すごく力になりたいんだけど……幼馴染みすぎて、私たちがいると強いルナでしかいられないと思うから」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ごめんね。一緒に行きたいし、すごく力になりたいんだけど……幼馴染みすぎて、私たちがいると強いルナでしかいられないと思うから」
 [p]
+[layopt layer=4 page=fore visible=true]
+[layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_1_2_03.png"]
 [voice storage="data1/ボイス/v_min3247.ogg"]
 [cm]
-[font color="#99ccff"]柳ヶ瀬湊[/font][r]「こっちの仕事は任せといて！」
+[font size=20 color=0xffffff]【柳ヶ瀬湊】[/font][r]「こっちの仕事は任せといて！」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
 [voice storage="data1/ボイス/v_yat3153.ogg"]
 [cm]
-[font color="#99ccff"]山吹八千代[/font][r]「お嬢様を見つけたら、空メールでも良いので連絡だけはください」
+[font size=20 color=0xffffff]【山吹八千代】[/font][r]「お嬢様を見つけたら、空メールでも良いので連絡だけはください」
 [p]
+[layopt layer=2 page=fore visible=true]
+[layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_ufj3304.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「もしルナが弱っていたら、私たちの前に引ったててくるといいですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「もしルナが弱っていたら、私たちの前に引ったててくるといいですわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_09.png"]
 [voice storage="data11/ボイス/v_asa2778.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「そ、それは駄目ですよ？　ルナ様の弱ってる顔をユルシュール様にだけは見せられません」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「そ、それは駄目ですよ？　ルナ様の弱ってる顔をユルシュール様にだけは見せられません」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_ufj3305.ogg"]
 [cm]
-[font color="#99ccff"]ユルシュール[/font][r]「あら、朝日がいっぱしのナイト気取りですわ。女のくせに生意気ですわ」
+[font size=20 color=0xffffff]【ユルシュール】[/font][r]「あら、朝日がいっぱしのナイト気取りですわ。女のくせに生意気ですわ」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_04.png"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg14a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -1031,7 +1456,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

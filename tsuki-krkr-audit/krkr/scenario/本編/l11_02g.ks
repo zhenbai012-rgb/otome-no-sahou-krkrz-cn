@@ -14,7 +14,7 @@
 [endif]
 [endif]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -22,243 +22,337 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg26g.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg26g.png"]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm12.ogg"]
 [voice storage="data14/ボイス/v_yuu0492.ogg"]
-[font color="#99ccff"]大蔵遊星[/font][r]「でもこうして肩に担がれながら青山を歩くっていうのも恥ずかしいですね」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「でもこうして肩に担がれながら青山を歩くっていうのも恥ずかしいですね」
 [p]
 [voice storage="data1/ボイス/v_sbj3046.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ま、普通じゃないってのは見てわかると思うよ。後ろから黒服付いてきてるし」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ま、普通じゃないってのは見てわかると思うよ。後ろから黒服付いてきてるし」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
+[cm]
 サーシャさん海外の人だしね。
 [p]
 [voice storage="data14/ボイス/v_yuu0493.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「このまま表参道を通って原宿まで行ったら、もっと恥ずかしいんだろうなあ」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「このまま表参道を通って原宿まで行ったら、もっと恥ずかしいんだろうなあ」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_sbj3047.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「そうだね、その前にどこかで休みを取って、一人で歩けるくらいに回復できたらいいんだけど」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「そうだね、その前にどこかで休みを取って、一人で歩けるくらいに回復できたらいいんだけど」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [voice storage="data14/ボイス/v_yuu0494.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「じゃあ抱えてもらってる間に僕の話をしてしまいますね」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「じゃあ抱えてもらってる間に僕の話をしてしまいますね」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[cm]
 ちらりと監視役の様子を見る。彼は僕の行動を目で見張るのが目的らしく、細かい会話まで気にする様子はなさそうだ。
 [p]
 [voice storage="data14/ボイス/v_yuu0495.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「僕はフィリコレに衣装を間に合わせるつもりです」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「僕はフィリコレに衣装を間に合わせるつもりです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_sbj3048.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「へえ。すごいね」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「へえ。すごいね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_03.png"]
 [voice storage="data14/ボイス/v_yuu0496.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「僕が作る衣装はその鞄の中に入っています。元々がルナ様のために用意しようと考えていたドレスだから、着られるのも彼女だけです」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「僕が作る衣装はその鞄の中に入っています。元々がルナ様のために用意しようと考えていたドレスだから、着られるのも彼女だけです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data14/ボイス/v_yuu0497.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「でも間に合うかどうかギリギリの時間です。だからショーの前日まで縫っていたいんです」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「でも間に合うかどうかギリギリの時間です。だからショーの前日まで縫っていたいんです」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_sbj3049.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「君一人で？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「君一人で？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_01.png"]
 [voice storage="data14/ボイス/v_yuu0498.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「はい」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_sbj3050.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「デザインは見てないけど、この前まで作っていた衣装と同じ程度のものを、同じ美オリティで仕上げるのなら、まず間に合わないね」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「デザインは見てないけど、この前まで作っていた衣装と同じ程度のものを、同じ美オリティで仕上げるのなら、まず間に合わないね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
+[cm]
 サーシャさんは指を折って計算していた。折って伸ばしてを三セット。数えて今日から三十日。
 [p]
 [voice storage="data14/ボイス/v_yuu0499.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「一からというわけではないんです。裁断まではもう済んでいて」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「一からというわけではないんです。裁断まではもう済んでいて」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_sbj3051.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「うん、それでも間にあわないよ。一人なんだよね？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「うん、それでも間にあわないよ。一人なんだよね？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
 [voice storage="data14/ボイス/v_yuu0500.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「はい……」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[cm]
 囚われの身の僕には頼れるひとがいない。りそなは……手伝ってくれるかもしれないけど、ほとんど素人だ。
 [p]
 [voice storage="data14/ボイス/v_yuu0501.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「だから、一人でも手伝ってくれるひとはいないかと……外に出れば監視がいるし、面会が許されるかはわからないけど、僕の部屋でなら……」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「だから、一人でも手伝ってくれるひとはいないかと……外に出れば監視がいるし、面会が許されるかはわからないけど、僕の部屋でなら……」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_sbj3052.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「みんなに聞いてはみるよ。だけど難しいかもね」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「みんなに聞いてはみるよ。だけど難しいかもね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_01.png"]
 [voice storage="data14/ボイス/v_yuu0502.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「はい」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_sbj3053.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ルナ様は来られないし、瑞穂様はまだ君を許せない。うちのお嬢様もああ見えて戸惑っていてさ。実はどうしていいか迷ってるんだ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ルナ様は来られないし、瑞穂様はまだ君を許せない。うちのお嬢様もああ見えて戸惑っていてさ。実はどうしていいか迷ってるんだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [voice storage="data1/ボイス/v_sbj3054a.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「可能性があるとすれば湊様くらいかな……それと彼女の従者」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「可能性があるとすれば湊様くらいかな……それと彼女の従者」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
 [voice storage="data14/ボイス/v_yuu0503.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「サーシャさんは来られませんか？」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「サーシャさんは来られませんか？」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_sbj3055.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「これでも僕、プロなんだよ？　スタンレーと一緒に二年も服を作っていた時期があるんだよ。だから今までも、お嬢様のサポートに徹してたんだ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「これでも僕、プロなんだよ？　スタンレーと一緒に二年も服を作っていた時期があるんだよ。だから今までも、お嬢様のサポートに徹してたんだ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_03.png"]
 [voice storage="data1/ボイス/v_sbj3056.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「学生の作品にプロが手を貸しては、曲がりなりにも、ショーに全力をかけている他の生徒たちに悪いじゃない？　だから、お嬢様が望んでもそれはできないなあ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「学生の作品にプロが手を貸しては、曲がりなりにも、ショーに全力をかけている他の生徒たちに悪いじゃない？　だから、お嬢様が望んでもそれはできないなあ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [voice storage="data14/ボイス/v_yuu0504.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「そうですね、それは……いけませんね」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「そうですね、それは……いけませんね」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[cm]
 本人の意思を無視して加わってもらっても、朝日班以外のひとに製作を任せるのと同じことだ。
 [p]
 [voice storage="data1/ボイス/v_sbj3057.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「君がプロとしてやっていくなら、こういう場面はこの先何度もあると思う。企業に入っても、展示会の締め切りに終われて、普段は綺麗なお姉さんが企画室にすっぴんでクマ作って寝泊りしてるのなんてザラだしね」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「君がプロとしてやっていくなら、こういう場面はこの先何度もあると思う。企業に入っても、展示会の締め切りに終われて、普段は綺麗なお姉さんが企画室にすっぴんでクマ作って寝泊りしてるのなんてザラだしね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_sbj3058.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「今回で言えば、見た目を重視にして全体の質は落とすことだよ。それができなければ間に合わない。リミットは延ばせないんだ。君の腕の見せ所だよ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「今回で言えば、見た目を重視にして全体の質は落とすことだよ。それができなければ間に合わない。リミットは延ばせないんだ。君の腕の見せ所だよ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
 [voice storage="data14/ボイス/v_yuu0505.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「はい」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「はい」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
+[cm]
 でもルナ様は僕の衣装を丁寧だと誉めてくれた。自分に対する誠意で満ちていると、縫い目の一つ一つまで確かめてくれた。その言葉を聞いてしまった僕が、しかも彼女の着る衣装を以前のものより妥協して、なんてできるのかな。ルナ様に自分の作ったものを愛してほしい。よくやったと誉めてもらいたい。今となっては彼女への気持ちが枷になった。
 [p]
 [voice storage="data1/ボイス/v_sbj3059.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「だけどそれでも……間に合うかどうか分からないね」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「だけどそれでも……間に合うかどうか分からないね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
 [voice storage="data14/ボイス/v_yuu0506.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「やります」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「やります」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_1_0_20.png"]
 [voice storage="data1/ボイス/v_sbj3060.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「確証はできないよね？　その場合は別の衣装を使わなくちゃいけない。テーマやデザイン画を提出しなくちゃいけないから、リハーサルまでには間に合わせないといけない。大丈夫？」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「確証はできないよね？　その場合は別の衣装を使わなくちゃいけない。テーマやデザイン画を提出しなくちゃいけないから、リハーサルまでには間に合わせないといけない。大丈夫？」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [voice storage="data14/ボイス/v_yuu0507.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「前日、引きとりに来てください。その日までに完成させておきます」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「前日、引きとりに来てください。その日までに完成させておきます」
 [p]
 [voice storage="data1/ボイス/v_sbj3061.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「直接的に言った方がいいのかな。期待させておいて『間に合わなかった』は彼女たちの信頼を粉々にするよ」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「直接的に言った方がいいのかな。期待させておいて『間に合わなかった』は彼女たちの信頼を粉々にするよ」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_01.png"]
 [voice storage="data1/ボイス/v_sbj3062.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「間に合わせたものが、君たちの望むクオリティに達していなかった場合は、元の衣装が受賞の可能性が高かっただけに、選考に漏れると惨めな思いをするかもしれない」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「間に合わせたものが、君たちの望むクオリティに達していなかった場合は、元の衣装が受賞の可能性が高かっただけに、選考に漏れると惨めな思いをするかもしれない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
 [voice storage="data1/ボイス/v_sbj3063.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「今回が駄目でも、長い人生、挽回の機会は何度か巡ってくるかもしれない。でも今回の結果が失望に終われば、君が彼女たちと仲直りするためには絶望的なダメージを受けることになる」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「今回が駄目でも、長い人生、挽回の機会は何度か巡ってくるかもしれない。でも今回の結果が失望に終われば、君が彼女たちと仲直りするためには絶望的なダメージを受けることになる」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_sbj3064.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「それだけの覚悟はあるのかなと聞きたいんだ。残酷だけどね」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「それだけの覚悟はあるのかなと聞きたいんだ。残酷だけどね」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
+[cm]
 サーシャさんの言ってることはもっともだ。きっと僕だけに限らず、この選択は誰もが一度は迫られる類のものだ。だけど今回は少し条件が違う。僕の夢は、彼女たちと同じ学校へ三年間通い、共に卒業すること。そしてルナ様の下で、この業界に居続けること。あまりにも時間がなさすぎる。選択権なんて最初からなかった。覚悟を決める時間すらない。
 [p]
 [voice storage="data14/ボイス/v_yuu0508.ogg"]
 [cm]
-[font color="#99ccff"]大蔵遊星[/font][r]「やります。最後まで諦めません」
+[font size=20 color=0xffffff]【大蔵遊星】[/font][r]「やります。最後まで諦めません」
 [p]
 [voice storage="data1/ボイス/v_sbj3065.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「ウィ、ムッシュ。何も手の出せない僕を許してくれるかな」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「ウィ、ムッシュ。何も手の出せない僕を許してくれるかな」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
 [voice storage="data1/ボイス/v_sbj3066.ogg"]
 [cm]
-[font color="#99ccff"]サーシャ[/font][r]「せめて祈りだけでも。神のご加護を」
+[font size=20 color=0xffffff]【サーシャ】[/font][r]「せめて祈りだけでも。神のご加護を」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
+[cm]
 サーシャさんが神を信仰してるのは意外だった。自分の美しさしか信じてないと思ったのに。僕が祈りを捧げるとすれば、やっぱりルナ様かな。挫けそうなときは、どうか夢の中で叱ってくれますように、両手ぱんぱん！
 [p]
 [playse storage="data5/効果音/se_拍手2回.ogg" channel="1"]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg32b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg32b.png"]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
 [stopse channel="1"]
 部屋へ戻ると、さすがに監視役のひとは消えてくれた。
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
+[cm]
 と言っても通信手段はなし。ネットはできるけど、どうせ全て管理されてるんだ。あの兄のことだから、全ての履歴を確認しないとも限らない。悔しいから、無駄に適当なページを見たり開いたりしておこう。えいえいえい。
 [p]
 [playse storage="data5/効果音/se673.ogg" channel="1"]
+[cm]
 りそなと連絡を取りたいけど、彼女も僕がいなくなるまでは通信が制限されているのだと思う。僕と彼女が繋がっていることは兄もわかっているはず。ルナ様に一ヵ月後のことが伝わっているかは、サーシャさんを信じよう。
 [p]
 [stopse channel="1"]
+[cm]
 それよりも今は自分のするべきことを。彼も言っていた通り、時間がどれほどあっても足りない。鞄を開く。そこには僕の最愛のひとに贈るための衣装がしまわれていた。……まだ、衣装なんてものじゃないか。今のままじゃ羽織ることもできない。ただの生地からドレスを作る。最初に完成させたひとは凄いと思う。何日かかったんだろう。僕は今から一ヵ月でそれをやる。りそなに頼むものは……大抵のものは揃ってるけど、ルナ様のボディだけがない。こればかりは自分ではどうしようもないし、本人どころか試着をしないでショーに出すのは無謀というより不可能だ。だから次にりそなと連絡が取れたときは、サイズをルナ様に合わせたボディの注文をしておいてもらおう。彼女のサイズなら頭に叩きこんである。やろう。まずは身頃の縫いあわせから。これからは一秒たりとも無駄にしないつもりで進もう。鞄の中から衣装を取りだすと、下にはメイド服や予備のウィッグも入っていた。思わず苦笑いした。気分は出るかもしれないけど、さすがにこれを着て作業をする気にはなれない。でも九ヵ月間を共に戦った戦友を見ていると、桜屋敷での自分の部屋を思いだすことはできた。やがてアイロンも温まり準備完了。ミシンの糸調子もきつ過ぎず緩過ぎず。そーれ、ダダダダッ。ダダダダッ。
 [p]
 [playse storage="data5/効果音/ミシン・電動.ogg" channel="1"]
+[cm]
 毎日毎時間ミシンを走らせているひとからすると、いかに技術を高めるかだったり、時間をどれだけ早められるかだったり、それか心の無にすることを心掛けているかだったりするのかもしれない。でも僕はまだ感慨深さだったり、生地が縫いあわされていく喜びに無邪気でいられる段階だった。ずっとお屋敷でもやっていたけど、やっぱり衣装ができていくのは楽しい。ダダダダッと。ダダダダッ。
 [p]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopse channel="1"]
-[image layer=0 page=back storage="data2/画像/bg/bg32c.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg32c.png"]
 休憩の合間に入ったトイレで感心した。僕の立場は微妙だった。大蔵家の人間ではあるけど、所詮は傍流。しかも直系の末妹の世話係という位置まで落ちた僕には、使用人や家政婦などはいない。家事は全て己で行う。しかし傍流とは言え大蔵家の血族。嘲笑を愛想と見間違える歳ならともかく、成長した今となっては、兄の部下には面と向かって僕を雑に扱えるほど豪胆なひとはいない。つまりは、いかに監視役と言っても、少なくとも本人たちの目の前で、僕と同じ施設を使用するわけにはいかない。ましてや正統な血を引くりそなが使用したとなれば、たとえ膀胱がはち切れようと、彼らはドアを開けることすら許されない。その隙を付いた彼女からの手紙が、便座の上に置かれていた。部屋へ訪れることさえわかっていれば、同じ手を使って、今後はりそなとの秘密通信が可能になる。軽いスパイ気分に興奮を覚えたけど、手紙の内容自体は僕を落胆させるものだった。「オンライン上にいないかと思い探してみましたが、ルナちょむには会えませんでした。メッセンジャー上にもいないところを見ると、パソコンを立ちあげていないのかもしれません」「ネットカフェに寄ろうともしましたが、上の兄の部下に止められました」「明日、半年ぶりに学校へ行ってみようと思いますが、教師たちは上の兄の息のかかったひとばかりですから、あまり希望は持てません」「力になれなくてごめんなさい。明日はまたそちらへ伺いますから、上の兄に聞かれたくない連絡があるなら私と同じ方法で知らせてください」りそな……お願いしなくても、自分から動いてくれてたんだ。結果は惨敗。だけど仕方ない。これはりそながしてくれたこと。想定してたわけじゃない。時間はないけど、あまり派手な動きもできない。りそなには毎日ではなく、五日に一度くらいの割り合いで確認してもらおう。それとルナ様との連絡のことばかり考えていちゃいけない。衣装の製作だって時間がないんだ。やろう。再び机の前に座り、ミシンを走らせた。ダダダ　ダダダ　ダダダダダ
 [p]
 [playse storage="data5/効果音/ミシン・電動.ogg" channel="1"]
+[cm]
 ダダダ　ダダッ　ガキン！　ダダン　ダン
 [p]
 [stopse channel="1"]
+[cm]
 糸調子がおかしくなった……やり直そう。
 [p]
 [stopbgm]
@@ -281,7 +375,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]

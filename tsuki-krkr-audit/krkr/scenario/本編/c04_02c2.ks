@@ -17,7 +17,7 @@
 [endif]
 [if exp="Q.AVG_SceneOnSkip==1"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -26,8 +26,10 @@
 [stopse channel="3"]
 [qlie tag="format" arg="vol:100,pan:50,log:stack,trans:mute"]
 [cm]
-[position layer=0 page=back left=640 top=360]
-[image layer=0 page=back storage="data2/画像/bg/bg13f.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore left=640 top=360]
+[image layer=base page=fore storage="data2/画像/bg/bg13f.png"]
 [fx kind="effect" file="effect/effect01" show="true" x="0" y="0" z="0" ax="0" ay="0" az="0" scalex="100" scaley="100" scalez="100" rotx="0" roty="0" rotz="0" pri="-10" addpri="0" align="left:top" time="0" move="linear" movepow="100" alpha="$FF" mulcolor="$FFFFFF" addcolor="$000000" blend="pass" texfilter="pass" speed="100" imgfilter="none" voltype="se" vol="100" dchannel="0" rep0="none" rep1="none" rep2="none" rep3="none" value0="none" value1="none" value2="none" value3="none" value4="none" value5="none" value6="none" value7="none"]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -37,154 +39,170 @@
 [endif]
 [eval exp="0"]
 [voice storage="data11/ボイス/v_asa0441.ogg"]
-[font color="#99ccff"]小倉朝日[/font][r]「お二人がそれで構わないというのでしたら、瑞穂様の採寸をいたします」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「お二人がそれで構わないというのでしたら、瑞穂様の採寸をいたします」
 [p]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data1/ボイス/v_miz0118.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「わ、嬉しい。それではルナ、ユーシェ、朝日をお借りします」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「わ、嬉しい。それではルナ、ユーシェ、朝日をお借りします」
 [p]
+[layopt layer=3 page=fore visible=true]
+[layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_0_0_04.png"]
 [voice storage="data11/ボイス/v_asa0442.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「でもあの、北斗さんはいいんですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「でもあの、北斗さんはいいんですか？」
 [p]
 [layopt layer=3 page=fore visible=false]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/朝日/asa_s_0_0_04.png"]
 [voice storage="data1/ボイス/v_hok0023.ogg"]
 [cm]
-[font color="#99ccff"]杉村北斗[/font][r]「はい、構いません。我々の部族にこのような言葉があります。『太陽を見る時は空を見上げるな。その姿を直に見る者は、怒りに触れて目を焼かれてしまうぞ。太陽は泉に写して見よ』」
+[font size=20 color=0xffffff]【杉村北斗】[/font][r]「はい、構いません。我々の部族にこのような言葉があります。『太陽を見る時は空を見上げるな。その姿を直に見る者は、怒りに触れて目を焼かれてしまうぞ。太陽は泉に写して見よ』」
 [p]
 [layopt layer=4 page=fore visible=false]
 [voice storage="data11/ボイス/v_asa0443.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「いい言葉ですね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「いい言葉ですね」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data12/立ち絵/朝日/asa_s_0_0_06.png"]
+[cm]
 しかし現状とは特に関係がないみたいだから解説は聞かなかった。
 [p]
 [layopt layer=4 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data1/ボイス/v_miz0119.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「朝日。準備ができたから、お願い」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日。準備ができたから、お願い」
 [p]
 [layopt layer=2 page=fore visible=false]
 [cm]
 [stopbgm]
-[image layer=0 page=back storage="data2/画像/ev/miz02a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/miz02a.png"]
 [voice storage="data1/ボイス/v_miz0120.ogg"]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「体のサイズを測るのは、昨年の身体測定以来だから……少しは成長してるといいけど」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「体のサイズを測るのは、昨年の身体測定以来だから……少しは成長してるといいけど」
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm04.ogg"]
 [voice storage="data11/ボイス/v_asa0444.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「瑞穂様はスマートですから、腰回りはもう少し肉を付けてもよいのではないでしょうか」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「瑞穂様はスマートですから、腰回りはもう少し肉を付けてもよいのではないでしょうか」
 [p]
 [voice storage="data1/ボイス/v_miz0121.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「朝日？　女性として、太りたいなんて思ってる人はいないと思う。これでもお肉が付かないよう、休日に馬場を駆けたり、弓を射たり、運動をして、努力してるよ？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日？　女性として、太りたいなんて思ってる人はいないと思う。これでもお肉が付かないよう、休日に馬場を駆けたり、弓を射たり、運動をして、努力してるよ？」
 [p]
 [voice storage="data11/ボイス/v_asa0445.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「乗馬に弓道ですか。素晴らしいご趣味ですね」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「乗馬に弓道ですか。素晴らしいご趣味ですね」
 [p]
 [voice storage="data1/ボイス/v_miz0122.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「ううん、[ruby text="やぶさめ"]流鏑馬[/ruby]」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「ううん、[ruby text="やぶさめ"]流鏑馬」
 [p]
 [playse storage="data5/効果音/se814.ogg" channel="1"]
 [voice storage="data11/ボイス/v_asa0446.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「流鏑馬！」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「流鏑馬！」
 [p]
 [font size="29:29"]
 [voice storage="data1/ボイス/v_miz0123.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「もちろん普通の乗馬に弓道も嗜むけど、関東へ来てから、たまたま流鏑馬を教わる機会があって。滅多に体験できるものでもないでしょう？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「もちろん普通の乗馬に弓道も嗜むけど、関東へ来てから、たまたま流鏑馬を教わる機会があって。滅多に体験できるものでもないでしょう？」
 [p]
 [font size="24:24"]
 [voice storage="data11/ボイス/v_asa0447.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「あ、日常的に行っているわけではないんですね、良かった……」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「あ、日常的に行っているわけではないんですね、良かった……」
 [p]
 [voice storage="data1/ボイス/v_miz0124.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「日常的どころか、本当に偶然で……先生は東北の方だから、たまたま所用で東京へ来ていただけのところを捕まえて。来週には青森へ帰ってしまわれるから、もう教わることができなくて残念だと思っていたところ」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「日常的どころか、本当に偶然で……先生は東北の方だから、たまたま所用で東京へ来ていただけのところを捕まえて。来週には青森へ帰ってしまわれるから、もう教わることができなくて残念だと思っていたところ」
 [p]
 [voice storage="data11/ボイス/v_asa0448.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「その先生は女性の方なのですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「その先生は女性の方なのですか？」
 [p]
 [voice storage="data1/ボイス/v_miz0125.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「そう。東北には女性だけで行われる日本で唯一の流鏑馬の大会があるの。女性に限定しなければ、流鏑馬を教われる乗馬クラブは他にもあるけど……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「そう。東北には女性だけで行われる日本で唯一の流鏑馬の大会があるの。女性に限定しなければ、流鏑馬を教われる乗馬クラブは他にもあるけど……」
 [p]
 [voice storage="data11/ボイス/v_asa0449.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「男性から教わるのは嫌ですか？」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「男性から教わるのは嫌ですか？」
 [p]
 [voice storage="data1/ボイス/v_miz0126.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「嫌。というよりも、最近また嫌な思いが増えたから。先々週のことだけど、先生が当日来られないことになって、代わりの指導に男性の方を手配してくれていたんだけど……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「嫌。というよりも、最近また嫌な思いが増えたから。先々週のことだけど、先生が当日来られないことになって、代わりの指導に男性の方を手配してくれていたんだけど……」
 [p]
 [voice storage="data1/ボイス/v_miz0127.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「先生の厚意を無駄にしてはいけないと、我慢しながら受けていた指導の途中で、その先生が私の身体を見ながらこう言ったの。『君は胸が大きいから、弓を射るのに向いていないな』って」わあ。地雷踏んじゃった。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「先生の厚意を無駄にしてはいけないと、我慢しながら受けていた指導の途中で、その先生が私の身体を見ながらこう言ったの。『君は胸が大きいから、弓を射るのに向いていないな』って」わあ。地雷踏んじゃった。
 [p]
 [playse storage="data5/効果音/se028.ogg" channel="1"]
+[cm]
 きっとその先生も親切で言ってくれたんだと思う。幾つの人かわからないけど、年配の方だったとして、自分の孫ほどの年齢の相手なら、デリカシーを気にすることもないだろうと思ったのかもしれない。
 [p]
 [stopse channel="1"]
+[cm]
 でも知らなかったこととは言え、相手が悪かった。どんなに真っ当なことでも、男性が苦手な瑞穂様に身体の特徴を指摘したら、それは火に水爆を放りこむようなもので……。
 [p]
 [voice storage="data1/ボイス/v_miz0128.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「この胸が弓の邪魔になることは、成長し始めた頃から自分でもよく知ってるのに。今さら、それも男性に言われたら、悲しくなると思わない？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「この胸が弓の邪魔になることは、成長し始めた頃から自分でもよく知ってるのに。今さら、それも男性に言われたら、悲しくなると思わない？」
 [p]
 [voice storage="data1/ボイス/v_miz0129.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「どうして男性は、すぐに体ばかり見るのでしょう」人より目立つ大きさだからだと思います。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「どうして男性は、すぐに体ばかり見るのでしょう」人より目立つ大きさだからだと思います。
 [p]
 [voice storage="data1/ボイス/v_miz0130.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「とても嫌な気持ちにならない？　朝日もそういった経験があるでしょう？」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「とても嫌な気持ちにならない？　朝日もそういった経験があるでしょう？」
 [p]
 [voice storage="data11/ボイス/v_asa0450.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「ある……ような、ないような気がします」今は男性に限らず、自分の外見に注目されたくない時期なので、じろじろと見られるのは嫌というよりも困ります。そして男性である僕は、瑞穂様の胸を直視していますごめんなさい。震える手でメジャーを絞った。
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「ある……ような、ないような気がします」今は男性に限らず、自分の外見に注目されたくない時期なので、じろじろと見られるのは嫌というよりも困ります。そして男性である僕は、瑞穂様の胸を直視していますごめんなさい。震える手でメジャーを絞った。
 [p]
 [playse storage="data5/効果音/se124.ogg" channel="1"]
 [voice storage="data1/ボイス/v_miz0131.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「あ……」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「あ……」
 [p]
 [cm]
-[image layer=0 page=back storage="data2/画像/ev/miz02b.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/ev/miz02b.png"]
 [stopse channel="1"]
 [voice storage="data1/ボイス/v_miz0132.ogg"]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「な、なんだか、そうやって間近で見つめられると照れるかも……恥ずかしい」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「な、なんだか、そうやって間近で見つめられると照れるかも……恥ずかしい」
 [p]
 [msgshow]
+[cm]
 女性ならいいんだ……。
 [p]
 [voice storage="data1/ボイス/v_miz0133.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「朝日は、そう思ったりしない？　女性同士だし、普通はないのかな。私がおかしいのかも」
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日は、そう思ったりしない？　女性同士だし、普通はないのかな。私がおかしいのかも」
 [p]
 [voice storage="data11/ボイス/v_asa0451.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日[/font][r]「女性同士でも照れたりはします。瑞穂様はスタイルも良いですし」
+[font size=20 color=0xffffff]【小倉朝日】[/font][r]「女性同士でも照れたりはします。瑞穂様はスタイルも良いですし」
 [p]
 [voice storage="data1/ボイス/v_miz0134.ogg"]
 [cm]
-[font color="#99ccff"]花之宮瑞穂[/font][r]「朝日にそう言われると嬉しい」瑞穂様、大丈夫かな……女子校へ来て、本当に目覚めてしまわないといいんだけど。それと胸のサイズは９０だった。周りと比べても、特別大きい。
+[font size=20 color=0xffffff]【花之宮瑞穂】[/font][r]「朝日にそう言われると嬉しい」瑞穂様、大丈夫かな……女子校へ来て、本当に目覚めてしまわないといいんだけど。それと胸のサイズは９０だった。周りと比べても、特別大きい。
 [p]
 [cm]
 [stopbgm]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="motion/シャッター縦"]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/C04_02C9.ks" target="*MAIN"]

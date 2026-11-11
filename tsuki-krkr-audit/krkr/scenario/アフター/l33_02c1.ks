@@ -21,7 +21,7 @@
 [endif]
 [if exp="Q.AVG_SceneOnSkip==1"]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -29,7 +29,9 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [msgshow]
-[image layer=0 page=back storage="data12/画像/bg/bg58as.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg58as.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
@@ -42,7 +44,7 @@
 [eval exp='Q.copy(Q, "sys", "\\?sr")']
 [if exp="Q.ResultStr!=\"\""]
 [cm]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef02" addpri="10"]
 [stopbgm]
@@ -50,77 +52,94 @@
 [stopse channel="2"]
 [stopse channel="3"]
 [msgshow]
-[image layer=0 page=back storage="data12/画像/bg/bg58as.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/bg/bg58as.png"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm90.ogg"]
 [endif]
 [voice storage="data12/ボイス/v_aeo31234.ogg"]
-[font color="#99ccff"]大蔵衣遠[/font][r]「遊星。どうやらおまえたち二人の為に、曲を流してくれるという」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「遊星。どうやらおまえたち二人の為に、曲を流してくれるという」
 [p]
 [layopt layer=7 page=fore visible=false]
 [voice storage="data13/ボイス/v_asa31739.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「えっ。曲……ですか？」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「えっ。曲……ですか？」
 [p]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [voice storage="data12/ボイス/v_aeo31235.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「そうだ。だから踊れ。皆がおまえたちに注目する。下手な踊りをすれば、次から何処へ行っても笑われることになるぞ」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「そうだ。だから踊れ。皆がおまえたちに注目する。下手な踊りをすれば、次から何処へ行っても笑われることになるぞ」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
+[cm]
 兄からも困った顔を見て笑われてしまった。
 [p]
 [layopt layer=7 page=fore visible=false]
+[cm]
 だけど今度はルナも人事ではなくなり唸っていた。ちなみに僕はダンスもひと通り教わっているけど、ルナは踊れるのかな。
 [p]
 [voice storage="data13/ボイス/v_asa31740.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ルナ、大丈夫だよ。僕がリードするから」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「ルナ、大丈夫だよ。僕がリードするから」
 [p]
+[layopt layer=6 page=fore visible=true]
+[layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="data12/立ち絵/エッテ/bnp_s_2_1_09.png"]
 [voice storage="data12/ボイス/v_lun31598.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「それ以前の問題だ。私はダンスのダの字も知らない」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「それ以前の問題だ。私はダンスのダの字も知らない」
 [p]
+[layopt layer=1 page=fore visible=true]
+[layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_6_0_06.png"]
+[cm]
 やっぱり。こんなに素敵な人なのに、全てを完全にこなすことができないのも彼女の魅力だ。だけど僕の足を踏んで困った顔をする彼女の顔を周りのみんなが楽しむだろう。それはとても微笑ましい光景じゃないか。
 [p]
 [voice storage="data12/ボイス/v_aeo31236.ogg"]
 [cm]
-[font color="#99ccff"]大蔵衣遠[/font][r]「では始めよう」
+[font size=20 color=0xffffff]【大蔵衣遠】[/font][r]「では始めよう」
 [p]
+[layopt layer=7 page=fore visible=true]
+[layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [cm]
 [cm]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [layopt layer=1 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm91.ogg" time="3000"]
-[image layer=0 page=back storage="data12/画像/ev_after/lun37a.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data12/画像/ev_after/lun37a.png"]
 [facehide]
 流れるクラシックに乗り、僕たちは不器用なダンスを踊った。彼女の生まれたこの家で、多くの人に祝福を捧げられながら、夜桜の散る中でステップを踏んだ。ルナはその言葉通り全くの素人で、とても僕には制御することができず、何度も足を踏んで、何度も僕の胸に鼻をぶつけ、最後には抱きあってしまった。だけど楽しかった。ルナの表情からも笑顔が消えることはなかった。この幸せな空気に浸り、僕たちは目が合う度に微笑みあった。全てが美しく輝くこの世界の中で。僕たちはいまとても幸せな安穏を手に入れた。
 [p]
 [voice storage="data13/ボイス/v_asa31741.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「今日はとても良い日になったね」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「今日はとても良い日になったね」
 [p]
 [voice storage="data12/ボイス/v_lun31599.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「ああ。だが夫、言いにくいことだが、一つだけ困ったことがある」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「ああ。だが夫、言いにくいことだが、一つだけ困ったことがある」
 [p]
 [voice storage="data13/ボイス/v_asa31742.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん？　なんだろう。気にしなくてもいいから言ってみて」
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うん？　なんだろう。気にしなくてもいいから言ってみて」
 [p]
 [voice storage="data12/ボイス/v_lun31600.ogg"]
 [cm]
-[font color="#99ccff"]桜小路ルナ[/font][r]「この服、ダンスに向いてない。裾を踏んだら破けた」
+[font size=20 color=0xffffff]【桜小路ルナ】[/font][r]「この服、ダンスに向いてない。裾を踏んだら破けた」
 [p]
 [voice storage="data13/ボイス/v_asa31743.ogg"]
 [cm]
-[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うわあ。でも大丈夫だよ、僕が直せるから」やっぱり全てが順調とまではいかないみたいだ。でも良かった。僕は彼女に困らされるのが大好きだから。そして衣装に関わることが大好きだから。この人が側にいてくれるのなら、全てを一から作りなおしても構わない。そんな風に思った。
+[font size=20 color=0xffffff]【小倉朝日＠大蔵遊星】[/font][r]「うわあ。でも大丈夫だよ、僕が直せるから」やっぱり全てが順調とまではいかないみたいだ。でも良かった。僕は彼女に困らされるのが大好きだから。そして衣装に関わることが大好きだから。この人が側にいてくれるのなら、全てを一から作りなおしても構わない。そんな風に思った。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -142,7 +161,9 @@
 [layopt layer=8 page=fore visible=false]
 [layopt layer=9 page=fore visible=false]
 [layopt layer=10 page=fore visible=false]
-[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=base page=fore visible=true]
+[layopt layer=base page=fore visible=true]
+[image layer=base page=fore storage="data2/画像/bg/bg_wh.png"]
 [stopbgm]
 [stopse channel="1"]
 [stopse channel="2"]
@@ -152,7 +173,7 @@
 [fx kind="textani" clear="def"]
 [camera clear="def"]
 [facehide]
-[layopt layer=0 page=back visible=false]
+[layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [fx kind="ef01" clear="def"]
 [fx kind="ef02" clear="def"]
