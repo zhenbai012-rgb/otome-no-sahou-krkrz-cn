@@ -1,0 +1,225 @@
+; engine include skipped: AVG/header.s
+
+*MAIN
+[savepoint arg="0"]
+[scenetitle arg="\"いいひと。\"|\"３月上旬\""]
+[eval exp='Q.declare(Q, "g", "list", "__SSText")']
+[eval exp='Q.copy(Q, "__SSText", "\\i")']
+[eval exp='Q.push(Q, "")']
+[qlie tag="syssub" name="SceneSkipjudge"]
+[if exp="Q.ResultInt==1"]
+[qlie tag="syssub" name="SceneSkipMenu"]
+[if exp="Q.ResultBtnInt[0]==1"]
+[jump storage="scenario/本編/C03_02A.ks" target="*MAIN"]
+[endif]
+[endif]
+[cm]
+[layopt layer=0 page=back visible=false]
+[layopt layer=11 page=fore visible=false]
+[fx kind="ef02" addpri="10"]
+[stopbgm]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg03a.png"]
+[playbgm storage="data1/音楽/bgm13.ogg"]
+はあ。よく考えたら、この屋敷内にいる男性は僕だけなんだ。もっと色々なことに気を配って生活しないといけない。背後から狙撃されるなんて、どう気を配ればいいのかわからないけど。
+[p]
+[voice storage="data1/ボイス/v_lun0117.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ああ、朝日。さっきはよくも裏切ってくれたな。それで、撃たれた尻は大丈夫か？」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_08.png"]
+ルナ様……僕をお叱りになられているのですか、それとも身体の心配をしていただけたのですか。
+[p]
+[voice storage="data1/ボイス/v_lun0118.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「肉体攻撃はやりすぎたと反省していたところだ、すまなかった。私が手当てしてやる。部屋まで来て尻を出せ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_01.png"]
+[voice storage="data11/ボイス/v_asa0163.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「それはもういいです！」
+[p]
+[layopt layer=4 page=fore visible=false]
+[voice storage="data1/ボイス/v_lun0119.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ん？　『もう』？」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_07.png"]
+[voice storage="data11/ボイス/v_asa0164.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「あ、いえその……もう痛みはありませんし、さっき確認をしたら痣になってはいませんでした」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+スポンジに近いものだったから、スカートのクッションも相まって痣にはなってないはず。
+[p]
+[voice storage="data1/ボイス/v_lun0120.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「そうか、傷が残らないのなら良かった。安心した……ただ、瑞穂を案内してからそれほど時間が経ってないような気もするが、いつ確認したんだ？」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
+[voice storage="data11/ボイス/v_asa0165.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「それはあの、廊下の隅でこっそりと」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+[voice storage="data1/ボイス/v_lun0121.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「大胆だな？」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_07.png"]
+これ以上突っこまれると辻褄が合わなくなりそうだ。ルナ様が瑞穂様の名前を出してくれたし、そっち方向に話をシフトしよう。
+[p]
+[voice storage="data11/ボイス/v_asa0166.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「そういえば瑞穂様に身体の心配をしていただきました。お優しい方ですね」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+[voice storage="data1/ボイス/v_lun0122.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「だろう？　私と友人関係を継続してるだけのことはある。広い心の持ち主だ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+ルナ様はご自分でご自分のことを性格に難アリと捉えて、しかもそれを受けいれてるみたいだ。卑屈になるよりはよほどいいと僕も思う。
+[p]
+[voice storage="data1/ボイス/v_lun0123.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「瑞穂はその優しさの中に、無用の気遣いがないからな。その裏表の無さが私は嬉しい。それは瑞穂だけでなくユーシェもだが……あの二人は私の数少ない友人だよ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
+[voice storage="data11/ボイス/v_asa0167.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「はい……ただ、ユルシュール様の」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+[voice storage="data1/ボイス/v_lun0124.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ん？　ユーシェがどうした。何か気に入らない点でもあったのか」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
+[voice storage="data11/ボイス/v_asa0168.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「とんでもありません、違います。ただ……ユルシュール様の、その」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+[voice storage="data1/ボイス/v_lun0125.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「じれったいな、はっきり言え。悪口や陰口の類ではないなら言えるはずだ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_05.png"]
+[voice storage="data11/ボイス/v_asa0169.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「はい。ルナ様の体に関わることで、捉え方によっては言われた側を傷付けかねない幾つかの言葉は……気になりました」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+[voice storage="data1/ボイス/v_lun0126.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ん？　私の体というと……」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_07.png"]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=1 page=fore visible=false]
+[image layer=0 page=back storage="data2/画像/bg/bg03a.png"]
+[position layer=1 page=fore left=240 top=0]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_00.png"]
+[position layer=2 page=fore left=840 top=0]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_07.png"]
+[position layer=3 page=fore left=1140 top=0]
+[image layer=3 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_2_1_04.png"]
+[voice storage="data1/ボイス/v_ufj0039.ogg"]
+[font color="#99ccff"]ユルシュール[/font][r]『毛が？　毛がなんですの？　ルナが毛の処理でも怠ってボーボーですの？　はしたない女ですわね。まるで日本の白ウサギですわ、オホホホ』
+[p]
+[voice storage="data1/ボイス/v_ufj0041.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]『私よりも肌が白いとはいえ許せませんわ！　サーシャ、今すぐ絵の具を用意しなさい。ルナの肌をキャンバス代わりにして、悍ましいエイリアンの皮表のようなボディペイントを施してやりますわ！』
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_05.png"]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_2_1_05.png"]
+[image layer=3 page=fore storage="data3/立ち絵/花之宮瑞穂/miz_s_2_1_09.png"]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=1 page=fore visible=false]
+[layopt layer=2 page=fore visible=false]
+[layopt layer=3 page=fore visible=false]
+[image layer=0 page=back storage="data2/画像/bg/bg03a.png"]
+[position layer=1 page=fore left=$center top=0]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
+[voice storage="data1/ボイス/v_lun0127.ogg"]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ああ、屋敷へ来た時のやり取りか……あれは私も言いかえしたし、肌について触れたのは私が先だったと記憶してる。恐らく君が思うほど、私は自分の健康状態を人につつかれても気にならないんだ」
+[p]
+[voice storage="data11/ボイス/v_asa0170.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「ですが、その」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+[voice storage="data1/ボイス/v_lun0128.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ま、そうか。私が気にしなくても、傍から聞いてる君の方が気になるのか。わかった、人前で自分の体をネタにするのは止めよう。ユーシェにも、当家の優しいメイドが私の心配をしていたと伝えておくよ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_02.png"]
+[voice storage="data11/ボイス/v_asa0171.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「い、いえ。それは、出過ぎたことを言う使用人だと思われそうで」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+[voice storage="data1/ボイス/v_lun0129.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ユーシェが君を嫌うとでも？　彼女は正しいことを言われて人を嫌う奴じゃない。私の体を気遣う、心根の優しいメイドだと捉えるよ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
+[voice storage="data1/ボイス/v_lun0130.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「実際、朝日が心配をしてくれて私も嬉しかった。いい奴だな君」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_2_2_00.png"]
+おでこをこつんと腕にぶつけられた。軽いじゃれ合いのつもりなんだろうけど、使用人相手に気さくな人だ。
+[p]
+[voice storage="data1/ボイス/v_lun0131.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「最初は家事さえできれば誰でもいいと思っていた。が、これは思わぬ拾い物をしたな。三年の間、授業中以外の時間でも学校生活をそこそこ愉快に過ごせそうだ。楽しみにしてる」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_m_2_0_00.png"]
+[voice storage="data11/ボイス/v_asa0172.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「はい。ありがとうございます。ご期待に添えるよう努力いたします」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+ルナ様に期待された。ちょっと嬉しいかもしれない。って喜んじゃ駄目だってば。心まで使用人になっちゃいけない。ああもうしっかりしないと！
+[p]
+[voice storage="data1/ボイス/v_lun0132.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「しかし私の知らない間に、ユーシェや瑞穂と仲良くなっていたみたいだし、朝日も学校が楽しみになってきたんじゃないか？」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_0_00.png"]
+[voice storage="data11/ボイス/v_asa0173.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「あ、それはもう。皆様と一緒に通える日が待ち遠しいです」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+八千代さんが講師として忙しくなるから、学校が始まれば慣れるまでは大変な日々が続くだろう。でもサーシャさんや北斗さんと話して、皆さんいい人ばかりで安心した。今の面子なら、人数的にも性格的にも対応できそうだ。よし、頑張ろう。
+[p]
+[voice storage="data1/ボイス/v_lun0133.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「あ、それと一週間後にもう一人……従者を入れて二人か。新しい住人が来るから、八千代に聞いて部屋の準備をしておいてくれ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_2_2_01.png"]
+[playse storage="data5/効果音/se811.ogg" channel="1"]
+[voice storage="data11/ボイス/v_asa0174.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「ええー！」
+[p]
+[image layer=4 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
+もう一段階忙しくなるんですか。安心するにはまだ早かったんですね。
+[p]
+[cm]
+[stopbgm]
+[stopse channel="1"]
+[image layer=13 page=fore storage="motion/シャッター縦"]
+[layopt layer=13 page=fore visible=false]
+[layopt layer=0 page=back visible=false]
+[layopt layer=1 page=fore visible=false]
+; engine include skipped: AVG/footer.s
+[jump storage="scenario/本編/C03_02A.ks" target="*MAIN"]

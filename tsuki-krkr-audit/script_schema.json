@@ -1,0 +1,1298 @@
+{
+ "params": {
+  "\\sub": {
+   "<positional>": 3142
+  },
+  "^checkpoint": {
+   "<positional>": 282
+  },
+  "^savescene": {
+   "<positional>": 532
+  },
+  "\\gvar": {
+   "<positional>": 558
+  },
+  "\\scp": {
+   "<positional>": 403
+  },
+  "\\a": {
+   "<positional>": 270
+  },
+  "\\if": {
+   "<positional>": 668
+  },
+  "^include": {
+   "<positional>": 1001
+  },
+  "\\jmp": {
+   "<positional>": 1711
+  },
+  "\\wait": {
+   "<positional>": 2
+  },
+  "\\clk": {
+   "<positional>": 1
+  },
+  "\\cal": {
+   "<positional>": 371
+  },
+  "\\svar": {
+   "<positional>": 28
+  },
+  "\\case": {
+   "<positional>": 1
+  },
+  "\\ans": {
+   "<positional>": 10
+  },
+  "\\vexs": {
+   "<positional>": 3
+  },
+  "\\del": {
+   "<positional>": 1
+  },
+  "\\var": {
+   "<positional>": 6
+  },
+  "\\for": {
+   "<positional>": 6
+  },
+  "\\init": {
+   "<positional>": 2
+  },
+  "^sentence": {
+   "fade": 3183,
+   "wait": 884,
+   "<positional>": 524,
+   "pri": 6,
+   "bgcolor": 6,
+   "autowait": 6
+  },
+  "^bg01": {
+   "file": 2611,
+   "rep0": 8,
+   "scalex": 43,
+   "scaley": 43,
+   "time": 115,
+   "imgfilter": 167,
+   "ay": 28,
+   "y": 133,
+   "<positional>": 13,
+   "clear": 1,
+   "show": 35,
+   "texfilter": 16,
+   "x": 84,
+   "move": 21,
+   "roty": 21,
+   "rotz": 22,
+   "mulcolor": 19,
+   "addcolor": 19,
+   "align": 15,
+   "motion": 13,
+   "z": 13,
+   "ax": 13,
+   "az": 13,
+   "scalez": 13,
+   "rotx": 14,
+   "pri": 13,
+   "addpri": 13,
+   "movepow": 14,
+   "alpha": 13,
+   "blend": 13,
+   "speed": 13,
+   "voltype": 13,
+   "vol": 13,
+   "dchannel": 13,
+   "value0": 2,
+   "value1": 2,
+   "value2": 2,
+   "value3": 2,
+   "value4": 2,
+   "value5": 2,
+   "value6": 2,
+   "value7": 2,
+   "rep1": 1
+  },
+  "^se01": {
+   "file": 2623,
+   "loop": 168,
+   "vol": 114,
+   "delay": 8,
+   "time": 72,
+   "<positional>": 266,
+   "pan": 6,
+   "seek": 4,
+   "voltype": 6,
+   "clear": 1
+  },
+  "^music01": {
+   "file": 1751,
+   "time": 105,
+   "<positional>": 29,
+   "vol": 86,
+   "loop": 17,
+   "pan": 16,
+   "delay": 4,
+   "seek": 4,
+   "voltype": 16,
+   "clear": 5
+  },
+  "^chara02": {
+   "file0": 611,
+   "file1": 375,
+   "file2": 470,
+   "file3": 368,
+   "file4": 1139,
+   "file5": 3488,
+   "id": 20,
+   "show": 560,
+   "motion": 249,
+   "speed": 107,
+   "x": 532,
+   "time": 308,
+   "imgfilter": 60,
+   "pri": 52,
+   "y": 31,
+   "ay": 30,
+   "move": 21,
+   "scalex": 16,
+   "scaley": 16,
+   "addcolor": 14,
+   "alpha": 26,
+   "base": 12,
+   "file6": 8,
+   "hide": 13,
+   "z": 12,
+   "ax": 14,
+   "az": 12,
+   "scalez": 12,
+   "rotx": 12,
+   "roty": 17,
+   "rotz": 15,
+   "addpri": 12,
+   "align": 12,
+   "movepow": 13,
+   "mulcolor": 12,
+   "blend": 12,
+   "texfilter": 12,
+   "extfile": 12,
+   "extmotion": 12,
+   "extax": 12,
+   "extay": 12,
+   "extaz": 12,
+   "clear": 1,
+   "<positional>": 7
+  },
+  "^face": {
+   "file": 3471,
+   "show": 187,
+   "scalex": 1,
+   "scaley": 1,
+   "blend": 2,
+   "imgfilter": 17,
+   "mode": 6
+  },
+  "^chara01": {
+   "file0": 839,
+   "file1": 529,
+   "file2": 678,
+   "file3": 528,
+   "file4": 2175,
+   "file5": 6323,
+   "show": 751,
+   "x": 523,
+   "imgfilter": 62,
+   "y": 28,
+   "scalex": 18,
+   "scaley": 18,
+   "mulcolor": 12,
+   "texfilter": 9,
+   "time": 317,
+   "ay": 39,
+   "motion": 233,
+   "speed": 122,
+   "pri": 30,
+   "alpha": 34,
+   "addcolor": 16,
+   "roty": 9,
+   "move": 13,
+   "base": 7,
+   "file6": 5,
+   "hide": 7,
+   "id": 7,
+   "z": 7,
+   "ax": 9,
+   "az": 7,
+   "scalez": 7,
+   "rotx": 7,
+   "rotz": 7,
+   "addpri": 7,
+   "align": 7,
+   "movepow": 9,
+   "blend": 9,
+   "extfile": 7,
+   "extmotion": 7,
+   "extax": 7,
+   "extay": 7,
+   "extaz": 7,
+   "clear": 1,
+   "<positional>": 1
+  },
+  "^message": {
+   "show": 1988,
+   "fontsize": 542,
+   "<positional>": 26,
+   "trans": 279
+  },
+  "^effect": {
+   "motion": 730,
+   "value1": 64,
+   "value2": 64,
+   "value0": 32,
+   "value3": 36,
+   "file": 175,
+   "speed": 29,
+   "show": 20,
+   "time": 16,
+   "mulcolor": 27,
+   "x": 13,
+   "y": 14,
+   "z": 13,
+   "ax": 13,
+   "ay": 13,
+   "az": 13,
+   "scalex": 13,
+   "scaley": 13,
+   "scalez": 13,
+   "rotx": 13,
+   "roty": 13,
+   "rotz": 13,
+   "pri": 16,
+   "addpri": 13,
+   "align": 13,
+   "move": 14,
+   "movepow": 13,
+   "alpha": 13,
+   "addcolor": 13,
+   "blend": 13,
+   "texfilter": 13,
+   "imgfilter": 13,
+   "voltype": 13,
+   "vol": 13,
+   "dchannel": 13,
+   "rep0": 4,
+   "rep1": 4,
+   "rep2": 4,
+   "rep3": 4,
+   "value4": 4,
+   "value5": 4,
+   "value6": 4,
+   "value7": 4,
+   "clear": 19,
+   "<positional>": 3
+  },
+  "^bg03": {
+   "file": 272,
+   "blend": 11,
+   "speed": 9,
+   "x": 115,
+   "time": 112,
+   "motion": 7,
+   "show": 34,
+   "y": 29,
+   "z": 7,
+   "ax": 7,
+   "ay": 7,
+   "az": 7,
+   "scalex": 28,
+   "scaley": 27,
+   "scalez": 7,
+   "rotx": 7,
+   "roty": 7,
+   "rotz": 9,
+   "pri": 9,
+   "addpri": 7,
+   "align": 7,
+   "move": 10,
+   "movepow": 7,
+   "alpha": 13,
+   "mulcolor": 7,
+   "addcolor": 7,
+   "texfilter": 7,
+   "imgfilter": 13,
+   "voltype": 7,
+   "vol": 7,
+   "dchannel": 7,
+   "rep0": 4,
+   "rep1": 2,
+   "rep2": 2,
+   "rep3": 2,
+   "value0": 2,
+   "value1": 2,
+   "value2": 2,
+   "value3": 2,
+   "value4": 2,
+   "value5": 2,
+   "value6": 2,
+   "value7": 2,
+   "clear": 1,
+   "<positional>": 3
+  },
+  "^bg02": {
+   "file": 573,
+   "show": 49,
+   "scalex": 38,
+   "scaley": 38,
+   "time": 64,
+   "imgfilter": 84,
+   "y": 61,
+   "rep0": 3,
+   "x": 72,
+   "rotz": 14,
+   "motion": 10,
+   "z": 8,
+   "ax": 8,
+   "ay": 8,
+   "az": 8,
+   "scalez": 8,
+   "rotx": 9,
+   "roty": 9,
+   "pri": 12,
+   "addpri": 8,
+   "align": 8,
+   "move": 12,
+   "movepow": 8,
+   "alpha": 8,
+   "mulcolor": 8,
+   "addcolor": 8,
+   "blend": 8,
+   "texfilter": 8,
+   "speed": 8,
+   "voltype": 8,
+   "vol": 8,
+   "dchannel": 8,
+   "rep1": 2,
+   "rep2": 2,
+   "rep3": 2,
+   "value0": 2,
+   "value1": 2,
+   "value2": 2,
+   "value3": 2,
+   "value4": 2,
+   "value5": 2,
+   "value6": 2,
+   "value7": 2,
+   "clear": 1
+  },
+  "^textani": {
+   "motion": 8
+  },
+  "^camera": {
+   "az": 4,
+   "texfilter": 36,
+   "time": 40,
+   "move": 34,
+   "<positional>": 14,
+   "ax": 26,
+   "ay": 26,
+   "zoomx": 24,
+   "zoomy": 24,
+   "rotz": 2,
+   "gmode1": 48,
+   "gtarget1": 44,
+   "gfade1": 44,
+   "gtime1": 46,
+   "gcycle1": 46,
+   "gx1": 46,
+   "gy1": 44,
+   "gz1": 44,
+   "gmode2": 1
+  },
+  "^se02": {
+   "file": 435,
+   "vol": 32,
+   "time": 22,
+   "loop": 31,
+   "pan": 8,
+   "delay": 7,
+   "seek": 4,
+   "voltype": 8,
+   "clear": 2,
+   "<positional>": 32
+  },
+  "^chara03": {
+   "file0": 437,
+   "file1": 266,
+   "file2": 294,
+   "file3": 261,
+   "file4": 701,
+   "file5": 1901,
+   "show": 398,
+   "alpha": 14,
+   "x": 355,
+   "time": 187,
+   "motion": 142,
+   "speed": 79,
+   "imgfilter": 34,
+   "pri": 45,
+   "y": 19,
+   "ay": 26,
+   "base": 10,
+   "file6": 4,
+   "hide": 10,
+   "id": 10,
+   "z": 10,
+   "ax": 10,
+   "az": 10,
+   "scalex": 10,
+   "scaley": 10,
+   "scalez": 10,
+   "rotx": 10,
+   "roty": 10,
+   "rotz": 10,
+   "addpri": 10,
+   "align": 10,
+   "move": 12,
+   "movepow": 10,
+   "mulcolor": 10,
+   "addcolor": 10,
+   "blend": 10,
+   "texfilter": 10,
+   "extfile": 10,
+   "extmotion": 10,
+   "extax": 10,
+   "extay": 10,
+   "extaz": 10,
+   "clear": 1,
+   "<positional>": 5
+  },
+  "^chara04": {
+   "file0": 355,
+   "file1": 212,
+   "file2": 248,
+   "file3": 210,
+   "file4": 596,
+   "file5": 1509,
+   "show": 315,
+   "alpha": 26,
+   "x": 276,
+   "time": 162,
+   "imgfilter": 25,
+   "y": 18,
+   "motion": 120,
+   "ax": 12,
+   "ay": 15,
+   "pri": 48,
+   "addcolor": 15,
+   "scalex": 14,
+   "scaley": 14,
+   "mulcolor": 14,
+   "speed": 48,
+   "base": 8,
+   "file6": 4,
+   "hide": 8,
+   "id": 8,
+   "z": 8,
+   "az": 8,
+   "scalez": 8,
+   "rotx": 8,
+   "roty": 8,
+   "rotz": 9,
+   "addpri": 8,
+   "align": 8,
+   "move": 10,
+   "movepow": 9,
+   "blend": 8,
+   "texfilter": 9,
+   "extfile": 8,
+   "extmotion": 8,
+   "extax": 8,
+   "extay": 8,
+   "extaz": 9,
+   "clear": 1,
+   "<positional>": 5
+  },
+  "^ef02": {
+   "<positional>": 66,
+   "file": 84,
+   "show": 144,
+   "pri": 66,
+   "rep0": 66,
+   "scalex": 3,
+   "scaley": 3,
+   "time": 3,
+   "alpha": 3
+  },
+  "^chara05": {
+   "file0": 222,
+   "file1": 148,
+   "file2": 142,
+   "file3": 142,
+   "file4": 244,
+   "file5": 943,
+   "show": 242,
+   "x": 193,
+   "y": 12,
+   "motion": 92,
+   "time": 94,
+   "alpha": 13,
+   "clear": 2,
+   "pri": 26,
+   "addcolor": 10,
+   "speed": 47,
+   "base": 8,
+   "hide": 8,
+   "id": 8,
+   "z": 8,
+   "ax": 9,
+   "ay": 11,
+   "az": 8,
+   "scalex": 8,
+   "scaley": 8,
+   "scalez": 8,
+   "rotx": 8,
+   "roty": 8,
+   "rotz": 9,
+   "addpri": 9,
+   "align": 8,
+   "move": 10,
+   "movepow": 10,
+   "mulcolor": 8,
+   "blend": 8,
+   "texfilter": 9,
+   "imgfilter": 17,
+   "extfile": 8,
+   "extmotion": 8,
+   "extax": 8,
+   "extay": 8,
+   "extaz": 8,
+   "<positional>": 19,
+   "file6": 2
+  },
+  "^chara06": {
+   "file0": 179,
+   "file1": 138,
+   "file2": 131,
+   "file3": 150,
+   "file4": 165,
+   "file5": 1539,
+   "show": 203,
+   "x": 105,
+   "time": 51,
+   "motion": 30,
+   "speed": 14,
+   "imgfilter": 19,
+   "scalex": 10,
+   "scaley": 10,
+   "addcolor": 10,
+   "ay": 17,
+   "rotz": 14,
+   "base": 8,
+   "hide": 8,
+   "id": 8,
+   "y": 11,
+   "z": 8,
+   "ax": 9,
+   "az": 8,
+   "scalez": 8,
+   "rotx": 8,
+   "roty": 8,
+   "pri": 16,
+   "addpri": 9,
+   "align": 8,
+   "move": 8,
+   "movepow": 8,
+   "alpha": 8,
+   "mulcolor": 8,
+   "blend": 8,
+   "texfilter": 9,
+   "extfile": 8,
+   "extmotion": 8,
+   "extax": 8,
+   "extay": 8,
+   "extaz": 8,
+   "clear": 1,
+   "<positional>": 18,
+   "file6": 2
+  },
+  "^bg04": {
+   "file": 429,
+   "mulcolor": 17,
+   "addcolor": 13,
+   "pri": 144,
+   "alpha": 19,
+   "rep0": 205,
+   "time": 30,
+   "x": 28,
+   "y": 20,
+   "scalex": 19,
+   "scaley": 19,
+   "imgfilter": 23,
+   "motion": 12,
+   "show": 260,
+   "z": 12,
+   "ax": 12,
+   "ay": 12,
+   "az": 12,
+   "scalez": 12,
+   "rotx": 12,
+   "roty": 12,
+   "rotz": 12,
+   "addpri": 12,
+   "align": 12,
+   "move": 12,
+   "movepow": 12,
+   "blend": 14,
+   "texfilter": 12,
+   "speed": 12,
+   "voltype": 12,
+   "vol": 12,
+   "dchannel": 12,
+   "rep1": 2,
+   "rep2": 2,
+   "rep3": 2,
+   "value0": 2,
+   "value1": 2,
+   "value2": 2,
+   "value3": 2,
+   "value4": 2,
+   "value5": 2,
+   "value6": 2,
+   "value7": 2,
+   "clear": 1,
+   "<positional>": 131
+  },
+  "^layout": {
+   "<positional>": 3
+  },
+  "^chara07": {
+   "file0": 204,
+   "file1": 169,
+   "file2": 170,
+   "file3": 197,
+   "file4": 192,
+   "file5": 2406,
+   "show": 289,
+   "x": 107,
+   "y": 10,
+   "rotz": 10,
+   "base": 8,
+   "motion": 39,
+   "file6": 8,
+   "hide": 9,
+   "id": 14,
+   "z": 9,
+   "ax": 8,
+   "ay": 8,
+   "az": 8,
+   "scalex": 8,
+   "scaley": 8,
+   "scalez": 8,
+   "rotx": 8,
+   "roty": 8,
+   "pri": 22,
+   "addpri": 8,
+   "align": 8,
+   "time": 51,
+   "move": 8,
+   "movepow": 8,
+   "alpha": 10,
+   "mulcolor": 8,
+   "addcolor": 8,
+   "blend": 8,
+   "texfilter": 8,
+   "speed": 24,
+   "imgfilter": 18,
+   "extfile": 8,
+   "extmotion": 8,
+   "extax": 8,
+   "extay": 8,
+   "extaz": 8,
+   "clear": 1,
+   "<positional>": 71
+  },
+  "^select": {
+   "<positional>": 38
+  },
+  "^format": {
+   "vol": 2,
+   "pan": 2,
+   "log": 2,
+   "trans": 2
+  },
+  "^savefilter": {
+   "<positional>": 51
+  },
+  "\\l": {
+   "<positional>": 2
+  },
+  "\\t": {
+   "<positional>": 1
+  },
+  "\\pm": {
+   "<positional>": 1
+  },
+  "\\vtn": {
+   "<positional>": 2
+  },
+  "\\v": {
+   "<positional>": 1
+  },
+  "\\p": {
+   "<positional>": 3
+  },
+  "\\s": {
+   "<positional>": 8
+  },
+  "^file4": {
+   "": 1,
+   "file5": 1
+  },
+  "^se03": {
+   "file": 24,
+   "loop": 3
+  },
+  "^chara08": {
+   "file0": 32,
+   "file1": 30,
+   "file2": 31,
+   "file3": 30,
+   "file4": 32,
+   "file5": 259,
+   "x": 38,
+   "time": 16,
+   "show": 60,
+   "imgfilter": 6,
+   "motion": 15,
+   "speed": 9,
+   "id": 4,
+   "pri": 5,
+   "y": 4
+  },
+  "^chara09": {
+   "file0": 22,
+   "file1": 20,
+   "file2": 21,
+   "file3": 21,
+   "file4": 23,
+   "file5": 92,
+   "x": 23,
+   "time": 9,
+   "show": 42,
+   "id": 5,
+   "motion": 5,
+   "speed": 2,
+   "pri": 2
+  },
+  "^chara10": {
+   "file0": 15,
+   "file1": 14,
+   "file2": 13,
+   "file3": 11,
+   "file4": 10,
+   "file5": 158,
+   "x": 14,
+   "motion": 1,
+   "show": 33,
+   "alpha": 1,
+   "time": 2,
+   "imgfilter": 2
+  },
+  "^ef01": {
+   "file": 29,
+   "show": 5,
+   "motion": 1
+  }
+ },
+ "bare": {
+  "\\ret": 60,
+  "\\end": 624,
+  "\\else": 4,
+  "^selectset1": 19,
+  "^selectjmp": 19,
+  "^branch1": 5,
+  "^branchjmp": 5,
+  "\\i": 2,
+  "\\draw": 2,
+  "\\p": 1,
+  "\\for": 1,
+  "\\brk": 1,
+  "\\e": 1,
+  "\\scp": 1,
+  "^Filedmon": 63
+ },
+ "inline": {
+  "rb,精神攻撃,マインドトラップ": 2,
+  "rb,家鴨,アヒル": 1,
+  "rb,昨晩,ゆうべ": 1,
+  "rb,灰かぶり姫,シンデレラ": 1,
+  "rb,はじめまして,ｓａｌｕｔ": 1,
+  "rb,こんばんは,Ｓａｌｕｔ": 1,
+  "rb,パリ,Ｐａｒｉｓ": 2,
+  "rb,プラウ,Ｐｕｌａｕ": 1,
+  "rb,バリ,ｂａｌｉ": 1,
+  "rb,インドネシア,Ｉｎｄｏｎｅｓｉａ": 1,
+  "rb,キンタマーニ,Ｋｉｎｔａｍａｎｉ": 1,
+  "rb,バリ,Ｂａｌｉ": 2,
+  "n": 795,
+  "rb,一月,ひとつき": 1,
+  "rb,遊星,ユウセイ": 1,
+  "rb,Ｏｕｉ,はい": 1,
+  "rb,Ｎｏｎ,いいえ": 1,
+  "rb,表情,カオ": 1,
+  "rb,諺,ことわざ": 1,
+  "rb,Ｊ,ジャン": 1,
+  "rb,Ｐ,ピエール": 1,
+  "rb,際,きわ": 1,
+  "rb,包,くる": 1,
+  "rb,衣遠,イオン": 3,
+  "rb,愛人の子,ぼく": 1,
+  "rb,諍,いさか": 1,
+  "rb,現地,こちら": 1,
+  "rb,英国,こっち": 1,
+  "rb,出鱈目,でたらめ": 1,
+  "rb,里想奈,リソナ": 1,
+  "rb,夥,おびただ": 1,
+  "rb,ＵＫ,こっち": 1,
+  "rb,長閑,のどか": 2,
+  "rb,元型,げんけい": 1,
+  "rb,小賢,こざか": 1,
+  "rb,同胞,はらから": 1,
+  "rb,跪,ひざまず": 1,
+  "rb,完璧無比,オールＳ": 1,
+  "rb,東京,こちら": 1,
+  "rb,英国支部,マンチェスター": 1,
+  "rb,異,こと": 1,
+  "rb,家,いえ": 1,
+  "rb,万事,よろず": 1,
+  "rb,歪,いびつ": 1,
+  "rb,頭,こうべ": 1,
+  "rb,階下,した": 1,
+  "rb,Ｆ,フィナーレ": 1,
+  "rb,設,しつら": 1,
+  "rb,手品師,マジシャン": 1,
+  "rb,操,く": 1,
+  "rb,走馬灯,ユメ": 1,
+  "rb,錘,おもり": 1,
+  "rb,微笑,わら": 1,
+  "rb,躓,つまず": 1,
+  "rb,地上,うえ": 1,
+  "rb,型紙,パターン": 20,
+  "rb,立体裁断,ドレーピング": 5,
+  "rb,流鏑馬,やぶさめ": 1,
+  "rb,縫製,ソーイング": 1,
+  "rb,デヴ,デブ": 3,
+  "rb,デヴ,ブタ": 1,
+  "rb,瑞穂,デブ": 1,
+  "rb,主,あるじ": 1,
+  "rb,苦,にが": 1,
+  "rb,他人,ひと": 2,
+  "rb,傍,そば": 1,
+  "rb,伝手,づて": 1,
+  "rb,鋼鉄の乙女,アイアンメイデン": 1,
+  "rb,携帯電話,ケータイ": 1,
+  "rb,一般回線,いえ": 1,
+  "rb,経緯,いきさつ": 1,
+  "rb,頑,かたく": 1,
+  "rb,背中,せな": 1,
+  "rb,眼窩,がんか": 1,
+  "rb,嵌,はま": 1,
+  "rb,衒,てら": 1,
+  "rb,朝日班,ライジング・サン": 1,
+  "rb,Ｗ・Ｑ・Ｐ,ウイング・クエスト・ポータブル": 5,
+  "rb,Ｇ,グレードル": 3,
+  "rb,執事,バトラー": 1,
+  "rb,暑,あ": 1,
+  "rb,貧民街,スラム": 1,
+  "rb,質,たち": 1,
+  "rb,規則,ルール": 1,
+  "rb,作法,マナー": 1,
+  "rb,吐,つ": 1,
+  "rb,方,かた": 1,
+  "rb,教員,山吹": 1,
+  "rb,偽物,おとこ": 1,
+  "rb,此時,いま": 1,
+  "rb,理事長,スタンレー氏": 1,
+  "rb,件,くだり": 1,
+  "rb,性別,ひみつ": 1,
+  "rb,定規,ルーラー": 3,
+  "rb,僕,しもべ": 2,
+  "rb,薔薇色の人生,ラ・ヴィアン・ローズ": 1,
+  "rb,主題,テーマ": 1,
+  "rb,美,おや": 2,
+  "rb,またね,サリュ": 1,
+  "rb,神さま…,ＭｏｎＤｉｅｕ": 1,
+  "rb,慄,おのの": 1,
+  "rb,稚,いとけな": 1,
+  "rb,訛,なま": 1,
+  "rb,私,わたし": 1,
+  "rb,占有,もの": 1,
+  "rb,欧州,むこう": 1,
+  "rb,定石,ベタ": 1,
+  "rb,機体,かご": 2,
+  "rb,民衆,ひと": 1,
+  "rb,敗北,なみだ": 1,
+  "rb,貴族のつとめ,ノブレス・オブリージュ": 1,
+  "rb,猟兵,レンジャー": 1,
+  "rb,英国紳士,ジェントルマン": 1,
+  "rb,伝説の七人,スタッフ": 1,
+  "rb,単身,ピン": 1,
+  "rb,試着,フィッティング": 1,
+  "rb,勝利,しょうり": 4,
+  "rb,経験の浅いひと,みなと": 1,
+  "rb,ウエスト,みずほ": 1,
+  "rb,鰻,ウナギ": 1,
+  "rb,泥鰌,ドジョウ": 1,
+  "rb,農園,ファーム": 1,
+  "rb,咎,とが": 1,
+  "rb,休暇,やすみ": 1,
+  "rb,倅,せがれ": 1,
+  "rb,怨,オン": 1,
+  "rb,ボンニュイ,bonne nuit": 1,
+  "rb,乙女,レディ": 1,
+  "rb,ファンキー,すてきな人": 1,
+  "rb,赤ワイン,ヴァンルージュ": 1,
+  "rb,嘲笑,わら": 1,
+  "rb,ゆうコン,ゆうせいコンプレックス": 1,
+  "rb,蒲池,かまち": 1,
+  "rb,真剣勝負,ガチ": 1,
+  "rb,諧謔,かいぎゃく": 1,
+  "rb,あの女,ユルシュール": 1,
+  "rb,花嫁衣裳,ドレス": 1,
+  "rb,助六由縁江戸桜,すけろくゆかりのえどざくら": 1,
+  "rb,山吹教諭,やちよ": 1,
+  "rb,至誠堂,じせいどう": 1,
+  "rb,イギリス人,ライミー": 1,
+  "rb,美,オ": 1,
+  "rb,ドゥ・ユアベスト,がんばってください": 1,
+  "rb,中の人,遊星さん": 1,
+  "rb,鷹縞屋,たかじまや": 1,
+  "rb,人間,ひと": 1,
+  "rb,ＮＥＶＥＲＧＩＶＥＵＰ！,熱くなれよ！": 1
+ },
+ "samples": {
+  "\\sub": [
+   "\\sub,@@!EndRoll,\"Script\\EndRoll\\main.s\",ParamStr[0],0",
+   "\\sub,@@!EndRoll,\"Script\\EndRoll\\main.s\",ParamStr[0],0",
+   "\\sub,@@!SceneSkipjudge"
+  ],
+  "\\ret": [
+   "\\ret",
+   "\\ret",
+   "\\ret"
+  ],
+  "^checkpoint": [
+   "^checkpoint,1",
+   "^checkpoint,0",
+   "^checkpoint,0"
+  ],
+  "^savescene": [
+   "^savescene,\"オープニングムービー\",\"日付不定\"",
+   "^savescene,\"『衣遠兄様の華麗なる一日（０時～）』\",\"日付不定\"",
+   "^savescene,\"『衣遠兄様の華麗なる一日（６時～）』\",\"日付不定\""
+  ],
+  "\\gvar": [
+   "\\gvar,list,__SSText",
+   "\\gvar,int,Game_RouteFlag[16],yurflag,mizflag,minflag,lunflag,After_Flag[16]",
+   "\\gvar,str,RouteName"
+  ],
+  "\\scp": [
+   "\\scp,__SSText\t\\i",
+   "\\scp,llog\t\\?k",
+   "\\scp,sys\t\\r"
+  ],
+  "\\a": [
+   "\\a,\"\"",
+   "\\a,\"\"",
+   "\\a,\"\""
+  ],
+  "\\if": [
+   "\\if,ResultInt==1\\then",
+   "\\if,ResultBtnInt[0]==1\\then",
+   "\\if,ResultInt[0]==0\\then"
+  ],
+  "^include": [
+   "^include,allclear",
+   "^include,allclear",
+   "^include,allset"
+  ],
+  "\\jmp": [
+   "\\jmp,ResultStr[0],_RouteFile",
+   "\\jmp,ResultStr[0],_RouteFile",
+   "\\jmp,@@TOP,\"Scenario\\本編\\C00_01A.s\""
+  ],
+  "\\end": [
+   "\\end",
+   "\\end",
+   "\\end"
+  ],
+  "\\wait": [
+   "\\wait,1000",
+   "\\wait,5000"
+  ],
+  "\\else": [
+   "\\else",
+   "\\else",
+   "\\else"
+  ],
+  "\\clk": [
+   "\\clk,1000"
+  ],
+  "\\cal": [
+   "\\cal,badendflag=1",
+   "\\cal,#SystemVoice=\"瑞穂\"",
+   "\\cal,#InterfaceDesign=\"瑞穂\""
+  ],
+  "\\svar": [
+   "\\svar,int,#SystemVoiceEnable_MIZ",
+   "\\svar,int,#SystemVoiceEnable_LUN",
+   "\\svar,int,#SystemVoiceEnable_UFJ"
+  ],
+  "\\case": [
+   "\\case,ResultBtnStr[0]"
+  ],
+  "\\ans": [
+   "\\ans,\"MIZ\"\t\\jmp,@@After_miz",
+   "\\ans,\"LUN\"\t\\jmp,@@After_lun",
+   "\\ans,\"UFJ\"\t\\jmp,@@After_you"
+  ],
+  "\\vexs": [
+   "\\vexs,AEON0000Skip",
+   "\\vexs,#AfterClear",
+   "\\vexs,After_Flag"
+  ],
+  "\\del": [
+   "\\del,AEON0000Skip"
+  ],
+  "\\var": [
+   "\\var,int,i",
+   "\\var,int,i",
+   "\\var,str,golabel"
+  ],
+  "\\for": [
+   "\\for,i=0,i<15,i++",
+   "\\for,i=0,i<15,i++",
+   "\\for"
+  ],
+  "\\init": [
+   "\\init,Game_RouteFlag,After_Flag"
+  ],
+  "^sentence": [
+   "^sentence,fade:overlap:500",
+   "^sentence,wait:click:1500",
+   "^sentence,fade:overlap:2000,wait:click:2000"
+  ],
+  "^bg01": [
+   "^bg01,file:cutin/CUTa000",
+   "^bg01,file:bg/BG_wh",
+   "^bg01,file:bg/BG32a"
+  ],
+  "^se01": [
+   "^se01,file:SE155",
+   "^se01,file:SE015",
+   "^se01,file:none"
+  ],
+  "^music01": [
+   "^music01,file:BGM30",
+   "^music01,file:none",
+   "^music01,file:BGM11"
+  ],
+  "^chara02": [
+   "^chara02,file0:朝日/,file1:ASA_,file2:S_,file3:6_,file4:1_,file5:01,id:小倉朝日",
+   "^chara02,file5:03",
+   "^chara02,file5:15"
+  ],
+  "^face": [
+   "^face,file:朝日/ASA_F_6_1_01",
+   "^face,file:朝日/ASA_F_6_1_03",
+   "^face,file:朝日/ASA_F_6_1_12"
+  ],
+  "^chara01": [
+   "^chara01,file0:大蔵衣遠/,file1:AEO_,file2:M_,file3:0_,file4:0_,file5:06,show:false",
+   "^chara01,file5:07",
+   "^chara01,show:false"
+  ],
+  "^message": [
+   "^message,show:false",
+   "^message,show:false",
+   "^message,show:false"
+  ],
+  "^effect": [
+   "^effect,motion:フラッシュ点滅2",
+   "^effect,motion:フラッシュ点滅",
+   "^effect,motion:サイン振動"
+  ],
+  "^bg03": [
+   "^bg03,file:bg/BG_wh",
+   "^bg03,file:none",
+   "^bg03,file:bg/BG_wh"
+  ],
+  "^bg02": [
+   "^bg02,file:bg/BG_wh",
+   "^bg02,file:none",
+   "^bg02,file:bg/BG_wh"
+  ],
+  "^textani": [
+   "^textani,motion:テキスト振動継続",
+   "^textani,motion:テキスト振動",
+   "^textani,motion:テキスト振動"
+  ],
+  "^camera": [
+   "^camera,az:925,texfilter:linear",
+   "^camera,az:0,time:700,move:outquart",
+   "^camera,$reset,texfilter:linear"
+  ],
+  "^se02": [
+   "^se02,file:SE015",
+   "^se02,file:none",
+   "^se02,file:SE015"
+  ],
+  "^chara03": [
+   "^chara03,file0:朝日/,file1:ASA_,file2:S_,file3:1_,file4:0_,file5:06,show:false,alpha:$80",
+   "^chara03,file0:朝日/,file1:ASA_,file2:S_,file3:1_,file4:0_,file5:06,show:true,x:$c_left,time:300",
+   "^chara03,x:$center,time:300,alpha:$00"
+  ],
+  "^chara04": [
+   "^chara04,file0:朝日/,file1:ASA_,file2:S_,file3:1_,file4:0_,file5:06,show:false,alpha:$80",
+   "^chara04,file0:朝日/,file1:ASA_,file2:S_,file3:1_,file4:0_,file5:06,show:true,x:$c_right,time:300",
+   "^chara04,x:$center,time:300,alpha:$00"
+  ],
+  "^ef02": [
+   "^ef02,$reset_ef,file:motion/シャッター縦,show:false,pri:950,rep0:bg/EC01",
+   "^ef02,show:true",
+   "^ef02,$reset_ef,file:motion/シャッター縦,show:false,pri:950,rep0:bg/EC01"
+  ],
+  "^chara05": [
+   "^chara05,file0:ユルシュール/,file1:UFJ_,file2:S_,file3:1_,file4:1_,file5:04,show:false,x:1140",
+   "^chara05,show:true",
+   "^chara05,file0:none"
+  ],
+  "^chara06": [
+   "^chara06,file0:花之宮瑞穂/,file1:MIZ_,file2:S_,file3:1_,file4:2_,file5:04,show:false,x:140",
+   "^chara06,show:true",
+   "^chara06,file0:none"
+  ],
+  "^bg04": [
+   "^bg04,file:bg/BG_wh,mulcolor:$242f88",
+   "^bg04,file:none,mulcolor:$FFFFFF,addcolor:$000000",
+   "^bg04,file:bg/BG_wh"
+  ],
+  "^layout": [
+   "^layout,\"full\"",
+   "^layout,\"full\"",
+   "^layout,\"full\""
+  ],
+  "^chara07": [
+   "^chara07,file0:朝日/,file1:ASA_,file2:S_,file3:5_,file4:0_,file5:08,show:false",
+   "^chara07,file2:S_,file5:16",
+   "^chara07,file5:15"
+  ],
+  "^select": [
+   "^select,ユルシュールと採寸,瑞穂と採寸",
+   "^select,ルナと一緒にいる,湊に同行を依頼する",
+   "^select,ルナに描いてもらう,ユルシュールと組む"
+  ],
+  "^selectset1": [
+   "^selectset1",
+   "^selectset1",
+   "^selectset1"
+  ],
+  "^selectjmp": [
+   "^selectjmp",
+   "^selectjmp",
+   "^selectjmp"
+  ],
+  "^format": [
+   "^format,vol:100,pan:50,log:stack,trans:mute",
+   "^format,vol:100,pan:50,log:stack,trans:mute"
+  ],
+  "^branch1": [
+   "^branch1",
+   "^branch1",
+   "^branch1"
+  ],
+  "^branchjmp": [
+   "^branchjmp",
+   "^branchjmp",
+   "^branchjmp"
+  ],
+  "^savefilter": [
+   "^savefilter,1",
+   "^savefilter,1",
+   "^savefilter,0"
+  ],
+  "\\i": [
+   "\\i",
+   "\\i"
+  ],
+  "\\l": [
+   "\\l,\"音楽\\ShinyMoon_Short_puls_BGM54.ogg\"",
+   "\\l,\"画像\\effect\\L12_04B_base.b\""
+  ],
+  "\\t": [
+   "\\t,0"
+  ],
+  "\\pm": [
+   "\\pm,1"
+  ],
+  "\\vtn": [
+   "\\vtn,4",
+   "\\vtn,0"
+  ],
+  "\\v": [
+   "\\v,255"
+  ],
+  "\\p": [
+   "\\p,0,0,0",
+   "\\p"
+  ],
+  "\\draw": [
+   "\\draw",
+   "\\draw"
+  ],
+  "\\brk": [
+   "\\brk"
+  ],
+  "\\e": [
+   "\\e"
+  ],
+  "\\s": [
+   "\\s,\"画像\\ev\\LUN21A.bmp\",1",
+   "\\s,\"画像\\ev\\LUN21B.bmp\",1",
+   "\\s,\"画像\\ev\\LUN21C.bmp\",1"
+  ],
+  "^file4": [
+   "^file4:1_,file5:09"
+  ],
+  "^Filedmon": [
+   "^Filedmon",
+   "^Filedmon",
+   "^Filedmon"
+  ],
+  "^se03": [
+   "^se03,file:SE811",
+   "^se03,file:SE811",
+   "^se03,file:SE812"
+  ],
+  "^chara08": [
+   "^chara08,file0:サーシャ/,file1:SBJ_,file2:S_,file3:0_,file4:0_,file5:04,x:$left",
+   "^chara08,file5:00",
+   "^chara08,file5:07"
+  ],
+  "^chara09": [
+   "^chara09,file0:山吹八千代/,file1:YAT_,file2:S_,file3:0_,file4:0_,file5:06,x:$c_right",
+   "^chara09,x:$right,time:300",
+   "^chara09,file5:08"
+  ],
+  "^chara10": [
+   "^chara10,file0:サーシャ/,file1:SBJ_,file2:S_,file3:0_,file4:0_,file5:03,x:$left",
+   "^chara10,motion:頷く,file5:05",
+   "^chara10,show:false"
+  ],
+  "^ef01": [
+   "^ef01,file:effect/フラッシュ,show:true",
+   "^ef01,file:none",
+   "^ef01,file:effect/フラッシュ,show:true"
+  ]
+ }
+}

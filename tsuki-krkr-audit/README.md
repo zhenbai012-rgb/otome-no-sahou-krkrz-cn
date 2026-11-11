@@ -1,0 +1,73 @@
+# 月に寄りそう乙女の作法 → KiriKiri 移植工程
+
+把 QLIE 引擎的《近月少女的礼仪》转换到 KiriKiri Z（KAG3）运行。
+
+> ## 接手请先读 `docs/HANDOFF.md`
+>
+> 自包含交接文档：完整流水线、14 个已踩过的坑、硬性约束、当前状态与下一步。
+> 机器可读状态见 `STATE.json`。
+>
+> **第一条命令**：`python pipeline/smoke_test.py`
+>
+> 当前第一任务是 **界面还原**（方案见 `docs/界面还原.md`）——
+> 转换链路已全通，但画面还是 KAG3 默认皮肤，和原版不一样。
+
+## 目录
+
+```
+docs/            评估与素材报告
+  KRKR移植评估.md    引擎格式、指令集规模、难度分层
+  素材清单.md        16 个封包的内容分布、立绘命名规则与验证
+pipeline/        转换流水线（全部可重跑）
+  run_unpack.sh      msg_tool 批量解包
+  convert_b.py       .b 容器 → 图片
+  fix_missing_b.py   .b 定点补转
+  convert_bmp.py     BMP → PNG
+  dedup_scenario.py  剧情脚本去重（多包版本合并）
+  build_assets.py    建立素材索引 asset_index.json
+  build_flowmap.py   从 root*.s 生成章节流程表
+  qlie_expr.py       QLIE 表达式 → TJS 表达式
+  convert_s3.py      .s → .ks 主转换器
+  make_stubs.py      为缺失目标生成占位文件
+  validate_tags.py   标签实现完整性校验
+  check_jumps.py     跳转目标存在性校验
+  stage_run.py       装配可运行环境到 runtime/run
+extracted/       16 个封包的解包产物（4.5 GB）
+scenario_merged/ 去重后的 280 个剧情脚本
+krkr/            转换产物（工程源）
+  scenario/         280 个 .ks
+  system/           qlie_init.ks（TJS 变量层）、macros.ks（语义宏）
+runtime/         实际运行环境
+  engine/           krkrz 1.4.0r2
+  kag3/             KAG3 模板
+  run/              装配好的可执行目录（含资源联接）
+tools/           解包工具（msg-tool）
+logs/            解包日志
+archive/         早期 Winlator 阶段的文件（存档，不再使用）
+```
+
+## 重跑顺序
+
+```bash
+python pipeline/build_assets.py      # 素材索引
+python pipeline/build_flowmap.py     # 章节流程表
+python pipeline/dedup_scenario.py    # 剧本去重 → scenario_merged/
+python pipeline/convert_s3.py        # 转换 → krkr/scenario/
+python pipeline/make_stubs.py        # 补占位文件
+python pipeline/validate_tags.py     # 校验标签
+python pipeline/check_jumps.py       # 校验跳转
+python pipeline/stage_run.py         # 装配到 runtime/run
+```
+
+## 运行
+
+```bash
+cd runtime/run && ./tvpwin32.exe
+```
+
+资源通过目录联接（junction）指向 `extracted/`，不占额外空间。
+
+## 当前状态
+
+转换侧静态校验全绿：883 处跳转 0 缺失、55 种标签 0 缺口、0 未映射指令。
+实机运行已启动到 KAG 3.32 / Kirikiri 1.4.0.8，正在逐个修运行时问题。

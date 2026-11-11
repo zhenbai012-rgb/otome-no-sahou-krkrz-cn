@@ -1,0 +1,411 @@
+; engine include skipped: AVG/header.s
+
+*MAIN
+[savepoint arg="0"]
+[scenetitle arg="\"ふたつの道\"|\"１０月上旬\""]
+[eval exp='Q.declare(Q, "g", "list", "__SSText")']
+[eval exp='Q.copy(Q, "__SSText", "\\i")']
+[eval exp='Q.push(Q, "")']
+[qlie tag="syssub" name="SceneSkipjudge"]
+[if exp="Q.ResultInt==1"]
+[qlie tag="syssub" name="SceneSkipMenu"]
+[if exp="Q.ResultBtnInt[0]==1"]
+[jump storage="scenario/本編/H10_02A.ks" target="*MAIN"]
+[endif]
+[endif]
+[cm]
+[layopt layer=0 page=back visible=false]
+[layopt layer=11 page=fore visible=false]
+[fx kind="ef02" addpri="10"]
+[stopbgm]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg07b.png"]
+今日は、僕は厨房に入らなくていいことになっている。ルナ様の部屋でお付きをしようと思って、僕は着替えてから部屋を出た。
+[p]
+[cm]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[image layer=0 page=back storage="data2/画像/bg/bg04b.png"]
+階段を上がるためにエントランスに向かう。リビングを通り抜ける途中で、話し声が聞こえてきた。
+[p]
+[voice storage="data1/ボイス/v_miz0638.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「ありがとうございます……」
+[p]
+[layopt layer=1 page=fore visible=false]
+[playbgm storage="data1/音楽/bgm30.ogg"]
+エントランスで瑞穂が他のメイドさんと話をしてる……どうしたんだろう。
+[p]
+[cm]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg03b.png"]
+話していたメイドさんが居なくなったところで、僕は何かを持って立ち尽くしている瑞穂に近づいた。
+[p]
+[voice storage="data11/ボイス/v_asa1894.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「……どうしたの、瑞穂」
+[p]
+[layopt layer=7 page=fore visible=false]
+[voice storage="data1/ボイス/v_miz0639.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「……朝日」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+瑞穂の手には封筒があった。どうやら、実家から送られてきたみたいだ……花之宮の家紋が押されている。
+[p]
+[voice storage="data1/ボイス/v_miz0640.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「いえ……すみません、何でもないんです」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+瑞穂は言って、歩いて行ってしまおうとする。けれど階段を登る前に立ち止まった。
+[p]
+[layopt layer=1 page=fore visible=false]
+[voice storage="data1/ボイス/v_miz0641.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「……だめだよね、こんな急に他人行儀になって。親友だって言っておいて……」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data11/ボイス/v_asa1895.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「私は……瑞穂が言いたくないことなら、無理には聞かない。でも、できるなら……」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+聞かせてほしい。そう言う前に、瑞穂は少し力なく微笑んだ。
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[cm]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=1 page=fore visible=false]
+[image layer=0 page=back storage="data2/画像/bg/bg02g.png"]
+[playse storage="data5/効果音/se_風と葉擦れ.ogg" channel="1"]
+瑞穂が外で話したいというので、僕は彼女について外に出てきた。しばらく、瑞穂は何も言わずに花を見ていた。高ぶっていた気持ちを、話す前に静めているかのように。急かすことはない。気持ちを静かにして待っていると……瑞穂がこちらを向いて、ついに口を開く。
+[p]
+[voice storage="data1/ボイス/v_miz0642.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「……私の家はね、もとはただの呉服屋だったの。歴史を遡ると、江戸時代くらいから続いているのよ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[stopse channel="1"]
+[voice storage="data11/ボイス/v_asa1896.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「……花之宮家は、公家の家じゃなかった？」
+[p]
+[voice storage="data1/ボイス/v_miz0643.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「そう、本家はね。私たちの先祖と花之宮家の間で婚姻を結んで……私たちの家は、花之宮の分家になったの」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data1/ボイス/v_miz0644.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「私の先祖は、堺でも名前を知らないもののない大商人だった。有り余るお金の次に人が欲しがるのは、いつの時代も名誉……簡単には手に入らない『血筋』だったみたい」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data1/ボイス/v_miz0645.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「私たちは分家だけれど、婚姻を結んだときに家督を本家の人間に譲った。その人が、舞踊の家元をしていた」
+[p]
+[voice storage="data1/ボイス/v_miz0646.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「それで私の家は、代々舞踊の家元を継いでいくことになった。初めは男の人が家元だったけれど、途中で男の人の跡継ぎが途絶えて、女性でも継げるようになった……」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+……瑞穂は花之宮の分家の出身。家は、日本舞踊の宗家でもある。それが、彼女が少し沈んで見えることと、どういう関わりがあるのだろう……と考えて。僕は一つのことに思い当たる。女性が家元を継ぐということなら……瑞穂が、後継者にあたる立場のはずだ。
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data11/ボイス/v_asa1897.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「……瑞穂は、家元を継ぐっていうこと？」
+[p]
+[voice storage="data1/ボイス/v_miz0647.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「……いえ。私は、家元に必要な一番大切な資格を持っていないから」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+それは何かと聞くことをためらう。薄々と想像がついているから……なおさら。
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data1/ボイス/v_miz0648.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「一度家元の血が絶えそうになってから……跡継ぎには、血を残せるかどうかという資質が求められるようになった」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data1/ボイス/v_miz0649.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「私も、そのために婚約を強制されそうになった。でも、男の人のことをそんなふうに受け入れる気には、絶対になれなかった……」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data1/ボイス/v_miz0650.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「……物心づいだ時から日舞の練習はしてきたけれど。私は家元を継ぐために結婚を決めるほど、全てを捧げることは出来なかったのよ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+瑞穂は少し寂しそうに笑う。僕はその笑顔に込められた感情を、少なからず察することができた。
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+舞踊を習っていたことを一度も言わなかったのは……彼女が後継者となることを諦めたから。それが、今も彼女の中で大きなこととして存在している証拠だ……。
+[p]
+[voice storage="data1/ボイス/v_miz0651.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「でも……日舞からは遠ざかっても、私はやっぱり、芸事が好きだった」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data1/ボイス/v_miz0652.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「自分で演じるのと同じくらい、見ていることも好き。ステージに立つアイドルの姿を見ていると、凄く気持ちが晴れやかになった」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data1/ボイス/v_miz0653.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「そのうちに思ったの。私の家は服飾と繋がりが強いから、服を作る勉強をして……アイドルが着るような衣装を作りたい、って」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+そう思って、服飾の勉強を始めて……彼女は『きもの創造コンクール』に出品して、賞を取った。そういうことになるんだろう。
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data11/ボイス/v_asa1898.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「だから、きものをアイドル衣装のようにして作ったんだね……」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_miz0654.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「……最初からそうするつもりじゃなかった。家の方針で、着物のコンテストにしか出品出来なかったのよ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data1/ボイス/v_miz0655.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「私は……その時は、ただ反発してたのかも。何もかもを縛ろうとする家に反抗して、驚かせたかった」
+[p]
+[voice storage="data1/ボイス/v_miz0656.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「それが成功したのかは分からないけど……賞を貰えた時は、嬉しかった。私は好きな事をしてもいいんだって、そう思えたから」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+そう言ってはにかむ瑞穂を見ていると、純粋に凄いと思う。僕はそうやって、自分の道を切り開くことがまだ出来ていないから。
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data11/ボイス/v_asa1899.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「……日舞のことは、今はどう思ってるの？」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_miz0657.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「……私が継がないから、従妹の女の子が継ぐことになるって。きっと、この手紙に……」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+瑞穂は言って、封筒を開けて確認する。彼女の思った通りの内容だったのか、その表情がはっきりわかるほど曇った。
+[p]
+[voice storage="data1/ボイス/v_miz0658.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「継がないって言っておいて……落ち込むなんて。私、未練がましいよね……」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data11/ボイス/v_asa1900.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「……そんなことないよ。私の方が、ずっと……」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+一度は諦めたのに。お兄様にも匙を投げられたのに……僕は、夢を捨てられなかった。瑞穂が僕に近づいてくる。そして彼女の腕がふわりと広がり、正面から抱きしめてきた。
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data1/ボイス/v_miz0659.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「……もう少しだけ傍にいて。朝日……」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]
+[voice storage="data11/ボイス/v_asa1901.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「……大丈夫。落ち着くまで、幾らでも待つから」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+甘い香りの中で、柔らかい女性の身体に触れても……僕は、今だけは落ち着いていられた。
+[p]
+[layopt layer=1 page=fore visible=false]
+瑞穂がアイドルを好きになった理由……服飾を志した理由。それが、彼女が今まで語らなかった部分に秘められていた。隠し事が一つ消えて……僕は、彼女の心に、また一つ近づいたように感じて。同時に胸の奥に生まれた棘が、痛みを増していく。……瑞穂が日舞を諦めたのは、男性に対する不信があるから。僕はそれを聞いてもなお、彼女を騙しつづけられるのか……。
+[p]
+[cm]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg30g.png"]
+いつか、こんな日々に終わりが来て……僕は、瑞穂の傍に居られなくなる。『大蔵遊星』であることに悩んだことなんて無かった……それが当然のことだと享受してきた。夢のために作った仮の姿だった『小倉朝日』が、実像を持ち始めている。それが消えるとき、僕自体が消えてなくなってしまうほどに。
+[p]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_bl.png"]
+[stopbgm]
+[image layer=0 page=back storage="data2/画像/bg/bg01m.png"]
+[image layer=0 page=back storage="data2/画像/bg/bg08c.png"]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
+夜になってから、僕はルナ様に学園であったことを伝えた。僕らを監視しているような動きがある……なんて、物騒な話になってしまうけど。
+[p]
+[playbgm storage="data1/音楽/bgm01.ogg"]
+[voice storage="data1/ボイス/v_lun1027.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「……なるほど。デザインはデザイナーにとって財産だ。私もそれが狙われるほどの存在になった、というのは考えられなくはないな」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
+[voice storage="data11/ボイス/v_asa1902.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「はい。絶対に外に漏れないよう、セキュリティを徹底します」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun1028.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「君、そんなに言い切れるほど自信があるのか？　大蔵のメイドは優秀だな……まさか、データを身体を張って守ろうと言い出すとは」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_03.png"]
+男としての僕は、自分の身を守るくらいの力はある。でも、今の僕はそういうイメージは持たれていないだろう。そして情報を守るということに関しても、十分に教え込まれた。機密を漏らすようでは、僕は大蔵の一員として機能しないから。
+[p]
+[voice storage="data11/ボイス/v_asa1903.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「……ただ、一つ気がかりがあるとすれば」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun1029.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ショーの衣装は、事前に提出して審査がある……か」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_08.png"]
+そう……僕は学院の人たちを信用しているけれど、ひとつ気がかりがある。
+[p]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=2 page=fore visible=false]
+[image layer=0 page=back storage="data2/画像/bg/bg13a.png"]
+[image layer=13 page=fore storage="data2/画像/effect/黒帯.png"]
+[image layer=6 page=fore storage="data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
+ルナ様がクワルツ賞の一次選考を通過したとき、お兄様はすぐに駆けつけてきた。お兄様はクワルツ賞で最優秀賞を取ったことで、その後の有名ファッションデザイナーとしての道筋をつけた。つまりお兄様こそが、もっともクワルツ賞の価値を理解している。賞を取れるかもしれないルナ様の服の価値を、高く評価している……。
+[p]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=6 page=fore visible=false]
+[image layer=0 page=back storage="data2/画像/bg/bg08c.png"]
+[layopt layer=13 page=fore visible=false]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_01.png"]
+[voice storage="data1/ボイス/v_lun1030.ogg"]
+[font color="#99ccff"]桜小路ルナ[/font][r]「……まあ、ショーに出す衣装とクワルツ賞に出すものは違うが。もし盗用するとしても、意味はあるまい」
+[p]
+[voice storage="data11/ボイス/v_asa1904.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「いえ……フィリコレに向けてデザインされたものは、恐れ多くも申し上げますが。クワルツ賞に出品されたものと同じか、それ以上のものだと思います」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun1031.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「む……そうか。君が私情を抜いて客観的にそう思うのなら……ショーとクワルツ賞は、延長線上にあると考えることもできるな……」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
+けれど、僕のことがお兄様に知れてしまったら……兄様はきっと、僕のことを潰そうとする。ルナ様、そして瑞穂様のデザインで、僕らがショーを無事に終える……そんなことを、黙って見逃してくれるとは思えない。一度挫折した僕を、お兄様がどう見ているのか。それは、入学式の談話で十分に身にしみていた。
+[p]
+[voice storage="data11/ボイス/v_asa1905.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「……でも、これは全て推測です。私が作業をしているタイミングで、誰かに様子を見られていたというだけで」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun1032.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「そうだな。だが、北斗の勘もあるのなら看過はできない」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_05.png"]
+[voice storage="data1/ボイス/v_lun1033.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「注意を喚起してくれて感謝する。瑞穂にも、気をつけるようにと言っておいてくれ」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_09.png"]
+[voice storage="data11/ボイス/v_asa1906.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「かしこまりました。それでは、今夜はそろそろ失礼いたします」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun1034.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「うん、ゆっくり休んでくれ」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ルナ/lun_s_5_0_00.png"]
+[cm]
+[layopt layer=2 page=fore visible=false]
+[image layer=0 page=back storage="data2/画像/bg/bg06c.png"]
+[playse storage="data5/効果音/se246.ogg" channel="1"]
+[voice storage="data11/ボイス/v_asa1907.ogg"]
+[font color="#99ccff"]小倉朝日[/font][r]「……はぁ」
+[p]
+[stopse channel="1"]
+兄様に疑いを向けてしまった……僕とりそなは彼に育ててもらったとも言えるのに、僕は兄不孝だろうか。
+[p]
+[voice storage="data1/ボイス/v_hok0206.ogg"]
+[cm]
+[font color="#99ccff"]杉村北斗[/font][r]「……今日の話をしてきたんだね、朝日。どうだった？」
+[p]
+[image layer=3 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_01.png"]
+[voice storage="data11/ボイス/v_asa1908.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「北斗さん……」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+一階に降りる階段のそばで、北斗さんが僕を待っていた。歩み寄ってきて、心配そうに声をかけてくる。
+[p]
+[voice storage="data11/ボイス/v_asa1909.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「注意しよう、ということになりました。それしかありませんから」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_hok0207.ogg"]
+[cm]
+[font color="#99ccff"]杉村北斗[/font][r]「そうなるだろうね……気をつけるしかない。追い討ちをかけるようだけど、今日のことがあってから、何か胸騒ぎがするんだ」
+[p]
+[image layer=3 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_06.png"]
+[voice storage="data1/ボイス/v_hok0208.ogg"]
+[cm]
+[font color="#99ccff"]杉村北斗[/font][r]「星の位置も、波乱が起こることを暗示している。くれぐれも気をつけて……あいまいなことを言ってすまないけど」
+[p]
+[image layer=3 page=fore storage="data3/立ち絵/北斗/hok_s_0_0_05.png"]
+北斗さんはそう言いおいて、自分の部屋に戻っていった。
+[p]
+[layopt layer=3 page=fore visible=false]
+[playse storage="data5/効果音/se707.ogg" channel="1"]
+……北斗さんは、何を感じ取っているのか。それに気がつかないほど、僕も鈍くない。きっと彼女は遠からず、はっきりと思い出してしまうだろう。僕と、お風呂場で会った時に……僕がウィッグを外して、男の姿を見せていたことを。
+[p]
+[stopse channel="1"]
+[qlie tag="format" arg="clear:def"]
+[cm]
+[font size="24:24"]
+[fx kind="textani" clear="def"]
+[faceimg file="none"]
+[stopbgm]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+[cm]
+[image layer=13 page=fore storage="motion/シャッター縦"]
+[cm]
+[qlie tag="format" arg="clear:def"]
+[cm]
+[font size="24:24"]
+[fx kind="textani" clear="def"]
+[camera clear="def"]
+[facehide]
+[layopt layer=0 page=back visible=false]
+[layopt layer=11 page=fore visible=false]
+[fx kind="ef01" clear="def"]
+[fx kind="ef02" clear="def"]
+[fx kind="effect" clear="def"]
+[layopt layer=1 page=fore visible=false]
+[layopt layer=2 page=fore visible=false]
+[layopt layer=3 page=fore visible=false]
+[layopt layer=4 page=fore visible=false]
+[layopt layer=5 page=fore visible=false]
+[layopt layer=6 page=fore visible=false]
+[layopt layer=7 page=fore visible=false]
+[layopt layer=8 page=fore visible=false]
+[layopt layer=9 page=fore visible=false]
+[layopt layer=10 page=fore visible=false]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+; engine include skipped: AVG/footer.s
+[jump storage="scenario/本編/H10_02A.ks" target="*MAIN"]

@@ -1,0 +1,760 @@
+# -*- coding: utf-8 -*-
+"""
+QLIE (.s) -> KiriKiri KAG (.ks) 转换器  v3
+
+v3 相对 v2 补齐：
+  - 变量层：\\gvar/\\svar/\\var 声明、\\cal 赋值、\\if 条件全部翻译到 TJS 命名空间 Q
+  - 选项：^select / ^selectset1 / ^selectjmp -> [link] + 处理器标签（跳 select.ks）
+  - 文件跳转：\\sub,@@!FilejumpName + \\jmp,ResultStr[0],_RouteFile -> [qfilejump]
+  - 每个文件开头写入 [qself]，供流程表定位
+"""
+import os, re, json, sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from qlie_expr import translate, translate_assign
+
+ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
+SRC = ROOT / "scenario_merged"
+OUT = ROOT / "krkr" / "scenario"
+REPORT = ROOT / "convert_report.json"
+EXTRACTED = ROOT / "extracted"
+
+CMD_RE = re.compile(r"^(\s*)([\\^])([A-Za-z_][A-Za-z0-9_]*)\s*,?(.*)$")
+LABEL_RE = re.compile(r"^\s*(@@|@)([^\s]*)")
+INCLUDE_RE = re.compile(r"^\s*@@@\s*(.+?)\s*$")
+BRACKET_RE = re.compile(r"\[([^\[\]]*)\]")
+NAME_RE = re.compile(r"^【(.+)】$")
+CHARA_RE = re.compile(r"^chara(\d+)$")
+BG_RE = re.compile(r"^bg(\d+)$")
+SE_RE = re.compile(r"^se(\d+)$")
+VARJMP_RE = re.compile(r"^([A-Za-z_]\w*\[\d+\])\s*,\s*([A-Za-z_]\w*)$")
+
+IMG_DIRS = ["data12", "data13", "data3", "data5", "data9", "data10", "data14", "data15"]
+INCLUDE_DIRS = ["data12/include2", "data4/include", "data9/include", "data11/include"]
+MARK = "\x00PAGE\x00"
+FLOWMAP = ROOT / "flowmap.json"
+ASSET_INDEX = ROOT / "asset_index.json"
+ASSET_INDEX = ROOT / "asset_index.json"
+
+
+def load_assets():
+    if not ASSET_INDEX.exists():
+        return {}
+    return json.loads(ASSET_INDEX.read_text(encoding="utf-8"))
+
+
+def resolve(assets, kind, name):
+    """把脚本里的引用解析成工程内真实路径。返回 (路径, 命中与否)。"""
+    if not name:
+        return name, False
+    tbl = assets.get(kind) or {}
+    key = str(name).replace("\\", "/").strip().lower()
+    if kind == "img":
+        hit = tbl.get(key) or tbl.get(key.split("/")[-1])
+        return (hit, True) if hit else (name, False)
+    if kind == "voice":
+        k2 = key[3:] if key.startswith("ap_") else key
+        hit = tbl.get(k2) or tbl.get(key)
+        return (hit, True) if hit else (name, False)
+    stem = key[:-4] if key.endswith(".ogg") else key
+    hit = tbl.get(stem) or tbl.get(key)
+    return (hit, True) if hit else (name, False)
+
+
+def load_assets():
+    if not ASSET_INDEX.exists():
+        return {}
+    return json.loads(ASSET_INDEX.read_text(encoding="utf-8"))
+
+
+def resolve(assets, kind, name):
+    """把脚本里的引用解析成工程内真实路径。返回 (路径, 命中与否)。"""
+    if not name:
+        return name, False
+    tbl = assets.get(kind) or {}
+    key = str(name).replace("\\", "/").strip().lower()
+    if kind == "img":
+        hit = tbl.get(key) or tbl.get(key.split("/")[-1])
+        return (hit, True) if hit else (name, False)
+    if kind == "voice":
+        k2 = key[3:] if key.startswith("ap_") else key
+        hit = tbl.get(k2) or tbl.get(key)
+        return (hit, True) if hit else (name, False)
+    stem = key[:-4] if key.endswith(".ogg") else key
+    hit = tbl.get(stem) or tbl.get(key)
+    return (hit, True) if hit else (name, False)
+
+
+def build_asset_index():
+    idx = {}
+    for d in IMG_DIRS:
+        base = EXTRACTED / d / "立ち絵"
+        if not base.is_dir():
+            continue
+        for ch in os.listdir(base):
+            p = base / ch
+            if not p.is_dir():
+                continue
+            for f in os.listdir(p):
+                if f.lower().endswith((".png", ".jpg")):
+                    idx.setdefault((ch + "/" + f).lower(), f"{d}/立ち絵/{ch}/{f}")
+    return idx
+
+
+def build_include_index():
+    idx = {}
+    for d in INCLUDE_DIRS:
+        base = EXTRACTED / d
+        if not base.is_dir():
+            continue
+        for f in os.listdir(base):
+            if f.lower().endswith(".txt"):
+                idx.setdefault(f[:-4], (base / f).read_bytes())
+    return idx
+
+
+def split_params(rest):
+    kv, flags, pos = {}, [], []
+    if not rest:
+        return kv, flags, pos
+    for part in rest.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if part.startswith("$"):
+            flags.append(part[1:])
+        elif ":" in part:
+            k, v = part.split(":", 1)
+            kv[k.strip()] = v.strip()
+        else:
+            pos.append(part)
+    return kv, flags, pos
+
+
+def esc(v):
+    return str(v).replace("\\", "\\\\").replace('"', '\\"')
+
+
+EVAL_RE = re.compile(r'^\[eval exp="(.*)"\]$')
+
+
+def fix_eval_quotes(line):
+    """[eval exp="…\"…"] 里的转义引号在 KAG 不可靠，改用单引号定界。"""
+    m = EVAL_RE.match(line.strip())
+    if not m:
+        return line
+    expr = m.group(1)
+    if '\\"' not in expr:
+        return line
+    expr = expr.replace('\\"', '"')
+    return "[eval exp='" + expr + "']"
+
+
+EVAL_RE = re.compile(r'^\[eval exp="(.*)"\]$')
+
+
+def fix_eval_quotes(line):
+    """[eval exp="…\"…"] 里的转义引号在 KAG 不可靠，改用单引号定界。"""
+    m = EVAL_RE.match(line.strip())
+    if not m:
+        return line
+    expr = m.group(1)
+    if '\\"' not in expr:
+        return line
+    expr = expr.replace('\\"', '"')
+    return "[eval exp='" + expr + "']"
+
+
+def convert_text(line):
+    page = False
+
+    def repl(m):
+        nonlocal page
+        body = m.group(1)
+        if body == "n":
+            page = True
+            return ""
+        if body.startswith("rb,"):
+            rest = body[3:]
+            if "," in rest:
+                base, ruby = rest.split(",", 1)
+                return f'[ruby text="{esc(ruby)}"]{base}[/ruby]'
+        return m.group(0)
+
+    return BRACKET_RE.sub(repl, line).strip(), page
+
+
+class Converter:
+    def __init__(self, assets, includes, flow=None, selidx=None, res=None):
+        self.assets = assets
+        self.includes = includes
+        self.flow = {k.lower(): v for k, v in (flow or {}).items()}
+        self.selidx = selidx or {}
+        self.res = res or {}
+        self.unresolved = {}
+        self.res = res or {}
+        self.unresolved = {}
+        self.selfname = ""
+        self.pending_filejump = False
+        self.shadow = {}
+        self.last_storage = {}
+        self.unknown = {}
+        self.counts = {}
+        self.missing = []
+
+    def bump(self, k, n=1):
+        self.counts[k] = self.counts.get(k, 0) + n
+
+    def miss(self, kind, name):
+        k = f"{kind}:{name}"
+        self.unresolved[k] = self.unresolved.get(k, 0) + 1
+
+    def miss(self, kind, name):
+        k = f"{kind}:{name}"
+        self.unresolved[k] = self.unresolved.get(k, 0) + 1
+
+    def note_unknown(self, name, raw):
+        e = self.unknown.setdefault(name, {"n": 0, "sample": raw[:160]})
+        e["n"] += 1
+
+    # ---------------- 立绘 / 背景 ----------------
+    def emit_chara(self, layer, kv, flags, out):
+        vis_false = f'[layopt layer={layer} page=fore visible=false]'
+        if kv.get("clear") == "def" or any(str(v).lower() == "none" for v in kv.values()):
+            self.shadow.pop(layer, None)
+            out.append(vis_false)
+            self.bump("chara_clear")
+            return
+        if kv.get("show", "").lower() == "false" or "hide" in flags:
+            out.append(vis_false)
+            self.bump("chara_hide")
+            return
+        st = self.shadow.setdefault(layer, {})
+        present = {}
+        for i in range(6):
+            k = f"file{i}"
+            if k in kv:
+                present[k] = kv[k]
+                st[k] = kv[k]
+        pos_keys = ("x", "y", "scalex", "scaley", "alpha", "mulcolor", "pri", "time")
+        if not present and not any(k in kv for k in pos_keys):
+            self.bump("chara_noop")
+            return
+        storage = None
+        if all(f"file{i}" in st for i in range(6)):
+            name = ("".join(st[f"file{i}"] for i in range(6)) + ".png").lower()
+            real = self.assets.get(name)
+            if real is None:
+                self.missing.append(name)
+            else:
+                storage = real
+                self.last_storage[layer] = real
+        if storage is None:
+            storage = self.last_storage.get(layer)
+        if storage is None:
+            self.bump("chara_skipped")
+            return
+        if "x" in kv or "y" in kv:
+            out.append(f'[position layer={layer} page=fore '
+                       f'left={kv.get("x", 0)} top={kv.get("y", 0)}]')
+        attrs = [f'layer={layer}', 'page=fore', f'storage="{esc(storage)}"']
+        if "alpha" in kv:
+            attrs.append(f'opacity={kv["alpha"]}')
+        out.append("[image " + " ".join(attrs) + "]")
+        self.bump("chara")
+
+    def emit_bg(self, layer, kv, flags, out):
+        # KAG3 没有 [bg]；背景 = base 层(layer=0) 的 back 页
+        # bg02~04 用 11~13 号层，避免和立绘 1~10 冲突
+        kag_layer = 0 if layer == 1 else layer + 9
+        page = "back" if layer == 1 else "fore"
+        hide = (kv.get("clear") == "def"
+                or kv.get("show", "").lower() == "false"
+                or not kv.get("file") or str(kv.get("file")).lower() == "none")
+        if hide:
+            out.append(f'[layopt layer={kag_layer} page={page} visible=false]')
+            self.bump("bg_hide")
+            return
+        img, ok = resolve(self.res, "img", kv["file"])
+        if not ok:
+            self.miss("img", kv["file"])
+        attrs = [f'layer={kag_layer}', f'page={page}', f'storage="{esc(img)}"']
+        if "x" in kv or "y" in kv:
+            px = kv.get("x", 0)
+            py = kv.get("y", 0)
+            out.append(f'[position layer={kag_layer} page={page} left={px} top={py}]')
+        if "alpha" in kv:
+            attrs.append(f'opacity={kv["alpha"]}')
+        out.append("[image " + " ".join(attrs) + "]")
+        self.bump("bg")
+
+    # ---------------- 主转换 ----------------
+    def convert_lines(self, text, out, selfname, depth=0):
+        block_open = False
+        pending = []
+        state = {"last": None}
+        sel = {"n": 0, "counts": []}
+
+        def emit_cm():
+            if state["last"] != "[cm]":
+                out.append("[cm]")
+                state["last"] = "[cm]"
+
+        def flush():
+            nonlocal block_open, pending
+            if not pending:
+                return
+            buf = "".join(pending)
+            pending.clear()
+            if not block_open:
+                emit_cm()
+                block_open = True
+            segs = buf.split(MARK)
+            for i, seg in enumerate(segs):
+                seg = seg.strip()
+                if seg:
+                    out.append(seg)
+                    state["last"] = "text"
+                if i < len(segs) - 1:
+                    out.append("[p]")
+                    state["last"] = "[p]"
+            if len(segs) == 1:
+                out.append("[p]")
+                state["last"] = "[p]"
+
+        for raw_line in text.splitlines():
+            s = raw_line.strip()
+            if not s:
+                continue
+
+            inc = INCLUDE_RE.match(s)
+            if inc:
+                flush()
+                out.append("; engine include skipped: " + inc.group(1).replace("\\", "/"))
+                self.bump("engine_include_skipped")
+                continue
+
+            lab = LABEL_RE.match(s)
+            if lab:
+                flush()
+                name = lab.group(2).strip().strip('"')
+                if name:
+                    out.append("")
+                    out.append("*" + name)
+                self.bump("label")
+                continue
+
+            m = CMD_RE.match(raw_line)
+            if not m:
+                if s.startswith("％"):
+                    flush()
+                    vn = s[1:].strip()
+                    vp, vok = resolve(self.res, "voice", vn)
+                    if not vok:
+                        self.miss("voice", vn)
+                    out.append(f'[voice storage="{esc(vp)}"]')
+                    self.bump("voice")
+                    continue
+                nm = NAME_RE.match(s)
+                if nm:
+                    # 角色名作为消息首行渲染，避免依赖 KAG 的 name 层是否存在
+                    flush()
+                    block_open = False
+                    pending.append(
+                        f'[font color="#99ccff"]{nm.group(1).strip()}[/font][r]')
+                    self.bump("speaker")
+                    continue
+                t, page = convert_text(s)
+                if t:
+                    pending.append(t)
+                    if page:
+                        pending.append(MARK)
+                continue
+
+            sig, name, rest = m.group(2), m.group(3), m.group(4).strip()
+            flush()
+            kv, flags, pos = split_params(rest)
+
+            cm, bgm, sem = CHARA_RE.match(name), BG_RE.match(name), SE_RE.match(name)
+
+            if sig == "^" and cm:
+                self.emit_chara(int(cm.group(1)), kv, flags, out)
+            elif sig == "^" and bgm:
+                self.emit_bg(int(bgm.group(1)), kv, flags, out)
+            elif sig == "^" and sem:
+                ch = int(sem.group(1))
+                f = kv.get("file") or (pos[0] if pos else "")
+                if f and f.lower() != "none":
+                    aud, ok = resolve(self.res, "se", f)
+                    if not ok:
+                        self.miss("se", f)
+                    attrs = [f'storage="{esc(aud)}"', f'channel="{ch}"']
+                    for k in ("vol", "loop", "time", "delay", "pan", "voltype", "seek"):
+                        if k in kv:
+                            attrs.append(f'{k}="{esc(kv[k])}"')
+                    out.append("[playse " + " ".join(attrs) + "]")
+                    self.bump("se")
+                else:
+                    out.append(f'[stopse channel="{ch}"]')
+                    self.bump("se_stop")
+            elif name == "sentence":
+                emit_cm()
+                block_open = True
+                self.bump("sentence")
+            elif name == "message":
+                if kv.get("clear") == "def" or kv.get("show", "").lower() == "false" \
+                        or kv.get("trans") == "cls":
+                    out.append("[cm]")
+                    state["last"] = "[cm]"
+                    block_open = False
+                if "fontsize" in kv:
+                    out.append(f'[font size="{esc(kv["fontsize"])}"]')
+                if kv.get("show", "").lower() == "true":
+                    out.append("[msgshow]")
+                self.bump("message")
+            elif name == "face":
+                if kv.get("clear") == "def" or kv.get("show", "").lower() == "false":
+                    out.append("[facehide]")
+                    self.bump("face_hide")
+                elif kv:
+                    attrs = [f'{k}="{esc(v)}"' for k, v in kv.items()]
+                    out.append("[faceimg " + " ".join(attrs) + "]")
+                    self.bump("face")
+                else:
+                    self.bump("face_noop")
+            elif name == "music01":
+                f = kv.get("file")
+                if f and f.lower() != "none":
+                    aud, ok = resolve(self.res, "music", f)
+                    if not ok:
+                        self.miss("music", f)
+                    attrs = [f'storage="{esc(aud)}"']
+                    for k in ("vol", "loop", "time", "pan", "voltype"):
+                        if k in kv:
+                            attrs.append(f'{k}="{esc(kv[k])}"')
+                    out.append("[playbgm " + " ".join(attrs) + "]")
+                    self.bump("bgm")
+                else:
+                    out.append("[stopbgm]")
+                    self.bump("bgm_stop")
+            elif name in ("effect", "ef01", "ef02", "textani"):
+                if not kv and not pos:
+                    self.bump("fx_noop")
+                else:
+                    attrs = [f'kind="{name}"'] + [f'{k}="{esc(v)}"' for k, v in kv.items()]
+                    mo = kv.get("motion", "")
+                    if any(w in mo for w in ("振動", "揺れ", "衝撃", "ぴょこ")):
+                        attrs.append('shake="1"')
+                    mo = kv.get("motion", "")
+                    if any(w in mo for w in ("振動", "揺れ", "衝撃", "ぴょこ")):
+                        attrs.append('shake="1"')
+                    if pos:
+                        attrs.append(f'arg="{esc("|".join(pos))}"')
+                    out.append("[fx " + " ".join(attrs) + "]")
+                    self.bump("fx")
+            elif name == "camera":
+                if kv:
+                    out.append("[camera " + " ".join(f'{k}="{esc(v)}"' for k, v in kv.items()) + "]")
+                    self.bump("camera")
+                else:
+                    self.bump("camera_noop")
+
+            elif name == "select":
+                sel["n"] += 1
+                n = sel["n"]
+                for i, opt in enumerate(pos):
+                    out.append(f'[link target="*Qsel{n}_{i}"]{esc(opt)}[endlink]')
+                sel["counts"].append((n, len(pos)))
+                self.bump("select")
+            elif name == "selectset1":
+                self.bump("selectset")
+            elif name == "selectjmp":
+                n = sel["counts"][-1][0] if sel["counts"] else 1
+                out.append("[p]")
+                out.append(f"*Qseldone_{n}")
+                self.bump("selectjmp")
+
+            elif name == "checkpoint":
+                out.append('[savepoint arg="' + esc(",".join(pos)) + '"]')
+                self.bump("checkpoint")
+            elif name == "savescene":
+                out.append('[scenetitle arg="' + esc("|".join(pos)) + '"]')
+                self.bump("savescene")
+            elif name == "include":
+                target = pos[0] if pos else rest
+                body = self.includes.get(target)
+                if body is not None and depth < 4:
+                    self.convert_lines(body.decode("cp932", errors="replace"), out, selfname, depth + 1)
+                    block_open = False
+                    self.bump("include_inline")
+                else:
+                    out.append(f'[qlie tag="include" arg="{esc(target)}"]')
+                    self.bump("include_missing")
+            elif name in ("savefilter", "format", "layout", "Filedmon", "branch1", "branchjmp"):
+                out.append(f'[qlie tag="{name}" arg="{esc(",".join(pos) or rest)}"]')
+                self.bump("qlie_passthrough")
+
+            elif sig == "\\" and name in ("gvar", "svar", "var"):
+                if len(pos) >= 2:
+                    scope = "g" if name == "gvar" else "l"
+                    out.append(f'[eval exp="Q.declare(Q, \\"{scope}\\", \\"{esc(pos[0])}\\", \\"{esc(",".join(pos[1:]))}\\")"]')
+                    self.bump("qdecl")
+                else:
+                    out.append(f'[qlie tag="{name}" raw="{esc(rest)}"]')
+                    self.bump("qdecl_bad")
+
+            elif sig == "\\" and name == "cal":
+                got = translate_assign(rest)
+                if got:
+                    out.append(f'[eval exp="{esc(got[1])}"]')
+                    self.bump("qset")
+                else:
+                    out.append(f'[qlie tag="cal" raw="{esc(rest)}"]')
+                    self.note_unknown("cal", raw_line.strip())
+
+            elif sig == "\\" and name == "scp":
+                raw = rest
+                if "\t" in raw:
+                    dest, src = raw.split("\t", 1)
+                else:
+                    parts = raw.split(",", 1)
+                    dest, src = (parts[0], parts[1] if len(parts) > 1 else "")
+                out.append(f'[eval exp="Q.copy(Q, \\"{esc(dest.strip())}\\", \\"{esc(src.strip())}\\")"]')
+                self.bump("qscp")
+
+            elif sig == "\\" and name == "a":
+                out.append(f'[eval exp="Q.push(Q, {esc(translate(pos[0]) if pos else chr(34)+chr(34))})"]')
+                self.bump("qpush")
+
+            elif sig == "\\" and name == "ans":
+                out.append(f'[eval exp="Q.ResultStr[0] = {esc(pos[0] if pos else chr(34)+chr(34))}"]')
+                self.bump("qans")
+
+            elif sig == "\\" and name == "if":
+                cond = ",".join(pos)
+                cond = re.sub(r"\\then\s*$", "", cond).strip().strip(",")
+                out.append(f'[if exp="{esc(translate(cond))}"]')
+                self.bump("if")
+            elif sig == "\\" and name == "else":
+                out.append("[else]")
+                self.bump("else")
+            elif sig == "\\" and name == "end":
+                out.append("[endif]")
+                self.bump("end")
+            elif sig == "\\" and name == "ret":
+                out.append("[return]")
+                self.bump("ret")
+
+            elif sig == "\\" and name in ("sub", "jmp"):
+                target = pos[0] if pos else ""
+                extra = pos[1:]
+                fname = (extra[0] if extra else "").strip().strip('"')
+                if name == "sub" and target == "@@!FilejumpName":
+                    self.pending_filejump = True
+                    self.bump("qfilejump")
+                elif target == "@@!SelectReturn":
+                    out.append("[return]")
+                    self.bump("select_return")
+                elif target.startswith("@@!"):
+                    out.append(f'[qlie tag="sys{name}" name="{esc(target[3:])}"]')
+                    self.bump("syscall")
+                elif target.startswith("@@"):
+                    lbl = target[2:]
+                    if fname and fname not in ("self", ""):
+                        if re.match(r"^_[A-Za-z]\w*$", fname):
+                            # 变量里存的是流程文件名；主線一律落到 select.ks
+                            st = "scenario/select.ks"
+                        else:
+                            st = to_storage(fname) if fname.lower().endswith(".s") else fname
+                        # @@TOP 是 QLIE 的"文件入口"约定，剧本文件的实际入口标签是 MAIN
+                        tgt = "MAIN" if lbl.upper() in ("TOP",) else lbl
+                        out.append(f'[{"call" if name == "sub" else "jump"} target="*{esc(tgt)}" storage="{esc(st)}"]')
+                        self.bump("jump_to_file_" + ("start" if tgt == "MAIN" else "label"))
+                    else:
+                        out.append(f'[{"call" if name == "sub" else "jump"} target="*{esc(lbl)}"]')
+                    self.bump(name)
+                else:
+                    vm = VARJMP_RE.match(",".join(pos))
+                    nxt = self.flow.get(self.selfname.lower())
+                    if name == "jmp" and self.pending_filejump and nxt:
+                        self.pending_filejump = False
+                        out.append(f'[jump storage="{esc(to_storage(nxt))}" target="*MAIN"]')
+                        self.bump("qjump_static")
+                    elif name == "jmp" and vm:
+                        out.append(f'[qjump from="{esc(vm.group(1))}" root="{esc(vm.group(2))}"]')
+                        self.bump("qjump")
+                    else:
+                        out.append(f'[qlie tag="{name}" raw="{esc(",".join(pos))}"]')
+                        self.bump("jmp_dynamic")
+
+            elif sig == "\\" and name in (
+                    "t", "pm", "v", "s", "p", "l", "i", "vexs", "for", "wait",
+                    "clk", "case", "del", "init", "vtn", "draw", "svar",
+                    "brk", "e", "file4"):
+                out.append(f'[qop name="{esc(name)}" arg="{esc(rest)}"]')
+                self.bump("qop")
+            elif sig == "\\" and name in (
+                    "t", "pm", "v", "s", "p", "l", "i", "vexs", "for", "wait",
+                    "clk", "case", "del", "init", "vtn", "draw", "svar",
+                    "brk", "e", "file4"):
+                out.append(f'[qop name="{esc(name)}" arg="{esc(rest)}"]')
+                self.bump("qop")
+            elif name == "file4":
+                # 原脚本笔误：^file4:1_,file5:09 应为 ^charaNN,file4:...
+                out.append(f'[qop name="file4" arg="{esc(rest)}"]')
+                self.bump("qop")
+            elif name == "file4":
+                # 原脚本笔误：^file4:1_,file5:09 应为 ^charaNN,file4:...
+                out.append(f'[qop name="file4" arg="{esc(rest)}"]')
+                self.bump("qop")
+            else:
+                out.append(f'[qlie tag="{esc(name)}" raw="{esc(rest)}"]')
+                self.note_unknown(name, raw_line.strip())
+
+        flush()
+
+        stem = Path(selfname).stem.upper()
+        for n, cnt in sel["counts"]:
+            for i in range(cnt):
+                out.append("")
+                out.append(f"*Qsel{n}_{i}")
+                key = f"{stem}_SEL1_{i}"
+                st = self.selidx.get(key) or self.selidx.get(key.upper()) or "scenario/select.ks"
+                out.append(f'[call storage="{esc(st)}" target="*{esc(stem)}_sel1_{i}"]')
+                out.append(f'[jump target="*Qseldone_{n}"]')
+                self.bump("select_handler")
+
+    def balance(self, out):
+        depth = 0
+        fixed = []
+        dropped = closed = 0
+        for ln in out:
+            t = ln.strip()
+            if t == "[if" or t.startswith("[if "):
+                depth += 1
+            elif t == "[endif]":
+                if depth == 0:
+                    dropped += 1
+                    continue
+                depth -= 1
+            fixed.append(ln)
+        while depth > 0:
+            fixed.append("[endif]")
+            depth -= 1
+            closed += 1
+        if dropped or closed:
+            self.bump("balance_dropped_endif", dropped)
+            self.bump("balance_autoclosed_if", closed)
+        return fixed
+
+    def convert_file(self, src, dst):
+        rel = src.relative_to(SRC).with_suffix("")
+        selfname = str(rel).replace("\\", "/")
+        text = src.read_bytes().decode("cp932", errors="replace")
+        self.selfname = selfname
+        self.pending_filejump = False
+        out = []
+        self.convert_lines(text, out, selfname)
+        out = [fix_eval_quotes(ln) for ln in out]
+        out = [fix_eval_quotes(ln) for ln in out]
+        out = self.balance(out)
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_text("\n".join(out) + "\n", encoding="utf-8")
+
+    def run(self):
+        files = sorted(SRC.rglob("*.s"))
+        print(f"待转换 {len(files)} 个脚本", flush=True)
+        for i, p in enumerate(files, 1):
+            self.convert_file(p, OUT / p.relative_to(SRC).with_suffix(".ks"))
+            if i % 60 == 0:
+                print(f"  {i}/{len(files)}", flush=True)
+
+        rep = {
+            "files": len(files),
+            "tag_counts": dict(sorted(self.counts.items(), key=lambda x: -x[1])),
+            "unknown_commands": dict(sorted(self.unknown.items(), key=lambda x: -x[1]["n"])),
+            "unresolved_resources": dict(sorted(self.unresolved.items(),
+                                                key=lambda x: -x[1])[:40]),
+            "unresolved_count": sum(self.unresolved.values()),
+            "unresolved_resources": dict(sorted(self.unresolved.items(),
+                                                key=lambda x: -x[1])[:40]),
+            "unresolved_count": sum(self.unresolved.values()),
+            "missing_assets_total": len(self.missing),
+            "missing_assets_sample": self.missing[:30],
+        }
+        REPORT.write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
+        print("\n=== 标签产出 ===")
+        for k, v in rep["tag_counts"].items():
+            print(f"  {k:18} {v}")
+        if self.unknown:
+            print("\n=== 仍未映射 ===")
+            for k, v in list(rep["unknown_commands"].items())[:16]:
+                print(f"  {k:12} {v['n']:5}   {v['sample'][:66]}")
+        print(f"\n立绘资源缺失: {len(self.missing)}")
+
+
+def build_select_index():
+    """扫描 select*.s，记录每个标签在哪个文件里，供选项处理器定位。"""
+    idx = {}
+    for f in sorted(SRC.glob("select*.s")):
+        body = f.read_bytes().decode("cp932", errors="replace")
+        for m in re.finditer(r"^@@([A-Za-z0-9_]+)\s*$", body, re.M):
+            key = m.group(1).upper()
+            idx.setdefault(key, "scenario/" + f.stem + ".ks")
+    return idx
+
+
+def load_flow():
+    if not FLOWMAP.exists():
+        return {}
+    return json.loads(FLOWMAP.read_text(encoding="utf-8")).get("flat", {})
+
+
+def to_storage(path):
+    """把 'Scenario\\本編\\C00_01A.s' 之类规整成 scenario/本編/C00_01A.ks"""
+    p = path.strip().strip('"').replace("\\", "/")
+    low = p.lower()
+    for pref in ("scenario/", "script/", "avg2/", "avg/"):
+        i = low.find(pref)
+        if i >= 0:
+            p = p[i + len(pref):]
+            break
+    if p.lower().endswith(".s"):
+        p = p[:-2]
+    if not p.lower().endswith(".ks"):
+        p = p + ".ks"
+    return "scenario/" + p
+
+
+def load_flow():
+    if not FLOWMAP.exists():
+        return {}
+    return json.loads(FLOWMAP.read_text(encoding="utf-8")).get("flat", {})
+
+
+def to_storage(path):
+    """把 'Scenario\本編\C00_01A.s' 之类规整成 scenario/本編/C00_01A.ks"""
+    p = path.strip().strip('"').replace("\\", "/")
+    low = p.lower()
+    for pref in ("scenario/", "script/", "avg2/", "avg/"):
+        i = low.find(pref)
+        if i >= 0:
+            p = p[i + len(pref):]
+            break
+    if p.lower().endswith(".s"):
+        p = p[:-2]
+    if not p.lower().endswith(".ks"):
+        p = p + ".ks"
+    return "scenario/" + p
+
+
+def main():
+    assets = build_asset_index()
+    includes = build_include_index()
+    print(f"立绘索引 {len(assets)} 条；include {len(includes)} 个")
+    Converter(assets, includes, load_flow(), build_select_index(), load_assets()).run()
+
+
+if __name__ == "__main__":
+    main()

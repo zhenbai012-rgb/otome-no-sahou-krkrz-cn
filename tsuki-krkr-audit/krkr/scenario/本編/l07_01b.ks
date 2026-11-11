@@ -1,0 +1,342 @@
+; engine include skipped: AVG/header.s
+
+*MAIN
+[savepoint arg="0"]
+[scenetitle arg="\"ルナの夢\"|\"７月下旬\""]
+[eval exp='Q.declare(Q, "g", "list", "__SSText")']
+[eval exp='Q.copy(Q, "__SSText", "\\i")']
+[eval exp='Q.push(Q, "")']
+[qlie tag="syssub" name="SceneSkipjudge"]
+[if exp="Q.ResultInt==1"]
+[qlie tag="syssub" name="SceneSkipMenu"]
+[if exp="Q.ResultBtnInt[0]==1"]
+[jump storage="scenario/本編/L07_02A.ks" target="*MAIN"]
+[endif]
+[endif]
+[cm]
+[layopt layer=0 page=back visible=false]
+[layopt layer=11 page=fore visible=false]
+[fx kind="ef02" addpri="10"]
+[stopbgm]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg07c.png"]
+大変な任務を与えられてしまった。
+[p]
+[playbgm storage="data1/音楽/bgm11.ogg"]
+ルナ様の衣装の型紙を引くとなると相当に重要なポジションだ。気を引きしめてかからないと。もし適当な仕事なんてしたら……ルナ様の意にそぐわないものを作ってしまったらと思うとぶるぶるぶる。い、いやでも、やり甲斐のあることだと思わないと！　チャンスはないよりもあった方がいいに決まってる。ようしやるぞ！　今度こそばりばり才能を見せて、この世界で生きのこるためのきっかけを掴むんだ！入浴後の癒しのひととき。期待感と焦燥感に囚われたままはや一時間、僕は部屋の中を無駄に行ったり来たりしていた。早く作業に取りかかりたい。だけど昨日からの徹夜で体が疲れてるのもたぶん事実だ。気持ちが先走りすぎちゃって、体がどのくらい疲れてるのかよくわからないってのが本音なんだけど。冷静に考えれば今から始めれば製作期間はかなりあるし、間に合わないなんて、よほどのことがない限り起こらないはずなんだ。でも自分のせいで、なんて考えると恐ろしい。ルナ様は特定の個人を責めたりはしないだろうけど、期待してるとまで言われたんだ。僕の責任が強いに決まってる。どうしよう。もう一度、今まで習った型紙の勉強のおさらいをして、明日からに備えようかな。いや、ルナ様に休めと言われてるんだから今日は休もう。無駄に頑張って体力をなくしたんじゃ、きっと僕の主人から怒られる。
+[p]
+[image layer=0 page=back storage="data2/画像/bg/bg07d.png"]
+[stopbgm]
+[playse storage="data5/効果音/se1014.ogg" channel="1"]
+おやすみなさい。…………。あ、やっぱり軽く練習だけでもしておこうかな。
+[p]
+[playse storage="data5/効果音/se207.ogg" channel="1"]
+[playse storage="data5/効果音/se228.ogg" channel="1"]
+[voice storage="data1/ボイス/v_lun3267.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「朝日。ちょっといいか？」
+[p]
+[layopt layer=1 page=fore visible=false]
+[voice storage="data11/ボイス/v_asa2377.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「わあごめんなさい寝ます！」
+[p]
+[layopt layer=7 page=fore visible=false]
+[playse storage="data5/効果音/se207.ogg" channel="2"]
+[voice storage="data1/ボイス/v_lun3268.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「いや寝るなここ開けろ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[stopse channel="1"]
+[cm]
+[stopse channel="2"]
+[image layer=0 page=back storage="data2/画像/bg/bg07c.png"]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2378.ogg"]
+[font color="#99ccff"]小倉朝日[/font][r]「どうぞ、紅茶です」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[playbgm storage="data1/音楽/bgm01.ogg"]
+キッチンから入れてきたお茶をお出ししつつ、ちらりと様子を覗き見する。なんだか難しい顔をしてる……どんな用件だろう。てっきり明日に備えて喝を入れにきたとか、僕が暴走してないか確認に来たのかと思ってた。だけどそのどちらとも違う重い空気……。でもこちらから急かすわけにもいかないし、ルナ様が話しはじめるのを待つしかない……。うう、判決を待つ被告人みたいだ。僕なにも悪いことしてな……え、してないよね？
+[p]
+[voice storage="data1/ボイス/v_lun3269.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「君は」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2379.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「ひゃい」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+疑心暗鬼になっていたところで声を掛けられたから噛んだ。違うんです、ふざけてるわけじゃないんです。
+[p]
+[voice storage="data1/ボイス/v_lun3270.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「君は、私に対して尽くしてくれている」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2380.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「え？　あ、はい。自分にできることは何でもいたします」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun3271.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「そう。よくやってくれている。その献身ぶりは高く評価したい」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data1/ボイス/v_lun3272.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「しかし……だからといってこれほどの無茶を言っていいものか、自分でも悩んでいる。今から投げる質問に、よく考えて答えてほしい」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2381.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「はい？　よく考えて……ですか？」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+わりと真面目な話だったみたいだ。喝とかお叱りとか、根性論を叩きこみにきたわけじゃないらしい。
+[p]
+[voice storage="data11/ボイス/v_asa2382a.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「はい。何か私にできることがあれば、なんなりと仰ってください。できる限りご期待に応えたいと思います」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+ルナ様が言いよどむくらいだから、きっとそれなりに無理難題なんだろう。それでも諦められないから僕のもとへ命令ではなく頼みに来た。その期待には応えたいなと密かに心の中で覚悟を決めていた。
+[p]
+[voice storage="data1/ボイス/v_lun3273.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「相談というのは、明日から取りかかってもらう衣装なんだが」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2383.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「はい」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun3274.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「九月が終わるまでに仕上げてもらいたい。ショーは十二月だが、それよりも三ヵ月早く製作を終えてほしいんだ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2384.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「九月……はい、可能かと思います」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+思ったよりも無茶じゃなかった。夏休みをフルに使い、八人もの人数で進めれば、むしろ時間が余るくらいかもしれない。ただグループ単位での作業は初めてで、慣れないことも多いだろうから、そのシステムに慣れるまでが苦労するだけで。
+[p]
+[voice storage="data1/ボイス/v_lun3275.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「そのあと……十一月なかばに二着目、ショーまでに三着目の衣装を仕上げてほしい」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2385.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「え」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+続きは喉の中で抑えた。ええええええええ。さすがにこれは無理難題と呼んで差し支えない注文だった。三着？　ショー用の衣装を三着？一着目は夏休みという日中も製作に回せる時間があるからいい。だけど他の二着は学校へ通いながら作るわけで……やってみなければわからないという面はあるけど、相当に無理がある。でもここで弱音を顔に出せばルナ様が諦めるかもしれない。だから心の中で驚くのに留めておいた。
+[p]
+[voice storage="data1/ボイス/v_lun3276.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「自分でも無茶を言っているのはわかってる。だが朝日だから聞いてみたんだ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data1/ボイス/v_lun3277.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「これまで懸命に尽くしてくれた朝日だから、無理を言ってみたくなったんだ。途中で諦めたり泣き言を口にしそうな相手なら、そもそもこんなことは言わない」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data1/ボイス/v_lun3278.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「まずは一着目を期間内に仕上げられるかで時間を計ってくれればいい。返事はそのときでも構わない」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2386.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「いえ、ルナ様の頼みとあらば、寝る間を惜しんででも挑みたいと思います」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun3279.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「本当か？」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+そのとき、ルナ様の顔が「話して良かった」と言わんばかりに、ぱっと明るくなった。それを見てしまった今、僕はどうしてもこの願いを叶えてあげたい気持ちになってしまった。
+[p]
+[voice storage="data11/ボイス/v_asa2387.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「はい。ただ、寝る間を惜しんでなんとかなるものなのか、現実的な計算はしなければなりません」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data11/ボイス/v_asa2388.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「衣装のデザインはどのようなものですか？　ディテールなどは多いのでしょうか」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun3280.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「衣装は今日出した三枚のデザインのうちの一枚。着るのはユーシェだ。もう一着は残りの一枚。それは湊にモデルを務めてもらう」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2389.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「それは……」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+両方共ドレスだ。手間と時間は覚悟しなくてはいけない。それでもなんとか表情に出すのを抑えたら、ルナ様はその考えを話しはじめた。
+[p]
+[voice storage="data1/ボイス/v_lun3281.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「今回の狙いは二つ。一つは、ショーには一着のドレスを用意することがせいぜいだと思っているだろう。他の生徒も一着でいいと思ってる連中が多いはずだ。その中で三着作る」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data1/ボイス/v_lun3282.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「規定の中にモデルは一人でないといけない、とは書いてなかった。三着揃えてあの学院長代理や教師たちのド肝を抜けば爽快だろう。最優秀賞間違いなしだ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data1/ボイス/v_lun3283.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「その三着とも縫製がしっかりしていれば、デザイン面だけでなく、制作の指揮をとる君の評価にも繋がるだろう。良い機会だと思う」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+それは特に兄が喜びそうな部分だ。彼は細かいところまで手を抜かない作品を好む傾向がある。だからいやらしい部分を念入りにチェックする。
+[p]
+[voice storage="data1/ボイス/v_lun3284.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「もう一つの理由は──私がデザイナーとして花形になるが、どうしても他のメンバーは陰に隠れることとなる」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data1/ボイス/v_lun3285.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「だから彼女たちを着飾らせることで、華やかな道を歩かせてやりたい。栄光の瞬間を舞台の上で感じてほしい。テーマは私たち自身だ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data1/ボイス/v_lun3286.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「私のデザインした衣装を着て、三人の友人が華やかな舞台に立つ……それが夢なんだ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data1/ボイス/v_lun3287.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「どうだろう。この話を受けてくれないか？」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+いや無理です。ルナ様が友人のために、華やかな舞台へ立つことを贈り物としたい。そんな話を聞かされたあとでは、断るなんて無理です。ルナ様は本当にずるいひとだと思います。
+[p]
+[voice storage="data11/ボイス/v_asa2390.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「一点だけよろしいでしょうか？」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun3288.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ん？　なんだ？　今回は君に無理を強いているからな。何でも言ってほしい」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2391.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「ルナ様は舞台に立たれないのですか？」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+僕の質問に、ルナ様はきょとんとした。まるでそのことを考えてなかったんだろうか。
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+そしてすぐに溜め息がちな息を吐いた。やや自嘲気味にも見えた。
+[p]
+[voice storage="data1/ボイス/v_lun3289.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「この身長ではモデルとして不適格だろう。せっかく衣装を用意してもらったとしても台無しだ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data1/ボイス/v_lun3290.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「それとこの外見の私が舞台へ立つことに、いささかの抵抗を覚える。他のみんなは華やかな場に慣れているだろうが、私は衣装を着て観客の前に立つのは柄じゃないよ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2392.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「そうでしょうか」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun3291.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「今まで表舞台へ立つことは禁じられてきたからな。正直に言えば少々怖い」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2393.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「あ……申し訳ありません。余計なことを申しあげました」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun3292.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「君ならいい。こちらも頼っている以上、思っていることは遠慮なく言ってもらいたいからだ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+心遣いが足りなかった。ルナ様の家庭の事情は聞いていたはずなのに。クワルツ賞のときのような家族に対しての遠慮はもうないのかな……でもそれは聞きづらくなった。遠慮なく思ったことを言ってもいいと許可はくれたけど、彼女の家庭の事情を続けて二度も話題にするのは少し無神経が過ぎる。そしてこの時点で、しばらくは睡眠不足の毎日を送る覚悟は決まった。
+[p]
+[voice storage="data11/ボイス/v_asa2394.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「わかりました。私の力で役に立つのであれば、この半年間をルナ様の為に全て注ぎこむ覚悟です」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+[voice storage="data1/ボイス/v_lun3293.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ありがとう。心ばかりだが給金に手当ても付けさせてもらおう。ショーが終わればボーナスも出したい。よろしく頼む」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_04.png"]
+[voice storage="data11/ボイス/v_asa2395.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「かしこまりました」
+[p]
+[image layer=7 page=fore storage="data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
+才能あるひとに頼られると、体の奥がじんとして仄かに体温が上がる。まずは九月の一着目から。全力を尽くして挑んでみよう。でもこの分だと、このあとますます寝られなくなるような……ただでさえ寝不足が続きそうなのに。
+[p]
+[cm]
+[stopbgm]
+[layopt layer=13 page=fore visible=false]
+[qlie tag="format" arg="clear:def"]
+[cm]
+[font size="24:24"]
+[fx kind="textani" clear="def"]
+[faceimg file="none"]
+[stopbgm]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+[layopt layer=13 page=fore visible=false]
+[cm]
+[qlie tag="format" arg="clear:def"]
+[cm]
+[font size="24:24"]
+[fx kind="textani" clear="def"]
+[camera clear="def"]
+[facehide]
+[layopt layer=0 page=back visible=false]
+[layopt layer=11 page=fore visible=false]
+[fx kind="ef01" clear="def"]
+[fx kind="ef02" clear="def"]
+[fx kind="effect" clear="def"]
+[layopt layer=1 page=fore visible=false]
+[layopt layer=2 page=fore visible=false]
+[layopt layer=3 page=fore visible=false]
+[layopt layer=4 page=fore visible=false]
+[layopt layer=5 page=fore visible=false]
+[layopt layer=6 page=fore visible=false]
+[layopt layer=7 page=fore visible=false]
+[layopt layer=8 page=fore visible=false]
+[layopt layer=9 page=fore visible=false]
+[layopt layer=10 page=fore visible=false]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+; engine include skipped: AVG/footer.s
+[jump storage="scenario/本編/L07_02A.ks" target="*MAIN"]

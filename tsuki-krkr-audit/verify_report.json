@@ -1,0 +1,51 @@
+{
+ "sprite_index": 2566,
+ "tested": 1714,
+ "hit": 1710,
+ "hit_rate_pct": 99.77,
+ "missing_samples": [
+  "朝日/asa_s_3_0_00.png",
+  "朝日/asa_s_1_0_07.png",
+  "朝日/asa_s_0_0_21.png",
+  "朝日/asa_s_0_0_21.png"
+ ],
+ "extracted_bytes": 4813353847,
+ "by_ext": {
+  ".key": {
+   "count": 17,
+   "bytes": 70482
+  },
+  ".s": {
+   "count": 1434,
+   "bytes": 29888457
+  },
+  ".b": {
+   "count": 261,
+   "bytes": 393249589
+  },
+  ".png": {
+   "count": 7530,
+   "bytes": 2177958086
+  },
+  ".dat": {
+   "count": 12,
+   "bytes": 51429
+  },
+  ".ogg": {
+   "count": 28649,
+   "bytes": 2192500935
+  },
+  ".txt": {
+   "count": 142,
+   "bytes": 49330
+  },
+  ".jpg": {
+   "count": 68,
+   "bytes": 19309707
+  },
+  ".wav": {
+   "count": 8,
+   "bytes": 275832
+  }
+ }
+}

@@ -1,0 +1,25 @@
+; engine include skipped: AVG/header.s
+
+*MAIN
+[savepoint arg="1"]
+[scenetitle arg="\"オープニングムービー\"|\"日付不定\""]
+[eval exp='Q.declare(Q, "g", "list", "__SSText")']
+[eval exp='Q.copy(Q, "__SSText", "\\i")']
+[eval exp='Q.push(Q, "")']
+[qlie tag="syssub" name="SceneSkipjudge"]
+[if exp="Q.ResultInt==1"]
+[qlie tag="syssub" name="SceneSkipMenu"]
+[if exp="Q.ResultBtnInt[0]==1"]
+[jump storage="scenario/本編/C04_04A.ks" target="*MAIN"]
+[endif]
+[endif]
+[qop name="wait" arg="1000"]
+[eval exp='Q.copy(Q, "llog", "\\?k")']
+[if exp="Q.ResultInt[0]==0"]
+[qlie tag="syssub" name="Avg2_MovieExcute"]
+[else]
+[qlie tag="syssub" name="Avg2_MovieExcute"]
+[endif]
+[qop name="clk" arg="1000"]
+; engine include skipped: AVG/footer.s
+[jump storage="scenario/本編/C04_04A.ks" target="*MAIN"]

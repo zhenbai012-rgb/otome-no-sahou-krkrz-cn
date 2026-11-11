@@ -1,0 +1,120 @@
+{
+ "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
+ "branch_point": "2026-11-11T22:27:00+08:00",
+ "status": "conversion_pipeline_complete_runtime_verified_ui_pending",
+ "headline": "转换链路与实机启动全部打通；界面仍是 KAG3 默认皮肤，是当前第一任务",
+ "entry_point": "docs/HANDOFF.md",
+ "first_command": "python pipeline/smoke_test.py",
+ "runtime_command": "cd runtime/run && ./tvpwin32.exe",
+ "engine": "krkrz 1.4.0r2 / KAG 3.32 stable rev.2 / Kirikiri 1.4.0.8",
+ "static_checks": {
+  "scenario_files": 280,
+  "ks_files": 285,
+  "jumps_total": 883,
+  "jumps_missing_file": 0,
+  "jumps_missing_label": 0,
+  "tag_kinds": 55,
+  "tags_missing_impl": 0,
+  "unmapped_commands": 0,
+  "asset_resolution_rate_pct": 99.4,
+  "sprite_missing": 57,
+  "resource_unresolved": 189
+ },
+ "runtime_state": {
+  "engine_starts": true,
+  "window_created": true,
+  "window_title": "吉里吉里",
+  "savedata_written": true,
+  "reaches_body_text": true,
+  "exceptions_current_run": 0,
+  "visual_confirmation": false,
+  "visual_confirmation_note": "游戏窗口在另一会话，工具侧截屏只能得到桌面，需用户肉眼确认",
+  "smoke_test": "PASS (异常 0 / 推进到正文 / 日志 171 行)",
+  "last_tag": "[p]（第一条正文后的翻页等待，属正常）"
+ },
+ "completed": [
+  "16 个 QLIE 封包全解出，0 错误，4.5 GB / 37106 文件",
+  "b 容器 259/261 转图、722 BMP 转 PNG、383 重复图去重",
+  "剧本去重 1254 -> 280，确认 data11 为带语音调用的完整版",
+  "章节流程表 265 条目 0 冲突",
+  "QLIE 表达式 -> TJS 变量层（287 声明 / 371 赋值 / 270 列表追加）",
+  "动态跳转 522 处失效 -> 500 静态解析 + 280 处 @@TOP->*MAIN",
+  "选项系统 19 组 + 38 处理器",
+  "资源路径转换期解析，命中率 99.4%",
+  "实机跑通 krkrz + KAG3，修掉 14 个运行时问题"
+ ],
+ "blocking_now": [
+  {
+   "id": "ui-restore",
+   "priority": 1,
+   "title": "界面还原",
+   "detail": "当前是 KAG3 默认白底消息层 + 默认菜单，与原版 QLIE ImoScripter 自绘界面完全不同",
+   "doc": "docs/界面还原.md",
+   "note": "不是转换 bug，是视觉层尚未实现；Config.tjs 参数必须写进 stage_run.py 的改写逻辑"
+  }
+ ],
+ "remaining": [
+  {
+   "item": "fx 闪白/遮罩/シャッター",
+   "count": 1900,
+   "state": "空宏"
+  },
+  {
+   "item": "camera 镜头推拉",
+   "count": 319,
+   "state": "空宏"
+  },
+  {
+   "item": "scp 存档/回想槽位",
+   "count": 353,
+   "state": "空宏，剧情不依赖"
+  },
+  {
+   "item": "qjump 真动态跳转",
+   "count": 17,
+   "state": "目标由运行期变量决定"
+  },
+  {
+   "item": "立绘缺失",
+   "count": 57,
+   "state": "源包无朝日少数表情差分，非缺陷"
+  },
+  {
+   "item": "资源未命中",
+   "count": 189,
+   "state": "80 处为 ogv 动画容器"
+  }
+ ],
+ "hard_constraints": [
+  "绝不在 macros.ks 定义与 KAG3 原生同名的宏（会无限递归，窗口未响应）",
+  "不要用 [bg] [bgm] [se] [name] [ld] [endruby] @include —— KAG3 都不存在",
+  "剧本源 Shift-JIS(cp932)，产物 UTF-8",
+  "savedata/krkr.console.log 是累积 UTF-16-LE，判断前先清空",
+  "资源用目录联接挂载，extracted/ 与 runtime/ 不进 git",
+  "改转换器后必须重跑 stage_run.py，否则引擎跑旧剧本",
+  "KAG3 标签表从 MainWindow.tjs 用 ^\\t(\\w+)\\s*:\\s*function\\(elm\\) 提取，共 137 个"
+ ],
+ "pipeline": [
+  "build_assets.py",
+  "build_flowmap.py",
+  "dedup_scenario.py",
+  "convert_s3.py",
+  "make_stubs.py",
+  "validate_tags.py",
+  "check_jumps.py",
+  "stage_run.py",
+  "smoke_test.py"
+ ],
+ "path_notes": {
+  "source_game": "D:\\Game\\近月少女的礼仪\\近月少女的礼仪\\",
+  "unpack_tool": "tools/msg-tool/msg_tool.exe",
+  "key_file": "DLL/key.fkey",
+  "git_ignored": [
+   "extracted/",
+   "runtime/",
+   "logs/",
+   "archive/",
+   "krkr/data*/"
+  ]
+ }
+}

@@ -1,0 +1,537 @@
+; engine include skipped: AVG2/header.s
+
+*MAIN
+[eval exp='"Scenario\\RootAfter.s"']
+[eval exp='"Scenario\\selectAfter.s"']
+[qlie tag="Filedmon" arg=""]
+[savepoint arg="0"]
+[scenetitle arg="\"荒馬と女\"|\"９月上旬\""]
+[eval exp='Q.declare(Q, "g", "list", "__SSText")']
+[eval exp='Q.copy(Q, "__SSText", "\\i")']
+[eval exp='Q.push(Q, "")']
+[qlie tag="syssub" name="SceneSkipjudge"]
+[if exp="Q.ResultInt==1"]
+[qlie tag="syssub" name="SceneSkipMenu"]
+[if exp="Q.ResultBtnInt[0]==1"]
+[jump storage="scenario/アフター/U32_02C.ks" target="*MAIN"]
+[endif]
+[endif]
+[cm]
+[layopt layer=0 page=back visible=false]
+[layopt layer=11 page=fore visible=false]
+[fx kind="ef02" addpri="10"]
+[stopbgm]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg13b.png"]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[playbgm storage="data1/音楽/bgm12.ogg"]
+[voice storage="data12/ボイス/v_y3533001.ogg"]
+[font color="#99ccff"]女子生徒Ａ[/font][r]「あら、ユルシュール様、今日はお帰りで？　江里口金属です、ごきげんよう」
+[p]
+[faceimg file="その他/FAC_0019S"]
+[voice storage="data12/ボイス/v_y3633001.ogg"]
+[cm]
+[font color="#99ccff"]女子生徒Ｂ[/font][r]「私たちは花之宮様と作業をするために残っていくのです。成松重工です、ごきげんよう」
+[p]
+[faceimg file="その他/FAC_0020S"]
+[voice storage="data12/ボイス/v_ufj33229.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「ごきげんよう……とは言っても、私もすぐに帰るわけではないのですけど」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_00.png"]
+昨年のショー以来、ユーシェは学院内で一定の尊敬を集めていた。元々の血筋が良いのもあるけど、フィリコレで最優秀賞の成績を収めた現状では学年一の生徒。それは誰しもが認めるところだった。才能が認められた人間の受ける尊敬は絶対だ。自分の恋人ながら、とても誇らしい。なんて見守っていたら、ユーシェは僕のもとへ近付いてきた。
+[p]
+[voice storage="data12/ボイス/v_ufj33230.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「朝日。ちょっといいですか？」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[voice storage="data13/ボイス/v_asa33237.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「はい？」
+[p]
+[faceimg file="朝日/ASA_F_1_0_00"]
+放課後の時間になり、帰る組と残って作業をする組に分かれる中で声を掛けられた。
+[p]
+[voice storage="data13/ボイス/v_asa33238.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「なんでしょう、ユルシュール様」
+[p]
+[faceimg file="朝日/ASA_F_1_0_06"]
+[voice storage="data12/ボイス/v_ufj33231.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「ちょっと見ていただきたいものがあるんですけど、サロンへ付きあっていただけません？」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[voice storage="data13/ボイス/v_asa33239.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「え……」
+[p]
+[faceimg file="朝日/ASA_F_1_0_16"]
+それは。と思い、一瞬だけ背後にいるルナ様の様子を窺った。
+[p]
+[layopt layer=2 page=fore visible=false]
+放課後の時間の過ごし方で言えば、僕は帰る組だ。
+[p]
+[position layer=1 page=fore left=$c_left top=0]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+ルナ様が帰るためだ。ユーシェから貸出中とはいえ、僕はルナ様の付き人だから、主人が帰る場合は同行しなくてはいけない。フィリコレの期間中は、去年と同じく家事を免除されている。ルナ様のお世話だけはと思ったけど、それも授業時間内のみこなしてくれればいい、朝と放課後は製作を優先しろとのお言葉だった。とは言っても、ユーシェのデザインが決まってない以上、僕のできることはまだ始まってもいないので、今はまだルナ様に同行するのが当然だと思っている。今日のルナ様は、お屋敷へ戻って、コンクール用の衣装の仮縫いを進めると仰っていた。彼女が学院に残ってフィリコレの衣装の製作を行うのなら、僕は彼女の班員ではないので、作業の終わりを待っている間、ユーシェの話に付き合うこともできる。でも主人が帰るのなら、僕もそれに付き合うのが義務だろう。そう思って、断ることにした。話があるなら、お屋敷で……。
+[p]
+[voice storage="data12/ボイス/v_lun33113.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「ユーシェ。フィリコレの衣装に関する話か？」
+[p]
+[position layer=1 page=fore left=$c_left top=0]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
+[position layer=2 page=fore left=$c_right top=0]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[voice storage="data12/ボイス/v_ufj33232.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「はい？　ええ……直接関わるわけではありませんが、最終的にはそこへ結びつけるための話です」
+[p]
+[position layer=2 page=fore left=$c_right top=0]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_01.png"]
+[voice storage="data12/ボイス/v_lun33114.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「そうか。だったら私は一人で帰る。朝日、付きあってやれ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[voice storage="data13/ボイス/v_asa33240.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「は……ですが」
+[p]
+[faceimg file="朝日/ASA_F_1_0_04"]
+[voice storage="data12/ボイス/v_lun33115.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「一人と言っても、学院の駐車場までの話だ。どうせ迎えには直子が来るんだ。問題ない」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
+[voice storage="data13/ボイス/v_asa33241.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「ですがご不便が生じた時に、側にいることが私の役目です」
+[p]
+[faceimg file="朝日/ASA_F_1_0_09"]
+[voice storage="data12/ボイス/v_lun33116.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「屋敷へ戻ったらアトリエに篭る。だから不便は生じない。必要なものがあれば、他の使用人に買い物へ行かせる」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_01.png"]
+[voice storage="data12/ボイス/v_lun33117.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「お使いは別の人間でもできるが、ユーシェの話は君にしか聞けないだろう。だから付きあってやれ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[voice storage="data13/ボイス/v_asa33242.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「それで良いのでしょうか」
+[p]
+[faceimg file="朝日/ASA_F_1_0_01"]
+[voice storage="data12/ボイス/v_lun33118.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「良い。フィリコレの製作に関わる時間は、私の付き人、桜屋敷の使用人としての業務を免除することになっている」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_00.png"]
+[voice storage="data12/ボイス/v_lun33119.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「間接的にでも関わりがあるのなら、何も間違ったことはしていない。さ、行ってこい。ただ、できれば夕食の頃には戻っていて欲しいな。私は朝日の作る料理が好きなんだ」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_01.png"]
+[voice storage="data13/ボイス/v_asa33243.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「かしこまりました。お心遣いに感謝いたします、お優しいルナ様」
+[p]
+[faceimg file="朝日/ASA_F_1_0_07"]
+[voice storage="data12/ボイス/v_ufj33233.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「あら残念です。朝日を渡さないとごねたら、今ルナが言ったことと同じ理屈で朝日を連れていこうと思っていたんです」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_00.png"]
+[voice storage="data12/ボイス/v_lun33120.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「なにが残念なんだ。まあ彼女の優秀さと、質問をしたい時に朝日がいれば、すぐに聞けるという便利さを考えれば、いてもらうに越したことはないが」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_2_00.png"]
+[voice storage="data12/ボイス/v_sbj33032.ogg"]
+[cm]
+[font color="#99ccff"]サーシャ[/font][r]「あーら、製作に関する質問？　うちのお嬢様がかわいいメイドさんを借りる代わりに、私で良ければアドバイザーとしてお付きあいするけど、ルナ様はいかが？」
+[p]
+[position layer=5 page=fore left=140 top=0]
+[image layer=5 page=fore storage="data3/立ち絵/サーシャ/sbj_s_0_0_03.png"]
+[voice storage="data12/ボイス/v_lun33121.ogg"]
+[cm]
+[font color="#99ccff"]桜小路ルナ[/font][r]「お、おお……これはまた、大物アドバイザーの登場だな。君、スタンレーのところのスタッフだったんだろう？　とても心強いが、ユーシェ、いいのか？」
+[p]
+[image layer=1 page=fore storage="data3/立ち絵/ルナ/lun_s_1_0_08.png"]
+自信家のルナ様も、服飾の技術に関しては、サーシャさんに一目置いてるみたいだ。
+[p]
+[voice storage="data12/ボイス/v_ufj33234.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「サーシャにはもう見てもらいましたから問題ありません。プロとして、コンクールでアドバイスできる範囲も把握していますから、頼りになるはずです。いいですね、サーシャ？」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_00.png"]
+[voice storage="data12/ボイス/v_sbj33033.ogg"]
+[cm]
+[font color="#99ccff"]サーシャ[/font][r]「ウィ。私の愛車でルナ様をお屋敷までお送りするわ」
+[p]
+[image layer=5 page=fore storage="data12/立ち絵/サーシャ/sbj_s_0_0_05.png"]
+[layopt layer=1 page=fore visible=false]
+[layopt layer=5 page=fore visible=false]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_00.png"]
+ルナ様は、残って作業をしてくれる同じ班員の瑞穂様たちに礼を述べつつ、サーシャさんとの珍しい組み合わせで、二人並んで帰っていった。
+[p]
+[voice storage="data12/ボイス/v_ufj33235.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「さ、朝日。私たちはサロンへ」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_04.png"]
+[voice storage="data13/ボイス/v_asa33244.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日[/font][r]「あ、はい」
+[p]
+[faceimg file="朝日/ASA_F_1_0_00"]
+[layopt layer=2 page=fore visible=false]
+ユーシェの手には数枚のデザイン画。これはもしかして、もうデザインができたのかな。そんなことを思いながら移動しはじめた矢先、残って作業をしているルナ様の班員の皆様が、こちらを見ているのに気が付いた。
+[p]
+[voice storage="data12/ボイス/v_y3533002.ogg"]
+[cm]
+[font color="#99ccff"]女子生徒Ａ[/font][r]「最近あの二人、一緒に行動してることが多くない？　小倉さんはルナ様の付き人のはずなのに。怪しいのよねえ、なんとなく」
+[p]
+[faceimg file="その他/FAC_0019S"]
+[voice storage="data12/ボイス/v_y3633002.ogg"]
+[cm]
+[font color="#99ccff"]女子生徒Ｂ[/font][r]「もしかして禁断の恋！？　当学院、初の百合ップル？　きゃあーっ！　そういえばルナ様の付き人なのに、班も別だし、これはもう確定なんじゃ……あ、でも、それではルナ様がおかわいそう」
+[p]
+[faceimg file="その他/FAC_0020S"]
+[voice storage="data12/ボイス/v_miz33016.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「大丈夫、ルナは強い子だから。きっと二人の愛を温かく見守ってくれるはず……私はそう信じてる。でも、三角関係もそれはそれで面白いなと思うの！」
+[p]
+[layopt layer=4 page=fore visible=false]
+まさか同居人の方からそんな風に思われているとは、予想だにしていませんでした。ユーシェだって想像もしてないだろうなあ……女装に関しての秘密を守ることには気を配っているけど、何故か恋愛的な思考が絡むと、周囲に僕が女だと思われてるという意識が薄いみたいだから。いつか院内で手を握ってきそうで怖い。どころか、腕を組まれてもおかしくない。その辺は僕が気を付けて行動しよう。
+[p]
+[cm]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[image layer=0 page=back storage="data2/画像/bg/bg18b.png"]
+[position layer=2 page=fore left=$center top=0]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[voice storage="data12/ボイス/v_ufj33236.ogg"]
+[font color="#99ccff"]ユルシュール[/font][r]「今日のデザイン画の授業は自由課題でしたから、昨日話したコンクールに参加するための衣装を描いてみました」
+[p]
+[voice storage="data13/ボイス/v_asa33245.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「本当？　見せてもらうね。わあ、やっぱり写真で見るものより、デザインがよくできてる……」
+[p]
+[faceimg file="朝日/ASA_F_1_0_08"]
+ユーシェの描いた衣装は、原型を崩さずに、でも彼女らしい華やかさの加わった良いデザインだった。民族衣装という特性上、どこかノスタルジックな雰囲気が漂ってくるものの、その仄かな寂しさを殺さないようにしつつ、お祭りの日のような楽しい気持ちにさせてくれる。そんなデザインだ。
+[p]
+[voice storage="data13/ボイス/v_asa33246.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「色使いの巧みさと郷土愛が合わさった、とても素敵な衣装だと思う。ユーシェのいいところばかり出ているよ」
+[p]
+[faceimg file="朝日/ASA_F_1_0_07"]
+[voice storage="data12/ボイス/v_ufj33237.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「随分と過剰に誉めてくれるのですね。私のやる気を出させるためですか？」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_00.png"]
+[voice storage="data13/ボイス/v_asa33247.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「あ、ううん。第一印象で受けたままの感想。本当だよ」
+[p]
+[faceimg file="朝日/ASA_F_1_0_00"]
+[voice storage="data12/ボイス/v_ufj33238.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「ふうん。だとすれば、いまひとつ言葉が足りません。パタンナーとしては減点２０です。遊星さんの感想を採点すると８０点といったところですね」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_03.png"]
+[voice storage="data13/ボイス/v_asa33248.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「え？」
+[p]
+[faceimg file="朝日/ASA_F_1_0_16"]
+まさか僕が減点されるとは思ってなかったから驚いた。でもユーシェの言ってることは間違ってない。デザイナーの真意を汲みとってこそ、そのひとにとっての最高のパタンナーと言える。それが隠し味のようなエッセンスなら尚さらだ。気付いてあげたい。そのデザイン画をじっと見つめ、作品のヒントとなる情報を集める。このデザインはよく出来てる……それはユーシェの持つ、自らの前向きな気持ちを作品へ表す力。僕がこのデザインから受けた印象は、郷愁、幸福、華やかさ、明るさ……ユーシェの地元、お祭り、それも華やかな……。そこに昨日からのユーシェの言動や行動を重ねてみる。彼女がいま一番望んでいるもの……喜んでいたもの。
+[p]
+[voice storage="data13/ボイス/v_asa33249.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「わかった」
+[p]
+[faceimg file="朝日/ASA_F_1_0_01"]
+[voice storage="data12/ボイス/v_ufj33239.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「なんです？」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_01.png"]
+[voice storage="data13/ボイス/v_asa33250.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「花嫁衣裳だ」
+[p]
+[faceimg file="朝日/ASA_F_1_0_00"]
+どうやら正解だったらしい。ユーシェが幸せそうに微笑んだ。
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_04.png"]
+[voice storage="data13/ボイス/v_asa33251.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ずばり[ruby text="ドレス"]花嫁衣裳[/ruby]ではないけど、来月、それか半年か一年先か……とにかく、結婚を控えたスイスの女性が、毎年行われる村のお祭りへ参加するための……」
+[p]
+[faceimg file="朝日/ASA_F_1_0_07"]
+[voice storage="data13/ボイス/v_asa33252.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「恋人の男性が、着飾った自分を友人たちに自慢できるよう、思いを込めて作った……そんな衣装をイメージしたデザインなんだ」
+[p]
+[faceimg file="朝日/ASA_F_1_0_06"]
+[voice storage="data12/ボイス/v_ufj33240.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「素敵です」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_0_08.png"]
+もちろん細かい部分で違いはあるだろうけど、僕のイメージした花嫁そのものであるユーシェは、嬉しそうな表情を浮かべてくれた。
+[p]
+[voice storage="data12/ボイス/v_ufj33241.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「さすがは遊星さんです。私のパタンナーとして、これ以上のひとはいません」
+[p]
+[image layer=2 page=fore storage="data9/立ち絵/ユルシュール/ufj_s_1_0_14.png"]
+[voice storage="data13/ボイス/v_asa33253.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん。恋人として、そのポジションは誰にも奪われたくないから」
+[p]
+[faceimg file="朝日/ASA_F_1_0_00"]
+[voice storage="data12/ボイス/v_ufj33242.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「嬉しい」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_0_14.png"]
+飛びつくように抱きつかれた。院内で、とは思ったけど、こんなに頬を赤くしたユーシェを拒否できる勇気が僕にはなかった。
+[p]
+[camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="20" gy1="0" gz1="0"]
+[playse storage="data5/効果音/se122.ogg" channel="1"]
+[voice storage="data12/ボイス/v_ufj33243.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「恋人になったひとが、私の作品への想いを一番理解してくれるひとだなんて、これ以上ない幸福です」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_1_0_18.png"]
+[voice storage="data13/ボイス/v_asa33254.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「逆じゃない？　何度も想いを重ねたから、ユーシェの気持ちを少しずつ理解できるようになったんだよ」
+[p]
+[faceimg file="朝日/ASA_F_1_0_07"]
+[voice storage="data12/ボイス/v_ufj33244.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「それならもっと想いを重ねれば、より良い衣装ができるということですよね？　愛情も、情熱も、肉体も」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_0_14.png"]
+[voice storage="data13/ボイス/v_asa33255.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「え？　わ、わ、わ」
+[p]
+[faceimg file="朝日/ASA_F_1_0_15"]
+あ、これはいけないと即座にわかった。わかってはいるけど、キスをされた。
+[p]
+[voice storage="data12/ボイス/v_ufj33245.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「んむ……ちゅ、ちゅ、ちゅっ……んむ……好きです……」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_1_16.png"]
+[voice storage="data12/ボイス/v_ufj33246.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「好き……ん、ちゅう……好き、好きです、もっとキス……んちゅ、ちゅっ……キスしたいです……もっと、全身に……キス……」
+[p]
+[voice storage="data13/ボイス/v_asa33256.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「んっ……ま、待って。嬉しいけど、ここ学院だよ？　確かに防音設備はしっかりしてるけど……」
+[p]
+[faceimg file="朝日/ASA_F_1_0_03"]
+[voice storage="data12/ボイス/v_ufj33247.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「学院だからなんです？　昨年のショーの日の夕方に、すぐ近くの教室で、激しい体の重ねあいをしました」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_1_03.png"]
+うう、あの日のことを言われると、僕が駄目だと言える根拠が薄くなるけど。
+[p]
+[voice storage="data12/ボイス/v_ufj33248.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「それに遊星さんは、桜屋敷で求めあうのは気が引けると言いました……ですが私は、そういった行為をするだけの場所へ入るのに抵抗があります」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_1_02.png"]
+ラブホテルのことかなあ。
+[p]
+[voice storage="data12/ボイス/v_ufj33249.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「お屋敷を出て一緒に暮らしてくれます？　それが駄目なら、今この場か、今日の夜に遊星さんの部屋か、どちらかを選んでください」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_1_13.png"]
+[voice storage="data13/ボイス/v_asa33257.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「でも今日から作業始めたいなあ。あんまり他のことに体力使いたくな――あ、何でもない」
+[p]
+[faceimg file="朝日/ASA_F_1_0_00"]
+それまで幸せ満面の表情だったユーシェに睨まれた。英国紳士を目指している割に、僕はこういった面で女性への気遣いが足りなかった。
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_1_1_15.png"]
+[voice storage="data12/ボイス/v_ufj33250.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「遊星さん」
+[p]
+[voice storage="data13/ボイス/v_asa33258.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「あの、うん。じゃあ、えと、僕の部屋で。今晩。待ってる」
+[p]
+[faceimg file="朝日/ASA_F_1_0_05"]
+[voice storage="data12/ボイス/v_ufj33251.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「それは作業をする前に体力を使いたくないからという理由で、寝る前を選びましたね？」
+[p]
+[image layer=2 page=fore storage="data9/立ち絵/ユルシュール/ufj_l_1_1_05.png"]
+[voice storage="data13/ボイス/v_asa33259.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「ううん。ここで長引くと、帰る前に生地屋さんが閉まっちゃうかなと思って――あ、何でもない」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_l_1_1_15.png"]
+[faceimg file="朝日/ASA_F_1_0_00"]
+ただでさえ僕を睨んでいたユーシェの顔が真っ赤になった。どうして数秒前の反省を生かせなかったんだろう。
+[p]
+[voice storage="data12/ボイス/v_ufj33252.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「遊星さんの中では、私と体を重ねたい気持ちよりも、衣装製作の方が優先されるべきことなんですかムキー！」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_0_15.png"]
+[playse storage="data5/効果音/se221.ogg" channel="2"]
+[voice storage="data13/ボイス/v_asa33260.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「違うよ、違う違う！　ただ、あの、そう。さっき教室で、僕たちのことが噂されてたんだ。もしかして付きあってるんじゃないかって」
+[p]
+[faceimg file="朝日/ASA_F_1_0_15"]
+[voice storage="data12/ボイス/v_ufj33253.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「付きあってるじゃありませんか」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_0_03.png"]
+[voice storage="data13/ボイス/v_asa33261.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「そうだけど！　よく考えて、僕はこの学院では女だと思われてるんだよ？　女の子同士で付きあってると、瑞穂様に思われるのはよくないってユーシェも言ってたよね？」
+[p]
+[faceimg file="朝日/ASA_F_1_0_04"]
+[voice storage="data12/ボイス/v_ufj33254.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「確かに瑞穂がそれを受けいれてしまうのは厄介です……それこそ遊星さんに女性としてアタックしかねない勢いです、ううう……」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_0_06.png"]
+[voice storage="data13/ボイス/v_asa33262.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん、そうだよ。誤解されるようなことはやめよう？」
+[p]
+[faceimg file="朝日/ASA_F_1_0_01"]
+だから早く帰って衣装を作ろう。言ったら怒られると思って、この言葉は呑みこんだ。僕は少し反省を生かせるように頭が成長した。
+[p]
+[voice storage="data12/ボイス/v_ufj33255.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「では今日の夜は、遊星さんから求めてくれますか？　ソー・ショク・ケーの遊星さんではありませんか？」
+[p]
+[image layer=2 page=fore storage="data9/立ち絵/ユルシュール/ufj_l_1_0_13.png"]
+[voice storage="data13/ボイス/v_asa33263.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「う、うん。僕からもユーシェを求めようと思うよ」
+[p]
+[faceimg file="朝日/ASA_F_1_0_19"]
+[voice storage="data12/ボイス/v_ufj33256.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「遊星さんの部屋はルナに借りたものだから駄目などと言いませんか？」
+[p]
+[image layer=2 page=fore storage="data12/立ち絵/ユルシュール/ufj_l_1_1_13.png"]
+[voice storage="data13/ボイス/v_asa33264.ogg"]
+[cm]
+[font color="#99ccff"]小倉朝日＠大蔵遊星[/font][r]「うん、言わない……」
+[p]
+[faceimg file="朝日/ASA_F_1_0_21"]
+[voice storage="data12/ボイス/v_ufj33257.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「わかりました。製作を進める都合もあるし、今日は遊星さんの言葉に従います」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
+[voice storage="data12/ボイス/v_ufj33258.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「言っておきますが、恋人にデザインを誉められ、甘えたくて仕方のない私が我慢するなんて、二度はありませんよ！」
+[p]
+[image layer=2 page=fore storage="data3/立ち絵/ユルシュール/ufj_m_1_1_15.png"]
+それは迂闊にユーシェのデザインを誉められないという事になりかねないよ。だけどそれを口にすればここで襲われるだけなので、何故か僕はお礼を口にしてサロンを後にした。
+[p]
+[cm]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[layopt layer=2 page=fore visible=false]
+[image layer=0 page=back storage="data2/画像/bg/bg13b.png"]
+[voice storage="data12/ボイス/v_y3533003.ogg"]
+[font color="#99ccff"]女子生徒Ａ[/font][r]「あ、帰ってきた……残念ね、もっと長くサロンで二人きりの時間を過ごすと思っていたのに」
+[p]
+[faceimg file="その他/FAC_0019S"]
+[voice storage="data12/ボイス/v_y3633003.ogg"]
+[cm]
+[font color="#99ccff"]女子生徒Ｂ[/font][r]「賭けは私の勝ちみたいね。でも二人が息を乱して、制服も乱れて戻ってくるなら、賭けになんて負けても良かったのに……」
+[p]
+[faceimg file="その他/FAC_0020S"]
+[voice storage="data12/ボイス/v_miz33017.ogg"]
+[cm]
+[font color="#99ccff"]花之宮瑞穂[/font][r]「もう、朝日ったら意気地なし！　ユーシェももっと攻めなきゃ！」
+[p]
+[image layer=4 page=fore storage="data12/立ち絵/花之宮瑞穂/miz_s_5_1_01.png"]
+その言葉の内容から察するに、僕とユーシェが肉体的に交わる方へ賭けていたのですか、瑞穂様……ええ、あながち間違っていないから怖いのですが。危なかった……やっぱり学院で愛しあうのはよくない。
+[p]
+[cm]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[image layer=0 page=back storage="data2/画像/bg/bg12b.png"]
+三人の女生徒に背後で囁かれつつ、二人で学院を後にした。
+[p]
+[cm]
+[cm]
+[image layer=0 page=back storage="data2/画像/bg/bg_wh.png"]
+[image layer=0 page=back storage="data2/画像/bg/bg29a.png"]
+そしてこれから生地を買うぞーっ！　衣装を作れるのはとっても楽しみ！
+[p]
+[voice storage="data12/ボイス/v_ufj33259.ogg"]
+[cm]
+[font color="#99ccff"]ユルシュール[/font][r]「私と二人きりの時よりも生き生きとして……あとで覚えているといいんです」
+[p]
+[cm]
+[fx kind="ef02" file="motion/シャッター縦" show="false" pri="950" rep0="bg/EC01"]
+[qlie tag="format" arg="clear:def"]
+[cm]
+[font size="24:24"]
+[fx kind="textani" clear="def"]
+[faceimg file="none"]
+[stopbgm]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+[fx kind="ef02" show="true"]
+[cm]
+[qlie tag="format" arg="clear:def"]
+[cm]
+[font size="24:24"]
+[fx kind="textani" clear="def"]
+[camera clear="def"]
+[facehide]
+[layopt layer=0 page=back visible=false]
+[layopt layer=11 page=fore visible=false]
+[fx kind="ef01" clear="def"]
+[fx kind="ef02" clear="def"]
+[fx kind="effect" clear="def"]
+[layopt layer=1 page=fore visible=false]
+[layopt layer=2 page=fore visible=false]
+[layopt layer=3 page=fore visible=false]
+[layopt layer=4 page=fore visible=false]
+[layopt layer=5 page=fore visible=false]
+[layopt layer=6 page=fore visible=false]
+[layopt layer=7 page=fore visible=false]
+[layopt layer=8 page=fore visible=false]
+[layopt layer=9 page=fore visible=false]
+[layopt layer=10 page=fore visible=false]
+[stopse channel="1"]
+[stopse channel="2"]
+[stopse channel="3"]
+; engine include skipped: AVG/footer.s
+[jump storage="scenario/アフター/U32_02C.ks" target="*MAIN"]

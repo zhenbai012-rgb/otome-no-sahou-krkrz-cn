@@ -1,0 +1,33 @@
+# 只跟踪脚本、文档、转换产物；素材与运行环境不进 git
+
+extracted/
+runtime/
+logs/
+archive/
+krkr/data1/
+krkr/data2/
+krkr/data3/
+krkr/data5/
+krkr/data9/
+krkr/data10/
+krkr/data11/
+krkr/data12/
+krkr/data13/
+krkr/data14/
+krkr/data15/
+
+# 运行临时文件
+o.txt
+run_out.txt
+run_err.txt
+shot.png
+smoke_result.json
+_*.py.bak
+*.7z
+*.zip
+*.exe
+
+# 旧阶段残留
+tools/msg-tool/
+tools/ref_filepack31.txt
+pipeline/_patch_direct.py

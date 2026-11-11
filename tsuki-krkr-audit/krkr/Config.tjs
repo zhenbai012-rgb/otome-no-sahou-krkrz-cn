@@ -1,0 +1,15 @@
+// TsukiOtome krkr 移植工程 —— 基础配置
+// 字体：先用容器/系统里有的中文字体，改这里即可换字
+global.config = %[
+	projectdir      : "",
+	default_storage : "first.ks",
+	title           : "月に寄りそう乙女の作法 (KiriKiri 移植)",
+	// 消息层
+	numCharacterLayers : 10,
+	// 文字
+	defaultFontName : "SimHei",
+	defaultFontSize : 24,
+	// 窗口
+	scWidth  : 1280,
+	scHeight : 720,
+];
