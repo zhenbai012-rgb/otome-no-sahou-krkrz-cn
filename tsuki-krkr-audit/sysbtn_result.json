@@ -3,22 +3,40 @@
   5,
   [
    "xy",
-   1085,
+   500,
+   313
+  ],
+  [
+   "xy",
+   945,
    73
   ],
   [
    "xy",
    250,
    245
+  ],
+  [
+   "xy",
+   1085,
+   73
+  ],
+  [
+   "xy",
+   1230,
+   73
   ]
  ],
- "log_lines": 229,
+ "log_lines": 231,
  "exceptions_count": 0,
  "exceptions": [],
  "shots": [
   "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_5.png",
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_500_313.png",
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_945_73.png",
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_250_245.png",
   "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_1085_73.png",
-  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_250_245.png"
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_1230_73.png"
  ],
  "ok": true
 }

@@ -1850,6 +1850,7 @@ global.CFG.TAB_Y  = 60;
 global.CFG.SYS_X  = [430, 580, 730, 880];
 global.CFG.SYS_Y  = 670;
 global.CFG.PAGES  = ["basic", "text", "sound", "voice", "term"];
+global.CFG.PAGECN = ["画面设定", "文字设定", "音量设定", "语音设定", "用语辞典"];
 global.CFG.SYSACT = ["reset", "quit", "pageinit", "cancel"];
 global.CFG.SYSIMG = ["title", "quit", "reset", "cancel"];
 
@@ -2137,7 +2138,8 @@ global.CFG.refresh = function()
 	}
 
 	for(i = 0; i < global.CFG.panels.count; ++i)
-		global.CFG.panels[i].visible = (i == cur);
+		global.CFG.panels[i].visible = (i == cur) || (cur == 4 && i == 3);
+		// 用语辞典页没有自己的底板，借用只含系统键的语音页面板，否则那页没有返回键
 
 	for(i = 0; i < global.CFG.sliders.count; ++i)
 	{
@@ -2161,15 +2163,12 @@ global.CFG.refresh = function()
 		}
 	}
 
-	global.CFG.msg.visible = (cur == 4);
-	if(cur >= 3)
-	{
-		global.CFG.msg.face = global.dfAlpha;
-		global.CFG.msg.colorRect(0, 0, 560, 40, 0xC0000000);
-		global.CFG.msg.drawText(16, 10, "「" + global.CFG.PAGES[cur] + "」页尚未移植",
-		                        0xffffffff, 255);
-	}
+	// 用语辞典页还没做：只保留页签与系统键。
+	// 之前试过画「尚未移植」提示，但 colorRect 之后 drawText 画不上字
+	// （dfAlpha 层上重设 face 也不行），宁可不画，别留个灰块。
+	global.CFG.msg.visible = false;
 };
+
 
 global.CFG.sliderOf = function(act)
 {
@@ -2206,16 +2205,15 @@ global.CFG.syncSlider = function(act)
 		if(global.CFG.sliders[i].act == act) { sl = global.CFG.sliders[i]; break; }
 	if(sl === void) return;
 
-	// 进度条/滑块头都烘在 21 档预渲染图里，这里只按档位换图
+	// 进度条与滑块头都烘在 21 档预渲染图里，这里按档位换图
 	var span2 = (it.max == it.min) ? 1 : (it.max - it.min);
 	var step = global.CFG.div((v - it.min) * 20, span2);
 	if(step < 0) step = 0;
 	if(step > 20) step = 20;
 	var pfx = (it.kind === "v") ? "cfg_vtrk_" : "cfg_trk_";
 	sl.hit.loadImages(pfx + (step < 10 ? "0" : "") + step + ".png");
-	if(it.kind === "v") return;
+	if(it.kind === "v") return;          // 语音卡太窄，不画数值
 
-	// 数值：清空后重写（Layer 没有清屏接口，用同色填充覆盖）
 	sl.txt.face = global.dfAlpha;
 	sl.txt.fillRect(0, 0, 64, 22, 0, 0);
 	sl.txt.face = global.dfAlpha;
@@ -2229,11 +2227,28 @@ global.CFG.onButton = function(act, val)
 	global.CFG.dbg("onButton " + act + " val=" + val);
 	global.CFG.se("sys_onclick.wav");
 
-	if(act == "cancel") { global.CFG.close(); return; }
-	if(act == "page")   { global.CFG.page = val; global.CFG.refresh(); return; }
+	if(act == "cancel")
+	{
+		if(global.SL !== void && global.SL.isOpen && global.SL.delMode)
+		{
+			global.SL.delMode = false;
+			global.SL.refresh();
+			return;
+		}
+		global.CFG.close();
+		return;
+	}
 
-	// 三个系统键在原版里分别是「回标题」「退出游戏」「本页恢复默认」，
-	// 这三个动作都要接管游戏流程，先如实占位。
+	if(act == "page") { global.CFG.page = val; global.CFG.refresh(); return; }
+
+	if(act == "vmute")
+	{
+		global.CFG.vmute[val] = global.CFG.vmute[val] ? 0 : 1;
+		global.CFG.refresh();
+		return;
+	}
+	if(act == "vtest") { global.CFG.toast("试听：尚未接通"); return; }
+
 	if(act == "reset")    { global.CFG.toast("恢复默认：尚未接通"); return; }
 	if(act == "quit")     { global.CFG.toast("退出游戏：尚未接通"); return; }
 	if(act == "pageinit") { global.CFG.toast("本页恢复默认：尚未接通"); return; }
@@ -2292,7 +2307,6 @@ global.CFG.open = function()
 {
 	if(global.CFG.isOpen) return;
 
-	// 读档会重建 fore/back 的层，检查一次失效就整组重建
 	if(global.CFG.built)
 	{
 		var alive = false;
@@ -2303,6 +2317,10 @@ global.CFG.open = function()
 			global.CFG.layers = [];
 			global.CFG.tabs   = [];
 			global.CFG.btns   = [];
+			global.CFG.sliders = [];
+			global.CFG.panels  = [];
+			global.CFG.vcards  = [];
+			global.CFG.vmute   = [];
 		}
 	}
 
@@ -2311,8 +2329,6 @@ global.CFG.open = function()
 	global.CFG.page = 0;
 	global.CFG.dbg("open enter");
 	try { global.SysButtons.setVisible(false); } catch(e) { }
-	// 顺序要紧：先整组 visible=true，再 refresh 按当前值决定哪一层显示。
-	// 反过来会让每个选项的「点亮层」一起被点亮（存档界面踩过同一个坑）。
 	global.CFG.isOpen = true;
 	global.CFG.setVisible(true);
 	global.CFG.refresh();
