@@ -1,0 +1,3829 @@
+{
+ "saveload": [
+  {
+   "name": "Back",
+   "frames": {},
+   "pos": [
+    0,
+    0
+   ],
+   "base": "Save_Back.png",
+   "pri": 0,
+   "src": "layout_save"
+  },
+  {
+   "name": "Caption",
+   "frames": {},
+   "pos": [
+    0,
+    20
+   ],
+   "base": "Cation.b",
+   "frame": 1,
+   "pri": 500,
+   "flags": [
+    "mi"
+   ],
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[0]",
+   "frames": {},
+   "pos": [
+    210,
+    70
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "text": "[f,0][pi,0,7][s,16,16][c,$FFFFFFFF][i,60]ルート名[n]シーン名[n][i,60]0000/00/00 00:00[n]テキスト",
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 0,
+   "sp": "200,50",
+   "tab": "100",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[1]",
+   "frames": {},
+   "pos": [
+    210,
+    190
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 1,
+   "sp": "200,50",
+   "tab": "200",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[2]",
+   "frames": {},
+   "pos": [
+    210,
+    310
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 2,
+   "sp": "200,50",
+   "tab": "300",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[3]",
+   "frames": {},
+   "pos": [
+    210,
+    430
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 3,
+   "sp": "200,50",
+   "tab": "400",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[4]",
+   "frames": {},
+   "pos": [
+    210,
+    550
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 4,
+   "sp": "200,50",
+   "tab": "500",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[5]",
+   "frames": {},
+   "pos": [
+    650,
+    70
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 5,
+   "sp": "200,50",
+   "tab": "120",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[6]",
+   "frames": {},
+   "pos": [
+    650,
+    190
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 6,
+   "sp": "200,50",
+   "tab": "220",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[7]",
+   "frames": {},
+   "pos": [
+    650,
+    310
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 7,
+   "sp": "200,50",
+   "tab": "320",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[8]",
+   "frames": {},
+   "pos": [
+    650,
+    430
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 8,
+   "sp": "200,50",
+   "tab": "420",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "DataButton[9]",
+   "frames": {},
+   "pos": [
+    650,
+    550
+   ],
+   "base": "Save_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 9,
+   "sp": "200,50",
+   "tab": "520",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[0]",
+   "frames": {
+    "0": "Page0101.png",
+    "1": "Page0102.png"
+   },
+   "pos": [
+    510,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "1",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[1]",
+   "frames": {
+    "0": "Page0201.png",
+    "1": "Page0202.png"
+   },
+   "pos": [
+    555,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "2",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[2]",
+   "frames": {
+    "0": "Page0301.png",
+    "1": "Page0302.png"
+   },
+   "pos": [
+    600,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 2,
+   "sp": "1,1",
+   "tab": "3",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[3]",
+   "frames": {
+    "0": "Page0401.png",
+    "1": "Page0402.png"
+   },
+   "pos": [
+    645,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 3,
+   "sp": "1,1",
+   "tab": "4",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[4]",
+   "frames": {
+    "0": "Page0501.png",
+    "1": "Page0502.png"
+   },
+   "pos": [
+    690,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 4,
+   "sp": "1,1",
+   "tab": "5",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[5]",
+   "frames": {
+    "0": "Page0601.png",
+    "1": "Page0602.png"
+   },
+   "pos": [
+    735,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 5,
+   "sp": "1,1",
+   "tab": "6",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[6]",
+   "frames": {
+    "0": "Page0701.png",
+    "1": "Page0702.png"
+   },
+   "pos": [
+    780,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 6,
+   "sp": "1,1",
+   "tab": "7",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[7]",
+   "frames": {
+    "0": "Page0801.png",
+    "1": "Page0802.png"
+   },
+   "pos": [
+    825,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 7,
+   "sp": "1,1",
+   "tab": "8",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[8]",
+   "frames": {
+    "0": "Page0901.png",
+    "1": "Page0902.png"
+   },
+   "pos": [
+    870,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 8,
+   "sp": "1,1",
+   "tab": "9",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[9]",
+   "frames": {
+    "0": "Page1001.png",
+    "1": "Page1002.png"
+   },
+   "pos": [
+    915,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 9,
+   "sp": "1,1",
+   "tab": "10",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[10]",
+   "frames": {},
+   "pos": [
+    960,
+    -40
+   ],
+   "base": "",
+   "pri": 110,
+   "action": "@@!PageQuick",
+   "arg": 0,
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[11]",
+   "frames": {},
+   "pos": [
+    1000,
+    -40
+   ],
+   "base": "",
+   "pri": 110,
+   "action": "@@!PageAuto",
+   "arg": 0,
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[12]",
+   "frames": {
+    "0": "PagePrev01.png",
+    "1": "PagePrev02.png"
+   },
+   "pos": [
+    465,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!PageMove",
+   "arg": -1,
+   "sp": "1,1",
+   "tab": "0",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "PageButton[13]",
+   "frames": {
+    "0": "PageNext01.png",
+    "1": "PageNext02.png"
+   },
+   "pos": [
+    960,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!PageMove",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "14",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "ShortCutImage",
+   "frames": {},
+   "pos": [
+    160,
+    100
+   ],
+   "base": "Save_Shotcut.png",
+   "pri": 100,
+   "src": "layout_save"
+  },
+  {
+   "name": "SysButton[0]",
+   "frames": {
+    "0": "Sys_Cancel01.png",
+    "1": "Sys_Cancel02.png"
+   },
+   "pos": [
+    1020,
+    690
+   ],
+   "base": "Button_Sys.b",
+   "pri": 110,
+   "action": "@@!Cancel",
+   "sp": "1,1",
+   "tab": "1020",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "SysButton[1]",
+   "frames": {
+    "0": "Sys_Load01.png",
+    "1": "Sys_Load02.png"
+   },
+   "pos": [
+    870,
+    690
+   ],
+   "base": "Button_Sys.b",
+   "pri": 110,
+   "action": "@@!Change",
+   "sp": "1,1",
+   "tab": "1003",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "SysButton[2]",
+   "frames": {
+    "0": "Sys_Copy01.png",
+    "1": "Sys_Copy02.png"
+   },
+   "pos": [
+    280,
+    690
+   ],
+   "base": "Button_Sys.b",
+   "pri": 110,
+   "action": "@@!Copy",
+   "sp": "1,1",
+   "tab": "1000",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "SysButton[3]",
+   "frames": {
+    "0": "Sys_Delete01.png",
+    "1": "Sys_Delete02.png"
+   },
+   "pos": [
+    430,
+    690
+   ],
+   "base": "Button_Sys.b",
+   "pri": 110,
+   "action": "@@!Delete",
+   "sp": "1,1",
+   "tab": "1001",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "SysButton[4]",
+   "frames": {
+    "0": "Sys_Dialog01.png",
+    "1": "Sys_Dialog02.png"
+   },
+   "pos": [
+    600,
+    690
+   ],
+   "base": "Button_Dialog.b",
+   "pri": 110,
+   "action": "@@!DialogMessage",
+   "sp": "1,1",
+   "tab": "1002",
+   "vtn": "3",
+   "src": "layout_save"
+  },
+  {
+   "name": "Back",
+   "frames": {},
+   "pos": [
+    0,
+    0
+   ],
+   "base": "Load_Back.png",
+   "pri": 0,
+   "src": "layout_load"
+  },
+  {
+   "name": "Caption",
+   "frames": {},
+   "pos": [
+    0,
+    20
+   ],
+   "base": "Cation.b",
+   "frame": 1,
+   "pri": 500,
+   "flags": [
+    "mi"
+   ],
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[0]",
+   "frames": {},
+   "pos": [
+    210,
+    70
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "text": "[f,0][pi,0,7][s,16,16][c,$FFFFFFFF][i,60]ルート名[n]シーン名[n][i,60]0000/00/00 00:00[n]テキスト",
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 0,
+   "sp": "200,50",
+   "tab": "100",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[1]",
+   "frames": {},
+   "pos": [
+    210,
+    190
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 1,
+   "sp": "200,50",
+   "tab": "200",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[2]",
+   "frames": {},
+   "pos": [
+    210,
+    310
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 2,
+   "sp": "200,50",
+   "tab": "300",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[3]",
+   "frames": {},
+   "pos": [
+    210,
+    430
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 3,
+   "sp": "200,50",
+   "tab": "400",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[4]",
+   "frames": {},
+   "pos": [
+    210,
+    550
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 4,
+   "sp": "200,50",
+   "tab": "500",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[5]",
+   "frames": {},
+   "pos": [
+    650,
+    70
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 5,
+   "sp": "200,50",
+   "tab": "120",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[6]",
+   "frames": {},
+   "pos": [
+    650,
+    190
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 6,
+   "sp": "200,50",
+   "tab": "220",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[7]",
+   "frames": {},
+   "pos": [
+    650,
+    310
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 7,
+   "sp": "200,50",
+   "tab": "320",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[8]",
+   "frames": {},
+   "pos": [
+    650,
+    430
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 8,
+   "sp": "200,50",
+   "tab": "420",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "DataButton[9]",
+   "frames": {},
+   "pos": [
+    650,
+    550
+   ],
+   "base": "Load_Data.b",
+   "textsize": [
+    0,
+    0,
+    300,
+    100
+   ],
+   "pri": 100,
+   "action": "@@!Data",
+   "arg": 9,
+   "sp": "200,50",
+   "tab": "520",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[0]",
+   "frames": {
+    "0": "Page0101.png",
+    "1": "Page0102.png"
+   },
+   "pos": [
+    510,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "1",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[1]",
+   "frames": {
+    "0": "Page0201.png",
+    "1": "Page0202.png"
+   },
+   "pos": [
+    555,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "2",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[2]",
+   "frames": {
+    "0": "Page0301.png",
+    "1": "Page0302.png"
+   },
+   "pos": [
+    600,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 2,
+   "sp": "1,1",
+   "tab": "3",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[3]",
+   "frames": {
+    "0": "Page0401.png",
+    "1": "Page0402.png"
+   },
+   "pos": [
+    645,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 3,
+   "sp": "1,1",
+   "tab": "4",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[4]",
+   "frames": {
+    "0": "Page0501.png",
+    "1": "Page0502.png"
+   },
+   "pos": [
+    690,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 4,
+   "sp": "1,1",
+   "tab": "5",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[5]",
+   "frames": {
+    "0": "Page0601.png",
+    "1": "Page0602.png"
+   },
+   "pos": [
+    735,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 5,
+   "sp": "1,1",
+   "tab": "6",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[6]",
+   "frames": {
+    "0": "Page0701.png",
+    "1": "Page0702.png"
+   },
+   "pos": [
+    780,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 6,
+   "sp": "1,1",
+   "tab": "7",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[7]",
+   "frames": {
+    "0": "Page0801.png",
+    "1": "Page0802.png"
+   },
+   "pos": [
+    825,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 7,
+   "sp": "1,1",
+   "tab": "8",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[8]",
+   "frames": {
+    "0": "Page0901.png",
+    "1": "Page0902.png"
+   },
+   "pos": [
+    870,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 8,
+   "sp": "1,1",
+   "tab": "9",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[9]",
+   "frames": {
+    "0": "Page1001.png",
+    "1": "Page1002.png"
+   },
+   "pos": [
+    915,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!Page",
+   "arg": 9,
+   "sp": "1,1",
+   "tab": "10",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[10]",
+   "frames": {
+    "0": "PageQuick01.png",
+    "1": "PageQuick02.png"
+   },
+   "pos": [
+    960,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!PageQuick",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "11",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[11]",
+   "frames": {
+    "0": "PageAuto01.png",
+    "1": "PageAuto02.png"
+   },
+   "pos": [
+    1005,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!PageAuto",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "12",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[12]",
+   "frames": {
+    "0": "PagePrev01.png",
+    "1": "PagePrev02.png"
+   },
+   "pos": [
+    465,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!PageMove",
+   "arg": -1,
+   "sp": "1,1",
+   "tab": "0",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "PageButton[13]",
+   "frames": {
+    "0": "PageNext01.png",
+    "1": "PageNext02.png"
+   },
+   "pos": [
+    1050,
+    40
+   ],
+   "base": "Button_Page.b",
+   "pri": 110,
+   "action": "@@!PageMove",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "14",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "ShortCutImage",
+   "frames": {},
+   "pos": [
+    160,
+    100
+   ],
+   "base": "Save_Shotcut.png",
+   "pri": 100,
+   "src": "layout_load"
+  },
+  {
+   "name": "SysButton[0]",
+   "frames": {
+    "0": "Sys_Cancel01.png",
+    "1": "Sys_Cancel02.png"
+   },
+   "pos": [
+    1020,
+    690
+   ],
+   "base": "Button_Sys.b",
+   "pri": 110,
+   "action": "@@!Cancel",
+   "sp": "1,1",
+   "tab": "1020",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "SysButton[1]",
+   "frames": {
+    "0": "Sys_Save01.png",
+    "1": "Sys_Save02.png"
+   },
+   "pos": [
+    870,
+    690
+   ],
+   "base": "Button_Sys.b",
+   "pri": 110,
+   "action": "@@!Change",
+   "sp": "1,1",
+   "tab": "1003",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "SysButton[2]",
+   "frames": {
+    "0": "Sys_Copy01.png",
+    "1": "Sys_Copy02.png"
+   },
+   "pos": [
+    280,
+    690
+   ],
+   "base": "Button_Sys.b",
+   "pri": 110,
+   "action": "@@!Copy",
+   "sp": "1,1",
+   "tab": "1000",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "SysButton[3]",
+   "frames": {
+    "0": "Sys_Delete01.png",
+    "1": "Sys_Delete02.png"
+   },
+   "pos": [
+    430,
+    690
+   ],
+   "base": "Button_Sys.b",
+   "pri": 110,
+   "action": "@@!Delete",
+   "sp": "1,1",
+   "tab": "1001",
+   "vtn": "3",
+   "src": "layout_load"
+  },
+  {
+   "name": "SysButton[4]",
+   "frames": {
+    "0": "Sys_Dialog01.png",
+    "1": "Sys_Dialog02.png"
+   },
+   "pos": [
+    600,
+    690
+   ],
+   "base": "Button_Dialog.b",
+   "pri": 110,
+   "action": "@@!DialogMessage",
+   "sp": "1,1",
+   "tab": "1002",
+   "vtn": "3",
+   "src": "layout_load"
+  }
+ ],
+ "title": [
+  {
+   "name": "Back",
+   "frames": {},
+   "pos": [
+    0,
+    0
+   ],
+   "base": "Back.b",
+   "pri": 0,
+   "src": "layout"
+  },
+  {
+   "name": "Button[0]",
+   "frames": {
+    "0": "Continue01.png",
+    "1": "Continue02.png"
+   },
+   "pos": [
+    450,
+    540
+   ],
+   "base": "Button.b",
+   "pri": 400,
+   "action": "@@!Continue",
+   "vtn": "3",
+   "tab": "100",
+   "sp": "1,1",
+   "src": "layout"
+  },
+  {
+   "name": "Button[1]",
+   "frames": {
+    "0": "Start01.png",
+    "1": "Start02.png"
+   },
+   "pos": [
+    650,
+    540
+   ],
+   "base": "Button.b",
+   "pri": 400,
+   "action": "@@!Start",
+   "vtn": "3",
+   "tab": "101",
+   "sp": "1,1",
+   "src": "layout"
+  },
+  {
+   "name": "Button[2]",
+   "frames": {
+    "0": "Load01.png",
+    "1": "Load02.png"
+   },
+   "pos": [
+    850,
+    540
+   ],
+   "base": "Button.b",
+   "pri": 400,
+   "action": "@@!Load",
+   "vtn": "3",
+   "tab": "102",
+   "sp": "1,1",
+   "src": "layout"
+  },
+  {
+   "name": "Button[3]",
+   "frames": {
+    "0": "Config01.png",
+    "1": "Config02.png"
+   },
+   "pos": [
+    650,
+    640
+   ],
+   "base": "Button.b",
+   "pri": 400,
+   "action": "@@!Config",
+   "vtn": "3",
+   "tab": "201",
+   "sp": "1,1",
+   "src": "layout"
+  },
+  {
+   "name": "Button[4]",
+   "frames": {
+    "0": "Quit01.png",
+    "1": "Quit02.png"
+   },
+   "pos": [
+    850,
+    640
+   ],
+   "base": "Button.b",
+   "pri": 400,
+   "action": "@@!Quit",
+   "vtn": "3",
+   "tab": "202",
+   "sp": "1,1",
+   "src": "layout"
+  },
+  {
+   "name": "Button[5]",
+   "frames": {
+    "0": "AfterStory01.png",
+    "1": "AfterStory02.png"
+   },
+   "pos": [
+    460,
+    640
+   ],
+   "base": "Button.b",
+   "pri": 400,
+   "action": "@@!After",
+   "vtn": "3",
+   "tab": "200",
+   "sp": "1,1",
+   "src": "layout"
+  },
+  {
+   "name": "NewImage",
+   "frames": {},
+   "pos": [
+    370,
+    610
+   ],
+   "base": "New.b",
+   "pri": 500,
+   "src": "layout"
+  }
+ ],
+ "config": [
+  {
+   "name": "BackImage",
+   "frames": {},
+   "pos": [
+    0,
+    0
+   ],
+   "base": "Back.b",
+   "pri": 0,
+   "src": "layout_common"
+  },
+  {
+   "name": "PageButton[0]",
+   "frames": {
+    "0": "Page_Basic01.png",
+    "1": "Page_Basic02.png"
+   },
+   "pos": [
+    600,
+    60
+   ],
+   "base": "Button_Page.b",
+   "pri": 500,
+   "action": "@@!PageChange",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "0",
+   "vtn": "3",
+   "src": "layout_common"
+  },
+  {
+   "name": "PageButton[1]",
+   "frames": {
+    "0": "Page_Text01.png",
+    "1": "Page_Text02.png"
+   },
+   "pos": [
+    740,
+    60
+   ],
+   "base": "Button_Page.b",
+   "pri": 500,
+   "action": "@@!PageChange",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "10",
+   "vtn": "3",
+   "src": "layout_common"
+  },
+  {
+   "name": "PageButton[2]",
+   "frames": {
+    "0": "Page_Sound01.png",
+    "1": "Page_Sound02.png"
+   },
+   "pos": [
+    880,
+    60
+   ],
+   "base": "Button_Page.b",
+   "pri": 500,
+   "action": "@@!PageChange",
+   "arg": 2,
+   "sp": "1,1",
+   "tab": "50",
+   "vtn": "3",
+   "src": "layout_common"
+  },
+  {
+   "name": "PageButton[3]",
+   "frames": {
+    "0": "Page_Voice01.png",
+    "1": "Page_Voice02.png"
+   },
+   "pos": [
+    1020,
+    60
+   ],
+   "base": "Button_Page.b",
+   "pri": 500,
+   "action": "@@!PageChange",
+   "arg": 3,
+   "sp": "1,1",
+   "tab": "60",
+   "vtn": "3",
+   "src": "layout_common"
+  },
+  {
+   "name": "PageButton[4]",
+   "frames": {
+    "0": "Page_Term01.png",
+    "1": "Page_Term02.png"
+   },
+   "pos": [
+    1160,
+    60
+   ],
+   "base": "Button_Page.b",
+   "pri": 500,
+   "action": "@@!PageChange",
+   "arg": 4,
+   "sp": "1,1",
+   "tab": "70",
+   "vtn": "3",
+   "src": "layout_common"
+  },
+  {
+   "name": "SysButton[0]",
+   "frames": {
+    "0": "Sys_Title01.png",
+    "1": "Sys_Title02.png"
+   },
+   "pos": [
+    430,
+    670
+   ],
+   "base": "Button_Sys.b",
+   "pri": 500,
+   "action": "@@!Reset",
+   "sp": "1,1",
+   "tab": "2000",
+   "vtn": "3",
+   "src": "layout_common"
+  },
+  {
+   "name": "SysButton[1]",
+   "frames": {
+    "0": "Sys_Quit01.png",
+    "1": "Sys_Quit02.png"
+   },
+   "pos": [
+    580,
+    670
+   ],
+   "base": "Button_Sys.b",
+   "pri": 500,
+   "action": "@@!Quit",
+   "sp": "1,1",
+   "tab": "2010",
+   "vtn": "3",
+   "src": "layout_common"
+  },
+  {
+   "name": "SysButton[2]",
+   "frames": {
+    "0": "Sys_Reset01.png",
+    "1": "Sys_Reset02.png"
+   },
+   "pos": [
+    730,
+    670
+   ],
+   "base": "Button_Sys.b",
+   "pri": 500,
+   "action": "@@!PageInit",
+   "sp": "1,1",
+   "tab": "2020",
+   "vtn": "3",
+   "src": "layout_common"
+  },
+  {
+   "name": "SysButton[3]",
+   "frames": {
+    "0": "Sys_Cancel01.png",
+    "1": "Sys_Cancel02.png"
+   },
+   "pos": [
+    880,
+    670
+   ],
+   "base": "Button_Sys.b",
+   "pri": 500,
+   "action": "@@!Cancel",
+   "sp": "1,1",
+   "tab": "2030",
+   "vtn": "3",
+   "src": "layout_common"
+  },
+  {
+   "name": "Button[0]",
+   "frames": {
+    "0": "Basic_Full01.png",
+    "1": "Basic_Full02.png"
+   },
+   "pos": [
+    360,
+    155
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!Screen",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "100",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[1]",
+   "frames": {
+    "0": "Basic_Window01.png",
+    "1": "Basic_Window02.png"
+   },
+   "pos": [
+    510,
+    155
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!Screen",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "101",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[2]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    360,
+    295
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!SysEffectSpeed",
+   "arg": 100,
+   "sp": "1,1",
+   "tab": "300",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[3]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    510,
+    295
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!SysEffectSpeed",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "301",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[4]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    360,
+    340
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!EffectSpeed",
+   "arg": 100,
+   "sp": "1,1",
+   "tab": "400",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[5]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    510,
+    340
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!EffectSpeed",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "401",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[6]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    360,
+    426
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!SceneSkipMenu",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "500",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[7]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    510,
+    425
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!SceneSkipMenu",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "501",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[8]",
+   "frames": {
+    "0": "Basic_Kidoku01.png",
+    "1": "Basic_Kidoku02.png"
+   },
+   "pos": [
+    360,
+    470
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!SKipMode",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "600",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[9]",
+   "frames": {
+    "0": "Basic_All01.png",
+    "1": "Basic_All02.png"
+   },
+   "pos": [
+    510,
+    470
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!SkipMode",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "601",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[10]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    980,
+    155
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!AutoSaveScene",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "150",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[11]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    1130,
+    155
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!AutoSaveScene",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "151",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[12]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    980,
+    230
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!SelectedColor",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "250",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[13]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    1130,
+    230
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!SelectedColor",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "251",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[14]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    980,
+    275
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!KeepSkip",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "350",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[15]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    1130,
+    275
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!KeepSkip",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "351",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[16]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    980,
+    355
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!CursorAutoMove",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "450",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[17]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    1130,
+    355
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!CursorAutoMove",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "451",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[18]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    980,
+    405
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!CursorHideTime",
+   "arg": 4000,
+   "sp": "1,1",
+   "tab": "550",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[19]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    1130,
+    405
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!CursorHideTime",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "551",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[20]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    980,
+    455
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!InterfaceHide",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "650",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[21]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    1130,
+    455
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!InterfaceHide",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "651",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[22]",
+   "frames": {
+    "0": "Basic_HQuality01.png",
+    "1": "Basic_HQuality02.png"
+   },
+   "pos": [
+    360,
+    225
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!Quality",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "200",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[23]",
+   "frames": {
+    "0": "Basic_LQuality01.png",
+    "1": "Basic_LQuality02.png"
+   },
+   "pos": [
+    510,
+    225
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!Quality",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "201",
+   "vtn": "3",
+   "src": "layout_basic"
+  },
+  {
+   "name": "Image[0]",
+   "frames": {},
+   "pos": [
+    35,
+    50
+   ],
+   "base": "Basic_Frame.png",
+   "pri": 50,
+   "src": "layout_basic"
+  },
+  {
+   "name": "Button[0]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    360,
+    155
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!ClickVoiceStop",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "100",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[1]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    510,
+    155
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!ClickVoiceStop",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "101",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[2]",
+   "frames": {
+    "0": "Basic_On01.png",
+    "1": "Basic_On02.png"
+   },
+   "pos": [
+    360,
+    225
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!AutoPlayVoiceWait",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "200",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[3]",
+   "frames": {
+    "0": "Basic_Off01.png",
+    "1": "Basic_Off02.png"
+   },
+   "pos": [
+    510,
+    225
+   ],
+   "base": "Button.b",
+   "pri": 100,
+   "action": "@@!AutoPlayVoiceWait",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "201",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[4]",
+   "frames": {},
+   "pos": [
+    290,
+    575
+   ],
+   "base": "Button_Font.b",
+   "pri": 120,
+   "action": "@@!SetFont",
+   "sp": "1,1",
+   "tab": "500",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[5]",
+   "frames": {},
+   "pos": [
+    950,
+    470
+   ],
+   "base": "Button_WindowDef.b",
+   "pri": 120,
+   "action": "@@!InterfaceDesign",
+   "sp": "1,1",
+   "tab": "400",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[6]",
+   "frames": {
+    "0": "text_ルナ01.png",
+    "1": "text_ルナ02.png"
+   },
+   "pos": [
+    780,
+    380
+   ],
+   "base": "Button_WindowChara.b",
+   "pri": 120,
+   "action": "@@!InterfaceDesign",
+   "sp": "1,1",
+   "tab": "350",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[7]",
+   "frames": {
+    "0": "text_湊01.png",
+    "1": "text_湊02.png"
+   },
+   "pos": [
+    890,
+    380
+   ],
+   "base": "Button_WindowChara.b",
+   "pri": 120,
+   "action": "@@!InterfaceDesign",
+   "sp": "1,1",
+   "tab": "351",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[8]",
+   "frames": {
+    "0": "text_ユルシュール01.png",
+    "1": "text_ユルシュール02.png"
+   },
+   "pos": [
+    1010,
+    380
+   ],
+   "base": "Button_WindowChara.b",
+   "pri": 120,
+   "action": "@@!InterfaceDesign",
+   "sp": "1,1",
+   "tab": "352",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[9]",
+   "frames": {
+    "0": "text_瑞穂01.png",
+    "1": "text_瑞穂02.png"
+   },
+   "pos": [
+    1120,
+    380
+   ],
+   "base": "Button_WindowChara.b",
+   "pri": 120,
+   "action": "@@!InterfaceDesign",
+   "sp": "1,1",
+   "tab": "353",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Image[0]",
+   "frames": {},
+   "pos": [
+    35,
+    50
+   ],
+   "base": "Text_Frame.png",
+   "pri": 50,
+   "src": "layout_text"
+  },
+  {
+   "name": "Message[0]",
+   "frames": {},
+   "pos": [
+    235,
+    540
+   ],
+   "base": "Text_FontPreview.b",
+   "textsize": [
+    0,
+    0,
+    400,
+    50
+   ],
+   "text": "[f,0][s,26,26][c,$FFFFFFFF]フォントプレビュー",
+   "pri": 100,
+   "src": "layout_text"
+  },
+  {
+   "name": "Message[1]",
+   "frames": {},
+   "pos": [
+    675,
+    190
+   ],
+   "base": "Text_Preview.b",
+   "textsize": [
+    0,
+    0,
+    500,
+    50
+   ],
+   "text": "[f,0][s,20,20][c,$FFFFFFFF]ウインドウプレビュー[n]フレームデザインを選択してください",
+   "pri": 100,
+   "src": "layout_text"
+  },
+  {
+   "name": "Scroll[0]",
+   "frames": {},
+   "pos": [
+    270,
+    305
+   ],
+   "pri": 100,
+   "action": "@@!TextSpeed",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Scroll[1]",
+   "frames": {},
+   "pos": [
+    270,
+    430
+   ],
+   "pri": 100,
+   "action": "@@!AutoSpeed",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Scroll[2]",
+   "frames": {},
+   "pos": [
+    890,
+    560
+   ],
+   "pri": 100,
+   "action": "@@!WindowAlpha",
+   "vtn": "3",
+   "src": "layout_text"
+  },
+  {
+   "name": "Button[0]",
+   "frames": {
+    "0": "Sound_MiniOn01.png",
+    "1": "Sound_MiniOn02.png"
+   },
+   "pos": [
+    460,
+    222
+   ],
+   "base": "Button_Mini.b",
+   "pri": 100,
+   "action": "@@!MasterVolumeMute",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "100",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Button[1]",
+   "frames": {
+    "0": "Sound_MiniOff01.png",
+    "1": "Sound_MiniOff02.png"
+   },
+   "pos": [
+    520,
+    222
+   ],
+   "base": "Button_Mini.b",
+   "pri": 100,
+   "action": "@@!MasterVolumeMute",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "101",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Button[2]",
+   "frames": {
+    "0": "Sound_ルナ01.png",
+    "1": "Sound_ルナ02.png"
+   },
+   "pos": [
+    790,
+    290
+   ],
+   "base": "Button_SysVoice.b",
+   "pri": 120,
+   "action": "@@!SystemVoice",
+   "sp": "1,1",
+   "tab": "150",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Button[3]",
+   "frames": {
+    "0": "Sound_湊01.png",
+    "1": "Sound_湊02.png"
+   },
+   "pos": [
+    960,
+    290
+   ],
+   "base": "Button_SysVoice.b",
+   "pri": 120,
+   "action": "@@!SystemVoice",
+   "sp": "1,1",
+   "tab": "151",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Button[4]",
+   "frames": {
+    "0": "Sound_ユルシュール01.png",
+    "1": "Sound_ユルシュール02.png"
+   },
+   "pos": [
+    1130,
+    290
+   ],
+   "base": "Button_SysVoice.b",
+   "pri": 120,
+   "action": "@@!SystemVoice",
+   "sp": "1,1",
+   "tab": "152",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Button[5]",
+   "frames": {
+    "0": "Sound_瑞穂01.png",
+    "1": "Sound_瑞穂02.png"
+   },
+   "pos": [
+    790,
+    485
+   ],
+   "base": "Button_SysVoice.b",
+   "pri": 120,
+   "action": "@@!SystemVoice",
+   "sp": "1,1",
+   "tab": "250",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Button[6]",
+   "frames": {
+    "0": "Sound_Random01.png",
+    "1": "Sound_Random02.png"
+   },
+   "pos": [
+    960,
+    485
+   ],
+   "base": "Button_SysVoice.b",
+   "pri": 120,
+   "action": "@@!SystemVoice",
+   "sp": "1,1",
+   "tab": "251",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Button[7]",
+   "frames": {
+    "0": "Sound_None01.png",
+    "1": "Sound_None02.png"
+   },
+   "pos": [
+    1130,
+    485
+   ],
+   "base": "Button_SysVoice.b",
+   "pri": 120,
+   "action": "@@!SystemVoice",
+   "sp": "1,1",
+   "tab": "252",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Image[0]",
+   "frames": {},
+   "pos": [
+    35,
+    50
+   ],
+   "base": "Sound_Frame.png",
+   "pri": 50,
+   "src": "layout_sound"
+  },
+  {
+   "name": "Scroll[0]",
+   "frames": {},
+   "pos": [
+    240,
+    160
+   ],
+   "pri": 100,
+   "action": "@@!MasterVolume",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Scroll[1]",
+   "frames": {},
+   "pos": [
+    240,
+    265
+   ],
+   "pri": 100,
+   "action": "@@!BGMVolume",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Scroll[2]",
+   "frames": {},
+   "pos": [
+    240,
+    340
+   ],
+   "pri": 100,
+   "action": "@@!SEVolume",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Scroll[3]",
+   "frames": {},
+   "pos": [
+    240,
+    415
+   ],
+   "pri": 100,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Scroll[4]",
+   "frames": {},
+   "pos": [
+    240,
+    490
+   ],
+   "pri": 100,
+   "action": "@@!SysSEVolume",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "Scroll[5]",
+   "frames": {},
+   "pos": [
+    240,
+    565
+   ],
+   "pri": 100,
+   "action": "@@!MovieVolume",
+   "vtn": "3",
+   "src": "layout_sound"
+  },
+  {
+   "name": "ButtonDown",
+   "frames": {
+    "0": "Down01.png",
+    "1": "Down02.png"
+   },
+   "pos": [
+    1200,
+    580
+   ],
+   "base": "Button_UpDown.b",
+   "pri": 200,
+   "action": "@@!VoiceScrollInc",
+   "arg": 1,
+   "src": "layout_voice"
+  },
+  {
+   "name": "ButtonUp",
+   "frames": {
+    "0": "Up01.png",
+    "1": "Up02.png"
+   },
+   "pos": [
+    1200,
+    170
+   ],
+   "base": "Button_UpDown.b",
+   "pri": 200,
+   "action": "@@!VoiceScrollInc",
+   "arg": -1,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[0]",
+   "frames": {},
+   "pos": [
+    90,
+    160
+   ],
+   "base": "Voice_ルナ01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[1]",
+   "frames": {},
+   "pos": [
+    360,
+    160
+   ],
+   "base": "Voice_湊01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[2]",
+   "frames": {},
+   "pos": [
+    630,
+    160
+   ],
+   "base": "Voice_ユルシュール01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[3]",
+   "frames": {},
+   "pos": [
+    900,
+    160
+   ],
+   "base": "Voice_瑞穂01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[4]",
+   "frames": {},
+   "pos": [
+    90,
+    270
+   ],
+   "base": "Voice_八千代01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[5]",
+   "frames": {},
+   "pos": [
+    360,
+    270
+   ],
+   "base": "Voice_七愛01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[6]",
+   "frames": {},
+   "pos": [
+    630,
+    270
+   ],
+   "base": "Voice_サーシャ01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[7]",
+   "frames": {},
+   "pos": [
+    900,
+    270
+   ],
+   "base": "Voice_北斗01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[8]",
+   "frames": {},
+   "pos": [
+    90,
+    379
+   ],
+   "base": "Voice_りそな01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[9]",
+   "frames": {},
+   "pos": [
+    360,
+    380
+   ],
+   "base": "Voice_衣遠01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[10]",
+   "frames": {},
+   "pos": [
+    630,
+    380
+   ],
+   "base": "Voice_スタンレー01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[11]",
+   "frames": {},
+   "pos": [
+    900,
+    380
+   ],
+   "base": "Voice_遊星01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[12]",
+   "frames": {},
+   "pos": [
+    90,
+    490
+   ],
+   "base": "Voice_紅葉01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[13]",
+   "frames": {},
+   "pos": [
+    360,
+    490
+   ],
+   "base": "Voice_壱与01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[14]",
+   "frames": {},
+   "pos": [
+    630,
+    490
+   ],
+   "base": "Voice_女性01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[15]",
+   "frames": {},
+   "pos": [
+    900,
+    490
+   ],
+   "base": "Voice_その他01.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "CImage[19]",
+   "frames": {},
+   "pos": [
+    900,
+    600
+   ],
+   "base": "Voice_CharaMute.png",
+   "pri": 100,
+   "src": "layout_voice"
+  },
+  {
+   "name": "Image[0]",
+   "frames": {},
+   "pos": [
+    35,
+    50
+   ],
+   "base": "Voice_Frame.png",
+   "pri": 50,
+   "src": "layout_voice"
+  },
+  {
+   "name": "MaskImage",
+   "frames": {},
+   "pos": [
+    0,
+    0
+   ],
+   "base": "VoiceMask.b",
+   "pri": 140,
+   "flags": [
+    "mi"
+   ],
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[0]",
+   "frames": {},
+   "pos": [
+    120,
+    240
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "100",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[1]",
+   "frames": {},
+   "pos": [
+    390,
+    240
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "110",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[2]",
+   "frames": {},
+   "pos": [
+    660,
+    240
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "120",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[3]",
+   "frames": {},
+   "pos": [
+    930,
+    240
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "130",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[4]",
+   "frames": {},
+   "pos": [
+    120,
+    350
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "200",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[5]",
+   "frames": {},
+   "pos": [
+    390,
+    350
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "210",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[6]",
+   "frames": {},
+   "pos": [
+    660,
+    350
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "220",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[7]",
+   "frames": {},
+   "pos": [
+    930,
+    350
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "230",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[8]",
+   "frames": {},
+   "pos": [
+    120,
+    460
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "300",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[9]",
+   "frames": {},
+   "pos": [
+    390,
+    460
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "310",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[10]",
+   "frames": {},
+   "pos": [
+    660,
+    460
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "320",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[11]",
+   "frames": {},
+   "pos": [
+    930,
+    460
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "320",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[12]",
+   "frames": {},
+   "pos": [
+    120,
+    570
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "400",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[13]",
+   "frames": {},
+   "pos": [
+    390,
+    570
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "410",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[14]",
+   "frames": {},
+   "pos": [
+    660,
+    570
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "400",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[15]",
+   "frames": {},
+   "pos": [
+    930,
+    570
+   ],
+   "base": "Button_VoiceMute.b",
+   "pri": 120,
+   "action": "@@!VoiceMute",
+   "sp": "1,1",
+   "tab": "410",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[19]",
+   "frames": {
+    "0": "Sound_MiniOn01.png",
+    "1": "Sound_MiniOn02.png"
+   },
+   "pos": [
+    1050,
+    670
+   ],
+   "base": "Button_Mini.b",
+   "pri": 120,
+   "action": "@@!VoiceAllMute",
+   "arg": 1,
+   "sp": "1,1",
+   "tab": "420",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "MButton[20]",
+   "frames": {
+    "0": "Sound_MiniOff01.png",
+    "1": "Sound_MiniOff02.png"
+   },
+   "pos": [
+    1120,
+    670
+   ],
+   "base": "Button_Mini.b",
+   "pri": 120,
+   "action": "@@!VoiceAllMute",
+   "arg": 0,
+   "sp": "1,1",
+   "tab": "421",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "ScrollBar",
+   "frames": {},
+   "pos": [
+    1190,
+    190
+   ],
+   "base": "VScroll_Btn.b",
+   "extra": [
+    "VScroll_Bar.b",
+    "1"
+   ],
+   "pri": 200,
+   "action": "@@!VoiceScroll",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[0]",
+   "frames": {},
+   "pos": [
+    150,
+    240
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "101",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[1]",
+   "frames": {},
+   "pos": [
+    420,
+    240
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "111",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[2]",
+   "frames": {},
+   "pos": [
+    690,
+    240
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "121",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[3]",
+   "frames": {},
+   "pos": [
+    960,
+    240
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "131",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[4]",
+   "frames": {},
+   "pos": [
+    150,
+    350
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "201",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[5]",
+   "frames": {},
+   "pos": [
+    420,
+    350
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "211",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[6]",
+   "frames": {},
+   "pos": [
+    690,
+    350
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "221",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[7]",
+   "frames": {},
+   "pos": [
+    960,
+    350
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "231",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[8]",
+   "frames": {},
+   "pos": [
+    150,
+    460
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "301",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[9]",
+   "frames": {},
+   "pos": [
+    420,
+    460
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "311",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[10]",
+   "frames": {},
+   "pos": [
+    690,
+    460
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "321",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[11]",
+   "frames": {},
+   "pos": [
+    960,
+    460
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "321",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[12]",
+   "frames": {},
+   "pos": [
+    150,
+    570
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "401",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[13]",
+   "frames": {},
+   "pos": [
+    420,
+    570
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "411",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[14]",
+   "frames": {},
+   "pos": [
+    690,
+    570
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "401",
+   "src": "layout_voice"
+  },
+  {
+   "name": "TButton[15]",
+   "frames": {},
+   "pos": [
+    960,
+    570
+   ],
+   "base": "Button_VoiceTest.b",
+   "pri": 120,
+   "action": "@@!VoiceTest",
+   "sp": "1,1",
+   "tab": "411",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[0]",
+   "frames": {},
+   "pos": [
+    190,
+    240
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[1]",
+   "frames": {},
+   "pos": [
+    460,
+    240
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[2]",
+   "frames": {},
+   "pos": [
+    730,
+    240
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[3]",
+   "frames": {},
+   "pos": [
+    1000,
+    240
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[4]",
+   "frames": {},
+   "pos": [
+    190,
+    350
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[5]",
+   "frames": {},
+   "pos": [
+    460,
+    350
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[6]",
+   "frames": {},
+   "pos": [
+    730,
+    350
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[7]",
+   "frames": {},
+   "pos": [
+    1000,
+    350
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[8]",
+   "frames": {},
+   "pos": [
+    190,
+    460
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[9]",
+   "frames": {},
+   "pos": [
+    460,
+    460
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[10]",
+   "frames": {},
+   "pos": [
+    730,
+    460
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[11]",
+   "frames": {},
+   "pos": [
+    1000,
+    460
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[12]",
+   "frames": {},
+   "pos": [
+    190,
+    570
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[13]",
+   "frames": {},
+   "pos": [
+    460,
+    570
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[14]",
+   "frames": {},
+   "pos": [
+    730,
+    570
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "VScroll[15]",
+   "frames": {},
+   "pos": [
+    1000,
+    570
+   ],
+   "base": "HScroll_VoiceBtn.b",
+   "extra": [
+    "HScroll_VoiceBar.b",
+    "0"
+   ],
+   "pri": 120,
+   "action": "@@!VoiceVolume",
+   "vtn": "3",
+   "src": "layout_voice"
+  },
+  {
+   "name": "Button[0]",
+   "frames": {
+    "0": "Term_Prev01.png",
+    "1": "Term_Prev02.png"
+   },
+   "pos": [
+    800,
+    600
+   ],
+   "base": "Button_TermButton.b",
+   "pri": 100,
+   "action": "@@!TermPagePrev",
+   "sp": "1,1",
+   "tab": "101",
+   "vtn": "3",
+   "src": "layout_term"
+  },
+  {
+   "name": "Button[1]",
+   "frames": {
+    "0": "Term_Next01.png",
+    "1": "Term_Next02.png"
+   },
+   "pos": [
+    950,
+    600
+   ],
+   "base": "Button_TermButton.b",
+   "pri": 100,
+   "action": "@@!TermPageNext",
+   "sp": "1,1",
+   "tab": "102",
+   "vtn": "3",
+   "src": "layout_term"
+  },
+  {
+   "name": "Image[0]",
+   "frames": {},
+   "pos": [
+    35,
+    50
+   ],
+   "base": "Term_Frame.png",
+   "pri": 50,
+   "src": "layout_term"
+  },
+  {
+   "name": "Image[1]",
+   "frames": {},
+   "pos": [
+    230,
+    580
+   ],
+   "base": "Term_Asahi.b",
+   "pri": 120,
+   "src": "layout_term"
+  },
+  {
+   "name": "Image[2]",
+   "frames": {},
+   "pos": [
+    540,
+    150
+   ],
+   "base": "Term_Board.png",
+   "pri": 100,
+   "src": "layout_term"
+  },
+  {
+   "name": "Image[3]",
+   "frames": {},
+   "pos": [
+    890,
+    370
+   ],
+   "base": "Term_Image.b",
+   "pri": 120,
+   "src": "layout_term"
+  },
+  {
+   "name": "Message[0]",
+   "frames": {},
+   "pos": [
+    590,
+    190
+   ],
+   "base": "",
+   "textsize": [
+    0,
+    0,
+    200,
+    50
+   ],
+   "text": "[f,7][s,24,24][c,$FFFFFFFF]0/0",
+   "pri": 100,
+   "src": "layout_term"
+  }
+ ],
+ "album": [
+  {
+   "name": "DownButton",
+   "frames": {
+    "0": "Down01.png",
+    "1": "Down02.png"
+   },
+   "pos": [
+    1240,
+    620
+   ],
+   "base": "Button_UpDown.b",
+   "pri": 100,
+   "vtn": "3",
+   "action": "@@!Wheel",
+   "arg": 300,
+   "src": "layout"
+  },
+  {
+   "name": "MaskImage",
+   "frames": {},
+   "pos": [
+    0,
+    0
+   ],
+   "base": "Mask.b",
+   "pri": 90,
+   "flags": [
+    "mi"
+   ],
+   "src": "layout"
+  },
+  {
+   "name": "PageText",
+   "frames": {},
+   "pos": [
+    10,
+    770
+   ],
+   "base": "",
+   "textsize": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "text": "[f,7][s,20,20][c,$FFb22e48]0/0",
+   "pri": 100,
+   "src": "layout"
+  },
+  {
+   "name": "ScrollBar",
+   "frames": {},
+   "pos": [
+    1230,
+    180
+   ],
+   "base": "VScroll_Btn.b",
+   "extra": [
+    "VScroll_Bar.b",
+    "1"
+   ],
+   "pri": 100,
+   "action": "@@!Scroll",
+   "vtn": "3",
+   "src": "layout"
+  },
+  {
+   "name": "TempButton",
+   "frames": {},
+   "pos": [
+    500,
+    202
+   ],
+   "base": "Button_Album.b",
+   "pri": 60,
+   "src": "layout"
+  },
+  {
+   "name": "TotalResultText",
+   "frames": {},
+   "pos": [
+    10,
+    740
+   ],
+   "base": "",
+   "textsize": [
+    0,
+    0,
+    400,
+    50
+   ],
+   "text": "[f,6][c,$FFFFFFFF][s,16,16]Collection Progress 100%",
+   "pri": 100,
+   "src": "layout"
+  },
+  {
+   "name": "UpButton",
+   "frames": {},
+   "pos": [
+    1240,
+    160
+   ],
+   "base": "Button_UpDown.b",
+   "pri": 100,
+   "vtn": "3",
+   "action": "@@!Wheel",
+   "arg": -300,
+   "src": "layout"
+  }
+ ],
+ "memory": [
+  {
+   "name": "DownButton",
+   "frames": {
+    "0": "Down01.png",
+    "1": "Down02.png"
+   },
+   "pos": [
+    1240,
+    620
+   ],
+   "base": "Button_UpDown.b",
+   "pri": 100,
+   "vtn": "3",
+   "action": "@@!Wheel",
+   "arg": 300,
+   "src": "layout"
+  },
+  {
+   "name": "MaskImage",
+   "frames": {},
+   "pos": [
+    0,
+    0
+   ],
+   "base": "Mask.b",
+   "pri": 90,
+   "flags": [
+    "mi"
+   ],
+   "src": "layout"
+  },
+  {
+   "name": "PageText",
+   "frames": {},
+   "pos": [
+    10,
+    770
+   ],
+   "base": "",
+   "textsize": [
+    0,
+    0,
+    100,
+    50
+   ],
+   "text": "[f,7][s,20,20][c,$FFb22e48]0/0",
+   "pri": 100,
+   "src": "layout"
+  },
+  {
+   "name": "ScrollBar",
+   "frames": {},
+   "pos": [
+    1230,
+    180
+   ],
+   "base": "VScroll_Btn.b",
+   "extra": [
+    "VScroll_Bar.b",
+    "1"
+   ],
+   "pri": 100,
+   "action": "@@!Scroll",
+   "vtn": "3",
+   "src": "layout"
+  },
+  {
+   "name": "TempButton",
+   "frames": {},
+   "pos": [
+    610,
+    200
+   ],
+   "base": "Button_Memory.b",
+   "pri": 60,
+   "src": "layout"
+  },
+  {
+   "name": "TotalResultText",
+   "frames": {},
+   "pos": [
+    10,
+    740
+   ],
+   "base": "",
+   "textsize": [
+    0,
+    0,
+    400,
+    50
+   ],
+   "text": "[f,6][c,$FFFFFFFF][s,16,16]Collection Progress 100%",
+   "pri": 100,
+   "src": "layout"
+  },
+  {
+   "name": "UpButton",
+   "frames": {},
+   "pos": [
+    1240,
+    160
+   ],
+   "base": "Button_UpDown.b",
+   "pri": 100,
+   "vtn": "3",
+   "action": "@@!Wheel",
+   "arg": -300,
+   "src": "layout"
+  }
+ ]
+}

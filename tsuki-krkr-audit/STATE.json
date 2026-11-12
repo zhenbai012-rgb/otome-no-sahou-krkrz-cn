@@ -98,7 +98,8 @@
   "validate_tags.py",
   "check_jumps.py",
   "stage_run.py",
-  "smoke_test.py"
+  "smoke_test.py",
+  "parse_ui_layout.py"
  ],
  "path_notes": {
   "source_game": "D:\\Game\\近月少女的礼仪\\近月少女的礼仪\\",
