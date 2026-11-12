@@ -1572,10 +1572,32 @@ def _plate(w, h, sel, ss=3):
     return im.resize((w, h), Image.LANCZOS)
 
 
+_BAND_PATCH = None
+
+
+def _band_patch():
+    """从原版 basic_frame.png 里取一块干净的紫色底板纹理（自带纸纹与金线）。
+
+    用户指出「紫色背景不是纯色块」——确实，原版是带纸纹的紫底 + 米色分隔条。
+    这里直接裁原图的一块无字区域来平铺，不再用自调渐变色。
+    """
+    global _BAND_PATCH
+    if _BAND_PATCH is None:
+        fr = load_abmp(CFGSRC / "basic_frame.png")
+        # frame 3 的 x 280..520 是整条横带里没有文字的一段
+        _BAND_PATCH = fr[3].crop((280, 2, 520, 30)).convert("RGBA")
+    return _BAND_PATCH
+
+
 def _band(w, h, ss=3):
     from PIL import ImageDraw
     W, H = w * ss, h * ss
-    body = _vgrad((W, H), C_BAND_T, C_BAND_B)
+    patch = _band_patch().resize((240 * ss // 2, (30 - 2) * ss // 2), Image.LANCZOS)
+    body = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    px, py = patch.width, patch.height
+    for ty in range(0, H, py):
+        for tx in range(0, W, px):
+            body.alpha_composite(patch, (tx, ty))
     mask = Image.new("L", (W, H), 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, W - 1, H - 1], radius=8 * ss, fill=255)
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
