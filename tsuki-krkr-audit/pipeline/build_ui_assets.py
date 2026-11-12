@@ -1487,6 +1487,25 @@ CFG_BAND_L = [(30, 145, 655, 192), (30, 215, 655, 262), (30, 285, 655, 377),
 CFG_BAND_R = [(665, 145, 1275, 192), (665, 218, 1275, 264), (665, 267, 1275, 313),
               (665, 345, 1275, 392), (665, 395, 1275, 442), (665, 445, 1275, 492)]
 
+# 文字页 / 音量页（layout_text.s / layout_sound.s 的滑块坐标）
+# 每项：(行中心 y, 标签, 滑块 x, 滑块 y, 最小值, 最大值)
+CFG_TEXT_ROWS = [(313, "文字速度", 270, 305, 1, 20),
+                 (438, "自动播放速度", 270, 430, 0, 100),
+                 (568, "窗口透明度", 890, 560, 0, 255)]
+CFG_TEXT_BAND = [(30, 285, 640, 345), (30, 410, 640, 470), (660, 540, 1270, 600)]
+
+CFG_SOUND_ROWS = [(168, "主音量", 240, 160, 0, 100),
+                  (273, "BGM音量", 240, 265, 0, 100),
+                  (348, "效果音量", 240, 340, 0, 100),
+                  (423, "语音音量", 240, 415, 0, 100),
+                  (498, "系统音量", 240, 490, 0, 100),
+                  (573, "动画音量", 240, 565, 0, 100)]
+CFG_SOUND_BAND = [(30, 140, 640, 200), (30, 245, 640, 305), (30, 320, 640, 380),
+                  (30, 395, 640, 455), (30, 470, 640, 530), (30, 545, 640, 605)]
+
+CFG_TRACK_W = 299    # hscroll_bar.b 的轨道宽度
+CFG_TRACK_H = 17
+
 # 配色（从截图采样：板体紫、描边金、标签米白）
 C_BAND_T  = (128, 104, 130)
 C_BAND_B  = (104, 84, 110)
@@ -1615,6 +1634,51 @@ def build_config_assets():
             dd.text((68, 13), txt, font=f_btn,
                     fill=(C_TXT_S if on else C_TXT_N) + (255,), anchor="mm")
             out(_strip3(pl, pl), "cfg_btn_%02d%s.png" % (i, "_on" if on else ""))
+    # ---------------- 文字页 / 音量页：底板 + 中文标签 + 轨道 ----------------
+    f_lab2 = _cfg_font(20)
+    f_sys2 = _cfg_font(15)
+
+    def page_panel(rows, bands):
+        img = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
+        for (x0, y0, x1, y1) in bands:
+            img.alpha_composite(_band(x1 - x0, y1 - y0), (x0, y0))
+        dd = ImageDraw.Draw(img)
+        for (ry, txt, sx, sy, _mn, _mx) in rows:
+            lx = 52
+            for (bx0, by0, _bx1, by1) in bands:
+                if by0 <= ry <= by1:
+                    lx = bx0 + 22
+                    break
+            dd.text((lx, ry), txt, font=f_lab2, fill=C_LABEL + (255,), anchor="lm")
+        for i, txt in enumerate(CFG_SYS_TEXT):
+            pl = _plate(132, 31, False)
+            x = (430, 580, 730, 880)[i]
+            img.alpha_composite(pl, (x, 670))
+            dd.text((x + 66, 685), txt, font=f_sys2, fill=C_TXT_N + (255,), anchor="mm")
+        return img
+
+    out(page_panel(CFG_TEXT_ROWS, CFG_TEXT_BAND), "cfg_panel_text.png")
+    out(page_panel(CFG_SOUND_ROWS, CFG_SOUND_BAND), "cfg_panel_sound.png")
+
+    track = Image.new("RGBA", (CFG_TRACK_W, CFG_TRACK_H), (0, 0, 0, 0))
+    ImageDraw.Draw(track).rounded_rectangle(
+        [0, 0, CFG_TRACK_W - 1, CFG_TRACK_H - 1], radius=7,
+        fill=(64, 46, 70, 255), outline=C_BAND_LN + (255,), width=1)
+    out(_strip3(track, track.copy()), "cfg_track.png")
+
+    # 21 档预渲染轨道：进度条与滑块头直接画在图里。
+    # 为什么不在运行时画：普通 Layer 会挡住下面按钮的点击，
+    # 而 alpha=1 的透明命中层在 htMask 下又判不出命中。把状态烘进按钮图最稳。
+    knob_im = _plate(22, CFG_TRACK_H, True)
+    for k in range(21):
+        t2 = track.copy()
+        dd2 = ImageDraw.Draw(t2)
+        fw = int((CFG_TRACK_W - 6) * k / 20.0)
+        if fw > 2:
+            dd2.rectangle([2, 2, 2 + fw, CFG_TRACK_H - 3], fill=(224, 186, 104, 255))
+        t2.alpha_composite(knob_im, (max(0, min(CFG_TRACK_W - 22, fw - 8)), 0))
+        out(_strip3(t2, t2.copy()), "cfg_trk_%02d.png" % k)
+
     hit = Image.new("RGBA", (132, 31), (255, 255, 255, 1))
     out(_strip3(hit, hit.copy()), "cfg_hit.png")
     return made
@@ -1633,16 +1697,33 @@ def build_config_ks():
     kv = []
     for k in ("Screen", "Quality", "EffectSpeed", "SysEffectSpeed", "SceneSkipMenu",
               "SkipMode", "AutoSaveScene", "SelectedColor", "KeepSkip",
-              "CursorAutoMove", "CursorHideTime", "InterfaceHide"):
+              "CursorAutoMove", "CursorHideTime", "InterfaceHide",
+              "TextSpeed", "WindowAlpha",
+              "MasterVolume", "BGMVolume", "SEVolume", "VoiceVolume",
+              "SysSEVolume", "MovieVolume"):
         v = d.get(k, "0")
         try:
             v = int(v)
         except ValueError:
             v = 0
         kv.append('\t"%s" => %d' % (k, v))
+    # 自动播放速度在 default.txt 里叫 AutoTextWait，界面上的动作名是 AutoSpeed
+    kv.append('\t"AutoSpeed" => %d' % int(d.get("AutoTextWait", "40") or 40))
     vals = ",\n".join(kv)
 
-    tpl = CFG_TJS.replace("@@TABLE@@", table).replace("@@VALS@@", vals)
+    sl = []
+    for page, rows in ((1, CFG_TEXT_ROWS), (2, CFG_SOUND_ROWS)):
+        for (ry, txt, sx, sy, mn, mx) in rows:
+            act = {1: ("TextSpeed", "AutoSpeed", "WindowAlpha"),
+                   2: ("MasterVolume", "BGMVolume", "SEVolume",
+                       "VoiceVolume", "SysSEVolume", "MovieVolume")}[page][len(sl) % 3 if page == 1 else (len(sl) - 3)]
+            sl.append('\t%%[ page: %d, act: "%s", x: %d, y: %d, w: %d, min: %d, max: %d ]'
+                      % (page, act, sx, sy, CFG_TRACK_W, mn, mx))
+    sliders = ",\n".join(sl)
+
+    tpl = (CFG_TJS.replace("@@TABLE@@", table)
+                  .replace("@@VALS@@", vals)
+                  .replace("@@SLIDERS@@", sliders))
     p = SYS / "config.ks"
     SYS.mkdir(parents=True, exist_ok=True)
     p.write_text(tpl, encoding="utf-8")
@@ -1679,6 +1760,9 @@ global.CFG.built  = false;
 global.CFG.layers = [];
 global.CFG.tabs   = [];
 global.CFG.btns   = [];
+global.CFG.sliders = [];
+global.CFG.panels  = [];
+global.CFG.dragAct = "";
 
 global.CFG.vals = %[
 @@VALS@@
@@ -1687,6 +1771,19 @@ global.CFG.vals = %[
 global.CFG.TABLE = [
 @@TABLE@@
 ];
+
+// 滑块：page 1=文字页 2=音量页；(x,y) 是轨道左上角，w 是轨道宽
+global.CFG.SLIDERS = [
+@@SLIDERS@@
+];
+
+// iscript 上下文里没有 Math（实测 gpd "Math" 直接抛异常）。
+// 只做整数除法：先取余再除，结果一定是整数，不会留 15.0000000002 这种尾巴。
+global.CFG.div = function(a, b)
+{
+	if(b == 0) return 0;
+	return (a - (a % b)) / b;
+};
 
 global.CFG.dbg = function(msg)
 {
@@ -1697,6 +1794,36 @@ global.CFG.se = function(name)
 {
 	try { global.kag.se[5].play(%[storage: name]); } catch(e) { }
 };
+
+class CFGSlider extends ButtonLayer
+{
+	var act;
+
+	function CFGSlider(win, par, a)
+	{
+		super.ButtonLayer(win, par);
+		act = a;
+	}
+
+	function onMouseDown(x, y, button, shift)
+	{
+		if(button == global.mbLeft)
+		{
+			global.CFG.dragAct = act;
+			global.CFG.setFromX(act, x);
+		}
+	}
+
+	function onMouseMove(x, y, button, shift)
+	{
+		if(global.CFG.dragAct == act) global.CFG.setFromX(act, x);
+	}
+
+	function onMouseUp(x, y, button, shift)
+	{
+		global.CFG.dragAct = "";
+	}
+}
 
 class CFGButton extends ButtonLayer
 {
@@ -1759,7 +1886,7 @@ global.CFG.build = function()
 {
 	if(global.CFG.built) return true;
 
-	var i, t, a, b;
+	var i, t, a, b, pnl;
 
 	// 压暗层：原版配置页是「当前画面透出来再压暗」，不是不透明底图
 	global.CFG.back = global.CFG.newLayer(0);
@@ -1767,11 +1894,16 @@ global.CFG.build = function()
 	global.CFG.fit(global.CFG.back);
 	global.CFG.back.setPos(0, 0);
 
-	// 面板层：底板矩形 + 中文标签 + 4 个系统键，全部烘在一张图上
-	global.CFG.lab = global.CFG.newLayer(10);
-	global.CFG.lab.loadImages("cfg_panel.png");
-	global.CFG.fit(global.CFG.lab);
-	global.CFG.lab.setPos(0, 0);
+	// 三张页面底板：基本页 / 文字页 / 音量页（底板+中文标签+系统键都烘在里面）
+	var pns = ["cfg_panel.png", "cfg_panel_text.png", "cfg_panel_sound.png"];
+	for(i = 0; i < pns.count; ++i)
+	{
+		pnl = global.CFG.newLayer(10 + i);
+		pnl.loadImages(pns[i]);
+		global.CFG.fit(pnl);
+		pnl.setPos(0, 0);
+		global.CFG.panels.push(pnl);
+	}
 
 	// 页签：普通态 / 点亮态各一层，靠 visible 切，避免每次 refresh 重新读盘
 	for(i = 0; i < 5; ++i)
@@ -1809,6 +1941,27 @@ global.CFG.build = function()
 		b.setPos(t.x, t.y);
 
 		global.CFG.btns.push(%[ n: a, on: b, act: t.act, val: t.val ]);
+	}
+
+	// 滑块：填充 / 滑块头 / 数值 / 命中层（命中层最上，避免被自己的视觉层挡住点击）
+	for(i = 0; i < global.CFG.SLIDERS.count; ++i)
+	{
+		t = global.CFG.SLIDERS[i];
+
+		var tx2 = global.CFG.newLayer(880 + i);
+		tx2.setSize(64, 22);
+		tx2.face = global.dfAlpha;
+		tx2.font.face = "SimHei";
+
+		var h = new global.CFGSlider(global.kag, global.kag.fore.base, t.act);
+		h.absolute = global.CFG.Z + 840 + i;
+		h.visible = false;
+		// 轨道图本身就是按钮（不透明图才能被 htMask 命中；alpha=1 的透明层判不出）
+		h.loadImages("cfg_track.png");
+		h.setPos(t.x, t.y);
+		global.CFG.layers.push(h);
+
+		global.CFG.sliders.push(%[ act: t.act, page: t.page, txt: tx2, hit: h ]);
 	}
 
 	global.CFG.msg = global.CFG.newLayer(600);
@@ -1849,14 +2002,77 @@ global.CFG.refresh = function()
 		it.on.visible = sel;
 	}
 
-	global.CFG.msg.visible = (cur != 0);
-	if(cur != 0)
+	for(i = 0; i < global.CFG.panels.count; ++i)
+		global.CFG.panels[i].visible = (i == cur);
+
+	for(i = 0; i < global.CFG.sliders.count; ++i)
+	{
+		var sl = global.CFG.sliders[i];
+		var on = (sl.page == cur);
+		sl.txt.visible = on;
+		sl.hit.visible = on;
+		if(on) global.CFG.syncSlider(sl.act);
+	}
+
+	global.CFG.msg.visible = (cur >= 3);
+	if(cur >= 3)
 	{
 		global.CFG.msg.face = global.dfAlpha;
 		global.CFG.msg.colorRect(0, 0, 560, 40, 0xC0000000);
 		global.CFG.msg.drawText(16, 10, "「" + global.CFG.PAGES[cur] + "」页尚未移植",
 		                        0xffffffff, 255);
 	}
+};
+
+global.CFG.sliderOf = function(act)
+{
+	var i;
+	for(i = 0; i < global.CFG.SLIDERS.count; ++i)
+		if(global.CFG.SLIDERS[i].act == act) return global.CFG.SLIDERS[i];
+	return null;
+};
+
+global.CFG.setFromX = function(act, lx)
+{
+	var it = global.CFG.sliderOf(act);
+	if(it === null) return;
+	var rx = lx;
+	if(rx < 0) rx = 0;
+	if(rx > it.w) rx = it.w;
+	var span = it.max - it.min;
+	global.CFG.vals[act] = it.min + global.CFG.div(rx * span, it.w);
+	global.CFG.syncSlider(act);
+};
+
+global.CFG.syncSlider = function(act)
+{
+	var it = global.CFG.sliderOf(act);
+	if(it === null) return;
+
+	var v = global.CFG.vals[act];
+	if(v === void) v = it.min;
+	if(v < it.min) v = it.min;
+	if(v > it.max) v = it.max;
+
+	var i, sl;
+	for(i = 0; i < global.CFG.sliders.count; ++i)
+		if(global.CFG.sliders[i].act == act) { sl = global.CFG.sliders[i]; break; }
+	if(sl === void) return;
+
+	// 进度条/滑块头都烘在 21 档预渲染图里，这里只按档位换图
+	var span2 = (it.max == it.min) ? 1 : (it.max - it.min);
+	var step = global.CFG.div((v - it.min) * 20, span2);
+	if(step < 0) step = 0;
+	if(step > 20) step = 20;
+	sl.hit.loadImages("cfg_trk_" + (step < 10 ? "0" : "") + step + ".png");
+
+	// 数值：清空后重写（Layer 没有清屏接口，用同色填充覆盖）
+	sl.txt.face = global.dfAlpha;
+	sl.txt.fillRect(0, 0, 64, 22, 0, 0);
+	sl.txt.face = global.dfAlpha;
+	sl.txt.font.height = 17;
+	sl.txt.drawText(0, 0, "" + v, 0xfff2e4c8, 255);
+	sl.txt.setPos(it.x + it.w + 14, it.y - 3);
 };
 
 global.CFG.onButton = function(act, val)
