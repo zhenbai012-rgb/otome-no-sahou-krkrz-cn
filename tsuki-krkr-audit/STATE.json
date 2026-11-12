@@ -141,16 +141,21 @@
   "per_page": 10,
   "total": 100,
   "z": 2100000,
-  "assets": "36 张 runtime/run/data/image/sl_*.png",
+  "assets": "38 张 runtime/run/data/image/sl_*.png（含 sl_shotcut 与 sl_btn_dialog）",
   "script": "runtime/run/data/system/saveload.ks（522 行，由 build_ui_assets.py 的 SL_TJS 生成）",
   "generator": "pipeline/build_ui_assets.py -> build_saveload_assets() / build_saveload_ks()",
   "last_success": "2026-11-12T18:32:00+08:00 data0.kdt 59808B + sl0.bmp 160x90",
   "thumb_path_note": "缩略图落在 data/savedata/sl0.bmp（saveLayerImage 相对 data 路径解析），refresh 用同一相对路径读取，自洽；data0.kdt 在 run/savedata/，两处不同目录",
-  "self_drawn": "sl_btn_cancel.png（解包树无 Sys_Cancel01/02.png，用 Button_Sys.b 底座自绘 Cancel）",
+  "self_drawn": "无。自绘的 Cancel 已删除，改回原版底座「戻る」",
   "todos": [
-   "Copy / Delete / Dialog 动作未接（图已生成）",
-   "PageQuick / PageAuto（原版第 11、12 页）未做",
-   "Save_Shotcut.png 高亮条全树未找到"
+   "Copy / Delete 的动作未接（视觉与坐标已按原版还原）",
+   "槽位第 4 行「台词预览」留空：KAG3 无取当前消息文本的公开接口",
+   "旧存档（本次改动前存的）没有路线段，前两行为空，属预期"
+  ],
+  "one_to_one": "2026-11-12 18:50 按 layout_save.s 逐项校正：空位放游戏 LOGO 不写字、槽位 4 行（路线/场景/日期/预览，无 No.N）、日期 2026.11/12 18:32、F1..F5 提示、底部 5 键、Cancel 用原版底座「戻る」、标题 (0,20)、槽位悬停切第 2 帧",
+  "gotchas": [
+   "saveBookMark() 不会自己刷新 pcflags：必须先 storeFlags()，否则 bookMarkNames 永远为空、槽位只剩日期",
+   "TJS2 没有全局 String()；抛出的异常即使被 try/catch 兜住也会打进控制台并计为异常"
   ]
  },
  "chSpeed": {

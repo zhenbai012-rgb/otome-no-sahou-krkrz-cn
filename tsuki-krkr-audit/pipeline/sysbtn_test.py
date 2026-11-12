@@ -32,6 +32,36 @@ ERROR_KEYS = ("exception", "エラーが発生", "Not a PNG", "不能打开文�
               "未找到", "は存在しません")
 
 
+def ensure_foreground(hwnd, tries=10):
+    """把窗口真正拿到前台，并**验证**。
+
+    Windows 有个经典行为：点在非前台窗口上的第一下只会把它激活，这一下
+    会被系统吞掉，窗口收不到 WM_LBUTTONDOWN。SetForegroundWindow 也可能
+    静默失败（调用方不是前台进程时）。不验证的话，第一次点击会凭空消失，
+    表现为「点了按钮但没反应、日志里一行都没有」——15:49 那次「存档面板
+    不弹出」就是这么误判成回归的。
+    """
+    u = ctypes.windll.user32
+    u.AllowSetForegroundWindow(-1)          # ASFW_ANY
+    for i in range(tries):
+        if u.GetForegroundWindow() == hwnd:
+            return True
+        if i == 0:
+            u.SwitchToThisWindow(hwnd, True)
+        elif i == 3:
+            # 经典解锁：按一下 ALT，系统会认为刚发生过用户输入，
+            # 之后 SetForegroundWindow 不再被前台锁拦截
+            u.keybd_event(0x12, 0, 0, 0)
+            u.keybd_event(0x12, 0, 2, 0)
+        elif i == 6:
+            u.ShowWindow(hwnd, 6)           # SW_MINIMIZE
+            time.sleep(0.15)
+            u.ShowWindow(hwnd, 9)           # SW_RESTORE
+        u.SetForegroundWindow(hwnd)
+        time.sleep(0.15)
+    return u.GetForegroundWindow() == hwnd
+
+
 def click_canvas(hwnd, cx, cy):
     """用真实鼠标事件点客户区坐标。
 
@@ -44,7 +74,9 @@ def click_canvas(hwnd, cx, cy):
     x = int(round(cx * cw / 1280.0))
     y = int(round(cy * ch / 720.0))
     u = ctypes.windll.user32
-    u.SetForegroundWindow(hwnd)
+    fg = ensure_foreground(hwnd)
+    if not fg:
+        print("  [warn] 窗口未拿到前台，这一下点击可能被系统吞掉")
     time.sleep(0.25)
     pt = w.POINT(x, y)
     u.ClientToScreen(hwnd, ctypes.byref(pt))
@@ -84,6 +116,7 @@ def main():
         print("窗口未出现")
         return 2
     r, _ = run_game.fit_window(hwnd)
+    ensure_foreground(hwnd)
     time.sleep(2.2)
     print("客户区 %dx%d" % (r.right - r.left, r.bottom - r.top))
 

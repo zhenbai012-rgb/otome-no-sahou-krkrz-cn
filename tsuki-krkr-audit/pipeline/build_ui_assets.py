@@ -583,33 +583,6 @@ def opaque_panel(im):
     return im
 
 
-def _cancel_button(base_n, base_l):
-    """Cancel 按钮：解包里没有 Sys_Cancel01/02.png，用同一底座自绘文字。
-
-    这是本项目唯一自绘的美术，仅因为原文件确实缺失（全树 find 过）。
-    样式尽量贴近原按钮：银粉描边字 + 同尺寸 132x31 底座。
-    """
-    from PIL import ImageDraw, ImageFilter, ImageFont
-
-    out = []
-    for bgi in (base_n, base_l):
-        im = bgi.copy()
-        d = ImageDraw.Draw(im)
-        try:
-            fnt = ImageFont.truetype("georgia.ttf", 17)
-        except OSError:
-            fnt = ImageFont.load_default()
-        # 先画一层发光，再叠实心字，模仿原按钮的柔光边
-        glow = Image.new("RGBA", im.size, (0, 0, 0, 0))
-        ImageDraw.Draw(glow).text((im.width // 2, im.height // 2 - 1), "Cancel",
-                                  font=fnt, fill=(255, 130, 190, 200), anchor="mm")
-        im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(1.8)))
-        d.text((im.width // 2, im.height // 2 - 1), "Cancel", font=fnt,
-               fill=(255, 236, 246, 255), anchor="mm")
-        out.append(im)
-    return out
-
-
 def build_saveload_assets():
     import fix_dpng
 
@@ -682,8 +655,19 @@ def build_saveload_assets():
     for name in ("load", "save", "copy", "delete"):
         put(_strip3(sys_btn(name, 1), sys_btn(name, 2)), "sl_btn_%s.png" % name)
 
-    cn, cl = _cancel_button(bsys[0], bsys[1])
-    put(_strip3(cn, cl), "sl_btn_cancel.png")
+    # 確認メッセージ：解包里同样没有 Sys_Dialog01/02.png，
+    # 原版会回落到 button_dialog.b 的底座（166x27，字烘在底图上）。
+    bdlg = load_abmp(SLSRC / "button_dialog.b")
+    put(_strip3(bdlg[0], bdlg[1]), "sl_btn_dialog.png")
+
+    # Cancel：data7 / data11 两套 saveload 目录全树搜过，都没有 Sys_Cancel01/02.png。
+    # 原版 layout_save.s 里写的是 \li,0,"Sys_Cancel01.png"，文件不存在时按钮回落到
+    # 底座 Button_Sys.b —— 而那个底座上烘死的是「戻る」（它同时是 QSave 页的返回键）。
+    # 一比一复刻以原版实际显示为准，不再自绘「Cancel」。
+    put(_strip3(bsys[0], bsys[1]), "sl_btn_cancel.png")
+
+    # F1..F5 快捷键提示：layout_save.s 的 ShortCutImage，\p,160,100，23x506 竖排
+    put(Image.open(SLSRC / "save_shotcut.png").convert("RGBA"), "sl_shotcut.png")
 
     # 标题：「Save」「Load」（cation.b 前两帧，实测 76x35 / 85x37）
     cap = load_abmp(SLSRC / "cation.b")
@@ -735,7 +719,20 @@ global.SL.TEXT_Y      = 10;
 global.SL.TEXT_W      = 238;
 global.SL.SEBUF       = 5;
 
+// 以下坐标全部抄自 layout_save.s 的 \p,x,y,pri，不要按截图微调
+global.SL.CAP_X       = 0;      // Caption      \p,0,20,500
+global.SL.CAP_Y       = 20;
+global.SL.SHOT_X      = 160;    // ShortCutImage \p,160,100,100（F1..F5 竖排）
+global.SL.SHOT_Y      = 100;
+global.SL.COPY_X      = 280;    // SysButton[2] Copy    \p,280,690
+global.SL.DEL_X       = 430;    // SysButton[3] Delete  \p,430,690
+global.SL.DLG_X       = 600;    // SysButton[4] Dialog  \p,600,690
+global.SL.CHANGE_X    = 870;    // SysButton[1] Change  \p,870,690
+global.SL.CANCEL_X    = 1020;   // SysButton[0] Cancel  \p,1020,690
+global.SL.LINE_H      = 25;     // 槽位四行间距：美术里 Title 顶 17 / Date 顶 67，差 50 = 2 行
+
 global.SL.isOpen  = false;
+global.SL.confirm = true;          // 原版 #LoadDialogMessage 默认开
 global.SL.mode    = "save";
 global.SL.page    = 0;
 global.SL.built   = false;
@@ -779,6 +776,13 @@ class SLButton extends ButtonLayer
 	{
 		super.onMouseEnter(...);
 		global.SL.se("sys_onmouse.wav");
+		if(act == "slot") global.SL.hoverSlot(arg, true);
+	}
+
+	function onMouseLeave()
+	{
+		super.onMouseLeave(...);
+		if(act == "slot") global.SL.hoverSlot(arg, false);
 	}
 
 	function onMouseDown()
@@ -827,7 +831,7 @@ global.SL.build = function()
 {
 	if(global.SL.built) return true;
 
-	var i, b, l, sx, sy, th, tx;
+	var i, b, l, sx, sy, th, tx, bon;
 
 	// 底图
 	global.SL.back = global.SL.newLayer(0);
@@ -835,9 +839,15 @@ global.SL.build = function()
 	global.SL.fit(global.SL.back);
 	global.SL.back.setPos(0, 0);
 
-	// 标题（Save / Load）
+	// 标题（Save / Load）—— layout_save.s: Caption \p,0,20,500
 	global.SL.cap = global.SL.newLayer(20);
-	global.SL.cap.setPos(10, 14);
+	global.SL.cap.setPos(global.SL.CAP_X, global.SL.CAP_Y);
+
+	// F1..F5 快捷键提示 —— layout_save.s: ShortCutImage \p,160,100,100
+	global.SL.shot = global.SL.newLayer(30);
+	global.SL.shot.loadImages("sl_shotcut.png");
+	global.SL.fit(global.SL.shot);
+	global.SL.shot.setPos(global.SL.SHOT_X, global.SL.SHOT_Y);
 
 	// 10 个槽位：框 / 缩略图 / 文字，三层一组
 	// 框只做视觉：位置 435x120 的 ButtonLayer 实测拿不到点击
@@ -853,6 +863,13 @@ global.SL.build = function()
 		global.SL.fit(b);
 		b.setPos(sx, sy);
 
+		// 悬停点亮帧：原版 save_data.b 的第 2 帧（\li,1）。单独一层靠 visible
+		// 切换，不用每次 loadImages 重新读盘。
+		bon = global.SL.newLayer(150 + i);
+		bon.loadImages("sl_slot_on.png");
+		global.SL.fit(bon);
+		bon.setPos(sx, sy);
+
 		th = global.SL.newLayer(200 + i);
 		th.setSize(global.SL.THUMB_W, global.SL.THUMB_H);
 		th.setPos(sx + global.SL.THUMB_X, sy + global.SL.THUMB_Y);
@@ -863,7 +880,7 @@ global.SL.build = function()
 		tx.setPos(sx + global.SL.TEXT_X, sy + global.SL.TEXT_Y);
 		tx.font.face = "SimHei";
 
-		global.SL.slots.push(%[ frame: b, thumb: th, text: tx ]);
+		global.SL.slots.push(%[ frame: b, on: bon, thumb: th, text: tx ]);
 
 		// 点击层：放在最上面（z 350+i），用全幅 alpha=1 的白图接管点击。
 		// 为什么不直接把点击给框体层：槽位框有圆角、右上缺口，htMask 只认
@@ -900,14 +917,27 @@ global.SL.build = function()
 	b.loadImages("sl_next.png");
 	b.setPos(global.SL.NEXT_X, global.SL.PAGE_Y);
 
-	// 底部：切换存/读 + 取消（Copy/Delete/Dialog 留给下一阶段）
-	global.SL.chg = global.SL.newButton(460, "change", 0);
-	global.SL.chg.loadImages("sl_btn_load.png");
-	global.SL.chg.setPos(870, global.SL.SYS_Y);
+	// 底部 5 键 —— 顺序与坐标全抄 layout_save.s 的 SysButton[0..4]
+	//   Copy 280 / Delete 430 / Dialog 600 / Change 870 / Cancel 1020，y=690
+	b = global.SL.newButton(460, "copy", 0);
+	b.loadImages("sl_btn_copy.png");
+	b.setPos(global.SL.COPY_X, global.SL.SYS_Y);
 
-	b = global.SL.newButton(461, "cancel", 0);
+	b = global.SL.newButton(461, "delete", 0);
+	b.loadImages("sl_btn_delete.png");
+	b.setPos(global.SL.DEL_X, global.SL.SYS_Y);
+
+	b = global.SL.newButton(462, "dialog", 0);
+	b.loadImages("sl_btn_dialog.png");
+	b.setPos(global.SL.DLG_X, global.SL.SYS_Y);
+
+	global.SL.chg = global.SL.newButton(463, "change", 0);
+	global.SL.chg.loadImages("sl_btn_load.png");
+	global.SL.chg.setPos(global.SL.CHANGE_X, global.SL.SYS_Y);
+
+	b = global.SL.newButton(464, "cancel", 0);
 	b.loadImages("sl_btn_cancel.png");
-	b.setPos(1020, global.SL.SYS_Y);
+	b.setPos(global.SL.CANCEL_X, global.SL.SYS_Y);
 
 	global.SL.built = true;
 	return true;
@@ -915,11 +945,75 @@ global.SL.build = function()
 
 // ---------------------------------------------------------------- 刷新 --
 
+// 缩略图位换图；文件不存在（旧档没抓图）时退回原版 LOGO 占位图
+global.SL.thumbTo = function(s, file)
+{
+	try { s.thumb.loadImages(file); s.thumb.visible = true; }
+	catch(e)
+	{
+		try { s.thumb.loadImages("sl_nodata.png"); s.thumb.visible = true; }
+		catch(e2) { s.thumb.visible = false; }
+	}
+};
+
+// 槽位悬停点亮：单独一层切 visible，不重新读盘
+global.SL.hoverSlot = function(i, on)
+{
+	try
+	{
+		if(i < 0 || i >= global.SL.slots.count) return;
+		global.SL.slots[i].on.visible = on;
+	}
+	catch(e) { }
+};
+
+// KAG3 的 bookMarkDates 形如 "2026/11/12 15:33"。
+// 原版 common.s 的 \fmt 产出 "%.4d.%.2d/%.2d %.2d:%.2d.%.2d"（年.月/日 时:分.秒）。
+// 书签里没有秒，所以只做到分钟，不补假的 ".00"。
+global.SL.fmtDate = function(d)
+{
+	if(d === void || d == "") return "";
+	var a = d.split(" ");
+	var ymd = a[0].split("/");
+	if(ymd.count < 3) return d;
+	var out = ymd[0] + "." + ymd[1] + "/" + ymd[2];
+	if(a.count > 1)
+	{
+		var hm = a[1].split(":");
+		if(hm.count > 1) out = out + " " + hm[0] + ":" + hm[1];
+	}
+	return out;
+};
+
+// KAG3 一个存档位只持久化一个字符串（currentPageName），所以存盘时把
+// 「路线｜场景名」一起塞进去，读回来再拆。分隔符用全角竖线，标题里不会出现。
+global.SL.SEP = "｜";
+
+global.SL.splitName = function(nm)
+{
+	if(nm === void || nm == "") return ["", ""];
+	var i = nm.indexOf(global.SL.SEP);
+	if(i < 0) return ["", nm];           // 旧存档：没有路线段
+	// TJS2 的 substring 是 (start, length)，不是 (start, end)
+	return [nm.substring(0, i), nm.substring(i + 1, nm.length - i - 1)];
+};
+
+// 当前剧本属于哪条线：curStorage 形如 "scenario/本編/c00_01a.ks" → "本編"
+global.SL.currentRoute = function()
+{
+	var st = "";
+	try { st = global.kag.conductor.curStorage; } catch(e) { return ""; }
+	if(st === void || st === null) return "";
+	var p = st.split("/");
+	if(p.count >= 2) return p[1];
+	return "";
+};
+
 global.SL.refresh = function()
 {
 	if(!global.SL.built) return;
 
-	var i, n, d, nm, s, tx;
+	var i, n, d, nm, s, tx, rt;
 
 	global.SL.cap.loadImages("sl_cap_" + global.SL.mode + ".png");
 	global.SL.fit(global.SL.cap);
@@ -951,32 +1045,24 @@ global.SL.refresh = function()
 
 		if(d == "")
 		{
-			// 空位：与 common.s 的 NoData 分支一致，只显示占位
-			tx.font.height = 16;
-			tx.drawText(0, 30, "－ 空 －", 0xffbdb0d4, 235);
-			s.thumb.visible = false;
+			// 空位：原版 common.s 走的是 \li,2,"NoData.png" 分支 ——
+			// 缩略图位放游戏 LOGO（save_data.b 第 3 帧就是那张 160x90 图），
+			// 一个字都不写。旧版画的「－ 空 －」是自造的，原版没有。
+			global.SL.thumbTo(s, "sl_nodata.png");
 		}
 		else
 		{
+			// 槽位四行的分行规则抄自 common.s：
+			//   line1 路线名（缩进） line2 场景名 line3 日期时间（缩进） line4 预览文本
+			// 原版没有「No.N」这种序号，那是移植时自加的。
+			rt = global.SL.splitName(nm);
 			tx.font.height = 16;
-			tx.drawText(0, 0, nm == "" ? "（无标题）" : nm, 0xffffffff, 255);
-			tx.font.height = 13;
-			tx.drawText(0, 26, "No." + (n + 1) + "   " + d, 0xffe6dcf2, 240);
-			tx.font.height = 13;
-			tx.drawText(0, 50, global.SL.mode == "save" ? "覆盖保存" : "读取此存档",
-			            0xffcbbde0, 225);
-
-			try
-			{
-				s.thumb.loadImages("savedata/sl" + n + ".bmp");
-				s.thumb.visible = true;
-			}
-			catch(e)
-			{
-				// 有存档但没缩略图（旧档/抓图失败）：用原版空位占位图
-				try { s.thumb.loadImages("sl_nodata.png"); s.thumb.visible = true; }
-				catch(e2) { s.thumb.visible = false; }
-			}
+			tx.drawText(0,  7, rt[0], 0xffe6dcf2, 235);
+			tx.drawText(0, 32, rt[1], 0xffffffff, 255);
+			tx.drawText(0, 57, global.SL.fmtDate(d), 0xffe6dcf2, 235);
+			// 第 4 行是当前台词的预览；KAG3 没有「取当前消息文本」的公开接口，
+			// 这里留空而不是伪造。
+			global.SL.thumbTo(s, "savedata/sl" + n + ".bmp");
 		}
 		tx.visible = true;
 	}
@@ -1030,6 +1116,13 @@ global.SL.setVisible = function(b)
 		for(i = 0; i < global.SL.PAGE_COUNT; ++i)
 			if(i < global.SL.hls.count) global.SL.hls[i].visible = (i == global.SL.page);
 	}
+	// 悬停点亮帧是逐槽位单独控制的：整组 setVisible 会把它一起点亮，
+	// 结果每个槽位都顶着「点亮」外观（实机验证时踩到，表现为全屏金边）。
+	if(b && global.SL.slots !== void)
+	{
+		for(i = 0; i < global.SL.slots.count; ++i)
+			try { global.SL.slots[i].on.visible = false; } catch(e) { }
+	}
 	if(!b && global.SL.toastL !== null) global.SL.toastL.visible = false;
 };
 
@@ -1054,6 +1147,19 @@ global.SL.onButton = function(act, arg)
 	global.SL.se("sys_onclick.wav");
 
 	if(act == "cancel") { global.SL.close(); return; }
+
+	if(act == "dialog")
+	{
+		// 原版 SysButton[4] 绑 @@!DialogMessage：切换「存/读前是否弹确认框」
+		global.SL.confirm = !global.SL.confirm;
+		global.SL.toast(global.SL.confirm ? "确认提示：开" : "确认提示：关");
+		return;
+	}
+
+	// Copy / Delete 是原版底部的另外两个键：视觉与位置已按 layout_save.s 还原，
+	// 动作还差一层（要抄 main_save.s 的选中模式 + 二次确认），先如实占位。
+	if(act == "copy")   { global.SL.toast("データコピー：尚未接通"); return; }
+	if(act == "delete") { global.SL.toast("データ削除：尚未接通"); return; }
 
 	if(act == "change")
 	{
@@ -1081,12 +1187,20 @@ global.SL.onButton = function(act, arg)
 		if(global.SL.mode == "save")
 		{
 			if(has) { /* 覆盖：原版有确认框，这里直接覆盖 */ }
-			// 让 bookMarkNames 拿到章名：KAG 把 currentPageName 一起存进书签，
-			// 读回来就是存档槽位里的标题。章名由 [scenetitle] 处的 [eval] 写入。
+			// 让 bookMarkNames 拿到路线 + 章名：KAG 把 currentPageName 一起存进
+			// 书签，读回来就是存档槽位里的前两行。章名由 [scenetitle] 处的
+			// [eval] 写入；路线从当前剧本路径取（scenario/本編/xxx.ks）。
 			try
 			{
-				if(global.SceneName !== void && global.SceneName != "")
-					global.kag.currentPageName = global.SceneName;
+				// 注意：TJS2 没有全局 String() 转换函数（实测抛「未定義の識別子」），
+				// 直接取值再判 void 即可。
+				var sn = global.SceneName;
+				if(sn === void || sn === null) sn = "";
+				global.kag.currentPageName = global.SL.currentRoute() + global.SL.SEP + sn;
+				// saveBookMark() 只是把**已经填好的** pcflags 落盘，不会自己刷新；
+				// 不先 storeFlags()，写进去的 currentPageName 永远是空的
+				// （实测 bookMarkDates 有值、bookMarkNames 为空就是因为漏了这一步）。
+				global.kag.storeFlags();
 			}
 			catch(e) { }
 			try
