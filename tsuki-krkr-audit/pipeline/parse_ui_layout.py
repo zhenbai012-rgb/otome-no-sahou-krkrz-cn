@@ -72,7 +72,8 @@ def parse_file(path):
         elif key == "li":                    # 图像槽 N
             mm = re.match(r'(\d+)\s*,\s*(.*)$', rest)
             if mm:
-                cur["frames"][int(mm.group(1))] = unquote(mm.group(2))
+                # 键统一用字符串：JSON 往返后本来就是字符串，避免下游两种写法
+                cur["frames"][mm.group(1)] = unquote(mm.group(2))
         elif key == "p":                     # x,y,pri
             nums = [n for n in rest.split(",") if n.strip()]
             if len(nums) >= 2:

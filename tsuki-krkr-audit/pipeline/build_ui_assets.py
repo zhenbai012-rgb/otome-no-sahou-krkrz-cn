@@ -385,9 +385,9 @@ global.SysButtons.exec = function(act)
 	}
 	if(act == "config")
 	{
-		// 原版这里打开设置画面；krkr 侧尚未实现该画面，
-		// 先落到「文字速度」循环，保证按钮不是死键。
-		global.SysButtons.cycleSpeed();
+		// 原版 layout_window.s 的 Config 按钮绑 @@!Config —— 打开配置画面
+		if(global.CFG !== void) global.CFG.open();
+		else global.SysButtons.cycleSpeed();   // 兜底：CFG 没加载时至少不是死键
 		return;
 	}
 };
@@ -533,6 +533,7 @@ def build_sysbuttons_ks():
 #   Page0201.png..Page1002.png 散图（Page0101/0102 就是 Button_Page.b 的两帧，
 #   所以解包里“缺” page0101.png 并不是丢文件）。
 SLSRC = ROOT / "extracted" / "data11" / "script" / "saveload"
+CFGSRC = ROOT / "extracted" / "data11" / "script" / "config"
 
 # 原版保存画面槽位框里烘死了「・Title・」「・Date・」占位文字，是设计稿残留；
 # 真机上这两行要放实际存档信息，所以把占位像素按面板填充色抹平。
@@ -1407,6 +1408,466 @@ def build_saveload_ks():
     return p
 
 
+# ============================================================ 配置画面 ==
+CFG_PAGES = ["basic", "text", "sound", "voice", "term"]
+
+
+def _cfg_parse(rel):
+    import parse_ui_layout as P
+    return P.parse_file(ROOT / "extracted" / rel)
+
+
+def _cfg_page_buttons(page):
+    """从 layout_<page>.s 取按钮表：图像名 / 位置 / 动作 / 动作参数。"""
+    out = []
+    for o in _cfg_parse("data11/script/config/layout_%s.s" % page):
+        if not o["name"].startswith("Button["):
+            continue
+        fr = o.get("frames") or {}
+        if "0" not in fr:
+            continue
+        px = o.get("pos") or [0, 0]
+        out.append({"img": fr["0"], "on": fr.get("1", fr["0"]),
+                    "x": px[0], "y": px[1],
+                    "act": (o.get("action") or "").replace("@@!", ""),
+                    "val": o.get("arg", 0)})
+    return out
+
+
+def _cfg_defaults():
+    """default.txt 是原版的初始值表（KEY=VALUE 一行一条）。"""
+    d = {}
+    p = CFGSRC / "default.txt"
+    if p.exists():
+        for ln in p.read_text(encoding="cp932", errors="replace").splitlines():
+            ln = ln.strip()
+            if not ln or ln.startswith(";") or "=" not in ln:
+                continue
+            k, v = ln.split("=", 1)
+            d[k.strip()] = v.strip()
+    return d
+
+
+def _cfg_label_strip():
+    """Basic_Frame.png 是 8 帧竖排的「标签条」，按顺序纵向拼接即得整列标题。
+
+    实测拼好后每个标题正好落在按钮行上（画面モード y=155 / 画質 225 /
+    システムアニメーション 295 …），所以不需要额外偏移表。
+    """
+    fr = load_abmp(CFGSRC / "basic_frame.png")
+    W = max(f.width for f in fr)
+    out = Image.new("RGBA", (W, sum(f.height for f in fr)), (0, 0, 0, 0))
+    y = 0
+    for f in fr:
+        out.alpha_composite(f, (0, y))
+        y += f.height
+    return out
+
+
+def _cfg_pick(name):
+    p = CFGSRC / name
+    return Image.open(p).convert("RGBA") if p.exists() else None
+
+
+def build_config_assets():
+    made = 0
+
+    def out(im, name):
+        nonlocal made
+        im.save(DST / name)
+        made += 1
+
+    # 底图：config 有独立的 back.png（1280x720 普通 PNG，不是 DPNG）
+    out(Image.open(CFGSRC / "back.png").convert("RGBA"), "cfg_back.png")
+    out(_cfg_label_strip(), "cfg_labels_basic.png")
+
+    # 页签：Page_XXX01/02.png。Basic 页的图源包缺失，回落 Button_Page.b 两帧。
+    pb = load_abmp(CFGSRC / "button_page.b")
+    for page in CFG_PAGES:
+        a = _cfg_pick("page_%s01.png" % page) or pb[0]
+        b = _cfg_pick("page_%s02.png" % page) or pb[1]
+        out(_strip3(a, b), "cfg_tab_%s.png" % page)
+        out(_strip3(b, b), "cfg_tab_%s_on.png" % page)
+
+    # 系统键 Title / Quit / Reset / Cancel（Cancel 的图缺失，用底座）
+    bs = load_abmp(CFGSRC / "button_sys.b")
+    for name in ("title", "quit", "reset", "cancel"):
+        a = _cfg_pick("sys_%s01.png" % name) or bs[0]
+        b = _cfg_pick("sys_%s02.png" % name) or bs[1]
+        out(_strip3(a, b), "cfg_sys_%s.png" % name)
+
+    # 基本页选项：同一张图可能被多个按钮复用，按文件名去重
+    bb = load_abmp(CFGSRC / "button.b")
+    seen = set()
+    for it in _cfg_page_buttons("basic"):
+        base = it["img"][:-4]
+        if base in seen:
+            continue
+        seen.add(base)
+        a = _cfg_pick(it["img"]) or bb[0]
+        b = _cfg_pick(it["on"]) or bb[1]
+        out(_strip3(a, b), "cfg_%s.png" % base.lower())
+        out(_strip3(b, b), "cfg_%s_on.png" % base.lower())
+    return made
+
+
+def build_config_ks():
+    rows = _cfg_page_buttons("basic")
+    tab = []
+    for r in rows:
+        base = r["img"][:-4].lower()
+        tab.append('\t%%[ img: "cfg_%s.png", on: "cfg_%s_on.png", x: %d, y: %d,'
+                   ' act: "%s", val: %d ]'
+                   % (base, base, r["x"], r["y"], r["act"], r["val"]))
+    table = ",\n".join(tab)
+
+    d = _cfg_defaults()
+    kv = []
+    for k in ("Screen", "Quality", "EffectSpeed", "SysEffectSpeed", "SceneSkipMenu",
+              "SkipMode", "AutoSaveScene", "SelectedColor", "KeepSkip",
+              "CursorAutoMove", "CursorHideTime", "InterfaceHide"):
+        v = d.get(k, "0")
+        try:
+            v = int(v)
+        except ValueError:
+            v = 0
+        kv.append('\t"%s" => %d' % (k, v))
+    vals = ",\n".join(kv)
+
+    tpl = CFG_TJS.replace("@@TABLE@@", table).replace("@@VALS@@", vals)
+    p = SYS / "config.ks"
+    SYS.mkdir(parents=True, exist_ok=True)
+    p.write_text(tpl, encoding="utf-8")
+    return p
+
+
+CFG_TJS = r'''; ============================================================
+; 配置画面 —— 由 pipeline/build_ui_assets.py 生成，请勿手改
+;
+; 布局与素材全部来自 extracted/data11/script/config/：
+;   layout_common.s  底图 (0,0) / 5 个页签 (600/740/880/1020/1160, y=60)
+;                    4 个系统键 (430/580/730/880, y=670)
+;   layout_basic.s   24 个二选一按钮（12 组设置），坐标见 CFG.TABLE
+;   Basic_Frame.png  8 帧竖排的标签条，按序拼接后标题正好落在按钮行上
+;   default.txt      初始值（Screen / EffectSpeed / … 一行一条）
+; ============================================================
+
+[iscript]
+
+global.CFG = %[];
+
+global.CFG.Z      = 2200000;   // 高于存档画面(2100000)：从存档里开配置也要压住
+global.CFG.TAB_X  = [600, 740, 880, 1020, 1160];
+global.CFG.TAB_Y  = 60;
+global.CFG.SYS_X  = [430, 580, 730, 880];
+global.CFG.SYS_Y  = 670;
+global.CFG.PAGES  = ["basic", "text", "sound", "voice", "term"];
+global.CFG.SYSACT = ["reset", "quit", "pageinit", "cancel"];
+global.CFG.SYSIMG = ["title", "quit", "reset", "cancel"];
+
+global.CFG.page   = 0;
+global.CFG.isOpen = false;
+global.CFG.built  = false;
+global.CFG.layers = [];
+global.CFG.tabs   = [];
+global.CFG.btns   = [];
+
+global.CFG.vals = %[
+@@VALS@@
+];
+
+global.CFG.TABLE = [
+@@TABLE@@
+];
+
+global.CFG.dbg = function(msg)
+{
+	try { dm("CFG: " + msg); } catch(e) { }
+};
+
+global.CFG.se = function(name)
+{
+	try { global.kag.se[5].play(%[storage: name]); } catch(e) { }
+};
+
+class CFGButton extends ButtonLayer
+{
+	var act;
+	var val;
+
+	function CFGButton(win, par, action, argument)
+	{
+		super.ButtonLayer(win, par);
+		act = action;
+		val = argument;
+	}
+
+	function onExecute(x, y, button, shift)
+	{
+		if(button == global.mbLeft) global.CFG.onButton(this.act, this.val);
+	}
+
+	function onMouseEnter()
+	{
+		super.onMouseEnter(...);
+		global.CFG.se("sys_onmouse.wav");
+	}
+
+	function onMouseDown()
+	{
+		super.onMouseDown(...);
+		global.CFG.se("sys_onclick02.wav");
+	}
+}
+
+global.CFG.newLayer = function(z)
+{
+	var l = new global.Layer(global.kag, global.kag.fore.base);
+	l.absolute = global.CFG.Z + z;
+	l.visible = false;
+	global.CFG.layers.push(l);
+	return l;
+};
+
+global.CFG.fit = function(l)
+{
+	try
+	{
+		if(l.imageWidth > 0 && l.imageHeight > 0) l.setSize(l.imageWidth, l.imageHeight);
+	}
+	catch(e) { }
+};
+
+global.CFG.newButton = function(z, act, val)
+{
+	var b = new global.CFGButton(global.kag, global.kag.fore.base, act, val);
+	b.absolute = global.CFG.Z + z;
+	b.visible = false;
+	global.CFG.layers.push(b);
+	return b;
+};
+
+global.CFG.build = function()
+{
+	if(global.CFG.built) return true;
+
+	var i, t, a, b;
+
+	global.CFG.back = global.CFG.newLayer(0);
+	global.CFG.back.loadImages("cfg_back.png");
+	global.CFG.fit(global.CFG.back);
+	global.CFG.back.setPos(0, 0);
+
+	global.CFG.lab = global.CFG.newLayer(10);
+	global.CFG.lab.loadImages("cfg_labels_basic.png");
+	global.CFG.fit(global.CFG.lab);
+	global.CFG.lab.setPos(35, 50);
+
+	// 页签：普通态 / 点亮态各一层，靠 visible 切，避免每次 refresh 重新读盘
+	for(i = 0; i < 5; ++i)
+	{
+		a = global.CFG.newButton(100 + i, "page", i);
+		a.loadImages("cfg_tab_" + global.CFG.PAGES[i] + ".png");
+		a.setPos(global.CFG.TAB_X[i], global.CFG.TAB_Y);
+
+		b = global.CFG.newButton(150 + i, "page", i);
+		b.loadImages("cfg_tab_" + global.CFG.PAGES[i] + "_on.png");
+		b.setPos(global.CFG.TAB_X[i], global.CFG.TAB_Y);
+
+		global.CFG.tabs.push(%[ n: a, on: b ]);
+	}
+
+	for(i = 0; i < 4; ++i)
+	{
+		a = global.CFG.newButton(200 + i, global.CFG.SYSACT[i], 0);
+		a.loadImages("cfg_sys_" + global.CFG.SYSIMG[i] + ".png");
+		a.setPos(global.CFG.SYS_X[i], global.CFG.SYS_Y);
+	}
+
+	for(i = 0; i < global.CFG.TABLE.count; ++i)
+	{
+		t = global.CFG.TABLE[i];
+
+		a = global.CFG.newButton(300 + i, t.act, t.val);
+		a.loadImages(t.img);
+		a.setPos(t.x, t.y);
+
+		b = global.CFG.newButton(400 + i, t.act, t.val);
+		b.loadImages(t.on);
+		b.setPos(t.x, t.y);
+
+		global.CFG.btns.push(%[ n: a, on: b, act: t.act, val: t.val ]);
+	}
+
+	global.CFG.msg = global.CFG.newLayer(600);
+	global.CFG.msg.setSize(560, 40);
+	global.CFG.msg.face = global.dfAlpha;
+	global.CFG.msg.font.height = 22;
+	global.CFG.msg.font.face = "SimHei";
+	global.CFG.msg.setPos(360, 330);
+
+	global.CFG.built = true;
+	return true;
+};
+
+global.CFG.refresh = function()
+{
+	if(!global.CFG.built) return;
+
+	var i, it, sel, cur = global.CFG.page;
+
+	for(i = 0; i < 5; ++i)
+	{
+		global.CFG.tabs[i].n.visible  = (i != cur);
+		global.CFG.tabs[i].on.visible = (i == cur);
+	}
+
+	global.CFG.lab.visible = (cur == 0);
+
+	for(i = 0; i < global.CFG.btns.count; ++i)
+	{
+		it = global.CFG.btns[i];
+		if(cur != 0)
+		{
+			it.n.visible = false;
+			it.on.visible = false;
+			continue;
+		}
+		sel = false;
+		if(global.CFG.vals[it.act] !== void) sel = (global.CFG.vals[it.act] == it.val);
+		it.n.visible  = !sel;
+		it.on.visible = sel;
+	}
+
+	global.CFG.msg.visible = (cur != 0);
+	if(cur != 0)
+	{
+		global.CFG.msg.face = global.dfAlpha;
+		global.CFG.msg.colorRect(0, 0, 560, 40, 0xC0000000);
+		global.CFG.msg.drawText(16, 10, "「" + global.CFG.PAGES[cur] + "」页尚未移植",
+		                        0xffffffff, 255);
+	}
+};
+
+global.CFG.onButton = function(act, val)
+{
+	global.CFG.dbg("onButton " + act + " val=" + val);
+	global.CFG.se("sys_onclick.wav");
+
+	if(act == "cancel") { global.CFG.close(); return; }
+	if(act == "page")   { global.CFG.page = val; global.CFG.refresh(); return; }
+
+	// 三个系统键在原版里分别是「回标题」「退出游戏」「本页恢复默认」，
+	// 这三个动作都要接管游戏流程，先如实占位。
+	if(act == "reset")    { global.CFG.toast("恢复默认：尚未接通"); return; }
+	if(act == "quit")     { global.CFG.toast("退出游戏：尚未接通"); return; }
+	if(act == "pageinit") { global.CFG.toast("本页恢复默认：尚未接通"); return; }
+
+	global.CFG.vals[act] = val;
+	global.CFG.refresh();
+	global.CFG.toast(act + " = " + val);
+};
+
+global.CFG.toastL = null;
+global.CFG.timer  = null;
+
+global.CFG.toast = function(text)
+{
+	try
+	{
+		if(global.CFG.toastL === null)
+		{
+			var l = new global.Layer(global.kag, global.kag.fore.base);
+			l.absolute = global.CFG.Z + 900;
+			l.setSize(320, 40);
+			l.font.height = 20;
+			l.font.face = "SimHei";
+			l.visible = false;
+			global.CFG.toastL = l;
+		}
+		var t = global.CFG.toastL;
+		t.face = global.dfAlpha;
+		t.colorRect(0, 0, 320, 40, 0xC0000000);
+		t.drawText(14, 10, text, 0xffffffff, 255);
+		t.setPos(480, 620);
+		t.visible = true;
+		if(global.CFG.timer === null)
+		{
+			global.CFG.timer = new global.Timer(function()
+			{
+				if(global.CFG.toastL !== null) global.CFG.toastL.visible = false;
+			}, '');
+		}
+		global.CFG.timer.interval = 1200;
+		global.CFG.timer.enabled = false;
+		global.CFG.timer.enabled = true;
+	}
+	catch(e) { }
+};
+
+global.CFG.setVisible = function(b)
+{
+	var i;
+	for(i = 0; i < global.CFG.layers.count; ++i)
+		try { global.CFG.layers[i].visible = b; } catch(e) { }
+	if(!b && global.CFG.toastL !== null) global.CFG.toastL.visible = false;
+};
+
+global.CFG.open = function()
+{
+	if(global.CFG.isOpen) return;
+
+	// 读档会重建 fore/back 的层，检查一次失效就整组重建
+	if(global.CFG.built)
+	{
+		var alive = false;
+		try { alive = (global.CFG.back.parent !== null); } catch(e) { alive = false; }
+		if(!alive)
+		{
+			global.CFG.built  = false;
+			global.CFG.layers = [];
+			global.CFG.tabs   = [];
+			global.CFG.btns   = [];
+		}
+	}
+
+	if(!global.CFG.build()) return;
+
+	global.CFG.page = 0;
+	global.CFG.dbg("open enter");
+	try { global.SysButtons.setVisible(false); } catch(e) { }
+	// 顺序要紧：先整组 visible=true，再 refresh 按当前值决定哪一层显示。
+	// 反过来会让每个选项的「点亮层」一起被点亮（存档界面踩过同一个坑）。
+	global.CFG.isOpen = true;
+	global.CFG.setVisible(true);
+	global.CFG.refresh();
+	global.CFG.dbg("open done layers=" + global.CFG.layers.count);
+};
+
+global.CFG.close = function()
+{
+	global.CFG.isOpen = false;
+	global.CFG.setVisible(false);
+	try { global.SysButtons.setVisible(true); } catch(e) { }
+};
+
+// 开着时吃掉所有点击，否则一次点击既点按钮又推进正文
+try
+{
+	global.kag.leftClickHook.push(function()
+	{
+		if(!global.CFG.isOpen) return false;
+		return true;
+	});
+}
+catch(e) { global.CFG.dbg("leftClickHook 注册失败: " + e.message); }
+
+[endscript]
+
+[return]
+'''
+
+
 def main():
     DST.mkdir(parents=True, exist_ok=True)
     f = build_msgfull()
@@ -1419,6 +1880,8 @@ def main():
     sb = build_sysbuttons_ks()
     sl = build_saveload_assets()
     sk = build_saveload_ks()
+    ca = build_config_assets()
+    ck = build_config_ks()
     print(f"全屏框   : {f}  {Image.open(f).size}")
     print(f"窗口框   : {w}  {Image.open(w).size}")
     print(f"按钮条   : {n} 个 -> {DST}/sys_*.png  （每条 3 帧横排，帧宽 88）")
@@ -1429,6 +1892,8 @@ def main():
     print(f"按钮条脚本: {sb}")
     print(f"存档界面 : {sl} 张 -> {DST}/sl_*.png")
     print(f"存档脚本 : {sk}")
+    print(f"配置界面 : {ca} 张 -> {DST}/cfg_*.png")
+    print(f"配置脚本 : {ck}")
 
 
 if __name__ == "__main__":
