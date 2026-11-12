@@ -1490,10 +1490,10 @@ CFG_LABEL_R = [(168, "自动保存：场景"), (243, "改变已选选项的颜�
                (288, "选择后解除快进"), (368, "自动移动光标"),
                (418, "自动隐藏光标"), (468, "自动隐藏系统按钮")]
 # 底板矩形（x0,y0,x1,y1），按截图里两组面板的分组
-CFG_BAND_L = [(30, 145, 655, 192), (30, 215, 655, 262), (30, 285, 655, 377),
-              (30, 416, 655, 507)]
-CFG_BAND_R = [(665, 145, 1275, 192), (665, 218, 1275, 264), (665, 267, 1275, 313),
-              (665, 345, 1275, 392), (665, 395, 1275, 442), (665, 445, 1275, 492)]
+CFG_BAND_L = [(28, 145, 700, 192), (28, 215, 700, 262), (28, 285, 700, 377),
+              (28, 416, 700, 507)]
+CFG_BAND_R = [(706, 145, 1274, 192), (706, 218, 1274, 264), (706, 267, 1274, 313),
+              (706, 345, 1274, 392), (706, 395, 1274, 442), (706, 445, 1274, 492)]
 
 # 文字页 / 音量页（layout_text.s / layout_sound.s 的滑块坐标）
 # 每项：(行中心 y, 标签, 滑块 x, 滑块 y, 最小值, 最大值)
@@ -1508,8 +1508,8 @@ CFG_SOUND_ROWS = [(168, "主音量", 240, 160, 0, 100),
                   (423, "语音音量", 240, 415, 0, 100),
                   (498, "系统音量", 240, 490, 0, 100),
                   (573, "动画音量", 240, 565, 0, 100)]
-CFG_SOUND_BAND = [(30, 140, 640, 200), (30, 245, 640, 305), (30, 320, 640, 380),
-                  (30, 395, 640, 455), (30, 470, 640, 530), (30, 545, 640, 605)]
+CFG_SOUND_BAND = [(28, 140, 660, 200), (28, 245, 660, 305), (28, 320, 660, 380),
+                  (28, 395, 660, 455), (28, 470, 660, 530), (28, 545, 660, 605)]
 
 CFG_TRACK_W = 299    # hscroll_bar.b 的轨道宽度
 CFG_TRACK_H = 17
@@ -1517,13 +1517,13 @@ CFG_TRACK_H = 17
 # 配色（从截图采样：板体紫、描边金、标签米白）
 C_BAND_T  = (128, 104, 130)
 C_BAND_B  = (104, 84, 110)
-C_GOLD    = (206, 172, 96)
+C_GOLD    = (216, 178, 98)
 C_BAND_LN = (196, 160, 92)
 C_LABEL   = (245, 238, 228)
-C_BTN_N_T = (176, 150, 178)
-C_BTN_N_B = (150, 124, 156)
-C_BTN_S_T = (110, 86, 116)
-C_BTN_S_B = (86, 66, 94)
+C_BTN_N_T = (140, 112, 152)
+C_BTN_N_B = (108, 84, 122)
+C_BTN_S_T = (96, 70, 106)
+C_BTN_S_B = (72, 50, 80)
 C_TXT_N   = (255, 255, 255)
 C_TXT_S   = (255, 222, 128)
 
@@ -1568,7 +1568,7 @@ def _plate(w, h, sel, ss=3):
     mask = Image.new("L", (W, H), 0)
     ImageDraw.Draw(mask).polygon(pts, fill=255)
     im.paste(body, (0, 0), mask)
-    d.line(pts + [pts[0]], fill=C_GOLD + (255,), width=max(2, ss))
+    d.line(pts + [pts[0]], fill=C_GOLD + (255,), width=max(3, ss + 1))
     return im.resize((w, h), Image.LANCZOS)
 
 
@@ -1585,14 +1585,14 @@ def _band_patch():
     if _BAND_PATCH is None:
         fr = load_abmp(CFGSRC / "basic_frame.png")
         # frame 3 的 x 280..520 是整条横带里没有文字的一段
-        _BAND_PATCH = fr[3].crop((280, 2, 520, 30)).convert("RGBA")
+        _BAND_PATCH = fr[3].crop((300, 8, 500, 24)).convert("RGBA")
     return _BAND_PATCH
 
 
 def _band(w, h, ss=3):
     from PIL import ImageDraw
     W, H = w * ss, h * ss
-    patch = _band_patch().resize((240 * ss // 2, (30 - 2) * ss // 2), Image.LANCZOS)
+    patch = _band_patch().resize((200 * ss // 2, 16 * ss // 2), Image.LANCZOS)
     body = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     px, py = patch.width, patch.height
     for ty in range(0, H, py):
