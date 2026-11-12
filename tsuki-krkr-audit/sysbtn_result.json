@@ -3,8 +3,13 @@
   5,
   [
    "xy",
-   805,
+   1085,
    73
+  ],
+  [
+   "xy",
+   250,
+   245
   ]
  ],
  "log_lines": 229,
@@ -12,7 +17,8 @@
  "exceptions": [],
  "shots": [
   "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_5.png",
-  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_805_73.png"
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_1085_73.png",
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_250_245.png"
  ],
  "ok": true
 }

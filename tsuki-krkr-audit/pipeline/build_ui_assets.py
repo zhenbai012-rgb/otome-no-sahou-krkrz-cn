@@ -1192,6 +1192,14 @@ global.SL.onButton = function(act, arg)
 
 	// データ削除：进选中模式，标题条换成原版的
 	// 「▽削除するデータを選んでください」（cation.b 第 3 帧）
+	if(act == "vmute")
+	{
+		global.CFG.vmute[val] = global.CFG.vmute[val] ? 0 : 1;
+		global.CFG.refresh();
+		return;
+	}
+	if(act == "vtest") { global.CFG.toast("试听：尚未接通"); return; }
+
 	if(act == "delete")
 	{
 		global.SL.delMode = !global.SL.delMode;
@@ -1577,6 +1585,37 @@ def _band(w, h, ss=3):
     return im.resize((w, h), Image.LANCZOS)
 
 
+
+def _cfg_voice_cards():
+    """解析 layout_voice.s 得到 17 张角色卡：卡图 / 静音键 / 试听键 / 音量条位置。"""
+    import re
+    t = (CFGSRC / "layout_voice.s").read_bytes().decode("cp932", errors="replace")
+    cards = {}
+    for m in re.finditer(r"\\scp,(CImage|MButton|TButton|VScroll)\[(\d+)\](.*?)(?=\\scp,|\Z)",
+                         t, re.S):
+        kind, idx, blk = m.group(1), int(m.group(2)), m.group(3)
+        pos = re.search(r"\\p,(\d+),(\d+)", blk)
+        if not pos:
+            continue
+        c = cards.setdefault(idx, {})
+        c[kind.lower()] = (int(pos.group(1)), int(pos.group(2)))
+        if kind == "CImage":
+            img = re.search(r'\\l,"([^"]+)"', blk)
+            if img:
+                c["img"] = img.group(1)
+        # 名字直接从卡图文件名取：Voice_ルナ01.png -> ルナ
+        # （\us 的第二个参数解析容易串行，文件名更可靠）
+    out = []
+    for i in sorted(cards):
+        c = cards[i]
+        if "img" not in c or "cimage" not in c:
+            continue
+        img = c["img"]
+        c["name"] = img[len("Voice_"):-len("01.png")]
+        out.append(c)
+    return out
+
+
 def build_config_assets():
     """配置画面素材。
 
@@ -1679,6 +1718,42 @@ def build_config_assets():
         t2.alpha_composite(knob_im, (max(0, min(CFG_TRACK_W - 22, fw - 8)), 0))
         out(_strip3(t2, t2.copy()), "cfg_trk_%02d.png" % k)
 
+    # ---------------- 语音页：17 张角色卡 + 静音/试听/音量 ----------------
+    cards = _cfg_voice_cards()
+    for i, c in enumerate(cards):
+        a = _cfg_pick(c["img"])
+        b = _cfg_pick(c["img"].replace("01.png", "02.png"))
+        if a: out(a, "cfg_card_%02d.png" % i)
+        if b: out(b, "cfg_card_%02d_off.png" % i)
+
+    bm = load_abmp(CFGSRC / "button_voicemute.b")
+    out(_strip3(bm[0], bm[1]), "cfg_mute.png")
+    bt = load_abmp(CFGSRC / "button_voicetest.b")
+    out(_strip3(bt[0], bt[1]), "cfg_test.png")
+
+    # 语音页音量条：150x11，21 档预渲染（同主页滑块的做法）
+    VW, VH = 150, 11
+    for k in range(21):
+        t2 = Image.new("RGBA", (VW, VH), (0, 0, 0, 0))
+        d2 = ImageDraw.Draw(t2)
+        d2.rounded_rectangle([0, 0, VW - 1, VH - 1], radius=5,
+                             fill=(64, 46, 70, 255), outline=C_BAND_LN + (255,), width=1)
+        fw = int((VW - 4) * k / 20.0)
+        if fw > 1:
+            d2.rectangle([2, 2, 2 + fw, VH - 3], fill=(224, 186, 104, 255))
+        d2.rectangle([max(1, min(VW - 4, fw)), 0, min(VW - 2, fw + 3), VH - 1],
+                     fill=(232, 204, 140, 255))
+        out(_strip3(t2, t2.copy()), "cfg_vtrk_%02d.png" % k)
+
+    vimg = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
+    dv = ImageDraw.Draw(vimg)
+    for i, txt in enumerate(CFG_SYS_TEXT):
+        pl = _plate(132, 31, False)
+        x = (430, 580, 730, 880)[i]
+        vimg.alpha_composite(pl, (x, 670))
+        dv.text((x + 66, 685), txt, font=f_sys2, fill=C_TXT_N + (255,), anchor="mm")
+    out(vimg, "cfg_panel_voice.png")
+
     hit = Image.new("RGBA", (132, 31), (255, 255, 255, 1))
     out(_strip3(hit, hit.copy()), "cfg_hit.png")
     return made
@@ -1709,6 +1784,8 @@ def build_config_ks():
         kv.append('\t"%s" => %d' % (k, v))
     # 自动播放速度在 default.txt 里叫 AutoTextWait，界面上的动作名是 AutoSpeed
     kv.append('\t"AutoSpeed" => %d' % int(d.get("AutoTextWait", "40") or 40))
+    for i in range(len(_cfg_voice_cards())):
+        kv.append('\t"vvol%d" => 100' % i)
     vals = ",\n".join(kv)
 
     sl = []
@@ -1719,11 +1796,33 @@ def build_config_ks():
                        "VoiceVolume", "SysSEVolume", "MovieVolume")}[page][len(sl) % 3 if page == 1 else (len(sl) - 3)]
             sl.append('\t%%[ page: %d, act: "%s", x: %d, y: %d, w: %d, min: %d, max: %d ]'
                       % (page, act, sx, sy, CFG_TRACK_W, mn, mx))
+    vc = _cfg_voice_cards()
+
+    def _fallback(c, dx):
+        return c.get("vscroll") if dx == 100 else None
+
+    for i, c in enumerate(vc):
+        if "vscroll" not in c or c["name"] == "その他":
+            continue          # 最后一张「その他」的卡图里已经画好了全体静音面板
+        sv = c["vscroll"]
+        sl.append('\t%%[ page: 3, kind: "v", act: "vvol%d", x: %d, y: %d, w: 150, min: 0, max: 100 ]'
+                  % (i, sv[0], sv[1]))
     sliders = ",\n".join(sl)
+
+    vo = []
+    for i, c in enumerate(vc):
+        ctl = 1 if ("mbutton" in c and "tbutton" in c and c["name"] != "その他") else 0
+        mx, my = c.get("mbutton") or (0, 0)
+        tx, ty = c.get("tbutton") or (0, 0)
+        vo.append('\t%%[ name: "%s", card: "cfg_card_%02d.png", cardOff: "cfg_card_%02d_off.png",'
+                  ' x: %d, y: %d, mx: %d, my: %d, tx: %d, ty: %d, ctl: %d ]'
+                  % (c["name"], i, i, c["cimage"][0], c["cimage"][1], mx, my, tx, ty, ctl))
+    voice = ",\n".join(vo)
 
     tpl = (CFG_TJS.replace("@@TABLE@@", table)
                   .replace("@@VALS@@", vals)
-                  .replace("@@SLIDERS@@", sliders))
+                  .replace("@@SLIDERS@@", sliders)
+                  .replace("@@VOICE@@", voice))
     p = SYS / "config.ks"
     SYS.mkdir(parents=True, exist_ok=True)
     p.write_text(tpl, encoding="utf-8")
@@ -1762,6 +1861,8 @@ global.CFG.tabs   = [];
 global.CFG.btns   = [];
 global.CFG.sliders = [];
 global.CFG.panels  = [];
+global.CFG.vcards  = [];
+global.CFG.vmute   = [];
 global.CFG.dragAct = "";
 
 global.CFG.vals = %[
@@ -1772,9 +1873,15 @@ global.CFG.TABLE = [
 @@TABLE@@
 ];
 
-// 滑块：page 1=文字页 2=音量页；(x,y) 是轨道左上角，w 是轨道宽
+// 滑块：page 1=文字页 2=音量页 3=语音页；(x,y) 是轨道左上角，w 是轨道宽
+// kind: "" 用 cfg_trk_XX.png（299 宽），"v" 用 cfg_vtrk_XX.png（150 宽）
 global.CFG.SLIDERS = [
 @@SLIDERS@@
+];
+
+// 语音页的 17 张角色卡
+global.CFG.VOICE = [
+@@VOICE@@
 ];
 
 // iscript 上下文里没有 Math（实测 gpd "Math" 直接抛异常）。
@@ -1895,7 +2002,8 @@ global.CFG.build = function()
 	global.CFG.back.setPos(0, 0);
 
 	// 三张页面底板：基本页 / 文字页 / 音量页（底板+中文标签+系统键都烘在里面）
-	var pns = ["cfg_panel.png", "cfg_panel_text.png", "cfg_panel_sound.png"];
+	var pns = ["cfg_panel.png", "cfg_panel_text.png", "cfg_panel_sound.png",
+	           "cfg_panel_voice.png"];
 	for(i = 0; i < pns.count; ++i)
 	{
 		pnl = global.CFG.newLayer(10 + i);
@@ -1948,13 +2056,13 @@ global.CFG.build = function()
 	{
 		t = global.CFG.SLIDERS[i];
 
-		var tx2 = global.CFG.newLayer(880 + i);
+		var tx2 = global.CFG.newLayer(1500 + i);
 		tx2.setSize(64, 22);
 		tx2.face = global.dfAlpha;
 		tx2.font.face = "SimHei";
 
 		var h = new global.CFGSlider(global.kag, global.kag.fore.base, t.act);
-		h.absolute = global.CFG.Z + 840 + i;
+		h.absolute = global.CFG.Z + 1400 + i;
 		h.visible = false;
 		// 轨道图本身就是按钮（不透明图才能被 htMask 命中；alpha=1 的透明层判不出）
 		h.loadImages("cfg_track.png");
@@ -1962,6 +2070,32 @@ global.CFG.build = function()
 		global.CFG.layers.push(h);
 
 		global.CFG.sliders.push(%[ act: t.act, page: t.page, txt: tx2, hit: h ]);
+	}
+
+	// 语音页：17 张角色卡（卡图 / 静音 / 试听）
+	for(i = 0; i < global.CFG.VOICE.count; ++i)
+	{
+		t = global.CFG.VOICE[i];
+		global.CFG.vmute[i] = 0;
+
+		var cd = global.CFG.newLayer(1000 + i);
+		cd.loadImages(t.card);
+		global.CFG.fit(cd);
+		cd.setPos(t.x, t.y);
+
+		var mo = null, te = null;
+		if(t.ctl)
+		{
+			mo = global.CFG.newButton(1100 + i, "vmute", i);
+			mo.loadImages("cfg_mute.png");
+			mo.setPos(t.mx, t.my);
+
+			te = global.CFG.newButton(1200 + i, "vtest", i);
+			te.loadImages("cfg_test.png");
+			te.setPos(t.tx, t.ty);
+		}
+
+		global.CFG.vcards.push(%[ card: cd, mute: mo, test: te, i: i ]);
 	}
 
 	global.CFG.msg = global.CFG.newLayer(600);
@@ -2014,7 +2148,20 @@ global.CFG.refresh = function()
 		if(on) global.CFG.syncSlider(sl.act);
 	}
 
-	global.CFG.msg.visible = (cur >= 3);
+	var v3 = (cur == 3);
+	for(i = 0; i < global.CFG.vcards.count; ++i)
+	{
+		var vc = global.CFG.vcards[i];
+		vc.card.visible = v3;
+		if(vc.mute !== null) { vc.mute.visible = v3; vc.test.visible = v3; }
+		if(v3)
+		{
+			var cfgv = global.CFG.VOICE[i];
+			vc.card.loadImages(global.CFG.vmute[i] ? cfgv.cardOff : cfgv.card);
+		}
+	}
+
+	global.CFG.msg.visible = (cur == 4);
 	if(cur >= 3)
 	{
 		global.CFG.msg.face = global.dfAlpha;
@@ -2064,7 +2211,9 @@ global.CFG.syncSlider = function(act)
 	var step = global.CFG.div((v - it.min) * 20, span2);
 	if(step < 0) step = 0;
 	if(step > 20) step = 20;
-	sl.hit.loadImages("cfg_trk_" + (step < 10 ? "0" : "") + step + ".png");
+	var pfx = (it.kind === "v") ? "cfg_vtrk_" : "cfg_trk_";
+	sl.hit.loadImages(pfx + (step < 10 ? "0" : "") + step + ".png");
+	if(it.kind === "v") return;
 
 	// 数值：清空后重写（Layer 没有清屏接口，用同色填充覆盖）
 	sl.txt.face = global.dfAlpha;
