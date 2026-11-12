@@ -1469,7 +1469,103 @@ def _cfg_pick(name):
     return Image.open(p).convert("RGBA") if p.exists() else None
 
 
+# 中文界面元素（照 2026-11-12 用户截图抄的文案，不是自己翻的）
+CFG_TAB_TEXT  = ["画面设定", "文字设定", "音量设定", "语音设定", "用语辞典"]
+CFG_SYS_TEXT  = ["返回标题", "退出游戏", "恢复默认", "返回"]
+CFG_BTN_TEXT  = ["全屏", "窗口", "ON", "OFF", "ON", "OFF", "ON", "OFF",
+                 "已读", "全部", "ON", "OFF", "ON", "OFF", "ON", "OFF",
+                 "ON", "OFF", "ON", "OFF", "ON", "OFF", "高画质", "低画质"]
+# 标签行：y 是行中心，与按钮行中心一致
+CFG_LABEL_L = [(168, "画面模式"), (238, "画质设定"), (308, "系统信息"),
+               (353, "游戏信息"), (439, "显示场景跳过"), (483, "跳过")]
+CFG_LABEL_R = [(168, "自动保存：场景"), (243, "改变已选选项的颜色"),
+               (288, "选择后解除快进"), (368, "自动移动光标"),
+               (418, "自动隐藏光标"), (468, "自动隐藏系统按钮")]
+# 底板矩形（x0,y0,x1,y1），按截图里两组面板的分组
+CFG_BAND_L = [(30, 145, 655, 192), (30, 215, 655, 262), (30, 285, 655, 377),
+              (30, 416, 655, 507)]
+CFG_BAND_R = [(665, 145, 1275, 192), (665, 218, 1275, 264), (665, 267, 1275, 313),
+              (665, 345, 1275, 392), (665, 395, 1275, 442), (665, 445, 1275, 492)]
+
+# 配色（从截图采样：板体紫、描边金、标签米白）
+C_BAND_T  = (128, 104, 130)
+C_BAND_B  = (104, 84, 110)
+C_GOLD    = (206, 172, 96)
+C_BAND_LN = (196, 160, 92)
+C_LABEL   = (245, 238, 228)
+C_BTN_N_T = (176, 150, 178)
+C_BTN_N_B = (150, 124, 156)
+C_BTN_S_T = (110, 86, 116)
+C_BTN_S_B = (86, 66, 94)
+C_TXT_N   = (255, 255, 255)
+C_TXT_S   = (255, 222, 128)
+
+
+def _cfg_font(size):
+    from PIL import ImageFont
+    for name in ("msyhbd.ttc", "simhei.ttf", "msyh.ttc"):
+        p = Path("C:/Windows/Fonts") / name
+        if p.exists():
+            try:
+                return ImageFont.truetype(str(p), size)
+            except OSError:
+                pass
+    return ImageFont.load_default()
+
+
+def _vgrad(size, top, bot):
+    from PIL import ImageDraw
+    w, h = size
+    im = Image.new("RGBA", size)
+    d = ImageDraw.Draw(im)
+    for y in range(h):
+        t = y / max(1, h - 1)
+        d.line([(0, y), (w, y)],
+               fill=(int(top[0] + (bot[0] - top[0]) * t),
+                     int(top[1] + (bot[1] - top[1]) * t),
+                     int(top[2] + (bot[2] - top[2]) * t), 255))
+    return im
+
+
+def _plate(w, h, sel, ss=3):
+    """六角板（左右削角），与原版按钮同形。ss = 超采样倍数。"""
+    from PIL import ImageDraw
+    W, H = w * ss, h * ss
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    cut = int(9 * ss)
+    pts = [(0, H // 2), (cut, 0), (W - cut, 0), (W - 1, H // 2),
+           (W - cut, H - 1), (cut, H - 1)]
+    body = _vgrad((W, H), C_BTN_S_T if sel else C_BTN_N_T,
+                  C_BTN_S_B if sel else C_BTN_N_B)
+    mask = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(mask).polygon(pts, fill=255)
+    im.paste(body, (0, 0), mask)
+    d.line(pts + [pts[0]], fill=C_GOLD + (255,), width=max(2, ss))
+    return im.resize((w, h), Image.LANCZOS)
+
+
+def _band(w, h, ss=3):
+    from PIL import ImageDraw
+    W, H = w * ss, h * ss
+    body = _vgrad((W, H), C_BAND_T, C_BAND_B)
+    mask = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, W - 1, H - 1], radius=8 * ss, fill=255)
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    im.paste(body, (0, 0), mask)
+    ImageDraw.Draw(im).rounded_rectangle([0, 0, W - 1, H - 1], radius=8 * ss,
+                                         outline=C_BAND_LN + (255,), width=max(2, ss))
+    return im.resize((w, h), Image.LANCZOS)
+
+
 def build_config_assets():
+    """配置画面素材。
+
+    中文版的 UI 图不落地（补丁只有一个 7.1MB 的 exe，扫过：无明文字符串、无 pack 头），
+    所以这一页是**照 2026-11-12 的用户截图重绘**的：版式、配色、文案都取自截图，
+    不是自己编。存档界面那套仍是原版美术 1:1，两者不要混为一谈。
+    """
+    from PIL import ImageDraw
     made = 0
 
     def out(im, name):
@@ -1477,48 +1573,60 @@ def build_config_assets():
         im.save(DST / name)
         made += 1
 
-    # 底图：config 有独立的 back.png（1280x720 普通 PNG，不是 DPNG）
-    out(Image.open(CFGSRC / "back.png").convert("RGBA"), "cfg_back.png")
-    out(_cfg_label_strip(), "cfg_labels_basic.png")
+    # 压暗层：原版是「当前画面透出来再压暗」，不是不透明底图
+    veil = Image.new("RGBA", (1280, 720), (0, 0, 0, 150))
+    out(veil, "cfg_veil.png")
 
-    # 页签：Page_XXX01/02.png。Basic 页的图源包缺失，回落 Button_Page.b 两帧。
-    pb = load_abmp(CFGSRC / "button_page.b")
-    for page in CFG_PAGES:
-        a = _cfg_pick("page_%s01.png" % page) or pb[0]
-        b = _cfg_pick("page_%s02.png" % page) or pb[1]
-        out(_strip3(a, b), "cfg_tab_%s.png" % page)
-        out(_strip3(b, b), "cfg_tab_%s_on.png" % page)
+    # 面板层：底板 + 中文标签 + 4 个系统键
+    panel = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
+    for (x0, y0, x1, y1) in CFG_BAND_L + CFG_BAND_R:
+        bd = _band(x1 - x0, y1 - y0)
+        panel.alpha_composite(bd, (x0, y0))
+    d = ImageDraw.Draw(panel)
+    f_lab = _cfg_font(21)
+    for cy, txt in CFG_LABEL_L:
+        d.text((52, cy), txt, font=f_lab, fill=C_LABEL + (255,), anchor="lm")
+    for cy, txt in CFG_LABEL_R:
+        d.text((687, cy), txt, font=f_lab, fill=C_LABEL + (255,), anchor="lm")
+    f_sys = _cfg_font(15)
+    for i, txt in enumerate(CFG_SYS_TEXT):
+        pl = _plate(132, 31, False)
+        x = (430, 580, 730, 880)[i]
+        panel.alpha_composite(pl, (x, 670))
+        d.text((x + 66, 685), txt, font=f_sys, fill=C_TXT_N + (255,), anchor="mm")
+    out(panel, "cfg_panel.png")
 
-    # 系统键 Title / Quit / Reset / Cancel（Cancel 的图缺失，用底座）
-    bs = load_abmp(CFGSRC / "button_sys.b")
-    for name in ("title", "quit", "reset", "cancel"):
-        a = _cfg_pick("sys_%s01.png" % name) or bs[0]
-        b = _cfg_pick("sys_%s02.png" % name) or bs[1]
-        out(_strip3(a, b), "cfg_sys_%s.png" % name)
+    # 页签（普通 / 当前页）
+    f_tab = _cfg_font(14)
+    for i, txt in enumerate(CFG_TAB_TEXT):
+        for on in (0, 1):
+            pl = _plate(130, 26, bool(on))
+            dd = ImageDraw.Draw(pl)
+            dd.text((65, 13), txt, font=f_tab,
+                    fill=(C_TXT_S if on else C_TXT_N) + (255,), anchor="mm")
+            out(_strip3(pl, pl), "cfg_tab_%s%s.png" % (CFG_PAGES[i], "_on" if on else ""))
 
-    # 基本页选项：同一张图可能被多个按钮复用，按文件名去重
-    bb = load_abmp(CFGSRC / "button.b")
-    seen = set()
-    for it in _cfg_page_buttons("basic"):
-        base = it["img"][:-4]
-        if base in seen:
-            continue
-        seen.add(base)
-        a = _cfg_pick(it["img"]) or bb[0]
-        b = _cfg_pick(it["on"]) or bb[1]
-        out(_strip3(a, b), "cfg_%s.png" % base.lower())
-        out(_strip3(b, b), "cfg_%s_on.png" % base.lower())
+    # 24 个选项按钮（普通 / 选中）
+    f_btn = _cfg_font(15)
+    for i, txt in enumerate(CFG_BTN_TEXT):
+        for on in (0, 1):
+            pl = _plate(136, 27, bool(on))
+            dd = ImageDraw.Draw(pl)
+            dd.text((68, 13), txt, font=f_btn,
+                    fill=(C_TXT_S if on else C_TXT_N) + (255,), anchor="mm")
+            out(_strip3(pl, pl), "cfg_btn_%02d%s.png" % (i, "_on" if on else ""))
+    hit = Image.new("RGBA", (132, 31), (255, 255, 255, 1))
+    out(_strip3(hit, hit.copy()), "cfg_hit.png")
     return made
 
 
 def build_config_ks():
     rows = _cfg_page_buttons("basic")
     tab = []
-    for r in rows:
-        base = r["img"][:-4].lower()
-        tab.append('\t%%[ img: "cfg_%s.png", on: "cfg_%s_on.png", x: %d, y: %d,'
-                   ' act: "%s", val: %d ]'
-                   % (base, base, r["x"], r["y"], r["act"], r["val"]))
+    for i, r in enumerate(rows):
+        tab.append('\t%%[ img: "cfg_btn_%02d.png", on: "cfg_btn_%02d_on.png",'
+                   ' x: %d, y: %d, act: "%s", val: %d ]'
+                   % (i, i, r["x"], r["y"], r["act"], r["val"]))
     table = ",\n".join(tab)
 
     d = _cfg_defaults()
@@ -1653,19 +1761,17 @@ global.CFG.build = function()
 
 	var i, t, a, b;
 
+	// 压暗层：原版配置页是「当前画面透出来再压暗」，不是不透明底图
 	global.CFG.back = global.CFG.newLayer(0);
-	global.CFG.back.loadImages("cfg_back.png");
+	global.CFG.back.loadImages("cfg_veil.png");
 	global.CFG.fit(global.CFG.back);
 	global.CFG.back.setPos(0, 0);
 
+	// 面板层：底板矩形 + 中文标签 + 4 个系统键，全部烘在一张图上
 	global.CFG.lab = global.CFG.newLayer(10);
-	global.CFG.lab.loadImages("cfg_labels_basic.png");
+	global.CFG.lab.loadImages("cfg_panel.png");
 	global.CFG.fit(global.CFG.lab);
-	// layout_basic.s 里 Image[0] 写的是 \p,35,50，但实测直接放 (35,50) 会让
-	// 每个标签比对应按钮高约 15px（截图量过：标签行中心 153/220/287…，
-	// 按钮行中心 168/238/308…）。整体下移到 65 后六行全部对齐到 ±2px。
-	// 这是容器原点与图像内边距的差值，不是坐标抄错。
-	global.CFG.lab.setPos(35, 65);
+	global.CFG.lab.setPos(0, 0);
 
 	// 页签：普通态 / 点亮态各一层，靠 visible 切，避免每次 refresh 重新读盘
 	for(i = 0; i < 5; ++i)
@@ -1681,11 +1787,13 @@ global.CFG.build = function()
 		global.CFG.tabs.push(%[ n: a, on: b ]);
 	}
 
+	// 系统键的图案与中文已烘在 cfg_panel.png 里，这里只铺透明命中层
 	for(i = 0; i < 4; ++i)
 	{
 		a = global.CFG.newButton(200 + i, global.CFG.SYSACT[i], 0);
-		a.loadImages("cfg_sys_" + global.CFG.SYSIMG[i] + ".png");
+		a.loadImages("cfg_hit.png");
 		a.setPos(global.CFG.SYS_X[i], global.CFG.SYS_Y);
+		a.hitType = 0;
 	}
 
 	for(i = 0; i < global.CFG.TABLE.count; ++i)
@@ -1725,8 +1833,6 @@ global.CFG.refresh = function()
 		global.CFG.tabs[i].n.visible  = (i != cur);
 		global.CFG.tabs[i].on.visible = (i == cur);
 	}
-
-	global.CFG.lab.visible = (cur == 0);
 
 	for(i = 0; i < global.CFG.btns.count; ++i)
 	{

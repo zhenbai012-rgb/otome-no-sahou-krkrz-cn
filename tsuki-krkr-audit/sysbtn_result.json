@@ -1,12 +1,18 @@
 {
  "buttons": [
-  5
+  5,
+  [
+   "xy",
+   428,
+   168
+  ]
  ],
- "log_lines": 228,
+ "log_lines": 229,
  "exceptions_count": 0,
  "exceptions": [],
  "shots": [
-  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_5.png"
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_5.png",
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_428_168.png"
  ],
  "ok": true
 }
