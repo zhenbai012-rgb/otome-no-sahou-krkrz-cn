@@ -408,7 +408,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_00.png"]
 [playse buf=0 storage="data12/ボイス/v_y4232001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【宝井明日菜＠店员A】[resetfont][r]「那个，店长。我觉得那个还是算了吧。只不过是偶然赶上咱们这儿来了一拨全是抖Ｍ的客人，换成是普通客人的话肯定就怒了」
+[font size=20 color=0xffffff]【店员A】[resetfont][r]「那个，店长。我觉得那个还是算了吧。只不过是偶然赶上咱们这儿来了一拨全是抖Ｍ的客人，换成是普通客人的话肯定就怒了」
 [p]
 [layopt layer=3 page=fore visible=false]
 [cm]
@@ -416,11 +416,11 @@
 [p]
 [playse buf=0 storage="data12/ボイス/v_y4332001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小泉多摩子＠店员B】[resetfont][r]「名波组长的方式，我也想学习一下呢。可以让人心胸舒畅呢，劈头盖脸地对那群男人来一场毫不留情的谩骂」这个女孩名叫小泉多摩子。她和宝井小姐在同一所学校上学，是宝井小姐的学妹。她在休息的时候，有时会读一些书皮包得很严实的书，有时又会画一些漫画的原稿。虽然没让我看太多，不过已经看得出她的绘画水平非常高。
+[font size=20 color=0xffffff]【店员B】[resetfont][r]「名波组长的方式，我也想学习一下呢。可以让人心胸舒畅呢，劈头盖脸地对那群男人来一场毫不留情的谩骂」这个女孩名叫小泉多摩子。她和宝井小姐在同一所学校上学，是宝井小姐的学妹。她在休息的时候，有时会读一些书皮包得很严实的书，有时又会画一些漫画的原稿。虽然没让我看太多，不过已经看得出她的绘画水平非常高。
 [p]
 [playse buf=0 storage="data13/ボイス/v_y4432001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【天王寺芽衣＠店员C】[resetfont][r]「话说啊，我们就不能普普通通地接待客人吗？要是大家都像是组长那样的话，肯定会让别人觉得这是家奇怪的店啦」她名叫天王寺芽衣（艺名）。是个在网上颇有人气的网络红人，来这里工作是因为我们店的制服很可爱。
+[font size=20 color=0xffffff]【店员C】[resetfont][r]「话说啊，我们就不能普普通通地接待客人吗？要是大家都像是组长那样的话，肯定会让别人觉得这是家奇怪的店啦」她名叫天王寺芽衣（艺名）。是个在网上颇有人气的网络红人，来这里工作是因为我们店的制服很可爱。
 [p]
 [playse buf=0 storage="data12/ボイス/v_y4332002.ogg"]
 [cm]
@@ -776,7 +776,7 @@
 [layopt layer=3 page=fore visible=false]
 [playse buf=0 storage="data12/ボイス/v_yat32001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代＠红蔷薇之人】[resetfont][r]「老一套，可能的话请用冷漠的态度端上来」
+[font size=20 color=0xffffff]【红蔷薇之人】[resetfont][r]「老一套，可能的话请用冷漠的态度端上来」
 [p]
 [facehide]
 [layopt layer=6 page=fore visible=false]
@@ -795,7 +795,7 @@
 [faceimg show="true"]
 [playse buf=0 storage="data12/ボイス/v_yat32002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代＠红蔷薇之人】[resetfont][r]「噗噗……那句话，简直就像是在操心我的偏食不是吗？店长，振作一点啊！」
+[font size=20 color=0xffffff]【红蔷薇之人】[resetfont][r]「噗噗……那句话，简直就像是在操心我的偏食不是吗？店长，振作一点啊！」
 [p]
 [facehide]
 [layopt layer=6 page=fore visible=true]
@@ -811,7 +811,7 @@
 [faceimg show="true"]
 [playse buf=0 storage="data12/ボイス/v_yat32003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代＠红蔷薇之人】[resetfont][r]「用冷漠的态度……我虽然这样要求过，但你连常客的点餐也不接受吗？不要让我失望好不」
+[font size=20 color=0xffffff]【红蔷薇之人】[resetfont][r]「用冷漠的态度……我虽然这样要求过，但你连常客的点餐也不接受吗？不要让我失望好不」
 [p]
 [facehide]
 [layopt layer=6 page=fore visible=true]
@@ -841,7 +841,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_6_0_07.png"]
 [playse buf=0 storage="data12/ボイス/v_yat32004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代＠红蔷薇之人】[resetfont][r]「嘛，用像对待你的尊敬之人那样的态度，冷漠地对待我吧。降到冰点以下吧，让我欣赏下能把人冻住那样的寒冷感吧」
+[font size=20 color=0xffffff]【红蔷薇之人】[resetfont][r]「嘛，用像对待你的尊敬之人那样的态度，冷漠地对待我吧。降到冰点以下吧，让我欣赏下能把人冻住那样的寒冷感吧」
 [p]
 [facehide]
 [layopt layer=6 page=fore visible=true]
@@ -872,7 +872,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data12/ボイス/v_yat32005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代＠红蔷薇之人】[resetfont][r]「哼哼哼……说得不错呢。那句话就像利刃一般深深地插入了我心中最柔软的地方了呢」
+[font size=20 color=0xffffff]【红蔷薇之人】[resetfont][r]「哼哼哼……说得不错呢。那句话就像利刃一般深深地插入了我心中最柔软的地方了呢」
 [p]
 [facehide]
 [layopt layer=6 page=fore visible=true]
@@ -881,7 +881,7 @@
 [stopse buf="2"]
 [playse buf=0 storage="data12/ボイス/v_yat32006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代＠红蔷薇之人】[resetfont][r]「也对啊，我就此退出吧。『请在卑贱的我的面前，品尝一下完美的朝日小姐的蛋糕吧』」
+[font size=20 color=0xffffff]【红蔷薇之人】[resetfont][r]「也对啊，我就此退出吧。『请在卑贱的我的面前，品尝一下完美的朝日小姐的蛋糕吧』」
 [p]
 [facehide]
 [layopt layer=6 page=fore visible=true]
@@ -933,13 +933,13 @@
 [stopse buf="1"]
 [playse buf=0 storage="data12/ボイス/v_yat32007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代＠红蔷薇之人】[resetfont][r]「她还真是适合这份工作呢，在合适的地方就职的话，貌似会变成很好的女王大人呢……」
+[font size=20 color=0xffffff]【红蔷薇之人】[resetfont][r]「她还真是适合这份工作呢，在合适的地方就职的话，貌似会变成很好的女王大人呢……」
 [p]
 [facehide]
 [layopt layer=6 page=fore visible=false]
 [playse buf=0 storage="data12/ボイス/v_yat32008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代＠红蔷薇之人】[resetfont][r]「……哈！你在干什么呢朝日小姐？一直以来的那个菜单，尽可能用冷酷的……」
+[font size=20 color=0xffffff]【红蔷薇之人】[resetfont][r]「……哈！你在干什么呢朝日小姐？一直以来的那个菜单，尽可能用冷酷的……」
 [p]
 [facehide]
 [layopt layer=6 page=fore visible=true]
@@ -955,7 +955,7 @@
 [faceimg show="true"]
 [playse buf=0 storage="data12/ボイス/v_yat32009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【山吹八千代＠红蔷薇之人】[resetfont][r]「突然开窍了嘛……哼哼，也可以了。今天就到此为止吧」
+[font size=20 color=0xffffff]【红蔷薇之人】[resetfont][r]「突然开窍了嘛……哼哼，也可以了。今天就到此为止吧」
 [p]
 [facehide]
 [layopt layer=6 page=fore visible=true]

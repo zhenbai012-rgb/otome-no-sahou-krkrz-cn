@@ -69,7 +69,7 @@
 [layopt layer=1 page=fore visible=false]
 [playse buf=0 storage="data13/ボイス/v_asa31744.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人，非常感谢您把我们介绍给大家，我想接下来转着跟大家依次打招呼」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人，非常感谢您把我们介绍给大家，我想接下来转着跟大家依次打招呼」
 [p]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=7 page=fore visible=true]
@@ -77,7 +77,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31745.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是在那之前，我们可以休息一下吗？她穿的是那件礼服，光是走路就很费劲了，耗了不少力气」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是在那之前，我们可以休息一下吗？她穿的是那件礼服，光是走路就很费劲了，耗了不少力气」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -94,7 +94,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31746.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常感谢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常感谢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -112,7 +112,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_6_0_07.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31747.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？你是认真的吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？你是认真的吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -129,7 +129,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31748.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为我想和你独处」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为我想和你独处」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

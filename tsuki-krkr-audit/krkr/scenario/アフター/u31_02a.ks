@@ -446,7 +446,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_3_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，是，如果换个地方的话……但现在还是算了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，是，如果换个地方的话……但现在还是算了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [playse buf=0 storage="data12/ボイス/v_res33018.ogg"]
@@ -890,7 +890,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤，尤希？到了目的地，我马上就会换上男装的！从瑞士回来之后还是第一次，好期待啊！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤，尤希？到了目的地，我马上就会换上男装的！从瑞士回来之后还是第一次，好期待啊！」
 [p]
 [font size="18:18"]
 [faceimg file="朝日/ASA_F_5_0_08"]
@@ -958,11 +958,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希。暂且忘了露娜大人的事，现在先把精力集中在菲利展上吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希。暂且忘了露娜大人的事，现在先把精力集中在菲利展上吧？」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你之前可是说了要在下月末之前完成设计的哦。实际上，如果设计到那个时候还没有做好的话，缝制也会越来越赶不上的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你之前可是说了要在下月末之前完成设计的哦。实际上，如果设计到那个时候还没有做好的话，缝制也会越来越赶不上的」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33067.ogg"]
 [cm]
@@ -970,7 +970,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -989,7 +989,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「以那样的露娜大人为对手，尤希也赢过一次，所以提起自信来吧。先把眼光往前看吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「以那样的露娜大人为对手，尤希也赢过一次，所以提起自信来吧。先把眼光往前看吧？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33071.ogg"]
 [cm]
@@ -997,7 +997,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，抱歉。刚刚大概是我的说法不够好。我其实想要说的是，目标并不只有战胜露娜大人一个，一定不要把这点给弄错了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，抱歉。刚刚大概是我的说法不够好。我其实想要说的是，目标并不只有战胜露娜大人一个，一定不要把这点给弄错了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33072.ogg"]
 [cm]
@@ -1005,23 +1005,23 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33035.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就是『不用连成长的速度都要跟露娜大人竞争，我们以我们的步调前进就好了』的意思哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就是『不用连成长的速度都要跟露娜大人竞争，我们以我们的步调前进就好了』的意思哦」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「也有因为偶然的契机，得到了连自己都吃惊的巨大成长的时候，与此相对的，为了实现巨大的飞跃，弯下身子养精蓄锐的时间也是必要的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「也有因为偶然的契机，得到了连自己都吃惊的巨大成长的时候，与此相对的，为了实现巨大的飞跃，弯下身子养精蓄锐的时间也是必要的」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33037.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「放在我身上，大概就是纸样的才能。虽然在哥哥大人身边的时候完全没有成长起来，但那段时间里所做的事情我觉得一定不是没有意义的。这就是养精蓄锐的时间」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「放在我身上，大概就是纸样的才能。虽然在哥哥大人身边的时候完全没有成长起来，但那段时间里所做的事情我觉得一定不是没有意义的。这就是养精蓄锐的时间」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33038.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那之后在被露娜大人需要的时候，我发挥出了能让她承认的实力。再之后，跟尤希的设计共同实现了飞跃的我，甚至能够跳得比露娜大人更高了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那之后在被露娜大人需要的时候，我发挥出了能让她承认的实力。再之后，跟尤希的设计共同实现了飞跃的我，甚至能够跳得比露娜大人更高了」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33039.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人她，你看啊，就像是一直在高空中飞翔的鸟一样。而我们，虽然是除了瞬间的跳跃无法抵达天空的兔子，但只要能在最用力跳跃的时候，跳得比谁都高就好」想着必须要让尤希找回自信才行，我拼命地编织着话语。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜大人她，你看啊，就像是一直在高空中飞翔的鸟一样。而我们，虽然是除了瞬间的跳跃无法抵达天空的兔子，但只要能在最用力跳跃的时候，跳得比谁都高就好」想着必须要让尤希找回自信才行，我拼命地编织着话语。
 [p]
 [cm]
 [cm]
@@ -1042,7 +1042,7 @@
 [font size="30:30"]
 [playse buf=0 storage="data13/ボイス/v_asa33040.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对不起起起起起起！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对不起起起起起起！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_14"]
 [cm]
@@ -1065,7 +1065,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33041.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，哪怕是刚才，其实我也是打算表扬你的。没有很好地表达出来，抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，哪怕是刚才，其实我也是打算表扬你的。没有很好地表达出来，抱歉」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33075.ogg"]
 [cm]
@@ -1073,7 +1073,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是这样的话，抱歉。我其实想说的是，让我见到了最棒的表演的尤希，比谁都耀眼」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是这样的话，抱歉。我其实想说的是，让我见到了最棒的表演的尤希，比谁都耀眼」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -1084,7 +1084,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，过于被过去所束缚可不好哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，过于被过去所束缚可不好哦」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -1095,7 +1095,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「与其说是给你鼓劲，不如说我只是想要表达『想要再次看到那没有被任何东西所束缚的尤希的，最棒的设计』呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「与其说是给你鼓劲，不如说我只是想要表达『想要再次看到那没有被任何东西所束缚的尤希的，最棒的设计』呢」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -1106,7 +1106,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33045.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为『设计不出来』而苦恼是可以的，但是希望你能从因为『赢不了露娜大人』而苦恼的状态摆脱出来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为『设计不出来』而苦恼是可以的，但是希望你能从因为『赢不了露娜大人』而苦恼的状态摆脱出来」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -1117,11 +1117,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33046.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。这样就好」虽然里想奈催得很紧设计也必须尽快完成才行，但那还是之后作为另外一个问题来烦恼吧。现在要优先让尤希脱离跟露娜大人比较的状态。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。这样就好」虽然里想奈催得很紧设计也必须尽快完成才行，但那还是之后作为另外一个问题来烦恼吧。现在要优先让尤希脱离跟露娜大人比较的状态。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33047.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然对于露娜大人我什么也做不到，但是在协助你闪现灵感方面我大概还是能帮上忙的。我们两个人一起来想想自己能力范围之内的事吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然对于露娜大人我什么也做不到，但是在协助你闪现灵感方面我大概还是能帮上忙的。我们两个人一起来想想自己能力范围之内的事吧？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33080.ogg"]
 [cm]
@@ -1154,7 +1154,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33048.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，我觉得打起精神是必不可少的呢。但是我刚才也说了，现在比起精神，更需要的是考虑设计的事哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，我觉得打起精神是必不可少的呢。但是我刚才也说了，现在比起精神，更需要的是考虑设计的事哦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [playse buf=0 storage="data12/ボイス/v_ufj33083.ogg"]
@@ -1166,7 +1166,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_3_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「等等，今天的服装设计图呢？现在大概不是做其他事的时候吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「等等，今天的服装设计图呢？现在大概不是做其他事的时候吧？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [layopt layer=2 page=fore visible=true]
@@ -1178,7 +1178,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33050.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那、那个，萨莎小姐说不定会回来吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那、那个，萨莎小姐说不定会回来吧？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [playse buf=0 storage="data12/ボイス/v_ufj33085.ogg"]
@@ -1213,7 +1213,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_3_0_13.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33051.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，我觉得尤希作为女性真的很优秀。不是因为这个，而是因为我自己的一些原因，所以想要避开今天啦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，我觉得尤希作为女性真的很优秀。不是因为这个，而是因为我自己的一些原因，所以想要避开今天啦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33088.ogg"]
@@ -1228,7 +1228,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33052.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在瑞士的时候穿的是男装，所以事到如今不想让你再看到穿女性内衣的我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在瑞士的时候穿的是男装，所以事到如今不想让你再看到穿女性内衣的我」
 [p]
 [faceimg file="朝日/ASA_F_5_0_22"]
 [layopt layer=2 page=fore visible=false]
@@ -1242,7 +1242,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_3_1_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33053.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哇啊啊——！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哇啊啊——！」
 [p]
 [camera gmode1="random" gtarget1="position" gfade1="out" gtime1="1000" gcycle1="25" gx1="20" gy1="20" gz1="0"]
 [font size="30:30"]
@@ -1262,7 +1262,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data13/ボイス/v_asa33054.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「比起性欲，羞耻心占了上风……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「比起性欲，羞耻心占了上风……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [playse buf=0 storage="data12/ボイス/v_ufj33091.ogg"]

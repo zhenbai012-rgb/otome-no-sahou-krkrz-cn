@@ -1,8 +1,8 @@
 {
  "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
  "branch_point": "2026-11-11T22:27:00+08:00",
- "status": "opening_verified_deep_test_pass",
- "headline": "游戏开头完整打通：SE/图片误码全修，110 次深度翻页异常 0",
+ "status": "template_ui_two_modes_verified",
+ "headline": "按 imoscripter 模板重做两种消息模式；名字/按钮层级/窗口尺寸已对齐原版",
  "entry_point": "docs/开头修复与验证.md",
  "first_command": "python pipeline/smoke_test.py",
  "runtime_command": "python pipeline/run_game.py",
@@ -139,11 +139,11 @@
  "paused_at": "2026-11-12T00:30:00+08:00",
  "pending": [],
  "deep_run": {
-  "clicks": 110,
-  "log_lines": 421,
+  "clicks": 25,
+  "log_lines": 220,
   "exceptions": 0,
   "result": "PASS",
-  "tool": "pipeline/deep_test.py"
+  "last_tag": "[l]"
  },
  "resumed_at": "2026-11-12T09:40:00+08:00",
  "known_limits": [
@@ -151,5 +151,13 @@
   "按钮条沿用原版暗金素材，深色消息框上对比度偏低",
   "个别立绘坐标仍是 1600x900 逻辑值，随后 $center/$bottom 会拉回",
   "runtime/run/_stale/ 随装配累积，可随时清理"
- ]
+ ],
+ "ui": {
+  "source": "extracted/data12/avg2/imoscripter_template_message.txt",
+  "full_mode": "$full01 mode:stack / msgfull.png / 3 剧本 / [l] 叠加",
+  "window_mode": "$window01 mode:cls / msgwindow.png / 其余 / [cm] 逐句",
+  "name_rule": "QLIE 【角色ID＠显示名】 只显示 ＠ 后的显示名（2359 处）",
+  "buttons": "合成进 frameGraphic（消息层覆盖图形层）",
+  "window_client": "1280x720 固定样式"
+ }
 }

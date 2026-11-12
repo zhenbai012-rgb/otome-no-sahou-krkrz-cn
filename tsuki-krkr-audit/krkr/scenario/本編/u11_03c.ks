@@ -306,7 +306,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1097.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯？」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4147.ogg"]
@@ -318,7 +318,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1098.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4148.ogg"]
@@ -337,12 +337,12 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1099.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对手是他的话也是没办法的，我也一直很害怕他」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对手是他的话也是没办法的，我也一直很害怕他」
 [p]
 [faceimg file="朝日/ASA_F_0_0_05"]
 [playse buf=0 storage="data11/ボイス/v_yuu1100.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是这次能够成为反抗哥哥大人的契机，真是太好了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是这次能够成为反抗哥哥大人的契机，真是太好了」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4150.ogg"]
@@ -354,17 +354,17 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1101.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，虽然离开哥哥大人来到了这个公馆，也想过在不久的将来，与他面对面对话的日子应该也会来到的吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，虽然离开哥哥大人来到了这个公馆，也想过在不久的将来，与他面对面对话的日子应该也会来到的吧」
 [p]
 [faceimg file="朝日/ASA_F_0_0_03"]
 [playse buf=0 storage="data11/ボイス/v_yuu1102.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「一想到那个时候，无论如何也想象不出与哥哥大人面对面交谈的自己，所以束手无策，一直困扰到现在」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「一想到那个时候，无论如何也想象不出与哥哥大人面对面交谈的自己，所以束手无策，一直困扰到现在」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data11/ボイス/v_yuu1103.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是这次，托了尤希在我身边的福，一想到并不仅仅是为了自己，于是就自然而然地强大了起来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是这次，托了尤希在我身边的福，一想到并不仅仅是为了自己，于是就自然而然地强大了起来」
 [p]
 [faceimg file="朝日/ASA_F_0_0_07"]
 [playse buf=0 storage="data1/ボイス/v_ufj4151.ogg"]
@@ -376,17 +376,17 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1104.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的。只有我自己的话，就会很没有自信，但托了尤希和正在制作中的非常棒的服装的福，我觉得即使站上舞台也没有问题」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的。只有我自己的话，就会很没有自信，但托了尤希和正在制作中的非常棒的服装的福，我觉得即使站上舞台也没有问题」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data11/ボイス/v_yuu1105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「有了那种自信，与那个哥哥大人对话也就不觉得恐惧了哦。因为我认为绝对不会输，关键时候不会退缩，不会被抓住弱点乘虚而入，也不会被威胁」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「有了那种自信，与那个哥哥大人对话也就不觉得恐惧了哦。因为我认为绝对不会输，关键时候不会退缩，不会被抓住弱点乘虚而入，也不会被威胁」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data11/ボイス/v_yuu1106.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不去想『如果输了要怎么办』这点很重要，非常感谢你能一直没有放弃画出如此棒的设计图」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不去想『如果输了要怎么办』这点很重要，非常感谢你能一直没有放弃画出如此棒的设计图」
 [p]
 [faceimg file="朝日/ASA_F_0_0_08"]
 [playse buf=0 storage="data1/ボイス/v_ufj4152.ogg"]
@@ -429,7 +429,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1107.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，正因如此，我更加不想输给哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，正因如此，我更加不想输给哥哥大人」
 [p]
 [faceimg file="朝日/ASA_F_0_0_07"]
 [playse buf=0 storage="data1/ボイス/v_ufj4157.ogg"]
@@ -441,17 +441,17 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1108.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如同对于尤希而言，露娜大人是无法匹敌的对手一般。对我而言，哥哥大人正是我感到自卑的对象」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如同对于尤希而言，露娜大人是无法匹敌的对手一般。对我而言，哥哥大人正是我感到自卑的对象」
 [p]
 [faceimg file="朝日/ASA_F_0_0_09"]
 [playse buf=0 storage="data11/ボイス/v_yuu1109.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我想看看对于我们单独一人无法匹敌的对手，合二人之力就能触及的时刻」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我想看看对于我们单独一人无法匹敌的对手，合二人之力就能触及的时刻」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data11/ボイス/v_yuu1110.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以我想参加，这里有着我的梦想，我想见证努力战胜才能」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以我想参加，这里有着我的梦想，我想见证努力战胜才能」
 [p]
 [faceimg file="朝日/ASA_F_0_0_06"]
 [playse buf=0 storage="data1/ボイス/v_ufj4158.ogg"]
@@ -474,7 +474,7 @@
 [playbgm storage="data1/音楽/bgm42.ogg" time="2000"]
 [playse buf=0 storage="data11/ボイス/v_yuu1111.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4160.ogg"]
@@ -486,7 +486,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1112.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [cm]
@@ -512,7 +512,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1113.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……」溢出的泪水落在我的手上，非常温暖。如此温暖，她一定是喜极而泣吧。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……」溢出的泪水落在我的手上，非常温暖。如此温暖，她一定是喜极而泣吧。
 [p]
 [cm]
 [stopbgm]

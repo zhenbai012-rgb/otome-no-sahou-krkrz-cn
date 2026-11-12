@@ -134,7 +134,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33177.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希，抱歉这么晚来打扰，稍微有点话想跟你说」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希，抱歉这么晚来打扰，稍微有点话想跟你说」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33184.ogg"]
@@ -146,7 +146,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33178.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个也抱歉了，但我并不是想要偷懒」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个也抱歉了，但我并不是想要偷懒」
 [p]
 [faceimg file="朝日/ASA_F_4_0_05"]
 [cm]
@@ -161,7 +161,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33179.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你读一下吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你读一下吧」
 [p]
 [faceimg file="朝日/ASA_F_4_0_06"]
 [playse buf=0 storage="data12/ボイス/v_ufj33186.ogg"]
@@ -183,7 +183,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33180.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，尤希今天画出好的设计了吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，尤希今天画出好的设计了吗？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [playse buf=0 storage="data12/ボイス/v_ufj33188.ogg"]
@@ -195,7 +195,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33181.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶！这可真让人高兴啊。这件事说完之后能让我看看吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶！这可真让人高兴啊。这件事说完之后能让我看看吗？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_08"]
 [playse buf=0 storage="data12/ボイス/v_ufj33189.ogg"]
@@ -210,7 +210,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33182.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「婚约尚且如此，如果在服装设计竞赛中获胜的话，我觉得就更能刺激起你在菲利展上胜利的欲望了。所以要不要来参加一下这个竞赛呢？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「婚约尚且如此，如果在服装设计竞赛中获胜的话，我觉得就更能刺激起你在菲利展上胜利的欲望了。所以要不要来参加一下这个竞赛呢？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_07"]
 [playse buf=0 storage="data12/ボイス/v_ufj33190.ogg"]
@@ -232,12 +232,12 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33183.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「给我两天时间吧，民族服装的大致外形是定的，细节应该不会太费事。虽然设计思路有很多种，但我觉得如何展示出特色是最主要的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「给我两天时间吧，民族服装的大致外形是定的，细节应该不会太费事。虽然设计思路有很多种，但我觉得如何展示出特色是最主要的」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [playse buf=0 storage="data13/ボイス/v_asa33184.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「之后就由我来制作，只要有两周时间我就能把它做出来给你看。设计好了之后，尤希就只需要当天穿着那身衣服，在台上走就行了。然后干净利落地获得优胜吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「之后就由我来制作，只要有两周时间我就能把它做出来给你看。设计好了之后，尤希就只需要当天穿着那身衣服，在台上走就行了。然后干净利落地获得优胜吧」
 [p]
 [faceimg file="朝日/ASA_F_4_0_06"]
 [playse buf=0 storage="data12/ボイス/v_ufj33192.ogg"]
@@ -249,7 +249,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33185.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，对不起，完全没考虑过这种事。因为是尤希穿着那件衣服在台上走哦？怎么想也肯定会赢啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，对不起，完全没考虑过这种事。因为是尤希穿着那件衣服在台上走哦？怎么想也肯定会赢啊」
 [p]
 [faceimg file="朝日/ASA_F_4_0_05"]
 [playse buf=0 storage="data12/ボイス/v_ufj33193.ogg"]
@@ -265,7 +265,7 @@
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="10" gy1="0" gz1="0"]
 [playse buf=0 storage="data13/ボイス/v_asa33186.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「现在思维稍微有些不畅，所以两个人一起来制作服装的话，就应该能转换一下心情，感觉舒畅很多了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「现在思维稍微有些不畅，所以两个人一起来制作服装的话，就应该能转换一下心情，感觉舒畅很多了」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33194.ogg"]
@@ -277,7 +277,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33187.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是吗？明明你要是愿意的话，到现在为止，你所有的设计我都会为你缝制出来，但尤希一直都不同意」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是吗？明明你要是愿意的话，到现在为止，你所有的设计我都会为你缝制出来，但尤希一直都不同意」
 [p]
 [faceimg file="朝日/ASA_F_4_0_04"]
 [playse buf=0 storage="data12/ボイス/v_ufj33195.ogg"]
@@ -289,7 +289,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33188.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「原来如此，那确实是破坏梦想呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「原来如此，那确实是破坏梦想呢」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [playse buf=0 storage="data12/ボイス/v_ufj33196.ogg"]
@@ -311,7 +311,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33189.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是吗？我觉得深爱着故乡的尤希，应该会觉得高兴才对」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是吗？我觉得深爱着故乡的尤希，应该会觉得高兴才对」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33198.ogg"]
@@ -330,7 +330,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33190.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯？想要确认这个的话，现阶段的信息确实是太少了……不过好像是大学留学生交流会举办了个舞台活动，而这个是属于其中的一环」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯？想要确认这个的话，现阶段的信息确实是太少了……不过好像是大学留学生交流会举办了个舞台活动，而这个是属于其中的一环」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [playse buf=0 storage="data12/ボイス/v_ufj33200.ogg"]
@@ -342,7 +342,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33191.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不！我觉得不是这样的哦？这个就像文化祭中的竞赛那样，应该是个独立的活动哟？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不！我觉得不是这样的哦？这个就像文化祭中的竞赛那样，应该是个独立的活动哟？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_09"]
 [playse buf=0 storage="data12/ボイス/v_ufj33201.ogg"]
@@ -354,7 +354,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33192.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为是在涩谷站前，我觉得行人倒是应该会很多了……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为是在涩谷站前，我觉得行人倒是应该会很多了……」
 [p]
 [faceimg file="朝日/ASA_F_4_0_04"]
 [cm]
@@ -366,7 +366,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33193.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，嗯……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，嗯……」
 [p]
 [faceimg file="朝日/ASA_F_4_0_12"]
 [cm]
@@ -381,7 +381,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33194.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「要参加那种竞赛的话，只有两周准备时间，根本来不及哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「要参加那种竞赛的话，只有两周准备时间，根本来不及哦」
 [p]
 [faceimg file="朝日/ASA_F_4_0_04"]
 [playse buf=0 storage="data12/ボイス/v_ufj33204.ogg"]
@@ -546,7 +546,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/サーシャ/sbj_s_1_0_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33195.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，那个，我过去也说过好多次了，毕业之后我完全没有想要继续男扮女装的打算」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，那个，我过去也说过好多次了，毕业之后我完全没有想要继续男扮女装的打算」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [playse buf=0 storage="data12/ボイス/v_sbj33024.ogg"]
@@ -558,7 +558,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_1_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33196.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就算你这么热情地对我说……对不起，我说的都是真心的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就算你这么热情地对我说……对不起，我说的都是真心的」
 [p]
 [faceimg file="朝日/ASA_F_4_0_03"]
 [playse buf=0 storage="data12/ボイス/v_sbj33025.ogg"]
@@ -570,7 +570,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_1_0_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33197.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是，我也觉得很遗憾。很遗憾为什么被人认为在毕业之后还会继续穿女装」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是，我也觉得很遗憾。很遗憾为什么被人认为在毕业之后还会继续穿女装」
 [p]
 [faceimg file="朝日/ASA_F_4_0_04"]
 [playse buf=0 storage="data12/ボイス/v_ufj33211.ogg"]
@@ -596,7 +596,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/サーシャ/sbj_s_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33198.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我从来没有喜欢过这身打扮，只是觉得害怕而已」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我从来没有喜欢过这身打扮，只是觉得害怕而已」
 [p]
 [faceimg file="朝日/ASA_F_4_0_13"]
 [cm]
@@ -616,7 +616,7 @@
 [layopt layer=5 page=fore visible=false]
 [playse buf=0 storage="data13/ボイス/v_asa33199.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，嗯。我还是想要和尤希一起参加，不行吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，嗯。我还是想要和尤希一起参加，不行吗？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33213.ogg"]
@@ -628,7 +628,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33200.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嘛，毕竟是男扮女装中？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嘛，毕竟是男扮女装中？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_05"]
 [playse buf=0 storage="data12/ボイス/v_ufj33214.ogg"]
@@ -664,7 +664,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33201.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。这个尤希怎么喜欢就怎么做吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。这个尤希怎么喜欢就怎么做吧」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [cm]
@@ -672,7 +672,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33202.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「时隔好久能够再次为尤希做纸样，真让人期待啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「时隔好久能够再次为尤希做纸样，真让人期待啊」
 [p]
 [faceimg file="朝日/ASA_F_4_0_08"]
 [playse buf=0 storage="data12/ボイス/v_ufj33218.ogg"]
@@ -691,7 +691,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33203.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对不起，还有上课和文化祭的准备工作，两周内要做出两件，我恐怕没自信」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对不起，还有上课和文化祭的准备工作，两周内要做出两件，我恐怕没自信」
 [p]
 [faceimg file="朝日/ASA_F_4_0_04"]
 [playse buf=0 storage="data12/ボイス/v_ufj33220.ogg"]
@@ -707,7 +707,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33204.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那，在尤希查资料的时候，我就像刚刚说好的那样，去欣赏一下尤希的结婚礼服设计图咯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那，在尤希查资料的时候，我就像刚刚说好的那样，去欣赏一下尤希的结婚礼服设计图咯」
 [p]
 [faceimg file="朝日/ASA_F_4_0_07"]
 [layopt layer=2 page=fore visible=true]
@@ -722,7 +722,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33205.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，想看。不如说，我希望你能继续画下去呢，尤希的结婚礼服我会来做的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，想看。不如说，我希望你能继续画下去呢，尤希的结婚礼服我会来做的」
 [p]
 [faceimg file="朝日/ASA_F_4_0_06"]
 [playse buf=0 storage="data12/ボイス/v_ufj33222.ogg"]
@@ -734,12 +734,12 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33206.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，毕竟，难得我们是服装学院的学生嘛。不光是婚礼，公布订婚消息宴会上的礼服我也会去做的，有三件应该够了吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，毕竟，难得我们是服装学院的学生嘛。不光是婚礼，公布订婚消息宴会上的礼服我也会去做的，有三件应该够了吧」
 [p]
 [faceimg file="朝日/ASA_F_4_0_07"]
 [playse buf=0 storage="data13/ボイス/v_asa33207.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但如果是尤希的礼服，大家应该也会想要去做吧？瑞穂大人说不定会准备一件和服呢。啊，婚礼的礼服的设计由我来选，尤希专心准备参加竞赛的设计吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但如果是尤希的礼服，大家应该也会想要去做吧？瑞穂大人说不定会准备一件和服呢。啊，婚礼的礼服的设计由我来选，尤希专心准备参加竞赛的设计吧？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_06"]
 [playse buf=0 storage="data12/ボイス/v_ufj33223.ogg"]
@@ -751,7 +751,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33208.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「想要让尤希露出幸福的笑脸」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「想要让尤希露出幸福的笑脸」
 [p]
 [faceimg file="朝日/ASA_F_4_0_08"]
 [playse buf=0 storage="data12/ボイス/v_ufj33224.ogg"]
@@ -775,7 +775,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33209.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「话说回来，到让梅尔家之后，我应该不用当佣人也可以了吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「话说回来，到让梅尔家之后，我应该不用当佣人也可以了吧？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33225.ogg"]

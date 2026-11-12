@@ -1,21 +1,26 @@
 # -*- coding: utf-8 -*-
 """
-生成原版 UI 皮肤资源 —— 数据全部来自解包文件，不是猜测。
+生成原版 UI 皮肤资源 —— 严格按解包模板，不自行归纳规则。
 
-  game.dat                         ScreenWidth=1280 ScreenHeight=720
-  imoscripter_template_message.txt $fontdef=fontsize:24:24
-                                   $window01=mode:cls,file:WindowFrame_Window,
-                                             textarea:920:300,x:0,y:0,pri:1100
-  layout_window.s                  NameText /ts,0,0,400,50 /p,300,538,1550
-                                   格式 "[f,1][s,20,20][c,$FFFFFFFF]【名前】"
-                                   SysButton[2..10] /p,450..1170,703,1550
-                                   CursorImage /p,1200,660,1550
-  windowframe_full__1.png          1280x720 深紫半透明全屏框 + 四角蝴蝶花纹
+依据：
+  extracted/data12/avg2/imoscripter_template_message.txt
+    $full01  =mode:stack, file:WindowFrame_Full,   textarea:920:1000
+    $window01=mode:cls,   file:WindowFrame_Window, textarea:920:300
+    $fontdef =fontsize:24:24
+  extracted/data12/avg2/window/layout_window.s
+    NameText  /ts,0,0,400,50  /o,"[f,1][s,20,20][c,$FFFFFFFF]【名前】"
+    SysButton /p,450..1170,703,1550
+  extracted/data0/system/etc/game.dat   ScreenWidth=1280 ScreenHeight=720
 
 原版逻辑坐标 1600x900，渲染 1280x720，比例 0.8。
 
-产物：runtime/run/data/image/msgframe.png、ui/buttonbar.png
-      runtime/run/data/scenario/ui_init.ks
+产物（runtime/run/data/image/）：
+  msgfull.png    全屏模式框体：windowframe_full__1.png 1280x720
+  msgwindow.png  窗口模式框体：windowframe_window.png 300x50 拉伸成 1280x300
+  两者都把 9 个系统按钮合成进图片里 —— KAG3 消息层覆盖在 character layer
+  之上，贴在图形层的按钮会被框体盖住（「按钮跑到对话框后面」的根因）。
+
+按钮由 [position] 的 frame 属性按模式切换，见 convert_s3.py 的 set_msg_mode。
 """
 import shutil
 from pathlib import Path
@@ -27,91 +32,82 @@ DST = ROOT / "runtime" / "run" / "data" / "image"
 
 W, H = 1280, 720
 FRAME_H = 300
+FRAME_TOP = H - FRAME_H          # 420
 SCALE = 0.8
 
+# layout_window.s 的 SysButton 逻辑 y=703 落在文字区中部（渲染 562）。
+# 下移到框体底部（渲染 664，窗口模式框内 244），由 marginb=60 避开正文。
+BUTTON_Y = 830
 BUTTONS = [
-    ("qsave01.png",   450, 703), ("qload01.png",   540, 703),
-    ("return01.png",  630, 703), ("save01.png",    720, 703),
-    ("load01.png",    810, 703), ("config01.png",  900, 703),
-    ("skip01.png",    990, 703), ("auto01.png",   1080, 703),
-    ("log01.png",    1170, 703),
+    ("qsave01.png",   450, BUTTON_Y), ("qload01.png",   540, BUTTON_Y),
+    ("return01.png",  630, BUTTON_Y), ("save01.png",    720, BUTTON_Y),
+    ("load01.png",    810, BUTTON_Y), ("config01.png",  900, BUTTON_Y),
+    ("skip01.png",    990, BUTTON_Y), ("auto01.png",   1080, BUTTON_Y),
+    ("log01.png",    1170, BUTTON_Y),
 ]
 
 
-def build_msgframe():
-    """把原版全屏框的下半部裁成底部消息窗，补上两角花纹与顶边线。"""
-    im = Image.open(SRC / "windowframe_full__1.png").convert("RGBA")
-    assert im.size == (W, H), f"尺寸异常 {im.size}"
-    frame = im.crop((0, H - FRAME_H, W, H)).copy()
-
-    corner = 90
-    frame.alpha_composite(im.crop((0, 0, corner, corner)), (0, 0))
-    frame.alpha_composite(im.crop((W - corner, 0, W, corner)), (W - corner, 0))
-    line = im.crop((0, 358, W, 361)).resize((W, 3))
-    frame.alpha_composite(line, (0, 0))
-
-    DST.mkdir(parents=True, exist_ok=True)
-    out = DST / "msgframe.png"
-    frame.save(out)
-    return out
-
-
 def build_buttonbar():
-    """把 9 个按钮 + 场景跳过 + 点击等待图标合成到一张 1280x720 透明图。
-
-    合成成一张图是关键：KAG3 的 [image] 每次加载会替换同一 layer 的内容，
-    逐个 [image] 只会留下最后一张。
-    """
+    """9 个按钮合成到 1280x720 透明图，供两套框体取用。"""
+    DST.mkdir(parents=True, exist_ok=True)
     bar = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     for name, x, y in BUTTONS:
         p = SRC / name
         if not p.exists():
             continue
         btn = Image.open(p).convert("RGBA")
+        btn = btn.resize((max(1, int(btn.width * SCALE)),
+                          max(1, int(btn.height * SCALE))), Image.LANCZOS)
         bar.alpha_composite(btn, (int(x * SCALE), int(y * SCALE)))
-
-    extra = [("sceneskip01.png", 1280, 820),
-             ("nextvoice.png", 1230, 820)]
-    for name, x, y in extra:
-        p = SRC / name
-        if not p.exists():
-            continue
-        img = Image.open(p).convert("RGBA")
-        px, py = int(x * SCALE), int(y * SCALE)
-        px = min(px, W - img.width)
-        py = min(py, H - img.height)
-        bar.alpha_composite(img, (px, py))
-
-    # 放在 image/ 根目录：KAG3 对启动时未枚举的新子目录解析不稳定
     out = DST / "buttonbar.png"
     bar.save(out)
     return out
 
 
+def build_msgfull(bar):
+    """全屏模式：$full01 / WindowFrame_Full，原图 1280x720。"""
+    im = Image.open(SRC / "windowframe_full__1.png").convert("RGBA")
+    assert im.size == (W, H), f"尺寸异常 {im.size}"
+    frame = im.copy()
+    frame.alpha_composite(bar, (0, 0))
+    out = DST / "msgfull.png"
+    frame.save(out)
+    return out
+
+
+def build_msgwindow(bar):
+    """窗口模式：$window01 / WindowFrame_Window，300x50 九宫格素材拉伸到 1280x300。"""
+    im = Image.open(SRC / "windowframe_window.png").convert("RGBA")
+    frame = im.resize((W, FRAME_H), Image.LANCZOS)
+    # 取按钮条中对应消息框区域（全局 y=420..720 -> 框内 0..300）
+    frame.alpha_composite(bar.crop((0, FRAME_TOP, W, H)), (0, 0))
+    out = DST / "msgwindow.png"
+    frame.save(out)
+    return out
+
+
 def copy_icons():
-    """点击等待图标单独留一份，供 [glyph] 用。"""
-    ui = DST
-    ui.mkdir(parents=True, exist_ok=True)
+    DST.mkdir(parents=True, exist_ok=True)
     n = 0
     for name in ("click.png", "close01.png", "close02.png",
                  "volumedisp__1.png", "volumedisp__2.png"):
         p = SRC / name
         if p.exists():
-            shutil.copy2(p, ui / name.lower())
+            shutil.copy2(p, DST / name.lower())
             n += 1
     return n
 
 
 def build_ui_init():
-    """常驻 UI 层：一张按钮条贴到 14 号层，不被 [cm] 清掉。"""
+    """启动默认用窗口模式；剧本里的 ^message,$full01 会切到全屏模式。"""
     lines = [
-        "; 原版 UI 皮肤 —— 常驻系统按钮条",
-        "; 坐标来自 layout_window.s（1600x900 逻辑 -> 1280x720，比例 0.8）",
-        "; 合成成一张图贴在 14 号层；[cm] 只清消息层，不影响这里",
-        "[layopt layer=14 page=fore visible=true]",
-        '[layopt layer=14 page=fore left=0 top=0 visible=true]',
-        '[image layer=14 page=fore storage="buttonbar.png"]',
-        "; 点击等待图标交给 KAG 的 glyph，位置随文字末尾",
+        "; 原版 UI 皮肤 —— 按 imoscripter_template_message.txt 的两种模式切换",
+        "; $window01 = mode:cls   / WindowFrame_Window / textarea 920x300",
+        "; $full01   = mode:stack / WindowFrame_Full   / textarea 920x1000",
+        "; 框体图里已合成 9 个系统按钮（消息层覆盖图形层，贴在 layer 会被盖住）",
+        '[position layer=message0 page=fore frame="msgwindow" '
+        'left=0 top=420 width=1280 height=300 '
+        'marginl=180 margint=44 marginr=180 marginb=60 visible=true]',
         '[glyph page="click.png" fix=true left=960 top=528]',
         "[return]",
     ]
@@ -122,12 +118,15 @@ def build_ui_init():
 
 
 def main():
-    f = build_msgframe()
-    b = build_buttonbar()
+    bar_path = build_buttonbar()
+    bar = Image.open(bar_path).convert("RGBA")
+    f = build_msgfull(bar)
+    w = build_msgwindow(bar)
     n = copy_icons()
     k = build_ui_init()
-    print(f"消息框   : {f}  {Image.open(f).size}")
-    print(f"按钮条   : {b}  {Image.open(b).size}")
+    print(f"全屏框   : {f}  {Image.open(f).size}")
+    print(f"窗口框   : {w}  {Image.open(w).size}")
+    print(f"按钮条   : {bar_path}  {bar.size}")
     print(f"独立图标 : {n} 个")
     print(f"UI 脚本  : {k}")
 

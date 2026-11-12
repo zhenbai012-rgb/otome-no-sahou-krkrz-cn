@@ -55,7 +55,7 @@
 [faceimg file="柳ヶ瀬湊/MIN_F_4_0_07"]
 [playse buf=0 storage="data14/ボイス/v_yuu1643.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……大家……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……大家……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
@@ -93,7 +93,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_4_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1644.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没有，我们到了后就立马过来了……能和大家再次见面，真的很高兴」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没有，我们到了后就立马过来了……能和大家再次见面，真的很高兴」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_lun6583.ogg"]
@@ -117,7 +117,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1645.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人成全了我们的现在，那就是在露娜大人身边，作为女仆侍奉着您……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜大人成全了我们的现在，那就是在露娜大人身边，作为女仆侍奉着您……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_11"]
 [playse buf=0 storage="data1/ボイス/v_min6999.ogg"]

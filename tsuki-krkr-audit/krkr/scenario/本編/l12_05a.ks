@@ -45,7 +45,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0824.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜……可能有点冷」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜……可能有点冷」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
@@ -56,7 +56,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0825.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你不冷吗？明明是十二月」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你不冷吗？明明是十二月」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4944.ogg"]
 [cm]
@@ -64,11 +64,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0826.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……好吧」虽然确实有点冷，不过既然露娜希望这样，那就无所谓了。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……好吧」虽然确实有点冷，不过既然露娜希望这样，那就无所谓了。
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0827.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你在赏月吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你在赏月吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4945.ogg"]
 [cm]
@@ -76,7 +76,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0828.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好看吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好看吗？」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
@@ -87,7 +87,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0829.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你在想什么呢？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你在想什么呢？」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
@@ -102,7 +102,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0830.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「毕竟是那么热烈的事件哦，我想我也短时间内无法忘记，每次梦见都会很开心」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「毕竟是那么热烈的事件哦，我想我也短时间内无法忘记，每次梦见都会很开心」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4949.ogg"]
 [cm]
@@ -110,7 +110,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0831.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4950.ogg"]
 [cm]
@@ -138,11 +138,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0832.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，我认为保持那种居安思危的状态也很重要，我也必须慢慢习惯」我好像总是在被动地等待露娜的行动，即使有着「没有设计就做不了衣服」这个理由。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，我认为保持那种居安思危的状态也很重要，我也必须慢慢习惯」我好像总是在被动地等待露娜的行动，即使有着「没有设计就做不了衣服」这个理由。
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0833.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「而且，那么认真的露娜，就算之前一直紧绷着神经严格要求自己，昨天也还是笑逐颜开了，一想到这些，我就觉得努力终于有价值了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「而且，那么认真的露娜，就算之前一直紧绷着神经严格要求自己，昨天也还是笑逐颜开了，一想到这些，我就觉得努力终于有价值了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4956.ogg"]
 [cm]
@@ -162,7 +162,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0834.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「当然了。不过我只能在设计定下之后方可发挥作用，在露娜辛苦画服装设计图期间什么也做不了哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「当然了。不过我只能在设计定下之后方可发挥作用，在露娜辛苦画服装设计图期间什么也做不了哦？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4960.ogg"]
 [cm]
@@ -170,7 +170,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0835.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃……那个、还在继续啊。就是说和露娜单独相处的时候变成朝日？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃……那个、还在继续啊。就是说和露娜单独相处的时候变成朝日？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4961.ogg"]
 [cm]
@@ -178,7 +178,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0836.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，好吧……尽量手下留情」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，好吧……尽量手下留情」
 [p]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
@@ -200,7 +200,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0837.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我当然也是这种打算，不过太阳和月亮反了哦？因为作为朝日的我是月亮，让月亮有意义的露娜是太阳」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我当然也是这种打算，不过太阳和月亮反了哦？因为作为朝日的我是月亮，让月亮有意义的露娜是太阳」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4965.ogg"]
 [cm]
@@ -208,7 +208,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0838.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也想赏月了，去你身边哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我也想赏月了，去你身边哦」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4966.ogg"]
 [cm]
@@ -216,7 +216,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0839.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为很冷啊。不介意的话，露娜也一起卷进来取暖吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为很冷啊。不介意的话，露娜也一起卷进来取暖吧？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4967.ogg"]
 [cm]

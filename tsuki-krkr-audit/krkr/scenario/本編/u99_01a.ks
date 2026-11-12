@@ -37,7 +37,7 @@
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [playbgm storage="data1/音楽/bgm91.ogg"]
 [playse buf=0 storage="data11/ボイス/v_yuu1317.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好厉害啊，空气清新——虽然稍微有点冷，但心情很舒畅」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好厉害啊，空气清新——虽然稍微有点冷，但心情很舒畅」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -54,7 +54,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1318.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个跟瑞士没有关系啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个跟瑞士没有关系啊」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4353.ogg"]
 [cm]
@@ -62,7 +62,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1319.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不方便？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不方便？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4354.ogg"]
 [cm]
@@ -70,7 +70,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1320.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希，拥抱啊接吻啊之类的可不是在外面做的事哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希，拥抱啊接吻啊之类的可不是在外面做的事哦？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4355.ogg"]
 [cm]
@@ -78,7 +78,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1321.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「等等，瑞穗大人和我都没有错哦，因为真身没有被揭露，这也是没有办法的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「等等，瑞穗大人和我都没有错哦，因为真身没有被揭露，这也是没有办法的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4356.ogg"]
 [cm]
@@ -86,7 +86,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1322.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不过凑的家庭也不是做佣人出身的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不过凑的家庭也不是做佣人出身的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4357.ogg"]
 [cm]
@@ -366,7 +366,7 @@
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [playbgm storage="data1/音楽/bgm91.ogg"]
 [playse buf=0 storage="data11/ボイス/v_yuu1323.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我觉得就算没有回乡探亲的预定，她也不会跟到瑞士来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我觉得就算没有回乡探亲的预定，她也不会跟到瑞士来」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -378,7 +378,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1324.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「干脆和瑞穗大人挑明了如何？不暴露男性的身份，就算同为女性，我想她也会接受的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「干脆和瑞穗大人挑明了如何？不暴露男性的身份，就算同为女性，我想她也会接受的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4369.ogg"]
 [cm]
@@ -391,7 +391,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1325.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，什么时候也想去我的故乡呢。虽然没想过顺路去一下老家，但也有想带你一起去的地方」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，什么时候也想去我的故乡呢。虽然没想过顺路去一下老家，但也有想带你一起去的地方」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4371.ogg"]
 [cm]
@@ -400,7 +400,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu1326.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，我也希望你能见一下我母亲呢，想必她一定会很喜欢你的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，我也希望你能见一下我母亲呢，想必她一定会很喜欢你的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4372.ogg"]
 [cm]
@@ -408,7 +408,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1327.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「要不干脆穿获奖的那套服装去？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「要不干脆穿获奖的那套服装去？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4373.ogg"]
 [cm]
@@ -424,7 +424,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1328.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「与其说美丽，倒是蛮可爱的，实际上我也是第一次看见实物」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「与其说美丽，倒是蛮可爱的，实际上我也是第一次看见实物」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4375.ogg"]
 [cm]
@@ -432,7 +432,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1329.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「让我们积极向前讨论吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「让我们积极向前讨论吧」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4376.ogg"]
 [cm]
@@ -440,7 +440,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1330.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4377.ogg"]
 [cm]
@@ -448,7 +448,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1331.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「笑个看看」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「笑个看看」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4378.ogg"]
 [cm]
@@ -456,7 +456,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1332.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我想看尤希满脸幸福的表情，说不定这样我就会想要定居在瑞士了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我想看尤希满脸幸福的表情，说不定这样我就会想要定居在瑞士了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4379.ogg"]
 [cm]
@@ -471,7 +471,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1333.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，美极了！」她的笑容让世界都变得光彩四射，面对这幸福的笑容，我由衷送上了热烈的掌声。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，美极了！」她的笑容让世界都变得光彩四射，面对这幸福的笑容，我由衷送上了热烈的掌声。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]

@@ -36,7 +36,7 @@
 [image layer=base page=fore storage="data2/画像/ev/min11a.png"]
 [playbgm storage="data1/音楽/bgm02.ogg"]
 [playse buf=0 storage="data1/ボイス/v_x036006.ogg"]
-[font size=20 color=0xffffff]【青年男性＠男客人】[resetfont][r]「不好意思，可以点菜吗？」
+[font size=20 color=0xffffff]【男客人】[resetfont][r]「不好意思，可以点菜吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min7007.ogg"]
 [cm]
@@ -64,7 +64,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x036007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性＠男客人】[resetfont][r]「嗯，另外，虽然不好意思，可以骂我是一个废物吗」
+[font size=20 color=0xffffff]【男客人】[resetfont][r]「嗯，另外，虽然不好意思，可以骂我是一个废物吗」
 [p]
 [playse buf=0 storage="data1/ボイス/v_nan6164.ogg"]
 [cm]
@@ -72,7 +72,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x036008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性＠男客人】[resetfont][r]「啊啊……要死了……这位女仆，你的话让我有活着的感觉了」名波小姐点了点头后走过这里时，嘴里念叨了一句『你这屎壳郎』……有特殊性癖的人，似乎会喜欢这种谩骂。也有人怀疑这是否健全，但这出奇得很受欢迎，因为大家都有不同层次的追随者。而且名波小姐这样个性鲜明的角色，可以说是我们店里不可或缺的元素。和广桥先生联系了以后，他说那边也马上雇了一个负责谩骂的人。
+[font size=20 color=0xffffff]【男客人】[resetfont][r]「啊啊……要死了……这位女仆，你的话让我有活着的感觉了」名波小姐点了点头后走过这里时，嘴里念叨了一句『你这屎壳郎』……有特殊性癖的人，似乎会喜欢这种谩骂。也有人怀疑这是否健全，但这出奇得很受欢迎，因为大家都有不同层次的追随者。而且名波小姐这样个性鲜明的角色，可以说是我们店里不可或缺的元素。和广桥先生联系了以后，他说那边也马上雇了一个负责谩骂的人。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min7009.ogg"]
 [cm]
@@ -181,7 +181,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1646.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样可以了吗……？我明明是男的，是不是到了收手转向幕后去的时候了呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样可以了吗……？我明明是男的，是不是到了收手转向幕后去的时候了呢」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min7015.ogg"]
 [cm]
@@ -189,7 +189,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1647.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果开始上学的话，我就不能一直在店里工作了……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果开始上学的话，我就不能一直在店里工作了……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min7016.ogg"]
 [cm]
@@ -215,7 +215,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1648.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「要看店，还是住附近吧。正因为有了这家店铺，我们才有了在东京自给自足的生活」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「要看店，还是住附近吧。正因为有了这家店铺，我们才有了在东京自给自足的生活」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min7018.ogg"]
 [cm]
@@ -246,7 +246,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1649.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我只是选了凑可能会喜欢的东西……不过不好意思，也有可能是你不喜欢的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我只是选了凑可能会喜欢的东西……不过不好意思，也有可能是你不喜欢的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min7020.ogg"]
 [cm]
@@ -258,7 +258,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1650.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不知道啊……如果有积雪的话，去樱公馆玩吧。大家一起打雪仗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不知道啊……如果有积雪的话，去樱公馆玩吧。大家一起打雪仗」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min7022.ogg"]
 [cm]
@@ -266,7 +266,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1651.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……嗯」我感受着依偎着我的凑的体温回答道……然后，凑露出了微笑。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……嗯」我感受着依偎着我的凑的体温回答道……然后，凑露出了微笑。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min7023.ogg"]
 [cm]

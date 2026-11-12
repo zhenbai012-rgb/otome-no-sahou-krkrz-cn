@@ -32,7 +32,7 @@
 [image layer=base page=fore storage="data2/画像/bg/bg32a.png"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [playse buf=0 storage="data11/ボイス/v_asa0001.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「给别人带去幸福的同时，自己也会变得幸福，我发现这才是最重要的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「给别人带去幸福的同时，自己也会变得幸福，我发现这才是最重要的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -40,7 +40,7 @@
 [faceimg file="朝日/ASA_F_6_1_01"]
 [playse buf=0 storage="data11/ボイス/v_asa0002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果我能为哥哥大人派上用场的话，希望你也能够爱我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果我能为哥哥大人派上用场的话，希望你也能够爱我」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -74,7 +74,7 @@
 [fx kind="effect" motion="僒僀儞怳摦"]
 [layopt layer=12 page=fore visible=false]
 [playse buf=0 storage="data11/ボイス/v_asa0003.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呜……咳咳」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呜……咳咳」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -177,19 +177,19 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_6_1_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0004.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「太好了……负责监视的人终于不见了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「太好了……负责监视的人终于不见了」
 [p]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [playse buf=0 storage="data11/ボイス/v_asa0005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽说如此，电话也被没收了……电脑虽然连着网络，但反正也是被人监控着的吧，可不能大意啊。按照哥哥大人的行事风格，总觉得浏览记录和缓存可能都会被检查一遍」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽说如此，电话也被没收了……电脑虽然连着网络，但反正也是被人监控着的吧，可不能大意啊。按照哥哥大人的行事风格，总觉得浏览记录和缓存可能都会被检查一遍」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_6_1_04.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0006.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「实在是不甘心，所以就随便点些链接，增加点没有意义的浏览记录吧。嘿嘿嘿」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「实在是不甘心，所以就随便点些链接，增加点没有意义的浏览记录吧。嘿嘿嘿」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]

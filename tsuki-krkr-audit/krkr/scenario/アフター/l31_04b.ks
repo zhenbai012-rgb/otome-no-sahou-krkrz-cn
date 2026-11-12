@@ -238,7 +238,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31316.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明明不用客气的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明明不用客气的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -252,7 +252,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31317.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶，不行吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶，不行吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -273,7 +273,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31318.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是那样吗。普通的『不合适，真遗憾呢』不行吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是那样吗。普通的『不合适，真遗憾呢』不行吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -311,7 +311,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31319.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，那边我也有同感，说的很有道理」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，那边我也有同感，说的很有道理」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -325,7 +325,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_09.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31320.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「可能吧。因为周围环境中没有谈过恋爱啊，在大藏家当佣人的时候也一样，不过混乱的性生活纠纷倒是有的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「可能吧。因为周围环境中没有谈过恋爱啊，在大藏家当佣人的时候也一样，不过混乱的性生活纠纷倒是有的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -339,7 +339,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31321.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「此前所在的也是女校，没有谈恋爱的机会呢。同班同学们也像刚才的前辈一样，经常说想恋爱、想结识男生……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「此前所在的也是女校，没有谈恋爱的机会呢。同班同学们也像刚才的前辈一样，经常说想恋爱、想结识男生……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -356,7 +356,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31322.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「比起那个，里想奈是从哪里学到这些男女之间的微妙关系的？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「比起那个，里想奈是从哪里学到这些男女之间的微妙关系的？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -380,7 +380,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31323.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈也带上积极性，走出房间不就好了吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「里想奈也带上积极性，走出房间不就好了吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -401,7 +401,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31324.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就像我遇到露娜一样，要是里想奈的面前也出现优秀的人就好了呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就像我遇到露娜一样，要是里想奈的面前也出现优秀的人就好了呢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -418,7 +418,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31325.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，比起那个，站着说话也挺累的，一起去客厅或者工作室吧。对了，忘了说了，里想奈也可以使用工作室，露娜给我钥匙了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，比起那个，站着说话也挺累的，一起去客厅或者工作室吧。对了，忘了说了，里想奈也可以使用工作室，露娜给我钥匙了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -522,7 +522,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31329.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好久不见，衣远哥哥大人。您的突然到来让我非常吃惊。哥哥大人为何来到樱公馆？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好久不见，衣远哥哥大人。您的突然到来让我非常吃惊。哥哥大人为何来到樱公馆？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_aeo31003.ogg"]
 [cm]
@@ -533,7 +533,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31330.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「您是过来看望我的吗？非常感谢，哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「您是过来看望我的吗？非常感谢，哥哥大人」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -543,14 +543,14 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31331.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31332.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明明正在和哥哥大人说话，我怎么能穿成这样。马上去换衣服」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明明正在和哥哥大人说话，我怎么能穿成这样。马上去换衣服」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -564,7 +564,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31333.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「可是……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「可是……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -578,7 +578,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31334.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我、我没有那种想法。虽然非常难为情，就让我用这副打扮陪您说话吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我、我没有那种想法。虽然非常难为情，就让我用这副打扮陪您说话吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -613,7 +613,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31335.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的，我带您过去……诶」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的，我带您过去……诶」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -640,7 +640,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_19.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31336.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人……如果那些视线让您感到不快的话，我向您道歉。其实她们都是好人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人……如果那些视线让您感到不快的话，我向您道歉。其实她们都是好人」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -676,7 +676,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31337.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -690,21 +690,21 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31338.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果我刚才的样子看上去是那样的话，对于辜负了哥哥大人的期待一事，我深表歉意」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果我刚才的样子看上去是那样的话，对于辜负了哥哥大人的期待一事，我深表歉意」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31339.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，就算是我，也从未觉得那天的约定是错误的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，就算是我，也从未觉得那天的约定是错误的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31340.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在下个月的考试到来之前,让作为校长的哥哥大人查看我现在的能力，这让我稍微感到有些不公平，不过我想让您陪我去一个地方，能给我一点时间吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在下个月的考试到来之前,让作为校长的哥哥大人查看我现在的能力，这让我稍微感到有些不公平，不过我想让您陪我去一个地方，能给我一点时间吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -746,7 +746,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31341.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人缺乏才能的资质什么的……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人缺乏才能的资质什么的……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -760,28 +760,28 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31342.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……我不知道是不是那个发挥了基础作用，但是只要一想到和心爱的人一起实现梦想的未来，好的线条就一个接一个地浮现出来了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……我不知道是不是那个发挥了基础作用，但是只要一想到和心爱的人一起实现梦想的未来，好的线条就一个接一个地浮现出来了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31343.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「一想到那个人在看到这件衣服之后会感到高兴，想要做出更好作品的欲望就不断涌现，等到发觉的时候已经到了忘记时间的地步」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「一想到那个人在看到这件衣服之后会感到高兴，想要做出更好作品的欲望就不断涌现，等到发觉的时候已经到了忘记时间的地步」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31344.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「为此，我要守护心爱之人的居住场所、与我们居住在一起的人们，以及自己的生活，必须这样度过每一天。我也觉得这种想法很幼稚，然而这就是我力量的源泉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「为此，我要守护心爱之人的居住场所、与我们居住在一起的人们，以及自己的生活，必须这样度过每一天。我也觉得这种想法很幼稚，然而这就是我力量的源泉」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31345.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没有目标就生产不出作品，这种状态是无法成为专业人士的，我也很清楚这一点」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没有目标就生产不出作品，这种状态是无法成为专业人士的，我也很清楚这一点」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -826,7 +826,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31346.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「请、请别说那种话。我就是想上哥哥大人当校长的菲利亚学院」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「请、请别说那种话。我就是想上哥哥大人当校长的菲利亚学院」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -840,7 +840,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31347.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我感谢哥哥都来不及，怎么可能骂您」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我感谢哥哥都来不及，怎么可能骂您」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -857,14 +857,14 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31348.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常感谢，哥哥大人。这样一来，我就有自信心面对二月的考试了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常感谢，哥哥大人。这样一来，我就有自信心面对二月的考试了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31349.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么接下来，能否请哥哥大人看看里想奈的作品？她好像一直在孜孜不倦地努力，如果考虑到真正开始才一个月的话，我觉得那已经是不输于我的优秀作品了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么接下来，能否请哥哥大人看看里想奈的作品？她好像一直在孜孜不倦地努力，如果考虑到真正开始才一个月的话，我觉得那已经是不输于我的优秀作品了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -878,7 +878,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31350.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就在您刚刚检查的作品里面，有几个是妹妹做的版纸。看到哥哥大人的眼神并没有发生倾斜，我觉得那些似乎已经超越了最低限度水平」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就在您刚刚检查的作品里面，有几个是妹妹做的版纸。看到哥哥大人的眼神并没有发生倾斜，我觉得那些似乎已经超越了最低限度水平」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -953,7 +953,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31351.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常感谢，温柔的衣远哥哥大人。我们兄妹正在一起坚持不懈地学习，达到现阶段的及格点，我们感到很安心」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常感谢，温柔的衣远哥哥大人。我们兄妹正在一起坚持不懈地学习，达到现阶段的及格点，我们感到很安心」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -977,7 +977,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31352.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人，如果哥哥大人愿意的话，接下来去接待室怎么样？我给您准备饮料」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人，如果哥哥大人愿意的话，接下来去接待室怎么样？我给您准备饮料」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -991,7 +991,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31353.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1005,7 +1005,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31354.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「和我……吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「和我……吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1030,7 +1030,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31355.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人也收到了请柬吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人也收到了请柬吗？」
 [p]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=6 page=fore visible=true]
@@ -1096,7 +1096,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31356.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1171,7 +1171,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31357.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的，我会同行的。或者说，那才是目的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的，我会同行的。或者说，那才是目的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1185,21 +1185,21 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31358.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为我是大藏家的人。从四月开始去学校上学以后，和在哥哥大人身边当佣人的时候不同，作为大藏家的一员，我的存在将会被世人知道」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为我是大藏家的人。从四月开始去学校上学以后，和在哥哥大人身边当佣人的时候不同，作为大藏家的一员，我的存在将会被世人知道」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31359.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然我们不打算四处宣扬，但是如果被人问起，我们也不打算隐瞒正在交往的事」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然我们不打算四处宣扬，但是如果被人问起，我们也不打算隐瞒正在交往的事」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31360.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以我们想预先和樱小路家的父母谈谈。如果是一般的家庭也就罢了，但是对于我们来说，这可能会影响到家族间的来往」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以我们想预先和樱小路家的父母谈谈。如果是一般的家庭也就罢了，但是对于我们来说，这可能会影响到家族间的来往」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1216,7 +1216,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31361.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1237,7 +1237,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31362.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「本公馆……还没有收到，或许只是我不知道而已」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「本公馆……还没有收到，或许只是我不知道而已」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1251,7 +1251,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31363.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1272,7 +1272,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31364.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「的确……如此呢。稍微再等一段时间，如果游园指南还是没有送来的话就去确认一下」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「的确……如此呢。稍微再等一段时间，如果游园指南还是没有送来的话就去确认一下」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1289,14 +1289,14 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31365.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是。我明白了，衣远哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是。我明白了，衣远哥哥大人」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31366.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是为什么这件事需要在露娜不在的地方说呢？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是为什么这件事需要在露娜不在的地方说呢？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1310,7 +1310,7 @@
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31367.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，确实如此呢……非常感谢您对我恋人的关照，温柔的衣远哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，确实如此呢……非常感谢您对我恋人的关照，温柔的衣远哥哥大人」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

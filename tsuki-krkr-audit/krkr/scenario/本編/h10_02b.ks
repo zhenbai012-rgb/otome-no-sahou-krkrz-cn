@@ -50,7 +50,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0312.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……非常抱歉。我接受惩罚」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……非常抱歉。我接受惩罚」
 [p]
 [layopt layer=7 page=fore visible=false]
 [cm]
@@ -85,7 +85,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0313.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……那个，女仆长。这之后，我有些事必须要告诉大家」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……那个，女仆长。这之后，我有些事必须要告诉大家」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -190,7 +190,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0314.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……不。首先……容我道歉。我，对大家……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……不。首先……容我道歉。我，对大家……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -224,7 +224,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0315.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……[ruby text="僕"]我，一直都背叛了大家。一直都在撒谎」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……[ruby text="僕"]我，一直都背叛了大家。一直都在撒谎」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -285,14 +285,14 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0316.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……是的。[ruby text="僕"]我……不是『小仓朝日』，也不是女生」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……是的。[ruby text="僕"]我……不是『小仓朝日』，也不是女生」
 [p]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0317.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我真正的名字是……『大藏游星』」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我真正的名字是……『大藏游星』」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -329,7 +329,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0318.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我欺骗了大家……这是事实。我不会为此找任何借口」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我欺骗了大家……这是事实。我不会为此找任何借口」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -343,21 +343,21 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0319.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我身为男生的事情，被瑞穗小姐知道了……今天在街上……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我身为男生的事情，被瑞穗小姐知道了……今天在街上……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0320.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明明知道瑞穗小姐不擅长应对男性，我还……以最坏的形式背叛了她」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明明知道瑞穗小姐不擅长应对男性，我还……以最坏的形式背叛了她」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0321.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……我知道自己不会被允许再回到这里，恬不知耻地出现在大家的面前，说出事情的真相……我知道这种事情已毫无意义」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……我知道自己不会被允许再回到这里，恬不知耻地出现在大家的面前，说出事情的真相……我知道这种事情已毫无意义」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -394,7 +394,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0322.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……不是『女仆』的我，没有理由继续待在这个家里」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……不是『女仆』的我，没有理由继续待在这个家里」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -495,7 +495,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0323.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的……我，服从一切决定」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的……我，服从一切决定」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -597,7 +597,7 @@
 [playse storage="data5/効果音/se227.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu0324.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……在。是哪位……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……在。是哪位……？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -618,7 +618,7 @@
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [playse buf=0 storage="data11/ボイス/v_yuu0325.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……不过，可以吗？七爱小姐也在担心你吧……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……不过，可以吗？七爱小姐也在担心你吧……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -653,14 +653,14 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_2_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0326.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……谢谢你。不过……她对我说了，我『不是小仓朝日』」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……谢谢你。不过……她对我说了，我『不是小仓朝日』」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0327.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「说的也是……这只是为了进入菲利亚女子学院而捏造出来的名字。一旦被别人知道我是大藏游星的话，小仓朝日就消失了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「说的也是……这只是为了进入菲利亚女子学院而捏造出来的名字。一旦被别人知道我是大藏游星的话，小仓朝日就消失了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -674,7 +674,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_2_0_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0328.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -715,14 +715,14 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_2_1_08.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0329.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……谢谢你，凑。但是……我会遵从八千代小姐她们的决定」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……谢谢你，凑。但是……我会遵从八千代小姐她们的决定」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0330.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「必须要为自己做过的事情做个了结。我，做了那么过分的事情」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「必须要为自己做过的事情做个了结。我，做了那么过分的事情」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -750,7 +750,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_2_1_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0331.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那种事情……我没有做过。我可以发誓」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那种事情……我没有做过。我可以发誓」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -770,7 +770,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_2_0_13.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0332.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……凑，为什么要这么……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……凑，为什么要这么……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -808,7 +808,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_2_2_08.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0333.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……我没有忘。怎么可能忘记啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……我没有忘。怎么可能忘记啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -832,7 +832,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_2_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0334.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……谢谢你。不，光是感谢都不足以表达啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……谢谢你。不，光是感谢都不足以表达啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -853,7 +853,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_2_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0335.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只要等着就行了吗……我继续待在这里的话，或许会让瑞穗感到不舒服」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只要等着就行了吗……我继续待在这里的话，或许会让瑞穗感到不舒服」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -874,7 +874,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_2_1_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0336.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「钻牛角尖……难道说……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「钻牛角尖……难道说……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -896,7 +896,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_2_1_04.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0337.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……谢谢你。晚安，凑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……谢谢你。晚安，凑」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -927,7 +927,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0338.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……你、你就为了说这些话才进来的吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……你、你就为了说这些话才进来的吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -960,7 +960,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0339.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是……非常抱歉。瞒着你，一直到现在」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是……非常抱歉。瞒着你，一直到现在」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -981,7 +981,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0340.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是、是……抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是、是……抱歉」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -995,7 +995,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0341.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「要是真的做了，那我还就真的……真的是一无是处了。我做的事情明明都恪守本分」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「要是真的做了，那我还就真的……真的是一无是处了。我做的事情明明都恪守本分」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]

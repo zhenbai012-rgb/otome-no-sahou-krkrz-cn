@@ -491,19 +491,19 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_x2131001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性A＠男主播】[resetfont][r]「今年的樱花盛开预期日已经发布了。比往年早一周，东京从三月二十日开始，满开日是三月二十七日」
+[font size=20 color=0xffffff]【男主播】[resetfont][r]「今年的樱花盛开预期日已经发布了。比往年早一周，东京从三月二十日开始，满开日是三月二十七日」
 [p]
 [playse buf=0 storage="data13/ボイス/v_x2131002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性A＠男主播】[resetfont][r]「预测今年春天比较暖和，游客数量会很多」开花预测……出来了。这样的话，收到樱小路本家的正式邀请函也不奇怪。但是连游园指南都没有送到，我感到稍许不安。后面和露娜再谈一下……关掉电视机之前，主播们正说着令人在意的对话。
+[font size=20 color=0xffffff]【男主播】[resetfont][r]「预测今年春天比较暖和，游客数量会很多」开花预测……出来了。这样的话，收到樱小路本家的正式邀请函也不奇怪。但是连游园指南都没有送到，我感到稍许不安。后面和露娜再谈一下……关掉电视机之前，主播们正说着令人在意的对话。
 [p]
 [playse buf=0 storage="data13/ボイス/v_x2131003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性A＠男主播】[resetfont][r]「大家的赏花预约怎么样了？嗯，大村小姐？」
+[font size=20 color=0xffffff]【男主播】[resetfont][r]「大家的赏花预约怎么样了？嗯，大村小姐？」
 [p]
 [playse buf=0 storage="data13/ボイス/v_y3231001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年女性A＠女主播】[resetfont][r]「有马温泉不好吗？」这个梗，正在流行吗？
+[font size=20 color=0xffffff]【女主播】[resetfont][r]「有马温泉不好吗？」这个梗，正在流行吗？
 [p]
 [playse storage="data5/効果音/se107.ogg" buf="1"]
 [cm]

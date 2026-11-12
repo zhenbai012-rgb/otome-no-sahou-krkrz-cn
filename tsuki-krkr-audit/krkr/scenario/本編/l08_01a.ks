@@ -69,7 +69,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0371.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对不起，我在地下室」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对不起，我在地下室」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -83,7 +83,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0372.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，这个嘛，工作室好像在信号区之外。我现在正在制作十二月展会用的服装」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，这个嘛，工作室好像在信号区之外。我现在正在制作十二月展会用的服装」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -97,7 +97,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0373.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，我今年不回去了。露娜大人在专心致志地做服装，而且对我寄予了厚望」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，我今年不回去了。露娜大人在专心致志地做服装，而且对我寄予了厚望」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -121,7 +121,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0374.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊、啊，有人过来了就糟了，回房间后再重新打给你吧，现在还在走廊里」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊、啊，有人过来了就糟了，回房间后再重新打给你吧，现在还在走廊里」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -135,7 +135,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0375.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -149,7 +149,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0376.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是那样吗？那么告诉我也没什么呀」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是那样吗？那么告诉我也没什么呀」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -160,7 +160,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0377.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊？不行的，不是说了做服装很忙吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊？不行的，不是说了做服装很忙吗？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -175,7 +175,7 @@
 [playse storage="data5/効果音/se642.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu0378.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「等等、里想奈……啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「等等、里想奈……啊」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]

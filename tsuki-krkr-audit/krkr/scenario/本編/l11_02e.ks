@@ -73,7 +73,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0418.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……哥哥大人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [playse buf=0 storage="data1/ボイス/v_aeo3187.ogg"]
@@ -85,7 +85,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0419.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果我有才能的话，您会认可我吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果我有才能的话，您会认可我吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -96,7 +96,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0420.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「来日本之前，您说过要试验我身上的才能，那句话还有效吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「来日本之前，您说过要试验我身上的才能，那句话还有效吗」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [playse buf=0 storage="data1/ボイス/v_aeo3188.ogg"]
@@ -115,7 +115,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0421.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我一直希望成为一个对别人有用的大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我一直希望成为一个对别人有用的大人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [playse buf=0 storage="data1/ボイス/v_aeo3190.ogg"]
@@ -127,17 +127,17 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0422.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是与此同时，我也想一直微笑着快乐地生活下去」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是与此同时，我也想一直微笑着快乐地生活下去」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [playse buf=0 storage="data14/ボイス/v_yuu0423.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「给别人带去幸福的同时，自己也会变得幸福，我发现这才是最重要的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「给别人带去幸福的同时，自己也会变得幸福，我发现这才是最重要的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [playse buf=0 storage="data14/ボイス/v_yuu0424.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果我能为哥哥大人派上用场的话，希望你也能够爱我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果我能为哥哥大人派上用场的话，希望你也能够爱我」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [cm]
@@ -180,7 +180,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0425.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呜……咳咳」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呜……咳咳」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [playse buf=0 storage="data1/ボイス/v_aeo3193.ogg"]
@@ -226,7 +226,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0426.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [playse buf=0 storage="data1/ボイス/v_aeo3198.ogg"]
@@ -238,7 +238,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0427.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我只是去樱公馆取回我的行李可以吗？那个箱子是母亲的遗物」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我只是去樱公馆取回我的行李可以吗？那个箱子是母亲的遗物」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [playse buf=0 storage="data1/ボイス/v_aeo3199.ogg"]
@@ -266,7 +266,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0428.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「仅此一次，求您了。我不会做多余的事情的，恳请您让我去取回箱子吧，我不想让别人碰到母亲的遗物」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「仅此一次，求您了。我不会做多余的事情的，恳请您让我去取回箱子吧，我不想让别人碰到母亲的遗物」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [playse buf=0 storage="data1/ボイス/v_aeo3201.ogg"]
@@ -281,7 +281,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0429.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「今后，我想抱着对母亲的怀念生活下去」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「今后，我想抱着对母亲的怀念生活下去」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [cm]
@@ -372,7 +372,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0430.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「里想奈……？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -389,7 +389,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0431.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈，我不要紧的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「里想奈，我不要紧的」
 [p]
 [font size="24:24"]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
@@ -398,7 +398,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0432.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈，我真的不要紧的。对不起，本来只有我被发现也就罢了，没想到连累你了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「里想奈，我真的不要紧的。对不起，本来只有我被发现也就罢了，没想到连累你了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_res3042.ogg"]
@@ -411,7 +411,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0433.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没办法啊，在大藏家没人能够反抗他」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没办法啊，在大藏家没人能够反抗他」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [playse buf=0 storage="data1/ボイス/v_res3044.ogg"]
@@ -437,7 +437,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0434.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你当时试图保护我吧？就算没在场我也明白，很害怕吧。谢谢你，里想奈」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你当时试图保护我吧？就算没在场我也明白，很害怕吧。谢谢你，里想奈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -452,7 +452,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0435.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「里想奈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [stopse buf="1"]
@@ -465,7 +465,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0436.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对哭泣的里想奈说这种话，连我自己也觉得很过分，但是我……还有事情想请里想奈帮忙」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对哭泣的里想奈说这种话，连我自己也觉得很过分，但是我……还有事情想请里想奈帮忙」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [playse buf=0 storage="data1/ボイス/v_res3048.ogg"]
@@ -480,12 +480,12 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0437.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我现在还想回到樱公馆去。虽然衣远哥哥大人很可怕，但是比起被他带到不想去的地方，我还是想和可以追求相同梦想的伙伴们在一起」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我现在还想回到樱公馆去。虽然衣远哥哥大人很可怕，但是比起被他带到不想去的地方，我还是想和可以追求相同梦想的伙伴们在一起」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [playse buf=0 storage="data14/ボイス/v_yuu0438.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我想回到露娜大人身边，我需要里想奈的协助」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我想回到露娜大人身边，我需要里想奈的协助」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [playse buf=0 storage="data1/ボイス/v_res3049.ogg"]
@@ -497,7 +497,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0439.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为我如果出入太频繁就会被发现，所以我想拜托你帮我购物和联络」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为我如果出入太频繁就会被发现，所以我想拜托你帮我购物和联络」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_res3050.ogg"]
@@ -509,12 +509,12 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_05.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0440.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我从哥哥大人身边逃走，然后藏起来，是因为我知道自己无法得到他的认可」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我从哥哥大人身边逃走，然后藏起来，是因为我知道自己无法得到他的认可」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [playse buf=0 storage="data14/ボイス/v_yuu0441.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是呢，我终于有了可以从正面面对他的自信。虽然哥哥大人说我没有才能，但是露娜大人和其他伙伴们，现在已经认可我了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是呢，我终于有了可以从正面面对他的自信。虽然哥哥大人说我没有才能，但是露娜大人和其他伙伴们，现在已经认可我了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_res3051.ogg"]
@@ -529,22 +529,22 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0442.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在十二月的展会上展出我做的衣服，在哥哥大人眼前拿到最优秀奖」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在十二月的展会上展出我做的衣服，在哥哥大人眼前拿到最优秀奖」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [playse buf=0 storage="data14/ボイス/v_yuu0443.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然是露娜大人设计的，但是负责纸样的是我，如果那个作品达到了哥哥大人认可的基准，那么我就有可能得到以后继续学习服装专业的许可」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然是露娜大人设计的，但是负责纸样的是我，如果那个作品达到了哥哥大人认可的基准，那么我就有可能得到以后继续学习服装专业的许可」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data14/ボイス/v_yuu0444.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果得到最优秀奖的露娜大人，告诉哥哥我做了什么的话……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果得到最优秀奖的露娜大人，告诉哥哥我做了什么的话……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [playse buf=0 storage="data14/ボイス/v_yuu0445.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为那个人只尊敬有才之人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为那个人只尊敬有才之人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_res3052.ogg"]
@@ -569,22 +569,22 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0446.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，露娜大人的设计提高了我的实力」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，露娜大人的设计提高了我的实力」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [playse buf=0 storage="data14/ボイス/v_yuu0447.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「当她需要我的时候，我打心底想成为她的力量，我真的努力了。那时候本来还想做设计，为了她而转型做了版型师……虽然也没有考虑过别的道路」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「当她需要我的时候，我打心底想成为她的力量，我真的努力了。那时候本来还想做设计，为了她而转型做了版型师……虽然也没有考虑过别的道路」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [playse buf=0 storage="data14/ボイス/v_yuu0448.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「和抱着其他目的学习的时候相比，真的想成为那个人的翅膀，为此而挑战自我，完成的作品已经不可同日而语了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「和抱着其他目的学习的时候相比，真的想成为那个人的翅膀，为此而挑战自我，完成的作品已经不可同日而语了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [playse buf=0 storage="data14/ボイス/v_yuu0449.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「于是我就有了那方面的才能。现在做的东西如果让哥哥看到的话，我有自信能让他点头」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「于是我就有了那方面的才能。现在做的东西如果让哥哥看到的话，我有自信能让他点头」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [playse buf=0 storage="data1/ボイス/v_res3054.ogg"]
@@ -599,7 +599,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0450.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是那个严厉的露娜大人承认了我的能力」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是那个严厉的露娜大人承认了我的能力」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_res3055.ogg"]
@@ -611,12 +611,12 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_07.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0451.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果觉得我在说谎的话，希望你看一下我做的衣服，在那之后再决定是否协助也可以」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果觉得我在说谎的话，希望你看一下我做的衣服，在那之后再决定是否协助也可以」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [playse buf=0 storage="data14/ボイス/v_yuu0452.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，如果逃跑，或者不用看他的脸色而堂堂正正地挑战都不行的话，即使受到挫折，我也不会放弃的。既然如此，我早晚还要再挑战一次的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，如果逃跑，或者不用看他的脸色而堂堂正正地挑战都不行的话，即使受到挫折，我也不会放弃的。既然如此，我早晚还要再挑战一次的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [cm]
@@ -637,7 +637,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_09.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0453.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然你可能会这么想，但是这次我很有自信」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然你可能会这么想，但是这次我很有自信」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [cm]
@@ -652,7 +652,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_06.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0454.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？那你说不可能是指？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？那你说不可能是指？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_16"]
 [playse buf=0 storage="data1/ボイス/v_res3058.ogg"]
@@ -688,7 +688,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0455.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个已经没关系了。换成是我的话，在那种状况下被逼迫着，也没办法隐瞒下去。我才是，让里想奈一个人面对哥哥大人，很过意不去哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个已经没关系了。换成是我的话，在那种状况下被逼迫着，也没办法隐瞒下去。我才是，让里想奈一个人面对哥哥大人，很过意不去哦」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
 [playse buf=0 storage="data1/ボイス/v_res3062.ogg"]
@@ -700,7 +700,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0456.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，抱歉……我现在是露娜大人的恋人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，抱歉……我现在是露娜大人的恋人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [layopt layer=2 page=fore visible=true]

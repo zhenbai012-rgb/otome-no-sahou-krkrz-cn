@@ -45,7 +45,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0918.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6031.ogg"]
 [cm]
@@ -53,7 +53,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0919.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么觉得害怕的话就说出来啊？」我用手尝试抚摸着她的脸颊。尤希的身体颤抖一下。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么觉得害怕的话就说出来啊？」我用手尝试抚摸着她的脸颊。尤希的身体颤抖一下。
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6032.ogg"]
 [cm]
@@ -65,7 +65,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0920.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你好像很高兴。这样痒痒的感觉会比较舒服？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你好像很高兴。这样痒痒的感觉会比较舒服？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6034.ogg"]
 [cm]
@@ -77,7 +77,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0921.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希，看起来好高兴」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希，看起来好高兴」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6036.ogg"]
 [cm]
@@ -85,7 +85,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0922.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么我会尝试让你更痒」这次我向刚才说了好痒的颈部靠近。实际上我是在刻意的用手指去挠痒。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么我会尝试让你更痒」这次我向刚才说了好痒的颈部靠近。实际上我是在刻意的用手指去挠痒。
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6037.ogg"]
 [cm]
@@ -105,7 +105,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0923.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那我要脱你的衣服也可以？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那我要脱你的衣服也可以？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6041.ogg"]
 [cm]
@@ -132,7 +132,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0924.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希的身体真是漂亮啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希的身体真是漂亮啊」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6045.ogg"]
 [cm]
@@ -140,7 +140,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0925.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。我想没有人可以否定」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。我想没有人可以否定」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6046.ogg"]
 [cm]
@@ -158,7 +158,7 @@
 [playse storage="data5/効果音/se1010.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu0926.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这话是从露娜大人那学来的？还是从萨莎小姐那？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这话是从露娜大人那学来的？还是从萨莎小姐那？」
 [p]
 [stopse buf="2"]
 [playse buf=0 storage="data1/ボイス/v_ufj6048.ogg"]
@@ -167,7 +167,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0927.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「难道说也教了其它的东西？比如说是什么样子的？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「难道说也教了其它的东西？比如说是什么样子的？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6049.ogg"]
 [cm]
@@ -189,7 +189,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0928.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然很难开口，但是这些全都是谎话啊……像平常，倒不如说在马马虎虎地教着你」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然很难开口，但是这些全都是谎话啊……像平常，倒不如说在马马虎虎地教着你」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6052.ogg"]
 [cm]
@@ -207,7 +207,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0929.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希这样就已经很可爱了，所以没关系的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希这样就已经很可爱了，所以没关系的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6054.ogg"]
 [cm]
@@ -215,7 +215,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0930.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔唔嗯。向他们抱怨这个的话，就等于是自己在揭露发生了些什么……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔唔嗯。向他们抱怨这个的话，就等于是自己在揭露发生了些什么……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6055.ogg"]
 [cm]
@@ -227,7 +227,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0931.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不要过于考虑那些惯用说法会比较好」我想快点让这个话题结束，所以亲吻了尤希的锁骨。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不要过于考虑那些惯用说法会比较好」我想快点让这个话题结束，所以亲吻了尤希的锁骨。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -262,7 +262,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0932.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃？太早了……？」我以为……尤希正在期待着，第一次是不是拒绝掉会更好呢。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃？太早了……？」我以为……尤希正在期待着，第一次是不是拒绝掉会更好呢。
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6063.ogg"]
 [cm]
@@ -278,7 +278,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0933.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真抱歉……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真抱歉……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6066.ogg"]
 [cm]
@@ -290,11 +290,11 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0934.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以我觉得大家可能会沉迷其中」即使是我，也知道所谓的世上男女都渴望着这样的事情。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以我觉得大家可能会沉迷其中」即使是我，也知道所谓的世上男女都渴望着这样的事情。
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0935.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我认为因为有一种淡淡的悲伤，所以感觉很不错」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我认为因为有一种淡淡的悲伤，所以感觉很不错」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6068.ogg"]
 [cm]
@@ -306,7 +306,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0936.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「说的也是，因为那不是一个能随便摸的地方」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「说的也是，因为那不是一个能随便摸的地方」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6070.ogg"]
 [cm]
@@ -326,7 +326,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0937.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就保持这样？还是向更加大胆的方向前进？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就保持这样？还是向更加大胆的方向前进？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6074.ogg"]
 [cm]
@@ -346,7 +346,7 @@
 [msgshow]
 [playse buf=0 storage="data11/ボイス/v_yuu0938.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你在颤抖着」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你在颤抖着」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6077.ogg"]
 [cm]
@@ -354,7 +354,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0939.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在这之后交给我来做吧」尤希都引导至此的话，为了附和她的逞强，我也应该要稍微负些责任。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在这之后交给我来做吧」尤希都引导至此的话，为了附和她的逞强，我也应该要稍微负些责任。
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6078.ogg"]
 [cm]
@@ -362,7 +362,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0940.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，我会努力的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，我会努力的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6079.ogg"]
 [cm]
@@ -370,15 +370,15 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0941.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，不，我的意思只是单纯的漂亮……那个，我因为已经习惯用裸体像来画素描了，所以离有性欲还相差甚远」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，不，我的意思只是单纯的漂亮……那个，我因为已经习惯用裸体像来画素描了，所以离有性欲还相差甚远」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0942.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「特别是尤希的身材非常好，我觉得就像美术品一样。过于漂亮让我完全无法涌现出猥琐的想法，真的」很明显尤希受到冲击后呆住了，所以我最大限度地帮助了她。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「特别是尤希的身材非常好，我觉得就像美术品一样。过于漂亮让我完全无法涌现出猥琐的想法，真的」很明显尤希受到冲击后呆住了，所以我最大限度地帮助了她。
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0943.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「艺术品，艺术品。啊，还有模特？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「艺术品，艺术品。啊，还有模特？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6080.ogg"]
 [cm]
@@ -390,7 +390,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0944.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔唔嗯，完全没有……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔唔嗯，完全没有……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6082.ogg"]
 [cm]
@@ -422,11 +422,11 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0945.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」我抱紧全裸的尤希后，她的嘴一张一翕地向我索求接吻。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」我抱紧全裸的尤希后，她的嘴一张一翕地向我索求接吻。
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0946.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6089.ogg"]
 [cm]
@@ -442,7 +442,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0947.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯么，哈……尤希，很喜欢接吻呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯么，哈……尤希，很喜欢接吻呢」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6092.ogg"]
 [cm]
@@ -450,7 +450,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0948.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「亲了会比较好？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「亲了会比较好？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6093.ogg"]
 [cm]
@@ -470,7 +470,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0949.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不用解释情况也可以呀？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不用解释情况也可以呀？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6097.ogg"]
 [cm]
@@ -478,7 +478,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0950.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果舒服的话，希望你能说出来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果舒服的话，希望你能说出来」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6098.ogg"]
 [cm]
@@ -486,7 +486,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0951.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啾，啾……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啾，啾……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6099.ogg"]
 [cm]
@@ -502,7 +502,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0952.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希，抱歉，把腿张开」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希，抱歉，把腿张开」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6102.ogg"]
 [cm]
@@ -526,7 +526,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0953.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6107.ogg"]
 [cm]
@@ -534,7 +534,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0954.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我现在想要试着进入尤希的那里了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我现在想要试着进入尤希的那里了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6108.ogg"]
 [cm]
@@ -542,7 +542,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0955.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「有种像是速度竞赛的感觉，所以尽量快点挑战吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「有种像是速度竞赛的感觉，所以尽量快点挑战吧」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6109.ogg"]
 [cm]
@@ -550,7 +550,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0956.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个，从姿势上来考虑的话，能不能躺……下啊？位置上」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个，从姿势上来考虑的话，能不能躺……下啊？位置上」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6110.ogg"]
 [cm]
@@ -558,7 +558,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0957.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，好啊，什么事？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，好啊，什么事？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6111.ogg"]
 [cm]
@@ -566,7 +566,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0958.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「完全没有……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「完全没有……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6112.ogg"]
 [cm]
@@ -574,7 +574,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0959.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是其他人都可以硬起来，一定会有什么办法的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是其他人都可以硬起来，一定会有什么办法的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6113.ogg"]
 [cm]
@@ -586,11 +586,11 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0960.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，是啊。我也要脱掉……啊，但是能不能不全脱」我掀起裙子抓起内裤——
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，是啊。我也要脱掉……啊，但是能不能不全脱」我掀起裙子抓起内裤——
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0961.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6115.ogg"]
 [cm]
@@ -598,7 +598,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0962.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，不，因为我穿的是女性内衣，所以在想尤希会不会感觉很恶心」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，不，因为我穿的是女性内衣，所以在想尤希会不会感觉很恶心」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6116.ogg"]
 [cm]
@@ -606,7 +606,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0963.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔，唔嗯」我把女性内衣脱到膝盖处，然后掀起了裙子。尤希凝神地看着我这副样子，还认真地盯着我的那个。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔，唔嗯」我把女性内衣脱到膝盖处，然后掀起了裙子。尤希凝神地看着我这副样子，还认真地盯着我的那个。
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6117.ogg"]
 [cm]
@@ -614,7 +614,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0964.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个……好害羞啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个……好害羞啊……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6118.ogg"]
 [cm]
@@ -622,7 +622,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0965.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这是为什么……被你盯着看的话就会变大……抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这是为什么……被你盯着看的话就会变大……抱歉」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6119.ogg"]
 [cm]
@@ -634,7 +634,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0966.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个千万不要……」我把自己的那个顶到了尤希尔的私处入口，速战速决会比较好。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个千万不要……」我把自己的那个顶到了尤希尔的私处入口，速战速决会比较好。
 [p]
 [cm]
 [cm]
@@ -645,7 +645,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/ufj12a.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0967.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么，我上了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么，我上了」
 [p]
 [cm]
 [playse buf=0 storage="data1/ボイス/v_ufj6121.ogg"]
@@ -672,11 +672,11 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0968.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔嗯……我虽然很想前进，但是插不进去……」而且还正中了我所担心的事……我那个的硬度开始降低了……这样就更插不进去了。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔嗯……我虽然很想前进，但是插不进去……」而且还正中了我所担心的事……我那个的硬度开始降低了……这样就更插不进去了。
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0969.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希抱歉……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希抱歉……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6125.ogg"]
 [cm]
@@ -684,7 +684,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0970.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「果然把刚才的……感想告诉我好吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「果然把刚才的……感想告诉我好吗」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6126.ogg"]
 [cm]
@@ -692,7 +692,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0971.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个……看了我的那个的感想」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个……看了我的那个的感想」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6127.ogg"]
 [cm]
@@ -700,7 +700,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0972.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6128.ogg"]
 [cm]
@@ -708,7 +708,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0973.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哎……！」我用上手使劲往里塞，一边用拇指使劲往深处推进，一边用腰往前顶。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哎……！」我用上手使劲往里塞，一边用拇指使劲往深处推进，一边用腰往前顶。
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6129.ogg"]
 [cm]
@@ -724,7 +724,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0974.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「抱，抱歉……马上就会结束……」虽然这么说，但是我没有自信。能不能马上结束……还有能不能保持硬度我都不知道。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「抱，抱歉……马上就会结束……」虽然这么说，但是我没有自信。能不能马上结束……还有能不能保持硬度我都不知道。
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6132.ogg"]
 [cm]
@@ -736,7 +736,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0975.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「抱歉我要一口气插进去……！咿呀……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「抱歉我要一口气插进去……！咿呀……！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6134.ogg"]
 [cm]
@@ -757,7 +757,7 @@
 [stopbgm]
 [playse buf=0 storage="data11/ボイス/v_yuu0976.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哎呀！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哎呀！」
 [p]
 [font size="29:29"]
 [layopt layer=13 page=fore visible=false]
@@ -787,7 +787,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0977.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔，唔嗯……总之我这边似乎也不行……那个硬不起来……而且尤希好可怜」听到尤希最后的悲鸣后，我的那个完全泄气了。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔，唔嗯……总之我这边似乎也不行……那个硬不起来……而且尤希好可怜」听到尤希最后的悲鸣后，我的那个完全泄气了。
 [p]
 [playse storage="data9/効果音/se821.ogg" buf="1"]
 [cm]
@@ -803,7 +803,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0978.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「可能是事前准备做的不够……我下次也会试着调查一下……说不定是哪里弄错了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「可能是事前准备做的不够……我下次也会试着调查一下……说不定是哪里弄错了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6141.ogg"]
 [cm]
@@ -811,7 +811,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0979.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔嗯，的确是撕开了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔嗯，的确是撕开了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6142.ogg"]
 [cm]
@@ -819,7 +819,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0980.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔嗯，似乎是流血了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔嗯，似乎是流血了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6143.ogg"]
 [cm]
@@ -827,7 +827,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0981.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「说不定是因为尤希比其他人更紧。你看，因为身体很纤细」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「说不定是因为尤希比其他人更紧。你看，因为身体很纤细」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj6144.ogg"]
 [cm]
@@ -839,7 +839,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0982.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没有这回事」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没有这回事」
 [p]
 [qlie tag="savefilter" arg="0"]
 [cm]

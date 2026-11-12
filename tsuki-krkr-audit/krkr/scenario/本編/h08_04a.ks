@@ -71,7 +71,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_miz0432.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宫瑞穗＠？】[resetfont][r]「知道我是谁吗？猜猜看……」冰凉的，女生的手。银铃般清脆的声音，在耳边温柔地响起。
+[font size=20 color=0xffffff]【？】[resetfont][r]「知道我是谁吗？猜猜看……」冰凉的，女生的手。银铃般清脆的声音，在耳边温柔地响起。
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa1684.ogg"]
 [cm]

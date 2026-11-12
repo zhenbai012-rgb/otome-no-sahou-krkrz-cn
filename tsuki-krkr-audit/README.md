@@ -68,6 +68,7 @@ python pipeline/run_game.py       # 自动把窗口撑到原版 1280x720 并启�
 界面、中文与立绘效果见 `docs/界面效果图.png`。中文来源见 `docs/中文文本问题.md`，
 本轮 bug 修复与开头验证见 `docs/开头修复与验证.md`。
 深度验证：`python pipeline/deep_test.py --click 110`（异常 0 / PASS）。
+界面按 `imoscripter_template_message.txt` 的模板双模式还原，见 `docs/界面还原.md`。
 默认使用**简体中文**剧本；`QLIE_SRC=scenario_merged python pipeline/convert_s3.py` 可切回日文。
 
 ## 运行

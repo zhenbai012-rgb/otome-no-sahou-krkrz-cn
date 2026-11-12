@@ -589,7 +589,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/エッテ/bnp_s_0_0_04.png"]
-[font size=20 color=0xffffff]【メリル＠メリル＆エッテ】[resetfont][r]「ども、ありがとうございましたー」
+[font size=20 color=0xffffff]【メリル＆エッテ】[resetfont][r]「ども、ありがとうございましたー」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]

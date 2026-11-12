@@ -1489,7 +1489,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34097.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「咦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「咦？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_16"]
 [layopt layer=6 page=fore visible=false]

@@ -694,16 +694,16 @@
 [playse storage="data5/効果音/se608.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_y113004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠老师A】[resetfont][r]「根据本校的五名教师及五名来宾的投票结果，获得优胜的是」我看到她的时候，台上的老师正要开始发表结果，当然我没办法靠近她的身旁，就这样——
+[font size=20 color=0xffffff]【老师A】[resetfont][r]「根据本校的五名教师及五名来宾的投票结果，获得优胜的是」我看到她的时候，台上的老师正要开始发表结果，当然我没办法靠近她的身旁，就这样——
 [p]
 [playse buf=0 storage="data1/ボイス/v_y113005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠老师A】[resetfont][r]「是这件作品。以『水仙』为主题，是件非常漂亮的服装设计图。客观来说，这件作品非常高明，会让人有所期待，要使用什么样的布料，做成什么样的衣服」
+[font size=20 color=0xffffff]【老师A】[resetfont][r]「是这件作品。以『水仙』为主题，是件非常漂亮的服装设计图。客观来说，这件作品非常高明，会让人有所期待，要使用什么样的布料，做成什么样的衣服」
 [p]
 [playse storage="data5/効果音/se203.ogg" buf="1" loop="true"]
 [playse buf=0 storage="data1/ボイス/v_y113006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠老师A】[resetfont][r]「接下来，第二名是这件以『蔷薇』为主题的女式礼服，这也是件喜闻乐见的题材的好作品，票数是……」——就这样，她的期待被粉碎的瞬间是什么样的表情，我无法直视。
+[font size=20 color=0xffffff]【老师A】[resetfont][r]「接下来，第二名是这件以『蔷薇』为主题的女式礼服，这也是件喜闻乐见的题材的好作品，票数是……」——就这样，她的期待被粉碎的瞬间是什么样的表情，我无法直视。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -715,7 +715,7 @@
 [layopt layer=1 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_y113007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠老师A】[resetfont][r]「获得优胜的是……樱小路同学的作品。我们也很期待你在菲利亚·圣诞节·时装展上的活跃表现」
+[font size=20 color=0xffffff]【老师A】[resetfont][r]「获得优胜的是……樱小路同学的作品。我们也很期待你在菲利亚·圣诞节·时装展上的活跃表现」
 [p]
 [playse storage="data5/効果音/se203.ogg" buf="1" loop="true"]
 [playse buf=0 storage="data1/ボイス/v_lun5093.ogg"]

@@ -245,7 +245,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_5_0_04.png"]
 [playse buf=0 storage="data1/ボイス/v_y110003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠教员A】[resetfont][r]「你们几个，典礼马上就要开始了，安静一点。座位可以随便坐，所以还有空位子的话就快点坐下」
+[font size=20 color=0xffffff]【教员A】[resetfont][r]「你们几个，典礼马上就要开始了，安静一点。座位可以随便坐，所以还有空位子的话就快点坐下」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -352,7 +352,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_y110004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠教员Ａ】[resetfont][r]「首先，有请校长及理事长致辞」校长……及理事长！？
+[font size=20 color=0xffffff]【教员Ａ】[resetfont][r]「首先，有请校长及理事长致辞」校长……及理事长！？
 [p]
 [playse storage="data5/効果音/se134.ogg" buf="1"]
 [cm]
@@ -364,7 +364,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_sta0088.ogg"]
 [cm]
-[font size=20 color=0xffffff]【史丹利＠声音】[resetfont][r]「啊——」啊——来，来了！
+[font size=20 color=0xffffff]【声音】[resetfont][r]「啊——」啊——来，来了！
 [p]
 [playse storage="data5/効果音/se134a.ogg" buf="1" loop="true"]
 [cm]

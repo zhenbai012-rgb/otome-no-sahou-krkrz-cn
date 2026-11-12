@@ -47,7 +47,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4354.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樱小路露娜＠】[resetfont][r]「我也爱你」
+[font size=20 color=0xffffff]【】[resetfont][r]「我也爱你」
 [p]
 [stopbgm]
 [cm]
@@ -60,7 +60,7 @@
 [image layer=11 page=fore storage="data2/画像/ev/lun09a.png"]
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [playse buf=0 storage="data14/ボイス/v_yuu0538.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜大人……？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4355.ogg"]
 [cm]
@@ -72,7 +72,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0539.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……」我的头枕在某种柔软的东西上面，这是露娜大人的身体……？
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜大人……」我的头枕在某种柔软的东西上面，这是露娜大人的身体……？
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4357.ogg"]
 [cm]
@@ -80,7 +80,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0540.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……为什么在这里……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜大人……为什么在这里……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4358.ogg"]
 [cm]
@@ -88,7 +88,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0541.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「说过……但是，没想到露娜大人会亲自过来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「说过……但是，没想到露娜大人会亲自过来」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4359.ogg"]
 [cm]
@@ -96,7 +96,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0542.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我说了……梦话吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我说了……梦话吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4360.ogg"]
 [cm]
@@ -104,7 +104,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0543.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4361.ogg"]
 [cm]
@@ -112,7 +112,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0544.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「衣服……还没有完成。还剩下最后一项工作……我在途中睡着了……而且还是在缝到最中间的时候」千鸟缝的裙裾，因为选择了比暗缝更费工夫的千鸟缝，所以要让露娜大人等一会儿了。这不是一个小时就能完成的工作。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「衣服……还没有完成。还剩下最后一项工作……我在途中睡着了……而且还是在缝到最中间的时候」千鸟缝的裙裾，因为选择了比暗缝更费工夫的千鸟缝，所以要让露娜大人等一会儿了。这不是一个小时就能完成的工作。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4362.ogg"]
 [cm]
@@ -120,7 +120,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0545.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4363.ogg"]
 [cm]
@@ -128,7 +128,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0546.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「竟然让露娜大人做那么费时费力的事……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「竟然让露娜大人做那么费时费力的事……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4364.ogg"]
 [cm]
@@ -159,15 +159,15 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0547.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，露娜大人才是……总是感谢我……需要着我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，露娜大人才是……总是感谢我……需要着我」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0548.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然很想为您尽力，但是只要想起露娜大人高兴时的样子，再苦再累也值，结果却成了自私的行为」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然很想为您尽力，但是只要想起露娜大人高兴时的样子，再苦再累也值，结果却成了自私的行为」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0549.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这不是诚意，请让我为了露娜大人……更加尽力吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这不是诚意，请让我为了露娜大人……更加尽力吧」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4370.ogg"]
 [cm]
@@ -175,7 +175,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0550.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不要紧，因为露娜大人很擅长控制我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不要紧，因为露娜大人很擅长控制我」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4371.ogg"]
 [cm]
@@ -187,7 +187,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0551.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的，非常喜欢，我爱慕着您」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的，非常喜欢，我爱慕着您」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4373.ogg"]
 [cm]
@@ -195,7 +195,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0552.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我爱您」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我爱您」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4374.ogg"]
 [cm]
@@ -207,11 +207,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0553.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也是……仅仅一个月却好像分别了多年一样……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我也是……仅仅一个月却好像分别了多年一样……」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0554.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明明知道还能再次相见……我一直不停地盼望着见到您……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明明知道还能再次相见……我一直不停地盼望着见到您……！」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
@@ -222,15 +222,15 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0555.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……！」我握住了她的手，她也回握了我的手。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜大人……！」我握住了她的手，她也回握了我的手。
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0556.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为知道还能相见……所以想微笑着度过这段日子，但是在想见您的时候却听不到您的声音，内心十分痛苦……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为知道还能相见……所以想微笑着度过这段日子，但是在想见您的时候却听不到您的声音，内心十分痛苦……」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0557.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「见到您真是太幸福了……我喜欢您……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「见到您真是太幸福了……我喜欢您……！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4377.ogg"]
 [cm]
@@ -242,7 +242,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0558.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜大人……！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4379.ogg"]
 [cm]
@@ -250,11 +250,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0559.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜……」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0560.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜！」
 [p]
 [cm]
 [cm]

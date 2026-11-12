@@ -58,7 +58,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1625.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嬉野的接客技术也是很高超的……但为什么第一是我呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嬉野的接客技术也是很高超的……但为什么第一是我呢」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [playse buf=0 storage="data1/ボイス/v_min6980.ogg"]
@@ -70,7 +70,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_2_08.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1626.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「抱，抱歉……我是真的觉得不可思议」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「抱，抱歉……我是真的觉得不可思议」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_11"]
 [playse buf=0 storage="data1/ボイス/v_min6981.ogg"]
@@ -85,12 +85,12 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1627.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「今天休息，所以精力旺盛。最近没做到的份，我会加油补偿的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「今天休息，所以精力旺盛。最近没做到的份，我会加油补偿的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [playse buf=0 storage="data14/ボイス/v_yuu1628.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑想吃的东西也会做给你的，什么都行。所以转过来吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑想吃的东西也会做给你的，什么都行。所以转过来吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
@@ -115,7 +115,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1629.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……没错。和想像的有些不太一样」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……没错。和想像的有些不太一样」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [cm]
@@ -158,7 +158,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_02.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1630.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。带着这种想法去工作，大概就能报答广桥先生雇佣我们的恩情了吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。带着这种想法去工作，大概就能报答广桥先生雇佣我们的恩情了吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
@@ -200,7 +200,7 @@
 [image layer=base page=fore storage="data2/画像/bg/bg21c.png"]
 [faceimg file="花之宮瑞穂/MIZ_F_5_1_00"]
 [playse buf=0 storage="data14/ボイス/v_yuu1631.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「有些不太好意思，不久前就在这里工作了。和凑二人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「有些不太好意思，不久前就在这里工作了。和凑二人」
 [p]
 [playse buf=0 storage="data1/ボイス/v_miz6074.ogg"]
 [cm]
@@ -212,7 +212,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1632.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这里还算是比较有人气的店……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这里还算是比较有人气的店……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [cm]
@@ -225,7 +225,7 @@
 [faceimg file="花之宮瑞穂/MIZ_F_5_0_05"]
 [playse buf=0 storage="data14/ボイス/v_yuu1633.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「抱、抱歉……我是穿着樱公馆时的女仆装在工作」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「抱、抱歉……我是穿着樱公馆时的女仆装在工作」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
 [playse buf=0 storage="data1/ボイス/v_miz6076.ogg"]
@@ -235,12 +235,12 @@
 [faceimg file="花之宮瑞穂/MIZ_F_5_1_07"]
 [playse buf=0 storage="data14/ボイス/v_yuu1634.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑也是。我和凑的制服似乎很受好评，真可以用如假包换这个词形容」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑也是。我和凑的制服似乎很受好评，真可以用如假包换这个词形容」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_06"]
 [playse buf=0 storage="data14/ボイス/v_yuu1635.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这件制服，打算用来当做东京二号店用的……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这件制服，打算用来当做东京二号店用的……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_07"]
 [playse buf=0 storage="data1/ボイス/v_miz6077.ogg"]
@@ -250,7 +250,7 @@
 [faceimg file="花之宮瑞穂/MIZ_F_5_0_03"]
 [playse buf=0 storage="data14/ボイス/v_yuu1636.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没有足够的资金，还需要一点时间……另外，瑞穗大人，大小姐们近况如何啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没有足够的资金，还需要一点时间……另外，瑞穗大人，大小姐们近况如何啊……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [cm]
@@ -264,7 +264,7 @@
 [playse storage="data5/効果音/se813.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu1637.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶……诶诶，瑞、瑞穗大小姐，这是……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶……诶诶，瑞、瑞穗大小姐，这是……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_15"]
 [playse buf=0 storage="data1/ボイス/v_miz6079.ogg"]
@@ -275,7 +275,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu1638.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「过、过去式吗……但是，这么多钱……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「过、过去式吗……但是，这么多钱……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
 [playse buf=0 storage="data1/ボイス/v_miz6080.ogg"]
@@ -295,7 +295,7 @@
 [faceimg file="花之宮瑞穂/MIZ_F_5_0_05"]
 [playse buf=0 storage="data14/ボイス/v_yuu1639.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是、是……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是、是……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
 [cm]
@@ -382,7 +382,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1640.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是……我会想出能让父亲最满意的称呼的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是……我会想出能让父亲最满意的称呼的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [cm]
@@ -398,7 +398,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1641.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……但是真的太好了。父亲，还有我们」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……但是真的太好了。父亲，还有我们」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [stopse buf="1"]
@@ -407,7 +407,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1642.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……凑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……凑」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [cm]

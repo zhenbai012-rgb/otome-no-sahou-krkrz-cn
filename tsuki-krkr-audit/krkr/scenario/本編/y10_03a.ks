@@ -1205,7 +1205,7 @@
 [faceimg file="朝日/ASA_F_4_0_20"]
 [playse buf=0 storage="data14/ボイス/v_yuu1334.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「过一会帮你吹头发，然后今天就休息吧，明天还要早起」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「过一会帮你吹头发，然后今天就休息吧，明天还要早起」
 [p]
 [faceimg file="朝日/ASA_F_4_0_06"]
 [playse buf=0 storage="data1/ボイス/v_min6440.ogg"]
@@ -1217,7 +1217,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_5_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1335.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「前辈……啊，是说作为女仆的事情吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「前辈……啊，是说作为女仆的事情吗？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [playse buf=0 storage="data1/ボイス/v_min6441.ogg"]
@@ -1236,7 +1236,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_2_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1336.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只要是我能办到的事情，我都会教你的。两人独处的时间就作为学习的时间吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只要是我能办到的事情，我都会教你的。两人独处的时间就作为学习的时间吧」
 [p]
 [faceimg file="朝日/ASA_F_4_0_06"]
 [playse buf=0 storage="data1/ボイス/v_min6443.ogg"]
@@ -1248,7 +1248,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_2_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1337.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……凑？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……凑？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -1267,7 +1267,7 @@
 [stopbgm]
 [playse buf=0 storage="data14/ボイス/v_yuu1338.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……可以吗？凑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……可以吗？凑」
 [p]
 [faceimg file="朝日/ASA_F_4_0_19"]
 [playbgm storage="data1/音楽/bgm41.ogg"]
@@ -1280,7 +1280,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_15.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1339.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……你说得对。我想摸凑的身体」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……你说得对。我想摸凑的身体」
 [p]
 [faceimg file="朝日/ASA_F_4_0_19"]
 [playse buf=0 storage="data1/ボイス/v_min6446.ogg"]
@@ -1302,7 +1302,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_11.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1340.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……谢谢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……谢谢」
 [p]
 [faceimg file="朝日/ASA_F_4_0_19"]
 [playse buf=0 storage="data1/ボイス/v_min6448.ogg"]
@@ -1358,7 +1358,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1341.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……太痒了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……太痒了？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6453.ogg"]
 [cm]
@@ -1370,7 +1370,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1342.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……抱、抱歉。弄疼了吗」过于热衷的我，在凑刚才的反应下回过神来。凑用手护着自己两腿间说。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……抱、抱歉。弄疼了吗」过于热衷的我，在凑刚才的反应下回过神来。凑用手护着自己两腿间说。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6455.ogg"]
 [cm]

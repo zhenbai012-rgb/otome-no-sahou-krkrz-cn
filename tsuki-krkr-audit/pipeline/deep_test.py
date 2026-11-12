@@ -63,15 +63,7 @@ def main():
         print("窗口未出现")
         return 2
 
-    # Kirikiri 启动会重设窗口尺寸，需重试撑到 1280x720 客户区
-    u = ctypes.windll.user32
-    r = ctypes.wintypes.RECT()
-    for _ in range(12):
-        u.SetWindowPos(hwnd, 0, 0, 0, 1294, 758, 0x0002 | 0x0040)
-        time.sleep(0.35)
-        u.GetClientRect(hwnd, ctypes.byref(r))
-        if r.right - r.left == 1280 and r.bottom - r.top == 720:
-            break
+    r, _ = run_game.fit_window(hwnd)
     time.sleep(2.0)
     print("窗口客户区 %dx%d，连点 %d 次" % (
         r.right - r.left, r.bottom - r.top, clicks))

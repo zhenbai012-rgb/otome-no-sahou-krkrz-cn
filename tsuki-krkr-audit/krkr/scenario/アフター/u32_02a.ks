@@ -38,7 +38,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_2_0_01.png"]
 [playbgm storage="data1/音楽/bgm10.ogg"]
 [playse buf=0 storage="data13/ボイス/v_asa33210.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「现在正拜托尤希做民族服装的设计呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「现在正拜托尤希做民族服装的设计呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [cm]
@@ -59,7 +59,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_2_0_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33211.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「昨天跟哥哥大人说话了。然后，哥哥大人给了『试试用能让她变得积极起来的事来转换一下心情吧』的建议」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「昨天跟哥哥大人说话了。然后，哥哥大人给了『试试用能让她变得积极起来的事来转换一下心情吧』的建议」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [playse buf=0 storage="data12/ボイス/v_min33052.ogg"]
@@ -80,7 +80,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33212.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「考虑到身为校长的立场，公开支持尤希应该是不行的。不过，如果只是精神方面的话题，大概勉强还在允许范围内吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「考虑到身为校长的立场，公开支持尤希应该是不行的。不过，如果只是精神方面的话题，大概勉强还在允许范围内吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [playse buf=0 storage="data12/ボイス/v_min33053.ogg"]
@@ -123,7 +123,7 @@
 [font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「话说，你跟大哥说话了吗，有什么事吗？他可不是个只是因为在校园里偶遇，就会停下来跟别人闲聊的人吧」
 [p]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [cm]
@@ -131,7 +131,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33213.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「主要的事，是哥哥大人看了露娜大人在那本杂志举办的时装竞赛上投稿的服装设计图，所以想要跟她本人说说话。那个哥哥大人很罕见地夸奖人了哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「主要的事，是哥哥大人看了露娜大人在那本杂志举办的时装竞赛上投稿的服装设计图，所以想要跟她本人说说话。那个哥哥大人很罕见地夸奖人了哦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [playse buf=0 storage="data12/ボイス/v_min33054.ogg"]
@@ -150,7 +150,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_2_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33214.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「从去年菲利展之后，尤希在校外竞赛中的结果都不太理想，到底是怎么了，我被这样问道」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「从去年菲利展之后，尤希在校外竞赛中的结果都不太理想，到底是怎么了，我被这样问道」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [playse buf=0 storage="data12/ボイス/v_min33055.ogg"]
@@ -162,7 +162,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_1_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33215.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「倒是没有觉得他在生气啦。只是，因为尤希是去年获得最优秀奖的学生，也可以认为是去年的学生代表，所以哥哥大人对她抱有期望吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「倒是没有觉得他在生气啦。只是，因为尤希是去年获得最优秀奖的学生，也可以认为是去年的学生代表，所以哥哥大人对她抱有期望吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [playse buf=0 storage="data12/ボイス/v_res33038.ogg"]
@@ -184,7 +184,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_2_0_09.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33216.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……除了这样的没其他活动能参加了。但是这个肯定会起正面作用的，在月底之前给她点时间吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……除了这样的没其他活动能参加了。但是这个肯定会起正面作用的，在月底之前给她点时间吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [playse buf=0 storage="data12/ボイス/v_res33040.ogg"]
@@ -196,7 +196,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_2_0_05.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33217.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为竞赛本身是我发现，而且在相当大的程度上可以说是我强拖着她去参加的……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为竞赛本身是我发现，而且在相当大的程度上可以说是我强拖着她去参加的……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_02"]
 [playse buf=0 storage="data12/ボイス/v_res33041.ogg"]
@@ -226,7 +226,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33218.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以，希望你们能在稍微用温暖的目光守望她一阵」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以，希望你们能在稍微用温暖的目光守望她一阵」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
 [playse buf=0 storage="data12/ボイス/v_res33043.ogg"]
@@ -245,7 +245,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33219.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「最近缝制技术变得非常严谨的，柳之濑凑酱的出色表现也备受期待哟」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「最近缝制技术变得非常严谨的，柳之濑凑酱的出色表现也备受期待哟」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [playse buf=0 storage="data12/ボイス/v_res33044.ogg"]

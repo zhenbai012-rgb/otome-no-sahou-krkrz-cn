@@ -71,7 +71,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0343.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不……因为我做了需要受到这种程度惩罚的事，让你担心了，真是非常抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不……因为我做了需要受到这种程度惩罚的事，让你担心了，真是非常抱歉」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -90,7 +90,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0344.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -108,7 +108,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0345.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……真是非常抱歉，我什么都没……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……真是非常抱歉，我什么都没……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -167,7 +167,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0346.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……我明白了。一起出去走走吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……我明白了。一起出去走走吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -197,7 +197,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0347.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞穗大人她，过得如何……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞穗大人她，过得如何……？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_hok0214.ogg"]
 [cm]
@@ -254,7 +254,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_08.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0348.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……我，看到了您的裸体，这件事也该被责骂」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……我，看到了您的裸体，这件事也该被责骂」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -275,7 +275,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0349.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……瑞穗小姐的父母，不是让瑞穗放弃继承家业了吗……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……瑞穗小姐的父母，不是让瑞穗放弃继承家业了吗……？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -328,7 +328,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0350.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「请抬起头来，北斗小姐。你不必自责……都是我的错」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「请抬起头来，北斗小姐。你不必自责……都是我的错」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -342,14 +342,14 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0351.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……够了。就算是我，也把问题延后了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……够了。就算是我，也把问题延后了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0352.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞穗她和大家度过的时间……我太过于天真了。因为那是如此愉快……如此温柔的时光」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞穗她和大家度过的时间……我太过于天真了。因为那是如此愉快……如此温柔的时光」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -363,7 +363,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0353.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……发生了什么？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……发生了什么？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -391,7 +391,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0354.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……要是那样的话，瑞穗就要……回京都……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……要是那样的话，瑞穗就要……回京都……？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -505,7 +505,7 @@
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [playse buf=0 storage="data11/ボイス/v_yuu0355.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不、不是那样……我，并没有无视……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不、不是那样……我，并没有无视……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -530,7 +530,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0356.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……家妹没有任何过错。一切的一切，都错在……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……家妹没有任何过错。一切的一切，都错在……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -551,14 +551,14 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0357.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……没那回事。但是，并不值得我这样欺骗大家」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……没那回事。但是，并不值得我这样欺骗大家」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0358.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「现在……我是这么想的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「现在……我是这么想的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -586,7 +586,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0359.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……我……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……我……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -596,7 +596,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0360.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……非常抱歉。我，对自己的惩罚还远远不够」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……非常抱歉。我，对自己的惩罚还远远不够」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -617,7 +617,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0361.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……露娜大人……你这是……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……露娜大人……你这是……？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -667,7 +667,7 @@
 [playbgm storage="data1/音楽/bgm01.ogg"]
 [playse buf=0 storage="data11/ボイス/v_yuu0362.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……露娜大人……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……露娜大人……？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -706,7 +706,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_5_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0363.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……我……只想……被您认可……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……我……只想……被您认可……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -727,14 +727,14 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0364.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「可是……可是我……明明知道瑞穗害怕男性，我背叛了那份心意」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「可是……可是我……明明知道瑞穗害怕男性，我背叛了那份心意」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0365.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这并不是能够原谅的事情。希望得到谅解，这种话无法说出口……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这并不是能够原谅的事情。希望得到谅解，这种话无法说出口……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -772,7 +772,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_5_0_09.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0366.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……非常抱歉，露娜大人……我从一开始，就……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……非常抱歉，露娜大人……我从一开始，就……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -803,7 +803,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_5_0_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0367.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……等我完成瑞穗大人的服装，让它能够登台展示。那个时候……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……等我完成瑞穗大人的服装，让它能够登台展示。那个时候……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -879,7 +879,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_5_0_09.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0368.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……我没有让露娜大人产生这种想法的资格……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……我没有让露娜大人产生这种想法的资格……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun1075.ogg"]
 [cm]
@@ -928,7 +928,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_5_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0369.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……您并没有自傲。我，对露娜很……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……您并没有自傲。我，对露娜很……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -948,7 +948,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_5_2_02.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0370.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……嗯。谢谢你，让我注意到这些」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……嗯。谢谢你，让我注意到这些」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]

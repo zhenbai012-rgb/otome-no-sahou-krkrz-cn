@@ -327,7 +327,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [playse buf=0 storage="data1/ボイス/v_x023012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠黑衣人】[resetfont][r]「咳咳，和衣远社长联系过了，做爱仅限男女之间、仅用来发泄性欲的情人……」
+[font size=20 color=0xffffff]【黑衣人】[resetfont][r]「咳咳，和衣远社长联系过了，做爱仅限男女之间、仅用来发泄性欲的情人……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_nan3045.ogg"]
 [cm]
@@ -338,7 +338,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_1_0_01.png"]
 [playse buf=0 storage="data1/ボイス/v_x023013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠黑衣人】[resetfont][r]「真的？」
+[font size=20 color=0xffffff]【黑衣人】[resetfont][r]「真的？」
 [p]
 [playse storage="data5/効果音/se130.ogg" buf="1"]
 [layopt layer=1 page=fore visible=false]

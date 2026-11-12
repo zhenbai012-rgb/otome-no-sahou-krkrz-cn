@@ -1149,7 +1149,7 @@
 [playse storage="data5/効果音/se134.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x080001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男J】[resetfont][r]「喂——喂——看什么蛎崎银姬的照片嘛！你喜欢偶像吗？那么你自己当偶像不就好了嘛？我知道一家不错的事务所哦？」
+[font size=20 color=0xffffff]【潮男J】[resetfont][r]「喂——喂——看什么蛎崎银姬的照片嘛！你喜欢偶像吗？那么你自己当偶像不就好了嘛？我知道一家不错的事务所哦？」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
@@ -1158,12 +1158,12 @@
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x080002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男ZZ】[resetfont][r]「话说啊，KYT48的足利义昭子在出道前就跟我很熟了哦？跟我走的话，说不定有机会见到哦？也有机会交谈哦？还有机会一起玩哦？」
+[font size=20 color=0xffffff]【潮男ZZ】[resetfont][r]「话说啊，KYT48的足利义昭子在出道前就跟我很熟了哦？跟我走的话，说不定有机会见到哦？也有机会交谈哦？还有机会一起玩哦？」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x080003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男MAX】[resetfont][r]「稍微听我说会儿话啊，一起去卡拉OK不？然后一起唱个歌不？之后不跟我们爱一个吗？呀哈哈哈哈！」
+[font size=20 color=0xffffff]【潮男MAX】[resetfont][r]「稍微听我说会儿话啊，一起去卡拉OK不？然后一起唱个歌不？之后不跟我们爱一个吗？呀哈哈哈哈！」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz0175.ogg"]
@@ -1255,7 +1255,7 @@
 [playbgm storage="data1/音楽/bgm33.ogg"]
 [playse buf=0 storage="data1/ボイス/v_x080004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男GOD】[resetfont][r]「所以说就和我们稍微聊聊嘛……啊？」
+[font size=20 color=0xffffff]【潮男GOD】[resetfont][r]「所以说就和我们稍微聊聊嘛……啊？」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz0176.ogg"]
@@ -1289,17 +1289,17 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x080005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男小帅】[resetfont][r]「哈？莫名其妙？『来救你了』，把我们搞得好像坏人一样啊？我们只是跟女孩子讲讲话搭个讪而已哦？只是想邀请一起吃个饭而已哦？」
+[font size=20 color=0xffffff]【潮男小帅】[resetfont][r]「哈？莫名其妙？『来救你了』，把我们搞得好像坏人一样啊？我们只是跟女孩子讲讲话搭个讪而已哦？只是想邀请一起吃个饭而已哦？」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x080006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男小兵】[resetfont][r]「呀哈哈哈，我们不就是坏人吗！那又如何？来救人？我说这出不就是那个吗？肉包子打狗嘛。来救人的这个，超合我的口味啊？」
+[font size=20 color=0xffffff]【潮男小兵】[resetfont][r]「呀哈哈哈，我们不就是坏人吗！那又如何？来救人？我说这出不就是那个吗？肉包子打狗嘛。来救人的这个，超合我的口味啊？」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x080007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男激斗篇】[resetfont][r]「不如说，又增加了一个女孩子热烈欢迎，对吧？那么，两人一起来陪我们玩玩吧？」
+[font size=20 color=0xffffff]【潮男激斗篇】[resetfont][r]「不如说，又增加了一个女孩子热烈欢迎，对吧？那么，两人一起来陪我们玩玩吧？」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0784.ogg"]
@@ -1309,7 +1309,7 @@
 [faceimg file="朝日/ASA_F_2_0_09"]
 [playse buf=0 storage="data1/ボイス/v_x080008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠北国潮男】[resetfont][r]「诶～？这孩子，态度很强硬啊？合我胃口哦？」
+[font size=20 color=0xffffff]【北国潮男】[resetfont][r]「诶～？这孩子，态度很强硬啊？合我胃口哦？」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [cm]
@@ -1328,12 +1328,12 @@
 [faceimg file="ユルシュール/UFJ_F_2_0_05"]
 [playse buf=0 storage="data1/ボイス/v_x080009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男·魂】[resetfont][r]「啊？怎么回事？感觉人数又增加了」
+[font size=20 color=0xffffff]【潮男·魂】[resetfont][r]「啊？怎么回事？感觉人数又增加了」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x080010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠乍眼一看是潮男】[resetfont][r]「我说，你们不觉得她们都很可爱吗？这是为我们而来的天使吗？」
+[font size=20 color=0xffffff]【乍眼一看是潮男】[resetfont][r]「我说，你们不觉得她们都很可爱吗？这是为我们而来的天使吗？」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [cm]
@@ -1353,12 +1353,12 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_2_0_07.png"]
 [playse buf=0 storage="data1/ボイス/v_x080011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男突破极限】[resetfont][r]「哦，你挺懂事的嘛。对对，我们也是很讨厌使用暴力的哦？」
+[font size=20 color=0xffffff]【潮男突破极限】[resetfont][r]「哦，你挺懂事的嘛。对对，我们也是很讨厌使用暴力的哦？」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x080012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠不是潮男】[resetfont][r]「你这个级别的女孩子哪怕只来一个，也能玩得很开心啦——」
+[font size=20 color=0xffffff]【不是潮男】[resetfont][r]「你这个级别的女孩子哪怕只来一个，也能玩得很开心啦——」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0786.ogg"]
@@ -1396,7 +1396,7 @@
 [faceimg file="朝日/ASA_F_2_0_09"]
 [playse buf=0 storage="data1/ボイス/v_x080013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男（笑）】[resetfont][r]「啊，什么事？如果要跟我们坦白你这鼓起之物其实是D罩杯的话，我们可是很欢迎的呀哈哈哈！」
+[font size=20 color=0xffffff]【潮男（笑）】[resetfont][r]「啊，什么事？如果要跟我们坦白你这鼓起之物其实是D罩杯的话，我们可是很欢迎的呀哈哈哈！」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0789.ogg"]
@@ -1406,7 +1406,7 @@
 [faceimg file="朝日/ASA_F_2_0_04"]
 [playse buf=0 storage="data1/ボイス/v_x080014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠潮男大结局】[resetfont][r]「真的假的！」
+[font size=20 color=0xffffff]【潮男大结局】[resetfont][r]「真的假的！」
 [p]
 [font size="36:36"]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
@@ -1428,7 +1428,7 @@
 [faceimg file="朝日/ASA_F_2_0_02"]
 [playse buf=0 storage="data1/ボイス/v_x080015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【潮男＠再来一发潮男】[resetfont][r]「还是算了……」
+[font size=20 color=0xffffff]【再来一发潮男】[resetfont][r]「还是算了……」
 [p]
 [playse storage="data5/効果音/se503.ogg" buf="1"]
 [cm]

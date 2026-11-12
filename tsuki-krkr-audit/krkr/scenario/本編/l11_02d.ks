@@ -1026,7 +1026,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0396.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「——[ruby text="僕"]我是，男的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「——[ruby text="僕"]我是，男的」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1046,7 +1046,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_0_0_05.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0397.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真是非常抱歉，这是事实。既然哥哥已经知道，我就没办法继续隐藏了。我一直欺骗了大家」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真是非常抱歉，这是事实。既然哥哥已经知道，我就没办法继续隐藏了。我一直欺骗了大家」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1268,7 +1268,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0398.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常感谢，温柔的露娜大人，我没有亲口坦白真是对不起」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常感谢，温柔的露娜大人，我没有亲口坦白真是对不起」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1282,7 +1282,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_05.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0399.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我的性别都已经被揭开了，请见谅」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我的性别都已经被揭开了，请见谅」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1296,7 +1296,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_05.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0400.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「回家之后随您喜欢叫什么都没关系，但是现在请叫我的本名，毕竟是在亲人面前」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「回家之后随您喜欢叫什么都没关系，但是现在请叫我的本名，毕竟是在亲人面前」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1483,7 +1483,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0401.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的」这些都是没有办法的。无论想出什么借口，已经定下的规定是没有办法改变的。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的」这些都是没有办法的。无论想出什么借口，已经定下的规定是没有办法改变的。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4326.ogg"]
 [cm]
@@ -1508,7 +1508,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_05.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0402.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜大人？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1518,7 +1518,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0403.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜大人，那个是……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜大人，那个是……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1626,7 +1626,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0404.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -1667,7 +1667,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0405.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1837,7 +1837,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_05.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0406.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1891,7 +1891,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_05.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0407.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「请原谅……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「请原谅……」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=false]
@@ -1909,7 +1909,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0408.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「谨遵哥哥大人之命……无论是海外还是哪里，我都愿意移居过去……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「谨遵哥哥大人之命……无论是海外还是哪里，我都愿意移居过去……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1954,14 +1954,14 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0409.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「请原谅……正如哥哥大人所言，我追求了过高的梦想……以后不会再给大家添麻烦了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「请原谅……正如哥哥大人所言，我追求了过高的梦想……以后不会再给大家添麻烦了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0410.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以请不要把露娜大人赶出学校……恳请、恳请您原谅」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以请不要把露娜大人赶出学校……恳请、恳请您原谅」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1996,7 +1996,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0411.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -2006,7 +2006,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0412.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「请原谅……请原谅」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「请原谅……请原谅」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -2059,7 +2059,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0413.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不行……我不能毁掉露娜大人的未来，为此无论干什么我都愿意」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不行……我不能毁掉露娜大人的未来，为此无论干什么我都愿意」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4342.ogg"]
 [cm]
@@ -2067,15 +2067,15 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0414.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我知道，我也想留在您身边，我能感觉到您对我的需要，我不和露娜大人在一起是不行的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我知道，我也想留在您身边，我能感觉到您对我的需要，我不和露娜大人在一起是不行的」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0415.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，无论如何……请和我一起从这个学校退学，我就算粉身碎骨也无法对露娜大人说出这种话！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，无论如何……请和我一起从这个学校退学，我就算粉身碎骨也无法对露娜大人说出这种话！」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0416.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「为我放弃未来吧，只有这句话我是不可能说出口的……」即使那不是经由自己的意志，而是被什么操纵着说出的话。如果那是从这张嘴里用我的声音说出来的话，我想我是承受不起那份罪孽的。露娜大人至今为止已经多次被墙壁挡住过去路，而这条新的道路……好不容易才踏上台阶，重新来过这种话我是说不出口的。我不知从什么时候开始，不是对着哥哥，而是对着露娜大人低下了头。对于自己可能改变露娜大人未来的事……以及没有遵守约定的事，我在心里默默地道歉。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「为我放弃未来吧，只有这句话我是不可能说出口的……」即使那不是经由自己的意志，而是被什么操纵着说出的话。如果那是从这张嘴里用我的声音说出来的话，我想我是承受不起那份罪孽的。露娜大人至今为止已经多次被墙壁挡住过去路，而这条新的道路……好不容易才踏上台阶，重新来过这种话我是说不出口的。我不知从什么时候开始，不是对着哥哥，而是对着露娜大人低下了头。对于自己可能改变露娜大人未来的事……以及没有遵守约定的事，我在心里默默地道歉。
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
@@ -2115,7 +2115,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0417.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对……不起……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对……不起……」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]

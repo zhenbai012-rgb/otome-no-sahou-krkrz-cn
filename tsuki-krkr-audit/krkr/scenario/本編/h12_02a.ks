@@ -1082,15 +1082,15 @@
 [image layer=11 page=fore storage="data2/画像/ev/miz11a.png"]
 [layopt layer=12 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_y110005.ogg"]
-[font size=20 color=0xffffff]【中年女性＠女客人】[resetfont][r]「……好美……」
+[font size=20 color=0xffffff]【女客人】[resetfont][r]「……好美……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_x030003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性＠男客人A】[resetfont][r]「她是女演员吗……？与至今为止的服装相比，层次完全不同啊……」
+[font size=20 color=0xffffff]【男客人A】[resetfont][r]「她是女演员吗……？与至今为止的服装相比，层次完全不同啊……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_x020001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠男客人B】[resetfont][r]「是那个人啊，获得和服比赛大奖的……不过，有这么美吗……？」看入迷了的人们对此赞不绝口，我像是自己受到表扬一样欣喜不已，望着瑞穗的一举一动。成绩位于前列的我们，在舞台上有更多的时间。瑞穗缓缓地踩着猫步，站在T型台的前方。
+[font size=20 color=0xffffff]【男客人B】[resetfont][r]「是那个人啊，获得和服比赛大奖的……不过，有这么美吗……？」看入迷了的人们对此赞不绝口，我像是自己受到表扬一样欣喜不已，望着瑞穗的一举一动。成绩位于前列的我们，在舞台上有更多的时间。瑞穗缓缓地踩着猫步，站在T型台的前方。
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]

@@ -474,7 +474,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31481.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哎呀？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哎呀？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -489,7 +489,7 @@
 [stopse buf="2"]
 [playse buf=0 storage="data13/ボイス/v_asa31482.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「晚上好，哥哥大人。今天非常感谢，我是游星」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「晚上好，哥哥大人。今天非常感谢，我是游星」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -501,7 +501,7 @@
 [layopt layer=10 page=fore visible=false]
 [playse buf=0 storage="data13/ボイス/v_asa31483.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -518,7 +518,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31484.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -546,11 +546,11 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31485.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常感谢……」及格了，通过了哥哥大人出的课题。就算是兄弟关系，和这个哥哥通话过程中，用夸张的声音欢呼喧闹是不行的。尽管理性控制住了喜悦，但是内心的感动却如沸腾一般翻滚上来。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常感谢……」及格了，通过了哥哥大人出的课题。就算是兄弟关系，和这个哥哥通话过程中，用夸张的声音欢呼喧闹是不行的。尽管理性控制住了喜悦，但是内心的感动却如沸腾一般翻滚上来。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31486.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常感谢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常感谢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -574,7 +574,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31487.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -585,7 +585,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31488.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个……那个，哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个……那个，哥哥大人」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -600,7 +600,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31489.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「恳请……照顾一下可以吗？毕竟是兄妹……那个，我也求您了。恳请至少在打分上稍微手软一点可以吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「恳请……照顾一下可以吗？毕竟是兄妹……那个，我也求您了。恳请至少在打分上稍微手软一点可以吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -610,14 +610,14 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31490.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尽管我和她一起学习只有一个半月的时间，她已经开始快速进步了。在那之前一直是独立学习，付出了很多努力才达到现在的水平」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尽管我和她一起学习只有一个半月的时间，她已经开始快速进步了。在那之前一直是独立学习，付出了很多努力才达到现在的水平」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31491.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我求您了。再加上她的发展潜力，哥哥大人能发发慈悲吗？恳请您考虑一下，至少请再给一次机会」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我求您了。再加上她的发展潜力，哥哥大人能发发慈悲吗？恳请您考虑一下，至少请再给一次机会」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -648,14 +648,14 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31492.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人……说的话我明白，但是，如果不是今年的话，和露娜在一起的机会就会减少一年」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人……说的话我明白，但是，如果不是今年的话，和露娜在一起的机会就会减少一年」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31493.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「和她在一起，里想奈的技术也会提高吧。因为妹妹对我的恋人抱有很强的执念，我觉得那种不服输的气概可以大大促进成长」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「和她在一起，里想奈的技术也会提高吧。因为妹妹对我的恋人抱有很强的执念，我觉得那种不服输的气概可以大大促进成长」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -672,7 +672,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31494.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「除了上课以外，我会要求妹妹每天再多学习一个小时以上，所以恳请您，把不及格的结果……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「除了上课以外，我会要求妹妹每天再多学习一个小时以上，所以恳请您，把不及格的结果……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -686,7 +686,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31495.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -704,7 +704,7 @@
 [stopbgm]
 [playse buf=0 storage="data13/ボイス/v_asa31496.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，作品的质量没有达到标准，和『不及格』不是同一种意思吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，作品的质量没有达到标准，和『不及格』不是同一种意思吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -726,7 +726,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31497.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -760,7 +760,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31498.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「您的意思是？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「您的意思是？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -798,7 +798,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31499.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的，我相信」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的，我相信」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -819,7 +819,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_l_0_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31500.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常感谢，衣远哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常感谢，衣远哥哥大人」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -847,7 +847,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31501.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「十分明白了，我会准确传达的。但是哥哥大人，我感谢您是因为别的事情」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「十分明白了，我会准确传达的。但是哥哥大人，我感谢您是因为别的事情」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -861,14 +861,14 @@
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/山吹八千代/yat_l_1_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31502.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「特意告诉我面试的事。虽然在打分上没有温情，但是用这种方式给我们提示，让妹妹争取及格，这是非常值得感谢的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「特意告诉我面试的事。虽然在打分上没有温情，但是用这种方式给我们提示，让妹妹争取及格，这是非常值得感谢的」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31503.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果是以前的哥哥大人，仅仅在告诉结果之后就会结束通话吧。对于我的事情，妹妹的事情，以及超越校长的立场给予建议的事情，我深表谢意」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果是以前的哥哥大人，仅仅在告诉结果之后就会结束通话吧。对于我的事情，妹妹的事情，以及超越校长的立场给予建议的事情，我深表谢意」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

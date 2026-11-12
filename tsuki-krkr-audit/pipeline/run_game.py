@@ -21,6 +21,48 @@ RUN = ROOT / "runtime" / "run"
 EXE = RUN / "tvpwin32.exe"
 FRAME_W, FRAME_H = 1294, 758      # 实测边框补偿 +14 / +38
 
+GWL_STYLE = -16
+WS_THICKFRAME = 0x00040000
+WS_MINIMIZEBOX = 0x00020000
+WS_MAXIMIZEBOX = 0x00010000
+SWP_NOZORDER = 0x0004
+SWP_FRAMECHANGED = 0x0020
+SW_RESTORE = 9
+
+
+def fit_window(hwnd):
+    """固定窗口样式，并把客户区精确撑到 1280x720。
+
+    Kirikiri 默认窗口 1024x576 会裁掉画布右下角；允许调整/最大化又会让
+    外框尺寸与 1280x720 画布不一致（出现黑边或拉伸）。这里去掉可调整边框
+    与最小化/最大化按钮，用 AdjustWindowRectEx 反算外框，并按实测客户区
+    差值收敛，保证「窗口内容区 == 游戏画布」。
+    """
+    style = u.GetWindowLongW(hwnd, GWL_STYLE)
+    style &= ~(WS_THICKFRAME | WS_MINIMIZEBOX | WS_MAXIMIZEBOX)
+    u.SetWindowLongW(hwnd, GWL_STYLE, style)
+    u.ShowWindow(hwnd, SW_RESTORE)
+
+    rect = w.RECT(0, 0, 1280, 720)
+    u.AdjustWindowRectEx(ctypes.byref(rect), style, False, 0)
+    fw, fh = rect.right - rect.left, rect.bottom - rect.top
+    sw, sh = u.GetSystemMetrics(0), u.GetSystemMetrics(1)
+    x, y = max(0, (sw - fw) // 2), max(0, (sh - fh) // 2)
+
+    r = w.RECT()
+    tries = 0
+    for tries in range(1, 13):
+        u.SetWindowPos(hwnd, 0, x, y, fw, fh, SWP_NOZORDER | SWP_FRAMECHANGED)
+        time.sleep(0.35)
+        u.GetClientRect(hwnd, ctypes.byref(r))
+        cw, ch = r.right - r.left, r.bottom - r.top
+        if cw == 1280 and ch == 720:
+            break
+        fw += 1280 - cw
+        fh += 720 - ch
+    return r, tries
+
+
 u = ctypes.windll.user32
 EnumProc = ctypes.WINFUNCTYPE(ctypes.c_bool, w.HWND, w.LPARAM)
 WM_LBUTTONDOWN, WM_LBUTTONUP = 0x0201, 0x0202
@@ -77,16 +119,9 @@ def main():
         proc.terminate()
         return 1
 
-    # Kirikiri 启动过程中会重设窗口尺寸，需重试直到客户区正好 1280x720
-    r = w.RECT()
-    for attempt in range(12):
-        u.SetWindowPos(hwnd, 0, 0, 0, FRAME_W, FRAME_H, 0x0002 | 0x0040)
-        time.sleep(0.35)
-        u.GetClientRect(hwnd, ctypes.byref(r))
-        if r.right - r.left == 1280 and r.bottom - r.top == 720:
-            break
+    r, tries = fit_window(hwnd)
     time.sleep(2.0)   # 等引擎完成初始化与首帧渲染
-    print(f"窗口客户区：{r.right - r.left} x {r.bottom - r.top} (重试 {attempt + 1} 次)")
+    print(f"窗口客户区：{r.right - r.left} x {r.bottom - r.top} (重试 {tries} 次)")
 
     if clicks:
         print(f"自动翻页 {clicks} 次 ...")

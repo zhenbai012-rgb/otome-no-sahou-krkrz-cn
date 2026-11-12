@@ -324,7 +324,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31384.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，我才应该说谢谢。我看到你为了理解哥哥大人而努力——姆咕！？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，我才应该说谢谢。我看到你为了理解哥哥大人而努力——姆咕！？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31279.ogg"]
 [cm]

@@ -147,7 +147,7 @@
 [layopt layer=7 page=fore visible=false]
 [playse buf=0 storage="data13/ボイス/v_asa31735.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是。非常感谢您为我准备这个机会，衣远哥哥大人。然后，初次拜见，樱小路的家主大人以及尊夫人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是。非常感谢您为我准备这个机会，衣远哥哥大人。然后，初次拜见，樱小路的家主大人以及尊夫人」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -159,14 +159,14 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31736.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我是大藏家的次子游星。我和露娜小姐将从今年起在同一所学校上学，在此之前一直以学习服装技术的学生身份交往着」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我是大藏家的次子游星。我和露娜小姐将从今年起在同一所学校上学，在此之前一直以学习服装技术的学生身份交往着」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31737.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「她才貌双全，包括性格，所以我提出了交往的请求，而她也给了我回应。为了同时得到父母的认可，我们今天过来问候了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「她才貌双全，包括性格，所以我提出了交往的请求，而她也给了我回应。为了同时得到父母的认可，我们今天过来问候了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -205,7 +205,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31738.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的。被很多人守望着，受到同样数量的祝福，我想这样活下去」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的。被很多人守望着，受到同样数量的祝福，我想这样活下去」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -270,12 +270,12 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_6_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_x2431001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性A＠男客人】[resetfont][r]「了不起！」
+[font size=20 color=0xffffff]【男客人】[resetfont][r]「了不起！」
 [p]
 [playbgm storage="data1/音楽/bgm90.ogg"]
 [playse buf=0 storage="data13/ボイス/v_y3231002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年女性A＠女客人】[resetfont][r]「好漂亮！」
+[font size=20 color=0xffffff]【女客人】[resetfont][r]「好漂亮！」
 [p]
 [playse buf=0 storage="data13/ボイス/v_x2931005.ogg"]
 [cm]

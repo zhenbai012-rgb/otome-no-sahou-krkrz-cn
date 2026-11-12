@@ -66,7 +66,7 @@
 [layopt layer=7 page=fore visible=false]
 [playse buf=0 storage="data13/ボイス/v_asa31739.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶，曲子……吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶，曲子……吗？」
 [p]
 [layopt layer=6 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
@@ -86,7 +86,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31740.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜，不要紧哦，我来引导」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜，不要紧哦，我来引导」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -123,7 +123,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31741.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「今天真是不错的一天呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「今天真是不错的一天呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31599.ogg"]
 [cm]
@@ -131,7 +131,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31742.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯？是什么呢。不用在意，说说看」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯？是什么呢。不用在意，说说看」
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31600.ogg"]
 [cm]
@@ -139,7 +139,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31743.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呜哇，但是不要紧哦，我能补好」好像果然不是万事如意。不过这样也好，因为我最喜欢被她为难了，另外也因为我最喜欢与衣服相关的事。只要这个人在我身边，就算全部从头开始重做也无所谓，我如此想着。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呜哇，但是不要紧哦，我能补好」好像果然不是万事如意。不过这样也好，因为我最喜欢被她为难了，另外也因为我最喜欢与衣服相关的事。只要这个人在我身边，就算全部从头开始重做也无所谓，我如此想着。
 [p]
 [qlie tag="format" arg="clear:def"]
 [cm]

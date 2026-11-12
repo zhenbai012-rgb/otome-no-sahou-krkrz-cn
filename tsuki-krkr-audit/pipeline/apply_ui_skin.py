@@ -29,15 +29,15 @@ VALUES = {
     "numSEBuffers":       "6",   # buf0=语音, buf1-3=SE
 
     # --- 消息窗框体 ---
-    "frameGraphic": '"msgframe"',
+    "frameGraphic": '"msgwindow"',  # 模板 $window01 / WindowFrame_Window,
     "frameColor":   "0x1a1020",
-    "frameOpacity": "210",
+    "frameOpacity": "0",     # 按钮已合成进框体图，叠色会把它压暗,
 
     # --- 文字区内边距：原版 textarea 920x300，(1280-920)/2 = 180 ---
     "marginL": "180",
     "marginT": "44",
     "marginR": "180",
-    "marginB": "30",
+    "marginB": "60",   # 按钮合成在框底，文字区止于框内 240,
 
     # --- 消息层位置：底部 300px 通栏 ---
     "ml": "0",

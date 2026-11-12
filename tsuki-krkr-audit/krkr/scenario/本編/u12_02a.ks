@@ -821,7 +821,7 @@
 [playse storage="data5/効果音/se234.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x103007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性＠快递员】[resetfont][r]「不好意思！小仓朝日小姐在吗！」
+[font size=20 color=0xffffff]【快递员】[resetfont][r]「不好意思！小仓朝日小姐在吗！」
 [p]
 [stopbgm]
 [playse buf=0 storage="data11/ボイス/v_asa4132.ogg"]
@@ -840,7 +840,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x103008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性＠快递员】[resetfont][r]「呜哇，这里怎么了。到处都是可爱的女孩子，大家都穿着很漂亮的衣服……啊，小仓小姐，在吗——！？」
+[font size=20 color=0xffffff]【快递员】[resetfont][r]「呜哇，这里怎么了。到处都是可爱的女孩子，大家都穿着很漂亮的衣服……啊，小仓小姐，在吗——！？」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa4133.ogg"]
 [cm]

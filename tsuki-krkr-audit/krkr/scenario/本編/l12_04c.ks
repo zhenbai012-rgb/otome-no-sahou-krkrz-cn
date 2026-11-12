@@ -1558,7 +1558,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0704.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个抱歉，里想奈。我会试着拜托哥哥大人稍微对你放宽点」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个抱歉，里想奈。我会试着拜托哥哥大人稍微对你放宽点」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1600,7 +1600,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0705.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜非常优秀，里想奈要和她好好相处哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜非常优秀，里想奈要和她好好相处哦」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1638,7 +1638,7 @@
 [layopt layer=4 page=fore visible=false]
 [playse buf=0 storage="data14/ボイス/v_yuu0706.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，但是，因为我会学习到很晚的，所以让里想奈和我一样应该不可能吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，但是，因为我会学习到很晚的，所以让里想奈和我一样应该不可能吧？」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1652,7 +1652,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0707.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃，家务。而且还必须要照顾露娜」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃，家务。而且还必须要照顾露娜」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1666,7 +1666,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_08.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0708.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，我喜欢樱公馆。加上住在这还要解决瑞穗大人的事，所以不穿这身衣服不行」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，我喜欢樱公馆。加上住在这还要解决瑞穗大人的事，所以不穿这身衣服不行」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -1695,7 +1695,7 @@
 [faceimg file="ユルシュール/UFJ_F_2_1_04"]
 [playse buf=0 storage="data14/ボイス/v_yuu0709.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是其他的女仆们也都对我说让我回樱公馆……啊，大家也都来了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是其他的女仆们也都对我说让我回樱公馆……啊，大家也都来了」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]

@@ -1,9 +1,9 @@
 {
- "clicks": 110,
- "log_lines": 421,
+ "clicks": 25,
+ "log_lines": 220,
  "exceptions_count": 0,
  "exceptions": [],
- "last_tag": "10:02:13 c00_01a.ks : [p]",
+ "last_tag": "10:44:33 c00_01a.ks : [l]",
  "client_size": [
   1280,
   720

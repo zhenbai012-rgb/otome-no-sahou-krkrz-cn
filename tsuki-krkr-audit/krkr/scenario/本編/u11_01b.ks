@@ -393,7 +393,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_04.png"]
 [layopt layer=5 page=fore visible=false]
 [playse buf=0 storage="data11/ボイス/v_yuu0997.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真的好棒啊！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真的好棒啊！」
 [p]
 [faceimg file="朝日/ASA_F_4_0_08"]
 [playbgm storage="data1/音楽/bgm03.ogg"]
@@ -402,7 +402,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0998.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，糟了……用了本来的声音。但是，嗯，我想没事」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，糟了……用了本来的声音。但是，嗯，我想没事」
 [p]
 [faceimg file="朝日/ASA_F_4_0_05"]
 [cm]
@@ -431,7 +431,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_14.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0999.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你在说什么啊，能画出如此优秀的设计，尤希才是更了不起的人哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你在说什么啊，能画出如此优秀的设计，尤希才是更了不起的人哦」
 [p]
 [faceimg file="朝日/ASA_F_4_0_07"]
 [playse buf=0 storage="data1/ボイス/v_ufj4058.ogg"]
@@ -474,12 +474,12 @@
 [stopse buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu1000.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是至今为止的每一天，一边经历着痛苦的回忆，一边持续画设计的这个过程，我认为也是为了完成最优秀的一张设计作品的一个组成部分哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是至今为止的每一天，一边经历着痛苦的回忆，一边持续画设计的这个过程，我认为也是为了完成最优秀的一张设计作品的一个组成部分哦？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [playse buf=0 storage="data11/ボイス/v_yuu1001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「也就是说，尤希积存了很多天痛苦的回忆，最后一夸奖，说不定只要忍受下来这种痛苦，就能画出不错的作品」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「也就是说，尤希积存了很多天痛苦的回忆，最后一夸奖，说不定只要忍受下来这种痛苦，就能画出不错的作品」
 [p]
 [faceimg file="朝日/ASA_F_4_0_06"]
 [playse buf=0 storage="data1/ボイス/v_ufj4063.ogg"]
@@ -491,7 +491,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_5_0_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，抱歉」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [cm]
@@ -529,7 +529,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_5_0_18.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，对了。今天必须开始做纸样，本来就已经迟了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，对了。今天必须开始做纸样，本来就已经迟了」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [cm]
@@ -540,7 +540,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_m_5_0_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然尤希已经对我说了好多次谢谢，但之后还得要你感谢我哦。我会用这设计做出最棒的、让它活起来的纸样」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然尤希已经对我说了好多次谢谢，但之后还得要你感谢我哦。我会用这设计做出最棒的、让它活起来的纸样」
 [p]
 [faceimg file="朝日/ASA_F_4_0_06"]
 [cm]
@@ -548,7 +548,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我很明白吃晚饭后就立刻回房间开始作画的尤希的心情哦，我也要加油了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我很明白吃晚饭后就立刻回房间开始作画的尤希的心情哦，我也要加油了」
 [p]
 [faceimg file="朝日/ASA_F_4_0_09"]
 [cm]
@@ -559,7 +559,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_m_5_1_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希？」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4068.ogg"]
@@ -571,7 +571,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？啊……抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？啊……抱歉」
 [p]
 [faceimg file="朝日/ASA_F_4_0_16"]
 [playse buf=0 storage="data1/ボイス/v_ufj4069.ogg"]
@@ -607,7 +607,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希」
 [p]
 [faceimg file="朝日/ASA_F_4_0_09"]
 [playse buf=0 storage="data1/ボイス/v_ufj4073.ogg"]
@@ -619,7 +619,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_m_5_1_11.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为今天你完成了这个设计，所以尤希提的要求，我什么都会听的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为今天你完成了这个设计，所以尤希提的要求，我什么都会听的」
 [p]
 [faceimg file="朝日/ASA_F_4_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4074.ogg"]
@@ -631,7 +631,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_m_5_0_17.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「都说到这个地步了，我……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「都说到这个地步了，我……」
 [p]
 [faceimg file="朝日/ASA_F_4_0_03"]
 [cm]

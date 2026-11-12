@@ -53,7 +53,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希……难得的美人都糟蹋了，所以坐起来吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希……难得的美人都糟蹋了，所以坐起来吧？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
 [cm]
@@ -74,7 +74,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「日本人不会这么简单就吻别人哦。我想，正因为是只在重要的时候才做，才能够表达心情呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「日本人不会这么简单就吻别人哦。我想，正因为是只在重要的时候才做，才能够表达心情呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33006.ogg"]
 [cm]
@@ -82,7 +82,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「会用语言来表达哦。用『我喜欢尤希』来表达」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「会用语言来表达哦。用『我喜欢尤希』来表达」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33007.ogg"]
 [cm]
@@ -695,7 +695,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希，打起精神吧，竞赛什么的入选了才更辛苦呢。来吧，为了让下一个作品变得更好，来谈谈这次反省的地方吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希，打起精神吧，竞赛什么的入选了才更辛苦呢。来吧，为了让下一个作品变得更好，来谈谈这次反省的地方吧？」
 [p]
 [playbgm storage="data1/音楽/bgm03.ogg"]
 [playse buf=0 storage="data12/ボイス/v_ufj33027.ogg"]
@@ -708,7 +708,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真是的——尤希真的是喜欢接吻呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真是的——尤希真的是喜欢接吻呢」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -719,7 +719,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真的会打起精神来？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真的会打起精神来？」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -730,7 +730,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「停不下来的话就头疼了，所以只有一次也可以吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「停不下来的话就头疼了，所以只有一次也可以吗？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33031.ogg"]
 [cm]
@@ -738,7 +738,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……嗯」
 [p]
 [cm]
 [faceimg show="true"]
@@ -764,7 +764,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_1_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明明刚才说了一次就好的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明明刚才说了一次就好的」
 [p]
 [layopt layer=10 page=fore visible=false]
 [playse buf=0 storage="data12/ボイス/v_ufj33034.ogg"]
@@ -783,7 +783,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_1_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「等等，在那之前竞赛的结果呢？已经没关系了吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「等等，在那之前竞赛的结果呢？已经没关系了吗？」
 [p]
 [layopt layer=10 page=fore visible=true]
 [layopt layer=10 page=fore visible=true]
@@ -797,7 +797,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_1_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个我赞成。但是这个活力到底是积极向上的呢，还是仅限于现在的呢，到底是哪边？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个我赞成。但是这个活力到底是积极向上的呢，还是仅限于现在的呢，到底是哪边？」
 [p]
 [layopt layer=10 page=fore visible=true]
 [layopt layer=10 page=fore visible=true]
@@ -818,7 +818,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_1_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33016.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「吻了之后就会画服装设计图吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「吻了之后就会画服装设计图吗？」
 [p]
 [layopt layer=10 page=fore visible=true]
 [layopt layer=10 page=fore visible=true]
@@ -832,7 +832,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_1_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔嗯……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔嗯……」
 [p]
 [layopt layer=10 page=fore visible=true]
 [layopt layer=10 page=fore visible=true]
@@ -849,7 +849,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_1_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，连今年时装展的设计都还没有决定呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，连今年时装展的设计都还没有决定呢」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [cm]
@@ -952,7 +952,7 @@
 [layopt layer=10 page=fore visible=false]
 [playse buf=0 storage="data13/ボイス/v_asa33019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果不再对本次的结果感到消沉的话，就马上把注意力集中到下次的作品上吧？尤希有着能画出优秀设计的实力，这样下去好可惜啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果不再对本次的结果感到消沉的话，就马上把注意力集中到下次的作品上吧？尤希有着能画出优秀设计的实力，这样下去好可惜啊」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
 [playse buf=0 storage="data12/ボイス/v_ufj33043.ogg"]
@@ -964,7 +964,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_1_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。那样的话我也不用顾虑了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。那样的话我也不用顾虑了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [layopt layer=2 page=fore visible=true]
@@ -1042,7 +1042,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33021.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]

@@ -64,7 +64,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31446.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「为了避开一般考生，稍微错开一点时间回去吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「为了避开一般考生，稍微错开一点时间回去吗？」
 [p]
 [layopt layer=6 page=fore visible=false]
 [cm]
@@ -86,7 +86,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31447.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -96,7 +96,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31448.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「里想奈的作品我也看到了，我认为做得不错哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「里想奈的作品我也看到了，我认为做得不错哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -110,7 +110,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31449.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「掌握的力量全部使出来了吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「掌握的力量全部使出来了吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -124,7 +124,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31450.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「既然已经过去了，就相信自己的力量吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「既然已经过去了，就相信自己的力量吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -138,7 +138,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_1_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31451.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明天还有面试，重新振作起来加油吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明天还有面试，重新振作起来加油吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -459,7 +459,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31465.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -476,7 +476,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31466.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是以里想奈的水平，现在就算不学习，也有一些不错的学校可以选择……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是以里想奈的水平，现在就算不学习，也有一些不错的学校可以选择……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -504,7 +504,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31467.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样啊……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -528,7 +528,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31468.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -548,7 +548,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_09.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31469.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜……我们不是姐妹哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜……我们不是姐妹哦？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -562,7 +562,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31470.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，那个……她会考上哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，那个……她会考上哦？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

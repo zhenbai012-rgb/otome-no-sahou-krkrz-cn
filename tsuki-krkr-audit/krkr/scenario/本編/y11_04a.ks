@@ -42,7 +42,7 @@
 [msgshow]
 [playse buf=0 storage="data14/ボイス/v_yuu1489.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也一起做。既然是两个人住一起，家务也全部分摊吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我也一起做。既然是两个人住一起，家务也全部分摊吧」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6698.ogg"]
 [cm]
@@ -50,7 +50,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1490.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「公馆的生活习惯已经依附在身上了啊。扫除、洗衣、购物、做饭一直都在脑海中」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「公馆的生活习惯已经依附在身上了啊。扫除、洗衣、购物、做饭一直都在脑海中」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6699.ogg"]
 [cm]
@@ -62,11 +62,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1491.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不。我一点都不后悔，将来也不会后悔」我摸着凑的头说着，总是坚强的她现在显露出孩子般的不安。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不。我一点都不后悔，将来也不会后悔」我摸着凑的头说着，总是坚强的她现在显露出孩子般的不安。
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1492.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「工作，尽全力努力吧。虽然会很困难，一起加油吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「工作，尽全力努力吧。虽然会很困难，一起加油吧」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -77,15 +77,15 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1493.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我……就算房间这么小，我也很高兴能有自己的城堡」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我……就算房间这么小，我也很高兴能有自己的城堡」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1494.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「受益于曾经的优越环境，我有些太过安逸了。作为男人要给予凑幸福，但现在还不是能挺胸说这句话的状态」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「受益于曾经的优越环境，我有些太过安逸了。作为男人要给予凑幸福，但现在还不是能挺胸说这句话的状态」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1495.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「像这样的二人生活，也多亏了露娜大人的援助……而不是我的力量。所以要偿还从她那得到的资金，除此之外还得有结余」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「像这样的二人生活，也多亏了露娜大人的援助……而不是我的力量。所以要偿还从她那得到的资金，除此之外还得有结余」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6702.ogg"]
 [cm]
@@ -93,7 +93,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1496.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我并不是说要勉强度日。这个城镇的人对我们很亲切，我希望能不依赖他们而独立生活」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我并不是说要勉强度日。这个城镇的人对我们很亲切，我希望能不依赖他们而独立生活」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6703.ogg"]
 [cm]
@@ -101,11 +101,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1497.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「总有一天不得不独立的。虽然毕业前已经不能继续学习服装了，但将来也会有机会的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「总有一天不得不独立的。虽然毕业前已经不能继续学习服装了，但将来也会有机会的」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1498.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……不管是怎样的形式，让我下决心离开庇护的生活，都是凑的功劳。谢谢你」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……不管是怎样的形式，让我下决心离开庇护的生活，都是凑的功劳。谢谢你」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -127,7 +127,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1499.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我只要凑在身边，就是幸福的了。无论发生什么，我都不会忘记这一点的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我只要凑在身边，就是幸福的了。无论发生什么，我都不会忘记这一点的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6707.ogg"]
 [cm]
@@ -135,7 +135,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1500.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……我有些困了。晚安，凑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……我有些困了。晚安，凑」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6708.ogg"]
 [cm]

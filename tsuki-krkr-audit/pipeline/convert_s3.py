@@ -246,6 +246,24 @@ class Converter:
         self.unknown = {}
         self.counts = {}
         self.missing = []
+        # imoscripter_template_message.txt: $full01=mode:stack / $window01=mode:cls
+        self.msg_mode = "window"
+
+    def set_msg_mode(self, mode, out):
+        """按模板切换消息层框体与清屏模式（KAG3 [position].frame 支持换框体图）。"""
+        if mode == self.msg_mode:
+            return
+        self.msg_mode = mode
+        out.append("[cm]")
+        if mode == "full":
+            out.append('[position layer=message0 page=fore frame="msgfull" '
+                       'left=0 top=0 width=1280 height=720 '
+                       'marginl=180 margint=48 marginr=180 marginb=60 visible=true]')
+        else:
+            out.append('[position layer=message0 page=fore frame="msgwindow" '
+                       'left=0 top=420 width=1280 height=300 '
+                       'marginl=180 margint=44 marginr=180 marginb=60 visible=true]')
+        self.bump("msgmode_" + mode)
 
     def bump(self, k, n=1):
         self.counts[k] = self.counts.get(k, 0) + n
@@ -385,11 +403,19 @@ class Converter:
                 seg = seg.strip()
                 if not seg:
                     continue
-                emit_cm()
-                out.append(seg)
-                state["last"] = "text"
-                out.append("[p]")
-                state["last"] = "[p]"
+                if self.msg_mode == "full":
+                    # 模板 $full01 = mode:stack：文字逐句叠加，不清屏
+                    out.append(seg)
+                    state["last"] = "text"
+                    out.append("[l]")
+                    state["last"] = "[l]"
+                else:
+                    # 模板 $window01 = mode:cls：每句清屏翻页
+                    emit_cm()
+                    out.append(seg)
+                    state["last"] = "text"
+                    out.append("[p]")
+                    state["last"] = "[p]"
 
         for raw_line in text.splitlines():
             s = raw_line.strip()
@@ -428,11 +454,18 @@ class Converter:
                     continue
                 nm = NAME_RE.match(s)
                 if nm:
-                    # 角色名作为消息首行渲染，避免依赖 KAG 的 name 层是否存在
+                    # 原版是【角色ID＠显示名】，名字框只显示 ＠ 后面的部分。
+                    # 例【スタンレー＠フランス語の声】->【法语的声音】（刚出场不知其名）；
+                    # 自报姓名后剧本改用不带 ＠ 的【スタンレー】。
+                    # QLIE_KEEP_FULL_NAME=1 可保留完整【A＠B】。
+                    speaker = nm.group(1).strip()
+                    if "＠" in speaker and not os.environ.get("QLIE_KEEP_FULL_NAME"):
+                        speaker = speaker.split("＠", 1)[1].strip()
+                        self.bump("speaker_display_name")
                     flush()
                     block_open = False
                     pending.append(
-                        f'[font size=20 color=0xffffff]【{nm.group(1).strip()}】[resetfont][r]')
+                        f'[font size=20 color=0xffffff]【{speaker}】[resetfont][r]')
                     self.bump("speaker")
                     continue
                 t, page = convert_text(s)
@@ -476,6 +509,11 @@ class Converter:
                 block_open = True
                 self.bump("sentence")
             elif name == "message":
+                # ^message,$full01 / $window01 是模板里的模式切换指令
+                if "$full" in rest.lower():
+                    self.set_msg_mode("full", out)
+                elif "$window" in rest.lower():
+                    self.set_msg_mode("window", out)
                 if kv.get("clear") == "def" or kv.get("show", "").lower() == "false" \
                         or kv.get("trans") == "cls":
                     out.append("[cm]")
@@ -486,6 +524,13 @@ class Converter:
                 if kv.get("show", "").lower() == "true":
                     out.append("[msgshow]")
                 self.bump("message")
+            elif name == "layout":
+                # ^layout,"full" 与 ^message,$full01 成对出现，同为全屏模式
+                if "full" in rest.lower():
+                    self.set_msg_mode("full", out)
+                elif "window" in rest.lower() or "normal" in rest.lower():
+                    self.set_msg_mode("window", out)
+                self.bump("layout")
             elif name == "face":
                 if kv.get("clear") == "def" or kv.get("show", "").lower() == "false":
                     out.append("[facehide]")
@@ -737,6 +782,7 @@ class Converter:
         text = decode_script(src.read_bytes())
         self.selfname = selfname
         self.pending_filejump = False
+        self.msg_mode = "window"   # 每个 .ks 独立重置，避免模式串味
         out = []
         self.convert_lines(text, out, selfname)
         out = [fix_eval_quotes(ln) for ln in out]

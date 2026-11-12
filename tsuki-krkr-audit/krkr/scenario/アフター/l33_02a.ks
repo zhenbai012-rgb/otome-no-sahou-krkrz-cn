@@ -136,7 +136,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data13/ボイス/v_asa31694.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，无意中有点忍耐不住了。但是果然太完美了，非常合适哦，就像昨日重现一样」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，无意中有点忍耐不住了。但是果然太完美了，非常合适哦，就像昨日重现一样」
 [p]
 [layopt layer=6 page=fore visible=false]
 [playse buf=0 storage="data12/ボイス/v_lun31562.ogg"]
@@ -148,7 +148,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31695.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯？怎么了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯？怎么了？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -162,7 +162,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31696.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃……谢谢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃……谢谢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -225,7 +225,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31697.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「稍微想做一下试试，作为将来的预演，不行吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「稍微想做一下试试，作为将来的预演，不行吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -239,7 +239,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31698.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -337,7 +337,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31699.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜？怎么了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜？怎么了？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -348,7 +348,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31700.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶，男装！？让我穿着走台吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶，男装！？让我穿着走台吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -362,7 +362,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_0_0_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31701.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯——我自己没有当模特的自信，另外也希望露娜设计女装……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯——我自己没有当模特的自信，另外也希望露娜设计女装……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -372,7 +372,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31702.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不过，反正都要做模特，我想和露娜一起在舞台上漫步」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不过，反正都要做模特，我想和露娜一起在舞台上漫步」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -386,7 +386,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31703.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是我也听取了露娜的愿望。嘛，那是几个月后的事情了，可以再考虑考虑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是我也听取了露娜的愿望。嘛，那是几个月后的事情了，可以再考虑考虑」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

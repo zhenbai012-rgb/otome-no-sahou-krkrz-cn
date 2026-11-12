@@ -754,13 +754,13 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0983.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希，从今天开始就是十一月了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希，从今天开始就是十一月了」
 [p]
 [faceimg file="朝日/ASA_F_0_0_09"]
 [stopbgm]
 [playse buf=0 storage="data11/ボイス/v_yuu0984.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「距离菲利展只有一个半月了，再这么下去，服装会完不成的哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「距离菲利展只有一个半月了，再这么下去，服装会完不成的哦」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -771,13 +771,13 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0985.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「至今为止的事，就当是为了到达可以画出优秀设计图的过程吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「至今为止的事，就当是为了到达可以画出优秀设计图的过程吧」
 [p]
 [faceimg file="朝日/ASA_F_0_0_09"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [playse buf=0 storage="data11/ボイス/v_yuu0986.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在这里一起思考下要怎么办才好吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在这里一起思考下要怎么办才好吧？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -809,12 +809,12 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0987.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「设计是越来越好了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「设计是越来越好了」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data11/ボイス/v_yuu0988.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「昨天你让我看的设计图，如果做成服装的话，我认为一定会很漂亮，但是」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「昨天你让我看的设计图，如果做成服装的话，我认为一定会很漂亮，但是」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4025.ogg"]
@@ -836,7 +836,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0989.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4027.ogg"]
@@ -862,7 +862,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0990.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希……」
 [p]
 [faceimg file="朝日/ASA_F_0_0_12"]
 [cm]
@@ -894,7 +894,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0991.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样的话……如果要放弃的话」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样的话……如果要放弃的话」
 [p]
 [faceimg file="朝日/ASA_F_0_0_03"]
 [playse buf=0 storage="data1/ボイス/v_ufj4033.ogg"]
@@ -906,7 +906,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0992.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「试着去依靠一下大家如何」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「试着去依靠一下大家如何」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [cm]
@@ -914,7 +914,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0993.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真的，就只差一步了。向大家寻求意见的时候，说不定就会诞生我们所没想到的点子」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真的，就只差一步了。向大家寻求意见的时候，说不定就会诞生我们所没想到的点子」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -922,7 +922,7 @@
 [faceimg file="朝日/ASA_F_0_0_04"]
 [playse buf=0 storage="data11/ボイス/v_yuu0994.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果要放弃的话，那就舍弃自尊，试着向可以依靠的大家询问一下吧。就算露娜大人不行，还有凑和瑞穗大人……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果要放弃的话，那就舍弃自尊，试着向可以依靠的大家询问一下吧。就算露娜大人不行，还有凑和瑞穗大人……」
 [p]
 [faceimg file="朝日/ASA_F_0_0_09"]
 [playse buf=0 storage="data1/ボイス/v_ufj4034.ogg"]
@@ -984,7 +984,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0995.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果尤希也觉得今天是做出抉择的日子的话」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果尤希也觉得今天是做出抉择的日子的话」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [cm]
@@ -992,7 +992,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0996.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「还有今天一个晚上的时间哦，让我们再努力一下吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「还有今天一个晚上的时间哦，让我们再努力一下吧」
 [p]
 [faceimg file="朝日/ASA_F_0_0_07"]
 [playse buf=0 storage="data1/ボイス/v_ufj4041.ogg"]

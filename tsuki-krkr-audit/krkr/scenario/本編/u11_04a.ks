@@ -34,7 +34,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1170.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「指什么？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「指什么？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [cm]
@@ -49,7 +49,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1171.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。是啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。是啊」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [cm]
@@ -64,7 +64,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1172.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……比如输了就搬出公馆之类的感觉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……比如输了就搬出公馆之类的感觉」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [cm]
@@ -79,7 +79,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1173.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然我也觉得不好，但只有这一个选项。相反，如果能获得最优秀奖的话，说是可以一直待到毕业为止」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然我也觉得不好，但只有这一个选项。相反，如果能获得最优秀奖的话，说是可以一直待到毕业为止」
 [p]
 [faceimg file="朝日/ASA_F_2_0_04"]
 [playse buf=0 storage="data1/ボイス/v_min3459.ogg"]
@@ -91,7 +91,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1174.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这种事办不到的啦。而且换成露娜大人的话，我认为她是不会去修改服装，故意放水的哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这种事办不到的啦。而且换成露娜大人的话，我认为她是不会去修改服装，故意放水的哦？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [playse buf=0 storage="data1/ボイス/v_min3460.ogg"]
@@ -103,7 +103,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1175.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，但是，我不会和大家失去联系的哦。只是多少隐居一下，用目前赚来的钱一个人生活下去之类的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，但是，我不会和大家失去联系的哦。只是多少隐居一下，用目前赚来的钱一个人生活下去之类的」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [playse buf=0 storage="data1/ボイス/v_min3461.ogg"]
@@ -115,12 +115,12 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1176.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的。反正当我是男生这点被发现的时候，就注定了要退学的，那样的话还不如自由地生活下去」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的。反正当我是男生这点被发现的时候，就注定了要退学的，那样的话还不如自由地生活下去」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [playse buf=0 storage="data11/ボイス/v_yuu1177.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只是，在事情的余波平息之前，必须让哥哥无法找到我，要不就去关西吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只是，在事情的余波平息之前，必须让哥哥无法找到我，要不就去关西吧？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [cm]
@@ -141,7 +141,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1178.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，我并不觉得自己会输哦，我会拼尽全力赢得胜利的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，我并不觉得自己会输哦，我会拼尽全力赢得胜利的」
 [p]
 [faceimg file="朝日/ASA_F_2_0_09"]
 [playse buf=0 storage="data1/ボイス/v_min3463.ogg"]
@@ -153,7 +153,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1179.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「老实说，感觉怎么样？如果让看过双方服装的凑当评委的话，是会把票投给露娜大人呢，还是尤希的服装呢？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「老实说，感觉怎么样？如果让看过双方服装的凑当评委的话，是会把票投给露娜大人呢，还是尤希的服装呢？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [playse buf=0 storage="data1/ボイス/v_min3464.ogg"]
@@ -172,12 +172,12 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1180.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「感谢你的宝贵意见，能得到差不多的评价就足以使人放心了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「感谢你的宝贵意见，能得到差不多的评价就足以使人放心了」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [playse buf=0 storage="data11/ボイス/v_yuu1181.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为尤希的设计真的很不错，我还担心如果自己缝制得不够好，结果糟蹋了尤希的设计要怎么办才好呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为尤希的设计真的很不错，我还担心如果自己缝制得不够好，结果糟蹋了尤希的设计要怎么办才好呢」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [playse buf=0 storage="data1/ボイス/v_min3466.ogg"]
@@ -189,7 +189,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1182.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，主题是――」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，主题是――」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [layopt layer=1 page=fore visible=false]
@@ -208,7 +208,7 @@
 [faceimg file="大蔵りそな/RES_F_0_0_03"]
 [playse buf=0 storage="data11/ボイス/v_yuu1183.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「喂喂，上个星期真对不起。我是哥哥，怎么了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「喂喂，上个星期真对不起。我是哥哥，怎么了？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [playse buf=0 storage="data1/ボイス/v_res3105.ogg"]
@@ -218,7 +218,7 @@
 [faceimg file="大蔵りそな/RES_F_0_0_06"]
 [playse buf=0 storage="data11/ボイス/v_yuu1184.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个是……因为帮助我上学的原因吧，真的对不起」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个是……因为帮助我上学的原因吧，真的对不起」
 [p]
 [faceimg file="朝日/ASA_F_2_0_13"]
 [cm]
@@ -226,7 +226,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1185.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「最近没被哥哥说过什么吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「最近没被哥哥说过什么吧？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_04"]
 [playse buf=0 storage="data1/ボイス/v_res3106.ogg"]
@@ -241,7 +241,7 @@
 [faceimg file="大蔵りそな/RES_F_0_0_01"]
 [playse buf=0 storage="data11/ボイス/v_yuu1186.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是啊，其实我现在确实很困扰，根据哥哥大人开出的条件，我很有可能会被带回英国老家的阁楼」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是啊，其实我现在确实很困扰，根据哥哥大人开出的条件，我很有可能会被带回英国老家的阁楼」
 [p]
 [faceimg file="朝日/ASA_F_2_0_13"]
 [playse buf=0 storage="data1/ボイス/v_res3108.ogg"]
@@ -251,7 +251,7 @@
 [faceimg file="大蔵りそな/RES_F_0_0_07"]
 [playse buf=0 storage="data11/ボイス/v_yuu1187.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，其实我也正好有事拜托。希望你能跟大藏家旗下的某家贸易公司提一个非分之请……嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，其实我也正好有事拜托。希望你能跟大藏家旗下的某家贸易公司提一个非分之请……嗯」
 [p]
 [faceimg file="朝日/ASA_F_2_0_09"]
 [playse buf=0 storage="data1/ボイス/v_res3109.ogg"]

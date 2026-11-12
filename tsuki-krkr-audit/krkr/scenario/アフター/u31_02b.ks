@@ -43,7 +43,7 @@
 [faceimg file="ユルシュール/UFJ_F_3_1_00"]
 [playse buf=0 storage="data13/ボイス/v_asa33055.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希平常就很积极哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希平常就很积极哦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [cm]
@@ -56,7 +56,7 @@
 [faceimg file="ユルシュール/UFJ_F_3_1_03"]
 [playse buf=0 storage="data13/ボイス/v_asa33056.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我觉得很舒服哦，就算是我也有想要的时候」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我觉得很舒服哦，就算是我也有想要的时候」
 [p]
 [faceimg file="朝日/ASA_F_5_0_03"]
 [playse buf=0 storage="data12/ボイス/v_ufj33095.ogg"]
@@ -66,12 +66,12 @@
 [faceimg file="ユルシュール/UFJ_F_3_0_14"]
 [playse buf=0 storage="data13/ボイス/v_asa33057.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为这里是樱公馆，说不定会被谁听到。再说这个房间也是向露娜大人借的，总觉得有种罪恶感……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为这里是樱公馆，说不定会被谁听到。再说这个房间也是向露娜大人借的，总觉得有种罪恶感……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_12"]
 [playse buf=0 storage="data13/ボイス/v_asa33058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「而且不知道什么时候就会有人来。不但萨莎小姐是这样，如果听到声音的话，露娜大人也可能会过来问」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「而且不知道什么时候就会有人来。不但萨莎小姐是这样，如果听到声音的话，露娜大人也可能会过来问」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [playse buf=0 storage="data12/ボイス/v_ufj33096.ogg"]
@@ -102,7 +102,7 @@
 [faceimg file="ユルシュール/UFJ_F_3_1_01"]
 [playse buf=0 storage="data13/ボイス/v_asa33060.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我，是在曼彻斯特长大的哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我，是在曼彻斯特长大的哦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [playse buf=0 storage="data12/ボイス/v_ufj33100.ogg"]
@@ -132,7 +132,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33061.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [playse storage="data5/効果音/se207.ogg" buf="1" vol="50"]
 [cm]
@@ -140,7 +140,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33062.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔……要、要做这个吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔……要、要做这个吗？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33103.ogg"]
 [cm]
@@ -164,7 +164,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33063.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤、尤希……那个，我也，来做吧？」她不断地摇着头，拒绝了我两人互相来做的提案。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤、尤希……那个，我也，来做吧？」她不断地摇着头，拒绝了我两人互相来做的提案。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33107.ogg"]
 [cm]
@@ -176,7 +176,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33064.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……呼，嗯嗯……」这种缠绕的快感我也很不擅长应付。有种想要压抑下去的性欲正被人强行压榨出来的感觉，而把那种东西释放出的自己让我觉得很可怕。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……呼，嗯嗯……」这种缠绕的快感我也很不擅长应付。有种想要压抑下去的性欲正被人强行压榨出来的感觉，而把那种东西释放出的自己让我觉得很可怕。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33109.ogg"]
 [cm]
@@ -192,7 +192,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33065.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤，尤希？难受的话稍微休息一会儿也可以哦？」说完我才意识到，明明刚才因为态度消极被尤希提醒了，为什么我又开始顾虑了呢。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤，尤希？难受的话稍微休息一会儿也可以哦？」说完我才意识到，明明刚才因为态度消极被尤希提醒了，为什么我又开始顾虑了呢。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33112.ogg"]
 [cm]
@@ -200,11 +200,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶，这个？」意外的提议，为什么她会有这种要求呢。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶，这个？」意外的提议，为什么她会有这种要求呢。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33067.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「为什么？你看啊，取下来的话之后再戴上也很花时间……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「为什么？你看啊，取下来的话之后再戴上也很花时间……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33113.ogg"]
 [cm]
@@ -212,7 +212,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33068.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我觉得重要的不是外表而是内在，不管我是什么打扮，都喜欢尤希哦」老实说，重新戴假发相当麻烦，所以我随口说了些敷衍的话。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我觉得重要的不是外表而是内在，不管我是什么打扮，都喜欢尤希哦」老实说，重新戴假发相当麻烦，所以我随口说了些敷衍的话。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33114.ogg"]
 [cm]
@@ -220,7 +220,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33069.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -231,11 +231,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33070.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……！嗯，啊……！」尤希的手紧紧地握住了我的棒状物。然后开始就那样上下动了起来。被她这样对待之后，快感终于要抑制不住，而那快要迷失自我的感觉，也从跟快感不同的另一种意义上让我的身体颤抖起来。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……！嗯，啊……！」尤希的手紧紧地握住了我的棒状物。然后开始就那样上下动了起来。被她这样对待之后，快感终于要抑制不住，而那快要迷失自我的感觉，也从跟快感不同的另一种意义上让我的身体颤抖起来。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33071.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呀，不，要……那么激烈……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呀，不，要……那么激烈……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33116.ogg"]
 [cm]
@@ -251,11 +251,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33072.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……」与此同时，尤希另一只手进一步向我不想被人触摸到的部位伸去。作为我的根本的袋子那部分。她纤细的手指淫靡地动作，轻轻地将我官能的部分不断玩弄着。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……」与此同时，尤希另一只手进一步向我不想被人触摸到的部位伸去。作为我的根本的袋子那部分。她纤细的手指淫靡地动作，轻轻地将我官能的部分不断玩弄着。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33073.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔唔……那个，讨厌……嗯嗯！」玩弄那里，并不是为了让我射精，而是为了刺激我性欲的行动。也就是说，那本来不用做也可以的行为，那要融化我大脑的快感，就好像是在不断地消减着我纯真的部分一样，让我感觉非常害怕。但是我却连否定那个快感也做不到，把身体交给尤希的现在这个状态只能说是失策了。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔唔……那个，讨厌……嗯嗯！」玩弄那里，并不是为了让我射精，而是为了刺激我性欲的行动。也就是说，那本来不用做也可以的行为，那要融化我大脑的快感，就好像是在不断地消减着我纯真的部分一样，让我感觉非常害怕。但是我却连否定那个快感也做不到，把身体交给尤希的现在这个状态只能说是失策了。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33119.ogg"]
 [cm]
@@ -263,7 +263,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33074.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊！啊，呀，嗯嗯……呼，哇，呀……嗯！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊！啊，呀，嗯嗯……呼，哇，呀……嗯！」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33120.ogg"]
 [cm]
@@ -275,7 +275,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33075.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不要，等等……！已经，被你这样对待的话，马上就会……！」但是尤希没有等我。她的手握得更紧，用嘴巴爱抚着尖端。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不要，等等……！已经，被你这样对待的话，马上就会……！」但是尤希没有等我。她的手握得更紧，用嘴巴爱抚着尖端。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33122.ogg"]
 [cm]
@@ -291,7 +291,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33076.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈啊，啊……呀，嗯嗯……哈，啊啊！」双腿下意识地向外打开了。明明不想在恋人面前露出丢脸的样子，结果还是摆出了追求更多快乐的姿势，丢脸地将双腿打开了。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈啊，啊……呀，嗯嗯……哈，啊啊！」双腿下意识地向外打开了。明明不想在恋人面前露出丢脸的样子，结果还是摆出了追求更多快乐的姿势，丢脸地将双腿打开了。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33125.ogg"]
 [cm]
@@ -299,7 +299,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33077.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「要，射了……对不起，要射了……射了……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「要，射了……对不起，要射了……射了……！」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33126.ogg"]
 [cm]
@@ -311,7 +311,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33078.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯！呀，哇……啊，啊啊啊啊啊！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯！呀，哇……啊，啊啊啊啊啊！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -319,7 +319,7 @@
 [image layer=base page=fore storage="data12/画像/ev_after/ufj32c.png"]
 [fx kind="ef01" file="effect/フラッシュH"]
 [playse buf=0 storage="data13/ボイス/v_asa33079.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，啊啊啊啊啊啊啊――……啊！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，啊啊啊啊啊啊啊――……啊！」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33128.ogg"]
 [cm]
@@ -327,7 +327,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33080.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈，哈，哈……哈……啊，哈……啊啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈，哈，哈……哈……啊，哈……啊啊……」
 [p]
 [fx kind="ef01" file="none"]
 [cm]
@@ -335,11 +335,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33081.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「谢谢……那个，非常舒服……」向努力侍奉我的尤希道谢。虽然稍微有些蛮干，但尤希是为我着想才采取了这样的行动。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「谢谢……那个，非常舒服……」向努力侍奉我的尤希道谢。虽然稍微有些蛮干，但尤希是为我着想才采取了这样的行动。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33082.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，今天也就到此为止了吧……我什么都没能为尤希做，抱歉……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，今天也就到此为止了吧……我什么都没能为尤希做，抱歉……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -350,7 +350,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33083.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「！？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「！？」
 [p]
 [font size="40:40"]
 [playse storage="data5/効果音/se811.ogg" buf="1"]
@@ -363,7 +363,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33084.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尢，尤希？今天你已经给我做过了，再继续的话……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尢，尤希？今天你已经给我做过了，再继续的话……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33130.ogg"]
 [cm]
@@ -379,7 +379,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33085.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤、尤希」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤、尤希」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33133.ogg"]
 [cm]
@@ -387,7 +387,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33086.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「能让我，主动来做吗？想要插进尤希的身体里」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「能让我，主动来做吗？想要插进尤希的身体里」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33134.ogg"]
 [cm]
@@ -411,7 +411,7 @@
 [playse storage="data5/効果音/se131.ogg" buf="2"]
 [playse buf=0 storage="data13/ボイス/v_asa33087.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「现在脸上的表情稍微有点下流呢，对不起啦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「现在脸上的表情稍微有点下流呢，对不起啦」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33138.ogg"]
 [cm]
@@ -423,11 +423,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33088.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在尤希的面前还是让我再多保持一会儿绅士的形象吧」虽说没有绅士会打扮成女仆的样子，不过我还处于爱做梦的年纪。那么……绅士的话，就必须避开突然乱来之类的粗暴举动呢。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在尤希的面前还是让我再多保持一会儿绅士的形象吧」虽说没有绅士会打扮成女仆的样子，不过我还处于爱做梦的年纪。那么……绅士的话，就必须避开突然乱来之类的粗暴举动呢。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33089.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么，我要来了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么，我要来了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33140.ogg"]
 [cm]
@@ -442,7 +442,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33090.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「全、全部插进去了……接下来要动了哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「全、全部插进去了……接下来要动了哦」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33142.ogg"]
 [cm]
@@ -450,7 +450,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33091.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那样虽说应该会很舒服，但时间上就没完没了了哦。再说，真保持现在这样睡一晚上的话，哪怕是夏天估计也会感冒的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那样虽说应该会很舒服，但时间上就没完没了了哦。再说，真保持现在这样睡一晚上的话，哪怕是夏天估计也会感冒的」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33143.ogg"]
 [cm]
@@ -458,7 +458,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33092.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为是绅士嘛」被她吃吃地笑了。明明我是稍微有些认真的，真过分。那就让她见识一下英国绅士的引导技巧吧。以让尤希说出「感觉非常棒」为目标，开始在她身体里做起往复运动。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为是绅士嘛」被她吃吃地笑了。明明我是稍微有些认真的，真过分。那就让她见识一下英国绅士的引导技巧吧。以让尤希说出「感觉非常棒」为目标，开始在她身体里做起往复运动。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33144.ogg"]
 [cm]
@@ -474,7 +474,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33093.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「笑，笑了……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「笑，笑了……？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33147.ogg"]
 [cm]
@@ -525,7 +525,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33094.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈……尤希……那个，好像，马上就要出来了……」英国绅士不会擅自射精。我觉得只有我一个人满足是不好的，所以把自己的情况告诉了尤希。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈……尤希……那个，好像，马上就要出来了……」英国绅士不会擅自射精。我觉得只有我一个人满足是不好的，所以把自己的情况告诉了尤希。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33156.ogg"]
 [cm]
@@ -542,7 +542,7 @@
 [fx kind="effect" motion="フラッシュ揰柵"]
 [playse buf=0 storage="data13/ボイス/v_asa33095.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，咕……射，射了……！」今天第二次的纯真的消失。我刚把自己的东西从尤希身体里拔出，从背后压迫着我的快感便迸发出来。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，咕……射，射了……！」今天第二次的纯真的消失。我刚把自己的东西从尤希身体里拔出，从背后压迫着我的快感便迸发出来。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -554,7 +554,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33096.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，咕……嗯，唔唔，哈……哈，咕……嗯，嗯嗯……」虽然最初是很有气势地飞射，但不久就变成了残渣般的液体，一滴一滴地垂落到尤希的身上。好舒服……但是，跟第一次比起来，有种「刹那般的快感」的感觉。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，咕……嗯，唔唔，哈……哈，咕……嗯，嗯嗯……」虽然最初是很有气势地飞射，但不久就变成了残渣般的液体，一滴一滴地垂落到尤希的身上。好舒服……但是，跟第一次比起来，有种「刹那般的快感」的感觉。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -565,7 +565,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33097.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这、这种事你也能明白吗？」吓到我了。明明主动来做的我这边都还不能明白尤希的心情，像她这样把我的想法暴露出来，我不就更没办法游刃有余了么。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这、这种事你也能明白吗？」吓到我了。明明主动来做的我这边都还不能明白尤希的心情，像她这样把我的想法暴露出来，我不就更没办法游刃有余了么。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33161.ogg"]
 [cm]
@@ -577,11 +577,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33098.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。想象起自己渴求这样的行为，沉浸其中的样子，有时就会觉得害怕……虽然不常有，但偶尔会觉得自己像是要堕落了一样」如果说这就是顾虑的话，第一次和第二次的快感之差，就如实地反映出了它的结果吧。这种行为的基本，大概有一部分就是看双方能够多么投入其中吧。想要向尤希展现出作为恋人的诚意的话，也许应该心无旁骛地追求快乐才对。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。想象起自己渴求这样的行为，沉浸其中的样子，有时就会觉得害怕……虽然不常有，但偶尔会觉得自己像是要堕落了一样」如果说这就是顾虑的话，第一次和第二次的快感之差，就如实地反映出了它的结果吧。这种行为的基本，大概有一部分就是看双方能够多么投入其中吧。想要向尤希展现出作为恋人的诚意的话，也许应该心无旁骛地追求快乐才对。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33099.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果让你觉得我感情不够投入的话抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果让你觉得我感情不够投入的话抱歉」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33163.ogg"]
 [cm]
@@ -589,7 +589,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33100.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没有这回事，这种事是你情我愿的。嗯，互相触摸彼此身体的话，就会有种恋人的心情哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没有这回事，这种事是你情我愿的。嗯，互相触摸彼此身体的话，就会有种恋人的心情哦」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33164.ogg"]
 [cm]
@@ -597,7 +597,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33101.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「接下来！？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「接下来！？」
 [p]
 [playse storage="data5/効果音/se811.ogg" buf="2"]
 [cm]
@@ -610,7 +610,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33102.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，难道说……是接吻？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，难道说……是接吻？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33166.ogg"]
 [cm]
@@ -630,7 +630,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33103.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样一来，从明天开始应该就能画很多设计图了呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样一来，从明天开始应该就能画很多设计图了呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -645,7 +645,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33104.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「咦？你不是说过要用『激情』作为主题来创造新的设计吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「咦？你不是说过要用『激情』作为主题来创造新的设计吗？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [playse buf=0 storage="data12/ボイス/v_ufj33168.ogg"]
@@ -657,7 +657,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_1_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个……只是把你现在想要做的东西说出来而已吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个……只是把你现在想要做的东西说出来而已吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]

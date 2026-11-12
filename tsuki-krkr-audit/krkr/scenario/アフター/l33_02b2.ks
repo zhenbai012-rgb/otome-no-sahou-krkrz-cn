@@ -38,7 +38,7 @@
 [endif]
 [eval exp="0"]
 [playse buf=0 storage="data13/ボイス/v_asa31715.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对不起，八千代小姐，暂时折返一下可以吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对不起，八千代小姐，暂时折返一下可以吗」
 [p]
 [layopt layer=6 page=fore visible=false]
 [playse buf=0 storage="data12/ボイス/v_yat31125.ogg"]
@@ -48,7 +48,7 @@
 [layopt layer=7 page=fore visible=false]
 [playse buf=0 storage="data13/ボイス/v_asa31716.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的，暂时。请开到在车内换衣服也不会被人注意到的地方」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的，暂时。请开到在车内换衣服也不会被人注意到的地方」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

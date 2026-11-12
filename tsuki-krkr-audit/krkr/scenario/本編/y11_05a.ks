@@ -34,7 +34,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1501.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「早上好，凑，便当已经做好了。早饭是吃烤面包，还是白米饭……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「早上好，凑，便当已经做好了。早饭是吃烤面包，还是白米饭……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [playse buf=0 storage="data1/ボイス/v_min6711.ogg"]
@@ -47,7 +47,7 @@
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu1502.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……和在公馆里同一时间起床，时间实在是太过充裕了。凑慢慢换衣服吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……和在公馆里同一时间起床，时间实在是太过充裕了。凑慢慢换衣服吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_08"]
 [stopse buf="1"]
@@ -60,7 +60,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_11.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1503.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我很期待有一天把凑作为我的夫人介绍给大家」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我很期待有一天把凑作为我的夫人介绍给大家」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [playse buf=0 storage="data1/ボイス/v_min6713.ogg"]
@@ -72,7 +72,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_15.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1504.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嘛嘛。那么，是吃面包？还是米饭？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嘛嘛。那么，是吃面包？还是米饭？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_min6714.ogg"]
@@ -84,7 +84,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1505.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「本来还在想长面包太硬了不知道怎么处理，原来微波炉还有烤面包的功能啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「本来还在想长面包太硬了不知道怎么处理，原来微波炉还有烤面包的功能啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_min6715.ogg"]
@@ -111,7 +111,7 @@
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu1506.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没没没没有，我只是在这里等着而已」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没没没没有，我只是在这里等着而已」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_35"]
 [playse buf=0 storage="data1/ボイス/v_min6717.ogg"]
@@ -141,7 +141,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1507.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只有一些朴素的而已……平角裤那种还是能藏凑的内衣的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只有一些朴素的而已……平角裤那种还是能藏凑的内衣的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_min6720.ogg"]
@@ -153,7 +153,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1508.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，没错。希望我的裤子能有些防范效果……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，没错。希望我的裤子能有些防范效果……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
@@ -168,7 +168,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1509.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果有麻烦一定马上来找我商量啊，我基本都能解决的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果有麻烦一定马上来找我商量啊，我基本都能解决的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [playse buf=0 storage="data1/ボイス/v_min6722.ogg"]
@@ -190,7 +190,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1510.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「工作的话，商会的人说是要给你介绍吧，早点出发为好」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「工作的话，商会的人说是要给你介绍吧，早点出发为好」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [playse buf=0 storage="data1/ボイス/v_min6724.ogg"]
@@ -219,11 +219,11 @@
 [playbgm storage="data1/音楽/bgm53.ogg"]
 [playse buf=0 storage="data1/ボイス/v_x026012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男人＠商会会长】[resetfont][r]「呀，柳之濑家的大小姐。我已经从你父亲那听说了你的事情了」
+[font size=20 color=0xffffff]【商会会长】[resetfont][r]「呀，柳之濑家的大小姐。我已经从你父亲那听说了你的事情了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_x026013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男人＠商会会长】[resetfont][r]「我记得夏天祭典的时候，你在东京上学。是想在故乡享受悠闲的生活了吗？」
+[font size=20 color=0xffffff]【商会会长】[resetfont][r]「我记得夏天祭典的时候，你在东京上学。是想在故乡享受悠闲的生活了吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6725.ogg"]
 [cm]
@@ -231,11 +231,11 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x026014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男人＠商会会长】[resetfont][r]「想什么时候回来都可以啊，最近的年轻人都尽往城市里跑啊。我家女儿也是，去了大阪也不回来了」这就是乡下本地人的特色吧，带着些口音谈着些世道话题，商会的会长把一些资料拿了出来。
+[font size=20 color=0xffffff]【商会会长】[resetfont][r]「想什么时候回来都可以啊，最近的年轻人都尽往城市里跑啊。我家女儿也是，去了大阪也不回来了」这就是乡下本地人的特色吧，带着些口音谈着些世道话题，商会的会长把一些资料拿了出来。
 [p]
 [playse buf=0 storage="data1/ボイス/v_x026015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男人＠商会会长】[resetfont][r]「这里有印刷厂的工作和大学食堂里的工作。根据听到的情况，食堂里的活比较累，会要搬大的炒菜锅什么的」
+[font size=20 color=0xffffff]【商会会长】[resetfont][r]「这里有印刷厂的工作和大学食堂里的工作。根据听到的情况，食堂里的活比较累，会要搬大的炒菜锅什么的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6726.ogg"]
 [cm]
@@ -249,7 +249,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1511.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那我去食堂吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那我去食堂吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_min6727.ogg"]
@@ -261,20 +261,20 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [playse buf=0 storage="data1/ボイス/v_x026016.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男人＠商会会长】[resetfont][r]「两边都是男女比例相近的工作啊。这次应聘的职位，并没有指定性别这种条件」
+[font size=20 color=0xffffff]【商会会长】[resetfont][r]「两边都是男女比例相近的工作啊。这次应聘的职位，并没有指定性别这种条件」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1512.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常感谢。面试怎么办……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常感谢。面试怎么办……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_x026017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男人＠商会会长】[resetfont][r]「啊，没问题没问题。听说你是有经验的人才招的，不会降你工资的」听说在东京打工有相当长的试用期，小地方真是良心啊……现在就算多出一千日元都是谢天谢地的了。
+[font size=20 color=0xffffff]【商会会长】[resetfont][r]「啊，没问题没问题。听说你是有经验的人才招的，不会降你工资的」听说在东京打工有相当长的试用期，小地方真是良心啊……现在就算多出一千日元都是谢天谢地的了。
 [p]
 [playse buf=0 storage="data1/ボイス/v_x026018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男人＠商会会长】[resetfont][r]「话说回来，你们两个人都很楚楚动人啊。这应该会大受好评的」
+[font size=20 color=0xffffff]【商会会长】[resetfont][r]「话说回来，你们两个人都很楚楚动人啊。这应该会大受好评的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6728.ogg"]
 [cm]
@@ -296,11 +296,11 @@
 [msgshow]
 [playse buf=0 storage="data1/ボイス/v_y116006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女人＠大妈】[resetfont][r]「哎呀，手下很熟练啊。这工作，以前做过吗？」
+[font size=20 color=0xffffff]【大妈】[resetfont][r]「哎呀，手下很熟练啊。这工作，以前做过吗？」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1513.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是，给主人做饭的工作……啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是，给主人做饭的工作……啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [cm]
@@ -308,20 +308,20 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_y116007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女人＠大妈】[resetfont][r]「真的很厉害啊，一般的新人需要花几倍的时间呢。这些杂事做完后，我给你别的事情做吧？这里人手不足啊」
+[font size=20 color=0xffffff]【大妈】[resetfont][r]「真的很厉害啊，一般的新人需要花几倍的时间呢。这些杂事做完后，我给你别的事情做吧？这里人手不足啊」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1514.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是，我什么都做。请务必交给我吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是，我什么都做。请务必交给我吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [playse buf=0 storage="data1/ボイス/v_y116008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女人＠大妈】[resetfont][r]「……有句话希望你听了别生气，大藏君是男孩子吧？这么漂亮的孩子真的前所未见啊，在东京没有被星探相中过吗？」
+[font size=20 color=0xffffff]【大妈】[resetfont][r]「……有句话希望你听了别生气，大藏君是男孩子吧？这么漂亮的孩子真的前所未见啊，在东京没有被星探相中过吗？」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1515.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……没这回事」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……没这回事」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
 [cm]
@@ -356,7 +356,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1516.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，不错的地方，前辈们也对我很好」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，不错的地方，前辈们也对我很好」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [playse buf=0 storage="data1/ボイス/v_min6730.ogg"]
@@ -368,7 +368,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1517.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃……我、我的事情？为什么？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃……我、我的事情？为什么？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_16"]
 [playse buf=0 storage="data1/ボイス/v_min6731.ogg"]
@@ -391,7 +391,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1518.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这，这样啊……感觉只是干了普通的工作而已，受到表扬我很高兴啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这，这样啊……感觉只是干了普通的工作而已，受到表扬我很高兴啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_05"]
 [playse buf=0 storage="data1/ボイス/v_min6734.ogg"]
@@ -407,7 +407,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1519.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「能、能吃得完吗……冰箱已经塞满了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「能、能吃得完吗……冰箱已经塞满了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [playse buf=0 storage="data1/ボイス/v_min6736.ogg"]
@@ -422,7 +422,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1520.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对了，工资给凑保管吧。我这些日子的工资都是直接拿现金的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对了，工资给凑保管吧。我这些日子的工资都是直接拿现金的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_min6737.ogg"]
@@ -434,7 +434,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1521.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，现在还没有啊。凑是女孩子，应该是有不少想要的东西的……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，现在还没有啊。凑是女孩子，应该是有不少想要的东西的……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [playse buf=0 storage="data1/ボイス/v_min6738.ogg"]
@@ -446,7 +446,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_05.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1522.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「完全没有这回事，很普通啊。从以前开始就是女士优先的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「完全没有这回事，很普通啊。从以前开始就是女士优先的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_00"]
 [playse buf=0 storage="data1/ボイス/v_min6739.ogg"]
@@ -465,7 +465,7 @@
 [playse storage="data5/効果音/se215.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu1523.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哇……凑、凑，在这大街上……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哇……凑、凑，在这大街上……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_35"]
 [cm]
@@ -481,7 +481,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_2_0_14.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1524.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑……凑……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑……凑……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_18"]
 [cm]
@@ -502,7 +502,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1525.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果是这个，我找找看。凑的要求我会尽可能去实现的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果是这个，我找找看。凑的要求我会尽可能去实现的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [playse buf=0 storage="data1/ボイス/v_min6742.ogg"]
@@ -514,7 +514,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1526.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶，被转的人是我吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶，被转的人是我吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_16"]
 [playse buf=0 storage="data1/ボイス/v_min6743.ogg"]
@@ -536,7 +536,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1527.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……诶？刚才说了啥？我没听到啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……诶？刚才说了啥？我没听到啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_01"]
 [playse buf=0 storage="data1/ボイス/v_min6745.ogg"]
@@ -575,7 +575,7 @@
 [p]
 [cm]
 [playse buf=0 storage="data14/ボイス/v_yuu1528.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「印刷物有没有很好地印刷出来，检验这种的工作是吧。怎么样？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「印刷物有没有很好地印刷出来，检验这种的工作是吧。怎么样？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [playse buf=0 storage="data1/ボイス/v_min6747.ogg"]
@@ -591,7 +591,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1529.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑的注意力很好，估计很适合这类工作」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑的注意力很好，估计很适合这类工作」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_06"]
 [playse buf=0 storage="data1/ボイス/v_min6749.ogg"]
@@ -613,7 +613,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1530.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然只是第一天，但要是被别人觉得光开头是这样就不太好了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然只是第一天，但要是被别人觉得光开头是这样就不太好了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [playse buf=0 storage="data1/ボイス/v_min6751.ogg"]
@@ -622,7 +622,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1531.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我是男的啊！？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我是男的啊！？」
 [p]
 [fx kind="effect" motion="墶梙傟"]
 [faceimg file="大蔵遊星/ASA_F_4_1_17"]
@@ -640,7 +640,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1532.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样啊……三角头巾确实让人觉得是女生啊。这、这也让我很沮丧啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样啊……三角头巾确实让人觉得是女生啊。这、这也让我很沮丧啊……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_14"]
 [playse buf=0 storage="data1/ボイス/v_min6753.ogg"]
@@ -656,7 +656,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1533.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……我可不想随随便便就做这种事情啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……我可不想随随便便就做这种事情啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
 [cm]
@@ -664,7 +664,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1534.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑也是……那个美女啊。在工厂没有造成轰动吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑也是……那个美女啊。在工厂没有造成轰动吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_04"]
 [playse buf=0 storage="data1/ボイス/v_min6755.ogg"]
@@ -676,7 +676,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1535.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_01"]
 [cm]
@@ -691,7 +691,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1536.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这，难道……全部是情书？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这，难道……全部是情书？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_04"]
 [cm]
@@ -720,7 +720,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_2_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1537.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶诶……在街上都被搭话了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶诶……在街上都被搭话了？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_16"]
 [playse buf=0 storage="data1/ボイス/v_min6760.ogg"]
@@ -784,7 +784,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1538.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「居然说了……这，真的是要一击必杀了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「居然说了……这，真的是要一击必杀了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -834,7 +834,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_5_0_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1539.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……谢谢你，凑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……谢谢你，凑」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [cm]
@@ -849,7 +849,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_2_03.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1540.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……但是，没办法啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……但是，没办法啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_09"]
 [playse buf=0 storage="data1/ボイス/v_min6774.ogg"]
@@ -864,7 +864,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1541.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我似乎……也是有独占欲的啊。我希望你是只属于我的凑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我似乎……也是有独占欲的啊。我希望你是只属于我的凑」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_09"]
 [playse buf=0 storage="data1/ボイス/v_min6775.ogg"]
@@ -876,7 +876,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_17.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1542.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯、嗯。凑，可以先去洗澡哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯、嗯。凑，可以先去洗澡哦」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_20"]
 [playse buf=0 storage="data1/ボイス/v_min6776.ogg"]

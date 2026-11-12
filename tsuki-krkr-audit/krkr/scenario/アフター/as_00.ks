@@ -296,7 +296,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_y5141001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【流浪汉＠里想奈？】[resetfont][r]「小哥」
+[font size=20 color=0xffffff]【里想奈？】[resetfont][r]「小哥」
 [p]
 [faceimg file="大蔵りそな/RES_F_0_0_00" imgfilter="mosaic20"]
 [playse buf=0 storage="data13/ボイス/v_asa41017.ogg"]

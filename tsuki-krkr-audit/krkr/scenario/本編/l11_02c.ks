@@ -31,7 +31,7 @@
 [playse storage="data5/効果音/se649b.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu0379.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「您好」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「您好」
 [p]
 [layopt layer=7 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_aeo3041.ogg"]
@@ -53,7 +53,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0380.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，自己的名字未曾忘记，我是大藏游星」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，自己的名字未曾忘记，我是大藏游星」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -92,7 +92,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0381.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「受里想奈大小姐之命，在别人家当佣人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「受里想奈大小姐之命，在别人家当佣人」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -109,7 +109,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0382.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真是非常抱歉，我以为里想奈大小姐会告诉您的，恐怕大小姐也认为我会联系您」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真是非常抱歉，我以为里想奈大小姐会告诉您的，恐怕大小姐也认为我会联系您」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -123,7 +123,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0383.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的，是我没说到位，无论什么惩罚我都接受」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的，是我没说到位，无论什么惩罚我都接受」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -147,7 +147,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0384.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常感谢，温柔的衣远哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常感谢，温柔的衣远哥哥大人」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -164,7 +164,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0385.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「说出来以后，您不会找对方麻烦吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「说出来以后，您不会找对方麻烦吧」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -178,7 +178,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0386.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「樱小路家」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「樱小路家」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -192,7 +192,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0387.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的，正是那位樱小路露娜大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的，正是那位樱小路露娜大人」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -206,7 +206,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0388.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -223,7 +223,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0389.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -244,7 +244,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0390.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……！」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -254,7 +254,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0391.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「几乎……没有说过话。因为是露娜大人身边的人，其他女仆们基本上没有机会和她说话……我也只是见过而已」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「几乎……没有说过话。因为是露娜大人身边的人，其他女仆们基本上没有机会和她说话……我也只是见过而已」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -312,7 +312,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0392.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「请原谅……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「请原谅……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -334,7 +334,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0393.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只有这个，无论如何……请宽恕。我不想在大小姐们的面前暴露身份……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只有这个，无论如何……请宽恕。我不想在大小姐们的面前暴露身份……」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -369,7 +369,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0394.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
@@ -386,7 +386,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_01.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0395.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是，谨遵哥哥大人之命」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是，谨遵哥哥大人之命」
 [p]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]

@@ -37,7 +37,7 @@
 [playbgm storage="data1/音楽/bgm50.ogg"]
 [playse buf=0 storage="data11/ボイス/v_asa0084.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「是这样吗，但是为什么会突然这么想？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「是这样吗，但是为什么会突然这么想？」
 [p]
 [layopt layer=2 page=fore left=$center top=0]
 [layopt layer=2 page=fore visible=true]
@@ -52,7 +52,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0085.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「是这样吗，我觉得那样的学生只是一小部分而已」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「是这样吗，我觉得那样的学生只是一小部分而已」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -66,7 +66,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0086.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「诶」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「诶」
 [p]
 [cm]
 [layopt layer=2 page=fore visible=true]
@@ -74,7 +74,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_16.png"]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0087.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「诶、诶诶！？这、这是听谁说的……！？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「诶、诶诶！？这、这是听谁说的……！？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -88,7 +88,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0088.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「啊，是里想奈吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「啊，是里想奈吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -102,7 +102,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0089.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「里想奈又向哥哥大人打这样的小报告……真过分啊」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「里想奈又向哥哥大人打这样的小报告……真过分啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -116,7 +116,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0090.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「虽然算不上告白，不过跟那接近的事情确实发生过」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「虽然算不上告白，不过跟那接近的事情确实发生过」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -130,7 +130,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0091.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「从前面哥哥大人说过的话来看，那学生说不定会受到警告或者禁闭之类的处分，所以我不会告诉你的」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「从前面哥哥大人说过的话来看，那学生说不定会受到警告或者禁闭之类的处分，所以我不会告诉你的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -141,7 +141,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa0092.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「没有比这更重的处分了啊。而且，在我被告白之前，我已经对周围人说过，我有喜欢的人了」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「没有比这更重的处分了啊。而且，在我被告白之前，我已经对周围人说过，我有喜欢的人了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -155,7 +155,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0093.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「不，我只是告诉了他们，在我身边的哥哥太过优秀，其他的男人都看不上眼而已。也就是说，我把哥哥大人说成是自己喜欢的人了」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「不，我只是告诉了他们，在我身边的哥哥太过优秀，其他的男人都看不上眼而已。也就是说，我把哥哥大人说成是自己喜欢的人了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -176,7 +176,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0094.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「那还真是让人为难呢，在我教室里一共有18个人」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「那还真是让人为难呢，在我教室里一共有18个人」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -190,7 +190,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0095.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「所以说，向我告白的人里有4个是女生」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「所以说，向我告白的人里有4个是女生」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -206,7 +206,7 @@
 [playse storage="data5/効果音/se310.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0096.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「这个再怎么说也太过分了，请放过我吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「这个再怎么说也太过分了，请放过我吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -220,7 +220,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0097.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「为什么你会这么清楚」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「为什么你会这么清楚」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -245,7 +245,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0098.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「没、没有这回事。她是女生，我也是女生。虽说她的才能确实非常出色，但我不会去追求不纯洁的关系」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「没、没有这回事。她是女生，我也是女生。虽说她的才能确实非常出色，但我不会去追求不纯洁的关系」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -287,7 +287,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_07.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0099.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「呃，我是，属于哥哥大人的吗？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「呃，我是，属于哥哥大人的吗？」
 [p]
 [playse buf=0 storage="data12/ボイス/ap_v_aeo0133.ogg"]
 [cm]
@@ -298,7 +298,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0100.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「哪怕是那样也没关系，刚刚的话能请您再说一次给我听吗」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「哪怕是那样也没关系，刚刚的话能请您再说一次给我听吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -312,7 +312,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0101.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「哥哥大人，拜托您了。如果您能再说一次的话，只要是我能做到的事情，我什么都会去做」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「哥哥大人，拜托您了。如果您能再说一次的话，只要是我能做到的事情，我什么都会去做」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -326,7 +326,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0102.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「撒、撒娇吗……虽然不太擅长，但是如果能让哥哥大人说出我是属于您的，我会尽力把自己能想到的话都说出来的。请您听着吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「撒、撒娇吗……虽然不太擅长，但是如果能让哥哥大人说出我是属于您的，我会尽力把自己能想到的话都说出来的。请您听着吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -334,7 +334,7 @@
 [stopbgm]
 [playse buf=0 storage="data11/ボイス/v_asa0103.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「『好想让欧尼酱对我说「朝日是属于我的！」啊』」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「『好想让欧尼酱对我说「朝日是属于我的！」啊』」
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
@@ -343,7 +343,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_m_1_1_26.png"]
 [playbgm storage="data1/音楽/bgm42.ogg"]
 [playse buf=0 storage="data11/ボイス/v_asa0104.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「这、这样的怎么样，连我自己都有些害羞了，还是停下来比较好么」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「这、这样的怎么样，连我自己都有些害羞了，还是停下来比较好么」
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
@@ -370,14 +370,14 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_34.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0105.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「那、那么就恭敬不如从命」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「那、那么就恭敬不如从命」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_21.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0106.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「『欧尼酱，来独占我吧』」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「『欧尼酱，来独占我吧』」
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
@@ -386,7 +386,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_m_1_1_22.png"]
 [playse storage="data5/効果音/se811.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0107.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「『因为，哪怕是到现在我将来的梦想也是做欧尼酱的新娘！』」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「『因为，哪怕是到现在我将来的梦想也是做欧尼酱的新娘！』」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -394,7 +394,7 @@
 [playse storage="data5/効果音/se811.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0108.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「『完全没有打算让除欧尼酱以外的任何人看到我的身体』」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「『完全没有打算让除欧尼酱以外的任何人看到我的身体』」
 [p]
 [cm]
 [layopt layer=base page=fore visible=false]
@@ -475,7 +475,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_08.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0109.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「不不、不是电灯泡什么的！但是，因为是在谈话途中……哥哥大人，之后的等到放学之后再做吧。应该是16点左右吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「不不、不是电灯泡什么的！但是，因为是在谈话途中……哥哥大人，之后的等到放学之后再做吧。应该是16点左右吧」
 [p]
 [camera time="500"]
 [cm]

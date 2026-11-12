@@ -35,7 +35,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0561.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，在」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，在」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4381.ogg"]
 [cm]
@@ -43,7 +43,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0562.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「刚才我用敬语了？啊，是真的。真是敬语啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「刚才我用敬语了？啊，是真的。真是敬语啊」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4382.ogg"]
 [cm]
@@ -51,7 +51,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0563.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶，我做不到啊。用了快十个月敬语了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶，我做不到啊。用了快十个月敬语了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4383.ogg"]
 [cm]
@@ -59,7 +59,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0564.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜」我把大人咽了下去，D的发音从嘴里漏了出来，是因为在那一瞬间我被瞪了一眼。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜」我把大人咽了下去，D的发音从嘴里漏了出来，是因为在那一瞬间我被瞪了一眼。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4384.ogg"]
 [cm]
@@ -67,7 +67,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0565.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是这样的吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是这样的吗」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4385.ogg"]
 [cm]
@@ -75,7 +75,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0566.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是，我已经明白了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是，我已经明白了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4386.ogg"]
 [cm]
@@ -83,7 +83,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0567.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「做不到啊，我从见到您开始就一直作为您的佣人在服侍着您」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「做不到啊，我从见到您开始就一直作为您的佣人在服侍着您」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4387.ogg"]
 [cm]
@@ -91,7 +91,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0568.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「关于我的成长经历早晚会说的，因为比一般的经历而言，这会让气氛变得沉重不已，所以我想现在还是优先说轻松的话题」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「关于我的成长经历早晚会说的，因为比一般的经历而言，这会让气氛变得沉重不已，所以我想现在还是优先说轻松的话题」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4388.ogg"]
 [cm]
@@ -103,7 +103,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0569.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，是的，是这样」真是直截了当啊，面对面说话，感觉非常不好意思。我明白了露娜脸红的理由。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，是的，是这样」真是直截了当啊，面对面说话，感觉非常不好意思。我明白了露娜脸红的理由。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4390.ogg"]
 [cm]
@@ -111,7 +111,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0570.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔嗯，知道了。以后会注意的，虽然可能会在刹那间自然而然地说出来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔嗯，知道了。以后会注意的，虽然可能会在刹那间自然而然地说出来」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4391.ogg"]
 [cm]
@@ -123,7 +123,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0571.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔嗯，好啊，什么都可以说」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔嗯，好啊，什么都可以说」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4393.ogg"]
 [cm]
@@ -131,7 +131,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0572.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊」是真的，因为至今为止还没有遇到过露娜一次，所以这件事完全给忘了。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊」是真的，因为至今为止还没有遇到过露娜一次，所以这件事完全给忘了。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4394.ogg"]
 [cm]
@@ -139,7 +139,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0573.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如你所说，迟到了真是抱歉，那么再次介绍一次。我是大藏家的次子游星。出生在曼彻斯特，喜欢的人是樱小路露娜小姐，尊敬的是让我的世界发生改变的让」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如你所说，迟到了真是抱歉，那么再次介绍一次。我是大藏家的次子游星。出生在曼彻斯特，喜欢的人是樱小路露娜小姐，尊敬的是让我的世界发生改变的让」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4395.ogg"]
 [cm]
@@ -147,7 +147,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0574.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「还有，我想再重新告白一次，我想和露娜你交往」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「还有，我想再重新告白一次，我想和露娜你交往」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4396.ogg"]
 [cm]
@@ -155,7 +155,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0575.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真开心，因为在公馆的时候连续以『不纯洁的行为非我所求』为理由被拒绝，所以我也没能说出喜欢这样的言辞」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真开心，因为在公馆的时候连续以『不纯洁的行为非我所求』为理由被拒绝，所以我也没能说出喜欢这样的言辞」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4397.ogg"]
 [cm]
@@ -163,7 +163,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0576.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊。是，是啊，我可能真是做了对不起你的事。要陷入与同性交往当中，真是要有相当的勇气才行啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊。是，是啊，我可能真是做了对不起你的事。要陷入与同性交往当中，真是要有相当的勇气才行啊」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4398.ogg"]
 [cm]
@@ -171,7 +171,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0577.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「抱歉」我老实道歉了，因为那天的露娜实在是太可爱了。但是如果说了这样的话，露娜说不定会生气，不过被说了「想要不纯洁的关系」之类的话，所以等同于做了同样忐忑不安的事啊。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「抱歉」我老实道歉了，因为那天的露娜实在是太可爱了。但是如果说了这样的话，露娜说不定会生气，不过被说了「想要不纯洁的关系」之类的话，所以等同于做了同样忐忑不安的事啊。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4399.ogg"]
 [cm]
@@ -179,7 +179,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0578.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4400.ogg"]
 [cm]
@@ -187,11 +187,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0579.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……是、是这样啊」这种事被说出来了，心情很激动，所以希望露娜不要再说了。啊，不……变激动才比较好。在作为朝日的时候，感觉差点就要献身于露娜了，现在献身的立场倒是反过来了。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……是、是这样啊」这种事被说出来了，心情很激动，所以希望露娜不要再说了。啊，不……变激动才比较好。在作为朝日的时候，感觉差点就要献身于露娜了，现在献身的立场倒是反过来了。
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0580.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么那个……现在让我们继续下去吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么那个……现在让我们继续下去吧」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4401.ogg"]
 [cm]
@@ -199,7 +199,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0581.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「向这种心理状态下的露娜问那种事真是不好意思……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「向这种心理状态下的露娜问那种事真是不好意思……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4402.ogg"]
 [cm]
@@ -207,7 +207,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0582.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你知道在这之后要怎么继续吗？我在曼彻斯特时没有上过保健体育的短期课程……因为没有兴趣，所以自己也没有去学习」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你知道在这之后要怎么继续吗？我在曼彻斯特时没有上过保健体育的短期课程……因为没有兴趣，所以自己也没有去学习」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4403.ogg"]
 [cm]
@@ -215,7 +215,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0583.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只有这个现在没有时间去调查，真是抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只有这个现在没有时间去调查，真是抱歉」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4404.ogg"]
 [cm]
@@ -223,7 +223,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0584.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是那样吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是那样吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4405.ogg"]
 [cm]
@@ -235,7 +235,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0585.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……可以吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……可以吗」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4407.ogg"]
 [cm]
@@ -245,7 +245,7 @@
 [playse storage="data5/効果音/se208.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu0586.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我只是想确认一下，能否看看对这个一无所知的露娜的肌肤」果然，露娜有些出乎预料，眼睛都瞪圆了露娜一直对在他人面前露出自己的肌肤很抵触，就连穿泳装也仅仅是因为想要穿给我看，如果我一下子太过主动或许会吓着她吧。难道她是在嫌我啰嗦吗，能否把我的举动理解成好意，要看她本人怎么想了……
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我只是想确认一下，能否看看对这个一无所知的露娜的肌肤」果然，露娜有些出乎预料，眼睛都瞪圆了露娜一直对在他人面前露出自己的肌肤很抵触，就连穿泳装也仅仅是因为想要穿给我看，如果我一下子太过主动或许会吓着她吧。难道她是在嫌我啰嗦吗，能否把我的举动理解成好意，要看她本人怎么想了……
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4408.ogg"]
 [cm]
@@ -258,11 +258,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0587.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜……」露娜对于我说的话并没有表示反对。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜……」露娜对于我说的话并没有表示反对。
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0588.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么就借你这句话，就凭露娜发自内心向我敞开一切的心意」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么就借你这句话，就凭露娜发自内心向我敞开一切的心意」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4410.ogg"]
 [cm]
@@ -270,7 +270,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0589.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我要掀开了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我要掀开了」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=true]
@@ -288,7 +288,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0590.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「为什么是『果然』？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「为什么是『果然』？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4413.ogg"]
 [cm]
@@ -296,7 +296,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0591.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔嗯，现在说出穿过女装的话题，气氛可能会变得很微妙」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔嗯，现在说出穿过女装的话题，气氛可能会变得很微妙」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4414.ogg"]
 [cm]
@@ -304,7 +304,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0592.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个内衣，难道说很合你的口味？因为洗衣服的时候经常轮到这个内衣」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个内衣，难道说很合你的口味？因为洗衣服的时候经常轮到这个内衣」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4415.ogg"]
 [cm]
@@ -321,7 +321,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0593.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就像将棋一样」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就像将棋一样」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4418.ogg"]
 [cm]
@@ -330,7 +330,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu0594.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么接下来……对了，我要摸你的肌肤了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么接下来……对了，我要摸你的肌肤了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4419.ogg"]
 [cm]
@@ -338,7 +338,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0595.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，就像露娜说了想要成为我的第一次的对象一样——」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，就像露娜说了想要成为我的第一次的对象一样——」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4420.ogg"]
 [cm]
@@ -346,7 +346,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0596.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，那么，就像说过想要做得到朝日第一次的人一样，我也会因为自己是第一个抚摸露娜肌肤的人而感到高兴」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，那么，就像说过想要做得到朝日第一次的人一样，我也会因为自己是第一个抚摸露娜肌肤的人而感到高兴」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4421.ogg"]
 [cm]
@@ -354,7 +354,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0597.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不要在恋人的面前说别的女人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不要在恋人的面前说别的女人」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4422.ogg"]
 [cm]
@@ -382,7 +382,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0598.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你现在舒服吗？这个做法正确吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你现在舒服吗？这个做法正确吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4428.ogg"]
 [cm]
@@ -390,7 +390,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0599.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……」我本来就是打算要顺从主人的，既然露娜都说了我像狗一样，那么我就用这个形象继续吧。我文雅且顺从地像是只为了让主人高兴那样用舌头舔着肌肤……
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……」我本来就是打算要顺从主人的，既然露娜都说了我像狗一样，那么我就用这个形象继续吧。我文雅且顺从地像是只为了让主人高兴那样用舌头舔着肌肤……
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4429.ogg"]
 [cm]
@@ -410,7 +410,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0600.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我还想要舔别的地方」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我还想要舔别的地方」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4433.ogg"]
 [cm]
@@ -418,7 +418,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0601.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以，我想要脱掉你的制服」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以，我想要脱掉你的制服」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4434.ogg"]
 [cm]
@@ -433,7 +433,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0602.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么接下来……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么接下来……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4436.ogg"]
 [cm]
@@ -441,7 +441,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0603.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「放弃会比较好吗？露娜讨厌的事情我不会做的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「放弃会比较好吗？露娜讨厌的事情我不会做的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4437a.ogg"]
 [cm]
@@ -449,7 +449,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0604.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，话说在我揭露性别的时候，你好像也让我等你做好心理准备来着？露娜你难道是」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，话说在我揭露性别的时候，你好像也让我等你做好心理准备来着？露娜你难道是」
 [p]
 [cm]
 [layopt layer=12 page=fore visible=true]
@@ -464,7 +464,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0605.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。我非常的高兴」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。我非常的高兴」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4440.ogg"]
 [cm]
@@ -472,7 +472,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0606.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没关系的，我从一开始就没有要责备你」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没关系的，我从一开始就没有要责备你」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4441.ogg"]
 [cm]
@@ -480,7 +480,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0607.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我们彼此在与人的交际方面还有很多不成熟的地方，没什么要反省的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我们彼此在与人的交际方面还有很多不成熟的地方，没什么要反省的」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
@@ -494,7 +494,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0608.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「心理准备做好了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「心理准备做好了？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4443.ogg"]
 [cm]
@@ -522,7 +522,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0609.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「可是，我们已经不是主从关系了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「可是，我们已经不是主从关系了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4449.ogg"]
 [cm]
@@ -534,7 +534,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0610.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「用一句话来概括，就是不要向少女问这样的问题」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「用一句话来概括，就是不要向少女问这样的问题」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4451.ogg"]
 [cm]
@@ -554,7 +554,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0611.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「下一步？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「下一步？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4455.ogg"]
 [cm]
@@ -568,7 +568,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0612.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个，我已经知道你的意思了，我想我也能理解要干些什么了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个，我已经知道你的意思了，我想我也能理解要干些什么了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4456.ogg"]
 [cm]
@@ -576,7 +576,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0613.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是说不定最后我会不得不放弃，总觉得我没办法做好准备」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是说不定最后我会不得不放弃，总觉得我没办法做好准备」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4457.ogg"]
 [cm]
@@ -584,7 +584,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0614.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「完全没有不愿意的想法。只是那个，指的是身体方面的准备」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「完全没有不愿意的想法。只是那个，指的是身体方面的准备」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4458.ogg"]
 [cm]
@@ -592,7 +592,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0615.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「太不好意思了，不行的」露娜的表情变固执了。我很明白她想要说什么，但是到目前为止的流程都很自然，我没办法在没有情调的情况下脱衣服。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「太不好意思了，不行的」露娜的表情变固执了。我很明白她想要说什么，但是到目前为止的流程都很自然，我没办法在没有情调的情况下脱衣服。
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
@@ -603,7 +603,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0616.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，那个，没有起来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，那个，没有起来」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4460.ogg"]
 [cm]
@@ -611,7 +611,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0617.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「…………」虽然我知道周围没有任何人，不过我害怕这么普通地说出来，所以在她耳边悄悄说道。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」虽然我知道周围没有任何人，不过我害怕这么普通地说出来，所以在她耳边悄悄说道。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4461.ogg"]
 [cm]
@@ -624,7 +624,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0618.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我不想听到露娜你说那个单词……从下次开始请用指示代词好吗……」虽然我心里很清楚把话说成这样是我不好，不过不用书面语恐怕露娜无法理解吧……
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我不想听到露娜你说那个单词……从下次开始请用指示代词好吗……」虽然我心里很清楚把话说成这样是我不好，不过不用书面语恐怕露娜无法理解吧……
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4463.ogg"]
 [cm]
@@ -632,7 +632,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0619.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，我想这才是主要问题。对我来说，我恐怕不会把露娜作为性欲对象吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，我想这才是主要问题。对我来说，我恐怕不会把露娜作为性欲对象吧」
 [p]
 [stopse buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun4464.ogg"]
@@ -641,7 +641,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0620.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我把露娜看作一个我所尊敬和憧憬的对象，而且你的身体非常漂亮，所以把露娜看作一件艺术品的想法也比较强烈」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我把露娜看作一个我所尊敬和憧憬的对象，而且你的身体非常漂亮，所以把露娜看作一件艺术品的想法也比较强烈」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4465.ogg"]
 [cm]
@@ -662,7 +662,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0621.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我没、没有注意过这种事啊……女性的裸体在素描图上倒是见得不少，在此之前也没有想过想要得到这样的经验……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我没、没有注意过这种事啊……女性的裸体在素描图上倒是见得不少，在此之前也没有想过想要得到这样的经验……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4469.ogg"]
 [cm]
@@ -671,7 +671,7 @@
 [playse storage="data5/効果音/se649b.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu0622.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「迷人的外国小姐啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「迷人的外国小姐啊」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4470.ogg"]
 [cm]
@@ -680,7 +680,7 @@
 [playse storage="data5/効果音/se649b.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu0623.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「或许这个身体要去做手术才行」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「或许这个身体要去做手术才行」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4471.ogg"]
 [cm]
@@ -689,7 +689,7 @@
 [playse storage="data5/効果音/se649b.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu0624.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「眼睛和胸部好大」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「眼睛和胸部好大」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4472.ogg"]
 [cm]
@@ -700,7 +700,7 @@
 [image layer=12 page=fore storage="data2/画像/ev/lun12d.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0625.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是……这回事吗？」被要求脱掉衣服的话，的确会感到很不好意思，但是感觉过一段时间之后就会跟露娜一样习以为常。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是……这回事吗？」被要求脱掉衣服的话，的确会感到很不好意思，但是感觉过一段时间之后就会跟露娜一样习以为常。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4473.ogg"]
 [cm]
@@ -708,11 +708,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0626.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」现在这个情况是出乎我意料之外的选择，这让我不由得呆住了。露娜似乎不打算要放弃，看起来是认真的。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」现在这个情况是出乎我意料之外的选择，这让我不由得呆住了。露娜似乎不打算要放弃，看起来是认真的。
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0627.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃，假发的话就在那边……现在就戴？为什么？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃，假发的话就在那边……现在就戴？为什么？」
 [p]
 [cm]
 [stopse buf="1"]
@@ -733,7 +733,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0628.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「大、大藏游星的存在意义是不是变弱了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「大、大藏游星的存在意义是不是变弱了？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4477.ogg"]
 [cm]
@@ -741,7 +741,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0629.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不要用敬语，叫我要有做恋人的自觉的是露娜你啊？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不要用敬语，叫我要有做恋人的自觉的是露娜你啊？」
 [p]
 [stopse buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun4478.ogg"]
@@ -758,7 +758,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0630.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4481.ogg"]
 [cm]
@@ -766,7 +766,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0631.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4482.ogg"]
 [cm]
@@ -774,7 +774,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0632.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，那个。总感觉以这个打扮去执行这个命令好害羞」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，那个。总感觉以这个打扮去执行这个命令好害羞」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4483.ogg"]
 [cm]
@@ -782,7 +782,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0633.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好，好害羞」我不由得别开了目光。然后在这时，我注意到了一个非常不得了的事实在侵袭着我的身体。我的那个正在慢慢变大……！
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好，好害羞」我不由得别开了目光。然后在这时，我注意到了一个非常不得了的事实在侵袭着我的身体。我的那个正在慢慢变大……！
 [p]
 [playse storage="data5/効果音/se812.ogg" buf="1"]
 [cm]
@@ -794,7 +794,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0634.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶诶！？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶诶！？」
 [p]
 [playse storage="data5/効果音/se134a.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun4485.ogg"]
@@ -803,7 +803,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0635.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不、不行。我办不到」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不、不行。我办不到」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4486.ogg"]
 [cm]
@@ -811,7 +811,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0636.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「正如我刚才所说，我的那个还没有勃起，所以不行的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「正如我刚才所说，我的那个还没有勃起，所以不行的」
 [p]
 [playse storage="data5/効果音/se021.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun4487.ogg"]
@@ -825,7 +825,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0637.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呀啊」啊。而且在这十个月间我进行了彻底的练习，现在已经在不经意间就会从嘴中发出女孩子版的悲鸣。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呀啊」啊。而且在这十个月间我进行了彻底的练习，现在已经在不经意间就会从嘴中发出女孩子版的悲鸣。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4488.ogg"]
 [cm]
@@ -833,7 +833,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0638.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那、那种地方，不可以用手去抓……露娜大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那、那种地方，不可以用手去抓……露娜大人」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4489.ogg"]
 [cm]
@@ -853,7 +853,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0639.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔唔……是」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔唔……是」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4492.ogg"]
 [cm]

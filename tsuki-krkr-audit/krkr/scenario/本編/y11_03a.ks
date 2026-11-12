@@ -39,7 +39,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1433.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不……那已经非常满足了。凑逐渐变得熟练起来了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不……那已经非常满足了。凑逐渐变得熟练起来了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6610.ogg"]
 [cm]
@@ -51,7 +51,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1434.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑也同时具有双面性啊。今天，可以让我看到你可爱的一面吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑也同时具有双面性啊。今天，可以让我看到你可爱的一面吗」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6612.ogg"]
 [cm]
@@ -66,7 +66,7 @@
 [msgshow]
 [playse buf=0 storage="data14/ボイス/v_yuu1435.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「很漂亮，凑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「很漂亮，凑」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6614.ogg"]
 [cm]
@@ -78,7 +78,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1436.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不用太在意……嗯，凑一直都散发着香味」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不用太在意……嗯，凑一直都散发着香味」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6616.ogg"]
 [cm]
@@ -86,7 +86,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1437.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……没这回事。我是说凑让我太喜欢了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……没这回事。我是说凑让我太喜欢了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6617.ogg"]
 [cm]
@@ -106,14 +106,14 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1438.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那，我就恭敬不如从命了……」我把手放在凑的衣服上，开始顺滑地脱了起来。像是抱住她一样，从背后绕过去，用指尖挑开了胸罩的扣子。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那，我就恭敬不如从命了……」我把手放在凑的衣服上，开始顺滑地脱了起来。像是抱住她一样，从背后绕过去，用指尖挑开了胸罩的扣子。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min14c.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1439.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「开始啦……啊姆」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「开始啦……啊姆」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6621.ogg"]
 [cm]
@@ -125,7 +125,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1440.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「接下来是另一边……要好好看着哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「接下来是另一边……要好好看着哦」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6622.ogg"]
 [cm]
@@ -137,7 +137,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1441.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我是忍到现在的。凑不太喜欢净是被玩弄胸部吗？」询问她的同时停止了爱抚。虽然知道凑不讨厌这样，集中爱抚一个地方可能确实不太好。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我是忍到现在的。凑不太喜欢净是被玩弄胸部吗？」询问她的同时停止了爱抚。虽然知道凑不讨厌这样，集中爱抚一个地方可能确实不太好。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6624.ogg"]
 [cm]
@@ -145,7 +145,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1442.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……难为情吗？」问下之后，凑把双手放在我头上，温柔地梳着我的头发……然后一把抓住我，但没有弄疼我。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……难为情吗？」问下之后，凑把双手放在我头上，温柔地梳着我的头发……然后一把抓住我，但没有弄疼我。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6625.ogg"]
 [cm]
@@ -153,7 +153,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1443.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样啊……那，你稍微忍一忍吧。啾……啊姆……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样啊……那，你稍微忍一忍吧。啾……啊姆……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6626.ogg"]
 [cm]
@@ -185,7 +185,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1445.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……抱歉，我要舔了哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……抱歉，我要舔了哦」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6632.ogg"]
 [cm]
@@ -197,7 +197,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1446.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「唔嗯……嘛，别这么说。我这么做，怎样？」我用嘴堵住花瓣，试着张口闭口。瞄见粉红的蜜穴口，渗出了半透明的爱液。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔嗯……嘛，别这么说。我这么做，怎样？」我用嘴堵住花瓣，试着张口闭口。瞄见粉红的蜜穴口，渗出了半透明的爱液。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6634.ogg"]
 [cm]
@@ -219,7 +219,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1447.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……太好了。因为听说一开始会很疼，我先尽力玩弄一番吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……太好了。因为听说一开始会很疼，我先尽力玩弄一番吧」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6637.ogg"]
 [cm]
@@ -235,7 +235,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1448.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那……这是最后了。这个做完，接下来……就把我的放进去」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那……这是最后了。这个做完，接下来……就把我的放进去」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6640.ogg"]
 [cm]
@@ -251,7 +251,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1449.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对啊……嗯，我明白了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对啊……嗯，我明白了」
 [p]
 [cm]
 [cm]
@@ -269,7 +269,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1450.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果太疼了，我会中途拔出来的。凑的身体最重要」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果太疼了，我会中途拔出来的。凑的身体最重要」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6644.ogg"]
 [cm]
@@ -281,7 +281,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1451.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……谢谢。我要上了，凑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……谢谢。我要上了，凑」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6646.ogg"]
 [cm]
@@ -293,7 +293,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1452.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……你为我做了这么多，谢谢。抱歉，我至今都没有让你高潮过一次」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……你为我做了这么多，谢谢。抱歉，我至今都没有让你高潮过一次」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6648.ogg"]
 [cm]
@@ -312,7 +312,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1453.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……呃……！」中途是不是该抽回来，有没有伤到凑的里面……是不是应该进到更深的地方才好呢。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……呃……！」中途是不是该抽回来，有没有伤到凑的里面……是不是应该进到更深的地方才好呢。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6650.ogg"]
 [cm]
@@ -320,7 +320,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1454.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……唔……！」凑开始使用拉玛泽呼吸法，然后自己笑了下……这一瞬间，凑的紧张缓和下来，我的东西一口气进到了深处。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……唔……！」凑开始使用拉玛泽呼吸法，然后自己笑了下……这一瞬间，凑的紧张缓和下来，我的东西一口气进到了深处。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6651.ogg"]
 [cm]
@@ -328,7 +328,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1455.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……进、进去了……」往结合部看去，蜜穴里，我的东西有9成埋没了进去。因为包得太紧，肉棒的感觉都要麻痹了。……如果太疼，还是多少会出血的。就这样继续动起来吗……
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……进、进去了……」往结合部看去，蜜穴里，我的东西有9成埋没了进去。因为包得太紧，肉棒的感觉都要麻痹了。……如果太疼，还是多少会出血的。就这样继续动起来吗……
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6652.ogg"]
 [cm]
@@ -336,7 +336,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1456.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……如果继续做下去就会感觉去了……凑的里面，很温暖，很舒服」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……如果继续做下去就会感觉去了……凑的里面，很温暖，很舒服」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6653.ogg"]
 [cm]
@@ -344,7 +344,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1457.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「内、内脏……坏了。医院这时候还开着吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「内、内脏……坏了。医院这时候还开着吗」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6654.ogg"]
 [cm]
@@ -352,7 +352,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1458.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……不管怎么说我还是担心啊，之后会好好看看有没有受伤的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……不管怎么说我还是担心啊，之后会好好看看有没有受伤的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6655.ogg"]
 [cm]
@@ -364,7 +364,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1459.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……我明白了。我慢慢动哦，凑……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……我明白了。我慢慢动哦，凑……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -378,7 +378,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1460.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哇……啊啊……厉害……凑的，里面……缠着我……绕着我……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哇……啊啊……厉害……凑的，里面……缠着我……绕着我……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6658.ogg"]
 [cm]
@@ -386,7 +386,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1461.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑……继续也没关系吧……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑……继续也没关系吧……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -401,7 +401,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1462.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑……快……射了……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑……快……射了……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -416,7 +416,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1463.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……啊……，凑……啊！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……啊……，凑……啊！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -439,7 +439,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1464.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃……啊……呃」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃……啊……呃」
 [p]
 [layopt layer=13 page=fore visible=false]
 [cm]
@@ -452,7 +452,7 @@
 [layopt layer=13 page=fore visible=false]
 [playse buf=0 storage="data14/ボイス/v_yuu1465.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……抱歉，里面……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……抱歉，里面……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6666.ogg"]
 [cm]
@@ -460,7 +460,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1466.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……可，可以吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……可，可以吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6667.ogg"]
 [cm]
@@ -472,7 +472,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1467.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……谢谢你，凑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……谢谢你，凑」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6669.ogg"]
 [cm]
@@ -484,7 +484,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1468.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，但是如果凑来的话就来不及了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，但是如果凑来的话就来不及了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6671.ogg"]
 [cm]
@@ -504,7 +504,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg21d.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1469.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「抱，抱歉……我居然在做这么H的事情，我只是这么想了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「抱，抱歉……我居然在做这么H的事情，我只是这么想了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6673.ogg"]
 [cm]
@@ -512,7 +512,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1470.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶……凑，凑？」我明白了她想要说什么。既然我还精神，就想一直把我榨到站不起来为止……也不是没有过这种过激的事情。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶……凑，凑？」我明白了她想要说什么。既然我还精神，就想一直把我榨到站不起来为止……也不是没有过这种过激的事情。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6674.ogg"]
 [cm]
@@ -520,7 +520,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1471.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呃，嗯……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呃，嗯……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6675.ogg"]
 [cm]
@@ -528,7 +528,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1472.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那……四，四脚趴着吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那……四，四脚趴着吧」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6676.ogg"]
 [cm]
@@ -543,7 +543,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1473.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我来了……凑。呃……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我来了……凑。呃……」
 [p]
 [cm]
 [msgshow]
@@ -555,7 +555,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1474.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……好，好紧……凑，再放……放松一些……」缠得简直是要把根部的血止住一样，我不由得就说出了示弱的话……为什么这么舒服呢。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……好，好紧……凑，再放……放松一些……」缠得简直是要把根部的血止住一样，我不由得就说出了示弱的话……为什么这么舒服呢。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6679.ogg"]
 [cm]
@@ -563,7 +563,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1475.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「咕……嗯……啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「咕……嗯……啊……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6680.ogg"]
 [cm]
@@ -571,7 +571,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1476.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……啊……射，射了……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……啊……射，射了……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6681.ogg"]
 [cm]
@@ -579,7 +579,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1477.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就，就算你这么说……唔……呃……」太过舒服已经是舒服到想哭了……肉棒每次脉动的时候，都必须停下来挺住。但是，这样的话凑就不会舒服了吧。只能做好射的觉悟，连续动而已。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就，就算你这么说……唔……呃……」太过舒服已经是舒服到想哭了……肉棒每次脉动的时候，都必须停下来挺住。但是，这样的话凑就不会舒服了吧。只能做好射的觉悟，连续动而已。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -598,7 +598,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1478.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑……没事吧？疼吗……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑……没事吧？疼吗……？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6684.ogg"]
 [cm]
@@ -610,7 +610,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1479.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明，明明我做得这么激烈……没事吗……？」我膝盖用力，像是要抱紧两边乳房一样缠住凑，玩弄着乳头突着腰……传达到手上的肉感，让快感更加强烈。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明，明明我做得这么激烈……没事吗……？」我膝盖用力，像是要抱紧两边乳房一样缠住凑，玩弄着乳头突着腰……传达到手上的肉感，让快感更加强烈。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6686.ogg"]
 [cm]
@@ -618,7 +618,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1480.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……我也……我也，已经……」在专注揉摸完乳房后，我像是按摩凑的腰一样抚摸了上去，尽可能快的动起了腰。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……我也……我也，已经……」在专注揉摸完乳房后，我像是按摩凑的腰一样抚摸了上去，尽可能快的动起了腰。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6687.ogg"]
 [cm]
@@ -626,7 +626,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1481.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……呃，去了……啊！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……呃，去了……啊！」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -659,7 +659,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/min16d.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu1483.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我已经极限了……凑里面，太过舒服了。要忍着实在是辛苦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我已经极限了……凑里面，太过舒服了。要忍着实在是辛苦」
 [p]
 [msgshow]
 [playse buf=0 storage="data1/ボイス/v_min6691.ogg"]
@@ -668,7 +668,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1484.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……估计是很丢脸的，不会给你看的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……估计是很丢脸的，不会给你看的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6692.ogg"]
 [cm]
@@ -676,7 +676,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1485.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……凑好厉害」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……凑好厉害」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6693.ogg"]
 [cm]
@@ -684,7 +684,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1486.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「话说回来……太好了。凑，刚才你也高潮了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「话说回来……太好了。凑，刚才你也高潮了」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6694.ogg"]
 [cm]
@@ -696,7 +696,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1487.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不会……能让凑舒服的事情，我什么都愿意做」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不会……能让凑舒服的事情，我什么都愿意做」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6696.ogg"]
 [cm]
@@ -704,7 +704,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu1488.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也喜欢你，凑……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我也喜欢你，凑……」
 [p]
 [cm]
 [cm]

@@ -2165,7 +2165,7 @@
 [p]
 [playse buf=0 storage="data12/ボイス/v_nan32073.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七爱＠？】[resetfont][r]「凑大小姐、店长？又留到这时候了吗？」
+[font size=20 color=0xffffff]【？】[resetfont][r]「凑大小姐、店长？又留到这时候了吗？」
 [p]
 [layopt layer=4 page=fore visible=false]
 [faceimg show="true"]

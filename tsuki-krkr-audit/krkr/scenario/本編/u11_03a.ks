@@ -83,7 +83,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1021.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是，我就是哥哥大人所说的傻瓜。所以这种行为，我一点也不觉得丢人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是，我就是哥哥大人所说的傻瓜。所以这种行为，我一点也不觉得丢人」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_aeo3266.ogg"]
@@ -95,12 +95,12 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1022.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就算我以大藏游星的身份耍小聪明来到这个房间，哥哥也会以我不是小仓朝日为由把我赶出去。日后再嘲笑与现在打扮得一模一样的我，从而达到双重愉悦的目的吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就算我以大藏游星的身份耍小聪明来到这个房间，哥哥也会以我不是小仓朝日为由把我赶出去。日后再嘲笑与现在打扮得一模一样的我，从而达到双重愉悦的目的吧」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data11/ボイス/v_yuu1023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「傻瓜就要有傻瓜的样子，这就够了。请允许我以这个样子与您对话」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「傻瓜就要有傻瓜的样子，这就够了。请允许我以这个样子与您对话」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_aeo3267.ogg"]
@@ -122,7 +122,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [cm]
@@ -140,7 +140,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊？」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [playse buf=0 storage="data1/ボイス/v_aeo3270.ogg"]
@@ -159,7 +159,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是。明白了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是。明白了」
 [p]
 [faceimg file="朝日/ASA_F_0_0_03"]
 [cm]
@@ -167,7 +167,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这么说来，打不通里想奈的电话……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这么说来，打不通里想奈的电话……」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [playse buf=0 storage="data1/ボイス/v_aeo3272.ogg"]
@@ -208,7 +208,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「萨莎小姐认识哥哥？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「萨莎小姐认识哥哥？」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data1/ボイス/v_sbj3166.ogg"]
@@ -224,7 +224,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个，这是怎么回……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个，这是怎么回……」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [playse buf=0 storage="data1/ボイス/v_aeo3276.ogg"]
@@ -240,7 +240,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就一件事，请允许这位尤希尔·弗洛·让梅尔同学参赛」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就一件事，请允许这位尤希尔·弗洛·让梅尔同学参赛」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_aeo3278.ogg"]
@@ -252,7 +252,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我们班预定的是樱小路露娜同学的服装参加比赛」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我们班预定的是樱小路露娜同学的服装参加比赛」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_aeo3279.ogg"]
@@ -264,12 +264,12 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的。樱小路同学的作品，想必会把这个学校的优胜推向高潮」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的。樱小路同学的作品，想必会把这个学校的优胜推向高潮」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data11/ボイス/v_yuu1033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，她的作品有着不输于樱小路同学的优秀设计。不知能否让她也同时参加这次的比赛呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，她的作品有着不输于樱小路同学的优秀设计。不知能否让她也同时参加这次的比赛呢」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_aeo3280.ogg"]
@@ -281,7 +281,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我不明白只允许一件的意义。多件服装出现在舞台上，会有什么问题吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我不明白只允许一件的意义。多件服装出现在舞台上，会有什么问题吗」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_aeo3281.ogg"]
@@ -296,12 +296,12 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1035.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在本次时装展刚公布时没有这条规定」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在本次时装展刚公布时没有这条规定」
 [p]
 [faceimg file="朝日/ASA_F_0_0_09"]
 [playse buf=0 storage="data11/ボイス/v_yuu1036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果一开始就加上这条规定的话，樱小路同学和让梅尔同学说不定就会在不同的班组来参加这次比赛。这难道不是学校方面的失误吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果一开始就加上这条规定的话，樱小路同学和让梅尔同学说不定就会在不同的班组来参加这次比赛。这难道不是学校方面的失误吗？」
 [p]
 [faceimg file="朝日/ASA_F_0_0_09"]
 [playse buf=0 storage="data1/ボイス/v_aeo3282.ogg"]
@@ -360,7 +360,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1037.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就算我被处罚，这也是我自己引起的问题，不用你担心」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就算我被处罚，这也是我自己引起的问题，不用你担心」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4093.ogg"]
@@ -461,7 +461,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1038.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么衣远哥哥大人，如果她的参赛能对哥哥大人产生价值的话，是否能认可她呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么衣远哥哥大人，如果她的参赛能对哥哥大人产生价值的话，是否能认可她呢」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_aeo3294.ogg"]
@@ -476,7 +476,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1039.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥非常厌恶没有才能还做着白日梦的我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥非常厌恶没有才能还做着白日梦的我」
 [p]
 [faceimg file="朝日/ASA_F_0_0_03"]
 [playse buf=0 storage="data1/ボイス/v_aeo3295.ogg"]
@@ -488,7 +488,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1040.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么这样如何，如果她的服装没有拿到最优秀奖，我任凭哥哥大人发落」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么这样如何，如果她的服装没有拿到最优秀奖，我任凭哥哥大人发落」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_aeo3296.ogg"]
@@ -504,12 +504,12 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1041.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的，我至今为止没有对哥哥有过什么帮助」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的，我至今为止没有对哥哥有过什么帮助」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data11/ボイス/v_yuu1042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以我会再次接受教育，在渡过了童年的阁楼房里独自生活，直到成为对哥哥有用的人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以我会再次接受教育，在渡过了童年的阁楼房里独自生活，直到成为对哥哥有用的人」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_aeo3298.ogg"]
@@ -524,12 +524,12 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「无论是否获得了时装展的参赛许可，如果最后在给了机会的舞台上丢人的话，我就老老实实回老家去」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「无论是否获得了时装展的参赛许可，如果最后在给了机会的舞台上丢人的话，我就老老实实回老家去」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data11/ボイス/v_yuu1044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样就不会碍哥哥大人的眼了，也不会让哥哥大人心烦了，只有为大藏家尽忠了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样就不会碍哥哥大人的眼了，也不会让哥哥大人心烦了，只有为大藏家尽忠了」
 [p]
 [faceimg file="朝日/ASA_F_0_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4094.ogg"]
@@ -558,7 +558,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1045.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我会说服她的。虽然现在没法立竿见影，但之后我会和她好好谈谈」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我会说服她的。虽然现在没法立竿见影，但之后我会和她好好谈谈」
 [p]
 [faceimg file="朝日/ASA_F_0_0_09"]
 [playse buf=0 storage="data1/ボイス/v_aeo3300.ogg"]
@@ -611,7 +611,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1046.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「格外破例的条件……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「格外破例的条件……」
 [p]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
@@ -643,7 +643,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1047.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「二人……萨莎小姐也不能参加吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「二人……萨莎小姐也不能参加吗」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [playse buf=0 storage="data1/ボイス/v_aeo3308.ogg"]
@@ -655,7 +655,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1048.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶！？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶！？」
 [p]
 [faceimg file="朝日/ASA_F_0_0_16"]
 [cm]
@@ -677,7 +677,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这没有问题，她的服装已经完成了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这没有问题，她的服装已经完成了」
 [p]
 [faceimg file="朝日/ASA_F_0_0_00"]
 [playse buf=0 storage="data1/ボイス/v_aeo3311.ogg"]
@@ -706,7 +706,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1050.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是」
 [p]
 [faceimg file="朝日/ASA_F_0_0_03"]
 [playse buf=0 storage="data1/ボイス/v_aeo3314.ogg"]
@@ -718,7 +718,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1051.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶诶！？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶诶！？」
 [p]
 [faceimg file="朝日/ASA_F_0_0_15"]
 [playse buf=0 storage="data1/ボイス/v_aeo3315.ogg"]
@@ -727,7 +727,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1052.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这、这个条件，我觉得对哥哥没多少价值吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这、这个条件，我觉得对哥哥没多少价值吧？」
 [p]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [playse buf=0 storage="data1/ボイス/v_aeo3316.ogg"]
@@ -773,7 +773,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1053.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的，我没问题」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的，我没问题」
 [p]
 [faceimg file="朝日/ASA_F_0_0_09"]
 [cm]
@@ -788,7 +788,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1054.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「可以」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「可以」
 [p]
 [faceimg file="朝日/ASA_F_0_0_03"]
 [playse buf=0 storage="data1/ボイス/v_aeo3321.ogg"]

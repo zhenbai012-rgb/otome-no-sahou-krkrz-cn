@@ -39,7 +39,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0640.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「娼妇？」我眼前的天使说出了表里不一的话语，所以我反问了回去。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「娼妇？」我眼前的天使说出了表里不一的话语，所以我反问了回去。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4615.ogg"]
 [cm]
@@ -47,7 +47,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0641.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为有爱，所以我认为这与娼妇的行为完全不同」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为有爱，所以我认为这与娼妇的行为完全不同」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4616.ogg"]
 [cm]
@@ -55,7 +55,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0642.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但我们是恋人吧？而且也认真地告白过了，那么恋人和娼妇到底有何不同？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但我们是恋人吧？而且也认真地告白过了，那么恋人和娼妇到底有何不同？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4617.ogg"]
 [cm]
@@ -63,7 +63,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0643.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个，我想两边都差不多……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个，我想两边都差不多……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4618.ogg"]
 [cm]
@@ -71,7 +71,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0644.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果盯着你的睡脸，会因为过于耀眼，让我不得不闭上双眼。绝对不是打瞌睡」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果盯着你的睡脸，会因为过于耀眼，让我不得不闭上双眼。绝对不是打瞌睡」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4619.ogg"]
 [cm]
@@ -83,7 +83,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0645.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「理由？比起这个，你说偷偷跑到我这里？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「理由？比起这个，你说偷偷跑到我这里？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4621.ogg"]
 [cm]
@@ -99,7 +99,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0646.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜……没有弄伤你的肌肤就好」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜……没有弄伤你的肌肤就好」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4624.ogg"]
 [cm]
@@ -107,7 +107,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0647.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，谢谢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，谢谢」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4625.ogg"]
 [cm]
@@ -115,7 +115,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0648.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「强硬？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「强硬？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4626.ogg"]
 [cm]
@@ -123,7 +123,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0649.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「咕」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「咕」
 [p]
 [fx kind="effect" motion="墶梙傟"]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
@@ -146,7 +146,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0650.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这真是……给您添麻烦了」我因为给她添了麻烦，所以向她道歉，之后露娜扑哧地笑了起来。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这真是……给您添麻烦了」我因为给她添了麻烦，所以向她道歉，之后露娜扑哧地笑了起来。
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4631.ogg"]
 [cm]
@@ -154,7 +154,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0651.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，唔嗯，没有。我很高兴」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，唔嗯，没有。我很高兴」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4632.ogg"]
 [cm]
@@ -162,11 +162,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0652.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我这边才是，没有采取任何对策真是对不起。我一出门就会有人监视所以没办法寄信给你……手机也被抢走，网上通信也全部都被限制住了。里想奈也和我一样」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我这边才是，没有采取任何对策真是对不起。我一出门就会有人监视所以没办法寄信给你……手机也被抢走，网上通信也全部都被限制住了。里想奈也和我一样」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0653.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以我就一个劲地制作衣服……我认为露娜的话一定会想办法来拿走的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以我就一个劲地制作衣服……我认为露娜的话一定会想办法来拿走的」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4633.ogg"]
 [cm]
@@ -174,7 +174,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0654.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我认为如果这次不行的话，还会有下次的。所以一点都不害怕」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我认为如果这次不行的话，还会有下次的。所以一点都不害怕」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4634.ogg"]
 [cm]
@@ -182,7 +182,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0655.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……嗯。只有一次，真的只有那么一次，我那时这样想过如果就这样见不到面的话我该怎么办」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……嗯。只有一次，真的只有那么一次，我那时这样想过如果就这样见不到面的话我该怎么办」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4635.ogg"]
 [cm]
@@ -194,7 +194,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0656.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没能赶上……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没能赶上……？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4637.ogg"]
 [cm]
@@ -277,7 +277,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0657.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这种事……闻所未闻。凑大失所望，尤希尔大人垂头丧气……瑞穗大人愤愤不平」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这种事……闻所未闻。凑大失所望，尤希尔大人垂头丧气……瑞穗大人愤愤不平」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4643.ogg"]
 [cm]
@@ -293,11 +293,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0658.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「完全没有这回事……露娜所说的是对的。现在知道了这件事，我说不定会向你撒娇」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「完全没有这回事……露娜所说的是对的。现在知道了这件事，我说不定会向你撒娇」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0659.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「谢谢……对我那么严格，真是谢谢。多亏了这份严格，才让我干到了最后。虽然还有一步之遥」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「谢谢……对我那么严格，真是谢谢。多亏了这份严格，才让我干到了最后。虽然还有一步之遥」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4646.ogg"]
 [cm]
@@ -309,7 +309,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0660.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不对啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不对啊……」
 [p]
 [cm]
 [layopt layer=13 page=fore visible=true]
@@ -319,11 +319,11 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0661.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜居然会为了我去低头求人……我完全没有想到露娜你会变得那么坚强」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜居然会为了我去低头求人……我完全没有想到露娜你会变得那么坚强」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0662.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「谢谢……我好高兴，露娜居然为了如此尽心尽力……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「谢谢……我好高兴，露娜居然为了如此尽心尽力……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4648.ogg"]
 [cm]
@@ -331,7 +331,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0663.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「大家齐心协力帮助我，我好高兴……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「大家齐心协力帮助我，我好高兴……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4649.ogg"]
 [cm]
@@ -339,23 +339,23 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0664.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不光是这样……因为，大家都喜欢露娜……因为不想向露娜示弱，所以才会帮你的」我完全没有想到流泪会如此消耗体力。尽管如此，依然泪流不止。现在我连睁开眼皮的力量都没了，我在露娜的怀里如同婴儿一样哭泣着。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不光是这样……因为，大家都喜欢露娜……因为不想向露娜示弱，所以才会帮你的」我完全没有想到流泪会如此消耗体力。尽管如此，依然泪流不止。现在我连睁开眼皮的力量都没了，我在露娜的怀里如同婴儿一样哭泣着。
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0665.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「谢谢……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「谢谢……」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0666.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我喜欢的人，和我有着同样的心情，谢谢……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我喜欢的人，和我有着同样的心情，谢谢……」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0667.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对我而言，最重要的大家啊，和我展望着同样的未来，谢谢……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对我而言，最重要的大家啊，和我展望着同样的未来，谢谢……」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0668.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「大家……喜欢着我喜欢的人，谢谢……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「大家……喜欢着我喜欢的人，谢谢……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_lun4650.ogg"]
 [cm]

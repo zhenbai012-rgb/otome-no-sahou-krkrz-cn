@@ -546,7 +546,7 @@
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [stopse buf="1"]
 [cm]
-[font size=20 color=0xffffff]【瑞穗＋尤希尔＠全班学生】[resetfont][r]「我们！」
+[font size=20 color=0xffffff]【全班学生】[resetfont][r]「我们！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_miz3148.ogg"]
 [cm]
@@ -570,7 +570,7 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_1_2_05.png"]
 [cm]
-[font size=20 color=0xffffff]【瑞穗＋尤希尔＠全班学生】[resetfont][r]「没在听！」
+[font size=20 color=0xffffff]【全班学生】[resetfont][r]「没在听！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_miz3149.ogg"]
 [cm]
@@ -594,7 +594,7 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
 [cm]
-[font size=20 color=0xffffff]【瑞穗＋尤希尔＠全班学生】[resetfont][r]「暑假！」
+[font size=20 color=0xffffff]【全班学生】[resetfont][r]「暑假！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_miz3150.ogg"]
 [cm]
@@ -618,7 +618,7 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_1_1_04.png"]
 [cm]
-[font size=20 color=0xffffff]【瑞穗＋尤希尔＠全班学生】[resetfont][r]「法式面包出乎意料得好吃！」
+[font size=20 color=0xffffff]【全班学生】[resetfont][r]「法式面包出乎意料得好吃！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_miz3151.ogg"]
 [cm]
@@ -639,7 +639,7 @@
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「不要害怕！适婚期！」
 [p]
 [cm]
-[font size=20 color=0xffffff]【瑞穗＋尤希尔＠全班学生】[resetfont][r]「因为工作就是恋人！」
+[font size=20 color=0xffffff]【全班学生】[resetfont][r]「因为工作就是恋人！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_miz3152.ogg"]
 [cm]

@@ -52,7 +52,7 @@
 [cm]
 [endif]
 [eval exp="0"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
 [p]
 [layopt layer=6 page=fore visible=false]
 [cm]

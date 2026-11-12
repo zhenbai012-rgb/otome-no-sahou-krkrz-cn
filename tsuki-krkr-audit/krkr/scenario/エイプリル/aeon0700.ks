@@ -32,7 +32,7 @@
 [p]
 [layopt layer=1 page=fore visible=false]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「…………」
 [p]
 [layopt layer=2 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_aeo0059.ogg"]
@@ -44,7 +44,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「请用，今天的早餐已经准备好了。而且我是朝日，请叫我这个名字」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「请用，今天的早餐已经准备好了。而且我是朝日，请叫我这个名字」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -66,7 +66,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「是的……因为太过难为情，我还以为自己会死呢。今后请您饶过我吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「是的……因为太过难为情，我还以为自己会死呢。今后请您饶过我吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -87,7 +87,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「啊……是。我记得好像是『梦与现实的分界，只能靠自己的认知来确定』这样的故事」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「啊……是。我记得好像是『梦与现实的分界，只能靠自己的认知来确定』这样的故事」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -108,7 +108,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0045.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「您终于相信了啊」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「您终于相信了啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -129,7 +129,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0046.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「这难道和哥哥大人今天早上做了噩梦有关吗」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「这难道和哥哥大人今天早上做了噩梦有关吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -150,7 +150,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0047.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「您做了『我作为男孩子长大，并自己放弃了留在哥哥大人身边』这样的梦，这样想可以吗」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「您做了『我作为男孩子长大，并自己放弃了留在哥哥大人身边』这样的梦，这样想可以吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -164,14 +164,14 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0048.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「那么，今后我会以哥哥大人是这么想的作为前提，来和您接触」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「那么，今后我会以哥哥大人是这么想的作为前提，来和您接触」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「那么，请让我为您说明一下我所知道的衣远哥哥大人。衣远哥哥大人充分利用了自己的才能创办了企业，作为无父无母的我们三兄妹中最年长的人，支撑着整个家的生活」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「那么，请让我为您说明一下我所知道的衣远哥哥大人。衣远哥哥大人充分利用了自己的才能创办了企业，作为无父无母的我们三兄妹中最年长的人，支撑着整个家的生活」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -205,7 +205,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0050.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「清醒梦……这个，记得是，自己在梦中能意识到『这是梦』的梦……好像是这样」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「清醒梦……这个，记得是，自己在梦中能意识到『这是梦』的梦……好像是这样」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -241,7 +241,7 @@
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0051.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「是。衣远哥哥大人在经营企业的同时，还创设了从以前就一直渴望建立的服装设计专门机构『菲利亚学院』，作为该学院的校长在学校内外为众人所景仰」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「是。衣远哥哥大人在经营企业的同时，还创设了从以前就一直渴望建立的服装设计专门机构『菲利亚学院』，作为该学院的校长在学校内外为众人所景仰」
 [p]
 [camera ax="0" ay="0" zoomx="50" zoomy="50" time="10000" move="outquart" texfilter="linear"]
 [layopt layer=2 page=fore visible=true]
@@ -250,7 +250,7 @@
 [layopt layer=12 page=fore visible=false]
 [playse buf=0 storage="data11/ボイス/v_asa0052.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「我也憧憬着这样的哥哥大人，就任性地要求想在您手下学习，之后被允许接受入学考试并在去年通过了考试，现在作为您的学生在学校上学」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「我也憧憬着这样的哥哥大人，就任性地要求想在您手下学习，之后被允许接受入学考试并在去年通过了考试，现在作为您的学生在学校上学」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -284,21 +284,21 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0053.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「没什么……我正在想象被哥哥大人认为是男孩子的那个我，会有什么样的心情呢」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「没什么……我正在想象被哥哥大人认为是男孩子的那个我，会有什么样的心情呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0054.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「我所知道的哥哥大人，在严厉的外表下有着温柔的内心，是位才干出众的人。无论是弟弟也好妹妹也好，您一定都会一如既往地对我们倾注爱吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「我所知道的哥哥大人，在严厉的外表下有着温柔的内心，是位才干出众的人。无论是弟弟也好妹妹也好，您一定都会一如既往地对我们倾注爱吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0055.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「不过，我觉得自己还是更喜欢像现在这样。尽管只要是血亲的兄弟姐妹，结果就不会有变化，但变成比现在更难传达心意的样子的话我可实在是受不了」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「不过，我觉得自己还是更喜欢像现在这样。尽管只要是血亲的兄弟姐妹，结果就不会有变化，但变成比现在更难传达心意的样子的话我可实在是受不了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -312,14 +312,14 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0056.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「不……」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「不……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_6_1_09.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0057.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「哥哥大人所知道的世界与现在的我的认知，如果真的有所不同的话，为什么不干脆让我们变得没有血缘关系呢……」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「哥哥大人所知道的世界与现在的我的认知，如果真的有所不同的话，为什么不干脆让我们变得没有血缘关系呢……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_aeo0079.ogg"]
 [cm]
@@ -330,7 +330,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「不是这样的。哥哥大人就只会往那个方向去想，疏忽了其、其他视角的想象呢」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「不是这样的。哥哥大人就只会往那个方向去想，疏忽了其、其他视角的想象呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -344,7 +344,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0059.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「稍微觉得有些难过了，可以不要再谈论这个话题了吗」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「稍微觉得有些难过了，可以不要再谈论这个话题了吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -358,7 +358,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0060.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「我觉得比刚才还要难为情了，无论如何请您把话题转移到早餐之类的事上吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「我觉得比刚才还要难为情了，无论如何请您把话题转移到早餐之类的事上吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -372,7 +372,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0061.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「无、无论如何请放过我。就算是哥哥大人，如果被要求把对某人的感情全部说出来，应该也会感到困扰吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「无、无论如何请放过我。就算是哥哥大人，如果被要求把对某人的感情全部说出来，应该也会感到困扰吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -386,7 +386,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0062.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「非常感谢您，温柔的衣远哥哥大人。您还要再添一碗饭吗」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「非常感谢您，温柔的衣远哥哥大人。您还要再添一碗饭吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -400,7 +400,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0063.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「您这是在称赞我吗。那么，请您多吃一些」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「您这是在称赞我吗。那么，请您多吃一些」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -414,7 +414,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0064.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「啊……非常抱歉。因为太高兴了，一不小心，就添太多了。没想到哥哥大人竟然会在无意识中认同我，嘻嘻」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「啊……非常抱歉。因为太高兴了，一不小心，就添太多了。没想到哥哥大人竟然会在无意识中认同我，嘻嘻」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -428,7 +428,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0065.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「是的，我是哥哥大人的妹妹」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「是的，我是哥哥大人的妹妹」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -471,7 +471,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「哥哥大人，您还要添菜吗，昨晚的菜还剩一些」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「哥哥大人，您还要添菜吗，昨晚的菜还剩一些」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]

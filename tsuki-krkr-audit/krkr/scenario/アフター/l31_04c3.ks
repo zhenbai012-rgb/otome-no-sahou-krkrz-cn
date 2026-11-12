@@ -35,7 +35,7 @@
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [cm]
 [playse buf=0 storage="data13/ボイス/v_asa31430.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哎呀？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哎呀？」
 [p]
 [layopt layer=6 page=fore visible=false]
 [cm]
@@ -43,7 +43,7 @@
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31302.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樱小路露娜＠致朝日】[resetfont][r]「致朝日。在拿起笔之前，我已经尽了最大努力来抑制手臂的战栗——然而，那些努力都没有用，我现在被烈火般的愤怒燃烧着，浑身颤抖地写下这封信」
+[font size=20 color=0xffffff]【致朝日】[resetfont][r]「致朝日。在拿起笔之前，我已经尽了最大努力来抑制手臂的战栗——然而，那些努力都没有用，我现在被烈火般的愤怒燃烧着，浑身颤抖地写下这封信」
 [p]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
@@ -54,7 +54,7 @@
 [font size="34:34"]
 [playse buf=0 storage="data12/ボイス/v_lun31303.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樱小路露娜＠致朝日】[resetfont][r]「我知道你确实很在乎家人，对哥哥妹妹尤为重视。然而你向我要求的不是恋人，而是主从关系不是吗？所以我将其视为重大的背德行为」
+[font size=20 color=0xffffff]【致朝日】[resetfont][r]「我知道你确实很在乎家人，对哥哥妹妹尤为重视。然而你向我要求的不是恋人，而是主从关系不是吗？所以我将其视为重大的背德行为」
 [p]
 [font size="24:24"]
 [layopt layer=1 page=fore visible=true]
@@ -67,7 +67,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data12/ボイス/v_lun31304.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樱小路露娜＠致朝日】[resetfont][r]「说实话，比起你的背叛，里想奈的行为更让人火大。但是那最多只是迁怒而已，找个别的机会再收拾她即可」
+[font size=20 color=0xffffff]【致朝日】[resetfont][r]「说实话，比起你的背叛，里想奈的行为更让人火大。但是那最多只是迁怒而已，找个别的机会再收拾她即可」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -77,14 +77,14 @@
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31305.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樱小路露娜＠致朝日】[resetfont][r]「然而把怒气发泄到你身上的话，我无法保证会发生什么（主要针对你的身体）」
+[font size=20 color=0xffffff]【致朝日】[resetfont][r]「然而把怒气发泄到你身上的话，我无法保证会发生什么（主要针对你的身体）」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_0_06.png"]
 [playse buf=0 storage="data12/ボイス/v_lun31306.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樱小路露娜＠致朝日】[resetfont][r]「我希望你好好确认一下箱子里的东西，然而根据你自己的判断来我房间。我会一直等到晚上12点为止。如果今天之内没有来，从明天开始一周内禁止使用浴池，只能用淋浴凑合」
+[font size=20 color=0xffffff]【致朝日】[resetfont][r]「我希望你好好确认一下箱子里的东西，然而根据你自己的判断来我房间。我会一直等到晚上12点为止。如果今天之内没有来，从明天开始一周内禁止使用浴池，只能用淋浴凑合」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -105,7 +105,7 @@
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31307.ogg"]
 [cm]
-[font size=20 color=0xffffff]【樱小路露娜＠致朝日】[resetfont][r]「顺便一提，『普通的不行吗』这种妥协方案一概不接受。要来的话，就做好奋战到底的觉悟」
+[font size=20 color=0xffffff]【致朝日】[resetfont][r]「顺便一提，『普通的不行吗』这种妥协方案一概不接受。要来的话，就做好奋战到底的觉悟」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]

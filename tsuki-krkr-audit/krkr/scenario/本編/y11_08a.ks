@@ -80,14 +80,14 @@
 [faceimg file="朝日/ASA_F_5_0_04"]
 [playse buf=0 storage="data1/ボイス/v_min6880.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠混混】[resetfont][r]「喂喂大姐，你是叫女仆来着吧。女仆的话，那就是啥子要求都听从的呗」
+[font size=20 color=0xffffff]【混混】[resetfont][r]「喂喂大姐，你是叫女仆来着吧。女仆的话，那就是啥子要求都听从的呗」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
 [playse buf=0 storage="data1/ボイス/v_min6881.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠混混】[resetfont][r]「给我脱」
+[font size=20 color=0xffffff]【混混】[resetfont][r]「给我脱」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -99,7 +99,7 @@
 [faceimg file="朝日/ASA_F_5_0_04"]
 [playse buf=0 storage="data1/ボイス/v_min6882.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠不混了】[resetfont][r]「这么一来角色扮演就结束了喂！」
+[font size=20 color=0xffffff]【不混了】[resetfont][r]「这么一来角色扮演就结束了喂！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -146,14 +146,14 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6886.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠店长】[resetfont][r]「你成为本店的人气NO.1，而且自己也很清楚这一点」
+[font size=20 color=0xffffff]【店长】[resetfont][r]「你成为本店的人气NO.1，而且自己也很清楚这一点」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_6_0_00.png"]
 [playse buf=0 storage="data1/ボイス/v_min6887.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠店长】[resetfont][r]「既然有了人气，那也需要与之相当的觉悟才是。你一直被人追赶，估计就你的立场而言也有许多不安吧。所以我想打烊后给你准备特别的课程」
+[font size=20 color=0xffffff]【店长】[resetfont][r]「既然有了人气，那也需要与之相当的觉悟才是。你一直被人追赶，估计就你的立场而言也有许多不安吧。所以我想打烊后给你准备特别的课程」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -165,14 +165,14 @@
 [faceimg file="朝日/ASA_F_5_0_00"]
 [playse buf=0 storage="data1/ボイス/v_min6888.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠店长】[resetfont][r]「学习内容是对待一些比较麻烦的客人的方法。一流的女仆需要一流的接客法。不管什么样的难题，都要从容不迫冷静对待」
+[font size=20 color=0xffffff]【店长】[resetfont][r]「学习内容是对待一些比较麻烦的客人的方法。一流的女仆需要一流的接客法。不管什么样的难题，都要从容不迫冷静对待」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_6_0_00.png"]
 [playse buf=0 storage="data1/ボイス/v_min6889.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠店长】[resetfont][r]「总而言之，我接下来要扮演一个小混混了」
+[font size=20 color=0xffffff]【店长】[resetfont][r]「总而言之，我接下来要扮演一个小混混了」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa4563.ogg"]
 [cm]
@@ -181,7 +181,7 @@
 [faceimg file="朝日/ASA_F_5_0_10"]
 [playse buf=0 storage="data1/ボイス/v_min6890.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠混混】[resetfont][r]「给我脱」
+[font size=20 color=0xffffff]【混混】[resetfont][r]「给我脱」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -193,7 +193,7 @@
 [faceimg file="朝日/ASA_F_5_0_10"]
 [playse buf=0 storage="data1/ボイス/v_min6891.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠混混】[resetfont][r]「我为这个店想了个新的菜单，大姐能不能给我做个看呢」看来今天无论如何都逃不掉这样的展开了……我放弃抵抗，遵从她的意思。
+[font size=20 color=0xffffff]【混混】[resetfont][r]「我为这个店想了个新的菜单，大姐能不能给我做个看呢」看来今天无论如何都逃不掉这样的展开了……我放弃抵抗，遵从她的意思。
 [p]
 [playse buf=0 storage="data1/ボイス/v_min6892.ogg"]
 [cm]

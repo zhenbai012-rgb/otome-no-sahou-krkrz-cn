@@ -84,7 +84,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_y113001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠老师A】[resetfont][r]「现在请到场的各位投票。请仔细核对自己的选择，然后按一下触屏上的确认按钮。因为只能投一次票，所以请仔细确认后再进行操作」
+[font size=20 color=0xffffff]【老师A】[resetfont][r]「现在请到场的各位投票。请仔细核对自己的选择，然后按一下触屏上的确认按钮。因为只能投一次票，所以请仔细确认后再进行操作」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -238,7 +238,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [playse buf=0 storage="data1/ボイス/v_y113002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠老师A】[resetfont][r]「统计结果已经完成，现在有请现学院理事长J·P·史丹利先生宣布结果并总结陈词」
+[font size=20 color=0xffffff]【老师A】[resetfont][r]「统计结果已经完成，现在有请现学院理事长J·P·史丹利先生宣布结果并总结陈词」
 [p]
 [stopbgm]
 [playse buf=0 storage="data14/ボイス/v_yuu0679.ogg"]
@@ -260,7 +260,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_y113003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年女性＠老师A】[resetfont][r]「请上过台的学生们，全部并排站到台上来」
+[font size=20 color=0xffffff]【老师A】[resetfont][r]「请上过台的学生们，全部并排站到台上来」
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0680.ogg"]
 [cm]

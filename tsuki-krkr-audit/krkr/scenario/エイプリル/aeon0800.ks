@@ -33,7 +33,7 @@
 [layopt layer=1 page=fore visible=false]
 [playse buf=0 storage="data11/ボイス/v_asa0067.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「发生什么事了，哥哥大人」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「发生什么事了，哥哥大人」
 [p]
 [layopt layer=2 page=fore left=$c_right top=0]
 [layopt layer=2 page=fore visible=true]
@@ -83,7 +83,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0068.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「这个，那么哥哥大人，请问要不要看看您一直小心保管着的记事本呢」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「这个，那么哥哥大人，请问要不要看看您一直小心保管着的记事本呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -112,7 +112,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0069.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「哥哥大人，那么我就代替秘书，为您读出来了。这个，今天的预定是——」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「哥哥大人，那么我就代替秘书，为您读出来了。这个，今天的预定是——」
 [p]
 [camera ax="123" ay="-11" zoomx="120" zoomy="120" time="500" move="outquart" texfilter="linear"]
 [cm]
@@ -123,14 +123,14 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_01.png"]
 [playse buf=0 storage="data12/ボイス/ap_v_asa0069a.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「『查明前几天和妹妹说话的搭讪男的真实身份然后用飞机轧死』」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「『查明前几天和妹妹说话的搭讪男的真实身份然后用飞机轧死』」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_02.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0070.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「咦咦！」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「咦咦！」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -185,7 +185,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0071.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「喂！你在说什么啊，里想奈！？别这么说，恋爱感情之类的，才没、没有、没有哦！？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「喂！你在说什么啊，里想奈！？别这么说，恋爱感情之类的，才没、没有、没有哦！？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -200,7 +200,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_08.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0072.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「就，就算是我，跟里想奈也是同一种喜欢哦？怎么会，是恋爱之类的，都是兄妹啊」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「就，就算是我，跟里想奈也是同一种喜欢哦？怎么会，是恋爱之类的，都是兄妹啊」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -214,7 +214,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0073.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「真是的。听到这种事，哥哥大人肯定也会觉得为难哦？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「真是的。听到这种事，哥哥大人肯定也会觉得为难哦？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -249,7 +249,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_28.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0074.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「好啦别说了！真是的……」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「好啦别说了！真是的……」
 [p]
 [camera time="500" move="outquart" texfilter="linear"]
 [cm]
@@ -257,7 +257,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_28.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0075.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「非常抱歉一大早就吵吵闹闹的，温柔的衣远哥哥大人。因为差不多到时间了，所以我觉得我该出门了」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「非常抱歉一大早就吵吵闹闹的，温柔的衣远哥哥大人。因为差不多到时间了，所以我觉得我该出门了」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -271,7 +271,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0076.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「是，我出门了。啊，哥哥大人的便当我放在厨房里了，可以的话午餐时就请您吃了吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「是，我出门了。啊，哥哥大人的便当我放在厨房里了，可以的话午餐时就请您吃了吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -473,7 +473,7 @@
 [playbgm storage="data1/音楽/bgm51.ogg"]
 [playse buf=0 storage="data11/ボイス/v_asa0078.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「但是至今为止，明明都说如果被人另眼相待会很为难而不和我一起走的，为什么只有今天不同了呢？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「但是至今为止，明明都说如果被人另眼相待会很为难而不和我一起走的，为什么只有今天不同了呢？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -487,7 +487,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0079.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「监视我？那么是不是我尽可能地呆在哥哥大人身边会比较好？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「监视我？那么是不是我尽可能地呆在哥哥大人身边会比较好？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -501,7 +501,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0080.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「但是我跟高兴能和哥哥大人在一起」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「但是我跟高兴能和哥哥大人在一起」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -515,7 +515,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0081.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「从刚才就一直说这句话……如果能从哥哥大人嘴里听到一句我想见你，我就会很开心的」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「从刚才就一直说这句话……如果能从哥哥大人嘴里听到一句我想见你，我就会很开心的」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -529,7 +529,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0082.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「我知道了。那么12点开始午休的时候，我可以去校长室打扰吗？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「我知道了。那么12点开始午休的时候，我可以去校长室打扰吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -540,7 +540,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa0083.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「诶」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「诶」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]

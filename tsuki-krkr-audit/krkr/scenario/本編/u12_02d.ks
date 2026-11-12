@@ -267,7 +267,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1221.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不过真的太好了，二人独处就有很多话想说」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不过真的太好了，二人独处就有很多话想说」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -288,7 +288,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1222.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -302,7 +302,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1223.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没关系，用目前在樱小路身边工作挣的薪水勉强刚够」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没关系，用目前在樱小路身边工作挣的薪水勉强刚够」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -316,7 +316,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1224.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯——」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯——」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -326,7 +326,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1225.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，明白了，那么大家一人一半，因为这服装是我们两人共同制作的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，明白了，那么大家一人一半，因为这服装是我们两人共同制作的」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -347,7 +347,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1226.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也是这么想的。和尤希两人一起画设计，如果要走上这条路的话……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我也是这么想的。和尤希两人一起画设计，如果要走上这条路的话……」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -361,7 +361,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_1_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1227.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。让我们积极向前地讨论吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。让我们积极向前地讨论吧」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -386,7 +386,7 @@
 [playse storage="data5/効果音/se122.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu1228.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，也想在日本再做些各种各样的事，与尤希一起度过快乐的时光」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，也想在日本再做些各种各样的事，与尤希一起度过快乐的时光」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -417,7 +417,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1229.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -431,7 +431,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_0_1_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1230.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -441,7 +441,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1231.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「昨天的话，你看……刚好是马上就要比赛了？而且我觉得尤希体力不支了，所以」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「昨天的话，你看……刚好是马上就要比赛了？而且我觉得尤希体力不支了，所以」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -465,7 +465,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_0_1_18.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1232.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不仅是今天，尤希一直很有魅力哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不仅是今天，尤希一直很有魅力哦」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -479,7 +479,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_0_0_18.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1233.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哇，哇，哇」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哇，哇，哇」
 [p]
 [fx kind="effect" motion="墶徴寕"]
 [layopt layer=1 page=fore visible=true]
@@ -501,7 +501,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data5/立ち絵/ユルシュール/ufj_l_0_0_14.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1234.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「等等。这里，可是教室哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「等等。这里，可是教室哦？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -515,7 +515,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_0_0_13.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1235.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然……也有道理，但这里也」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然……也有道理，但这里也」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -529,7 +529,7 @@
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_0_0_16.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1236.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真是的！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真是的！」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]

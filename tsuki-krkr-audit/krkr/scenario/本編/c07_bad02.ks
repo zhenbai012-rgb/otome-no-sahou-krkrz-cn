@@ -43,7 +43,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg25d.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0235.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈哈」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈哈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -55,7 +55,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg24d.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0236.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈哈」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈哈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [cm]
@@ -77,7 +77,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0237.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是啊，涩谷，走吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是啊，涩谷，走吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -89,7 +89,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg27d.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0238.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈哈」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈哈」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [cm]
@@ -97,24 +97,24 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x023001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「小哥」褐色皮肤，穿polo衫的大叔和我打了声招呼。
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「小哥」褐色皮肤，穿polo衫的大叔和我打了声招呼。
 [p]
 [playse buf=0 storage="data1/ボイス/v_x023002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「小哥，要坐电车吗」真遗憾，碰到抢钱的无赖了。
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「小哥，要坐电车吗」真遗憾，碰到抢钱的无赖了。
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0239.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不好意思……我没有钱」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不好意思……我没有钱」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [playse buf=0 storage="data1/ボイス/v_x023003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「啊？没钱？」
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「啊？没钱？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_x023004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「啊啊，难道说小哥你离家出走」如果有这么好的选择的话就好了，但是我的确无家可归。又到我照顾里想奈了，这次我就试试啥也不做就混日子会怎么样。
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「啊啊，难道说小哥你离家出走」如果有这么好的选择的话就好了，但是我的确无家可归。又到我照顾里想奈了，这次我就试试啥也不做就混日子会怎么样。
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0240.ogg"]
 [cm]
@@ -123,20 +123,20 @@
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [playse buf=0 storage="data1/ボイス/v_x023005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「那样的话要不要跟我来啊？只有纸箱哟，哈哈」
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「那样的话要不要跟我来啊？只有纸箱哟，哈哈」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0241.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [playse buf=0 storage="data1/ボイス/v_x023006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「啊？」
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「啊？」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0242.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那就拜托了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那就拜托了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_04"]
 [cm]
@@ -144,21 +144,21 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0243.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我虽然看上去这副样子，但是很擅长料理和做家务。曾经有段时间在个很好的家庭做过仆人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我虽然看上去这副样子，但是很擅长料理和做家务。曾经有段时间在个很好的家庭做过仆人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_07"]
 [playse buf=0 storage="data1/ボイス/v_x023007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「啊是嘛，好厉害的小哥啊。这么说来，你好香啊」
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「啊是嘛，好厉害的小哥啊。这么说来，你好香啊」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0244.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我会全心全意为您服务的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我会全心全意为您服务的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_06"]
 [playse buf=0 storage="data1/ボイス/v_x023008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「哦哦是嘛是嘛。可是小哥，你怎么这么可爱呢」啪地拍了下我的屁股。从今天起这个男人就是我的新主人……
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「哦哦是嘛是嘛。可是小哥，你怎么这么可爱呢」啪地拍了下我的屁股。从今天起这个男人就是我的新主人……
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -170,7 +170,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0245.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_16"]
 [playse storage="data5/効果音/se134.ogg" buf="1"]
@@ -199,7 +199,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_09.png"]
 [playse buf=0 storage="data1/ボイス/v_x023009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「你个混蛋干嘛！作为主人，我可不允许你斥责我这么可爱的孩子啊！」
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「你个混蛋干嘛！作为主人，我可不允许你斥责我这么可爱的孩子啊！」
 [p]
 [cm]
 [layopt layer=11 page=fore visible=true]
@@ -224,17 +224,17 @@
 [playse storage="data5/効果音/se11_34.ogg" buf="1"]
 [stopse buf="2"]
 [playse buf=0 storage="data1/ボイス/v_x023010.ogg"]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「呀啊啊！」
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「呀啊啊！」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0246.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊啊」
 [p]
 [font size="24:24"]
 [faceimg file="大蔵遊星/ASA_F_6_1_15"]
 [playse buf=0 storage="data1/ボイス/v_x023011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【中年男性＠无家的孩子】[resetfont][r]「呀啊啊！呀啊啊！」
+[font size=20 color=0xffffff]【无家的孩子】[resetfont][r]「呀啊啊！呀啊啊！」
 [p]
 [playse storage="data5/効果音/se111.ogg" buf="1"]
 [cm]
@@ -258,12 +258,12 @@
 [stopse buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu0248.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [playse buf=0 storage="data11/ボイス/v_yuu0249.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个身体也有点，觉得生在这个世界上，有些累了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个身体也有点，觉得生在这个世界上，有些累了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [playse buf=0 storage="data1/ボイス/v_aeo3023.ogg"]
@@ -275,7 +275,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0250.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「有什么工作吗，刚找到收留我的人却被赶跑了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「有什么工作吗，刚找到收留我的人却被赶跑了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_12"]
 [playse buf=0 storage="data1/ボイス/v_aeo3024.ogg"]
@@ -287,7 +287,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_04.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0251.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真是非常抱歉，一直保持微笑有点累了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真是非常抱歉，一直保持微笑有点累了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_13"]
 [playse buf=0 storage="data1/ボイス/v_aeo3025.ogg"]
@@ -306,7 +306,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0252.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的，非常感谢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的，非常感谢」
 [p]
 [faceimg file="大蔵遊星/ASA_F_6_1_03"]
 [cm]
@@ -323,11 +323,11 @@
 [image layer=11 page=fore storage="data2/画像/ev/zzz09a.png"]
 [playbgm storage="data1/音楽/bgm34.ogg"]
 [playse buf=0 storage="data11/ボイス/v_yuu0253.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「今天的菜单是以镰仓蔬菜为主。主要是直火鸡腿肉排（注：镰仓蔬菜，镰仓农家产的比较高级的蔬菜）」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「今天的菜单是以镰仓蔬菜为主。主要是直火鸡腿肉排（注：镰仓蔬菜，镰仓农家产的比较高级的蔬菜）」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0254.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「已经把皮去了，我认为比平时吃起来更方面些」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「已经把皮去了，我认为比平时吃起来更方面些」
 [p]
 [playse buf=0 storage="data1/ボイス/v_aeo3027.ogg"]
 [cm]
@@ -335,7 +335,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0255.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是，谢谢您的夸奖」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是，谢谢您的夸奖」
 [p]
 [playse buf=0 storage="data1/ボイス/v_aeo3028.ogg"]
 [cm]
@@ -343,7 +343,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0256.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的，明白了……记住？」我的工作不是今天就结束了吗？边想边看过去，哥哥正皱着眉头努力地吃着鸡肉。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的，明白了……记住？」我的工作不是今天就结束了吗？边想边看过去，哥哥正皱着眉头努力地吃着鸡肉。
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
@@ -362,7 +362,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0257.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「请问味道如何啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「请问味道如何啊」
 [p]
 [playse buf=0 storage="data1/ボイス/v_aeo3032.ogg"]
 [cm]
@@ -370,7 +370,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0258.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那我就从现在起学习怎样做才会让您喜欢，是不是味道重一点比较好呢，还是说保持食材的原味会比较好呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那我就从现在起学习怎样做才会让您喜欢，是不是味道重一点比较好呢，还是说保持食材的原味会比较好呢」
 [p]
 [playse buf=0 storage="data1/ボイス/v_aeo3033.ogg"]
 [cm]
@@ -378,7 +378,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0259.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的，我明白了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的，我明白了」
 [p]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
@@ -389,11 +389,11 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0260.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「小的时候，哥哥当面教过的事都会在第二次重复的时候让我记住」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「小的时候，哥哥当面教过的事都会在第二次重复的时候让我记住」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0261.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因此想到小时候的事了，好怀念啊，那一天樱花好美啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因此想到小时候的事了，好怀念啊，那一天樱花好美啊」
 [p]
 [playse buf=0 storage="data1/ボイス/v_aeo3035.ogg"]
 [cm]
@@ -401,7 +401,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0262.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的。非常感谢，温柔的衣远哥哥」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的。非常感谢，温柔的衣远哥哥」
 [p]
 [playse buf=0 storage="data1/ボイス/v_aeo3036.ogg"]
 [cm]
@@ -409,7 +409,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0263.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明白了。这个身体将任由您差遣，衣远哥哥」说这是奢望也无所谓，能待在让我想起那怀念的日子的您的身边，真是太好了。但是我知道他对此感到不爽，结果我什么都没说出口。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明白了。这个身体将任由您差遣，衣远哥哥」说这是奢望也无所谓，能待在让我想起那怀念的日子的您的身边，真是太好了。但是我知道他对此感到不爽，结果我什么都没说出口。
 [p]
 [cm]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「…………」
@@ -420,7 +420,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0264.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「母亲吗？最近随着成长，已经模模糊糊记不太清楚了，但是脸的轮廓却记得很清楚」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「母亲吗？最近随着成长，已经模模糊糊记不太清楚了，但是脸的轮廓却记得很清楚」
 [p]
 [playse buf=0 storage="data1/ボイス/v_aeo3038.ogg"]
 [cm]
@@ -428,7 +428,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0265.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我很像我的母亲吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我很像我的母亲吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_aeo3039.ogg"]
 [cm]

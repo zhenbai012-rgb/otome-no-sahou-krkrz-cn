@@ -84,7 +84,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun31a.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31001.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜，没事吧？阳光不厉害吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜，没事吧？阳光不厉害吧？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31001.ogg"]
 [cm]
@@ -92,7 +92,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但我还是很担心啊。你连太阳镜都摘掉了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但我还是很担心啊。你连太阳镜都摘掉了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31002.ogg"]
 [cm]
@@ -100,7 +100,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那你冷吗？也有点担心这个」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那你冷吗？也有点担心这个」
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31003.ogg"]
 [cm]
@@ -120,7 +120,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……谢谢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……谢谢」
 [p]
 [cm]
 [cm]
@@ -168,7 +168,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜，注意脚下。和日本不同，这里真的有蛇出没哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜，注意脚下。和日本不同，这里真的有蛇出没哦」
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31007.ogg"]
 [cm]
@@ -176,19 +176,19 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，没错呢——母亲大人，好久不见，我是游星」虽然之前也并非没有意识到，然而从口中发出声音之后，和她分别以来的日子忽然涌上心头。这样不行，想聊的回忆堆积如山，但是今天来此的目的不是说这些。让人眼眶发热的事情，我想一个人来的时候做，因为我觉得在恋人面前流泪太丢脸了。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，没错呢——母亲大人，好久不见，我是游星」虽然之前也并非没有意识到，然而从口中发出声音之后，和她分别以来的日子忽然涌上心头。这样不行，想聊的回忆堆积如山，但是今天来此的目的不是说这些。让人眼眶发热的事情，我想一个人来的时候做，因为我觉得在恋人面前流泪太丢脸了。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「母亲大人，犬子不孝，但在为久别道歉之前，我想先向您介绍一个人。请开心点吧，我交到了一位可以让我挺起胸膛称赞对方的恋人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「母亲大人，犬子不孝，但在为久别道歉之前，我想先向您介绍一个人。请开心点吧，我交到了一位可以让我挺起胸膛称赞对方的恋人」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「她是日本的名门望族、樱小路家的人。虽然还没有和对方的父母打过招呼，但是她说她想先见见我最喜欢的母亲大人，于是不远万里从日本来到这里」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「她是日本的名门望族、樱小路家的人。虽然还没有和对方的父母打过招呼，但是她说她想先见见我最喜欢的母亲大人，于是不远万里从日本来到这里」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「她就是我的恋人，樱小路露娜」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「她就是我的恋人，樱小路露娜」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -230,31 +230,31 @@
 [image layer=base page=fore storage="data12/画像/ev_after/lun31a.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「她很有才」在露娜打招呼的途中，我插话了。因为我想把她给予我的东西告诉母亲大人。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「她很有才」在露娜打招呼的途中，我插话了。因为我想把她给予我的东西告诉母亲大人。
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「她拥有谁都承认的才能。那样的她，对我说了她需要我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「她拥有谁都承认的才能。那样的她，对我说了她需要我」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不仅仅是技术，她还为我们的相遇感到高兴，祝福我的过去，引导我的未来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不仅仅是技术，她还为我们的相遇感到高兴，祝福我的过去，引导我的未来」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我曾经盼望成为对别人有用的人，而她对我说了『谢谢你留在我身边』。不只是给了我一个容身之处，还告诉了我一个可以自由选择一切的世界」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我曾经盼望成为对别人有用的人，而她对我说了『谢谢你留在我身边』。不只是给了我一个容身之处，还告诉了我一个可以自由选择一切的世界」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因此我至今从心里感谢您。谢谢，母亲大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因此我至今从心里感谢您。谢谢，母亲大人」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我出生在那个公馆里真是太好了，非常感谢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我出生在那个公馆里真是太好了，非常感谢」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31016.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我能生为母亲大人的孩子真是太好了，至今以来非常感谢」我说出来了。一直、一直、没能说出的话，现在终于说出口了。眼角又变热了，不过现在不要紧，我不会哭的。因为我想让母亲大人看见笑着的我，我想让她看到我活得很幸福。「您给与我的生命，现在正受到如此之多的祝福」，我是来挺起胸膛对她说告别的。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我能生为母亲大人的孩子真是太好了，至今以来非常感谢」我说出来了。一直、一直、没能说出的话，现在终于说出口了。眼角又变热了，不过现在不要紧，我不会哭的。因为我想让母亲大人看见笑着的我，我想让她看到我活得很幸福。「您给与我的生命，现在正受到如此之多的祝福」，我是来挺起胸膛对她说告别的。
 [p]
 [playse buf=0 storage="data12/ボイス/v_lun31016.ogg"]
 [cm]
@@ -262,7 +262,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以我会继续前进，下次来访时，再向您禀报我的幸福。我已经不会再回首过去了，所以——」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以我会继续前进，下次来访时，再向您禀报我的幸福。我已经不会再回首过去了，所以——」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -272,7 +272,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「请安息」这就是所谓的诀别吧，早就知道这会让人留恋不已，如今第一次有了现实感。再见，母亲大人，我要和这个人生活下去。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「请安息」这就是所谓的诀别吧，早就知道这会让人留恋不已，如今第一次有了现实感。再见，母亲大人，我要和这个人生活下去。
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]

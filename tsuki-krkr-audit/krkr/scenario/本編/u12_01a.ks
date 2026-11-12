@@ -39,7 +39,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_00.png"]
 [playbgm storage="data1/音楽/bgm03.ogg"]
 [playse buf=0 storage="data11/ボイス/v_yuu1188.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么最后再添上子母扣……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么最后再添上子母扣……」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [playse buf=0 storage="data1/ボイス/v_ufj4162.ogg"]
@@ -52,7 +52,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1189.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希没必要亲自动手做衣服吧？毕业之后会有萨莎小姐来帮忙的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希没必要亲自动手做衣服吧？毕业之后会有萨莎小姐来帮忙的」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [playse buf=0 storage="data1/ボイス/v_sbj3200.ogg"]
@@ -99,7 +99,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_1_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1190.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希已经很努力了哦。我知道我让尤希缝了哪些地方，不管哪一处都缝得非常仔细」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希已经很努力了哦。我知道我让尤希缝了哪些地方，不管哪一处都缝得非常仔细」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [playse buf=0 storage="data1/ボイス/v_ufj4167.ogg"]
@@ -125,7 +125,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_04.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1191.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，完成了。太好了尤希，终于完成了！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，完成了。太好了尤希，终于完成了！」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [playse buf=0 storage="data1/ボイス/v_ufj4169.ogg"]
@@ -151,7 +151,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1192.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，那么加我一个。哇啊啊啊啊啊啊完成啦啦啦啦啦啦！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，那么加我一个。哇啊啊啊啊啊啊完成啦啦啦啦啦啦！」
 [p]
 [faceimg file="朝日/ASA_F_2_0_08"]
 [cm]
@@ -204,7 +204,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1193.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个那个，尤希。现在别说这个，比起这个来……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个那个，尤希。现在别说这个，比起这个来……」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [playse buf=0 storage="data1/ボイス/v_sbj3208.ogg"]
@@ -216,7 +216,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_1_0_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1194.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「最后再试穿一下吧，时间绰绰有余，还可以稍微调整下。而且也想看看尤希穿上去之后的身姿」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「最后再试穿一下吧，时间绰绰有余，还可以稍微调整下。而且也想看看尤希穿上去之后的身姿」
 [p]
 [faceimg file="朝日/ASA_F_2_0_08"]
 [playse buf=0 storage="data1/ボイス/v_ufj4172.ogg"]
@@ -239,7 +239,7 @@
 [faceimg file="ユルシュール/UFJ_F_5_1_11"]
 [playse buf=0 storage="data11/ボイス/v_yuu1195.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_16"]
 [playse buf=0 storage="data1/ボイス/v_ufj4174.ogg"]
@@ -249,7 +249,7 @@
 [faceimg file="ユルシュール/UFJ_F_5_1_18"]
 [playse buf=0 storage="data11/ボイス/v_yuu1196.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，不是的，对不起，我出去」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，不是的，对不起，我出去」
 [p]
 [faceimg file="朝日/ASA_F_2_0_15"]
 [playse storage="data5/効果音/se235.ogg" buf="1"]
@@ -269,7 +269,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg10c.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1197.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我进来了……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我进来了……」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [cm]
@@ -289,7 +289,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1198.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不要说有问题了，真的非常适合你」看着这个身姿，我终于明白我们的服装完成了。被装饰在腰间的花是以瑞士三大名花之一的龙胆为原型用布缝制而成。而且所用的这种蓝色，也代表壮美的湖泊和她那美丽的祖国。再加上一些装饰品，整理一下鞋子和发型，登上舞台上会更加绚丽夺目的。漂亮这样的词汇已不足以形容。等到正式出场的时候我也许能找到比这词更美的词藻。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不要说有问题了，真的非常适合你」看着这个身姿，我终于明白我们的服装完成了。被装饰在腰间的花是以瑞士三大名花之一的龙胆为原型用布缝制而成。而且所用的这种蓝色，也代表壮美的湖泊和她那美丽的祖国。再加上一些装饰品，整理一下鞋子和发型，登上舞台上会更加绚丽夺目的。漂亮这样的词汇已不足以形容。等到正式出场的时候我也许能找到比这词更美的词藻。
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4176.ogg"]
 [cm]
@@ -297,7 +297,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1199.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4177.ogg"]
 [cm]
@@ -305,7 +305,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1200.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「很漂亮哦，真的」就算是这么优秀的女孩子，也会对自己的身姿感到不安吧。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「很漂亮哦，真的」就算是这么优秀的女孩子，也会对自己的身姿感到不安吧。
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4178.ogg"]
 [cm]
@@ -337,7 +337,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1201.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4179.ogg"]
@@ -349,7 +349,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1202.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「难道说，现在很不安？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「难道说，现在很不安？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4180.ogg"]
@@ -361,7 +361,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_0_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1203.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「为什么？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「为什么？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4181.ogg"]
@@ -380,7 +380,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1204.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那种事是不可能的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那种事是不可能的」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [cm]
@@ -395,7 +395,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1205.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯？啊，我所说的『那种事是不可能的』指的并不是『最优秀奖』而是你所说的『我的错』哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯？啊，我所说的『那种事是不可能的』指的并不是『最优秀奖』而是你所说的『我的错』哦？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4184.ogg"]
@@ -407,17 +407,17 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1206.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果不能让尤希带着平常的自信走上通向舞台的通道的话，那么把你送上舞台导致你忐忑不安的我也有责任哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果不能让尤希带着平常的自信走上通向舞台的通道的话，那么把你送上舞台导致你忐忑不安的我也有责任哦」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [playse buf=0 storage="data11/ボイス/v_yuu1207.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为是由恋人担任伙伴，所以我想给尤希灌注可以让你拼命逞强的内心」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为是由恋人担任伙伴，所以我想给尤希灌注可以让你拼命逞强的内心」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [playse buf=0 storage="data11/ボイス/v_yuu1208.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就让我们两人一起实现尤希的自信吧，所以无论结果如何，都不要把责任归咎在自己身上」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就让我们两人一起实现尤希的自信吧，所以无论结果如何，都不要把责任归咎在自己身上」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [playse buf=0 storage="data1/ボイス/v_ufj4185.ogg"]
@@ -436,7 +436,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1209.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「周围人即使能给你打气，但最后能走到T台最前方的却只有尤希你。那时，才是至今为止尤希最需要逞强的时刻」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「周围人即使能给你打气，但最后能走到T台最前方的却只有尤希你。那时，才是至今为止尤希最需要逞强的时刻」
 [p]
 [faceimg file="朝日/ASA_F_2_0_09"]
 [playse buf=0 storage="data1/ボイス/v_ufj4187.ogg"]
@@ -448,12 +448,12 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1210.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。不管是逞强还是固执，在上台的时刻都是必须的。即使我们再有自信，也全凭尤希最后一步是否迈得出去……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。不管是逞强还是固执，在上台的时刻都是必须的。即使我们再有自信，也全凭尤希最后一步是否迈得出去……」
 [p]
 [faceimg file="朝日/ASA_F_2_0_04"]
 [playse buf=0 storage="data11/ボイス/v_yuu1211.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只是那时，请你用一生都没有过的倔脾气迈出这一步」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只是那时，请你用一生都没有过的倔脾气迈出这一步」
 [p]
 [faceimg file="朝日/ASA_F_2_0_09"]
 [cm]
@@ -478,7 +478,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_0_04.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1212.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「难道说，见证了如此美丽的自己，还仍有不安吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「难道说，见证了如此美丽的自己，还仍有不安吗？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4190.ogg"]
@@ -490,7 +490,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1213.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「刚才，在服装即将完成之前，我好像听到萨莎小姐说『不怕被甩了？』」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「刚才，在服装即将完成之前，我好像听到萨莎小姐说『不怕被甩了？』」
 [p]
 [faceimg file="朝日/ASA_F_2_0_03"]
 [playse buf=0 storage="data1/ボイス/v_ufj4191.ogg"]
@@ -502,17 +502,17 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1214.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那之后我听到尤希说『互相深爱着对方，对吧？』」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那之后我听到尤希说『互相深爱着对方，对吧？』」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [playse buf=0 storage="data11/ボイス/v_yuu1215.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「后来，看着穿上服装的尤希时，我就在想了，会将这么漂亮的尤希甩了的人根本就不可能存在嘛」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「后来，看着穿上服装的尤希时，我就在想了，会将这么漂亮的尤希甩了的人根本就不可能存在嘛」
 [p]
 [faceimg file="朝日/ASA_F_2_0_06"]
 [playse buf=0 storage="data11/ボイス/v_yuu1216.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你是世界上最美丽的人，我们都互相深爱着对方哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你是世界上最美丽的人，我们都互相深爱着对方哦」
 [p]
 [faceimg file="朝日/ASA_F_2_0_08"]
 [cm]
@@ -527,7 +527,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_0_18.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1217.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「差不多可以睡了吧？成败就在明天了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「差不多可以睡了吧？成败就在明天了」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4192.ogg"]
@@ -549,7 +549,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_0_06.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1218.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「怎么了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「怎么了？」
 [p]
 [faceimg file="朝日/ASA_F_2_0_07"]
 [playse buf=0 storage="data1/ボイス/v_ufj4194.ogg"]
@@ -571,7 +571,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1219.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明天，想和祝贺一起做个够」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明天，想和祝贺一起做个够」
 [p]
 [faceimg file="朝日/ASA_F_2_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj4196.ogg"]
@@ -600,7 +600,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_12.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1220.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。正因如此，所以才想更加珍惜。因为明天将会更加绚丽多彩」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。正因如此，所以才想更加珍惜。因为明天将会更加绚丽多彩」
 [p]
 [faceimg file="朝日/ASA_F_2_0_06"]
 [playse buf=0 storage="data1/ボイス/v_ufj4199.ogg"]

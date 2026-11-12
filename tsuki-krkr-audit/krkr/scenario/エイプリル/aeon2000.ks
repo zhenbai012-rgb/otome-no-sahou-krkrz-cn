@@ -88,7 +88,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0123.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「不要捉弄我啦，我还没有想要和特定的对象交往的想法」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「不要捉弄我啦，我还没有想要和特定的对象交往的想法」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -102,7 +102,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0124.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「那、那个……兄妹平常不会讨论这种话题吧，而且哥哥大人还是我上学的老师。请放过我吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「那、那个……兄妹平常不会讨论这种话题吧，而且哥哥大人还是我上学的老师。请放过我吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -116,7 +116,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0125.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「太、太过分了！但、但是我所喜欢的……就是连这种过分的地方都包含在内的，哥哥大人……」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「太、太过分了！但、但是我所喜欢的……就是连这种过分的地方都包含在内的，哥哥大人……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -159,7 +159,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_22.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0126.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「怎，怎喵会！怎喵会知道这种事，你、你你你是在哪儿看到的！？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「怎，怎喵会！怎喵会知道这种事，你、你你你是在哪儿看到的！？」
 [p]
 [playse storage="data5/効果音/se221.ogg" buf="1" loop="true"]
 [camera ax="-111" ay="42" zoomx="120" zoomy="120" time="300" move="outquart" texfilter="linear"]
@@ -200,7 +200,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_22.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0127.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「诶，晚餐？里想奈准备的？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「诶，晚餐？里想奈准备的？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_res0044.ogg"]
 [cm]
@@ -218,7 +218,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0128.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「明明一直以来做晚饭都是我的职责……」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「明明一直以来做晚饭都是我的职责……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -235,7 +235,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_22.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0129.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「让我也来做点什么帮帮忙吧，哪怕是做一道菜也好」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「让我也来做点什么帮帮忙吧，哪怕是做一道菜也好」
 [p]
 [camera ax="101" ay="-51" zoomx="120" zoomy="120" time="500" move="outquart" texfilter="linear"]
 [cm]
@@ -260,7 +260,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0130.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「怎么会。呜呜，明明我今天也想大展身手好好做一顿饭来着」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「怎么会。呜呜，明明我今天也想大展身手好好做一顿饭来着」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -305,7 +305,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0131.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「是很好吃啦，哼——」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「是很好吃啦，哼——」
 [p]
 [camera ax="203" ay="-62" zoomx="150" zoomy="150" time="300" move="outquart" texfilter="linear"]
 [cm]

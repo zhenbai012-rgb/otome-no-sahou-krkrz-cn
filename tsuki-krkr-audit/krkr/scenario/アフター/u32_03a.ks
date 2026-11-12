@@ -344,7 +344,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33390.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常棒哦，尤希——」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常棒哦，尤希——」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [fx kind="effect" motion="フラッシュ揰柵"]
@@ -705,7 +705,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_y4233001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年女性A＠女主持】[resetfont][r]「各位久等了，本舞台接下来将举行由留学生交流振兴会主办的『国际学生民族服装竞赛』」
+[font size=20 color=0xffffff]【女主持】[resetfont][r]「各位久等了，本舞台接下来将举行由留学生交流振兴会主办的『国际学生民族服装竞赛』」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33402.ogg"]
 [cm]

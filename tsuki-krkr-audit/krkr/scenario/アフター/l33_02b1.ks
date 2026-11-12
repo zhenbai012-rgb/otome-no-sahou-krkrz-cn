@@ -38,7 +38,7 @@
 [endif]
 [eval exp="0"]
 [playse buf=0 storage="data13/ボイス/v_asa31704.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜，得罪了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜，得罪了」
 [p]
 [layopt layer=6 page=fore visible=false]
 [stopbgm]
@@ -56,7 +56,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31705.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我听到了，但是我无法接受刚才的话。请马上开门，让我们过去」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我听到了，但是我无法接受刚才的话。请马上开门，让我们过去」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -69,7 +69,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31706.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我是大藏家的次子游星。如果你敢跟我对着干的话，我就使用大藏家的力量对你本人进行最大限度的报复，请做好觉悟」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我是大藏家的次子游星。如果你敢跟我对着干的话，我就使用大藏家的力量对你本人进行最大限度的报复，请做好觉悟」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -80,14 +80,14 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31707.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我现在真的很火大。就算之后要向很多人低头，我也认为眼前的事情不可原谅」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我现在真的很火大。就算之后要向很多人低头，我也认为眼前的事情不可原谅」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31708.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「你有承受那个的觉悟吗」我向前迫近一步，眼前的女仆咽了一口口水。即便如此她还是没有后退，胆子这么大吗。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「你有承受那个的觉悟吗」我向前迫近一步，眼前的女仆咽了一口口水。即便如此她还是没有后退，胆子这么大吗。
 [p]
 [playse buf=0 storage="data13/ボイス/v_y3531004.ogg"]
 [cm]
@@ -95,7 +95,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31709.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我已经等够了，我在说：现在马上让我们进去」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我已经等够了，我在说：现在马上让我们进去」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -106,7 +106,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31710.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么请把你的名字告诉我。就算你说谎，山吹女仆长也在这里，所以之后我会知道的，我不会忘记你的名字」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么请把你的名字告诉我。就算你说谎，山吹女仆长也在这里，所以之后我会知道的，我不会忘记你的名字」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -124,7 +124,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31711.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜，门开了哦。走吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜，门开了哦。走吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -139,7 +139,7 @@
 [playbgm storage="data1/音楽/bgm01.ogg"]
 [playse buf=0 storage="data13/ボイス/v_asa31712.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没有哥哥大人那么强大的迫力，威慑感也不足哦，我个子也比较矮」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没有哥哥大人那么强大的迫力，威慑感也不足哦，我个子也比较矮」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -153,7 +153,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_0_0_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31713.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -177,7 +177,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_0_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31714.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。走吧！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。走吧！」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

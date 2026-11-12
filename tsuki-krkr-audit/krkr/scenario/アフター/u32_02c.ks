@@ -377,7 +377,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33274.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「呼」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「呼」
 [p]
 [faceimg file="朝日/ASA_F_4_0_03"]
 [cm]
@@ -405,7 +405,7 @@
 [playse storage="data5/効果音/se245.ogg" buf="1"]
 [playse buf=0 storage="data13/ボイス/v_asa33275.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「欢迎」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「欢迎」
 [p]
 [faceimg file="朝日/ASA_F_4_0_24"]
 [playbgm storage="data1/音楽/bgm03.ogg"]
@@ -440,7 +440,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33277.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「啊，嗯，是啊。这里是屋子角落里的房间，旁边也是厨房……似乎之前是厨师的房间」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「啊，嗯，是啊。这里是屋子角落里的房间，旁边也是厨房……似乎之前是厨师的房间」
 [p]
 [faceimg file="朝日/ASA_F_4_0_07"]
 [playse buf=0 storage="data12/ボイス/v_ufj33273.ogg"]
@@ -449,7 +449,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33278.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「话虽如此，因为正上方是瑞穗大人的房间，还是需要注意哦。不过因为也听不到上面有声音传下来，我想只要我们不大叫出声应该就没关系……」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「话虽如此，因为正上方是瑞穗大人的房间，还是需要注意哦。不过因为也听不到上面有声音传下来，我想只要我们不大叫出声应该就没关系……」
 [p]
 [faceimg file="朝日/ASA_F_4_0_02"]
 [playse buf=0 storage="data12/ボイス/v_ufj33274.ogg"]
@@ -472,7 +472,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33279.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「啊，因为想着如果是尤希以外的人来了就糟了」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「啊，因为想着如果是尤希以外的人来了就糟了」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [playse buf=0 storage="data12/ボイス/v_ufj33276.ogg"]
@@ -484,12 +484,12 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_07.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33280.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「如果事到临头再去慌忙戴上的话，面对面跟别人说话很可怕啊。虽说姑且这里也能听到餐厅的开门声，有谁朝这边来的时候都能知道就是了」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「如果事到临头再去慌忙戴上的话，面对面跟别人说话很可怕啊。虽说姑且这里也能听到餐厅的开门声，有谁朝这边来的时候都能知道就是了」
 [p]
 [faceimg file="朝日/ASA_F_4_0_05"]
 [playse buf=0 storage="data13/ボイス/v_asa33281.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「但是，如果是深夜的话，大家都会轻声把门关上。如果不是非常集中精神的话，基本上都会漏听关门声喔」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「但是，如果是深夜的话，大家都会轻声把门关上。如果不是非常集中精神的话，基本上都会漏听关门声喔」
 [p]
 [faceimg file="朝日/ASA_F_4_0_04"]
 [playse buf=0 storage="data12/ボイス/v_ufj33277.ogg"]
@@ -501,12 +501,12 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_1_05.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33282.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「啊，嗯」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「啊，嗯」
 [p]
 [faceimg file="朝日/ASA_F_4_0_01"]
 [layopt layer=2 page=fore visible=false]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「…………」
 [p]
 [faceimg file="朝日/ASA_F_4_0_04"]
 [playse storage="data5/効果音/se215.ogg" buf="1"]
@@ -522,7 +522,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_14.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33283.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「嗯，感觉清爽了，这样你果然觉得高兴吗」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「嗯，感觉清爽了，这样你果然觉得高兴吗」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33279.ogg"]
@@ -534,7 +534,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_1_14.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33284.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「这个……假发和胸垫两边，都要在紧急时刻弄好大概是不可能的吧……」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「这个……假发和胸垫两边，都要在紧急时刻弄好大概是不可能的吧……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
 [cm]
@@ -562,7 +562,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33285.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「啊，是啊……因为椅子只有一个，所以只能都坐在床上了」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「啊，是啊……因为椅子只有一个，所以只能都坐在床上了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33282.ogg"]
@@ -584,7 +584,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33286.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「不，完全没问题。不如说，之前在工作室里呆了那么久，我才应该道歉呢」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「不，完全没问题。不如说，之前在工作室里呆了那么久，我才应该道歉呢」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_01"]
 [playse buf=0 storage="data12/ボイス/v_ufj33284.ogg"]
@@ -596,7 +596,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33287.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「虽说还只是在做纸样的阶段而已。但是，不做些什么的话，总觉得安不下心来」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「虽说还只是在做纸样的阶段而已。但是，不做些什么的话，总觉得安不下心来」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_03"]
 [playse buf=0 storage="data12/ボイス/v_ufj33285.ogg"]
@@ -608,7 +608,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_07.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33288.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「啊，对不起，难道是这话听起来像是我抱着敷衍了事的态度去做衣服了吗。对于服装本身而言，我当然是带着对尤希的感情……」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「啊，对不起，难道是这话听起来像是我抱着敷衍了事的态度去做衣服了吗。对于服装本身而言，我当然是带着对尤希的感情……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_01"]
 [playse buf=0 storage="data12/ボイス/v_ufj33286.ogg"]
@@ -627,7 +627,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33289.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「嗯。一想到接下来会和尤希一起度过恋人的时间，就没办法安心在房间里单纯等着了」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「嗯。一想到接下来会和尤希一起度过恋人的时间，就没办法安心在房间里单纯等着了」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_21"]
 [cm]
@@ -645,7 +645,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_0_18.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33290.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「这不是值得高兴的事哦，那可不是什么纯洁的感情哦？」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「这不是值得高兴的事哦，那可不是什么纯洁的感情哦？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_22"]
 [playse buf=0 storage="data12/ボイス/v_ufj33289.ogg"]
@@ -667,7 +667,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33291.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「不要紧，我也是同样的心情，哪怕是现在也稍微有些害羞」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「不要紧，我也是同样的心情，哪怕是现在也稍微有些害羞」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33291.ogg"]
@@ -679,7 +679,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33292.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「之前也一直是打算去索取的哦」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「之前也一直是打算去索取的哦」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_04"]
 [playse buf=0 storage="data12/ボイス/v_ufj33292.ogg"]
@@ -691,7 +691,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33293.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「这个嘛，那个，作为英国绅士。强行从你身上夺走的东西，一辈子就只会有一样，就是你的恋心」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「这个嘛，那个，作为英国绅士。强行从你身上夺走的东西，一辈子就只会有一样，就是你的恋心」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
 [playse buf=0 storage="data12/ボイス/v_ufj33293.ogg"]
@@ -703,7 +703,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33294.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「像我的哥哥大人那种感觉比较好吗？」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「像我的哥哥大人那种感觉比较好吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_01"]
 [cm]
@@ -721,7 +721,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_m_5_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33295.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「由我来？」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「由我来？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_01"]
 [playse buf=0 storage="data12/ボイス/v_ufj33295.ogg"]
@@ -733,7 +733,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33296.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「没有这回事啦，尤希，闭上眼睛吧？」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「没有这回事啦，尤希，闭上眼睛吧？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_01"]
 [cm]
@@ -751,7 +751,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_5_1_10.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33297.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「不，这可不是结束哦。那个……」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「不，这可不是结束哦。那个……」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [cm]
@@ -759,7 +759,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33298.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「要牵手了哦，来聊聊我们开始交往时的事吧」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「要牵手了哦，来聊聊我们开始交往时的事吧」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_07"]
 [layopt layer=2 page=fore visible=false]
@@ -774,7 +774,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/ユルシュール/ufj_l_5_0_15.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33299.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「哇——！」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「哇——！」
 [p]
 [font size="30:30"]
 [faceimg file="大蔵遊星/ASA_F_4_1_17"]
@@ -784,7 +784,7 @@
 [font size="24:24"]
 [playse buf=0 storage="data13/ボイス/v_asa33300.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「等、等等。这样的话就跟以前一样了啊？我是觉得用自己的方法，让尤希产生那种想法才更好啊」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「等、等等。这样的话就跟以前一样了啊？我是觉得用自己的方法，让尤希产生那种想法才更好啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_15"]
 [playse buf=0 storage="data12/ボイス/v_ufj33298.ogg"]
@@ -797,7 +797,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data13/ボイス/v_asa33301.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「但是呢，『慢慢地躺倒在床上』，这种像是公主一样的气氛，我觉得偶尔有一次不也挺好吗」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「但是呢，『慢慢地躺倒在床上』，这种像是公主一样的气氛，我觉得偶尔有一次不也挺好吗」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_04"]
 [playse buf=0 storage="data12/ボイス/v_ufj33299.ogg"]
@@ -809,7 +809,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_5_1_16.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33302.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「童话中的王子，可不会对公主做粗暴的事哦」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「童话中的王子，可不会对公主做粗暴的事哦」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_04"]
 [playse buf=0 storage="data12/ボイス/v_ufj33300.ogg"]
@@ -821,7 +821,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/ユルシュール/ufj_l_5_1_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33303.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大蔵遊星】[resetfont][r]「没有这回事啊，只是尤希没有带入公主的心情而已啦。这样的话，用童话人物来比喻的话简直就像是大灰狼一样啊」
+[font size=20 color=0xffffff]【大蔵遊星】[resetfont][r]「没有这回事啊，只是尤希没有带入公主的心情而已啦。这样的话，用童话人物来比喻的话简直就像是大灰狼一样啊」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_05"]
 [playse buf=0 storage="data12/ボイス/v_ufj33301.ogg"]

@@ -44,7 +44,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31536.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「怎么了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「怎么了？」
 [p]
 [layopt layer=6 page=fore visible=false]
 [playse buf=0 storage="data12/ボイス/v_lun31402.ogg"]
@@ -56,7 +56,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31537.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「真的？太开心了，是什么呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「真的？太开心了，是什么呢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -70,7 +70,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_11.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31538.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -80,7 +80,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31539.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜亲手制作礼物真是让人意外，等一下哦，我也去把冰箱里正在冷却的东西拿过来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜亲手制作礼物真是让人意外，等一下哦，我也去把冰箱里正在冷却的东西拿过来」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -94,7 +94,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_11.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31540.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不用冷静也可以」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不用冷静也可以」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -108,7 +108,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_12.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31541.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个……哎呀？好大呀」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个……哎呀？好大呀」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -122,7 +122,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_10.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31542.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，不是巧克力？那个，打开看看可以吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，不是巧克力？那个，打开看看可以吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -149,7 +149,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_10.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31543.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哇！这是为我织的？谢谢，我真的很开心！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哇！这是为我织的？谢谢，我真的很开心！」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -163,7 +163,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_16.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31544.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「为什么要瞒着其他人呢？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「为什么要瞒着其他人呢？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -187,7 +187,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_2_12.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31545.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜的设计！？哇啊啊啊啊啊啊！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜的设计！？哇啊啊啊啊啊啊！」
 [p]
 [font size="32:32"]
 [layopt layer=6 page=fore visible=true]
@@ -204,7 +204,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31546.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，对不起……我没有那种想法。只是，因为我是露娜的设计的粉丝嘛。比起恋人，这更像是追星族的心情，真的对不起」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，对不起……我没有那种想法。只是，因为我是露娜的设计的粉丝嘛。比起恋人，这更像是追星族的心情，真的对不起」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -228,7 +228,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31547.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「希望？是什么？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「希望？是什么？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -245,7 +245,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31548.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，我知道了。但是突然变成朝日也很奇怪，我去取巧克力，然后再回房间哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，我知道了。但是突然变成朝日也很奇怪，我去取巧克力，然后再回房间哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

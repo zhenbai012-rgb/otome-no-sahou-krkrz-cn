@@ -73,7 +73,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
 [playse buf=0 storage="data11/ボイス/v_z000002.ogg"]
-[font size=20 color=0xffffff]【萨莎＠朝日·萨莎】[resetfont][r]「伊斯坦布尔！」
+[font size=20 color=0xffffff]【朝日·萨莎】[resetfont][r]「伊斯坦布尔！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_08"]
 [playbgm storage="data1/音楽/bgm03.ogg"]

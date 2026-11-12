@@ -61,7 +61,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31117.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「和枞山小姐聊了一会儿，发现她在服装方面很有经验，而八十岛小姐的厨艺只要想起今天晚饭的味道就能明白对吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「和枞山小姐聊了一会儿，发现她在服装方面很有经验，而八十岛小姐的厨艺只要想起今天晚饭的味道就能明白对吧？」
 [p]
 [layopt layer=6 page=fore visible=false]
 [playse buf=0 storage="data12/ボイス/v_min31013.ogg"]
@@ -113,7 +113,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_2_07.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31118.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在公馆的北侧哦，从我房间转一圈的正对面」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在公馆的北侧哦，从我房间转一圈的正对面」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -127,7 +127,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_09.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31119.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我觉得露娜不会根据那种事情来分配房间的，甚至根本没有考虑过吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我觉得露娜不会根据那种事情来分配房间的，甚至根本没有考虑过吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -144,7 +144,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31120.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，两个人都很直率，所以进展应该会顺利。虽然不知道为什么，但是她们好像把我当成前辈一样仰慕着」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，两个人都很直率，所以进展应该会顺利。虽然不知道为什么，但是她们好像把我当成前辈一样仰慕着」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -158,7 +158,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31121.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，那个……可能没办法谦虚了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，那个……可能没办法谦虚了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -182,7 +182,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31122.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也是，那时候能到我房间来真是非常感谢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我也是，那时候能到我房间来真是非常感谢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -232,7 +232,7 @@
 [font size="8:8"]
 [playse buf=0 storage="data13/ボイス/v_asa31123.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是，从第一天来说做得不错」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是，从第一天来说做得不错」
 [p]
 [font size="24:24"]
 [layopt layer=6 page=fore visible=true]
@@ -257,7 +257,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_2_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31124.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「完全没有」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「完全没有」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -278,7 +278,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_09.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31125.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「为什么？我不能继续陪她上学是理所当然的事，这有什么好寂寞的？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「为什么？我不能继续陪她上学是理所当然的事，这有什么好寂寞的？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -293,7 +293,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31126.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，如果那只是自己的一厢情愿呢？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，如果那只是自己的一厢情愿呢？」
 [p]
 [font size="24:24"]
 [layopt layer=6 page=fore visible=true]
@@ -344,7 +344,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31127.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「……是，也许正如名波小姐所说，我大概的确有些寂寞吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「……是，也许正如名波小姐所说，我大概的确有些寂寞吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -357,7 +357,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31128.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不过，我并不打算把这种所谓寂寞的心情表现出来。因为无论对我、对露娜、对枞山小姐、或是对其他任何人来说，都不会有好结果」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不过，我并不打算把这种所谓寂寞的心情表现出来。因为无论对我、对露娜、对枞山小姐、或是对其他任何人来说，都不会有好结果」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -387,7 +387,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_2_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31129.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只会给雇主添麻烦而已」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只会给雇主添麻烦而已」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -428,7 +428,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31130.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，但是露娜有时候也挺容易害羞的。不过也是，有机会的话说一下试试」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，但是露娜有时候也挺容易害羞的。不过也是，有机会的话说一下试试」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -468,7 +468,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31131.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，虽然坏话让人难堪，不过那种说话方式本身没关系哦。很高兴名波小姐能让我看到她坦率的一面」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，虽然坏话让人难堪，不过那种说话方式本身没关系哦。很高兴名波小姐能让我看到她坦率的一面」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -530,7 +530,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31132.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「凑，真的没关系哦。以前不看我眼睛的名波小姐，最近变得肯和我直视了，我非常高兴」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「凑，真的没关系哦。以前不看我眼睛的名波小姐，最近变得肯和我直视了，我非常高兴」
 [p]
 [font size="24:24"]
 [layopt layer=6 page=fore visible=true]
@@ -538,7 +538,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31133.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以我不希望你变得客气、戴上多余的有色眼镜，我希望成为平等的朋友」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以我不希望你变得客气、戴上多余的有色眼镜，我希望成为平等的朋友」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -577,7 +577,7 @@
 [font size="24:24"]
 [playse buf=0 storage="data13/ボイス/v_asa31134.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就用这个语气，和枞山小姐、八十岛小姐也友好相处吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就用这个语气，和枞山小姐、八十岛小姐也友好相处吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -619,7 +619,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_06.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31135.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -633,7 +633,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31136.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……那还不是很懂，或者说我想逐渐习惯……大概在露娜面前用这种说法的话，名波小姐也有可能受害，因为我和露娜之间用的是普通的说话方式」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……那还不是很懂，或者说我想逐渐习惯……大概在露娜面前用这种说法的话，名波小姐也有可能受害，因为我和露娜之间用的是普通的说话方式」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -654,7 +654,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31137.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哇，名波小姐冷静。凑，太吵闹的话，会被楼上的北斗小姐骂的哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哇，名波小姐冷静。凑，太吵闹的话，会被楼上的北斗小姐骂的哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -673,7 +673,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31138.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，晚安」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，晚安」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

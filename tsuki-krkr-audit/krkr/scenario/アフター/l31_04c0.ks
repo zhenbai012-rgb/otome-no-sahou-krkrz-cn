@@ -75,7 +75,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31369.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人前来检查我和里想奈备考的样子」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人前来检查我和里想奈备考的样子」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -92,7 +92,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31370.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜，哥哥大人认可了我们的关系哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜，哥哥大人认可了我们的关系哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -106,7 +106,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31371.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就像露娜以前说的那样，在大藏家有个盟友的话，我也会比较有底气哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就像露娜以前说的那样，在大藏家有个盟友的话，我也会比较有底气哦」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -292,7 +292,7 @@
 [layopt layer=5 page=fore visible=false]
 [playse buf=0 storage="data13/ボイス/v_asa31372.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也是，可能稍微有点新鲜」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我也是，可能稍微有点新鲜」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -522,7 +522,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31373.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「三个？哪三个？还有一个是谁？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「三个？哪三个？还有一个是谁？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -665,7 +665,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_09.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31374.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「露娜，我去换身衣服吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「露娜，我去换身衣服吧？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -711,7 +711,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_05.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31375.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以说，为什么」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以说，为什么」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -725,7 +725,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_0_08.png"]
 [playse buf=0 storage="data13/ボイス/v_asa31376.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

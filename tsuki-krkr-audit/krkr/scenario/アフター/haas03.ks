@@ -126,7 +126,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_x2634001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宫平八郎＠瑞穗之父】[resetfont][r]「嗯嗯，原来如此，原来是这样啊，瑞穗。比起有男人味的男人，这样的更合你的心意啊。哎呀哎呀，真是个盲点呢」
+[font size=20 color=0xffffff]【瑞穗之父】[resetfont][r]「嗯嗯，原来如此，原来是这样啊，瑞穗。比起有男人味的男人，这样的更合你的心意啊。哎呀哎呀，真是个盲点呢」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa34138.ogg"]
 [cm]
@@ -148,11 +148,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_y3334001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宫正子＠瑞穗之母】[resetfont][r]「你这人真是的，在这么正式的场合也没个样子。现在是正月期间，给我再正经一点啊」
+[font size=20 color=0xffffff]【瑞穗之母】[resetfont][r]「你这人真是的，在这么正式的场合也没个样子。现在是正月期间，给我再正经一点啊」
 [p]
 [playse buf=0 storage="data13/ボイス/v_x2634002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宫平八郎＠瑞穗之父】[resetfont][r]「好，会正正经～经的。那个，说到哪儿了？该说我的名字了吗。我叫花之宫平八郎……叫我小平平也可以哦……」
+[font size=20 color=0xffffff]【瑞穗之父】[resetfont][r]「好，会正正经～经的。那个，说到哪儿了？该说我的名字了吗。我叫花之宫平八郎……叫我小平平也可以哦……」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa34139.ogg"]
 [cm]
@@ -167,7 +167,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_y3334002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【花之宫正子＠瑞穗之母】[resetfont][r]「我是花之宫正子。这次女儿真是受您关照了……这孩子对男人的恐惧相当严重，我一直在担心她是不是不能结婚了呢」
+[font size=20 color=0xffffff]【瑞穗之母】[resetfont][r]「我是花之宫正子。这次女儿真是受您关照了……这孩子对男人的恐惧相当严重，我一直在担心她是不是不能结婚了呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34103.ogg"]
 [cm]
@@ -332,7 +332,7 @@
 [p]
 [playse buf=0 storage="data12/ボイス/v_y3434001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小亚＠？】[resetfont][r]「这可不好说」
+[font size=20 color=0xffffff]【？】[resetfont][r]「这可不好说」
 [p]
 [stopbgm]
 [playse storage="data12/効果音/se850.ogg" buf="1"]
@@ -2020,7 +2020,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_5_2_00.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没想到那个现场被看到了呢。对不起，让你误会了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没想到那个现场被看到了呢。对不起，让你误会了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2048,21 +2048,21 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_5_0_06.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，关于那个呢。我当时完全是被哥哥在牵着鼻子走了……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，关于那个呢。我当时完全是被哥哥在牵着鼻子走了……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/エッテ/bnp_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「大概哥哥大人，因为一直都没有发现我，所以后悔了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「大概哥哥大人，因为一直都没有发现我，所以后悔了」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/エッテ/bnp_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以才对里想奈说让我穿上男装……不对，是让我变回大藏游星的样子」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以才对里想奈说让我穿上男装……不对，是让我变回大藏游星的样子」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2079,7 +2079,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶……怎、怎么会。哥哥大人，怎么可能会那么喜欢我……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶……怎、怎么会。哥哥大人，怎么可能会那么喜欢我……」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2093,7 +2093,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶……不、不是的。我不是一直被称为『母狗的儿子』，『愚蠢的弟弟』吗？对哥哥大人来说，我的存在可有可无」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶……不、不是的。我不是一直被称为『母狗的儿子』，『愚蠢的弟弟』吗？对哥哥大人来说，我的存在可有可无」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2117,7 +2117,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「变成大人之后，我能够……与那个哥哥大人相视而笑吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「变成大人之后，我能够……与那个哥哥大人相视而笑吗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2138,7 +2138,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_1_00.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34008.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我之前一直都只在考虑瑞穗你一个人的事，但来到京都之后，我发觉我错了。这不仅仅是我们两个人的问题」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我之前一直都只在考虑瑞穗你一个人的事，但来到京都之后，我发觉我错了。这不仅仅是我们两个人的问题」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2155,7 +2155,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34009.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没、没问题吧……瑞穗，对我以外的男人还是会觉得害怕吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没、没问题吧……瑞穗，对我以外的男人还是会觉得害怕吧？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2176,7 +2176,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34010.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊、啊哈哈……嗯，我知道了。这样的话，我也会帮忙的。必须要好好跟哥哥大人说明，『请让我之后继续在学校学习』诸如这样」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊、啊哈哈……嗯，我知道了。这样的话，我也会帮忙的。必须要好好跟哥哥大人说明，『请让我之后继续在学校学习』诸如这样」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2200,7 +2200,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个……只能试着去拜托，不行的话就只能放弃了吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个……只能试着去拜托，不行的话就只能放弃了吧」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2224,7 +2224,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_2_03.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是啊，如果能用钱解决的话……呃，是这种问题吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是啊，如果能用钱解决的话……呃，是这种问题吗？」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2255,7 +2255,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……瑞穗变得非常可靠了呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……瑞穗变得非常可靠了呢」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2276,7 +2276,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，不行的哦？朝哥哥大人射箭、通过物理手段来解决问题什么的。虽然我觉得这种事情肯定不会发生在瑞穗身上啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，不行的哦？朝哥哥大人射箭、通过物理手段来解决问题什么的。虽然我觉得这种事情肯定不会发生在瑞穗身上啊」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -2303,7 +2303,7 @@
 [image layer=base page=fore storage="data2/画像/bg/bg30h.png"]
 [playbgm storage="data1/音楽/bgm04.ogg" vol="100"]
 [playse buf=0 storage="data13/ボイス/v_yus34015.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呀啊啊，好冷！对不起，我会先用热水把身上淋湿后再进去的！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呀啊啊，好冷！对不起，我会先用热水把身上淋湿后再进去的！」
 [p]
 [facehide]
 [playse storage="data5/効果音/se754.ogg" buf="1"]
@@ -2321,7 +2321,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34016.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊哈哈……我比瑞穗还差得远呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊哈哈……我比瑞穗还差得远呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34190.ogg"]
 [cm]
@@ -2330,7 +2330,7 @@
 [stopse buf="2"]
 [playse buf=0 storage="data13/ボイス/v_yus34017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？刚刚，那是打喷嚏？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？刚刚，那是打喷嚏？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34191.ogg"]
 [cm]
@@ -2338,7 +2338,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我觉得是很可爱的喷嚏声哦。太好了，如果只有我冷的话就感觉有点丢人了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我觉得是很可爱的喷嚏声哦。太好了，如果只有我冷的话就感觉有点丢人了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34192.ogg"]
 [cm]
@@ -2384,7 +2384,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，瑞穗也是。一直在我身边守望着我……如果不是这样的话，箭大概是射不中靶子的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，瑞穗也是。一直在我身边守望着我……如果不是这样的话，箭大概是射不中靶子的」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34194.ogg"]
 [cm]
@@ -2392,7 +2392,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，是因为我穿着女装度日，所以小亚才要教育我要更有男子汉气概一些吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，是因为我穿着女装度日，所以小亚才要教育我要更有男子汉气概一些吧」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34195.ogg"]
 [cm]
@@ -2400,7 +2400,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34021.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「花之宫本家，是认为男人就应该有男子汉气概的家族吗？分家倒是很宽容」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「花之宫本家，是认为男人就应该有男子汉气概的家族吗？分家倒是很宽容」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34196.ogg"]
 [cm]
@@ -2408,11 +2408,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34022.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「有件事想对瑞穗说。我的妹妹……里想奈，我想尽可能地让她获得自由」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「有件事想对瑞穗说。我的妹妹……里想奈，我想尽可能地让她获得自由」
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34023.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「所以说，不计后果地在大藏家的干涉下保护里想奈……或者把她领到我们住的地方去，这种事情也……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「所以说，不计后果地在大藏家的干涉下保护里想奈……或者把她领到我们住的地方去，这种事情也……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34197.ogg"]
 [cm]
@@ -2424,7 +2424,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34024.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，如果因为这个原因，跟家里的关系恶化了的话。我不知道里想奈会不会觉得幸福……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，如果因为这个原因，跟家里的关系恶化了的话。我不知道里想奈会不会觉得幸福……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34199.ogg"]
 [cm]
@@ -2436,11 +2436,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34025.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是……是这样啊……」我在这件事上没准比平时更加迟钝，因为距离实在是太近了，加上过去哪怕是彼此远离，里想奈也没有变，所以我之前从来没有为理解她的微妙感情而努力过。像这样的我，能够把美丽的东西表现得更加鲜明吗，能够用我自己的手做出美丽的东西吗。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是……是这样啊……」我在这件事上没准比平时更加迟钝，因为距离实在是太近了，加上过去哪怕是彼此远离，里想奈也没有变，所以我之前从来没有为理解她的微妙感情而努力过。像这样的我，能够把美丽的东西表现得更加鲜明吗，能够用我自己的手做出美丽的东西吗。
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34026.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为今天的事情，我感觉自己清醒过来了。看来如果放着自己不管的话，我的脑袋就会变得过于平和了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为今天的事情，我感觉自己清醒过来了。看来如果放着自己不管的话，我的脑袋就会变得过于平和了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34201.ogg"]
 [cm]
@@ -2452,11 +2452,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34027.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「说到婚约的话，自然会意识到这一类的词语嘛，所以说并不早哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「说到婚约的话，自然会意识到这一类的词语嘛，所以说并不早哦」
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34028.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「今后共度人生的伴侣已经决定了，真要说的话，应该更正式地庆祝一下才行」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「今后共度人生的伴侣已经决定了，真要说的话，应该更正式地庆祝一下才行」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -2467,7 +2467,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34029.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为我倒下了，所以我们就回旅馆来了对吧？对你的双亲也有失礼数呢，之后要好好地跟他们打个招呼呢……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为我倒下了，所以我们就回旅馆来了对吧？对你的双亲也有失礼数呢，之后要好好地跟他们打个招呼呢……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -2490,7 +2490,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34030.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是、是这样吗……我只是因为被要求了要把箭射中，所以才拼命努力去射中而已哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是、是这样吗……我只是因为被要求了要把箭射中，所以才拼命努力去射中而已哦？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34208.ogg"]
 [cm]
@@ -2502,7 +2502,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34031.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个……我可以认为是那种意思吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个……我可以认为是那种意思吗？」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -2516,7 +2516,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34032.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯、嗯……是啊。就算想要数天花板上的污渍，这里也是露天浴场呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯、嗯……是啊。就算想要数天花板上的污渍，这里也是露天浴场呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34211.ogg"]
 [cm]
@@ -2524,7 +2524,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34033.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那也很浪漫呢……冬季的星空很漂亮的，那个是猎户座吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那也很浪漫呢……冬季的星空很漂亮的，那个是猎户座吗？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34212.ogg"]
 [cm]
@@ -2532,7 +2532,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34034.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「从今以后，看星星的机会多得是啊，下一次一定……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「从今以后，看星星的机会多得是啊，下一次一定……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -2546,7 +2546,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34035.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「一直说到不用语言也能传达自己喜欢的心情为止……也就是说，永远都不会满足呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「一直说到不用语言也能传达自己喜欢的心情为止……也就是说，永远都不会满足呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34214.ogg"]
 [cm]
@@ -2570,7 +2570,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data13/ボイス/v_yus34036.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊啊……说出来了呢。明明通过接吻就已经清楚地表达感情了……嗯……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊啊……说出来了呢。明明通过接吻就已经清楚地表达感情了……嗯……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34216.ogg"]
 [cm]
@@ -2578,7 +2578,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34037.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……我也喜欢你哦，瑞穗，我爱你……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……我也喜欢你哦，瑞穗，我爱你……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34217.ogg"]
 [cm]
@@ -2602,11 +2602,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34038.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯、嗯……」虽然名波小姐的也非常大，但瑞穗的与之同等甚至更大。制作衣服的时候真的是非常辛苦。但是，如果把做衣服的视点抛到一边来看的话……所谓的胸部大……
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯、嗯……」虽然名波小姐的也非常大，但瑞穗的与之同等甚至更大。制作衣服的时候真的是非常辛苦。但是，如果把做衣服的视点抛到一边来看的话……所谓的胸部大……
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34039.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「带着这种心情，来触摸女性的胸部还是第一次……所、所以。在摸的过程中，说不定就会明白了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「带着这种心情，来触摸女性的胸部还是第一次……所、所以。在摸的过程中，说不定就会明白了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34219.ogg"]
 [cm]
@@ -2618,7 +2618,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34040.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……对不起，让你久等了。我要摸了哦，瑞穗」我慢慢地伸出手，隔着湿了的浴巾，覆盖在了瑞穗的乳房之上。然后，手以不会弄痛她的力度，轻轻地开始了动作。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……对不起，让你久等了。我要摸了哦，瑞穗」我慢慢地伸出手，隔着湿了的浴巾，覆盖在了瑞穗的乳房之上。然后，手以不会弄痛她的力度，轻轻地开始了动作。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34221.ogg"]
 [cm]
@@ -2626,7 +2626,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34041.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好柔软，怎么说呢……瑞穗的胸部实在是太棒了，让我把玩甚至都有点可惜了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好柔软，怎么说呢……瑞穗的胸部实在是太棒了，让我把玩甚至都有点可惜了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34222.ogg"]
 [cm]
@@ -2634,7 +2634,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34042.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「还、还有些太早了吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「还、还有些太早了吗？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34223.ogg"]
 [cm]
@@ -2642,7 +2642,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34043.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明明这么大，却能很漂亮地拉弓呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明明这么大，却能很漂亮地拉弓呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34224.ogg"]
 [cm]
@@ -2654,7 +2654,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34044.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我倒是听说女性会因为左侧有心脏变得大一点……嗯，那么我试着看一下吧。这样的话就能明白了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我倒是听说女性会因为左侧有心脏变得大一点……嗯，那么我试着看一下吧。这样的话就能明白了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34226.ogg"]
 [cm]
@@ -2672,7 +2672,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34045.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个……可以测一下重量吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个……可以测一下重量吗？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34228.ogg"]
 [cm]
@@ -2680,11 +2680,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34046.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哇……好、好厉害。这样托住的话……感觉沉甸甸的……」瑞穗绵软而又有粘性的乳房，在重力的作用下深深地陷进我的手里，并以此展现着自己的重量。一个大概有一公斤以上吧……重量上两边都差不多。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哇……好、好厉害。这样托住的话……感觉沉甸甸的……」瑞穗绵软而又有粘性的乳房，在重力的作用下深深地陷进我的手里，并以此展现着自己的重量。一个大概有一公斤以上吧……重量上两边都差不多。
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34047.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这种程度的话，到底是什么罩杯呢……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这种程度的话，到底是什么罩杯呢……？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34229.ogg"]
 [cm]
@@ -2692,7 +2692,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34048.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「从今以后，瑞穗的尺寸，全部让我来测量吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「从今以后，瑞穗的尺寸，全部让我来测量吧」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34230.ogg"]
 [cm]
@@ -2700,7 +2700,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34049.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不止是腰围，臀围我也会测的哦。难得在同一个学校，也想给你做些便装呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不止是腰围，臀围我也会测的哦。难得在同一个学校，也想给你做些便装呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34231.ogg"]
 [cm]
@@ -2708,7 +2708,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34050.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，我觉得配合着这个胸部来做衣服也很开心。因为是便装，哪怕稍微设计得宽松点也好……」因为这样纤细柔软的部分，过分束缚就太可怜了。我下次带胸垫的时候，也以这种质感作为参考吧。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，我觉得配合着这个胸部来做衣服也很开心。因为是便装，哪怕稍微设计得宽松点也好……」因为这样纤细柔软的部分，过分束缚就太可怜了。我下次带胸垫的时候，也以这种质感作为参考吧。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34232.ogg"]
 [cm]
@@ -2716,7 +2716,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34051.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这里鼓起来了，也就是说，想要让我吸吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这里鼓起来了，也就是说，想要让我吸吗？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34233.ogg"]
 [cm]
@@ -2724,7 +2724,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34052.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是、是吗……瑞穗，不要紧吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是、是吗……瑞穗，不要紧吧？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34234.ogg"]
 [cm]
@@ -2736,7 +2736,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34053.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞、瑞穗……唔，啊啊……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞、瑞穗……唔，啊啊……！」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -2750,7 +2750,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34054.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈……平时明明不会在意的。被这样一摸，为什么会这么不一样呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈……平时明明不会在意的。被这样一摸，为什么会这么不一样呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34237.ogg"]
 [cm]
@@ -2758,7 +2758,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34055.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞穗很能忍呢……还是说，并没有那么舒服呢？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞穗很能忍呢……还是说，并没有那么舒服呢？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34238.ogg"]
 [cm]
@@ -2766,7 +2766,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34056.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啾……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啾……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34239.ogg"]
 [cm]
@@ -2774,7 +2774,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34057.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啾……唔嗯。嗯嗯……瑞穗的胸部，真好吃……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啾……唔嗯。嗯嗯……瑞穗的胸部，真好吃……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34240.ogg"]
 [cm]
@@ -2786,7 +2786,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34058.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，嗯……但是，感觉再抚摸一会儿更好呢……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，嗯……但是，感觉再抚摸一会儿更好呢……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34242.ogg"]
 [cm]
@@ -2794,7 +2794,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34059.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呜……啊……啊啊……！」噗地，瑞穗将手放入水中，顺着我的肚子，滑进了我围在腰间的浴巾内。那个部分被握住了的我，因为强烈的感触发出了声音。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「呜……啊……啊啊……！」噗地，瑞穗将手放入水中，顺着我的肚子，滑进了我围在腰间的浴巾内。那个部分被握住了的我，因为强烈的感触发出了声音。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -2808,7 +2808,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34060.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也能摸一摸吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我也能摸一摸吗？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34244.ogg"]
 [cm]
@@ -2820,7 +2820,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34061.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，啊啊……是啊。对不起，我发呆了……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，啊啊……是啊。对不起，我发呆了……」
 [p]
 [playse storage="data12/効果音/se798.ogg" buf="1" vol="25"]
 [cm]
@@ -2833,7 +2833,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data13/ボイス/v_yus34062.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好热……而且，湿透了。已经，这么有感觉了啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好热……而且，湿透了。已经，这么有感觉了啊……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34247.ogg"]
 [cm]
@@ -2845,7 +2845,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34063.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「很舒服哦，瑞穗……谢谢……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「很舒服哦，瑞穗……谢谢……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34249.ogg"]
 [cm]
@@ -2857,7 +2857,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34064.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……我也这么觉得。瑞穗的身体里面，从刚才就开始说着『想要』……」肉壁褶皱的触感缠绕于指上，让我想象起了进入其中的快感。平常明明完全没有这方面意识，但现在我的那里已经完全被只会感觉到快乐的神经占领了。仅仅是手指的搅动，就让我精液上层的清液开始不由自主地溢了出来。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……我也这么觉得。瑞穗的身体里面，从刚才就开始说着『想要』……」肉壁褶皱的触感缠绕于指上，让我想象起了进入其中的快感。平常明明完全没有这方面意识，但现在我的那里已经完全被只会感觉到快乐的神经占领了。仅仅是手指的搅动，就让我精液上层的清液开始不由自主地溢了出来。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34251.ogg"]
 [cm]
@@ -2865,7 +2865,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34065.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，瑞穗也是啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，瑞穗也是啊」
 [p]
 [cm]
 [cm]
@@ -2883,11 +2883,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34066.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啾……瑞穗……我，刚刚发觉了一件事哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啾……瑞穗……我，刚刚发觉了一件事哦」
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34067.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞穗哪怕胸部很大，也没有因此受到任何阻碍呢。弓道也是……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞穗哪怕胸部很大，也没有因此受到任何阻碍呢。弓道也是……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34253.ogg"]
 [cm]
@@ -2899,7 +2899,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34068.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「看来，我已经确实变得有些男子汉气概了呢……这样的话，本家大概也不会担心了吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「看来，我已经确实变得有些男子汉气概了呢……这样的话，本家大概也不会担心了吧？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34255.ogg"]
 [cm]
@@ -2907,7 +2907,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34069.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个……也就是『哪怕是女孩子的打扮，也想要亲密相处』的意思吗？」我稍微带着点恶作剧地问道。瑞穗并没有怪我，而是将手指点在嘴唇上稍微思考了一会儿，然后带着如花般的笑靥这样说道。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个……也就是『哪怕是女孩子的打扮，也想要亲密相处』的意思吗？」我稍微带着点恶作剧地问道。瑞穗并没有怪我，而是将手指点在嘴唇上稍微思考了一会儿，然后带着如花般的笑靥这样说道。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34256.ogg"]
 [cm]
@@ -2915,7 +2915,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34070.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞穗，变强了呢。我已经完全敌不过你了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞穗，变强了呢。我已经完全敌不过你了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34257.ogg"]
 [cm]
@@ -2927,7 +2927,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34071.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「主、主人什么的……真的好吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「主、主人什么的……真的好吗？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34259.ogg"]
 [cm]
@@ -2935,7 +2935,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34072.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这种称呼方式要是被岳父他们知道了，估计会发怒哦？主要是对我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这种称呼方式要是被岳父他们知道了，估计会发怒哦？主要是对我」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34260.ogg"]
 [cm]
@@ -2947,7 +2947,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34073.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……那，那个。只是偶尔的话，那样叫也可以哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……那，那个。只是偶尔的话，那样叫也可以哦」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34262.ogg"]
 [cm]
@@ -2955,7 +2955,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34074.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不要紧的，能听到的只有我。只属于我们两个人的秘密，今后应该也会有很多……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不要紧的，能听到的只有我。只属于我们两个人的秘密，今后应该也会有很多……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34263.ogg"]
 [cm]
@@ -2974,7 +2974,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34075.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我要来了哦……瑞穗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我要来了哦……瑞穗」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34265.ogg"]
 [cm]
@@ -2982,7 +2982,7 @@
 [p]
 [cm]
 [playse buf=0 storage="data13/ボイス/v_yus34076.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊啊……好厉害。瑞穗的里面，好热……而且也……很紧……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊啊……好厉害。瑞穗的里面，好热……而且也……很紧……」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -3001,7 +3001,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34077.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞、瑞穗……对不起，动的话，我……呜，啊啊……就、就想要射了……嗯啊啊……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞、瑞穗……对不起，动的话，我……呜，啊啊……就、就想要射了……嗯啊啊……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34269.ogg"]
 [cm]
@@ -3009,7 +3009,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34078.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那、那……我动了哦，瑞穗……唔唔……嗯嗯……啊啊……！」忍耐着快让我哭出来的快感，我将手放在瑞穗的腰上，带着从伦敦桥上跳下来的心情开始动起来。我的东西，在被爱液浸湿的秘裂里进出，发出噗噗的响声。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那、那……我动了哦，瑞穗……唔唔……嗯嗯……啊啊……！」忍耐着快让我哭出来的快感，我将手放在瑞穗的腰上，带着从伦敦桥上跳下来的心情开始动起来。我的东西，在被爱液浸湿的秘裂里进出，发出噗噗的响声。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34270.ogg"]
 [cm]
@@ -3017,7 +3017,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34079.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……嗯，感觉……非常舒服哦……唔唔……啊啊……这……这样的感觉……」狭窄的腔口被我撑得很大，那凶暴地昂扬着的男性的部分，正在瑞穗的身体里进出着。我面对这样淫靡的光景，缓慢地继续动着腰。被唤醒的精囊不出预料地开始了活动，能感觉到精液已经涌到了我的东西的根部。一边感受着射精的欲望一边动腰，需要超乎想象的忍耐力。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……嗯，感觉……非常舒服哦……唔唔……啊啊……这……这样的感觉……」狭窄的腔口被我撑得很大，那凶暴地昂扬着的男性的部分，正在瑞穗的身体里进出着。我面对这样淫靡的光景，缓慢地继续动着腰。被唤醒的精囊不出预料地开始了活动，能感觉到精液已经涌到了我的东西的根部。一边感受着射精的欲望一边动腰，需要超乎想象的忍耐力。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34271.ogg"]
 [cm]
@@ -3025,7 +3025,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34080.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「（做了……做了那样的事的话，我会……）」单单只是肉棒上的肉感就已经让我逼近极限了，如果手掌再品味肉欲的感觉的话……哪怕是过去对乳房没有兴趣的我也知道，柔软的东西确实会令人舒服。越是大就越是刺激……我一边活动着腰部摇晃着瑞穗的身体，一边将身体向前倾。在脑内思考之前，我就遵从本能地做出渴求瑞穗的动作。像是要把瑞穗揉进身体里一样从背后紧紧地抱住她，同时向乳房伸出手，指尖一边摩擦着乳头一边揉着乳房。下半身同时动作，在瑞穗蜜穴的快感的刺激下颤抖着。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「（做了……做了那样的事的话，我会……）」单单只是肉棒上的肉感就已经让我逼近极限了，如果手掌再品味肉欲的感觉的话……哪怕是过去对乳房没有兴趣的我也知道，柔软的东西确实会令人舒服。越是大就越是刺激……我一边活动着腰部摇晃着瑞穗的身体，一边将身体向前倾。在脑内思考之前，我就遵从本能地做出渴求瑞穗的动作。像是要把瑞穗揉进身体里一样从背后紧紧地抱住她，同时向乳房伸出手，指尖一边摩擦着乳头一边揉着乳房。下半身同时动作，在瑞穗蜜穴的快感的刺激下颤抖着。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34272.ogg"]
 [cm]
@@ -3033,7 +3033,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34081.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞穗……瑞穗……爱你……我爱你……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞穗……瑞穗……爱你……我爱你……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34273.ogg"]
 [cm]
@@ -3041,7 +3041,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34082.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞穗的，这里……是最有感觉的地方吧……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞穗的，这里……是最有感觉的地方吧……」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -3059,7 +3059,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34083.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞穗……瑞穗高潮了的话，我马上也高潮了……不用忍耐哦……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞穗……瑞穗高潮了的话，我马上也高潮了……不用忍耐哦……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34276.ogg"]
 [cm]
@@ -3067,7 +3067,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34084.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对不起……稍微有有点太着急了呢。瑞穗想怎么做就怎么做吧……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对不起……稍微有有点太着急了呢。瑞穗想怎么做就怎么做吧……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34277.ogg"]
 [cm]
@@ -3079,7 +3079,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34085.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……瑞、瑞穗，再慢一点……呜啊啊啊……啊啊……要、要……高潮了……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……瑞、瑞穗，再慢一点……呜啊啊啊……啊啊……要、要……高潮了……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34279.ogg"]
 [cm]
@@ -3091,7 +3091,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34086.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「瑞穗……我也可以动吗？现在的话，感觉可以一起高潮……」我将手放在瑞穗的腰上，开始自己动了起来。瑞穗稍微有些吃惊，想要转头向后看……对不起，我也不擅长让别人主动攻击啊。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「瑞穗……我也可以动吗？现在的话，感觉可以一起高潮……」我将手放在瑞穗的腰上，开始自己动了起来。瑞穗稍微有些吃惊，想要转头向后看……对不起，我也不擅长让别人主动攻击啊。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34281.ogg"]
 [cm]
@@ -3099,7 +3099,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34087.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我要高潮了，瑞穗……再稍微忍耐一下……马上就要高潮了……唔，啊啊……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我要高潮了，瑞穗……再稍微忍耐一下……马上就要高潮了……唔，啊啊……！」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34282.ogg"]
 [cm]
@@ -3107,7 +3107,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34088.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……要射了……唔嗯嗯……！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……要射了……唔嗯嗯……！」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34283.ogg"]
 [cm]
@@ -3119,7 +3119,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34089.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊啊啊啊……啊……啊……」那真的是，只差一点。在射精开始前第一次颤抖的时候，我将腰往回撤，将侵犯着快乐之芯的肉棒拔了出来。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊啊啊啊……啊……啊……」那真的是，只差一点。在射精开始前第一次颤抖的时候，我将腰往回撤，将侵犯着快乐之芯的肉棒拔了出来。
 [p]
 [cm]
 [fx kind="ef01" file="none"]
@@ -3137,7 +3137,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34090.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……谢谢你，瑞穗……非常舒服……」精液在樱桃色的肌肤上，画出了白色的图案。我无意识地用手指描绘着那个图案。这真是我射出来的吗，到现在我仍然觉得惊叹。这种事情一直持续下去的话……我果然会很快变得更有男子汉气概，最终没办法男扮女装了吧，心中有着这样淡淡的期待。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……谢谢你，瑞穗……非常舒服……」精液在樱桃色的肌肤上，画出了白色的图案。我无意识地用手指描绘着那个图案。这真是我射出来的吗，到现在我仍然觉得惊叹。这种事情一直持续下去的话……我果然会很快变得更有男子汉气概，最终没办法男扮女装了吧，心中有着这样淡淡的期待。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34285.ogg"]
 [cm]
@@ -3149,7 +3149,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34091.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……对、对不起。射出来这么多……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……对、对不起。射出来这么多……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34287.ogg"]
 [cm]
@@ -3161,7 +3161,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34092.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，嗯……谢谢。不过，其实哪边都是[ruby text="僕"]我就是了……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，嗯……谢谢。不过，其实哪边都是[ruby text="僕"]我就是了……」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34289.ogg"]
 [cm]
@@ -3169,7 +3169,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34093.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，嗯……那样确实也说不定」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，嗯……那样确实也说不定」
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34290.ogg"]
 [cm]
@@ -3177,7 +3177,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_yus34094.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……瑞、瑞穗……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……瑞、瑞穗……？」
 [p]
 [cm]
 [cm]
@@ -3193,7 +3193,7 @@
 [playse storage="data5/効果音/se756.ogg" buf="1"]
 [playse buf=0 storage="data13/ボイス/v_yus34095.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……哇啊……」我让仍稍微有些意识的瑞穗将胳膊搭在我的肩上，然后将她搀了起来。于是那肉感的身体紧紧地贴在了我的身上，让我不由地僵住了。……虽然已经不是第一次这么想了，女孩子还真是柔软啊。我能够与之对抗的部分也就只有屁股，还有上臂而已……呃，现在不是对抗的时候吧。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……哇啊……」我让仍稍微有些意识的瑞穗将胳膊搭在我的肩上，然后将她搀了起来。于是那肉感的身体紧紧地贴在了我的身上，让我不由地僵住了。……虽然已经不是第一次这么想了，女孩子还真是柔软啊。我能够与之对抗的部分也就只有屁股，还有上臂而已……呃，现在不是对抗的时候吧。
 [p]
 [stopse buf="1"]
 [cm]
@@ -3216,7 +3216,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/花之宮瑞穂/miz_s_5_2_00.png"]
 [playse buf=0 storage="data13/ボイス/v_yus34096.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「晚安，瑞穗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「晚安，瑞穗」
 [p]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

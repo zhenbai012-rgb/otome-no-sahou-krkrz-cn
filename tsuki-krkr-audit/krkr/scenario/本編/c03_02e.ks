@@ -526,7 +526,7 @@
 [cm]
 [layopt layer=1 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_nan0001.ogg"]
-[font size=20 color=0xffffff]【名波七爱＠凑的女仆】[resetfont][r]「别挑在我家大小姐要来的这天身体不舒服啊，保持身体健康也是你的工作吧。托你的福，我这不是也必须把之前想好的问候语缩短了吗。啊——真是的，麻烦死了。去死吧。死在狗屋里」
+[font size=20 color=0xffffff]【凑的女仆】[resetfont][r]「别挑在我家大小姐要来的这天身体不舒服啊，保持身体健康也是你的工作吧。托你的福，我这不是也必须把之前想好的问候语缩短了吗。啊——真是的，麻烦死了。去死吧。死在狗屋里」
 [p]
 [font size="2:2"]
 [layopt layer=1 page=fore left=15 top=0]
@@ -555,7 +555,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_1_0_02.png"]
 [playse buf=0 storage="data1/ボイス/v_nan0002.ogg"]
-[font size=20 color=0xffffff]【名波七爱＠凑的女仆】[resetfont][r]「小仓朝日……？呃，小仓朝日就是，和凑大小姐亲近过头的……」
+[font size=20 color=0xffffff]【凑的女仆】[resetfont][r]「小仓朝日……？呃，小仓朝日就是，和凑大小姐亲近过头的……」
 [p]
 [font size="19:19"]
 [layopt layer=1 page=fore left=90 top=0]
@@ -582,7 +582,7 @@
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_1_0_00.png"]
 [playse buf=0 storage="data1/ボイス/v_nan0003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七爱＠凑的女仆】[resetfont][r]「趁我在酒店做准备的期间，竟然瞄准凑大人独自一人的机会，想要取而代之吗……因为她回来之后就一直念叨着『朝日』这个名字，感觉太糟糕了……连明天早上的朝日都变得讨厌了……」
+[font size=20 color=0xffffff]【凑的女仆】[resetfont][r]「趁我在酒店做准备的期间，竟然瞄准凑大人独自一人的机会，想要取而代之吗……因为她回来之后就一直念叨着『朝日』这个名字，感觉太糟糕了……连明天早上的朝日都变得讨厌了……」
 [p]
 [font size="19:19"]
 [layopt layer=1 page=fore visible=true]
@@ -644,7 +644,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_07.png"]
 [playse buf=0 storage="data1/ボイス/v_nan0005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【名波七爱＠七爱】[resetfont][r]「七爱也不想被你在意」
+[font size=20 color=0xffffff]【七爱】[resetfont][r]「七爱也不想被你在意」
 [p]
 [font size="19:19"]
 [layopt layer=1 page=fore visible=true]

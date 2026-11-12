@@ -92,12 +92,12 @@
 [layopt layer=12 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_ufj3403.ogg"]
 [cm]
-[font size=20 color=0xffffff]【尤希尔＠女人的声音】[resetfont][r]「——————―，————。————―？　————————？」
+[font size=20 color=0xffffff]【女人的声音】[resetfont][r]「——————―，————。————―？　————————？」
 [p]
 [cm]
 [font size="12:12"]
 [playse buf=0 storage="data1/ボイス/v_sbj3070.ogg"]
-[font size=20 color=0xffffff]【萨莎＠中性的声音】[resetfont][r]「————，——―。——————，——————————————————？」嗯？
+[font size=20 color=0xffffff]【中性的声音】[resetfont][r]「————，——―。——————，——————————————————？」嗯？
 [p]
 [cm]
 [font size="24:24"]
@@ -105,12 +105,12 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj3404.ogg"]
 [cm]
-[font size=20 color=0xffffff]【尤希尔＠女人的声音】[resetfont][r]「————————―！　——————————————————————。——————————」
+[font size=20 color=0xffffff]【女人的声音】[resetfont][r]「————————―！　——————————————————————。——————————」
 [p]
 [cm]
 [font size="12:12"]
 [playse buf=0 storage="data1/ボイス/v_sbj3071.ogg"]
-[font size=20 color=0xffffff]【萨莎＠中性的声音】[resetfont][r]「―，―，―。——————————————。————————————————，————————————————————————，————————————————？」果然没听错……这时候会是谁啊。
+[font size=20 color=0xffffff]【中性的声音】[resetfont][r]「―，―，―。——————————————。————————————————，————————————————————————，————————————————？」果然没听错……这时候会是谁啊。
 [p]
 [font size="24:24"]
 [msgshow]
@@ -119,19 +119,19 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj3405.ogg"]
 [cm]
-[font size=20 color=0xffffff]【尤希尔＠女人的声音】[resetfont][r]「——————！——————————，——————————————。————————————————————————！」
+[font size=20 color=0xffffff]【女人的声音】[resetfont][r]「——————！——————————，——————————————。————————————————————————！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_sbj3072.ogg"]
 [cm]
-[font size=20 color=0xffffff]【萨莎＠中性的声音】[resetfont][r]「————————————————，————————————————？」
+[font size=20 color=0xffffff]【中性的声音】[resetfont][r]「————————————————，————————————————？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj3406.ogg"]
 [cm]
-[font size=20 color=0xffffff]【尤希尔＠女人的声音】[resetfont][r]「——————————……！　————————————！」
+[font size=20 color=0xffffff]【女人的声音】[resetfont][r]「——————————……！　————————————！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_sbj3073.ogg"]
 [cm]
-[font size=20 color=0xffffff]【萨莎＠中性的声音】[resetfont][r]「　（／ω＼＊）　」
+[font size=20 color=0xffffff]【中性的声音】[resetfont][r]「　（／ω＼＊）　」
 [p]
 [playse storage="data5/効果音/se023.ogg" buf="1"]
 [stopbgm]
@@ -1477,7 +1477,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0840.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「←这样的感觉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「←这样的感觉」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
 [playse storage="data5/効果音/se215.ogg" buf="1"]
@@ -1978,7 +1978,7 @@
 [p]
 [playse buf=0 storage="data14/ボイス/v_yuu0841.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「大藏游星」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「大藏游星」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj3529.ogg"]
@@ -2010,7 +2010,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0842.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没这回事。我只不过是侧室的儿子而已」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没这回事。我只不过是侧室的儿子而已」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [playse buf=0 storage="data1/ボイス/v_ufj3531.ogg"]
@@ -2047,7 +2047,7 @@
 [stopse buf="2"]
 [playse buf=0 storage="data14/ボイス/v_yuu0843.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是『陪个不是』吧。还有可以说『十分』『万分』和『十万分』，但就是没有『千分』的羞愧。再有就是，我仅仅是个姓大藏的普通人，也就无从接受您的敬畏」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是『陪个不是』吧。还有可以说『十分』『万分』和『十万分』，但就是没有『千分』的羞愧。再有就是，我仅仅是个姓大藏的普通人，也就无从接受您的敬畏」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj3533.ogg"]
@@ -2059,7 +2059,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0844.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样会有被露娜察觉到的危险，无论如何，还是请您像以前那样对待我。因为一不留神说漏了会很麻烦的，只有两个人时也请叫我朝日」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样会有被露娜察觉到的危险，无论如何，还是请您像以前那样对待我。因为一不留神说漏了会很麻烦的，只有两个人时也请叫我朝日」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj3534.ogg"]
@@ -2071,7 +2071,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0845.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「以前就是这个性格，进入公馆也有4个月了，已经习惯了。这样的生活也出乎意料，很有趣哦」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「以前就是这个性格，进入公馆也有4个月了，已经习惯了。这样的生活也出乎意料，很有趣哦」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [playse buf=0 storage="data1/ボイス/v_ufj3535.ogg"]
@@ -2083,7 +2083,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0846.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那个，小姐也请去掉吧。希望您能像以前那样对待我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那个，小姐也请去掉吧。希望您能像以前那样对待我」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj3536.ogg"]
@@ -2105,7 +2105,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_0_0_07.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0847.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj3537.ogg"]
@@ -2134,7 +2134,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_04.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0848.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没这回事。相反，我挺精神的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没这回事。相反，我挺精神的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_00"]
 [playse buf=0 storage="data1/ボイス/v_ufj3539.ogg"]
@@ -2149,7 +2149,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_0_0_00.png"]
 [playse buf=0 storage="data14/ボイス/v_yuu0849.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不，那个……真的拜托了，像以前一样就好」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不，那个……真的拜托了，像以前一样就好」
 [p]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]

@@ -298,7 +298,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x103001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性A＠美容师风】[resetfont][r]「稍微打扰一下好吗，你们在一起让我拍张照好吗」
+[font size=20 color=0xffffff]【美容师风】[resetfont][r]「稍微打扰一下好吗，你们在一起让我拍张照好吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -331,7 +331,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_6_0_00.png"]
 [playse buf=0 storage="data1/ボイス/v_x113001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性B＠售货员风】[resetfont][r]「那个，你们对俱乐部有没有兴趣？这次美容系和装饰系学校的孩子会集合在一起，开办一个类似时装展览会的活动。不来试试吗？」
+[font size=20 color=0xffffff]【售货员风】[resetfont][r]「那个，你们对俱乐部有没有兴趣？这次美容系和装饰系学校的孩子会集合在一起，开办一个类似时装展览会的活动。不来试试吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_min3423.ogg"]
 [cm]
@@ -367,7 +367,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x103002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性A＠名流风】[resetfont][r]「话说，我从来没见过你，是谁家的女仆吗？要不要来我家，如果是你的话，我掏点特别的薪水也可以哦？」
+[font size=20 color=0xffffff]【名流风】[resetfont][r]「话说，我从来没见过你，是谁家的女仆吗？要不要来我家，如果是你的话，我掏点特别的薪水也可以哦？」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa3891.ogg"]
 [cm]
@@ -376,7 +376,7 @@
 [faceimg file="朝日/ASA_F_5_0_04"]
 [playse buf=0 storage="data1/ボイス/v_x103003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性A＠名流风】[resetfont][r]「诶，真正的女仆？」
+[font size=20 color=0xffffff]【名流风】[resetfont][r]「诶，真正的女仆？」
 [p]
 [stopbgm]
 [playse buf=0 storage="data11/ボイス/v_asa3892.ogg"]
@@ -393,12 +393,12 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x103004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性A＠名流风】[resetfont][r]「你的雇主是谁？我能直接与他面谈吗？话说，放弃做佣人，试着作为年轻的社长夫人开始新的人生如何？」
+[font size=20 color=0xffffff]【名流风】[resetfont][r]「你的雇主是谁？我能直接与他面谈吗？话说，放弃做佣人，试着作为年轻的社长夫人开始新的人生如何？」
 [p]
 [playbgm storage="data1/音楽/bgm22.ogg"]
 [playse buf=0 storage="data1/ボイス/v_x113002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性A＠富二代系】[resetfont][r]「你很有水平啊，和我结婚的话，去国外生活也不是梦想哦？只要我爸爸死了，他的财产就会全部落到我的手里。首先，我们两人先去玩玩吧」啊啊。因为我是下人，所以丈夫花心我也不敢大肆宣扬，不用劳神担心我下边还有一个有权势的家族，作为情人，可以说非常合适。话说回来，如果他们老围着我这里转，对其他女仆怪不好的，所以还是不要让他们这样比较好。先不论各家主人之间交情好坏，我们女仆之间的关系还是很好的。
+[font size=20 color=0xffffff]【富二代系】[resetfont][r]「你很有水平啊，和我结婚的话，去国外生活也不是梦想哦？只要我爸爸死了，他的财产就会全部落到我的手里。首先，我们两人先去玩玩吧」啊啊。因为我是下人，所以丈夫花心我也不敢大肆宣扬，不用劳神担心我下边还有一个有权势的家族，作为情人，可以说非常合适。话说回来，如果他们老围着我这里转，对其他女仆怪不好的，所以还是不要让他们这样比较好。先不论各家主人之间交情好坏，我们女仆之间的关系还是很好的。
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa3893.ogg"]
 [cm]
@@ -431,12 +431,12 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x103005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性A＠超名流风】[resetfont][r]「哦哦……我第一次看到这样的天使，简直就像是举世闻名的人偶。你让我献出所有的财产都在所不辞」
+[font size=20 color=0xffffff]【超名流风】[resetfont][r]「哦哦……我第一次看到这样的天使，简直就像是举世闻名的人偶。你让我献出所有的财产都在所不辞」
 [p]
 [playse storage="data9/効果音/se730.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x113003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性B＠超富二代风】[resetfont][r]「一看就知道您出身于高贵的家族，能不能收下这张名片。可以的话，这次能不能和我一起去可以欣赏到最高级的夜景的酒店共进晚餐」
+[font size=20 color=0xffffff]【超富二代风】[resetfont][r]「一看就知道您出身于高贵的家族，能不能收下这张名片。可以的话，这次能不能和我一起去可以欣赏到最高级的夜景的酒店共进晚餐」
 [p]
 [stopse buf="2"]
 [playse buf=0 storage="data1/ボイス/v_x123001.ogg"]
@@ -445,7 +445,7 @@
 [p]
 [playse buf=0 storage="data1/ボイス/v_x103006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【青年男性A＠超魔王风】[resetfont][r]「我是四……」
+[font size=20 color=0xffffff]【超魔王风】[resetfont][r]「我是四……」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj3795.ogg"]
 [cm]

@@ -89,7 +89,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data1/ボイス/v_y143001.ogg"]
 [cm]
-[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「打扰一下」
+[font size=20 color=0xffffff]【女客人】[resetfont][r]「打扰一下」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa2726.ogg"]
 [cm]
@@ -104,7 +104,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data1/ボイス/v_y143002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「这间教室应该有一位樱小路同学吧」啊，太好了。怎么看都是第一次见面，姑且还是继续以礼相待。
+[font size=20 color=0xffffff]【女客人】[resetfont][r]「这间教室应该有一位樱小路同学吧」啊，太好了。怎么看都是第一次见面，姑且还是继续以礼相待。
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa2728.ogg"]
 [cm]
@@ -115,7 +115,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data1/ボイス/v_y143003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「露娜大人？你是……？」
+[font size=20 color=0xffffff]【女客人】[resetfont][r]「露娜大人？你是……？」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa2729.ogg"]
 [cm]
@@ -126,7 +126,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data1/ボイス/v_y143004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「陪同露娜大人……诶，是你吗？啊对了，现在是你了……那么你能把那孩子叫过来一下？」嗯？敬语消失了……还委婉地换成了命令的口吻？在此之上，还把露娜大人称为「那孩子」？似乎是露娜大人的熟人，莫非是樱小路家的人？不会是亲人吧……但也有可能完全相反，只是假装成熟人，其实是为了在私人场所来巴结露娜大人也说不定。无论哪种情况都有点棘手。
+[font size=20 color=0xffffff]【女客人】[resetfont][r]「陪同露娜大人……诶，是你吗？啊对了，现在是你了……那么你能把那孩子叫过来一下？」嗯？敬语消失了……还委婉地换成了命令的口吻？在此之上，还把露娜大人称为「那孩子」？似乎是露娜大人的熟人，莫非是樱小路家的人？不会是亲人吧……但也有可能完全相反，只是假装成熟人，其实是为了在私人场所来巴结露娜大人也说不定。无论哪种情况都有点棘手。
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa2730.ogg"]
 [cm]
@@ -137,7 +137,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data1/ボイス/v_y143005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【丸目＠女客人】[resetfont][r]「陪同人员不行。把那孩子叫过来」
+[font size=20 color=0xffffff]【女客人】[resetfont][r]「陪同人员不行。把那孩子叫过来」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa2731.ogg"]
 [cm]

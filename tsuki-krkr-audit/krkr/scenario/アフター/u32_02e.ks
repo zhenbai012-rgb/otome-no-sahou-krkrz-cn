@@ -49,7 +49,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33363.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「设计方面也提不起干劲吗？那可真头疼了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「设计方面也提不起干劲吗？那可真头疼了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33377.ogg"]
 [cm]
@@ -57,7 +57,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33364.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那也足够成问题了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那也足够成问题了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33378.ogg"]
 [cm]
@@ -65,7 +65,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33365.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个，跟说『今后都不要再做爱了』是同一个意思哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个，跟说『今后都不要再做爱了』是同一个意思哦？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33379.ogg"]
 [cm]
@@ -73,7 +73,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33366.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果能让尤希提起干劲的话，现在不管多少次我都会去吻你的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果能让尤希提起干劲的话，现在不管多少次我都会去吻你的」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -88,7 +88,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33367.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在、在樱公馆的走廊里我可是不会去吻你的哦？不如说，是根本做不到啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在、在樱公馆的走廊里我可是不会去吻你的哦？不如说，是根本做不到啊」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -103,7 +103,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33368.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，对啊。刚刚也说过，考虑下毕业之后的事，不就会打起精神来了吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，对啊。刚刚也说过，考虑下毕业之后的事，不就会打起精神来了吗？」
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -118,7 +118,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33369.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是今天在这里睡可是不行的哦？因为很累了，我可没有比八千代小姐起得更早的自信，被发现的话就没办法解释了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是今天在这里睡可是不行的哦？因为很累了，我可没有比八千代小姐起得更早的自信，被发现的话就没办法解释了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33386.ogg"]
 [cm]
@@ -126,7 +126,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33370.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就算把那个挑明了，也完全构不成在一个房间里一直待到早上的理由吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就算把那个挑明了，也完全构不成在一个房间里一直待到早上的理由吧」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33387.ogg"]
 [cm]
@@ -138,7 +138,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33371.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯？」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33389.ogg"]
 [cm]
@@ -146,7 +146,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33372.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我在的时候，尤希和家人们倒是也都在很正常地交谈呢。跟双亲和兄弟姐妹们的交流也很正常呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我在的时候，尤希和家人们倒是也都在很正常地交谈呢。跟双亲和兄弟姐妹们的交流也很正常呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33390.ogg"]
 [cm]
@@ -158,7 +158,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33373.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就是这样啊，我也是。在家族之中，除了妹妹里想奈，也不怎么能跟其他人说话哦」出身的特殊环境，在这种情况下总会成为问题。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就是这样啊，我也是。在家族之中，除了妹妹里想奈，也不怎么能跟其他人说话哦」出身的特殊环境，在这种情况下总会成为问题。
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33392.ogg"]
 [cm]
@@ -166,7 +166,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33374.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「还真是说到很久以后的事情了呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「还真是说到很久以后的事情了呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33393.ogg"]
 [cm]
@@ -174,7 +174,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33375.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「说起这个，要把在让梅尔家公馆居住作为前提吗？就算要去瑞士，我也觉得两个人一起找个其他地方住，感觉会更自由些呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「说起这个，要把在让梅尔家公馆居住作为前提吗？就算要去瑞士，我也觉得两个人一起找个其他地方住，感觉会更自由些呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33394.ogg"]
 [cm]
@@ -189,7 +189,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33376.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，对不起。听到你说的话，我也期待起来了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，对不起。听到你说的话，我也期待起来了」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33396.ogg"]
 [cm]
@@ -197,7 +197,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33377.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我也这么觉得，但是为了让未来变得更加光明，就不能只是去叨扰，而要带上非常棒的礼物凯旋而归呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我也这么觉得，但是为了让未来变得更加光明，就不能只是去叨扰，而要带上非常棒的礼物凯旋而归呢」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33397.ogg"]
 [cm]
@@ -205,7 +205,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33378.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。虽然其他的选择也有很多，不过现在首先是眼前的东西」拿下菲利展的最优秀奖吧。因为不用说得那么明白她也会懂，我只是微笑着点了点头。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。虽然其他的选择也有很多，不过现在首先是眼前的东西」拿下菲利展的最优秀奖吧。因为不用说得那么明白她也会懂，我只是微笑着点了点头。
 [p]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -228,11 +228,11 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33379.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯。就是为了这个，我才也做了让你参加服装竞赛的准备。我之后会把自己关在工作室里一段时间，敬请期待两周之后吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯。就是为了这个，我才也做了让你参加服装竞赛的准备。我之后会把自己关在工作室里一段时间，敬请期待两周之后吧」
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33380.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「虽然优胜应该没那么一帆风顺，但尤希的设计非常出色，我充满信心」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「虽然优胜应该没那么一帆风顺，但尤希的设计非常出色，我充满信心」
 [p]
 [playse buf=0 storage="data12/ボイス/v_ufj33402.ogg"]
 [cm]
@@ -265,7 +265,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_5_0_07.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33381.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我会把你送到浴场去哦。但是，在消耗了体力之后，再换上女装果然很麻烦呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我会把你送到浴场去哦。但是，在消耗了体力之后，再换上女装果然很麻烦呢」
 [p]
 [faceimg file="大蔵遊星/ASA_F_4_1_00"]
 [playse buf=0 storage="data12/ボイス/v_ufj33405.ogg"]

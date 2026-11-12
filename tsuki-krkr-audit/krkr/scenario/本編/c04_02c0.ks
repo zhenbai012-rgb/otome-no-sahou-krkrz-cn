@@ -1070,7 +1070,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_05.png"]
 [playse buf=0 storage="data1/ボイス/v_ufj0179.ogg"]
-[font size=20 color=0xffffff]【尤希尔＠副厂长】[resetfont][r]「尤希尔·弗洛·让梅尔的说！」
+[font size=20 color=0xffffff]【副厂长】[resetfont][r]「尤希尔·弗洛·让梅尔的说！」
 [p]
 [cm]
 看着激动得头发蓬乱的尤希尔大人，凑笑了。而其他同学则集体陷入了沉默。因为表面上只是在说尤希尔大人，所以她们装作什么都不知道也可以。但也有说话人是露娜大人的原因，没有人再去嘲笑凑的经济状况了。

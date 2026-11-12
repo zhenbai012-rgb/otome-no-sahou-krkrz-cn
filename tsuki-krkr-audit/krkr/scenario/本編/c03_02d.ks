@@ -874,12 +874,12 @@
 [faceimg file="山吹八千代/YAT_F_0_0_06"]
 [playse buf=0 storage="data1/ボイス/v_min0122.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠客人】[resetfont][r]「没事的没事的！我既不是那种大小姐，对自己的力气也很有自信的」嗯？
+[font size=20 color=0xffffff]【客人】[resetfont][r]「没事的没事的！我既不是那种大小姐，对自己的力气也很有自信的」嗯？
 [p]
 [playse storage="data5/効果音/se134.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min0123.ogg"]
 [cm]
-[font size=20 color=0xffffff]【柳之濑凑＠客人】[resetfont][r]「我很擅长搬东西的哦。你看，我家不是开运输公司的嘛」
+[font size=20 color=0xffffff]【客人】[resetfont][r]「我很擅长搬东西的哦。你看，我家不是开运输公司的嘛」
 [p]
 [playse buf=0 storage="data1/ボイス/v_yat0084.ogg"]
 [cm]

@@ -687,7 +687,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1011.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4083.ogg"]
@@ -699,7 +699,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1012.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
 [playse buf=0 storage="data1/ボイス/v_ufj4084.ogg"]
@@ -724,7 +724,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1013.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「但是，为了能够参加这次比赛，我们都努力到了现在哦？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「但是，为了能够参加这次比赛，我们都努力到了现在哦？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
 [playse buf=0 storage="data1/ボイス/v_ufj4086.ogg"]
@@ -736,7 +736,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1014.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明明说好一起一决胜负，夺取胜利，取回自信的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明明说好一起一决胜负，夺取胜利，取回自信的」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4087.ogg"]
@@ -748,7 +748,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_0_05.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1015.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明明好不容易完成了这么棒的设计」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明明好不容易完成了这么棒的设计」
 [p]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [cm]
@@ -762,7 +762,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1016.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「其实很不甘心吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「其实很不甘心吧？」
 [p]
 [faceimg file="朝日/ASA_F_5_0_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj4088.ogg"]
@@ -802,17 +802,17 @@
 [playse storage="data5/効果音/se122.ogg" buf="2"]
 [playse buf=0 storage="data11/ボイス/v_yuu1017.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果是为了尤希的话，我可以和哥哥战斗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果是为了尤希的话，我可以和哥哥战斗」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
 [playse buf=0 storage="data11/ボイス/v_yuu1018.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「再被点名的时候，我就已经做好了暴露真身的觉悟了。都被点名了，现在逃避也没有任何意义了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「再被点名的时候，我就已经做好了暴露真身的觉悟了。都被点名了，现在逃避也没有任何意义了」
 [p]
 [faceimg file="朝日/ASA_F_5_0_09"]
 [playse buf=0 storage="data11/ボイス/v_yuu1019.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我想实现尤希的喜悦，哪怕为此与哥哥战斗也毫无畏惧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我想实现尤希的喜悦，哪怕为此与哥哥战斗也毫无畏惧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
 [cm]
@@ -824,7 +824,7 @@
 [stopse buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu1020.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「夺得胜利，两个人一起前进吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「夺得胜利，两个人一起前进吧」
 [p]
 [faceimg file="朝日/ASA_F_5_0_06"]
 [cm]

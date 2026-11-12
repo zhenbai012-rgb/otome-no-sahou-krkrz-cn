@@ -40,7 +40,7 @@
 [cm]
 [endif]
 [eval exp="0"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
 [p]
 [layopt layer=6 page=fore visible=false]
 [cm]
@@ -96,7 +96,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa31184.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哇！」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哇！」
 [p]
 [camera gmode1="random" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="10" gy1="10" gz1="0"]
 [font size="30:30"]

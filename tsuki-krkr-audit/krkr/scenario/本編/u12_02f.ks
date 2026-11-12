@@ -31,7 +31,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1289.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊」
 [p]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
@@ -43,7 +43,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1290.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我说不定想到了什么」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我说不定想到了什么」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -57,7 +57,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_0_1_07.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1291.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不想从这个教室动起来的理由」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不想从这个教室动起来的理由」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -67,7 +67,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1292.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希今天实现了在这个学校的其中一个愿望」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希今天实现了在这个学校的其中一个愿望」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -81,11 +81,11 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_0_1_00.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1293.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为仍还残留着这份喜悦，所以不希望今天就这么结束……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为仍还残留着这份喜悦，所以不希望今天就这么结束……」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1294.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，说不定我仍然还沉浸在获奖这件事上。如果能一直这样的话，是否就不会结束了呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，说不定我仍然还沉浸在获奖这件事上。如果能一直这样的话，是否就不会结束了呢」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -95,7 +95,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1295.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「名为今天的日子实在太过耀眼，一定是因为这样。因为这么美妙的感动，迄今为止不曾有过」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「名为今天的日子实在太过耀眼，一定是因为这样。因为这么美妙的感动，迄今为止不曾有过」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -109,7 +109,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_0_1_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1296.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是逃避吧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是逃避吧？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -133,7 +133,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_0_1_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1297.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「和尤希一起的？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「和尤希一起的？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -161,7 +161,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_0_0_08.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1298.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是啊，这还真是令人期待啊。那个时候还会担任模特吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是啊，这还真是令人期待啊。那个时候还会担任模特吗？」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -178,7 +178,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1299.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「明白了。虽然还有点依依不舍，让我们期待着下一次，今天就先回公馆吧……啊，对了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「明白了。虽然还有点依依不舍，让我们期待着下一次，今天就先回公馆吧……啊，对了」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -192,7 +192,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_0_1_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1300.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「既然这么难得，为获奖画上一个圆满的句号，我想在这里立下一个誓约。我约定从今以后也会支持尤希」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「既然这么难得，为获奖画上一个圆满的句号，我想在这里立下一个誓约。我约定从今以后也会支持尤希」
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -206,7 +206,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data5/立ち絵/ユルシュール/ufj_m_0_0_01.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu1301.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「就选讲台作为祭坛」教室的前方。我和尤希一起向那走去，我们隔着假定的祭坛互相面对对方。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「就选讲台作为祭坛」教室的前方。我和尤希一起向那走去，我们隔着假定的祭坛互相面对对方。
 [p]
 [cm]
 [cm]
@@ -216,7 +216,7 @@
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [playse buf=0 storage="data11/ボイス/v_yuu1302.ogg"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样如何？不觉得挺有气氛的吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样如何？不觉得挺有气氛的吗？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4336.ogg"]
 [cm]
@@ -224,7 +224,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1303.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我大藏游星，不管尤希尔·弗洛·让梅尔赌气的时候，还是逞强的时候」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我大藏游星，不管尤希尔·弗洛·让梅尔赌气的时候，还是逞强的时候」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4337.ogg"]
 [cm]
@@ -232,7 +232,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1304.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不管是哭泣的时候，还是撒娇的时候」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不管是哭泣的时候，还是撒娇的时候」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4338.ogg"]
 [cm]
@@ -240,7 +240,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1305.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不管是不安的时候，还是不明原由得一蹶不振、不知如何是好的时候」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不管是不安的时候，还是不明原由得一蹶不振、不知如何是好的时候」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4339.ogg"]
 [cm]
@@ -248,15 +248,15 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1306.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不管是积极向前的时候，还是坦荡迈步的时候」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不管是积极向前的时候，还是坦荡迈步的时候」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1307.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不管是向着梦想前进的时候，还是努力不被大家认可的时候」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不管是向着梦想前进的时候，还是努力不被大家认可的时候」
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1308.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「还是比任何人都耀眼的时候，我起誓，我会一直陪伴在她身边支持她」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「还是比任何人都耀眼的时候，我起誓，我会一直陪伴在她身边支持她」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4340.ogg"]
 [cm]
@@ -268,7 +268,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1309.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我最喜欢尤希了呢」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我最喜欢尤希了呢」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4342.ogg"]
 [cm]
@@ -276,7 +276,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1310.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，嗯」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4343.ogg"]
 [cm]
@@ -284,7 +284,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1311.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「对不起，请原谅我」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「对不起，请原谅我」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4344.ogg"]
 [cm]
@@ -292,7 +292,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1312.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样一来，总觉得是为我们的菲利展画上句号了」这样的话，就能心情愉悦地回樱公馆了。但是刚准备从讲台下来时，尤希抓住了我的袖子。
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样一来，总觉得是为我们的菲利展画上句号了」这样的话，就能心情愉悦地回樱公馆了。但是刚准备从讲台下来时，尤希抓住了我的袖子。
 [p]
 [fx kind="effect" motion="墶徴寕"]
 [playse buf=0 storage="data1/ボイス/v_ufj4345.ogg"]
@@ -301,7 +301,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1313.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「什么事？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「什么事？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4346.ogg"]
 [cm]
@@ -309,7 +309,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1314.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这个非常抱歉……我没准备」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这个非常抱歉……我没准备」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4347.ogg"]
 [cm]
@@ -321,7 +321,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1315.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这么说，是尤希中意的方法？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这么说，是尤希中意的方法？」
 [p]
 [playse buf=0 storage="data1/ボイス/v_ufj4349.ogg"]
 [cm]
@@ -333,7 +333,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu1316.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [cm]
 [layopt layer=base page=fore visible=true]

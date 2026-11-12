@@ -26,20 +26,20 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg19a.png"]
 [playse buf=0 storage="data1/ボイス/v_x093001.ogg"]
-[font size=20 color=0xffffff]【二十多岁的男性＠帅哥】[resetfont][r]「哈哈，江里口小姐也去东京游戏展了？给我说一声的话，我就为你准备可以静静欣赏的员工席了。啊，VIP席？什么啊，怎么不邀请我呢」
+[font size=20 color=0xffffff]【帅哥】[resetfont][r]「哈哈，江里口小姐也去东京游戏展了？给我说一声的话，我就为你准备可以静静欣赏的员工席了。啊，VIP席？什么啊，怎么不邀请我呢」
 [p]
 [playbgm storage="data1/音楽/bgm50.ogg"]
 [playse buf=0 storage="data1/ボイス/v_x093002.ogg"]
 [cm]
-[font size=20 color=0xffffff]【二十多岁的男性＠帅哥】[resetfont][r]「成松小姐，好久不见了呢。虽然复读了两年，但经过父亲的介绍，我明年也是医大的学生了哦。你要是遇到麻烦了就来我们医院……嗯？九州太远了？别那样说嘛，寂寞了就来玩哦」
+[font size=20 color=0xffffff]【帅哥】[resetfont][r]「成松小姐，好久不见了呢。虽然复读了两年，但经过父亲的介绍，我明年也是医大的学生了哦。你要是遇到麻烦了就来我们医院……嗯？九州太远了？别那样说嘛，寂寞了就来玩哦」
 [p]
 [playse buf=0 storage="data1/ボイス/v_x093003.ogg"]
 [cm]
-[font size=20 color=0xffffff]【二十多岁的男性＠帅哥】[resetfont][r]「哇，这个班全都是高水平啊。服装专业学生中应该有很多对外表很执着的可爱妹子，看来我这个想法似乎没错。而且全员都是著名企业的子女。太棒了，这个班。呜哇——！」
+[font size=20 color=0xffffff]【帅哥】[resetfont][r]「哇，这个班全都是高水平啊。服装专业学生中应该有很多对外表很执着的可爱妹子，看来我这个想法似乎没错。而且全员都是著名企业的子女。太棒了，这个班。呜哇——！」
 [p]
 [playse buf=0 storage="data1/ボイス/v_x093004.ogg"]
 [cm]
-[font size=20 color=0xffffff]【二十多岁的男性＠帅哥】[resetfont][r]「啊，那边又有一只异常可爱的小猫咪。那位同学，我可以点餐了吗？」
+[font size=20 color=0xffffff]【帅哥】[resetfont][r]「啊，那边又有一只异常可爱的小猫咪。那位同学，我可以点餐了吗？」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa2746.ogg"]
 [cm]
@@ -48,7 +48,7 @@
 [layopt layer=7 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_x093005.ogg"]
 [cm]
-[font size=20 color=0xffffff]【二十多岁的男性＠帅哥】[resetfont][r]「咖啡和……若可以的话，我想点你的一天」
+[font size=20 color=0xffffff]【帅哥】[resetfont][r]「咖啡和……若可以的话，我想点你的一天」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa2747.ogg"]
 [cm]
@@ -59,7 +59,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data1/ボイス/v_x093006.ogg"]
 [cm]
-[font size=20 color=0xffffff]【二十多岁的男性＠帅哥】[resetfont][r]「哈？」
+[font size=20 color=0xffffff]【帅哥】[resetfont][r]「哈？」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa2748.ogg"]
 [cm]
@@ -70,7 +70,7 @@
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
 [playse buf=0 storage="data1/ボイス/v_x093007.ogg"]
 [cm]
-[font size=20 color=0xffffff]【二十多岁的男性＠帅哥】[resetfont][r]「是吗……啊，不用了。无论再怎么可爱，听不懂日语的人还是稍微有点……」原来如此。被搭讪的场合，还真有人敢这么开门见山啊。只是，就算没这回事，我还是受到了很大的打击……呼。看来我因为最近被露娜大人相当信赖，结果有点自大了。
+[font size=20 color=0xffffff]【帅哥】[resetfont][r]「是吗……啊，不用了。无论再怎么可爱，听不懂日语的人还是稍微有点……」原来如此。被搭讪的场合，还真有人敢这么开门见山啊。只是，就算没这回事，我还是受到了很大的打击……呼。看来我因为最近被露娜大人相当信赖，结果有点自大了。
 [p]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]

@@ -478,7 +478,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_02.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0850.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，嗯……这样可以吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，嗯……这样可以吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_00"]
 [playse storage="data5/効果音/se215.ogg" buf="1"]
@@ -494,7 +494,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_03.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0851.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj3923.ogg"]
@@ -514,7 +514,7 @@
 [playse storage="data5/効果音/se_ぴこぴこハンマー.ogg" buf="1" loop="5"]
 [playse buf=0 storage="data11/ボイス/v_yuu0852.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？诶诶？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？诶诶？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_15"]
 [cm]
@@ -522,7 +522,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0853.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希？你因为刚才我和萨莎小姐的对话而生气了？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希？你因为刚才我和萨莎小姐的对话而生气了？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
 [playse buf=0 storage="data1/ボイス/v_ufj3925.ogg"]
@@ -534,7 +534,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_1_15.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0854.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，打扰到你真是抱歉。虽然没什么事，但是我想知道现在尤希在做些什么」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，打扰到你真是抱歉。虽然没什么事，但是我想知道现在尤希在做些什么」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
 [playse buf=0 storage="data1/ボイス/v_ufj3926.ogg"]
@@ -560,7 +560,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_1_16.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0855.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「果然打扰到你了吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「果然打扰到你了吗？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
 [playse buf=0 storage="data1/ボイス/v_ufj3929.ogg"]
@@ -579,7 +579,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_1_16.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0856.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_00"]
 [cm]
@@ -613,7 +613,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_12.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0857.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「萨莎小姐应该不会答应的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「萨莎小姐应该不会答应的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
 [playse buf=0 storage="data1/ボイス/v_ufj3934.ogg"]
@@ -649,7 +649,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_1_10.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0858.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希真的是女孩子啊，感觉就像是幻想中的公主大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希真的是女孩子啊，感觉就像是幻想中的公主大人」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_06"]
 [playse buf=0 storage="data1/ボイス/v_ufj3938.ogg"]
@@ -661,7 +661,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_m_5_0_14.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0859.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「开始什么？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「开始什么？」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_01"]
 [playse buf=0 storage="data1/ボイス/v_ufj3939.ogg"]
@@ -683,7 +683,7 @@
 [p]
 [playse buf=0 storage="data11/ボイス/v_yuu0860.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「尤希，蜷在那的话是没办法接吻的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「尤希，蜷在那的话是没办法接吻的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_04"]
 [playse buf=0 storage="data1/ボイス/v_ufj3941.ogg"]
@@ -708,7 +708,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_5_1_13.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0861.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_06"]
 [playse buf=0 storage="data1/ボイス/v_ufj3943.ogg"]
@@ -720,7 +720,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_5_1_12.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0862.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「好的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「好的」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_06"]
 [playse buf=0 storage="data1/ボイス/v_ufj3944.ogg"]
@@ -732,7 +732,7 @@
 [image layer=5 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_5_1_10.png"]
 [playse buf=0 storage="data11/ボイス/v_yuu0863.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯」
 [p]
 [faceimg file="大蔵遊星/ASA_F_5_1_03"]
 [cm]

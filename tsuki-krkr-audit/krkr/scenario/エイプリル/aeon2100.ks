@@ -40,7 +40,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0132.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「哥哥大人，非常抱歉在就寝前打扰您。能否请您空出一点时间跟我说说话呢」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「哥哥大人，非常抱歉在就寝前打扰您。能否请您空出一点时间跟我说说话呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -55,7 +55,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0133.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「哥哥大人也是……吗？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「哥哥大人也是……吗？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -69,7 +69,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0134.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「是。因为今天的哥哥大人，一直在说一些让我很在意的话……所以我有些担心，要是像这样睡到第二天的话，哥哥大人会不会消失掉」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「是。因为今天的哥哥大人，一直在说一些让我很在意的话……所以我有些担心，要是像这样睡到第二天的话，哥哥大人会不会消失掉」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -90,21 +90,21 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0135.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「虽然对我来说很难理解，但您想要说的，是您要回到有男性的我存在的世界去吧」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「虽然对我来说很难理解，但您想要说的，是您要回到有男性的我存在的世界去吧」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_4_1_01.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0136.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「我一点不觉得哥哥大人是在胡说。但是有一点我很在意，从今早您的言行来看，男性的我，似乎没有得到哥哥大人的爱宠呢」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「我一点不觉得哥哥大人是在胡说。但是有一点我很在意，从今早您的言行来看，男性的我，似乎没有得到哥哥大人的爱宠呢」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_4_1_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0137.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「可以的话，不管我变成了什么样子，都想要被哥哥大人所爱」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「可以的话，不管我变成了什么样子，都想要被哥哥大人所爱」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -118,7 +118,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0138.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「为什么呢？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「为什么呢？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -132,7 +132,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0139.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「虽然具体要看能得到的东西是什么……但我想我应该会选自己更想要的东西」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「虽然具体要看能得到的东西是什么……但我想我应该会选自己更想要的东西」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -146,7 +146,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0140.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「诶」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「诶」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -174,7 +174,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0141.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「……只要您一句话，我就会做好把一切都献给哥哥大人的觉悟」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「……只要您一句话，我就会做好把一切都献给哥哥大人的觉悟」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -188,7 +188,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0142.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「哈？」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「哈？」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -202,14 +202,14 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0143.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「哥哥大人……」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「哥哥大人……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_4_1_34.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0144.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「那、那样的话，那个，今晚就和我……」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「那、那样的话，那个，今晚就和我……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -229,14 +229,14 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「…………」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_4_1_04.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0145.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「我明白了，不能让哥哥大人继续困扰下去了。我——」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「我明白了，不能让哥哥大人继续困扰下去了。我——」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -264,7 +264,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0146.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「在」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「在」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -285,7 +285,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [playse buf=0 storage="data11/ボイス/v_asa0147.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「我……」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「我……」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -293,7 +293,7 @@
 [stopbgm]
 [playse buf=0 storage="data11/ボイス/v_asa0148.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「我想要的，是被哥哥大人所爱」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「我想要的，是被哥哥大人所爱」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -301,14 +301,14 @@
 [playbgm storage="data1/音楽/bgm42.ogg"]
 [playse buf=0 storage="data11/ボイス/v_asa0149.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「但是，我认为哥哥大人有自己的梦想要去实现」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「但是，我认为哥哥大人有自己的梦想要去实现」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_4_1_00.png"]
 [playse buf=0 storage="data12/ボイス/ap_v_asa0149a.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「在我对世界合上双眼之时，愿我的梦想不会实现」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「在我对世界合上双眼之时，愿我的梦想不会实现」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -341,11 +341,11 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「…………」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa0150.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「啊，话说回来有一件事想要确认……如果连妹妹都能抱的话，对哥哥大人来说里想奈也可以吗」
+[font size=20 color=0xffffff]【大藏朝日】[resetfont][r]「啊，话说回来有一件事想要确认……如果连妹妹都能抱的话，对哥哥大人来说里想奈也可以吗」
 [p]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]

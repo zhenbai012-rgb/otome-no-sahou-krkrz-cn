@@ -719,7 +719,7 @@
 [playse storage="data5/効果音/se310.ogg" buf="1"]
 [playse buf=0 storage="data13/ボイス/v_asa33143.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「在、在那之前，哥哥大人，有件事要拜托您。请您不要在学校内，说出我的性别……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「在、在那之前，哥哥大人，有件事要拜托您。请您不要在学校内，说出我的性别……」
 [p]
 [faceimg file="朝日/ASA_F_1_0_12"]
 [playse buf=0 storage="data12/ボイス/v_aeo33023.ogg"]
@@ -730,17 +730,17 @@
 [layopt layer=10 page=fore visible=true]
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_06.png"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「…………」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
 [p]
 [faceimg file="朝日/ASA_F_1_0_13"]
 [playse buf=0 storage="data13/ボイス/v_asa33144.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不顾身负大藏之名，做出这些有辱家名的行为实在抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不顾身负大藏之名，做出这些有辱家名的行为实在抱歉」
 [p]
 [faceimg file="朝日/ASA_F_1_0_04"]
 [playse buf=0 storage="data13/ボイス/v_asa33145.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果说来话长的话，能到校长室去说吗。这样的话，我至少就能把这个假发取下来」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果说来话长的话，能到校长室去说吗。这样的话，我至少就能把这个假发取下来」
 [p]
 [faceimg file="朝日/ASA_F_1_0_03"]
 [playse buf=0 storage="data12/ボイス/v_aeo33024.ogg"]
@@ -752,7 +752,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_02.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33146.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「万分抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「万分抱歉」
 [p]
 [faceimg file="朝日/ASA_F_1_0_12"]
 [cm]
@@ -767,7 +767,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33147.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是……我非常信任她，但毕竟是特殊情况，不能轻率地向她挑明。我正在寻找合适的时机」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是……我非常信任她，但毕竟是特殊情况，不能轻率地向她挑明。我正在寻找合适的时机」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
 [playse buf=0 storage="data12/ボイス/v_aeo33026.ogg"]
@@ -782,7 +782,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33148.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人能够给予她那么高的评价，我非常感激」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人能够给予她那么高的评价，我非常感激」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
 [playse buf=0 storage="data12/ボイス/v_aeo33027.ogg"]
@@ -801,7 +801,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33149.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哥哥大人感到恐惧？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥大人感到恐惧？」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
 [playse buf=0 storage="data12/ボイス/v_aeo33029.ogg"]
@@ -820,7 +820,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_03.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33150.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「才、才不会有那样的事情！不管是她会有那样的野心也好……还是我这个不肖的弟弟会抛弃敬爱的哥哥大人，做出那样狂妄的行为也好，都是让人无法想象的」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「才、才不会有那样的事情！不管是她会有那样的野心也好……还是我这个不肖的弟弟会抛弃敬爱的哥哥大人，做出那样狂妄的行为也好，都是让人无法想象的」
 [p]
 [faceimg file="朝日/ASA_F_1_0_15"]
 [playse buf=0 storage="data12/ボイス/v_aeo33031.ogg"]
@@ -856,7 +856,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33151.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……是的。让梅尔家的诸位，都非常热情地欢迎了我。万分感谢您向让梅尔家为我美言，衣远哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……是的。让梅尔家的诸位，都非常热情地欢迎了我。万分感谢您向让梅尔家为我美言，衣远哥哥大人」
 [p]
 [faceimg file="朝日/ASA_F_1_0_07"]
 [playse buf=0 storage="data12/ボイス/v_aeo33035.ogg"]
@@ -875,7 +875,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33152.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶诶！？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶诶！？」
 [p]
 [faceimg file="朝日/ASA_F_1_0_15"]
 [playse storage="data5/効果音/se134.ogg" buf="1"]
@@ -929,7 +929,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33153.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我明白了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我明白了」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
 [playse buf=0 storage="data12/ボイス/v_aeo33039.ogg"]
@@ -941,7 +941,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33154.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「能够为曾经背弃过您的弟弟，准备好如此华丽的道路，非常感谢您，温柔的衣远哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「能够为曾经背弃过您的弟弟，准备好如此华丽的道路，非常感谢您，温柔的衣远哥哥大人」
 [p]
 [faceimg file="朝日/ASA_F_1_0_06"]
 [layopt layer=10 page=fore visible=true]
@@ -949,7 +949,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33155.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我，会笑着入赘过去的。能够跟最喜欢的人在一起，使我感觉非常幸福」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我，会笑着入赘过去的。能够跟最喜欢的人在一起，使我感觉非常幸福」
 [p]
 [faceimg file="朝日/ASA_F_1_0_07"]
 [cm]
@@ -988,7 +988,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33156.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊……说起来，您说过我这样很恶心呢。非常抱歉」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊……说起来，您说过我这样很恶心呢。非常抱歉」
 [p]
 [faceimg file="朝日/ASA_F_1_0_04"]
 [playse buf=0 storage="data12/ボイス/v_aeo33044.ogg"]
@@ -1000,7 +1000,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33157.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶……？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶……？」
 [p]
 [faceimg file="朝日/ASA_F_1_0_16"]
 [cm]
@@ -1043,7 +1043,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33158.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是的。那天穿着蓝色礼服的我的恋人，比谁都要耀眼」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是的。那天穿着蓝色礼服的我的恋人，比谁都要耀眼」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
 [cm]
@@ -1058,7 +1058,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33159.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不是的，哥哥大人。就算是你提前准备好的，沿着这条道路走下去也是我自己的意志。就算这场演出是因为你的需要而准备好的，我也利用了这个舞台让自己获得了幸福」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不是的，哥哥大人。就算是你提前准备好的，沿着这条道路走下去也是我自己的意志。就算这场演出是因为你的需要而准备好的，我也利用了这个舞台让自己获得了幸福」
 [p]
 [faceimg file="朝日/ASA_F_1_0_00"]
 [playse buf=0 storage="data12/ボイス/v_aeo33050a.ogg"]
@@ -1077,7 +1077,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33161.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是，总有一天，让我带着我所爱的人们，和您一边观赏着青山的夜樱一边推杯换盏吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是，总有一天，让我带着我所爱的人们，和您一边观赏着青山的夜樱一边推杯换盏吧」
 [p]
 [faceimg file="朝日/ASA_F_1_0_07"]
 [playse buf=0 storage="data12/ボイス/v_aeo33052.ogg"]
@@ -1092,7 +1092,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33162.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「只是……最近听里想奈说，哥哥大人正在为保持家族的和睦殚精竭虑」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「只是……最近听里想奈说，哥哥大人正在为保持家族的和睦殚精竭虑」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
 [playse buf=0 storage="data12/ボイス/v_aeo33053.ogg"]
@@ -1104,7 +1104,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33163.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「如果有什么我能帮上哥哥大人的事的话，请让我也出一份力」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「如果有什么我能帮上哥哥大人的事的话，请让我也出一份力」
 [p]
 [faceimg file="朝日/ASA_F_1_0_09"]
 [playse buf=0 storage="data12/ボイス/v_aeo33054.ogg"]
@@ -1116,7 +1116,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33164.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「把我从博纳捡回来的恩情，我这辈子都不会忘记的。哪怕是你曾想要把我打进地狱」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「把我从博纳捡回来的恩情，我这辈子都不会忘记的。哪怕是你曾想要把我打进地狱」
 [p]
 [faceimg file="朝日/ASA_F_1_0_09"]
 [playse buf=0 storage="data12/ボイス/v_aeo33055.ogg"]
@@ -1138,7 +1138,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33165.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「那么反过来，能允许我继续依靠您吗。要像哥哥大人说的那样，只关心着恋人活下去的话，我会很在意跟我血脉相连的妹妹的成长」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么反过来，能允许我继续依靠您吗。要像哥哥大人说的那样，只关心着恋人活下去的话，我会很在意跟我血脉相连的妹妹的成长」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
 [playse buf=0 storage="data12/ボイス/v_aeo33057.ogg"]
@@ -1167,7 +1167,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33166.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我不会去妨碍哥哥大人的想法的。只要妹妹能够平安生活，我就不会做出多余的举动。所以，请将她的未来引导向充满阳光的方向吧」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我不会去妨碍哥哥大人的想法的。只要妹妹能够平安生活，我就不会做出多余的举动。所以，请将她的未来引导向充满阳光的方向吧」
 [p]
 [faceimg file="朝日/ASA_F_1_0_03"]
 [playse buf=0 storage="data12/ボイス/v_aeo33060.ogg"]
@@ -1203,7 +1203,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33167.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不愧是哥哥大人，您已经听说了吗。我们正在为没有做出成绩的事烦恼着」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不愧是哥哥大人，您已经听说了吗。我们正在为没有做出成绩的事烦恼着」
 [p]
 [faceimg file="朝日/ASA_F_1_0_13"]
 [playse buf=0 storage="data12/ボイス/v_aeo33064.ogg"]
@@ -1229,7 +1229,7 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33168.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「没想到能从您这里获得这样重要的建议」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「没想到能从您这里获得这样重要的建议」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
 [playse buf=0 storage="data12/ボイス/v_aeo33067.ogg"]
@@ -1252,7 +1252,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33169.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「我发誓绝对不会做那样的事」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我发誓绝对不会做那样的事」
 [p]
 [faceimg file="朝日/ASA_F_1_0_09"]
 [playse buf=0 storage="data12/ボイス/v_aeo33069.ogg"]
@@ -1264,7 +1264,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33170.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「文化祭您不在吗？」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「文化祭您不在吗？」
 [p]
 [faceimg file="朝日/ASA_F_1_0_01"]
 [playse buf=0 storage="data12/ボイス/v_aeo33070.ogg"]
@@ -1276,7 +1276,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33171.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「这样的话，有一件事我想要向您请教。我想和我的恋人一起去给母亲扫墓，您能够告诉我母亲长眠在什么地方吗」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「这样的话，有一件事我想要向您请教。我想和我的恋人一起去给母亲扫墓，您能够告诉我母亲长眠在什么地方吗」
 [p]
 [faceimg file="朝日/ASA_F_1_0_03"]
 [playse buf=0 storage="data12/ボイス/v_aeo33071.ogg"]
@@ -1288,7 +1288,7 @@
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_01.png"]
 [playse buf=0 storage="data13/ボイス/v_asa33172.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「是。非常感谢您，温柔的衣远哥哥大人」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「是。非常感谢您，温柔的衣远哥哥大人」
 [p]
 [faceimg file="朝日/ASA_F_1_0_07"]
 [playse buf=0 storage="data12/ボイス/v_aeo33072.ogg"]
@@ -1379,12 +1379,12 @@
 [p]
 [playse buf=0 storage="data13/ボイス/v_asa33173.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「不、那个，迟到了想要进礼堂的时候，正好跟装作肚子痛准备出来找我的她在走廊上遇到了」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不、那个，迟到了想要进礼堂的时候，正好跟装作肚子痛准备出来找我的她在走廊上遇到了」
 [p]
 [faceimg file="朝日/ASA_F_1_0_05"]
 [playse buf=0 storage="data13/ボイス/v_asa33174.ogg"]
 [cm]
-[font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「因为正好没有其他人在就对她说了婚约的事，然后，那个，如你所见她就欣喜若狂了……因为她说想要在哥哥大人离开日本之前，无论如何要跟您见上一面，所以……」
+[font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为正好没有其他人在就对她说了婚约的事，然后，那个，如你所见她就欣喜若狂了……因为她说想要在哥哥大人离开日本之前，无论如何要跟您见上一面，所以……」
 [p]
 [faceimg file="朝日/ASA_F_1_0_02"]
 [playse buf=0 storage="data12/ボイス/v_ufj33177.ogg"]
