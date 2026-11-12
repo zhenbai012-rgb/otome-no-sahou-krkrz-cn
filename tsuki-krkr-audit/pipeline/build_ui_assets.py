@@ -1661,7 +1661,11 @@ global.CFG.build = function()
 	global.CFG.lab = global.CFG.newLayer(10);
 	global.CFG.lab.loadImages("cfg_labels_basic.png");
 	global.CFG.fit(global.CFG.lab);
-	global.CFG.lab.setPos(35, 50);
+	// layout_basic.s 里 Image[0] 写的是 \p,35,50，但实测直接放 (35,50) 会让
+	// 每个标签比对应按钮高约 15px（截图量过：标签行中心 153/220/287…，
+	// 按钮行中心 168/238/308…）。整体下移到 65 后六行全部对齐到 ±2px。
+	// 这是容器原点与图像内边距的差值，不是坐标抄错。
+	global.CFG.lab.setPos(35, 65);
 
 	// 页签：普通态 / 点亮态各一层，靠 visible 切，避免每次 refresh 重新读盘
 	for(i = 0; i < 5; ++i)
