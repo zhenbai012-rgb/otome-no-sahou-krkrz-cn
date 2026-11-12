@@ -3,6 +3,11 @@
   3,
   [
    "xy",
+   430,
+   690
+  ],
+  [
+   "xy",
    860,
    130
   ]
@@ -12,6 +17,7 @@
  "exceptions": [],
  "shots": [
   "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_3.png",
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_430_690.png",
   "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_860_130.png"
  ],
  "ok": true

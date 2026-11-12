@@ -673,6 +673,8 @@ def build_saveload_assets():
     cap = load_abmp(SLSRC / "cation.b")
     put(cap[0], "sl_cap_save.png")
     put(cap[1], "sl_cap_load.png")
+    # 第 3 帧是删除模式的提示条「▽削除するデータを選んでください」（405x30）
+    put(cap[2], "sl_cap_del.png")
     return made
 
 
@@ -733,6 +735,7 @@ global.SL.LINE_H      = 25;     // 槽位四行间距：美术里 Title 顶 17 /
 
 global.SL.isOpen  = false;
 global.SL.confirm = true;          // 原版 #LoadDialogMessage 默认开
+global.SL.delMode = false;         // データ削除 的选中模式
 global.SL.mode    = "save";
 global.SL.page    = 0;
 global.SL.built   = false;
@@ -1034,7 +1037,8 @@ global.SL.refresh = function()
 
 	var i, n, d, nm, s, tx, rt;
 
-	global.SL.cap.loadImages("sl_cap_" + global.SL.mode + ".png");
+	global.SL.cap.loadImages(global.SL.delMode ? "sl_cap_del.png"
+	                        : ("sl_cap_" + global.SL.mode + ".png"));
 	global.SL.fit(global.SL.cap);
 	global.SL.back.loadImages("sl_" + global.SL.mode + "_back.png");
 	global.SL.fit(global.SL.back);
@@ -1164,7 +1168,18 @@ global.SL.onButton = function(act, arg)
 	global.SL.dbg("onButton " + act + " arg=" + arg);
 	global.SL.se("sys_onclick.wav");
 
-	if(act == "cancel") { global.SL.close(); return; }
+	if(act == "cancel")
+	{
+		// 删除模式下 Cancel 先退出模式，再点一次才关画面
+		if(global.SL.delMode)
+		{
+			global.SL.delMode = false;
+			global.SL.refresh();
+			return;
+		}
+		global.SL.close();
+		return;
+	}
 
 	if(act == "dialog")
 	{
@@ -1174,10 +1189,20 @@ global.SL.onButton = function(act, arg)
 		return;
 	}
 
-	// Copy / Delete 是原版底部的另外两个键：视觉与位置已按 layout_save.s 还原，
-	// 动作还差一层（要抄 main_save.s 的选中模式 + 二次确认），先如实占位。
+	// データ削除：进选中模式，标题条换成原版的
+	// 「▽削除するデータを選んでください」（cation.b 第 3 帧）
+	if(act == "delete")
+	{
+		global.SL.delMode = !global.SL.delMode;
+		global.SL.refresh();
+		global.SL.toast(global.SL.delMode ? "选一个存档删除（Cancel 退出）"
+		                                 : "已退出删除模式");
+		return;
+	}
+
+	// データコピー 还差文件复制（需要 Storages 级别的 copy，TJS 侧没有公开接口），
+	// 先如实占位。
 	if(act == "copy")   { global.SL.toast("データコピー：尚未接通"); return; }
-	if(act == "delete") { global.SL.toast("データ削除：尚未接通"); return; }
 
 	if(act == "change")
 	{
@@ -1201,6 +1226,25 @@ global.SL.onButton = function(act, arg)
 		var n = global.SL.page * global.SL.PER_PAGE + arg;
 		var has = false;
 		try { has = (global.kag.bookMarkDates[n] != ""); } catch(e) { }
+
+		// 删除模式：清掉这个槽位的书签元数据，缩略图位回到 LOGO。
+		// 注意 data<N>.kdt 文件本身还留在磁盘上（TJS 没有删文件的公开接口），
+		// 但 KAG 判断「有没有存档」看的就是 bookMarkDates，所以界面和读档
+		// 都会当它不存在。这一点写进文档，别当成 bug。
+		if(global.SL.delMode)
+		{
+			if(!has) { global.SL.toast("这个位置没有存档"); return; }
+			try
+			{
+				global.kag.bookMarkNames[n] = "";
+				global.kag.bookMarkDates[n] = "";
+				global.kag.saveSystemVariables();
+				global.SL.refresh();
+				global.SL.toast("已删除 " + (n + 1) + " 号存档");
+			}
+			catch(e) { global.SL.toast("删除失败"); global.SL.dbg("delete: " + e.message); }
+			return;
+		}
 
 		if(global.SL.mode == "save")
 		{
@@ -1313,6 +1357,7 @@ global.SL.open = function(mode)
 
 	global.SL.mode = mode;
 	global.SL.page = 0;
+	global.SL.delMode = false;
 
 	// 抖动着开存档画面会连画面一起抖，先停
 	try { if(global.kag.quaking) global.kag.stopQuake(); } catch(e) { }

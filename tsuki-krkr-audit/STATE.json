@@ -148,8 +148,9 @@
   "thumb_path_note": "缩略图落在 data/savedata/sl0.bmp（saveLayerImage 相对 data 路径解析），refresh 用同一相对路径读取，自洽；data0.kdt 在 run/savedata/，两处不同目录",
   "self_drawn": "无。自绘的 Cancel 已删除，改回原版底座「戻る」",
   "todos": [
-   "Copy / Delete 的动作未接（视觉与坐标已按原版还原）",
-   "槽位第 4 行「台词预览」留空：KAG3 无取当前消息文本的公开接口",
+   "Copy 的动作未接：TJS 侧没有 copy/remove 文件的公开接口",
+   "Delete 已实现（清 bookMarkDates + saveSystemVariables，kdt 文件残留）",
+   "槽位第 4 行「台词预览」只在窗口模式有内容（全屏模式没有 [p page=]）",
    "旧存档（本次改动前存的）没有路线段，前两行为空，属预期"
   ],
   "one_to_one": "2026-11-12 18:50 按 layout_save.s 逐项校正：空位放游戏 LOGO 不写字、槽位 4 行（路线/场景/日期/预览，无 No.N）、日期 2026.11/12 18:32、F1..F5 提示、底部 5 键、Cancel 用原版底座「戻る」、标题 (0,20)、槽位悬停切第 2 帧",
