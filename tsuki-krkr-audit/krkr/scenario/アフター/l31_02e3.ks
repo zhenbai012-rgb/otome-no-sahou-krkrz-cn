@@ -6,6 +6,7 @@
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
 [scenetitle arg="\"等一下等一下\"|\"1月上旬\""]
+[eval exp='global.SceneName = "等一下等一下"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -51,11 +52,11 @@
 [endif]
 [eval exp="0"]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
-[p]
+[p page="【大藏游星】「…………」"]
 [layopt layer=6 page=fore visible=false]
 [cm]
 真的吗？因为是那个状况哦？如果选择了主从关系什么的……像露娜这种人就会胡作非为哦？我的记忆真的是对的吗？采取了那种接近自杀行为的选择吗？再、再一次好好回忆吧。那天我选择的是——
-[p]
+[p page="真的吗？因为是那个状况哦？如"]
 
 *SecneBack
 [msgshow]

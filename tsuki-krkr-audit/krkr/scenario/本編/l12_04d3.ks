@@ -3,6 +3,7 @@
 *MAIN
 [savepoint arg="0"]
 [scenetitle arg="\"罪恶史（法国作家维克多·雨果同名作品）\"|\"12月下旬\""]
+[eval exp='global.SceneName = "罪恶史（法国作家维克多·雨果同名作品）"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -47,20 +48,20 @@
 [endif]
 [eval exp="0"]
 ……嘛，不过，露娜也没有以前那么顽皮了，我应该不会变得那么悲惨吧。
-[p]
+[p page="……嘛，不过，露娜也没有以前"]
 [facehide]
 [cm]
 是啊，她现在如此温柔，也许最多只是会被她揶揄而已。
-[p]
+[p page="是啊，她现在如此温柔，也许最"]
 [playse buf=0 storage="data14/ボイス/v_yuu0818.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那么果然还是主从……」
-[p]
+[p page="【大藏游星】「那么果然还是主"]
 [layopt layer=7 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_lun4787.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「对了，现在给我把电脑启动起来，我有一些图片想要参考」
-[p]
+[p page="【樱小路露娜】「对了，现在给"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun11a.png"]
@@ -68,24 +69,24 @@
 [playse storage="data5/効果音/se809.ogg" buf="1"]
 [cm]
 我预感那一定是不好的图片！
-[p]
+[p page="我预感那一定是不好的图片！"]
 [font size="32:32"]
 [playse buf=0 storage="data14/ボイス/v_yuu0819.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶，什么图片？我可以看吗？」
-[p]
+[p page="【大藏游星】「诶，什么图片？"]
 [font size="24:24"]
 [playse buf=0 storage="data1/ボイス/v_lun4788.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你在说什么呢，好孩子当然不能看了。在选择了主从关系的情况下，你只要默默地服从我说的话就好」
-[p]
+[p page="【樱小路露娜】「你在说什么呢"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun11c.png"]
 [stopse buf="1"]
 [cm]
 非、非常下流的微笑。这个似乎应该再重新考虑一遍比较好，怎么办……
-[p]
+[p page="非、非常下流的微笑。这个似乎"]
 
 *SecneBack
 [msgshow]

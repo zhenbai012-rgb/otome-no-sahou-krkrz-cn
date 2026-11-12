@@ -6,6 +6,7 @@
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
 [scenetitle arg="\"果然带着呢\"|\"1月上旬\""]
+[eval exp='global.SceneName = "果然带着呢"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -40,17 +41,17 @@
 [endif]
 [eval exp="0"]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
-[p]
+[p page="【大藏游星】「…………」"]
 [layopt layer=6 page=fore visible=false]
 [cm]
 是啊……那种一度想起的记忆不太可能是错的。嗯，我知道了。那天我选择的是，目前仍然作为小仓朝日在露娜身边效劳。所以就以朝日的姿态去见面吧，因为这一定是对她有益的。我一边准备新的女仆装，一边伸手取过假发。总之，在泡澡的同时，让心彻底变回朝日吧。不是露娜而是露娜大人，我既是佣人又是露娜大人的恋人。
-[p]
+[p page="是啊……那种一度想起的记忆不"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg23a.png"]
 啊。脱光衣服站在浴池前才意识到，我在曼彻斯特购买了当地的沐浴露作为礼物。当然，主要是送给大家的，不过其中也买了自用的。那是只有在英国才能买到的沐浴露。明明那边是淋浴文化，竟然有很多不可思议的优质产品，于是就买了一些。而且是我出生的土地上出产的沐浴露，或许会散发出故乡的芬芳。回到这边以后，总想着要使用它，可是每次都忘了。难得想起来了，今天就用一下吧。但是一直穿着的女仆装在洗衣机里，要换衣服也挺麻烦的。从这里到我的房间不足300米。这么点距离只要穿上配置的浴衣应该就可以了吧。虽然要通过餐厅和大厅，不过这个时间应该不会遇到谁……吧。姑且考虑了可能遇到瑞穗大人的情况，于是戴上假发。因为浴衣比较宽大，胸部用胳膊遮住应该没问题。
-[p]
+[p page="啊。脱光衣服站在浴池前才意识"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -60,7 +61,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 于是，我又回了一趟自己房间，然后再次来到浴室。
-[p]
+[p page="于是，我又回了一趟自己房间，"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -70,7 +71,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
 我快速脱掉浴衣，也没有留意更衣室的情况就直接通过。
-[p]
+[p page="我快速脱掉浴衣，也没有留意更"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -80,7 +81,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg23a.png"]
 在雾气朦胧的浴室内，不能嗨哟一声把沐浴露撒进去。
-[p]
+[p page="在雾气朦胧的浴室内，不能嗨哟"]
 [cm]
 [stopbgm]
 [layopt layer=base page=fore visible=true]
@@ -88,38 +89,38 @@
 [image layer=base page=fore storage="data12/画像/ev_after/zzz31a.png"]
 [facehide]
 有人。
-[p]
+[p page="有人。"]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [cm]
 而且正在尽情地看着我。这也是正常的。因为我在进入时发出了声响，并没有偷偷摸摸地躲藏。刚才要是换上女仆装就好了。也没有意识到更衣室里（可能）有别人替换的衣服，就直接把浴衣放进洗衣机然后进入浴室了。也就是说，我现在是全裸。在脑子里总结出这些东西的过程全部发生在和八千代小姐目光相接的一秒中内。
-[p]
+[p page="而且正在尽情地看着我。这也是"]
 [playse buf=0 storage="data13/ボイス/v_asa31184.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哇！」
-[p]
-[camera gmode1="random" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="10" gy1="10" gz1="0"]
+[p page="【大藏游星】「哇！」"]
+[quake time=500 timemode=ms hmax=10 vmax=10]
 [font size="30:30"]
 [playbgm storage="data1/音楽/bgm21.ogg"]
 [playse storage="data5/効果音/se814.ogg" buf="1"]
 [cm]
 实际上，为了把原因、应对措施、道歉等等变成语言而绞尽脑汁的时候，我已经转向更衣室的方向了。
-[p]
+[p page="实际上，为了把原因、应对措施"]
 [font size="24:24"]
 [cm]
 这时我的耳朵竟然听到了八千代小姐自言自语的嘀咕声。
-[p]
+[p page="这时我的耳朵竟然听到了八千代"]
 [playse buf=0 storage="data12/ボイス/v_yat31047.ogg"]
 [cm]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「呜哇」
-[p]
+[p page="【山吹八千代】「呜哇」"]
 [playse buf=0 storage="data12/ボイス/v_yat31048.ogg"]
 [cm]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「希望你至少把假发摘掉」八千代小姐没有使用平时的礼貌用语，而是回到了本质状态。
-[p]
+[p page="【山吹八千代】「希望你至少把"]
 [playse buf=0 storage="data12/ボイス/v_yat31049.ogg"]
 [cm]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「看来明天以后，每次见面就会想起……」请忘了吧……！
-[p]
+[p page="【山吹八千代】「看来明天以后"]
 [playse storage="data5/効果音/se811.ogg" buf="3"]
 [cm]
 [cm]
@@ -132,7 +133,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 我再次穿上浴衣，一口气逃到了公馆的另一边。非常抱歉，温柔的露娜大人……我把身体暴露给了您以外的人。唉，对方应该也不想看到吧，也不想再想起吧！
-[p]
+[p page="我再次穿上浴衣，一口气逃到了"]
 [cm]
 [freeimage layer=15 page=fore]
 [layopt layer=15 page=fore visible=false]

@@ -1,9 +1,9 @@
 {
  "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
  "branch_point": "2026-11-11T22:27:00+08:00",
- "status": "fx_system_implemented_verified",
- "headline": "界面按模板双模式完成；特效系统（震动/闪白/清层）已实现并实机验证",
- "entry_point": "docs/开头修复与验证.md",
+ "status": "saveload_ui_implemented_regression",
+ "headline": "系统按钮条 9 键可用、文字速度对齐原版、camera 落地为原生 quake、存档界面从零搭成并实测存过一次；当前阻塞：重建后面板不再弹出",
+ "entry_point": "docs/暂停点待办.md",
  "first_command": "python pipeline/smoke_test.py",
  "runtime_command": "python pipeline/run_game.py",
  "engine": "krkrz 1.4.0r2 / KAG 3.32 stable rev.2 / Kirikiri 1.4.0.8",
@@ -44,12 +44,21 @@
   "资源路径转换期解析，命中率 99.4%",
   "实机跑通 krkrz + KAG3，修掉 14 个运行时问题"
  ],
- "blocking_now": [],
+ "blocking_now": [
+  {
+   "item": "存档面板不再弹出",
+   "since": "2026-11-12T15:49:00+08:00",
+   "state": "点 Save 时点击被吃掉但面板不出现，控制台异常 0；怀疑 SL.build/open 在 capture 前抛错并被 ButtonLayer.onExecute 吞掉",
+   "next": "SL.dbg 改用 System.saveTextFile 写文件后在 open() 里逐句插桩；dm() 不写 btn_cap.txt，原来「日志无 SL:」不能作为证据",
+   "repro": "python pipeline/build_ui_assets.py && python pipeline/sysbtn_test.py 3 427,130 1085,705",
+   "doc": "docs/存档读档界面.md"
+  }
+ ],
  "remaining": [
   {
    "item": "camera 镜头推拉",
    "count": 92,
-   "state": "空宏，实测 92 次（旧文档写 319 有误）"
+   "state": "已落地为 KAG3 原生标签：gtarget1=position → [quake time=.. timemode=ms hmax=gx1 vmax=gy1]；clear=def/gmode1=none → [stopquake]；纯 zoom/ax/ay/rotz 共 5 处如实标注为不支持（均在支线）"
   },
   {
    "item": "\\scp 台词列表/系统操作",
@@ -64,7 +73,7 @@
   {
    "item": "系统按钮点击功能",
    "count": 9,
-   "state": "按钮已合成进框体图，尚未绑定存档/读档等动作"
+   "state": "已完成：9 键全部绑定并实机验证（QSave/Back/Save/Load/Skip/Config/Auto/Log；QLoad 无存档时静默失败属预期）"
   },
   {
    "item": "立绘资源缺失",
@@ -84,7 +93,9 @@
   "savedata/krkr.console.log 是累积 UTF-16-LE，判断前先清空",
   "资源用目录联接挂载，extracted/ 与 runtime/ 不进 git",
   "改转换器后必须重跑 stage_run.py，否则引擎跑旧剧本",
-  "KAG3 标签表从 MainWindow.tjs 用 ^\\t(\\w+)\\s*:\\s*function\\(elm\\) 提取，共 137 个"
+  "KAG3 标签表从 MainWindow.tjs 用 ^\\t(\\w+)\\s*:\\s*function\\(elm\\) 提取，共 137 个",
+  "[iscript] 里的成员访问异常（如 global.htIgnore 不存在）不会被外层 try/catch 兜住，整段脚本直接中断 —— 排错时先怀疑这个",
+  "dm() 不写 btn_cap.txt，「日志里没有 SL:」不能作为证据，调试要写文件"
  ],
  "pipeline": [
   "build_assets.py",
@@ -127,7 +138,34 @@
  },
  "language": "简体中文（KID Fans Club 汉化版），QLIE_SRC=scenario_merged 可切日文",
  "default_source": "scenario_cn",
- "paused_at": "2026-11-12T00:30:00+08:00",
+ "saveload": {
+  "status": "界面已搭成并实测存过一次，当前有回归（面板不再弹出）",
+  "doc": "docs/存档读档界面.md",
+  "layout_source": "extracted/data11/script/saveload/layout_save.s（原样抄录，未自行归纳）",
+  "slot_rect": "435x120，x=[210,650]，y=[70,190,310,430,550]",
+  "page_rect": "40x40，x=510+45*i，y=40；prev(465,40) next(960,40)",
+  "sys_y": 690,
+  "pages": 10,
+  "per_page": 10,
+  "total": 100,
+  "z": 2100000,
+  "assets": "36 张 runtime/run/data/image/sl_*.png",
+  "script": "runtime/run/data/system/saveload.ks（522 行，由 build_ui_assets.py 的 SL_TJS 生成）",
+  "generator": "pipeline/build_ui_assets.py -> build_saveload_assets() / build_saveload_ks()",
+  "last_success": "2026-11-12T15:33:14+08:00 data0.kdt 59808B + sl0.bmp 43254B(160x90)",
+  "self_drawn": "sl_btn_cancel.png（解包树无 Sys_Cancel01/02.png，用 Button_Sys.b 底座自绘 Cancel）",
+  "todos": [
+   "Copy / Delete / Dialog 动作未接（图已生成）",
+   "PageQuick / PageAuto（原版第 11、12 页）未做",
+   "Save_Shotcut.png 高亮条全树未找到"
+  ]
+ },
+ "chSpeed": {
+  "values": [10, 30, 50],
+  "names": ["快", "普通", "慢"],
+  "rule": "必须写 global.kag.userChSpeed 再调 global.kag.setUserSpeed()；直接改 chSpeed 会被 MainWindow.tjs 2416/2499/2608 覆写"
+ },
+ "paused_at": "2026-11-12T15:50:00+08:00",
  "pending": [],
  "deep_run": {
   "clicks": 200,

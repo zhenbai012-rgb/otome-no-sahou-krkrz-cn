@@ -47,28 +47,28 @@
 [eval exp="0"]
 [qlie tag="savefilter" arg="1"]
 直起身子膝盖用力，接着我开始摆动腰部……一直纹丝不动的床，也开始有些摇晃。
-[p]
+[p page="直起身子膝盖用力，接着我开始"]
 [playse buf=0 storage="data1/ボイス/v_miz0889.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「呼啊、啊啊……唔……嗯、唔唔……哈啊啊……」要是过于激烈的话，我就变得不像『朝日』了……所以我，保持着最后的理智而动作。在我激烈的动作中，慢慢地抑制着……然而这样，瑞穗里面的变得热了起来，完全感受不到抗拒。
-[p]
+[p page="【花之宫瑞穗】「呼啊、啊啊…"]
 [playse buf=0 storage="data11/ボイス/v_asa2158.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「瑞穗……唔、我要……去……去了……唔」
-[p]
+[p page="【小仓朝日】「瑞穗……唔、我"]
 [faceimg file="none"]
 [playse buf=0 storage="data1/ボイス/v_miz0890.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「哈啊、啊啊……来吧……朝日……呼啊、啊啊……唔唔……唔唔……唔唔唔……」发出的声音太响了，瑞穗像是想起来什么似的抑制着自己的声音……但好像那样更容易有感觉，蜜穴内一阵阵收缩，包裹着我的肉棒。重复几次后……伴随着略带疼痛的收缩，有些发热的东西从身体里涌了上来。
-[p]
+[p page="【花之宫瑞穗】「哈啊、啊啊…"]
 [playse buf=0 storage="data11/ボイス/v_asa2159.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……唔……唔唔、要去了……唔！」
-[p]
+[p page="【小仓朝日】「……唔……唔唔"]
 [faceimg file="none"]
 [cm]
 直到最后我都没有用力摇摆腰部，而是用手托着瑞穗雪白的屁股，把肉棒向着阴道内的最深处插了进去……接着。
-[p]
+[p page="直到最后我都没有用力摇摆腰部"]
 [cm]
 [cm]
 [layopt layer=13 page=fore visible=false]
@@ -78,26 +78,26 @@
 [image layer=12 page=fore storage="data2/画像/ev/miz16d.png"]
 [playse buf=0 storage="data11/ボイス/v_asa2160.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯嗯……唔、呼啊……！」
-[p]
+[p page="【小仓朝日】「嗯嗯……唔、呼"]
 [faceimg file="none"]
 [cm]
 在感觉到射精的征兆时，我抽出了就要迸发的肉棒。接着，为了不让瑞穗的屁股滑落，用肉棒抵着。
-[p]
+[p page="在感觉到射精的征兆时，我抽出"]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_miz0891.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「哈啊……啊、嗯嗯……唔唔唔……」精液喷射出来，落在瑞穗雪白的屁股上。每当有精液落下，瑞穗就会颤抖着身体发出叹气一样的声音。……看着那圆滑的屁股，非常具有诱惑性。不过张开的蜜穴口那传来的红筋触感，让我立刻恢复了理智。
-[p]
+[p page="【花之宫瑞穗】「哈啊……啊、"]
 [playse buf=0 storage="data11/ボイス/v_asa2161.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「瑞穗……谢谢你，很舒服哦……」
-[p]
+[p page="【小仓朝日】「瑞穗……谢谢你"]
 [faceimg file="none"]
 [playse buf=0 storage="data1/ボイス/v_miz0892.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「……我……到最后也，很舒服……」瑞穗好不容易才避免倒在床上，一边站稳身子，一边回应我……若是像她说的那样，下回就能让她更舒服了……我想那样。只有我一个人这么舒服，太不公平了。
-[p]
+[p page="【花之宫瑞穗】「……我……到"]
 [qlie tag="savefilter" arg="0"]
 [cm]
 [layopt layer=13 page=fore visible=false]

@@ -4,136 +4,218 @@
 
 依据：
   extracted/data12/avg2/imoscripter_template_message.txt
-    $full01  =mode:stack, file:WindowFrame_Full,   textarea:920:1000
-    $window01=mode:cls,   file:WindowFrame_Window, textarea:920:300
+    $full01  =mode:stack, file:WindowFrame_Full,   textarea:920:1000, pri:1100
+    $window01=mode:cls,   file:WindowFrame_Window, textarea:920:300,  pri:1100
     $fontdef =fontsize:24:24
-  extracted/data12/avg2/window/layout_window.s
+  extracted/data11/avg/window/layout_window.s
     NameText  /ts,0,0,400,50  /o,"[f,1][s,20,20][c,$FFFFFFFF]【名前】"
-    SysButton /p,450..1170,703,1550
+    SysButton[2..10] = QSave / QLoad / Return / Save / Load / Config / Skip / Auto / Log
+    \\li,0 = 普通图   \\li,1 = 点亮图
+  extracted/data11/avg/window/windowframe_window.b
+    这是一个 abmp 容器，内含 11 层合法 PNG：
+      1270x224 × 5   外框（花纹边 + 透明内部）
+      1210x186 × 5   内层纸纹面板，偏移 (30,19) 正好填满外框内部
+      300x50   × 1   发丝细边（尺寸与原框不一致，缩放规则未在解包文件中体现，
+                     叠加会画错位置，故不采用）
   extracted/data0/system/etc/game.dat   ScreenWidth=1280 ScreenHeight=720
 
-原版逻辑坐标 1600x900，渲染 1280x720，比例 0.8。
+产物（runtime/run/data/）：
+  image/msgfull.png      全屏模式框体 1280x720
+  image/msgwindow.png    窗口模式框体 1280x300（真实花纹框，纵向九宫格拉伸）
+  image/sys/<name>.png   9 个系统按钮的 3 帧横排（0 普通 / 1 按下 / 2 悬停）
+  sound/sys_on*.wav      按钮音效
+  scenario/ui_init.ks    UI 初始 position
+  system/sysbuttons.ks   系统按钮条（KAG3 ButtonLayer，盖在消息层之上）
 
-产物（runtime/run/data/image/）：
-  msgfull.png    全屏模式框体：windowframe_full__1.png 1280x720
-  msgwindow.png  窗口模式框体：windowframe_window.png 300x50 拉伸成 1280x300
-  两者都把 9 个系统按钮合成进图片里 —— KAG3 消息层覆盖在 character layer
-  之上，贴在图形层的按钮会被框体盖住（「按钮跑到对话框后面」的根因）。
-
-按钮由 [position] 的 frame 属性按模式切换，见 convert_s3.py 的 set_msg_mode。
+KAG3 的消息层盖在所有图形层之上，把按钮贴在层里会被框体挡住（「按钮跑到
+对话框后面」的根因）。所以按钮不画进框体图，而是用 ButtonLayer 建在
+fore.base 下、absolute 高于 message0 的独立层上，既能悬停/按下换图，
+也不会被消息层遮住。
 """
+import io
 import shutil
+import struct
+from collections import OrderedDict
 from pathlib import Path
+
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "extracted" / "data11" / "avg" / "window"
-DST = ROOT / "runtime" / "run" / "data" / "image"
+MISC = ROOT / "extracted" / "data11" / "misc"
+DATA = ROOT / "runtime" / "run" / "data"
+DST = DATA / "image"
+SND = DATA / "sound"
+SYS = DATA / "system"
 
 W, H = 1280, 720
 FRAME_H = 300
 FRAME_TOP = H - FRAME_H          # 420
-SCALE = 0.8
 
-# layout_window.s 的 SysButton 逻辑 y=703 落在文字区中部（渲染 562）。
-# 下移到框体底部（渲染 664，窗口模式框内 244），由 marginb=60 避开正文。
-BUTTON_Y = 830
-BUTTONS = [
-    ("qsave01.png",   450, BUTTON_Y), ("qload01.png",   540, BUTTON_Y),
-    ("return01.png",  630, BUTTON_Y), ("save01.png",    720, BUTTON_Y),
-    ("load01.png",    810, BUTTON_Y), ("config01.png",  900, BUTTON_Y),
-    ("skip01.png",    990, BUTTON_Y), ("auto01.png",   1080, BUTTON_Y),
-    ("log01.png",    1170, BUTTON_Y),
+WIN_W = 1270                     # 外框原始宽度
+WIN_X = (W - WIN_W) // 2         # 5，两侧各 5px
+WIN_SLICE_Y = 64                 # 纵向九宫格保留高度（花纹角不被拉伸）
+
+PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
+
+# layout_window.s 的 SysButton[2..10]：文件名 + 点击动作
+BTNS = [
+    ("qsave",  "qsave01.png",  "qsave02.png",  "qsave"),
+    ("qload",  "qload01.png",  "qload02.png",  "qload"),
+    ("back",   "return01.png", "return02.png", "back"),
+    ("save",   "save01.png",   "save02.png",   "save"),
+    ("load",   "load01.png",   "load02.png",   "loadmenu"),
+    ("config", "config01.png", "config02.png", "config"),
+    ("skip",   "skip01.png",   "skip02.png",   "skip"),
+    ("auto",   "auto01.png",   "auto02.png",   "auto"),
+    ("log",    "log01.png",    "log02.png",    "log"),
 ]
+BTN_STEP = 90                    # layout_window.s 里 \p 的 x 步长
+BTN_LEFT = (W - (88 + 8 * BTN_STEP)) // 2   # 236，整排居中
+BTN_TOP = 664                    # 框内按钮行上沿（frame 420..720，行高 27）
+
+SE_FILES = ("sys_onmouse.wav", "sys_onclick.wav",
+            "sys_onclick02.wav", "sys_oncancel.wav")
 
 
-def build_buttonbar():
-    """9 个按钮合成到 1280x720 透明图，供两套框体取用。"""
-    DST.mkdir(parents=True, exist_ok=True)
-    bar = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    for name, x, y in BUTTONS:
-        p = SRC / name
-        if not p.exists():
-            continue
-        btn = Image.open(p).convert("RGBA")
-        btn = btn.resize((max(1, int(btn.width * SCALE)),
-                          max(1, int(btn.height * SCALE))), Image.LANCZOS)
-        bar.alpha_composite(btn, (int(x * SCALE), int(y * SCALE)))
-    out = DST / "buttonbar.png"
-    bar.save(out)
+# ----------------------------------------------------------------- abmp 容器 --
+def _png_stream_len(data, off):
+    """按 PNG 块结构算出一个 PNG 流的总长度，异常返回 -1。"""
+    if data[off:off + 8] != PNG_MAGIC:
+        return -1
+    p = off + 8
+    while p + 8 <= len(data):
+        ln = struct.unpack_from(">I", data, p)[0]
+        typ = data[p + 4:p + 8]
+        p += 12 + ln
+        if typ == b"IEND":
+            return p - off
+        if ln > len(data):
+            return -1
+    return -1
+
+
+def load_abmp(path):
+    """读 abmp 容器，按出现顺序返回内嵌的合法 PNG。"""
+    data = Path(path).read_bytes()
+    out, pos = [], 0
+    while True:
+        i = data.find(PNG_MAGIC, pos)
+        if i < 0:
+            break
+        ln = _png_stream_len(data, i)
+        if ln > 0:
+            out.append(Image.open(io.BytesIO(data[i:i + ln])).convert("RGBA"))
+        pos = i + 8
     return out
 
 
-def build_msgfull(bar):
+def merge_layers(layers):
+    """同尺寸的图层按序 alpha 叠加，返回 {size: Image}。"""
+    groups = OrderedDict()
+    for im in layers:
+        groups.setdefault(im.size, []).append(im)
+    merged = OrderedDict()
+    for size, ims in groups.items():
+        canvas = Image.new("RGBA", size, (0, 0, 0, 0))
+        for im in ims:
+            canvas.alpha_composite(im)
+        merged[size] = canvas
+    return merged
+
+
+# ------------------------------------------------------------------- 九宫格 --
+def stretch_v(src, W_, H_, iy):
+    """纵向九宫格拉伸：上下 iy 像素原样保留，中段整体拉伸。
+
+    竖直线条沿自身方向插值，不会糊；只有中间的平纹会被拉长。
+    """
+    iw, ih = src.size
+    if ih - 2 * iy <= 0 or H_ - 2 * iy <= 0:
+        return src.resize((W_, H_), Image.LANCZOS)
+    out = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
+    mh = H_ - 2 * iy
+    out.alpha_composite(src.crop((0, 0, iw, iy)).resize((W_, iy), Image.LANCZOS), (0, 0))
+    out.alpha_composite(src.crop((0, iy, iw, ih - iy)).resize((W_, mh), Image.LANCZOS), (0, iy))
+    out.alpha_composite(src.crop((0, ih - iy, iw, ih)).resize((W_, iy), Image.LANCZOS), (0, iy + mh))
+    return out
+
+
+# --------------------------------------------------------------- 消息窗框体 --
+def build_window_frame():
+    """外框 + 内层纸纹面板合成出真实消息窗，再纵向拉伸到 1280x300。"""
+    merged = merge_layers(load_abmp(SRC / "windowframe_window.b"))
+    if len(merged) < 2:
+        raise RuntimeError("windowframe_window.b 里没找到外框/内板两组图层")
+    order = sorted(merged, key=lambda s: s[0] * s[1], reverse=True)
+    outer = merged[order[0]]
+    inner = merged[order[1]]
+    ow, oh = outer.size
+    iw, ih = inner.size
+    win = outer.copy()
+    win.alpha_composite(inner, ((ow - iw) // 2, (oh - ih) // 2))
+    art = stretch_v(win, WIN_W, FRAME_H, WIN_SLICE_Y)
+    canvas = Image.new("RGBA", (W, FRAME_H), (0, 0, 0, 0))
+    canvas.alpha_composite(art, (WIN_X, 0))
+    out = DST / "msgwindow.png"
+    canvas.save(out)
+    print("  框体图层 %d 组：外框 %dx%d + 内板 %dx%d"
+          % (len(merged), ow, oh, iw, ih))
+    return out
+
+
+def build_msgfull():
     """全屏模式：$full01 / WindowFrame_Full，原图 1280x720。"""
     im = Image.open(SRC / "windowframe_full__1.png").convert("RGBA")
     assert im.size == (W, H), f"尺寸异常 {im.size}"
-    frame = im.copy()
-    frame.alpha_composite(bar, (0, 0))
     out = DST / "msgfull.png"
-    frame.save(out)
-    return out
-
-
-def stretch9(src, W, H):
-    """按 KAG3/QLIE 的 frameGraphic 规则做九宫格拉伸。
-
-    四角保持原始像素，四条边单向拉伸，中心双向拉伸 —— 直接 resize 会把
-    边框与四角花纹拉糊，达不到原游戏画质。
-    """
-    iw, ih = src.size
-    x1, y1 = iw // 3, ih // 3
-    x2, y2 = iw - x1, ih - y1
-    mw, mh = W - 2 * x1, H - 2 * y1
-    if mw <= 0 or mh <= 0:
-        return src.resize((W, H), Image.LANCZOS)
-    out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    blocks = [
-        ((0, 0, x1, y1),      (0, 0, x1, y1)),
-        ((x1, 0, x2, y1),     (x1, 0, mw, y1)),
-        ((x2, 0, iw, y1),     (x1 + mw, 0, x1, y1)),
-        ((0, y1, x1, y2),     (0, y1, x1, mh)),
-        ((x1, y1, x2, y2),    (x1, y1, mw, mh)),
-        ((x2, y1, iw, y2),    (x1 + mw, y1, x1, mh)),
-        ((0, y2, x1, ih),     (0, y1 + mh, x1, y1)),
-        ((x1, y2, x2, ih),    (x1, y1 + mh, mw, y1)),
-        ((x2, y2, iw, ih),    (x1 + mw, y1 + mh, x1, y1)),
-    ]
-    for box, (dx, dy, dw, dh) in blocks:
-        part = src.crop(box)
-        if part.size != (dw, dh):
-            part = part.resize((dw, dh), Image.LANCZOS)
-        out.alpha_composite(part, (dx, dy))
-    return out
-
-
-def build_msgwindow(bar):
-    """窗口模式：$window01 / WindowFrame_Window，300x50 九宫格素材拉伸到 1280x300。"""
-    im = Image.open(SRC / "windowframe_window.png").convert("RGBA")
-    frame = stretch9(im, W, FRAME_H)
-    # 取按钮条中对应消息框区域（全局 y=420..720 -> 框内 0..300）
-    frame.alpha_composite(bar.crop((0, FRAME_TOP, W, H)), (0, 0))
-    out = DST / "msgwindow.png"
-    frame.save(out)
-    return out
-
-
-def build_flash():
-    """闪白层，供 macros.ks 的 fx 宏使用。
-
-    原版 `extracted/data2/画像/effect/フラッシュ.b` 等容器存在，
-    但解包转出的 フラッシュ*.png 全部是 0 字节、无法加载。
-    原版闪白是纯白瞬时全屏覆盖，这里用 alpha=210 的白色层等价还原。
-    """
-    DST.mkdir(parents=True, exist_ok=True)
-    im = Image.new("RGBA", (W, H), (255, 255, 255, 210))
-    out = DST / "flash.png"
     im.save(out)
     return out
 
 
+def build_button_strips():
+    """9 个按钮各做一条 3 帧横排：0 普通 / 1 按下 / 2 悬停。
+
+    ButtonLayer 按 width = imageWidth \\ 3 切帧，所以必须严格 3 等分。
+    原版 \\li 只有两态（普通 / 点亮），按下与悬停共用点亮图。
+
+    文件名 sys_<name>.png 平铺在 image/ 下：Kirikiri 的
+    Storages.addAutoPath 只对「不含路径分隔符」的名字生效，写成
+    sys/qsave.png 会去 data/sys/ 找，直接报「不能打开文件」。
+    """
+    d = DST
+    d.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for name, normal, lit, _act in BTNS:
+        pn, pl = SRC / normal, SRC / lit
+        if not (pn.exists() and pl.exists()):
+            print("    [skip] 缺图", normal, lit)
+            continue
+        a = Image.open(pn).convert("RGBA")
+        b = Image.open(pl).convert("RGBA")
+        if a.size != b.size:
+            b = b.resize(a.size, Image.LANCZOS)
+        strip = Image.new("RGBA", (a.width * 3, a.height), (0, 0, 0, 0))
+        strip.alpha_composite(a, (0, 0))
+        strip.alpha_composite(b, (a.width, 0))
+        strip.alpha_composite(b, (a.width * 2, 0))
+        strip.save(d / ("sys_" + name + ".png"))
+        n += 1
+    return n
+
+
+def copy_sys_se():
+    SND.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for f in SE_FILES:
+        p = MISC / f
+        if p.exists():
+            shutil.copy2(p, SND / f)
+            n += 1
+    return n
+
+
 def copy_icons():
-    DST.mkdir(parents=True, exist_ok=True)
     n = 0
     for name in ("click.png", "close01.png", "close02.png",
                  "volumedisp__1.png", "volumedisp__2.png"):
@@ -144,39 +226,1026 @@ def copy_icons():
     return n
 
 
+def build_flash():
+    """闪白层（原版 フラッシュ*.png 全为 0 字节，用同尺寸白层等价还原）。"""
+    im = Image.new("RGBA", (W, H), (255, 255, 255, 210))
+    out = DST / "flash.png"
+    im.save(out)
+    return out
+
+
+# ----------------------------------------------------------------- UI 脚本 --
 def build_ui_init():
-    """启动默认用窗口模式；剧本里的 ^message,$full01 会切到全屏模式。"""
+    """启动默认窗口模式；剧本里的 ^message,$full01 会切到全屏模式。"""
     lines = [
         "; 原版 UI 皮肤 —— 按 imoscripter_template_message.txt 的两种模式切换",
         "; $window01 = mode:cls   / WindowFrame_Window / textarea 920x300",
         "; $full01   = mode:stack / WindowFrame_Full   / textarea 920x1000",
-        "; 框体图里已合成 9 个系统按钮（消息层覆盖图形层，贴在 layer 会被盖住）",
         '[position layer=message0 page=fore frame="msgwindow" '
         'left=0 top=420 width=1280 height=300 '
-        'marginl=180 margint=44 marginr=180 marginb=60 visible=true]',
+        'marginl=175 margint=44 marginr=175 marginb=60 visible=true]',
         '[glyph page="click.png" fix=true left=960 top=528]',
         "[return]",
     ]
-    p = ROOT / "runtime" / "run" / "data" / "scenario" / "ui_init.ks"
+    p = DATA / "scenario" / "ui_init.ks"
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return p
 
 
+TJS_HEAD = """; ============================================================
+; 系统按钮条 —— 由 pipeline/build_ui_assets.py 生成，请勿手改
+;
+; 依据 extracted/data11/avg/window/layout_window.s 的 SysButton[2..10]
+;   \\li,0 = 普通图  \\li,1 = 点亮图（原版只有两态，按下与悬停共用点亮图）
+; 图形 sys/<name>.png 为 3 帧横排：0 普通 / 1 按下 / 2 悬停，
+; ButtonLayer 自动按 width = imageWidth \\ 3 切帧。
+;
+; 为什么不用 [button]：KAG3 的 [button] 是消息层的子对象，[cm] 清层会把
+; 它一起销毁，每翻一页都要重建 9 个；而且消息层会盖住图形层。
+; 这里直接用 ButtonLayer 建在 fore.base 下，absolute 高于 message0，
+; 一次创建、常驻、可悬停换图。
+; ============================================================
+
+[iscript]
+
+global.SysButtons = %%[];
+
+global.SysButtons.LIST = [
+%s
+];
+
+global.SysButtons.LEFT    = %d;
+global.SysButtons.TOP     = %d;
+global.SysButtons.WIDTH   = %d;
+global.SysButtons.HEIGHT  = %d;
+global.SysButtons.STEP    = %d;
+global.SysButtons.QUICK   = 100;       // 快速存档槽位：100 个正常格之外的 data100
+global.SysButtons.ZORDER  = 1900000;   // 高于 message0(1000000)，低于消息履历(2000000)
+global.SysButtons.SEBUF   = 5;         // 界面音专用缓冲，避开语音(0)与剧本 SE(1..3)
+
+global.SysButtons.layers  = [];
+global.SysButtons.inited  = false;
+
+class SysButtonLayer extends ButtonLayer
+{
+	var act;
+
+	function SysButtonLayer(win, par, action)
+	{
+		super.ButtonLayer(win, par);
+		act = action;
+	}
+
+	function onExecute(x, y, button, shift)
+	{
+		if(button == global.mbLeft) global.SysButtons.exec(this.act);
+	}
+
+	function onMouseEnter()
+	{
+		super.onMouseEnter(...);
+		global.SysButtons.se("sys_onmouse.wav");
+	}
+
+	function onMouseDown()
+	{
+		super.onMouseDown(...);
+		global.SysButtons.se("sys_onclick02.wav");
+	}
+}
+
+global.SysButtons.se = function(name)
+{
+	try { global.kag.se[global.SysButtons.SEBUF].play(%%[storage: name]); } catch(e) { }
+};
+
+global.SysButtons.dbg = function(msg)
+{
+	// 只在调试构建里看得到（dm 走 stdout），正式运行无副作用
+	try { dm("SysButtons: " + msg); } catch(e) { }
+};
+
+global.SysButtons.hit = function(x, y)
+{
+	// 点在按钮条范围内吗（给 leftClickHook 用，避免同时推进正文）
+	if(y < global.SysButtons.TOP || y >= global.SysButtons.TOP + global.SysButtons.HEIGHT) return false;
+	if(x < global.SysButtons.LEFT) return false;
+	var n = global.SysButtons.LIST.count;
+	return x < global.SysButtons.LEFT + (n - 1) * global.SysButtons.STEP + global.SysButtons.WIDTH;
+};
+
+global.SysButtons.exec = function(act)
+{
+	global.SysButtons.se("sys_onclick.wav");
+
+	if(act == "qsave")
+	{
+		try { global.kag.saveBookMark(global.SysButtons.QUICK); }
+		catch(e) { global.SysButtons.dbg("qsave 失败: " + e.message); }
+		return;
+	}
+	if(act == "qload")
+	{
+		try { global.kag.loadBookMark(global.SysButtons.QUICK); }
+		catch(e) { global.SysButtons.dbg("qload 失败: " + e.message); }
+		return;
+	}
+	if(act == "back")
+	{
+		if(global.kag.goBackMenuItem !== void) global.kag.goBackMenuItem.click();
+		return;
+	}
+	if(act == "save")
+	{
+		// 原版 layout_window.s 的 Save 按钮绑的是 @@!Save —— 打开存档画面
+		global.SL.open("save");
+		return;
+	}
+	if(act == "loadmenu")
+	{
+		// 原版 layout_window.s 的 Load 按钮绑的是 @@!Load —— 打开读档画面
+		global.SL.open("load");
+		return;
+	}
+	if(act == "skip")
+	{
+		if(global.kag.skipMode) global.kag.cancelSkip(); else global.kag.skipToStop();
+		return;
+	}
+	if(act == "auto")
+	{
+		if(global.kag.autoModeMenuItem !== void) global.kag.autoModeMenuItem.click();
+		return;
+	}
+	if(act == "log")
+	{
+		if(global.kag.showHistoryMenuItem !== void) global.kag.showHistoryMenuItem.click();
+		return;
+	}
+	if(act == "config")
+	{
+		// 原版这里打开设置画面；krkr 侧尚未实现该画面，
+		// 先落到「文字速度」循环，保证按钮不是死键。
+		global.SysButtons.cycleSpeed();
+		return;
+	}
+};
+
+// 三档速度直接取 MainWindow.tjs 的 chSpeeds = %%[ fast:10, normal:30, slow:50 ]，
+// 不自造数值：这样 setUserSpeed() 算出来的 chSpeed 和存档里的 userChSpeed
+// 都落在引擎认识的档位上。
+global.SysButtons.SPEEDS     = [10, 30, 50];
+global.SysButtons.SPEEDNAMES = ["快", "普通", "慢"];
+global.SysButtons.speedIdx   = 1;      // 与默认 userChSpeed = 30(普通) 对齐
+
+global.SysButtons.cycleSpeed = function()
+{
+	global.SysButtons.speedIdx = (global.SysButtons.speedIdx + 1) %% global.SysButtons.SPEEDS.count;
+	var v = global.SysButtons.SPEEDS[global.SysButtons.speedIdx];
+	// 必须写 userChSpeed 后再调 setUserSpeed()。
+	// setUserSpeed() 在每次翻页/存读档时都会被调用（MainWindow.tjs
+	// 2416 / 2499 / 2608），只改 chSpeed 会被它按 userChSpeed 覆写回去；
+	// 而 userChSpeed 会随书签存进 scflags.userChSpeed，重启后仍生效。
+	try
+	{
+		global.kag.userChSpeed = v;
+		global.kag.setUserSpeed();
+	}
+	catch(e) { global.SysButtons.dbg("setUserSpeed 失败: " + e.message); }
+	global.SysButtons.toast("文字速度 " + global.SysButtons.SPEEDNAMES[global.SysButtons.speedIdx]);
+};
+
+global.SysButtons.notice = null;
+global.SysButtons.timer  = null;
+
+global.SysButtons.toast = function(text)
+{
+	try
+	{
+		if(global.SysButtons.notice === null)
+		{
+			var l = new global.Layer(global.kag, global.kag.fore.base);
+			l.absolute = global.SysButtons.ZORDER + 100;
+			l.setSize(240, 38);
+			l.font.height = 20;
+			l.font.face = "SimHei";
+			l.visible = false;
+			global.SysButtons.notice = l;
+		}
+		var l = global.SysButtons.notice;
+		l.face = global.dfAlpha;
+		l.colorRect(0, 0, 240, 38, 0xC0000000);   // 半透明黑底
+		l.drawText(14, 9, text, 0xffffffff, 255);
+		l.setPos(520, 596);
+		l.visible = true;
+		if(global.SysButtons.timer === null)
+		{
+			global.SysButtons.timer = new global.Timer(function()
+			{
+				if(global.SysButtons.notice !== null) global.SysButtons.notice.visible = false;
+			}, '');
+		}
+		global.SysButtons.timer.interval = 1300;
+		global.SysButtons.timer.enabled = false;
+		global.SysButtons.timer.enabled = true;
+	}
+	catch(e) { }
+};
+
+global.SysButtons.init = function()
+{
+	if(global.SysButtons.inited) return;
+	global.SysButtons.inited = true;
+
+	var i, it, b;
+	for(i = 0; i < global.SysButtons.LIST.count; ++i)
+	{
+		it = global.SysButtons.LIST[i];
+		b = new global.SysButtonLayer(global.kag, global.kag.fore.base, it.act);
+		b.loadImages("sys_" + it.name + ".png");
+		b.setPos(global.SysButtons.LEFT + i * global.SysButtons.STEP, global.SysButtons.TOP);
+		b.absolute = global.SysButtons.ZORDER + i;
+		b.visible = true;
+		global.SysButtons.layers.push(b);
+		global.SysButtons.dbg("btn " + it.name + " size=" + b.width + "x" + b.height
+			+ " pos=" + b.left + "," + b.top + " abs=" + b.absolute
+			+ " visible=" + b.visible + " enabled=" + b.enabled
+			+ " hitType=" + b.hitType + " parent=" + (b.parent !== null));
+	}
+
+	// 点在按钮条上时不触发「翻页」，否则一次点击既执行功能又推进正文
+	try
+	{
+		global.kag.leftClickHook.push(function()
+		{
+			var pl = global.kag.primaryLayer;
+			if(pl === void) return false;
+			return global.SysButtons.hit(pl.cursorX, pl.cursorY);
+		});
+	}
+	catch(e) { global.SysButtons.dbg("leftClickHook 注册失败: " + e.message); }
+};
+
+global.SysButtons.setVisible = function(b)
+{
+	// 存档画面打开时整条按钮要收起来：它比画面层低，虽然被挡住，
+	// 但层的命中测试不看遮挡关系，不收起来会误触 QSave 之类。
+	var i;
+	for(i = 0; i < global.SysButtons.layers.count; ++i)
+	{
+		try { global.SysButtons.layers[i].visible = b; } catch(e) { }
+	}
+};
+
+global.SysButtons.init();
+
+[endscript]
+
+[return]
+"""
+
+
+def build_sysbuttons_ks():
+    # 注意：TJS2 的字典字面量里 => 形式要求键是字符串字面量，
+    # 裸标识符键只能用 name: value 这种冒号形式（KAG3 源码里的写法）。
+    items = ",\n".join(
+        '\t%%[ name: "%s", act: "%s" ]' % (name, act)
+        for name, _n, _l, act in BTNS
+    )
+    strip = SRC / BTNS[0][1]
+    with Image.open(strip) as im:
+        bw, bh = im.size
+    text = TJS_HEAD % (items, BTN_LEFT, BTN_TOP, bw, bh, BTN_STEP)
+    p = SYS / "sysbuttons.ks"
+    SYS.mkdir(parents=True, exist_ok=True)
+    p.write_text(text, encoding="utf-8")
+    return p
+
+
+# ============================================================ 存档/读档界面 ==
+# 依据 extracted/data11/script/saveload/ 的全部原版素材与脚本：
+#   layout_save.s / layout_load.s  —— 坐标（槽位、页码、底部按钮）
+#   common.s                       —— 槽位文字组成与缩略图索引
+#   main_save.s / main_load.s      —— 分页、页数、存读切换
+# 槽位框 Save_Data.b = [435x120 普通, 435x120 点亮, 160x90 空图, 300x50, 38x14]
+# 页码 Button_Page.b = [40x40 第1页普通, 40x40 第1页点亮]，第 2..10 页是
+#   Page0201.png..Page1002.png 散图（Page0101/0102 就是 Button_Page.b 的两帧，
+#   所以解包里“缺” page0101.png 并不是丢文件）。
+SLSRC = ROOT / "extracted" / "data11" / "script" / "saveload"
+
+# 原版保存画面槽位框里烘死了「・Title・」「・Date・」占位文字，是设计稿残留；
+# 真机上这两行要放实际存档信息，所以把占位像素按面板填充色抹平。
+SL_FILL = (42, 24, 43, 128)
+SL_TEXT_BOX = (186, 6, 425, 113)
+
+
+def _strip3(a, b):
+    """把「普通图 / 点亮图」拼成 ButtonLayer 认的 3 帧横排。"""
+    s = Image.new("RGBA", (a.width * 3, a.height), (0, 0, 0, 0))
+    s.alpha_composite(a, (0, 0))
+    s.alpha_composite(b, (a.width, 0))
+    s.alpha_composite(b, (a.width * 2, 0))
+    return s
+
+
+def clean_slot_frame(im):
+    """把槽位框右侧文字区抹成纯面板填充色。
+
+    美术里烘死了「・Title・」「・Date・」以及它们下面的细横线（设计稿残留），
+    真机上这一区要放实际存档信息。面板是单一平涂色 (42,24,43,128)，
+    所以整块填成该色即可，不用逐个像素判色（按颜色判会漏掉抗锯齿边缘
+    和更暗的横线，实测会留下虚线残影）。
+    """
+    im = im.copy()
+    px = im.load()
+    x0, y0, x1, y1 = SL_TEXT_BOX
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            px[x, y] = SL_FILL
+    return im
+
+
+def opaque_panel(im):
+    """把面板内部的不透明度过 50% 的像素提成完全不透明。
+
+    KAG3 的 ButtonLayer 默认 hitType=htMask，逐像素按 alpha 判命中；面板填充是
+    alpha 128 的半透明色，会被判定成「透明」→ 整个槽位点不动（实测点边框也不
+    响应）。存档槽位是规规矩矩的矩形按钮，把面板做实后命中区与视觉一致。
+    """
+    im = im.copy()
+    px = im.load()
+    for y in range(4, 116):
+        for x in range(4, 431):
+            r, g, b, a = px[x, y]
+            if a > 0:
+                px[x, y] = (r, g, b, a if a >= 200 else 255)
+    return im
+
+
+def _cancel_button(base_n, base_l):
+    """Cancel 按钮：解包里没有 Sys_Cancel01/02.png，用同一底座自绘文字。
+
+    这是本项目唯一自绘的美术，仅因为原文件确实缺失（全树 find 过）。
+    样式尽量贴近原按钮：银粉描边字 + 同尺寸 132x31 底座。
+    """
+    from PIL import ImageDraw, ImageFilter, ImageFont
+
+    out = []
+    for bgi in (base_n, base_l):
+        im = bgi.copy()
+        d = ImageDraw.Draw(im)
+        try:
+            fnt = ImageFont.truetype("georgia.ttf", 17)
+        except OSError:
+            fnt = ImageFont.load_default()
+        # 先画一层发光，再叠实心字，模仿原按钮的柔光边
+        glow = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(glow).text((im.width // 2, im.height // 2 - 1), "Cancel",
+                                  font=fnt, fill=(255, 130, 190, 200), anchor="mm")
+        im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(1.8)))
+        d.text((im.width // 2, im.height // 2 - 1), "Cancel", font=fnt,
+               fill=(255, 236, 246, 255), anchor="mm")
+        out.append(im)
+    return out
+
+
+def build_saveload_assets():
+    import fix_dpng
+
+    SLSRC.mkdir(parents=True, exist_ok=True)
+    made = 0
+
+    def put(im, name):
+        nonlocal made
+        im.save(DST / name)
+        made += 1
+
+    # 底图：QLIE 的 DPNG 差分容器 -> 标准 PNG
+    # 原图 alpha 是 238（设计上要透一点背景），但这是全屏模态界面，
+    # 留着会让正文文字以 7% 透出来（实测能看到「前略。」的重影），
+    # 所以铺满不透明。
+    for src, dst in (("save_back.png", "sl_save_back.png"),
+                     ("load_back.png", "sl_load_back.png")):
+        blob = fix_dpng.convert((SLSRC / src).read_bytes())
+        im = Image.open(io.BytesIO(blob)).convert("RGBA")
+        im.putalpha(255)
+        im.save(DST / dst)
+        made += 1
+
+    # 槽位框：普通 / 点亮。ButtonLayer 按 width/3 切帧，所以必须给 3 帧横排，
+    # 单帧图会被切成三分之一宽（第一版就是这么被裁成 145px 的）。
+    slot = load_abmp(SLSRC / "save_data.b")      # 5 帧，顺序见文件头注释
+    s_normal = opaque_panel(clean_slot_frame(slot[0]))
+    s_on = opaque_panel(clean_slot_frame(slot[1]))
+    put(_strip3(s_normal, s_on), "sl_slot3.png")
+    put(s_normal, "sl_slot.png")                 # 留单帧，供静态预览工具用
+    put(s_on, "sl_slot_on.png")
+    put(slot[2], "sl_nodata.png")                # 160x90 空位占位图
+
+    # 槽位点击层：435x120 × 3 帧，全幅 alpha=1 的白。
+    # 为什么不用槽位框本身接点击：框有圆角、右上缺口，htMask 只认像素，
+    # 边缘附近的点击会漏；而且框下面还压着文字层，谁先命中和 z 序缠在一起。
+    # 单独铺一层 alpha=1 的白：整块矩形必定命中，0.4% 的白肉眼看不出来。
+    # 注意不能用 opacity 去压——opacity 会乘进 alpha，乘完是 0，htMask 就不认了。
+    hit_w, hit_h = s_normal.size
+    hit_f = Image.new("RGBA", (hit_w, hit_h), (255, 255, 255, 1))
+    put(_strip3(hit_f, hit_f.copy()), "sl_hit.png")
+
+    # 页码：第 1 页用 Button_Page.b 的两帧，第 2..10 页用散图
+    pb = load_abmp(SLSRC / "button_page.b")
+    put(_strip3(pb[0], pb[1]), "sl_pg1.png")
+    put(pb[1], "sl_pgon1.png")                   # 当前页高亮用点亮帧
+    for i in range(2, 11):
+        a = Image.open(SLSRC / ("page%02d01.png" % i)).convert("RGBA")
+        b = Image.open(SLSRC / ("page%02d02.png" % i)).convert("RGBA")
+        put(_strip3(a, b), "sl_pg%d.png" % i)
+        put(b, "sl_pgon%d.png" % i)
+
+    put(_strip3(Image.open(SLSRC / "pageprev01.png").convert("RGBA"),
+                Image.open(SLSRC / "pageprev02.png").convert("RGBA")), "sl_prev.png")
+    put(_strip3(Image.open(SLSRC / "pagenext01.png").convert("RGBA"),
+                Image.open(SLSRC / "pagenext02.png").convert("RGBA")), "sl_next.png")
+
+    # 底部系统按钮：Button_Sys.b 底座 + Sys_*.png 文字层
+    # 注意尺寸：load/save 的标签是 132x31，与 Button_Sys.b 完全一致，可以叠；
+    # copy/delete 的标签是 136x27，本身就是完整按钮图（解包里没有对应底座），
+    # 直接单独用，硬叠会因为尺寸不同而抛错。
+    bsys = load_abmp(SLSRC / "button_sys.b")
+
+    def sys_btn(name, i):
+        lab = Image.open(SLSRC / ("sys_%s%02d.png" % (name, i))).convert("RGBA")
+        if lab.size == bsys[i - 1].size:
+            return Image.alpha_composite(bsys[i - 1], lab)
+        return lab
+
+    for name in ("load", "save", "copy", "delete"):
+        put(_strip3(sys_btn(name, 1), sys_btn(name, 2)), "sl_btn_%s.png" % name)
+
+    cn, cl = _cancel_button(bsys[0], bsys[1])
+    put(_strip3(cn, cl), "sl_btn_cancel.png")
+
+    # 标题：「Save」「Load」（cation.b 前两帧，实测 76x35 / 85x37）
+    cap = load_abmp(SLSRC / "cation.b")
+    put(cap[0], "sl_cap_save.png")
+    put(cap[1], "sl_cap_load.png")
+    return made
+
+
+SL_TJS = r'''; ============================================================
+; 存档 / 读档画面 —— 由 pipeline/build_ui_assets.py 生成，请勿手改
+;
+; 布局来源（原样抄录，不自行归纳）：
+;   extracted/data11/script/saveload/layout_save.s
+;     Back            \p,0,0            1280x720 底图
+;     DataButton[0..9] Save_Data.b 435x120
+;                     \p,210|650, 70/190/310/430/550
+;     PageButton[0..9] Button_Page.b 40x40  \p,510+45*i,40
+;     PageButton[12]   上一页 \p,465,40     PageButton[13] 下一页 \p,960,40
+;     SysButton  Copy 280 / Delete 430 / Dialog 600 / Change 870 / Cancel 1020
+;                     全部 y=690
+;   common.s  槽位图 = \li,2 缩略图（160x90），文字 4 行
+;   main_save.s  PageCount 分页，Data = 页*10+格
+;
+; 为什么自己搭而不用 KAG3 的菜单：菜单是文字条，和原版 1280x720 的存档画面
+; 完全不是一回事；存档槽位也远超 numBookMarks 的默认 10 个。
+; ============================================================
+
+[iscript]
+
+global.SL = %[];
+
+global.SL.Z           = 2100000;   // 高于 message0(1000000) 与按钮条(1900000)
+global.SL.PER_PAGE    = 10;
+global.SL.PAGE_COUNT  = 10;        // 10 页 × 10 格 = 100 个存档位
+global.SL.SLOT_X      = [210, 650];
+global.SL.SLOT_Y      = [70, 190, 310, 430, 550];
+global.SL.PAGE_LEFT   = 510;
+global.SL.PAGE_STEP   = 45;
+global.SL.PAGE_Y      = 40;
+global.SL.PREV_X      = 465;
+global.SL.NEXT_X      = 960;
+global.SL.SYS_Y       = 690;
+global.SL.THUMB_X     = 10;
+global.SL.THUMB_Y     = 15;
+global.SL.THUMB_W     = 160;
+global.SL.THUMB_H     = 90;
+global.SL.TEXT_X      = 186;
+global.SL.TEXT_Y      = 10;
+global.SL.TEXT_W      = 238;
+global.SL.SEBUF       = 5;
+
+global.SL.isOpen  = false;
+global.SL.mode    = "save";
+global.SL.page    = 0;
+global.SL.built   = false;
+global.SL.layers  = [];
+global.SL.slots   = [];
+global.SL.pages   = [];
+global.SL.hls     = [];
+global.SL.snap    = null;
+global.SL.toastL  = null;
+global.SL.timer   = null;
+
+global.SL.dbg = function(msg)
+{
+	// 只在调试构建里看得到（dm 走 stdout），正式运行无副作用
+	try { dm("SL: " + msg); } catch(e) { }
+};
+
+global.SL.se = function(name)
+{
+	try { global.kag.se[global.SL.SEBUF].play(%[storage: name]); } catch(e) { }
+};
+
+class SLButton extends ButtonLayer
+{
+	var act;
+	var arg;
+
+	function SLButton(win, par, action, argument)
+	{
+		super.ButtonLayer(win, par);
+		act = action;
+		arg = argument;
+	}
+
+	function onExecute(x, y, button, shift)
+	{
+		if(button == global.mbLeft) global.SL.onButton(this.act, this.arg);
+	}
+
+	function onMouseEnter()
+	{
+		super.onMouseEnter(...);
+		global.SL.se("sys_onmouse.wav");
+	}
+
+	function onMouseDown()
+	{
+		super.onMouseDown(...);
+		global.SL.se("sys_onclick02.wav");
+	}
+}
+
+// ---------------------------------------------------------------- 构建 --
+
+global.SL.newLayer = function(z)
+{
+	var l = new global.Layer(global.kag, global.kag.fore.base);
+	l.absolute = global.SL.Z + z;
+	l.visible = false;
+	global.SL.layers.push(l);
+	return l;
+};
+
+global.SL.fit = function(l)
+{
+	// 普通 Layer 的 loadImages 只换图，不改可见区域（ButtonLayer / GraphicLayer
+	// 才有覆写）。不 setSize 的话层还是 0x0，图一张都看不见 ——
+	// 这是「底图不挡正文、标题只剩两个字母」的根因。
+	try
+	{
+		if(l.imageWidth > 0 && l.imageHeight > 0)
+			l.setSize(l.imageWidth, l.imageHeight);
+	}
+	catch(e) { global.SL.dbg("fit: " + e.message); }
+};
+
+global.SL.newButton = function(z, act, arg)
+{
+	var b = new global.SLButton(global.kag, global.kag.fore.base, act, arg);
+	b.absolute = global.SL.Z + z;
+	b.visible = false;
+	// 不要动 hitType：ButtonLayer 默认 htMask 就够了。实测给存档按钮设
+	// htProvince 会让整组按钮全部不响应（连原本好用的 Cancel 也点不动）。
+	global.SL.layers.push(b);
+	return b;
+};
+
+global.SL.build = function()
+{
+	if(global.SL.built) return true;
+
+	var i, b, l, sx, sy, th, tx;
+
+	// 底图
+	global.SL.back = global.SL.newLayer(0);
+	global.SL.back.loadImages("sl_save_back.png");
+	global.SL.fit(global.SL.back);
+	global.SL.back.setPos(0, 0);
+
+	// 标题（Save / Load）
+	global.SL.cap = global.SL.newLayer(20);
+	global.SL.cap.setPos(10, 14);
+
+	// 10 个槽位：框 / 缩略图 / 文字，三层一组
+	// 框只做视觉：位置 435x120 的 ButtonLayer 实测拿不到点击
+	// （几何、hitType、enabled 全对，菜单层就是不派发；小尺寸按钮正常），
+	// 所以槽位点击交给 leftClickHook 按矩形判区，见下方 hitSlot。
+	for(i = 0; i < global.SL.PER_PAGE; ++i)
+	{
+		sx = global.SL.SLOT_X[i \ 5];
+		sy = global.SL.SLOT_Y[i % 5];
+
+		b = global.SL.newLayer(100 + i);
+		b.loadImages("sl_slot.png");
+		global.SL.fit(b);
+		b.setPos(sx, sy);
+
+		th = global.SL.newLayer(200 + i);
+		th.setSize(global.SL.THUMB_W, global.SL.THUMB_H);
+		th.setPos(sx + global.SL.THUMB_X, sy + global.SL.THUMB_Y);
+
+		tx = global.SL.newLayer(300 + i);
+		tx.setSize(global.SL.TEXT_W, 100);
+		tx.face = global.dfAlpha;          // 不设 face 画不出字
+		tx.setPos(sx + global.SL.TEXT_X, sy + global.SL.TEXT_Y);
+		tx.font.face = "SimHei";
+
+		global.SL.slots.push(%[ frame: b, thumb: th, text: tx ]);
+
+		// 点击层：放在最上面（z 350+i），用全幅 alpha=1 的白图接管点击。
+		// 为什么不直接把点击给框体层：槽位框有圆角、右上缺口，htMask 只认
+		// 像素，边缘附近的点击会漏；而且框下面还压着文字层，命中顺序和 z 序
+		// 缠在一起不好推理。点击层在最上面就没有这些问题。
+		// 千万别用 opacity 去压透明度：opacity 会乘进 alpha，乘完变 0，
+		// htMask 就不认了，层也就点不动了。透明度靠图本身的 alpha=1 给。
+		var hit = global.SL.newButton(350 + i, "slot", i);
+		hit.loadImages("sl_hit.png");
+		hit.setPos(sx, sy);
+	}
+
+	// 页码：上一页 / 1..10 / 下一页
+	b = global.SL.newButton(400, "prev", -1);
+	b.loadImages("sl_prev.png");
+	b.setPos(global.SL.PREV_X, global.SL.PAGE_Y);
+
+	for(i = 0; i < global.SL.PAGE_COUNT; ++i)
+	{
+		b = global.SL.newButton(401 + i, "page", i);
+		b.loadImages("sl_pg" + (i + 1) + ".png");
+		b.setPos(global.SL.PAGE_LEFT + i * global.SL.PAGE_STEP, global.SL.PAGE_Y);
+		global.SL.pages.push(b);
+
+		// 当前页高亮：单独一层放点亮图，盖在同位置的普通图之上
+		l = global.SL.newLayer(430 + i);
+		l.loadImages("sl_pgon" + (i + 1) + ".png");
+		global.SL.fit(l);
+		l.setPos(global.SL.PAGE_LEFT + i * global.SL.PAGE_STEP, global.SL.PAGE_Y);
+		global.SL.hls.push(l);
+	}
+
+	b = global.SL.newButton(420, "next", 1);
+	b.loadImages("sl_next.png");
+	b.setPos(global.SL.NEXT_X, global.SL.PAGE_Y);
+
+	// 底部：切换存/读 + 取消（Copy/Delete/Dialog 留给下一阶段）
+	global.SL.chg = global.SL.newButton(460, "change", 0);
+	global.SL.chg.loadImages("sl_btn_load.png");
+	global.SL.chg.setPos(870, global.SL.SYS_Y);
+
+	b = global.SL.newButton(461, "cancel", 0);
+	b.loadImages("sl_btn_cancel.png");
+	b.setPos(1020, global.SL.SYS_Y);
+
+	global.SL.built = true;
+	return true;
+};
+
+// ---------------------------------------------------------------- 刷新 --
+
+global.SL.refresh = function()
+{
+	if(!global.SL.built) return;
+
+	var i, n, d, nm, s, tx;
+
+	global.SL.cap.loadImages("sl_cap_" + global.SL.mode + ".png");
+	global.SL.fit(global.SL.cap);
+	global.SL.back.loadImages("sl_" + global.SL.mode + "_back.png");
+	global.SL.fit(global.SL.back);
+	global.SL.chg.loadImages(global.SL.mode == "save" ? "sl_btn_load.png"
+	                                                : "sl_btn_save.png");
+
+	for(i = 0; i < global.SL.PAGE_COUNT; ++i)
+	{
+		if(global.SL.hls !== void && i < global.SL.hls.count)
+			global.SL.hls[i].visible = (i == global.SL.page);
+	}
+
+	for(i = 0; i < global.SL.PER_PAGE; ++i)
+	{
+		s  = global.SL.slots[i];
+		n  = global.SL.page * global.SL.PER_PAGE + i;
+		d  = "";
+		nm = "";
+		try { d  = global.kag.bookMarkDates[n]; } catch(e) { }
+		try { nm = global.kag.bookMarkNames[n]; } catch(e) { }
+		if(d  === void) d  = "";
+		if(nm === void) nm = "";
+
+		tx = s.text;
+		tx.face = global.dfAlpha;
+		tx.fillRect(0, 0, global.SL.TEXT_W, 100, 0, 0);   // 清空
+
+		if(d == "")
+		{
+			// 空位：与 common.s 的 NoData 分支一致，只显示占位
+			tx.font.height = 16;
+			tx.drawText(0, 30, "－ 空 －", 0xffbdb0d4, 235);
+			s.thumb.visible = false;
+		}
+		else
+		{
+			tx.font.height = 16;
+			tx.drawText(0, 0, nm == "" ? "（无标题）" : nm, 0xffffffff, 255);
+			tx.font.height = 13;
+			tx.drawText(0, 26, "No." + (n + 1) + "   " + d, 0xffe6dcf2, 240);
+			tx.font.height = 13;
+			tx.drawText(0, 50, global.SL.mode == "save" ? "覆盖保存" : "读取此存档",
+			            0xffcbbde0, 225);
+
+			try
+			{
+				s.thumb.loadImages("savedata/sl" + n + ".bmp");
+				s.thumb.visible = true;
+			}
+			catch(e)
+			{
+				// 有存档但没缩略图（旧档/抓图失败）：用原版空位占位图
+				try { s.thumb.loadImages("sl_nodata.png"); s.thumb.visible = true; }
+				catch(e2) { s.thumb.visible = false; }
+			}
+		}
+		tx.visible = true;
+	}
+};
+
+// ---------------------------------------------------------------- 交互 --
+
+global.SL.toast = function(text)
+{
+	try
+	{
+		if(global.SL.toastL === null)
+		{
+			var l = new global.Layer(global.kag, global.kag.fore.base);
+			l.absolute = global.SL.Z + 900;
+			l.setSize(280, 40);
+			l.font.height = 20;
+			l.font.face = "SimHei";
+			l.visible = false;
+			global.SL.toastL = l;
+		}
+		var t = global.SL.toastL;
+		t.face = global.dfAlpha;
+		t.colorRect(0, 0, 280, 40, 0xC0000000);
+		t.drawText(16, 10, text, 0xffffffff, 255);
+		t.setPos(500, 620);
+		t.visible = true;
+		if(global.SL.timer === null)
+		{
+			global.SL.timer = new global.Timer(function()
+			{
+				if(global.SL.toastL !== null) global.SL.toastL.visible = false;
+			}, '');
+		}
+		global.SL.timer.interval = 1200;
+		global.SL.timer.enabled = false;
+		global.SL.timer.enabled = true;
+	}
+	catch(e) { }
+};
+
+global.SL.setVisible = function(b)
+{
+	var i;
+	for(i = 0; i < global.SL.layers.count; ++i)
+	{
+		try { global.SL.layers[i].visible = b; } catch(e) { }
+	}
+	if(b && global.SL.hls !== void)
+	{
+		for(i = 0; i < global.SL.PAGE_COUNT; ++i)
+			if(i < global.SL.hls.count) global.SL.hls[i].visible = (i == global.SL.page);
+	}
+	if(!b && global.SL.toastL !== null) global.SL.toastL.visible = false;
+};
+
+global.SL.hitSlot = function(x, y)
+{
+	// 画布坐标落在哪个槽位上；-1 = 没点中。
+	// 槽位矩形直接来自 layout_save.s：435x120，两列五行的左上角坐标。
+	var i, sx, sy;
+	if(!global.SL.isOpen) return -1;
+	for(i = 0; i < global.SL.PER_PAGE; ++i)
+	{
+		sx = global.SL.SLOT_X[i \ 5];
+		sy = global.SL.SLOT_Y[i % 5];
+		if(x >= sx && x < sx + 435 && y >= sy && y < sy + 120) return i;
+	}
+	return -1;
+};
+
+global.SL.onButton = function(act, arg)
+{
+	global.SL.dbg("onButton " + act + " arg=" + arg);
+	global.SL.se("sys_onclick.wav");
+
+	if(act == "cancel") { global.SL.close(); return; }
+
+	if(act == "change")
+	{
+		global.SL.mode = (global.SL.mode == "save") ? "load" : "save";
+		global.SL.page = 0;
+		global.SL.refresh();
+		return;
+	}
+
+	if(act == "page") { global.SL.page = arg; global.SL.refresh(); return; }
+
+	if(act == "prev" || act == "next")
+	{
+		global.SL.page = (global.SL.page + arg + global.SL.PAGE_COUNT) % global.SL.PAGE_COUNT;
+		global.SL.refresh();
+		return;
+	}
+
+	if(act == "slot")
+	{
+		var n = global.SL.page * global.SL.PER_PAGE + arg;
+		var has = false;
+		try { has = (global.kag.bookMarkDates[n] != ""); } catch(e) { }
+
+		if(global.SL.mode == "save")
+		{
+			if(has) { /* 覆盖：原版有确认框，这里直接覆盖 */ }
+			// 让 bookMarkNames 拿到章名：KAG 把 currentPageName 一起存进书签，
+			// 读回来就是存档槽位里的标题。章名由 [scenetitle] 处的 [eval] 写入。
+			try
+			{
+				if(global.SceneName !== void && global.SceneName != "")
+					global.kag.currentPageName = global.SceneName;
+			}
+			catch(e) { }
+			try
+			{
+				global.kag.saveBookMark(n);
+				global.SL.writeThumb(n);
+				global.SL.toast("已保存到 " + (n + 1) + " 号");
+			}
+			catch(e) { global.SL.toast("保存失败"); global.SL.dbg("save: " + e.message); }
+			global.SL.refresh();
+			return;
+		}
+
+		if(!has) { global.SL.toast("这个位置还没有存档"); return; }
+
+		// 必须先关画面再 load：restore 会重建 fore/back 的层，
+		// 我们的层会随之失效，留着 setVisible 会抛异常。
+		global.SL.close();
+		try { global.kag.loadBookMark(n); }
+		catch(e) { global.SL.dbg("load: " + e.message); }
+		return;
+	}
+};
+
+// ---------------------------------------------------------------- 抓图 --
+
+global.SL.capture = function()
+{
+	// 打开画面之前先把当前正文画面缩成 160x90 存进内存，
+	// 存档时再落盘 —— 否则缩略图里会出现存档画面自己。
+	try
+	{
+		// Layer 的 parent 不能给 null（构造即抛异常），
+		// 挂到 primaryLayer 上再立刻 invalidate，中间不产生新帧，不会闪。
+		var full = new global.Layer(global.kag, global.kag.primaryLayer);
+		full.visible = false;
+		full.setImageSize(global.kag.scWidth, global.kag.scHeight);
+		full.face = global.dfAlpha;
+		full.piledCopy(0, 0, global.kag.primaryLayer, 0, 0,
+		               global.kag.scWidth, global.kag.scHeight);
+
+		var small = new global.Layer(global.kag, global.kag.primaryLayer);
+		small.visible = false;
+		small.setImageSize(global.SL.THUMB_W, global.SL.THUMB_H);
+		small.face = global.dfAlpha;
+		small.stretchCopy(0, 0, global.SL.THUMB_W, global.SL.THUMB_H,
+		                  full, 0, 0, global.kag.scWidth, global.kag.scHeight);
+
+		if(global.SL.snap !== null) invalidate global.SL.snap;
+		global.SL.snap = small;
+		invalidate full;
+	}
+	catch(e) { global.SL.dbg("capture: " + e.message); }
+};
+
+global.SL.writeThumb = function(n)
+{
+	if(global.SL.snap === null) return;
+	try { global.SL.snap.saveLayerImage("savedata/sl" + n + ".bmp", "bmp24"); }
+	catch(e) { global.SL.dbg("writeThumb: " + e.message); }
+};
+
+// ---------------------------------------------------------------- 开关 --
+
+global.SL.open = function(mode)
+{
+	if(global.SL.isOpen) return;
+
+	// 读档会重建 fore/back 的层，我们挂在 fore.base 下的层可能一起失效；
+	// 每次打开前确认一次，失效就整组重建。
+	if(global.SL.built)
+	{
+		var alive = false;
+		try { alive = (global.SL.back.parent !== null); } catch(e) { alive = false; }
+		if(!alive)
+		{
+			global.SL.built  = false;
+			global.SL.layers = [];
+			global.SL.slots  = [];
+			global.SL.pages  = [];
+			global.SL.hls    = [];
+		}
+	}
+
+	if(!global.SL.build()) return;
+
+	global.SL.mode = mode;
+	global.SL.page = 0;
+
+	// 抖动着开存档画面会连画面一起抖，先停
+	try { if(global.kag.quaking) global.kag.stopQuake(); } catch(e) { }
+
+	global.SL.capture();                    // 必须在显示之前
+	try { global.SysButtons.setVisible(false); } catch(e) { }
+
+	global.SL.refresh();
+	global.SL.isOpen = true;
+	global.SL.setVisible(true);
+	global.SL.dbg("open mode=" + mode);
+};
+
+global.SL.close = function()
+{
+	global.SL.isOpen = false;
+	global.SL.setVisible(false);
+	try { global.SysButtons.setVisible(true); } catch(e) { }
+};
+
+// 画面开着时吃掉所有点击，否则一次点击既操作界面又推进正文
+try
+{
+	global.kag.leftClickHook.push(function()
+	{
+		if(!global.SL.isOpen) return false;
+		var pl = global.kag.primaryLayer;
+		if(pl === void) return true;
+		var i = global.SL.hitSlot(pl.cursorX, pl.cursorY);
+		global.SL.dbg("click " + pl.cursorX + "," + pl.cursorY + " -> slot " + i);
+		if(i >= 0) global.SL.onButton("slot", i);
+		return true;
+	});
+}
+catch(e) { global.SL.dbg("leftClickHook 注册失败: " + e.message); }
+
+[endscript]
+
+[return]
+'''
+
+
+def build_saveload_ks():
+    p = SYS / "saveload.ks"
+    SYS.mkdir(parents=True, exist_ok=True)
+    p.write_text(SL_TJS, encoding="utf-8")
+    return p
+
+
 def main():
-    bar_path = build_buttonbar()
-    bar = Image.open(bar_path).convert("RGBA")
-    f = build_msgfull(bar)
-    w = build_msgwindow(bar)
-    n = copy_icons()
+    DST.mkdir(parents=True, exist_ok=True)
+    f = build_msgfull()
+    w = build_window_frame()
+    n = build_button_strips()
+    se = copy_sys_se()
+    ic = copy_icons()
     fl = build_flash()
-    k = build_ui_init()
+    ui = build_ui_init()
+    sb = build_sysbuttons_ks()
+    sl = build_saveload_assets()
+    sk = build_saveload_ks()
     print(f"全屏框   : {f}  {Image.open(f).size}")
     print(f"窗口框   : {w}  {Image.open(w).size}")
-    print(f"按钮条   : {bar_path}  {bar.size}")
+    print(f"按钮条   : {n} 个 -> {DST}/sys_*.png  （每条 3 帧横排，帧宽 88）")
+    print(f"按钮音   : {se} 个 -> {SND}")
     print(f"闪白层   : {fl}  {Image.open(fl).size}")
-    print(f"独立图标 : {n} 个")
-    print(f"UI 脚本  : {k}")
+    print(f"独立图标 : {ic} 个")
+    print(f"UI 脚本  : {ui}")
+    print(f"按钮条脚本: {sb}")
+    print(f"存档界面 : {sl} 张 -> {DST}/sl_*.png")
+    print(f"存档脚本 : {sk}")
 
 
 if __name__ == "__main__":

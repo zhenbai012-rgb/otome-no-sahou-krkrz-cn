@@ -3,6 +3,7 @@
 *MAIN
 [savepoint arg="0"]
 [scenetitle arg="\"序章　～我出生的那一天～\"|\"少年时代\""]
+[eval exp='global.SceneName = "序章　～我出生的那一天～"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']

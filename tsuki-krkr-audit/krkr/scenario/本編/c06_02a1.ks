@@ -3,6 +3,7 @@
 *MAIN
 [savepoint arg="0"]
 [scenetitle arg="\"偶像\"|\"6月上旬\""]
+[eval exp='global.SceneName = "偶像"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -33,67 +34,67 @@
 [eval exp="0"]
 [playse buf=0 storage="data11/ボイス/v_asa1212.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「兴趣还是有的」
-[p]
+[p page="【小仓朝日】「兴趣还是有的」"]
 [playse buf=0 storage="data1/ボイス/v_miz3091.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「真的？」
-[p]
+[p page="【花之宫瑞穗】「真的？」"]
 [playse buf=0 storage="data11/ボイス/v_asa1213.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「但是我的立场是佣人，而且更重要的是我还有想在服装界获得成功的梦想，所以我不想朝着偶像这条路发展」我没有否定瑞穗大人的喜好，并以自己的立场为根据作出了现实的回答。我想这是最圆滑的回答方式了。
-[p]
+[p page="【小仓朝日】「但是我的立场是"]
 [playse buf=0 storage="data1/ボイス/v_miz3092.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「那么我是不是可以理解成，比如想要穿之前说的那件衣服呢？」啊。失算了。如果我现在回答Yes的话，虽然不知会在何时，但我能够预见到在不远的将来她肯定会让我穿上那种叫『偶像服装』的玩意儿的。不过若是否定的话，可能会伤害到讨厌表里不一的人的瑞穗大人。我微微点头，表示出「是的，我想要穿上试试」的意思。
-[p]
+[p page="【花之宫瑞穗】「那么我是不是"]
 [playse buf=0 storage="data1/ボイス/v_miz3093.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「哇哈，肯定……不，绝对会很合适。方格花纹的服装也很可爱，礼服式的好像也很合适。什么样的服装会让朝日高兴呢，真是期待」已经在决定让我穿些什么了！
-[p]
+[p page="【花之宫瑞穗】「哇哈，肯定…"]
 [playse storage="data5/効果音/se811.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz3094.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「制服式的衣服设计也很不错，泳装似乎也很合适，朝日也有这方面的想法实在是太好了」制服和泳衣与其说是服装，倒不如说只是单纯的Cosplay了……事情说不定会变得有点麻烦啊？我正在这么想时，瑞穗大人好像注意到了我正一言不发，欢快的声音顿时停了下来。
-[p]
+[p page="【花之宫瑞穗】「制服式的衣服"]
 [playse buf=0 storage="data1/ボイス/v_miz3095.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊」
-[p]
+[p page="【花之宫瑞穗】「啊」"]
 [playse buf=0 storage="data1/ボイス/v_miz3096.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「对、对不起。我一个人在那儿瞎起劲……这是我的坏习惯」
-[p]
+[p page="【花之宫瑞穗】「对、对不起。"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz04c.png"]
 [cm]
 虽然我觉得自己一直保持着笑容，但是瑞穗大人好像认为我在生气，所以开始用敬语向我道歉。
-[p]
+[p page="虽然我觉得自己一直保持着笑容"]
 [playse buf=0 storage="data1/ボイス/v_miz3097.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「完全没有去考虑朝日的想法……真是对不起」
-[p]
+[p page="【花之宫瑞穗】「完全没有去考"]
 [playse buf=0 storage="data11/ボイス/v_asa1214.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊啊，不是！没必要道歉啊。啊、啊啊那个，我刚刚的表情看起来是觉得很无聊的样子吗？完全没有那回事呀？啊啊，都是这张容易让人误会的脸不好！」
-[p]
+[p page="【小仓朝日】「啊啊，不是！没"]
 [playse storage="data5/効果音/se001.ogg" buf="1" loop="2"]
 [playse buf=0 storage="data11/ボイス/v_asa1215.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「让瑞穗大人不安的就是这张脸吗！这张脸吗！」
-[p]
+[p page="【小仓朝日】「让瑞穗大人不安"]
 [playse buf=0 storage="data1/ボイス/v_miz3098.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊啊怎么会，不要打如此漂亮的脸啊。但是感觉稍微有点好玩呢，哈哈」
-[p]
+[p page="【花之宫瑞穗】「啊啊怎么会，"]
 [playse buf=0 storage="data11/ボイス/v_asa1216.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真的吗？太好了」不过在那之后，瑞穗大人没有继续偶像服装的话题。她的表情看起来稍微有点不安，是在想些什么呢？
-[p]
+[p page="【小仓朝日】「真的吗？太好了"]
 [stopse buf="1"]
 [cm]
 但是我也不能去问理由，所以为了让瑞穗大人再次露出笑脸，我尽可能地把话题往明朗的方向转移。
-[p]
+[p page="但是我也不能去问理由，所以为"]
 [cm]
 [stopbgm]
 [layopt layer=13 page=fore visible=false]

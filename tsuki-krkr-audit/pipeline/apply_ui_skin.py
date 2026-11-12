@@ -31,15 +31,15 @@ VALUES = {
     # --- 消息窗框体 ---
     "frameGraphic": '"msgwindow"',  # 模板 $window01 / WindowFrame_Window,
     "frameColor":   "0x1a1020",
-    "frameOpacity": "0",     # 按钮已合成进框体图，叠色会把它压暗,
+    "frameOpacity": "0",     # 框体图自带不透明内衬，叠色会把花纹压暗,
 
-    # --- 文字区内边距：原版 textarea 920x300，(1280-920)/2 = 180 ---
-    "marginL": "180",
+    # --- 文字区内边距：原版 textarea 920 宽，框体 1270 宽，(1270-920)/2 ≈ 175 ---
+    "marginL": "175",
     "marginT": "44",
-    "marginR": "180",
-    "marginB": "60",   # 按钮合成在框底，文字区止于框内 240,
+    "marginR": "175",
+    "marginB": "60",   # 框内底部留给系统按钮条（上沿 664）,
 
-    # --- 消息层位置：底部 300px 通栏 ---
+    # --- 消息层位置：底部 300px 通栏（框体原图 224 高，纵向九宫格拉到 300）---
     "ml": "0",
     "mt": "420",
     "mw": "1280",
@@ -55,8 +55,20 @@ VALUES = {
     "defaultChColor":     "0xffffff",
     "defaultBold":        "false",
 
-    # --- 隐藏 KAG3 自带菜单栏（原版是自绘按钮）---
+    # --- 隐藏 KAG3 自带菜单栏（原版是自绘按钮条 system/sysbuttons.ks）---
     "menu.visible": "false",
+
+    # --- 存档位数量 ---
+    # 原版 main_save.s 是 10 页 × 10 格 = 100 格（PageCount 含 quick/auto 共 12），
+    # KAG3 默认 numBookMarks = 10，只够一页。自绘存档画面 system/saveload.ks
+    # 用 n = 页*10+格 作为书签号，所以这里必须放到 100。
+    "numBookMarks": "100",
+
+    # --- 缩略图 ---
+    # 关掉 KAG3 自带缩略图（133px、8bit BMP、和存档同文件），
+    # 由 saveload.ks 自己抓 160x90 的 savedata/slN.bmp：
+    # 原版槽位里就是 160x90（Save_Data.b 的第 3 帧），尺寸一致。
+    "saveThumbnail": "false",
 }
 
 KEY_RE = re.compile(r"^(\s*);([A-Za-z_][\w.]*)\s*=")

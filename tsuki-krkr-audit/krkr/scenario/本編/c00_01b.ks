@@ -3,6 +3,7 @@
 *MAIN
 [savepoint arg="0"]
 [scenetitle arg="\"序章　～浮华世家（山崎丰子同名小说）～\"|\"少年时代\""]
+[eval exp='global.SceneName = "序章　～浮华世家（山崎丰子同名小说）～"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -22,7 +23,7 @@
 [stopse buf="3"]
 [cm]
 场景转换。
-[p]
+[p page="场景转换。"]
 [cm]
 [position layer=message0 page=fore frame="msgfull" left=0 top=0 width=1280 height=720 marginl=180 margint=48 marginr=180 marginb=60 visible=true]
 [facehide]
@@ -1429,7 +1430,7 @@
 [font size="24:24"]
 [freeimage layer=15 page=fore]
 [layopt layer=15 page=fore visible=false]
-[camera clear="def"]
+[stopquake]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]

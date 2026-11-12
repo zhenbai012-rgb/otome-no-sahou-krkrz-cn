@@ -3,6 +3,7 @@
 *MAIN
 [savepoint arg="0"]
 [scenetitle arg="\"一个死囚的末日（法国作家维克多·雨果同名作品）\"|\"12月下旬\""]
+[eval exp='global.SceneName = "一个死囚的末日（法国作家维克多·雨果同名作品）"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -47,30 +48,30 @@
 [endif]
 [eval exp="0"]
 嗯，事已至此，那就做好某种程度的思想准备吧，就算会被残酷地对待也要进行下去。
-[p]
+[p page="嗯，事已至此，那就做好某种程"]
 [facehide]
 [layopt layer=7 page=fore visible=false]
 [playse buf=0 storage="data14/ボイス/v_yuu0820.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，那么，果然还是主从……」
-[p]
+[p page="【大藏游星】「嗯，那么，果然"]
 [playse buf=0 storage="data1/ボイス/v_lun4789.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「这样终于可以开始我和朝日的初体验了。你当然也已经做好被夺走第一次的觉悟了吧？」
-[p]
+[p page="【樱小路露娜】「这样终于可以"]
 [quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se810.ogg" buf="1"]
 [cm]
 这是死刑宣告啊！
-[p]
+[p page="这是死刑宣告啊！"]
 [font size="29:29"]
 [cm]
 怎怎、怎么办？刚刚收到了明确的死刑宣告？被说了绝不可能会发生在男性的事情？
-[p]
+[p page="怎怎、怎么办？刚刚收到了明确"]
 [font size="24:24"]
 [cm]
 而且她明确地说了「朝日」，那么，我该坚持吗？
-[p]
+[p page="而且她明确地说了「朝日」，那"]
 [stopse buf="1"]
 
 *SecneBack

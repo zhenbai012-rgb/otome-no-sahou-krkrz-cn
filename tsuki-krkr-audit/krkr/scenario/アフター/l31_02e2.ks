@@ -6,6 +6,7 @@
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
 [scenetitle arg="\"等一下\"|\"1月上旬\""]
+[eval exp='global.SceneName = "等一下"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -51,11 +52,11 @@
 [endif]
 [eval exp="0"]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
-[p]
+[p page="【大藏游星】「…………」"]
 [layopt layer=6 page=fore visible=false]
 [cm]
 诶，是那样吗？在那种情况下我应该会遭受相当悲惨的待遇，真的是那样吗？好好回忆一下吧。那天我选择的是——
-[p]
+[p page="诶，是那样吗？在那种情况下我"]
 
 *SecneBack
 [msgshow]

@@ -6,6 +6,7 @@
 [qlie tag="Filedmon" arg=""]
 [savepoint arg="0"]
 [scenetitle arg="\"求求你了请等一下\"|\"1月上旬\""]
+[eval exp='global.SceneName = "求求你了请等一下"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -51,11 +52,11 @@
 [endif]
 [eval exp="0"]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「…………」
-[p]
+[p page="【大藏游星】「…………」"]
 [layopt layer=6 page=fore visible=false]
 [cm]
 因为……实际上，露娜对我的第一次很执着，虽然我已经做好了觉悟……不，虽然那并不是主从关系的全部，但是在这件事情上很容易想象我会遭遇多么悲惨的事情。加油，我的记忆力。这里可以说是命运的岔路口。拜托了，想出一个对我有利的记忆吧，我的头脑。我感觉这是最后的机会了……神啊，露娜大人啊，佛祖大人啊。求求你们了。最、最后一次了……最后一次了……！好好回忆一下，那天我选择的是——！
-[p]
+[p page="因为……实际上，露娜对我的第"]
 
 *SecneBack
 [msgshow]

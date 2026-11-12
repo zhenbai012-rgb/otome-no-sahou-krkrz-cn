@@ -16,6 +16,18 @@ import ctypes, ctypes.wintypes as w
 import subprocess, sys, time
 from pathlib import Path
 
+# 先声明本进程 DPI 感知，再启动引擎 —— 子进程会继承这个声明。
+# 不声明的话，125% 缩放的桌面上引擎被虚拟化成 1600x900，
+# 画布 1280x720 被拉伸 1.25 倍显示：画面发虚，而且 Layer.cursorX
+# 报的是 1600 空间里的坐标，和 1280 的层坐标对不上，按钮/选项点不中。
+try:
+    ctypes.windll.shcore.SetProcessDpiAwareness(2)   # PER_MONITOR_AWARE
+except Exception:
+    try:
+        ctypes.windll.user32.SetProcessDPIAware()
+    except Exception:
+        pass
+
 ROOT = Path(__file__).resolve().parent.parent
 RUN = ROOT / "runtime" / "run"
 EXE = RUN / "tvpwin32.exe"

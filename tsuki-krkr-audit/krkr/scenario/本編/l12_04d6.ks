@@ -50,99 +50,99 @@
 [eval exp="0"]
 [qlie tag="savefilter" arg="1"]
 嗯，到此为止已经足矣，之后就如她所愿把身体交给她吧。
-[p]
+[p page="嗯，到此为止已经足矣，之后就"]
 [playse buf=0 storage="data1/ボイス/v_lun6335.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「好啦好啦，可以射了哦，来吧来吧来吧」还在被她的手哇唏哇唏地摩擦着。这种下流的姿态……被喜欢的人注视着。现在最痛苦的是，看不到露娜大人的脸，也无法握住她的手，只是单方面地被她玩弄而已。
-[p]
+[p page="【樱小路露娜】「好啦好啦，可"]
 [playse buf=0 storage="data11/ボイス/v_asa3470.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人……呜呜，我……」
-[p]
+[p page="【小仓朝日】「露娜大人……呜"]
 [playse buf=0 storage="data1/ボイス/v_lun6336.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯？怎么啦？」
-[p]
+[p page="【樱小路露娜】「嗯？怎么啦？"]
 [playse buf=0 storage="data11/ボイス/v_asa3471.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我、喜欢、露娜大人」
-[p]
+[p page="【小仓朝日】「我、喜欢、露娜"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「…………」
-[p]
+[p page="【樱小路露娜】「…………」"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19c.png"]
 [playse buf=0 storage="data1/ボイス/v_lun6337.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我都说了，这种状况下不用再说让我心神荡漾的话，我所能做的事情仅此而已」
-[p]
+[p page="【樱小路露娜】「我都说了，这"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19d.png"]
 [cm]
 再次感觉到前端被她舔了。在现在心情难受的状态下，身体却不由自主地做出敏感的反应。
-[p]
+[p page="再次感觉到前端被她舔了。在现"]
 [playse buf=0 storage="data1/ボイス/v_lun6338.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嘞咯，嗯，嘞咯……啾……嗯？」
-[p]
+[p page="【樱小路露娜】「嘞咯，嗯，嘞"]
 [playse buf=0 storage="data11/ボイス/v_asa3472.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「怎、怎么了？」
-[p]
+[p page="【小仓朝日】「怎、怎么了？」"]
 [playse buf=0 storage="data1/ボイス/v_lun6339.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「说起来从刚才开始，这里一直在噗噜噗噜地跳动」
-[p]
+[p page="【樱小路露娜】「说起来从刚才"]
 [playse buf=0 storage="data11/ボイス/v_asa3473.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶……怎么回事……」
-[p]
+[p page="【小仓朝日】「诶……怎么回事"]
 [playse buf=0 storage="data1/ボイス/v_lun6340.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「这样如何……啊嗯姆」露娜大人咬住的是我的前端和指头插入点之间的某个东西。敏感地收缩了的那个东西，被她完全含进口中，能让人硬直的巨大快感袭遍全身。
-[p]
+[p page="【樱小路露娜】「这样如何……"]
 [playse buf=0 storage="data11/ボイス/v_asa3474.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊——……啊，啊嘿……啊！」
-[p]
+[p page="【小仓朝日】「啊——……啊，"]
 [playse buf=0 storage="data1/ボイス/v_lun6341.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆……嗯姆，嗯姆，噗哈……」
-[p]
+[p page="【樱小路露娜】「嗯姆……嗯姆"]
 [playse buf=0 storage="data1/ボイス/v_lun6342.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哦哦……指头的压迫好厉害啊，感觉相当爽吧」特别难以回答。因为根本不用说话，身体已经做出反应了。
-[p]
+[p page="【樱小路露娜】「哦哦……指头"]
 [playse buf=0 storage="data1/ボイス/v_lun6343.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「那么这里用嘴，这边用手……今天就这样吧？」
-[p]
+[p page="【樱小路露娜】「那么这里用嘴"]
 [playse buf=0 storage="data11/ボイス/v_asa3475.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……好、好的……」露娜大人再次用嘴把我身体的膨胀完全吞进去，手上依然重复着最后的上下运动。
-[p]
+[p page="【小仓朝日】「啊……好、好的"]
 [playse buf=0 storage="data1/ボイス/v_lun6344.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆，嗯啾，嗯姆纽……嗯姆，嘞咯，嘞啦嘞啦嘞啦……嗯姆纽……」
-[p]
+[p page="【樱小路露娜】「嗯姆，嗯啾，"]
 [playse buf=0 storage="data11/ボイス/v_asa3476.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈……哈，哈，哈……啊，啊，啊……」
-[p]
+[p page="【小仓朝日】「哈……哈，哈，"]
 [playse buf=0 storage="data1/ボイス/v_lun6345.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆啾，姆啾，嗯姆……啾呸咯，嗯啾，啾……嘞咯，嘞咯……嘞咯」
-[p]
+[p page="【樱小路露娜】「嗯姆啾，姆啾"]
 [playse buf=0 storage="data1/ボイス/v_lun6346.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯啾，啾啾叭，嘞咯嘞咯……嗯姆，啾，嗯，啾噗！」
-[p]
+[p page="【樱小路露娜】「嗯啾，啾啾叭"]
 [playse buf=0 storage="data11/ボイス/v_asa3477.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「弗啊，啊，啊……露娜、大人……我、又、已经」手指的摩擦运动最大限度地榨出了快感，给我的前端带来了急速的射精感。
-[p]
+[p page="【小仓朝日】「弗啊，啊，啊…"]
 [layopt layer=15 page=fore visible=true]
 [image layer=15 page=fore storage="flash.png"]
 [wait time=70 canskip=false]
@@ -150,7 +150,7 @@
 [playse buf=0 storage="data11/ボイス/v_asa3478.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，嘿，啊，啊，呀――！」
-[p]
+[p page="【小仓朝日】「啊，嘿，啊，啊"]
 [cm]
 [layopt layer=15 page=fore visible=true]
 [image layer=15 page=fore storage="flash.png"]
@@ -162,25 +162,25 @@
 [freeimage layer=15 page=fore]
 [playse buf=0 storage="data11/ボイス/v_asa3479.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，啊，啊，啊……啊——！」
-[p]
+[p page="【小仓朝日】「啊，啊，啊，啊"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun19e.png"]
 [cm]
 我的精液像奶牛一样被榨出来，滴答滴答地垂落到床上。
-[p]
+[p page="我的精液像奶牛一样被榨出来，"]
 [playse buf=0 storage="data1/ボイス/v_lun6347.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「好、好、好」而且连待遇也和牛一样了。
-[p]
+[p page="【樱小路露娜】「好、好、好」"]
 [playse buf=0 storage="data1/ボイス/v_lun6348.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「享受了很多快感吧？接下来差不多该上主菜了，朝日的初体验……」
-[p]
+[p page="【樱小路露娜】「享受了很多快"]
 [playse buf=0 storage="data11/ボイス/v_asa3480.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呜、呜呜……」我想回应。我想回应她的期待。正是为了这个目的而做到这一步的，在这里倒下的话，此前的行为就变得毫无意义了。
-[p]
+[p page="【小仓朝日】「呜、呜呜……」"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -191,7 +191,7 @@
 [playse storage="data5/効果音/se018.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa3481.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「但是不行……对不起」
-[p]
+[p page="【小仓朝日】「但是不行……对"]
 [layopt layer=7 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -199,21 +199,21 @@
 [playse buf=0 storage="data1/ボイス/v_lun6349.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哈？」
-[p]
+[p page="【樱小路露娜】「哈？」"]
 [playse buf=0 storage="data1/ボイス/v_lun6350.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「怎么能这样……朝、朝日！？轮到我的初体验呢！等等……朝日！？」
-[p]
+[p page="【樱小路露娜】「怎么能这样…"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_05.png"]
 [cm]
 都怪露娜大人玩得太过了……
-[p]
+[p page="都怪露娜大人玩得太过了……"]
 [stopse buf="1"]
 [cm]
 即使被露娜大人反复摇摆，身体已经再也动弹不得了。真是非常抱歉，严厉的露娜大人。
-[p]
+[p page="即使被露娜大人反复摇摆，身体"]
 [qlie tag="savefilter" arg="0"]
 [cm]
 [stopbgm]

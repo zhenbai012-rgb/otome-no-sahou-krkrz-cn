@@ -3,6 +3,7 @@
 *MAIN
 [savepoint arg="0"]
 [scenetitle arg="\"走过的这一年\"|\"12月下旬\""]
+[eval exp='global.SceneName = "走过的这一年"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -26,47 +27,47 @@
 [image layer=base page=fore storage="data2/画像/bg/bg32a.png"]
 [playse storage="data5/効果音/se768.ogg" buf="1" loop="true"]
 嗯……唔。清晨……真是好久没有……像这样沐浴在朝阳里了……朝日……不，现在的我是游星……但是露娜还是很中意朝日，所以我现在不成为朝日是不行的……
-[p]
+[p page="嗯……唔。清晨……真是好久没"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [cm]
 昨天和露娜见面很高兴……如果说一直扮演朝日就可以和她在一起的话……那我索性就这样永远变成朝日也不错啊……和露娜……在一起的话……
-[p]
+[p page="昨天和露娜见面很高兴……如果"]
 [stopse buf="1"]
 [cm]
 …………露娜呢？我一下掀开了盖在自己身上的被子，然后又慢慢地盖到我的头上。
-[p]
+[p page="…………露娜呢？我一下掀开了"]
 [playse storage="data5/効果音/se207.ogg" buf="1"]
 [cm]
 难道说给我盖上被子的是露娜？如果是这样的话，她是不是已经离开这个房间了……？我再次看了看窗外，朝阳的位置和我想的一样，已经升到南边很高的位置了，不管怎么看现在都是早上。展会从10点开始……我，我现在很怕去看时钟……不，不会的。一定不会的……不管怎么说，在这样重要的日子里把我抛下，然后去参加展会什么的……11点！
-[p]
+[p page="难道说给我盖上被子的是露娜？"]
 [playse storage="data5/効果音/se814.ogg" buf="1"]
 [cm]
 令人绝望的时间。不，不对，现在放弃太早了点。10点是开场，不过11点应该才开演……如果现在去学校能碰巧上得了车的话，最快30分钟就能到，勉强能赶得上。我一边叹息，要是露娜能叫我起来就好了，一边穿上最普通的便装。这个时候，映入我眼帘的是那个已经关掉叫醒功能的闹钟。明明说了要叫我起来的，结果就只放了个闹钟。我快要出门的时候，突然发现自己做好的衣服不见了。
-[p]
+[p page="令人绝望的时间。不，不对，现"]
 [stopse buf="1"]
 [cm]
 虽然露娜说自己试穿过，不过真的没问题吗。不，只有露娜不会说这种安安心心的谎话。我相信露娜，所以静静地看着就好。展会的登场顺序应该是这一个月在教室里决定的，我希望露娜她们能够选中后半段。
-[p]
+[p page="虽然露娜说自己试穿过，不过真"]
 [playse buf=0 storage="data14/ボイス/v_yuu0669.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「现在我要出门，如果觉得有监视我的必要就请一起来吧。」
-[p]
+[p page="【大藏游星】「现在我要出门，"]
 [layopt layer=7 page=fore visible=false]
 [playse buf=0 storage="data14/ボイス/v_yuu0670.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哥哥今天应该已经来到日本了，所以我现在要去学校。」
-[p]
+[p page="【大藏游星】「哥哥今天应该已"]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
 向管理员联络后，在出门前，穿在塑料模型身上的女仆装和假发映入眼帘。明明要去的是菲利亚女子学院，结果却不穿上这两件必需品，说不定我还是第一次这样。我试着回忆了一下但还是没有相关的记忆，事到如今有些难为情。但是今天我不会打扮成女性去学校的。中途说不定会被同学们用好奇的目光盯上，但是包括这些在内，我早已有了觉悟。
-[p]
+[p page="向管理员联络后，在出门前，穿"]
 [stopbgm]
 [playse storage="data5/効果音/se230.ogg" buf="1"]
 [cm]
 为了看到露娜的胜利。
-[p]
+[p page="为了看到露娜的胜利。"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -78,7 +79,7 @@
 [playbgm storage="data1/音楽/bgm14.ogg"]
 [playse storage="data5/効果音/se415.ogg" buf="1" loop="true"]
 电车正在行驶中，停车时，我透过窗外看了下涩谷的风景。我在电车中看到了「马尔卡恩」，上学期间多次受到了它的关照。
-[p]
+[p page="电车正在行驶中，停车时，我透"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -88,7 +89,7 @@
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/min01a.png"]
 还看到了和凑数年不见后再次相遇的地方。好久不见的凑还是和以前一样朝气十足。但是那次重逢中，也发现胜似男孩子的她变得更有女人味了，而且她还很喜欢我。
-[p]
+[p page="还看到了和凑数年不见后再次相"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -99,7 +100,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg27f.png"]
 有很多事必须要向凑道谢才行，毕竟帮助了我那么多次，不少事因为有她在，我才能够得救。好想见到她，好想快点对她说谢谢。今后也想愉快地交谈彼此欢笑。
-[p]
+[p page="有很多事必须要向凑道谢才行，"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -110,7 +111,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg25f.png"]
 很久没有堂堂正正地走在这条曾经令我惶惶不安的路上了。这里是日本最时尚的中心地区，我大摇大摆地在这条路上前行。
-[p]
+[p page="很久没有堂堂正正地走在这条曾"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -120,7 +121,7 @@
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/miz01a.png"]
 说起来，我第一次去樱公馆的那一天相当尴尬。我在这被人搭讪，因为害怕暴露出自己是男性，所以相当困扰……最后瑞穗大人帮了我。没错，是瑞穗大人，她一直都很温柔。在我为难的时候，她马上就会来帮助我，脸上总是充满笑容……
-[p]
+[p page="说起来，我第一次去樱公馆的那"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -131,7 +132,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg25f.png"]
 那副笑容因我而失去了光彩。但如果我做的衣服得到了认可，那副笑容还会和从前一样回来吗。还想再次与她相见。见面后想诚心实意地向她道歉，希望今后能以一名好友的身份与她见面。
-[p]
+[p page="那副笑容因我而失去了光彩。但"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -141,7 +142,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg26f.png"]
 到达青山之后，原本熙熙攘攘的表参道上，人流也渐渐变少了。我买东西时经常来这里。这里有露娜喜欢的点心店，还有和大家一起买过衣服的服装店。也有好吃的马卡龙店，我还看到了几家很受尤希尔大人中意的咖啡店。
-[p]
+[p page="到达青山之后，原本熙熙攘攘的"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -151,7 +152,7 @@
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/ufj01a.png"]
 尤希尔大人是一位非常严肃的人。在服装上投入的真挚之情和露娜相差无几，或许还在露娜之上。能够在她身上学到的东西还有很多。如果和她比赛的话，我想双方都会进步不少。
-[p]
+[p page="尤希尔大人是一位非常严肃的人"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -162,7 +163,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg26f.png"]
 我好想让她看看我做的衣服，因为尤希尔大人毫不做作，所以才能让我发现这些。这次展示的服装一定受到表扬吧，我有这样的自信，站在舞台之上的露娜也一定会非常高兴吧。
-[p]
+[p page="我好想让她看看我做的衣服，因"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -172,7 +173,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
 还有樱公馆……和一月前相比没有什么变化，感觉秋叶飘零的树木显得非常寂寞，这种氛围和我在这的时候……不，和我最初来这里时相比完全没有变化。不过住在其中的我们却有了很大的改变。
-[p]
+[p page="还有樱公馆……和一月前相比没"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -182,7 +183,7 @@
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun01a.png"]
 露娜，不，露娜大人，我的主人。现在是我的恋人。即使如此还是没有失去作为主人的威严，是一位自尊心非常强的人。我从她那得到了坚强，她自身也变得坚强了。今后她会站立在巨大的舞台之上，拥有足够的自信和资本后，接下来就是大展拳脚的时候了。我想待在她的身边，想今后也一直伴在她的身边。
-[p]
+[p page="露娜，不，露娜大人，我的主人"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -194,7 +195,7 @@
 [layopt layer=base page=fore left=640 top=0]
 [image layer=base page=fore storage="data2/画像/bg/bg12f.png"]
 为了这个愿望，我希望今天是可以迈出一大步的日子。看了看表，现在是11点40分。这样看来应该能在展会结束前赶到吧，我希望能在露娜出场的瞬间进入会场。跨过了目前无数困难的我的恋人啊。我的主人将散发着光芒迈着步伐，将台前幕后的一切全部都推翻，那一瞬间。我想亲眼目睹能够将光与影，幸运与灾祸，太阳和月亮颠倒过来的激昂！
-[p]
+[p page="为了这个愿望，我希望今天是可"]
 [cm]
 [layopt layer=base page=fore visible=false]
 [cm]
@@ -204,24 +205,24 @@
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
 [playse storage="data5/効果音/se426.ogg" buf="1" loop="true"]
 在电梯中，戴着主管人员臂章的学生们也和我在一起。她们用略带激动的声音夸张地说着。「简直就像是从月亮上降临而来的妖精！」换好衣服在侧台等待出场的学生里，似乎有这样一位像妖精般的人。
-[p]
+[p page="在电梯中，戴着主管人员臂章的"]
 [playse storage="data5/効果音/se427.ogg" buf="1"]
 [cm]
 这一时刻我说不定都热泪盈眶了，但这不是因为悲伤而流泪。不论是谁，激动时一定都会是这样。
-[p]
+[p page="这一时刻我说不定都热泪盈眶了"]
 [stopse buf="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
 门的前方非常安静，相信还没有结束。我用手抓住了那扇大门的把手——思绪万千的我——
-[p]
+[p page="门的前方非常安静，相信还没有"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
 飞身而入那片感动之中。
-[p]
+[p page="飞身而入那片感动之中。"]
 [stopbgm]
 [qlie tag="format" arg="clear:def"]
 [cm]
@@ -230,7 +231,7 @@
 [stopbgm]
 [freeimage layer=15 page=fore]
 [layopt layer=15 page=fore visible=false]
-[camera clear="def"]
+[stopquake]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]

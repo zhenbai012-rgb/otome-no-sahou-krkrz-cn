@@ -170,6 +170,24 @@ def esc(v):
     return str(v).replace("\\", "\\\\").replace('"', '\\"')
 
 
+# page 名里不能出现的字符：会破坏标签语法或把 KAG 的属性解析带偏
+PAGE_BAD_RE = re.compile(r'[\\\[\]"\'\r\n\t]')
+PAGE_TAG_RE = re.compile(r"\[[^\]]*\]")
+
+
+def page_label(text, n=14):
+    """把一页正文压成 KAG3 的 page 名。
+
+    KAG3 的 [p page="..."] 有两个作用：一是存档/履历里的页名（存档槽位要
+    显示它，对应原版槽位里的「テキスト」行），二是把这一页登记成可回退点，
+    没有 page 属性时「巻き戻し(Back)」永远不可用。所以每页都要给。
+    只留正文，去掉行内标签与引号方括号，超长截断。
+    """
+    s = PAGE_TAG_RE.sub("", text or "")
+    s = PAGE_BAD_RE.sub("", s).strip()
+    return s[:n]
+
+
 EVAL_RE = re.compile(r'^\[eval exp="(.*)"\]$')
 
 
@@ -272,13 +290,56 @@ class Converter:
         k = f"{kind}:{name}"
         self.unresolved[k] = self.unresolved.get(k, 0) + 1
 
-    def miss(self, kind, name):
-        k = f"{kind}:{name}"
-        self.unresolved[k] = self.unresolved.get(k, 0) + 1
-
     def note_unknown(self, name, raw):
         e = self.unknown.setdefault(name, {"n": 0, "sample": raw[:160]})
         e["n"] += 1
+
+    # ---------------- 镜头 ----------------
+    def emit_camera(self, kv, out):
+        """camera → 原生 [quake] / [stopquake]。
+
+        语义来自 extracted 的 imoscripter_template_camera.txt：
+            $quake = gmode1:random, gtarget1:position, gtime1:500,
+                     gcycle1:100, gx1:15, gy1:15
+            $reset = pri1:-1, pri2:900, zoomx:100, zoomy:100, time:0
+        即 camera 只做两件事：让基线层来回抖（gtarget=position）、推拉镜头
+        （zoomx/zoomy）。KAG3 的 quake 抖的正好是 fore.base / back.base
+        （MainWindow.tjs: setBaseLayerPos），跟原版同一个受力对象。
+
+        推拉在 KAG3 里没有对应能力：[image] 不接受 width/height 做缩放，
+        Layer 只有一次性的 stretchCopy，无法在动画期间维持缩放。全篇仅 5 处
+        （都在 アフター / エイプリル 支线，主线 0 处），故只记数不改画面，
+        不假装实现——见 docs 的未实现清单。
+        """
+        if kv.get("clear") == "def" or kv.get("gmode1") == "none":
+            out.append("[stopquake]")
+            self.bump("camera_clear")
+            return
+
+        if kv.get("gtarget1") == "position" or "gx1" in kv or "gy1" in kv:
+            def num(k, d=0):
+                v = kv.get(k, "")
+                try:
+                    return int(float(v))
+                except (TypeError, ValueError):
+                    return d
+            hx, vy = num("gx1"), num("gy1")
+            gt = str(kv.get("gtime1", "")).strip()
+            if gt in ("", "infinity", "0"):
+                # gtime1=infinity → 抖到下一次 clear 为止；KAG3 省略 time 即无限
+                out.append(f"[quake hmax={hx} vmax={vy}]")
+                self.bump("camera_quake_loop")
+            else:
+                out.append(f"[quake time={num('gtime1')} timemode=ms "
+                           f"hmax={hx} vmax={vy}]")
+                self.bump("camera_quake")
+            return
+
+        if any(k in kv for k in ("zoomx", "zoomy", "ax", "ay", "az", "rotz")):
+            self.bump("camera_zoom")
+            return
+
+        self.bump("camera_noop")
 
     # ---------------- 立绘 / 背景 ----------------
     def emit_chara(self, layer, kv, flags, out):
@@ -414,7 +475,8 @@ class Converter:
                     emit_cm()
                     out.append(seg)
                     state["last"] = "text"
-                    out.append("[p]")
+                    lbl = page_label(seg)
+                    out.append('[p page="%s"]' % lbl if lbl else "[p]")
                     state["last"] = "[p]"
 
         for raw_line in text.splitlines():
@@ -591,11 +653,10 @@ class Converter:
                     out.extend(lines)
                     self.bump("fx")
             elif name == "camera":
-                if kv:
-                    out.append("[camera " + " ".join(f'{k}="{esc(v)}"' for k, v in kv.items()) + "]")
-                    self.bump("camera")
-                else:
-                    self.bump("camera_noop")
+                # 转换期直接出 [quake]/[stopquake]，不走 [camera] 宏：
+                # 宏里靠 [if exp="mp.xxx==..."] 分支实测条件恒真，会把所有
+                # 抖动档位一次全触发（voice / fx 都踩过这个坑）。
+                self.emit_camera(kv, out)
 
             elif name == "select":
                 sel["n"] += 1
@@ -617,6 +678,12 @@ class Converter:
                 self.bump("checkpoint")
             elif name == "savescene":
                 out.append('[scenetitle arg="' + esc("|".join(pos)) + '"]')
+                # 章名单独放进全局变量：存档槽位要显示它（对应原版槽位里的
+                # 「シーン名」）。[scenetitle] 是空宏，宏里读 mp.xxx 实测拿不到
+                # 值，所以用 [eval] 直接赋字面量，绕开宏参数。
+                title = (pos[0] if pos else "").replace('"', "").replace("\\", "").strip()
+                if title:
+                    out.append("[eval exp='global.SceneName = \"%s\"']" % title)
                 self.bump("savescene")
             elif name == "include":
                 target = pos[0] if pos else rest

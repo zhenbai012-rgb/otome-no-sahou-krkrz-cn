@@ -3,6 +3,7 @@
 *MAIN
 [savepoint arg="0"]
 [scenetitle arg="\"国王寻乐（法国作家维克多·雨果同名作品）\"|\"12月下旬\""]
+[eval exp='global.SceneName = "国王寻乐（法国作家维克多·雨果同名作品）"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -47,33 +48,33 @@
 [endif]
 [eval exp="0"]
 前几个月的彼此交往也很开心，让露娜继续做「露娜大人」也挺好的吧。
-[p]
+[p page="前几个月的彼此交往也很开心，"]
 [facehide]
 [playse buf=0 storage="data14/ボイス/v_yuu0817.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那就主从……」
-[p]
+[p page="【大藏游星】「那就主从……」"]
 [layopt layer=7 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_lun4786.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「对了，以主从关系进行的话，我就必须回房间去取道具呢」
-[p]
+[p page="【樱小路露娜】「对了，以主从"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/lun11b.png"]
 [playse storage="data5/効果音/se809.ogg" buf="1"]
 [cm]
 道具是什么！？
-[p]
+[p page="道具是什么！？"]
 [font size="29:29"]
 [cm]
 我有一种非常不好的预感，可以想象到未来绝对会变得很悲惨。
-[p]
+[p page="我有一种非常不好的预感，可以"]
 [font size="24:24"]
 [stopse buf="1"]
 [cm]
 即使这样也要选择主从关系吗。
-[p]
+[p page="即使这样也要选择主从关系吗。"]
 
 *SecneBack
 [msgshow]

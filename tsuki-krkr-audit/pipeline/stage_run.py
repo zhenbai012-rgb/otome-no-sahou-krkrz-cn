@@ -92,6 +92,8 @@ def main():
         '[call storage="system/qlie_init.ks"]',
         '[call storage="system/macros.ks"]',
         '[call storage="scenario/ui_init.ks"]',
+        '[call storage="system/sysbuttons.ks"]',
+        '[call storage="system/saveload.ks"]',
         '[deffont face="SimHei" size=24 color=0xffffff bold=false]',
         '[call storage="scenario/本編/c00_01a.ks" target="*MAIN"]',
         "",

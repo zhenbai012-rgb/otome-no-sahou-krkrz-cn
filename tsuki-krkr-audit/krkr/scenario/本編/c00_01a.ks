@@ -3,6 +3,7 @@
 *MAIN
 [savepoint arg="0"]
 [scenetitle arg="\"序章　～我死去的那天～\"|\"少年时代\""]
+[eval exp='global.SceneName = "序章　～我死去的那天～"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
@@ -806,7 +807,7 @@
 [font size="24:24"]
 [freeimage layer=15 page=fore]
 [layopt layer=15 page=fore visible=false]
-[camera clear="def"]
+[stopquake]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
