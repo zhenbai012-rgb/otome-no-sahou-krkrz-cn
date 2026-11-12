@@ -986,16 +986,35 @@ global.SL.fmtDate = function(d)
 };
 
 // KAG3 一个存档位只持久化一个字符串（currentPageName），所以存盘时把
-// 「路线｜场景名」一起塞进去，读回来再拆。分隔符用全角竖线，标题里不会出现。
+// 「路线｜场景名｜台词预览」一起塞进去，读回来再拆。
 global.SL.SEP = "｜";
 
-global.SL.splitName = function(nm)
+global.SL.splitMeta = function(nm)
 {
-	if(nm === void || nm == "") return ["", ""];
-	var i = nm.indexOf(global.SL.SEP);
-	if(i < 0) return ["", nm];           // 旧存档：没有路线段
-	// TJS2 的 substring 是 (start, length)，不是 (start, end)
-	return [nm.substring(0, i), nm.substring(i + 1, nm.length - i - 1)];
+	// 返回 [路线, 场景名, 预览]
+	if(nm === void || nm == "") return ["", "", ""];
+	var p = nm.split(global.SL.SEP);
+	if(p.count >= 3) return [p[0], p[1], p[2]];
+	if(p.count == 2) return [p[0], p[1], ""];
+	return ["", nm, ""];                 // 旧存档：只存了场景名
+};
+
+// 台词预览：原版槽位第 4 行放的是当前这一句。
+// KAG3 的 HistoryLayer.lastLine 本来最合适，但本项目 Config 里历史记录是关的
+// （实测 dataPos 恒为 0，取不到），于是退回 [p page="..."] 的页名 ——
+// 转换器用 page_label() 把正文压成前 14 个字，正好就是这一句的开头。
+global.SL.preview = function()
+{
+	var s = "";
+	try { s = global.kag.historyLayer.lastLine; } catch(e) { }
+	if(s === void || s == "")
+	{
+		try { s = global.kag.currentPageName; } catch(e) { }
+	}
+	if(s === void || s === null) return "";
+	s = s.split("\n")[0];
+	if(s.length > 14) s = s.substring(0, 14);
+	return s;
 };
 
 // 当前剧本属于哪条线：curStorage 形如 "scenario/本編/c00_01a.ks" → "本編"
@@ -1055,13 +1074,12 @@ global.SL.refresh = function()
 			// 槽位四行的分行规则抄自 common.s：
 			//   line1 路线名（缩进） line2 场景名 line3 日期时间（缩进） line4 预览文本
 			// 原版没有「No.N」这种序号，那是移植时自加的。
-			rt = global.SL.splitName(nm);
+			rt = global.SL.splitMeta(nm);
 			tx.font.height = 16;
 			tx.drawText(0,  7, rt[0], 0xffe6dcf2, 235);
 			tx.drawText(0, 32, rt[1], 0xffffffff, 255);
 			tx.drawText(0, 57, global.SL.fmtDate(d), 0xffe6dcf2, 235);
-			// 第 4 行是当前台词的预览；KAG3 没有「取当前消息文本」的公开接口，
-			// 这里留空而不是伪造。
+			tx.drawText(0, 82, rt[2], 0xffcbbde0, 225);
 			global.SL.thumbTo(s, "savedata/sl" + n + ".bmp");
 		}
 		tx.visible = true;
@@ -1196,7 +1214,8 @@ global.SL.onButton = function(act, arg)
 				// 直接取值再判 void 即可。
 				var sn = global.SceneName;
 				if(sn === void || sn === null) sn = "";
-				global.kag.currentPageName = global.SL.currentRoute() + global.SL.SEP + sn;
+				global.kag.currentPageName = global.SL.currentRoute() + global.SL.SEP + sn
+					+ global.SL.SEP + global.SL.preview();
 				// saveBookMark() 只是把**已经填好的** pcflags 落盘，不会自己刷新；
 				// 不先 storeFlags()，写进去的 currentPageName 永远是空的
 				// （实测 bookMarkDates 有值、bookMarkNames 为空就是因为漏了这一步）。
