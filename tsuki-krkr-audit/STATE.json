@@ -207,12 +207,14 @@
   "reason": "宏里 [if exp=\"mp.xxx==...\"] 实测条件恒真，会把所有分支一次全触发"
  },
  "ui_screens": {
-  "saveload": "完成（1:1，含删除/缩略图/四行文字）",
-  "config": "框体+5页签+基本页24键完成；text/sound/voice/term 四页占位；值未接引擎",
-  "title": "未开工：Back.b 是21图层容器、缺偏移，back__14.jpg 与 layout 坐标叠合会重影",
-  "album_memory": "未开工：layout 仅 79 行，素材齐，可参照 config 的做法"
+  "saveload": "完成（1:1，含删除/缩略图/四行文字；Copy 只差动作）",
+  "config": "五页搭完：画面/文字/音量/语音可交互；用语辞典为空；按钮几何仍按 layout_basic，与中文版有差",
+  "config_blockers": "中文版 UI 图在 7.1MB exe 内取不出，界面文案照用户截图重绘；值未接引擎、未持久化",
+  "title": "未开工：back.b 为 21 图层容器缺偏移；可用 logs/cn_t8.png（中文版真实标题 1600x900）走捷径",
+  "album_memory": "未开工"
  },
  "docs": {
   "配置画面": "docs/配置画面.md"
- }
+ },
+ "handover": "docs/交接说明-2026-11-12.md"
 }
