@@ -75,10 +75,42 @@ def build_msgfull(bar):
     return out
 
 
+def stretch9(src, W, H):
+    """按 KAG3/QLIE 的 frameGraphic 规则做九宫格拉伸。
+
+    四角保持原始像素，四条边单向拉伸，中心双向拉伸 —— 直接 resize 会把
+    边框与四角花纹拉糊，达不到原游戏画质。
+    """
+    iw, ih = src.size
+    x1, y1 = iw // 3, ih // 3
+    x2, y2 = iw - x1, ih - y1
+    mw, mh = W - 2 * x1, H - 2 * y1
+    if mw <= 0 or mh <= 0:
+        return src.resize((W, H), Image.LANCZOS)
+    out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    blocks = [
+        ((0, 0, x1, y1),      (0, 0, x1, y1)),
+        ((x1, 0, x2, y1),     (x1, 0, mw, y1)),
+        ((x2, 0, iw, y1),     (x1 + mw, 0, x1, y1)),
+        ((0, y1, x1, y2),     (0, y1, x1, mh)),
+        ((x1, y1, x2, y2),    (x1, y1, mw, mh)),
+        ((x2, y1, iw, y2),    (x1 + mw, y1, x1, mh)),
+        ((0, y2, x1, ih),     (0, y1 + mh, x1, y1)),
+        ((x1, y2, x2, ih),    (x1, y1 + mh, mw, y1)),
+        ((x2, y2, iw, ih),    (x1 + mw, y1 + mh, x1, y1)),
+    ]
+    for box, (dx, dy, dw, dh) in blocks:
+        part = src.crop(box)
+        if part.size != (dw, dh):
+            part = part.resize((dw, dh), Image.LANCZOS)
+        out.alpha_composite(part, (dx, dy))
+    return out
+
+
 def build_msgwindow(bar):
     """窗口模式：$window01 / WindowFrame_Window，300x50 九宫格素材拉伸到 1280x300。"""
     im = Image.open(SRC / "windowframe_window.png").convert("RGBA")
-    frame = im.resize((W, FRAME_H), Image.LANCZOS)
+    frame = stretch9(im, W, FRAME_H)
     # 取按钮条中对应消息框区域（全局 y=420..720 -> 框内 0..300）
     frame.alpha_composite(bar.crop((0, FRAME_TOP, W, H)), (0, 0))
     out = DST / "msgwindow.png"
