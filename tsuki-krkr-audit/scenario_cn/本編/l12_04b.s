@@ -459,7 +459,7 @@
 ％v_yuu0671
 【大藏游星】
 「哇啊」
-^effect,motion:桴偒
+^effect,motion:頷き
 ^face,show:true
 ^chara07,$faceonly_on,file0:大蔵遊星/,file1:ASA_,file2:S_,file3:6_,file4:1_,file5:16,show:false
 

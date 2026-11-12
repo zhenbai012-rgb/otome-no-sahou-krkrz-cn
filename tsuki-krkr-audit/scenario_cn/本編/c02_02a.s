@@ -197,7 +197,7 @@
 【大藏游星】
 「骗人的吧！？」
 ^message,fontsize:36:36
-^effect,file:effect/effect01,motion:怳摦,value0:300,value1:10,value2:10,value3:5
+^effect,file:effect/effect01,motion:振動,value0:300,value1:10,value2:10,value3:5
 ^chara02,file5:10
 ^face,file:朝日/ASA_F_2_0_10
 ^se01,file:SE134

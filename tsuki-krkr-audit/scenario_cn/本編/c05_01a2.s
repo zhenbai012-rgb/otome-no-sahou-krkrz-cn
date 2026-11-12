@@ -1825,7 +1825,7 @@
 ％v_asa0855
 【小仓朝日】
 「非非非常抱歉，是我的疏忽，我还想活下去，还想以遗体之外的形式留在这个家里」
-^effect,motion:怳摦宲懕,value1:10,value2:0,value3:50
+^effect,motion:振動継続,value1:10,value2:0,value3:50
 
 
 
@@ -1849,7 +1849,7 @@
 
 
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE007
 
 
@@ -2305,7 +2305,7 @@
 
 
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE007
 
 
@@ -2572,7 +2572,7 @@
 ^bg01,imgfilter:nega
 ^chara01,imgfilter:nega
 
-^effect,motion:怳摦,value1:30,value2:30
+^effect,motion:振動,value1:30,value2:30
 ^se01,file:SE149
 
 

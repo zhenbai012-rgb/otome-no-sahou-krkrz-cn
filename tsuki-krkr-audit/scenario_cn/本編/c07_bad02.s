@@ -596,7 +596,7 @@
 
 
 ^sentence,fade:cut
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^bg02,file:none
 ^chara01,file2:L_,file5:07,show:true
 ^se01,file:SE071
@@ -623,7 +623,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:se11_34
 ^se02,file:none
 

@@ -1066,7 +1066,7 @@
 
 
 　凑的话音未落，露娜大人就行动了。小巧的身子靠近了比自己个子更高的凑，抓住了她的衣领。
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara01,file4:2_,file5:05,x:600,time:220
 ^chara02,file5:16
 ^se01,file:SE217
@@ -1625,7 +1625,7 @@
 ％v_asa4474
 【小仓朝日】
 「诶诶诶诶！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^face,file:朝日/ASA_F_5_0_33
 ^music01,file:BGM23
 ^se01,file:SE027

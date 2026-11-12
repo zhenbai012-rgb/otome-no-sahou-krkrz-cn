@@ -648,7 +648,7 @@
 
 ^sentence,wait:click:400
 ^message,show:false
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE127
 
 
@@ -670,7 +670,7 @@
 【大藏衣远】
 「不要太撒娇了啊妹妹哟！」
 ^message,fontsize:32:32
-^textani,motion:僥僉僗僩怳摦
+^textani,motion:僥僉僗僩振動
 ^chara01,file5:07
 
 
@@ -752,7 +752,7 @@
 
 ^sentence,wait:click:400
 ^message,show:false
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE744
 
 
@@ -774,7 +774,7 @@
 【大藏衣远】
 「不要太撒娇了啊妹妹哟！」
 ^message,fontsize:36:36
-^textani,motion:僥僉僗僩怳摦
+^textani,motion:僥僉僗僩振動
 ^chara01,file5:07
 
 
@@ -1032,7 +1032,7 @@
 
 
 
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^se01,file:SE105
 
 

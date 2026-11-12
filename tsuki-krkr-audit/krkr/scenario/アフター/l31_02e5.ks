@@ -22,7 +22,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -135,9 +134,9 @@
 我再次穿上浴衣，一口气逃到了公馆的另一边。非常抱歉，温柔的露娜大人……我把身体暴露给了您以外的人。唉，对方应该也不想看到吧，也不想再想起吧！
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/l31_02e6.ks" target="*MAIN"]

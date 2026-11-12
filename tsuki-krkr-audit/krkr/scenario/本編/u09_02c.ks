@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -1171,7 +1170,7 @@
 [cm]
 但是露娜大人无视尤希的声音，坐在了正跪下的我的背上，那只手还啪啪啪地拍打着我的屁股。
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="0" value2="30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se002.ogg" buf="1" loop="2"]
 [playse buf=0 storage="data1/ボイス/v_ufj3897.ogg"]
 [cm]
@@ -1301,7 +1300,7 @@
 露娜大人的手指插入了我的耳洞。
 [p]
 [playse storage="data5/効果音/se103.ogg" buf="1"]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="5" value2="0"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data11/ボイス/v_asa4002.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「　吓  」
@@ -1357,7 +1356,7 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「真是不可原谅的说！」
 [p]
 [font size="29:29"]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="30" value2="30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore left=103 top=740]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -1384,7 +1383,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我的……我的、恋人……！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="5" value2="0"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se217.ogg" buf="1"]
 [cm]
 伸出双手是为了抱紧我，她用胳膊缠住我的脖子，用柔软的脸颊蹭着我。她纤细的手抚摸着我的后脑。终于，在充分地感受到我对她的爱后，尤希不舍地移开脸颊。
@@ -1506,7 +1505,7 @@
 [cm]
 露娜大人刚走，尤希马上就盖住了我的嘴唇。
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="5" value2="0"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore left=$center top=0]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]

@@ -386,7 +386,7 @@
 
 
 ^message,show:false
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^chara01,show:false
 ^chara02,file5:15
 ^music01,file:none
@@ -424,7 +424,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^chara02,show:false
 ^se01,file:SE015
 
@@ -444,7 +444,7 @@
 
 
 ^sentence,fade:rule:300:廤拞_拞墰
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^bg03,file:none
 
 
@@ -1338,8 +1338,8 @@
 「──哈啊！？」
 ^sentence,wait:click:1835
 ^message,fontsize:36:36
-^effect,motion:僒僀儞怳摦
-^textani,motion:僥僉僗僩怳摦宲懕
+^effect,motion:サイン振動
+^textani,motion:僥僉僗僩振動継続
 ^chara01,file5:07
 ^music01,file:none
 ^se01,file:none
@@ -1492,7 +1492,7 @@
 【大藏衣远】
 「……！」
 ^message,fontsize:24:24
-^textani,motion:僥僉僗僩怳摦
+^textani,motion:僥僉僗僩振動
 
 
 
@@ -1585,7 +1585,7 @@
 ％ap_v_aeo0018
 【大藏衣远】
 「…………！」
-^textani,motion:僥僉僗僩怳摦
+^textani,motion:僥僉僗僩振動
 ^chara01,file5:06
 
 
@@ -1701,7 +1701,7 @@
 ％ap_v_aeo0019
 【大藏衣远】
 「………………！」
-^textani,motion:僥僉僗僩怳摦
+^textani,motion:僥僉僗僩振動
 ^chara01,file5:07
 
 
@@ -1774,8 +1774,8 @@
 【大藏衣远】
 「这是什么玩意啊啊啊──！」
 ^message,fontsize:36:36
-^effect,motion:怳摦
-^textani,motion:僥僉僗僩怳摦宲懕
+^effect,motion:振動
+^textani,motion:僥僉僗僩振動継続
 ^music01,file:BGM20
 ^se01,file:SE149
 
@@ -1813,7 +1813,7 @@
 
 ^sentence,fade:cut
 ^bg01,file:bg/BG15c
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE118
 
 
@@ -1935,7 +1935,7 @@
 【大藏衣远】
 「渣渣啊啊啊！」
 ^message,fontsize:30:30
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^chara01,file5:07
 ^se02,file:SE015
 
@@ -2199,7 +2199,7 @@
 
 
 ^sentence,wait:click:300
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 
 
 
@@ -2220,7 +2220,7 @@
 【大藏衣远】
 「渣渣啊啊啊！」
 ^message,fontsize:30:30
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara01,file5:07
 ^se02,file:SE015
 
@@ -2320,7 +2320,7 @@
 ％ap_v_aeo0030
 【大藏衣远】
 「渣渣！别说些没影的事。我大藏衣远，怎么可能是精神软弱到会因为『不行啊哥哥』这种东西就脸红的人呢！」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara01,file5:07
 
 
@@ -2417,7 +2417,7 @@
 
 
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE314
 
 

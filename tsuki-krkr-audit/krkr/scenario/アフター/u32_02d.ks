@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -115,7 +114,10 @@
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「什么都不做的我，与其说是野兽，不如说是树懒呢」
 [p]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data13/ボイス/v_asa33312.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊！」
@@ -545,7 +547,6 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj35c.png"]
-[fx kind="ef01" file="effect/フラッシュH"]
 [playse buf=0 storage="data12/ボイス/v_ufj33362.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊！啊啊啊啊！啊啊啊啊啊啊啊啊——！啊啊啊……」
 [p]
@@ -656,9 +657,9 @@
 [p]
 [cm]
 [qlie tag="savefilter" arg="0"]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/u32_02e.ks" target="*MAIN"]

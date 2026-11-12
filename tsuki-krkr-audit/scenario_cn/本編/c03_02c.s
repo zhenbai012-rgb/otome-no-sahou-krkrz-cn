@@ -287,7 +287,7 @@
 ％v_asa0276
 【小仓朝日】
 「呃！！」
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 ^chara02,file5:07
 ^chara03,file5:09
 ^face,file:朝日/ASA_F_2_0_09
@@ -876,7 +876,7 @@
 
 
 ^sentence,fade:cut,wait:click:500
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^chara02,file5:07
 ^se01,file:SE135
 
@@ -900,7 +900,7 @@
 ％v_res0155
 【大藏里想奈】
 「呜啊啊啊！请不要朝我这边喷出来！」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara02,x:1040,time:100,move:outquart
 ^se01,file:SE310
 
@@ -1002,7 +1002,7 @@
 
 
 ^sentence,fade:cut,wait:click:500
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^chara02,file5:07
 ^se01,file:SE135
 
@@ -1026,7 +1026,7 @@
 ％v_res0156
 【大藏里想奈】
 「呀啊啊啊啊啊啊啊！所以我都说了要喷出来的话，请你朝着后面喷啊！」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara02,x:1040,time:100,move:outquart
 ^se01,file:SE310
 
@@ -1526,7 +1526,7 @@
 
 
 　呀啊啊啊啊啊啊啊——！！
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^se01,file:SE157,loop:true
 
 
@@ -2312,7 +2312,7 @@
 【小仓朝日】
 「啊啊啊啊啊——！我忘记买制图用纸了啊啊啊啊啊啊——！」
 ^message,fontsize:29:29
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 ^chara03,file5:15
 ^face,file:朝日/ASA_F_2_0_15
 ^se01,file:SE809

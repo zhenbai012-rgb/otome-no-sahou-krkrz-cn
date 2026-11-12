@@ -271,7 +271,7 @@
 ％v_asa1039
 【小仓朝日】
 「为什么会知道啊！好可怕！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,file5:10
 ^se01,file:SE149
 
@@ -564,7 +564,7 @@
 
 
 ^sentence,fade:rule:300:廤拞_拞墰
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^bg02,file:ev/MIZ03A
 ^chara02,file0:none
 ^music01,file:none
@@ -834,7 +834,7 @@
 
 
 　凑刚对我说完要注意一点，我就被瑞穗大人抱住了胳膊。
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se02,file:SE103
 
 ^sentence,fade:cut

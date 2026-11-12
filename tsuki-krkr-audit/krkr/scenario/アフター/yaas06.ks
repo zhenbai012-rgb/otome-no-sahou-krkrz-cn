@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -636,7 +635,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「跟随的客人就请来这边的座位吧——！今天的料理是按顺序排好的，现在就开始做了哦！那么请稍微聊一会吧！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
@@ -728,7 +727,7 @@
 [cm]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「别用那张脸笑！把你拉倒拖着带走……的心情都没了」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_07.png"]
@@ -1241,7 +1240,7 @@
 [layopt layer=10 page=fore visible=true]
 [layopt layer=10 page=fore visible=true]
 [image layer=10 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_04.png"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data13/ボイス/v_asa32360.ogg"]
 [cm]
@@ -1284,7 +1283,10 @@
 [cm]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「要拧下来了哦？」
 [p]
-[fx kind="effect" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se128.ogg" buf="1"]
 [playse buf=0 storage="data12/ボイス/v_nan32183.ogg"]
 [cm]
@@ -1727,9 +1729,9 @@
 上面写着的是……Jewelry tears在这之后的一年可以继续经营下去。然后就是对我个人的处理了。——不光是我。小仓朝日，柳之濑凑，名波七爱。准许这三人复学。关于凑被欺负的事，学校方面知道情况却保持了沉默。为表谢罪之意，学校决定免除一切学费。然后……学校方面则不再只看重才能而对其他方面视而不见。如果今后再发生类似（欺负人）的事情，学校会以校长的名义介入其中，然后予以解决。哥哥大人为了我和凑而改变了校规啊，可能也有让的功劳在内。我果然不得不对母亲大人表示感谢啊。这样能作为哥哥大人的弟弟被生下来，然后现在能重新出现在哥哥大人的心里，继续工作下去了啊。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC02"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/yaas07.ks" target="*MAIN"]

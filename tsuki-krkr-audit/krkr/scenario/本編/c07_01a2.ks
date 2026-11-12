@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -457,7 +456,7 @@
 咚！露娜大人大幅度地挥动着胳膊甩开了我的手。倒不如说，力量弱到只要有那个心就能继续握住。为了尊重露娜大人的想法，是我自己把手放开了。
 [p]
 [cm]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_18.png"]
@@ -1065,7 +1064,7 @@
 [cm]
 露娜大人平时肯定不会发出那么大的响声，虽然每天都能听到她的声音，但是注意到这是主人的声音时，已经太迟了。
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se006.ogg" buf="1"]
 [stopse buf="2"]
 [cm]
@@ -1086,13 +1085,16 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg23a.png"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data11/ボイス/v_asa1313.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊啊啊啊啊——！」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se753.ogg" buf="1"]
 [cm]
 [cm]
@@ -1220,7 +1222,7 @@
 [cm]
 咕呜。等、请别按我的头……好难受……！虽然这次我错了！
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se755.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_lun3175.ogg"]
 [cm]
@@ -1295,7 +1297,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我可不想要这种不纯洁的关系」咕呜呜。好不容易才有的感动沉入了水中。
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se757.ogg" buf="1"]
 [playse storage="data5/効果音/se755.ogg" buf="2"]
 [cm]
@@ -1326,7 +1328,7 @@
 [cm]
 露娜大人的手不再像先前那样温柔抚摸着我的脸颊了，而是用力掐着，但这次是我有错在先，所以忍住了。
 [p]
-[fx kind="effect" motion="嵍塃"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se103.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun3188.ogg"]
 [cm]
@@ -1433,7 +1435,10 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「是吗，谢谢，就算是奉承话我也很高兴。还有，我认为朝日也很可爱」
 [p]
-[fx kind="effect" motion="フラッシュ" mulcolor="$FF0030"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se141.ogg" buf="1"]
 [cm]
 哎呀！

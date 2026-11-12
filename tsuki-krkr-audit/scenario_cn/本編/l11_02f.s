@@ -255,7 +255,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^chara01,show:false
 ^music01,file:none
 ^se01,file:SE006
@@ -273,7 +273,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE018
 
 
@@ -428,7 +428,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -445,7 +445,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -453,7 +453,7 @@
 ％v_yuu0462
 【大藏游星】
 「咕呼！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara07,file5:10
 ^se01,file:SE006
 
@@ -475,7 +475,7 @@
 
 
 　这次用脚尖踢中了我的肚子。已经无法支撑住身体了，我痛苦地趴在地上。
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE018
 
 
@@ -507,7 +507,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -516,7 +516,7 @@
 ％v_hok3025
 【杉村北斗】
 「岂能原谅！就算其他人都原谅了你，只有我不会原谅让大小姐伤心的你！」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE008
 
 
@@ -534,7 +534,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -543,7 +543,7 @@
 ％v_hok3026
 【杉村北斗】
 「你只会求饶吗！？你就没有正义吗！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE006
 
 
@@ -591,7 +591,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -600,7 +600,7 @@
 ％v_hok3027
 【杉村北斗】
 「听不见！有话想说就抬起头！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE008
 
 
@@ -727,7 +727,7 @@
 
 
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE006
 ^sentence,fade:rule:300:wipe_07:$80
 ^bg01,file:bg/BG_wh
@@ -974,7 +974,7 @@
 ％v_yuu0481
 【大藏游星】
 「嘿」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,file5:09
 
 
@@ -1606,7 +1606,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE027
 ^se02,file:none
 
@@ -1775,7 +1775,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE017
 
 
@@ -1798,7 +1798,7 @@
 
 
 　萨莎小姐对监视者打了个招呼之后把我背起来，单手提着箱子迈开了步伐。三位女仆和名波小姐注视着这幅光景。
-^effect,motion:怳摦宲懕,value1:0,value2:20,value3:40
+^effect,motion:振動継続,value1:0,value2:20,value3:40
 ^se02,file:SE705A
 ^se01,file:SE017,loop:true
 

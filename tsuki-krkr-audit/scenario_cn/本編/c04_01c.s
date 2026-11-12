@@ -263,7 +263,7 @@
 
 　诶诶诶诶！等等，等一下等一下等一下！！怎么回事！这是怎么回事！？怎么办！？
 ^message,show:true
-^effect,motion:怳摦宲懕,value1:20,value2:-20,value3:30
+^effect,motion:振動継続,value1:20,value2:-20,value3:30
 ^music01,file:BGM21
 
 
@@ -458,7 +458,7 @@
 
 
 
-^effect,motion:怳摦,value0:300,value1:50,value2:-50,value3:30
+^effect,motion:振動,value0:300,value1:50,value2:-50,value3:30
 ^se01,file:SE754
 
 

@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -96,7 +95,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哦呵呵呵。露娜也允许了，今天一天，朝日就借给我了。可以的话就这样随我一起回瑞士也不错啊」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_m_3_1_04.png"]
@@ -105,7 +104,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不行啊，尤希。我不能忍受我最重要的朋友去那么远的地方，这样很难见面的」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data9/立ち絵/花之宮瑞穂/miz_m_3_2_05.png"]
@@ -357,7 +356,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊！」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/朝日/asa_s_0_0_01.png"]
@@ -551,7 +550,10 @@
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="dpng_fixed/data9/立ち絵/柳ヶ瀬湊/min_s_3_2_14.png"]
 [playse storage="data5/効果音/se108.ogg" buf="1"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data1/ボイス/v_miz3133.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊啊」
 [p]
@@ -572,7 +574,10 @@
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data9/立ち絵/花之宮瑞穂/miz_s_3_2_09.png"]
 [playse storage="data5/効果音/se108.ogg" buf="1"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data1/ボイス/v_ufj3113.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「怎么了的说！？」
 [p]
@@ -710,14 +715,17 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「没什么问题。如果朝日和我的哥哥大人结婚的话就可以了的说」
 [p]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_ufj3124.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「的说！？」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data11/ボイス/v_asa1257.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真、真是非常抱歉……吓了一跳，下手好像稍微重了点」

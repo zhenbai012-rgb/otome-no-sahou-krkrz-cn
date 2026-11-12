@@ -436,7 +436,7 @@
 ％v_asa4294
 【小仓朝日】
 「诶诶」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^face,file:朝日/ASA_F_1_0_17
 
 
@@ -2187,7 +2187,7 @@
 
 
 
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^se02,file:SE233
 
 
@@ -2345,7 +2345,7 @@
 
 
 　嘎吱──
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara01,file2:L_
 ^chara02,file5:07
 ^music01,file:none
@@ -2410,7 +2410,7 @@
 【名波七爱】
 「就是你这混蛋啊啊啊啊！」
 ^message,fontsize:30:30
-^effect,file:effect/effect01,motion:怳摦宲懕
+^effect,file:effect/effect01,motion:振動継続
 ^chara01,file5:09
 ^chara02,file5:03
 ^music01,file:BGM21
@@ -2491,7 +2491,7 @@
 【名波七爱】
 「呀啊啊啊啊啊啊啊啊──！！」
 ^message,fontsize:36:36
-^effect,file:effect/effect01,motion:怳摦宲懕
+^effect,file:effect/effect01,motion:振動継続
 ^bg01,file:bg/BG09c
 ^chara01,file5:09
 ^chara02,file5:08

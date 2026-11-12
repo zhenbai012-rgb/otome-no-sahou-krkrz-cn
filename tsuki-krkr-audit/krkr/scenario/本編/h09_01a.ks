@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -24,7 +23,8 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopbgm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -336,7 +336,10 @@
 [playse buf=0 storage="data1/ボイス/v_ufj0513.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「的说——————！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_17.png"]
@@ -360,7 +363,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「的说————！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_05.png"]
@@ -386,7 +389,10 @@
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_05"]
 [cm]
-[fx kind="effect" file="effect/effect01" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se150.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_sbj0071.ogg"]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「[ruby text="谢谢"]Merci·[ruby text="碍事"]Balk！」
@@ -578,7 +584,6 @@
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「不要让大小姐听到如此猥琐的词。果然我有和你干上一架的必要」
 [p]
-[fx kind="effect" file="effect/フラッシュ"]
 [faceimg file="北斗/HOK_F_0_0_01"]
 [playse storage="data5/効果音/se145.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz0466.ogg"]
@@ -783,7 +788,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶……不、不，我完全不适合」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="朝日/ASA_F_1_0_05"]
 [cm]
 在这里的任何一位女生都很适合吧，不过我只有这个绝对不行……虽然只带着猫耳的发箍就能实现。
@@ -793,7 +798,8 @@
 [cm]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「务必让我……虽然很想这么说，不过出乎意料地很适合七爱嘛」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [faceimg file="サーシャ/SBJ_F_0_0_05"]
 [playse buf=0 storage="data1/ボイス/v_nan0133.ogg"]
 [cm]
@@ -807,7 +813,7 @@
 [cm]
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「你是知道大小姐特别喜欢猫才这么说的吧，而且还是很久之前和我一起走过的路啊……可恶可恶可恶可恶……」
 [p]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [faceimg file="名波七愛/NAN_F_0_0_08"]
 [playse storage="data5/効果音/se148.ogg" buf="1" loop="true"]
 [cm]
@@ -817,7 +823,8 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「很、很可爱呢，猫耳女仆。那个，化装咖啡店如何，文化祭的演出节目」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_1_0_13.png"]
@@ -1194,7 +1201,7 @@
 [cm]
 本以为自己说了句好话，结果还是惹怒了露娜大人，被手指弹了下额头。
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_1_0_05.png"]
@@ -1219,7 +1226,8 @@
 [layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopbgm]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/h09_01b.ks" target="*MAIN"]

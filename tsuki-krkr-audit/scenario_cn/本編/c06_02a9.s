@@ -490,7 +490,7 @@
 ％v_asa1227
 【小仓朝日】
 「哇啊」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara07,file5:15
 
 
@@ -553,7 +553,7 @@
 
 
 　好，自杀吧！
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE156
 
 

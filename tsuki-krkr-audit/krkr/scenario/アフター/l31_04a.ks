@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -124,7 +123,7 @@
 [cm]
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「来了啊啊啊啊啊啊啊啊——大藏游星啊啊啊啊啊啊啊啊——！？我要杀了你，现在马上杀了你！给我滚出来啊啊啊啊啊啊——！有一个女人要和你拼命了！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=8 page=fore left=40 top=0]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
@@ -136,7 +135,8 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_0_0_05.png"]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=8 page=fore visible=false]
 [cm]
@@ -493,9 +493,9 @@
 得到了恋人的允许之后，我轻轻地夺走她的嘴唇。但是露娜给的分数很苛刻，「勉勉强强吧」，她这样评价道。果然还是在她尚未冷静下来的时候做就好了。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/l31_04b.ks" target="*MAIN"]

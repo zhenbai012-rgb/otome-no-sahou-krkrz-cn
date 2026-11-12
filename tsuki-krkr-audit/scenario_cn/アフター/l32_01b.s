@@ -870,7 +870,7 @@
 ％v_asa31474
 【小仓朝日】
 「姆咕！哇，非常甜。但是在口中不留余味，是一种清爽的甜呢」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara06,file5:17
 
 

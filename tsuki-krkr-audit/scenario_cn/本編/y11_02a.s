@@ -1698,7 +1698,7 @@
 ％v_min6572
 【柳之濑凑】
 「这钱很多啊！？」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^face,file:柳ヶ瀬湊/MIN_F_0_0_05
 ^se01,file:SE135
 
@@ -1737,7 +1737,7 @@
 ％v_min6574
 【柳之濑凑】
 「不，这钱很多哦！？」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^face,file:柳ヶ瀬湊/MIN_F_0_0_05
 ^se01,file:SE107
 

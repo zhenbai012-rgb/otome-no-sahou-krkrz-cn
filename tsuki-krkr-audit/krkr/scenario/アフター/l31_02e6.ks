@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -617,7 +616,7 @@
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="20" gy1="20" gz1="0"]
 [cm]
 [font size="48:48"]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
@@ -630,7 +629,8 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「诶、诶……」
 [p]
-[fx kind="effect" show="false"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_08.png"]
@@ -1024,9 +1024,9 @@
 是啊，非常期待。正因为如此，现在很难受。说了这些话以后，越来越渴望和她在同一张床上做梦到天亮。然而那是无法实现的，所以今天晚上大概会带着艰难的心情入睡吧。临别之际让我浮想联翩，您真是过分。至少让我在梦中传达这份心情吧，温柔的露娜大人。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/l31_03a.ks" target="*MAIN"]

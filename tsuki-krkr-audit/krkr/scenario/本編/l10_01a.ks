@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -68,7 +67,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「胳、胳肢窝是不行的，请饶了我吧，露娜大人，太痒了」
 [p]
-[fx kind="effect" motion="嵍塃"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
@@ -677,7 +676,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_2_09.png"]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_2_09.png"]
@@ -722,7 +721,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_2_09.png"]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_2_09.png"]
@@ -1055,7 +1054,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶诶诶诶诶诶」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
@@ -1389,7 +1388,7 @@
 [cm]
 太喜欢她了，用自己的脸蹭了蹭她的脸。
 [p]
-[fx kind="effect" motion="桴偒２"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_lun4008.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「呜……！」
@@ -1474,7 +1473,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶诶诶诶诶诶诶诶诶诶诶」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
@@ -1584,7 +1583,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯嗯嗯——！」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [facehide]
 [playse buf=0 storage="data1/ボイス/v_lun4020.ogg"]
 [cm]

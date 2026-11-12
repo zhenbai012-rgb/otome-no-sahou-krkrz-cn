@@ -22,7 +22,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -54,7 +53,10 @@
 [eval exp="0"]
 嗯、嗯，在哥哥大人和里想奈面前完全变成朝日是一件非常丢人的事……但是。我希望露娜高兴，即使不考虑瑞穗大人的事情，在作为朝日期间我就是露娜的女仆……
 [p]
-[fx kind="effect" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [cm]
 最重要的是，如果现在反抗的话，不知道露娜之后会说出什么，太可怕了！
 [p]
@@ -600,9 +602,9 @@
 虽然只是很短时间的过家家游戏，但是我们度过了一段非常幸福的时间。可是之后我该如何向哥哥大人和里想奈辩解呢……虽然也有考虑到这件事，然而现在太幸福了，根本没有功夫纠结那些。对不起，下次我会尽可能满足家人的，请原谅我吧。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/l31_04c2.ks" target="*MAIN"]

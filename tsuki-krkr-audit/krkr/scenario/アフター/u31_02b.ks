@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -109,7 +108,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「火大！」
 [p]
-[fx kind="ef01" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="ユルシュール/UFJ_F_3_1_05"]
 [cm]
 好像是觉得自己明明说了句好话却被我搅乱了。
@@ -120,7 +119,8 @@
 [p]
 [faceimg file="ユルシュール/UFJ_F_3_0_03"]
 [cm]
-[fx kind="ef01" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [facehide]
 [qlie tag="savefilter" arg="1"]
 [layopt layer=base page=fore visible=true]
@@ -317,7 +317,6 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj32c.png"]
-[fx kind="ef01" file="effect/フラッシュH"]
 [playse buf=0 storage="data13/ボイス/v_asa33079.ogg"]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊，啊啊啊啊啊啊啊――……啊！」
 [p]
@@ -329,7 +328,8 @@
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「哈，哈，哈……哈……啊，哈……啊啊……」
 [p]
-[fx kind="ef01" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [cm]
 在尤希的……嘴里，射出来了……全身的力量一下子就跑掉了。要问我讨厌H哪点的话，就是这种时候无可避免的倦怠感让我讨厌。夺走了积极向上的活力，和今后行动的意志的这种虚脱感……家务也好，设计图也好，今天就都算了吧……会让自己产生这样的想法所以很讨厌。但是，这也舒服得令人不能自拔……我一边喘着粗气，一边握住了尤希的手。
 [p]
@@ -539,7 +539,10 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊，呀，啊……嗯，咕，啊啊，嗯啊，啊，啊啊……啊，呀，呜啊，啊，啊，啊啊！」
 [p]
-[fx kind="effect" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data13/ボイス/v_asa33095.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯，咕……射，射了……！」今天第二次的纯真的消失。我刚把自己的东西从尤希身体里拔出，从背后压迫着我的快感便迸发出来。
@@ -548,7 +551,10 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj33c.png"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data12/ボイス/v_ufj33159.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊，哈啊……！啊，嗯嗯，哈……哈，哈啊，哈，哈啊……」
 [p]
@@ -668,9 +674,9 @@
 真的没问题么，菲利展的设计。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/u32_01a.ks" target="*MAIN"]

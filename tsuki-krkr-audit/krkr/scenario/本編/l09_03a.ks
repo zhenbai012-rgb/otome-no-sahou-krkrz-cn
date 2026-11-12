@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -116,7 +115,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_4_0_15.png"]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_1_0_07.png"]
@@ -151,7 +150,7 @@
 [cm]
 反射性地推开了我的胸部，并不是很大的力气，但是拉开了我和露娜大人之间的距离。
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data11/ボイス/v_asa2922.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真是非常抱歉……」
@@ -575,7 +574,7 @@
 [cm]
 [layopt layer=2 page=fore visible=false]
 [faceimg file="ユルシュール/UFJ_F_1_0_05"]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se018.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz3253.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日，为什么不告诉我呢？」

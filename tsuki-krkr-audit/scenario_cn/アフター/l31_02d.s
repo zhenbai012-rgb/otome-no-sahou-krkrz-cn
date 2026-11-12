@@ -2626,7 +2626,7 @@
 ％v_asa31110
 【小仓朝日】
 「新——」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara06,file5:14
 ^se01,file:SE107
 

@@ -595,7 +595,7 @@
 【小仓朝日】
 「露娜大人！」
 ^message,fontsize:30:30
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara01,file2:L_,file5:07
 ^chara07,file5:26
 ^se02,file:SE122

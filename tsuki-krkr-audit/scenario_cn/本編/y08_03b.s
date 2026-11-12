@@ -1127,7 +1127,7 @@
 【柳之濑凑】
 「喂！」
 ^message,fontsize:30:30
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:柳ヶ瀬湊/MIN_F_3_1_05
 ^se01,file:SE105
 
@@ -1144,7 +1144,7 @@
 【柳之濑凑】
 「喂！」
 ^message,fontsize:30:30
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:柳ヶ瀬湊/MIN_F_3_0_05
 ^se01,file:SE105
 
@@ -1161,7 +1161,7 @@
 【柳之濑凑】
 「Ondoria！（注：本是假面骑士剑里一句胡话，后成为网络流行语，用于各种说胡话的场合）」
 ^message,fontsize:30:30
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^face,file:柳ヶ瀬湊/MIN_F_3_2_05
 ^se01,file:SE106
 
@@ -1568,7 +1568,7 @@
 
 
 
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^se01,file:SE105
 
 

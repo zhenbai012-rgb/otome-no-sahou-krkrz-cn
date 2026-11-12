@@ -155,7 +155,7 @@
 
 
 　哥哥心情烦躁地打开门，我被他从背后一推，朝前踉跄了好几步。
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se02,file:SE006
 
 
@@ -316,19 +316,19 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^chara01,show:false
 ^se01,file:SE015
 
 ^sentence,fade:rule:300:廤拞_拞墰
 ^bg02,file:bg/BG_wh
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 
 　他没有用语言，而是直接用身体表达了愤怒。用手抓住我的脖子，然后顺势用重量将我推倒在地板上。
 ^sentence,fade:rule:300:廤拞_拞墰
 ^bg02,file:none
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 
 　虽然很痛苦，但是喉咙被压着，都没法咳嗽。哥哥的脸一直靠近到我的眼前，他的表情渐渐扭曲了。
 ^chara01,file2:L_,file5:06,show:true

@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -469,7 +468,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真的吗！？」
 [p]
 [font size="36:36"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_5_0_25"]
 [cm]
 露娜大人……露娜大人设计的婚纱礼服……
@@ -478,7 +477,8 @@
 [cm]
 这个听起来实在是太棒了啊。我值得尊敬的主人，为了给别人送去祝福，设计了在人生最绚丽瞬间使用的礼服……那一定是非常神圣的东西吧。虽然我也很喜欢让和哥哥大人的设计，但在神圣的仪式上使用的礼服这个领域，再考虑到同为女性这点，露娜大人想象出来的礼服应该是最好的了。想要看……岂止如此，想要穿上那件礼服……如果是这样的话，让我穿婚纱大概也可以。虽然会变成小仓朝日就是了……尽管如此，露娜大人会为了我设计一件衣服……这已经让我高兴得眼泪都快流出来了。
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [cm]
 对了！公开地以大藏游星的身份举办婚礼，之后，再以小仓朝日的身份和尤希私下举行婚礼怎么样！？
 [p]
@@ -609,13 +609,19 @@
 我恭敬地低下头，离开了露娜大人的房间。世界上怎么会有这么棒的主人啊。不对！
 [p]
 [font size="40:40"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 彻底搞错了吧！为什么我在感激啊！？我傻了吗！
 [p]
 [font size="24:24"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 「婚纱以小仓朝日的身份来穿就好……」什么的，仔细想想完全意义不明啊！我是男的！出席婚礼的是大藏游星！穿婚纱礼服的是尤希！我是不会穿的！这件事，明明我也想着总有一天要向露娜大人挑明来着……刚才到底在高兴个什么劲啊。……但是，露娜大人设计的结婚礼服，应该会很漂亮吧……打心底想要去穿，啊啊，自己实在是太丢人了。
@@ -694,9 +700,9 @@
 然后在途中碰到了八千代小姐，被训了不能在公馆里跑动。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/u32_02b.ks" target="*MAIN"]

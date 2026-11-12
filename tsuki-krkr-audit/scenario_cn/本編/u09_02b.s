@@ -392,7 +392,7 @@
 
 
 　我的肩突然被她的上臂压住了，尤希的脸颊轻轻地嘟了起来。
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara01,file2:M_,file4:1_,file5:05
 
 
@@ -474,7 +474,7 @@
 
 
 　尤希紧贴着我的肩膀，用力扭动着来折磨我。好痒啊，她像小孩子一样高兴地做着恶作剧。
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 
 
 
@@ -532,7 +532,7 @@
 
 
 　刚才明显就是用力撞了我一下，而且还是从正面。不过今天状态不错，所以也不疼。
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 
 
 

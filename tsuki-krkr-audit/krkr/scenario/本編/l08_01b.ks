@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -356,13 +355,13 @@
 [cm]
 「既然她直接联络你了，那就应该你去迎接她」。露娜大人说了这句话之后，就把接待里想奈的任务交给我了。目的地是露娜大人的房间，虽然一般应当使用待客室，但是里想奈是无须客套的朋友，可以直接在自己房间里接待。正在上楼梯的时候，里想奈从后面抓住了我的衣襟。
 [p]
-[fx kind="effect" motion="嵍塃"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se108.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa2489.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「喂！里、里想奈大人，从后面抓住衣襟很难受，嗓子被噎住了」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_l_0_0_05.png"]
@@ -501,7 +500,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「咳……里想奈，轻一点……呼吸……我要死了……」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
@@ -941,7 +940,7 @@
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_2_00.png"]
 但是最后，露娜大人在没有我抱着的情况下送走了里想奈。果然她们关系还是挺好的。
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se234a.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun3427.ogg"]
 [cm]

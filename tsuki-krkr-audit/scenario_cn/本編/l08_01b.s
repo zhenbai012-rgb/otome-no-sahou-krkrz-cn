@@ -641,7 +641,7 @@
 
 
 　正在上楼梯的时候，里想奈从后面抓住了我的衣襟。
-^effect,motion:嵍塃
+^effect,motion:左右
 ^se01,file:SE108
 
 
@@ -650,7 +650,7 @@
 ％v_asa2489
 【小仓朝日】
 「喂！里、里想奈大人，从后面抓住衣襟很难受，嗓子被噎住了」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara02,file2:L_,file5:05
 ^chara07,file5:17
 
@@ -817,7 +817,7 @@
 ％v_asa2498
 【小仓朝日】
 「咳……里想奈，轻一点……呼吸……我要死了……」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara07,file5:14
 ^se02,file:SE124
 
@@ -1478,7 +1478,7 @@
 
 
 
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE234A
 
 

@@ -4692,7 +4692,7 @@
 ％v_ufj33046
 【尤希尔】
 「你！在的话！就没法和游星度过爱的时光了，火大！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara02,motion:忋壓塱媣
 
 

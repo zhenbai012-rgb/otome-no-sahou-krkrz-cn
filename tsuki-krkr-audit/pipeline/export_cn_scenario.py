@@ -141,6 +141,44 @@ def build_audio_map(records):
     return mapping
 
 
+def motion_seq(text):
+    """按出现顺序提取 ^effect,motion: 的名字。"""
+    out = []
+    for ln in text.splitlines():
+        s = ln.strip()
+        if s.lower().startswith("^effect,motion:"):
+            v = s.split(",", 1)[1].split(":", 1)[-1].split(",")[0].strip()
+            out.append(v)
+    return out
+
+
+def build_fx_map(records):
+    """中日剧本 ^effect,motion: 指令序列对齐，还原被误码的特效名。
+
+    日文原版有 16 种 motion（振動 / 横衝撃 / フラッシュ点滅 ...）。
+    正向 cp932->gb18030 只能覆盖 12 种，含「点滅」「２」的字节在 gb18030
+    里解码失败；序列对齐是 100% 准确的兜底，也是纯粹以原版文件为依据。
+    """
+    cn_seq = {}
+    for rec in records:
+        rel = norm_entry(rec["entry"]).replace(BS, "/").lower()
+        cn_seq[rel] = motion_seq(rec.get("text") or "")
+    mapping = {}
+    for jp in JP.rglob("*.s"):
+        rel = jp.relative_to(JP).as_posix().lower()
+        cn = cn_seq.get(rel)
+        if cn is None:
+            continue
+        jp_names = motion_seq(jp.read_bytes().decode("cp932", errors="replace"))
+        if len(cn) != len(jp_names):
+            continue
+        for bad, real in zip(cn, jp_names):
+            if bad != real:
+                mapping[bad] = real
+    print("  motion 名对齐：还原 %d 种" % len(mapping))
+    return mapping
+
+
 MOJIBAKE = sorted(build_mojibake_map().items(), key=lambda kv: -len(kv[0]))
 
 
@@ -168,10 +206,13 @@ def main():
 
     # 序列对齐结果并入还原表（同键以对齐结果为准），再按长度重排
     audio = build_audio_map(cn)
+    fx = build_fx_map(cn)
     merged = dict(MOJIBAKE)
     merged.update(audio)
+    merged.update(fx)
     MOJIBAKE[:] = sorted(merged.items(), key=lambda kv: -len(kv[0]))
-    print("误码还原表 %d 条（含音频序列对齐 %d 条）" % (len(MOJIBAKE), len(audio)))
+    print("误码还原表 %d 条（音频 %d / 特效名 %d）" % (
+        len(MOJIBAKE), len(audio), len(fx)))
     print("game=01 中文剧本 %d 个" % len(cn))
 
     OUT.mkdir(parents=True, exist_ok=True)

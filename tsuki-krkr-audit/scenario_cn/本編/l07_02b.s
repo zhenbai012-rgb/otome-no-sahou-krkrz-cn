@@ -784,7 +784,7 @@
 ％v_asa2425
 【小仓朝日】
 「这都被您发现了！太可怕了！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,file5:10
 ^se01,file:SE135
 
@@ -1001,7 +1001,7 @@
 ％v_asa2434
 【小仓朝日】
 「呃！？什什什什什么，突然间说什么呢，我虽然感动不已，但是没有哭哦」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,file5:15
 ^se01,file:SE134A
 
@@ -1151,7 +1151,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE108
 
 

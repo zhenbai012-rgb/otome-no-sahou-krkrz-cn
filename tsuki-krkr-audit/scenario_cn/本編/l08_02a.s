@@ -1219,7 +1219,7 @@
 ％v_lun3493
 【樱小路露娜】
 「吵死了。别说话，闭嘴，别粘着朝日」
-^effect,motion:桴偒
+^effect,motion:頷き
 ^chara02,file2:M_
 ^se01,file:SE811
 
@@ -1754,7 +1754,7 @@
 ^chara02,file5:02
 
 ^sentence,wait:click:200
-^effect,motion:嵍塃
+^effect,motion:左右
 
 　忽然，我的裙摆被拉住了，于是我走到她旁边坐了下来。
 ^chara02,file2:M_

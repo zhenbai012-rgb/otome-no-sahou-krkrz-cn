@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -287,7 +286,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是！」
 [p]
-[fx kind="effect" motion="桴偒"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_0_0_06"]
 [playse buf=0 storage="data1/ボイス/v_lun0600.ogg"]
 [cm]
@@ -1076,7 +1075,7 @@
 那——
 [p]
 [stopbgm]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data11/ボイス/v_asa0971.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那个！」

@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -351,7 +350,10 @@
 [cm]
 才第一天，充实的干劲就涌上心头。露娜大人的体贴也让我高兴，而且从第一年就能穿上让的制服，这是多么幸运的事啊。
 [p]
-[fx kind="effect" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 好嘞，加油吧！

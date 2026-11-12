@@ -409,7 +409,7 @@
 ％v_hok0069
 【杉村北斗】
 「呜啦啦啦啦啦！」
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara06,file0:北斗/,file1:HOK_,file2:S_,file3:0_,file4:0_,file5:09,show:true
 ^se01,file:SE114
 
@@ -925,7 +925,7 @@
 ％v_asa1547
 【小仓朝日】
 「说说说、说什么呢大小姐！？」
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:朝日/ASA_F_5_0_35
 ^se01,file:SE136
 
@@ -1021,7 +1021,7 @@
 ％v_miz0356
 【花之宫瑞穗】
 「真是的……不要一兴奋就唱战歌啊」
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara04,file5:03
 ^chara06,file5:19
 
@@ -1336,7 +1336,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -1550,7 +1550,7 @@
 
 
 ^message,show:false
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara05,file4:2_,file5:06
 ^se01,file:SE138
 

@@ -20,7 +20,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -36,7 +35,7 @@
 [layopt layer=12 page=fore left=640 top=360]
 [image layer=12 page=fore storage="data2/画像/ev/lun19d.png" opacity=$FF]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕" show="true" x="0" y="0" z="0" ax="0" ay="0" az="0" scalex="100" scaley="100" scalez="100" rotx="0" roty="0" rotz="0" pri="-10" addpri="0" align="left:top" time="0" move="linear" movepow="100" alpha="$FF" mulcolor="$FFFFFF" addcolor="$000000" blend="pass" texfilter="pass" speed="100" imgfilter="none" voltype="se" vol="100" dchannel="0"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -151,7 +150,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露娜大人亲自！？」
 [p]
 [font size="36:36"]
-[fx kind="effect" motion="怳摦" value1="50" value2="50"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se810.ogg" buf="1"]
 [cm]
 我明明处于这种姿势，仍然不停地摇头。这是为了让露娜大人看到「那是不行的」的意思。
@@ -236,7 +235,10 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我、我也对露娜大人――」
 [p]
-[fx kind="effect" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
@@ -376,7 +378,10 @@
 [cm]
 露娜大人把我的身体吻了一下。另外不知道为什么，她又把插进去的东西往外拔。
 [p]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data11/ボイス/v_asa3519.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈，哈，啊……呜，啊，哈……已经……！」
@@ -389,7 +394,10 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好、好的……」
 [p]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [cm]
 停止的瞬间，露娜大人一边握住我的前端，一边用力把一度拔出的东西插进最大深度。
 [p]
@@ -398,8 +406,14 @@
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「去吧」
 [p]
 [cm]
-[fx kind="effect" motion="フラッシュ揰柵2"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data11/ボイス/v_asa3521.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊——！啊，啊！啊————！」
 [p]

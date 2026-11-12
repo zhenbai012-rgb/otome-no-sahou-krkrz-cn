@@ -658,7 +658,7 @@
 ^chara04,x:640,time:300
 
 　要是早点问就好了，露娜大人又回来了。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE135
 
 ％v_lun3532

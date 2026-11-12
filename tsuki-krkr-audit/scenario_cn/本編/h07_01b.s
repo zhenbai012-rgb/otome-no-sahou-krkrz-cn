@@ -339,7 +339,7 @@
 ％v_asa1395
 【小仓朝日】
 「我、我去做扫除了！」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^face,file:朝日/ASA_F_5_0_19
 ^se01,file:SE135
 
@@ -581,7 +581,7 @@
 ％v_asa1401
 【小仓朝日】
 「诶诶————！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:朝日/ASA_F_5_0_15
 ^se01,file:SE027
 
@@ -691,7 +691,7 @@
 ％v_asa1403
 【小仓朝日】
 「不要这么单刀直入啊！」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^face,file:朝日/ASA_F_5_0_17
 ^se01,file:SE136
 
@@ -1278,7 +1278,7 @@
 
 
 ^message,show:false
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE135
 
 

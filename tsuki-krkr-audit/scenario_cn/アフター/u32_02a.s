@@ -1957,7 +1957,7 @@
 【小仓朝日】
 「真的吗！？」
 ^message,fontsize:36:36
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:朝日/ASA_F_5_0_25
 
 
@@ -2588,7 +2588,7 @@
 
 　不对！
 ^message,fontsize:40:40
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:SE127
 
 
@@ -2606,7 +2606,7 @@
 
 　彻底搞错了吧！为什么我在感激啊！？我傻了吗！
 ^message,fontsize:24:24
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:SE127
 
 

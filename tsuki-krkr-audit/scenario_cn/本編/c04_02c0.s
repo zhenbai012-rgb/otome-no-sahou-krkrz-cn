@@ -649,7 +649,7 @@
 ％v_asa0418
 【小仓朝日】
 「啊啊啊那样啊！非非非非常抱歉！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara07,file5:15
 ^se01,file:SE134
 

@@ -300,7 +300,7 @@
 ％v_asa4007
 【小仓朝日】
 「真真真是非常抱歉。对了，我去看一下尤希尔大人的情况」
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 ^face,file:朝日/ASA_F_5_0_17
 
 
@@ -363,7 +363,7 @@
 ％v_asa4008
 【小仓朝日】
 「你饶了我吧，没有穿女仆装的王子」
-^effect,motion:フラッシュ揰柵,speed:50
+^effect,motion:フラッシュ点滅,speed:50
 ^face,file:朝日/ASA_F_5_0_23
 ^se01,file:SE025,loop:2
 
@@ -847,7 +847,7 @@
 ％v_ufj3923
 【尤希尔】
 「真是的！」
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 ^se01,file:SE_ぴこぴこハンマー
 
 
@@ -855,7 +855,7 @@
 ％v_ufj3924
 【尤希尔】
 「真是的！真是的！真是的真是的！」
-^effect,motion:嵍塃
+^effect,motion:左右
 ^chara05,motion:傉傞傉傞,file5:15
 ^se01,file:SE_ぴこぴこハンマー,loop:5
 

@@ -628,7 +628,7 @@
 ％v_asa2855
 【小仓朝日】
 「哈。瑞穗大人，请不要捉弄我」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,file5:35
 
 
@@ -675,7 +675,7 @@
 
 　但是在这里发怒的话，接吻的事情就会暴露，所以请停下来。
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 ％v_lun3743
 【樱小路露娜】
@@ -1652,7 +1652,7 @@
 ％v_asa2882
 【小仓朝日】
 「不不不、不是的！我没有向亲戚借过钱，也只打算过和自己身份相符的生活，金钱方面并没有感到不自由」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,file5:15
 
 
@@ -1991,7 +1991,7 @@
 ％v_asa2892
 【小仓朝日】
 「啊……！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara07,file5:35
 ^se01,file:SE135
 
@@ -2127,7 +2127,7 @@
 
 
 　扑通！露娜大人终于横倒在床上了，因为要想再拧转身体，在人类可以活动的范围内是不可能的。
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara01,show:false
 ^se01,file:SE217
 
@@ -2161,7 +2161,7 @@
 
 
 　扑通！扑通！横倒在床上的露娜大人跳了起来，所谓的方寸大乱被她用身体表现了出来。
-^effect,motion:桴偒２
+^effect,motion:頷き２
 ^se01,file:SE217,loop:2
 
 
@@ -2349,7 +2349,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:SE002
 
 

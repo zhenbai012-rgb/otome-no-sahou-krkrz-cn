@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -220,7 +219,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶诶」
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="朝日/ASA_F_1_0_17"]
 [cm]
 不知怎么的，焦燥感向我袭来。
@@ -1228,10 +1227,9 @@
 [cm]
 曾经的血液开始沸腾──脑海中响起了曾当过佣兵的伊万诺夫老师的GO的喊声。
 [p]
-[fx kind="effect" file="effect/effect01" motion="僪僋儞"]
 [layopt layer=13 page=fore visible=false]
 [playse storage="data5/効果音/se828a.ogg" buf="1"]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se233.ogg" buf="2"]
 [cm]
 我用右脚踹开门，迈出左脚踏了进去。
@@ -1328,7 +1326,7 @@
 [cm]
 嘎吱──
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_l_0_0_08.png"]
@@ -1370,7 +1368,7 @@
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「就是你这混蛋啊啊啊啊！」
 [p]
 [font size="30:30"]
-[fx kind="effect" file="effect/effect01" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_l_0_0_09.png"]
@@ -1383,7 +1381,8 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呀啊啊啊啊啊！！」
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [faceimg file="朝日/ASA_F_5_0_35"]
 [cm]
 努力装出女孩子的样子。
@@ -1423,7 +1422,7 @@
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「呀啊啊啊啊啊啊啊啊──！！」
 [p]
 [font size="36:36"]
-[fx kind="effect" file="effect/effect01" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg09c.png"]
@@ -1441,7 +1440,8 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [playse storage="data5/効果音/se010.ogg" buf="1" loop="true"]

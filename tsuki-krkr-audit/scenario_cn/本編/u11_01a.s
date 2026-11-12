@@ -847,7 +847,7 @@
 
 
 ^se01,file:SE217
-^effect,file:effect/effect01,motion:怳摦,value1:5,value2:5
+^effect,file:effect/effect01,motion:振動,value1:5,value2:5
 
 
 

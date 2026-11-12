@@ -2781,7 +2781,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 
 
 
@@ -2802,7 +2802,7 @@
 【小仓朝日＠大藏游星】
 「呜呜」
 ^message,fontsize:24:24
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara06,file5:04
 ^se01,file:SE108
 

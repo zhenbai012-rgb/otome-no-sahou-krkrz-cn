@@ -623,7 +623,7 @@
 
 
 　居然在这个时候捅娄子……而且露娜已经注意到了。即使如此也什么都没说，这就是她的温柔之处吧。
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 
@@ -754,7 +754,7 @@
 ％v_ufj0500
 【尤希尔】
 「唔呀啊啊啊——！我说萨莎，那是不是和美食家有点差别！？」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara02,motion:嬃偒,file4:0_,file5:05
 
 
@@ -980,7 +980,7 @@
 
 
 ^message,show:false
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE_袖をつかむ、振り払う
 
 

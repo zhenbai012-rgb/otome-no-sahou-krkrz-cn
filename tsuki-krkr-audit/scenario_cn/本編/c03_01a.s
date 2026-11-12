@@ -388,7 +388,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -615,7 +615,7 @@
 ％v_asa0054
 【小仓朝日】
 「不，没这回事！因为很困扰，所以您帮了大忙了。明明觉得对方是男人，很可怕，但还是和他搭话并救了我……真的非常感谢。您一定鼓起了相当大的勇气吧？」
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara04,file5:16
 
 
@@ -1045,7 +1045,7 @@
 
 
 　嗯？
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 
 
 
@@ -1060,7 +1060,7 @@
 
 
 　哎呀？哎呀呀？
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 
 
 
@@ -1094,7 +1094,7 @@
 
 　呜哇啊！
 ^message,show:true,fontsize:36:36
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE814
 
 
@@ -1111,7 +1111,7 @@
 【狗】
 「呜嗷嗷嗷嗷嗷嗷——！」
 ^message,fontsize:36:36
-^effect,file:effect/effect01,motion:怳摦,value0:300,value1:50,value2:50
+^effect,file:effect/effect01,motion:振動,value0:300,value1:50,value2:50
 ^se01,file:SE823
 
 
@@ -1134,28 +1134,28 @@
 
 
 ^sentence,wait:click:300
-^effect,file:effect/e画面移動,motion:慡懱堏摦,speed:400,value0:-1280
+^effect,file:effect/e画面移動,motion:全体移動,speed:400,value0:-1280
 
 
 
 
 
 ^sentence,wait:click:300
-^effect,file:effect/e画面移動,motion:慡懱堏摦,speed:400,value0:1280,value3:-1280
+^effect,file:effect/e画面移動,motion:全体移動,speed:400,value0:1280,value3:-1280
 
 
 
 
 
 ^sentence,wait:click:300
-^effect,motion:慡懱堏摦,speed:400,value0:-1280,value3:0
+^effect,motion:全体移動,speed:400,value0:-1280,value3:0
 
 
 
 
 
 ^sentence,wait:click:300
-^effect,motion:慡懱堏摦,speed:400,value0:1280,value3:-1280
+^effect,motion:全体移動,speed:400,value0:1280,value3:-1280
 
 
 
@@ -1177,7 +1177,7 @@
 ％v_asa0066
 【小仓朝日】
 「哇啊啊啊！那个，谁来！救救我！」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 
 
 
@@ -1212,7 +1212,7 @@
 
 【狗】
 「嘶噜嗷—！呜呜呜汪！呜嗷嗷嗷嗷嗷嗷——！」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^se01,file:SE823
 ^se02,file:none
 
@@ -1233,7 +1233,7 @@
 
 
 　因为狗已经将身体拉伸到了最大限度，我已经只能靠脚尖支撑身体了。虽然不管什么时候摔倒都不奇怪，不过这样的话裙子就会被撕破，整个下半身都会露出来。
-^effect,file:effect/effect01,motion:怳摦宲懕,value1:10,value2:-10
+^effect,file:effect/effect01,motion:振動継続,value1:10,value2:-10
 
 
 
@@ -1761,7 +1761,7 @@
 【尤希尔】
 「这是怎么回事的说啊――！？」
 ^message,fontsize:36:36
-^effect,file:effect/effect01,motion:怳摦宲懕,value1:50,value2:-50
+^effect,file:effect/effect01,motion:振動継続,value1:50,value2:-50
 ^music01,file:BGM21
 ^se01,file:SE027
 
@@ -1812,7 +1812,7 @@
 【尤希尔】
 「呀啊啊！？要要要要，要摔，要摔倒了！救救，救救我——！？」
 ^message,fontsize:24:24
-^effect,file:effect/effect01,motion:怳摦,value0:1000,value1:30,value2:30
+^effect,file:effect/effect01,motion:振動,value0:1000,value1:30,value2:30
 
 
 
@@ -1841,7 +1841,7 @@
 
 
 　不知为什么萨沙小姐没有阻止莫特卡雷，结果它就把前爪搭在了尤希尔小姐的内裤两端。
-^effect,file:effect/effect01,motion:怳摦宲懕,value1:10,value2:-10
+^effect,file:effect/effect01,motion:振動継続,value1:10,value2:-10
 
 
 
@@ -1937,7 +1937,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 ^se01,file:SE018
 
 

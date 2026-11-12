@@ -562,16 +562,33 @@ class Converter:
                 if not kv and not pos:
                     self.bump("fx_noop")
                 else:
-                    attrs = [f'kind="{name}"'] + [f'{k}="{esc(v)}"' for k, v in kv.items()]
+                    # 直接输出 KAG3 原生标签，不经 [fx] 宏展开。
+                    # 宏里 [if exp="mp.xxx==..."] 实测条件恒真（voice 宏也
+                    # 曾因参数替换失败而绕过），会把所有特效分支一次全触发。
                     mo = kv.get("motion", "")
-                    if any(w in mo for w in ("振動", "揺れ", "衝撃", "ぴょこ")):
-                        attrs.append('shake="1"')
-                    mo = kv.get("motion", "")
-                    if any(w in mo for w in ("振動", "揺れ", "衝撃", "ぴょこ")):
-                        attrs.append('shake="1"')
-                    if pos:
-                        attrs.append(f'arg="{esc("|".join(pos))}"')
-                    out.append("[fx " + " ".join(attrs) + "]")
+                    lines = []
+                    if (mo == "def" or kv.get("clear") == "def"
+                            or str(kv.get("file", "")).lower() == "none"
+                            or kv.get("show", "").lower() == "false"):
+                        lines.append("[freeimage layer=15 page=fore]")
+                        lines.append("[layopt layer=15 page=fore visible=false]")
+                        self.bump("fx_clear")
+                    if any(w in mo for w in ("振動", "揺れ", "衝撃", "ぴょこ",
+                                            "頷き", "左右", "全体移動")):
+                        if "衝撃" in mo:
+                            lines.append("[quake time=180 timemode=ms hmax=16 vmax=16]")
+                        elif "継続" in mo:
+                            lines.append("[quake time=600 timemode=ms hmax=6 vmax=6]")
+                        else:
+                            lines.append("[quake time=260 timemode=ms hmax=10 vmax=10]")
+                        self.bump("fx_shake")
+                    if "フラッシュ" in mo:
+                        lines.append("[layopt layer=15 page=fore visible=true]")
+                        lines.append('[image layer=15 page=fore storage="flash.png"]')
+                        lines.append("[wait time=70 canskip=false]")
+                        lines.append("[freeimage layer=15 page=fore]")
+                        self.bump("fx_flash")
+                    out.extend(lines)
                     self.bump("fx")
             elif name == "camera":
                 if kv:

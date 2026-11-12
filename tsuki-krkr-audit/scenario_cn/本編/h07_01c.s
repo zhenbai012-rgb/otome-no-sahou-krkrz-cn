@@ -700,7 +700,7 @@
 ％v_lun0759
 【樱小路露娜】
 「总是坐着，不光是肩膀，脚也很僵硬啊……嗯，就是要这种凹凸感」
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 ^chara02,file4:0_,file5:01
 ^se01,file:SE103
 
@@ -769,7 +769,7 @@
 ％v_asa1454
 【小仓朝日】
 「诶、诶诶……您和里想奈大人，准备做什么呢？」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^face,file:朝日/ASA_F_5_0_15
 ^se01,file:SE136
 
@@ -855,7 +855,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE135
 
 

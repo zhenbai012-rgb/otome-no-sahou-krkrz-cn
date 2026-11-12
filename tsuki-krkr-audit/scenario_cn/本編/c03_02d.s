@@ -417,7 +417,7 @@
 ％v_asa0306
 【小仓朝日】
 「哇！？」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara03,file5:15
 ^face,file:朝日/ASA_F_5_0_15
 
@@ -433,7 +433,7 @@
 
 
 ^sentence,wait:click:200
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 
 
 
@@ -442,14 +442,14 @@
 ％v_ufj0091
 【尤希尔】
 「咕，你这女仆……竟敢让我蒙受这种羞辱！果然说到底还是露娜的女仆的说啊！」
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 
 
 
 
 
 　她抓住了我的肩膀，前前后后来回被她摇晃了好几次。
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 
 
 
@@ -503,7 +503,7 @@
 ％v_asa0308
 【小仓朝日】
 「哇哇！？」
-^effect,file:effect/effect01,motion:墶梙傟,time:200
+^effect,file:effect/effect01,motion:横揺れ,time:200
 ^chara03,file5:17
 ^face,file:朝日/ASA_F_5_0_17
 ^se01,file:SE108
@@ -571,7 +571,7 @@
 
 
 　明明是不可能发生的，尤希尔大人的头发看起来却像熊熊燃烧着一样向四处散开了。另一方面，露娜大人的胳膊则更加用力，温柔地抱住了我的腰。
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara01,file5:10
 ^se01,file:SE758
 
@@ -1375,7 +1375,7 @@
 ％v_min0124
 【柳之濑凑】
 「打扰啦——！露娜好久不见，我是凑哦——！哎呀有几年没见过了呢……」
-^effect,file:effect/effect01,motion:廲梙傟,time:200
+^effect,file:effect/effect01,motion:縦揺れ,time:200
 ^chara05,motion:桴偔,file0:柳ヶ瀬湊/,file1:MIN_,file2:S_,file3:2_,file4:0_,file5:04,x:190,pri:580
 ^music01,file:BGM02
 ^se01,file:none

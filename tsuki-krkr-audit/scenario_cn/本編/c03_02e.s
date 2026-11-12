@@ -261,7 +261,7 @@
 ％v_sbj0012
 【萨莎】
 「一拳就揍飞！（注：这个词和让梅尔的结尾都是ル）」
-^effect,file:effect/effect01,motion:怳摦,value0:300,value1:50,value2:50
+^effect,file:effect/effect01,motion:振動,value0:300,value1:50,value2:50
 ^chara07,file5:19
 
 
@@ -438,7 +438,7 @@
 ％v_min0133
 【柳之濑凑】
 「不是完全没在听嘛！」
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 ^music01,file:none
 ^se01,file:SE107
 
@@ -804,7 +804,7 @@
 ％v_min0138
 【柳之濑凑】
 「啊，稍等一下」
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^se01,file:SE108
 
 
@@ -1374,7 +1374,7 @@
 ％v_asa0328
 【小仓朝日】
 「露、露娜大人，露娜大人啊啊啊啊！」
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 ^chara01,file0:none
 ^face,file:朝日/ASA_F_5_0_10
 ^se02,file:SE221
@@ -1513,7 +1513,7 @@
 【小仓朝日】
 「噗！」
 ^message,show:false
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 ^se02,file:SE208
 
 
@@ -1724,7 +1724,7 @@
 
 
 　哇啊啊啊啊！
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 
 
 

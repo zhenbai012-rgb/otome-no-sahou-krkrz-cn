@@ -214,7 +214,7 @@
 ％v_asa3029
 【小仓朝日】
 「胳、胳肢窝是不行的，请饶了我吧，露娜大人，太痒了」
-^effect,motion:嵍塃
+^effect,motion:左右
 ^chara07,file5:15
 ^se01,file:SE103
 
@@ -1096,7 +1096,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara01,file2:M_
 
 
@@ -1152,7 +1152,7 @@
 
 
 
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara01,file2:L_,file5:10
 
 
@@ -1658,7 +1658,7 @@
 ％v_asa3071
 【小仓朝日】
 「诶诶诶诶诶诶」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara07,file5:33
 
 
@@ -2122,7 +2122,7 @@
 
 
 　太喜欢她了，用自己的脸蹭了蹭她的脸。
-^effect,motion:桴偒２
+^effect,motion:頷き２
 
 
 
@@ -2235,7 +2235,7 @@
 ％v_asa3098
 【小仓朝日】
 「诶诶诶诶诶诶诶诶诶诶诶」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara07,file5:33
 
 
@@ -2406,7 +2406,7 @@
 ％v_asa3105
 【小仓朝日】
 「嗯嗯嗯——！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^face,show:false
 
 

@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -402,7 +401,10 @@
 [stopbgm]
 [cm]
 [cm]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_2_0_05.png"]
@@ -414,7 +416,7 @@
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你的心意就只有这点吗……？大藏家的人不惜穿上女装，成为我的仆从……」
 [p]
 [playbgm storage="data1/音楽/bgm32.ogg" vol="100"]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se_袖をつかむ、振り払う.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun1044.ogg"]
 [cm]
@@ -682,7 +684,7 @@
 [cm]
 对我温声细语的凑，也和露娜一样逼问着，接着双手抓住我的两肩开始晃动。
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_2_0_05.png"]
@@ -946,7 +948,7 @@
 [cm]
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「……你的真爱是瑞穗大人，我有些懂了。不是吗？」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se233.ogg" buf="1"]
 [cm]
 听到名波小姐突然之间说出的话，凑像是受到惊吓一般叫了出来……没事吧。

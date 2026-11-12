@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -66,7 +65,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不不不不不是的！」
 [p]
-[fx kind="effect" motion="墶梙傟" mulcolor="$FFFFFF" speed="200"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_0_0_15"]
 [playse storage="data5/効果音/se134.ogg" buf="1"]
 [cm]
@@ -83,13 +82,14 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「这这这这么说的话，请容我辞去模特的工作」
 [p]
-[fx kind="effect" motion="怳摦宲懕" value1="10" value2="0" value3="30"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [faceimg file="朝日/ASA_F_0_0_04"]
 [playse buf=0 storage="data1/ボイス/v_ufj0300.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「那么我的模特又由谁来担任呢。既然你提出了，我可不允许你自己辞去。而且，我对正向露娜摇尾乞怜的萨莎非常不满」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_01.png"]
@@ -182,7 +182,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶……哇！」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_0_0_17"]
 [cm]
 被喷了什么东西。由于太过突然，以至于我花了一点时间才理解发生了什么事。那时香味已经顺着鼻孔直达脑中。
@@ -383,7 +383,7 @@
 [cm]
 不想看到露娜大人那种表情……只是，但是……能因为我的事而感到不甘心，谢谢您露娜大人。请原谅我曾一度怀疑过您的爱仆之心。所以，这一定是老天爷给予我这没用的佣人的天罚。不对，我不是佣人！我现在的意识完全就是女仆！在恋人面前被抢走的新娘，那是谁？
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se811.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0725.ogg"]
 [cm]

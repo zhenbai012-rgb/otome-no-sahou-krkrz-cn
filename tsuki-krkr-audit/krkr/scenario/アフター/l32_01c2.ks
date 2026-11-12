@@ -22,7 +22,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -742,9 +741,9 @@
 有那种想法的只有露娜一个人哦。虽然心里这么想，但是如果说出来的话，她肯定会很生气吧。虽然还是有点不满，但是想起我自己也一度浮现出想要接吻的想法，做了主动接触露娜身体的事，但果然无法接受啊。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/l32_01c3.ks" target="*MAIN"]

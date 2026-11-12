@@ -476,7 +476,7 @@
 【花之宫瑞穗】
 「哎呀……！」
 ^bg02,file:ev/MIZ05B,x:800,y:400,scalex:200,scaley:200,rotx:0,roty:0,rotz:360,time:300
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -484,7 +484,7 @@
 ％v_asa1563
 【小仓朝日】
 「（呀啊啊！）」
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -701,7 +701,7 @@
 
 
 　拉住泳装的松紧带，弹力间接地传了过来，这时我的理性已经出现了一丝崩裂。
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 ^se01,file:SE138
 
 
@@ -836,7 +836,7 @@
 ％v_asa1574
 【小仓朝日】
 「伸开双脚……！？」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 
@@ -888,7 +888,7 @@
 ％v_asa1575
 【小仓朝日】
 「瑞、瑞穗……不行，再继续下去……不行了」
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE124
 
 
@@ -934,7 +934,7 @@
 ％v_asa1577
 【小仓朝日】
 「唔……唔……已……已经……」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE124
 
 
@@ -976,7 +976,7 @@
 ％v_asa1578
 【小仓朝日】
 「咿……咿呀……」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE103
 
 
@@ -1001,7 +1001,7 @@
 ％v_asa1579
 【小仓朝日】
 「……咿呀咿咿咿咿！」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE027
 
 
@@ -1509,7 +1509,7 @@
 ％v_asa1598
 【小仓朝日】
 「我说过那种话吗啊啊！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^face,file:朝日/ASA_F_5_0_14
 ^se01,file:SE136
 

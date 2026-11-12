@@ -532,7 +532,7 @@
 【小仓朝日】
 「对不起起起起！」
 ^message,fontsize:29:29
-^effect,motion:怳摦宲懕,value1:10,value2:0,value3:30
+^effect,motion:振動継続,value1:10,value2:0,value3:30
 ^chara07,file5:32
 
 

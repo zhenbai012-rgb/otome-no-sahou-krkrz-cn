@@ -871,7 +871,7 @@
 ％v_asa4433
 【小仓朝日】
 「请你注意分寸！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:朝日/ASA_F_0_0_10
 
 
@@ -1133,7 +1133,7 @@
 
 
 
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara03,file2:L_
 ^se01,file:SE215
 

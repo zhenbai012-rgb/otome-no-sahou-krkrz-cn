@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -516,7 +515,6 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「是这样子吗……凑和七爱也作为露娜的仆从对待不就行了？」
 [p]
-[fx kind="effect" y="1"]
 [faceimg file="ユルシュール/UFJ_F_0_0_00"]
 [playse buf=0 storage="data1/ボイス/v_yat6032.ogg"]
 [cm]
@@ -1117,7 +1115,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「这钱很多啊！？」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="柳ヶ瀬湊/MIN_F_0_0_05"]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz6065.ogg"]
@@ -1144,7 +1142,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不，这钱很多哦！？」
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="柳ヶ瀬湊/MIN_F_0_0_05"]
 [playse storage="data5/効果音/se107.ogg" buf="1"]
 [cm]

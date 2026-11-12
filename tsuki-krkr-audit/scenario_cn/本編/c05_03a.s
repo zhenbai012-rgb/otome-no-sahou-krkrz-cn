@@ -210,7 +210,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE135
 
 
@@ -500,7 +500,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE135
 
 
@@ -683,7 +683,7 @@
 
 
 
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara02,file2:L_,file4:1_,file5:00,x:1140
 
 

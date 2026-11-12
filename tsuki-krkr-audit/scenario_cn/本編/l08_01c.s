@@ -568,7 +568,7 @@
 ％v_asa2544
 【小仓朝日】
 「啊、啊——！别解扣子。啊、慢、慢着，都说了不行的！不行啊，暴露了暴露了！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara01,file2:L_,file4:0_,file5:09
 ^chara07,file5:15
 
@@ -577,7 +577,7 @@
 ％v_min3175
 【柳之濑凑】
 「嘿嘿——我帮你脱掉女仆装哦——假毛也给你取下来哦——」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara01,file5:04
 ^se01,file:SE207
 
@@ -1313,7 +1313,7 @@
 ％v_asa2564
 【小仓朝日】
 「那那、那种事情我是不会做的！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,file5:15
 
 

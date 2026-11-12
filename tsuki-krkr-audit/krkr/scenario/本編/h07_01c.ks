@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -411,7 +410,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「总是坐着，不光是肩膀，脚也很僵硬啊……嗯，就是要这种凹凸感」
 [p]
-[fx kind="effect" motion="傄傚偙"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_01.png"]
@@ -462,7 +461,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶、诶诶……您和里想奈大人，准备做什么呢？」
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [playse storage="data5/効果音/se136.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun0764.ogg"]
@@ -517,7 +516,7 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_2_09.png"]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 不、不好……作为正常男人的反应出现了，和露娜大人一起睡在床上，太危险了。
@@ -556,7 +555,8 @@
 [layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopbgm]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/h07_02a.ks" target="*MAIN"]

@@ -575,7 +575,7 @@
 ％v_ufj0513
 【尤希尔】
 「的说——————！？」
-^effect,file:effect/effect01,motion:フラッシュ揰柵
+^effect,file:effect/effect01,motion:フラッシュ点滅
 ^chara05,file5:17
 ^music01,vol:100,time:1000
 ^se01,file:SE150
@@ -614,7 +614,7 @@
 ％v_ufj0514
 【尤希尔】
 「的说————！？」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara05,file5:05
 
 
@@ -661,7 +661,7 @@
 
 
 ^message,show:false
-^effect,file:effect/effect01,motion:フラッシュ揰柵
+^effect,file:effect/effect01,motion:フラッシュ点滅
 ^se01,file:SE150
 
 
@@ -1211,7 +1211,7 @@
 ％v_asa1718
 【小仓朝日】
 「诶……不、不，我完全不适合」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^face,file:朝日/ASA_F_1_0_05
 
 
@@ -1253,7 +1253,7 @@
 ％v_nan0134
 【名波七爱】
 「你是知道大小姐特别喜欢猫才这么说的吧，而且还是很久之前和我一起走过的路啊……可恶可恶可恶可恶……」
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^face,file:名波七愛/NAN_F_0_0_08
 ^se01,file:SE148,loop:true
 
@@ -1772,7 +1772,7 @@
 
 
 　本以为自己说了句好话，结果还是惹怒了露娜大人，被手指弹了下额头。
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara01,motion:桴偔,file4:0_,file5:05
 ^se01,file:SE_ぴこぴこハンマー
 

@@ -2181,7 +2181,7 @@
 「哇啊啊啊啊——啊！」
 ^camera,gmode1:random,gtarget1:position,gfade1:out,gtime1:infinity,gcycle1:25,gx1:10,gy1:10,gz1:0
 ^message,fontsize:40:40
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:朝日/ASA_F_1_0_10
 ^music01,file:BGM21
 
@@ -2319,7 +2319,7 @@
 「呀啊啊啊啊啊啊——！」
 ^camera,gmode1:random,gtarget1:position,gfade1:out,gtime1:infinity,gcycle1:25,gx1:10,gy1:10,gz1:0
 ^message,fontsize:40:40
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:朝日/ASA_F_1_0_10
 
 
@@ -5502,7 +5502,7 @@
 ％v_sbj33015
 【萨莎】
 「现在发动必杀技――美·鼻屎」
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^chara05,file5:05,show:true,x:$c_left
 ^se01,file:SE127
 

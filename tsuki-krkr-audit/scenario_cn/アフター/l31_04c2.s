@@ -679,7 +679,7 @@
 
 
 ^sentence,fade:cut
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^chara01,file2:L_,file5:08
 ^chara07,show:false
 ^se03,file:SE127
@@ -1236,7 +1236,7 @@
 【山吹八千代】
 「快点滚出去！」
 ^message,fontsize:48:48
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara08,file5:05
 
 

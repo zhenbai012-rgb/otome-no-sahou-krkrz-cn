@@ -982,7 +982,7 @@
 ％v_asa4234
 【小仓朝日】
 「许、许可了也不会用这种下流的看法的！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^face,file:朝日/ASA_F_1_0_35
 ^se01,file:SE136
 
@@ -1141,7 +1141,7 @@
 
 
 
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^se01,file:SE135
 
 

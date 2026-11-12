@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -962,7 +961,7 @@
 [cm]
 现在在这里？在哥哥的面前即兴把看到的衣服纸样画出来就行了吗。但是只能如此了，我只能想到这种程度了。在我考虑要回头前往教室的瞬间，露娜用力抓住了我的手腕。
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_lun4691a.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「没必要在这里做什么，证据嘛，已经从史丹利理事长那得到了」
@@ -1225,7 +1224,7 @@
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「诶？」
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
@@ -1275,7 +1274,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_06.png"]

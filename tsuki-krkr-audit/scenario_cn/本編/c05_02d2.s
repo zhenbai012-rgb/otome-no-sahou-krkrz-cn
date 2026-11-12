@@ -304,7 +304,7 @@
 ％v_asa1010
 【小仓朝日】
 「哈！？」
-^effect,motion:墶徴寕,mulcolor:$FFFFFF
+^effect,motion:横衝撃,mulcolor:$FFFFFF
 ^chara07,file5:16
 ^se01,file:SE134A
 

@@ -518,7 +518,7 @@
 ％v_lun33128
 【樱小路露娜】
 「出现了啊，最终BOSS！」
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^chara04,time:0
 ^se02,file:SE127
 
@@ -1621,7 +1621,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE107
 
 ^sentence,fade:anime:300:傾僯儊ー僔儑儞/3DTile

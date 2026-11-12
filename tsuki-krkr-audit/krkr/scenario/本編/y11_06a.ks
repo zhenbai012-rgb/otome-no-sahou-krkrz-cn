@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -481,7 +480,6 @@
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……哈啊啊……啊……要，要去了……！」
 [p]
 [msgshow]
-[fx kind="effect" file="effect/フラッシュh2"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]

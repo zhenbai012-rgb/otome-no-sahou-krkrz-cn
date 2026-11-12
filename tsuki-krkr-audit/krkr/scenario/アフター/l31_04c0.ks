@@ -20,7 +20,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -32,7 +31,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -225,7 +223,7 @@
 [p]
 [cm]
 [font size="48:48"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=8 page=fore visible=false]
 [playse storage="data5/効果音/se023.ogg" buf="1"]
 八千代小姐发出怪声，拿起靠垫向着哥哥大人脸上扔去。
@@ -242,7 +240,8 @@
 [cm]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「大小姐，请不要故意重复已经结束的谈话！好了，大藏君也准备回家吧！」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_05.png"]
@@ -259,7 +258,7 @@
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「呜噶——！！」
 [p]
 [font size="48:48"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data9/効果音/se013.ogg" buf="1"]
 [cm]
 [layopt layer=7 page=fore visible=true]
@@ -273,7 +272,8 @@
 [cm]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「呜呜呜全都在说我……虽然很想以其人之道还治其人之身，但是大藏君并没有像我那样的失败故事，没有什么可以谈论的噱头……！」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=8 page=fore visible=true]
 [layopt layer=8 page=fore visible=true]
 [image layer=8 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_05.png"]
@@ -859,9 +859,9 @@
 [p]
 *Qseldone_1
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/l31_04c1.ks" target="*MAIN"]

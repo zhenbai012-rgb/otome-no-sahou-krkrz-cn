@@ -432,7 +432,7 @@
 
 
 　凑顺势把手挽了过来，打开了记下刚才讲课内容的笔记本。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE207
 
 
@@ -948,7 +948,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 
 
 
@@ -956,7 +956,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵,mulcolor:$FFFF00
+^effect,motion:フラッシュ点滅,mulcolor:$FFFF00
 ^se01,file:SE744
 
 
@@ -1111,7 +1111,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:フラッシュ揰柵,mulcolor:$FFFFFF
+^effect,motion:フラッシュ点滅,mulcolor:$FFFFFF
 
 
 
@@ -1133,7 +1133,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 
 
 
@@ -1143,7 +1143,7 @@
 【萨莎】
 「哇哦！哇哦！啊哈！」
 ^message,fontsize:36:36
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 
 
 

@@ -1161,7 +1161,7 @@
 【小仓朝日】
 「哇！」
 ^message,fontsize:29:29
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara07,file5:15
 
 
@@ -1376,7 +1376,7 @@
 ％v_ufj0242
 【尤希尔】
 「的说！？」
-^effect,motion:怳摦,value0:500,value1:50,value2:0,value3:50
+^effect,motion:振動,value0:500,value1:50,value2:0,value3:50
 
 
 
@@ -1422,7 +1422,7 @@
 ％v_ufj0244
 【尤希尔】
 「的说！？」
-^effect,motion:怳摦,value0:500,value1:50,value2:0,value3:50
+^effect,motion:振動,value0:500,value1:50,value2:0,value3:50
 
 
 
@@ -1490,7 +1490,7 @@
 
 ^sentence,wait:click:500
 ^message,show:false
-^effect,motion:怳摦,value0:500,value1:0,value2:50,value3:50
+^effect,motion:振動,value0:500,value1:0,value2:50,value3:50
 ^music01,file:none
 ^se01,file:SE041
 ^se02,file:se10_79
@@ -1500,7 +1500,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 
 
 
@@ -1523,7 +1523,7 @@
 
 ^sentence,wait:click:200
 ^bg04,file:ev/UFJ03C,x:840,y:480,scalex:200,scaley:200,imgfilter:nega
-^effect,motion:怳摦宲懕,value1:20,value2:-20,value3:30
+^effect,motion:振動継続,value1:20,value2:-20,value3:30
 
 
 
@@ -1538,7 +1538,7 @@
 
 
 ^bg04,file:ev/UFJ03C,x:1280,y:800,scalex:400,scaley:400
-^effect,motion:怳摦宲懕,value1:30,value2:0,value3:50
+^effect,motion:振動継続,value1:30,value2:0,value3:50
 
 
 

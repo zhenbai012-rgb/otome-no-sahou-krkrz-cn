@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -324,7 +323,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [cm]
 不对不对问题大了去了！并不是性别的问题，而是北斗小姐居然会对我抱有好感，那种事情……
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_hok0164.ogg"]
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「不、不是……该怎么说呢。每次见到朝日，心情就变奇怪了……说了那些轻浮的话，真是非常抱歉」
@@ -678,7 +677,8 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我可不记得认可过那样的店名！」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_1_0_05.png"]
@@ -865,7 +865,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「怎、怎么了七爱小姐……贫血吗？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_l_0_0_16.png"]
@@ -1402,7 +1402,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [playse buf=0 storage="data1/ボイス/v_miz0599.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「北斗，听到我的声音了吗！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 瑞穗突然大声地叫道……那声音大得在重重警报声中都能传到这层楼的所有人耳中。
 [p]

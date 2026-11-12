@@ -18,7 +18,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -199,7 +198,7 @@
 [cm]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「告诉我名字，不然的话我就去你教室一个一个地问」
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
@@ -353,7 +352,7 @@
 [playse buf=0 storage="data12/ボイス/ap_v_aeo0136.ogg"]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「不要停！」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
@@ -483,9 +482,9 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_1_05.png"]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/エイプリル/aeon1600.ks" target="*MAIN"]

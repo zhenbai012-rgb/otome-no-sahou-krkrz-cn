@@ -1167,7 +1167,7 @@
 
 　我无法回应！
 ^message,fontsize:29:29
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:SE127
 
 
@@ -1240,7 +1240,7 @@
 
 　有干劲了！
 ^message,fontsize:29:29
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:SE127
 
 
@@ -1505,7 +1505,7 @@
 【小仓朝日＠大藏游星】
 「唔诶诶诶！？」
 ^message,fontsize:29:29
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE811
 
 
@@ -1551,7 +1551,7 @@
 ％v_yuu1264
 【小仓朝日＠大藏游星】
 「咦咦咦咦咦咦唔唔唔！？」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 
 
 
@@ -2238,7 +2238,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -2259,14 +2259,14 @@
 
 
 ^message,show:false
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 

@@ -2768,7 +2768,7 @@
 ％v_y090018
 【游星的母亲】
 「为什么？喂，为什么啊？妈妈，不是说过不要从这个房间里出去吗？」[n]
-^effect,motion:僒僀儞怳摦,value0:50,value1:5,value2:5,value3:3
+^effect,motion:サイン振動,value0:50,value1:5,value2:5,value3:3
 ^music01,file:none,vol:0,time:5000
 ^se01,file:SE053,vol:200
 
@@ -2793,7 +2793,7 @@
 ％v_y090019
 【游星的母亲】
 「游星！为什么没有遵守约定！」[n]
-^effect,motion:僒僀儞怳摦,value0:100,value1:10,value2:10,value3:8
+^effect,motion:サイン振動,value0:100,value1:10,value2:10,value3:8
 ^music01,file:BGM31,loop:false,vol:100,time:2000
 ^se01,file:SE207
 
@@ -2881,7 +2881,7 @@
 ％v_y090022
 【游星的母亲】
 「太晚了！就算道歉也已经晚了！为什么连你都要让我难过，为什么你将重要的约定──」[n]
-^effect,motion:僒僀儞怳摦,value0:100,value1:10,value2:10,value3:8
+^effect,motion:サイン振動,value0:100,value1:10,value2:10,value3:8
 ^se01,file:SE215
 
 
@@ -3052,7 +3052,7 @@
 
 
 　母亲带着嘶哑的哭腔这样在我耳边低语着，用力地抱紧了我。[n]
-^effect,motion:僒僀儞怳摦,value0:100,value1:10,value2:10,value3:8
+^effect,motion:サイン振動,value0:100,value1:10,value2:10,value3:8
 ^se01,file:SE207
 
 

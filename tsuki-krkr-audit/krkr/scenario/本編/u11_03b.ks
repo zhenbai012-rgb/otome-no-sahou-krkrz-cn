@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -379,7 +378,7 @@
 [cm]
 最终「啪」的一声压了上来，两人就这么保持着好像拥抱的样子，翻来覆去不断翻滚，最后仰卧在了沙发上。
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se207.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_ufj4121.ogg"]
 [cm]

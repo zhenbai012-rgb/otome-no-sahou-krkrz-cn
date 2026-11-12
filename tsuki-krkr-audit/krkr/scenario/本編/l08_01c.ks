@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -309,7 +308,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊、啊——！别解扣子。啊、慢、慢着，都说了不行的！不行啊，暴露了暴露了！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data9/立ち絵/柳ヶ瀬湊/min_l_3_0_09.png"]
@@ -320,7 +319,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嘿嘿——我帮你脱掉女仆装哦——假毛也给你取下来哦——」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_3_0_04.png"]
@@ -844,7 +843,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那那、那种事情我是不会做的！」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]

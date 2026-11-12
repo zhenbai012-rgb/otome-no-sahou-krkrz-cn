@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -320,7 +319,7 @@
 [playse buf=0 storage="data11/ボイス/v_asa3553.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「尤希尔大人最后只是说了这么孩子气的话吗……哎、哎呀？哇哇，萨莎小姐等等，不要扛起我——哇，哇……咕！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="0" value2="30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=false]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [playse storage="data5/効果音/se215.ogg" buf="1"]
@@ -332,11 +331,13 @@
 [cm]
 萨莎小姐不容分说，把我温柔地扛了起来。
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [cm]
 虽然根据场合有不退避而反抗的选项，但这里没有感觉到恶意，暂且先任他们所为吧。
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [cm]
 [stopbgm]
 [layopt layer=base page=fore visible=true]
@@ -416,7 +417,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「抱抱抱抱歉！不是这样的，我刚才只是在考虑借口，一下子没有想到要说什么而已！」
 [p]
-[fx kind="effect" motion="傄傚偙"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [playse buf=0 storage="data1/ボイス/v_ufj3424.ogg"]
 [cm]
@@ -479,7 +480,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不可以」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_1_07.png"]
@@ -491,7 +492,8 @@
 假如我的房间被彻底调查的话，那我是男人的证据就会被发现。虽然基本没有什么会穿帮的证物，但以防万一有替换用的假发。只有那个会比较麻烦。
 [p]
 [font size="24:24"]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [playse buf=0 storage="data11/ボイス/v_asa3562.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「房间的话还请……咕！」
@@ -501,7 +503,7 @@
 [cm]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「小声点。旁边是我的房间，所以还好。再旁边住的就是北斗，她对声音可是很敏感的」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_1_03.png"]
@@ -1348,7 +1350,7 @@
 [cm]
 唔，又一次陷入了沉重的气氛中。
 [p]
-[fx kind="effect" motion="傄傚偙"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se134.ogg" buf="1"]
 [cm]
 如何是好。如果要在这里公布我的秘密来表达对尤希尔大人的诚意的话，就必须要说自己是男的了。但是今后还要一起生活，要是说「果然还是不行的说」而一刀两断的话也没法还嘴。要是无法接受这个，好不容易和解的关系会再次崩溃。比起性别来，果然还是应该拿是大藏家小孩子的事情来敷衍一下吗……可是，还是想告诉她最大的秘密来回应她的心情……！
@@ -1374,7 +1376,7 @@
 [cm]
 萨莎小姐一边冲我怪笑，一边看向我，然后「啪」地敲了一下自己的胸膛。
 [p]
-[fx kind="effect" motion="傄傚偙"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_sbj3093.ogg"]
 [cm]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「顺带一提，我知道哦。因为你入行才不过半年或是一年对吧？在从小就一直坚持不懈的我看来，完全是不愠不火」
@@ -1427,7 +1429,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，那个。我我、我、我是」
 [p]
-[fx kind="effect" motion="傄傚偙"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_5_0_17"]
 [playse buf=0 storage="data1/ボイス/v_ufj3492.ogg"]
 [cm]
@@ -1485,7 +1487,7 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg01c.png"]
-[fx kind="effect" motion="怳摦宲懕" value1="20" value2="20"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_ufj3496.ogg"]
@@ -1501,7 +1503,8 @@
 [playse storage="data5/効果音/se_153.ogg" buf="2"]
 [font size="24:24"]
 [layopt layer=11 page=fore visible=false]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_1_0_00.png"]
@@ -1698,7 +1701,10 @@
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「Heaven……！」
 [p]
 [font size="36:36"]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]
@@ -1718,7 +1724,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是是是是是是」
 [p]
-[fx kind="effect" motion="僒僀儞怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_5_0_17"]
 [cm]
 莫非也会受到同样的敲打吗，我吓得连背都直了起来。

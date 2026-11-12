@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -317,7 +316,6 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=960 top=0]
 [image layer=base page=fore storage="data2/画像/bg/bg16a.png"]
-[fx kind="ef01" file="effect/黒帯"]
 学生们入场完毕后，哥哥大人登场开始致辞。姗姗来迟的紧张，让在我身边的瑞穗的手微微地颤抖着。我握住她的手，侧耳倾听礼堂内的情况。心脏的高鸣，开始一次次地倒数着命运之时到来的时间。
 [p]
 [playse buf=0 storage="data12/ボイス/v_aeo34059.ogg"]
@@ -362,7 +360,8 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=640 top=0]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
-[fx kind="ef01" show="false"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=5 page=fore visible=false]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -1289,7 +1288,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「就、就算是我也会去看戏剧，有时也会想要装装帅啦！另外治脑子的药是什么的说啊治脑子的药！」
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_05.png"]
@@ -1298,7 +1297,6 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嘛嘛，两位，闹得太厉害的话，朝日一直都走不开了哦？」
 [p]
-[fx kind="effect" file="effect/effect01"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_0_0_03.png"]
@@ -1444,7 +1442,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「火大———！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_s_0_0_15.png"]
@@ -1673,7 +1671,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -1682,8 +1679,9 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
-[fx kind="ef01" file="effect/黒帯" show="false"]
-[fx kind="effect" motion="怳摦"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -1938,7 +1936,6 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「呼啊啊啊……咕……好舒服……朝日……朝日……啊啊……！」
 [p]
-[fx kind="ef02" file="effect/フラッシュH"]
 [cm]
 瑞穗的肚子用力，终于开始高潮了。她的身体开始一跳一跳地颤抖起来，胸部挺起身体后仰，我插入秘洞中的手指也被不规则地挤压着。
 [p]
@@ -1954,7 +1951,8 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「怎，怎么能这样……只是去了一次，都几乎……要晕过去了……」
 [p]
-[fx kind="ef02" show="false"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [playse buf=0 storage="data13/ボイス/v_asa34314.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我看到那样的瑞穗，脑子也是嗡地一下……理性，很简单就会崩坏掉呢」
@@ -2122,7 +2120,6 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日……啊啊啊啊……！」
 [p]
-[fx kind="ef02" file="effect/フラッシュH" show="true"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -2130,7 +2127,8 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/miz40c.png"]
-[fx kind="ef02" show="false"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 瑞穗先到达了顶点，那强烈的紧缩感几乎要让人晕过去。到达了快乐顶点的瑞穗，身体猛地一跳，两边的乳房都随之上下震颤起来。在她绝顶之后，一直忍耐到阴道的收缩开始放松时，我将腰往后拔。用肉棒摩擦她仍然保持张开的阴唇，然后射精开始了，白色的热情迸射出来。
 [p]
 [playse buf=0 storage="data12/ボイス/v_miz34437.ogg"]
@@ -2208,9 +2206,9 @@
 虽然并没有哪边说出口，但我直起身子时瑞穗梳拢着头发与我接吻了。品味着幸福的感觉，现在的我们沉浸在二人时间的余韵之中。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/haas06.ks" target="*MAIN"]

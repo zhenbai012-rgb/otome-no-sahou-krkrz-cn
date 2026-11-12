@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -366,7 +365,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_0_0_06.png"]
 本人也没有意识到吗，尤希跪了下来，是因为浑身无力吗，就这么「咚」地一屁股摔倒在了地上。
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=2 page=fore left=0 top=840]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]

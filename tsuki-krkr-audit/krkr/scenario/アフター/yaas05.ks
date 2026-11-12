@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -444,7 +443,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -481,7 +479,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se122.ogg" buf="1"]
 [playse buf=0 storage="data13/ボイス/v_asa32286.ogg"]
 [cm]
@@ -499,7 +497,6 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data12/画像/ev_after/min35a.png"]
-[fx kind="effect" file="effect/黒帯" pri="500"]
 [facehide]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [stopse buf="1"]
@@ -587,7 +584,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「呼啊……嗯嗯。那里不行……那里堵着的话，出不来……」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data13/ボイス/v_asa32294.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「（唔哦哦哦哦……！）」
@@ -648,12 +645,11 @@
 [playse buf=0 storage="data13/ボイス/v_min32286.ogg"]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「呼啊……！」
 [p]
-[fx kind="effect" file="effect/effect01"]
 [playse buf=0 storage="data13/ボイス/v_asa32298.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嗯啊啊……！」
 [p]
-[fx kind="effect" motion="廲梙傟" pri="0"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
@@ -1192,9 +1188,9 @@
 太好了……凑也很高兴。果然，交流很重要啊。但从现在开始，在店里我需要多多注意……我对不起大家，也算是我作为女仆，再理所当然不过的素养。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC02"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/yaas06.ks" target="*MAIN"]

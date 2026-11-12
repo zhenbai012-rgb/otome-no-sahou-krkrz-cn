@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -303,9 +302,9 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_5_2_08.png"]
 [cm]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se007.ogg" buf="1"]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se007.ogg" buf="1"]
 凑的手掌猛地推了过来，虽然与小时候相比外表更有女人味了，但力量依旧强力。
 [p]
@@ -443,11 +442,11 @@
 [playse storage="data5/効果音/se020.ogg" buf="1"]
 嘿咻。
 [p]
-[fx kind="effect" motion="桴偒"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 晾好洗完的衣服，然后倒垃圾。因为今天只是回收报纸和杂志，倒是不会有气味上的麻烦，但单纯从分量上讲还是挺重的。嘿咻，嘿咻……为什么这么少的书也如此重呢……嗯？
 [p]
-[fx kind="effect" motion="桴偒２"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 仔细一看叠在最上面的是时尚杂志……应该说是服装综合类的杂志。『QUATZE·DE·ROCHE』。这本是『庄园』……哎呀，我好像读过这个吧。这本是『防具』……啊，这个报道很有趣呢。
 [p]

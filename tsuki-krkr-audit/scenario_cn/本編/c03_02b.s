@@ -168,7 +168,7 @@
 ％v_asa0240
 【小仓朝日】
 「咿！」
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara03,file0:朝日/,file1:ASA_,file2:S_,file3:2_,file4:0_,file5:12,show:false
 ^se01,file:SE134
 
@@ -281,7 +281,7 @@
 ％v_asa0244
 【小仓朝日】
 「诶，诶？哎呀？」
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara01,file2:L_
 ^chara03,file5:16
 
@@ -290,7 +290,7 @@
 
 
 　里想奈马不停蹄气势汹汹地往前走着，我也被她拉着一路小跑前进。因为在意里想奈的话，偷偷回头瞄了一眼，就发现那些可怕的男人都对我露出了微笑。
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 
 
 
@@ -822,7 +822,7 @@
 ％v_asa0255
 【小仓朝日】
 「喂……这不行啊！？」
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara03,file5:15
 ^face,file:朝日/ASA_F_2_0_15
 ^music01,file:BGM21
@@ -924,7 +924,7 @@
 【小仓朝日】
 「抓住了！成功！」
 ^message,show:false,fontsize:29:29
-^effect,file:effect/effect01,motion:怳摦,value0:500,value1:50,value2:50
+^effect,file:effect/effect01,motion:振動,value0:500,value1:50,value2:50
 ^chara03,file5:10
 ^face,file:朝日/ASA_F_2_0_10
 ^se01,file:SE108
@@ -1002,7 +1002,7 @@
 
 
 
-^effect,motion:怳摦,value0:500,value1:50,value2:50
+^effect,motion:振動,value0:500,value1:50,value2:50
 ^se01,file:SE018
 
 
@@ -1219,7 +1219,7 @@
 
 
 
-^effect,file:effect/effect01,motion:怳摦,value0:500,value1:80,value2:80
+^effect,file:effect/effect01,motion:振動,value0:500,value1:80,value2:80
 ^bg02,file:none
 ^chara02,file0:柳ヶ瀬湊/,file1:MIN_,file2:L_,file3:2_,file4:0_,file5:07,show:true
 ^chara03,file0:朝日/,file1:ASA_,file2:S_,file3:2_,file4:0_,file5:00

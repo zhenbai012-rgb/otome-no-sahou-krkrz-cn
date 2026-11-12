@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -99,7 +98,10 @@
 [playse buf=0 storage="data12/ボイス/v_lun33128.ogg"]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「出现了啊，最终BOSS！」
 [p]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_1_1_05.png"]
@@ -347,7 +349,10 @@
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「非常棒哦，尤希——」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[fx kind="effect" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se107.ogg" buf="1"]
 [cm]
 [cm]
@@ -751,9 +756,9 @@
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不愧是我的好对手，绝对不会输给你的。今年的菲利展，也会是我和尤希独占所有话题」明明并不是特别华美的服装，但配上尤希的脸和身材之后，就变成了人们心中美丽瑞士人的完美形象，成为了大家憧憬的公主。虽然可能很傲慢，但是请让我说吧。其他的参加者们，非常抱歉，让之后出场的你们也会被寄予同等程度的期待，对此我表示同情。「没能获得优胜的话，该怎么办？」什么的，现在想想，尤希的这个问题实在是有些傻了，根本没有必要去担心这种事。虽然北斗小姐也会出场，所以看到了最后，但结果，和我想象的一样。那天，得到了大家一致认同和最热烈欢呼声的，是最初登场的尤希。期待会有人比第一棒更出色的观众也好，走在活动舞台上的各位模特也好，我的恋人太过优秀，实在是抱歉了。但是毕竟把气氛带动起来了，这样也可以了吧？
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/u32_04a.ks" target="*MAIN"]

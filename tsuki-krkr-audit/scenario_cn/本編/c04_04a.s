@@ -696,7 +696,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 
 
 
@@ -732,7 +732,7 @@
 ％v_asa0605
 【小仓朝日】
 「啧！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^face,file:大蔵遊星/ASA_F_5_1_13
 
 
@@ -805,7 +805,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -820,7 +820,7 @@
 
 
 　慌慌张张地摆正假发的位置。虽说是摆好了，但并没有用发夹固定住，紧急情况下只能用手按好而已。
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 
 
 
@@ -1101,7 +1101,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:桴偒２
+^effect,motion:頷き２
 
 
 
@@ -1638,7 +1638,7 @@
 
 
 　沉默地点着头，因为我无法找到借口。
-^effect,motion:桴偒
+^effect,motion:頷き
 
 
 
@@ -1689,7 +1689,7 @@
 【柳之濑凑】
 「看到了啊啊啊啊啊！」
 ^message,fontsize:36:36
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 
 
 
@@ -1947,7 +1947,7 @@
 
 
 　刚才还老实承认的我，这次也做了垂死挣扎，低着头不断摇晃。
-^effect,motion:墶徴寕,mulcolor:$FFFFFF
+^effect,motion:横衝撃,mulcolor:$FFFFFF
 
 
 
@@ -1994,7 +1994,7 @@
 ％v_asa0636
 【小仓朝日】
 「……～～～～！」
-^effect,motion:怳摦宲懕,value1:20,value2:0,value3:30
+^effect,motion:振動継続,value1:20,value2:0,value3:30
 ^face,file:朝日/ASA_F_5_0_15
 
 
@@ -2025,7 +2025,7 @@
 
 
 
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^se01,file:SE019
 
 
@@ -2071,7 +2071,7 @@
 
 　刚觉得她的身子缩成了虾状，却又很快变成了桥？她身体后仰的样子就是如此夸张，会让人不禁产生这样的疑问。之后的一段时间，凑的身体一直在虾和桥之间来回切换，就好像是被捞上来的鱼一般不断翻滚。
 ^message,fontsize:24:24
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE068,loop:2
 
 
@@ -2555,7 +2555,7 @@
 
 
 　刚站起来准备出去时，凑好像想起了什么，抓住了我的裙摆。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -2787,7 +2787,7 @@
 
 
 　刚打开的门被非常用力地关上了。不愧是原·女孩子王，即便是到了现在，仅仅是关门，也有着能使房间微微晃动的力量。
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^se01,file:SE235A
 
 

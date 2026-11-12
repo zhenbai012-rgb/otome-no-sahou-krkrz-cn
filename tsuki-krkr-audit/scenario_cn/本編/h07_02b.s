@@ -193,7 +193,7 @@
 
 
 　我刚准备说些客套话，凑慢慢地捏住我的两个脸蛋，这样可不好说话……
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara01,file2:M_,file4:2_,file5:08
 ^se01,file:SE108
 
@@ -243,7 +243,7 @@
 
 
 　凑用双手把我的脸狠狠地挤在一起又放开，看来是想惹我生气。
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara01,motion:嬃偒
 
 
@@ -570,7 +570,7 @@
 
 
 ^message,show:false
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^music01,file:none
 ^se01,file:SE135
 
@@ -711,7 +711,7 @@
 
 
 ^message,show:false
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -834,7 +834,7 @@
 
 
 ^message,show:false
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara01,file2:L_
 ^se01,file:SE124
 
@@ -981,7 +981,7 @@
 
 
 　凑握住瑞穗的双肩，来来回回地摇晃着……居然如此认真地担心起她来，这可真是个为朋友两肋插刀的人啊。说起来，置身事外可不行。
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara01,x:$center
 
 
@@ -1328,7 +1328,7 @@
 ％v_min0823
 【柳之濑凑】
 「就不要泡澡了，和我聊聊鹿角虫的话题！」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara01,motion:嬃偒,file5:08
 ^se01,file:SE107
 
@@ -1633,7 +1633,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE135
 
 
@@ -1773,7 +1773,7 @@
 
 
 ^message,show:false
-^effect,motion:怳摦
+^effect,motion:振動
 ^music01,file:none
 ^se01,file:SE137
 

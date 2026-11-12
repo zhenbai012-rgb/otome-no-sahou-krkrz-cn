@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -153,7 +152,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「姆咕！哇，非常甜。但是在口中不留余味，是一种清爽的甜呢」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
@@ -165,7 +164,8 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我以前几乎没有机会做过洋点心，感觉很困难。在家里吃的也基本上都是日式点心」
 [p]
-[fx kind="effect" show="false"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_5_2_03.png"]
@@ -884,9 +884,9 @@
 哥哥大人居然对我开玩笑了。中途虽然被吓得不轻，最后还是在略感温馨的局面下结束了通话。只是，现在还剩下一件大事。针对明天的面试，必须立刻去和里想奈商量。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/l32_01c0.ks" target="*MAIN"]

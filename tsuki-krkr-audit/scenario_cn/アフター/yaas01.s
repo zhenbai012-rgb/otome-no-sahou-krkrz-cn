@@ -406,7 +406,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -871,7 +871,7 @@
 【小仓朝日】
 「呀！……对、对不起」
 ^ef02,show:false
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara01,file5:13
 ^se01,file:SE027
 
@@ -1095,7 +1095,7 @@
 ％v_nan32010
 【名波七爱】
 「咿……大、大小姐，请您无论如何都要宽恕我……我明白了，我现在立刻就去把店长的鞋子跪舔得干干净净的」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara05,file2:L_,file5:06,x:$c_left
 
 
@@ -1216,7 +1216,7 @@
 【名波七爱】
 「果然还是去死吧！」
 ^ef02,show:true
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara05,file2:L_,file5:09
 ^se01,file:SE029
 
@@ -3555,7 +3555,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE809
 
 
@@ -3593,7 +3593,7 @@
 ％v_asa32024
 【小仓朝日】
 「没、没有能给你看的菜单！请回吧！」
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^chara01,file5:10
 ^face,show:true
 ^se02,file:SE125
@@ -3698,7 +3698,7 @@
 ％v_asa32025
 【小仓朝日】
 「哈唔……」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara01,file5:33
 ^face,show:true
 ^se01,file:SE149
@@ -4878,7 +4878,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -7155,7 +7155,7 @@
 ％v_asa32040
 【小仓朝日】
 「（呀啊啊啊啊啊！）」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara01,file5:35
 
 
@@ -7403,7 +7403,7 @@
 「啊？你在坏笑什么啊？摆着一副对女人没兴趣的表情却紧紧地看着别人。想说这是店长特权吗？啊啊太肮脏了太肮脏了。用男人的视线在我身上爬行什么的简直就是毒啊。快点瞎了吧！给我喝甲醇之类的去！」
 ^message,fontsize:18:18
 ^bg02,file:ev_after/MIN31C
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^se02,file:SE148
 
 
@@ -7466,7 +7466,7 @@
 【名波七爱】
 「光看他的眼睛就知道了，那是他根本没有对女性尊重的证据。反正肯定是在想瑞穗大小姐的胸部太大了不适合做模特吧？像笨蛋似的看着别人生来就具有的身体的家伙就是垃圾。总该承认自己是下贱的男人了吧，不要打扰我和凑大小姐！」
 ^message,fontsize:18:18
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^se02,file:none,vol:0,time:5000
 
 
@@ -7581,7 +7581,7 @@
 ％v_nan32039
 【名波七爱】
 「然后就把凑大小姐拐跑了是吧，胆子不小啊……给我死三次去，垃圾虫子」
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 
 
 
@@ -7722,7 +7722,7 @@
 【名波七爱】
 「你这家伙，真的给我去死一次吧！居然一直都在说那种话。明明是自己决定从樱公馆搬出来的，却天天露娜大人露娜大人的，真是不干脆。虽说这周变得有点意思了，下周要是又变得不愉快的话就杀了你！啊啊好想杀了你！」
 ^message,fontsize:18:18
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^se01,file:SE148
 
 
@@ -10100,7 +10100,7 @@
 ％v_asa32062
 【小仓朝日】
 「不会卖的啊！？」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara01,file5:35
 ^se01,file:SE107
 

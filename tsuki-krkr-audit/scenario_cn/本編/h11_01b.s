@@ -756,7 +756,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara06,motion:僕儍儞僾傾僂僩,file5:08,x:-500,time:500
 ^se01,file:SE105
 
@@ -897,7 +897,7 @@
 ％v_ufj0625
 【尤希尔】
 「哦——呵——呵，这不是会被瑞穗听见吗！别耍我好吗！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara03,motion:嬃偒,file5:05
 
 

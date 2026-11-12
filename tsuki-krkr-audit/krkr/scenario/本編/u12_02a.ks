@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -351,7 +350,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「——哇！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="30" value2="30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_0_1_03.png"]

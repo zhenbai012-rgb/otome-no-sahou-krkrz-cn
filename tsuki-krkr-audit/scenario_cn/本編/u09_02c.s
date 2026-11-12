@@ -2268,7 +2268,7 @@
 
 
 　但是露娜大人无视尤希的声音，坐在了正跪下的我的背上，那只手还啪啪啪地拍打着我的屁股。
-^effect,file:effect/effect01,motion:怳摦,value1:0,value2:30
+^effect,file:effect/effect01,motion:振動,value1:0,value2:30
 ^se01,file:SE002,loop:2
 
 
@@ -2444,7 +2444,7 @@
 
 
 
-^effect,file:effect/effect01,motion:怳摦,value1:5,value2:0
+^effect,file:effect/effect01,motion:振動,value1:5,value2:0
 
 ％v_asa4002
 【小仓朝日】
@@ -2527,7 +2527,7 @@
 【尤希尔】
 「真是不可原谅的说！」
 ^message,fontsize:29:29
-^effect,file:effect/effect01,motion:怳摦,value1:30,value2:30
+^effect,file:effect/effect01,motion:振動,value1:30,value2:30
 ^chara01,file4:2_,x:103,y:740
 ^chara02,file0:ユルシュール/,file1:UFJ_,file2:S_,file3:1_,file4:1_,file5:15,x:$center,time:100,move:linear,movepow:50
 ^se01,file:SE023
@@ -2558,7 +2558,7 @@
 ％v_ufj3905
 【尤希尔】
 「我的……我的、恋人……！」
-^effect,file:effect/effect01,motion:怳摦,value1:5,value2:0
+^effect,file:effect/effect01,motion:振動,value1:5,value2:0
 ^se01,file:SE217
 
 
@@ -2724,7 +2724,7 @@
 
 
 　露娜大人刚走，尤希马上就盖住了我的嘴唇。
-^effect,file:effect/effect01,motion:怳摦,value1:5,value2:0
+^effect,file:effect/effect01,motion:振動,value1:5,value2:0
 ^chara02,file2:L_,file3:1_,file4:0_,file5:18,x:$center
 ^se01,file:SE207
 

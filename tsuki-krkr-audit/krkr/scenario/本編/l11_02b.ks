@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -107,7 +106,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore left=1076 top=740]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -167,7 +166,10 @@
 [playse buf=0 storage="data1/ボイス/v_ufj3360.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哦呵嗷嗷！」
 [p]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_0_0_07.png"]
@@ -401,7 +403,7 @@
 [image layer=11 page=fore storage="data2/画像/bg/bg34a.png"]
 从屋顶阁楼坠落到地下酒窖的剧情，发生在演员忘记自己位置而飘飘然的时候。
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se123.ogg" buf="2"]
 [playse storage="data5/効果音/se13_07.ogg" buf="1"]
 [cm]
@@ -823,7 +825,7 @@
 [cm]
 四位大小姐和三位仆从开始行动了，这个时候依然站在原地的我，连忙准备追上她们。
 [p]
-[fx kind="effect" motion="傄傚偙"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 但是膝盖在颤抖，一步也迈不出去。
 [p]
@@ -909,7 +911,7 @@
 [cm]
 是为了让仆从看到自己的从容吗，露娜大人最后微微一笑，离开了这里。独自一人留在这里的我，放心之后浑身无力，瘫倒在椅子上，发出了碰撞声。
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se310.ogg" buf="1"]
 [cm]
 对哥哥的畏惧，对露娜大人的担心，还有对明天巨大的不安感，使我无法动弹。十几分钟前的日常，是怎么度过的呢，已经想不起来了。

@@ -337,7 +337,7 @@
 
 
 　不对，我一点都不自豪！一点都不害羞！一点都会不因为被说穿上女仆装很合适很可爱而高兴！
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara01,file2:S_
 ^se01,file:SE023,loop:2
 

@@ -1118,7 +1118,7 @@
 ％v_ufj3625
 【尤希尔】
 「咿咿咿咿呀啊啊——唔！？」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 
 
 
@@ -1549,7 +1549,7 @@
 【尤希尔】
 「你这家伙！」
 ^message,fontsize:29:29
-^effect,file:effect/effect01,motion:怳摦,value1:30,value2:30
+^effect,file:effect/effect01,motion:振動,value1:30,value2:30
 ^chara01,file5:15
 
 
@@ -1649,7 +1649,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara01,file2:L_,file5:17
 ^se01,file:SE018
 
@@ -2187,7 +2187,7 @@
 ％v_ufj3673
 【尤希尔】
 「呀」
-^effect,motion:桴偒
+^effect,motion:頷き
 ^chara01,file2:L_,file4:0_,file5:17
 
 

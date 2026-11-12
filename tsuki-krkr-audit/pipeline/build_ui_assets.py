@@ -118,6 +118,20 @@ def build_msgwindow(bar):
     return out
 
 
+def build_flash():
+    """闪白层，供 macros.ks 的 fx 宏使用。
+
+    原版 `extracted/data2/画像/effect/フラッシュ.b` 等容器存在，
+    但解包转出的 フラッシュ*.png 全部是 0 字节、无法加载。
+    原版闪白是纯白瞬时全屏覆盖，这里用 alpha=210 的白色层等价还原。
+    """
+    DST.mkdir(parents=True, exist_ok=True)
+    im = Image.new("RGBA", (W, H), (255, 255, 255, 210))
+    out = DST / "flash.png"
+    im.save(out)
+    return out
+
+
 def copy_icons():
     DST.mkdir(parents=True, exist_ok=True)
     n = 0
@@ -155,10 +169,12 @@ def main():
     f = build_msgfull(bar)
     w = build_msgwindow(bar)
     n = copy_icons()
+    fl = build_flash()
     k = build_ui_init()
     print(f"全屏框   : {f}  {Image.open(f).size}")
     print(f"窗口框   : {w}  {Image.open(w).size}")
     print(f"按钮条   : {bar_path}  {bar.size}")
+    print(f"闪白层   : {fl}  {Image.open(fl).size}")
     print(f"独立图标 : {n} 个")
     print(f"UI 脚本  : {k}")
 

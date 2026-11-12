@@ -405,7 +405,7 @@
 ％v_min6091
 【柳之濑凑】
 「不是嘎苏！不是嘎苏！（注：相扑比赛时的换气发音）」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara01,file4:2_,file5:07,ax:-100,time:500,move:linear,speed:50
 ^chara02,ax:-200,time:500,move:linear,speed:50
 ^se01,file:SE007,loop:4
@@ -492,7 +492,7 @@
 ％v_asa4245
 【小仓朝日】
 「哇啊」
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 ^face,file:朝日/ASA_F_1_0_33
 
 
@@ -538,7 +538,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara02,motion:忋偪傚偄,file5:07,speed:100
 ^se01,file:SE135
 
@@ -554,7 +554,7 @@
 ％v_asa4247
 【小仓朝日】
 「怎、怎么会，这这，如果这么说真的是太穿山甲了」
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^face,file:朝日/ASA_F_1_0_17
 
 
@@ -585,7 +585,7 @@
 ％v_asa4248
 【小仓朝日】
 「不、不，没有这种事情的啦，吼吼吼」
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^face,file:朝日/ASA_F_1_0_17
 
 
@@ -626,7 +626,7 @@
 ％v_asa4249
 【小仓朝日】
 「对、对！就是这样！凑大小姐非常感谢！非常感谢！」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^face,file:朝日/ASA_F_1_0_07
 ^se01,file:SE155
 
@@ -1431,7 +1431,7 @@
 ％v_asa4258
 【小仓朝日】
 「啊！不！不……是这样的，凑大小姐。我本来以为来的是名波小姐……」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^face,file:朝日/ASA_F_5_0_15
 
 
@@ -1454,7 +1454,7 @@
 ％v_asa4259
 【小仓朝日】
 「啊哇哇哇哇」
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^face,file:朝日/ASA_F_5_0_17
 
 

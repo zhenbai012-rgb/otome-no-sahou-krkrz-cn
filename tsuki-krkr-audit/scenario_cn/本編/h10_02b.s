@@ -756,7 +756,7 @@
 
 
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE_袖をつかむ、振り払う
 
 
@@ -1143,7 +1143,7 @@
 
 
 　对我温声细语的凑，也和露娜一样逼问着，接着双手抓住我的两肩开始晃动。
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara04,file2:L_,file4:0_
 ^se01,file:SE_袖をつかむ、振り払う
 
@@ -1509,7 +1509,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE233
 
 

@@ -17,7 +17,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -39,7 +38,7 @@
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊啊啊啊啊！」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="怳摦" value0="300" value1="30" value2="-30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="大蔵遊星/ASA_F_4_1_15"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [cm]
@@ -291,7 +290,7 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03b.png"]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se022.ogg" buf="1" loop="2"]
 而且她还放开了一只手死命向前伸着！拜托了不要做危险的举动！
 [p]
@@ -300,7 +299,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗨！呀！嘿咻！还差一点……就差，那么一点点而已！」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se023.ogg" buf="1" loop="2"]
 [playse buf=0 storage="data11/ボイス/v_asa0577.ogg"]
 [cm]
@@ -314,7 +313,7 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/min03c.png"]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se134.ogg" buf="1"]
 [cm]
 凑的手指轻轻一碰，一张信纸飘向空中。风吹之后，一度飞向高处，然后缓缓地、缓缓地落了下来。那就像是要亲自送给我似的，落到了我的手边。
@@ -363,9 +362,9 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「朝日，不可以看！至少也要先让我确认一遍里面的内容再――」凑一边说话，手一边不停挥舞着。头向下张望的她，看错了下一根要抓住的树枝的距离，身体顿时失去了平衡。
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se021.ogg" buf="2"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [stopbgm]
 [playse storage="data5/効果音/se625.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min0448.ogg"]
@@ -378,7 +377,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊、啊啊！？呀啊啊啊啊啊啊啊――」
 [p]
-[fx kind="effect" motion="怳摦宲懕" value1="10" value2="-10" value3="30"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playse buf=0 storage="data11/ボイス/v_asa0581.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑！」
@@ -391,7 +390,8 @@
 [cm]
 [cm]
 [layopt layer=11 page=fore visible=false]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopse buf="1"]
 [stopse buf="2"]
 [layopt layer=base page=fore visible=true]
@@ -403,7 +403,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30c.png"]
-[fx kind="effect" motion="怳摦" value0="500" value1="50" value2="-50" value3="30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
@@ -419,7 +419,7 @@
 [stopse buf="1"]
 但是，接住的同时我也已无法站立。用手抱着凑的我，屁股着地滚了一下，重重地撞到了下半身。
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se018.ogg" buf="2"]
 [cm]
 [cm]
@@ -444,7 +444,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑！凑！」
 [p]
-[fx kind="effect" motion="桴偒２"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playbgm storage="data1/音楽/bgm30.ogg"]
 [cm]
 为了不让身体摇晃，我用力抱着她。该不会是死……这是不可能的，但无法判断她承受了多少冲击力。
@@ -453,7 +453,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「凑！振作点！听得到吗！？」
 [p]
-[fx kind="effect" motion="桴偒"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_min0451.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「…………」传出了一丝微弱的声音，把嘴贴近她的耳边，拼命呼喊着。
@@ -474,7 +474,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「振作点凑！直到你醒来[ruby text="僕"]我都在你身边！等[ruby text="僕"]我的身体能动了，马上就抱你去治疗……」
 [p]
-[fx kind="effect" motion="桴偒"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_min0453.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯……那……那，声音……」
@@ -530,9 +530,10 @@
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/min02a.png"]
-[fx kind="effect" motion="怳摦宲懕" value1="10" value2="-10"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [layopt layer=12 page=fore visible=false]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_min0458.ogg"]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「想起来了……跟那个时候，一样的声音，对我说着一样的话……与我小时候从树上掉下来时一样呼唤着让我『张开眼』……『直到你醒来为止，我会一直陪在你身边』……」哎呀，这……莫非，是很不妙的情况吗。
 [p]
@@ -576,7 +577,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「那种事迄今为止都没听说过哦？还有称呼我时叫我『凑』！呼唤我的时候也是，我的手从树上松开的瞬间也是！」
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data11/ボイス/v_asa0596.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「那是因为！情况万分危急，没多想就直呼姓名了！那个！」
@@ -599,7 +600,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不行」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se001.ogg" buf="2"]
 [cm]
 因为凑的手突然间伸出来想来触摸我的胸，所以在她即将触碰到的时候，被我啪地挥开了。这时，我由于下半身用不上力，身体的姿势很不稳，凑也一只手松开没有抓紧我，结果就这样抱着她失去了平衡。
@@ -610,7 +611,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「哇，呜哇哇！？」
 [p]
-[fx kind="effect" motion="怳摦" value0="200" value1="30" value2="-30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 那只松开的手为了支撑自己的身体，想要抓住什么，结果一把抓住了附近的某样东西，具体来说就是我的假发。
 [p]
@@ -634,7 +635,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊……」
 [p]
-[fx kind="effect" motion="怳摦宲懕" value1="2" value2="-2" value3="10"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [stopse buf="2"]
 [playse buf=0 storage="data11/ボイス/v_yuu0232.ogg"]
 [cm]
@@ -644,14 +645,14 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊啊啊啊啊啊啊啊！」
 [p]
-[fx kind="effect" motion="怳摦宲懕" value1="6" value2="-6" value3="20"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [stopse buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu0233.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「啊啊啊啊啊啊啊啊啊啊啊啊啊！！」
 [p]
 [font size="27:27"]
-[fx kind="effect" motion="怳摦宲懕" value1="10" value2="-10" value3="30"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playse buf=0 storage="data1/ボイス/v_min0468.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊――！！！！」
@@ -660,7 +661,8 @@
 [cm]
 [cm]
 [font size="24:24"]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [stopbgm]
@@ -670,14 +672,18 @@
 [qlie tag="format" arg="clear:def"]
 [cm]
 [font size="24:24"]
-[fx kind="textani" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]

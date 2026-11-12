@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -262,7 +261,7 @@
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「我把你吊在那个上面，在你向上爬的途中用剪刀剪断。你就这样掉下悬崖去吧」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_07"]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se149.ogg" buf="1"]
 [cm]
 ……也可能是我多虑了。但名波小姐可能凭女性的第六感察觉到了我和凑发展到了男女关系了……如此一想，这样的文字也是情有可原。但是这还没完，继续朝下滚动文字。然后出现的是……
@@ -272,12 +271,13 @@
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「不要搞出孩子来啊，大小姐还年轻啊，和你不一样，是有未来的。因为大小姐的善良就做出半途而废的事情，我可是不会原谅你的」
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_08"]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 ……虽然希望名波小姐能承认我们……从为凑考虑的这层而言，我觉得我和她的心情是一样的。虽然现在才理解略有些迟，名波小姐还是讨厌我……这也是没有办法的。这可能是有生以来最厉害的一次，我为如何回信而烦恼着。
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopse buf="1"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
 [cm]

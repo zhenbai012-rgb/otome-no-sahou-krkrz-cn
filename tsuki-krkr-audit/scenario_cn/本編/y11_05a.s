@@ -263,7 +263,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 
@@ -1183,7 +1183,7 @@
 ％v_yuu1531
 【小仓朝日＠大藏游星】
 「我是男的啊！？」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^face,file:大蔵遊星/ASA_F_4_1_17
 ^se01,file:SE136
 

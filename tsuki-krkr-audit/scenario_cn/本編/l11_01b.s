@@ -926,7 +926,7 @@
 
 
 
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se02,file:SE001
 
 
@@ -2015,7 +2015,7 @@
 
 
 　惊讶的瞬间，我的手被握住了。她的肌肤很热。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -2077,7 +2077,7 @@
 
 
 　突然，我的两袖被抓住了，接着被用力握紧，甚至挤出了皱褶，就像在说「这样还不明白吗」！
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara01,file2:L_,file4:0_,file5:11
 ^music01,file:none
 
@@ -2119,7 +2119,7 @@
 
 
 
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 

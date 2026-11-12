@@ -1421,7 +1421,7 @@
 ％v_hok0194
 【杉村北斗】
 「何人，报上名来！」
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -2007,7 +2007,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^chara01,file5:09
 ^chara06,file5:04
 ^se01,file:SE145

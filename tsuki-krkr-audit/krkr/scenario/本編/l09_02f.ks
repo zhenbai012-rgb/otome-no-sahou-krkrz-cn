@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -400,7 +399,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈。瑞穗大人，请不要捉弄我」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
@@ -427,7 +426,10 @@
 [cm]
 哇，露娜大人敲桌子了。但是在这里发怒的话，接吻的事情就会暴露，所以请停下来。
 [p]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data1/ボイス/v_lun3743.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「向萨莎道歉！」
@@ -1080,7 +1082,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不不不、不是的！我没有向亲戚借过钱，也只打算过和自己身份相符的生活，金钱方面并没有感到不自由」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_4_0_15.png"]
@@ -1314,7 +1316,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊……！」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_4_0_35.png"]
@@ -1417,7 +1419,7 @@
 [cm]
 扑通！露娜大人终于横倒在床上了，因为要想再拧转身体，在人类可以活动的范围内是不可能的。
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se217.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun3809.ogg"]
@@ -1444,7 +1446,7 @@
 [cm]
 扑通！扑通！横倒在床上的露娜大人跳了起来，所谓的方寸大乱被她用身体表现了出来。
 [p]
-[fx kind="effect" motion="桴偒２"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se217.ogg" buf="1" loop="2"]
 [playse buf=0 storage="data11/ボイス/v_asa2899.ogg"]
 [cm]
@@ -1583,7 +1585,10 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se002.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa2909.ogg"]
 [cm]

@@ -2361,7 +2361,7 @@
 「诶诶诶诶诶诶——！」
 ^camera,gmode1:square,gtarget1:position,gfade1:out,gtime1:500,gcycle1:25,gx1:20,gy1:20,gz1:0
 ^message,show:false,fontsize:48:48
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara06,file5:10
 ^se01,file:SE158,loop:infinity
 

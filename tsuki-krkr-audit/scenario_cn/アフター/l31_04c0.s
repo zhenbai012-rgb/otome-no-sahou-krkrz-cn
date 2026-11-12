@@ -923,7 +923,7 @@
 「呀——！！」
 ^sentence,fade:overlap:300
 ^message,fontsize:48:48
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara08,imgfilter:none
 ^se01,file:SE023
 
@@ -1044,7 +1044,7 @@
 【山吹八千代】
 「呜噶——！！」
 ^message,fontsize:48:48
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara08,motion:忋壓塱媣,speed:200
 ^se01,file:SE013
 

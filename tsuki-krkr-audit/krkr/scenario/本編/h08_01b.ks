@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -167,17 +166,16 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=800 top=400]
 [image layer=11 page=fore storage="data2/画像/ev/miz05b.png"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data11/ボイス/v_asa1563.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「（呀啊啊！）」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 发出女生般的悲鸣太失礼了，总算是咽了回去。脑海中一片空白的我，死死地盯着睁开眼后的景色。
 [p]
-[fx kind="effect" file="effect/effect01"]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -215,7 +213,10 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「抱歉，麻烦稍微等会……唔唔……」简直就是地狱之景……太悲惨了。映入视野的情色部位，深深地刻在了脑海里挥之不去。忍耐住，我现在是小仓朝日。我是女生所以不会疼，不存在的东西就不会疼。我是女生、女生、女生……女生！
 [p]
 [cm]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se131.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1567.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「瑞穗，请别不动，我马上给你重新系好」
@@ -253,7 +254,7 @@
 [stopse buf="1"]
 拉住泳装的松紧带，弹力间接地传了过来，这时我的理性已经出现了一丝崩裂。
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se138.ogg" buf="1"]
 [cm]
 只要和瑞穗大人在一起，我都会无意识地想起自己的性别。变得像个女生什么的，简直是痴人说梦。
@@ -312,7 +313,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「伸开双脚……！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 要是摆出那样的姿势，实在是……不管怎样，都已经是极限了吧。啊，我有点想哭了。
@@ -336,7 +337,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「瑞、瑞穗……不行，再继续下去……不行了」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se124.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz0403.ogg"]
 [cm]
@@ -356,7 +357,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「唔……唔……已……已经……」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se124.ogg" buf="1"]
 [cm]
 已经到极限了……胯关节发出了悲鸣，而且遮掩的部位也到了极限。达到顶点的时候，人会怎样呢，已经事不关己了。
@@ -371,7 +372,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「咿……咿呀……」
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se103.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz0406.ogg"]
 [cm]
@@ -382,7 +383,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……咿呀咿咿咿咿！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se027.ogg" buf="1"]
 [cm]
 [cm]
@@ -666,7 +667,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我说过那种话吗啊啊！」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="朝日/ASA_F_5_0_14"]
 [playse storage="data5/効果音/se136.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun0844.ogg"]
@@ -741,7 +742,8 @@
 [stopse buf="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
 ; engine include skipped: AVG/footer.s

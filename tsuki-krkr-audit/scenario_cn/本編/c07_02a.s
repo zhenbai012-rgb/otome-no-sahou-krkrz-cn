@@ -893,7 +893,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:SE107
 
 
@@ -2524,7 +2524,7 @@
 ％v_asa1367
 【小仓朝日】
 「诶诶？」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,file5:16
 
 
@@ -2540,7 +2540,7 @@
 【小仓朝日】
 「诶诶诶诶诶诶诶！？」
 ^message,fontsize:29:29
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara07,file5:15
 
 ^effect,motion:def

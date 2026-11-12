@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -713,7 +712,7 @@
 [cm]
 噗。为了消磨时间，嘴里喝的一口冰红茶，差点就喷出来了。
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_min0389.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「据，据说会疼的吧？你觉得能忍得住吗？不，那个，虽然我认为喜欢的人就在眼前的话，大多数痛苦都能忍得住啦。但是，只是想象一下，全身就热起来了，比起疼痛，害羞才是更难以忍耐吧」

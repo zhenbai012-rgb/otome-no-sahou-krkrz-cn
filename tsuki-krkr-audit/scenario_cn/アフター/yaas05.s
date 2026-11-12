@@ -2490,7 +2490,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE122
 
 
@@ -2982,7 +2982,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -3298,7 +3298,7 @@
 ％v_asa32298
 【小仓朝日】
 「嗯啊啊……！」
-^effect,motion:廲梙傟,pri:0
+^effect,motion:縦揺れ,pri:0
 ^chara01,file5:35
 
 

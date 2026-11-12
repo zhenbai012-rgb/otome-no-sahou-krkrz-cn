@@ -646,7 +646,7 @@
 ％v_ufj3280
 【尤希尔】
 「哎呀，挺适合的」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^music01,file:BGM20
 ^se01,file:SE108
 
@@ -771,7 +771,7 @@
 
 
 　露娜大人立刻用视线之刃抵住了我的喉咙。察言观色的话，应该是想说「胆敢多嘴就送你上断头台」。
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:SE143
 ^se02,file:none
 
@@ -839,7 +839,7 @@
 ％v_lun3617
 【樱小路露娜】
 「……！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -952,7 +952,7 @@
 
 
 　猫耳被交到我手上，露娜大人的指尖都红了，看到这个我赶紧低下头。
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE122
 
 

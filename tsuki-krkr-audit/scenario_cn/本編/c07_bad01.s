@@ -360,7 +360,7 @@
 ^message,show:false
 ^bg02,file:ev/ZZZ08B
 ^bg04,file:effect/廤拞慄1
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^se02,file:SE314
 
 

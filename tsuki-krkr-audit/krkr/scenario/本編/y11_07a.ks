@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -52,7 +51,7 @@
 [cm]
 [font size=20 color=0xffffff]【青年男性】[resetfont][r]「抱、抱歉，我打个招呼而已。你是来我们食堂的人吧？小游，大妈是这么称呼你的吧」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 诶诶……我明明是男的。明知道我是男的还向我搭话……
@@ -783,7 +782,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇啊」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=false]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [playse storage="data5/効果音/se018.ogg" buf="1"]

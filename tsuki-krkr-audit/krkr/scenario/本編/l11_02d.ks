@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -592,8 +591,9 @@
 [cm]
 [cm]
 [layopt layer=base page=fore visible=false]
-[fx kind="effect" motion="怳摦宲懕"]
-[fx kind="effect" motion="def"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
@@ -1094,7 +1094,7 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_3_0_01.png"]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=4 page=fore visible=false]
 [playse storage="data5/効果音/se018.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_hok3018.ogg"]
@@ -1161,7 +1161,7 @@
 [cm]
 露娜大人握住了我的手。
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [cm]
 我不假思索地抬起头。露娜大人还是平时的表情，正在瞪着哥哥。
 [p]
@@ -1262,7 +1262,7 @@
 [cm]
 她的手上增加了力道，被她握着的地方甚至有点疼。
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [cm]
 所以我也用同样的力量回握，已经不要紧了。我昂首挺胸站到露娜大人身边。只要她认可我的话，我就不再害怕哥哥了。从现在开始，就算向全世界道歉也能做到。
 [p]
@@ -1943,8 +1943,9 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=0 top=270]
 [image layer=11 page=fore storage="data2/画像/bg/bg33a.png"]
-[fx kind="effect" motion="怳摦宲懕"]
-[fx kind="effect" motion="def"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=0 top=360]
@@ -2014,7 +2015,7 @@
 [cm]
 我双膝跪地低下头，恐怕两只手很快也会放在地板上吧。
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se020.ogg" buf="1"]
 [cm]
 但是脑海中只有露娜大人。毕业典礼上，被光彩夺目的朋友们包围着，向着辉煌的未来前进的、我的美丽的主人——
@@ -2042,7 +2043,7 @@
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「开什么玩笑！」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [facehide]
 [stopse buf="1"]
 [cm]

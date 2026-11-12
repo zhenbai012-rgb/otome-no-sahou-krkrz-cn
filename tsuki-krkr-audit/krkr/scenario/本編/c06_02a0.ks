@@ -15,7 +15,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -27,7 +26,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -541,7 +539,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日欺负人」
 [p]
-[fx kind="effect" motion="桴偒"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se216.ogg" buf="1"]
 [cm]
 她双手紧紧抱着我的腰，用柔弱的力量全力偎依到了我的怀里。自然地，瑞穗大人的额头碰到了我的假胸。那个，不行啊，这很不妙啊。那里是胸垫啊，贴的太近的话会有暴露的危险。该怎么办啊。
@@ -640,7 +638,7 @@
 [cm]
 她又紧紧地抱住了我。这已经不是理我不理我的程度了，现在的瑞穗大人纯粹是在向我撒娇。
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se207.ogg" buf="1"]
 [cm]
 嗯，想象一下如此亲近我的人，态度发生180度转变，变得很讨厌我的场景，光是这样我的心就受不了啊……
@@ -704,7 +702,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我觉得没有这回事！」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se208.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1210.ogg"]
 [cm]

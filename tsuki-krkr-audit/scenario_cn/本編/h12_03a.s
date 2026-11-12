@@ -945,7 +945,7 @@
 【名波七爱】
 「丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女丑女」
 ^message,fontsize:12:12
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara06,file5:08
 ^se01,file:SE148
 

@@ -636,7 +636,7 @@
 ％v_ufj33100
 【尤希尔】
 「火大！」
-^ef01,file:effect/effect01,motion:怳摦
+^ef01,file:effect/effect01,motion:振動
 ^face,file:ユルシュール/UFJ_F_3_1_05
 
 
@@ -3484,7 +3484,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 
 
 
@@ -3541,7 +3541,7 @@
 
 ^message,show:false
 ^bg01,file:ev_after/UFJ33C
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 

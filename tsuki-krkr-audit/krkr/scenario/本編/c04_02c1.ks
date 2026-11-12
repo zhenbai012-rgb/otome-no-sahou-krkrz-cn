@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -30,7 +29,6 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=640 top=360]
 [image layer=base page=fore storage="data2/画像/bg/bg13f.png"]
-[fx kind="effect" file="effect/effect01" show="true" x="0" y="0" z="0" ax="0" ay="0" az="0" scalex="100" scaley="100" scalez="100" rotx="0" roty="0" rotz="0" pri="-10" addpri="0" align="left:top" time="0" move="linear" movepow="100" alpha="$FF" mulcolor="$FFFFFF" addcolor="$000000" blend="pass" texfilter="pass" speed="100" imgfilter="none" voltype="se" vol="100" dchannel="0" rep0="none" rep1="none" rep2="none" rep3="none" value0="none" value1="none" value2="none" value3="none" value4="none" value5="none" value6="none" value7="none"]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm50.ogg" vol="100" loop="true" time="800" pan="50" voltype="bgm"]
@@ -125,12 +123,12 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「如果是你的话，我随时都会雇佣你。受够了露娜要离开樱小路家时，尽管到瑞士来投靠我家的说吧」因为是有着相应立场的人，所以哪怕只是对肌肤看入迷了，也会有种类似她所说的「贵族的品格」一样的东西也说不定。
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_ufj0193.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「朝日？从刚才开始就没反应，你在听我说话吗？比起那个，胸口有点紧……勒的太紧了，有些疼」这时，自己的艺术细胞突然灵光一闪。感觉那卷尺如细绳一般，深深陷入眼前美丽肌肤的样子有种独特的美感。
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
@@ -139,7 +137,7 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊，疼疼疼疼疼！等，那个！很疼的说！？」
 [p]
 [msgshow]
-[fx kind="effect" motion="怳摦宲懕" value1="10" value2="0" value3="30"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playse storage="data5/効果音/se124.ogg" buf="1" loop="true"]
 [playse buf=0 storage="data1/ボイス/v_ufj0195.ogg"]
 [cm]
@@ -149,7 +147,8 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈。啊……非非非非常抱歉！呃，那个，是88」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopse buf="1"]
 [cm]
 现在不是在他人的肌肤上发现新艺术的时候。我瞬间装出了一副为了量尺寸而只能那么做的样子。话说回来，在喊疼的时候也是日语啊……看来说日语的习惯已经完全深入骨髓了呢。

@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -317,7 +316,7 @@
 [cm]
 八千代小姐把我推开，气势汹汹地给对方施压，真是了不起的迫力。
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [stopse buf="1"]
 [cm]
 不过，或许对方也早就料到了一切，通常应该退下的，结果却早有准备似的瞪了回来。

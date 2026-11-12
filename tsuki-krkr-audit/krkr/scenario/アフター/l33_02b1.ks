@@ -22,7 +22,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -187,9 +186,9 @@
 八千代小姐微笑着目送进入樱小路家的我们。若是给您添麻烦了，那么对不起。后面我会拼命道歉的。我左手牵着露娜的手，右手操作手机，就这样步入会场。中途和哥哥大人取得联系，我们快步走向他指定的地方。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/l33_02b2.ks" target="*MAIN"]

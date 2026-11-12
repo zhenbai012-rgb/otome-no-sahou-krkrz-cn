@@ -603,7 +603,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE007
 
 
@@ -612,7 +612,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE007
 
 
@@ -874,7 +874,7 @@
 
 
 　嘿咻。
-^effect,motion:桴偒
+^effect,motion:頷き
 
 
 
@@ -887,7 +887,7 @@
 
 
 　嘿咻，嘿咻……为什么这么少的书也如此重呢……嗯？
-^effect,motion:桴偒２
+^effect,motion:頷き２
 
 
 

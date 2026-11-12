@@ -328,7 +328,7 @@
 
 
 　因为是有着相应立场的人，所以哪怕只是对肌肤看入迷了，也会有种类似她所说的「贵族的品格」一样的东西也说不定。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -343,7 +343,7 @@
 
 
 　这时，自己的艺术细胞突然灵光一闪。感觉那卷尺如细绳一般，深深陷入眼前美丽肌肤的样子有种独特的美感。
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 
 
 
@@ -361,7 +361,7 @@
 【尤希尔】
 「啊，疼疼疼疼疼！等，那个！很疼的说！？」
 ^message,show:true
-^effect,motion:怳摦宲懕,value1:10,value2:0,value3:30
+^effect,motion:振動継続,value1:10,value2:0,value3:30
 ^se01,file:SE124,loop:true
 
 

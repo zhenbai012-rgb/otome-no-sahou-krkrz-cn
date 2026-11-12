@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -152,7 +151,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈！？」
 [p]
-[fx kind="effect" motion="墶徴寕" mulcolor="$FFFFFF"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/朝日/asa_s_0_0_01.png"]

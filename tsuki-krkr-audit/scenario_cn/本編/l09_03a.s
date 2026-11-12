@@ -353,7 +353,7 @@
 
 
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara01,file2:L_,file5:07
 
 
@@ -399,7 +399,7 @@
 
 
 　反射性地推开了我的胸部，并不是很大的力气，但是拉开了我和露娜大人之间的距离。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -1102,7 +1102,7 @@
 ^chara02,file4:0_,file5:05,show:false
 ^face,file:ユルシュール/UFJ_F_1_0_05
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE018
 
 

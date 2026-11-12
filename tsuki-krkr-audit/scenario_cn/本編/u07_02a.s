@@ -759,7 +759,7 @@
 ％v_asa3642
 【小仓朝日】
 「疼啊疼啊。对不起，请不要拿枕头砸我，假发会掉下来的。这样就看不到服装设计图了啊」
-^effect,file:effect/effect01,motion:怳摦宲懕,value1:5,value2:5
+^effect,file:effect/effect01,motion:振動継続,value1:5,value2:5
 ^face,file:朝日/ASA_F_5_0_05
 
 
@@ -1256,7 +1256,7 @@
 ％v_sbj3114
 【萨莎】
 「要被推倒了！」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara02,motion:僕儍儞僾傾僂僩,file5:08
 ^se01,file:SE012A
 

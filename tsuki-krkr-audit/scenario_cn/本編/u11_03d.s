@@ -1757,7 +1757,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -1780,7 +1780,7 @@
 
 
 ^message,show:false
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -1789,7 +1789,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 

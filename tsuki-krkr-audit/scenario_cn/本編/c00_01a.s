@@ -278,7 +278,7 @@
 
 
 　深夜的酒窖里发出了细微的响声。[n]
-^effect,motion:僒僀儞怳摦,value1:3,value2:3
+^effect,motion:サイン振動,value1:3,value2:3
 ^se01,file:SE317,vol:50
 
 
@@ -1045,7 +1045,7 @@
 【大藏游星】
 「不许动！」[n]
 ^message,show:false,trans:cls,fontsize:30:30
-^effect,motion:僒僀儞怳摦,value0:50,value1:5,value2:5,value3:3
+^effect,motion:サイン振動,value0:50,value1:5,value2:5,value3:3
 ^se01,file:SE035,vol:200
 ^se02,file:SE207
 
@@ -1107,7 +1107,7 @@
 ^sentence,fade:rule:500:wipe_09:$00
 ^message,trans:cls
 ^bg03,file:none
-^effect,motion:僒僀儞怳摦,value0:50,value1:5,value2:5,value3:3
+^effect,motion:サイン振動,value0:50,value1:5,value2:5,value3:3
 
 
 

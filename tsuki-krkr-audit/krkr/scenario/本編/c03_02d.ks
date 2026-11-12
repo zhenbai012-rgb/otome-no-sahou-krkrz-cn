@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -250,7 +249,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_2_0_06.png"]
@@ -259,15 +258,15 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_2_0_05.png"]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_ufj0091.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「咕，你这女仆……竟敢让我蒙受这种羞辱！果然说到底还是露娜的女仆的说啊！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 她抓住了我的肩膀，前前后后来回被她摇晃了好几次。
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data11/ボイス/v_asa0307.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「就，就算你这么说，我确实是出生在英国的……」
@@ -309,7 +308,7 @@
 [playse buf=0 storage="data11/ボイス/v_asa0308.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇哇！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶梙傟" time="200"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_2_0_06.png"]
@@ -362,7 +361,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_2_1_15.png"]
 明明是不可能发生的，尤希尔大人的头发看起来却像熊熊燃烧着一样向四处散开了。另一方面，露娜大人的胳膊则更加用力，温柔地抱住了我的腰。
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_2_2_10.png"]
@@ -899,7 +898,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「打扰啦——！露娜好久不见，我是凑哦——！哎呀有几年没见过了呢……」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟" time="200"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=5 page=fore left=190 top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]

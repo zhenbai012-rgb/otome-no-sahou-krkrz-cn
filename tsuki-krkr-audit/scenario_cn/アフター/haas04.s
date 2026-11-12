@@ -1799,7 +1799,7 @@
 ％v_aeo34028
 【大藏衣远】
 「再说一次，方法无所谓。让那些凑在一起的女人们闭上嘴，肯定你的存在给我看看啊！」
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^chara01,file5:07
 ^chara08,file5:07
 ^music01,file:BGM05
@@ -4347,7 +4347,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 

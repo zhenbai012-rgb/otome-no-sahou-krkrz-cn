@@ -633,7 +633,7 @@
 
 
 　母亲带着嘶哑的哭腔这样在我耳边低语着，用力地抱紧了我。[n]
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE207
 
 
@@ -940,7 +940,7 @@
 【史丹利】
 「少年、少年」[n]
 ^message,trans:cls
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara01,file0:スタンレー/,file1:STA_,file2:M_,file3:0_,file4:0_,file5:02,show:false
 ^music01,file:BGM91
 
@@ -957,7 +957,7 @@
 ％v_sta0065
 【史丹利】
 「快点起来吧。危机过去了，救兵到了」[n]
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara01,file5:00
 
 
@@ -1746,7 +1746,7 @@
 「诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶──！？」[n]
 ^sentence,$cut
 ^message,$font30,show:true,fontsize:36:36
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 
 
 

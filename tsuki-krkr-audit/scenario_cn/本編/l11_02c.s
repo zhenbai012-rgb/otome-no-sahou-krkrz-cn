@@ -598,7 +598,7 @@
 
 ^sentence,fade:anime:300:傾僯儊ー僔儑儞/MoveblackBB,wait:click:500
 ^bg02,file:bg/BG33a,y:540,imgfilter:sepia
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 
 
 
@@ -647,7 +647,7 @@
 
 
 　听到电话那端哥哥的放声大笑，我无力地跪倒绒毯上。
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE020
 
 

@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -121,13 +120,16 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「是让梅尔的说啊！」
 [p]
 [faceimg file="ユルシュール/UFJ_F_2_0_05"]
-[fx kind="effect" file="effect/effect01" motion="フラッシュ" speed="300"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se106.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_sbj0012.ogg"]
 [cm]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「一拳就揍飞！（注：这个词和让梅尔的结尾都是ル）」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value0="300" value1="50" value2="50"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_5_0_04.png"]
@@ -258,7 +260,7 @@
 [playse buf=0 storage="data1/ボイス/v_min0133.ogg"]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不是完全没在听嘛！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [stopbgm]
 [playse storage="data5/効果音/se107.ogg" buf="1"]
 [cm]
@@ -507,7 +509,7 @@
 [playse buf=0 storage="data1/ボイス/v_min0138.ogg"]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊，稍等一下」
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se108.ogg" buf="1"]
 [cm]
 不过在我站起来要回房间的时候，凑拉住了我衣服的下摆。
@@ -904,7 +906,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「露、露娜大人，露娜大人啊啊啊啊！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=false]
 [faceimg file="朝日/ASA_F_5_0_10"]
 [playse storage="data5/効果音/se221.ogg" buf="2"]
@@ -987,7 +989,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「噗！」
 [p]
 [cm]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se208.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_nan0020.ogg"]
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「嗯……本来还以为会发出更可爱的声音的，比想象中没品啊。像这样不故意装出可爱女孩的样子，倒是不讨厌」
@@ -1089,7 +1091,7 @@
 [cm]
 哇啊啊啊啊！
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 正在考虑凑的事情时本人就过来了，心脏猛地一颤。
 [p]

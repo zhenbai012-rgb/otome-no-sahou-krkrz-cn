@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -342,7 +341,7 @@
 [cm]
 居然在这个时候捅娄子……而且露娜已经注意到了。即使如此也什么都没说，这就是她的温柔之处吧。
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min0842.ogg"]
 [cm]
@@ -438,7 +437,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「唔呀啊啊啊——！我说萨莎，那是不是和美食家有点差别！？」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_0_05.png"]
@@ -600,7 +599,7 @@
 [p]
 [faceimg file="朝日/ASA_F_5_0_17"]
 [cm]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se_袖をつかむ、振り払う.ogg" buf="1"]
 什么啊，要是能这么简单就逃跑，我就不会这么辛苦了。手腕被凑抓住了，我只好一言不发被迫坐在床上。
 [p]
@@ -712,7 +711,8 @@
 [stopse buf="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopbgm]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/h08_04a.ks" target="*MAIN"]

@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -234,7 +233,7 @@
 [cm]
 女孩子真是，为什么直觉会这么敏锐呢……明明我一点儿都没有表现出来。
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_res0208.ogg"]
 [cm]
@@ -388,7 +387,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/zzz05a.png"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se137.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1628.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「（……不……！）」
@@ -398,7 +397,7 @@
 [cm]
 不行不行不行不行不行不行不行不行不行不行啊啊啊啊啊啊啊啊！
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se027.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_hok0107.ogg"]
 [cm]
@@ -439,7 +438,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇啊……不、不行，现在打开的话我可在这里啊！？」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 自己也不知道该说些什么，明明该闭上双眼，却依然睁得老大的我真是太差劲了，不，这一点我也很清楚。
@@ -488,7 +487,7 @@
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「唔……！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -522,7 +521,7 @@
 [p]
 [cm]
 [cm]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se018.ogg" buf="1"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -545,7 +544,8 @@
 [stopse buf="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopbgm]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/h08_02b.ks" target="*MAIN"]

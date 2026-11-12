@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -154,7 +153,7 @@
 [cm]
 [font size=20 color=0xffffff]【时髦的小胡子】[resetfont][r]「你脸很红哦？还是休息一下比较好吧？那边是我熟人开的咖啡厅，要不要去休息一下？」啊……如果谈话的话，绝对会露出破绽的，会被拆穿性别的。
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 我攥紧了拳头。才不要在这种繁华街区，被人拆穿自己是个变态――
 [p]
@@ -291,7 +290,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不，没这回事！因为很困扰，所以您帮了大忙了。明明觉得对方是男人，很可怕，但还是和他搭话并救了我……真的非常感谢。您一定鼓起了相当大的勇气吧？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_05.png"]
@@ -544,7 +543,7 @@
 [cm]
 嗯？
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [cm]
 [font size=20 color=0xffffff]【狗】[resetfont][r]「汪，汪！」
 [p]
@@ -552,7 +551,7 @@
 [cm]
 哎呀？哎呀呀？
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 想往前走的时候腰被扯住了。这种感觉，是怎么回事呢……
 [p]
@@ -571,7 +570,7 @@
 [p]
 [font size="36:36"]
 [msgshow]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se814.ogg" buf="1"]
 [cm]
 觉得腰部下面凉飕飕的……被被被被卷起来了！？
@@ -581,7 +580,7 @@
 [font size=20 color=0xffffff]【狗】[resetfont][r]「呜嗷嗷嗷嗷嗷嗷——！」
 [p]
 [font size="36:36"]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value0="300" value1="50" value2="50"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se823.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0065.ogg"]
 [cm]
@@ -593,10 +592,10 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=1920 top=0]
 [image layer=11 page=fore storage="data2/画像/bg/bg26a.png"]
-[fx kind="effect" file="effect/e画面移動" motion="慡懱堏摦" speed="400" value0="-1280"]
-[fx kind="effect" file="effect/e画面移動" motion="慡懱堏摦" speed="400" value0="1280" value3="-1280"]
-[fx kind="effect" motion="慡懱堏摦" speed="400" value0="-1280" value3="0"]
-[fx kind="effect" motion="慡懱堏摦" speed="400" value0="1280" value3="-1280"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
+[quake time=260 timemode=ms hmax=10 vmax=10]
+[quake time=260 timemode=ms hmax=10 vmax=10]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 忍不住又看了一眼，可惜这也无法改变那条正叼着我裙子的狗正拼命地用两条后腿站在那里的事实。
 [p]
 [cm]
@@ -607,7 +606,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇啊啊啊！那个，谁来！救救我！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 就算我向四周求助，这条狗比想象中的要大得多，而且还凶神恶煞的。走过来打算帮助我的男性上班族（大约40多岁），被它瞪了一眼就吓跑了。
 [p]
@@ -623,13 +622,13 @@
 [cm]
 [font size=20 color=0xffffff]【狗】[resetfont][r]「嘶噜嗷—！呜呜呜汪！呜嗷嗷嗷嗷嗷嗷——！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se823.ogg" buf="1"]
 [stopse buf="2"]
 [cm]
 呜哇啊啊啊啊！ 小时候，看到路过的女孩子被男孩子卷起裙子的时候，还觉得与自己无关。我终于明白了，这真的太难为情了。将来如果我生了儿子，一定要严厉地教育他，绝对不能去卷女孩子的裙子。无论如何，只有这一点要让他彻底明白。因为狗已经将身体拉伸到了最大限度，我已经只能靠脚尖支撑身体了。虽然不管什么时候摔倒都不奇怪，不过这样的话裙子就会被撕破，整个下半身都会露出来。
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦宲懕" value1="10" value2="-10"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [cm]
 [font size=20 color=0xffffff]【狗】[resetfont][r]「呜噜噜噜噜噜噜汪！嗷嗷嗷嗷嗷嗷嗷嗷——！！」
 [p]
@@ -650,7 +649,8 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「你给我住手……！」
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopse buf="1"]
 [playse buf=0 storage="data1/ボイス/v_ufj0001.ogg"]
 [cm]
@@ -949,19 +949,23 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「这是怎么回事的说啊――！？」
 [p]
 [font size="36:36"]
-[fx kind="effect" file="effect/effect01" motion="怳摦宲懕" value1="50" value2="-50"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playbgm storage="data1/音楽/bgm21.ogg"]
 [playse storage="data5/効果音/se027.ogg" buf="1"]
 [cm]
 尤希尔小姐大叫起来，不过已经晚了，她就像刚才我所经历过的那样被拉成了脚尖点地的姿势。
 [p]
 [font size="24:24"]
-[fx kind="effect" file="effect/effect01" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_ufj0019.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「的的、的说的说的哦、的哦的哦的说――！？」已经混乱了啊。因为我也有过同样的遭遇，所以非常理解。虽然我完全不明白只能说出「的说」和「的哦」的尤希尔小姐究竟想表达什么！
 [p]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 [font size=20 color=0xffffff]【莫特卡雷】[resetfont][r]「呜嗷嗷嗷嗷嗷——！」
@@ -972,11 +976,11 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呀啊啊！？要要要要，要摔，要摔倒了！救救，救救我——！？」
 [p]
 [font size="24:24"]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value0="1000" value1="30" value2="30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 在受到惊吓的时候也能脱口而出，日语水平确实相当不错呢，但不是该感叹这种事的时候！不知为什么萨沙小姐没有阻止莫特卡雷，结果它就把前爪搭在了尤希尔小姐的内裤两端。
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦宲懕" value1="10" value2="-10"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playse buf=0 storage="data1/ボイス/v_ufj0021.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「咿！莫特卡雷，你这是要干什么！？不不不，不放，不放开的话就断了你的狗粮的说啦！」
@@ -995,7 +999,8 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「保护我是你的工作的说啊！快点来帮――啊，啊啊啊啊！？」
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
@@ -1008,7 +1013,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30a.png"]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se018.ogg" buf="1"]
 [cm]
 然后尤希尔小姐虽然想要防止内裤被脱掉，却弄巧成拙地让身体前倾，结果内裤滑落到大腿根部，同时摔倒了。我所能做的，只有挡在她身上，不让周围的人看到她出丑的样子。

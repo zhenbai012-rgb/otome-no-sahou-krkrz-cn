@@ -31,12 +31,10 @@
 
 
 ; ---------- 特效 ----------
-; 抖动类（振動/揺れ/衝撃/ぴょこ，约 490 处）走 quake；
-; 闪白、遮罩、シャッター 等动画类暂不实现。
+; 特效已在转换期直接输出 KAG3 原生标签（quake / image+wait / freeimage），
+; 这里保留空宏仅为兼容历史产物；绝不在宏里用 [if exp="mp.xxx==..."] 分支，
+; 实测该写法条件恒真，且 voice 宏曾因参数替换失败导致异常。
 [macro name="fx"]
-[if exp="mp.shake!=void"]
-[quake time=260]
-[endif]
 [endmacro]
 
 

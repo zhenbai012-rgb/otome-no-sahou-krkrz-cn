@@ -1126,7 +1126,7 @@
 ％v_asa1771
 【小仓朝日】
 「我我我没有说那种话！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:朝日/ASA_F_1_0_17
 ^se01,file:SE135
 
@@ -1711,7 +1711,7 @@
 
 ^sentence,wait:click:1000
 ^message,show:false
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE105
 
 
@@ -1726,7 +1726,7 @@
 
 
 ^sentence,wait:click:1000
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se02,file:SE105
 
 

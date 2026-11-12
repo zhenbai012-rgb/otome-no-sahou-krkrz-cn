@@ -206,7 +206,7 @@
 ％v_asa0712
 【小仓朝日】
 「不不不不不是的！」
-^effect,motion:墶梙傟,mulcolor:$FFFFFF,speed:200
+^effect,motion:横揺れ,mulcolor:$FFFFFF,speed:200
 ^face,file:朝日/ASA_F_0_0_15
 ^se01,file:SE134
 
@@ -245,7 +245,7 @@
 ％v_asa0713
 【小仓朝日】
 「这这这这么说的话，请容我辞去模特的工作」
-^effect,motion:怳摦宲懕,value1:10,value2:0,value3:30
+^effect,motion:振動継続,value1:10,value2:0,value3:30
 ^face,file:朝日/ASA_F_0_0_04
 
 
@@ -395,7 +395,7 @@
 ％v_asa0717
 【小仓朝日】
 「诶……哇！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^face,file:朝日/ASA_F_0_0_17
 
 
@@ -722,7 +722,7 @@
 
 
 　不对，我不是佣人！我现在的意识完全就是女仆！在恋人面前被抢走的新娘，那是谁？
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE811
 
 

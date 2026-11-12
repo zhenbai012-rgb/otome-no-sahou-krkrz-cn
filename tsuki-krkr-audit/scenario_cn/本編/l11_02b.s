@@ -251,7 +251,7 @@
 
 
 
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara01,file2:L_,file5:00,x:1076,y:740
 ^chara04,file4:0_,file5:07
 ^se01,file:SE103
@@ -343,7 +343,7 @@
 ％v_ufj3360
 【尤希尔】
 「哦呵嗷嗷！」
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^chara01,motion:嬃偒,file5:07,imgfilter:nega
 ^se01,file:SE105
 
@@ -694,7 +694,7 @@
 
 
 　从屋顶阁楼坠落到地下酒窖的剧情，发生在演员忘记自己位置而飘飘然的时候。
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se02,file:SE123
 ^se01,file:se13_07
 
@@ -1375,7 +1375,7 @@
 
 
 
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 
 
 
@@ -1510,7 +1510,7 @@
 
 
 　独自一人留在这里的我，放心之后浑身无力，瘫倒在椅子上，发出了碰撞声。
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE310
 
 

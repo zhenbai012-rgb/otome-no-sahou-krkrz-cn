@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -974,7 +973,7 @@ Pow！就这么没了的话，也有些不习惯呢……不管怎么说，只�
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「何人，报上名来！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 突然之间，北斗小姐大声喝道。接着，从走廊那边传来了奔跑声。
 [p]
@@ -1415,7 +1414,10 @@ Pow！就这么没了的话，也有些不习惯呢……不管怎么说，只�
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_0_0_03.png"]
-[fx kind="effect" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]

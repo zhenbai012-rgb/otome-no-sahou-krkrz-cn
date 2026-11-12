@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -310,7 +309,10 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/ufj16d.png"]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data1/ボイス/v_ufj6300.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊啊啊啊啊啊啊——！」
 [p]
@@ -404,7 +406,10 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哈，啾啪，啾迫……啾碰，啾露……啾迫，啾迫……！嗯，哈啊……」我无法回应！
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 唔唔唔～尤希现在很热衷所以无所谓……干脆什么都不要想就好了。
@@ -434,7 +439,10 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嗯姆！啾噗！啾啪！啾露露露露！啾啪！啾啪！」有干劲了！
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 虽然很高兴她能为我竭尽全力，但我很担心尤希之后会很害羞……不过现在再说也已经太迟了吧。
@@ -522,7 +530,7 @@
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「唔诶诶诶！？」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se811.ogg" buf="1"]
 [cm]
 而且不知道是不是因为察觉到了我的反应呢，舌头的动作变得更加激烈。沾上更多的唾液，不断来回舔舐着。
@@ -544,7 +552,7 @@
 [playse buf=0 storage="data11/ボイス/v_yuu1264.ogg"]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「咦咦咦咦咦咦唔唔唔！？」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 向着舔到现在为止的那儿，唰地插入了手指。根本、完全没有、想到会被做这种事。老实说一点都不疼……但是却非常恐怖。特别是「为什么我会被做这种事啊」的不安之心最可怕。加之估计是为了报刚才的一箭之仇，尤希的手指不断动着。虽然不痛苦但好屈辱。
 [p]
@@ -789,14 +797,23 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呀啊啊……啊啊啊，啊，哈……啊啊，啊！啊啊啊，啊啊啊啊啊！」
 [p]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data11/ボイス/v_yuu1283.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「嗯……！」在要射的瞬间，我拔出了在尤希体内无法抑制的那个。
 [p]
 [cm]
-[fx kind="effect" motion="フラッシュ揰柵2"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data1/ボイス/v_ufj6374.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊啊啊啊啊！啊，啊啊啊啊啊啊啊——！！」
 [p]

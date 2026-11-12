@@ -1093,7 +1093,7 @@
 ％v_miz3067
 【花之宫瑞穗】
 「朝日欺负人」
-^effect,motion:桴偒
+^effect,motion:頷き
 ^se01,file:SE216
 
 
@@ -1330,7 +1330,7 @@
 
 
 　她又紧紧地抱住了我。这已经不是理我不理我的程度了，现在的瑞穗大人纯粹是在向我撒娇。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE207
 
 
@@ -1458,7 +1458,7 @@
 ％v_miz3087
 【花之宫瑞穗】
 「我觉得没有这回事！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE208
 
 

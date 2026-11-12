@@ -2231,7 +2231,7 @@
 ^chara02,file0:花之宮瑞穂/,file1:MIZ_,file2:S_,file3:2_,file4:1_,file5:04,x:$c_right
 ^chara04,file4:0_,file5:04,show:true
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE025,loop:2
 
 

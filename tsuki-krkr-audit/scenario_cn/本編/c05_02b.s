@@ -1758,7 +1758,7 @@
 
 　！！
 ^message,fontsize:29:29
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^music01,file:none
 ^se01,file:SE134
 
@@ -1776,7 +1776,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se02,file:SE020
 
 

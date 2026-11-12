@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -202,7 +201,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「――诶？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="5" value2="0" value3="100"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]
 突然被人拉住了，看了下使力气的地方，发现价值数十万的手握住了我的指尖。

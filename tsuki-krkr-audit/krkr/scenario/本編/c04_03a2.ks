@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -32,7 +31,8 @@
 [layopt layer=11 page=fore visible=false]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def" file="effect/effect01" motion="def" show="true" x="0" y="0" z="0" ax="0" ay="0" az="0" scalex="100" scaley="100" scalez="100" rotx="0" roty="0" rotz="0" pri="-10" addpri="0" align="left:top" time="0" move="linear" movepow="100" alpha="$FF" mulcolor="$FFFFFF" addcolor="$000000" blend="pass" texfilter="pass" speed="100" imgfilter="none" voltype="se" vol="100" dchannel="0" rep0="none" rep1="none" rep2="none" rep3="none" value0="none" value1="none" value2="none" value3="none" value4="none" value5="none" value6="none" value7="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
@@ -305,7 +305,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「对不起起起起！」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="怳摦宲懕" value1="10" value2="0" value3="30"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/朝日/asa_s_0_0_01.png"]
@@ -313,7 +313,8 @@
 明明平常声音很小的，只有在这个时候，名波小姐的追问声若洪钟。
 [p]
 [font size="24:24"]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [cm]
 但即使道歉也不被接受，我只能再说一遍这个梗，凑则一直在笑着。
 [p]

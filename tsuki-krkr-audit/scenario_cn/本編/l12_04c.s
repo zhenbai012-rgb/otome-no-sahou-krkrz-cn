@@ -1566,7 +1566,7 @@
 
 
 　但是只能如此了，我只能想到这种程度了。在我考虑要回头前往教室的瞬间，露娜用力抓住了我的手腕。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -1994,7 +1994,7 @@
 ％v_yuu0695
 【大藏游星】
 「诶？」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara07,file5:01
 ^se02,file:SE020
 
@@ -2069,7 +2069,7 @@
 
 
 
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara06,file2:L_
 ^se01,file:SE217
 

@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -144,7 +143,7 @@
 [cm]
 我的肩突然被她的上臂压住了，尤希的脸颊轻轻地嘟了起来。
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_m_1_1_05.png"]
@@ -199,7 +198,7 @@
 [cm]
 尤希紧贴着我的肩膀，用力扭动着来折磨我。好痒啊，她像小孩子一样高兴地做着恶作剧。
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_ufj3808.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「真是的……你总是在意着露娜，我希望你也不要忘了我」
@@ -241,7 +240,7 @@
 [cm]
 刚才明显就是用力撞了我一下，而且还是从正面。不过今天状态不错，所以也不疼。
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [cm]
 她在我的周围徘徊着，时不时地用身体撞我，想引起我的注意。她的发型让我联想到下垂的耳朵，就像长卷毛狗一样。
 [p]

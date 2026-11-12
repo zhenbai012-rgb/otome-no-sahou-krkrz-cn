@@ -197,7 +197,7 @@
 ％v_aeo0023
 【大藏衣远】
 「哎，已经够了！果然你这家伙没有才能！滚开，母狗的儿子！」
-^effect,file:effect/effect01,motion:怳摦,value0:300,value1:10,value2:10,value3:5
+^effect,file:effect/effect01,motion:振動,value0:300,value1:10,value2:10,value3:5
 ^chara01,file0:大蔵衣遠/,file1:AEO_,file2:S_,file3:0_,file4:0_,file5:07,show:false
 ^face,file:大蔵衣遠/AEO_F_0_0_07
 ^music01,file:none
@@ -827,7 +827,7 @@
 【大藏游星】
 「什么！」
 ^message,fontsize:36:36
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 ^chara01,file2:L_,file5:07
 ^chara02,file5:10
 ^se01,file:SE310
@@ -840,7 +840,7 @@
 【大藏里想奈】
 「太近了。离远点离远点」
 ^message,fontsize:24:24
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 ^chara01,file2:M_,file5:05
 
 
@@ -981,7 +981,7 @@
 ％v_yuu0171
 【大藏游星】
 「里想奈的衣服？你在说什么……呜咕！」
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 ^chara01,file2:L_
 ^chara02,file5:04
 ^se01,file:SE217

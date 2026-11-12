@@ -932,7 +932,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:SE127
 
 
@@ -956,7 +956,7 @@
 ％v_asa3395
 【小仓朝日】
 「嗯……！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -1451,7 +1451,7 @@
 
 　插进去了！
 ^message,fontsize:36:36
-^effect,motion:怳摦
+^effect,motion:振動
 ^bg03,file:ev/LUN18C
 ^se01,file:SE135
 
@@ -1697,7 +1697,7 @@
 
 
 　我试图用手推开露娜大人。但是在那个瞬间，她的指头插入到第二关节深度，让想说话的我马上卡壳了。太过分了。
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -1727,7 +1727,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -1747,7 +1747,7 @@
 
 
 ^message,show:false
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:none
 
 
@@ -1756,7 +1756,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -1771,7 +1771,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -2654,7 +2654,7 @@
 ％v_asa3457
 【小仓朝日】
 「什、什么，等……露娜大人……！？」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 
 
 

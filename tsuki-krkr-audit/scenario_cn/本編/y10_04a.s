@@ -1542,7 +1542,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 

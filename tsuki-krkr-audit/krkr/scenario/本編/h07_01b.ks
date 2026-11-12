@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -144,7 +143,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我、我去做扫除了！」
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="朝日/ASA_F_5_0_19"]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
@@ -288,7 +287,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶诶————！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [playse storage="data5/効果音/se027.ogg" buf="1"]
 [cm]
@@ -356,7 +355,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不要这么单刀直入啊！」
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_5_0_17"]
 [playse storage="data5/効果音/se136.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun0746.ogg"]
@@ -724,7 +723,7 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/サーシャ/sbj_s_0_0_04.png"]
 [cm]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1419.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不不不行的！我、我来当偶像什么的，完全那个、那个，你看我还是萝卜腿」
@@ -941,7 +940,8 @@
 [layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [stopbgm]
 ; engine include skipped: AVG/footer.s

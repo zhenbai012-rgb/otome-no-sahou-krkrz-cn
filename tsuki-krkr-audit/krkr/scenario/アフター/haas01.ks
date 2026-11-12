@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -1073,7 +1072,7 @@
 [image layer=base page=fore storage="data2/画像/bg/bg13a.png"]
 「啊，朝日小姐居然是男的吗……太过分了！居然一直在骗我们！」「本来听说这个学校只有女生所以才入学的……真是后悔莫及啊……」「大受打击！已经嫁不出去了！朝日，这个责任你打算怎么负！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se149.ogg" buf="1"]
 [faceimg imgfilter="none"]
 [stopse buf="1"]
@@ -1165,7 +1164,7 @@
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「尤希尔大人，请您不要再继续说下去了。您的女仆现在不在这里哟，暴走了的我到底要谁来阻止呢」
 [p]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/北斗/hok_s_0_0_05.png"]
@@ -1174,7 +1173,8 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊，夜里就不要太闹了。把八千代吵起来了的话她可是会训人的，再说七爱好像也睡着了」
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_0_05.png"]
@@ -1183,7 +1183,6 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊，朝日……你来观看我们的对决了吗。看啊，我现在的状态还非常稳定呢」
 [p]
-[fx kind="effect" file="effect/effect01" motion="0"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_2_2_04.png"]
@@ -1372,9 +1371,9 @@
 从日常小事中开始的喧闹骚动，这对我来说，也代表了我们正又一次返回日常之中。但是，希望从现在开始稍微有点紧张感呢。在花之宫本家，和瑞穗的家里人见面……这些，我必须要平安通过才行。因为我是大藏家的人，所以原本只需要在分家进行的会面，也被召集到本家了。要注意不能失礼，必须要好好地把自己的诚意传达出去才行。……说起来，我到底应该用哪种装束访问花之宫家呢。果然应该以游星的身份，穿男性的装束吗……虽然我也像这样隐隐约约地想过。但是在出发前跟瑞穗商量时，我的这种想法，却被立马推翻了。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC02"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/haas02.ks" target="*MAIN"]

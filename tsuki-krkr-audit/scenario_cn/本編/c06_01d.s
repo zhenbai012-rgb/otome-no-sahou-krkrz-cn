@@ -1748,7 +1748,7 @@
 
 
 
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^chara01,show:false
 ^se01,file:SE029
 
@@ -1772,7 +1772,7 @@
 ^bg01,file:bg/BG06c
 
 　就算是身为真正主人的凑也不能违抗现在的名波小姐。看到我们这些女仆被她用肩膀猛烈地撞到了走廊上，尤希尔大人和瑞穗大人也一脸不情愿地从房间里走了出来。
-^effect,motion:怳摦,move:inoutquart,value1:50,value2:0,value3:50
+^effect,motion:振動,move:inoutquart,value1:50,value2:0,value3:50
 ^se02,file:SE118
 
 

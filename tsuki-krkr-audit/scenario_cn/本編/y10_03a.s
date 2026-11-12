@@ -467,7 +467,7 @@
 ％v_asa4493
 【小仓朝日】
 「呼啊……好疼。凑，凑小姐……能不能不要掐我屁股啊」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^face,file:朝日/ASA_F_5_0_13
 ^se01,file:SE_ムギュ
 
@@ -642,7 +642,7 @@
 ％v_min6419
 【柳之濑凑】
 「被迫害了！」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara01,file0:none
 ^chara02,file0:none
 ^chara03,file0:none
@@ -722,7 +722,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE149
 
 
@@ -1698,7 +1698,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 
@@ -2077,7 +2077,7 @@
 
 　我把凑精致而美丽的身体放到床上，凑害羞地摆动着脚……如此天真烂漫的动作，让我不由得露出了微笑。
 ^bg01,file:bg/BG07d
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara02,file0:none
 ^se01,file:SE_袖をつかむ、振り払う
 

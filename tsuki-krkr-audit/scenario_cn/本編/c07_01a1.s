@@ -168,7 +168,7 @@
 ％v_ufj3101
 【尤希尔】
 「哦呵呵呵。露娜也允许了，今天一天，朝日就借给我了。可以的话就这样随我一起回瑞士也不错啊」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara03,file2:M_,file4:1_
 ^se01,file:SE122
 
@@ -179,7 +179,7 @@
 ％v_miz3127
 【花之宫瑞穗】
 「不行啊，尤希。我不能忍受我最重要的朋友去那么远的地方，这样很难见面的」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara06,file2:M_,file5:05
 ^se02,file:SE122
 
@@ -552,7 +552,7 @@
 ％v_asa1243
 【小仓朝日】
 「啊！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,file5:16
 ^se01,file:SE134A
 
@@ -813,7 +813,7 @@
 ^se01,file:SE108
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 ％v_miz3133
 【花之宫瑞穗】
@@ -830,7 +830,7 @@
 ^se01,file:SE108
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 ％v_ufj3113
 【尤希尔】
@@ -1018,7 +1018,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^se01,file:SE135
 
 
@@ -1028,7 +1028,7 @@
 【尤希尔】
 「的说！？」
 ^message,fontsize:29:29
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 
 
 

@@ -1343,7 +1343,7 @@
 【小仓朝日】
 「哇啊啊啊啊啊啊——！！！」
 ^message,fontsize:36:36
-^effect,file:effect/effect01,motion:怳摦宲懕
+^effect,file:effect/effect01,motion:振動継続
 ^chara02,file5:10
 ^se02,file:SE157,loop:true
 
@@ -1743,7 +1743,7 @@
 ％v_asa0215
 【小仓朝日】
 「才没有这种事啊！？」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara02,file5:09
 ^se01,file:SE315
 
@@ -1799,7 +1799,7 @@
 ％v_asa0217
 【小仓朝日】
 「呜哇啊！」
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 ^chara02,file5:10
 ^se01,file:SE310
 
@@ -1917,7 +1917,7 @@
 【小仓朝日】
 「啊好痛！」
 ^message,fontsize:29:29
-^effect,file:effect/effect01,motion:墶梙傟
+^effect,file:effect/effect01,motion:横揺れ
 ^chara02,file5:17
 
 
@@ -1983,7 +1983,7 @@
 【小仓朝日】
 「呀啊！」
 ^message,fontsize:29:29
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 ^chara02,file5:17
 
 

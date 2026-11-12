@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -374,12 +373,13 @@
 [playse buf=0 storage="data11/ボイス/v_asa3642.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「疼啊疼啊。对不起，请不要拿枕头砸我，假发会掉下来的。这样就看不到服装设计图了啊」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦宲懕" value1="5" value2="5"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [cm]
 啊哈哈，虽然没了紧张感，但是好开心。啊，不过这个设计画得不错啊。
 [p]
-[fx kind="effect" clear="def" file="effect/effect01" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_3_1_00.png"]
@@ -737,7 +737,7 @@
 [cm]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「要被推倒了！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]

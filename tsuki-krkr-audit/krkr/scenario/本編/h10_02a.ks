@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -261,7 +260,7 @@
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「那、那个……咳咳。[ruby text="僕"]我、[ruby text="僕"]我。[ruby text="僕"]我没变哦，里想奈」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_res0256.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「说的也是，那一点还请改过来吧。我还想慢慢品尝与哥哥重逢的喜悦呢」
@@ -1213,7 +1212,10 @@
 [p]
 [cm]
 [cm]
-[fx kind="effect" motion="フラッシュ" pri="600"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data1/ボイス/v_miz0677.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不要再骗我了！我……我说自己无法应对男性的时候，也装作一副温柔的样子……」
 [p]
@@ -1250,7 +1252,10 @@
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不要叫我的名字……你，才不是朝日……！」连说话都不行，都是因为我一直都在说谎。……不能被瑞穗认同的话……朝日这个名字，还剩下多少价值呢。本来是为了实现梦想而取的名字，不知不觉间却有了其它的价值，因为被瑞穗当做是挚友了。
 [p]
 [cm]
-[fx kind="effect" file="effect/フラッシュ" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]

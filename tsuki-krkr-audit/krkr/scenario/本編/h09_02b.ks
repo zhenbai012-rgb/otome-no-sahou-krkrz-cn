@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -173,7 +172,7 @@
 [cm]
 这时候我才会特别的感到愧疚……比起按摩时引起的奇怪感觉，更明显的则是惊讶于女性那身体构造的纤细感。
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min0908.ogg"]
 [cm]
@@ -343,7 +342,7 @@
 [playse buf=0 storage="data1/ボイス/v_miz0561.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「唔……露、露娜？稍微等等，我现在就开门」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_3_0_17.png"]
@@ -381,7 +380,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「没、没什么啊。怎么会有什么奇怪的事情，我们可是挚友啊」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_3_2_19.png"]
@@ -706,7 +705,7 @@
 [cm]
 我，可是个男人啊……最糟糕的情况，我得一直当个女仆。
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [playse storage="data5/効果音/se137.ogg" buf="1"]
 [cm]
@@ -726,7 +725,8 @@
 [layopt layer=13 page=fore visible=false]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopbgm]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/h09_03a.ks" target="*MAIN"]

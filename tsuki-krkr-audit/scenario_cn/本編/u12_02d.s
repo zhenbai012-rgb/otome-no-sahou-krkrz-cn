@@ -798,7 +798,7 @@
 ％v_yuu1233
 【小仓朝日＠大藏游星】
 「哇，哇，哇」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara01,file5:19
 
 

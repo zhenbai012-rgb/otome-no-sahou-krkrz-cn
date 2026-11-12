@@ -323,7 +323,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE135
 
 
@@ -367,7 +367,7 @@
 
 ^message,show:false
 ^bg01,file:bg/BG07c,time:0,imgfilter:mono
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE138
 
 

@@ -682,7 +682,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE126
 
 
@@ -2067,7 +2067,7 @@
 
 　呜哇！
 ^message,fontsize:36:36
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se02,file:SE134
 
 

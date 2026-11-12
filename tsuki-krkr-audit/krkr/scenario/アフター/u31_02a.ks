@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -387,7 +386,8 @@
 啊，所以说现在名波小姐不在呢。是凑在照顾尤希的感受么。哪怕对方是和主人同等身份的人，如果里想奈说起正论的话，感觉名波小姐也会跟着帮腔啊。
 [p]
 [cm]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [layopt layer=8 page=fore visible=false]
 顺便一提，里想奈的仆从是哥哥大人准备的一位女性，所以并不在这里。不如说她的监视意味更浓，因而并没有在樱公馆一起居住，而是从自己的家到学校去上学。
@@ -1269,7 +1269,8 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我很不满意，把炽热得让脑子都快要变得奇怪了的爱情更多地倾注给我吧」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data9/立ち絵/ユルシュール/ufj_l_3_1_05.png"]
@@ -1278,9 +1279,9 @@
 [p]
 [playse storage="data5/効果音/se207.ogg" buf="2"]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/u31_02b.ks" target="*MAIN"]

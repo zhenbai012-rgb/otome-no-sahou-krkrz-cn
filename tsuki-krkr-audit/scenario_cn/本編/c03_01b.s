@@ -1522,7 +1522,7 @@
 
 
 
-^effect,motion:怳摦,value0:500,value1:50,value2:50
+^effect,motion:振動,value0:500,value1:50,value2:50
 ^se01,file:SE134
 
 

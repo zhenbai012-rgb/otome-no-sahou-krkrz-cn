@@ -541,7 +541,7 @@
 ％v_yuu0267
 【大藏游星】
 「那、那个……咳咳。[rb,我,僕]、[rb,我,僕]。[rb,我,僕]没变哦，里想奈」
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -2195,7 +2195,7 @@
 
 
 ^message,show:false
-^effect,file:effect/フラッシュ,motion:フラッシュ揰柵
+^effect,file:effect/フラッシュ,motion:フラッシュ点滅
 
 
 

@@ -1,8 +1,8 @@
 {
  "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
  "branch_point": "2026-11-11T22:27:00+08:00",
- "status": "template_ui_two_modes_verified",
- "headline": "按 imoscripter 模板重做两种消息模式；名字/按钮层级/窗口尺寸已对齐原版",
+ "status": "fx_system_implemented_verified",
+ "headline": "界面按模板双模式完成；特效系统（震动/闪白/清层）已实现并实机验证",
  "entry_point": "docs/开头修复与验证.md",
  "first_command": "python pipeline/smoke_test.py",
  "runtime_command": "python pipeline/run_game.py",
@@ -44,31 +44,17 @@
   "资源路径转换期解析，命中率 99.4%",
   "实机跑通 krkrz + KAG3，修掉 14 个运行时问题"
  ],
- "blocking_now": [
-  {
-   "id": "ui-restore",
-   "priority": 1,
-   "title": "界面还原",
-   "detail": "当前是 KAG3 默认白底消息层 + 默认菜单，与原版 QLIE ImoScripter 自绘界面完全不同",
-   "doc": "docs/界面还原.md",
-   "note": "不是转换 bug，是视觉层尚未实现；Config.tjs 参数必须写进 stage_run.py 的改写逻辑"
-  }
- ],
+ "blocking_now": [],
  "remaining": [
   {
-   "item": "fx 闪白/遮罩/シャッター",
-   "count": 1900,
-   "state": "空宏"
-  },
-  {
    "item": "camera 镜头推拉",
-   "count": 319,
-   "state": "空宏"
+   "count": 92,
+   "state": "空宏，实测 92 次（旧文档写 319 有误）"
   },
   {
-   "item": "scp 存档/回想槽位",
+   "item": "\\scp 台词列表/系统操作",
    "count": 353,
-   "state": "空宏，剧情不依赖"
+   "state": "270 次是 \\scp,__SSText 台词列表，非存档槽位；剧情推进不依赖"
   },
   {
    "item": "qjump 真动态跳转",
@@ -76,14 +62,19 @@
    "state": "目标由运行期变量决定"
   },
   {
-   "item": "立绘缺失",
-   "count": 57,
-   "state": "源包无朝日少数表情差分，非缺陷"
+   "item": "系统按钮点击功能",
+   "count": 9,
+   "state": "按钮已合成进框体图，尚未绑定存档/读档等动作"
   },
   {
-   "item": "资源未命中",
-   "count": 189,
-   "state": "80 处为 ogv 动画容器"
+   "item": "立绘资源缺失",
+   "count": 165,
+   "state": "源包缺差分，已做同角色模糊回退 392 处"
+  },
+  {
+   "item": "语音缺失",
+   "count": 60,
+   "state": "源包缺 60/27580，保护生效不中断"
   }
  ],
  "hard_constraints": [
@@ -139,18 +130,17 @@
  "paused_at": "2026-11-12T00:30:00+08:00",
  "pending": [],
  "deep_run": {
-  "clicks": 25,
-  "log_lines": 220,
+  "clicks": 200,
+  "log_lines": 552,
   "exceptions": 0,
-  "result": "PASS",
-  "last_tag": "[l]"
+  "result": "PASS"
  },
  "resumed_at": "2026-11-12T09:40:00+08:00",
  "known_limits": [
   "voice_missing 60/27580（源包缺语音，保护生效不中断）",
-  "按钮条沿用原版暗金素材，深色消息框上对比度偏低",
   "个别立绘坐标仍是 1600x900 逻辑值，随后 $center/$bottom 会拉回",
-  "runtime/run/_stale/ 随装配累积，可随时清理"
+  "runtime/run/_stale/ 随装配累积，可随时清理",
+  "原版 フラッシュ*.png 全是 0 字节，闪白用生成的 flash.png 等价还原"
  ],
  "ui": {
   "source": "extracted/data12/avg2/imoscripter_template_message.txt",
@@ -159,5 +149,15 @@
   "name_rule": "QLIE 【角色ID＠显示名】 只显示 ＠ 后的显示名（2359 处）",
   "buttons": "合成进 frameGraphic（消息层覆盖图形层）",
   "window_client": "1280x720 固定样式"
+ },
+ "fx": {
+  "source": "scenario_merged 的 ^effect,motion: 真名 + 中日剧本序列对齐",
+  "motion_names_restored": 16,
+  "motion_total": 579,
+  "shake": 525,
+  "flash": 134,
+  "clear": 374,
+  "impl": "转换期直出 KAG3 原生标签（quake / image+wait / freeimage），不经 [fx] 宏",
+  "reason": "宏里 [if exp=\"mp.xxx==...\"] 实测条件恒真，会把所有分支一次全触发"
  }
 }

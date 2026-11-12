@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -275,12 +274,13 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=0 top=540]
 [image layer=11 page=fore storage="data2/画像/bg/bg33a.png"]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=0 top=360]
 [image layer=11 page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
 [playse buf=0 storage="data1/ボイス/v_aeo3057.ogg"]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「看到那张脸的话，父亲大人一定也会大吃一惊吧。因为那个女人，是愚蠢的父亲特别喜欢的女人！确实长得很像，简直一模一样！」
@@ -305,7 +305,7 @@
 [cm]
 听到电话那端哥哥的放声大笑，我无力地跪倒绒毯上。
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se020.ogg" buf="1"]
 [cm]
 夺眶而出的眼泪从脸上滑落。原来哥哥的想法是先给我一点点希望，然后再将其全部粉碎。我完全被他戏耍了。也许从一开始就全部承认并道歉的话就好了。

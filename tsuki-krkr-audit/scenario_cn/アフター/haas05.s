@@ -5152,7 +5152,7 @@
 ％v_ufj34038
 【尤希尔】
 「就、就算是我也会去看戏剧，有时也会想要装装帅啦！另外治脑子的药是什么的说啊治脑子的药！」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara03,motion:嬃偒,file5:05
 ^se01,file:SE107
 
@@ -5559,7 +5559,7 @@
 ％v_ufj34042
 【尤希尔】
 「火大———！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara03,motion:嬃偒,file5:15
 ^se01,file:SE105
 
@@ -6721,7 +6721,7 @@
 ^message,show:true
 ^bg01,file:bg/BG_bl
 ^ef01,file:effect/黒帯,show:false
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara01,file0:花之宮瑞穂/,file1:MIZ_,file2:S_,file3:0_,file4:0_,file5:13,show:false
 ^chara02,file0:ルナ/,file1:LUN_,file2:S_,file3:0_,file4:2_,file5:09,show:false,x:240
 ^chara03,file0:ユルシュール/,file1:UFJ_,file2:S_,file3:0_,file4:0_,file5:15,show:false,x:240

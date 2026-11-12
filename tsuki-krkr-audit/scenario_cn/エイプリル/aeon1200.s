@@ -679,7 +679,7 @@
 ％ap_v_aeo0129
 【大藏衣远】
 「告诉我名字，不然的话我就去你教室一个一个地问」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara01,file5:01
 ^se01,file:SE310
 
@@ -1179,7 +1179,7 @@
 ％ap_v_aeo0136
 【大藏衣远】
 「不要停！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara01,file5:06
 ^se01,file:SE310
 

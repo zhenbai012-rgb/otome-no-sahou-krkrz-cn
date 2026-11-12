@@ -1888,7 +1888,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -2146,7 +2146,7 @@
 ％v_y3434011
 【小亚】
 「闭嘴！」
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE125
 
 
@@ -3023,7 +3023,7 @@
 ％v_y3434031
 【小亚】
 「给我闭嘴！」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara01,file4:0_,file5:07
 ^se01,file:SE811
 
@@ -6125,7 +6125,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE055
 
 
@@ -7636,7 +7636,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE215
 
 
@@ -10445,7 +10445,7 @@
 
 ^bg01,file:bg/BG_wh
 ^ef02,file:effect/廤拞慄1,show:false
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara01,file0:花之宮瑞穂/,file1:MIZ_,file2:S_,file3:5_,file4:0_,file5:04,show:false
 ^chara02,file0:大蔵りそな/,file1:RES_,file2:S_,file3:0_,file4:0_,file5:00,show:false,imgfilter:sepia
 ^face,show:false

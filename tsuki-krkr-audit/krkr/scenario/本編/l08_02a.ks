@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -742,7 +741,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「吵死了。别说话，闭嘴，别粘着朝日」
 [p]
-[fx kind="effect" motion="桴偒"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_3_0_05.png"]
@@ -1115,7 +1114,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_3_2_02.png"]
 [cm]
-[fx kind="effect" motion="嵍塃"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 忽然，我的裙摆被拉住了，于是我走到她旁边坐了下来。
 [p]
 [layopt layer=2 page=fore visible=true]

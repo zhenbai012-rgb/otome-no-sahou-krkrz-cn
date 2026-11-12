@@ -430,7 +430,7 @@
 ^sentence,fade:rule:500:wipe_08:$00
 ^message,show:false
 ^bg01,file:ev/UFJ21A
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara01,file0:none
 ^chara02,file0:none
 ^chara03,file0:none
@@ -1073,7 +1073,7 @@
 
 
 　尤希就像飞扑过来似的抱了上来，胆大得毫无顾忌，我想如果换成日本人的话，感觉很难迈出这一步吧。
-^effect,file:effect/effect01,motion:怳摦,value1:30,value2:0
+^effect,file:effect/effect01,motion:振動,value1:30,value2:0
 ^chara04,motion:桴偔,file2:L_,file4:0_,file5:04
 ^se01,file:SE215
 

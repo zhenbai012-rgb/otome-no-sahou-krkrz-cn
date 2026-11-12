@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -911,12 +910,12 @@
 ！！
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="僒僀儞怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [stopbgm]
 [playse storage="data5/効果音/se134.ogg" buf="1"]
 [cm]
 [font size="24:24"]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se020.ogg" buf="2"]
 在明白是说自己的瞬间，我以连自己都惊讶的速度迅速趴下。
 [p]

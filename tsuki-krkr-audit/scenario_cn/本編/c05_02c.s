@@ -572,7 +572,7 @@
 ％v_asa0953
 【小仓朝日】
 「是！」
-^effect,motion:桴偒
+^effect,motion:頷き
 ^face,file:朝日/ASA_F_0_0_06
 
 
@@ -1736,7 +1736,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 

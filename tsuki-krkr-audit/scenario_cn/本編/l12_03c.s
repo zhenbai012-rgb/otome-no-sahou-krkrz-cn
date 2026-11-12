@@ -373,7 +373,7 @@
 ％v_yuu0649
 【小仓朝日＠大藏游星】
 「咕」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE135
 
 

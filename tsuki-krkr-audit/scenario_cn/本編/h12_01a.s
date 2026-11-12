@@ -877,7 +877,7 @@
 
 
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 
 
 
@@ -980,7 +980,7 @@
 
 ^message,show:false
 ^bg01,file:bg/BG07c
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE231
 
 

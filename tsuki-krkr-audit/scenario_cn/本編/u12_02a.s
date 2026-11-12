@@ -697,7 +697,7 @@
 ％v_asa4106
 【小仓朝日】
 「——哇！？」
-^effect,file:effect/effect01,motion:怳摦,value1:30,value2:30
+^effect,file:effect/effect01,motion:振動,value1:30,value2:30
 ^chara02,file0:ユルシュール/,file1:UFJ_,file2:L_,file3:0_,file4:1_,file5:03
 ^music01,file:BGM41
 ^se01,file:SE215

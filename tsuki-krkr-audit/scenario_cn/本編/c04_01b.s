@@ -330,7 +330,7 @@
 ％v_asa0357
 【小仓朝日】
 「露娜大人好过分！」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara03,file3:5_,file5:15
 ^face,file:朝日/ASA_F_5_0_15
 ^se01,file:SE811
@@ -420,7 +420,7 @@
 
 
 ^sentence,wait:click:300
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se02,file:SE105
 
 
@@ -430,7 +430,7 @@
 【小仓朝日】
 「好疼！」
 ^message,fontsize:29:29
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 
 
 
@@ -446,7 +446,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE106
 
 
@@ -927,7 +927,7 @@
 
 
 　还是差点把红茶喷了出来，凑对露娜大人说过初恋的事了。虽说我事先已经想到了，凑被问到想进入服装设计界的理由时，应该会毫无保留地全盘托出的……
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE310
 
 

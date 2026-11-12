@@ -669,7 +669,7 @@
 
 
 　八千代小姐把我推开，气势汹汹地给对方施压，真是了不起的迫力。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara01,show:true
 ^se01,file:none
 

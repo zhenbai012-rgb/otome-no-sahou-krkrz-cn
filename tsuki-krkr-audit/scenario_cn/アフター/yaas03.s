@@ -1541,7 +1541,7 @@
 ％v_asa32178
 【小仓朝日】
 「呼啊……不，不是的……并不是想辩解……啊……！」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara01,file5:31
 
 
@@ -1692,7 +1692,7 @@
 
 
 　名波小姐真的是毫不留情地在我的胯间踩着，刚想着差不多了吧，又突然踩下来，偶尔漏出几声苦叫。
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 
 
 
@@ -1864,7 +1864,7 @@
 ％v_asa32183
 【小仓朝日】
 「住、住手……请住手、只有这个……」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara01,file5:29
 
 
@@ -1942,7 +1942,7 @@
 【名波七爱】
 「想两全其美……你是不是有点欲望过头了？」
 ^bg02,file:ev_after/MIN33D
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^se01,file:SE124
 
 
@@ -2149,7 +2149,7 @@
 ％v_asa32188
 【小仓朝日】
 「哭呜……变、变态……不是的……咕呜……！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara01,file5:30
 
 
@@ -2264,7 +2264,7 @@
 ％v_asa32190
 【小仓朝日】
 「唔姆……（点头）」
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 ^chara01,file5:29
 
 
@@ -2302,7 +2302,7 @@
 
 
 　名波小姐边说边继续用她那柔软的脚底踩着我的东西。
-^effect,motion:嵍塃
+^effect,motion:左右
 
 
 
@@ -2653,7 +2653,7 @@
 ％v_asa32194
 【小仓朝日】
 「……（呼噜呼噜）」
-^effect,motion:嵍塃
+^effect,motion:左右
 ^chara01,file5:34
 
 
@@ -2902,7 +2902,7 @@
 ％v_nan32130
 【名波七爱】
 「你在说什么梦话啊你这臭水沟啊啊啊啊啊！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^bg02,file:ev_after/MIN33D
 ^ef02,file:effect/廤拞慄2
 ^music01,file:BGM21
@@ -2966,7 +2966,7 @@
 ％v_asa32200
 【小仓朝日】
 「啊好疼，好疼疼……住、住手，这么大力地踩的话，我……」
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara01,file5:30
 ^se02,file:SE124
 
@@ -3188,7 +3188,7 @@
 ％v_asa32205
 【小仓朝日】
 「好，好开心啊……好开心啊，所以请原谅，名波小姐……」
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara01,file5:32
 
 
@@ -3577,7 +3577,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -4961,7 +4961,7 @@
 
 
 　我拉着凑的手走向更衣室，最后往后瞥了一眼，看到名波小姐瘫倒在地板上发呆中。
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara03,show:false
 ^chara04,motion:僕儍儞僾傾僂僩
 ^se01,file:SE018

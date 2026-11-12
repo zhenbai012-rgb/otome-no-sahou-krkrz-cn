@@ -1195,7 +1195,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^music01,file:BGM20
 ^se01,file:SE027
 
@@ -1520,7 +1520,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -9482,7 +9482,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE505
 
 
@@ -9798,7 +9798,7 @@
 ％v_asa32158
 【小仓朝日】
 「啊……！？」
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^chara01,file5:17
 ^music01,file:none
 
@@ -10015,7 +10015,7 @@
 
 
 
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^se01,file:SE124,loop:infinity
 
 

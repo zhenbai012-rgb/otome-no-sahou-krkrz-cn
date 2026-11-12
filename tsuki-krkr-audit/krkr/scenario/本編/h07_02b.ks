@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -67,7 +66,7 @@
 [cm]
 我刚准备说些客套话，凑慢慢地捏住我的两个脸蛋，这样可不好说话……
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_3_2_08.png"]
@@ -100,7 +99,7 @@
 [cm]
 凑用双手把我的脸狠狠地挤在一起又放开，看来是想惹我生气。
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 啊……这是理所当然的嘛，自从凑说了喜欢我之后……
 [p]
@@ -330,7 +329,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
 [cm]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [stopbgm]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1509.ogg"]
@@ -421,7 +420,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_2_08.png"]
 [cm]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 又被戳到痛处了……不过，就让凑说几句吧。
 [p]
@@ -500,7 +499,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_3_1_15.png"]
 [cm]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_3_1_15.png"]
@@ -527,7 +526,8 @@
 [p]
 [faceimg file="花之宮瑞穂/MIZ_F_3_2_07"]
 [cm]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_3_1_17.png"]
@@ -611,7 +611,7 @@
 [cm]
 凑握住瑞穗的双肩，来来回回地摇晃着……居然如此认真地担心起她来，这可真是个为朋友两肋插刀的人啊。说起来，置身事外可不行。
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore left=$center top=0]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
@@ -876,7 +876,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「就不要泡澡了，和我聊聊鹿角虫的话题！」
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_08.png"]
@@ -1098,7 +1098,7 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_3_1_06.png"]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1536.ogg"]
 [cm]
@@ -1168,7 +1168,7 @@
 我隐瞒着身份走到了现在……所以一定没问题的。为了能够穿上瑞穗大人的服装，必须更加努力地变得像个……女生……
 [p]
 [cm]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [stopbgm]
 [playse storage="data5/効果音/se137.ogg" buf="1"]
 虽然做了很多更加偏向女性的努力，不过这回的难度更大了……我究竟，该怎么办才好呢。不管三七二十一……以完美的女性为目标就行了。向着瑞穗大人所说的偶像光景，前进吧。
@@ -1178,7 +1178,8 @@
 [stopse buf="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopbgm]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/h08_01a.ks" target="*MAIN"]

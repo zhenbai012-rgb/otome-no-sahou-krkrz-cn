@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -128,7 +127,6 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「居然是跟去年一样的，土山的茶叶和好吃的年轮蛋糕——！」
 [p]
-[fx kind="ef02" file="effect/廤拞慄2"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_08.png"]
@@ -137,7 +135,8 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「但是我也收到了其它很多东西带过来哦。像是朝宫的茶啦，水羊羹之类的日式点心也有哦。来吧尤希，来吃吧（注：滋贺县被认为是日本的茶叶发祥地，其中“朝宫茶”曾获得多个日本全国性大奖）」
 [p]
-[fx kind="ef02" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_0_00.png"]
@@ -1027,7 +1026,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「你！在的话！就没法和游星度过爱的时光了，火大！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
@@ -1059,9 +1058,9 @@
 [p]
 [playse storage="data5/効果音/se826.ogg" buf="3"]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/u31_02a.ks" target="*MAIN"]

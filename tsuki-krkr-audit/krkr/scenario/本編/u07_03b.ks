@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -470,7 +469,7 @@
 [playse buf=0 storage="data1/ボイス/v_ufj3625.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「咿咿咿咿呀啊啊——唔！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg10d.png"]
@@ -665,7 +664,7 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「你这家伙！」
 [p]
 [font size="29:29"]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="30" value2="30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_3_0_15.png"]
@@ -707,7 +706,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「果然……！」为了解放手臂，施的力气快要到达我的临界点了。腿也像虾一般在弹跳着，想要运用离心力弹开我的力量。虽说我快到极限了，为了封住她的行动，我在抱着她的情况下把她压倒在了床上。
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_3_0_17.png"]
@@ -1037,7 +1036,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呀」
 [p]
-[fx kind="effect" motion="桴偒"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_3_0_17.png"]

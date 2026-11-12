@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -108,7 +107,7 @@
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「骗人的吧！？」
 [p]
 [font size="36:36"]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value0="300" value1="10" value2="10" value3="5"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]
@@ -141,7 +140,8 @@
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「害怕的人是我啊！被哥哥大人知道的话……真困扰啊」
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_m_0_0_07.png"]

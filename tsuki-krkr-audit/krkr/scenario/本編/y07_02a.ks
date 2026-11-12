@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -706,7 +705,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「许、许可了也不会用这种下流的看法的！」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_1_0_35"]
 [playse storage="data5/効果音/se136.ogg" buf="1"]
 [cm]
@@ -808,12 +807,13 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「司空见惯了，『眼睛闪闪发光好美啊』这种勾引的台词。朝日在某些方面很像王子呢」
 [p]
 [faceimg file="ユルシュール/UFJ_F_1_0_08"]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [cm]
 这、这样啊……眼睛漂亮这种话，也是勾引的一种。凑之所以紧张也有这方面原因吧。不能总是这么迟钝，把不自觉这种话作为借口，用来动摇凑的心的行为是不被允许的。
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_1_1_12.png"]

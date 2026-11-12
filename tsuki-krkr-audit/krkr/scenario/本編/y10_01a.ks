@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -456,7 +455,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「请你注意分寸！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_0_0_10"]
 [cm]
 所有人都停了下来……露娜大人也是，尤希尔大人也是，瑞穗大人也是。但我不在乎，明知道自己现在的身份并不相称，但我已经忍无可忍了。
@@ -622,7 +621,7 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_0_1_06.png"]
 [stopse buf="1"]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_0_1_06.png"]
@@ -634,7 +633,8 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「怎么了……发生什么事了吗？冷静下来说」
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [faceimg file="ルナ/LUN_F_0_0_05"]
 [playse buf=0 storage="data1/ボイス/v_min6306.ogg"]
 [cm]

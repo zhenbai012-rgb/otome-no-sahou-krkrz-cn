@@ -779,7 +779,7 @@
 ％v_asa3553
 【小仓朝日】
 「尤希尔大人最后只是说了这么孩子气的话吗……哎、哎呀？哇哇，萨莎小姐等等，不要扛起我——哇，哇……咕！」
-^effect,file:effect/effect01,motion:怳摦,value1:0,value2:30
+^effect,file:effect/effect01,motion:振動,value1:0,value2:30
 ^chara02,file0:none
 ^face,file:朝日/ASA_F_5_0_15
 ^se01,file:SE215
@@ -932,7 +932,7 @@
 ％v_asa3558
 【小仓朝日】
 「抱抱抱抱歉！不是这样的，我刚才只是在考虑借口，一下子没有想到要说什么而已！」
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 ^face,file:朝日/ASA_F_5_0_15
 
 
@@ -1023,7 +1023,7 @@
 【小仓朝日】
 「不可以」
 ^message,fontsize:29:29
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara01,file5:07
 ^chara02,file5:07
 ^face,file:朝日/ASA_F_5_0_15
@@ -1057,7 +1057,7 @@
 ％v_sbj3080
 【萨莎】
 「小声点。旁边是我的房间，所以还好。再旁边住的就是北斗，她对声音可是很敏感的」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara01,file5:03
 ^chara02,file5:06
 
@@ -2325,7 +2325,7 @@
 
 
 　唔，又一次陷入了沉重的气氛中。
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 ^se01,file:SE134
 
 
@@ -2374,7 +2374,7 @@
 
 
 　萨莎小姐一边冲我怪笑，一边看向我，然后「啪」地敲了一下自己的胸膛。
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 
 
 
@@ -2446,7 +2446,7 @@
 ％v_asa3596
 【小仓朝日】
 「啊，那个。我我、我、我是」
-^effect,motion:傄傚偙
+^effect,motion:ぴょこ
 ^face,file:朝日/ASA_F_5_0_17
 
 
@@ -2538,7 +2538,7 @@
 
 ^sentence,fade:rule:300:wipe_08:$00
 ^bg02,file:bg/BG01c
-^effect,motion:怳摦宲懕,value1:20,value2:20
+^effect,motion:振動継続,value1:20,value2:20
 ^chara01,show:false
 ^chara02,show:false
 
@@ -2835,7 +2835,7 @@
 ％v_asa3610
 【小仓朝日】
 「是是是是是是」
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^face,file:朝日/ASA_F_5_0_17
 
 

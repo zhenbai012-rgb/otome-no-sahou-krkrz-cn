@@ -182,7 +182,7 @@
 
 
 
-^effect,motion:怳摦,value1:30,value2:30
+^effect,motion:振動,value1:30,value2:30
 ^se01,file:SE810
 
 

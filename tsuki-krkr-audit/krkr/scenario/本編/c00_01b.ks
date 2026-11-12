@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -568,7 +567,10 @@
 [cm]
 怒气达到顶点的男孩子胡乱地伸出拳头揍过来。
 [l]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se022.ogg" buf="1" loop="2"]
 内行就要让外行明确地知道两者在技巧上的差距──
 [l]
@@ -1107,7 +1109,7 @@
 [playse buf=0 storage="data1/ボイス/v_y090018.ogg"]
 [font size=20 color=0xffffff]【游星的母亲】[resetfont][r]「为什么？喂，为什么啊？妈妈，不是说过不要从这个房间里出去吗？」
 [l]
-[fx kind="effect" motion="僒僀儞怳摦" value0="50" value1="5" value2="5" value3="3"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [stopbgm]
 [playse storage="data5/効果音/se053.ogg" buf="1" vol="200"]
 母亲紧紧抓住我的肩，双手仿佛嵌进了我的肉里。只有半边脸颊上，留有可怕的红痕。
@@ -1119,7 +1121,7 @@
 [playse buf=0 storage="data1/ボイス/v_y090019.ogg"]
 [font size=20 color=0xffffff]【游星的母亲】[resetfont][r]「游星！为什么没有遵守约定！」
 [l]
-[fx kind="effect" motion="僒僀儞怳摦" value0="100" value1="10" value2="10" value3="8"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playbgm storage="data1/音楽/bgm31.ogg" vol="100" loop="false" time="2000"]
 [playse storage="data5/効果音/se207.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu0093.ogg"]
@@ -1156,7 +1158,7 @@
 [playse buf=0 storage="data1/ボイス/v_y090022.ogg"]
 [font size=20 color=0xffffff]【游星的母亲】[resetfont][r]「太晚了！就算道歉也已经晚了！为什么连你都要让我难过，为什么你将重要的约定──」
 [l]
-[fx kind="effect" motion="僒僀儞怳摦" value0="100" value1="10" value2="10" value3="8"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se215.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_yuu0097.ogg"]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为有女孩子被欺负了」
@@ -1226,7 +1228,7 @@
 [stopbgm]
 母亲带着嘶哑的哭腔这样在我耳边低语着，用力地抱紧了我。
 [l]
-[fx kind="effect" motion="僒僀儞怳摦" value0="100" value1="10" value2="10" value3="8"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se207.ogg" buf="1"]
 那是会让人想要哭出来的温暖与柔软。
 [l]
@@ -1425,14 +1427,18 @@
 [qlie tag="format" arg="clear:def"]
 [cm]
 [font size="24:24"]
-[fx kind="textani" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [camera clear="def"]
 [facehide]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef01" clear="def"]
-[fx kind="ef02" clear="def"]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]

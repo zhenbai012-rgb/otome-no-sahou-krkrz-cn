@@ -524,7 +524,7 @@
 
 
 　不对不对问题大了去了！并不是性别的问题，而是北斗小姐居然会对我抱有好感，那种事情……
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 
 
 
@@ -1344,7 +1344,7 @@
 ％v_asa1806
 【小仓朝日】
 「怎、怎么了七爱小姐……贫血吗？」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara07,file0:名波七愛/,file1:NAN_,file2:L_,file3:0_,file5:16,show:true
 
 
@@ -2293,7 +2293,7 @@
 ％v_miz0599
 【花之宫瑞穗】
 「北斗，听到我的声音了吗！」
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 

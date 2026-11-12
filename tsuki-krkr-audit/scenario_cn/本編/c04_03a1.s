@@ -148,7 +148,7 @@
 
 
 
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE813
 
 
@@ -174,7 +174,7 @@
 
 
 
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE813
 
 
@@ -202,7 +202,7 @@
 
 
 
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se01,file:SE813
 
 

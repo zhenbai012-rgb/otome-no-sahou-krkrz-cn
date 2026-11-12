@@ -2502,7 +2502,7 @@
 ％v_min32337
 【柳之濑凑】
 「跟随的客人就请来这边的座位吧——！今天的料理是按顺序排好的，现在就开始做了哦！那么请稍微聊一会吧！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara02,file5:04
 
 
@@ -2797,7 +2797,7 @@
 ％v_aeo32009
 【大藏衣远】
 「别用那张脸笑！把你拉倒拖着带走……的心情都没了」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara06,file5:07
 ^se01,file:SE315
 
@@ -4727,7 +4727,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -4866,7 +4866,7 @@
 ％v_yat32014
 【山吹八千代】
 「要拧下来了哦？」
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE128
 
 

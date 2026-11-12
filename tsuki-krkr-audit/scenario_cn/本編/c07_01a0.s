@@ -637,7 +637,7 @@
 
 
 　这这这这不行我办不到！在泳池要穿泳衣还要裸体，那个，我是男人，怎么能这样。即使现在我也是小心翼翼不露太多，要在大家面前裸体，这不几乎是在自杀吗——！
-^effect,motion:怳摦宲懕,value1:10,value2:0
+^effect,motion:振動継続,value1:10,value2:0
 ^se01,file:SE221,loop:true
 
 

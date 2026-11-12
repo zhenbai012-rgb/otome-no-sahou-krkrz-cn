@@ -1654,7 +1654,7 @@
 ％v_y4532025
 【山鸠卡洛鲁】
 「[rb,NEVER GIVE UP ！,燃起来吧！]」
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se01,file:SE128
 
 
@@ -3795,7 +3795,7 @@
 ％v_asa32241
 【小仓朝日】
 「（……咿呀啊啊啊啊啊！）」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara01,file5:14
 ^se01,file:SE029
 

@@ -558,7 +558,7 @@
 ％v_asa4027
 【小仓朝日】
 「――诶？」
-^effect,file:effect/effect01,motion:怳摦,value1:5,value2:0,value3:100
+^effect,file:effect/effect01,motion:振動,value1:5,value2:0,value3:100
 ^face,file:朝日/ASA_F_5_0_05
 
 　突然被人拉住了，看了下使力气的地方，发现价值数十万的手握住了我的指尖。

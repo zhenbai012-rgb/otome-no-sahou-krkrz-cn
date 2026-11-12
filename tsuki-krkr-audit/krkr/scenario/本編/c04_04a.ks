@@ -17,7 +17,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -293,7 +292,10 @@
 [playse buf=0 storage="data1/ボイス/v_min0472a.ogg"]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……」
 [p]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se125.ogg" buf="1"]
 [cm]
 呀！
@@ -382,7 +384,7 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_5_0_05.png"]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data11/ボイス/v_asa0604.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇」
@@ -394,12 +396,15 @@
 [cm]
 凑的手用力推开我的身体。虽然有些擦伤，但掉下来时所受的损伤看样子已经恢复过来了。而与之相比，我的下半身仍然无法动弹。被手一推浑身疼痛难忍。我不明白这是身体上的痛，还是被凑拒绝之后心理上的痛。
 [p]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data11/ボイス/v_asa0605.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啧！」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="大蔵遊星/ASA_F_5_1_13"]
 [playse buf=0 storage="data1/ボイス/v_min0479.ogg"]
 [cm]
@@ -441,7 +446,7 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_m_5_2_07.png"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data11/ボイス/v_asa0608.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇啊！」
@@ -450,7 +455,7 @@
 [cm]
 慌慌张张地摆正假发的位置。虽说是摆好了，但并没有用发夹固定住，紧急情况下只能用手按好而已。
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_yat0119.ogg"]
 [cm]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「因为听到凑大小姐的尖叫声，就急忙赶了过来。发生了什么——诶？小仓小姐？」
@@ -635,7 +640,7 @@
 [p]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [cm]
-[fx kind="effect" motion="桴偒２"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 用没什么问题的上半身，竭尽全力表现出一副没事的样子。虽然八千代小姐一副很困扰的表情，但最终似乎还是做出了对方是客人，勉强对方毫无胜算的判断。
 [p]
 [layopt layer=5 page=fore visible=true]
@@ -961,7 +966,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_1_05.png"]
 沉默地点着头，因为我无法找到借口。
 [p]
-[fx kind="effect" motion="桴偒"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_min0511.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「看到了吗」
@@ -994,7 +999,7 @@
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「看到了啊啊啊啊啊！」
 [p]
 [font size="36:36"]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playse buf=0 storage="data11/ボイス/v_asa0628.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「真的非常抱歉！目光已经尽可能地移开了，尽量只看脸！身体没有看！」
@@ -1005,7 +1010,8 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「所以在第一次的时候就立刻拒绝了，今天也是，在你出声问的时候我本想拒绝，但因为凑非常失落，于是就对自己说『绝对不看身体』，当然内心也想要去遵守的……」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [faceimg file="朝日/ASA_F_5_0_13"]
 [playse buf=0 storage="data1/ボイス/v_min0514.ogg"]
 [cm]
@@ -1125,7 +1131,10 @@
 [cm]
 接着轰的一声！
 [p]
-[fx kind="effect" motion="フラッシュ" mulcolor="$cc0000"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se141.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min0524.ogg"]
 [cm]
@@ -1147,7 +1156,7 @@
 [cm]
 刚才还老实承认的我，这次也做了垂死挣扎，低着头不断摇晃。
 [p]
-[fx kind="effect" motion="墶徴寕" mulcolor="$FFFFFF"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_min0526.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「听到了啊」
@@ -1171,12 +1180,13 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……～～～～！」
 [p]
-[fx kind="effect" motion="怳摦宲懕" value1="20" value2="0" value3="30"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [cm]
 我不停摇头。迄今为止参与了多次恋爱咨询，还做出了诸多回应，不可能没听到。但我却否定了，为了凑。
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [cm]
 [playse storage="data5/効果音/se135.ogg" buf="2"]
 即使这样也没用，凑双手捂脸，腰部弯曲呈90度后仰。
@@ -1184,7 +1194,7 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_5_0_15.png"]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playse storage="data5/効果音/se019.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min0528.ogg"]
 [cm]
@@ -1203,13 +1213,14 @@
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「啊啊啊好丢脸啊啊啊啊啊啊！」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_2_15"]
 [cm]
 刚觉得她的身子缩成了虾状，却又很快变成了桥？她身体后仰的样子就是如此夸张，会让人不禁产生这样的疑问。之后的一段时间，凑的身体一直在虾和桥之间来回切换，就好像是被捞上来的鱼一般不断翻滚。
 [p]
 [font size="24:24"]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se068.ogg" buf="1" loop="2"]
 [cm]
 虽然想去阻止，但现在的我不管说什么都会起到反作用，只好等待她自己恢复正常了。
@@ -1494,7 +1505,7 @@
 [cm]
 刚站起来准备出去时，凑好像想起了什么，抓住了我的裙摆。
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_min0557.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「我，能与小游再会真的很开心哦。只有这点请不要误解」
@@ -1603,7 +1614,7 @@
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_0_2_09.png" opacity=$00]
 刚打开的门被非常用力地关上了。不愧是原·女孩子王，即便是到了现在，仅仅是关门，也有着能使房间微微晃动的力量。
 [p]
-[fx kind="effect" motion="僒僀儞怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se235a.ogg" buf="1"]
 [cm]
 不幸中的万幸是，我们不是正面相对……虽然说没多大区别，但自己穿着女性内衣的样子被凑正面看到还是很抵触的。

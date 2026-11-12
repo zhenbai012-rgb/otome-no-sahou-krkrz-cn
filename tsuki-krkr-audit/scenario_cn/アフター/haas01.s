@@ -3950,7 +3950,7 @@
 
 
 「大受打击！已经嫁不出去了！朝日，这个责任你打算怎么负！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE149
 
 
@@ -4284,7 +4284,7 @@
 ％v_hok34016
 【杉村北斗】
 「尤希尔大人，请您不要再继续说下去了。您的女仆现在不在这里哟，暴走了的我到底要谁来阻止呢」
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara07,file5:05
 ^se01,file:SE148
 

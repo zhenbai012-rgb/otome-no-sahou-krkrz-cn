@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -534,7 +533,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data11/ボイス/v_asa1991.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……哈」
 [p]
@@ -577,7 +576,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07c.png"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se231.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1993.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……呼，啊啊、太好了……」

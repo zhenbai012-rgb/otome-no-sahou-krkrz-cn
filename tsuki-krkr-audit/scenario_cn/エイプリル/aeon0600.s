@@ -1178,7 +1178,7 @@
 ％ap_v_aeo0048
 【大藏衣远】
 「快醒醒蠢货弟弟！还是说你的脑子真的短路了吗。真是这样就说，我现在就想办法让它恢复正常！」
-^effect,motion:僒僀儞怳摦
+^effect,motion:サイン振動
 ^chara01,file5:07
 ^chara02,file5:16
 ^se01,file:SE314
@@ -1463,7 +1463,7 @@
 ％ap_v_aeo0053
 【大藏衣远】
 「把手拿开！让我捏爆这个令人恶心的假胸——！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara01,file5:07
 ^se02,file:布～はためく
 
@@ -1852,7 +1852,7 @@
 
 
 ^sentence,wait:click:300
-^effect,motion:フラッシュ揰柵
+^effect,motion:フラッシュ点滅
 ^se02,file:SE127
 
 
@@ -1873,7 +1873,7 @@
 ％ap_v_aeo0057
 【大藏衣远】
 「游星！难道说你连下面也做完手术了吗！」
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara01,file5:07
 ^se01,file:SE207
 

@@ -345,7 +345,7 @@
 ％v_asa0126
 【小仓朝日】
 「诶……哇！？」
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara02,file5:01
 ^chara03,file2:M_,file5:04,pri:600
 ^chara07,file5:15
@@ -1385,7 +1385,7 @@
 ％v_miz0036
 【花之宫瑞穗】
 「能被朝日小姐称赞，我很开心」
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara02,file4:1_,file5:04
 ^se01,file:SE108
 
@@ -1893,7 +1893,7 @@
 ％v_asa0146
 【小仓朝日】
 「是！」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara04,file5:16
 ^se01,file:SE134
 
@@ -2228,7 +2228,7 @@
 
 
 
-^effect,file:effect/effect01,motion:怳摦,value0:500,value1:50,value2:50
+^effect,file:effect/effect01,motion:振動,value0:500,value1:50,value2:50
 ^se02,file:SE105
 
 
@@ -2247,7 +2247,7 @@
 
 
 ^message,fontsize:24:24
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 ^se01,file:SE018
 
 
@@ -2382,7 +2382,7 @@
 
 
 　再怎么说也不能靠在她身上，于是我只是搭上了她的肩膀。
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara03,file2:L_,file4:1_,file5:00
 ^se01,file:none
 ^se02,file:none

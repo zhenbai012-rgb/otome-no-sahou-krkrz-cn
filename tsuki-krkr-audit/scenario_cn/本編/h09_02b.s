@@ -366,7 +366,7 @@
 
 
 　这时候我才会特别的感到愧疚……比起按摩时引起的奇怪感觉，更明显的则是惊讶于女性那身体构造的纤细感。
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 
@@ -739,7 +739,7 @@
 ％v_miz0561
 【花之宫瑞穗】
 「唔……露、露娜？稍微等等，我现在就开门」
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^chara02,file5:17,show:true
 ^face,show:true
 
@@ -798,7 +798,7 @@
 ％v_miz0562
 【花之宫瑞穗】
 「没、没什么啊。怎么会有什么奇怪的事情，我们可是挚友啊」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara02,file4:2_,file5:19
 ^se01,file:SE135
 
@@ -1277,7 +1277,7 @@
 
 
 　我，可是个男人啊……最糟糕的情况，我得一直当个女仆。
-^effect,motion:怳摦
+^effect,motion:振動
 ^music01,file:BGM23
 ^se01,file:SE137
 

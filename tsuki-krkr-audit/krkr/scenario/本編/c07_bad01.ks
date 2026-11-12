@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -107,7 +106,7 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/ev/zzz08b.png"]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playse storage="data5/効果音/se314.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_yat3048.ogg"]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「别说了赶快给我离开！！！」
@@ -121,7 +120,8 @@
 [cm]
 [font size="24:24"]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 舞台暗转。
 [p]
 [layopt layer=11 page=fore visible=false]

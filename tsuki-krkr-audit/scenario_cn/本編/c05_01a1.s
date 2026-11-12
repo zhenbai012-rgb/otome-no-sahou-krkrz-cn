@@ -673,7 +673,7 @@
 ％v_miz0170a
 【花之宫瑞穗】
 「这么说起来，确实是没有同为女性却牵手走路的，但这也不是什么奇怪的事吧？」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara03,file5:00
 
 
@@ -1419,7 +1419,7 @@
 
 
 
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE134
 
 
@@ -1601,7 +1601,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE018
 
 
@@ -1883,7 +1883,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE149
 
 
@@ -2605,7 +2605,7 @@
 
 
 
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -2661,7 +2661,7 @@
 ％v_asa0796
 【小仓朝日】
 「哇啊！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^face,file:朝日/ASA_F_2_0_15
 ^se01,file:SE217
 
@@ -3152,7 +3152,7 @@
 ％v_ufj0385
 【尤希尔】
 「的说！我高贵的鼻子上居然有生奶油！？」
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -3185,7 +3185,7 @@
 ％v_ufj0387
 【尤希尔】
 「的说！？」
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -3208,7 +3208,7 @@
 
 
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE107
 
 

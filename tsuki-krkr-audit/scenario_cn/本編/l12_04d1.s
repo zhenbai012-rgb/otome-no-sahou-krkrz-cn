@@ -2036,7 +2036,7 @@
 ％v_yuu0810
 【大藏游星】
 「出来了……！」
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -2049,7 +2049,7 @@
 
 
 ^sentence,fade:cut
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -2071,7 +2071,7 @@
 
 
 ^message,show:false
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -2079,7 +2079,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -2252,7 +2252,7 @@
 
 
 　我无法支撑自己的身体而倒在地板上。和铺着柔软绒毯的大小姐们的房间不同，我房间的地板很坚硬。
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE018
 
 

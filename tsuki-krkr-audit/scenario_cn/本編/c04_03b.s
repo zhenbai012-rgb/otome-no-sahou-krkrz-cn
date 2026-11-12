@@ -205,7 +205,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE207
 
 
@@ -735,7 +735,7 @@
 ％v_asa0562
 【小仓朝日】
 「没、没那回事！那个，是兄妹一般的感觉！对于只有姐妹的凑大人可能有点难以理解，但在兄妹之间是不会有恋爱这种感情的！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -790,7 +790,7 @@
 ^sentence,fade:rule:500:wipe_07:$00
 ^message,show:false
 ^bg01,file:bg/BG_wh
-^effect,motion:怳摦,value0:1000,value1:20,value2:-20,value3:30
+^effect,motion:振動,value0:1000,value1:20,value2:-20,value3:30
 ^se01,file:SE753
 
 

@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -47,7 +46,7 @@
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「朝日——」
 [p]
 [faceimg file="柳ヶ瀬湊/MIN_F_5_0_00"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se207.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0541.ogg"]
 [cm]
@@ -283,7 +282,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没、没那回事！那个，是兄妹一般的感觉！对于只有姐妹的凑大人可能有点难以理解，但在兄妹之间是不会有恋爱这种感情的！」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_min0424.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嗯？」凑大幅度地探过身子，相对的，虽然我想向后退去，但很不巧我所在的地方已经是最角落里了。
@@ -305,7 +304,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
-[fx kind="effect" motion="怳摦" value0="1000" value1="20" value2="-20" value3="30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se753.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0563.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不可以――！」

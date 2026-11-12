@@ -164,7 +164,7 @@
 ％v_asa3126
 【小仓朝日】
 「呜，好冷」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara07,$faceonly_on,file0:朝日/,file1:ASA_,file2:S_,file3:5_,file4:0_,file5:04,show:false
 ^se01,file:SE745
 

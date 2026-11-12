@@ -489,7 +489,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵,mulcolor:$ffff00
+^effect,motion:フラッシュ点滅,mulcolor:$ffff00
 ^music01,file:none
 ^se01,file:SE744
 

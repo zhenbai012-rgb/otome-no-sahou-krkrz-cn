@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -379,7 +378,10 @@
 [p]
 [cm]
 [font size="29:29"]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se814.ogg" buf="1"]
 以为是九月所以大意了……糟糕，现在还是夏末，这个季节的阳光依旧灼热刺眼……呜呜，太阳真是个罪人……
 [p]
@@ -634,7 +636,10 @@
 [layopt layer=11 page=fore visible=false]
 刚想说出「为什么」，但是，因为刚才的惊讶，不知道大脑里是不是流进了奇怪的脑浆，本应该澄清的大脑忽然被卷入了幻觉般的色彩，最后眼前袭来一阵强烈的闪烁。
 [p]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [stopbgm]
 [playse buf=0 storage="data1/ボイス/v_min3203.ogg"]
 [cm]
@@ -674,7 +679,10 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「诶——直到今天早上？」
 [p]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_01.png"]
@@ -793,7 +801,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诊、诊断是什么时候的事！？我，那个……」啊，糟了，大声说话后，头有点晕。
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_lun3552.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「没事吧？要说是什么时间，你倒下的时候刚好在早晨的班会之后。因为我们还在教室里上课，只有萨莎陪在你身边，诊断的时候也在场」
@@ -1094,7 +1102,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「是」
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se122.ogg" buf="1"]
 [cm]
 我抱住了她那娇小的肩膀，没有紧张也没有抵抗，很自然地被我的两只胳膊包了起来。
@@ -1265,7 +1273,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「你都看到什么了！？」
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]

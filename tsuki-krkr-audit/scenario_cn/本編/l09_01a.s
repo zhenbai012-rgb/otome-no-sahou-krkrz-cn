@@ -1170,7 +1170,7 @@
 ％v_lun3544
 【樱小路露娜】
 「诶——直到今天早上？」
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 ^chara01,file5:07
 
 
@@ -1623,7 +1623,7 @@
 
 
 　啊，糟了，大声说话后，头有点晕。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -2285,7 +2285,7 @@
 
 
 
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE122
 
 
@@ -2541,7 +2541,7 @@
 【小仓朝日】
 「你都看到什么了！？」
 ^message,fontsize:29:29
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara07,file5:10
 ^se01,file:SE310
 

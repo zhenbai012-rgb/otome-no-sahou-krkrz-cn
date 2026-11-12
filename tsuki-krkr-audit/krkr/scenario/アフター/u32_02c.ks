@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -137,7 +136,10 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_3_2_05.png"]
-[fx kind="effect" motion="フラッシュ揰柵"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se126.ogg" buf="1"]
 [playse buf=0 storage="data12/ボイス/v_lun33122.ogg"]
 [cm]
@@ -388,7 +390,7 @@
 呜哇！
 [p]
 [font size="36:36"]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se134.ogg" buf="2"]
 [cm]
 吓、吓了一跳……明明刚一直想着这件事都让我觉得烦了，但到她本人来的时候，我却感觉好像完全没有心理准备一样。
@@ -842,9 +844,9 @@
 王子的立场意外地脆弱啊。仰望着一脸高兴的表情跨坐在我身上的尤希，心里觉得最近的流行对男孩子还真是不温柔啊。
 [p]
 [cm]
-[fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]
-[fx kind="ef02" show="true"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪2"]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/アフター/u32_02d.ks" target="*MAIN"]

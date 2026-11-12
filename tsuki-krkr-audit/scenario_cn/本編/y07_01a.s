@@ -752,7 +752,7 @@
 ％v_asa4180
 【小仓朝日】
 「啊……嗯、咕……」
-^effect,file:effect/effect01,motion:桴偒
+^effect,file:effect/effect01,motion:頷き
 ^chara02,file5:04
 ^face,file:朝日/ASA_F_5_0_21
 ^se01,file:SE244
@@ -846,7 +846,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 
@@ -1090,7 +1090,7 @@
 ％v_asa4189
 【小仓朝日】
 「诶……没、没这回事哦。凑，难道你一直在看吗？」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^face,file:朝日/ASA_F_5_0_35
 ^music01,file:BGM20
 ^se01,file:SE135
@@ -1117,7 +1117,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 
@@ -1457,7 +1457,7 @@
 
 
 
-^effect,file:effect/effect01,motion:フラッシュ揰柵2
+^effect,file:effect/effect01,motion:フラッシュ点滅2
 ^se02,file:none
 ^se01,file:SE108
 
@@ -1551,7 +1551,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 
@@ -1809,7 +1809,7 @@
 
 
 
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^se01,file:SE135
 
 
@@ -2444,7 +2444,7 @@
 
 
 
-^effect,file:effect/effect01,motion:墶徴寕
+^effect,file:effect/effect01,motion:横衝撃
 ^chara01,file5:07
 ^se01,file:SE135
 

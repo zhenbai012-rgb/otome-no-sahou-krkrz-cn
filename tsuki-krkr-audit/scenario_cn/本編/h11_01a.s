@@ -2161,7 +2161,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE135
 
 
@@ -2206,7 +2206,7 @@
 
 
 
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE135
 
 
@@ -2304,7 +2304,7 @@
 ％v_asa1931
 【小仓朝日】
 「我叫小仓朝日！……不、不对。那样就行了么？」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE136
 
 

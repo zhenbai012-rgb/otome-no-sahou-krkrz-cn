@@ -1089,7 +1089,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 
 
 
@@ -1892,7 +1892,7 @@
 
 
 
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^chara04,show:false
 ^se01,file:SE018
 
@@ -2008,7 +2008,7 @@
 
 
 　露娜大人握住了我的手。
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 
 
 
@@ -2149,7 +2149,7 @@
 
 
 　她的手上增加了力道，被她握着的地方甚至有点疼。
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -3212,7 +3212,7 @@
 
 
 ^bg02,file:bg/BG33a,y:270,scalex:200,scaley:200,imgfilter:sepia
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 
 
 
@@ -3326,7 +3326,7 @@
 
 
 　我双膝跪地低下头，恐怕两只手很快也会放在地板上吧。
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE020
 
 
@@ -3372,7 +3372,7 @@
 【樱小路露娜】
 「开什么玩笑！」
 ^message,fontsize:29:29
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^face,show:false
 ^se01,file:none
 

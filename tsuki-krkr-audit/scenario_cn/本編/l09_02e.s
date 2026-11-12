@@ -1431,7 +1431,7 @@
 
 
 ^sentence,fade:rule:500:wipe_08:$00
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^bg02,file:ev/LUN07A
 ^music01,file:BGM32
 
@@ -2192,7 +2192,7 @@
 ％v_asa2843
 【小仓朝日】
 「呃……诶诶——！？」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara07,file5:10
 
 

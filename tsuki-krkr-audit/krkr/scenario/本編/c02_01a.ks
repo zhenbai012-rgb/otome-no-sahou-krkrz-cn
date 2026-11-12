@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -48,7 +47,7 @@
 [cm]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「哎，已经够了！果然你这家伙没有才能！滚开，母狗的儿子！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value0="300" value1="10" value2="10" value3="5"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=false]
 [faceimg file="大蔵衣遠/AEO_F_0_0_07"]
 [stopbgm]
@@ -441,7 +440,7 @@
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「什么！」
 [p]
 [font size="36:36"]
-[fx kind="effect" file="effect/effect01" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_l_0_0_07.png"]
@@ -454,7 +453,7 @@
 [font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「太近了。离远点离远点」
 [p]
 [font size="24:24"]
-[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_05.png"]
@@ -489,7 +488,8 @@
 [cm]
 怎么这样……明明是从小开始就一直憧憬着的设计师所创设的学校，而且还是能成为第一批学生的机会，竟然只能将它眼睁睁地放过了。
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [playse buf=0 storage="data11/ボイス/v_yuu0167.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「因为是招收的第一批学生，无论让有多忙，至少也会来做开学典礼致辞的吧。啊啊，好想见面啊。好想见到他，然后学到各种各样的东西啊」
@@ -560,7 +560,7 @@
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「里想奈的衣服？你在说什么……呜咕！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_l_0_0_00.png"]
@@ -600,7 +600,8 @@
 [cm]
 [font size=20 color=0xffffff]【大藏里想奈】[resetfont][r]「妹妹最讨厌自己说的话被人吐槽了，气死我了。连内裤一起，给我从里到外都换成女装」
 [p]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵りそな/res_m_0_0_05.png"]

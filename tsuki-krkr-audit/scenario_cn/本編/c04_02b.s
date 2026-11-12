@@ -332,7 +332,7 @@
 ％v_asa0410
 【小仓朝日】
 「不不不是，不是这样啊？只是稍微有点那个，对自己的立场有些困惑而已，那个」
-^effect,motion:墶梙傟,mulcolor:$FFFFFF
+^effect,motion:横揺れ,mulcolor:$FFFFFF
 ^se01,file:SE221
 ^se02,file:none
 
@@ -692,7 +692,7 @@
 
 
 　赶紧低下头，被他看见的话就完了。如果他知道我做了这种事，那可是个会毫不留情地把我拉到舞台上，边说「这家伙是怎么回事，怎么有个穿女装的男人啊」边将我示众的人。
-^effect,motion:廲徴寕,mulcolor:$FFFFFF
+^effect,motion:縦衝撃,mulcolor:$FFFFFF
 ^se01,file:SE207
 
 
@@ -701,7 +701,7 @@
 
 ^sentence,fade:anime:300:傾僯儊ー僔儑儞/MoveblackBB,wait:click:500
 ^bg02,file:bg/BG33a,y:180,imgfilter:sepia
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara01,show:false
 ^chara02,show:false
 
@@ -1034,7 +1034,7 @@
 
 ^sentence,fade:anime:300:傾僯儊ー僔儑儞/MoveblackBB,wait:click:800
 ^bg02,file:bg/BG33a,y:90,scalex:150,scaley:150,imgfilter:sepia
-^effect,motion:怳摦宲懕
+^effect,motion:振動継続
 ^chara01,show:false
 ^chara02,show:false
 

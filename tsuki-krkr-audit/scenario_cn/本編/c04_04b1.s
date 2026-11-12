@@ -509,7 +509,7 @@
 ％v_asa0695
 【小仓朝日】
 「阿嚏」
-^effect,motion:墶徴寕,mulcolor:$FFFFFF
+^effect,motion:横衝撃,mulcolor:$FFFFFF
 
 
 
@@ -549,7 +549,7 @@
 ％v_asa0697
 【小仓朝日】
 「请饶了我，阿嚏」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -624,7 +624,7 @@
 ％v_asa0700
 【小仓朝日】
 「阿嚏」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -641,7 +641,7 @@
 ％v_asa0701
 【小仓朝日】
 「所以说了生理现象是不会挑场合的……阿嚏。因为把腿露了出来，所以皮肤很冷」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -798,7 +798,7 @@
 
 
 　呜哇哇——！脸是我的，但胸部却波涛汹涌，总觉得自己的身体完全变成了女人的——！
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE812
 
 
@@ -838,7 +838,7 @@
 ％v_asa0707
 【小仓朝日】
 「阿嚏」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^face,file:朝日/ASA_F_0_0_03
 
 
@@ -871,7 +871,7 @@
 ％v_asa0709
 【小仓朝日】
 「阿嚏」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^face,file:朝日/ASA_F_0_0_03
 
 

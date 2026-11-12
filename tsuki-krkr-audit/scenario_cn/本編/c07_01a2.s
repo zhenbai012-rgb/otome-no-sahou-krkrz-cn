@@ -722,7 +722,7 @@
 
 　咚！露娜大人大幅度地挥动着胳膊甩开了我的手。倒不如说，力量弱到只要有那个心就能继续握住。为了尊重露娜大人的想法，是我自己把手放开了。
 ^sentence,fade:cut
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^chara02,file2:S_
 ^se01,file:SE023
 
@@ -1653,7 +1653,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE006
 ^se02,file:none
 
@@ -1698,7 +1698,7 @@
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -1706,7 +1706,7 @@
 【小仓朝日】
 「啊啊啊啊啊——！」
 ^message,fontsize:29:29
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE753
 
 
@@ -1952,7 +1952,7 @@
 
 
 　咕呜。等、请别按我的头……好难受……！虽然这次我错了！
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se02,file:SE755
 
 
@@ -2139,7 +2139,7 @@
 
 
 　咕呜呜。好不容易才有的感动沉入了水中。
-^effect,motion:廲徴寕
+^effect,motion:縦衝撃
 ^se01,file:SE757
 ^se02,file:SE755
 
@@ -2200,7 +2200,7 @@
 
 
 　露娜大人的手不再像先前那样温柔抚摸着我的脸颊了，而是用力掐着，但这次是我有错在先，所以忍住了。
-^effect,motion:嵍塃
+^effect,motion:左右
 ^se01,file:SE103
 
 

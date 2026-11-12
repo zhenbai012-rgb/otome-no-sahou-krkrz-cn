@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -140,7 +139,7 @@
 [cm]
 从正在窃笑的露娜大人的话语中，我感觉到了自豪和害羞。不对，我一点都不自豪！一点都不害羞！一点都会不因为被说穿上女仆装很合适很可爱而高兴！
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_00.png"]
@@ -496,7 +495,8 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=1 page=fore visible=false]
 [cm]
 我莫名其妙地冷静不下来，以这身打扮工作让我突然觉得难为情了起来。果然要去躺厕所让大脑冷静下来，不能总是火急火燎。

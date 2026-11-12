@@ -521,7 +521,7 @@
 
 
 　女孩子真是，为什么直觉会这么敏锐呢……明明我一点儿都没有表现出来。
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 ^se01,file:SE135
 
 
@@ -859,7 +859,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE137
 
 
@@ -883,7 +883,7 @@
 
 
 　不行不行不行不行不行不行不行不行不行不行啊啊啊啊啊啊啊啊！
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^se01,file:SE027
 
 
@@ -970,7 +970,7 @@
 ％v_asa1629
 【小仓朝日】
 「哇啊……不、不行，现在打开的话我可在这里啊！？」
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE135
 
 
@@ -1087,7 +1087,7 @@
 ％v_hok0114
 【杉村北斗】
 「唔……！」
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -1170,7 +1170,7 @@
 
 ^sentence,wait:click:500
 ^message,show:false
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 ^se01,file:SE018
 
 

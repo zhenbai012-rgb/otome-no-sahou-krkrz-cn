@@ -224,7 +224,7 @@
 
 
 
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^se01,file:SE135
 
 
@@ -1655,7 +1655,7 @@
 ％v_asa4555
 【小仓朝日】
 「哇啊」
-^effect,file:effect/effect01,motion:廲梙傟
+^effect,file:effect/effect01,motion:縦揺れ
 ^chara01,file0:none
 ^face,file:朝日/ASA_F_5_0_15
 ^se01,file:SE018

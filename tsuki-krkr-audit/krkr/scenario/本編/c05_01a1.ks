@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -33,7 +32,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -347,7 +345,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「这么说起来，确实是没有同为女性却牵手走路的，但这也不是什么奇怪的事吧？」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_m_2_0_00.png"]
@@ -810,7 +808,7 @@
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_1_01.png"]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se134.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0765.ogg"]
 [cm]
@@ -915,7 +913,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_05.png"]
 [cm]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se018.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_ufj0361.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我找到了可丽饼的摊子，这在日本很普遍的说吗？」
@@ -1104,7 +1102,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_2_1_07.png"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se149.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0778.ogg"]
 [cm]
@@ -1510,7 +1508,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_2_2_06.png"]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [cm]
 哇啊。最终，连我的手腕都成了瑞穗大人的东西了。
 [p]
@@ -1550,7 +1548,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇啊！」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_2_0_15"]
 [playse storage="data5/効果音/se217.ogg" buf="1"]
 [cm]
@@ -1844,7 +1842,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「的说！我高贵的鼻子上居然有生奶油！？」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0810.ogg"]
 [cm]
@@ -1862,7 +1860,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「的说！？」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_miz0197.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「那、那么我也下定决心吃了！小心而又大胆地吃就好了吧。我开动了！」
@@ -1871,7 +1869,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「只有我一个太耻辱了的说，瑞穗也在鼻子上沾上生奶油吧」
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se107.ogg" buf="1"]
 [cm]
 在瑞穗大人咬下去的瞬间，尤希尔大人自下而上打了一下她的手肘。瑞穗大人的脸啪地一声埋在了奶油里，她的嘴边一片雪白。尤希尔大人，太过份了。

@@ -470,7 +470,7 @@
 
 
 ^message,show:false
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara02,file5:12
 ^se01,file:SE828A
 
@@ -927,7 +927,7 @@
 ％v_miz0493
 【花之宫瑞穗】
 「呼啊……」
-^effect,motion:怳摦
+^effect,motion:振動
 
 
 
@@ -1115,7 +1115,7 @@
 
 
 　这是怎么回事啊……太可爱了。或许这是废话，但我的心已经受到了重击。
-^effect,motion:怳摦
+^effect,motion:振動
 ^se02,file:SE105
 
 
@@ -1214,7 +1214,7 @@
 ％v_asa1755
 【小仓朝日】
 「唔……」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^face,file:朝日/ASA_F_5_0_34
 ^se01,file:SE135
 
@@ -1314,7 +1314,7 @@
 ％v_asa1760
 【小仓朝日】
 「那就请不要让我说！！」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^face,file:朝日/ASA_F_5_0_35
 
 

@@ -19,7 +19,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -256,7 +255,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「阿嚏」
 [p]
-[fx kind="effect" motion="墶徴寕" mulcolor="$FFFFFF"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_lun0440.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你这家伙，人家好不容易沉浸在回忆之中说些往事，别打喷嚏破坏气氛啊」
@@ -276,7 +275,7 @@
 [playse buf=0 storage="data11/ボイス/v_asa0697.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「请饶了我，阿嚏」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_lun0442.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「可恶，又是喷嚏……！」露娜大人的笔法开始粗暴起来，说不定在精神面上是个容易失去控制的人啊。
@@ -312,7 +311,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「阿嚏」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_lun0447.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「你啊。我确实说过不要讲得如此沉重，但在我道谢之后又打喷嚏是不是太不合适了啊。为什么今天的你这么有挑衅性呢，明明平常更加老实的啊」
@@ -324,7 +323,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「所以说了生理现象是不会挑场合的……阿嚏。因为把腿露了出来，所以皮肤很冷」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_lun0448.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「明白了，行了，把裙子放下来，这样下去连话都没法说了」
@@ -384,7 +383,7 @@
 [cm]
 呜哇哇——！脸是我的，但胸部却波涛汹涌，总觉得自己的身体完全变成了女人的——！
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se812.ogg" buf="1"]
 [cm]
 正因为是自己的身体才这么说，露娜大人的素描能力非常高。相比较而言，自己完全变成女孩子的这幅画，与现在身穿女装的状况相辅相成，令我不能直视。看过这幅画之后，觉得自己完全失去了作为男性的自信。但是觉得胸画的有点小了，这是错觉吗……
@@ -402,7 +401,7 @@
 [playse buf=0 storage="data11/ボイス/v_asa0707.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「阿嚏」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="朝日/ASA_F_0_0_03"]
 [playse buf=0 storage="data1/ボイス/v_lun0454.ogg"]
 [cm]
@@ -426,7 +425,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「阿嚏」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="朝日/ASA_F_0_0_03"]
 [playse buf=0 storage="data1/ボイス/v_lun0455.ogg"]
 [cm]

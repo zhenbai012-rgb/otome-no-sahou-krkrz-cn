@@ -2255,7 +2255,7 @@
 
 
 
-^effect,file:effect/effect01,motion:怳摦
+^effect,file:effect/effect01,motion:振動
 
 
 

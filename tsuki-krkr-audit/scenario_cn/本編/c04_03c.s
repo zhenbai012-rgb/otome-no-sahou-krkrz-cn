@@ -195,7 +195,7 @@
 【大藏游星】
 「啊啊啊啊啊！」
 ^message,fontsize:29:29
-^effect,motion:怳摦,value0:300,value1:30,value2:-30
+^effect,motion:振動,value0:300,value1:30,value2:-30
 ^face,file:大蔵遊星/ASA_F_4_1_15
 ^music01,file:BGM23
 
@@ -754,7 +754,7 @@
 ^sentence,fade:rule:300:wipe_07:$00
 ^message,show:true
 ^bg02,file:ev/MIN03B
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se01,file:SE022,loop:2
 
 
@@ -771,7 +771,7 @@
 ％v_min0443
 【柳之濑凑】
 「嗨！呀！嘿咻！还差一点……就差，那么一点点而已！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE023,loop:2
 
 
@@ -796,7 +796,7 @@
 【柳之濑凑】
 「啊！」
 ^bg02,file:ev/MIN03C
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^se01,file:SE134
 
 
@@ -904,7 +904,7 @@
 
 
 　凑一边说话，手一边不停挥舞着。头向下张望的她，看错了下一根要抓住的树枝的距离，身体顿时失去了平衡。
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se02,file:SE021
 
 
@@ -912,7 +912,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^music01,file:none
 ^se01,file:SE625
 
@@ -939,7 +939,7 @@
 ％v_min0449
 【柳之濑凑】
 「啊、啊啊！？呀啊啊啊啊啊啊啊――」
-^effect,motion:怳摦宲懕,value1:10,value2:-10,value3:30
+^effect,motion:振動継続,value1:10,value2:-10,value3:30
 
 
 
@@ -1003,7 +1003,7 @@
 
 
 ^sentence,fade:rule:100:wipe_06
-^effect,motion:怳摦,value0:500,value1:50,value2:-50,value3:30
+^effect,motion:振動,value0:500,value1:50,value2:-50,value3:30
 ^bg01,file:bg/BG_wh
 ^se01,file:SE020
 
@@ -1029,7 +1029,7 @@
 
 
 　但是，接住的同时我也已无法站立。用手抱着凑的我，屁股着地滚了一下，重重地撞到了下半身。
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 ^se02,file:SE018
 
 
@@ -1069,7 +1069,7 @@
 ％v_asa0583
 【小仓朝日】
 「凑！凑！」
-^effect,motion:桴偒２
+^effect,motion:頷き２
 ^music01,file:BGM30
 
 
@@ -1084,7 +1084,7 @@
 ％v_asa0584
 【小仓朝日】
 「凑！振作点！听得到吗！？」
-^effect,motion:桴偒
+^effect,motion:頷き
 
 
 
@@ -1140,7 +1140,7 @@
 ％v_asa0587
 【小仓朝日】
 「振作点凑！直到你醒来[rb,我,僕]都在你身边！等[rb,我,僕]的身体能动了，马上就抱你去治疗……」
-^effect,motion:桴偒
+^effect,motion:頷き
 
 
 
@@ -1242,7 +1242,7 @@
 
 ^sentence,fade:anime:300:傾僯儊ー僔儑儞/MoveblackBB2,wait:click:500
 ^bg03,file:ev/MIN02A,imgfilter:sepia
-^effect,motion:怳摦宲懕,value1:10,value2:-10
+^effect,motion:振動継続,value1:10,value2:-10
 
 
 
@@ -1344,7 +1344,7 @@
 ％v_min0462
 【柳之濑凑】
 「那种事迄今为止都没听说过哦？还有称呼我时叫我『凑』！呼唤我的时候也是，我的手从树上松开的瞬间也是！」
-^effect,motion:廲梙傟
+^effect,motion:縦揺れ
 
 
 
@@ -1396,7 +1396,7 @@
 ％v_asa0598
 【小仓朝日】
 「不行」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 ^se02,file:SE001
 
 
@@ -1420,7 +1420,7 @@
 ％v_min0465
 【柳之濑凑】
 「哇，呜哇哇！？」
-^effect,motion:怳摦,value0:200,value1:30,value2:-30
+^effect,motion:振動,value0:200,value1:30,value2:-30
 
 
 
@@ -1479,7 +1479,7 @@
 
 
 
-^effect,motion:怳摦宲懕,value1:2,value2:-2,value3:10
+^effect,motion:振動継続,value1:2,value2:-2,value3:10
 ^se02,file:none
 
 
@@ -1496,7 +1496,7 @@
 ％v_min0467
 【柳之濑凑】
 「啊啊啊啊啊啊啊啊！」
-^effect,motion:怳摦宲懕,value1:6,value2:-6,value3:20
+^effect,motion:振動継続,value1:6,value2:-6,value3:20
 
 
 
@@ -1514,7 +1514,7 @@
 【大藏游星】
 「啊啊啊啊啊啊啊啊啊啊啊啊啊！！」
 ^message,fontsize:27:27
-^effect,motion:怳摦宲懕,value1:10,value2:-10,value3:30
+^effect,motion:振動継続,value1:10,value2:-10,value3:30
 
 
 

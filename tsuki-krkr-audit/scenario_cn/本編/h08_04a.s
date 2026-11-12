@@ -437,7 +437,7 @@
 
 
 　瑞穗大人向我走来，走到一半时直接飞奔而起，紧紧地抱住了我。
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 ^chara01,file2:M_,file4:0_,file5:14
 ^se01,file:SE_袖をつかむ、振り払う
 
@@ -542,7 +542,7 @@
 【小仓朝日】
 「不、不……那个，我比较喜欢自然点的妆……」
 ^face,file:朝日/ASA_F_5_0_23
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^music01,file:none
 ^se01,file:SE135
 
@@ -611,7 +611,7 @@
 ％v_miz0448
 【花之宫瑞穗】
 「才不会！」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^chara01,file2:L_,file4:0_,file5:05
 
 
@@ -977,7 +977,7 @@
 ％v_asa1706
 【小仓朝日】
 「我以前也说过……这是为了准备菲利展」
-^effect,file:effect/effect01,motion:廲徴寕
+^effect,file:effect/effect01,motion:縦衝撃
 ^face,file:朝日/ASA_F_5_0_05
 ^se01,file:SE108
 

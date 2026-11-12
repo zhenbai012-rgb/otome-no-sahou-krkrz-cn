@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -241,7 +240,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「明明是自己说出来的话，现在你要闹哪样，我可要剥光你的衣服了」露娜猛地抓住了我的衬衫，但是一定是觉得自己搞错了什么，不停地摇着头。
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se208.ogg" buf="1"]
 [playse buf=0 storage="data14/ボイス/v_yuu0586.ogg"]
 [cm]
@@ -818,7 +817,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哦哦」
 [p]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se103.ogg" buf="1"]
 [cm]
 下一个瞬间，一只手以非常不合常理的速度抓住了我的那个。我连抵抗和害羞的时间都没有。
@@ -1574,7 +1573,10 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哈啊，呀啊，啊啊啊……嗯，呼……哈啊，啊，啊啊啊！呀啊，呼啊，哈啊，啊，啊啊啊！啊！啊啊啊啊！」在快感要爆发起来的瞬间，我把自己的那个从她的身体里拔了出来。
 [p]
-[fx kind="effect" motion="フラッシュ"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data11/ボイス/v_asa3338.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，咕，嗯嗯……露娜大人，已经，射出来了！」
@@ -1584,8 +1586,14 @@
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊，啊啊，啊，哈啊，啊啊啊嗯，啊啊啊啊——」
 [p]
 [cm]
-[fx kind="effect" motion="フラッシュ揰柵2"]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse buf=0 storage="data1/ボイス/v_lun4598.ogg"]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊啊啊啊！啊，啊啊啊啊啊――！」
 [p]
@@ -1640,7 +1648,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「吓啊……！」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_lun4605.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「我只是想尽可能地多和你说会话……之前也暂时与你分离过一段时间，现在我真的想好好地爱怜你」
@@ -1710,7 +1718,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「吓啊啊啊啊啊！不行啊露娜大人，不要用您那可爱的手碰那种肮脏的地方……吓呀！请原谅我！」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_lun4613.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「变得相当敏感啊，啊啊好高兴」
@@ -1720,7 +1728,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「吓，呀，不要，呼啊啊啊……！」
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [cm]
 那之后的我，在露娜大人满足之前成为了她的玩具。不过上次被玩弄已经是一个月之前的事了，所以我非常高兴。
 [p]

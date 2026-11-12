@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -562,7 +561,7 @@
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「喂！」
 [p]
 [font size="30:30"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_1_05"]
 [playse storage="data5/効果音/se105.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x156008.ogg"]
@@ -575,7 +574,7 @@
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「喂！」
 [p]
 [font size="30:30"]
-[fx kind="effect" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_0_05"]
 [playse storage="data5/効果音/se105.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_x156009.ogg"]
@@ -588,14 +587,15 @@
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「Ondoria！（注：本是假面骑士剑里一句胡话，后成为网络流行语，用于各种说胡话的场合）」
 [p]
 [font size="30:30"]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [faceimg file="柳ヶ瀬湊/MIN_F_3_2_05"]
 [playse storage="data5/効果音/se106.ogg" buf="1"]
 [cm]
 然后我们被护士训斥了，说安静一点。
 [p]
 [font size="24:24"]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [cm]
 但笑了很多。
 [p]
@@ -764,7 +764,7 @@
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「（译：我是说安慰她！怎么把武藏说死了你这白痴！）」
 [p]
 [playse storage="data5/効果音/se023.ogg" buf="1"]
-[fx kind="effect" file="effect/effect01" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se105.ogg" buf="1"]
 [cm]
 从名波小姐那飞来了一个纸巾盒，看来不对。

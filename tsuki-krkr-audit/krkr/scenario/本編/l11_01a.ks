@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -33,7 +32,7 @@
 [playse buf=0 storage="data11/ボイス/v_asa3126.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「呜，好冷」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=7 page=fore visible=false]
 [playse storage="data5/効果音/se745.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_y123014.ogg"]

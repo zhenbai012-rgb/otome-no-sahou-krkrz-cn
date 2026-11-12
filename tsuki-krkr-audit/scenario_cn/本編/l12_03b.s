@@ -670,7 +670,7 @@
 
 
 　露娜猛地抓住了我的衬衫，但是一定是觉得自己搞错了什么，不停地摇着头。
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE208
 
 
@@ -2130,7 +2130,7 @@
 
 
 
-^effect,motion:怳摦
+^effect,motion:振動
 ^se01,file:SE103
 
 
@@ -4045,13 +4045,13 @@
 
 
 ^message,show:false
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
 
 
-^effect,motion:フラッシュ揰柵2
+^effect,motion:フラッシュ点滅2
 
 
 
@@ -4209,7 +4209,7 @@
 ％v_asa3343
 【小仓朝日】
 「吓啊……！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 
 
 
@@ -4344,7 +4344,7 @@
 ％v_asa3351
 【小仓朝日】
 「吓啊啊啊啊啊！不行啊露娜大人，不要用您那可爱的手碰那种肮脏的地方……吓呀！请原谅我！」
-^effect,motion:墶徴寕
+^effect,motion:横衝撃
 
 
 
@@ -4361,7 +4361,7 @@
 ％v_asa3352
 【小仓朝日】
 「吓，呀，不要，呼啊啊啊……！」
-^effect,motion:墶梙傟
+^effect,motion:横揺れ
 
 
 

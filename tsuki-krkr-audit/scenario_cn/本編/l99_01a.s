@@ -673,7 +673,7 @@
 ％v_asa3542
 【小仓朝日】
 「说起来，听说露娜大人在找我！」
-^effect,motion:怳摦
+^effect,motion:振動
 ^chara07,file5:28
 ^se01,file:SE157,loop:true
 

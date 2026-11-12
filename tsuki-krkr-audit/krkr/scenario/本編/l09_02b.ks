@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -475,7 +474,7 @@
 [playse buf=0 storage="data1/ボイス/v_ufj3280.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哎呀，挺适合的」
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playbgm storage="data1/音楽/bgm20.ogg"]
 [playse storage="data5/効果音/se108.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min3229.ogg"]
@@ -531,7 +530,10 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「朝日的感想呢？看到现在的露娜有什么想法吗？」露娜大人立刻用视线之刃抵住了我的喉咙。察言观色的话，应该是想说「胆敢多嘴就送你上断头台」。
 [p]
-[fx kind="effect" motion="フラッシュ揰柵2"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [playse storage="data5/効果音/se143.ogg" buf="1"]
 [stopse buf="2"]
 [cm]
@@ -568,7 +570,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「……！」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse buf=0 storage="data1/ボイス/v_lun3618.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「…………」
@@ -629,7 +631,7 @@
 [cm]
 猫耳被交到我手上，露娜大人的指尖都红了，看到这个我赶紧低下头。
 [p]
-[fx kind="effect" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se122.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa2722.ogg"]
 [cm]

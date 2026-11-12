@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -247,7 +246,7 @@
 [cm]
 母亲带着嘶哑的哭腔这样在我耳边低语着，用力地抱紧了我。
 [l]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [playse storage="data5/効果音/se207.ogg" buf="1"]
 那是会让人想要哭出来的温暖与柔软。
 [l]
@@ -368,7 +367,7 @@
 [font size=20 color=0xffffff]【史丹利】[resetfont][r]「少年、少年」
 [l]
 [cm]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=false]
 [playbgm storage="data1/音楽/bgm91.ogg"]
 身体被粗鲁地摇晃着。
@@ -376,7 +375,7 @@
 [playse buf=0 storage="data1/ボイス/v_sta0065.ogg"]
 [font size=20 color=0xffffff]【史丹利】[resetfont][r]「快点起来吧。危机过去了，救兵到了」
 [l]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
@@ -796,7 +795,7 @@
 [cm]
 [font size="36:36"]
 [msgshow]
-[fx kind="effect" motion="僒僀儞怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 我的──
 [l]
 [cm]
@@ -808,7 +807,8 @@
 [cm]
 [cm]
 [layopt layer=base page=fore visible=false]
-[fx kind="effect" file="none"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [stopse buf="1"]
 朋友们，鼓掌吧，悲剧结束了。

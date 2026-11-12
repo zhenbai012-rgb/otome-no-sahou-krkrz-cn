@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -190,7 +189,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「不是嘎苏！不是嘎苏！（注：相扑比赛时的换气发音）」
 [p]
-[fx kind="effect" file="effect/effect01" motion="怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_1_2_07.png"]
@@ -266,7 +265,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哇啊」
 [p]
-[fx kind="effect" motion="傄傚偙"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_1_0_33"]
 [cm]
 两个人像弹起来一样把手从门把上放开了，而且我还发出了原本的声音。
@@ -299,7 +298,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_05.png"]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_1_1_09.png"]
@@ -311,7 +310,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「怎、怎么会，这这，如果这么说真的是太穿山甲了」
 [p]
-[fx kind="effect" motion="僒僀儞怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_1_0_17"]
 [cm]
 我因为混乱已经在胡说八道了。
@@ -334,7 +333,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不、不，没有这种事情的啦，吼吼吼」
 [p]
-[fx kind="effect" motion="僒僀儞怳摦"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_1_0_17"]
 [playse buf=0 storage="data1/ボイス/v_min6094.ogg"]
 [cm]
@@ -364,7 +363,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「对、对！就是这样！凑大小姐非常感谢！非常感谢！」
 [p]
-[fx kind="effect" motion="廲梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [faceimg file="朝日/ASA_F_1_0_07"]
 [playse storage="data5/効果音/se155.ogg" buf="1"]
 [cm]
@@ -612,7 +611,10 @@
 [cm]
 唰，西洋贵族的姑娘，被纸扇狠狠地拍了下后脑勺。
 [p]
-[fx kind="effect" motion="フラッシュ" speed="100"]
+[layopt layer=15 page=fore visible=true]
+[image layer=15 page=fore storage="flash.png"]
+[wait time=70 canskip=false]
+[freeimage layer=15 page=fore]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
@@ -867,7 +869,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊！不！不……是这样的，凑大小姐。我本来以为来的是名波小姐……」
 [p]
-[fx kind="effect" motion="墶徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="朝日/ASA_F_5_0_15"]
 [playse buf=0 storage="data1/ボイス/v_min6109.ogg"]
 [cm]
@@ -883,12 +885,13 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊哇哇哇哇」
 [p]
-[fx kind="effect" motion="怳摦宲懕"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [faceimg file="朝日/ASA_F_5_0_17"]
 [cm]
 我被她拽到房间里要求说明「什么嘛是凑啊」的来龙去脉。
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
 [cm]
 [layopt layer=base page=fore visible=true]

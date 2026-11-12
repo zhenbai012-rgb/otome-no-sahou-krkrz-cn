@@ -15,7 +15,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -27,7 +26,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -382,12 +380,13 @@
 [cm]
 这这这这不行我办不到！在泳池要穿泳衣还要裸体，那个，我是男人，怎么能这样。即使现在我也是小心翼翼不露太多，要在大家面前裸体，这不几乎是在自杀吗——！
 [p]
-[fx kind="effect" motion="怳摦宲懕" value1="10" value2="0"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playse storage="data5/効果音/se221.ogg" buf="1" loop="true"]
 [cm]
 我全身的毛孔都张得超大，一身的冷汗就跟全身的体液一样多。嘴巴在一张一合，膝盖在颤动，心中在发抖，心跳都停了。
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [playse buf=0 storage="data11/ボイス/v_asa1236.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊啊啊那个那个那个，我没泳装，是个没自信的旱鸭子」

@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -199,7 +198,7 @@
 [cm]
 瑞穗大人向我走来，走到一半时直接飞奔而起，紧紧地抱住了我。
 [p]
-[fx kind="effect" motion="墶梙傟"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_m_3_0_14.png"]
@@ -263,7 +262,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不、不……那个，我比较喜欢自然点的妆……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_23"]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [stopbgm]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz0445.ogg"]
@@ -306,7 +305,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「才不会！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_l_3_0_05.png"]
@@ -503,7 +502,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我以前也说过……这是为了准备菲利展」
 [p]
-[fx kind="effect" file="effect/effect01" motion="廲徴寕"]
+[quake time=180 timemode=ms hmax=16 vmax=16]
 [faceimg file="朝日/ASA_F_5_0_05"]
 [playse storage="data5/効果音/se108.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_res0228.ogg"]
@@ -895,7 +894,8 @@
 [stopse buf="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=13 page=fore visible=false]
-[fx kind="effect" clear="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [stopbgm]
 ; engine include skipped: AVG/footer.s
 [jump storage="scenario/本編/h09_01a.ks" target="*MAIN"]

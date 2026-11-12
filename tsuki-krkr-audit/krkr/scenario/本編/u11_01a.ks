@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -375,7 +374,7 @@
 [image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
 [layopt layer=1 page=fore visible=false]
 [playse storage="data5/効果音/se217.ogg" buf="1"]
-[fx kind="effect" file="effect/effect01" motion="怳摦" value1="5" value2="5"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse buf=0 storage="data1/ボイス/v_y013014.ogg"]
 [font size=20 color=0xffffff]【女学生A】[resetfont][r]「啊，非常抱歉」
 [p]

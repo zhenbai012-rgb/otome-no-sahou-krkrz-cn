@@ -16,7 +16,6 @@
 [cm]
 [layopt layer=base page=fore visible=false]
 [layopt layer=11 page=fore visible=false]
-[fx kind="ef02" addpri="10"]
 [stopbgm]
 [stopse buf="1"]
 [stopse buf="2"]
@@ -72,13 +71,14 @@
 诶诶诶诶！等等，等一下等一下等一下！！怎么回事！这是怎么回事！？怎么办！？
 [p]
 [msgshow]
-[fx kind="effect" motion="怳摦宲懕" value1="20" value2="-20" value3="30"]
+[quake time=600 timemode=ms hmax=6 vmax=6]
 [playbgm storage="data1/音楽/bgm21.ogg"]
 [playse buf=0 storage="data11/ボイス/v_asa0369.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不不，不行！我是个佣人，怎么能和身为客人的凑大人还有瑞穗大人一起洗澡呢！」
 [p]
-[fx kind="effect" motion="def"]
+[freeimage layer=15 page=fore]
+[layopt layer=15 page=fore visible=false]
 [playse storage="data5/効果音/se755.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_min0262.ogg"]
 [cm]
@@ -162,7 +162,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「嘛，不过如果贴近一点的话很快就能习惯了。那个，瑞穗。再靠近朝日一点……」
 [p]
-[fx kind="effect" motion="怳摦" value0="300" value1="50" value2="-50" value3="30"]
+[quake time=260 timemode=ms hmax=10 vmax=10]
 [playse storage="data5/効果音/se754.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0371.ogg"]
 [cm]
