@@ -436,7 +436,7 @@
 
 ^sentence,fade:rule:500:wipe_14:$00
 ^bg01,file:bg/BG01c
-^se01,file:SE_楅拵,loop:true
+^se01,file:SE_鈴虫,loop:true
 
 
 
@@ -1248,7 +1248,7 @@
 
 　露娜大人放出这句话后，便自行回了房间。我向着那背影深深地鞠了一躬。
 ^chara01,file0:none
-^se01,file:SE_懌壒_僸ー儖棫偪嫀傞
+^se01,file:SE_足音_ヒール立ち去る
 
 
 

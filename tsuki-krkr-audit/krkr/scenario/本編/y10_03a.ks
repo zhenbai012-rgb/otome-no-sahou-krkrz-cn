@@ -267,7 +267,7 @@
 [p]
 [fx kind="effect" motion="墶梙傟"]
 [faceimg file="朝日/ASA_F_5_0_13"]
-[playse storage="SE_儉僊儏" buf="1"]
+[playse storage="data5/効果音/se_ムギュ.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min6416.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「诶，我做了这种事情吗？我不会啊，朝日的屁股肿起来了可不好啊」
@@ -316,7 +316,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊哈哈……哎呀！」
 [p]
 [faceimg file="朝日/ASA_F_5_0_17"]
-[playse storage="SE_儉僊儏" buf="1"]
+[playse storage="data5/効果音/se_ムギュ.ogg" buf="1"]
 [cm]
 这次不单单是捏了，屁股上的肉被狠狠地揪了起来……而且是露娜大人和凑两个人。
 [p]
@@ -354,7 +354,7 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_6_0_04.png"]
-[playse storage="SE_僉儔僉儔" buf="1"]
+[playse storage="data5/効果音/se_キラキラ.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun6556.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「是吗，那就给尤希吧。我吃朝日做的」
@@ -803,7 +803,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/名波七愛/nan_s_0_0_17.png"]
-[playse storage="SE_偆傟偟偄" buf="1"]
+[playse storage="data5/効果音/se_うれしい.ogg" buf="1"]
 [cm]
 凑仅仅一句话，就让名波小姐的脸变得通红……她真的是很珍惜凑啊。从这方面而言，我和名波小姐的心情应该是相同的。为了能让她接受我而慢慢努力吧……
 [p]
@@ -1320,7 +1320,7 @@
 [image layer=base page=fore storage="data2/画像/bg/bg07d.png"]
 [fx kind="effect" motion="怳摦"]
 [layopt layer=2 page=fore visible=false]
-[playse storage="SE_懗傪偮偐傓、怳傝暐偆" buf="1"]
+[playse storage="data5/効果音/se_袖をつかむ、振り払う.ogg" buf="1"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]

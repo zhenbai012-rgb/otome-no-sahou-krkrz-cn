@@ -351,7 +351,7 @@
 [cm]
 才第一天，充实的干劲就涌上心头。露娜大人的体贴也让我高兴，而且从第一年就能穿上让的制服，这是多么幸运的事啊。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 好嘞，加油吧！

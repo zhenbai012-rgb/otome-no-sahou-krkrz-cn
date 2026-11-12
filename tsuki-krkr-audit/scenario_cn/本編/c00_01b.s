@@ -1507,7 +1507,7 @@
 
 
 　怒气达到顶点的男孩子胡乱地伸出拳头揍过来。[n]
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^se01,file:SE022,loop:2
 
 
@@ -3480,7 +3480,7 @@
 【男人的声音】
 「砰！」[n]
 ^message,show:false,trans:cls,fontsize:30:30
-^bg03,file:effect/儂儚僀僩傾僂僩,blend:add,speed:300
+^bg03,file:effect/ホワイトアウト,blend:add,speed:300
 ^face,show:false
 ^se01,file:SE038
 

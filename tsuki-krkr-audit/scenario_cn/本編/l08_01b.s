@@ -132,7 +132,7 @@
 
 ^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 ^bg01,file:bg/BG05a
-^se01,file:儈僔儞・揹摦,loop:true
+^se01,file:ミシン・電動,loop:true
 
 
 

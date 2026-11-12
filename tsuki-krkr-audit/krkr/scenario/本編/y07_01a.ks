@@ -68,7 +68,7 @@
 好，下午要努力帮上露娜大人的忙，我也得重新打起精神来……
 [p]
 [msgshow]
-[playse storage="SE_儂ー僗悈" buf="1"]
+[playse storage="data5/効果音/se_ホース水.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa4169.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……咦？」
@@ -852,7 +852,7 @@
 [cm]
 这、这么说来我也不否定……根据这个流程，现在应该是『我也很是喜欢凑的啊』这种话吧……
 [p]
-[playse storage="拵・僙儈02（暋悢）" buf="2" vol="25" loop="true"]
+[playse storage="data5/効果音/虫・セミ02（複数）.ogg" buf="2" vol="25" loop="true"]
 [cm]
 当我寻找合适的话语的时候，窗外传来了蝉鸣声。两人只是互相注视着时间在慢慢流逝。……事情变成了这样，契机是因为这件事吗。凑的瞳孔中映着我，我的瞳孔中同样映着她的样子……
 [p]
@@ -873,7 +873,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_3_0_18.png"]
 [playbgm storage="data1/音楽/bgm20.ogg"]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ揰柵2"]
 [stopse buf="2"]
 [playse storage="data5/効果音/se108.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa4205.ogg"]

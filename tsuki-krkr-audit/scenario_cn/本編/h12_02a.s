@@ -1162,7 +1162,7 @@
 
 
 
-^se01,file:SE_寲憶01,loop:true
+^se01,file:SE_喧騒01,loop:true
 
 
 
@@ -1291,7 +1291,7 @@
 
 
 
-^se01,file:SE_攺庤_儂ー儖01
+^se01,file:SE_拍手_ホール01
 
 
 
@@ -1369,7 +1369,7 @@
 
 
 　灯光照向舞台，下个瞬间，第一组模特从幕后走了出来，踩着猫步一步一步走向前台。
-^bg02,file:effect/僼儔僢僔儏
+^bg02,file:effect/フラッシュ
 
 
 
@@ -1809,7 +1809,7 @@
 
 
 ^bg01,file:bg/BG_wh
-^se01,file:SE_僗億僢僩儔僀僩01
+^se01,file:SE_スポットライト01
 
 
 
@@ -1870,7 +1870,7 @@
 
 
 ^bg03,file:bg/BG_wh
-^se01,file:SE_嬚_帺嶌MIDI
+^se01,file:SE_琴_自作MIDI
 
 
 
@@ -1994,7 +1994,7 @@
 
 
 ^bg02,file:ev/MIZ11B
-^bg04,file:effect/僇儊儔僼儔僢僔儏楢幩
+^bg04,file:effect/カメラフラッシュ連射
 ^sentence,fade:cut
 
 
@@ -2096,7 +2096,7 @@
 
 
 　最后犹抱琵琶半遮面地回头看向会场……就像浮世绘里经常出现的美人回眸图一般。那一瞬间，不知从何处响起了掌声，转眼间会场就全部淹没在了掌声之中。
-^se01,file:SE_僔儑ー_戝攺庤01,loop:true,vol:100,time:1000
+^se01,file:SE_ショー_大拍手01,loop:true,vol:100,time:1000
 
 
 
@@ -2270,7 +2270,7 @@
 
 
 
-^se01,file:SE_僔儑ー_戝攺庤01,loop:true,vol:100,time:1000
+^se01,file:SE_ショー_大拍手01,loop:true,vol:100,time:1000
 
 
 
@@ -2311,7 +2311,7 @@
 
 
 
-^se02,file:SE_攺庤娊惡01
+^se02,file:SE_拍手歓声01
 
 
 
@@ -2364,7 +2364,7 @@
 
 
 
-^se01,file:SE_攺庤娊惡01
+^se01,file:SE_拍手歓声01
 
 
 
@@ -2447,7 +2447,7 @@
 
 
 ^message,show:false
-^bg04,file:effect/僇儊儔僼儔僢僔儏1
+^bg04,file:effect/カメラフラッシュ1
 ^sentence,fade:cut
 
 
@@ -2464,7 +2464,7 @@
 
 
 ^bg03,file:none
-^se02,file:SE_攺庤娊惡01
+^se02,file:SE_拍手歓声01
 
 
 
@@ -2515,7 +2515,7 @@
 
 
 
-^se01,file:SE_僔儑ー_戝攺庤01,loop:true
+^se01,file:SE_ショー_大拍手01,loop:true
 ^se02,$fadeout,file:none
 
 
@@ -2770,7 +2770,7 @@
 
 
 　看见两人相互拆台的场景，我莫名其妙地放心下来了……我们之间的气氛终于回到以前的样子了。
-^bg02,file:effect/僼儔僢僔儏
+^bg02,file:effect/フラッシュ
 ^chara02,file5:05
 ^chara03,file5:05
 ^se01,file:SE145
@@ -2951,7 +2951,7 @@
 
 ^sentence,fade:rule:500:wipe_01:$00
 ^bg01,file:bg/BG_bl
-^bg04,file:env/愥,show:true
+^bg04,file:env/雪,show:true
 
 
 
@@ -3186,7 +3186,7 @@
 
 
 ^bg01,file:bg/BG02k
-^bg04,file:env/愥,show:true,x:$centerx,y:$centery
+^bg04,file:env/雪,show:true,x:$centerx,y:$centery
 
 
 
@@ -3227,7 +3227,7 @@
 
 
 ^bg03,file:ev/MIZ12A,scalex:100,scaley:100
-^bg04,file:env/愥3s,show:true,x:$centerx,y:$centery
+^bg04,file:env/雪3s,show:true,x:$centerx,y:$centery
 ^music01,file:BGM40
 
 

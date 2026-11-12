@@ -2437,7 +2437,7 @@
 「啊」
 ^camera,gmode1:square,gtarget1:position,gfade1:out,gtime1:500,gcycle1:25,gx1:0,gy1:10,gz1:0
 ^sentence,fade:cut
-^ef01,file:effect/僼儔僢僔儏
+^ef01,file:effect/フラッシュ
 ^bg01,file:none
 ^chara06,file5:15
 

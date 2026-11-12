@@ -228,7 +228,6 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[playse buf=0 storage="＋ap_v_asaXXXX"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「…………」
 [p]
@@ -342,7 +341,6 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
-[playse buf=0 storage="＋ap_v_asaXXXX"]
 [font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「…………」
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa0150.ogg"]

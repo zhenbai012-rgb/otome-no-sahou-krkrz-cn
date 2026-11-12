@@ -172,7 +172,7 @@
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_05.png"]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data12/立ち絵/ルナ/lun_l_2_2_08.png"]

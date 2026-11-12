@@ -1431,8 +1431,8 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
-[playse storage="SE_怴姴慄敪幵壒02" buf="1"]
-[playse storage="SE_怴姴慄憱峴壒02" buf="2" loop="true"]
+[playse storage="data5/効果音/se_新幹線発車音02.ogg" buf="1"]
+[playse storage="data5/効果音/se_新幹線走行音02.ogg" buf="2" loop="true"]
 在东京车站乘坐新干线。以现在的时间来看，下午就到了。
 [p]
 [cm]
@@ -1460,7 +1460,7 @@
 [p]
 [msgshow]
 [playbgm storage="data1/音楽/bgm14.ogg"]
-[playse storage="SE_彜揦奨02" buf="1" loop="true"]
+[playse storage="data5/効果音/se_商店街02.ogg" buf="1" loop="true"]
 [playse buf=0 storage="data1/ボイス/v_min6581.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「虽然网上找也可以，但是我父亲认识的不动产店给介绍过了。应该能找到便宜的」
@@ -1579,7 +1579,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_2_0_00.png"]
 [playbgm storage="data1/音楽/bgm53.ogg"]
-[playse storage="SE_彜揦奨03" buf="1" loop="true"]
+[playse storage="data5/効果音/se_商店街03.ogg" buf="1" loop="true"]
 [playse buf=0 storage="data1/ボイス/v_x026003.ogg"]
 [font size=20 color=0xffffff]【中年男人＠蔬菜店】[resetfont][r]「哦，小凑……啊啊，太大声喊你不太好吧。抱歉，只能偷偷摸摸了」
 [p]

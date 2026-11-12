@@ -261,7 +261,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏,mulcolor:$cc0000
+^effect,motion:フラッシュ,mulcolor:$cc0000
 ^se01,file:SE141
 
 
@@ -376,7 +376,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏,mulcolor:$cc0000
+^effect,motion:フラッシュ,mulcolor:$cc0000
 ^se01,file:SE141
 
 

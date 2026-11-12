@@ -876,7 +876,7 @@
 
 
 ^sentence,fade:cut,wait:click:500
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^chara02,file5:07
 ^se01,file:SE135
 
@@ -1002,7 +1002,7 @@
 
 
 ^sentence,fade:cut,wait:click:500
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^chara02,file5:07
 ^se01,file:SE135
 

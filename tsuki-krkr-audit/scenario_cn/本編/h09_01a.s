@@ -575,7 +575,7 @@
 ％v_ufj0513
 【尤希尔】
 「的说——————！？」
-^effect,file:effect/effect01,motion:僼儔僢僔儏揰柵
+^effect,file:effect/effect01,motion:フラッシュ揰柵
 ^chara05,file5:17
 ^music01,vol:100,time:1000
 ^se01,file:SE150
@@ -661,7 +661,7 @@
 
 
 ^message,show:false
-^effect,file:effect/effect01,motion:僼儔僢僔儏揰柵
+^effect,file:effect/effect01,motion:フラッシュ揰柵
 ^se01,file:SE150
 
 
@@ -926,7 +926,7 @@
 ％v_hok0143
 【杉村北斗】
 「不要让大小姐听到如此猥琐的词。果然我有和你干上一架的必要」
-^effect,file:effect/僼儔僢僔儏
+^effect,file:effect/フラッシュ
 ^face,file:北斗/HOK_F_0_0_01
 ^se01,file:SE145
 
@@ -1606,7 +1606,7 @@
 
 
 ^message,show:false
-^bg02,file:effect/僼儔僢僔儏
+^bg02,file:effect/フラッシュ
 ^se01,file:SE145
 
 
@@ -1774,7 +1774,7 @@
 　本以为自己说了句好话，结果还是惹怒了露娜大人，被手指弹了下额头。
 ^effect,motion:廲梙傟
 ^chara01,motion:桴偔,file4:0_,file5:05
-^se01,file:SE_傄偙傄偙僴儞儅ー
+^se01,file:SE_ぴこぴこハンマー
 
 
 

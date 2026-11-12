@@ -28,7 +28,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30a.png"]
-[playse storage="僕僃僢僩椃媞婡-棧棨_1" buf="1"]
+[playse storage="data5/効果音/ジェット旅客機-離陸_1.ogg" buf="1"]
 东经6.1°，北纬46.2°（注：本章节标题来自瑞士作家约翰娜·斯比丽小说《阿尔卑斯少女海蒂》）。高楼大厦简单矗立在马路两边，清澈的天空，美丽的湖泊，可以听到不知从何处传来的约德尔歌声。花朵盛开在城市的每个角落，到处都漂浮着音乐与艺术的香味，文化的格调非常高。还有眼前巨大的白色高山。这个国家如同她所说的，是个非常美丽的国家。
 [p]
 [cm]

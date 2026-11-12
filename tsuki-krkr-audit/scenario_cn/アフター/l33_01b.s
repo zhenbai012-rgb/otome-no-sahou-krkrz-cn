@@ -2648,7 +2648,7 @@
 ％v_y4031050
 【女仆A】
 「恭喜！朝日——！」
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^face,file:偦偺懠/FAC_0017
 ^music01,file:BGM13
 ^se01,file:SE025,loop:2
@@ -2671,7 +2671,7 @@
 ％v_y4131041
 【女仆B】
 「一直以来谢谢你！今天也在陪伴大小姐，辛苦了！」
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^face,file:偦偺懠/FAC_0018
 ^se02,file:SE025,loop:2
 

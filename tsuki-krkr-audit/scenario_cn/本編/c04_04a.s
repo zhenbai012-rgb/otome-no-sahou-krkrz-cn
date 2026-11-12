@@ -532,7 +532,7 @@
 ％v_min0472a
 【柳之濑凑】
 「……」
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^se01,file:SE125
 
 
@@ -724,7 +724,7 @@
 
 
 　而与之相比，我的下半身仍然无法动弹。被手一推浑身疼痛难忍。我不明白这是身体上的痛，还是被凑拒绝之后心理上的痛。
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 
 
 
@@ -1902,7 +1902,7 @@
 
 
 　接着轰的一声！
-^effect,motion:僼儔僢僔儏,mulcolor:$cc0000
+^effect,motion:フラッシュ,mulcolor:$cc0000
 ^se01,file:SE141
 
 

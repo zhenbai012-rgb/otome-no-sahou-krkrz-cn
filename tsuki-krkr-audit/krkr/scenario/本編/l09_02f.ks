@@ -427,7 +427,7 @@
 [cm]
 哇，露娜大人敲桌子了。但是在这里发怒的话，接吻的事情就会暴露，所以请停下来。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_lun3743.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「向萨莎道歉！」
@@ -1583,7 +1583,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_0_0_00.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse storage="data5/効果音/se002.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa2909.ogg"]
 [cm]

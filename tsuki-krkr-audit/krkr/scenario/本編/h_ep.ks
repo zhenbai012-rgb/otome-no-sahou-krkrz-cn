@@ -108,7 +108,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「真是的……自己摆出那副模样。朝日坏心眼」瑞穗边说边笑了起来……我也是。如今不管说什么，都抑制不住心中的喜悦。
 [p]
-[playse storage="SE_攺庤_儂ー儖01" buf="1" loop="true"]
+[playse storage="data5/効果音/se_拍手_ホール01.ogg" buf="1" loop="true"]
 [cm]
 就在这时，我听见了从会场方向传来的掌声……在上次菲利展获得的最高评价，会场中回荡着关于瑞穗的介绍之词。
 [p]

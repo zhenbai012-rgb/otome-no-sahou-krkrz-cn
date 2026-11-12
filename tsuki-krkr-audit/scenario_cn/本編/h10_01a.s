@@ -440,7 +440,7 @@
 
 
 ^sentence,wait:click:1000
-^se01,file:SE_擫偺柭偒惡01
+^se01,file:SE_猫の鳴き声01
 
 
 
@@ -573,7 +573,7 @@
 
 
 　八千代小姐面带笑颜地说道。是啊……八千代小姐，最喜欢捉弄露娜大人了。
-^bg02,file:effect/僼儔僢僔儏
+^bg02,file:effect/フラッシュ
 ^se01,file:SE132
 
 
@@ -2007,7 +2007,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^chara01,file5:09
 ^chara06,file5:04
 ^se01,file:SE145

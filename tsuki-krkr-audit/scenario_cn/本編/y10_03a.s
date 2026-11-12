@@ -469,7 +469,7 @@
 「呼啊……好疼。凑，凑小姐……能不能不要掐我屁股啊」
 ^effect,motion:墶梙傟
 ^face,file:朝日/ASA_F_5_0_13
-^se01,file:SE_儉僊儏
+^se01,file:SE_ムギュ
 
 
 
@@ -533,7 +533,7 @@
 
 
 
-^se01,file:SE_儉僊儏
+^se01,file:SE_ムギュ
 
 
 
@@ -595,7 +595,7 @@
 【柳之濑凑】
 「今天的早餐是我做的哦！」
 ^chara04,file0:柳ヶ瀬湊/,file1:MIN_,file2:S_,file3:6_,file4:0_,file5:04
-^se01,file:SE_僉儔僉儔
+^se01,file:SE_キラキラ
 
 
 
@@ -1262,7 +1262,7 @@
 【名波七爱】
 「呃……嗯，是……这话对我太过宽厚了，凑大小姐……」
 ^chara03,file5:17
-^se01,file:SE_偆傟偟偄
+^se01,file:SE_うれしい
 
 
 
@@ -2079,7 +2079,7 @@
 ^bg01,file:bg/BG07d
 ^effect,motion:怳摦
 ^chara02,file0:none
-^se01,file:SE_懗傪偮偐傓、怳傝暐偆
+^se01,file:SE_袖をつかむ、振り払う
 
 
 

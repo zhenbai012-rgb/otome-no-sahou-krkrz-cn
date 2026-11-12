@@ -681,7 +681,7 @@
 [cm]
 怒气达到顶点的男孩子胡乱地伸出拳头揍过来。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse storage="data5/効果音/se022.ogg" buf="1" loop="2"]
 [cm]
 内行就要让外行明确地知道两者在技巧上的差距──

@@ -59,7 +59,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
@@ -68,7 +68,7 @@
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [layopt layer=2 page=fore visible=false]
 [playse storage="data5/効果音/se015.ogg" buf="1"]
 [fx kind="effect" motion="僒僀儞怳摦"]
@@ -404,7 +404,7 @@
 [font size=20 color=0xffffff]【秘书A】[resetfont][r]「社长？你刚才说什么不行……」
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse buf=0 storage="data1/ボイス/v_aeo0028.ogg"]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「渣渣啊啊啊！」
 [p]

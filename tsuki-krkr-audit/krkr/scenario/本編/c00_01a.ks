@@ -152,7 +152,7 @@
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「我说过了请不要轻举妄动」
 [p]
 [cm]
-[playse storage="旘傃弌偟僫僀僼" buf="1"]
+[playse storage="data5/効果音/飛び出しナイフ.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_sta0005.ogg"]
 [font size=20 color=0xffffff]【史丹利＠法语的声音】[resetfont][r]「哈？」
 [p]
@@ -206,7 +206,7 @@
 [cm]
 同时，向着漆黑得如同密林深处的暗处，将细小的刀刃用力扎了过去。
 [p]
-[playse storage="旘傃弌偟僫僀僼" buf="1"]
+[playse storage="data5/効果音/飛び出しナイフ.ogg" buf="1"]
 [playse storage="data5/効果音/se023.ogg" buf="2"]
 [playse buf=0 storage="data11/ボイス/v_yuu0006.ogg"]
 [cm]
@@ -262,7 +262,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/スタンレー/sta_s_0_0_02.png"]
 [playbgm storage="data1/音楽/bgm34.ogg" time="2000"]
-[playse storage="旘傃弌偟僫僀僼" buf="1" delay="50"]
+[playse storage="data5/効果音/飛び出しナイフ.ogg" buf="1" delay="50"]
 就算被打中也无所谓。对方会开枪也不错。甚至还有点想被打中。
 [p]
 [cm]
@@ -358,7 +358,7 @@
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不要轻举妄动」
 [p]
 [cm]
-[playse storage="旘傃弌偟僫僀僼" buf="1"]
+[playse storage="data5/効果音/飛び出しナイフ.ogg" buf="1"]
 我放出了警告。
 [p]
 [cm]
@@ -524,7 +524,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/スタンレー/sta_m_0_0_06.png"]
-[playse storage="晍～偡傟傞壒" buf="1" vol="200"]
+[playse storage="data5/効果音/布～すれる音.ogg" buf="1" vol="200"]
 [playse buf=0 storage="data11/ボイス/v_yuu0022.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「不许动！」

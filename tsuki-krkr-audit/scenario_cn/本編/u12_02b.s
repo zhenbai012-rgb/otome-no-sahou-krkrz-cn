@@ -438,7 +438,7 @@
 
 
 
-^se01,file:攺庤・庤攺巕_1,vol:200
+^se01,file:拍手・手拍子_1,vol:200
 
 
 
@@ -452,7 +452,7 @@
 
 
 
-^se01,file:攺庤・彮恖悢～寉偄_1,vol:200
+^se01,file:拍手・少人数～軽い_1,vol:200
 
 
 
@@ -612,7 +612,7 @@
 ^sentence,fade:overlap:1000
 ^message,show:false
 ^bg01,file:ev/UFJ09B
-^se01,file:懌壒・僴僀僸ー儖02_1,vol:200
+^se01,file:足音・ハイヒール02_1,vol:200
 
 
 

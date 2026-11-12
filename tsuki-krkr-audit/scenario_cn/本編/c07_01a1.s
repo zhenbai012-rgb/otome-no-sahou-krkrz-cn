@@ -813,7 +813,7 @@
 ^se01,file:SE108
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 ％v_miz3133
 【花之宫瑞穗】
@@ -830,7 +830,7 @@
 ^se01,file:SE108
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 ％v_ufj3113
 【尤希尔】
@@ -1018,7 +1018,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^se01,file:SE135
 
 

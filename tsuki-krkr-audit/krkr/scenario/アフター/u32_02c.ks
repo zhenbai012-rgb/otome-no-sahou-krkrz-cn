@@ -137,7 +137,7 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_3_2_05.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se126.ogg" buf="1"]
 [playse buf=0 storage="data12/ボイス/v_lun33122.ogg"]
 [cm]

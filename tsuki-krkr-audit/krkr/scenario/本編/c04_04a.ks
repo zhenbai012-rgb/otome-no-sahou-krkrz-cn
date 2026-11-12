@@ -293,7 +293,7 @@
 [playse buf=0 storage="data1/ボイス/v_min0472a.ogg"]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「……」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse storage="data5/効果音/se125.ogg" buf="1"]
 [cm]
 呀！
@@ -394,7 +394,7 @@
 [cm]
 凑的手用力推开我的身体。虽然有些擦伤，但掉下来时所受的损伤看样子已经恢复过来了。而与之相比，我的下半身仍然无法动弹。被手一推浑身疼痛难忍。我不明白这是身体上的痛，还是被凑拒绝之后心理上的痛。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse buf=0 storage="data11/ボイス/v_asa0605.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啧！」
@@ -1125,7 +1125,7 @@
 [cm]
 接着轰的一声！
 [p]
-[fx kind="effect" motion="僼儔僢僔儏" mulcolor="$cc0000"]
+[fx kind="effect" motion="フラッシュ" mulcolor="$cc0000"]
 [playse storage="data5/効果音/se141.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min0524.ogg"]
 [cm]

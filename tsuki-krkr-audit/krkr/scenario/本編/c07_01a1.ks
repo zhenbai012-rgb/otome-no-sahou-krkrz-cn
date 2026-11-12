@@ -551,7 +551,7 @@
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="dpng_fixed/data9/立ち絵/柳ヶ瀬湊/min_s_3_2_14.png"]
 [playse storage="data5/効果音/se108.ogg" buf="1"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_miz3133.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「啊啊」
 [p]
@@ -572,7 +572,7 @@
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data9/立ち絵/花之宮瑞穂/miz_s_3_2_09.png"]
 [playse storage="data5/効果音/se108.ogg" buf="1"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_ufj3113.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「怎么了的说！？」
 [p]
@@ -710,7 +710,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「没什么问题。如果朝日和我的哥哥大人结婚的话就可以了的说」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_ufj3124.ogg"]
 [cm]

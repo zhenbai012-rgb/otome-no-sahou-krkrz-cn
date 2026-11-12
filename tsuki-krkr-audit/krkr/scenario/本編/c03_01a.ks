@@ -593,8 +593,8 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore left=1920 top=0]
 [image layer=11 page=fore storage="data2/画像/bg/bg26a.png"]
-[fx kind="effect" file="effect/e夋柺堏摦" motion="慡懱堏摦" speed="400" value0="-1280"]
-[fx kind="effect" file="effect/e夋柺堏摦" motion="慡懱堏摦" speed="400" value0="1280" value3="-1280"]
+[fx kind="effect" file="effect/e画面移動" motion="慡懱堏摦" speed="400" value0="-1280"]
+[fx kind="effect" file="effect/e画面移動" motion="慡懱堏摦" speed="400" value0="1280" value3="-1280"]
 [fx kind="effect" motion="慡懱堏摦" speed="400" value0="-1280" value3="0"]
 [fx kind="effect" motion="慡懱堏摦" speed="400" value0="1280" value3="-1280"]
 忍不住又看了一眼，可惜这也无法改变那条正叼着我裙子的狗正拼命地用两条后腿站在那里的事实。
@@ -961,7 +961,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「的的、的说的说的哦、的哦的哦的说――！？」已经混乱了啊。因为我也有过同样的遭遇，所以非常理解。虽然我完全不明白只能说出「的说」和「的哦」的尤希尔小姐究竟想表达什么！
 [p]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 [font size=20 color=0xffffff]【莫特卡雷】[resetfont][r]「呜嗷嗷嗷嗷嗷——！」

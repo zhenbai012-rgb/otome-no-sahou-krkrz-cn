@@ -5502,7 +5502,7 @@
 ％v_sbj33015
 【萨莎】
 「现在发动必杀技――美·鼻屎」
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^chara05,file5:05,show:true,x:$c_left
 ^se01,file:SE127
 

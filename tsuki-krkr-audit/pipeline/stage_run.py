@@ -9,13 +9,38 @@ KAG = RT / "kag3src" / "kag3-master" / "data"
 PROJ = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit\krkr")
 
 
+STALE = RUN / "_stale"
+
+
+def retire(path):
+    """把旧装配目录改名让位，而不是递归删除。
+
+    run/data 下有指向 extracted 的目录联接，rmtree 会抛异常被吞、
+    装配静默中止；且环境对单轮批量删除有保护。rename 零删除、可回溯。
+    """
+    if not os.path.lexists(str(path)):
+        return True
+    STALE.mkdir(parents=True, exist_ok=True)
+    n = 1
+    while os.path.lexists(str(STALE / ("%s_%03d" % (path.name, n)))):
+        n += 1
+    try:
+        os.rename(str(path), str(STALE / ("%s_%03d" % (path.name, n))))
+        return True
+    except OSError as e:
+        # 引擎仍在运行（--no-wait）时目录被占用：不删除，
+        # 交给后面的 copytree(dirs_exist_ok=True) 直接覆盖，装配不静默中止。
+        print("  [warn] 无法让位 %s（%s），改为直接覆盖" % (path.name, e))
+        return False
+
+
 def main():
     # 不整目录删除：run/data 下有指向 extracted 的目录联接，删不掉会静默中止
     if RUN.exists():
         for junk in ("data/scenario",):
             t = RUN / junk
             if t.exists():
-                shutil.rmtree(t, ignore_errors=True)
+                retire(t)
     RUN.mkdir(parents=True, exist_ok=True)
     data = RUN / "data"
     data.mkdir(parents=True, exist_ok=True)
@@ -39,12 +64,9 @@ def main():
         else:
             shutil.copy2(item, target)
 
-    # 3) KAG3 的 first.ks 存档，然后把我们的换成入口
+    # 3) 入口 first.ks 由第 5 步统一生成，无需存档 KAG3 模板
     scen = data / "scenario"
     scen.mkdir(exist_ok=True)
-    kag_first = scen / "first.ks"
-    if kag_first.exists():
-        kag_first.rename(scen / "first_kag_template.ks.bak")
 
     # 4) 我们的剧本树 + 运行时
     for src_dir in (PROJ / "scenario",):
@@ -52,7 +74,7 @@ def main():
             dst = scen / item.name
             if item.is_dir():
                 if dst.exists():
-                    shutil.rmtree(dst)
+                    retire(dst)
                 shutil.copytree(item, dst, dirs_exist_ok=True)
             else:
                 shutil.copy2(item, dst)

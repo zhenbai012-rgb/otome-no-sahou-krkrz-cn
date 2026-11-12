@@ -397,7 +397,7 @@
 
 ^sentence,fade:rule:500:wipe_01:$00
 ^bg01,file:bg/BG01k
-^se01,file:SE_晽偲梩嶤傟
+^se01,file:SE_風と葉擦れ
 
 
 
@@ -952,7 +952,7 @@
 ^sentence,fade:rule:500:wipe_01:$00
 ^bg01,file:bg/BG27f
 ^music01,file:BGM51
-^se01,file:SE_搒夛偺寲憶01,loop:true
+^se01,file:SE_都会の喧騒01,loop:true
 
 
 
@@ -1457,7 +1457,7 @@
 
 
 ^bg01,file:bg/BG27g
-^se01,file:SE_搒夛偺寲憶02,loop:true,vol:100,time:1000
+^se01,file:SE_都会の喧騒02,loop:true,vol:100,time:1000
 
 
 
@@ -1635,8 +1635,8 @@
 
 ^sentence,fade:rule:500:儌僓僀僋
 ^bg01,file:bg/BG17a,imgfilter:sepia
-^bg04,$base_bg,file:effect/崟懷,show:true,pri:900
-^bg03,file:effect/僲僀僘_忋忔
+^bg04,$base_bg,file:effect/黒帯,show:true,pri:900
+^bg03,file:effect/ノイズ_上乗
 ^chara06,$faceonly_off,file5:01,show:true,imgfilter:sepia
 
 
@@ -1830,7 +1830,7 @@
 
 
 ^bg01,show:false
-^se01,file:SE_搒夛偺寲憶02,loop:true
+^se01,file:SE_都会の喧騒02,loop:true
 
 
 
@@ -2074,7 +2074,7 @@
 
 ^sentence,wait:click:300
 ^message,show:false
-^effect,motion:僼儔僢僔儏,pri:600
+^effect,motion:フラッシュ,pri:600
 
 
 
@@ -2195,7 +2195,7 @@
 
 
 ^message,show:false
-^effect,file:effect/僼儔僢僔儏,motion:僼儔僢僔儏揰柵
+^effect,file:effect/フラッシュ,motion:フラッシュ揰柵
 
 
 

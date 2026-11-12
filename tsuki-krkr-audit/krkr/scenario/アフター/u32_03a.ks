@@ -99,7 +99,7 @@
 [playse buf=0 storage="data12/ボイス/v_lun33128.ogg"]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「出现了啊，最终BOSS！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_1_1_05.png"]
@@ -347,7 +347,7 @@
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「非常棒哦，尤希——」
 [p]
 [faceimg file="朝日/ASA_F_5_0_07"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se107.ogg" buf="1"]
 [cm]
 [cm]
@@ -638,7 +638,7 @@
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_1_0_04.png"]
-[playse storage="僒儞僶儂僀僢僗儖" buf="3"]
+[playse storage="data13/効果音/サンバホイッスル.ogg" buf="3"]
 [playse buf=0 storage="data12/ボイス/v_sbj33042.ogg"]
 [cm]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「哦—嘞！」

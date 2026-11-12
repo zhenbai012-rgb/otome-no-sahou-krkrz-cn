@@ -226,11 +226,11 @@
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data12/画像/ev_after/min36a.png"]
 [playbgm storage="data1/音楽/bgm23.ogg"]
-[playse storage="SE_僉儔僉儔" buf="1"]
+[playse storage="data5/効果音/se_キラキラ.ogg" buf="1"]
 [playse buf=0 storage="data13/ボイス/v_min32223.ogg"]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「横——pea——ce！」
 [p]
-[fx kind="ef01" file="effect/僇儊儔僼儔僢僔儏1"]
+[fx kind="ef01" file="effect/カメラフラッシュ1"]
 [facehide]
 [playse buf=0 storage="data12/ボイス/v_nan32157.ogg"]
 [cm]
@@ -362,7 +362,7 @@
 [cm]
 [font size=20 color=0xffffff]【山鸠卡洛鲁】[resetfont][r]「[ruby text="燃起来吧！"]NEVER GIVE UP ！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se128.ogg" buf="1"]
 [cm]
 受到大家的鼓励后，凑和名波小姐的迷茫一下子烟消云散了……虽然是我这么想的。
@@ -370,7 +370,7 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data12/画像/ev_after/min36c.png"]
-[playse storage="SE_僉儔僉儔" buf="1"]
+[playse storage="data5/効果音/se_キラキラ.ogg" buf="1"]
 [playse buf=0 storage="data13/ボイス/v_z0032007.ogg"]
 [cm]
 [font size=20 color=0xffffff]【凑＆七爱】[resetfont][r]「横pea——ce！」感觉多少有点起色了，两个人的声音都很大，仿佛要把羞耻感全部抛掉，很有新鲜感。
@@ -458,7 +458,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「横pea——ce！」
 [p]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
@@ -582,8 +582,8 @@
 [cm]
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「欢迎回来，横pea——ce☆」
 [p]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏"]
-[playse storage="SE_僉儔僉儔" buf="1"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ"]
+[playse storage="data5/効果音/se_キラキラ.ogg" buf="1"]
 [fx kind="effect" motion="def"]
 [cm]
 [cm]

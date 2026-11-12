@@ -1698,7 +1698,7 @@
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「Heaven……！」
 [p]
 [font size="36:36"]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_0_0_08.png"]

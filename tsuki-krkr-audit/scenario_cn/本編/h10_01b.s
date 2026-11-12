@@ -268,7 +268,7 @@
 
 ^sentence,fade:anime:300:傾僯儊ー僔儑儞/僋儕僢僩
 ^bg01,file:bg/BG02g
-^se01,file:SE_晽偲梩嶤傟
+^se01,file:SE_風と葉擦れ
 
 
 
@@ -756,7 +756,7 @@
 
 ^sentence,fade:rule:500:儌僓僀僋:$00
 ^bg01,file:bg/BG13a,imgfilter:sepia
-^bg04,$base_bg,file:effect/崟懷,show:true,pri:900
+^bg04,$base_bg,file:effect/黒帯,show:true,pri:900
 ^chara06,file0:大蔵衣遠/,file1:AEO_,file2:S_,file3:0_,file4:0_,file5:00,imgfilter:sepia
 
 

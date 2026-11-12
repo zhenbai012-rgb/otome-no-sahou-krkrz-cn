@@ -1698,7 +1698,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
@@ -2443,7 +2443,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏,mulcolor:$FF0030
+^effect,motion:フラッシュ,mulcolor:$FF0030
 ^se01,file:SE141
 
 

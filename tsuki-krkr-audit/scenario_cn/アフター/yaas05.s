@@ -2567,7 +2567,7 @@
 
 ^sentence,$wipe_08
 ^bg02,file:ev_after/MIN35A
-^effect,file:effect/崟懷,pri:500
+^effect,file:effect/黒帯,pri:500
 ^face,show:false
 ^music01,file:BGM23
 ^se01,file:none

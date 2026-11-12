@@ -148,7 +148,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_2_09.png"]
-[fx kind="effect" motion="僼儔僢僔儏" mulcolor="$cc0000"]
+[fx kind="effect" motion="フラッシュ" mulcolor="$cc0000"]
 [playse storage="data5/効果音/se141.ogg" buf="1"]
 [playse storage="data5/効果音/se142.ogg" buf="2"]
 [cm]
@@ -224,7 +224,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_l_0_0_04.png"]
-[fx kind="effect" motion="僼儔僢僔儏" mulcolor="$cc0000"]
+[fx kind="effect" motion="フラッシュ" mulcolor="$cc0000"]
 [playse storage="data5/効果音/se141.ogg" buf="1"]
 [cm]
 不好！心跳变快了！

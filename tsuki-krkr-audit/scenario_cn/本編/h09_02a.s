@@ -302,7 +302,7 @@
 ％v_ufj0531
 【尤希尔】
 「为什么都这么血气方刚的呢，我们的仆从们」
-^effect,file:effect/effect01,motion:僼儔僢僔儏
+^effect,file:effect/effect01,motion:フラッシュ
 ^face,file:ユルシュール/UFJ_F_0_0_01
 
 
@@ -1070,7 +1070,7 @@
 ％v_min0895
 【柳之濑凑】
 「呜啊，怎么了？七爱，为什么要捂住我的眼睛？」
-^bg02,file:effect/僼儔僢僔儏
+^bg02,file:effect/フラッシュ
 ^chara01,file5:01
 ^chara02,file5:07
 ^chara04,file5:07
@@ -1169,7 +1169,7 @@
 
 
 ^message,show:false
-^se01,file:SE_攺庤2夞
+^se01,file:SE_拍手2回
 
 
 
@@ -1499,7 +1499,7 @@
 
 
 　当然，我被锐利的眼光扫射得体无完肤……虽然在这种状态下有些失礼，但真是一副可爱的小狗模样。
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^se01,file:SE125
 
 
@@ -1915,7 +1915,7 @@
 
 
 　八千代小姐接受了瑞穗的承诺，在黑板上写起了角色分担。在右侧并排着『猫耳女仆』『护士』『旗袍』这几个单词。
-^se01,file:SE_崟斅偵彂偒崬傓
+^se01,file:SE_黒板に書き込む
 
 
 

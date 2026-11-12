@@ -180,7 +180,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_m_1_1_20.png"]
 [cm]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [playse buf=0 storage="data12/ボイス/ap_v_aeo0150.ogg"]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「不要太撒娇了啊妹妹哟！」
@@ -215,7 +215,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_m_1_1_26.png"]
 [cm]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se744.ogg" buf="1"]
 [playse buf=0 storage="data12/ボイス/ap_v_aeo0152.ogg"]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「不要太撒娇了啊妹妹哟！」

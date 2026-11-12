@@ -1028,7 +1028,7 @@
 
 
 　不久便到了开场的时间，可以听到从大厅传来的声音。
-^se01,file:SE_寲憶02,loop:true
+^se01,file:SE_喧騒02,loop:true
 
 
 

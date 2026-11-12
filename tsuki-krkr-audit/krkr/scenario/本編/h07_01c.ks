@@ -95,7 +95,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_3_2_04.png"]
-[playse storage="SE_奊傪昤偔壒01" buf="2"]
+[playse storage="data5/効果音/se_絵を描く音01.ogg" buf="2"]
 [cm]
 瑞穗大人一边说着，一边把正在画的设计图展示给我看。描绘大地的能力非常优秀……虽然是用彩色铅笔上的色，但清淡的上色方法相当优雅。
 [p]
@@ -149,7 +149,7 @@
 [cm]
 不如说，和大家一样可爱得犯规呢……应该说是绝美的设计师吧。
 [p]
-[playse storage="SE_奊傪昤偔壒01" buf="2"]
+[playse storage="data5/効果音/se_絵を描く音01.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_miz0275.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「这件设计出来的服装，将会由朝日穿上……光想到这一点，我的内心就激动不已。正因如此，我才会想不留任何遗憾地完成它」
@@ -223,7 +223,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_m_3_1_04.png"]
-[playse storage="SE_奊傪昤偔壒01" buf="2"]
+[playse storage="data5/効果音/se_絵を描く音01.ogg" buf="2"]
 [playse buf=0 storage="data11/ボイス/v_asa1442.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「诶……这么快就？」

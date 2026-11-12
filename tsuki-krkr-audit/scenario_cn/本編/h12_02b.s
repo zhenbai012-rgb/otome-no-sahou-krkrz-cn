@@ -552,7 +552,7 @@
 
 
 ^bg01,file:bg/BG07d
-^se01,file:SE_揹摂僗僀僢僠
+^se01,file:SE_電灯スイッチ
 
 
 

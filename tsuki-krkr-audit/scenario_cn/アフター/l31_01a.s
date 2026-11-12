@@ -254,8 +254,8 @@
 
 　在那照亮夜空的星星之上，是一个很舒适，比我所在的现世好很多的地方吧——我一边做着这样幼稚的幻想，一边祈祷着母亲大人的健康。
 ^bg01,file:bg/BG33a,y:720,imgfilter:mono
-^ef02,file:effect/夞憐_敀榞
-^ef01,file:effect/僲僀僘_忋忔
+^ef02,file:effect/回想_白枠
+^ef01,file:effect/ノイズ_上乗
 
 
 

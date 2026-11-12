@@ -732,7 +732,7 @@
 ^camera,$reset,gmode1:random,gtarget1:position,gfade1:out,gtime1:500,gcycle1:25,gx1:10,gy1:10,gz1:0
 ^sentence,wait:click:2500
 ^bg01,file:none,y:$centery,time:100
-^bg02,file:motion/僔儍僢僞ー廲,rep0:bg/壋彈棟榑_傾僀僉儍僢僠
+^bg02,file:motion/僔儍僢僞ー廲,rep0:bg/乙女理論_アイキャッチ
 
 
 
@@ -1475,7 +1475,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^se01,file:SE126
 
 
@@ -2800,7 +2800,7 @@
 
 
 ^sentence,fade:overlap:5000,wait:click:5000
-^bg02,file:bg/壋彈棟榑_崘抦夋憸
+^bg02,file:bg/乙女理論_告知画像
 ^bg03,file:bg/BG_wh
 ^music01,file:BGM50,time:10000
 

@@ -1949,7 +1949,7 @@
 【小仓朝日＠大藏游星】
 「哎呀！」
 ^message,fontsize:29:29
-^bg04,file:effect/僼儔僢僔儏,time:200
+^bg04,file:effect/フラッシュ,time:200
 ^se01,file:SE058
 ^se02,file:SE059
 

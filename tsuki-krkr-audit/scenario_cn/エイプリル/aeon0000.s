@@ -386,7 +386,7 @@
 
 
 ^message,show:false
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^chara01,show:false
 ^chara02,file5:15
 ^music01,file:none
@@ -424,7 +424,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^chara02,show:false
 ^se01,file:SE015
 
@@ -1529,7 +1529,7 @@
 
 
 ^sentence,fade:cut
-^bg01,file:effect/嫮挷彫奼戝1a,rep0:cutin/APZZZ02
+^bg01,file:effect/強調小拡大1a,rep0:cutin/APZZZ02
 ^se01,file:SE811
 
 
@@ -1623,7 +1623,7 @@
 
 
 ^sentence,fade:cut,wait:click:1500
-^bg01,file:effect/嫮挷戝奼戝1a,rep0:cutin/APZZZ03
+^bg01,file:effect/強調大拡大1a,rep0:cutin/APZZZ03
 ^se01,file:SE812
 
 
@@ -1681,7 +1681,7 @@
 
 ^camera,$reset,time:300,texfilter:linear
 ^sentence,wait:click:800
-^bg01,file:effect/嫮挷戝奼戝1a,rep0:cutin/APZZZ03
+^bg01,file:effect/強調大拡大1a,rep0:cutin/APZZZ03
 
 
 
@@ -2199,7 +2199,7 @@
 
 
 ^sentence,wait:click:300
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 
 
 

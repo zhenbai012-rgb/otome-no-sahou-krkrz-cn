@@ -966,7 +966,7 @@
 
 ^sentence,fade:rule:500:wipe_14:$00
 ^bg01,file:bg/BG12a
-^se01,file:SE_寲憶01,loop:true
+^se01,file:SE_喧騒01,loop:true
 
 
 
@@ -1586,7 +1586,7 @@
 【樱小路露娜】
 「比起学生的节目来，现在在礼堂里更多人观看的艺人表演不知道如何呢」
 ^chara01,file4:0_,file5:01
-^se01,file:SE_攺庤娊惡01
+^se01,file:SE_拍手歓声01
 
 
 
@@ -1695,7 +1695,7 @@
 
 ^sentence,fade:rule:500:wipe_01:$00
 ^bg01,file:bg/BG14a
-^se01,file:SE_寲憶01,loop:true
+^se01,file:SE_喧騒01,loop:true
 
 
 
@@ -2155,7 +2155,7 @@
 
 ^message,show:false
 ^music01,file:BGM33,vol:100
-^se01,file:SE_寈曬01,loop:false
+^se01,file:SE_警報01,loop:false
 
 
 
@@ -2184,7 +2184,7 @@
 
 
 
-^se01,file:SE_寲憶02,loop:true
+^se01,file:SE_喧騒02,loop:true
 
 
 
@@ -2931,7 +2931,7 @@
 
 
 
-^se01,file:SE_攺庤_儂ー儖01
+^se01,file:SE_拍手_ホール01
 
 
 
@@ -3070,7 +3070,7 @@
 
 　哥哥大人说完，礼堂里响起了掌声……明白是谁的人，都向目光投向了瑞穗。
 ^music01,file:BGM04
-^se01,file:SE_攺庤_儂ー儖01
+^se01,file:SE_拍手_ホール01
 
 
 
@@ -3190,7 +3190,7 @@
 
 
 　八千代小姐再次说道，大家开始离席移动起来。
-^se01,file:SE_寲憶01,loop:true
+^se01,file:SE_喧騒01,loop:true
 
 
 

@@ -709,7 +709,7 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="dpng_fixed/data12/立ち絵/大蔵りそな/res_s_0_0_05.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse buf=0 storage="data13/ボイス/v_asa31280.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「呜呜」

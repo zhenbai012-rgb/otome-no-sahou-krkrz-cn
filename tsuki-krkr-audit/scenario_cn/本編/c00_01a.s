@@ -259,7 +259,7 @@
 
 
 ^sentence,fade:cut,wait:click:500
-^bg04,file:effect/僼儔僢僔儏,pri:1100
+^bg04,file:effect/フラッシュ,pri:1100
 
 
 
@@ -396,7 +396,7 @@
 【大藏游星】
 「我说过了请不要轻举妄动」[n]
 ^message,trans:cls
-^se01,file:旘傃弌偟僫僀僼
+^se01,file:飛び出しナイフ
 
 
 
@@ -447,7 +447,7 @@
 
 
 ^message,trans:cls
-^bg04,file:effect/敀壛嶼,alpha:$50,mulcolor:$001C1C
+^bg04,file:effect/白加算,alpha:$50,mulcolor:$001C1C
 ^face,show:true
 
 
@@ -496,7 +496,7 @@
 
 
 　同时，向着漆黑得如同密林深处的暗处，将细小的刀刃用力扎了过去。[n]
-^se01,file:旘傃弌偟僫僀僼
+^se01,file:飛び出しナイフ
 ^se02,file:SE023
 
 
@@ -576,7 +576,7 @@
 ^bg01,scalex:140,scaley:140,time:300
 ^chara01,scalex:100,scaley:100,time:300
 ^music01,file:BGM34,time:2000
-^se01,file:旘傃弌偟僫僀僼,delay:50
+^se01,file:飛び出しナイフ,delay:50
 
 
 
@@ -751,7 +751,7 @@
 【大藏游星】
 「不要轻举妄动」[n]
 ^message,trans:cls
-^se01,file:旘傃弌偟僫僀僼
+^se01,file:飛び出しナイフ
 
 
 
@@ -1036,7 +1036,7 @@
 
 　男人挑衅地露出了白色的牙齿后，像魔术师一样，以优雅的动作不露声色地将右手插进了怀里。[n]
 ^chara01,motion:桴偔,file5:06,speed:40
-^se01,file:晍～偡傟傞壒,vol:200
+^se01,file:布～すれる音,vol:200
 
 
 
@@ -1670,7 +1670,7 @@
 【史丹利】
 「砰！」[n]
 ^sentence,$cut
-^bg03,file:effect/儂儚僀僩傾僂僩,blend:add,speed:300
+^bg03,file:effect/ホワイトアウト,blend:add,speed:300
 ^se01,file:SE038,delay:500
 
 

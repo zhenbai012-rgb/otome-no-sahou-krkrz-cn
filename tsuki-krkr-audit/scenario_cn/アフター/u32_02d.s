@@ -737,7 +737,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 
 
 
@@ -3409,7 +3409,7 @@
 ^sentence,fade:cut
 ^message,show:false
 ^bg01,file:ev_after/UFJ35C
-^ef01,file:effect/僼儔僢僔儏H
+^ef01,file:effect/フラッシュH
 
 
 

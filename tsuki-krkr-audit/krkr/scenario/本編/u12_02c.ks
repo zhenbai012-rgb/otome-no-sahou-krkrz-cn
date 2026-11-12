@@ -1046,7 +1046,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「能够获得这个奖，靠的当然不是我一个人的力量，还有大家的支持。对此我衷心地表示感谢」观众席响起了口哨声和欢呼声。尤希有着靓丽的外表，貌似很有人气。
 [p]
-[playse storage="SE_僔儑ー_戝攺庤01" buf="1"]
+[playse storage="data5/効果音/se_ショー_大拍手01.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_ufj4289.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「但是，可能会对难得的获奖泼冷水，我并不是如校长所说的那样，是个有才能的人」虽然这发言好像会刺激到旁边的那位，多少有点害怕，但哥哥依然在洗耳恭听。
@@ -1075,7 +1075,7 @@
 [cm]
 [cm]
 [stopbgm]
-[playse storage="SE_攺庤_儂ー儖01" buf="1"]
+[playse storage="data5/効果音/se_拍手_ホール01.ogg" buf="1"]
 [layopt layer=13 page=fore visible=false]
 [stopse buf="1"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]

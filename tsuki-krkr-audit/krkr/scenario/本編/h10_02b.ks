@@ -402,7 +402,7 @@
 [stopbgm]
 [cm]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_2_0_05.png"]
@@ -415,7 +415,7 @@
 [p]
 [playbgm storage="data1/音楽/bgm32.ogg" vol="100"]
 [fx kind="effect" motion="廲徴寕"]
-[playse storage="SE_懗傪偮偐傓、怳傝暐偆" buf="1"]
+[playse storage="data5/効果音/se_袖をつかむ、振り払う.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun1044.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「不惜做到这个份上选择的道路，可以那么简单就放弃吗。那是随随便便就可以放弃的东西吗！」即使被露娜大人抓住前襟，我也无法面对她。露娜大人慢慢放开了我。
@@ -686,7 +686,7 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_l_2_0_05.png"]
-[playse storage="SE_懗傪偮偐傓、怳傝暐偆" buf="1"]
+[playse storage="data5/効果音/se_袖をつかむ、振り払う.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min0966.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「为什么要露出一副大势已去的表情。还没有结束啊，这才刚刚开始啊」

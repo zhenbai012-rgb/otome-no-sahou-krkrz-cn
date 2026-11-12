@@ -675,7 +675,7 @@
 
 　但是在这里发怒的话，接吻的事情就会暴露，所以请停下来。
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 ％v_lun3743
 【樱小路露娜】
@@ -2349,7 +2349,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^se01,file:SE002
 
 

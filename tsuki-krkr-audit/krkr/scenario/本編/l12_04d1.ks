@@ -824,18 +824,18 @@
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「出来了……！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [cm]
 我抓紧露娜的下半身，在喷出的瞬间，一口气把自己从那个身体里拔出来。
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_lun6187.ogg"]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊，啊——！啊！啊——，啊，啊——！」
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_lun6188.ogg"]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊——！啊，啊————！」
 [p]

@@ -255,7 +255,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^chara01,show:false
 ^music01,file:none
 ^se01,file:SE006
@@ -445,7 +445,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
@@ -507,7 +507,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
@@ -534,7 +534,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
@@ -591,7 +591,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 

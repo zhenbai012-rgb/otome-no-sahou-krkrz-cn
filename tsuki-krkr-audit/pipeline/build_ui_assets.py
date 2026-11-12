@@ -6,10 +6,10 @@
   imoscripter_template_message.txt $fontdef=fontsize:24:24
                                    $window01=mode:cls,file:WindowFrame_Window,
                                              textarea:920:300,x:0,y:0,pri:1100
-  layout_window.s                  NameText \ts,0,0,400,50 \p,300,538,1550
+  layout_window.s                  NameText /ts,0,0,400,50 /p,300,538,1550
                                    格式 "[f,1][s,20,20][c,$FFFFFFFF]【名前】"
-                                   SysButton[2..10] \p,450..1170,703,1550
-                                   CursorImage \p,1200,660,1550
+                                   SysButton[2..10] /p,450..1170,703,1550
+                                   CursorImage /p,1200,660,1550
   windowframe_full__1.png          1280x720 深紫半透明全屏框 + 四角蝴蝶花纹
 
 原版逻辑坐标 1600x900，渲染 1280x720，比例 0.8。

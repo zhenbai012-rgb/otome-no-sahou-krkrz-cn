@@ -2157,8 +2157,8 @@
 
 
 
-^se01,file:SE_怴姴慄敪幵壒02
-^se02,file:SE_怴姴慄憱峴壒02,loop:true
+^se01,file:SE_新幹線発車音02
+^se02,file:SE_新幹線走行音02,loop:true
 
 
 
@@ -2224,7 +2224,7 @@
 　到凑的老家看了情况后，我们马上去寻找住处了。
 ^message,show:true
 ^music01,file:BGM14
-^se01,file:SE_彜揦奨02,loop:true
+^se01,file:SE_商店街02,loop:true
 
 
 
@@ -2436,7 +2436,7 @@
 ^bg01,file:bg/BG22f
 ^chara01,file0:柳ヶ瀬湊/,file1:MIN_,file2:S_,file3:2_,file4:0_,file5:00
 ^music01,file:BGM53
-^se01,file:SE_彜揦奨03,loop:true
+^se01,file:SE_商店街03,loop:true
 
 
 

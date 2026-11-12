@@ -1,9 +1,9 @@
 {
  "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
  "branch_point": "2026-11-11T22:27:00+08:00",
- "status": "conversion_pipeline_complete_runtime_verified_ui_pending",
- "headline": "中文+界面+分页全部完成；暂停时仅剩 1 个深度翻页 SE 异常待修",
- "entry_point": "docs/HANDOFF.md",
+ "status": "opening_verified_deep_test_pass",
+ "headline": "游戏开头完整打通：SE/图片误码全修，110 次深度翻页异常 0",
+ "entry_point": "docs/开头修复与验证.md",
  "first_command": "python pipeline/smoke_test.py",
  "runtime_command": "python pipeline/run_game.py",
  "engine": "krkrz 1.4.0r2 / KAG 3.32 stable rev.2 / Kirikiri 1.4.0.8",
@@ -17,8 +17,9 @@
   "tags_missing_impl": 0,
   "unmapped_commands": 0,
   "asset_resolution_rate_pct": 99.4,
-  "sprite_missing": 65,
-  "resource_unresolved": 189
+  "sprite_missing": 165,
+  "resource_unresolved": 189,
+  "audio_unresolved_names": 0
  },
  "runtime_state": {
   "engine_starts": true,
@@ -29,7 +30,7 @@
   "exceptions_current_run": 0,
   "visual_confirmation": false,
   "visual_confirmation_note": "游戏窗口在另一会话，工具侧截屏只能得到桌面，需用户肉眼确认",
-  "smoke_test": "PASS",
+  "smoke_test": "PASS（异常 0 / 推进正文 True / 日志 186 行）",
   "last_tag": "[p]（第一条正文后的翻页等待，属正常）"
  },
  "completed": [
@@ -128,24 +129,27 @@
  ],
  "chinese_issue": {
   "status": "已解决",
-  "source": "woork/dialogue_extract/chinese-texts.json（早期已逆向完成的 281 个中文剧本）",
+  "source": "woork/dialogue_extract/chinese-texts.json",
   "doc": "docs/中文文本问题.md",
-  "pipeline": "pipeline/export_cn_scenario.py"
+  "pipeline": "pipeline/export_cn_scenario.py",
+  "audio_mojibake_fixed": 45
  },
  "language": "简体中文（KID Fans Club 汉化版），QLIE_SRC=scenario_merged 可切日文",
  "default_source": "scenario_cn",
  "paused_at": "2026-11-12T00:30:00+08:00",
- "pending": [
-  {
-   "item": "SE 名误码导致 playse 找不到文件",
-   "file": "pipeline/convert_s3.py SE 分支",
-   "doc": "docs/暂停点待办.md",
-   "fix": "resolve 未命中时不输出 [playse]（照 emit_bg 的缺图保护）"
-  }
- ],
+ "pending": [],
  "deep_run": {
   "clicks": 110,
-  "exceptions": 1,
-  "note": "仅 c00_01a.ks 第155行 SE 误码"
- }
+  "log_lines": 421,
+  "exceptions": 0,
+  "result": "PASS",
+  "tool": "pipeline/deep_test.py"
+ },
+ "resumed_at": "2026-11-12T09:40:00+08:00",
+ "known_limits": [
+  "voice_missing 60/27580（源包缺语音，保护生效不中断）",
+  "按钮条沿用原版暗金素材，深色消息框上对比度偏低",
+  "个别立绘坐标仍是 1600x900 逻辑值，随后 $center/$bottom 会拉回",
+  "runtime/run/_stale/ 随装配累积，可随时清理"
+ ]
 }

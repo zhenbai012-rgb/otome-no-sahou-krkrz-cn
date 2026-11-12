@@ -607,7 +607,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「哈，啊，露娜……对不起，要出来了……！」我忍住想要抱紧她的冲动，把自己马上就要爆炸的东西从她的最深处拔了出来。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse buf=0 storage="data13/ボイス/v_lun31858.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊，还有人在这种时候拔出来吗――啊，啊，啊，呀，啊……！啊啊啊啊啊啊啊！」
@@ -616,7 +616,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun33e.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data13/ボイス/v_lun31859.ogg"]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊！啊啊啊啊啊！啊……啊啊啊啊啊啊！」
 [p]

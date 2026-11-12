@@ -451,7 +451,7 @@
 
 
 　三只彩色铅笔扎在了萨莎小姐的头上，尤希尔大人似乎很擅长扔飞镖。
-^bg04,file:effect/僼儔僢僔儏
+^bg04,file:effect/フラッシュ
 ^chara02,file5:08
 ^se01,file:SE135,loop:3
 
@@ -1069,7 +1069,7 @@
 
 
 　面对露娜大人的凿凿之言，尤希尔大人从感性角度正面予以回击。
-^bg04,file:effect/僼儔僢僔儏
+^bg04,file:effect/フラッシュ
 ^se01,file:SE145
 
 

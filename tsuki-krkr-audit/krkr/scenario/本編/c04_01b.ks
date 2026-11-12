@@ -215,7 +215,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_2_2_08.png"]
 [playse storage="data5/効果音/se021.ogg" buf="1"]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se105.ogg" buf="2"]
 [playse buf=0 storage="data11/ボイス/v_asa0360.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好疼！」
@@ -228,7 +228,7 @@
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_2_2_05.png"]
 [playse storage="data5/効果音/se022.ogg" buf="2"]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se106.ogg" buf="1"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]

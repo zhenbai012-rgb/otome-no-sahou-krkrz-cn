@@ -612,7 +612,7 @@
 [cm]
 唰，西洋贵族的姑娘，被纸扇狠狠地拍了下后脑勺。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏" speed="100"]
+[fx kind="effect" motion="フラッシュ" speed="100"]
 [layopt layer=3 page=fore visible=true]
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_01.png"]
@@ -707,7 +707,7 @@
 眨眼送出飞吻的他？她？离开了。
 [p]
 [layopt layer=2 page=fore visible=false]
-[playse storage="SE_僉儔僉儔" buf="2"]
+[playse storage="data5/効果音/se_キラキラ.ogg" buf="2"]
 [cm]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -994,7 +994,7 @@
 [cm]
 凑坐着，像要把背反过来一样伸了个懒腰。「那就回去吧」或者「那就说些别的吧」都能说出来，但因暧昧的姿势而停下来的一瞬间。我已经看出她希望怎么样了。我站了起来。
 [p]
-[playse storage="晍～偡傟傞壒" buf="1"]
+[playse storage="data5/効果音/布～すれる音.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa4265.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「稍等一下，我去倒茶」

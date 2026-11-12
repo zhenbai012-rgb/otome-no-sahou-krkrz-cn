@@ -121,7 +121,7 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「是让梅尔的说啊！」
 [p]
 [faceimg file="ユルシュール/UFJ_F_2_0_05"]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏" speed="300"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ" speed="300"]
 [playse storage="data5/効果音/se106.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_sbj0012.ogg"]
 [cm]

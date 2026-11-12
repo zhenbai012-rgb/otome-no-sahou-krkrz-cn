@@ -1284,7 +1284,7 @@
 [cm]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「要拧下来了哦？」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se128.ogg" buf="1"]
 [playse buf=0 storage="data12/ボイス/v_nan32183.ogg"]
 [cm]

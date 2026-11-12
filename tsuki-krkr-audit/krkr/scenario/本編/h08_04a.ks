@@ -203,7 +203,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_m_3_0_14.png"]
-[playse storage="SE_懗傪偮偐傓、怳傝暐偆" buf="1"]
+[playse storage="data5/効果音/se_袖をつかむ、振り払う.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz0440.ogg"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日……我回来了」
@@ -424,7 +424,7 @@
 难得大家一起共进午餐，我回到了自己的房间，为了给里想奈打电话。
 [p]
 [cm]
-[playse storage="SE_揹榖傉傞傞傞傞" buf="1" loop="true"]
+[playse storage="data5/効果音/se_電話ぷるるるる.ogg" buf="1" loop="true"]
 [playse storage="data5/効果音/se642.ogg" buf="1"]
 [stopse buf="1"]
 [playse buf=0 storage="data1/ボイス/v_res0220.ogg"]
@@ -763,7 +763,7 @@
 [layopt layer=2 page=fore visible=false]
 [layopt layer=3 page=fore visible=false]
 [layopt layer=4 page=fore visible=false]
-[playse storage="SE_壴壩戝夛" buf="1"]
+[playse storage="data5/効果音/se_花火大会.ogg" buf="1"]
 幽蓝的夜空中，闪过绚丽的光辉，那是点缀着早已结束的季节，夏之花。
 [p]
 [cm]
@@ -817,7 +817,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「无意中看到的而已，也不是有多喜欢这些」看着这样说话的露娜大人，大家都笑了。不过露娜大人并没有生气，而是微笑着欣赏烟花。
 [p]
-[playse storage="SE_壴壩戝夛" buf="2"]
+[playse storage="data5/効果音/se_花火大会.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_hok0141.ogg"]
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「只有在看烟花的时候，连身为仆从的我也想喊『[ruby text="kagiya"]键屋，[ruby text="tamaya"]玉屋』（注：键屋和玉屋都是江户时代的著名烟花生产老铺，现在则是日本人在燃放烟花的时候口中常常说到的加油助威口号）」
@@ -880,7 +880,7 @@
 夏日赏烟花，秋日赏明月，接着冬日赏白雪。
 [p]
 [layopt layer=11 page=fore visible=false]
-[playse storage="SE_壴壩戝夛" buf="1"]
+[playse storage="data5/効果音/se_花火大会.ogg" buf="1"]
 [cm]
 和公馆的诸位一起，感受这四季的变迁，那便是我发自内心感到高兴的事。
 [p]

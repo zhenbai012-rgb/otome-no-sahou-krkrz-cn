@@ -3717,7 +3717,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 
 
 
@@ -3757,7 +3757,7 @@
 
 ^message,show:false
 ^bg01,file:ev_after/LUN33E
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 

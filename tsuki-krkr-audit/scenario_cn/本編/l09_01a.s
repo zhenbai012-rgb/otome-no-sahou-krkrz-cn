@@ -734,7 +734,7 @@
 
 　好热！
 ^message,show:false,fontsize:29:29
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^se01,file:SE814
 
 
@@ -1122,7 +1122,7 @@
 
 
  刚想说出「为什么」，但是，因为刚才的惊讶，不知道大脑里是不是流进了奇怪的脑浆，本应该澄清的大脑忽然被卷入了幻觉般的色彩，最后眼前袭来一阵强烈的闪烁。
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^music01,file:none
 
 ％v_min3203
@@ -1170,7 +1170,7 @@
 ％v_lun3544
 【樱小路露娜】
 「诶——直到今天早上？」
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^chara01,file5:07
 
 

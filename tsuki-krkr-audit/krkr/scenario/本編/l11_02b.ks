@@ -167,7 +167,7 @@
 [playse buf=0 storage="data1/ボイス/v_ufj3360.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哦呵嗷嗷！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_l_0_0_07.png"]

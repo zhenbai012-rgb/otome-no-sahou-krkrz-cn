@@ -1100,7 +1100,7 @@
 【萨莎】
 「HOMOO（基佬）……」
 ^chara10,motion:桴偔,file5:05
-^se01,file:SE_偆傟偟偄
+^se01,file:SE_うれしい
 
 
 
@@ -3099,7 +3099,7 @@
 
 
 
-^se01,file:SE_怴姴慄敪幵壒02
+^se01,file:SE_新幹線発車音02
 
 
 
@@ -6631,7 +6631,7 @@
 
 
 
-^se01,file:SE_揹摂僗僀僢僠
+^se01,file:SE_電灯スイッチ
 
 
 

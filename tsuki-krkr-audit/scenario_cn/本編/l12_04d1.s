@@ -2036,7 +2036,7 @@
 ％v_yuu0810
 【大藏游星】
 「出来了……！」
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
@@ -2049,7 +2049,7 @@
 
 
 ^sentence,fade:cut
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
@@ -2071,7 +2071,7 @@
 
 
 ^message,show:false
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
@@ -2079,7 +2079,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 

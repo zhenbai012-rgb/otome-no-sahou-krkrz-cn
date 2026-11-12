@@ -173,7 +173,9 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=$centerx top=$centery]
 [image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
-[layopt layer=11 page=fore visible=false]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[image layer=11 page=fore storage="data2/画像/effect/黒帯.png"]
 [cm]
 正当我要抱头痛哭的时候，同班的女生也进入厕所了，然后她们对着镜子开始说了起来。
 [p]
@@ -1354,7 +1356,7 @@
 我握着说这话的凑的手，把她拉了过来，两人的姿势变成了给她睡膝枕的样子。凑就这样一动不动安稳地睡着了。
 [p]
 [layopt layer=3 page=fore visible=false]
-[playse storage="晍～偡傟傞壒" buf="1"]
+[playse storage="data5/効果音/布～すれる音.ogg" buf="1"]
 [cm]
 ……因为现在她已经是如此地喜欢了，离开我就会寂寞。但是……凑想和双亲见面的心情，我是非常明白的。所以，我会等着凑……她回来的时候，得想出让状况好转的办法。
 [p]

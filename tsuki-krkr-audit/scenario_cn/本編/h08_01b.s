@@ -134,7 +134,7 @@
 
 
 
-^se01,file:SE_僾ー儖偺娐嫬壒01
+^se01,file:SE_プールの環境音01
 
 
 
@@ -199,8 +199,8 @@
 
 
 
-^bg02,file:effect/敀壛嶼
-^se02,file:SE_僉儔僉儔
+^bg02,file:effect/白加算
+^se02,file:SE_キラキラ
 
 
 
@@ -592,7 +592,7 @@
 
 
 ^message,show:false
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^se01,file:SE131
 
 

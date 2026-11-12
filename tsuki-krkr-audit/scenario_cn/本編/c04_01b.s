@@ -420,7 +420,7 @@
 
 
 ^sentence,wait:click:300
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^se02,file:SE105
 
 
@@ -446,7 +446,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^se01,file:SE106
 
 

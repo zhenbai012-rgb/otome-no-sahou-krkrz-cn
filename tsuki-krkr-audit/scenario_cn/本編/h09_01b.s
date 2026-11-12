@@ -70,7 +70,7 @@
 
 ^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 ^bg01,file:bg/BG01c
-^se01,file:SE_楅拵,vol:100,time:1000
+^se01,file:SE_鈴虫,vol:100,time:1000
 
 
 
@@ -948,8 +948,8 @@
 
 
 
-^bg02,file:effect/敀壛嶼
-^se01,file:SE_僉儔僉儔
+^bg02,file:effect/白加算
+^se01,file:SE_キラキラ
 
 
 
@@ -1106,7 +1106,7 @@
 ％v_miz0500
 【花之宫瑞穗】
 「……让你的心小鹿乱撞☆」
-^effect,file:effect/effect01,motion:僼儔僢僔儏
+^effect,file:effect/effect01,motion:フラッシュ
 ^chara02,file5:08
 ^se01,file:SE132
 

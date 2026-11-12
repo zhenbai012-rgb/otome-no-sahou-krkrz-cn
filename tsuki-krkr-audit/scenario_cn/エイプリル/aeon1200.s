@@ -1067,7 +1067,7 @@
 【小仓朝日＠大藏朝日】
 「『好想让欧尼酱对我说「朝日是属于我的！」啊』」
 ^sentence,wait:click:300
-^bg01,file:effect/嫮挷戝奼戝1a,scalex:200,scaley:200,time:300,imgfilter:blur10,rep0:bg/BG15a
+^bg01,file:effect/強調大拡大1a,scalex:200,scaley:200,time:300,imgfilter:blur10,rep0:bg/BG15a
 ^chara02,file2:M_,file5:26
 ^music01,file:BGM42
 
@@ -1090,7 +1090,7 @@
 【小仓朝日＠大藏朝日】
 「这、这样的怎么样，连我自己都有些害羞了，还是停下来比较好么」
 ^sentence,wait:click:300
-^bg01,file:effect/嫮挷彫奼戝1a,scalex:100,scaley:100,time:300,imgfilter:none,rep0:bg/BG15a
+^bg01,file:effect/強調小拡大1a,scalex:100,scaley:100,time:300,imgfilter:none,rep0:bg/BG15a
 ^chara02,file2:S_,file5:30
 
 
@@ -1244,7 +1244,7 @@
 【小仓朝日＠大藏朝日】
 「『欧尼酱，来独占我吧』」
 ^sentence,wait:click:300
-^bg01,file:effect/嫮挷戝奼戝1a,scalex:200,scaley:200,imgfilter:blur10,rep0:bg/BG15a
+^bg01,file:effect/強調大拡大1a,scalex:200,scaley:200,imgfilter:blur10,rep0:bg/BG15a
 ^chara02,file2:M_,file5:22
 ^se01,file:SE811
 
@@ -1288,7 +1288,7 @@
 【小仓朝日＠大藏朝日】
 「『完全没有打算让除欧尼酱以外的任何人看到我的身体』」
 ^sentence,wait:click:300
-^bg01,file:effect/嫮挷彫奼戝1a,scalex:100,scaley:100,time:300,imgfilter:none,rep0:bg/BG15a
+^bg01,file:effect/強調小拡大1a,scalex:100,scaley:100,time:300,imgfilter:none,rep0:bg/BG15a
 ^chara02,file2:L_,file5:29
 ^chara03,file0:大蔵りそな/,file1:RES_,file2:S_,file3:0_,file4:0_,file5:04,show:false,x:1600,pri:20,time:0
 ^se01,file:SE812

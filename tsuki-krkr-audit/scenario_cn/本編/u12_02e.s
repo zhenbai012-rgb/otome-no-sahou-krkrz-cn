@@ -926,7 +926,7 @@
 
 ^message,show:false
 ^bg01,file:ev/UFJ16D
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 
 
 
@@ -1167,7 +1167,7 @@
 
 　我无法回应！
 ^message,fontsize:29:29
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^se01,file:SE127
 
 
@@ -1240,7 +1240,7 @@
 
 　有干劲了！
 ^message,fontsize:29:29
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^se01,file:SE127
 
 
@@ -1363,7 +1363,7 @@
 ^sentence,fade:cut
 ^message,show:false
 ^bg01,file:ev/UFJ17B
-^bg03,file:effect/僼儔僢僔儏h2
+^bg03,file:effect/フラッシュh2
 
 
 
@@ -2238,7 +2238,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
@@ -2259,14 +2259,14 @@
 
 
 ^message,show:false
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 

@@ -439,7 +439,7 @@
 　瑞穗大人向我走来，走到一半时直接飞奔而起，紧紧地抱住了我。
 ^effect,motion:墶梙傟
 ^chara01,file2:M_,file4:0_,file5:14
-^se01,file:SE_懗傪偮偐傓、怳傝暐偆
+^se01,file:SE_袖をつかむ、振り払う
 
 
 
@@ -690,7 +690,7 @@
 
 
 　瑞穗大人满脸陶醉地说着……想要成为我的第一名粉丝，看来是真心实意的呢。
-^bg02,file:effect/敀壛嶼
+^bg02,file:effect/白加算
 ^se01,file:SE153
 
 
@@ -804,7 +804,7 @@
 
 
 ^message,show:false
-^se01,file:SE_揹榖傉傞傞傞傞,loop:true
+^se01,file:SE_電話ぷるるるる,loop:true
 
 
 
@@ -1343,7 +1343,7 @@
 ^chara02,show:false
 ^chara03,show:false
 ^chara04,show:false
-^se01,file:SE_壴壩戝夛
+^se01,file:SE_花火大会
 
 
 
@@ -1427,7 +1427,7 @@
 
 
 　看着这样说话的露娜大人，大家都笑了。不过露娜大人并没有生气，而是微笑着欣赏烟花。
-^se02,file:SE_壴壩戝夛
+^se02,file:SE_花火大会
 
 
 
@@ -1539,8 +1539,8 @@
 
 
 　夏日赏烟花，秋日赏明月，接着冬日赏白雪。
-^bg02,file:effect/敀壛嶼
-^se01,file:SE_壴壩戝夛
+^bg02,file:effect/白加算
+^se01,file:SE_花火大会
 
 
 

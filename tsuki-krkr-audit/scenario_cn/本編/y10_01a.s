@@ -380,7 +380,7 @@
 
 　为什么凑要遭这种罪……凑和我关系要好，难道是如此不能被原谅的事情吗。
 ^bg01,file:bg/BG14a,x:$centerx,y:$centery
-^bg02,file:effect/崟懷
+^bg02,file:effect/黒帯
 
 
 
@@ -1277,7 +1277,7 @@
 
 
 
-^bg02,file:effect/僼儔僢僔儏
+^bg02,file:effect/フラッシュ
 ^chara03,file0:none
 ^se01,file:SE518
 
@@ -2493,7 +2493,7 @@
 
 　我握着说这话的凑的手，把她拉了过来，两人的姿势变成了给她睡膝枕的样子。凑就这样一动不动安稳地睡着了。
 ^chara03,file0:none
-^se01,file:晍～偡傟傞壒
+^se01,file:布～すれる音
 
 
 

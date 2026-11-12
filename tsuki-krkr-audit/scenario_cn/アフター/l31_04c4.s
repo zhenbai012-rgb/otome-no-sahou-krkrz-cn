@@ -3433,7 +3433,7 @@
 
 ^message,show:false
 ^bg01,file:ev_after/LUN34D
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 
 
 
@@ -7059,8 +7059,8 @@
 
 
 
-^ef02,file:effect/僼儔僢僔儏h2
-^effect,motion:僼儔僢僔儏
+^ef02,file:effect/フラッシュh2
+^effect,motion:フラッシュ
 
 
 
@@ -7136,10 +7136,10 @@
 
 
 
-^ef01,file:effect/僼儔僢僔儏H
+^ef01,file:effect/フラッシュH
 ^ef02,file:none
 ^bg01,file:ev_after/LUN35D
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 
 
 
@@ -9158,7 +9158,7 @@
 
 ^message,show:false
 ^bg01,file:ev_after/LUN36C
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 

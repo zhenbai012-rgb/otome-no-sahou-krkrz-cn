@@ -499,7 +499,7 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data12/画像/ev_after/min35a.png"]
-[fx kind="effect" file="effect/崟懷" pri="500"]
+[fx kind="effect" file="effect/黒帯" pri="500"]
 [facehide]
 [playbgm storage="data1/音楽/bgm23.ogg"]
 [stopse buf="1"]

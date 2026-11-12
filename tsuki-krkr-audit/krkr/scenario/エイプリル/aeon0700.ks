@@ -31,7 +31,6 @@
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「游星」
 [p]
 [layopt layer=1 page=fore visible=false]
-[playse buf=0 storage="＋ap_v_asa0042"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「…………」
 [p]

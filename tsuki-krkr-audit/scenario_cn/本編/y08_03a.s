@@ -420,7 +420,7 @@
 ％v_nan6064
 【名波七爱】
 「……！」
-^bg04,file:effect/僼儔僢僔儏
+^bg04,file:effect/フラッシュ
 ^chara03,file2:M_,file5:05
 ^se01,file:SE143
 

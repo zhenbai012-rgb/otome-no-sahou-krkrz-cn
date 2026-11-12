@@ -2146,7 +2146,7 @@
 ％v_y3434011
 【小亚】
 「闭嘴！」
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^se01,file:SE125
 
 
@@ -3692,7 +3692,7 @@
 
 
 
-^ef01,file:effect/僼儔僢僔儏,show:true
+^ef01,file:effect/フラッシュ,show:true
 ^se01,file:SE022
 
 
@@ -3823,7 +3823,7 @@
 
 
 ^bg01,rep0:ev_after/MIZ31A,rep1:ev_after/MIZ32A
-^ef01,file:effect/僼儔僢僔儏,show:true
+^ef01,file:effect/フラッシュ,show:true
 ^se01,file:SE022
 
 
@@ -5104,7 +5104,7 @@
 
 
 
-^ef01,file:effect/僼儔僢僔儏
+^ef01,file:effect/フラッシュ
 ^se01,file:SE022
 
 
@@ -5702,7 +5702,7 @@
 
 
 
-^ef01,file:effect/僼儔僢僔儏
+^ef01,file:effect/フラッシュ
 ^se01,file:SE022
 
 
@@ -6525,7 +6525,7 @@
 ％v_asa34179
 【小仓朝日】
 「……！」
-^ef01,file:effect/僼儔僢僔儏
+^ef01,file:effect/フラッシュ
 ^chara06,file5:09
 ^se01,file:SE021
 
@@ -15640,7 +15640,7 @@
 
 
 
-^ef01,file:effect/僼儔僢僔儏H
+^ef01,file:effect/フラッシュH
 
 
 

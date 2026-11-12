@@ -399,7 +399,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「已经……受不了，我已经忍受不了了。你继续做露娜的仆从也行，但我想要你做我的专属物」在我怀里的尤希紧紧地贴着我的身体，包括脚和双臂，我们的身体深深地缠在了一起。
 [p]
-[playse storage="晍～偡傟傞壒" buf="1"]
+[playse storage="data5/効果音/布～すれる音.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_ufj3864.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「我想让你呆在我的身边……我想让你成为我的专属物」
@@ -1247,7 +1247,7 @@
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_09.png"]
 [playse storage="data9/効果音/se02_52.ogg" buf="1"]
-[playse storage="恄梎（傒偙偟）_01" buf="2" vol="200"]
+[playse storage="data9/効果音/神輿（みこし）_01.ogg" buf="2" vol="200"]
 [playse buf=0 storage="data1/ボイス/v_ufj3899.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「唔咕咕咕咕咕咕咕……！」

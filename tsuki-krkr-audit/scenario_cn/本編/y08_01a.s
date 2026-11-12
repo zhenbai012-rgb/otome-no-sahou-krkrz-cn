@@ -982,7 +982,7 @@
 
 
 　唰，西洋贵族的姑娘，被纸扇狠狠地拍了下后脑勺。
-^effect,motion:僼儔僢僔儏,speed:100
+^effect,motion:フラッシュ,speed:100
 ^chara03,file2:S_,file5:06
 ^se01,file:SE107
 
@@ -1131,7 +1131,7 @@
 
 　眨眼送出飞吻的他？她？离开了。
 ^chara02,file0:none
-^se02,file:SE_僉儔僉儔
+^se02,file:SE_キラキラ
 
 
 
@@ -1662,7 +1662,7 @@
 
 
 　我站了起来。
-^se01,file:晍～偡傟傞壒
+^se01,file:布～すれる音
 
 
 

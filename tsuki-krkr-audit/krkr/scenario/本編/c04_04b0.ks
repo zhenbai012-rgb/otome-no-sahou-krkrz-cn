@@ -262,7 +262,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_0_0_01.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵" mulcolor="$ffff00"]
+[fx kind="effect" motion="フラッシュ揰柵" mulcolor="$ffff00"]
 [stopbgm]
 [playse storage="data5/効果音/se744.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_sbj0037.ogg"]

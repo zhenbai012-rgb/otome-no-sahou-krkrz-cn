@@ -140,7 +140,7 @@
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「焰美……这是全新的美之形态。『在海岸所绽放的全裸之美』……美到极致」
 [p]
 [faceimg file="サーシャ/SBJ_F_0_0_15"]
-[playse storage="SE_壴壩戝夛" buf="2" vol="200"]
+[playse storage="data5/効果音/se_花火大会.ogg" buf="2" vol="200"]
 [playse storage="data9/効果音/se816.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_min3394.ogg"]
 [cm]

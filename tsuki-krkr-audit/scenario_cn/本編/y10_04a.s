@@ -1097,7 +1097,7 @@
 
 
 ^bg01,file:ev/MIN13B
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 ^sentence,fade:cut
 
 

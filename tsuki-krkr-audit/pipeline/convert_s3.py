@@ -37,13 +37,43 @@ INCLUDE_DIRS = ["data12/include2", "data4/include", "data9/include", "data11/inc
 MARK = "\x00PAGE\x00"
 FLOWMAP = ROOT / "flowmap.json"
 ASSET_INDEX = ROOT / "asset_index.json"
-ASSET_INDEX = ROOT / "asset_index.json"
 
 
 def load_assets():
     if not ASSET_INDEX.exists():
         return {}
     return json.loads(ASSET_INDEX.read_text(encoding="utf-8"))
+
+
+from functools import lru_cache
+
+PNG_MAGIC = bytes([137, 80, 78, 71, 13, 10, 26, 10])
+
+
+@lru_cache(maxsize=None)
+def asset_ok(rel):
+    """资源是否真的可加载。
+
+    解包产物里有 289 个 0 字节 PNG 与 3488 个 DPNG 容器；
+    KAG3 加载它们会在 loadImages 抛异常并中断脚本。
+    rel 形如 data2/画像/... 或 dpng_fixed/...，分别落在
+    extracted/ 与项目根目录下。
+    """
+    if not rel:
+        return False
+    for base in (ROOT / "extracted", ROOT):
+        q = base / rel
+        if not q.is_file():
+            continue
+        try:
+            if q.stat().st_size == 0:
+                return False
+            if q.suffix.lower() == ".png":
+                return q.open("rb").read(8) == PNG_MAGIC
+            return True
+        except OSError:
+            return False
+    return False
 
 
 def resolve(assets, kind, name):
@@ -54,38 +84,30 @@ def resolve(assets, kind, name):
     key = str(name).replace("\\", "/").strip().lower()
     if kind == "img":
         hit = tbl.get(key) or tbl.get(key.split("/")[-1])
-        return (hit, True) if hit else (name, False)
-    if kind == "voice":
-        k2 = key[3:] if key.startswith("ap_") else key
-        hit = tbl.get(k2) or tbl.get(key)
-        return (hit, True) if hit else (name, False)
-    stem = key[:-4] if key.endswith(".ogg") else key
-    hit = tbl.get(stem) or tbl.get(key)
-    return (hit, True) if hit else (name, False)
-
-
-def load_assets():
-    if not ASSET_INDEX.exists():
-        return {}
-    return json.loads(ASSET_INDEX.read_text(encoding="utf-8"))
-
-
-def resolve(assets, kind, name):
-    """把脚本里的引用解析成工程内真实路径。返回 (路径, 命中与否)。"""
-    if not name:
+        if hit and asset_ok(hit):
+            return hit, True
         return name, False
-    tbl = assets.get(kind) or {}
-    key = str(name).replace("\\", "/").strip().lower()
-    if kind == "img":
-        hit = tbl.get(key) or tbl.get(key.split("/")[-1])
-        return (hit, True) if hit else (name, False)
     if kind == "voice":
         k2 = key[3:] if key.startswith("ap_") else key
         hit = tbl.get(k2) or tbl.get(key)
         return (hit, True) if hit else (name, False)
     stem = key[:-4] if key.endswith(".ogg") else key
     hit = tbl.get(stem) or tbl.get(key)
-    return (hit, True) if hit else (name, False)
+    if hit:
+        return hit, True
+    # 汉化版把 Shift-JIS 资源名按 GBK 保存：未命中时反向还原再查一次。
+    # 只在还原结果确实命中索引时才生效，不会误伤正常中文名。
+    try:
+        real = str(name).encode("gb18030").decode("cp932")
+    except Exception:
+        real = ""
+    if real and real.lower() != key:
+        k = real.lower().replace(chr(92), "/")
+        k = k[:-4] if k.endswith(".ogg") else k
+        h2 = tbl.get(k) or tbl.get(k.split("/")[-1])
+        if h2:
+            return h2, True
+    return name, False
 
 
 def decode_script(data):
@@ -288,6 +310,11 @@ class Converter:
         if storage is None:
             self.bump("chara_skipped")
             return
+        if not asset_ok(storage):
+            # 0 字节 / 非 PNG 容器会让 KAG3 抛异常中断脚本
+            self.miss("img", storage)
+            self.bump("chara_invalid")
+            return
         if "x" in kv or "y" in kv:
             out.append(f'[layopt layer={layer} page=fore '
                        f'left={kv.get("x", 0)} top={kv.get("y", 0)}]')
@@ -394,8 +421,10 @@ class Converter:
                     vp, vok = resolve(self.res, "voice", vn)
                     if not vok:
                         self.miss("voice", vn)
-                    out.append(f'[playse buf=0 storage="{esc(vp)}"]')
-                    self.bump("voice")
+                        self.bump("voice_missing")
+                    else:
+                        out.append(f'[playse buf=0 storage="{esc(vp)}"]')
+                        self.bump("voice")
                     continue
                 nm = NAME_RE.match(s)
                 if nm:
@@ -429,13 +458,16 @@ class Converter:
                 if f and f.lower() != "none":
                     aud, ok = resolve(self.res, "se", f)
                     if not ok:
+                        # 不输出 [playse]：KAG3 加载不存在的音频会抛异常中断脚本
                         self.miss("se", f)
-                    attrs = [f'storage="{esc(aud)}"', f'buf="{ch}"']
-                    for k in ("vol", "loop", "time", "delay", "pan", "voltype", "seek"):
-                        if k in kv:
-                            attrs.append(f'{k}="{esc(kv[k])}"')
-                    out.append("[playse " + " ".join(attrs) + "]")
-                    self.bump("se")
+                        self.bump("se_missing")
+                    else:
+                        attrs = [f'storage="{esc(aud)}"', f'buf="{ch}"']
+                        for k in ("vol", "loop", "time", "delay", "pan", "voltype", "seek"):
+                            if k in kv:
+                                attrs.append(f'{k}="{esc(kv[k])}"')
+                        out.append("[playse " + " ".join(attrs) + "]")
+                        self.bump("se")
                 else:
                     out.append(f'[stopse buf="{ch}"]')
                     self.bump("se_stop")
@@ -470,12 +502,14 @@ class Converter:
                     aud, ok = resolve(self.res, "music", f)
                     if not ok:
                         self.miss("music", f)
-                    attrs = [f'storage="{esc(aud)}"']
-                    for k in ("vol", "loop", "time", "pan", "voltype"):
-                        if k in kv:
-                            attrs.append(f'{k}="{esc(kv[k])}"')
-                    out.append("[playbgm " + " ".join(attrs) + "]")
-                    self.bump("bgm")
+                        self.bump("bgm_missing")
+                    else:
+                        attrs = [f'storage="{esc(aud)}"']
+                        for k in ("vol", "loop", "time", "pan", "voltype"):
+                            if k in kv:
+                                attrs.append(f'{k}="{esc(kv[k])}"')
+                        out.append("[playbgm " + " ".join(attrs) + "]")
+                        self.bump("bgm")
                 else:
                     out.append("[stopbgm]")
                     self.bump("bgm_stop")
@@ -788,7 +822,7 @@ def load_flow():
 
 
 def to_storage(path):
-    """把 'Scenario\本編\C00_01A.s' 之类规整成 scenario/本編/C00_01A.ks"""
+    """把 Scenario/本編/C00_01A.s 之类规整成 scenario/本編/C00_01A.ks"""
     p = path.strip().strip('"').replace("\\", "/")
     low = p.lower()
     for pref in ("scenario/", "script/", "avg2/", "avg/"):

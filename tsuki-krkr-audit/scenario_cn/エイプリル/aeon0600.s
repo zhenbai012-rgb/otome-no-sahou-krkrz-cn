@@ -456,7 +456,7 @@
 
 
 ^bg01,file:bg/BG32a
-^se02,file:晍～偼偨傔偔
+^se02,file:布～はためく
 ^se01,file:SE768,loop:infinity,vol:50
 
 
@@ -545,7 +545,7 @@
 
 
 
-^se01,file:晍～偼偨傔偔
+^se01,file:布～はためく
 
 
 
@@ -1465,7 +1465,7 @@
 「把手拿开！让我捏爆这个令人恶心的假胸——！」
 ^effect,motion:墶梙傟
 ^chara01,file5:07
-^se02,file:晍～偼偨傔偔
+^se02,file:布～はためく
 
 
 
@@ -1852,7 +1852,7 @@
 
 
 ^sentence,wait:click:300
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^se02,file:SE127
 
 

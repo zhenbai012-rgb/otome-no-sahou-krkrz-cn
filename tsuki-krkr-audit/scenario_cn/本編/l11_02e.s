@@ -316,14 +316,14 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^chara01,show:false
 ^se01,file:SE015
 
 ^sentence,fade:rule:300:廤拞_拞墰
 ^bg02,file:bg/BG_wh
 
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 
 　他没有用语言，而是直接用身体表达了愤怒。用手抓住我的脖子，然后顺势用重量将我推倒在地板上。
 ^sentence,fade:rule:300:廤拞_拞墰

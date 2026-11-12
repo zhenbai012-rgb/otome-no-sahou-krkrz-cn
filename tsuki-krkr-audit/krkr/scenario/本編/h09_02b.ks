@@ -213,7 +213,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01c.png"]
-[playse storage="SE_楅拵" buf="1" loop="true"]
+[playse storage="data5/効果音/se_鈴虫.ogg" buf="1" loop="true"]
 那天晚上，我按照瑞穗的要求被叫去了她的房间，给她的肩膀按摩。
 [p]
 [cm]
@@ -692,7 +692,7 @@
 露娜大人放出这句话后，便自行回了房间。我向着那背影深深地鞠了一躬。
 [p]
 [layopt layer=1 page=fore visible=false]
-[playse storage="SE_懌壒_僸ー儖棫偪嫀傞" buf="1"]
+[playse storage="data5/効果音/se_足音_ヒール立ち去る.ogg" buf="1"]
 [cm]
 要是瑞穗听到了刚才的话……会是怎样的表情呢。会更加热心于服装制作吧。
 [p]

@@ -1802,7 +1802,7 @@
 
 
 　观众席响起了口哨声和欢呼声。尤希有着靓丽的外表，貌似很有人气。
-^se01,file:SE_僔儑ー_戝攺庤01
+^se01,file:SE_ショー_大拍手01
 
 
 
@@ -1873,7 +1873,7 @@
 ^sentence,wait:click:4000
 ^message,show:false
 ^music01,file:none
-^se01,file:SE_攺庤_儂ー儖01
+^se01,file:SE_拍手_ホール01
 
 
 

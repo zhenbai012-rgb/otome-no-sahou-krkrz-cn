@@ -1357,7 +1357,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 ％v_asa4600
 【小仓朝日】
 「呀——哈啊啊……唔！」
@@ -1376,7 +1376,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H
+^bg04,file:effect/フラッシュH
 ^bg01,file:ev/MIN20B
 ％v_asa4601
 【小仓朝日】
@@ -1855,7 +1855,7 @@
 
 
 
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 ^bg01,file:ev/MIN20D
 ^sentence,fade:cut
 
@@ -1888,7 +1888,7 @@
 
 ^bg01,file:ev/MIN20E
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H
+^bg04,file:effect/フラッシュH
 
 
 

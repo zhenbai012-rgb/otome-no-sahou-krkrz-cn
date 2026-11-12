@@ -114,12 +114,12 @@
 [layopt layer=11 page=fore visible=false]
 瞬间一片空白。大家的目光都聚集到了新的感动之上，需要一点时间让视觉将情报传递给大脑，然后再去理解。喂喂这是什么情况？明明觉得前一件的服装已经完美无瑕了，但现在这件服装也毫不逊色啊！
 [p]
-[playse storage="攺庤・庤攺巕_1" buf="1" vol="200"]
+[playse storage="data5/効果音/拍手・手拍子_1.ogg" buf="1" vol="200"]
 [cm]
 啪，最早的掌声响了起来。
 [p]
 [stopse buf="1"]
-[playse storage="攺庤・彮恖悢～寉偄_1" buf="1" vol="200"]
+[playse storage="data5/効果音/拍手・少人数～軽い_1.ogg" buf="1" vol="200"]
 [cm]
 接着，啪啪的掌声不断响起，不久之后，声音如同猛烈的飓风般此起彼伏。
 [p]
@@ -172,7 +172,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/ufj09b.png"]
-[playse storage="懌壒・僴僀僸ー儖02_1" buf="1" vol="200"]
+[playse storage="data5/効果音/足音・ハイヒール02_1.ogg" buf="1" vol="200"]
 ——啪的一声。左脚脚后跟狠狠地踩在了舞台的最前端。位置真够悬的，再向前一步就要掉下去……不如说鞋子除了脚后跟以外，其余部分都悬在半空中。尤希如同昨天跟我说的一样，比其他任何模特迈出的最后一步都要靠前。
 [p]
 [stopse buf="1"]

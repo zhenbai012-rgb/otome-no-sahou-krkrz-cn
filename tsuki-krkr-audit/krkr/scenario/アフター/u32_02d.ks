@@ -115,7 +115,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「什么都不做的我，与其说是野兽，不如说是树懒呢」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse buf=0 storage="data13/ボイス/v_asa33312.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊！」
@@ -545,7 +545,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj35c.png"]
-[fx kind="ef01" file="effect/僼儔僢僔儏H"]
+[fx kind="ef01" file="effect/フラッシュH"]
 [playse buf=0 storage="data12/ボイス/v_ufj33362.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊！啊啊啊啊！啊啊啊啊啊啊啊啊——！啊啊啊……」
 [p]

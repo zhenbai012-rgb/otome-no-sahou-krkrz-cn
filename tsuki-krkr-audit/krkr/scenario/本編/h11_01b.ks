@@ -93,7 +93,6 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_03.png"]
-[playse buf=0 storage="v_miz0686"]
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「…………」
 [p]

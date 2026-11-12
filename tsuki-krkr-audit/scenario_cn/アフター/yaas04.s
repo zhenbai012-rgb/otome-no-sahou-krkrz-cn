@@ -933,7 +933,7 @@
 
 
 
-^se01,file:SE_僉儔僉儔
+^se01,file:SE_キラキラ
 
 
 
@@ -972,7 +972,7 @@
 ％v_min32223
 【柳之濑凑】
 「横——pea——ce！」
-^ef01,file:effect/僇儊儔僼儔僢僔儏1
+^ef01,file:effect/カメラフラッシュ1
 ^face,show:false
 
 
@@ -1654,7 +1654,7 @@
 ％v_y4532025
 【山鸠卡洛鲁】
 「[rb,NEVER GIVE UP ！,燃起来吧！]」
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^se01,file:SE128
 
 
@@ -1691,7 +1691,7 @@
 
 
 ^bg02,file:ev_after/MIN36C
-^se01,file:SE_僉儔僉儔
+^se01,file:SE_キラキラ
 
 
 
@@ -2198,7 +2198,7 @@
 ％v_asa32232
 【小仓朝日】
 「横pea——ce！」
-^effect,file:effect/effect01,motion:僼儔僢僔儏
+^effect,file:effect/effect01,motion:フラッシュ
 ^chara01,file5:08
 ^chara03,file5:07
 ^chara04,file5:01
@@ -2738,8 +2738,8 @@
 
 
 
-^effect,file:effect/effect01,motion:僼儔僢僔儏
-^se01,file:SE_僉儔僉儔
+^effect,file:effect/effect01,motion:フラッシュ
+^se01,file:SE_キラキラ
 
 
 

@@ -147,7 +147,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「为什么都这么血气方刚的呢，我们的仆从们」
 [p]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ"]
 [faceimg file="ユルシュール/UFJ_F_0_0_01"]
 [cm]
 尤希尔大人虽然注意到这种斗气的情况很多，不过却没有意识到这两人从根本上就以不同的立场对立着。
@@ -731,7 +731,7 @@
 瑞穗好像只看到萨莎小姐在背景里做些什么……太好了，依她的个性我可无法获胜。
 [p]
 [cm]
-[playse storage="SE_攺庤2夞" buf="1"]
+[playse storage="data5/効果音/se_拍手2回.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_yat0220.ogg"]
 [font size=20 color=0xffffff]【山吹八千代】[resetfont][r]「大家肃静。要是现在不把详细内容定下来，那就放学后留下来吧」
 [p]
@@ -980,7 +980,7 @@
 [cm]
 当然，我被锐利的眼光扫射得体无完肤……虽然在这种状态下有些失礼，但真是一副可爱的小狗模样。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse storage="data5/効果音/se125.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_hok0155.ogg"]
 [cm]
@@ -1277,7 +1277,7 @@
 [cm]
 八千代小姐接受了瑞穗的承诺，在黑板上写起了角色分担。在右侧并排着『猫耳女仆』『护士』『旗袍』这几个单词。
 [p]
-[playse storage="SE_崟斅偵彂偒崬傓" buf="1"]
+[playse storage="data5/効果音/se_黒板に書き込む.ogg" buf="1"]
 [cm]
 [layopt layer=13 page=fore visible=false]
 [stopse buf="1"]

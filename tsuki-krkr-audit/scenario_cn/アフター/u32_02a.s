@@ -2588,7 +2588,7 @@
 
 　不对！
 ^message,fontsize:40:40
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^se01,file:SE127
 
 
@@ -2606,7 +2606,7 @@
 
 　彻底搞错了吧！为什么我在感激啊！？我傻了吗！
 ^message,fontsize:24:24
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^se01,file:SE127
 
 

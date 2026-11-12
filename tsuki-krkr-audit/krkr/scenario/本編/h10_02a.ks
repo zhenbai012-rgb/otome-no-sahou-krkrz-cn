@@ -203,7 +203,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01k.png"]
-[playse storage="SE_晽偲梩嶤傟" buf="1"]
+[playse storage="data5/効果音/se_風と葉擦れ.ogg" buf="1"]
 走出公馆后，我回头望去。因为北斗小姐的忠告，让我有些惴惴不安。有没有落下什么东西，我想了一会儿也想不出个所以然，时间就这么过去了。
 [p]
 [playse buf=0 storage="data11/ボイス/v_asa1919.ogg"]
@@ -550,7 +550,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg27f.png"]
 [playbgm storage="data1/音楽/bgm51.ogg"]
-[playse storage="SE_搒夛偺寲憶01" buf="1" loop="true"]
+[playse storage="data5/効果音/se_都会の喧騒01.ogg" buf="1" loop="true"]
 真是很久没有来过涩谷了，年轻人依旧是接踵擦肩，四处洋溢着朝气。
 [p]
 [playse buf=0 storage="data1/ボイス/v_res0276.ogg"]
@@ -886,7 +886,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg27g.png"]
-[playse storage="SE_搒夛偺寲憶02" buf="1" vol="100" loop="true" time="1000"]
+[playse storage="data5/効果音/se_都会の喧騒02.ogg" buf="1" vol="100" loop="true" time="1000"]
 [cm]
 在来来往往的行人中，我哑口无言呆若木鸡。看到我的表情，里想奈也渐渐露出了恐惧。
 [p]
@@ -1007,7 +1007,9 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg17a.png"]
-[layopt layer=13 page=fore visible=false]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
+[image layer=13 page=fore storage="data2/画像/effect/黒帯.png"]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
@@ -1109,7 +1111,7 @@
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="data2/画像/ev/miz09a.png"]
 [layopt layer=base page=fore visible=false]
-[playse storage="SE_搒夛偺寲憶02" buf="1" loop="true"]
+[playse storage="data5/効果音/se_都会の喧騒02.ogg" buf="1" loop="true"]
 在川流不息的人群中，她就站在那里。那个人毫无疑问就是瑞穗，她一直在盯着我看。即使看到这样的我，也似乎无法相信。她摇着头，嘴唇也在微微发颤。
 [p]
 [layopt layer=11 page=fore visible=true]
@@ -1211,7 +1213,7 @@
 [p]
 [cm]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏" pri="600"]
+[fx kind="effect" motion="フラッシュ" pri="600"]
 [playse buf=0 storage="data1/ボイス/v_miz0677.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不要再骗我了！我……我说自己无法应对男性的时候，也装作一副温柔的样子……」
 [p]
@@ -1248,7 +1250,7 @@
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「不要叫我的名字……你，才不是朝日……！」连说话都不行，都是因为我一直都在说谎。……不能被瑞穗认同的话……朝日这个名字，还剩下多少价值呢。本来是为了实现梦想而取的名字，不知不觉间却有了其它的价值，因为被瑞穗当做是挚友了。
 [p]
 [cm]
-[fx kind="effect" file="effect/僼儔僢僔儏" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" file="effect/フラッシュ" motion="フラッシュ揰柵"]
 [layopt layer=13 page=fore visible=true]
 [layopt layer=13 page=fore visible=true]
 [image layer=13 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]

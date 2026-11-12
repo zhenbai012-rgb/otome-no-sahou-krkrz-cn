@@ -741,7 +741,7 @@
 [playse buf=0 storage="data12/ボイス/v_y4031050.ogg"]
 [font size=20 color=0xffffff]【女仆A】[resetfont][r]「恭喜！朝日——！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [faceimg file="偦偺懠/FAC_0017"]
 [playbgm storage="data1/音楽/bgm13.ogg"]
 [playse storage="data5/効果音/se025.ogg" buf="1" loop="2"]
@@ -749,7 +749,7 @@
 [cm]
 [font size=20 color=0xffffff]【女仆B】[resetfont][r]「一直以来谢谢你！今天也在陪伴大小姐，辛苦了！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [faceimg file="偦偺懠/FAC_0018"]
 [playse storage="data5/効果音/se025.ogg" buf="2" loop="2"]
 [cm]

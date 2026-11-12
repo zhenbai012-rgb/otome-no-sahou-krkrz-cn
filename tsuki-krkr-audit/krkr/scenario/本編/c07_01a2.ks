@@ -1086,7 +1086,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg23a.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data11/ボイス/v_asa1313.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊啊啊啊啊——！」
@@ -1433,7 +1433,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「是吗，谢谢，就算是奉承话我也很高兴。还有，我认为朝日也很可爱」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏" mulcolor="$FF0030"]
+[fx kind="effect" motion="フラッシュ" mulcolor="$FF0030"]
 [playse storage="data5/効果音/se141.ogg" buf="1"]
 [cm]
 哎呀！

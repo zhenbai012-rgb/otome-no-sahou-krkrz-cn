@@ -26,7 +26,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30a.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-[playse storage="拵・僙儈02（暋悢）" buf="1" loop="true"]
+[playse storage="data5/効果音/虫・セミ02（複数）.ogg" buf="1" loop="true"]
 青空中回荡着夏蝉的鸣叫。时值盛夏，阳光强到不抹防晒霜就出不了门的程度。虽说穿着夏装，不过还是相当热啊……即使自己不怎么爱流汗，不过还是能感觉到汗水从胸垫那一直流到了肚子那里。
 [p]
 [cm]

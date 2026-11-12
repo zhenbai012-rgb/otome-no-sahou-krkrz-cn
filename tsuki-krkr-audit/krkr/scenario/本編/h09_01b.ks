@@ -25,7 +25,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg01c.png"]
-[playse storage="SE_楅拵" buf="1" vol="100" time="1000"]
+[playse storage="data5/効果音/se_鈴虫.ogg" buf="1" vol="100" time="1000"]
 [playbgm storage="data1/音楽/bgm11.ogg"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
@@ -443,7 +443,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz07c.png"]
 [layopt layer=11 page=fore visible=false]
-[playse storage="SE_僉儔僉儔" buf="1"]
+[playse storage="data5/効果音/se_キラキラ.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz0494.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我刚才，见证了偶像的诞生呢……」
 [p]
@@ -516,7 +516,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「……让你的心小鹿乱撞☆」
 [p]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_m_3_1_08.png"]

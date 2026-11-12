@@ -2179,7 +2179,7 @@
 
 　曾经的血液开始沸腾──脑海中响起了曾当过佣兵的伊万诺夫老师的GO的喊声。
 ^effect,file:effect/effect01,motion:僪僋儞
-^bg04,file:effect/僲僀僘a
+^bg04,file:effect/ノイズa
 ^se01,file:SE828A
 
 

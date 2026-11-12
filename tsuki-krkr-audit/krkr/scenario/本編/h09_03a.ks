@@ -591,7 +591,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg12a.png"]
-[playse storage="SE_寲憶01" buf="1" loop="true"]
+[playse storage="data5/効果音/se_喧騒01.ogg" buf="1" loop="true"]
 文化祭开始了，我们首先去欣赏了下其他班级的节目。走在充满生机的校园里，心情也愉快起来。这就是文化祭吗……因为是设计师学校，所以和一般学校比起来有所不同。
 [p]
 [cm]
@@ -1065,7 +1065,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_0_01.png"]
-[playse storage="SE_攺庤娊惡01" buf="1"]
+[playse storage="data5/効果音/se_拍手歓声01.ogg" buf="1"]
 [cm]
 还有那种活动吗，学校里也来了很多新闻记者，其中似乎还有转播的电视台。
 [p]
@@ -1145,7 +1145,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg14a.png"]
-[playse storage="SE_寲憶01" buf="1" loop="true"]
+[playse storage="data5/効果音/se_喧騒01.ogg" buf="1" loop="true"]
 意料之中的光景出现了，北斗小姐威严地挺立在教室门前。
 [p]
 [playse buf=0 storage="data1/ボイス/v_hok0167.ogg"]
@@ -1356,7 +1356,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [stopbgm]
 [cm]
 [playbgm storage="data1/音楽/bgm33.ogg" vol="100"]
-[playse storage="SE_寈曬01" buf="1" loop="false"]
+[playse storage="data5/効果音/se_警報01.ogg" buf="1" loop="false"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/miz08c.png"]
@@ -1364,7 +1364,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「唔……！？」之后只要大家准备好，等待下午开店就……正当我这么想着的时候，却听到了尖锐的警报声。
 [p]
 [stopse buf="1"]
-[playse storage="SE_寲憶02" buf="1" loop="true"]
+[playse storage="data5/効果音/se_喧騒02.ogg" buf="1" loop="true"]
 [cm]
 学校里都骚动了起来。接着，教室里的广播响起了轻微的噪音。
 [p]
@@ -1765,7 +1765,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
-[playse storage="SE_攺庤_儂ー儖01" buf="1"]
+[playse storage="data5/効果音/se_拍手_ホール01.ogg" buf="1"]
 [cm]
 不知什么时候，哥哥大人站在没有致歉的立场上，精彩地逆转了局面。
 [p]
@@ -1828,7 +1828,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 哥哥大人说完，礼堂里响起了掌声……明白是谁的人，都向目光投向了瑞穗。
 [p]
 [playbgm storage="data1/音楽/bgm04.ogg"]
-[playse storage="SE_攺庤_儂ー儖01" buf="1"]
+[playse storage="data5/効果音/se_拍手_ホール01.ogg" buf="1"]
 [cm]
 我也向她鼓掌。露娜大人和尤希尔大人也一样，大家都不约而同地鼓起了掌。
 [p]
@@ -1882,7 +1882,7 @@ TDP……应该是想说TPO吧，大家都心领神会便不再说什么。（�
 [cm]
 八千代小姐再次说道，大家开始离席移动起来。
 [p]
-[playse storage="SE_寲憶01" buf="1" loop="true"]
+[playse storage="data5/効果音/se_喧騒01.ogg" buf="1" loop="true"]
 [playse buf=0 storage="data1/ボイス/v_lun0988.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「真是漫长的一天呢……回去了，朝日」

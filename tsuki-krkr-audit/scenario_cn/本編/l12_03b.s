@@ -4023,7 +4023,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 
 
 
@@ -4045,13 +4045,13 @@
 
 
 ^message,show:false
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 
 
 
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 

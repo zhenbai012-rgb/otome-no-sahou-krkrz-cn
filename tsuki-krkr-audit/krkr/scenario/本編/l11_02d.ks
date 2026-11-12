@@ -1688,7 +1688,9 @@
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
 [image layer=11 page=fore storage="data2/画像/bg/bg13a.png"]
-[layopt layer=12 page=fore visible=false]
+[layopt layer=12 page=fore visible=true]
+[layopt layer=12 page=fore visible=true]
+[image layer=12 page=fore storage="dpng_fixed/data2/画像/effect/回想_白枠.png"]
 [cm]
 但是对我来说，第一次拥有如此充实的八个月。对露娜大人来说一定也是如此。被朋友们包围着，为了抓住自己的梦想而努力磨练才能的、华丽的每一天。
 [p]

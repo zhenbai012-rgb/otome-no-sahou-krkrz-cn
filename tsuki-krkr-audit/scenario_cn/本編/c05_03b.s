@@ -564,7 +564,7 @@
 
 
 ^sentence,fade:rule:300:廤拞_拞墰
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^bg02,file:ev/MIZ03A
 ^chara02,file0:none
 ^music01,file:none

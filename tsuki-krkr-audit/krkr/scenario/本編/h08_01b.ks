@@ -28,7 +28,7 @@
 [playbgm storage="data1/音楽/bgm04.ogg"]
 之前大家一起去过的游泳池，瑞穗大人在同我们学习之前，已经预约了两小时的包场。
 [p]
-[playse storage="SE_僾ー儖偺娐嫬壒01" buf="1"]
+[playse storage="data5/効果音/se_プールの環境音01.ogg" buf="1"]
 [cm]
 第二次的泳装……虽说已经习惯了，不过被别人注视着果然很不好意思。
 [p]
@@ -55,7 +55,7 @@
 [image layer=base page=fore storage="data2/画像/ev/miz05a.png"]
 [stopbgm]
 [layopt layer=11 page=fore visible=false]
-[playse storage="SE_僉儔僉儔" buf="2"]
+[playse storage="data5/効果音/se_キラキラ.ogg" buf="2"]
 瑞穗大人咚地摆出女生的坐姿，面带微笑看着我。
 [p]
 [layopt layer=12 page=fore visible=true]
@@ -215,7 +215,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「抱歉，麻烦稍微等会……唔唔……」简直就是地狱之景……太悲惨了。映入视野的情色部位，深深地刻在了脑海里挥之不去。忍耐住，我现在是小仓朝日。我是女生所以不会疼，不存在的东西就不会疼。我是女生、女生、女生……女生！
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse storage="data5/効果音/se131.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1567.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「瑞穗，请别不动，我马上给你重新系好」

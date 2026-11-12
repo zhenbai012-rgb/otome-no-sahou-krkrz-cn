@@ -701,7 +701,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_5_0_09.png"]
-[fx kind="effect" motion="僼儔僢僔儏" mulcolor="$FF0030"]
+[fx kind="effect" motion="フラッシュ" mulcolor="$FF0030"]
 [playse storage="data5/効果音/se141.ogg" buf="1"]
 [cm]
 脸不由地变得通红。因为被露娜大人说了『一辈子都会好好待你』。

@@ -226,7 +226,7 @@
 [layopt layer=3 page=fore visible=false]
 [faceimg file="none"]
 [stopbgm]
-[playse storage="拵・僙儈02（暋悢）" buf="2"]
+[playse storage="data5/効果音/虫・セミ02（複数）.ogg" buf="2"]
 暑假里，安静的教室内……虽然这感觉不会持续很久，但总有让人怀念的味道。
 [p]
 [cm]

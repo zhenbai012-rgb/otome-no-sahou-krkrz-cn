@@ -1574,7 +1574,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哈啊，呀啊，啊啊啊……嗯，呼……哈啊，啊，啊啊啊！呀啊，呼啊，哈啊，啊，啊啊啊！啊！啊啊啊啊！」在快感要爆发起来的瞬间，我把自己的那个从她的身体里拔了出来。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse buf=0 storage="data11/ボイス/v_asa3338.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，咕，嗯嗯……露娜大人，已经，射出来了！」
@@ -1584,8 +1584,8 @@
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊，啊啊，啊，哈啊，啊啊啊嗯，啊啊啊啊——」
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_lun4598.ogg"]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啊啊啊啊！啊，啊啊啊啊啊――！」
 [p]

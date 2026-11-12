@@ -45,7 +45,7 @@
 [cm]
 欢快的尖叫声沸腾了起来。
 [p]
-[playse storage="墿怓偄娊惡～偒傖ー偒傖ー" buf="1"]
+[playse storage="data9/効果音/黄色い歓声～きゃーきゃー.ogg" buf="1"]
 [cm]
 期末班会。班主任宣布暑假开始，平日里彬彬有礼的大小姐们在今天也情不自禁地兴奋了起来。
 [p]
@@ -197,7 +197,7 @@
 [cm]
 被感动的萨莎小姐给了那个坚强且虚幻的姿态一个名字，曰『在背后哭泣着的女人的美学』。连头都没有回的八千代小姐被学生们赠与了雷鸣般的掌声。
 [p]
-[playse storage="SE_僔儑ー_戝攺庤01" buf="1"]
+[playse storage="data5/効果音/se_ショー_大拍手01.ogg" buf="1"]
 [cm]
 还说了「山吹老师不要认输」「人生也需要独身的时间」「现在正是坦诚面对自己的季节」「早晚会和命中注定的人邂逅的」「没有必要如此焦虑」「适婚期什么没啥可怕的」「女人三十一枝花」。尽管从大家那获得了激励，但八千代小姐仍然没有回头。
 [p]
@@ -426,7 +426,7 @@
 [cm]
 在聚集了妙龄少女的教室里一鸣惊人。「让前男友来温暖？」「嘛，何等的胆大妄为」「不愧是欧美人思想真开放」「不是吧，看那家伙的样子没想到是个出乎意料的婊子啊」「下半身也一定松～松的」。
 [p]
-[playse storage="墿怓偄娊惡～偒傖ー偒傖ー" buf="2"]
+[playse storage="data9/効果音/黄色い歓声～きゃーきゃー.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_ufj3151.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「在、在说什么！太没礼貌了，不要随心所欲就散布谣言，莫特卡雷只是只可爱的狗的说」
@@ -437,7 +437,7 @@
 [cm]
 气氛更加强烈了。「前男友只是狗！？」「是听话的性奴隶吧」「让男人屈服以获取扭曲的快感啊」「不是吧，看那家伙的样子想不到还是个抖S」「下半身也一定松～松的」。
 [p]
-[playse storage="墿怓偄娊惡～偒傖ー偒傖ー" buf="2"]
+[playse storage="data9/効果音/黄色い歓声～きゃーきゃー.ogg" buf="2"]
 [cm]
 [layopt layer=1 page=fore left=$right top=0]
 [layopt layer=1 page=fore visible=true]
@@ -473,7 +473,7 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_3_2_03.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse storage="data5/効果音/se107.ogg" buf="1"]
 [cm]
 似乎尤希尔大人时常也会从综艺节目中记住新的日语。课外活动终于迎来了混沌的全盛期。

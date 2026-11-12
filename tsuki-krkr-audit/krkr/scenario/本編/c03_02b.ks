@@ -492,7 +492,7 @@
 [p]
 [cm]
 [cm]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏" speed="300"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ" speed="300"]
 [playse storage="data5/効果音/se073.ogg" buf="1"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=base page=fore visible=false]

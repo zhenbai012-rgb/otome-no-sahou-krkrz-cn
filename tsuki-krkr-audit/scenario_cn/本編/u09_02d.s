@@ -253,7 +253,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^chara01,file5:04
 ^chara02,file4:2_,file5:08
 ^chara03,file4:1_,file5:04
@@ -363,7 +363,7 @@
 ％v_asa4008
 【小仓朝日】
 「你饶了我吧，没有穿女仆装的王子」
-^effect,motion:僼儔僢僔儏揰柵,speed:50
+^effect,motion:フラッシュ揰柵,speed:50
 ^face,file:朝日/ASA_F_5_0_23
 ^se01,file:SE025,loop:2
 
@@ -584,11 +584,11 @@
 　…………
 ^sentence,fade:rule:300:塤:$02
 ^bg01,file:bg/BG10c
-^bg02,file:effect/夞憐_敀榞
+^bg02,file:effect/回想_白枠
 ^chara02,file0:ルナ/,file1:LUN_,file2:M_,file3:0_,file4:0_,file5:14,pri:10
 
 　奇怪？稍微有点高兴？不对，这当然不会是恋爱的感情。
-^se01,file:SE_僉儔僉儔
+^se01,file:SE_キラキラ
 
 ％v_sbj3145
 【萨莎】
@@ -604,7 +604,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏,speed:100
+^effect,motion:フラッシュ,speed:100
 ^chara04,motion:忋偪傚偄,file5:08
 ^se01,file:SE054
 
@@ -848,7 +848,7 @@
 【尤希尔】
 「真是的！」
 ^effect,motion:傄傚偙
-^se01,file:SE_傄偙傄偙僴儞儅ー
+^se01,file:SE_ぴこぴこハンマー
 
 
 
@@ -857,7 +857,7 @@
 「真是的！真是的！真是的真是的！」
 ^effect,motion:嵍塃
 ^chara05,motion:傉傞傉傞,file5:15
-^se01,file:SE_傄偙傄偙僴儞儅ー,loop:5
+^se01,file:SE_ぴこぴこハンマー,loop:5
 
 ％v_yuu0852
 【小仓朝日＠大藏游星】

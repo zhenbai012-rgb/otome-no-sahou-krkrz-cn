@@ -630,7 +630,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，啊啊，啊啊啊啊……！」无法停止的感觉让我的精神集中到了那个地方上去，要把体内那憋着的什么东西迸发出来。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data11/ボイス/v_yuu1161.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，啊……对不起，要射出来了……！」
@@ -640,8 +640,8 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊，啊，啊啊啊啊，哈，呼啊啊啊啊……！」
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/ufj15c.png"]

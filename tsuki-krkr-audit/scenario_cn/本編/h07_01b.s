@@ -122,7 +122,7 @@
 
 
 ^music01,file:BGM12
-^se01,file:拵・僙儈02（暋悢）,loop:true
+^se01,file:虫・セミ02（複数）,loop:true
 
 
 

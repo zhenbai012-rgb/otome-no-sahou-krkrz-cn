@@ -144,14 +144,14 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「弗啊，啊，啊……露娜、大人……我、又、已经」手指的摩擦运动最大限度地榨出了快感，给我的前端带来了急速的射精感。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data11/ボイス/v_asa3478.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，嘿，啊，啊，呀――！」
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data11/ボイス/v_asa3479.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，啊，啊，啊……啊——！」
 [p]

@@ -1907,7 +1907,7 @@
 
 
 
-^effect,file:effect/effect01,motion:僼儔僢僔儏,speed:300
+^effect,file:effect/effect01,motion:フラッシュ,speed:300
 ^se01,file:SE107
 
 
@@ -1973,7 +1973,7 @@
 
 
 
-^effect,file:effect/effect01,motion:僼儔僢僔儏,speed:300
+^effect,file:effect/effect01,motion:フラッシュ,speed:300
 ^se01,file:SE107
 
 

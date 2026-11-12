@@ -2127,7 +2127,7 @@
 
 
 
-^effect,file:effect/effect01,motion:僼儔僢僔儏,speed:200
+^effect,file:effect/effect01,motion:フラッシュ,speed:200
 ^music01,file:none
 ^se01,file:SE038
 
@@ -2219,7 +2219,7 @@
 
 
 
-^effect,file:effect/effect01,motion:僼儔僢僔儏,show:true,speed:200
+^effect,file:effect/effect01,motion:フラッシュ,show:true,speed:200
 ^se01,file:SE038
 
 
@@ -2335,7 +2335,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏,speed:200
+^effect,motion:フラッシュ,speed:200
 ^se02,file:SE038
 
 

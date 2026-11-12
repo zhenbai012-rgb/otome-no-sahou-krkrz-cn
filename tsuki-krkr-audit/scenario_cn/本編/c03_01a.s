@@ -1134,14 +1134,14 @@
 
 
 ^sentence,wait:click:300
-^effect,file:effect/e夋柺堏摦,motion:慡懱堏摦,speed:400,value0:-1280
+^effect,file:effect/e画面移動,motion:慡懱堏摦,speed:400,value0:-1280
 
 
 
 
 
 ^sentence,wait:click:300
-^effect,file:effect/e夋柺堏摦,motion:慡懱堏摦,speed:400,value0:1280,value3:-1280
+^effect,file:effect/e画面移動,motion:慡懱堏摦,speed:400,value0:1280,value3:-1280
 
 
 
@@ -1793,7 +1793,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^se01,file:SE127
 
 

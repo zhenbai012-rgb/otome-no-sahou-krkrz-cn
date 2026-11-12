@@ -475,7 +475,7 @@
 [cm]
 我吃了一惊。何止吃惊，甚至都要吓死了。露娜大人竟然？我的可爱的露娜大人竟然？做什么呢！？
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa3394.ogg"]
 [cm]
@@ -616,7 +616,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「如果你敢憋着」露娜大人伸出手指，把指尖对着那个不能触摸的地方。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse storage="data5/効果音/se860.ogg" buf="1"]
 [playse storage="data5/効果音/se132.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_lun6256.ogg"]
@@ -799,22 +799,22 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「啾咆，啾咆！啾嘭！啾噗噜，啾啪！啾咆！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data11/ボイス/v_asa3417.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊，啊，啊——！出、出来——！」
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [stopse buf="1"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data11/ボイス/v_asa3418.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈！啊！啊————！」
 [p]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/lun18d.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_lun6276.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「嗯姆！？嗯姆，咕，嗯姆……！嗯姆……啾噜，啾噜……咕噜」

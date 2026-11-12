@@ -584,7 +584,7 @@
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data12/立ち絵/柳ヶ瀬湊/min_s_2_0_04.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se025.ogg" buf="1" loop="2"]
 [playse buf=0 storage="data12/ボイス/v_min31092.ogg"]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「欢迎，里想奈！欢迎来到樱公馆！」

@@ -1065,7 +1065,7 @@
 [cm]
 看着朋友们在太阳下聊天，想想看，在远处的阴凉里喝着茶的露娜大人，会是什么样的心情呢。我考虑得还是不够周全啊。
 [p]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏" speed="300"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ" speed="300"]
 [playse storage="data5/効果音/se107.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0221.ogg"]
 [cm]
@@ -1105,7 +1105,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_1_0_00.png"]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏" speed="300"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ" speed="300"]
 [playse storage="data5/効果音/se107.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa0223.ogg"]
 [cm]

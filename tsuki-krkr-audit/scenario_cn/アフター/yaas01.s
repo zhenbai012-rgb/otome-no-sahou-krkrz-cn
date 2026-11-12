@@ -218,7 +218,7 @@
 ^sentence,fade:anime:$fadefast:傾僯儊ー僔儑儞/僔儍僢僞ー僆ー僾儞廲
 ^bg01,file:bg/BG24f
 ^music01,file:BGM51
-^se01,file:SE_搒夛偺寲憶01,loop:infinity
+^se01,file:SE_都会の喧騒01,loop:infinity
 
 
 
@@ -3593,7 +3593,7 @@
 ％v_asa32024
 【小仓朝日】
 「没、没有能给你看的菜单！请回吧！」
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^chara01,file5:10
 ^face,show:true
 ^se02,file:SE125
@@ -9501,7 +9501,7 @@
 ^sentence,$wipe_14
 ^bg01,file:bg/BG24h
 ^music01,file:BGM12
-^se01,file:SE_搒夛偺寲憶01
+^se01,file:SE_都会の喧騒01
 
 
 

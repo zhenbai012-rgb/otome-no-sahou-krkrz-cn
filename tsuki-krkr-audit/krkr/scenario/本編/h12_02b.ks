@@ -348,7 +348,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg07d.png"]
-[playse storage="SE_揹摂僗僀僢僠" buf="1"]
+[playse storage="data5/効果音/se_電灯スイッチ.ogg" buf="1"]
 [cm]
 无论如何都想再次拉近和瑞穗之间的距离……要是都一直是这种态度的话，瑞穗会不会不感兴趣呢。慢慢来，不用着急。光是能够待在瑞穗的身边，就已经足够幸福了。
 [p]

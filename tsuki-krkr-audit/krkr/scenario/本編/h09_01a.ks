@@ -336,7 +336,7 @@
 [playse buf=0 storage="data1/ボイス/v_ufj0513.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「的说——————！？」
 [p]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ揰柵"]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_1_1_17.png"]
@@ -386,7 +386,7 @@
 [p]
 [faceimg file="名波七愛/NAN_F_0_0_05"]
 [cm]
-[fx kind="effect" file="effect/effect01" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" file="effect/effect01" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se150.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_sbj0071.ogg"]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「[ruby text="谢谢"]Merci·[ruby text="碍事"]Balk！」
@@ -578,7 +578,7 @@
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「不要让大小姐听到如此猥琐的词。果然我有和你干上一架的必要」
 [p]
-[fx kind="effect" file="effect/僼儔僢僔儏"]
+[fx kind="effect" file="effect/フラッシュ"]
 [faceimg file="北斗/HOK_F_0_0_01"]
 [playse storage="data5/効果音/se145.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_miz0466.ogg"]
@@ -1198,7 +1198,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_m_1_0_05.png"]
-[playse storage="SE_傄偙傄偙僴儞儅ー" buf="1"]
+[playse storage="data5/効果音/se_ぴこぴこハンマー.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_lun0895.ogg"]
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「肚量大是当然的。不然怎么能雇人，还让别人在家里住下啊」

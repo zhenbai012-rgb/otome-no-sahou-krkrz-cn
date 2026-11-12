@@ -1736,7 +1736,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H,show:true
+^bg04,file:effect/フラッシュH,show:true
 ^bg03,file:ev/MIZ15D
 
 
@@ -1779,7 +1779,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 
 
 

@@ -65,7 +65,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_m_5_0_04.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1025.ogg"]
 [cm]
@@ -220,7 +220,7 @@
 [font size=20 color=0xffffff]【名波七爱】[resetfont][r]「啊，不好……被其他的学生关注了……快起来小仓小姐……『因为是徒然，才是七爱应该做的』。阿弥陀佛（注：这句话的原文出自三岛由纪夫的《金阁寺》）」
 [p]
 [font size="6:6"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se135.ogg" buf="1"]
 [playse buf=0 storage="data11/ボイス/v_asa1031.ogg"]
 [cm]

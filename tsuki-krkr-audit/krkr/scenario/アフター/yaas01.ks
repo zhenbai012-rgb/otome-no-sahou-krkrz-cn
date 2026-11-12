@@ -29,7 +29,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg24f.png"]
 [playbgm storage="data1/音楽/bgm51.ogg"]
-[playse storage="SE_搒夛偺寲憶01" buf="1" loop="infinity"]
+[playse storage="data5/効果音/se_都会の喧騒01.ogg" buf="1" loop="infinity"]
 年轻人的城市，原宿。时至今日仍然肩负着引领时尚潮流的重任，是与令人心动的服饰相逢之所在。由于今天是周六的缘故，店里的员工全体到岗。因为同时要忙很多事，不打起精神来可不行。[ruby text="僕"]我……不对，接下来基本上应该是『[ruby text="私"]我』才对，不抱着这种心态去面对客人会失礼的。开始给自己洗脑。我是个女孩子，我是侍奉诸位的女仆。但是在内心之中，我是只属于露娜大人一个人的女仆。诚心诚意，千金不换。
 [p]
 [playse buf=0 storage="data12/ボイス/v_min32001.ogg"]
@@ -856,7 +856,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「没、没有能给你看的菜单！请回吧！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_00.png"]
@@ -2285,7 +2285,7 @@
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg24h.png"]
 [playbgm storage="data1/音楽/bgm12.ogg"]
-[playse storage="SE_搒夛偺寲憶01" buf="1"]
+[playse storage="data5/効果音/se_都会の喧騒01.ogg" buf="1"]
 一进到离店不远的甜甜圈商店里，就看到了已经先来一步的宝井小姐她们。她们见我们进来后就把我们的位置给挪了出来。
 [p]
 [playse buf=0 storage="data12/ボイス/v_y4232024.ogg"]

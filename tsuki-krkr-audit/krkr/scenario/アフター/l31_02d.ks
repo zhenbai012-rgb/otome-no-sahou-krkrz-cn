@@ -623,7 +623,7 @@
 [p]
 [camera gmode1="square" gtarget1="position" gfade1="out" gtime1="500" gcycle1="25" gx1="0" gy1="10" gz1="0"]
 [cm]
-[fx kind="ef01" file="effect/僼儔僢僔儏"]
+[fx kind="ef01" file="effect/フラッシュ"]
 [layopt layer=base page=fore visible=false]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]

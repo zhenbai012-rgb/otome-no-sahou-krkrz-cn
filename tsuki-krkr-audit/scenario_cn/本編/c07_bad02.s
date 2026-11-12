@@ -596,7 +596,7 @@
 
 
 ^sentence,fade:cut
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^bg02,file:none
 ^chara01,file2:L_,file5:07,show:true
 ^se01,file:SE071
@@ -623,7 +623,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^se01,file:se11_34
 ^se02,file:none
 
@@ -1052,7 +1052,7 @@
 【大藏衣远】
 「哼，令人怀念的日子……吗」
 ^bg02,file:bg/BG33c,y:256,imgfilter:sepia
-^bg04,file:effect/夞憐_敀榞
+^bg04,file:effect/回想_白枠
 ^chara01,file0:朝日/,file1:ASA_,file2:S_,file3:3_,file4:0_,file5:06,imgfilter:sepia
 
 

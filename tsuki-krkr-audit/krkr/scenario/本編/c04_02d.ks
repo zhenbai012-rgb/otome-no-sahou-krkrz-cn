@@ -869,7 +869,7 @@
 [stopbgm]
 [playse storage="data5/効果音/se041.ogg" buf="1"]
 [playse storage="data5/効果音/se10_79.ogg" buf="2"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/ufj03c.png"]
@@ -1007,7 +1007,7 @@
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data12/立ち絵/サーシャ/sbj_s_1_0_05.png"]
 [playse storage="data5/効果音/se804.ogg" buf="2"]
-[fx kind="effect" motion="僼儔僢僔儏" time="100"]
+[fx kind="effect" motion="フラッシュ" time="100"]
 [playse storage="data5/効果音/se143.ogg" buf="1"]
 萨莎小姐摆出了一个华丽的姿势，确实美得让人无法想象他是男的。啊，户籍上是女的。
 [p]

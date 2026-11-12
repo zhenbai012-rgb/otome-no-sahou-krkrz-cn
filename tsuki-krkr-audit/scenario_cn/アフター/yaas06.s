@@ -4866,7 +4866,7 @@
 ％v_yat32014
 【山吹八千代】
 「要拧下来了哦？」
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^se01,file:SE128
 
 

@@ -322,7 +322,7 @@
 [layopt layer=10 page=fore visible=true]
 [layopt layer=10 page=fore visible=true]
 [image layer=10 page=fore storage="dpng_fixed/data12/立ち絵/サーシャ/sbj_s_0_0_05.png"]
-[playse storage="SE_偆傟偟偄" buf="1"]
+[playse storage="data5/効果音/se_うれしい.ogg" buf="1"]
 [playse buf=0 storage="data12/ボイス/v_ufj34014.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「倒是没有这样的法语啦……HOMOO是什么啊？」
@@ -1058,7 +1058,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg30f.png"]
-[playse storage="SE_怴姴慄敪幵壒02" buf="1"]
+[playse storage="data5/効果音/se_新幹線発車音02.ogg" buf="1"]
 我们乘上新干线，一路向京都驶去。虽然之前也有人建议坐花之宫家的私人飞机，但因为瑞穗说想要慢慢地回去，所以最终还是决定坐新干线之类的车了。
 [p]
 [stopse buf="1"]
@@ -2046,7 +2046,7 @@
 [cm]
 虽然能使用露天浴场让我心存感激，但是却没有跟我一起欢笑的人。虽说还没有跟瑞穗的亲人们打招呼，不应该现在就泄气，但还是会不由自主地觉得寂寞。能在明天天亮之前睡着吗，我这么担心真有些丢脸。在樱公馆时，瑞穗每天都跟我一起睡……我到现在才察觉到这件事是多么的幸福。现在不是说任性话的时候，为了给明天做好准备，早点睡吧。身为仆从的北斗小姐也在另外的房间休息了，瑞穗也是一个人睡，应该会寂寞吧。不能想办法偷偷地过去跟她一起睡吗？虽然我也稍微想过这样的事情，但还是没有勇气从房间出去，看上去就像是去夜袭一样……
 [p]
-[playse storage="SE_揹摂僗僀僢僠" buf="1"]
+[playse storage="data5/効果音/se_電灯スイッチ.ogg" buf="1"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/bg/bg64ds.png"]

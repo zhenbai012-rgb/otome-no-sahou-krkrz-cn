@@ -1399,7 +1399,7 @@
 [cm]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「现在发动必杀技――美·鼻屎」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [layopt layer=5 page=fore left=$c_left top=0]
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]

@@ -570,7 +570,7 @@
 [cm]
 我宁愿相信她在开玩笑，但是露娜的眼睛有些闪闪发光，只好提醒她一下。请保佑里想奈合格。神啊，哥哥大人啊，佛祖啊！两手砰砰！
 [p]
-[playse storage="SE_攺庤2夞" buf="1"]
+[playse storage="data5/効果音/se_拍手2回.ogg" buf="1"]
 [cm]
 [fx kind="ef02" file="motion/僔儍僢僞ー廲" show="false" pri="950" rep0="bg/EC01"]
 [qlie tag="include" arg="僔儍僢僞ー僄儞僪"]

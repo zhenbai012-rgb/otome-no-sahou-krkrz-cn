@@ -63,13 +63,13 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg32a.png"]
-[playse storage="晍～偼偨傔偔" buf="2"]
+[playse storage="data12/効果音/布～はためく.ogg" buf="2"]
 [playse storage="data5/効果音/se768.ogg" buf="1" vol="50" loop="infinity"]
 [playse buf=0 storage="data11/ボイス/v_asa0011.ogg"]
 [font size=20 color=0xffffff]【小仓朝日＠大藏朝日】[resetfont][r]「——我是，朝日」
 [p]
 [layopt layer=2 page=fore visible=false]
-[playse storage="晍～偼偨傔偔" buf="1"]
+[playse storage="data12/効果音/布～はためく.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_aeo0039.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「啊！」
@@ -381,7 +381,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_4_0_00.png"]
-[playse storage="晍～偼偨傔偔" buf="2"]
+[playse storage="data12/効果音/布～はためく.ogg" buf="2"]
 [cm]
 [playse storage="data5/効果音/se103.ogg" buf="1" loop="2"]
 [playse buf=0 storage="data11/ボイス/v_asa0036.ogg"]
@@ -474,7 +474,7 @@
 [layopt layer=3 page=fore visible=true]
 [image layer=3 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se127.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_aeo0057.ogg"]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「游星！难道说你连下面也做完手术了吗！」

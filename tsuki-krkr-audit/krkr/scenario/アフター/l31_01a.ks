@@ -35,8 +35,8 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=0 top=720]
 [image layer=base page=fore storage="data2/画像/bg/bg33a.png"]
-[fx kind="ef02" file="effect/夞憐_敀榞"]
-[fx kind="ef01" file="effect/僲僀僘_忋忔"]
+[fx kind="ef02" file="effect/回想_白枠"]
+[fx kind="ef01" file="effect/ノイズ_上乗"]
 [cm]
 我所在的曼彻斯特，最近一周持续多云。今天也是绝好的天气，如画一般的扫墓好日子。亲爱的母亲大人，您还记得曾经的约定吗？很久没有尽孝了，把这作为道歉也有点风马牛不相及，但是我和您约好了给您介绍我正在交往的人。不。
 [p]

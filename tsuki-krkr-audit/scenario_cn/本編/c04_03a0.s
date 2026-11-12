@@ -948,7 +948,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 
 
 
@@ -956,7 +956,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵,mulcolor:$FFFF00
+^effect,motion:フラッシュ揰柵,mulcolor:$FFFF00
 ^se01,file:SE744
 
 
@@ -1111,7 +1111,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:僼儔僢僔儏揰柵,mulcolor:$FFFFFF
+^effect,motion:フラッシュ揰柵,mulcolor:$FFFFFF
 
 
 
@@ -1133,7 +1133,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 
 
 

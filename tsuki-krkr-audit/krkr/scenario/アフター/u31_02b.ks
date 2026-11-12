@@ -317,7 +317,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj32c.png"]
-[fx kind="ef01" file="effect/僼儔僢僔儏H"]
+[fx kind="ef01" file="effect/フラッシュH"]
 [playse buf=0 storage="data13/ボイス/v_asa33079.ogg"]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「啊，啊啊啊啊啊啊啊――……啊！」
 [p]
@@ -539,7 +539,7 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊，呀，啊……嗯，咕，啊啊，嗯啊，啊，啊啊……啊，呀，呜啊，啊，啊，啊啊！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse buf=0 storage="data13/ボイス/v_asa33095.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯，咕……射，射了……！」今天第二次的纯真的消失。我刚把自己的东西从尤希身体里拔出，从背后压迫着我的快感便迸发出来。
@@ -548,7 +548,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/ufj33c.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data12/ボイス/v_ufj33159.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊，哈啊……！啊，嗯嗯，哈……哈，哈啊，哈，哈啊……」
 [p]

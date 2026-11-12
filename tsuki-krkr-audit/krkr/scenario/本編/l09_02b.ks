@@ -518,7 +518,7 @@
 [cm]
 [font size=20 color=0xffffff]【女学生D】[resetfont][r]「我说啊，这种可爱系道具和她的皮肤、头发的颜色真的非常适合呢。是不是让她今天一天都在大厅接客比较好呢？」而且还很难得地被大家夸奖了，啊，露娜大人的脸已经不能再红了。
 [p]
-[playse storage="墿怓偄娊惡～偒傖ー偒傖ー" buf="2"]
+[playse storage="data9/効果音/黄色い歓声～きゃーきゃー.ogg" buf="2"]
 [playse buf=0 storage="data1/ボイス/v_min3230.ogg"]
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「朝日呢？」
@@ -531,7 +531,7 @@
 [cm]
 [font size=20 color=0xffffff]【柳之濑凑】[resetfont][r]「朝日的感想呢？看到现在的露娜有什么想法吗？」露娜大人立刻用视线之刃抵住了我的喉咙。察言观色的话，应该是想说「胆敢多嘴就送你上断头台」。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse storage="data5/効果音/se143.ogg" buf="1"]
 [stopse buf="2"]
 [cm]

@@ -254,7 +254,7 @@ Pow！就这么没了的话，也有些不习惯呢……不管怎么说，只�
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_0_0_14.png"]
 [cm]
-[playse storage="SE_擫偺柭偒惡01" buf="1"]
+[playse storage="data5/効果音/se_猫の鳴き声01.ogg" buf="1"]
 为什么会设定成不知道哪个地方的店员啊……那个暂且不提，刚才的……
 [p]
 [layopt layer=2 page=fore visible=true]
@@ -1415,7 +1415,7 @@ Pow！就这么没了的话，也有些不习惯呢……不管怎么说，只�
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data3/立ち絵/サーシャ/sbj_s_0_0_03.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/山吹八千代/yat_s_0_0_14.png"]

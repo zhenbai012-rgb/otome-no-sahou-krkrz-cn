@@ -50,7 +50,7 @@
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「北斗小姐……为什么在这儿——」
 [p]
 [layopt layer=7 page=fore visible=false]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [layopt layer=1 page=fore visible=false]
 [stopbgm]
 [playse storage="data5/効果音/se006.ogg" buf="1"]
@@ -137,7 +137,7 @@
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「道歉就完了吗——！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data14/ボイス/v_yuu0462.ogg"]
 [cm]
 [font size=20 color=0xffffff]【大藏游星】[resetfont][r]「咕呼！」
@@ -166,7 +166,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_hok3025.ogg"]
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「岂能原谅！就算其他人都原谅了你，只有我不会原谅让大小姐伤心的你！」
@@ -180,7 +180,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_hok3026.ogg"]
 [cm]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「你只会求饶吗！？你就没有正义吗！」
@@ -212,7 +212,7 @@
 [layopt layer=7 page=fore visible=true]
 [layopt layer=7 page=fore visible=true]
 [image layer=7 page=fore storage="dpng_fixed/data12/立ち絵/朝日/asa_s_1_0_06.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_hok3027.ogg"]
 [font size=20 color=0xffffff]【杉村北斗】[resetfont][r]「听不见！有话想说就抬起头！」
 [p]

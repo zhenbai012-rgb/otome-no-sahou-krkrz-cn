@@ -1243,7 +1243,7 @@
 
 ^sentence,$wipe_08
 ^bg01,file:bg/BG16a,x:960,ay:0
-^ef01,file:effect/崟懷
+^ef01,file:effect/黒帯
 
 
 
@@ -3023,7 +3023,7 @@
 
 　虽然很迟，但我终于理解了。我正被很多人所接受……她们肯定着我的存在。
 ^chara04,show:false
-^se01,file:SE_攺庤_儂ー儖01
+^se01,file:SE_拍手_ホール01
 
 
 
@@ -6720,7 +6720,7 @@
 
 ^message,show:true
 ^bg01,file:bg/BG_bl
-^ef01,file:effect/崟懷,show:false
+^ef01,file:effect/黒帯,show:false
 ^effect,motion:怳摦
 ^chara01,file0:花之宮瑞穂/,file1:MIZ_,file2:S_,file3:0_,file4:0_,file5:13,show:false
 ^chara02,file0:ルナ/,file1:LUN_,file2:S_,file3:0_,file4:2_,file5:09,show:false,x:240
@@ -8312,7 +8312,7 @@
 
 
 
-^ef02,file:effect/僼儔僢僔儏H
+^ef02,file:effect/フラッシュH
 
 
 
@@ -9506,7 +9506,7 @@
 ％v_miz34436
 【花之宫瑞穗】
 「朝日……啊啊啊啊……！」
-^ef02,file:effect/僼儔僢僔儏H,show:true
+^ef02,file:effect/フラッシュH,show:true
 
 
 

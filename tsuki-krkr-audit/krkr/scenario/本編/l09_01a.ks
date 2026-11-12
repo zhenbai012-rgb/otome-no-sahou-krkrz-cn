@@ -379,7 +379,7 @@
 [p]
 [cm]
 [font size="29:29"]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse storage="data5/効果音/se814.ogg" buf="1"]
 以为是九月所以大意了……糟糕，现在还是夏末，这个季节的阳光依旧灼热刺眼……呜呜，太阳真是个罪人……
 [p]
@@ -634,7 +634,7 @@
 [layopt layer=11 page=fore visible=false]
 刚想说出「为什么」，但是，因为刚才的惊讶，不知道大脑里是不是流进了奇怪的脑浆，本应该澄清的大脑忽然被卷入了幻觉般的色彩，最后眼前袭来一阵强烈的闪烁。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [stopbgm]
 [playse buf=0 storage="data1/ボイス/v_min3203.ogg"]
 [cm]
@@ -674,7 +674,7 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「诶——直到今天早上？」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/ルナ/lun_s_1_2_01.png"]

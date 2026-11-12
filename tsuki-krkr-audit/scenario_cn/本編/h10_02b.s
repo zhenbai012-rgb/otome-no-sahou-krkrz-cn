@@ -718,7 +718,7 @@
 
 ^sentence,wait:click:500
 ^message,show:false
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^chara01,file2:M_,file5:05
 
 
@@ -757,7 +757,7 @@
 
 
 ^effect,motion:廲徴寕
-^se01,file:SE_懗傪偮偐傓、怳傝暐偆
+^se01,file:SE_袖をつかむ、振り払う
 
 
 
@@ -1145,7 +1145,7 @@
 　对我温声细语的凑，也和露娜一样逼问着，接着双手抓住我的两肩开始晃动。
 ^effect,motion:廲徴寕
 ^chara04,file2:L_,file4:0_
-^se01,file:SE_懗傪偮偐傓、怳傝暐偆
+^se01,file:SE_袖をつかむ、振り払う
 
 
 

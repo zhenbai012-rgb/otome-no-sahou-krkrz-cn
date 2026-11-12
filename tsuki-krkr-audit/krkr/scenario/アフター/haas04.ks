@@ -474,7 +474,7 @@
 [cm]
 [font size=20 color=0xffffff]【大藏衣远】[resetfont][r]「再说一次，方法无所谓。让那些凑在一起的女人们闭上嘴，肯定你的存在给我看看啊！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_2_2_03.png"]

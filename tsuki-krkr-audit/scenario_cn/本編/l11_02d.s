@@ -2784,7 +2784,7 @@
 
 　或许在旁人看来，这种学校生活一点也不特别。
 ^bg02,file:bg/BG13a,imgfilter:mono
-^bg03,file:effect/夞憐_敀榞
+^bg03,file:effect/回想_白枠
 
 
 

@@ -317,7 +317,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore left=960 top=0]
 [image layer=base page=fore storage="data2/画像/bg/bg16a.png"]
-[fx kind="ef01" file="effect/崟懷"]
+[fx kind="ef01" file="effect/黒帯"]
 学生们入场完毕后，哥哥大人登场开始致辞。姗姗来迟的紧张，让在我身边的瑞穗的手微微地颤抖着。我握住她的手，侧耳倾听礼堂内的情况。心脏的高鸣，开始一次次地倒数着命运之时到来的时间。
 [p]
 [playse buf=0 storage="data12/ボイス/v_aeo34059.ogg"]
@@ -641,7 +641,7 @@
 虽然很迟，但我终于理解了。我正被很多人所接受……她们肯定着我的存在。
 [p]
 [layopt layer=4 page=fore visible=false]
-[playse storage="SE_攺庤_儂ー儖01" buf="1"]
+[playse storage="data5/効果音/se_拍手_ホール01.ogg" buf="1"]
 [cm]
 紧接着，在大家之后……连哥哥大人都站到了我的身旁。这梦幻般的情节化作现实，使我的五感都感到震撼。
 [p]
@@ -1682,7 +1682,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
-[fx kind="ef01" file="effect/崟懷" show="false"]
+[fx kind="ef01" file="effect/黒帯" show="false"]
 [fx kind="effect" motion="怳摦"]
 [layopt layer=1 page=fore visible=false]
 [layopt layer=2 page=fore visible=false]
@@ -1938,7 +1938,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「呼啊啊啊……咕……好舒服……朝日……朝日……啊啊……！」
 [p]
-[fx kind="ef02" file="effect/僼儔僢僔儏H"]
+[fx kind="ef02" file="effect/フラッシュH"]
 [cm]
 瑞穗的肚子用力，终于开始高潮了。她的身体开始一跳一跳地颤抖起来，胸部挺起身体后仰，我插入秘洞中的手指也被不规则地挤压着。
 [p]
@@ -2122,7 +2122,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「朝日……啊啊啊啊……！」
 [p]
-[fx kind="ef02" file="effect/僼儔僢僔儏H" show="true"]
+[fx kind="ef02" file="effect/フラッシュH" show="true"]
 [cm]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]

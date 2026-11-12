@@ -584,7 +584,7 @@
 [layopt layer=2 page=fore visible=false]
 不久便到了开场的时间，可以听到从大厅传来的声音。
 [p]
-[playse storage="SE_寲憶02" buf="1" loop="true"]
+[playse storage="data5/効果音/se_喧騒02.ogg" buf="1" loop="true"]
 [cm]
 那声音逐渐变大，可以感到来了很多人。剩下的时间，已经不多了。看着表，根据彩排，我们的出场顺序是在开演的30分钟后，出场前10分钟走向舞台侧面等候。当然也可以提前去，但还没完成最后的装饰的我们当然无法行动。
 [p]

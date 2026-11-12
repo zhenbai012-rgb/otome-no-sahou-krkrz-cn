@@ -679,7 +679,7 @@
 
 
 ^sentence,fade:cut
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^chara01,file2:L_,file5:08
 ^chara07,show:false
 ^se03,file:SE127

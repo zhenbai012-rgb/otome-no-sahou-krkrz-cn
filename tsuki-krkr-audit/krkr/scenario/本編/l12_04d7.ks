@@ -236,7 +236,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「我、我也对露娜大人――」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [cm]
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
@@ -376,7 +376,7 @@
 [cm]
 露娜大人把我的身体吻了一下。另外不知道为什么，她又把插进去的东西往外拔。
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data11/ボイス/v_asa3519.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈，哈，啊……呜，啊，哈……已经……！」
@@ -389,7 +389,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「好、好的……」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [cm]
 停止的瞬间，露娜大人一边握住我的前端，一边用力把一度拔出的东西插进最大深度。
 [p]
@@ -398,8 +398,8 @@
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「去吧」
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data11/ボイス/v_asa3521.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊——！啊，啊！啊————！」
 [p]

@@ -981,7 +981,7 @@
 
 ^message,show:false
 ^effect,motion:廲梙傟
-^se01,file:SE_懗傪偮偐傓、怳傝暐偆
+^se01,file:SE_袖をつかむ、振り払う
 
 
 

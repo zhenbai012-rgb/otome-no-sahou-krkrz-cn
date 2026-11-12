@@ -343,7 +343,7 @@
 ％v_ufj3360
 【尤希尔】
 「哦呵嗷嗷！」
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 ^chara01,motion:嬃偒,file5:07,imgfilter:nega
 ^se01,file:SE105
 

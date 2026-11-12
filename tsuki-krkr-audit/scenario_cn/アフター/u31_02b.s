@@ -1965,7 +1965,7 @@
 
 ^message,show:false
 ^bg01,file:ev_after/UFJ32C
-^ef01,file:effect/僼儔僢僔儏H
+^ef01,file:effect/フラッシュH
 
 
 
@@ -3484,7 +3484,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 
 
 
@@ -3541,7 +3541,7 @@
 
 ^message,show:false
 ^bg01,file:ev_after/UFJ33C
-^effect,motion:僼儔僢僔儏揰柵2
+^effect,motion:フラッシュ揰柵2
 
 
 

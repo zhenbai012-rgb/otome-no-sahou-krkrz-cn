@@ -310,7 +310,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/ev/ufj16d.png"]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [playse buf=0 storage="data1/ボイス/v_ufj6300.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊啊啊啊啊啊啊——！」
 [p]
@@ -404,7 +404,7 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「哈，啾啪，啾迫……啾碰，啾露……啾迫，啾迫……！嗯，哈啊……」我无法回应！
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 唔唔唔～尤希现在很热衷所以无所谓……干脆什么都不要想就好了。
@@ -434,7 +434,7 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「嗯姆！啾噗！啾啪！啾露露露露！啾啪！啾啪！」有干劲了！
 [p]
 [font size="29:29"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse storage="data5/効果音/se127.ogg" buf="1"]
 [cm]
 虽然很高兴她能为我竭尽全力，但我很担心尤希之后会很害羞……不过现在再说也已经太迟了吧。
@@ -789,14 +789,14 @@
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「呀啊啊……啊啊啊，啊，哈……啊啊，啊！啊啊啊，啊啊啊啊啊！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data11/ボイス/v_yuu1283.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「嗯……！」在要射的瞬间，我拔出了在尤希体内无法抑制的那个。
 [p]
 [cm]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data1/ボイス/v_ufj6374.ogg"]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「啊啊啊啊啊啊！啊，啊啊啊啊啊啊啊——！！」
 [p]

@@ -892,7 +892,7 @@
 
 
 ^bg03,file:ev/MIZ09C
-^bg04,$base_bg,file:effect/崟懷,show:true,pri:900
+^bg04,$base_bg,file:effect/黒帯,show:true,pri:900
 
 
 

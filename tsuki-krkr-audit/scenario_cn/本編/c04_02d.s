@@ -1500,7 +1500,7 @@
 
 
 ^sentence,wait:click:200
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 
 
 
@@ -1762,7 +1762,7 @@
 
 
 
-^effect,motion:僼儔僢僔儏,time:100
+^effect,motion:フラッシュ,time:100
 ^se01,file:SE143
 
 

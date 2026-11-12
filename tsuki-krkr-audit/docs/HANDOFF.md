@@ -47,7 +47,8 @@ python pipeline/make_stubs.py        # 补缺失目标的占位 .ks
 python pipeline/validate_tags.py     # 标签实现完整性
 python pipeline/check_jumps.py       # 跳转目标存在性
 python pipeline/stage_run.py         # 装配到 runtime/run（含资源联接、层数配置、清日志）
-python pipeline/smoke_test.py        # 实机自检
+python pipeline/smoke_test.py        # 浅层实机自检（启动 25s）
+python pipeline/deep_test.py --click 110   # 深度翻页验证（翻页才触发的异常）
 ```
 
 静态校验基线（改动后不应退化）：

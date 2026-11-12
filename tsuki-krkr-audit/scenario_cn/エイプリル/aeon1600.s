@@ -648,7 +648,7 @@
 
 ^sentence,wait:click:400
 ^message,show:false
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^se01,file:SE127
 
 
@@ -752,7 +752,7 @@
 
 ^sentence,wait:click:400
 ^message,show:false
-^effect,motion:僼儔僢僔儏揰柵
+^effect,motion:フラッシュ揰柵
 ^se01,file:SE744
 
 

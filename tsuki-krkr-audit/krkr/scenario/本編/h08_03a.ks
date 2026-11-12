@@ -601,7 +601,7 @@
 [faceimg file="朝日/ASA_F_5_0_17"]
 [cm]
 [fx kind="effect" motion="廲梙傟"]
-[playse storage="SE_懗傪偮偐傓、怳傝暐偆" buf="1"]
+[playse storage="data5/効果音/se_袖をつかむ、振り払う.ogg" buf="1"]
 什么啊，要是能这么简单就逃跑，我就不会这么辛苦了。手腕被凑抓住了，我只好一言不发被迫坐在床上。
 [p]
 [layopt layer=1 page=fore visible=true]

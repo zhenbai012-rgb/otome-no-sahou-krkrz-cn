@@ -25,7 +25,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg05a.png"]
-[playse storage="儈僔儞・揹摦" buf="1" loop="true"]
+[playse storage="data5/効果音/ミシン・電動.ogg" buf="1" loop="true"]
 咕噜噜，硬薄纱叠在一起缝比较坚固……而且之后还有褶子……啊，针折断了！？
 [p]
 [playbgm storage="data1/音楽/bgm10.ogg"]

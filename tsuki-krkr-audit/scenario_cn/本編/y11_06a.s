@@ -1406,7 +1406,7 @@
 
 
 
-^effect,file:effect/僼儔僢僔儏h2
+^effect,file:effect/フラッシュh2
 
 
 
@@ -1594,7 +1594,7 @@
 
 
 ^bg01,file:ev/MIN18C
-^bg04,file:effect/僼儔僢僔儏H
+^bg04,file:effect/フラッシュH
 ^sentence,fade:cut
 
 

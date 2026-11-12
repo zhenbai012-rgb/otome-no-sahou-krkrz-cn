@@ -459,7 +459,7 @@
 [cm]
 [font size=20 color=0xffffff]【小亚】[resetfont][r]「闭嘴！」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse storage="data5/効果音/se125.ogg" buf="1"]
 [playse buf=0 storage="data13/ボイス/v_y3334012.ogg"]
 [cm]
@@ -879,7 +879,7 @@
 [facehide]
 我原本以为弓道只是开弓射箭而已，其实不然。从射箭之前，直到射完之后，所有的动作，都是先人长久钻研的结晶。
 [p]
-[fx kind="ef01" file="effect/僼儔僢僔儏" show="true"]
+[fx kind="ef01" file="effect/フラッシュ" show="true"]
 [playse storage="data5/効果音/se022.ogg" buf="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -902,7 +902,7 @@
 飞射出去的箭，击中了靶子靠近中心的位置。摆出「残心」姿势的瑞穗，稍微停了一会儿，然后又一次拉弓引箭，将锐利而又沉静的目光转向靶子。（注：残心是弓道中射法八节的最后一步，指射完箭做出保持对敌警惕，观察对方反应的姿势）
 [p]
 [layopt layer=base page=fore visible=false]
-[fx kind="ef01" file="effect/僼儔僢僔儏" show="true"]
+[fx kind="ef01" file="effect/フラッシュ" show="true"]
 [playse storage="data5/効果音/se022.ogg" buf="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -1204,7 +1204,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/花之宮瑞穂/miz_s_2_2_01.png"]
-[fx kind="ef01" file="effect/僼儔僢僔儏"]
+[fx kind="ef01" file="effect/フラッシュ"]
 [playse storage="data5/効果音/se022.ogg" buf="1"]
 [cm]
 [layopt layer=base page=fore visible=true]
@@ -1316,7 +1316,7 @@
 [playse buf=0 storage="data12/ボイス/v_miz34136.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「在休息的时候，看看我射箭的姿势吧……朝日靠这个就能有训练效果呢，想象训练也是重要的运动」瑞穗这么说着，在离我稍微有点距离的地方举起了弓。我将弓交给北斗小姐，坐在了地上……不仅是手臂，连脚也感觉到疲劳了。
 [p]
-[fx kind="ef01" file="effect/僼儔僢僔儏"]
+[fx kind="ef01" file="effect/フラッシュ"]
 [playse storage="data5/効果音/se022.ogg" buf="1"]
 [cm]
 [cm]
@@ -1475,7 +1475,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「……！」
 [p]
-[fx kind="ef01" file="effect/僼儔僢僔儏"]
+[fx kind="ef01" file="effect/フラッシュ"]
 [layopt layer=6 page=fore visible=true]
 [layopt layer=6 page=fore visible=true]
 [image layer=6 page=fore storage="dpng_fixed/data12/立ち絵/エッテ/bnp_s_0_0_00.png"]
@@ -3113,7 +3113,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「我也……啊……啊啊啊啊啊……！」
 [p]
-[fx kind="ef01" file="effect/僼儔僢僔儏H"]
+[fx kind="ef01" file="effect/フラッシュH"]
 [cm]
 瑞穗高潮后的瞬间，蜜穴开始了如同吮吸般的紧缚，我也解放了对自己的抑制。热流涌入那还没有经历过几次精液的通道，迸射出来。
 [p]

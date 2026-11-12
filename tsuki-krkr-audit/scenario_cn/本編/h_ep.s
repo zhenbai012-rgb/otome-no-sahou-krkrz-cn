@@ -327,7 +327,7 @@
 
 
 
-^se01,file:SE_攺庤_儂ー儖01,loop:true
+^se01,file:SE_拍手_ホール01,loop:true
 
 
 

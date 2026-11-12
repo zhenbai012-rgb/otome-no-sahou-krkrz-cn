@@ -114,7 +114,7 @@
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「不，是因为露娜大人接到想与自己比赛的尤希尔大人的挑战才硬去……」
 [p]
 [faceimg file="朝日/ASA_F_5_0_04"]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="effect" motion="フラッシュ"]
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/柳ヶ瀬湊/min_s_5_2_04.png"]
@@ -183,7 +183,7 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「你饶了我吧，没有穿女仆装的王子」
 [p]
-[fx kind="effect" motion="僼儔僢僔儏揰柵" speed="50"]
+[fx kind="effect" motion="フラッシュ揰柵" speed="50"]
 [faceimg file="朝日/ASA_F_5_0_23"]
 [playse storage="data5/効果音/se025.ogg" buf="1" loop="2"]
 [cm]
@@ -323,13 +323,15 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg10c.png"]
-[layopt layer=11 page=fore visible=false]
+[layopt layer=11 page=fore visible=true]
+[layopt layer=11 page=fore visible=true]
+[image layer=11 page=fore storage="dpng_fixed/data2/画像/effect/回想_白枠.png"]
 [layopt layer=2 page=fore visible=true]
 [layopt layer=2 page=fore visible=true]
 [image layer=2 page=fore storage="dpng_fixed/data9/立ち絵/ルナ/lun_m_0_0_14.png"]
 奇怪？稍微有点高兴？不对，这当然不会是恋爱的感情。
 [p]
-[playse storage="SE_僉儔僉儔" buf="1"]
+[playse storage="data5/効果音/se_キラキラ.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_sbj3145.ogg"]
 [cm]
 [font size=20 color=0xffffff]【萨莎】[resetfont][r]「未成熟的恋爱是幸福的！啊啊，什么都不明白的青年之心充满了许多的矛盾和错误，真是美丽！」
@@ -341,7 +343,7 @@
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data9/立ち絵/サーシャ/sbj_l_1_0_19.png"]
 [playse storage="data5/効果音/se207.ogg" buf="1"]
-[fx kind="effect" motion="僼儔僢僔儏" speed="100"]
+[fx kind="effect" motion="フラッシュ" speed="100"]
 [layopt layer=4 page=fore visible=true]
 [layopt layer=4 page=fore visible=true]
 [image layer=4 page=fore storage="dpng_fixed/data9/立ち絵/サーシャ/sbj_l_1_0_08.png"]
@@ -500,7 +502,7 @@
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「真是的！」
 [p]
 [fx kind="effect" motion="傄傚偙"]
-[playse storage="SE_傄偙傄偙僴儞儅ー" buf="1"]
+[playse storage="data5/効果音/se_ぴこぴこハンマー.ogg" buf="1"]
 [playse buf=0 storage="data1/ボイス/v_ufj3924.ogg"]
 [cm]
 [font size=20 color=0xffffff]【尤希尔】[resetfont][r]「真是的！真是的！真是的真是的！」
@@ -509,7 +511,7 @@
 [layopt layer=5 page=fore visible=true]
 [layopt layer=5 page=fore visible=true]
 [image layer=5 page=fore storage="dpng_fixed/data3/立ち絵/ユルシュール/ufj_s_5_0_15.png"]
-[playse storage="SE_傄偙傄偙僴儞儅ー" buf="1" loop="5"]
+[playse storage="data5/効果音/se_ぴこぴこハンマー.ogg" buf="1" loop="5"]
 [playse buf=0 storage="data11/ボイス/v_yuu0852.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日＠大藏游星】[resetfont][r]「诶？诶诶？」

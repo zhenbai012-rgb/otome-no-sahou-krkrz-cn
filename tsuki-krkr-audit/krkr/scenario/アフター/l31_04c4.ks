@@ -634,7 +634,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun34d.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse buf=0 storage="data13/ボイス/v_asa31814.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊！哈……哈，呵啊——！哈――！」道具插入到最里面，前端像要捏碎似的被用力握住，我发出下流的声音同时射精了。这是和以前不在一个级别的快感。射啊射啊停不下来，就像这种错觉一样，射精断断续续地持续了很久，每次我的身体都会随之震动。露娜大人的手还在操弄我的前端，就像屈服于那个快乐一样，我屈膝跪倒。
 [p]
@@ -1388,8 +1388,8 @@
 [cm]
 [font size=20 color=0xffffff]【樱小路露娜】[resetfont][r]「哼」露娜大人的脚指头在我的前端挠了一下。
 [p]
-[fx kind="ef02" file="effect/僼儔僢僔儏h2"]
-[fx kind="effect" motion="僼儔僢僔儏"]
+[fx kind="ef02" file="effect/フラッシュh2"]
+[fx kind="effect" motion="フラッシュ"]
 [playse buf=0 storage="data13/ボイス/v_asa31876.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嘿呀！？」
@@ -1402,12 +1402,12 @@
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「嘿呀，啊，哈，停不下来，已经……！」
 [p]
-[fx kind="ef01" file="effect/僼儔僢僔儏H"]
+[fx kind="ef01" file="effect/フラッシュH"]
 [fx kind="ef02" file="none"]
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun35d.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵"]
+[fx kind="effect" motion="フラッシュ揰柵"]
 [playse buf=0 storage="data13/ボイス/v_asa31878.ogg"]
 [cm]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「哈！啊，啊……啊，啊……！」在某种程度上我是故意发出声音的。虽然有点担心会不会太造作，但是伴随着混乱的呼吸，好像还是让露娜大人满足了。
@@ -1710,7 +1710,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data12/画像/ev_after/lun36c.png"]
-[fx kind="effect" motion="僼儔僢僔儏揰柵2"]
+[fx kind="effect" motion="フラッシュ揰柵2"]
 [playse buf=0 storage="data13/ボイス/v_asa31917.ogg"]
 [font size=20 color=0xffffff]【小仓朝日】[resetfont][r]「啊——！啊！啊……啊，啊，啊――！」道具被压入了身体深处，液体出来的地方本身并没有被触及，却和我的声音一样尽情地喷射而出。明明今天已经体验了两次。无法停止的液体，污染了主人宝贵的绒毯。但是那种理性已经不管用了。本来就是这么羞耻的姿势，腰还在不停地颤抖，两腿像硬直了一样使足了劲。
 [p]

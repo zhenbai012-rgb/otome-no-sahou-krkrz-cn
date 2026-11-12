@@ -1529,7 +1529,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 
 
 
@@ -1559,7 +1559,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 
 
 
@@ -1641,7 +1641,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 
 
 
@@ -1784,7 +1784,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H
+^bg04,file:effect/フラッシュH
 ^bg03,file:ev/MIZ19D
 
 
@@ -1835,7 +1835,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 
 
 
@@ -2206,7 +2206,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 
 
 
@@ -2393,7 +2393,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 　瑞穗发出哭泣般的声音，第二次高潮了。比第一次更激烈，更长。
 
 
@@ -2436,7 +2436,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H
+^bg04,file:effect/フラッシュH
 ^bg03,file:ev/MIZ20D
 
 
@@ -2480,7 +2480,7 @@
 
 
 ^sentence,fade:cut
-^bg04,file:effect/僼儔僢僔儏H2
+^bg04,file:effect/フラッシュH2
 
 
 

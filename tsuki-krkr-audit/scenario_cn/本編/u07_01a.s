@@ -2815,7 +2815,7 @@
 【萨莎】
 「Heaven……！」
 ^message,fontsize:36:36
-^effect,motion:僼儔僢僔儏
+^effect,motion:フラッシュ
 ^chara02,motion:僕儍儞僾傾僂僩,file5:08
 ^se02,file:SE018,delay:800
 

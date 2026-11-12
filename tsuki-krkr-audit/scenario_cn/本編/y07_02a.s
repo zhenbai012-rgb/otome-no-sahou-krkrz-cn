@@ -370,7 +370,7 @@
 ^chara03,file0:none
 ^face,file:none
 ^music01,file:none
-^se02,file:拵・僙儈02（暋悢）
+^se02,file:虫・セミ02（複数）
 
 
 

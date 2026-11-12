@@ -1332,7 +1332,7 @@
 
 
 
-^bg04,file:effect/僼儔僢僔儏H
+^bg04,file:effect/フラッシュH
 
 
 

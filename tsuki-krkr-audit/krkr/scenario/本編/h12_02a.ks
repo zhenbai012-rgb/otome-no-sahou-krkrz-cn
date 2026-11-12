@@ -670,7 +670,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg12f.png"]
-[playse storage="SE_寲憶01" buf="1" loop="true"]
+[playse storage="data5/効果音/se_喧騒01.ogg" buf="1" loop="true"]
 ——第二天。菲利亚女子学院第一届学生[ruby text="collection"]展示会，观众比我们想象的多了许多。
 [p]
 [cm]
@@ -754,7 +754,7 @@
 [layopt layer=1 page=fore visible=true]
 [layopt layer=1 page=fore visible=true]
 [image layer=1 page=fore storage="dpng_fixed/data3/立ち絵/大蔵衣遠/aeo_s_0_0_00.png"]
-[playse storage="SE_攺庤_儂ー儖01" buf="1"]
+[playse storage="data5/効果音/se_拍手_ホール01.ogg" buf="1"]
 [cm]
 ……因为是第一年所以没做完，即便如此也希望能够以宽容的目光来看待，这话真像哥哥大人的风格。但是……哥哥所说的『原石的光辉』，应该也能让观众为此着迷。
 [p]
@@ -1025,7 +1025,7 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
-[playse storage="SE_僗億僢僩儔僀僩01" buf="1"]
+[playse storage="data5/効果音/se_スポットライト01.ogg" buf="1"]
 [cm]
 宣布开场的灯光照亮了全场，眼前一片雪白……犹如梦境般。
 [p]
@@ -1049,7 +1049,7 @@
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="dpng_fixed/data2/画像/bg/bg_wh.png"]
-[playse storage="SE_嬚_帺嶌MIDI" buf="1"]
+[playse storage="data5/効果音/se_琴_自作midi.ogg" buf="1"]
 [layopt layer=12 page=fore visible=false]
 [layopt layer=11 page=fore visible=true]
 [layopt layer=11 page=fore visible=true]
@@ -1115,7 +1115,7 @@
 [cm]
 但是……时间依旧在流逝。瑞穗转过身，踩着无声的猫步走了回去。最后犹抱琵琶半遮面地回头看向会场……就像浮世绘里经常出现的美人回眸图一般。那一瞬间，不知从何处响起了掌声，转眼间会场就全部淹没在了掌声之中。
 [p]
-[playse storage="SE_僔儑ー_戝攺庤01" buf="1" vol="100" loop="true" time="1000"]
+[playse storage="data5/効果音/se_ショー_大拍手01.ogg" buf="1" vol="100" loop="true" time="1000"]
 [cm]
 雷鸣般的掌声让下一组选手难以继续上台。从下面看到这些，虽然有些对不起剩下的模特们，但我也跟着鼓起掌来。让拍了拍呆若木鸡的哥哥，和他悄悄说了些什么……接着，哥哥转头看向我，又回去坐了下来。
 [p]
@@ -1205,7 +1205,7 @@
 [cm]
 [font size=20 color=0xffffff]【老师】[resetfont][r]「在本次比赛中，设计师自己还以模特的身份出场了，请大家给以热烈的掌声吧」
 [p]
-[playse storage="SE_僔儑ー_戝攺庤01" buf="1" vol="100" loop="true" time="1000"]
+[playse storage="data5/効果音/se_ショー_大拍手01.ogg" buf="1" vol="100" loop="true" time="1000"]
 [cm]
 即使身处雷鸣般的掌声中，瑞穗也面无惧色……一点都看不出她是我印象中那个喜欢害羞的瑞穗。考虑到她的身世背景，从小就沐浴在众人的目光中，这也难怪……我所熟知的只有那个放弃娱乐事业的她。……即使知道了迄今为止未曾了解的一面，我也只能深深地被她所吸引。这份压制了内心的狂热，让我更加感到急躁。
 [p]
@@ -1217,7 +1217,7 @@
 [cm]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「谢谢夸奖。和服是个很特别的主题，不过我想，要是能够好好享受这一切的话就好了，所以才做了这件衣服」
 [p]
-[playse storage="SE_攺庤娊惡01" buf="2"]
+[playse storage="data5/効果音/se_拍手歓声01.ogg" buf="2"]
 [cm]
 瑞穗开朗地回答道……充满活力的声音响彻大厅，浑身上下充满了喜悦。
 [p]
@@ -1239,7 +1239,7 @@
 [cm]
 [font size=20 color=0xffffff]【老师】[resetfont][r]「那么就请她们登场吧，制作了瑞穗同学服装的组员们，[ruby text="Rising Sun"]朝日班的各位」
 [p]
-[playse storage="SE_攺庤娊惡01" buf="1"]
+[playse storage="data5/効果音/se_拍手歓声01.ogg" buf="1"]
 [cm]
 露娜大人、凑、尤希尔大人陆续登场了……面对观众的掌声，大家显得有些不自在。三人立刻就发现了我，凑朝我微微挥了手，露娜大人和尤希尔大人则满意地笑了。
 [p]
@@ -1278,7 +1278,7 @@
 [font size=20 color=0xffffff]【老师】[resetfont][r]「小仓朝日同学，你在会场看到了吗，你做的服装获得了最高的评价哦」
 [p]
 [layopt layer=12 page=fore visible=false]
-[playse storage="SE_攺庤娊惡01" buf="2"]
+[playse storage="data5/効果音/se_拍手歓声01.ogg" buf="2"]
 [cm]
 老师的话说得有些调动气氛的感觉……注意到『小仓朝日』就在这里的学生向这边看了过来。这些充满崇拜的目光，让我感到有点光荣。
 [p]
@@ -1298,7 +1298,7 @@
 [cm]
 [font size=20 color=0xffffff]【老师】[resetfont][r]「那么各位，请让我们再次给这些年轻的人才们送上热烈的掌声」
 [p]
-[playse storage="SE_僔儑ー_戝攺庤01" buf="1" loop="true"]
+[playse storage="data5/効果音/se_ショー_大拍手01.ogg" buf="1" loop="true"]
 [stopse buf="2"]
 [cm]
 老师的话音刚落，其他小组的模特们也都走上台来……真是一场盛宴。周围的人们，有的站起身来鼓掌，也有人就此退场……我留到了最后，不停地为台上的各位鼓掌。
@@ -1633,7 +1633,9 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="dpng_fixed/data2/画像/bg/bg_bl.png"]
-[layopt layer=13 page=fore visible=false]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
+[image layer=13 page=fore storage="data2/画像/env/雪.png"]
 赶在大家之前离开了学校，接着就像露娜大人说的那样，开始飘起了小雪。早上还没有这么冷，吐出的气都变白了。我把冻僵的双手插到外衣口袋里，朝出租车停靠站走去。
 [p]
 [cm]
@@ -1767,7 +1769,10 @@
 [layopt layer=base page=fore visible=true]
 [layopt layer=base page=fore visible=true]
 [image layer=base page=fore storage="data2/画像/bg/bg02k.png"]
-[layopt layer=13 page=fore visible=false]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore left=$centerx top=$centery]
+[image layer=13 page=fore storage="data2/画像/env/雪.png"]
 [cm]
 走出庭院，雪下得比刚才更大了。瑞穗她……在等着我吗。来到这里之前，我略感不安……不过在看到背影的那一瞬间，这些顾虑全都烟消云散了。我像是做梦一般，踩着轻飘飘的步伐向前走去。不知是不是听见了我的脚步声，她缓缓回过头来，飘落的雪花从那乌黑的头发上滑落下来。
 [p]
@@ -1779,7 +1784,10 @@
 [layopt layer=12 page=fore visible=true]
 [layopt layer=12 page=fore visible=true]
 [image layer=12 page=fore storage="data2/画像/ev/miz12a.png"]
-[layopt layer=13 page=fore visible=false]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore visible=true]
+[layopt layer=13 page=fore left=$centerx top=$centery]
+[image layer=13 page=fore storage="data2/画像/env/雪3s.png"]
 [playbgm storage="data1/音楽/bgm40.ogg"]
 [playse buf=0 storage="data1/ボイス/v_miz0707.ogg"]
 [font size=20 color=0xffffff]【花之宫瑞穗】[resetfont][r]「……非常抱歉，提前回来了，我本想等你的」

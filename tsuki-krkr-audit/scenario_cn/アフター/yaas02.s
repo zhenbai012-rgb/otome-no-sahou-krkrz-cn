@@ -511,7 +511,7 @@
 
 
 　那些只是来玩玩的客人还有时不时就顺便光顾一下的客人，已经成了我们平常营业时的主要顾客。虽然也有定时光顾的客人，但重要的还是下班那段时间啊。
-^se01,file:SE_搒夛偺寲憶01
+^se01,file:SE_都会の喧騒01
 
 
 
@@ -8727,7 +8727,7 @@
 
 
 
-^ef01,file:effect/僼儔僢僔儏H
+^ef01,file:effect/フラッシュH
 
 
 
@@ -9124,7 +9124,7 @@
 ^sentence,wait:click:200
 ^message,show:false
 ^bg02,show:false
-^effect,file:effect/effect01,motion:僼儔僢僔儏,speed:300
+^effect,file:effect/effect01,motion:フラッシュ,speed:300
 
 
 
@@ -9217,7 +9217,7 @@
 
 ^sentence,wait:click:200
 ^bg01,file:bg/BG61cS
-^se01,file:SE_揹摂僗僀僢僠
+^se01,file:SE_電灯スイッチ
 
 
 

@@ -230,7 +230,7 @@
 
 
 
-^se01,file:SE_儂ー僗悈
+^se01,file:SE_ホース水
 
 
 
@@ -388,7 +388,7 @@
 
 
 　边说着带点错误语法的话，名波小姐边用手指指向我这边。
-^bg02,file:effect/僼儔僢僔儏
+^bg02,file:effect/フラッシュ
 ^chara01,file5:01
 ^se01,file:SE125
 
@@ -1415,7 +1415,7 @@
 
 
 
-^se02,file:拵・僙儈02（暋悢）,loop:true,vol:25
+^se02,file:虫・セミ02（複数）,loop:true,vol:25
 
 
 
@@ -1457,7 +1457,7 @@
 
 
 
-^effect,file:effect/effect01,motion:僼儔僢僔儏揰柵2
+^effect,file:effect/effect01,motion:フラッシュ揰柵2
 ^se02,file:none
 ^se01,file:SE108
 
