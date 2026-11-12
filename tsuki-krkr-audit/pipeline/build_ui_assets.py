@@ -1153,7 +1153,12 @@ global.SL.writeThumb = function(n)
 
 global.SL.open = function(mode)
 {
-	if(global.SL.isOpen) return;
+	// 这两条 dbg 是刻意保留的（每次开画面两行日志）：
+	// 15:49 那次回归的现象是「点 Save 毫无反应、控制台 0 异常」，而当时只
+	// 在函数末尾打一条日志，一旦中途抛错就一行都不留，无法区分「没被调用」
+	// 和「进去了但中途死了」。留头尾两条，以后一眼能判定。
+	global.SL.dbg("open enter mode=" + mode + " isOpen=" + global.SL.isOpen + " built=" + global.SL.built);
+	if(global.SL.isOpen) { global.SL.dbg("open abort: already open"); return; }
 
 	// 读档会重建 fore/back 的层，我们挂在 fore.base 下的层可能一起失效；
 	// 每次打开前确认一次，失效就整组重建。
@@ -1185,7 +1190,7 @@ global.SL.open = function(mode)
 	global.SL.refresh();
 	global.SL.isOpen = true;
 	global.SL.setVisible(true);
-	global.SL.dbg("open mode=" + mode);
+	global.SL.dbg("open done mode=" + mode + " layers=" + global.SL.layers.count);
 };
 
 global.SL.close = function()

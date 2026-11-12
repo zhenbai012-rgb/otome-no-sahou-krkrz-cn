@@ -1,0 +1,24 @@
+{
+ "buttons": [
+  3,
+  [
+   "xy",
+   427,
+   130
+  ],
+  [
+   "xy",
+   1085,
+   705
+  ]
+ ],
+ "log_lines": 220,
+ "exceptions_count": 0,
+ "exceptions": [],
+ "shots": [
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_3.png",
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_427_130.png",
+  "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\logs\\btn_1085_705.png"
+ ],
+ "ok": true
+}

@@ -1,8 +1,8 @@
 {
  "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
  "branch_point": "2026-11-11T22:27:00+08:00",
- "status": "saveload_ui_implemented_regression",
- "headline": "系统按钮条 9 键可用、文字速度对齐原版、camera 落地为原生 quake、存档界面从零搭成并实测存过一次；当前阻塞：重建后面板不再弹出",
+ "status": "saveload_ui_verified",
+ "headline": "存档/读档界面实机验证通过（开面板 → 存 1 号 → 缩略图 → Cancel 全通）。15:49 的「面板不弹出」已判定为旧生成物所致，重建即恢复，非代码缺陷。",
  "entry_point": "docs/暂停点待办.md",
  "first_command": "python pipeline/smoke_test.py",
  "runtime_command": "python pipeline/run_game.py",
@@ -44,16 +44,7 @@
   "资源路径转换期解析，命中率 99.4%",
   "实机跑通 krkrz + KAG3，修掉 14 个运行时问题"
  ],
- "blocking_now": [
-  {
-   "item": "存档面板不再弹出",
-   "since": "2026-11-12T15:49:00+08:00",
-   "state": "点 Save 时点击被吃掉但面板不出现，控制台异常 0；怀疑 SL.build/open 在 capture 前抛错并被 ButtonLayer.onExecute 吞掉",
-   "next": "SL.dbg 改用 System.saveTextFile 写文件后在 open() 里逐句插桩；dm() 不写 btn_cap.txt，原来「日志无 SL:」不能作为证据",
-   "repro": "python pipeline/build_ui_assets.py && python pipeline/sysbtn_test.py 3 427,130 1085,705",
-   "doc": "docs/存档读档界面.md"
-  }
- ],
+ "blocking_now": [],
  "remaining": [
   {
    "item": "camera 镜头推拉",
@@ -95,7 +86,8 @@
   "改转换器后必须重跑 stage_run.py，否则引擎跑旧剧本",
   "KAG3 标签表从 MainWindow.tjs 用 ^\\t(\\w+)\\s*:\\s*function\\(elm\\) 提取，共 137 个",
   "[iscript] 里的成员访问异常（如 global.htIgnore 不存在）不会被外层 try/catch 兜住，整段脚本直接中断 —— 排错时先怀疑这个",
-  "dm() 不写 btn_cap.txt，「日志里没有 SL:」不能作为证据，调试要写文件"
+  "dm() 确实写进 runtime/run/btn_cap.txt（cp932 stdout，与 SysButtons 的日志同一通道）——旧文档「dm 不写 btn_cap」是错的；本轮存档面板回归正是靠这条日志定位的",
+  "build_ui_assets.py / stage_run.py / smoke_test.py / sysbtn_test.py 需要 Pillow：bash 里的 `python` 是 WorkBuddy 自带 3.13（无 Pillow），必须用 `py -3.14` 跑"
  ],
  "pipeline": [
   "build_assets.py",
@@ -139,7 +131,7 @@
  "language": "简体中文（KID Fans Club 汉化版），QLIE_SRC=scenario_merged 可切日文",
  "default_source": "scenario_cn",
  "saveload": {
-  "status": "界面已搭成并实测存过一次，当前有回归（面板不再弹出）",
+  "status": "界面已搭成并实测通过（2026-11-12 18:32 存 1 号成功）",
   "doc": "docs/存档读档界面.md",
   "layout_source": "extracted/data11/script/saveload/layout_save.s（原样抄录，未自行归纳）",
   "slot_rect": "435x120，x=[210,650]，y=[70,190,310,430,550]",
@@ -152,7 +144,8 @@
   "assets": "36 张 runtime/run/data/image/sl_*.png",
   "script": "runtime/run/data/system/saveload.ks（522 行，由 build_ui_assets.py 的 SL_TJS 生成）",
   "generator": "pipeline/build_ui_assets.py -> build_saveload_assets() / build_saveload_ks()",
-  "last_success": "2026-11-12T15:33:14+08:00 data0.kdt 59808B + sl0.bmp 43254B(160x90)",
+  "last_success": "2026-11-12T18:32:00+08:00 data0.kdt 59808B + sl0.bmp 160x90",
+  "thumb_path_note": "缩略图落在 data/savedata/sl0.bmp（saveLayerImage 相对 data 路径解析），refresh 用同一相对路径读取，自洽；data0.kdt 在 run/savedata/，两处不同目录",
   "self_drawn": "sl_btn_cancel.png（解包树无 Sys_Cancel01/02.png，用 Button_Sys.b 底座自绘 Cancel）",
   "todos": [
    "Copy / Delete / Dialog 动作未接（图已生成）",
