@@ -24,7 +24,13 @@ global.QScenes.close=function(){
 global.QScenes.choose=function(skip){
  if(typeof global.QTransitions!="undefined"){
   if(global.QTransitions.locked())return;
-  if(!skip && +global.QReader.setting("EffectSpeed"))global.QTransitions.sceneOld=global.QTransitions.before();
+  // No 之后接的是剧情侧 fade:anime（シャッターオープン縦），它会走 QFx.beginScene，
+  // 把这里的捕获当成 oldScene。所以必须用 QFx.snapshot()——它会先隐藏消息框、
+  // 系统按钮和阅读器框体再抓图；用 QTransitions.before() 会把消息框一起拍进去，
+  // 结果快门开后上半屏是空的、下半屏露出一条紫色消息框（实机复现）。
+  if(!skip && +global.QReader.setting("EffectSpeed"))
+   global.QTransitions.sceneOld=(typeof global.QFx!="undefined" && global.QFx.snapshot!==void)
+    ?global.QFx.snapshot():global.QTransitions.before();
  }
  global.Q.ResultBtnInt[0]=skip?1:0;
  global.QScenes.close();global.SysButtons.setVisible(true);global.kag.conductor.trigger("scene_menu");

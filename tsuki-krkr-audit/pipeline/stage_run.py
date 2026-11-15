@@ -2,11 +2,11 @@ import os, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit\runtime")
+RT = ROOT / "runtime"
 RUN = RT / "run"
 KRK = RT / "krkrz_20171225"
 KAG = RT / "kag3src" / "kag3-master" / "data"
-PROJ = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit\krkr")
+PROJ = ROOT / "krkr"
 
 
 STALE = RUN / "_stale"
