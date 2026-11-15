@@ -1,0 +1,84 @@
+// Same production save UI; test-only Windows storage adapter supplies old core APIs.
+Scripts.execStorage("host_storage.tjs");kag.visible=false;
+global.SaveOp=%[stage:0,started:System.getTickCount()];
+System.exceptionHandler=function(e){Debug.message("SAVE_OP_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
+global.SaveOp.check=function(ok,name){if(!ok)throw new global.Exception(name);global.Debug.message("SAVE_OP_CHECK "+name);};
+global.SaveOp.file=function(n){return global.kag.getBookMarkFileNameAtNum(n);};
+global.SaveOp.key=function(n){var d=global.Scripts.evalStorage(global.SaveOp.file(n));return d.core.qlieReader.current.key;};
+global.SaveOp.proof=function(n,name){global.Storages.copyFile(global.SaveOp.file(n),global.kag.saveDataLocation+"/"+name+".kdt",false);};
+global.SaveOp.tap=function(x,y){var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),lx=x,ly=y,q=h;while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);};
+global.SaveOp.slot=function(i){global.SaveOp.tap(i<5?350:790,130+(i%5)*120);if(global.QReader.modal=="dialog" && global.QReader.dialogKind=="message"){global.SaveOp.check(global.QReader.dialogText=="数据已复制。" && global.QReader.noticeTimer.interval==global.SourceSave.copy_notice_ms,"copy_uses_source_message_and_duration");global.QReader.noticeTimer.onTimer();}};
+global.SaveOp.open=function(mode){global.SL.open(mode);global.SaveOp.tap(530,60);};
+global.SaveOp.answer=function(yes){global.SaveOp.tap(yes?580:710,340);};
+global.SaveOp.tick=function(){
+ var t=global.SaveOp;
+ if(global.System.getTickCount()-t.started>30000)throw new global.Exception("save operation timeout "+t.stage);
+ if(typeof global.QReader=="undefined" || global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable)return;
+ global.CFG.vals.SysEffectSpeed=0;
+ if(global.System.getArgument("-save-op-restart")=="1" && t.stage==0){
+  t.check(!global.SL.confirm,"confirmation_preference_persists");
+  t.check(!global.SL.has(0) && global.SL.has(1) && global.SL.has(10),"copied_deleted_metadata_survives_restart");
+  t.open("load");t.check(!global.SL.slots[0].hit.enabled,"empty_load_slot_locked");
+  t.slot(1);t.stage=3;return;
+ }
+ if(t.stage==3){t.check(global.QReader.current.key=="本編/c00_01a:13","copied_slot_restores_original_reader_position");t.check(!global.SL.isOpen,"load_closes_interface");global.Debug.message("SAVE_OP_RESTART_PASS");global.System.exit();return;}
+ if(t.stage==2){if(global.QReader.modal=="dialog")return;t.check(global.System.getTickCount()-t.noticeStarted>=global.SourceSave.copy_notice_ms-25,"source_copy_message_real_timer_wait");global.Debug.message("SAVE_OP_WRITE_PASS");global.System.exit();return;}
+ if(t.stage==0){
+  global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);global.CFG.vals.InterfaceHide=0;
+  var index=+global.QReader.current.key.split(":")[1];if(index<12){t.tap(640,360);return;}
+  t.check(typeof global.SL.copySlot!="undefined","copy_handler_present");
+  global.SL.confirm=true;t.open("save");
+  global.QReader.capture("save-confirmation-checked");
+  for(var bi=0;bi<global.SL.buttons.count;bi++){var button=global.SL.buttons[bi];if(button.act=="dialog")t.check(button.imageLeft==-button.width,"confirmation_checkbox_checked_art");}
+  t.slot(0);
+  t.check(!global.SL.isOpen && global.QReader.modal!="dialog","empty_save_no_prompt_and_returns_to_story");
+  t.proof(0,"source-initial");
+  global.CFG.open();global.kag.internalOnKeyDown(27,0);t.check(!global.CFG.isOpen,"escape_returns_from_config");
+  global.QReader.logOpen();global.kag.onPrimaryRightClick();t.check(global.QReader.modal=="","right_click_returns_from_log");
+  global.Storages.copyFile(global.SL.thumbFile(0),global.kag.saveDataLocation+"/initial-thumb.bmp",false);
+  t.open("save");t.tap(300,690);
+  t.check(global.SL.opMode=="copysrc","copy_enters_source_mode");
+  global.QReader.capture("copy-source");
+  for(var bi=0;bi<global.SL.buttons.count;bi++){var button=global.SL.buttons[bi];if(button.act=="copy")t.check(button.imageLeft==-button.width,"copy_mode_checked_art");}
+  t.check(!global.SL.slots[1].hit.enabled,"empty_copy_source_locked");global.QReader.capture("copy-source");
+  t.slot(0);t.check(global.SL.opMode=="copydest" && global.SL.copySource==0 && global.SL.slots[0].on.visible,"copy_source_selected");global.QReader.capture("copy-destination");
+  t.slot(1);t.check(global.SL.has(1) && global.SL.opMode=="copysrc","copy_empty_destination_no_prompt");
+  t.check(t.key(1)==t.key(0) && global.kag.bookMarkDates[1]==global.kag.bookMarkDates[0],"copy_preserves_reader_position_and_date");
+  t.slot(0);t.tap(990,60);t.check(global.SL.page==1 && global.SL.opMode=="copydest","copy_destination_can_change_page");
+  t.slot(0);t.check(global.SL.has(10),"copy_across_pages");
+  t.tap(1040,690);t.check(global.SL.isOpen && global.SL.opMode=="","cancel_exits_operation_first");
+  t.tap(1040,690);t.check(!global.SL.isOpen,"second_cancel_returns_to_story");
+  t.tap(640,360);t.stage=1;return;
+ }
+ if(t.stage==1){
+  if(+global.QReader.current.key.split(":")[1]<13)return;
+  t.open("save");t.slot(0);
+  t.check(global.SL.pending && global.QReader.modal=="dialog" && global.QReader.dialogText=="覆盖数据吗？","existing_save_uses_original_overwrite_prompt");
+  t.slot(1);t.check(global.SL.pendingOp.n==0 && t.key(1)=="本編/c00_01a:12","dialog_blocks_underlying_slots");
+  t.answer(false);t.check(!global.SL.pending && global.SL.isOpen,"overwrite_no_keeps_menu");t.proof(0,"after-save-no");
+  t.slot(0);t.answer(true);t.check(!global.SL.isOpen && t.key(0)=="本編/c00_01a:13","overwrite_yes_saves_and_returns");
+  t.check(global.SL.toastL===null || !global.SL.toastL.visible,"no_save_success_overlay");
+  t.proof(0,"source-updated");global.Storages.copyFile(global.SL.thumbFile(0),global.kag.saveDataLocation+"/updated-thumb.bmp",false);
+  t.open("load");t.slot(1);t.check(global.QReader.dialogText=="要读取进度吗？","load_uses_original_prompt");t.answer(false);t.check(global.SL.isOpen,"load_no_keeps_interface");
+  t.tap(300,690);t.slot(0);t.slot(1);t.check(global.QReader.dialogText=="覆盖数据吗？","copy_existing_destination_asks");t.answer(false);
+  t.check(global.SL.opMode=="copysrc" && t.key(1)=="本編/c00_01a:12","copy_no_preserves_destination_and_resets_source_mode");
+  t.proof(1,"after-copy-no");
+  global.SaveOp.copyNative=global.Storages.copyFile;
+  global.Storages.copyFile=function(from,to,fail=false){if(to==global.SL.thumbFile(1) && from==global.SL.thumbFile(0))throw new global.Exception("injected thumbnail copy failure");return global.SaveOp.copyNative(from,to,fail);};
+  var rejected=false;try{global.SL.copySlot(0,1);}catch(e){rejected=true;}
+  global.Storages.copyFile=global.SaveOp.copyNative;
+  t.check(rejected && t.key(1)=="本編/c00_01a:12","copy_failure_rolls_back_destination");t.proof(1,"after-copy-failure");
+  global.Storages.copyFile(global.SL.thumbFile(1),global.kag.saveDataLocation+"/after-copy-failure.bmp",false);
+  t.tap(620,690);t.check(!global.SL.confirm,"confirmation_checkbox_changes_preference");
+  t.slot(0);t.slot(1);t.check(global.QReader.modal!="dialog" && t.key(1)=="本編/c00_01a:13","confirmation_off_copies_without_prompt");
+  t.tap(450,690);t.check(global.SL.opMode=="delete" && !global.SL.slots[2].hit.enabled,"delete_locks_empty_slots");
+  t.tap(620,690);t.slot(0);t.check(global.QReader.dialogText=="删除数据吗？","delete_uses_original_prompt");
+  global.kag.onPrimaryRightClick();
+  t.check(!global.SL.pending && global.SL.has(0) && global.Storages.isExistentStorage(t.file(0)),"delete_right_click_no_preserves_files");
+  t.slot(0);t.answer(true);t.check(!global.SL.has(0) && !global.Storages.isExistentStorage(t.file(0)) && !global.Storages.isExistentStorage(global.SL.thumbFile(0)),"delete_yes_removes_bookmark_and_thumbnail");
+  t.check(global.SL.opMode=="delete","delete_remains_in_delete_mode");
+  t.tap(620,690);global.SL.close();t.noticeStarted=global.System.getTickCount();global.QReader.notice(global.SourceSave.prompts.copied,global.SourceSave.copy_notice_ms);global.QReader.capture("original-copy-message");t.stage=2;return;
+ }
+};
+global.SaveOp.timer=new global.Timer(global.SaveOp.tick,"");global.SaveOp.timer.interval=100;global.SaveOp.timer.enabled=true;
+

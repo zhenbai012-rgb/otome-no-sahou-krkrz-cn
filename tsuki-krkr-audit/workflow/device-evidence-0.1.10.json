@@ -1,0 +1,40 @@
+{
+  "version": "0.1.10-probe",
+  "apk_sha256": "9a7c2b907beb47233ae5c4f015efafbe562a437d731c27bd0a4f476c8687724a",
+  "source": "User screenshot and feedback in this conversation on 2026-11-14",
+  "results": {
+    "visual": {
+      "status": "unknown",
+      "evidence": "0.1.7 visual pass remains historical; no complete new visual acceptance"
+    },
+    "manual_story": {
+      "status": "unknown",
+      "evidence": "0.1.8 body click failed; 0.1.9 screenshot is later in story, but user has not explicitly confirmed the input gate"
+    },
+    "log": {
+      "status": "fail",
+      "evidence": "用户p2：Log右侧还是无滑块；0.1.10合成图隐藏滑块前后无像素差异，位置断言通过仍不可见"
+    },
+    "settings": {
+      "status": "unknown",
+      "evidence": "No complete 0.1.9 settings acceptance"
+    },
+    "auto_voice_wait": {
+      "status": "unknown",
+      "evidence": "No 0.1.9 voice completion acceptance"
+    },
+    "save_thumbnails": {
+      "status": "fail",
+      "evidence": "用户p1：已保存槽位仍显示Logo，没有场景缩略图；旧APK独立存档目录负例已复现"
+    },
+    "log_swipe": {
+      "status": "unknown",
+      "evidence": "用户新增要求：手机Log触屏上下滑动；尚无真机验收"
+    }
+  },
+  "history": [
+    "workflow/device-evidence-0.1.7.json",
+    "workflow/device-evidence-0.1.9.json"
+  ],
+  "full_game_1to1_verified": false
+}

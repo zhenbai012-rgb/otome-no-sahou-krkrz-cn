@@ -1,0 +1,52 @@
+kag.visible=false;
+global.ReadResume=%[stage:0,started:System.getTickCount(),target:38,settle:0];
+System.exceptionHandler=function(e){Debug.message("READ_RESUME_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
+global.ReadResume.check=function(ok,name){if(!ok)throw new global.Exception(name);global.Debug.message("READ_RESUME_CHECK "+name);};
+global.ReadResume.tap=function(x,y){var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),lx=x,ly=y,q=h;while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);};
+global.ReadResume.capture=function(name){
+ global.kag.fore.messages[0].saveLayerImage(global.kag.saveDataLocation+"/"+name+"-text.bmp","bmp32");
+ global.kag.fore.base.saveLayerImage(global.kag.saveDataLocation+"/"+name+"-background.bmp","bmp32");
+ var l=global.kag.fore.layers[1];l.saveLayerImage(global.kag.saveDataLocation+"/"+name+"-actor.bmp","bmp32");
+ global.Debug.message("READ_RESUME_GEOMETRY "+name+" "+[l.left,l.top,l.width,l.height,l.imageLeft,l.imageTop,l.imageWidth,l.imageHeight,l.opacity,l.visible].join(","));
+ global.QReader.capture(name);
+};
+global.ReadResume.tick=function(){
+ var t=global.ReadResume,now=global.System.getTickCount(),mode=global.System.getArgument("-resume-mode");
+ if(now-t.started>45000)throw new global.Exception("timeout stage "+t.stage);
+ if(typeof global.QReader=="undefined" || global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable)return;
+ var index=+global.QReader.current.key.split(":")[1];
+ if(t.stage==0){
+  global.CFG.vals.SysEffectSpeed=0;
+  global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);global.CFG.vals.InterfaceHide=0;global.CFG.vals.SceneSkipMenu=0;global.SL.confirm=false;
+  if(mode=="restart" || mode=="legacy-read") {
+   if(mode=="restart") {
+    global.SL.open("save");t.check(global.SL.page==6,"save_page_survives_process_restart");global.SL.close();
+    global.SL.open("load");t.check(global.SL.page==3,"load_page_survives_process_restart");global.SL.close();
+   }
+   global.SL.open("load");global.SL.page=0;global.SL.refresh();t.tap(350,130);t.loaded=now;t.stage=3;return;
+  }
+  if(index<t.target){t.tap(640,360);return;}
+  if(!t.settle){t.settle=now;return;}if(now-t.settle<1500)return;
+  t.capture("resume-before");t.check(index==t.target,"save_target_reached");
+  global.SL.open("save");global.SL.page=0;global.SL.refresh();t.tap(350,130);
+  t.check(!global.SL.isOpen,"save_returns_to_story");
+  if(mode=="legacy-write"){global.Debug.message("READ_RESUME_LEGACY_WRITTEN");global.System.exit();return;}
+  t.stage=1;t.tap(640,360);return;
+ }
+ if(t.stage==1){if(index<=t.target)return;t.check(index==t.target+1,"advance_before_load");global.SL.open("load");global.SL.page=0;global.SL.refresh();t.tap(350,130);t.loaded=now;t.stage=2;return;}
+ if(t.stage==2 || t.stage==3){
+  if(now-t.loaded<1500)return;
+  t.check(index==t.target && global.QReader.armed && global.kag.mainConductor.lastTagName=="l","restored_wait_not_rewound");t.capture("resume-loaded");
+  t.check(global.QReader.history[global.QReader.history.count-1].key==global.QReader.current.key,"history_matches_restored_text");
+  t.stage=4;t.tap(640,360);return;
+ }
+ if(t.stage==4){
+  if(index==t.target)return;t.check(index==t.target+1,"next_click_continues_saved_story");t.capture("resume-next");
+  if(mode=="restart" || mode=="legacy-read"){global.Debug.message("READ_RESUME_RESTART_PASS");global.System.exit();return;}
+  global.SL.open("save");t.tap(510+45*6+20,60);global.SL.close();global.SL.open("save");t.check(global.SL.page==6,"save_page_remembered");
+  global.SL.close();global.SL.open("load");t.tap(510+45*3+20,60);global.SL.close();global.SL.open("load");t.check(global.SL.page==3,"load_page_remembered");
+  global.SL.onButton("change",0);t.check(global.SL.mode=="save" && global.SL.page==6,"save_load_pages_independent");global.SL.close();
+  global.Debug.message("READ_RESUME_WRITE_PASS");global.System.exit();return;
+ }
+};
+global.ReadResume.timer=new global.Timer(global.ReadResume.tick,"");global.ReadResume.timer.interval=100;global.ReadResume.timer.enabled=true;

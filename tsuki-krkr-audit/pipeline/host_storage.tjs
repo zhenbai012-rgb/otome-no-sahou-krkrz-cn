@@ -1,0 +1,16 @@
+// Test-only adapter for Windows 1.4. Android has native copyFile/deleteFile.
+global.HostStorageSerial=0;
+global.HostStorage=function(operation,from,to="") {
+ var result=global.System.exePath+"storage-result-"+(global.HostStorageSerial++)+".tjs";
+ var args='"'+operation+'" "'+global.Storages.getLocalName(from)+'" "'+(to==""?"":global.Storages.getLocalName(to))+'" "'+global.Storages.getLocalName(result)+'"';
+ if(!global.System.shellExecute(global.Storages.getLocalName(global.System.exePath+"plugin/tsuki_host_storage.exe"),args))throw new global.Exception("storage helper launch failed");
+ var started=global.System.getTickCount(),last=started-25;
+ while(global.System.getTickCount()-started<5000) {
+  var now=global.System.getTickCount();if(now-last<25)continue;last=now;
+  global.System.doCompact();
+  if(global.Storages.isExistentStorage(result))return +global.Scripts.evalStorage(result);
+ }
+ throw new global.Exception("storage helper timeout");
+};
+Storages.copyFile=function(from,to,failIfExist=false){if(failIfExist && global.Storages.isExistentStorage(to))return false;return global.HostStorage("copy",from,to);};
+Storages.deleteFile=function(file){return global.HostStorage("delete",file);};

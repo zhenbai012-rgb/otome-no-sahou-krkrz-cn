@@ -3,61 +3,60 @@
  "tag_counts": {
   "speaker": 27747,
   "voice": 27580,
-  "chara": 19921,
-  "sentence": 4392,
-  "chara_noop": 3813,
+  "actor_source_object": 26155,
+  "sentence": 4394,
   "face": 3552,
-  "bg": 3197,
-  "message": 3100,
+  "message": 3104,
+  "bg_source_object": 3008,
   "speaker_display_name": 2359,
-  "se_stop": 2215,
   "se": 2108,
-  "chara_hide": 1613,
-  "bg_hide": 1549,
-  "chara_clear": 1510,
-  "fx": 1438,
-  "bgm_stop": 1132,
+  "se_stop": 1997,
+  "bg_hide": 1550,
+  "fx": 1150,
+  "bgm_stop": 1136,
   "bgm": 1008,
   "label": 974,
-  "fx_noop": 908,
-  "syscall": 644,
+  "bg": 684,
+  "fx_source_deferred": 661,
+  "include_inline": 625,
   "end": 624,
-  "include_inline": 621,
   "if": 620,
   "engine_include_skipped": 552,
-  "fx_shake": 525,
   "qfilejump": 517,
   "qjump_static": 500,
-  "chara_fuzzy": 392,
-  "include_missing": 380,
-  "fx_clear": 374,
+  "fx_noop": 480,
+  "include_missing": 376,
   "qset": 371,
   "qscp": 353,
-  "camera_noop": 315,
   "face_noop": 302,
+  "fx_clear": 300,
   "jmp": 298,
   "qdecl": 287,
   "checkpoint": 282,
   "jump_to_file_start": 280,
+  "qop": 276,
   "qpush": 270,
+  "source_scene_judge": 270,
+  "source_scene_start": 270,
   "savescene": 266,
-  "bg_missing": 183,
-  "qlie_passthrough": 167,
-  "face_hide": 153,
-  "fx_flash": 134,
+  "bg_missing": 171,
+  "actor_exact_resource_deferred": 169,
+  "face_hide": 143,
+  "qlie_passthrough": 141,
+  "syscall": 104,
+  "camera_noop": 101,
   "ret": 60,
   "voice_missing": 60,
-  "camera_clear": 45,
   "select_return": 38,
   "select_handler": 38,
   "camera_quake": 36,
-  "qop": 32,
   "camera_zoom": 29,
+  "camera_clear": 19,
   "select": 19,
   "selectset": 19,
   "selectjmp": 19,
-  "chara_skipped": 17,
   "qjump": 17,
+  "bg_source_animation": 12,
   "camera_quake_loop": 10,
   "sub": 9,
   "qans": 5,
@@ -69,11 +68,19 @@
   "jump_to_file_label": 1,
   "balance_autoclosed_if": 0
  },
- "unknown_commands": {},
+ "unknown_commands": {
+  "ev01": {
+   "n": 14,
+   "sample": "^ev01,clear:def"
+  },
+  "ev02": {
+   "n": 14,
+   "sample": "^ev02,clear:def"
+  }
+ },
  "unresolved_resources": {
   "img:motion/僔儍僢僞ー廲": 80,
   "img:effect/フラッシュH2": 15,
-  "img:effect/フラッシュ": 12,
   "img:effect/フラッシュH": 11,
   "img:effect/廤拞慄1": 9,
   "img:effect/白加算": 6,
@@ -110,40 +117,1504 @@
   "voice:ap_v_bnp0009": 1,
   "voice:ap_v_mer0011": 1,
   "voice:ap_v_bnp0010": 1,
-  "voice:ap_v_mer0012": 1
+  "voice:ap_v_mer0012": 1,
+  "voice:ap_v_bnp0011": 1
  },
- "unresolved_count": 243,
- "missing_assets_total": 165,
+ "unresolved_count": 231,
+ "missing_assets_total": 169,
  "missing_assets_sample": [
-  "大蔵遊星/yat_s_6_1_05.png",
-  "大蔵遊星/yat_s_6_1_03.png",
-  "大蔵遊星/yat_s_6_1_05.png",
-  "大蔵遊星/yat_s_6_1_00.png",
-  "大蔵遊星/yat_s_6_1_03.png",
-  "大蔵遊星/yat_s_6_1_04.png",
-  "大蔵遊星/yat_s_6_1_00.png",
-  "大蔵遊星/yat_s_6_1_05.png",
-  "大蔵遊星/yat_s_6_1_06.png",
-  "大蔵遊星/yat_s_6_1_00.png",
-  "大蔵遊星/yat_s_6_1_08.png",
-  "大蔵遊星/yat_s_6_1_00.png",
-  "大蔵遊星/yat_s_6_1_07.png",
-  "大蔵遊星/yat_s_6_1_00.png",
-  "大蔵遊星/yat_s_6_1_05.png",
-  "大蔵遊星/yat_s_6_1_00.png",
-  "大蔵遊星/yat_s_6_1_06.png",
-  "大蔵遊星/yat_s_6_1_00.png",
-  "大蔵遊星/yat_s_6_1_08.png",
-  "大蔵遊星/yat_s_6_1_00.png",
-  "大蔵遊星/yat_s_6_1_01.png",
-  "大蔵遊星/yat_s_6_1_04.png",
-  "大蔵遊星/yat_s_6_1_00.png",
-  "大蔵遊星/yat_s_6_1_03.png",
-  "大蔵遊星/yat_s_6_1_05.png",
-  "大蔵遊星/yat_s_6_1_01.png",
-  "大蔵遊星/yat_s_6_1_12.png",
-  "大蔵遊星/yat_s_6_1_11.png",
-  "大蔵遊星/yat_s_6_1_15.png",
-  "大蔵遊星/yat_s_6_1_11.png"
+  "emotions/？S_0_0_19",
+  "朝日/ASA_S_1_0_02",
+  "朝日/ASA_S_1_0_07",
+  "朝日/ASA_S_4_0_09",
+  "朝日/ASA_S_3_0_01",
+  "朝日/ASA_S_3_0_04",
+  "朝日/ASA_S_3_0_16",
+  "朝日/ASA_S_3_0_00",
+  "朝日/ASA_S_3_0_02",
+  "朝日/ASA_S_3_0_04",
+  "朝日/ASA_S_3_0_13",
+  "朝日/ASA_S_3_0_00",
+  "朝日/ASA_S_3_0_00",
+  "朝日/ASA_S_3_0_00",
+  "朝日/ASA_S_3_0_02",
+  "朝日/ASA_S_3_0_16",
+  "朝日/ASA_S_3_0_01",
+  "朝日/ASA_S_3_0_04",
+  "朝日/ASA_S_3_0_16",
+  "朝日/ASA_S_3_0_09",
+  "朝日/ASA_S_3_0_04",
+  "朝日/ASA_S_3_0_00",
+  "朝日/ASA_S_1_0_07",
+  "朝日/ASA_S_1_0_02",
+  "朝日/ASA_S_1_0_02",
+  "朝日/ASA_S_1_0_07",
+  "朝日/ASA_S_4_0_12",
+  "朝日/ASA_S_4_0_12",
+  "朝日/ASA_S_4_0_12",
+  "朝日/ASA_S_4_0_12"
+ ],
+ "actor_exact_resource_deferrals": [
+  {
+   "script": "本編/c03_02e",
+   "layer": 7,
+   "name": "emotions/？S_0_0_19",
+   "params": {
+    "file0": "emotions/",
+    "file1": "？",
+    "x": "240",
+    "y": "640",
+    "rotz": "90"
+   }
+  },
+  {
+   "script": "本編/c06_01c",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/c06_01c",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_07",
+   "params": {
+    "file5": "07"
+   }
+  },
+  {
+   "script": "本編/c06_02a0",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/c07_01a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_01",
+   "params": {
+    "file3": "3_",
+    "file5": "01"
+   }
+  },
+  {
+   "script": "本編/c07_01a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/c07_01a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_16",
+   "params": {
+    "file5": "16"
+   }
+  },
+  {
+   "script": "本編/c07_01a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/c07_01a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/c07_01a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/c07_01a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_13",
+   "params": {
+    "file5": "13"
+   }
+  },
+  {
+   "script": "本編/c07_01a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/c07_01a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/c07_01a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file3": "3_"
+   }
+  },
+  {
+   "script": "本編/c07_01a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/c07_01a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_16",
+   "params": {
+    "file5": "16"
+   }
+  },
+  {
+   "script": "本編/c07_01a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_01",
+   "params": {
+    "file5": "01"
+   }
+  },
+  {
+   "script": "本編/c07_01a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/c07_01a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_16",
+   "params": {
+    "file5": "16"
+   }
+  },
+  {
+   "script": "本編/c07_01a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/c07_01a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/c07_01a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/c07_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_07",
+   "params": {
+    "file5": "07"
+   }
+  },
+  {
+   "script": "本編/c07_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/c07_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/c07_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_07",
+   "params": {
+    "file5": "07"
+   }
+  },
+  {
+   "script": "本編/h11_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/h11_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/h11_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/h11_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/h11_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/h11_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/h11_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_17",
+   "params": {
+    "file5": "17"
+   }
+  },
+  {
+   "script": "本編/h11_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_23",
+   "params": {
+    "file5": "23"
+   }
+  },
+  {
+   "script": "本編/h11_01b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/h11_01b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/h12_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/h12_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_29",
+   "params": {
+    "file5": "29"
+   }
+  },
+  {
+   "script": "本編/h12_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/h12_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/h12_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/h12_02b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_17",
+   "params": {
+    "file3": "4_",
+    "file5": "17"
+   }
+  },
+  {
+   "script": "本編/h12_03a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_20",
+   "params": {
+    "file5": "20"
+   }
+  },
+  {
+   "script": "本編/h12_03a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_31",
+   "params": {
+    "file5": "31"
+   }
+  },
+  {
+   "script": "本編/h12_03a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_25",
+   "params": {
+    "file5": "25"
+   }
+  },
+  {
+   "script": "本編/h12_03a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_18",
+   "params": {
+    "file5": "18"
+   }
+  },
+  {
+   "script": "本編/h12_03a1",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_18",
+   "params": {
+    "file5": "18"
+   }
+  },
+  {
+   "script": "本編/h12_03a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_35",
+   "params": {
+    "file5": "35"
+   }
+  },
+  {
+   "script": "本編/h12_03a2",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_34",
+   "params": {
+    "file5": "34"
+   }
+  },
+  {
+   "script": "本編/l07_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/l07_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/l07_01b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/l07_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_07",
+   "params": {
+    "file5": "07"
+   }
+  },
+  {
+   "script": "本編/l07_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_26",
+   "params": {
+    "file5": "26"
+   }
+  },
+  {
+   "script": "本編/l07_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_26",
+   "params": {
+    "file5": "26"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "show": "false",
+    "hide": "true",
+    "x": "1100",
+    "file0": "朝日/",
+    "file1": "ASA_",
+    "file2": "S_",
+    "file3": "3_",
+    "file4": "0_",
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_01",
+   "params": {
+    "file5": "01"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_16",
+   "params": {
+    "file5": "16"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_05",
+   "params": {
+    "file5": "05"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_05",
+   "params": {
+    "file5": "05"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_16",
+   "params": {
+    "file5": "16"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_03",
+   "params": {
+    "file5": "03"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_16",
+   "params": {
+    "file5": "16"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_03",
+   "params": {
+    "file5": "03"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_16",
+   "params": {
+    "file5": "16"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_15",
+   "params": {
+    "file5": "15"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_16",
+   "params": {
+    "file5": "16"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_11",
+   "params": {
+    "file5": "11"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_04",
+   "params": {
+    "file5": "04"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_01",
+   "params": {
+    "file5": "01"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_16",
+   "params": {
+    "file5": "16"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_03",
+   "params": {
+    "file5": "03"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_03",
+   "params": {
+    "file5": "03"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_00",
+   "params": {
+    "file5": "00"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_03",
+   "params": {
+    "file5": "03"
+   }
+  },
+  {
+   "script": "本編/l08_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_3_0_01",
+   "params": {
+    "file5": "01"
+   }
+  },
+  {
+   "script": "本編/l09_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_10",
+   "params": {
+    "file5": "10"
+   }
+  },
+  {
+   "script": "本編/l09_02d",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_10",
+   "params": {
+    "file5": "10"
+   }
+  },
+  {
+   "script": "本編/l09_02e",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_10",
+   "params": {
+    "file5": "10"
+   }
+  },
+  {
+   "script": "本編/l09_02e",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_07",
+   "params": {
+    "file5": "07"
+   }
+  },
+  {
+   "script": "本編/l09_02e",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_35",
+   "params": {
+    "file5": "35"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_12",
+   "params": {
+    "file5": "12"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_31",
+   "params": {
+    "file5": "31"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_30",
+   "params": {
+    "file5": "30"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_22",
+   "params": {
+    "file5": "22"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_30",
+   "params": {
+    "file5": "30"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_19",
+   "params": {
+    "file5": "19"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_22",
+   "params": {
+    "file5": "22"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_24",
+   "params": {
+    "file5": "24"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_30",
+   "params": {
+    "file5": "30"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_31",
+   "params": {
+    "file5": "31"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_30",
+   "params": {
+    "file5": "30"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_18",
+   "params": {
+    "file5": "18"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_31",
+   "params": {
+    "file5": "31"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_29",
+   "params": {
+    "file5": "29"
+   }
+  },
+  {
+   "script": "本編/l09_02f",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_17",
+   "params": {
+    "file5": "17"
+   }
+  },
+  {
+   "script": "本編/l09_03a",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_07",
+   "params": {
+    "show": "false",
+    "hide": "true",
+    "x": "1100",
+    "file0": "朝日/",
+    "file1": "ASA_",
+    "file2": "S_",
+    "file3": "1_",
+    "file4": "0_",
+    "file5": "07"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_07",
+   "params": {
+    "file5": "07"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_1_0_07",
+   "params": {
+    "file5": "07"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_22",
+   "params": {
+    "file5": "22"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_30",
+   "params": {
+    "file5": "30"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_22",
+   "params": {
+    "file5": "22"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_19",
+   "params": {
+    "file5": "19"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_34",
+   "params": {
+    "file5": "34"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_29",
+   "params": {
+    "file5": "29"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_18",
+   "params": {
+    "file5": "18"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_22",
+   "params": {
+    "file5": "22"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_24",
+   "params": {
+    "file5": "24"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/l09_03b",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_09",
+   "params": {
+    "file5": "09"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "file5": "21"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "file5": "21"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_34",
+   "params": {
+    "file5": "34"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_31",
+   "params": {
+    "file5": "31"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_29",
+   "params": {
+    "file5": "29"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_29",
+   "params": {
+    "file5": "29"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_31",
+   "params": {
+    "file5": "31"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_18",
+   "params": {
+    "file5": "18"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_18",
+   "params": {
+    "file5": "18"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_20",
+   "params": {
+    "file5": "20"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "file5": "21"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "file5": "21"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "file5": "21"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_20",
+   "params": {
+    "file5": "20"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "file5": "21"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_34",
+   "params": {
+    "file5": "34"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_34",
+   "params": {
+    "file5": "34"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_20",
+   "params": {
+    "file5": "20"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_31",
+   "params": {
+    "file5": "31"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_20",
+   "params": {
+    "file5": "20"
+   }
+  },
+  {
+   "script": "本編/l10_01a",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "file5": "21"
+   }
+  },
+  {
+   "script": "本編/l11_01b",
+   "layer": 7,
+   "name": "朝日/ASA_S_5_0_27",
+   "params": {
+    "file5": "27"
+   }
+  },
+  {
+   "script": "本編/l11_01b",
+   "layer": 7,
+   "name": "朝日/ASA_S_5_0_27",
+   "params": {
+    "file5": "27"
+   }
+  },
+  {
+   "script": "本編/l11_01b",
+   "layer": 7,
+   "name": "朝日/ASA_S_5_0_27",
+   "params": {
+    "file5": "27"
+   }
+  },
+  {
+   "script": "本編/l11_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_17",
+   "params": {
+    "file5": "17"
+   }
+  },
+  {
+   "script": "本編/l11_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_18",
+   "params": {
+    "file5": "18"
+   }
+  },
+  {
+   "script": "本編/l11_02a",
+   "layer": 7,
+   "name": "朝日/ASA_S_4_0_24",
+   "params": {
+    "file5": "24"
+   }
+  },
+  {
+   "script": "本編/l11_02b",
+   "layer": 5,
+   "name": "サーシャ/SBJ_S_1_0_13",
+   "params": {
+    "file5": "13"
+   }
+  },
+  {
+   "script": "本編/l12_04b",
+   "layer": 7,
+   "name": "大蔵遊星/ASA_S_6_1_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/l12_04d1",
+   "layer": 7,
+   "name": "大蔵遊星/ASA_S_6_1_21",
+   "params": {
+    "file5": "21"
+   }
+  },
+  {
+   "script": "本編/l12_04d1",
+   "layer": 7,
+   "name": "大蔵遊星/ASA_S_6_1_02",
+   "params": {
+    "file5": "02"
+   }
+  },
+  {
+   "script": "本編/l12_04d5",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_18",
+   "params": {
+    "file5": "18"
+   }
+  },
+  {
+   "script": "本編/l12_04d5",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_20",
+   "params": {
+    "file5": "20"
+   }
+  },
+  {
+   "script": "本編/l12_04d5",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "file5": "21"
+   }
+  },
+  {
+   "script": "本編/l12_04d6",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "base": "motion/motion01",
+    "motion": "def",
+    "file0": "朝日/",
+    "file1": "ASA_",
+    "file2": "S_",
+    "file3": "0_",
+    "file4": "0_",
+    "file5": "21",
+    "file6": "none",
+    "show": "false",
+    "hide": "true",
+    "id": "none",
+    "x": "1100",
+    "y": "740",
+    "z": "0",
+    "ax": "0",
+    "ay": "0",
+    "az": "0",
+    "scalex": "100",
+    "scaley": "100",
+    "scalez": "100",
+    "rotx": "0",
+    "roty": "0",
+    "rotz": "0",
+    "pri": "500",
+    "addpri": "0",
+    "align": "center:bottom",
+    "time": "0",
+    "move": "linear",
+    "movepow": "100",
+    "alpha": "$FF",
+    "mulcolor": "$FFFFFF",
+    "addcolor": "$000000",
+    "blend": "pass",
+    "texfilter": "pass",
+    "speed": "100",
+    "imgfilter": "none",
+    "extfile": "none",
+    "extmotion": "def",
+    "extax": "0",
+    "extay": "0",
+    "extaz": "0"
+   }
+  },
+  {
+   "script": "本編/l12_04d7",
+   "layer": 7,
+   "name": "朝日/ASA_S_0_0_21",
+   "params": {
+    "base": "motion/motion01",
+    "motion": "def",
+    "file0": "朝日/",
+    "file1": "ASA_",
+    "file2": "S_",
+    "file3": "0_",
+    "file4": "0_",
+    "file5": "21",
+    "file6": "none",
+    "show": "false",
+    "hide": "true",
+    "id": "none",
+    "x": "1100",
+    "y": "740",
+    "z": "0",
+    "ax": "0",
+    "ay": "0",
+    "az": "0",
+    "scalex": "100",
+    "scaley": "100",
+    "scalez": "100",
+    "rotx": "0",
+    "roty": "0",
+    "rotz": "0",
+    "pri": "500",
+    "addpri": "0",
+    "align": "center:bottom",
+    "time": "0",
+    "move": "linear",
+    "movepow": "100",
+    "alpha": "$FF",
+    "mulcolor": "$FFFFFF",
+    "addcolor": "$000000",
+    "blend": "pass",
+    "texfilter": "pass",
+    "speed": "100",
+    "imgfilter": "none",
+    "extfile": "none",
+    "extmotion": "def",
+    "extax": "0",
+    "extay": "0",
+    "extaz": "0"
+   }
+  },
+  {
+   "script": "本編/u07_01a",
+   "layer": 1,
+   "name": "ユルシュール/UFJ_S_5_0_05:M_",
+   "params": {
+    "file4": "0_",
+    "file5": "05:M_",
+    "scalex": "100",
+    "scaley": "100",
+    "time": "0",
+    "addcolor": "$000000"
+   }
+  }
  ]
 }

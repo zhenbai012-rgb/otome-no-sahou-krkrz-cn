@@ -42,6 +42,8 @@ def kag3_builtin():
 
 
 BUILTIN = kag3_builtin()
+for runtime_script in (KRKR/"system").glob("*.ks"):
+    BUILTIN.update(re.findall(r'global\.kag\.tagHandlers\.(\w+)\s*=\s*function',runtime_script.read_text(encoding="utf-8")))
 
 TAG_RE = re.compile(r"^\[([a-zA-Z_][a-zA-Z0-9_]*)")
 
@@ -85,6 +87,7 @@ def main():
                "missing": missing},
               open(ROOT / "tag_validation.json", "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
+    if missing:raise SystemExit(1)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,105 @@
+// Host input regression, entered through the actual packaged story, not a mock.
+kag.visible=false;
+global.sf.qSceneSeen=%[];
+global.StoryInput=%[stage:0,sent:0,checks:0,started:System.getTickCount(),before:"",advanced:0];
+System.exceptionHandler=function(e) {Debug.message("STORY_INPUT_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
+global.StoryInput.check=function(ok,label) {
+ if(!ok)throw "story input: "+label;
+ global.StoryInput.checks++;global.Debug.message("STORY_INPUT_CHECK "+label);
+};
+global.StoryInput.click=function(x,y,wanted=void) {
+ var pl=global.kag.primaryLayer,h=pl.getLayerAt(x,y);
+ global.Debug.message("STORY_INPUT_HIT frame="+int(h===global.QReader.frame)+" x="+x+" y="+y);
+ if(wanted!==void)global.StoryInput.check(h===wanted,"native_target");
+ else global.StoryInput.check(h instanceof "BaseLayer","story_base_receives_click");
+ var lx=x,ly=y,p=h;
+ while(p!==pl && p!==null){lx-=p.left;ly-=p.top;p=p.parent;}
+ // Dispatch down/up to the layer chosen by the native hit test. We do not call
+ // onPrimaryClick or conductor.trigger directly. This is not physical Android input.
+ pl.setCursorPos(x,y);
+ h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);
+};
+global.StoryInput.tap=function(l) {
+ var x=l.left,y=l.top,p=l.parent;
+ while(p!==global.kag.primaryLayer && p!==null){x+=p.left;y+=p.top;p=p.parent;}
+ for(var iy=1;iy<=3;iy++)for(var ix=1;ix<=3;ix++) {
+  var px=int(x+l.width*ix/4),py=int(y+l.height*iy/4);
+  if(global.kag.primaryLayer.getLayerAt(px,py)===l){global.StoryInput.click(px,py,l);return;}
+ }
+ throw "native target not reachable";
+};
+global.StoryInput.sys=function(action) {
+ for(var i=0;i<global.SysButtons.layers.count;i++)if(global.SysButtons.layers[i].act==action){global.StoryInput.tap(global.SysButtons.layers[i]);return;}
+ throw "missing system button "+action;
+};
+global.StoryInput.tick=function() {
+ var t=global.StoryInput;
+ if(global.System.getTickCount()-t.started>25000)throw "story input timeout at stage "+t.stage;
+ if(typeof global.QReader=="undefined" || global.QReader.current===void)return;
+ if(!global.kag.clickWaiting || !global.kag.inStable)return;
+ var key=global.QReader.current.key;
+ if(t.stage==0) {
+  global.CFG.vals.SysEffectSpeed=0;
+  global.QReader.auto=false;global.CFG.vals.InterfaceHide=0;global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);
+  global.CFG.vals.AutoTextWait=0;global.CFG.vals.AutoClickWait=60000;
+  global.QReader.toolbar.from=0;global.QReader.toolbar.to=0;global.QReader.toolbar.time=0;global.QReader.tickToolbar(global.System.getTickCount(),100);
+  t.before=key;
+  t.check(global.QReader.frameMode=="full" && global.QReader.frame.visible,"production_full_frame_visible");
+  var alpha=global.QReader.frame.opacity;
+  for(var i=0;i<3;i++) {
+   global.QReader.frame.opacity=[0,155,255][i];
+   t.check(global.kag.primaryLayer.getLayerAt(640,360)!==global.QReader.frame,"frame_input_independent_of_opacity");
+  }
+  global.QReader.frame.opacity=alpha;t.click(640,360);t.sent++;t.stage=1;return;
+ }
+ if(t.stage==1) {
+  t.check(key!=t.before,"body_advances_production_story");t.before=key;
+  t.sys("config");t.stage=2;return;
+ }
+ if(t.stage==2) {
+  t.check(global.CFG.isOpen && key==t.before,"settings_open_without_advancing");
+  // An unbound click in the settings panel must remain inside that modal.
+  var h=global.kag.primaryLayer.getLayerAt(40,300);
+  h.onMouseDown(40-h.left,300-h.top,global.mbLeft,0);h.onMouseUp(40-h.left,300-h.top,global.mbLeft,0);
+  t.check(global.QReader.current.key==t.before,"settings_panel_does_not_advance_story");
+  for(var i=0;i<global.CFG.buttons.count;i++)if(global.CFG.buttons[i].source.action=="Cancel") {t.tap(global.CFG.buttons[i].layer);t.stage=3;return;}
+  throw "settings return button missing";
+ }
+ if(t.stage==3) {
+  if(global.System.getTickCount()<global.QReader.inputUntil+50)return;
+  t.check(!global.CFG.isOpen && key==t.before,"settings_return_keeps_unit");
+  t.click(640,360);t.sent++;t.stage=4;return;
+ }
+ if(t.stage==4) {
+  t.check(key!=t.before,"story_click_after_settings");t.before=key;t.sys("log");t.stage=5;return;
+ }
+ if(t.stage==5) {
+  t.check(global.QReader.modal=="log" && key==t.before,"log_open_keeps_unit");
+  for(var i=0;i<global.QReader.logLayers.count;i++) {
+   var l=global.QReader.logLayers[i];
+   if(l instanceof "QSourceButton" && l.spec.action=="Cancel") {t.tap(l);t.stage=6;return;}
+  }
+  throw "Log return button missing";
+ }
+ if(t.stage==6) {
+  if(global.System.getTickCount()<global.QReader.inputUntil+50)return;
+  t.check(global.QReader.modal=="" && key==t.before,"log_return_keeps_unit");
+  t.sys("auto");t.stage=7;return;
+ }
+ if(t.stage==7) {
+  t.check(global.QReader.auto && key==t.before,"auto_button_does_not_skip_current_unit");
+  t.click(640,360);t.stage=8;return;
+ }
+ if(t.stage==8) {
+  t.check(!global.QReader.auto && key==t.before,"body_click_cancels_auto_without_advancing");
+  t.click(640,360);t.sent++;t.stage=9;return;
+ }
+ if(t.stage==9) {
+  t.check(key!=t.before,"subsequent_body_click_advances_once");t.before=key;
+  var index=+key.split(":")[1];t.check(index==t.sent,"one_story_unit_per_click");
+  if(t.sent>=12) {global.Debug.message("STORY_INPUT_PASS checks="+t.checks+" story_clicks="+t.sent);global.System.exit();return;}
+  t.click(640,360);t.sent++;return;
+ }
+};
+global.StoryInput.timer=new global.Timer(global.StoryInput.tick,"");
+global.StoryInput.timer.interval=100;global.StoryInput.timer.enabled=true;

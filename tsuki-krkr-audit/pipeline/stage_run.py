@@ -79,7 +79,7 @@ def main():
             else:
                 shutil.copy2(item, dst)
 
-    for f in ("qlie_init.ks", "macros.ks"):
+    for f in ("qlie_init.ks", "macros.ks", "qlie_images.ks", "qlie_actors.ks", "qlie_effects.ks", "qlie_reader.ks", "qlie_save_state.ks", "qlie_transitions.ks", "qlie_choice.ks", "qlie_scene_menu.ks"):
         src = PROJ / "system" / f
         if src.exists():
             shutil.copy2(src, data / "system" / f)
@@ -91,11 +91,18 @@ def main():
         '[title name="月に寄りそう乙女の作法"]',
         '[call storage="system/qlie_init.ks"]',
         '[call storage="system/macros.ks"]',
+        '[call storage="system/qlie_images.ks"]',
+        '[call storage="system/qlie_actors.ks"]',
+        '[call storage="system/qlie_effects.ks"]',
         '[call storage="scenario/ui_init.ks"]',
         '[call storage="system/sysbuttons.ks"]',
+        '[call storage="system/qlie_reader.ks"]',
+        '[call storage="system/qlie_choice.ks"]',
+        '[call storage="system/qlie_scene_menu.ks"]',
         '[call storage="system/saveload.ks"]',
         '[call storage="system/config.ks"]',
-        '[deffont face="SimHei" size=24 color=0xffffff bold=false]',
+        '[call storage="system/qlie_transitions.ks"]',
+        '[deffont face=&global.CFG.fontFace() size=24 color=0xffffff bold=false]',
         '[call storage="scenario/本編/c00_01a.ks" target="*MAIN"]',
         "",
     ])
@@ -143,6 +150,16 @@ def main():
     sys.path.insert(0, str(ROOT / "pipeline"))
     import build_ui_assets, apply_ui_skin
     build_ui_assets.main()
+    import build_qlie_effect_assets
+    build_qlie_effect_assets.build()
+    import actor_contract
+    actor_contract.build()
+    import scene_contract
+    scene_contract.build()
+    import build_reader_runtime
+    build_reader_runtime.build()
+    import transition_contract
+    transition_contract.build()
     apply_ui_skin.apply()
     print("UI 皮肤已应用")
 

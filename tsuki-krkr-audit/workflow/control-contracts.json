@@ -1,0 +1,99 @@
+{
+  "scope": "implementation gaps and required acceptance, not a claim of working controls",
+  "contracts": {
+    "Quality": {
+      "source": "script/config/main.s @@!Quality -> cfg.il",
+      "status": "not_implemented",
+      "requires": [
+        "read original cfg.il renderer semantics",
+        "define faithful Android renderer equivalent",
+        "assert actual sampling/output changes"
+      ]
+    },
+    "SceneSkipMenu": {
+      "source": "script/config/main.s @@!SceneSkipMenu and original @@!SceneSkipMenu call chain",
+      "status": "implemented_subset_host_verified_android_pending",
+      "requires": [
+        "source scene targets",
+        "read flags and route constraints",
+        "original menu UI",
+        "navigate without losing original object state"
+      ],
+      "evidence": "D:/Dev/TsukiAndroid/reader-diagnostics-contract/result.json"
+    },
+    "SelectedColor": {
+      "source": "script/config/main.s @@!SelectedColor and original choice renderer",
+      "status": "implemented_subset_host_verified_android_pending",
+      "requires": [
+        "persist stable choice IDs",
+        "original selected and unselected colours",
+        "real touch dispatch and repeated-visit checks"
+      ],
+      "evidence": "D:/Dev/TsukiAndroid/reader-diagnostics-contract/result.json"
+    },
+    "Reset": {
+      "source": "original title return flow",
+      "status": "not_implemented",
+      "requires": [
+        "original title renderer",
+        "stop/reset original playback state",
+        "confirmation",
+        "real return/re-enter test"
+      ]
+    },
+    "InterfaceDesign": {
+      "status": "partial_initial_default_only",
+      "requires": [
+        "read true unlock conditions",
+        "original unlocked design loading",
+        "verify after unlock",
+        "do not call hard-coded def-only a complete unlock implementation"
+      ]
+    },
+    "SystemVoice": {
+      "status": "partial_none_only",
+      "requires": [
+        "read true unlock conditions",
+        "original per-event voice routing",
+        "verify unlocked choices"
+      ]
+    },
+    "AutoPlayVoiceWait": {
+      "status": "playback_serial_duration_guard_added_android_pending",
+      "requires": [
+        "production OGG",
+        "Android voice generation/ownership",
+        "start/status/position/totalTime/end trace",
+        "advance reason trace",
+        "ON/OFF long and short voice regression",
+        "pause/resume and manual interruption"
+      ]
+    },
+    "Log": {
+      "status": "unicode_bom_and_ui_font_initialization_added_android_pending",
+      "requires": [
+        "production source-to-loaded-string codepoints",
+        "requested and actual draw font",
+        "bundled font glyph coverage",
+        "body/log same string pixel comparison",
+        "Android codepoint/font diagnostics",
+        "fresh and restored history"
+      ]
+    },
+    "SaveOperations": {
+      "source": "script/saveload/common.s, main_save.s, main_load.s, cation.b and original Dialog layouts",
+      "status": "implemented_normal_slots_host_check_android_pending",
+      "requires": [
+        "native-pointer copy source/destination and empty locks",
+        "overwrite/load/delete yes/no and preference restart",
+        "exact bookmark/thumbnail byte copy with original date",
+        "real file deletion and failure rollback",
+        "copied slot load after process restart"
+      ],
+      "gaps": [
+        "quick/auto rotating lists",
+        "remaining original UI enter/exit animations"
+      ]
+    }
+  }
+}

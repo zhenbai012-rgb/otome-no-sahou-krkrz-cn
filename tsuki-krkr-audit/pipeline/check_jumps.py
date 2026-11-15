@@ -77,6 +77,7 @@ def main():
                "total_jumps": total_storage},
               open(ROOT / "jump_check.json", "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
+    if missing_storage or missing_label:raise SystemExit(1)
 
 
 if __name__ == "__main__":

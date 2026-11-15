@@ -1,220 +1,520 @@
 {
- "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
- "branch_point": "2026-11-11T22:27:00+08:00",
- "status": "saveload_ui_verified",
- "headline": "存档/读档界面实机验证通过（开面板 → 存 1 号 → 缩略图 → Cancel 全通）。15:49 的「面板不弹出」已判定为旧生成物所致，重建即恢复，非代码缺陷。",
- "entry_point": "docs/暂停点待办.md",
- "first_command": "python pipeline/smoke_test.py",
- "runtime_command": "python pipeline/run_game.py",
- "engine": "krkrz 1.4.0r2 / KAG 3.32 stable rev.2 / Kirikiri 1.4.0.8",
- "static_checks": {
-  "scenario_files": 280,
-  "ks_files": 285,
-  "jumps_total": 883,
-  "jumps_missing_file": 0,
-  "jumps_missing_label": 0,
-  "tag_kinds": 55,
-  "tags_missing_impl": 0,
-  "unmapped_commands": 0,
-  "asset_resolution_rate_pct": 99.4,
-  "sprite_missing": 165,
-  "resource_unresolved": 189,
-  "audio_unresolved_names": 0
- },
- "runtime_state": {
-  "engine_starts": true,
-  "window_created": true,
-  "window_title": "吉里吉里",
-  "savedata_written": true,
-  "reaches_body_text": true,
-  "exceptions_current_run": 0,
-  "visual_confirmation": false,
-  "visual_confirmation_note": "游戏窗口在另一会话，工具侧截屏只能得到桌面，需用户肉眼确认",
-  "smoke_test": "PASS（异常 0 / 推进正文 True / 日志 186 行）",
-  "last_tag": "[p]（第一条正文后的翻页等待，属正常）"
- },
- "completed": [
-  "16 个 QLIE 封包全解出，0 错误，4.5 GB / 37106 文件",
-  "b 容器 259/261 转图、722 BMP 转 PNG、383 重复图去重",
-  "剧本去重 1254 -> 280，确认 data11 为带语音调用的完整版",
-  "章节流程表 265 条目 0 冲突",
-  "QLIE 表达式 -> TJS 变量层（287 声明 / 371 赋值 / 270 列表追加）",
-  "动态跳转 522 处失效 -> 500 静态解析 + 280 处 @@TOP->*MAIN",
-  "选项系统 19 组 + 38 处理器",
-  "资源路径转换期解析，命中率 99.4%",
-  "实机跑通 krkrz + KAG3，修掉 14 个运行时问题"
- ],
- "blocking_now": [],
- "remaining": [
-  {
-   "item": "camera 镜头推拉",
-   "count": 92,
-   "state": "已落地为 KAG3 原生标签：gtarget1=position → [quake time=.. timemode=ms hmax=gx1 vmax=gy1]；clear=def/gmode1=none → [stopquake]；纯 zoom/ax/ay/rotz 共 5 处如实标注为不支持（均在支线）"
+  "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
+  "target_contract": {
+    "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",
+    "delivery": "独立安卓 APK 加首次导入的资源包，之后离线运行",
+    "devices": "小米 14 与用户所述小米平板，Android 16，用户手动安装测试",
+    "save_migration_required": false,
+    "order": "先安卓小样，后补齐完整功能与还原度",
+    "document": "docs/目标与安卓小样验收.md",
+    "implementation_basis": "以解包内容、原始脚本、素材及参数为制作依据；录屏仅作验证，不以手绘或视觉近似代替原数据",
+    "effect_method": "查看原脚本、递归 include、对应 AVG/AVG2 模板、默认值、对象状态与动画容器，判断何时有什么效果。截图仅验收，不能据静态画面决定短暂效果的存在或估参数。见 AGENTS.md。",
+    "field_verification": "字段已读到或标签能执行不代表参数生效。纳入修复范围的字段必须追到原处理器/模板/容器，并验证实际像素、矩阵或状态；缺失精确差分不可用相似表情替换。"
   },
-  {
-   "item": "\\scp 台词列表/系统操作",
-   "count": 353,
-   "state": "270 次是 \\scp,__SSText 台词列表，非存档槽位；剧情推进不依赖"
+  "android_probe": {
+    "phase": "source_transitions_device_check",
+    "document": "docs/安卓小样构建记录.md",
+    "work_root": "D:/Dev/TsukiAndroid",
+    "apk": "D:/Game/TsukiOtome_Android_Probe/0.1.15-probe/TsukiOtome-Android-Probe-0.1.15-probe-debug.apk",
+    "host_checks_passed": true,
+    "device_boot_verified": true,
+    "device_boot_version": "0.1-probe on Xiaomi 14 / Android 16, user confirmed Chinese body text",
+    "device_issue": "0.1.14跳过No分屏及读档动画真机失败证据保留；0.1.15实际包主机检查已通过，Android16本版待用户验收。",
+    "device_verified": false,
+    "pc_chinese_1to1_verified": false,
+    "font_fix_device_verified": true,
+    "text_layout_document": "docs/文本分段与分页修复.md",
+    "text_layout_device_verified": false,
+    "version": "0.1.15-probe",
+    "scope": [
+      "c00_01a",
+      "c00_01b",
+      "c00_01c"
+    ],
+    "opening_effects_device_confirmed_version": "0.1.3-probe",
+    "settings_device_verified": false,
+    "actor_state_device_confirmed_version": "0.1.5-probe",
+    "expression_fade_device_confirmed_version": "0.1.6-probe",
+    "visual_device_confirmed_version": "0.1.7-probe",
+    "reader_device_verified": false,
+    "apk_sha256": "df0e3bc20552bd4ff9988d95cea39421493442346796cfd5b818ece2501ce8fa",
+    "apk_bytes": 230527167,
+    "manual_story_device_verified": false,
+    "save_thumbnail_device_verified": false,
+    "log_swipe_device_verified": false,
+    "save_operations_device_verified": false,
+    "read_resume_device_verified": false,
+    "save_page_memory_device_verified": false,
+    "scene_no_transition_device_verified": false,
+    "read_transition_device_verified": false,
+    "menu_transitions_device_verified": false
   },
-  {
-   "item": "qjump 真动态跳转",
-   "count": 17,
-   "state": "目标由运行期变量决定"
+  "branch_point": "2026-11-11T22:27:00+08:00",
+  "status": "android_0115_original_transitions_ready_for_device",
+  "headline": "0.1.15：按原脚本与ABM补跳过No分屏、OnLoad500ms和共用菜单/确认框时序。40步流程、23项APK检查、实际APK18项像素及34项独立动画断言通过；652剧情anime/53菜单fdi清单明确缺口，Android16待验收。",
+  "entry_point": "docs/原动画与菜单转场修复-2026-11-15.md",
+  "first_command": "py -3.14 -X utf8 pipeline/test_text_boundaries.py",
+  "runtime_command": "python pipeline/run_game.py",
+  "engine": "PC validation: KiriKiri Z 1.4.0r2 / KAG 3.32; Android: pinned public core 2.6.5 / SDL 3.4.4 / ARM64 / target 36",
+  "static_checks": {
+    "scenario_files": 280,
+    "ks_files": 285,
+    "jumps_total": 883,
+    "jumps_missing_file": 0,
+    "jumps_missing_label": 0,
+    "tag_kinds": 55,
+    "tags_missing_impl": 0,
+    "unmapped_commands": 28,
+    "asset_resolution_rate_pct": 99.4,
+    "sprite_missing": 169,
+    "resource_unresolved": 189,
+    "audio_unresolved_names": 0,
+    "unmapped_command_kinds": [
+      "ev01",
+      "ev02"
+    ],
+    "note": "源调用清单及逐项实现状态优先；旧资源百分比等历史指标不证明完整还原。静态无未定义标签不等于行为齐全。",
+    "fuzzy_actor_replacement_calls": 0
   },
-  {
-   "item": "系统按钮点击功能",
-   "count": 9,
-   "state": "已完成：9 键全部绑定并实机验证（QSave/Back/Save/Load/Skip/Config/Auto/Log；QLoad 无存档时静默失败属预期）"
+  "runtime_state": {
+    "engine_starts": true,
+    "window_created": true,
+    "window_title": "吉里吉里",
+    "savedata_written": true,
+    "reaches_body_text": true,
+    "exceptions_current_run": null,
+    "visual_confirmation": true,
+    "visual_confirmation_note": "隔离真实KAG生成Log/文字设置/语音设置合成图并检查；主机验证，不代表Android真机。",
+    "smoke_test": "795文本单元通读及ReaderSettings真实交互/重启通过；显式退出后的旧PC ButtonLayer析构异常单独记录。",
+    "last_tag": "[p]（第一条正文后的翻页等待，属正常）"
   },
-  {
-   "item": "立绘资源缺失",
-   "count": 165,
-   "state": "源包缺差分，已做同角色模糊回退 392 处"
+  "completed": [
+    "16 个 QLIE 封包全解出，0 错误，4.5 GB / 37106 文件",
+    "b 容器 259/261 转图、722 BMP 转 PNG、383 重复图去重",
+    "剧本去重 1254 -> 280，确认 data11 为带语音调用的完整版",
+    "章节流程表 265 条目 0 冲突",
+    "QLIE 表达式 -> TJS 变量层（287 声明 / 371 赋值 / 270 列表追加）",
+    "动态跳转 522 处失效 -> 500 静态解析 + 280 处 @@TOP->*MAIN",
+    "选项系统 19 组 + 38 处理器",
+    "资源路径转换期解析，命中率 99.4%",
+    "实机跑通 krkrz + KAG3，修掉 14 个运行时问题",
+    "0.1.3：按原 ABLayer18 播放开场闪光，46 原规则图与原 power 转场路径接入",
+    "0.1.3：移除手绘设置生成入口，使用 95 张源位图及中心锚点；部分行为保存恢复接通",
+    "0.1.3：序章三节 795 文本单元加速通读通过；干净 APK 9 项检查通过，真机待验收",
+    "0.1.4：source-first 原事件清单799条；修复 show:false误清屏、原BG缩放和状态/读档，按AVG/AVG2分离模板include；16回归与9项APK检查通过",
+    "0.1.5：全屏姓名原FFD87B/继承字号/缩进；原Chara8e几何与RGB时间线、默认底图锚点和恢复；删除近似表情回退；序章无精确人物资源延后项。",
+    "0.1.6：原MesAlpha/WindowAlpha全屏底纹默认透明度；原事件表自动换图渐变；原音乐/音效→图像/人物→语音顺序和共同运动起点；21回归、合成像素/真实定时器与795文本单元通读通过，Android16待验收。",
+    "0.1.7主机实现（后查明未进入实际APK，见0.1.8构建修正）：原Log100条/4行、Auto字数/语音等待、角色16人独立音量/静音/试听/滚动、动态框体透明度、实际字体及重启保存、确认/恢复默认；原生-O2/LUT整数等价；真机待验收。",
+    "建立统一audit/host/candidate/readiness工作流，全280脚本索引与41882阅读单元检查；修复运行时阅读元数据仅三节的结构限制，安卓按显式清单裁剪；保留三个真机失败，未发新APK。",
+    "0.1.8候选：修复旧资源复用并直接验证APK内部；Log/编码/Auto与原选项银行/场景跳过接线，21步工作流/20项APK检查和实际随包内容诊断通过；Android16待验收。",
+    "0.1.9：底纹htMask/256显式穿透，不改图像/透明度/层序或原效果；旧APK负例复现，新实际包连续12单元/菜单返回/Auto取消51项断言及22步工作流通过，真机待复测。",
+    "0.1.10：原Log滑轨容器几何/398行程/刷新同步/抓取偏移/200ms插值/按下与锁定；56项共用诊断、旧0.1.9负例和23步工作流/20项APK检查通过，手机待验收。",
+    "0.1.11：修复相对缩略图路径/吞错/覆盖缓存，正常/快速/场景槽共用保存；原滑块track+10与最终合成差分，手机文字区单指滑动保留头像点击；26步工作流与实际APK/第二进程通过，真机待验收。"
+  ],
+  "blocking_now": [
+    "尚未完成全部原指令、设置、菜单时序和全路线",
+    "376处已核实include的执行语义尚未接入",
+    "0.1.13新功能未作Android物理设备验收"
+  ],
+  "remaining": [
+    {
+      "item": "camera 镜头推拉",
+      "count": 92,
+      "state": "已落地为 KAG3 原生标签：gtarget1=position → [quake time=.. timemode=ms hmax=gx1 vmax=gy1]；clear=def/gmode1=none → [stopquake]；纯 zoom/ax/ay/rotz 共 5 处如实标注为不支持（均在支线）"
+    },
+    {
+      "item": "\\scp 台词列表/系统操作",
+      "count": 353,
+      "state": "270 次是 \\scp,__SSText 台词列表，非存档槽位；剧情推进不依赖"
+    },
+    {
+      "item": "qjump 真动态跳转",
+      "count": 17,
+      "state": "目标由运行期变量决定"
+    },
+    {
+      "item": "系统按钮点击功能",
+      "count": 9,
+      "state": "0.1.7原Log/Auto已接通并主机验证；其余按钮保留，完整存读/Copy/自动槽列表和真机仍待验证，不再引用旧的全部实机验证结论。"
+    },
+    {
+      "item": "立绘资源缺失",
+      "count": 169,
+      "state": "精确虚拟路径/原扩展名仍有169次调用延后，禁止相近表情替换；不等同已证明源包缺失。当前小样三节无精确立绘资源延后。"
+    },
+    {
+      "item": "语音缺失",
+      "count": 60,
+      "state": "源包缺 60/27580，保护生效不中断"
+    }
+  ],
+  "hard_constraints": [
+    "绝不在 macros.ks 定义与 KAG3 原生同名的宏（会无限递归，窗口未响应）",
+    "不要用 [bg] [bgm] [se] [name] [ld] [endruby] @include —— KAG3 都不存在",
+    "剧本源 Shift-JIS(cp932)，产物 UTF-8",
+    "savedata/krkr.console.log 是累积 UTF-16-LE，判断前先清空",
+    "资源用目录联接挂载，extracted/ 与 runtime/ 不进 git",
+    "改转换器后必须重跑 stage_run.py，否则引擎跑旧剧本",
+    "KAG3 标签表从 MainWindow.tjs 用 ^\\t(\\w+)\\s*:\\s*function\\(elm\\) 提取，共 137 个",
+    "[iscript] 里的成员访问异常（如 global.htIgnore 不存在）不会被外层 try/catch 兜住，整段脚本直接中断 —— 排错时先怀疑这个",
+    "dm() 确实写进 runtime/run/btn_cap.txt（cp932 stdout，与 SysButtons 的日志同一通道）——旧文档「dm 不写 btn_cap」是错的；本轮存档面板回归正是靠这条日志定位的",
+    "build_ui_assets.py / stage_run.py / smoke_test.py / sysbtn_test.py 需要 Pillow：bash 里的 `python` 是 WorkBuddy 自带 3.13（无 Pillow），必须用 `py -3.14` 跑"
+  ],
+  "pipeline": [
+    "build_assets.py",
+    "build_flowmap.py",
+    "dedup_scenario.py",
+    "convert_s3.py",
+    "make_stubs.py",
+    "validate_tags.py",
+    "check_jumps.py",
+    "stage_run.py",
+    "smoke_test.py",
+    "parse_ui_layout.py"
+  ],
+  "path_notes": {
+    "source_game": "D:\\Game\\近月少女的礼仪\\近月少女的礼仪\\",
+    "unpack_tool": "tools/msg-tool/msg_tool.exe",
+    "key_file": "DLL/key.fkey",
+    "git_ignored": [
+      "extracted/",
+      "runtime/",
+      "logs/",
+      "archive/",
+      "krkr/data*/"
+    ]
   },
-  {
-   "item": "语音缺失",
-   "count": 60,
-   "state": "源包缺 60/27580，保护生效不中断"
+  "ui_restored": false,
+  "ui_details": [
+    "1280x720 客户区（run_game.py 自动撑窗口）",
+    "原版深紫消息框+四角蝴蝶花纹",
+    "9 个原版按钮连续一排",
+    "按 QLIE 原始显示单元分段；全屏叠加，窗口清屏，保留源行换行与缩进",
+    "隐藏 KAG3 默认菜单",
+    "窗口标题=游戏名"
+  ],
+  "chinese_issue": {
+    "status": "已解决",
+    "source": "woork/dialogue_extract/chinese-texts.json",
+    "doc": "docs/中文文本问题.md",
+    "pipeline": "pipeline/export_cn_scenario.py",
+    "audio_mojibake_fixed": 45
+  },
+  "language": "简体中文（KID Fans Club 汉化版），QLIE_SRC=scenario_merged 可切日文",
+  "default_source": "scenario_cn",
+  "saveload": {
+    "status": "0.1.14新旧档正文、继续位置与独立持久页码通过实际APK主机检查，Android16待验收",
+    "doc": "docs/读档正文与页码修复-2026-11-14.md",
+    "layout_source": "extracted/data11/script/saveload/layout_save.s（原样抄录，未自行归纳）",
+    "slot_rect": "435x120，x=[210,650]，y=[70,190,310,430,550]",
+    "page_rect": "40x40，x=510+45*i，y=40；prev(465,40) next(960,40)",
+    "sys_y": 690,
+    "pages": 10,
+    "per_page": 10,
+    "total": 100,
+    "z": 2100000,
+    "assets": "41项由原存读资源生成的图片；本轮新增copysrc/copydest原提示图",
+    "script": "runtime/run/data/system/saveload.ks；由build_ui_assets.py与save_contract.py生成",
+    "generator": "pipeline/build_ui_assets.py -> build_saveload_assets() / build_saveload_ks()",
+    "last_success": "0.1.14 actual APK: read-resume-contract/result.json + legacy-result.json; host only",
+    "thumb_path_note": "统一KAG.saveDataLocation/tsuki-slN.bmp；Android BMP14/40字节头修复，写后解码核验；旧相对路径说明作废",
+    "self_drawn": "使用原素材；旧槽位占位字清理/不透明度调整与输入层仍保留，不能称整个存读皮肤完全无修改",
+    "todos": [
+      "快速/自动存档轮换列表",
+      "完整原菜单与Dialog出入动画",
+      "Android16复制/删除/确认/重启读取验收",
+      "Android16新旧档正文、下一点击和独立页码重启验收",
+      "原OnLoad.s的500ms入场动画",
+      "打字途中、复杂选项与回放检查点的保存状态"
+    ],
+    "one_to_one": "目标PC中文版；阅读等待点与普通存档操作已覆盖，原入场动画及其他存读状态未完整验证",
+    "gotchas": [
+      "saveBookMark() 不会自己刷新 pcflags：必须先 storeFlags()，否则 bookMarkNames 永远为空、槽位只剩日期",
+      "TJS2 没有全局 String()；抛出的异常即使被 try/catch 兜住也会打进控制台并计为异常"
+    ],
+    "restore_root_cause": "KAGParser.Restore seeks curLabel and ignores saved curLine/curPos; chapters previously only MAIN. Prior immediate-key check did not observe resumed execution.",
+    "page_memory_source": "Original main_save/main_load persistent SavePageIndex/LoadPageIndex; independently generated from source.",
+    "read_restore_module": "krkr/system/qlie_save_state.ks"
+  },
+  "chSpeed": {
+    "values": [
+      10,
+      30,
+      50
+    ],
+    "names": [
+      "快",
+      "普通",
+      "慢"
+    ],
+    "rule": "必须写 global.kag.userChSpeed 再调 global.kag.setUserSpeed()；直接改 chSpeed 会被 MainWindow.tjs 2416/2499/2608 覆写"
+  },
+  "paused_at": "2026-11-12T15:50:00+08:00",
+  "pending": [],
+  "deep_run": {
+    "clicks": 200,
+    "log_lines": 552,
+    "exceptions": 0,
+    "result": "PASS"
+  },
+  "resumed_at": "2026-11-12T09:40:00+08:00",
+  "known_limits": [
+    "voice_missing 60/27580（源包缺语音，保护生效不中断）",
+    "个别立绘坐标仍是 1600x900 逻辑值，随后 $center/$bottom 会拉回",
+    "runtime/run/_stale/ 随装配累积，可随时清理"
+  ],
+  "ui": {
+    "source": "extracted/data12/avg2/imoscripter_template_message.txt",
+    "full_mode": "$full01 mode:stack / 原始空行提交 / [n]→[r] / 显示单元后额外换行 / [l] 等待",
+    "window_mode": "$window01 mode:cls / 每个完整显示单元清屏，保留单元内换行",
+    "name_rule": "QLIE 【角色ID＠显示名】 只显示 ＠ 后的显示名（2359 处）",
+    "buttons": "独立 ButtonLayer 与原始按钮位图；按钮布局和消息窗容器仍需源数据复核",
+    "window_client": "1280x720 固定样式",
+    "full_name": "从data11 AVG Imo_ApplyMessageName提取FFD87B；继承当前字号并恢复正文色；一字缩进按用户确认的PC基准。窗口独立姓名框仍待实现。",
+    "actor": "QActors：按原默认值、模板与默认motion01底图几何处理精确源图、二维状态和颜色时间线；命名运动/扩展动画仍未完成。",
+    "full_frame": "原data11 WindowFrame_Full图槽0、*MesAlpha、轨道223与中文默认WindowAlpha178；有效tint alpha155；当前仅原默认透明度，完整框体动画/滑条待实现"
+  },
+  "fx": {
+    "source": "解包 ABData13/ABMotion10/ABLayer18 与原 sentence 脚本、46 张规则图",
+    "opening_flash": "原0/120/260ms alpha关键帧；0.1.3用户确认",
+    "opening_wipe": "原wipe_02/300ms/power4；0.1.3用户确认",
+    "guessed_keyword_effects_removed": true,
+    "general_effect_player_complete": false,
+    "prologue_deferred_effect_calls": 12,
+    "known_limit": "其他 effect01.b 动作保留请求并记录日志，尚未播放；相机、移动缩放与通用值银行仍待实现",
+    "background_motion": "QImages: original AVG/AVG2 templates, retained source, position/scale/anchor, supported easing, source texture sampling and store/restore; Android new behavior pending",
+    "opening_effects_user_confirmation": "0.1.3: 两处均出现，时机和形状正常",
+    "automatic_fades": "原custom.s钩子与AVG/AVG2事件表：人物overlap300、背景500，按源优先级及显式sentence抑制；旧场景渐隐覆盖实时场景",
+    "movement_start": "按源EventSentenceRefresh音乐/音效先准备，图像/人物字段合并且位图准备后共用起点；语音随后播放。QLIE_PERF记录实际绘制帧与延迟"
+  },
+  "ui_screens": {
+    "saveload": "普通复制/删除/确认、正文恢复及页码记忆已接入；快速/自动列表与原完整动画仍未完成。",
+    "config": "140 条源对象 / 95 张原位图；画面、文字速度和主要音量接通引擎及保存；其余控件不响应，待实现",
+    "config_blockers": "容器动画、预览、角色语音列表、词典、原确认流程及 10 处资源引用仍待完成",
+    "title": "未完成；必须解读原容器层与状态，不用录屏重绘捷径",
+    "album_memory": "未完成"
+  },
+  "docs": {
+    "配置画面": "docs/配置画面.md"
+  },
+  "handover": "docs/读档正文与页码修复-2026-11-14.md",
+  "source_fidelity_audit": {
+    "document": "docs/原始数据复刻审计-2026-11-13.md",
+    "report": "build/source-fidelity-audit/report.json",
+    "overlay_entries": 400,
+    "config_objects": 145,
+    "config_assets": 117,
+    "config_unresolved_references": 10,
+    "config_animation_sections": 24,
+    "baseline": "0.1.2 text layout accepted by user",
+    "policy": "Extracted scripts, assets, defaults and animation data are the implementation basis; recordings only verify behavior. No guessed substitutions.",
+    "effects_fixed": false,
+    "native_config_renderer_complete": false,
+    "full_game_1to1_verified": false,
+    "opening_effects_implemented": true,
+    "current_config_uses_repainted_controls": false,
+    "source_config_runtime_objects": 140,
+    "source_config_runtime_bitmaps": 150,
+    "current_implementation_document": "docs/后续制作与脚本工作流-2026-11-13.md",
+    "event_manifest": "build/prologue-events/events.json",
+    "event_index": "build/prologue-events/事件索引.md",
+    "original_caret_calls": 799,
+    "manifest_units": 873,
+    "implemented_subset_calls": 229,
+    "partial_calls": 487,
+    "deferred_calls": 28,
+    "review_calls": 47,
+    "expanded_includes": 8,
+    "opening_effects_device_confirmed_version": "0.1.3-probe",
+    "actor_contract": "build/actor-contract.json",
+    "prologue_actor_resource_deferrals": 0,
+    "scene_contract": "build/scene-contract.json",
+    "actor_state_device_confirmed_version": "0.1.5-probe",
+    "reader_contract": "build/reader-contract.json",
+    "source_config_runtime_report": "build/source-config/runtime-report.json"
+  },
+  "host_verification": {
+    "text_and_effect_regressions": 21,
+    "real_tjs_effect_pixel_samples": "PASS",
+    "real_tjs_config_assets_and_centers": "PASS",
+    "full_kag_integration": "PASS: actual yellow name pixels, one-character indent, original five-paragraph page, native actor onStore/onRestore, settings and transition lifecycle",
+    "prologue_accelerated": {
+      "sections": 3,
+      "text_units": 795,
+      "pass": true,
+      "android_verified": false
+    },
+    "native_rule_cpp_contract": "PASS",
+    "apk_checks": {
+      "signature": true,
+      "zip_alignment_16k": true,
+      "manifest": true,
+      "zip_crc": true,
+      "arm64_only": true,
+      "required_libraries": true,
+      "elf_alignment_16k": true,
+      "embedded_resource_hash": true,
+      "no_large_incremental_archive_gaps": true,
+      "build_inputs_current": true,
+      "native_optimization_contract": true,
+      "android_bmp_storage_contract": true,
+      "required_reader_modules": true,
+      "packaged_runtime_matches_sources": true,
+      "packaged_scenarios_current": true,
+      "stable_read_checkpoints_current": true,
+      "packaged_reader_data_current": true,
+      "packaged_scripts_explicit_unicode": true,
+      "packaged_manifest_file_hashes": true,
+      "resource_version_matches_app": true,
+      "packaged_manifest_current": true,
+      "host_verified_inputs_current": true,
+      "actual_apk_bmp_native_writer": true
+    },
+    "build_log": "C:\\Users\\27828\\Desktop\\woork\\tsuki-krkr-audit\\build\\fidelity\\runs\\20261114-225021-candidate\\android-candidate.log",
+    "real_tjs_background_matrix_and_pixels": "PASS: original outquart midpoint 128.125%, retained image/scale, pan, store/restore, UI fixed",
+    "real_tjs_actor_geometry_color_restore": "PASS: original pivots (-128,-28)/(44.8,33.2), RGB 68->119->170 samples; ongoing and final colour restore, UI unchanged",
+    "real_tjs_scene_fade_and_full_frame": "PASS: automatic300/500ms、源优先级/显式抑制、实际中间像素、源透明度合成、共同300ms起点/实际定时器、状态恢复",
+    "real_reader_settings": "PASS: native Log/Auto/voices/frame/font/dialog/toolbar/autosave/history cap, isolated restart persistence",
+    "native_optimization": "PASS: actual -O2 on 4 hot sources; original-power alpha LUT and exhaustive integer pixel equivalence",
+    "android_performance_verified": false,
+    "reader_missing_prologue_units": 0,
+    "prologue_deferred_effect_calls": 12,
+    "whole_source_workflow": "PASS: current source fingerprint, 280 sources, 41882 reader indices, default-font coverage, exact resolved voice paths, host layer hit selection and original OGG ON/OFF. Not Android verification.",
+    "workflow_validation": "build/fidelity/workflow-validation.json",
+    "shipped_reader_diagnostics": "D:/Dev/TsukiAndroid/reader-diagnostics-contract/result.json",
+    "unicode_script_payload": "KS/TJS UTF-16LE BOM tested under Shift_JIS default",
+    "scene_skip_and_selected_pixels": "PASS: native hit targets, original ABMP bank pixels, OFF restoration, read/lock/setting gates and yes/no wait",
+    "android_verified": false,
+    "actual_apk_payload_runtime": "D:/Dev/TsukiAndroid/packaged-host-contract/result.json",
+    "stale_resource_root_cause": "Confirmed 0.1.7 APK omitted new reader; build did not restage XP3. Fixed stage-before-prepare and actual payload comparisons.",
+    "old_payload_rejection": "build/fidelity/stale-payload-regression.json",
+    "actual_apk_story_input": "D:/Dev/TsukiAndroid/story-input-contract/result.json",
+    "manual_story_assertions": 51,
+    "manual_story_unit_advances": 12,
+    "old_frame_block_reproduced": true,
+    "log_scroll_assertions": 56,
+    "log_scroll_source_contract": "build/fidelity/log-scroll-source-contract.json",
+    "log_scroll_old_apk_rejected": true,
+    "save_thumbnail_report": "D:/Dev/TsukiAndroid/save-thumbnail-contract/result.json",
+    "save_thumbnail_assertions": 16,
+    "log_swipe_assertions": 8,
+    "log_thumb_composite_visible": true,
+    "old_invisible_thumb_rejected": true,
+    "old_missing_thumbnails_rejected": true,
+    "save_operation_report": "D:/Dev/TsukiAndroid/save-operation-contract/result.json",
+    "save_operation_pointer_assertions": 40,
+    "save_operation_file_checks": 11,
+    "include_alias_audit": "build/fidelity/include-alias-audit.json",
+    "read_resume_report": "D:/Dev/TsukiAndroid/read-resume-contract/result.json",
+    "legacy_read_resume_report": "D:/Dev/TsukiAndroid/read-resume-contract/legacy-result.json",
+    "previous_restore_position_only_check_insufficient": true,
+    "read_resume_assertions": 14,
+    "legacy_read_resume_assertions": 5,
+    "read_resume_pixel_checks": {
+      "text_pixels_identical": true,
+      "background_pixels_identical": true,
+      "actor_pixels_identical": true,
+      "actor_geometry_identical": true
+    },
+    "legacy_read_resume_pixel_checks": {
+      "text_pixels_identical": true,
+      "background_pixels_identical": true,
+      "actor_pixels_identical": true,
+      "actor_geometry_identical": true
+    },
+    "read_resume_old_apk_rejected": true
+  },
+  "next_tasks": [
+    "Android16覆盖安装0.1.14：读取旧档与新档，检查整页正文/下一点击/退出重启及存读页独立记忆",
+    "沿已核实的两个include追查catch捕获、格式复位、音频淡出与对象清理，验证后统一接入376处调用",
+    "继续补画质底层语义、字体样式、窗口设计/系统语音解锁与原返回标题",
+    "补快速/自动存档轮换列表和原菜单/对话框出入动画",
+    "完善原选项掩码/动画、复杂检查点/回放与全路线驱动，再扩展内容"
+  ],
+  "reader_settings": {
+    "host_verified": true,
+    "restart_verified": true,
+    "android_verified": false,
+    "source_data": "build/reader-contract.json",
+    "disabled_port_gaps": [
+      "Quality/Interlace",
+      "Reset/return title"
+    ],
+    "source_progress_locks": [
+      "named interface designs",
+      "character system voices",
+      "term tab"
+    ],
+    "partial": [
+      "full font/style choices",
+      "window frame",
+      "some source UI animations",
+      "auto-save slot101 load-list presentation",
+      "InterfaceDesign def-only is not complete unlock handling",
+      "SystemVoice none-only is not complete unlock handling",
+      "remaining Save/Dialog enter/exit animation; normal-slot operations implemented in0.1.13"
+    ],
+    "device_feedback": {
+      "log": "0.1.10 fail: thumb still occluded; 0.1.11 pending",
+      "settings": "fail_incomplete_controls",
+      "auto_voice_wait": "fail_ON_cuts_voice",
+      "manual_story": "0.1.8 fail: body clicks do not advance, settings respond; 0.1.9 pending",
+      "save_thumbnails": "0.1.12用户整体肯定；未逐项说明手机结果",
+      "log_swipe": "0.1.11 implementation; Android physical swipe pending",
+      "save_operations": "0.1.13新功能，Android16待验收",
+      "read_resume": "0.1.13 fail: actual body restarts despite restored scene",
+      "save_page_memory": "0.1.13 fail: always first page"
+    },
+    "source_progress_locks_note": "历史字段仅描述原作初始进度；当前def-only/none-only并未实现完整解锁处理，不能据此认为其余按钮已完整还原。",
+    "source_selected_color": "原SelectButton银行/选择记录共用处理器；主机像素检查通过，Android待验收，完整动画/掩码仍部分支持",
+    "source_scene_skip": "原已读/开关/锁定判断和菜单、原FilejumpName分支；复杂检查点/回放及存读历史仍部分支持",
+    "source_log_scroll": "原20x38/30x436容器、x1125/y150..548/398行程、原vt200及插值、按下和锁定状态，主机56项断言通过；手机物理拖动未验证"
+  },
+  "workflow": {
+    "entry": "pipeline/fidelity_workflow.py",
+    "catalog": "build/fidelity/catalog.json",
+    "commands": [
+      "audit",
+      "host",
+      "candidate --dry-run",
+      "readiness"
+    ],
+    "device_evidence": "workflow/device-evidence.json",
+    "visual_baseline": "workflow/visual-baseline-0.1.7.json",
+    "source_files": 280,
+    "reader_units": 41882,
+    "expanded_caret_calls": 53172,
+    "feature_groups": 2023,
+    "unresolved_include_references": 376,
+    "unresolved_include_unique_targets": 2,
+    "full_source_runtime_coverage": false,
+    "android_touch_driver_complete": false,
+    "intermediate_event_executor_complete": false,
+    "host_report": "build/fidelity/latest-run.json",
+    "validation": "build/fidelity/workflow-validation.json",
+    "host_steps_passed": true,
+    "candidate_dry_run_steps": 37,
+    "candidate_apk_built_this_turn": true,
+    "diagnostic_fixture": "android/probe/reader_diagnostics.ks",
+    "last_run": "build/fidelity/latest-run.json",
+    "shipped_diagnostics_host_verified": true,
+    "actual_apk_payload_runtime_host_verified": true,
+    "packaged_file_hashes_verified": true,
+    "actual_apk_story_input_host_verified": true,
+    "scrollbar_shared_fixture": "android/probe/log_scroll_diagnostics.ks",
+    "scrollbar_old_apk_negative_verified": true,
+    "save_thumbnail_fixture": "android/probe/save_thumbnail_fixture.tjs",
+    "save_thumbnail_restart_verified": true,
+    "log_thumb_final_composite_verified": true,
+    "save_operation_fixture": "android/probe/save_operation_fixture.tjs",
+    "save_operations_actual_apk_verified": true,
+    "include_alias_identity_verified": true,
+    "include_alias_runtime_enabled": false,
+    "read_resume_fixture": "android/probe/read_resume_fixture.tjs",
+    "read_resume_actual_apk_verified": true,
+    "legacy_read_resume_actual_apk_verified": true,
+    "independent_page_restart_verified": true,
+    "old_read_rewind_rejected": true,
+    "old_encoding_payload_rejected": true
   }
- ],
- "hard_constraints": [
-  "绝不在 macros.ks 定义与 KAG3 原生同名的宏（会无限递归，窗口未响应）",
-  "不要用 [bg] [bgm] [se] [name] [ld] [endruby] @include —— KAG3 都不存在",
-  "剧本源 Shift-JIS(cp932)，产物 UTF-8",
-  "savedata/krkr.console.log 是累积 UTF-16-LE，判断前先清空",
-  "资源用目录联接挂载，extracted/ 与 runtime/ 不进 git",
-  "改转换器后必须重跑 stage_run.py，否则引擎跑旧剧本",
-  "KAG3 标签表从 MainWindow.tjs 用 ^\\t(\\w+)\\s*:\\s*function\\(elm\\) 提取，共 137 个",
-  "[iscript] 里的成员访问异常（如 global.htIgnore 不存在）不会被外层 try/catch 兜住，整段脚本直接中断 —— 排错时先怀疑这个",
-  "dm() 确实写进 runtime/run/btn_cap.txt（cp932 stdout，与 SysButtons 的日志同一通道）——旧文档「dm 不写 btn_cap」是错的；本轮存档面板回归正是靠这条日志定位的",
-  "build_ui_assets.py / stage_run.py / smoke_test.py / sysbtn_test.py 需要 Pillow：bash 里的 `python` 是 WorkBuddy 自带 3.13（无 Pillow），必须用 `py -3.14` 跑"
- ],
- "pipeline": [
-  "build_assets.py",
-  "build_flowmap.py",
-  "dedup_scenario.py",
-  "convert_s3.py",
-  "make_stubs.py",
-  "validate_tags.py",
-  "check_jumps.py",
-  "stage_run.py",
-  "smoke_test.py",
-  "parse_ui_layout.py"
- ],
- "path_notes": {
-  "source_game": "D:\\Game\\近月少女的礼仪\\近月少女的礼仪\\",
-  "unpack_tool": "tools/msg-tool/msg_tool.exe",
-  "key_file": "DLL/key.fkey",
-  "git_ignored": [
-   "extracted/",
-   "runtime/",
-   "logs/",
-   "archive/",
-   "krkr/data*/"
-  ]
- },
- "ui_restored": true,
- "ui_details": [
-  "1280x720 客户区（run_game.py 自动撑窗口）",
-  "原版深紫消息框+四角蝴蝶花纹",
-  "9 个原版按钮连续一排",
-  "逐句分页：每页一句",
-  "隐藏 KAG3 默认菜单",
-  "窗口标题=游戏名"
- ],
- "chinese_issue": {
-  "status": "已解决",
-  "source": "woork/dialogue_extract/chinese-texts.json",
-  "doc": "docs/中文文本问题.md",
-  "pipeline": "pipeline/export_cn_scenario.py",
-  "audio_mojibake_fixed": 45
- },
- "language": "简体中文（KID Fans Club 汉化版），QLIE_SRC=scenario_merged 可切日文",
- "default_source": "scenario_cn",
- "saveload": {
-  "status": "界面已搭成并实测通过（2026-11-12 18:32 存 1 号成功）",
-  "doc": "docs/存档读档界面.md",
-  "layout_source": "extracted/data11/script/saveload/layout_save.s（原样抄录，未自行归纳）",
-  "slot_rect": "435x120，x=[210,650]，y=[70,190,310,430,550]",
-  "page_rect": "40x40，x=510+45*i，y=40；prev(465,40) next(960,40)",
-  "sys_y": 690,
-  "pages": 10,
-  "per_page": 10,
-  "total": 100,
-  "z": 2100000,
-  "assets": "38 张 runtime/run/data/image/sl_*.png（含 sl_shotcut 与 sl_btn_dialog）",
-  "script": "runtime/run/data/system/saveload.ks（522 行，由 build_ui_assets.py 的 SL_TJS 生成）",
-  "generator": "pipeline/build_ui_assets.py -> build_saveload_assets() / build_saveload_ks()",
-  "last_success": "2026-11-12T18:32:00+08:00 data0.kdt 59808B + sl0.bmp 160x90",
-  "thumb_path_note": "缩略图落在 data/savedata/sl0.bmp（saveLayerImage 相对 data 路径解析），refresh 用同一相对路径读取，自洽；data0.kdt 在 run/savedata/，两处不同目录",
-  "self_drawn": "无。自绘的 Cancel 已删除，改回原版底座「戻る」",
-  "todos": [
-   "Copy 的动作未接：TJS 侧没有 copy/remove 文件的公开接口",
-   "Delete 已实现（清 bookMarkDates + saveSystemVariables，kdt 文件残留）",
-   "槽位第 4 行「台词预览」只在窗口模式有内容（全屏模式没有 [p page=]）",
-   "旧存档（本次改动前存的）没有路线段，前两行为空，属预期"
-  ],
-  "one_to_one": "2026-11-12 18:50 按 layout_save.s 逐项校正：空位放游戏 LOGO 不写字、槽位 4 行（路线/场景/日期/预览，无 No.N）、日期 2026.11/12 18:32、F1..F5 提示、底部 5 键、Cancel 用原版底座「戻る」、标题 (0,20)、槽位悬停切第 2 帧",
-  "gotchas": [
-   "saveBookMark() 不会自己刷新 pcflags：必须先 storeFlags()，否则 bookMarkNames 永远为空、槽位只剩日期",
-   "TJS2 没有全局 String()；抛出的异常即使被 try/catch 兜住也会打进控制台并计为异常"
-  ]
- },
- "chSpeed": {
-  "values": [
-   10,
-   30,
-   50
-  ],
-  "names": [
-   "快",
-   "普通",
-   "慢"
-  ],
-  "rule": "必须写 global.kag.userChSpeed 再调 global.kag.setUserSpeed()；直接改 chSpeed 会被 MainWindow.tjs 2416/2499/2608 覆写"
- },
- "paused_at": "2026-11-12T15:50:00+08:00",
- "pending": [],
- "deep_run": {
-  "clicks": 200,
-  "log_lines": 552,
-  "exceptions": 0,
-  "result": "PASS"
- },
- "resumed_at": "2026-11-12T09:40:00+08:00",
- "known_limits": [
-  "voice_missing 60/27580（源包缺语音，保护生效不中断）",
-  "个别立绘坐标仍是 1600x900 逻辑值，随后 $center/$bottom 会拉回",
-  "runtime/run/_stale/ 随装配累积，可随时清理",
-  "原版 フラッシュ*.png 全是 0 字节，闪白用生成的 flash.png 等价还原"
- ],
- "ui": {
-  "source": "extracted/data12/avg2/imoscripter_template_message.txt",
-  "full_mode": "$full01 mode:stack / msgfull.png / 3 剧本 / [l] 叠加",
-  "window_mode": "$window01 mode:cls / msgwindow.png / 其余 / [cm] 逐句",
-  "name_rule": "QLIE 【角色ID＠显示名】 只显示 ＠ 后的显示名（2359 处）",
-  "buttons": "合成进 frameGraphic（消息层覆盖图形层）",
-  "window_client": "1280x720 固定样式"
- },
- "fx": {
-  "source": "scenario_merged 的 ^effect,motion: 真名 + 中日剧本序列对齐",
-  "motion_names_restored": 16,
-  "motion_total": 579,
-  "shake": 525,
-  "flash": 134,
-  "clear": 374,
-  "impl": "转换期直出 KAG3 原生标签（quake / image+wait / freeimage），不经 [fx] 宏",
-  "reason": "宏里 [if exp=\"mp.xxx==...\"] 实测条件恒真，会把所有分支一次全触发"
- },
- "ui_screens": {
-  "saveload": "完成（1:1，含删除/缩略图/四行文字；Copy 只差动作）",
-  "config": "五页搭完：画面/文字/音量/语音可交互；用语辞典为空；按钮几何仍按 layout_basic，与中文版有差",
-  "config_blockers": "中文版 UI 图在 7.1MB exe 内取不出，界面文案照用户截图重绘；值未接引擎、未持久化",
-  "title": "未开工：back.b 为 21 图层容器缺偏移；可用 logs/cn_t8.png（中文版真实标题 1600x900）走捷径",
-  "album_memory": "未开工"
- },
- "docs": {
-  "配置画面": "docs/配置画面.md"
- },
- "handover": "docs/交接说明-2026-11-12.md"
 }

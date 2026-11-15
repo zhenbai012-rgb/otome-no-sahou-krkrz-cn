@@ -1,0 +1,81 @@
+// KAG 3.32's hidden desktop menu holds speed/save/auto state. The QLIE port
+// draws all player-facing menus itself. Preserve that internal state on Android
+// without compiling the Windows-only menu.dll or replacing the game's UI.
+class MenuItem
+{
+    var caption = "";
+    var visible = true;
+    var radio = false;
+    var group = 0;
+    var shortcut = "";
+    var parent = void;
+    var children;
+    var _menuEnabled = true;
+    var _menuChecked = false;
+
+    function MenuItem(window, text = "")
+    {
+        caption = text;
+        children = [];
+    }
+    property enabled
+    {
+        getter { return _menuEnabled; }
+        setter(value) { _menuEnabled = value; }
+    }
+    property checked
+    {
+        getter { return _menuChecked; }
+        setter(value)
+        {
+            if(value && radio && parent !== void)
+            {
+                var siblings = parent.children;
+                for(var i = 0; i < siblings.count; i++)
+                {
+                    var item = siblings[i];
+                    if(item !== this && item.radio && item.group == group)
+                        item._menuChecked = false;
+                }
+            }
+            _menuChecked = value;
+        }
+    }
+    property index
+    {
+        getter { return parent === void ? -1 : parent.children.indexOf(this); }
+        setter(value)
+        {
+            if(parent === void) return;
+            var p = parent;
+            p.remove(this);
+            p.insert(value, this);
+        }
+    }
+    function add(item)
+    {
+        if(item.parent !== void) item.parent.remove(item);
+        children.add(item);
+        item.parent = this;
+    }
+    function insert(at, item)
+    {
+        if(item.parent !== void) item.parent.remove(item);
+        if(at < 0) at = 0;
+        if(at > children.count) at = children.count;
+        children.insert(at, item);
+        item.parent = this;
+    }
+    function remove(item)
+    {
+        children.remove(item);
+        item.parent = void;
+    }
+    function onClick() { }
+    function finalize()
+    {
+        if(parent !== void) parent.remove(this);
+        for(var i = 0; i < children.count; i++) children[i].parent = void;
+        children.clear();
+    }
+}

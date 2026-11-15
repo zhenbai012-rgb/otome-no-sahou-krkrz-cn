@@ -1,0 +1,29 @@
+{
+  "version": "0.1.9-probe",
+  "apk_sha256": "207165db9c716a4af01a27fccb83d47bf466a4dca90b462d34e2771b0ea0076a",
+  "source": "User screenshot and feedback in this conversation on 2026-11-14",
+  "results": {
+    "visual": {
+      "status": "unknown",
+      "evidence": "0.1.7 visual pass remains historical; no complete new visual acceptance"
+    },
+    "manual_story": {
+      "status": "unknown",
+      "evidence": "0.1.8 body click failed; 0.1.9 screenshot is later in story, but user has not explicitly confirmed the input gate"
+    },
+    "log": {
+      "status": "fail",
+      "evidence": "User: 右侧滑轨有问题. Screenshot shows readable Chinese Log text, thumb overlapping lower navigation"
+    },
+    "settings": {
+      "status": "unknown",
+      "evidence": "No complete 0.1.9 settings acceptance"
+    },
+    "auto_voice_wait": {
+      "status": "unknown",
+      "evidence": "No 0.1.9 voice completion acceptance"
+    }
+  },
+  "history": "workflow/device-evidence-0.1.7.json",
+  "full_game_1to1_verified": false
+}

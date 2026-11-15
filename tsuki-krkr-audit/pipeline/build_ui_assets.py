@@ -1,6 +1,10 @@
 # -*- coding: utf-8 -*-
 """
-生成原版 UI 皮肤资源 —— 严格按解包模板，不自行归纳规则。
+旧版调试 UI 生成器，仍含手绘控件、拼接与缩放近似，尚非原始数据的完整复刻。
+
+2026-11-13：已证伪“中文 UI 无法解出”的旧结论。指定汉化 EXE 的完整素材
+见 extracted_cn/；按原始命令导出的新资源清单见 build/source-config/manifest.json。
+设置页须按该原始资源与容器动画返工，禁止将本文件的旧近似实现当作验收依据。
 
 依据：
   extracted/data12/avg2/imoscripter_template_message.txt
@@ -165,9 +169,13 @@ def build_window_frame():
 
 
 def build_msgfull():
-    """全屏模式：$full01 / WindowFrame_Full，原图 1280x720。"""
-    im = Image.open(SRC / "windowframe_full__1.png").convert("RGBA")
+    """Original image slot + ABLayer alpha + *MesAlpha/default WindowAlpha."""
+    from scene_contract import full_frame
+    contract,raw=full_frame()
+    im = Image.open(io.BytesIO(raw)).convert("RGBA")
     assert im.size == (W, H), f"尺寸异常 {im.size}"
+    im.save(DST/'msgfull_native.png')
+    im.putalpha(im.getchannel('A').point(lambda a:a*contract['effective_tint_alpha']//255))
     out = DST / "msgfull.png"
     im.save(out)
     return out
@@ -200,6 +208,10 @@ def build_button_strips():
         strip.alpha_composite(b, (a.width, 0))
         strip.alpha_composite(b, (a.width * 2, 0))
         strip.save(d / ("sys_" + name + ".png"))
+        if name=='auto':
+            active=Image.new('RGBA',strip.size)
+            for i in range(3):active.alpha_composite(b,(a.width*i,0))
+            active.save(d/'sys_auto_active.png')
         n += 1
     return n
 
@@ -280,6 +292,12 @@ global.SysButtons.TOP     = %d;
 global.SysButtons.WIDTH   = %d;
 global.SysButtons.HEIGHT  = %d;
 global.SysButtons.STEP    = %d;
+global.SysButtons.ORIGINS = [ [%d,%d], [%d,%d] ]; // source full / window layouts
+global.SysButtons.setLayout = function(mode)
+{
+	var p=global.SysButtons.ORIGINS[mode=="full"?0:1];
+	global.SysButtons.LEFT=p[0];global.SysButtons.TOP=p[1];
+};
 global.SysButtons.QUICK   = 100;       // 快速存档槽位：100 个正常格之外的 data100
 global.SysButtons.ZORDER  = 1900000;   // 高于 message0(1000000)，低于消息履历(2000000)
 global.SysButtons.SEBUF   = 5;         // 界面音专用缓冲，避开语音(0)与剧本 SE(1..3)
@@ -328,11 +346,11 @@ global.SysButtons.dbg = function(msg)
 
 global.SysButtons.hit = function(x, y)
 {
-	// 点在按钮条范围内吗（给 leftClickHook 用，避免同时推进正文）
-	if(y < global.SysButtons.TOP || y >= global.SysButtons.TOP + global.SysButtons.HEIGHT) return false;
-	if(x < global.SysButtons.LEFT) return false;
-	var n = global.SysButtons.LIST.count;
-	return x < global.SysButtons.LEFT + (n - 1) * global.SysButtons.STEP + global.SysButtons.WIDTH;
+	for(var i=0;i<global.SysButtons.layers.count;i++) {
+		var l=global.SysButtons.layers[i];
+		if(l.visible && x>=l.left && x<l.left+l.width && y>=l.top && y<l.top+l.height)return true;
+	}
+	return false;
 };
 
 global.SysButtons.exec = function(act)
@@ -341,7 +359,7 @@ global.SysButtons.exec = function(act)
 
 	if(act == "qsave")
 	{
-		try { global.kag.saveBookMark(global.SysButtons.QUICK); }
+		try { global.SL.saveSlot(global.SysButtons.QUICK,true); }
 		catch(e) { global.SysButtons.dbg("qsave 失败: " + e.message); }
 		return;
 	}
@@ -375,12 +393,12 @@ global.SysButtons.exec = function(act)
 	}
 	if(act == "auto")
 	{
-		if(global.kag.autoModeMenuItem !== void) global.kag.autoModeMenuItem.click();
+		global.QReader.toggleAuto();
 		return;
 	}
 	if(act == "log")
 	{
-		if(global.kag.showHistoryMenuItem !== void) global.kag.showHistoryMenuItem.click();
+		global.QReader.logOpen();
 		return;
 	}
 	if(act == "config")
@@ -516,7 +534,20 @@ def build_sysbuttons_ks():
     strip = SRC / BTNS[0][1]
     with Image.open(strip) as im:
         bw, bh = im.size
-    text = TJS_HEAD % (items, BTN_LEFT, BTN_TOP, bw, bh, BTN_STEP)
+    from source_ui_assets import objects,values
+    from qlie_templates import virtual_file
+    from qlie_animation import parse_animation
+    positions=[]
+    for layout in ['full','window']:
+        rows=objects('avg/window/layout_'+layout+'.s')
+        positions.append([list(map(int,values(next(o for o in rows if o['name']==f'SysButton[{i}]'),'p')[-1][:2])) for i in range(2,11)])
+    a=parse_animation(virtual_file('avg/window/button_l.b').read_bytes())
+    k=next(t['frames'][0] for t in a['motions'][0]['layers'] if t['enabled'] and t['channel']==0 and t['frames'][0][1]==4)
+    origins=[(int(p[0][0]+k[33]-bw*k[28]/100),int(p[0][1]+k[34]-bh*k[29]/100)) for p in positions]
+    left,top=origins[1]
+    step=positions[0][1][0]-positions[0][0][0]
+    assert all(p[0]==row[0][0]+i*step and p[1]==row[0][1] for row in positions for i,p in enumerate(row))
+    text = TJS_HEAD % (items, left, top, bw, bh, step, *origins[0], *origins[1])
     p = SYS / "sysbuttons.ks"
     SYS.mkdir(parents=True, exist_ok=True)
     p.write_text(text, encoding="utf-8")
@@ -676,6 +707,8 @@ def build_saveload_assets():
     put(cap[1], "sl_cap_load.png")
     # 第 3 帧是删除模式的提示条「▽削除するデータを選んでください」（405x30）
     put(cap[2], "sl_cap_del.png")
+    put(cap[3], "sl_cap_copysrc.png")
+    put(cap[4], "sl_cap_copydest.png")
     return made
 
 
@@ -701,6 +734,7 @@ SL_TJS = r'''; ============================================================
 [iscript]
 
 global.SL = %[];
+// @SOURCE_SAVE_CONTRACT@
 
 global.SL.Z           = 2100000;   // 高于 message0(1000000) 与按钮条(1900000)
 global.SL.PER_PAGE    = 10;
@@ -735,12 +769,17 @@ global.SL.CANCEL_X    = 1020;   // SysButton[0] Cancel  \p,1020,690
 global.SL.LINE_H      = 25;     // 槽位四行间距：美术里 Title 顶 17 / Date 顶 67，差 50 = 2 行
 
 global.SL.isOpen  = false;
-global.SL.confirm = true;          // 原版 #LoadDialogMessage 默认开
+global.SL.confirm = global.sf.sourceSaveConfirm===void?true:!!global.sf.sourceSaveConfirm;
 global.SL.delMode = false;         // データ削除 的选中模式
+global.SL.opMode = "";
+global.SL.copySource = -1;
+global.SL.copyDest = -1;
+global.SL.pending = false;
 global.SL.mode    = "save";
 global.SL.page    = 0;
 global.SL.built   = false;
 global.SL.layers  = [];
+global.SL.buttons = [];
 global.SL.slots   = [];
 global.SL.pages   = [];
 global.SL.hls     = [];
@@ -774,6 +813,10 @@ class SLButton extends ButtonLayer
 	function onExecute(x, y, button, shift)
 	{
 		if(button == global.mbLeft) global.SL.onButton(this.act, this.arg);
+	}
+	function drawState(s) {
+		var checked=(act=="dialog" && global.SL.confirm) || (act=="delete" && global.SL.opMode=="delete") || (act=="copy" && global.SL.opMode.indexOf("copy")==0);
+		super.drawState(checked?1:s);
 	}
 
 	function onMouseEnter()
@@ -828,6 +871,7 @@ global.SL.newButton = function(z, act, arg)
 	// 不要动 hitType：ButtonLayer 默认 htMask 就够了。实测给存档按钮设
 	// htProvince 会让整组按钮全部不响应（连原本好用的 Cancel 也点不动）。
 	global.SL.layers.push(b);
+	global.SL.buttons.push(b);
 	return b;
 };
 
@@ -895,6 +939,7 @@ global.SL.build = function()
 		var hit = global.SL.newButton(350 + i, "slot", i);
 		hit.loadImages("sl_hit.png");
 		hit.setPos(sx, sy);
+		global.SL.slots[i].hit=hit;
 	}
 
 	// 页码：上一页 / 1..10 / 下一页
@@ -952,10 +997,11 @@ global.SL.build = function()
 // 缩略图位换图；文件不存在（旧档没抓图）时退回原版 LOGO 占位图
 global.SL.thumbTo = function(s, file)
 {
-	try { s.thumb.loadImages(file); s.thumb.visible = true; }
+	try { s.thumb.loadImages(file); s.thumb.setSize(global.SL.THUMB_W,global.SL.THUMB_H); s.thumb.visible = true; s.thumbFile=file; }
 	catch(e)
 	{
-		try { s.thumb.loadImages("sl_nodata.png"); s.thumb.visible = true; }
+		global.SL.dbg("loadThumb path="+file+" error="+e.message);
+		try { s.thumb.loadImages("sl_nodata.png"); s.thumb.visible = true; s.thumbFile="sl_nodata.png"; }
 		catch(e2) { s.thumb.visible = false; }
 	}
 };
@@ -966,7 +1012,8 @@ global.SL.hoverSlot = function(i, on)
 	try
 	{
 		if(i < 0 || i >= global.SL.slots.count) return;
-		global.SL.slots[i].on.visible = on;
+		var n=global.SL.page*global.SL.PER_PAGE+i;
+		global.SL.slots[i].on.visible = on || n==global.SL.copySource || n==global.SL.copyDest;
 	}
 	catch(e) { }
 };
@@ -1010,7 +1057,8 @@ global.SL.splitMeta = function(nm)
 global.SL.preview = function()
 {
 	var s = "";
-	try { s = global.kag.historyLayer.lastLine; } catch(e) { }
+	if(typeof global.QReader!="undefined" && global.QReader.current!==void)s=global.QReader.plain(global.QReader.current.text);
+	if(s=="")try { s = global.kag.historyLayer.lastLine; } catch(e) { }
 	if(s === void || s == "")
 	{
 		try { s = global.kag.currentPageName; } catch(e) { }
@@ -1038,8 +1086,8 @@ global.SL.refresh = function()
 
 	var i, n, d, nm, s, tx, rt;
 
-	global.SL.cap.loadImages(global.SL.delMode ? "sl_cap_del.png"
-	                        : ("sl_cap_" + global.SL.mode + ".png"));
+	var caption=global.SL.opMode=="delete"?"del":(global.SL.opMode==""?global.SL.mode:global.SL.opMode);
+	global.SL.cap.loadImages("sl_cap_"+caption+".png");
 	global.SL.fit(global.SL.cap);
 	global.SL.back.loadImages("sl_" + global.SL.mode + "_back.png");
 	global.SL.fit(global.SL.back);
@@ -1062,6 +1110,10 @@ global.SL.refresh = function()
 		try { nm = global.kag.bookMarkNames[n]; } catch(e) { }
 		if(d  === void) d  = "";
 		if(nm === void) nm = "";
+		var locked=(d=="") && (global.SL.mode=="load" || global.SL.opMode=="delete" || global.SL.opMode=="copysrc");
+		if(global.SL.opMode=="copydest")locked=false;
+		s.hit.enabled=!locked;
+		s.on.visible=(n==global.SL.copySource || n==global.SL.copyDest);
 
 		tx = s.text;
 		tx.face = global.dfAlpha;
@@ -1085,10 +1137,11 @@ global.SL.refresh = function()
 			tx.drawText(0, 32, rt[1], 0xffffffff, 255);
 			tx.drawText(0, 57, global.SL.fmtDate(d), 0xffe6dcf2, 235);
 			tx.drawText(0, 82, rt[2], 0xffcbbde0, 225);
-			global.SL.thumbTo(s, "savedata/sl" + n + ".bmp");
+			global.SL.loadThumb(s,n);
 		}
 		tx.visible = true;
 	}
+	for(i=0;i<global.SL.buttons.count;i++)global.SL.buttons[i].update();
 };
 
 // ---------------------------------------------------------------- 交互 --
@@ -1164,175 +1217,157 @@ global.SL.hitSlot = function(x, y)
 	return -1;
 };
 
+global.SL.has = function(n) {
+ return n>=0 && n<global.SL.PAGE_COUNT*global.SL.PER_PAGE && global.kag.bookMarkDates[n]!==void && global.kag.bookMarkDates[n]!="";
+};
+global.SL.resetMode = function() {global.SL.opMode="";global.SL.delMode=false;global.SL.copySource=-1;global.SL.copyDest=-1;};
+global.SL.pageKey=function(mode){return global.SourceSave.page_keys[mode];};
+global.SL.lastPage=function(mode){var n=+global.sf[global.SL.pageKey(mode)];return int(global.Math.max(0,global.Math.min(global.SL.PAGE_COUNT-1,int(n))));};
+global.SL.rememberPage=function(){global.sf[global.SL.pageKey(global.SL.mode)]=global.SL.page;global.kag.saveSystemVariables();};
+global.SL.clearCaches = function() {try{global.Storages.clearStorageCaches();}catch(e){}global.System.clearGraphicCache();};
+global.SL.removeFile = function(file) {
+ if(global.Storages.isExistentStorage(file) && !global.Storages.deleteFile(file))throw new global.Exception("deleteFile: "+file);
+};
+global.SL.copyFile = function(from,to) {
+ if(!global.Storages.copyFile(from,to,false))throw new global.Exception("copyFile: "+from+" -> "+to);
+};
+global.SL.copySlot = function(from,to) {
+ if(!global.SL.has(from) || to<0 || to>=100)return false;
+ if(from==to)return true;
+ var src=global.kag.getBookMarkFileNameAtNum(from),dest=global.kag.getBookMarkFileNameAtNum(to),thumb=global.SL.thumbFile(to);
+ var hadData=global.Storages.isExistentStorage(dest),hadPic=global.Storages.isExistentStorage(thumb),backup=dest+".tsuki-copy-backup",backupPic=thumb+".tsuki-copy-backup";
+ if(hadData)global.SL.copyFile(dest,backup);
+ if(hadPic)global.SL.copyFile(thumb,backupPic);
+ try {
+  global.SL.copyFile(src,dest);
+  var pic=global.SL.thumbFile(from),legacy=global.kag.saveDataLocation+"/sl"+from+".bmp";
+  if(!global.Storages.isExistentStorage(pic) && global.Storages.isExistentStorage(legacy))pic=legacy;
+  if(global.Storages.isExistentStorage(pic))global.SL.copyFile(pic,thumb);
+  else global.SL.removeFile(thumb);
+ } catch(e) {
+  if(hadData)global.SL.copyFile(backup,dest);else global.SL.removeFile(dest);
+  if(hadPic)global.SL.copyFile(backupPic,thumb);else global.SL.removeFile(thumb);
+  global.SL.removeFile(backup);global.SL.removeFile(backupPic);global.SL.clearCaches();throw e;
+ }
+ global.SL.removeFile(backup);global.SL.removeFile(backupPic);
+ global.SL.removeFile(global.kag.saveDataLocation+"/sl"+to+".bmp");
+ global.kag.bookMarkNames[to]=global.kag.bookMarkNames[from];global.kag.bookMarkDates[to]=global.kag.bookMarkDates[from];
+ global.kag.saveSystemVariables();global.SL.clearCaches();return true;
+};
+global.SL.deleteSlot = function(n) {
+ if(!global.SL.has(n))return false;
+ global.SL.removeFile(global.SL.thumbFile(n));global.SL.removeFile(global.kag.saveDataLocation+"/sl"+n+".bmp");
+ global.SL.removeFile(global.kag.getBookMarkFileNameAtNum(n));global.SL.clearCaches();
+ global.kag.bookMarkNames[n]="";global.kag.bookMarkDates[n]="";global.kag.saveSystemVariables();return true;
+};
+global.SL.cancelPending = function() {
+ global.SL.pending=false;global.SL.pendingOp=void;
+ if(global.SL.opMode=="copydest"){global.SL.resetMode();global.SL.opMode="copysrc";}
+ global.SL.refresh();
+};
+global.SL.executePending = function() {
+ var op=global.SL.pendingOp;global.SL.pending=false;global.SL.pendingOp=void;
+ try {
+  if(op.kind=="save") {
+   if(!global.SL.saveSlot(op.n))throw new global.Exception("bookmark write failed");
+   if(!global.SL.lastThumbSaved){global.SL.toast("存档已保存，缩略图写入失败");global.SL.refresh();return;}
+   global.SL.refresh();global.SL.close();return; // main_save.s Func_Save -> FreeInterface -> return to story
+  }
+  if(op.kind=="load") {if(typeof global.QTransitions!="undefined")global.QTransitions.prepareLoad();global.SL.close(false);if(!global.kag.loadBookMark(op.n))throw new global.Exception("bookmark load failed");return;}
+  if(op.kind=="delete")global.SL.deleteSlot(op.n);
+  if(op.kind=="copy") {global.SL.copySlot(op.from,op.n);global.SL.resetMode();global.SL.opMode="copysrc";if(global.SL.confirm)global.QReader.notice(global.SourceSave.prompts.copied,global.SourceSave.copy_notice_ms);}
+ } catch(e) {global.SL.dbg(op.kind+": "+e.message);global.SL.toast("操作失败，请查看诊断日志");if(op.kind=="copy"){global.SL.resetMode();global.SL.opMode="copysrc";}}
+ if(global.SL.isOpen)global.SL.refresh();
+};
+global.SL.request = function(kind,n,from=-1) {
+ var prompt="";global.SL.pending=true;global.SL.pendingOp=%[kind:kind,n:n,from:from];
+ if(global.SL.confirm) {
+  if(kind=="save" && global.SL.has(n))prompt=global.SourceSave.prompts.overwrite;
+  if(kind=="copy" && global.SL.has(n))prompt=global.SourceSave.prompts.copy_overwrite;
+  if(kind=="load")prompt=global.SourceSave.prompts.load;
+  if(kind=="delete")prompt=global.SourceSave.prompts.delete;
+ }
+ if(prompt!="")global.QReader.confirm(prompt,global.SL.executePending,global.SL.cancelPending);
+ else global.SL.executePending();
+};
 global.SL.onButton = function(act, arg)
 {
-	global.SL.dbg("onButton " + act + " arg=" + arg);
-	global.SL.se("sys_onclick.wav");
-
-	if(act == "cancel")
-	{
-		// 删除模式下 Cancel 先退出模式，再点一次才关画面
-		if(global.SL.delMode)
-		{
-			global.SL.delMode = false;
-			global.SL.refresh();
-			return;
-		}
-		global.SL.close();
-		return;
-	}
-
-	if(act == "dialog")
-	{
-		// 原版 SysButton[4] 绑 @@!DialogMessage：切换「存/读前是否弹确认框」
-		global.SL.confirm = !global.SL.confirm;
-		global.SL.toast(global.SL.confirm ? "确认提示：开" : "确认提示：关");
-		return;
-	}
-
-	// データ削除：进选中模式，标题条换成原版的
-	// 「▽削除するデータを選んでください」（cation.b 第 3 帧）
-	if(act == "vmute")
-	{
-		global.CFG.vmute[val] = global.CFG.vmute[val] ? 0 : 1;
-		global.CFG.refresh();
-		return;
-	}
-	if(act == "vtest") { global.CFG.toast("试听：尚未接通"); return; }
-
-	if(act == "delete")
-	{
-		global.SL.delMode = !global.SL.delMode;
-		global.SL.refresh();
-		global.SL.toast(global.SL.delMode ? "选一个存档删除（Cancel 退出）"
-		                                 : "已退出删除模式");
-		return;
-	}
-
-	// データコピー 还差文件复制（需要 Storages 级别的 copy，TJS 侧没有公开接口），
-	// 先如实占位。
-	if(act == "copy")   { global.SL.toast("データコピー：尚未接通"); return; }
-
-	if(act == "change")
-	{
-		global.SL.mode = (global.SL.mode == "save") ? "load" : "save";
-		global.SL.page = 0;
-		global.SL.refresh();
-		return;
-	}
-
-	if(act == "page") { global.SL.page = arg; global.SL.refresh(); return; }
-
-	if(act == "prev" || act == "next")
-	{
-		global.SL.page = (global.SL.page + arg + global.SL.PAGE_COUNT) % global.SL.PAGE_COUNT;
-		global.SL.refresh();
-		return;
-	}
-
-	if(act == "slot")
-	{
-		var n = global.SL.page * global.SL.PER_PAGE + arg;
-		var has = false;
-		try { has = (global.kag.bookMarkDates[n] != ""); } catch(e) { }
-
-		// 删除模式：清掉这个槽位的书签元数据，缩略图位回到 LOGO。
-		// 注意 data<N>.kdt 文件本身还留在磁盘上（TJS 没有删文件的公开接口），
-		// 但 KAG 判断「有没有存档」看的就是 bookMarkDates，所以界面和读档
-		// 都会当它不存在。这一点写进文档，别当成 bug。
-		if(global.SL.delMode)
-		{
-			if(!has) { global.SL.toast("这个位置没有存档"); return; }
-			try
-			{
-				global.kag.bookMarkNames[n] = "";
-				global.kag.bookMarkDates[n] = "";
-				global.kag.saveSystemVariables();
-				global.SL.refresh();
-				global.SL.toast("已删除 " + (n + 1) + " 号存档");
-			}
-			catch(e) { global.SL.toast("删除失败"); global.SL.dbg("delete: " + e.message); }
-			return;
-		}
-
-		if(global.SL.mode == "save")
-		{
-			if(has) { /* 覆盖：原版有确认框，这里直接覆盖 */ }
-			// 让 bookMarkNames 拿到路线 + 章名：KAG 把 currentPageName 一起存进
-			// 书签，读回来就是存档槽位里的前两行。章名由 [scenetitle] 处的
-			// [eval] 写入；路线从当前剧本路径取（scenario/本編/xxx.ks）。
-			try
-			{
-				// 注意：TJS2 没有全局 String() 转换函数（实测抛「未定義の識別子」），
-				// 直接取值再判 void 即可。
-				var sn = global.SceneName;
-				if(sn === void || sn === null) sn = "";
-				global.kag.currentPageName = global.SL.currentRoute() + global.SL.SEP + sn
-					+ global.SL.SEP + global.SL.preview();
-				// saveBookMark() 只是把**已经填好的** pcflags 落盘，不会自己刷新；
-				// 不先 storeFlags()，写进去的 currentPageName 永远是空的
-				// （实测 bookMarkDates 有值、bookMarkNames 为空就是因为漏了这一步）。
-				global.kag.storeFlags();
-			}
-			catch(e) { }
-			try
-			{
-				global.kag.saveBookMark(n);
-				global.SL.writeThumb(n);
-				global.SL.toast("已保存到 " + (n + 1) + " 号");
-			}
-			catch(e) { global.SL.toast("保存失败"); global.SL.dbg("save: " + e.message); }
-			global.SL.refresh();
-			return;
-		}
-
-		if(!has) { global.SL.toast("这个位置还没有存档"); return; }
-
-		// 必须先关画面再 load：restore 会重建 fore/back 的层，
-		// 我们的层会随之失效，留着 setVisible 会抛异常。
-		global.SL.close();
-		try { global.kag.loadBookMark(n); }
-		catch(e) { global.SL.dbg("load: " + e.message); }
-		return;
-	}
+ if(global.SL.pending || global.QReader.modal=="dialog")return;
+ global.SL.dbg("onButton "+act+" arg="+arg);global.SL.se("sys_onclick.wav");
+ if(act=="cancel") {
+  if(global.SL.opMode!=""){global.SL.resetMode();global.SL.refresh();return;}
+  global.SL.close();return;
+ }
+ if(act=="dialog") {global.SL.confirm=!global.SL.confirm;global.sf.sourceSaveConfirm=global.SL.confirm;global.kag.saveSystemVariables();global.SL.refresh();return;}
+ if(act=="delete" || act=="copy") {
+  global.SL.resetMode();global.SL.opMode=act=="delete"?"delete":"copysrc";global.SL.delMode=act=="delete";global.SL.refresh();return;
+ }
+ if(act=="change") {global.SL.rememberPage();global.SL.mode=global.SL.mode=="save"?"load":"save";global.SL.page=global.SL.lastPage(global.SL.mode);global.SL.resetMode();global.SL.refresh();return;}
+ if(act=="page") {global.SL.page=arg;global.SL.rememberPage();global.SL.refresh();return;}
+ if(act=="prev" || act=="next") {global.SL.page=(global.SL.page+arg+global.SL.PAGE_COUNT)%global.SL.PAGE_COUNT;global.SL.rememberPage();global.SL.refresh();return;}
+ if(act=="slot") {
+  var n=global.SL.page*global.SL.PER_PAGE+arg,has=global.SL.has(n);
+  if(global.SL.opMode=="copysrc") {if(!has)return;global.SL.copySource=n;global.SL.opMode="copydest";global.SL.refresh();return;}
+  if(global.SL.opMode=="copydest") {global.SL.copyDest=n;global.SL.refresh();global.SL.request("copy",n,global.SL.copySource);return;}
+  if(global.SL.opMode=="delete") {if(has)global.SL.request("delete",n);return;}
+  if(global.SL.mode=="load" && !has)return;
+  global.SL.request(global.SL.mode,n);
+ }
 };
 
 // ---------------------------------------------------------------- 抓图 --
 
+global.SL.thumbFile = function(n) { return global.kag.saveDataLocation+"/tsuki-sl"+n+".bmp"; };
+global.SL.loadThumb = function(s,n) {
+ var file=global.SL.thumbFile(n),legacy=global.kag.saveDataLocation+"/sl"+n+".bmp";
+ if(!global.Storages.isExistentStorage(file) && global.Storages.isExistentStorage(legacy))file=legacy;
+ global.SL.thumbTo(s,file);
+};
+global.SL.saveSlot = function(n, capture=false)
+{
+ global.SL.lastThumbSaved=false;
+ if(capture)global.SL.capture();
+ var previous=global.kag.currentPageName,sn=typeof global.SceneName=="undefined"?"":global.SceneName,preview=global.SL.preview(),ok=false;
+ if(sn===void || sn===null)sn="";
+ try {
+  global.kag.currentPageName=global.SL.currentRoute()+global.SL.SEP+sn+global.SL.SEP+preview;
+  global.kag.storeFlags();ok=global.kag.saveBookMark(n);
+  if(ok){global.SL.lastThumbSaved=global.SL.writeThumb(n);global.kag.saveSystemVariables();}
+ } catch(e) {global.kag.currentPageName=previous;throw e;}
+ global.kag.currentPageName=previous;return ok;
+};
 global.SL.capture = function()
 {
-	// 打开画面之前先把当前正文画面缩成 160x90 存进内存，
-	// 存档时再落盘 —— 否则缩略图里会出现存档画面自己。
-	try
-	{
-		// Layer 的 parent 不能给 null（构造即抛异常），
-		// 挂到 primaryLayer 上再立刻 invalidate，中间不产生新帧，不会闪。
-		var full = new global.Layer(global.kag, global.kag.primaryLayer);
-		full.visible = false;
-		full.setImageSize(global.kag.scWidth, global.kag.scHeight);
-		full.face = global.dfAlpha;
-		full.piledCopy(0, 0, global.kag.primaryLayer, 0, 0,
-		               global.kag.scWidth, global.kag.scHeight);
-
-		var small = new global.Layer(global.kag, global.kag.primaryLayer);
-		small.visible = false;
-		small.setImageSize(global.SL.THUMB_W, global.SL.THUMB_H);
-		small.face = global.dfAlpha;
-		small.stretchCopy(0, 0, global.SL.THUMB_W, global.SL.THUMB_H,
-		                  full, 0, 0, global.kag.scWidth, global.kag.scHeight);
-
-		if(global.SL.snap !== null) invalidate global.SL.snap;
-		global.SL.snap = small;
-		invalidate full;
-	}
-	catch(e) { global.SL.dbg("capture: " + e.message); }
+ if(global.SL.snap!==null){invalidate global.SL.snap;global.SL.snap=null;}
+ var full=void,small=void;
+ try {
+  full=new global.Layer(global.kag,global.kag.fore.base);full.visible=false;
+  full.setImageSize(global.kag.scWidth,global.kag.scHeight);full.face=global.dfAlpha;
+  full.piledCopy(0,0,global.kag.fore.base,0,0,global.kag.scWidth,global.kag.scHeight);
+  small=new global.Layer(global.kag,global.kag.fore.base);small.visible=false;
+  small.setImageSize(global.SL.THUMB_W,global.SL.THUMB_H);small.face=global.dfAlpha;
+  small.stretchCopy(0,0,global.SL.THUMB_W,global.SL.THUMB_H,full,0,0,global.kag.scWidth,global.kag.scHeight,global.stLinear);
+  global.SL.snap=small;small=void;
+ } catch(e) {global.SL.dbg("capture: "+e.message);}
+ if(full!==void)invalidate full;if(small!==void)invalidate small;
 };
-
 global.SL.writeThumb = function(n)
 {
-	if(global.SL.snap === null) return;
-	try { global.SL.snap.saveLayerImage("savedata/sl" + n + ".bmp", "bmp24"); }
-	catch(e) { global.SL.dbg("writeThumb: " + e.message); }
+ if(global.SL.snap===null)return false;
+ var check=void,ok=false;
+ try {
+  var file=global.SL.thumbFile(n);global.SL.snap.saveLayerImage(file,"bmp24");
+  // Older desktop validation cores lack this API; pixel readback below still
+  // rejects stale/invalid data. Android's pinned core implements both calls.
+  try {global.Storages.clearStorageCaches();}catch(cacheError){global.SL.dbg("storage cache reset unavailable: "+cacheError.message);}
+  global.System.clearGraphicCache();
+  check=new global.Layer(global.kag,global.kag.fore.base);check.visible=false;check.loadImages(file);
+  if(check.imageWidth!=global.SL.THUMB_W || check.imageHeight!=global.SL.THUMB_H)throw new global.Exception("thumbnail dimensions");
+  for(var y=0;y<global.SL.THUMB_H;y++)for(var x=0;x<global.SL.THUMB_W;x++)
+   if((check.getMainPixel(x,y)&0xffffff)!=(global.SL.snap.getMainPixel(x,y)&0xffffff))throw new global.Exception("thumbnail pixels");
+  ok=true;global.SL.dbg("thumbnail slot="+n+" path="+file+" decoded=1 pixels=verified");
+ } catch(e) {global.SL.dbg("writeThumb: "+e.message);}
+ if(check!==void)invalidate check;return ok;
 };
 
 // ---------------------------------------------------------------- 开关 --
@@ -1356,6 +1391,7 @@ global.SL.open = function(mode)
 		{
 			global.SL.built  = false;
 			global.SL.layers = [];
+			global.SL.buttons = [];
 			global.SL.slots  = [];
 			global.SL.pages  = [];
 			global.SL.hls    = [];
@@ -1365,8 +1401,8 @@ global.SL.open = function(mode)
 	if(!global.SL.build()) return;
 
 	global.SL.mode = mode;
-	global.SL.page = 0;
-	global.SL.delMode = false;
+	global.SL.page = global.SL.lastPage(mode);
+	global.SL.resetMode();global.SL.pending=false;
 
 	// 抖动着开存档画面会连画面一起抖，先停
 	try { if(global.kag.quaking) global.kag.stopQuake(); } catch(e) { }
@@ -1382,6 +1418,7 @@ global.SL.open = function(mode)
 
 global.SL.close = function()
 {
+	global.SL.rememberPage();
 	global.SL.isOpen = false;
 	global.SL.setVisible(false);
 	try { global.SysButtons.setVisible(true); } catch(e) { }
@@ -1393,6 +1430,7 @@ try
 	global.kag.leftClickHook.push(function()
 	{
 		if(!global.SL.isOpen) return false;
+		if(global.QReader.modal=="dialog" || global.SL.pending)return true;
 		var pl = global.kag.primaryLayer;
 		if(pl === void) return true;
 		var i = global.SL.hitSlot(pl.cursorX, pl.cursorY);
@@ -1412,7 +1450,11 @@ catch(e) { global.SL.dbg("leftClickHook 注册失败: " + e.message); }
 def build_saveload_ks():
     p = SYS / "saveload.ks"
     SYS.mkdir(parents=True, exist_ok=True)
-    p.write_text(SL_TJS, encoding="utf-8")
+    from save_contract import build
+    from build_qlie_effect_assets import tjs
+    contract=build()
+    text=SL_TJS.replace("// @SOURCE_SAVE_CONTRACT@","global.SourceSave="+tjs(contract)+";")
+    p.write_text(text, encoding="utf-8")
     return p
 
 
@@ -1639,11 +1681,10 @@ def _cfg_voice_cards():
 
 
 def build_config_assets():
-    """配置画面素材。
+    """旧手绘设置页，仅保留用于追溯已交付的兼容性小样。
 
-    中文版的 UI 图不落地（补丁只有一个 7.1MB 的 exe，扫过：无明文字符串、无 pack 头），
-    所以这一页是**照 2026-11-12 的用户截图重绘**的：版式、配色、文案都取自截图，
-    不是自己编。存档界面那套仍是原版美术 1:1，两者不要混为一谈。
+    此前“中文 UI 图无法解出”是错误结论。中文原图已从同一 EXE 完整解出；
+    本函数的 _plate/_band/文字重绘均列为返工，不能视为原数据复刻。
     """
     from PIL import ImageDraw
     made = 0
@@ -2393,8 +2434,9 @@ def main():
     sb = build_sysbuttons_ks()
     sl = build_saveload_assets()
     sk = build_saveload_ks()
-    ca = build_config_assets()
-    ck = build_config_ks()
+    # The legacy hand-painted config generator above is no longer used.
+    from build_source_config_runtime import build as build_original_config
+    ca, ck = build_original_config()
     print(f"全屏框   : {f}  {Image.open(f).size}")
     print(f"窗口框   : {w}  {Image.open(w).size}")
     print(f"按钮条   : {n} 个 -> {DST}/sys_*.png  （每条 3 帧横排，帧宽 88）")
@@ -2405,7 +2447,7 @@ def main():
     print(f"按钮条脚本: {sb}")
     print(f"存档界面 : {sl} 张 -> {DST}/sl_*.png")
     print(f"存档脚本 : {sk}")
-    print(f"配置界面 : {ca} 张 -> {DST}/cfg_*.png")
+    print(f"配置界面 : {ca} 张原始位图 -> {DST}/qcfg/")
     print(f"配置脚本 : {ck}")
 
 

@@ -2,14 +2,15 @@
 
 *MAIN
 [savepoint arg="1"]
+[eval exp='global.QScenes.checkpoint("op_movie", 1)']
 [scenetitle arg="\"僆ー僾僯儞僌儉ー價ー\"|\"擔晅晄掕\""]
 [eval exp='global.SceneName = "僆ー僾僯儞僌儉ー價ー"']
 [eval exp='Q.declare(Q, "g", "list", "__SSText")']
 [eval exp='Q.copy(Q, "__SSText", "\\i")']
 [eval exp='Q.push(Q, "")']
-[qlie tag="syssub" name="SceneSkipjudge"]
+[eval exp='global.QScenes.judge("op_movie")']
 [if exp="Q.ResultInt==1"]
-[qlie tag="syssub" name="SceneSkipMenu"]
+[qscene file="op_movie"]
 [if exp="Q.ResultBtnInt[0]==1"]
 [jump storage="scenario/本編/c04_04a.ks" target="*MAIN"]
 [endif]

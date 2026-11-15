@@ -1,0 +1,10 @@
+{
+  "kind": "compatibility-probe",
+  "chapters": [
+    "scenario/本編/c00_01a.ks",
+    "scenario/本編/c00_01b.ks",
+    "scenario/本編/c00_01c.ks"
+  ],
+  "end_boundary": "scenario/本編/c02_01a.ks",
+  "note": "Explicit content subset. Adding chapters does not certify their original command support, routes or Android behavior."
+}

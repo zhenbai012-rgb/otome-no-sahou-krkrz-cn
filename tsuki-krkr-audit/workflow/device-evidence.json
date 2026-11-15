@@ -1,0 +1,68 @@
+{
+  "version": "0.1.14-probe",
+  "apk_sha256": "431b64ddab3839ff9b28607e96f36f16e63f0107f67586b07560cdfc33d270a8",
+  "source": "User reference video 2026-11-14 230303.mp4 and complaint in this conversation",
+  "results": {
+    "visual": {
+      "status": "unknown",
+      "evidence": "0.1.7 visual pass remains historical; no complete new visual acceptance"
+    },
+    "manual_story": {
+      "status": "unknown",
+      "evidence": "0.1.8 body click failed; 0.1.9 screenshot is later in story, but user has not explicitly confirmed the input gate"
+    },
+    "log": {
+      "status": "unknown",
+      "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+    },
+    "settings": {
+      "status": "unknown",
+      "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+    },
+    "auto_voice_wait": {
+      "status": "unknown",
+      "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+    },
+    "save_thumbnails": {
+      "status": "acknowledged",
+      "evidence": "用户在0.1.12交付后表示完成得很好，并要求继续制作；未逐项说明安装、覆盖和重启结果，因此不扩大为全部真机门禁通过。"
+    },
+    "log_swipe": {
+      "status": "unknown",
+      "evidence": "用户新增要求：手机Log触屏上下滑动；尚无真机验收"
+    },
+    "save_operations": {
+      "status": "unknown",
+      "evidence": "0.1.13新增复制/删除/确认/原保存后返回；尚无手机验收。"
+    },
+    "read_resume": {
+      "status": "fail",
+      "evidence": "用户截图：背景与立绘恢复，正文回到前略。旧0.1.13实际包经延迟运行检查复现回到MAIN。"
+    },
+    "save_page_memory": {
+      "status": "fail",
+      "evidence": "用户反馈每次进入存档页均回到第一页；原main_save/main_load分别保留SavePageIndex/LoadPageIndex。"
+    },
+    "scene_no_transition": {
+      "status": "fail",
+      "evidence": "跳过选否后应有上下分屏动画，移植遗漏。"
+    },
+    "read_transition": {
+      "status": "fail",
+      "evidence": "读档转场生硬，缺原OnLoad500ms渐入。"
+    },
+    "menu_transitions": {
+      "status": "unknown",
+      "evidence": "本次共用菜单补入场/离场及确认框时序，待新APK真机验收。"
+    }
+  },
+  "history": [
+    "workflow/device-evidence-0.1.7.json",
+    "workflow/device-evidence-0.1.9.json",
+    "workflow/device-evidence-0.1.10.json",
+    "workflow/device-evidence-0.1.11.json",
+    "workflow/device-evidence-0.1.12.json",
+    "workflow/device-evidence-0.1.13.json"
+  ],
+  "full_game_1to1_verified": false
+}

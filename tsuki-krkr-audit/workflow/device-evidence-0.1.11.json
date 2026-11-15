@@ -1,0 +1,41 @@
+{
+  "version": "0.1.11-probe",
+  "apk_sha256": "89968d18302e011893a2bf3b5bef5fbfdf262e862d096cc97713fda19c474f4b",
+  "source": "User screenshot and feedback in this conversation on 2026-11-14",
+  "results": {
+    "visual": {
+      "status": "unknown",
+      "evidence": "0.1.7 visual pass remains historical; no complete new visual acceptance"
+    },
+    "manual_story": {
+      "status": "unknown",
+      "evidence": "0.1.8 body click failed; 0.1.9 screenshot is later in story, but user has not explicitly confirmed the input gate"
+    },
+    "log": {
+      "status": "unknown",
+      "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+    },
+    "settings": {
+      "status": "unknown",
+      "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+    },
+    "auto_voice_wait": {
+      "status": "unknown",
+      "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+    },
+    "save_thumbnails": {
+      "status": "fail",
+      "evidence": "用户最新截图：新存档预览文字已更新，但槽位仍是Logo；保存时显示已保存到9号。原生BMP写入因Android结构体补齐把像素偏移写为56而实际54，文件存在检查不足。"
+    },
+    "log_swipe": {
+      "status": "unknown",
+      "evidence": "用户新增要求：手机Log触屏上下滑动；尚无真机验收"
+    }
+  },
+  "history": [
+    "workflow/device-evidence-0.1.7.json",
+    "workflow/device-evidence-0.1.9.json",
+    "workflow/device-evidence-0.1.10.json"
+  ],
+  "full_game_1to1_verified": false
+}

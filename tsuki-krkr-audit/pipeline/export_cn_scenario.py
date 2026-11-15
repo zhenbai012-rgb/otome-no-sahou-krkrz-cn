@@ -222,7 +222,10 @@ def main():
         dst = OUT / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         text = fix_text(rec.get("text") or "")
-        dst.write_text(text, encoding="utf-8")
+        # Keep genuine blank-line sentence boundaries; do not turn CRLF into
+        # CRCRLF on Windows (that splits names/commands away from dialogue).
+        text = text.replace("\r\n", "\n").replace("\r", "\n")
+        dst.write_text(text, encoding="utf-8", newline="\n")
         n += 1
     print("导出 %d 个到 %s" % (n, OUT))
 

@@ -1,0 +1,64 @@
+// Isolated actual-story save test. Python supplies a fresh -datapath per run.
+kag.visible=false;
+global.SaveCheck=%[stage:0,clicks:0,started:System.getTickCount()];
+global.sf.qSceneSeen=%[];
+System.exceptionHandler=function(e){Debug.message("SAVE_THUMB_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
+global.SaveCheck.check=function(ok,name){if(!ok){global.Debug.message("SAVE_THUMB_ASSERT_FAIL "+name);throw new global.Exception(name);}global.Debug.message("SAVE_THUMB_CHECK "+name);};
+global.SaveCheck.hash=function(l){var h=0;for(var y=0;y<90;y++)for(var x=0;x<160;x++)h=(h*33+(l.getMainPixel(x,y)&0xffffff))&0x7fffffff;return h;};
+global.SaveCheck.tap=function(x,y) {
+ var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),lx=x,ly=y,q=h;
+ while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}
+ p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);
+};
+global.SaveCheck.slot=function(){global.SL.page=9;global.SL.refresh();global.SaveCheck.tap(850,610);if(global.QReader.modal=="dialog")global.SaveCheck.tap(580,340);};
+global.SaveCheck.tick=function() {
+ var t=global.SaveCheck;
+ if(global.System.getTickCount()-t.started>30000)throw new global.Exception("save fixture timeout "+t.stage);
+ if(typeof global.QReader=="undefined" || global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable)return;
+ global.CFG.vals.SysEffectSpeed=0;
+ if(global.System.getArgument("-save-restart")=="1") {
+  t.check(global.kag.bookMarkDates[99]!="","bookmark_metadata_survives_restart");
+  global.SL.open("load");global.SL.page=9;global.SL.refresh();
+  var l=new global.Layer(global.kag,global.kag.fore.base);l.visible=false;l.loadImages(global.kag.saveDataLocation+"/tsuki-thumbnail-expected-2.bmp");
+  t.check(global.SL.slots[9].thumbFile==global.kag.saveDataLocation+"/tsuki-sl99.bmp","restart_loads_actual_thumbnail_file");
+  t.check(t.hash(global.SL.slots[9].thumb)==t.hash(l),"restart_thumbnail_pixels_match");invalidate l;
+  global.QReader.capture("save-restart");global.Debug.message("SAVE_THUMB_RESTART_PASS");global.System.exit();return;
+ }
+ if(t.stage==0) {
+  global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);global.CFG.vals.InterfaceHide=0;
+  var index=+global.QReader.current.key.split(":")[1];
+  if(index<12){t.tap(640,360);return;}
+  global.QReader.capture("save-game-before-1");
+  global.SL.open("save");t.check(global.SL.snap!==null,"capture_scene_before_save_menu");
+  global.SL.snap.saveLayerImage(global.kag.saveDataLocation+"/tsuki-thumbnail-expected-1.bmp","bmp24");
+  t.slot();
+  t.check(global.Storages.isExistentStorage(global.kag.saveDataLocation+"/tsuki-sl99.bmp"),"thumbnail_written_to_save_directory");
+  t.check(global.SL.lastThumbSaved,"saved_thumbnail_decodes_and_matches_all_pixels");
+  t.check(global.SL.toastL===null || !global.SL.toastL.visible,"successful_save_has_no_toast");
+  t.check(t.hash(global.SL.slots[9].thumb)==t.hash(global.SL.snap),"new_slot_loads_captured_pixels");
+  t.check(!global.SL.isOpen,"successful_save_returns_to_story");
+  t.firstHash=t.hash(global.SL.snap);global.SL.close();t.tap(640,360);t.stage=1;return;
+ }
+ if(t.stage==1) {
+  var index=+global.QReader.current.key.split(":")[1];if(index<13)return;
+  global.QReader.capture("save-game-before-2");
+  global.SL.open("save");
+  t.check(t.hash(global.SL.snap)!=t.firstHash,"different_story_state_produces_different_thumbnail");
+  global.SL.snap.saveLayerImage(global.kag.saveDataLocation+"/tsuki-thumbnail-expected-2.bmp","bmp24");
+  t.secondHash=t.hash(global.SL.snap);
+  t.slot();t.check(t.hash(global.SL.slots[9].thumb)==t.hash(global.SL.snap),"overwrite_invalidates_image_cache");
+  t.check(global.SL.toastL===null || !global.SL.toastL.visible,"successful_overwrite_has_no_toast");
+  global.SL.open("load");global.SL.page=9;global.SL.refresh();
+  if(global.SL.toastL!==null)global.SL.toastL.visible=false;
+  global.QReader.capture("save-visible-thumb");global.SL.slots[9].thumb.visible=false;global.QReader.capture("save-without-thumb");global.SL.slots[9].thumb.visible=true;
+  global.SL.close();global.SL.open("load");global.SL.page=9;global.SL.refresh();
+  t.check(t.hash(global.SL.slots[9].thumb)==t.secondHash,"reopen_reads_thumbnail");
+  global.SL.close();
+  global.SysButtons.exec("qsave");
+  t.check(global.Storages.isExistentStorage(global.kag.saveDataLocation+"/tsuki-sl100.bmp"),"quick_save_writes_thumbnail");
+  t.check(global.SL.saveSlot(101,true),"scene_slot_uses_same_save_path");
+  t.check(global.Storages.isExistentStorage(global.kag.saveDataLocation+"/tsuki-sl101.bmp"),"scene_save_writes_thumbnail");
+  global.Debug.message("SAVE_THUMB_WRITE_PASS");global.System.exit();return;
+ }
+};
+global.SaveCheck.timer=new global.Timer(global.SaveCheck.tick,"");global.SaveCheck.timer.interval=100;global.SaveCheck.timer.enabled=true;

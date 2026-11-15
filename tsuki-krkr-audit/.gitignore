@@ -17,6 +17,9 @@ krkr/data14/
 krkr/data15/
 
 # 运行临时文件
+__pycache__/
+extracted_cn/
+*.py[cod]
 o.txt
 run_out.txt
 run_err.txt
@@ -34,3 +37,6 @@ pipeline/_patch_direct.py
 
 # 界面验证截图作为文档证据保留
 !docs/*.png
+
+# 派生产物（保真目录、证据报告、参考图）
+build/

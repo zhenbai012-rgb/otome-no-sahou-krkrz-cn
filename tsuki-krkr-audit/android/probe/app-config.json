@@ -1,0 +1,53 @@
+{
+  "applicationId": "local.tsukiotome.probe",
+  "versionCode": 16,
+  "versionName": "0.1.15-probe",
+  "compileSdk": 36,
+  "targetSdk": 36,
+  "minSdk": 29,
+  "ndkVersion": "28.2.13676358",
+  "apk": {
+    "baseName": "TsukiOtome-Android-Probe"
+  },
+  "cmake": {
+    "pluginFolders": [
+      "${BUILD_SYSTEM_DIR}/app/src/main/cpp",
+      "${KRKRZ_BASE}/krkrz_dev/src/plugins"
+    ],
+    "plugins": [
+      "KAGParserEx",
+      "license",
+      "androidconfig",
+      "virtualpad"
+    ],
+    "staticPlugins": [
+      "KAGParserEx",
+      "license",
+      "androidconfig",
+      "virtualpad"
+    ]
+  },
+  "assetPack": {
+    "baseFolder": "${PROJECT_DIR}",
+    "resOverride": "android-res",
+    "sources": [
+      {
+        "type": "mirror",
+        "from": "resource",
+        "to": ""
+      },
+      {
+        "type": "mirror",
+        "from": "${KRKRZ_BASE}/krkrz_dev/src/core/resource",
+        "to": ""
+      },
+      {
+        "type": "flatten",
+        "from": "archive",
+        "include": [
+          "*.xp3"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.1.7-probe",
+  "version_code": 8,
+  "user_feedback": {
+    "visual": "画面很完美了",
+    "log": "依旧全是问号",
+    "settings": "画质、显示场景跳过、改变已选选项颜色等完全没反应",
+    "auto": "等待语音ON，仍在说完前翻页"
+  },
+  "delivered_artifact_hashes": {
+    "D:\\Game\\TsukiOtome_Android_Probe\\0.1.7-probe\\TsukiOtome-Android-Probe-0.1.7-probe-debug.apk": "c3151be5d48b060ea66b24b323acc496993e52f248eb70c1ae0616b3e18a5c6b",
+    "D:\\Game\\TsukiOtome_Android_Probe\\0.1.7-probe\\Migration-Source-0.1.7-probe.zip": "c5207c4822805b63afbf52bed865893f55b0bcfc0794013629e5a52db8c6a627"
+  },
+  "scope": "visual baseline only; never expand acceptance to Log/settings/Auto",
+  "android_version": 16
+}

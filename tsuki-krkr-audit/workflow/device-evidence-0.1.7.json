@@ -1,0 +1,12 @@
+{
+  "version": "0.1.7-probe",
+  "apk_sha256": "c3151be5d48b060ea66b24b323acc496993e52f248eb70c1ae0616b3e18a5c6b",
+  "source": "User feedback in this conversation; no device log for these failures has been received",
+  "results": {
+    "visual": {"status": "pass", "evidence": "用户：画面很完美了"},
+    "log": {"status": "fail", "evidence": "用户：Log依旧全是问号"},
+    "settings": {"status": "fail", "evidence": "用户：画质、显示场景跳过、改变已选选项颜色等完全没反应"},
+    "auto_voice_wait": {"status": "fail", "evidence": "用户：自动阅读等待语音ON，仍在语音说完前翻页"}
+  },
+  "full_game_1to1_verified": false
+}
