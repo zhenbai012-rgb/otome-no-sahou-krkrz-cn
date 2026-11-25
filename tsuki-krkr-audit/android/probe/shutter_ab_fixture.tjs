@@ -1,89 +1,100 @@
-// R001 shutter A/B measurement fixture. One engine process per correctness
-// case; one process for the isolated benchmark. The runner injects
-// global.SHAB before this file. No production module is modified.
+// R002 shutter A/B measurement fixture. Test-only; no production module edited.
+// The runner injects global.SHAB before this file. One engine process per
+// correctness case; one process for the isolated benchmark. Work is advanced by
+// an explicit state machine so one Timer tick performs only one A/B pair or one
+// benchmark frame and returns to the event loop.
 kag.visible=false;
 if(typeof global.SHAB=="undefined"){global.Debug.message("SHAB_FAIL missing_config");global.System.exit();}
-global.SHAB.stage=0;
+global.SHAB.stage="boot";
+global.SHAB.tickSeen=0;
 global.SHAB.start=global.System.getTickCount();
 global.SHAB.owners=[];
-global.SHAB.cleanupError="";
-global.SHAB.fail=function(msg){
- global.Debug.message("SHAB_FAIL "+msg);
- try{if(global.SHAB.reportCleanup!==void)global.SHAB.reportCleanup();}catch(e){global.Debug.message("SHAB_CLEANUP_FAIL report="+e);}
- global.System.exit();
-};
-global.System.exceptionHandler=function(e){global.SHAB.fail("exception "+(typeof e=="String"?e:e.message));return true;};
+global.SHAB.temps=[];
+global.SHAB.cleaning=false;
+global.SHAB.failed=false;
+global.SHAB.failText="";
+global.SHAB.cleanErrors=[];
+global.SHAB.exitTicks=0;
+global.SHAB.uiReleased=0;
+global.SHAB.readyLogged=false;
+global.SHAB.beginLogged=false;
+
+// ---------------------------------------------------------------- primitives
 global.SHAB.pad=function(n){return n<10?"0"+n:""+n;};
+global.SHAB.enc=function(s){
+ var d="0123456789abcdefghijklmnopqrstuvwxyz",out="",a=global.SHAB.alphabet;
+ s=""+s;
+ for(var i=0;i<s.length;i++){
+  var idx=a.indexOf(s.substr(i,1));
+  if(idx<0)out+="!!!";
+  else out+=d.substr(int(idx/1296),1)+d.substr(int(idx/36)%36,1)+d.substr(idx%36,1);
+ }
+ return out;
+};
 global.SHAB.stat=function(){
- var s=global.QABMP.stats;return %[raster:int(s.raster),paint:int(s.paint),resize:int(s.resize),loads:int(s.loads),planned:int(s.planned),pixels:int(s.pixels),shared:int(s.shared)];
+ var s=global.QABMP.stats;
+ return %[raster:int(s.raster),paint_ops:int(s.paint),resize:int(s.resize),loads:int(s.loads),planned:int(s.planned),pixels:int(s.pixels),shared:int(s.shared)];
 };
 global.SHAB.delta=function(a,b){
- return "raster="+(b.raster-a.raster)+" paint="+(b.paint-a.paint)+" resize="+(b.resize-a.resize)+" loads="+(b.loads-a.loads)+" planned="+(b.planned-a.planned)+" pixels="+(b.pixels-a.pixels)+" shared="+(b.shared-a.shared);
+ return "raster="+(b.raster-a.raster)+" paint_ops="+(b.paint_ops-a.paint_ops)+" resize="+(b.resize-a.resize)+
+  " loads="+(b.loads-a.loads)+" planned="+(b.planned-a.planned)+" pixels="+(b.pixels-a.pixels)+" shared="+(b.shared-a.shared);
 };
 global.SHAB.mem=function(){
  var v=-1;try{if(typeof global.System.getMemoryUsage!="undefined")v=int(global.System.getMemoryUsage());}catch(e){v=-1;}
  return v;
 };
-global.SHAB.owner=function(name,cfg){
- var o=%[live:true,project:true,priority:4000000,paint:%[],qName:name,qTrace:[],qSound:[],qEvents:[],qClockPaths:[],qLastKeys:%[],qSrcSeq:0];
- if(cfg.matrix!==void)o.matrix=cfg.matrix;
- return o;
+global.SHAB.muted=function(){return int(global.WaveSoundBuffer.globalVolume==0);};
+
+global.SHAB.registerOwner=function(o){global.SHAB.owners.push(o);};
+global.SHAB.registerTemp=function(l){global.SHAB.temps.push(l);return l;};
+global.SHAB.releaseTemp=function(l){
+ if(l===void)return;
+ try{if(l isvalid)invalidate l;}catch(e){global.SHAB.cleanErrors.push("temp:"+e);}
+ var keep=[];
+ for(var i=0;i<global.SHAB.temps.count;i++)if(global.SHAB.temps[i]!==l)keep.push(global.SHAB.temps[i]);
+ global.SHAB.temps=keep;
 };
-global.SHAB.register=function(o){global.SHAB.owners.push(o);};
-global.SHAB.hideOthers=function(keep){
- var a=global.SHAB.owners;
- for(var i=0;i<a.count;i++){var o=a[i];if(o!==keep && o.root!==void)o.root.visible=false;}
-};
-global.SHAB.capture=function(owner,name){
- global.SHAB.hideOthers(owner);
- var s=global.QTransitions.snapshot();
- s.saveLayerImage(global.System.exePath+"frames/"+name+".bmp","bmp32");
- invalidate s;
- if(owner.root!==void)owner.root.visible=false;
-};
-global.SHAB.resetTrace=function(o){o.qTrace=[];o.qSound=[];o.qEvents=[];};
-global.SHAB.ALPHA=" !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~";
-global.SHAB.hash=function(text){var h=5381;for(var i=0;i<text.length;i++){var c=global.SHAB.ALPHA.indexOf(text.substr(i,1));if(c<0)c=0;h=(h*33+c)&0x7fffffff;}return h;};
-global.SHAB.trace=function(owner,sample,path){
- var text="N";
- for(var i=0;i<owner.qTrace.count;i++)text+="|"+owner.qTrace[i];
- text+="#C";
- var keys=owner.qClockPaths;
- for(var i=0;i<keys.count;i++){
-  var k=keys[i],cl=owner.clocks[k];if(cl===void)continue;
-  var tracks="";
-  for(var j=0;j<cl.tracks.count;j++){var v=cl.tracks[j];tracks+=(j?",":"")+int(v.time)+":"+int(v.delay)+":"+int(v.key);}
-  text+="|"+k+"@"+int(cl.input)+"@"+tracks;
- }
- text+="#E";
- for(var i=0;i<owner.qEvents.count;i++){var e=owner.qEvents[i];text+="|"+e.kind+"~"+e.track+"~"+e.time+"~"+e.key+"~"+e.storage+"~"+e.volume;}
- text+="#S";
- for(var i=0;i<owner.qSound.count;i++){var s=owner.qSound[i];text+="|"+s.path+"~"+s.track+"~"+s.storage+"~"+s.volume+"~"+s.time+"~"+int(s.played);}
- var n=text.length,w=256,h=global.Math.max(1,int(global.Math.ceil(n/3.0/w)));
- var l=global.QABMP.layer(w,h);l.face=global.dfOpaque;
- for(var y=0;y<h;y++){
-  for(var x=0;x<w;x++){
-   var i=(y*w+x)*3;if(i>=n)break;
-   var c0=global.SHAB.ALPHA.indexOf(text.substr(i,1));if(c0<0)c0=0;
-   var c1=0,c2=0;
-   if(i+1<n){c1=global.SHAB.ALPHA.indexOf(text.substr(i+1,1));if(c1<0)c1=0;}
-   if(i+2<n){c2=global.SHAB.ALPHA.indexOf(text.substr(i+2,1));if(c2<0)c2=0;}
-   l.fillRect(x,y,1,1,0xff000000|(c0<<16)|(c1<<8)|c2);
+
+// Identity of a draw source, using the real semantic source (image cache key,
+// paint key/signature, video/solid/dual key) instead of two corner pixels.
+global.SHAB.sourceId=function(owner,src){
+ var q=global.QABMP;
+ if(global.SHAB.srcA!==void && src===global.SHAB.srcA)return "image:"+global.SHAB.enc(global.SHAB.rebound?global.SHAB.image_b:global.SHAB.image_a);
+ if(global.SHAB.srcB!==void && src===global.SHAB.srcB)return "image:"+global.SHAB.enc(global.SHAB.image_b);
+ if(owner.paintKeys!==void){
+  for(var i=0;i<owner.paintKeys.count;i++){
+   var k=owner.paintKeys[i],c=owner.paint[k];
+   if(c!==void && c.layer===src)return "paint:"+global.SHAB.enc(k)+":"+global.SHAB.enc(c.sig===void?"":c.sig);
   }
  }
- var name=sample+"_"+path+"_trace.bmp";
- l.saveLayerImage(global.System.exePath+"frames/"+name,"bmp32");invalidate l;
- global.Debug.message("CB_TRACE sample="+sample+" path="+path+" file=frames/"+name+" bytes="+n+" hash="+global.SHAB.hash(text));
+ if(owner.videoKeys!==void){
+  for(var i=0;i<owner.videoKeys.count;i++){
+   var k=owner.videoKeys[i];
+   if(owner.video[k]===src)return "layer:"+global.SHAB.enc(k);
+  }
+ }
+ if(q.cache!==void && q.cache.keys!==void){
+  for(var i=0;i<q.cache.keys.count;i++){
+   var k=q.cache.keys[i];
+   if(q.raw[k]===src)return "image:"+global.SHAB.enc(k);
+  }
+ }
+ if(src.qTestId!==void)return "test:"+int(src.qTestId);
+ return "unknown";
 };
+
 global.SHAB.installHooks=function(){
+ if(global.SHAB.hooksInstalled)return;
+ global.SHAB.hooksInstalled=true;
  global.SHAB.origEmit=global.QABMP.emit;
  global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
   var before=owner.nodeIndex;
   var r=global.SHAB.origEmit(owner,src,rect,mat,opacity,blend,dst);
   if(owner.qName!==void && owner.nodeIndex>before){
-   if(typeof src.qTestId=="undefined"){owner.qSrcSeq++;src.qTestId=int(owner.qSrcSeq);}
-   var sig=src.imageWidth+"x"+src.imageHeight+":"+src.getMainPixel(0,0)+","+src.getMainPixel(src.imageWidth-1,src.imageHeight-1);
-   owner.qTrace.push("n="+before+",sid="+int(src.qTestId)+",src="+sig+",rect="+rect.join(",")+",mat="+mat.join(",")+",o="+int(opacity)+",b="+int(blend));
+   var rev=(typeof src.qRevision=="undefined"?-1:int(src.qRevision));
+   owner.qTrace.push("n="+before+";src="+global.SHAB.sourceId(owner,src)+";rev="+rev+
+    ";w="+int(src.imageWidth)+";h="+int(src.imageHeight)+";rect="+rect.join(",")+
+    ";mat="+mat.join(",")+";o="+int(opacity)+";b="+int(blend));
   }
   return r;
  };
@@ -92,21 +103,24 @@ global.SHAB.installHooks=function(){
   var r=global.SHAB.origClock(owner,path,m,time,values,size);
   if(owner.qName!==void){
    if(owner.qClockPaths===void)owner.qClockPaths=[];
-   var known=false;for(var i=0;i<owner.qClockPaths.count;i++)if(owner.qClockPaths[i]==path)known=true;
+   var known=false;
+   for(var i=0;i<owner.qClockPaths.count;i++)if(owner.qClockPaths[i]==path)known=true;
    if(!known)owner.qClockPaths.push(path);
    if(owner.qLastKeys===void)owner.qLastKeys=%[];
    for(var i=0;i<r.tracks.count;i++){
     var v=r.tracks[i],track=m.layers[i],k=(v.key>=0 && v.key<track.frames.count)?track.frames[v.key]:void;
     var slot=path+"/"+i,prev=owner.qLastKeys[slot];
-    if(k!==void && prev!==v.key && k[52]!=0){
-     var csnd=(owner.soundBundle===void || owner.soundBundle.sounds===void)?void:owner.soundBundle.sounds[int(k[53])];
-     var cstorage=(csnd===void || csnd.storage===void)?"?":csnd.storage;
-     owner.qEvents.push(%[kind:int(k[52]),track:i,time:int(time),key:int(v.key),storage:cstorage,volume:int(k[54])]);
-    }
-    if(k!==void && k[52]==8 && prev!==v.key){
-     var snd=(owner.soundBundle===void || owner.soundBundle.sounds===void)?void:owner.soundBundle.sounds[int(k[53])];
-     var storage=(snd===void || snd.storage===void)?"?":snd.storage;
-     owner.qSound.push(%[path:path,track:i,storage:storage,volume:int(k[54]),time:int(time),played:(owner.soundBundle!==void)]);
+    if(k!==void && prev!==v.key){
+     if(k[52]!=0){
+      var csnd=(owner.soundBundle===void || owner.soundBundle.sounds===void)?void:owner.soundBundle.sounds[int(k[53])];
+      var cst=(csnd===void || csnd.storage===void)?"":csnd.storage;
+      owner.qEvents.push(%[kind:int(k[52]),track:i,time:int(time),key:int(v.key),storage:cst,volume:int(k[54])]);
+     }
+     if(k[52]==8){
+      var snd=(owner.soundBundle===void || owner.soundBundle.sounds===void)?void:owner.soundBundle.sounds[int(k[53])];
+      var st=(snd===void || snd.storage===void)?"":snd.storage;
+      owner.qSound.push(%[path:path,track:i,storage:st,volume:int(k[54]),time:int(time),played:(owner.soundBundle!==void)]);
+     }
     }
     owner.qLastKeys[slot]=v.key;
    }
@@ -114,174 +128,624 @@ global.SHAB.installHooks=function(){
   return r;
  };
 };
-global.SHAB.cleanup=function(){
- var errors=[],warnings=[];
- if(global.SHAB.timer!==void){try{global.SHAB.timer.enabled=false;}catch(e){errors.push("timer:"+e);}}
- var a=global.SHAB.owners;
- for(var i=0;i<a.count;i++){
-  var o=a[i];
-  try{
-   if(o.sounds!==void){
-    for(var j=0;j<o.sounds.count;j++){
-     try{o.sounds[j].stop();}catch(e){warnings.push("stop"+i+"."+j);}
-     try{invalidate o.sounds[j];}catch(e){errors.push("invsound"+i+"."+j+":"+e);}
-    }
-    o.sounds=void;
+
+global.SHAB.buildTrace=function(owner){
+ var text="N";
+ for(var i=0;i<owner.qTrace.count;i++)text+="|"+owner.qTrace[i];
+ text+="#C";
+ if(owner.qClockPaths!==void){
+  for(var i=0;i<owner.qClockPaths.count;i++){
+   var k=owner.qClockPaths[i],cl=owner.clocks[k];
+   if(cl===void)continue;
+   var tracks="";
+   for(var j=0;j<cl.tracks.count;j++){
+    var v=cl.tracks[j];
+    tracks+=(j?",":"")+int(v.time)+":"+int(v.delay)+":"+int(v.key);
    }
-   global.QABMP.release(o);
-   if(o.root!==void)errors.push("root"+i+"_not_released");
-   if(o.nodes!==void && o.nodes.count!=0)errors.push("nodes"+i+"_left");
-   if(o.sounds!==void && o.sounds.count!=0)errors.push("sounds"+i+"_left");
-  }catch(e){errors.push("release"+i+":"+e);}
+   var motionName=(cl.motion===void || cl.motion.name===void)?"":cl.motion.name;
+   text+="|k="+global.SHAB.enc(k)+";m="+global.SHAB.enc(motionName)+";in="+int(cl.input)+";tr="+tracks;
+  }
  }
- global.SHAB.owners=[];
- if(global.SHAB.dst!==void){try{invalidate global.SHAB.dst;}catch(e){errors.push("dst:"+e);}global.SHAB.dst=void;}
- if(global.SHAB.src1!==void){try{invalidate global.SHAB.src1;}catch(e){errors.push("src1:"+e);}global.SHAB.src1=void;}
- if(global.SHAB.src2!==void){try{invalidate global.SHAB.src2;}catch(e){errors.push("src2:"+e);}global.SHAB.src2=void;}
- global.QABMP.plannedEnabled=false;
- global.SHAB.stopWarnings=warnings;
+ text+="#E";
+ for(var i=0;i<owner.qEvents.count;i++){
+  var e=owner.qEvents[i];
+  text+="|e="+e.kind+";tr="+e.track+";t="+e.time+";key="+e.key+";st="+global.SHAB.enc(e.storage)+";v="+e.volume;
+ }
+ text+="#S";
+ for(var i=0;i<owner.qSound.count;i++){
+  var s=owner.qSound[i];
+  text+="|k="+global.SHAB.enc(s.path)+";tr="+s.track+";st="+global.SHAB.enc(s.storage)+";v="+s.volume+";t="+s.time+";played="+int(s.played);
+ }
+ return text;
+};
+
+global.SHAB.writeTrace=function(owner,sample,path){
+ var text=global.SHAB.buildTrace(owner);
+ var n=text.length,w=256,h=global.Math.max(1,int(global.Math.ceil(n/3.0/w)));
+ var l=global.QABMP.layer(w,h);
+ global.SHAB.registerTemp(l);
+ l.face=global.dfOpaque;
+ var full=global.SHAB.ALPHA;
+ for(var y=0;y<h;y++){
+  for(var x=0;x<w;x++){
+   var i=(y*w+x)*3;
+   if(i>=n)break;
+   var c0=full.indexOf(text.substr(i,1));if(c0<0)c0=0;
+   var c1=0,c2=0;
+   if(i+1<n){c1=full.indexOf(text.substr(i+1,1));if(c1<0)c1=0;}
+   if(i+2<n){c2=full.indexOf(text.substr(i+2,1));if(c2<0)c2=0;}
+   l.fillRect(x,y,1,1,0xff000000|(c0<<16)|(c1<<8)|c2);
+  }
+ }
+ var name=sample+"_"+path+"_trace.bmp";
+ try{
+  l.saveLayerImage(global.System.exePath+"frames/"+name,"bmp32");
+ }catch(e){
+  global.SHAB.releaseTemp(l);
+  global.SHAB.fail("trace_save "+sample+" "+path+" "+e);
+  return;
+ }
+ global.SHAB.releaseTemp(l);
+ global.Debug.message("CB_TRACE sample="+sample+" path="+path+" case="+global.SHAB.case_id+
+  " idx="+global.SHAB.curIdx+" t="+global.SHAB.curTime+" reenter="+int(global.SHAB.curReenter)+
+  " file=frames/"+name+" bytes="+n+" hash="+global.SHAB.hash(text)+
+  " nodes="+owner.qTrace.count+" clocks="+(owner.qClockPaths===void?0:owner.qClockPaths.count)+
+  " events="+owner.qEvents.count+" sounds="+owner.qSound.count);
+};
+global.SHAB.ALPHA=" !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~";
+global.SHAB.hash=function(text){
+ var h=5381;
+ for(var i=0;i<text.length;i++){
+  var c=global.SHAB.ALPHA.indexOf(text.substr(i,1));
+  if(c<0)c=0;
+  h=(h*33+c)&0x7fffffff;
+ }
+ return h;
+};
+
+global.SHAB.hideOthers=function(keep){
+ for(var i=0;i<global.SHAB.owners.count;i++){
+  var o=global.SHAB.owners[i];
+  if(o!==keep && o.root!==void)o.root.visible=false;
+ }
+};
+
+global.SHAB.capture=function(owner,name){
+ global.SHAB.hideOthers(owner);
+ var s=global.QTransitions.snapshot();
+ global.SHAB.registerTemp(s);
+ var ok=true;
+ try{s.saveLayerImage(global.System.exePath+"frames/"+name+".bmp","bmp32");}
+ catch(e){ok=false;global.SHAB.fail("capture_save "+name+" "+e);}
+ global.SHAB.releaseTemp(s);
+ if(owner.root!==void)owner.root.visible=false;
+ return ok;
+};
+
+// ------------------------------------------------------------------ cleanup
+global.SHAB.cleanup=function(){
+ if(global.SHAB.cleaning)return global.SHAB.cleanErrors;
+ global.SHAB.cleaning=true;
+ var errors=[];
+ if(global.SHAB.timer!==void){try{global.SHAB.timer.enabled=false;}catch(e){errors.push("timer:"+e);}}
+ // Temporary layers first: a failed capture/save must not leak a snapshot.
+ var tempKeep=[];
+ for(var i=0;i<global.SHAB.temps.count;i++){
+  var t=global.SHAB.temps[i],ok=true;
+  try{if(t isvalid)invalidate t;}catch(e){ok=false;errors.push("temp"+i+":"+e);}
+  if(!ok)tempKeep.push(t);
+ }
+ global.SHAB.temps=tempKeep;
+ // Owners stay in the ledger until every root/node is actually gone.
+ var keep=[];
+ for(var i=0;i<global.SHAB.owners.count;i++){
+  var o=global.SHAB.owners[i],released=true;
+  if(o.sounds!==void){
+   for(var j=0;j<o.sounds.count;j++){
+    var s=o.sounds[j];
+    try{s.stop();}catch(e){released=false;errors.push("stop"+i+"."+j+":"+e);}
+    try{if(s isvalid)invalidate s;}catch(e){released=false;errors.push("invsound"+i+"."+j+":"+e);}
+   }
+   o.sounds=[];
+  }
+  try{global.QABMP.release(o);}catch(e){released=false;errors.push("release"+i+":"+e);}
+  if(o.root!==void){released=false;errors.push("root"+i+"_not_released");}
+  if(o.nodes!==void && o.nodes.count!=0){released=false;errors.push("nodes"+i+"_left");}
+  if(o.sounds!==void && o.sounds.count!=0){released=false;errors.push("sounds"+i+"_left");}
+  if(!released)keep.push(o);
+ }
+ global.SHAB.owners=keep;
+ var singles=["dst","src1","src2"];
+ for(var i=0;i<singles.count;i++){
+  var key=singles[i],v=global.SHAB[key];
+  if(v!==void){try{if(v isvalid)invalidate v;}catch(e){errors.push(key+":"+e);}global.SHAB[key]=void;}
+ }
+ if(global.QABMP!==void)global.QABMP.plannedEnabled=false;
+ global.SHAB.cleanErrors=errors;
+ global.SHAB.cleaning=false;
  return errors;
 };
+
+global.SHAB.releaseUI=function(){
+ var errors=[],n=0;
+ var lists=[];
+ if(global.SysButtons!==void){
+  if(global.SysButtons.layers!==void)lists.push(global.SysButtons.layers);
+  if(global.SysButtons.auxLayers!==void)lists.push(global.SysButtons.auxLayers);
+ }
+ for(var i=0;i<lists.count;i++){
+  for(var j=0;j<lists[i].count;j++){
+   var l=lists[i][j];
+   try{if(l isvalid){invalidate l;n++;}}catch(e){errors.push("ui"+i+"."+j+":"+e);}
+  }
+ }
+ // Stop later UI ticks from indexing the now-invalid handles.
+ if(global.SysButtons!==void){
+  if(global.SysButtons.layers!==void)global.SysButtons.layers=[];
+  if(global.SysButtons.auxLayers!==void)global.SysButtons.auxLayers=[];
+ }
+ global.SHAB.uiReleased=n;
+ return errors;
+};
+
 global.SHAB.reportCleanup=function(){
  var errors=global.SHAB.cleanup();
- global.SHAB.cleanupError=errors.count?"errors":"none";
- var text="",warn="";
+ var text="";
  for(var i=0;i<errors.count;i++)text+=(i?";":"")+errors[i];
- var w=global.SHAB.stopWarnings===void?[]:global.SHAB.stopWarnings;
- for(var i=0;i<w.count;i++)warn+=(i?";":"")+w[i];
- global.Debug.message("SHAB_CLEAN ok="+int(errors.count==0)+" errors="+text+" warnings="+warn+" planned="+int(global.QABMP.plannedEnabled)+" owners="+global.SHAB.owners.count);
+ global.Debug.message("SHAB_CLEAN ok="+int(errors.count==0)+" errors="+text+
+  " planned="+int(global.QABMP.plannedEnabled)+" owners="+global.SHAB.owners.count+
+  " temps="+global.SHAB.temps.count);
+ return errors;
 };
-global.SHAB.finish=function(prefix){
- global.SHAB.reportCleanup();
- if(global.SHAB.cleanupError!="none"){global.Debug.message("SHAB_FAIL cleanup "+global.SHAB.cleanupError);global.System.exit();return;}
- global.Debug.message(prefix+"_DONE muted="+int(global.WaveSoundBuffer.globalVolume==0)+" planned="+int(global.QABMP.plannedEnabled)+" elapsed="+(global.System.getTickCount()-global.SHAB.start));
+
+global.SHAB.exitTick=function(){
+ var q=global.SHAB;
+ q.exitTicks++;
+ if(q.exitTicks<5)return;
+ if(q.exitTimer!==void)q.exitTimer.enabled=false;
+ global.Debug.message("SHAB_EXIT requested=1 exit="+int(q.failed?1:0)+" ui="+q.uiReleased);
  global.System.exit();
 };
 
-// ------------------------------------------------------------------ correctness
-global.SHAB.runCorrectness=function(){
+global.SHAB.finish=function(prefix,ok){
+ if(global.SHAB.finishing)return;
+ global.SHAB.finishing=true;
+ var errors=global.SHAB.reportCleanup();
+ var clean=(errors.count==0);
+ if(!ok || !clean){
+  global.SHAB.failed=true;
+  global.Debug.message("SHAB_FAIL "+(ok?"cleanup":"run"));
+ }
+ if(ok && clean){
+  global.Debug.message(prefix+"_DONE muted="+global.SHAB.muted()+" planned="+int(global.QABMP.plannedEnabled)+
+   " elapsed="+(global.System.getTickCount()-global.SHAB.start));
+ }
+ var ui=global.SHAB.releaseUI();
+ if(ui.count){global.Debug.message("SHAB_FAIL ui_release "+ui.join(";"));global.SHAB.failed=true;}
+ global.SHAB.exitTimer=new global.Timer(global.SHAB.exitTick,"");
+ global.SHAB.exitTimer.interval=40;
+ global.SHAB.exitTicks=0;
+ global.SHAB.exitTimer.enabled=true;
+};
+
+global.SHAB.fail=function(msg){
+ if(global.SHAB.failed && global.SHAB.finishing)return;
+ global.SHAB.failed=true;
+ if(global.SHAB.failText=="")global.SHAB.failText=msg;
+ global.Debug.message("SHAB_FAIL "+msg);
+ try{global.SHAB.finish(global.SHAB.mode=="benchmark"?"BM":"CB",false);}
+ catch(e){global.Debug.message("SHAB_FAIL finish_exception "+e);global.System.exit();}
+};
+global.System.exceptionHandler=function(e){
+ var m=(typeof e=="String"?e:(e!==void && e.message!==void?e.message:"object"));
+ global.SHAB.fail("exception "+m);
+ return true;
+};
+
+// ------------------------------------------------------------------ readiness
+global.SHAB.ready=function(){
+ if(global.SHAB.readyLogged)return true;
+ if(typeof global.SHAB_SYSTEM_READY=="undefined" || !global.SHAB_SYSTEM_READY)return false;
+ if(typeof global.QABMP=="undefined" || typeof global.QTransitions=="undefined")return false;
+ if(global.QABMP.render===void || global.QABMP.cache===void)return false;
+ global.SHAB.readyLogged=true;
+ global.Debug.message("SHAB_READY ready=1 system_ready=1 qabmp=1 transitions=1 muted="+global.SHAB.muted()+
+  " buttons="+(global.SysButtons===void || global.SysButtons.layers===void?-1:global.SysButtons.layers.count));
+ return true;
+};
+
+// --------------------------------------------------------------- correctness
+global.SHAB.resetTrace=function(o){
+ o.qTrace=[];o.qSound=[];o.qEvents=[];
+};
+global.SHAB.owner=function(name,cfg){
+ var o=%[live:true,project:true,priority:4000000,paint:%[],qName:name,qTrace:[],qSound:[],qEvents:[],qClockPaths:[],qLastKeys:%[],qSrcSeq:0];
+ if(cfg.matrix!==void)o.matrix=cfg.matrix;
+ return o;
+};
+global.SHAB.revOf=function(){
+ if(global.SHAB.kind!="rebind" || global.SHAB.src1===void)return 0;
+ return int(global.SHAB.src1.qRevision);
+};
+global.SHAB.cbReset=function(){
+ global.SHAB.curIdx=0;
+ global.SHAB.curTime=0;
+ global.SHAB.curReenter=0;
+ global.SHAB.phase="A";
+};
+global.SHAB.cbInit=function(){
  var cfg=global.SHAB;
  global.QABMP.random=[];
  for(var i=0;i<cfg.table.count;i++)global.QABMP.random.push(int(cfg.table[i]));
- global.Debug.message("SHAB_MODE correctness case="+cfg.case_id+" table="+cfg.table_id+" image="+cfg.image_a+" kind="+cfg.kind+" seek="+int(cfg.seek)+" muted="+int(global.WaveSoundBuffer.globalVolume==0));
- var key=global.QABMP.alias("motion/シャッター縦");
+ global.SHAB.case_id=cfg.case_id;
+ global.SHAB.kind=cfg.kind;
+ global.SHAB.alphabet=cfg.alphabet;
+ global.SHAB.times=cfg.times;
+ global.SHAB.seek=cfg.seek;
+ global.SHAB.rebind_index=cfg.rebind_index;
+ global.SHAB.image_a=cfg.image_a;
+ global.SHAB.image_b=cfg.image_b;
+ global.SHAB.rebound=false;
+ global.SHAB.key=global.QABMP.alias("motion/シャッター縦");
+ global.Debug.message("SHAB_MODE "+cfg.mode+" case="+cfg.case_id+" table="+cfg.table_id+" image="+cfg.image_a+
+  " kind="+cfg.kind+" seek="+int(cfg.seek)+" muted="+global.SHAB.muted());
  global.SHAB.dst=global.QABMP.layer(1,1);
  global.SHAB.installHooks();
- var a=global.SHAB.owner("A",cfg),b=global.SHAB.owner("B",cfg);
- global.SHAB.register(a);global.SHAB.register(b);
- var repA=%[],repB=%[],c1=void,c2=void,r1=%[],r2=%[];
+ global.SHAB.a=global.SHAB.owner("A",cfg);
+ global.SHAB.b=global.SHAB.owner("B",cfg);
+ global.SHAB.registerOwner(global.SHAB.a);
+ global.SHAB.registerOwner(global.SHAB.b);
+ global.SHAB.repA=[];global.SHAB.repB=[];
  if(cfg.kind=="rebind"){
-  global.SHAB.src1=global.QABMP.layer(1,1);global.SHAB.src1.loadImages(cfg.image_a);global.SHAB.src1.qRevision=1;
-  global.SHAB.src2=global.QABMP.layer(1,1);global.SHAB.src2.loadImages(cfg.image_b);global.SHAB.src2.qRevision=1;
-  repA[0]=global.SHAB.src1;repB[0]=global.SHAB.src1;
-  c1=global.SHAB.owner("C1",cfg);c2=global.SHAB.owner("C2",cfg);c1.qName=void;c2.qName=void;
-  global.SHAB.register(c1);global.SHAB.register(c2);
-  r1[0]=global.SHAB.src1;r2[0]=global.SHAB.src2;
+  global.SHAB.srcA=global.QABMP.layer(1,1);global.SHAB.srcA.loadImages(cfg.image_a);global.SHAB.srcA.qRevision=1;
+  global.SHAB.src1=global.SHAB.srcA;
+  global.SHAB.srcB=global.QABMP.layer(1,1);global.SHAB.srcB.loadImages(cfg.image_b);global.SHAB.srcB.qRevision=1;
+  global.SHAB.src2=global.SHAB.srcB;
+  global.SHAB.repA[0]=global.SHAB.srcA;global.SHAB.repB[0]=global.SHAB.srcA;
+  global.SHAB.c1=global.SHAB.owner("C1",cfg);global.SHAB.c1.qName=void;
+  global.SHAB.c2=global.SHAB.owner("C2",cfg);global.SHAB.c2.qName=void;
+  global.SHAB.registerOwner(global.SHAB.c1);global.SHAB.registerOwner(global.SHAB.c2);
+  global.SHAB.r1=[];global.SHAB.r2=[];
+  global.SHAB.r1[0]=global.SHAB.srcA;global.SHAB.r2[0]=global.SHAB.srcB;
  }else{
-  repA[0]=cfg.image_a;repB[0]=cfg.image_a;
+  global.SHAB.repA[0]=cfg.image_a;global.SHAB.repB[0]=cfg.image_a;
  }
- for(var i=0;i<cfg.times.count;i++){
-  var time=int(cfg.times[i]),sample=cfg.case_id+"-"+global.SHAB.pad(i);
-  if(cfg.kind=="rebind" && i==int(cfg.rebind_index)){
-   global.SHAB.src1.loadImages(cfg.image_b);global.SHAB.src1.qRevision=int(global.SHAB.src1.qRevision)+1;
-   global.Debug.message("CB_REBIND sample="+sample+" revision="+int(global.SHAB.src1.qRevision)+" image="+cfg.image_b);
+ global.SHAB.cbReset();
+ var traces=cfg.times.count*2+(cfg.kind=="cancel"?2:0);
+ global.Debug.message("CB_BEGIN case="+cfg.case_id+" frames="+cfg.times.count+" traces="+traces+
+  " startup=patched_first_ks muted="+global.SHAB.muted());
+};
+
+global.SHAB.cbA=function(){
+ var cfg=global.SHAB,a=global.SHAB.a,i=global.SHAB.curIdx,t=int(cfg.times[i]);
+ var sample=cfg.case_id+"-"+global.SHAB.pad(i);
+ global.SHAB.curTime=t;global.SHAB.curReenter=0;
+ global.SHAB.resetTrace(a);
+ global.QABMP.plannedEnabled=false;
+ var p0=global.SHAB.stat(),t0=global.System.getTickCount();
+ global.QABMP.render(a,global.SHAB.key,t,global.SHAB.dst,[],global.SHAB.repA,0,cfg.rgba,cfg.add);
+ var t1=global.System.getTickCount();
+ var sa=global.QTransitions.snapshot();
+ global.SHAB.registerTemp(sa);
+ var t2=global.System.getTickCount();
+ var ok=true;
+ try{sa.saveLayerImage(global.System.exePath+"frames/"+sample+"_A.bmp","bmp32");}catch(e){ok=false;global.SHAB.fail("save_A "+sample+" "+e);}
+ global.SHAB.releaseTemp(sa);
+ if(a.root!==void)a.root.visible=false;
+ var p1=global.SHAB.stat();
+ global.SHAB.writeTrace(a,sample,"A");
+ global.SHAB.rec=%[sample:sample,idx:i,time:t,render_a_ms:(t1-t0),snapshot_a_ms:(t2-t1),
+  planned_a:(p1.planned-p0.planned),nodes_a:a.nodeIndex,cut:ok];
+ global.SHAB.phase="B";
+};
+
+global.SHAB.cbB=function(){
+ var cfg=global.SHAB,b=global.SHAB.b,i=global.SHAB.curIdx,t=global.SHAB.curTime;
+ var sample=cfg.case_id+"-"+global.SHAB.pad(i);
+ global.SHAB.resetTrace(b);
+ global.QABMP.plannedEnabled=true;
+ var q0=global.SHAB.stat(),u0=global.System.getTickCount();
+ global.QABMP.render(b,global.SHAB.key,t,global.SHAB.dst,[],global.SHAB.repB,0,cfg.rgba,cfg.add);
+ var u1=global.System.getTickCount();
+ var sb=global.QTransitions.snapshot();
+ global.SHAB.registerTemp(sb);
+ var u2=global.System.getTickCount();
+ var ok=true;
+ try{sb.saveLayerImage(global.System.exePath+"frames/"+sample+"_B.bmp","bmp32");}catch(e){ok=false;global.SHAB.fail("save_B "+sample+" "+e);}
+ global.SHAB.releaseTemp(sb);
+ if(b.root!==void)b.root.visible=false;
+ var q1=global.SHAB.stat();
+ global.SHAB.writeTrace(b,sample,"B");
+ global.QABMP.plannedEnabled=false;
+ var r=global.SHAB.rec;
+ r.render_b_ms=u1-u0;r.snapshot_b_ms=u2-u1;r.planned_b=q1.planned-q0.planned;r.nodes_b=b.nodeIndex;r.cut_b=ok;
+ global.SHAB.rec=r;
+ if(cfg.kind=="rebind"){
+  global.SHAB.phase="C1";
+  return;
+ }
+ global.SHAB.emitFrame();
+};
+global.SHAB.emitFrame=function(){
+ var r=global.SHAB.rec,cfg=global.SHAB,reenter=global.SHAB.curReenter;
+ global.Debug.message("CB_FRAME sample="+r.sample+" idx="+(reenter?"reenter":r.idx)+
+  " case="+cfg.case_id+" t="+r.time+" kind="+cfg.kind+" reenter="+int(reenter)+" revision="+global.SHAB.revOf()+
+  " a=frames/"+r.sample+"_A.bmp b=frames/"+r.sample+"_B.bmp render_a_ms="+r.render_a_ms+
+  " snapshot_a_ms="+r.snapshot_a_ms+" render_b_ms="+r.render_b_ms+" snapshot_b_ms="+r.snapshot_b_ms+
+  " planned_a="+r.planned_a+" planned_b="+r.planned_b+" nodes_a="+r.nodes_a+" nodes_b="+r.nodes_b+
+  " memory="+global.SHAB.mem());
+ if(!reenter)global.SHAB.curIdx++;
+ global.SHAB.phase="A";
+};
+global.SHAB.cbControls=function(){
+ var cfg=global.SHAB,i=global.SHAB.curIdx,t=global.SHAB.curTime;
+ var sample=cfg.case_id+"-"+global.SHAB.pad(i);
+ if(global.SHAB.phase=="C1"){
+  global.QABMP.render(global.SHAB.c1,global.SHAB.key,t,global.SHAB.dst,[],global.SHAB.r1,0,cfg.rgba,cfg.add);
+  var s1=global.QTransitions.snapshot();global.SHAB.registerTemp(s1);
+  try{s1.saveLayerImage(global.System.exePath+"frames/"+sample+"_C1.bmp","bmp32");}catch(e){global.SHAB.fail("save_C1 "+e);}
+  global.SHAB.releaseTemp(s1);global.SHAB.c1.root.visible=false;
+  global.SHAB.phase="C2";
+  return;
+ }
+ if(global.SHAB.phase=="C2"){
+  global.QABMP.render(global.SHAB.c2,global.SHAB.key,t,global.SHAB.dst,[],global.SHAB.r2,0,cfg.rgba,cfg.add);
+  var s2=global.QTransitions.snapshot();global.SHAB.registerTemp(s2);
+  try{s2.saveLayerImage(global.System.exePath+"frames/"+sample+"_C2.bmp","bmp32");}catch(e){global.SHAB.fail("save_C2 "+e);}
+  global.SHAB.releaseTemp(s2);global.SHAB.c2.root.visible=false;
+  global.SHAB.phase="emit";
+  return;
+ }
+ if(global.SHAB.phase=="emit"){
+  global.SHAB.emitFrame();
+  return;
+ }
+};
+
+global.SHAB.cbCancel=function(){
+ var cfg=global.SHAB,a=global.SHAB.a;
+ global.Debug.message("CB_CANCEL begin=1");
+ var hadRoot=int(a.root!==void),hadNodes=(a.nodes===void?-1:a.nodes.count);
+ var errs=global.SHAB.cleanup();
+ global.Debug.message("CB_CANCEL done=1 had_root="+hadRoot+" had_nodes="+hadNodes+" errors="+errs.count+
+  " owners="+global.SHAB.owners.count);
+ if(errs.count){global.SHAB.fail("cancel_cleanup");return;}
+ global.SHAB.dst=global.QABMP.layer(1,1);
+ global.SHAB.na=global.SHAB.owner("A2",cfg);
+ global.SHAB.nb=global.SHAB.owner("B2",cfg);
+ global.SHAB.registerOwner(global.SHAB.na);
+ global.SHAB.registerOwner(global.SHAB.nb);
+ global.SHAB.timer.enabled=true;
+ global.SHAB.phase="reA";
+};
+global.SHAB.cbReenterA=function(){
+ var cfg=global.SHAB,na=global.SHAB.na;
+ var sample=cfg.case_id+"-reenter";
+ global.SHAB.curIdx="reenter";global.SHAB.curTime=0;global.SHAB.curReenter=1;
+ global.SHAB.resetTrace(na);
+ global.QABMP.plannedEnabled=false;
+ var p0=global.SHAB.stat(),t0=global.System.getTickCount();
+ global.QABMP.render(na,global.SHAB.key,0,global.SHAB.dst,[],global.SHAB.repA,0,cfg.rgba,cfg.add);
+ var t1=global.System.getTickCount();
+ var st=global.QTransitions.snapshot();
+ global.SHAB.registerTemp(st);
+ var t2=global.System.getTickCount();
+ try{st.saveLayerImage(global.System.exePath+"frames/"+sample+"_A.bmp","bmp32");}catch(e){global.SHAB.fail("save_reA "+e);}
+ global.SHAB.releaseTemp(st);na.root.visible=false;
+ var p1=global.SHAB.stat();
+ global.SHAB.writeTrace(na,sample,"A");
+ global.SHAB.rec=%[sample:sample,idx:"reenter",time:0,render_a_ms:(t1-t0),snapshot_a_ms:(t2-t1),
+  planned_a:(p1.planned-p0.planned),nodes_a:na.nodeIndex];
+ global.SHAB.phase="reB";
+};
+global.SHAB.cbReenterB=function(){
+ var cfg=global.SHAB,nb=global.SHAB.nb;
+ var sample=cfg.case_id+"-reenter";
+ global.SHAB.resetTrace(nb);
+ global.QABMP.plannedEnabled=true;
+ var q0=global.SHAB.stat(),u0=global.System.getTickCount();
+ global.QABMP.render(nb,global.SHAB.key,0,global.SHAB.dst,[],global.SHAB.repB,0,cfg.rgba,cfg.add);
+ var u1=global.System.getTickCount();
+ var st=global.QTransitions.snapshot();
+ global.SHAB.registerTemp(st);
+ var u2=global.System.getTickCount();
+ try{st.saveLayerImage(global.System.exePath+"frames/"+sample+"_B.bmp","bmp32");}catch(e){global.SHAB.fail("save_reB "+e);}
+ global.SHAB.releaseTemp(st);nb.root.visible=false;
+ var q1=global.SHAB.stat();
+ global.SHAB.writeTrace(nb,sample,"B");
+ global.QABMP.plannedEnabled=false;
+ var r=global.SHAB.rec;
+ r.render_b_ms=u1-u0;r.snapshot_b_ms=u2-u1;r.planned_b=q1.planned-q0.planned;r.nodes_b=nb.nodeIndex;
+ global.SHAB.rec=r;
+ global.SHAB.emitFrame();
+ global.SHAB.phase="finish";
+};
+
+global.SHAB.cbTick=function(){
+ var q=global.SHAB;
+ if(!q.ready())return;
+ if(!q.beginLogged){
+  q.beginLogged=true;
+  q.cbInit();
+  return;
+ }
+ if(q.failed){return;}
+ if(q.phase=="A"){
+  if(q.curIdx>=q.times.count){q.phase="cancel";return;}
+  var i=q.curIdx;
+  if(q.kind=="rebind" && i==int(q.rebind_index) && q.rebound!==true){
+   q.rebound=true;
+   q.src1.loadImages(q.image_b);
+   q.src1.qRevision=int(q.src1.qRevision)+1;
+   global.Debug.message("CB_REBIND sample="+q.case_id+"-"+q.pad(i)+" revision="+int(q.src1.qRevision)+" image="+q.image_b);
   }
-  global.SHAB.resetTrace(a);global.SHAB.resetTrace(b);
-  global.QABMP.plannedEnabled=false;
-  var p0=global.SHAB.stat();var t0=global.System.getTickCount();
-  global.QABMP.render(a,key,time,global.SHAB.dst,[],repA,0,cfg.rgba,cfg.add);
-  var t1=global.System.getTickCount();var sa=global.QTransitions.snapshot();var t2=global.System.getTickCount();
-  sa.saveLayerImage(global.System.exePath+"frames/"+sample+"_A.bmp","bmp32");var snapA=t2-t1;
-  invalidate sa;a.root.visible=false;var p1=global.SHAB.stat();
-  global.SHAB.trace(a,sample,"A");
-  var planA=p1.planned-p0.planned;
-  global.QABMP.plannedEnabled=true;
-  var q0=global.SHAB.stat();var u0=global.System.getTickCount();
-  global.QABMP.render(b,key,time,global.SHAB.dst,[],repB,0,cfg.rgba,cfg.add);
-  var u1=global.System.getTickCount();var sb=global.QTransitions.snapshot();var u2=global.System.getTickCount();
-  sb.saveLayerImage(global.System.exePath+"frames/"+sample+"_B.bmp","bmp32");var snapB=u2-u1;
-  invalidate sb;b.root.visible=false;var q1=global.SHAB.stat();
-  global.SHAB.trace(b,sample,"B");
-  var planB=q1.planned-q0.planned;
-  global.QABMP.plannedEnabled=false;
-  var extra="";
-  if(cfg.kind=="rebind"){
-   global.QABMP.render(c1,key,time,global.SHAB.dst,[],r1,0,cfg.rgba,cfg.add);
-   var s1=global.QTransitions.snapshot();s1.saveLayerImage(global.System.exePath+"frames/"+sample+"_C1.bmp","bmp32");invalidate s1;c1.root.visible=false;
-   global.QABMP.render(c2,key,time,global.SHAB.dst,[],r2,0,cfg.rgba,cfg.add);
-   var s2=global.QTransitions.snapshot();s2.saveLayerImage(global.System.exePath+"frames/"+sample+"_C2.bmp","bmp32");invalidate s2;c2.root.visible=false;
-   extra=" rebind="+int(i>=int(cfg.rebind_index));
-  }
-  global.Debug.message("CB_FRAME sample="+sample+" idx="+i+" case="+cfg.case_id+" t="+time+" kind="+cfg.kind+" a=frames/"+sample+"_A.bmp b=frames/"+sample+"_B.bmp render_a_ms="+(t1-t0)+" snapshot_a_ms="+snapA+" render_b_ms="+(u1-u0)+" snapshot_b_ms="+snapB+" planned_a="+planA+" planned_b="+planB+" nodes_a="+a.nodeIndex+" nodes_b="+b.nodeIndex+" memory="+global.SHAB.mem()+extra);
+  q.cbA();
+  if(q.phase=="B")q.cbB();
+  return;
  }
- if(cfg.kind=="cancel"){
-  global.Debug.message("CB_CANCEL begin=1");
-  var hadRoot=int(a.root!==void),hadNodes=(a.nodes===void?-1:a.nodes.count);
-  var errs=global.SHAB.cleanup();
-  global.Debug.message("CB_CANCEL done=1 had_root="+hadRoot+" had_nodes="+hadNodes+" errors="+errs.count);
-  global.SHAB.dst=global.QABMP.layer(1,1);
-  var na=global.SHAB.owner("A2",cfg),nb=global.SHAB.owner("B2",cfg);
-  global.SHAB.register(na);global.SHAB.register(nb);
-  var sname=cfg.case_id+"-reenter";
-  global.QABMP.plannedEnabled=false;global.QABMP.render(na,key,0,global.SHAB.dst,[],repA,0,cfg.rgba,cfg.add);
-  var st=global.QTransitions.snapshot();st.saveLayerImage(global.System.exePath+"frames/"+sname+"_A.bmp","bmp32");invalidate st;na.root.visible=false;
-  global.QABMP.plannedEnabled=true;global.QABMP.render(nb,key,0,global.SHAB.dst,[],repB,0,cfg.rgba,cfg.add);
-  st=global.QTransitions.snapshot();st.saveLayerImage(global.System.exePath+"frames/"+sname+"_B.bmp","bmp32");invalidate st;nb.root.visible=false;
-  global.QABMP.plannedEnabled=false;
-  global.Debug.message("CB_FRAME sample="+sname+" idx=reenter case="+cfg.case_id+" t=0 kind=cancel reenter=1 a=frames/"+sname+"_A.bmp b=frames/"+sname+"_B.bmp render_a_ms=-1 snapshot_a_ms=-1 render_b_ms=-1 snapshot_b_ms=-1 planned_a=0 planned_b=0 nodes_a="+na.nodeIndex+" nodes_b="+nb.nodeIndex+" memory="+global.SHAB.mem());
+ if(q.phase=="B"){q.cbB();return;}
+ if(q.phase=="C1" || q.phase=="C2" || q.phase=="emit"){q.cbControls();return;}
+ if(q.phase=="cancel"){
+  if(q.kind=="cancel"){q.cbCancel();return;}
+  q.finish("CB",true);q.phase="finished";return;
  }
- global.SHAB.finish("CB");
+ if(q.phase=="reA"){q.cbReenterA();return;}
+ if(q.phase=="reB"){q.cbReenterB();return;}
+ if(q.phase=="finish"){q.finish("CB",true);q.phase="finished";return;}
 };
 
 // ------------------------------------------------------------------ benchmark
-global.SHAB.runBenchmark=function(){
+global.SHAB.bmInit=function(){
  var cfg=global.SHAB;
+ global.SHAB.alphabet=cfg.alphabet;
  global.QABMP.random=[];
  for(var i=0;i<cfg.table.count;i++)global.QABMP.random.push(int(cfg.table[i]));
- var key=global.QABMP.alias("motion/シャッター縦");
+ global.SHAB.key=global.QABMP.alias("motion/シャッター縦");
  global.SHAB.dst=global.QABMP.layer(1,1);
- var a=global.SHAB.owner("A",cfg),b=global.SHAB.owner("B",cfg);
- a.qName=void;b.qName=void;
- global.SHAB.register(a);global.SHAB.register(b);
- var rep=%[];rep[0]=cfg.image;
- var plan=cfg.plan;
- global.Debug.message("SHAB_MODE benchmark passes="+plan.count+" image="+cfg.image+" muted="+int(global.WaveSoundBuffer.globalVolume==0));
- for(var p=0;p<plan.count;p++){
-  var entry=plan[p],o=(entry.path=="A"?a:b),other=(entry.path=="A"?b:a);
-  global.QABMP.plannedEnabled=(entry.path=="B");
-  if(other.root!==void)other.root.visible=false;
-  if(o.root!==void)o.root.visible=false;
-  o.clocks=%[];
+ global.SHAB.a=global.SHAB.owner("A",cfg);global.SHAB.a.qName=void;
+ global.SHAB.b=global.SHAB.owner("B",cfg);global.SHAB.b.qName=void;
+ global.SHAB.registerOwner(global.SHAB.a);
+ global.SHAB.registerOwner(global.SHAB.b);
+ global.SHAB.rep=[];global.SHAB.rep[0]=cfg.image;
+ global.SHAB.pass=0;
+ global.SHAB.frame=0;
+ global.SHAB.passAcc=void;
+ global.Debug.message("SHAB_MODE benchmark passes="+cfg.plan.count+" image="+cfg.image+" table="+cfg.table_id+
+  " muted="+global.SHAB.muted());
+ global.Debug.message("BM_BEGIN plan="+cfg.plan.count+" frames="+cfg.times.count+" drift="+cfg.drift_times.count);
+};
+global.SHAB.bmPassStart=function(){
+ var cfg=global.SHAB,entry=cfg.plan[global.SHAB.pass];
+ var o=(entry.path=="A"?global.SHAB.a:global.SHAB.b),other=(entry.path=="A"?global.SHAB.b:global.SHAB.a);
+ global.QABMP.plannedEnabled=(entry.path=="B");
+ if(other.root!==void)other.root.visible=false;
+ if(o.root!==void)o.root.visible=false;
+ o.clocks=%[];
+ if(o.sounds!==void){
+  for(var j=0;j<o.sounds.count;j++){try{o.sounds[j].stop();}catch(e){global.SHAB.fail("bm_reset_stop "+e);}
+   try{if(o.sounds[j] isvalid)invalidate o.sounds[j];}catch(e){global.SHAB.fail("bm_reset_inv "+e);}}
   o.sounds=void;
-  var times=(entry.phase=="drift"?cfg.drift_times:cfg.times);
-  var s0=global.SHAB.stat(),cache0=int(global.QABMP.cache.bytes);
-  var rows="",total=0,zeros=0,wall0=global.System.getTickCount();
-  for(var i=0;i<times.count;i++){
-   var time=int(times[i]);
-   var t0=global.System.getTickCount();
-   global.QABMP.render(o,key,time,global.SHAB.dst,[],rep);
-   var t1=global.System.getTickCount();
-   var ms=t1-t0;if(ms==0)zeros++;total+=ms;
-   rows+=(i?",":"")+time+":"+ms;
-  }
-  var wall1=global.System.getTickCount(),s1=global.SHAB.stat(),sounds=(o.sounds===void?0:o.sounds.count);
-  if(o.sounds!==void){for(var j=0;j<o.sounds.count;j++){try{o.sounds[j].stop();invalidate o.sounds[j];}catch(e){}}}
-  o.sounds=void;
-  var paintn=(o.paintKeys===void?0:o.paintKeys.count);
-  global.Debug.message("BM_PASS phase="+entry.phase+" pass="+entry.pass+" path="+entry.path+" frames="+rows+" total_ms="+total+" zero_ms="+zeros+" wall_ms="+(wall1-wall0)+" "+global.SHAB.delta(s0,s1)+" cache0="+cache0+" cache1="+int(global.QABMP.cache.bytes)+" nodes="+o.nodeIndex+" paint="+paintn+" sounds="+sounds+" memory="+global.SHAB.mem());
  }
- global.SHAB.finish("BM");
+ var times=(entry.phase=="drift"?cfg.drift_times:cfg.times);
+ global.SHAB.passAcc=%[entry:entry,times:times,rows:"",total:0,zeros:0,wall0:global.System.getTickCount(),
+  s0:global.SHAB.stat(),cache0:int(global.QABMP.cache.bytes),sounds:(o.sounds===void?0:o.sounds.count)];
+ global.SHAB.frame=0;
+};
+global.SHAB.bmFrame=function(){
+ var cfg=global.SHAB,acc=global.SHAB.passAcc,entry=acc.entry;
+ var o=(entry.path=="A"?global.SHAB.a:global.SHAB.b);
+ var time=int(acc.times[global.SHAB.frame]);
+ var t0=global.System.getTickCount();
+ global.QABMP.render(o,global.SHAB.key,time,global.SHAB.dst,[],global.SHAB.rep);
+ var t1=global.System.getTickCount();
+ var ms=t1-t0;
+ if(ms==0)acc.zeros++;
+ acc.total+=ms;
+ acc.rows+=(global.SHAB.frame?",":"")+time+":"+ms;
+ global.SHAB.frame++;
+ if(global.SHAB.frame>=acc.times.count)global.SHAB.bmPassEnd();
+};
+global.SHAB.bmPassEnd=function(){
+ var cfg=global.SHAB,acc=global.SHAB.passAcc,entry=acc.entry;
+ var o=(entry.path=="A"?global.SHAB.a:global.SHAB.b);
+ var wall1=global.System.getTickCount(),s1=global.SHAB.stat(),sounds=(o.sounds===void?0:o.sounds.count);
+ var stopErrors=[];
+ if(o.sounds!==void){
+  for(var j=0;j<o.sounds.count;j++){
+   try{o.sounds[j].stop();}catch(e){stopErrors.push("stop"+j+":"+e);}
+   try{if(o.sounds[j] isvalid)invalidate o.sounds[j];}catch(e){stopErrors.push("inv"+j+":"+e);}
+  }
+  o.sounds=void;
+ }
+ if(stopErrors.count){global.SHAB.fail("bm_sound "+stopErrors.join(";"));return;}
+ var paintn=(o.paintKeys===void?0:o.paintKeys.count);
+ global.Debug.message("BM_PASS phase="+entry.phase+" pass="+entry.pass+" path="+entry.path+
+  " frames="+acc.rows+" total_ms="+acc.total+" zero_ms="+acc.zeros+" wall_ms="+(wall1-acc.wall0)+" "+
+  global.SHAB.delta(acc.s0,s1)+" cache0="+acc.cache0+" cache1="+int(global.QABMP.cache.bytes)+
+  " nodes="+o.nodeIndex+" paint_entries="+paintn+" sounds="+sounds+" memory="+global.SHAB.mem()+
+  " muted="+global.SHAB.muted());
+ global.SHAB.pass++;
+ global.SHAB.passAcc=void;
+ global.QABMP.plannedEnabled=false;
+ if(global.SHAB.pass>=cfg.plan.count){
+  global.SHAB.finish("BM",true);
+  global.SHAB.phase="finished";
+ }
 };
 
-global.SHAB.tick=function(){
- var t=global.SHAB;
- if(t.stage!=0)return;
- if(typeof global.QABMP=="undefined"||typeof global.QTransitions=="undefined")return;
- t.stage=1;
- try{
-  if(t.mode=="correctness")t.runCorrectness();
-  else if(t.mode=="benchmark")t.runBenchmark();
-  else t.fail("unknown_mode "+t.mode);
- }catch(e){t.fail("run_exception "+(typeof e=="String"?e:e.message));}
+global.SHAB.bmTick=function(){
+ var q=global.SHAB;
+ if(!q.ready())return;
+ if(!q.beginLogged){
+  q.beginLogged=true;
+  q.bmInit();
+  return;
+ }
+ if(q.failed || q.phase=="finished")return;
+ if(q.pass>=q.plan.count){q.finish("BM",true);q.phase="finished";return;}
+ if(q.passAcc===void)q.bmPassStart();
+ q.bmFrame();
 };
-global.SHAB.timer=new global.Timer(global.SHAB.tick,"");global.SHAB.timer.interval=40;global.SHAB.timer.enabled=true;
+
+// --------------------------------------------------------------------- smoke
+global.SHAB.smokeTick=function(){
+ var q=global.SHAB;
+ if(!q.ready())return;
+ if(!q.beginLogged){
+  q.beginLogged=true;
+  q.cbInit();
+  if(q.inject=="sound"){
+   var o=q.owner("INJ",q);
+   o.sounds=[%[stop:function(){throw "injected stop failure";}]];
+   q.registerOwner(o);
+   var errs=q.cleanup();
+   global.Debug.message("SMOKE_INJECT sound errors="+errs.count);
+   q.fail("injected_sound_cleanup");
+  }
+  return;
+ }
+ if(q.failed)return;
+ q.cbTick();
+};
+
+// ---------------------------------------------------------------------- tick
+global.SHAB.tick=function(){
+ var q=global.SHAB;
+ if(q.stage=="exitwait")return;
+ var injectMode=(q.mode=="correctness" || q.mode=="smoke");
+ if(injectMode && q.inject=="capture" && q.phase=="A" && q.curIdx==0 && q.injectedCapture!==true){
+  q.injectedCapture=true;
+  var s=global.QTransitions.snapshot();
+  q.registerTemp(s);
+  // Deliberately fail between registration and invalidate: cleanup must
+  // still release this temporary snapshot and the CLI must be non-zero.
+  q.fail("injected_capture_exception");
+  return;
+ }
+ if(injectMode && q.inject=="trace" && q.phase=="A" && q.curIdx==0 && q.injectedTrace!==true){
+  q.injectedTrace=true;
+  q.fail("injected_trace_exception");
+  return;
+ }
+ if(q.mode=="correctness"){
+  q.cbTick();
+  return;
+ }
+ if(q.mode=="benchmark"){q.bmTick();return;}
+ if(q.mode=="smoke"){q.smokeTick();return;}
+ q.fail("unknown_mode "+q.mode);
+};
+
+global.SHAB.baseTick=global.SHAB.tick;
+global.SHAB.tick=function(){
+ var q=global.SHAB;
+ if(q.stage=="exitwait")return;
+ if(q.stage=="boot"){
+  if(!q.ready())return;
+  q.stage="run";
+ }
+ global.SHAB.baseTick();
+};
+global.SHAB.timer=new global.Timer(global.SHAB.tick,"");
+global.SHAB.timer.interval=1;
+global.SHAB.timer.enabled=true;
