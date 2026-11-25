@@ -20,7 +20,10 @@ if (typeof global.SD_CFG == "undefined") {
     global.System.exit(1);
 }
 
-kag.visible = false;
+// Android uses the normal visible SDL surface. The old Windows host hides its
+// window for the protocol run; kag.visible is mapped by WindowIntf::visible to
+// SDL3WindowForm::SetVisible -> SDL_HideWindow, so do not hide on arm64.
+if (global.SD_CFG.abi != "arm64-v8a") kag.visible = false;
 
 global.SD = %[];
 global.SD.failed = false;
@@ -32,6 +35,11 @@ global.SD.lines = [];
 global.SD.traceRecords = [];
 global.SD.temps = [];
 global.SD.owners = [];
+global.SD.errors = [];
+global.SD.cleanErrors = [];
+global.SD.cleaning = false;
+global.SD.handlerRegistered = false;
+global.SD.uiReleased = 0;
 global.SD.exitTicks = 0;
 
 global.SD.pad = function (n) { return n < 10 ? "0" + n : "" + n; };
@@ -78,7 +86,7 @@ global.SD.renderStats = function () {
         texBytes: int(r.texUploadBytes), frames: int(r.frames)];
 };
 global.SD.rsDelta = function (a, b) {
-    if (a.supported != 1 || b.supported != 1) return "rs_supported=0";
+    if (a.supported != 1 || b.supported != 1) return "rs_unsupported=1";
     return "rs_tex_us=" + (b.texUs - a.texUs) + " rs_uploads=" + (b.texUploads - a.texUploads) +
         " rs_bytes=" + (b.texBytes - a.texBytes) + " rs_frames=" + (b.frames - a.frames);
 };
@@ -104,7 +112,10 @@ global.SD.hash = function (text) {
     return h;
 };
 global.SD.writeText = function (text, target) {
-    if (typeof global.QABMP == "undefined") return false;
+    if (typeof global.QABMP == "undefined") {
+        global.SD.addError(global.SD.errors, "write_no_qabmp:" + target);
+        return false;
+    }
     var n = text.length, w = 256, h = global.Math.max(1, int(global.Math.ceil(n / 3.0 / w)));
     var l = global.QABMP.layer(w, h);
     global.SD.temps.push(l);
@@ -121,9 +132,19 @@ global.SD.writeText = function (text, target) {
         }
     }
     var ok = true;
-    try { l.saveLayerImage(target, "bmp32"); } catch (e) { ok = false; global.SD.addLine("SD_FILE_FAIL path=" + target + " error=" + e); }
-    // The temporary layer stays registered until cleanup; invalidate immediately.
-    try { if (l isvalid) invalidate l; } catch (e2) { ok = false; global.SD.addLine("SD_FILE_RELEASE_FAIL path=" + path); }
+    try { l.saveLayerImage(target, "bmp32"); }
+    catch (e) {
+        ok = false;
+        global.SD.addError(global.SD.errors, "file:" + target + ":" + e);
+        global.SD.addLine("SD_FILE_FAIL path=" + target + " error=" + e);
+    }
+    // A failed invalidate keeps the handle in the ledger; cleanup retries it.
+    try { if (l isvalid) invalidate l; }
+    catch (e2) {
+        ok = false;
+        global.SD.addError(global.SD.errors, "file_release:" + target + ":" + e2);
+        global.SD.addLine("SD_FILE_RELEASE_FAIL path=" + target + " error=" + e2);
+    }
     if (ok) {
         var keep = [];
         for (var i = 0; i < global.SD.temps.count; i++) if (global.SD.temps[i] !== l) keep.push(global.SD.temps[i]);
@@ -136,7 +157,13 @@ global.SD.flush = function (suffix) {
     for (var i = 0; i < global.SD.lines.count; i++) text += (i ? "|" : "") + global.SD.lines[i];
     var target = "result.trace.bmp";
     if (suffix !== void && ("" + suffix) != "") target = "" + suffix;
-    return global.SD.writeText(text + "|END", global.SD.base + target);
+    var ok = global.SD.writeText(text + "|END", global.SD.base + target);
+    if (!ok) {
+        global.SD.failed = true;
+        global.SD.ok = false;
+        global.Debug.message("SD_FAIL flush " + target);
+    }
+    return ok;
 };
 global.SD.flushTraces = function (suffix) {
     // Length-prefixed records: T|<count>|sample|lenA|textA|lenB|textB|...
@@ -147,7 +174,13 @@ global.SD.flushTraces = function (suffix) {
     }
     var target = "traces.bmp";
     if (suffix !== void && ("" + suffix) != "") target = "" + suffix;
-    return global.SD.writeText(text + "END", global.SD.base + target);
+    var ok = global.SD.writeText(text + "END", global.SD.base + target);
+    if (!ok) {
+        global.SD.failed = true;
+        global.SD.ok = false;
+        global.Debug.message("SD_FAIL flush_traces " + target);
+    }
+    return ok;
 };
 
 // --------------------------------------------------------------- trace hooks
@@ -281,7 +314,11 @@ global.SD.releaseSounds = function (o, label) {
 global.SD.releaseTemp = function (l) {
     if (l === void) return true;
     var ok = true;
-    try { if (l isvalid) invalidate l; } catch (e) { ok = false; }
+    try { if (l isvalid) invalidate l; }
+    catch (e) {
+        ok = false;
+        global.SD.addError(global.SD.errors, "release_temp:" + e);
+    }
     if (ok) {
         var keep = [];
         for (var i = 0; i < global.SD.temps.count; i++) if (global.SD.temps[i] !== l) keep.push(global.SD.temps[i]);
@@ -289,21 +326,61 @@ global.SD.releaseTemp = function (l) {
     }
     return ok;
 };
+global.SD.releaseUI = function () {
+    // R002/R003 test-only pre-release: the legacy Windows host finalizes global
+    // ButtonLayer objects after globals are cleared, which raises at exit. This
+    // releases only the test process's SysButtons layers; production is unchanged.
+    var errors = [], lists = [], released = 0;
+    if (global.SysButtons !== void) {
+        if (global.SysButtons.layers !== void) lists.push(global.SysButtons.layers);
+        if (global.SysButtons.auxLayers !== void) lists.push(global.SysButtons.auxLayers);
+    }
+    for (var i = 0; i < lists.count; i++) {
+        var kept = [];
+        for (var j = 0; j < lists[i].count; j++) {
+            var l = lists[i][j], ok = true;
+            try { if (l isvalid) { invalidate l; released++; } }
+            catch (e) { ok = false; global.SD.addError(errors, "ui" + i + "." + j + ":" + e); }
+            if (!ok) kept.push(l);
+        }
+        lists[i] = kept;
+    }
+    if (global.SysButtons !== void) {
+        if (global.SysButtons.layers !== void && lists.count > 0) global.SysButtons.layers = lists[0];
+        if (global.SysButtons.auxLayers !== void) global.SysButtons.auxLayers = lists[lists.count - 1];
+    }
+    global.SD.uiReleased += released;
+    for (var i = 0; i < errors.count; i++) global.SD.addError(global.SD.errors, errors[i]);
+    return errors;
+};
 global.SD.cleanup = function () {
+    if (global.SD.cleaning) return global.SD.cleanErrors;
+    global.SD.cleaning = true;
     var errors = [];
-    if (global.SD.handler !== void) {
-        try { global.System.removeContinuousHandler(global.SD.onFrame); } catch (e) { global.SD.addError(errors, "handler:" + e); }
-        global.SD.handler = void;
+    if (global.SD.handlerRegistered) {
+        try {
+            global.System.removeContinuousHandler(global.SD.onFrame);
+            global.SD.handlerRegistered = false;
+        } catch (e) { global.SD.addError(errors, "handler:" + e); }
     }
     if (global.SD.timer !== void) {
         try { global.SD.timer.enabled = false; } catch (e) { global.SD.addError(errors, "timer:" + e); }
         global.SD.timer = void;
     }
-    for (var i = 0; i < global.SD.temps.count; i++) {
-        var t = global.SD.temps[i];
-        try { if (t isvalid) invalidate t; } catch (e) { global.SD.addError(errors, "temp" + i + ":" + e); }
+    if (global.SD.exitTimer !== void) {
+        try { global.SD.exitTimer.enabled = false; } catch (e) { global.SD.addError(errors, "exit_timer:" + e); }
+        global.SD.exitTimer = void;
     }
-    global.SD.temps = [];
+    // Temporary layers: a failed invalidate stays in the ledger for a retry.
+    var tempKeep = [];
+    for (var i = 0; i < global.SD.temps.count; i++) {
+        var t = global.SD.temps[i], ok = true;
+        try { if (t isvalid) invalidate t; }
+        catch (e) { ok = false; global.SD.addError(errors, "temp" + i + ":" + e); }
+        if (!ok) tempKeep.push(t);
+    }
+    global.SD.temps = tempKeep;
+    // Owners remain until every root/node/sound is actually gone.
     var keep = [];
     for (var i = 0; i < global.SD.owners.count; i++) {
         var o = global.SD.owners[i], released = true;
@@ -320,29 +397,50 @@ global.SD.cleanup = function () {
     for (var i = 0; i < singles.count; i++) {
         var key = singles[i], v = global.SD[key];
         if (v !== void) {
-            try { if (v isvalid) invalidate v; } catch (e) { global.SD.addError(errors, key + ":" + e); }
-            global.SD[key] = void;
+            var vok = true;
+            try { if (v isvalid) invalidate v; }
+            catch (e) { vok = false; global.SD.addError(errors, key + ":" + e); }
+            if (vok) global.SD[key] = void;
         }
     }
     if (typeof global.QABMP != "undefined") global.QABMP.plannedEnabled = false;
+    // Sticky: old failure text is never erased by a later successful cleanup.
+    for (var i = 0; i < global.SD.errors.count; i++) global.SD.addError(errors, global.SD.errors[i]);
+    for (var i = 0; i < global.SD.cleanErrors.count; i++) global.SD.addError(errors, global.SD.cleanErrors[i]);
+    global.SD.cleanErrors = errors;
+    global.SD.cleaning = false;
     return errors;
 };
 
 // ------------------------------------------------------------------ lifecycle
 global.SD.fail = function (msg) {
-    if (global.SD.failed && global.SD.finishing) return;
+    var text = "" + msg;
     global.SD.failed = true;
-    if (global.SD.failText == "") global.SD.failText = "" + msg;
-    global.Debug.message("SD_FAIL " + msg);
-    global.SD.finish(false);
+    global.SD.ok = false;
+    if (global.SD.failText == "") global.SD.failText = text;
+    global.SD.addError(global.SD.errors, text);
+    global.Debug.message("SD_FAIL " + text);
+    if (!global.SD.finishing) global.SD.finish(false);
 };
 global.System.exceptionHandler = function (e) {
     var m = (typeof e == "String" ? e : (e !== void && e.message !== void ? e.message : "object"));
-    global.SD.fail("exception " + m);
+    global.SD.failed = true;
+    global.SD.ok = false;
+    global.SD.addError(global.SD.errors, "exception " + m);
+    global.Debug.message("SD_FAIL exception " + m);
+    if (!global.SD.finishing) global.SD.finish(false);
     return true;
 };
+global.SD.singleCount = function () {
+    var n = 0, keys = ["dst", "srcA", "srcB"];
+    for (var i = 0; i < keys.count; i++) if (global.SD[keys[i]] !== void) n++;
+    return n;
+};
 global.SD.finish = function (ok) {
-    if (global.SD.finishing) return;
+    if (global.SD.finishing) {
+        if (!ok) { global.SD.failed = true; global.SD.ok = false; }
+        return;
+    }
     global.SD.finishing = true;
     global.SD.ok = ok && !global.SD.failed;
     if (typeof global.QABMP == "undefined") {
@@ -351,14 +449,25 @@ global.SD.finish = function (ok) {
         return;
     }
     var errors = global.SD.cleanup();
+    var ui = global.SD.releaseUI();
+    for (var i = 0; i < ui.count; i++) global.SD.addError(errors, ui[i]);
     var clean = (errors.count == 0);
     if (!clean) global.SD.ok = false;
     global.SD.addLine("SD_CLEAN ok=" + int(clean) + " errors=" + global.SD.errText(errors) +
         " planned=" + int(global.QABMP.plannedEnabled) + " owners=" + global.SD.owners.count +
-        " temps=" + global.SD.temps.count + " muted=" + global.SD.muted());
+        " temps=" + global.SD.temps.count + " singles=" + global.SD.singleCount() +
+        " muted=" + global.SD.muted());
     global.SD.addLine("SD_END ok=" + int(global.SD.ok) + " mode=" + global.SD.mode +
         " failed=" + int(global.SD.failed) + " error=" + (global.SD.failText == "" ? "none" : global.SD.enc(global.SD.failText)));
-    global.SD.flush("result.trace.bmp");
+    global.Debug.message("SD_CLEAN ok=" + int(clean) + " errors=" + global.SD.errText(errors) +
+        " planned=" + int(global.QABMP.plannedEnabled) + " owners=" + global.SD.owners.count +
+        " temps=" + global.SD.temps.count + " singles=" + global.SD.singleCount() +
+        " muted=" + global.SD.muted());
+    var wrote = global.SD.flush("result.trace.bmp");
+    if (!wrote) {
+        global.SD.ok = false;
+        global.Debug.message("SD_FAIL final_write result.trace.bmp");
+    }
     global.Debug.message("SD_END ok=" + int(global.SD.ok) + " mode=" + global.SD.mode +
         " failed=" + int(global.SD.failed) + " error=" + (global.SD.failText == "" ? "none" : global.SD.failText));
     global.SD.stage = "exit";
@@ -418,6 +527,8 @@ global.SD.base = global.System.exePath + "diag/" + global.SD.runId + "/";
 global.SD.alphabet = global.SD_CFG.alphabet;
 global.SD.image_a = global.SD_CFG.image_a;
 global.SD.image_b = global.SD_CFG.image_b;
+global.SD.dataSha = global.SD_CFG.data_xp3_sha256;
+if (typeof global.TSUKI_DIAG_DATA_SHA != "undefined") global.SD.dataSha = "" + global.TSUKI_DIAG_DATA_SHA;
 global.SD.targetHz = 60;
 if (typeof global.TSUKI_DIAG_HZ != "undefined") global.SD.targetHz = int(global.TSUKI_DIAG_HZ);
 if (global.SD.targetHz < 30) global.SD.targetHz = 30;
@@ -427,12 +538,14 @@ global.SD.frameGateMs = int(global.Math.floor(1000.0 / global.SD.targetHz));
 global.SD.init = function () {
     global.SD.addLine("SD_RESULT schema=" + global.SD_CFG.schema + " mode=" + global.SD.mode +
         " run=" + global.SD.runId + " app=" + global.SD_CFG.app_id + " version=" + global.SD_CFG.version_name +
+        " version_code=" + global.SD_CFG.version_code +
         " build=" + global.SD_CFG.build_id + " canvas=" + global.SD_CFG.canvas[0] + "x" + global.SD_CFG.canvas[1] +
         " abi=" + global.SD_CFG.abi);
     global.SD.addLine("SD_INPUT fixture_sha256=" + global.SD_CFG.fixture_sha256 +
         " production_sha256=" + global.SD_CFG.production_sha256 +
+        " runtime_production_sha256=" + global.SD_CFG.runtime_production_sha256 +
         " engine_sha256=" + global.SD_CFG.engine_sha256 +
-        " data_identity=external_manifest_sha256" +
+        " data_xp3_sha256=" + global.SD.dataSha +
         " table_T1=" + global.SD_CFG.table_sha.T1 + " table_T2=" + global.SD_CFG.table_sha.T2 +
         " image_a=" + global.SD_CFG.image_a_sha256 + " image_b=" + global.SD_CFG.image_b_sha256);
     global.SD.addLine("SD_CLOCK tick_ms=1 timer=continuous stats=cumulative_delta file=bmp32_text");
@@ -527,19 +640,28 @@ global.SD.saveImage = function (layer, base) {
         catch (e2) { global.SD.fail("save_image " + base + " " + e2); return "failed"; }
     }
 };
+global.SD.newDest = function () {
+    var l = global.QABMP.layer(1, 1);
+    global.SD.temps.push(l);
+    return l;
+};
 global.SD.captureSide = function (o, planned, side, sample) {
     global.SD.resetTrace(o);
     global.QABMP.plannedEnabled = planned;
+    global.SD.hideOthers(o);
+    var dst = global.SD.newDest();
     var s0 = global.SD.stat(), t0 = global.System.getTickCount();
-    global.QABMP.render(o, global.SD.key, global.SD.curTime, global.SD.dst, [], (side == "A" ? global.SD.repA : global.SD.repB), 0, global.SD.case.rgba, global.SD.case.add);
+    global.QABMP.render(o, global.SD.key, global.SD.curTime, dst, [], (side == "A" ? global.SD.repA : global.SD.repB), 0, global.SD.case.rgba, global.SD.case.add);
     var t1 = global.System.getTickCount();
     var snap = global.QTransitions.snapshot();
     global.SD.temps.push(snap);
+    global.SD.releaseTemp(dst);
     var t2 = global.System.getTickCount();
     var ok = true;
     var fmt = global.SD.saveImage(snap, global.SD.base + "frames/" + sample + "_" + side);
     if (fmt == "failed") ok = false;
-    global.SD.releaseTemp(snap);
+    if (!global.SD.releaseTemp(snap)) { global.SD.fail("snapshot_release " + sample); return false; }
+    if (global.SD.finishing) return false;
     if (o.root !== void) o.root.visible = false;
     var s1 = global.SD.stat();
     global.QABMP.plannedEnabled = false;
@@ -603,18 +725,24 @@ global.SD.cbControls = function () {
     var sample = global.SD.case_id + "-" + global.SD.pad(global.SD.curIdx);
     if (global.SD.phase == "C1") {
         global.QABMP.plannedEnabled = false;
-        global.QABMP.render(global.SD.c1, global.SD.key, global.SD.curTime, global.SD.dst, [], global.SD.r1, 0, global.SD.case.rgba, global.SD.case.add);
+        global.SD.hideOthers(global.SD.c1);
+        var d1 = global.SD.newDest();
+        global.QABMP.render(global.SD.c1, global.SD.key, global.SD.curTime, d1, [], global.SD.r1, 0, global.SD.case.rgba, global.SD.case.add);
         var s1 = global.QTransitions.snapshot(); global.SD.temps.push(s1);
+        global.SD.releaseTemp(d1);
         global.SD.saveImage(s1, global.SD.base + "frames/" + sample + "_C1");
-        global.SD.releaseTemp(s1); global.SD.c1.root.visible = false;
+        global.SD.releaseTemp(s1); if (global.SD.c1.root !== void) global.SD.c1.root.visible = false;
         global.SD.phase = "C2"; return;
     }
     if (global.SD.phase == "C2") {
         global.QABMP.plannedEnabled = false;
-        global.QABMP.render(global.SD.c2, global.SD.key, global.SD.curTime, global.SD.dst, [], global.SD.r2, 0, global.SD.case.rgba, global.SD.case.add);
+        global.SD.hideOthers(global.SD.c2);
+        var d2 = global.SD.newDest();
+        global.QABMP.render(global.SD.c2, global.SD.key, global.SD.curTime, d2, [], global.SD.r2, 0, global.SD.case.rgba, global.SD.case.add);
         var s2 = global.QTransitions.snapshot(); global.SD.temps.push(s2);
+        global.SD.releaseTemp(d2);
         global.SD.saveImage(s2, global.SD.base + "frames/" + sample + "_C2");
-        global.SD.releaseTemp(s2); global.SD.c2.root.visible = false;
+        global.SD.releaseTemp(s2); if (global.SD.c2.root !== void) global.SD.c2.root.visible = false;
         global.SD.emitFrame();
         global.SD.phase = "A"; return;
     }
@@ -622,8 +750,22 @@ global.SD.cbControls = function () {
 global.SD.cbCancel = function () {
     global.Debug.message("SD_CANCEL begin=1");
     var errs = global.SD.cleanup();
-    global.Debug.message("SD_CANCEL done=1 errors=" + errs.count + " owners=" + global.SD.owners.count);
-    if (errs.count) { global.SD.fail("cancel_cleanup"); return; }
+    var clean = (errs.count == 0);
+    global.SD.addLine("SD_CANCEL ok=" + int(clean) + " errors=" + global.SD.errText(errs) +
+        " owners=" + global.SD.owners.count + " temps=" + global.SD.temps.count +
+        " planned=" + int(global.QABMP.plannedEnabled));
+    global.Debug.message("SD_CANCEL done=1 ok=" + int(clean) + " errors=" + global.SD.errText(errs) +
+        " owners=" + global.SD.owners.count + " temps=" + global.SD.temps.count);
+    if (!clean) { global.SD.fail("cancel_cleanup"); return; }
+    // cleanup removed the continuous handler; re-register explicitly for the
+    // reentry half, never as a second concurrent handler.
+    try {
+        global.System.addContinuousHandler(global.SD.onFrame);
+        global.SD.handlerRegistered = true;
+    } catch (e) {
+        global.SD.fail("cancel_readd_handler " + e);
+        return;
+    }
     global.SD.dst = global.QABMP.layer(1, 1);
     global.SD.na = global.SD.owner("A2", global.SD.case);
     global.SD.nb = global.SD.owner("B2", global.SD.case);
@@ -655,7 +797,7 @@ global.SD.cbFinish = function () {
     global.SD.finish(true);
 };
 global.SD.cbStep = function () {
-    if (global.SD.failed) return;
+    if (global.SD.failed || global.SD.finishing) return;
     if (global.SD.phase == "A") {
         if (global.SD.curIdx >= global.SD.times.count) { global.SD.phase = "endCase"; return; }
         global.SD.cbA();
@@ -697,6 +839,10 @@ global.SD.bmInit = function () {
     global.SD.pass = 0;
     global.SD.passStarted = false;
     global.SD.frameRows = [];
+    global.SD.addLine("SD_BM_BEGIN plan=" + cfg.bench.plan.count + " duration_ms=" + cfg.bench.duration +
+        " drift_ms=" + cfg.bench.drift_duration + " table=" + cfg.bench.table_id +
+        " target_hz=" + global.SD.targetHz + " frame_gate_ms=" + global.SD.frameGateMs +
+        " muted=" + global.SD.muted());
     global.Debug.message("SD_BM_BEGIN plan=" + cfg.bench.plan.count + " duration_ms=" + cfg.bench.duration +
         " drift_ms=" + cfg.bench.drift_duration + " table=" + cfg.bench.table_id +
         " target_hz=" + global.SD.targetHz + " frame_gate_ms=" + global.SD.frameGateMs +
@@ -789,9 +935,10 @@ global.SD.bmPassEnd = function (tick) {
         " sounds=" + (o.sounds === void ? 0 : o.sounds.count) + " memory0=" + global.SD.passMem0 + " memory1=" + mem1 +
         " muted=" + global.SD.muted() + " planned_after=" + int(global.QABMP.plannedEnabled) +
         " rs_supported=" + global.SD.passR0.supported +
-        " rs_effective=" + int(global.SD.passR0.supported == 1 && (r1.frames - global.SD.passR0.frames > 0 || r1.texUs - global.SD.passR0.texUs > 0 || r1.texBytes - global.SD.passR0.texBytes > 0)));
+        " rs_effective=" + int(global.SD.passR0.supported == 1 && (r1.frames - global.SD.passR0.frames > 0 || r1.texUs - global.SD.passR0.texUs > 0 || r1.texBytes - global.SD.passR0.texBytes > 0)) +
+        " errors=" + global.SD.errText(stopErrors));
     if (global.SD.passFrames > 0) global.SD.addLine("SD_BM_ROWS seq=" + entry.seq + " pass=" + entry.pass + " path=" + entry.path + "|" + rows);
-    global.SD.flush("result.trace.bmp");
+    var wrote = global.SD.flush("result.trace.bmp");
     global.Debug.message("SD_BM_PASS_END seq=" + entry.seq + " phase=" + entry.phase + " pass=" + entry.pass + " path=" + entry.path +
         " frames=" + global.SD.passFrames + " sum_ms=" + global.SD.passSum + " zero=" + global.SD.passZero +
         " max=" + global.SD.passMax + " errors=" + global.SD.errText(stopErrors));
@@ -799,9 +946,10 @@ global.SD.bmPassEnd = function (tick) {
     global.SD.passStarted = false;
     global.SD.pass++;
     if (stopErrors.count) { global.SD.fail("bm_sound " + global.SD.errText(stopErrors)); }
+    if (!wrote) { global.SD.fail("bm_flush"); }
 };
 global.SD.bmStep = function (tick) {
-    if (global.SD.failed) return;
+    if (global.SD.failed || global.SD.finishing) return;
     if (global.SD.pass >= global.SD.cfg.bench.plan.count) {
         global.SD.addLine("SD_BM_DONE passes=" + global.SD.pass + " expected=" + global.SD.cfg.bench.plan.count);
         global.SD.finish(true);
@@ -841,7 +989,9 @@ global.SD.onFrameAdded = false;
 try {
     global.System.addContinuousHandler(global.SD.onFrame);
     global.SD.onFrameAdded = true;
+    global.SD.handlerRegistered = true;
 } catch (e) {
+    global.SD.handlerRegistered = false;
     global.Debug.message("SD_FAIL continuous_handler " + e);
     global.System.exit(1);
 }

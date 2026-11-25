@@ -51,7 +51,8 @@ public class ShutterDiagActivity extends Activity {
     private static final String TAG = "ShutterDiag";
     private static final String ROOT = "tsuki-shutterdiag";
     private static final int EXPORT = 21;
-    private static final int MAX_RUNS = 4;
+    private static final int MAX_RUNS = 2;
+    private static final String RUN_MARKER = ".shutterdiag-run.json";
 
     private TextView status;
     private final List<Button> buttons = new ArrayList<>();
@@ -120,6 +121,81 @@ public class ShutterDiagActivity extends Activity {
         return true;
     }
 
+    private File privateRoot() throws Exception {
+        return new File(getFilesDir(), ROOT).getCanonicalFile();
+    }
+
+    private void assertOwnedPath(File root, File target) throws Exception {
+        File canonicalRoot = root.getCanonicalFile();
+        File canonical = target.getCanonicalFile();
+        String prefix = canonicalRoot.getPath() + File.separator;
+        if (canonical.equals(canonicalRoot) || !canonical.getPath().startsWith(prefix)) {
+            throw new Exception("结果路径越出诊断私有根");
+        }
+        if (java.nio.file.Files.isSymbolicLink(target.toPath())) {
+            throw new Exception("结果路径是符号链接");
+        }
+    }
+
+    private boolean isOwnedRun(File dir) {
+        File marker = new File(dir, RUN_MARKER);
+        if (!marker.isFile()) return false;
+        try {
+            JSONObject j = new JSONObject(new String(readLimited(new FileInputStream(marker),
+                    1024 * 1024), StandardCharsets.UTF_8));
+            return getPackageName().equals(j.optString("app_id"))
+                    && "R006-diagnostic-run-1".equals(j.optString("schema"));
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
+    private void rotateOwnedRuns(File root) throws Exception {
+        File runs = new File(root, "diag");
+        File[] dirs = runs.listFiles(File::isDirectory);
+        if (dirs == null) return;
+        List<File> owned = new ArrayList<>();
+        for (File dir : dirs) {
+            if (isOwnedRun(dir)) {
+                assertOwnedPath(root, dir);
+                owned.add(dir);
+            }
+        }
+        owned.sort((a, b) -> Long.compare(a.lastModified(), b.lastModified()));
+        while (owned.size() >= MAX_RUNS) {
+            File old = owned.remove(0);
+            compactSummary(root, old);
+            deleteRecursively(old);
+        }
+    }
+
+    private void compactSummary(File root, File run) {
+        try {
+            File summaries = new File(root, "summaries");
+            assertOwnedPath(root, summaries);
+            if (!summaries.isDirectory() && !summaries.mkdirs()) return;
+            JSONObject summary = new JSONObject();
+            summary.put("run", run.getName());
+            summary.put("schema", "R006-compact-run-summary-1");
+            summary.put("removed_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
+            File request = new File(run, "run-request.json");
+            if (request.isFile()) {
+                JSONObject r = new JSONObject(new String(readLimited(new FileInputStream(request),
+                        1024 * 1024), StandardCharsets.UTF_8));
+                summary.put("mode", r.optString("mode", ""));
+                summary.put("request", r);
+            }
+            File result = new File(run, "result.trace.bmp");
+            summary.put("result_bytes", result.isFile() ? result.length() : 0);
+            summary.put("result_sha256", result.isFile() ? sha256(result) : "");
+            summary.put("last_end", lastEndLine(new File(run, "krkr.console.log")));
+            writeFile(new File(summaries, run.getName() + ".json"),
+                    summary.toString(2).getBytes(StandardCharsets.UTF_8));
+        } catch (Exception e) {
+            Log.w(TAG, "compact summary failed", e);
+        }
+    }
+
     private JSONObject readIdentity() {
         try (InputStream in = getAssets().open(ROOT + "/diag-identity.json")) {
             return new JSONObject(new String(readLimited(in, 4 * 1024 * 1024), StandardCharsets.UTF_8));
@@ -173,19 +249,40 @@ public class ShutterDiagActivity extends Activity {
                         || !expected.isEmpty() && !expected.equalsIgnoreCase(sha256(data))) {
                     copyBundledData(data);
                 }
+                rotateOwnedRuns(root);
                 String runId = new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(new Date());
-                File run = new File(new File(root, "diag"), runId);
+                File runsDir = new File(root, "diag");
+                if (!runsDir.isDirectory() && !runsDir.mkdirs()) throw new Exception("无法创建诊断目录");
+                File run = new File(runsDir, runId);
+                assertOwnedPath(root, run);
                 if (!new File(run, "frames").mkdirs()) throw new Exception("无法创建结果目录");
+                JSONObject marker = new JSONObject();
+                marker.put("schema", "R006-diagnostic-run-1");
+                marker.put("app_id", getPackageName());
+                marker.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
+                marker.put("version_name", getPackageManager().getPackageInfo(getPackageName(), 0).versionName);
+                marker.put("build_id", identity.optString("build_id", ""));
+                marker.put("mode", mode);
+                marker.put("run", runId);
+                marker.put("created_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
+                writeFile(new File(run, RUN_MARKER), marker.toString(2).getBytes(StandardCharsets.UTF_8));
                 // Explicit request file avoids depending on System.readEnvValue
                 // (absent from some builds). Values are fixed identifiers only.
                 String requestTjs = "global.TSUKI_DIAG_MODE=" + tjsQuote(mode) + ";"
                         + "global.TSUKI_DIAG_RUN=" + tjsQuote(runId) + ";"
+                        + "global.TSUKI_DIAG_DATA_SHA=" + tjsQuote(expected) + ";"
                         + "global.TSUKI_DIAG_HZ=" + targetRefreshHz() + ";\n";
-                writeFile(new File(new File(root, "diag"), "request.tjs"),
+                writeFile(new File(runsDir, "request.tjs"),
                         requestTjs.getBytes(StandardCharsets.UTF_8));
                 JSONObject request = deviceInfo();
+                request.put("schema", "R006-run-request-1");
                 request.put("mode", mode);
                 request.put("run", runId);
+                request.put("identity_build", identity.optString("build_id", ""));
+                request.put("app_id", getPackageName());
+                request.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
+                request.put("fixture_sha256", identity.optJSONObject("source") == null
+                        ? "" : identity.optJSONObject("source").optString("fixture_sha256", ""));
                 request.put("requested_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
                 request.put("canvas", identity.optString("canvas", "1280x720"));
                 request.put("data_xp3_sha256", expected);
@@ -214,7 +311,10 @@ public class ShutterDiagActivity extends Activity {
     }
 
     private void copyBundledData(File target) throws Exception {
+        File root = new File(getFilesDir(), ROOT).getCanonicalFile();
+        assertOwnedPath(root, target);
         File pending = new File(target.getParentFile(), "data.xp3.pending");
+        if (pending.exists()) pending.delete();
         MessageDigest digest = MessageDigest.getInstance("SHA-256");
         long written = 0;
         try (InputStream in = getAssets().open(ROOT + "/data.xp3");
@@ -237,9 +337,14 @@ public class ShutterDiagActivity extends Activity {
         String got = hex(digest.digest());
         JSONObject identity = readIdentity();
         String expected = identity.optString("data_xp3_sha256", "");
-        if (written != identity.optLong("data_xp3_bytes", -1) || !expected.isEmpty() && !got.equalsIgnoreCase(expected)) {
+        if (written != identity.optLong("data_xp3_bytes", -1)
+                || (!expected.isEmpty() && !got.equalsIgnoreCase(expected))) {
             pending.delete();
             throw new Exception("内置数据校验失败");
+        }
+        if (target.exists() && !target.delete()) {
+            pending.delete();
+            throw new Exception("无法替换旧数据");
         }
         android.system.Os.rename(pending.getAbsolutePath(), target.getAbsolutePath());
     }
@@ -288,8 +393,12 @@ public class ShutterDiagActivity extends Activity {
             File runs = new File(root, "diag");
             File[] dirs = runs.listFiles(File::isDirectory);
             if (dirs == null || dirs.length == 0) return;
-            Arrays.sort(dirs, (a, b) -> Long.compare(b.lastModified(), a.lastModified()));
-            File target = new File(dirs[0], "krkr.console.log");
+            List<File> owned = new ArrayList<>();
+            for (File dir : dirs) if (isOwnedRun(dir)) owned.add(dir);
+            if (owned.isEmpty()) return;
+            assertOwnedPath(diagRoot(), owned.get(0));
+            owned.sort((a, b) -> Long.compare(b.lastModified(), a.lastModified()));
+            File target = new File(owned.get(0), "krkr.console.log");
             if (!target.isFile()) {
                 try (InputStream in = new FileInputStream(log); OutputStream out = new FileOutputStream(target)) {
                     byte[] buffer = new byte[1 << 20];
@@ -306,9 +415,12 @@ public class ShutterDiagActivity extends Activity {
         try {
             File runs = new File(diagRoot(), "diag");
             File[] dirs = runs.listFiles(File::isDirectory);
-            if (dirs == null || dirs.length == 0) return "尚无运行记录。建议先运行正确性检查，再运行基准。";
-            Arrays.sort(dirs, (a, b) -> Long.compare(b.lastModified(), a.lastModified()));
-            File run = dirs[0];
+            if (dirs == null) return "尚无运行记录。建议先运行正确性检查，再运行基准。";
+            List<File> owned = new ArrayList<>();
+            for (File dir : dirs) if (isOwnedRun(dir)) owned.add(dir);
+            if (owned.isEmpty()) return "尚无运行记录。建议先运行正确性检查，再运行基准。";
+            owned.sort((a, b) -> Long.compare(b.lastModified(), a.lastModified()));
+            File run = owned.get(0);
             String line = lastEndLine(new File(run, "krkr.console.log"));
             File result = new File(run, "result.trace.bmp");
             return "最近一次 " + run.getName() + (line.isEmpty() ? "（状态见导出结果）" : "，" + line)
@@ -344,9 +456,18 @@ public class ShutterDiagActivity extends Activity {
                 .setPositiveButton("删除", (d, w) -> {
                     File root = diagRoot();
                     File runs = new File(root, "diag");
-                    deleteRecursively(runs);
+                    File[] dirs = runs.listFiles(File::isDirectory);
+                    int removed = 0;
+                    if (dirs != null) {
+                        for (File dir : dirs) {
+                            if (isOwnedRun(dir)) {
+                                deleteRecursively(dir);
+                                removed++;
+                            }
+                        }
+                    }
                     new File(root, "krkr.console.log").delete();
-                    status.setText("已删除本诊断包结果。");
+                    status.setText("已删除本诊断包 " + removed + " 个结果目录（未标记的其他目录保留）。");
                 })
                 .setNegativeButton("取消", null).show();
     }
@@ -355,7 +476,7 @@ public class ShutterDiagActivity extends Activity {
         Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
         i.addCategory(Intent.CATEGORY_OPENABLE);
         i.setType("application/zip");
-        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterDiag-R005-" + Build.MODEL + ".zip");
+        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterDiag-R006-" + Build.MODEL + ".zip");
         startActivityForResult(i, EXPORT);
     }
 
@@ -392,24 +513,38 @@ public class ShutterDiagActivity extends Activity {
         JSONObject identity = readIdentity();
         JSONObject device = deviceInfo();
         JSONObject manifest = new JSONObject();
-        manifest.put("schema", "R005-android-export-1");
+        manifest.put("schema", "R006-android-export-1");
         manifest.put("exported_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
         manifest.put("app_id", getPackageName());
         manifest.put("version_name", getPackageManager().getPackageInfo(getPackageName(), 0).versionName);
+        manifest.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
+        manifest.put("identity_build", identity.optString("build_id", ""));
+        manifest.put("data_xp3_sha256", identity.optString("data_xp3_sha256", ""));
+        manifest.put("data_xp3_bytes", identity.optLong("data_xp3_bytes", -1));
+        manifest.put("data_xp3_file_count", identity.optInt("data_xp3_file_count", -1));
+        manifest.put("fixture_sha256", identity.optJSONObject("source") == null
+                ? "" : identity.optJSONObject("source").optString("fixture_sha256", ""));
+        manifest.put("native", identity.optJSONObject("native"));
         manifest.put("identity", identity);
         manifest.put("device", device);
         manifest.put("apk_sha256", sha256(new File(getPackageCodePath())));
         JSONArray runs = new JSONArray();
         File runsDir = new File(root, "diag");
         File[] dirs = runsDir.listFiles(File::isDirectory);
+        List<File> owned = new ArrayList<>();
         if (dirs != null) {
-            Arrays.sort(dirs, (a, b) -> Long.compare(a.lastModified(), b.lastModified()));
-            int start = Math.max(0, dirs.length - MAX_RUNS);
-            for (int i = start; i < dirs.length; i++) {
-                File dir = dirs[i];
-                manifest.put("latest_run", dir.getName());
-                runs.put(dir.getName());
+            for (File dir : dirs) {
+                if (!isOwnedRun(dir)) continue;
+                assertOwnedPath(root, dir);
+                owned.add(dir);
             }
+        }
+        owned.sort((a, b) -> Long.compare(a.lastModified(), b.lastModified()));
+        int start = Math.max(0, owned.size() - MAX_RUNS);
+        for (int i = start; i < owned.size(); i++) {
+            File dir = owned.get(i);
+            manifest.put("latest_run", dir.getName());
+            runs.put(dir.getName());
         }
         manifest.put("runs", runs);
         manifest.put("note", "Android diagnostic evidence only; no device PASS is implied by this file.");
@@ -438,6 +573,7 @@ public class ShutterDiagActivity extends Activity {
         if (children == null) return done;
         Arrays.sort(children, (a, b) -> a.getName().compareTo(b.getName()));
         for (File child : children) {
+            if (java.nio.file.Files.isSymbolicLink(child.toPath())) continue;
             if (child.isDirectory()) {
                 done = addTree(zip, child, prefix + "/" + child.getName(), hashes, done, total);
             } else {

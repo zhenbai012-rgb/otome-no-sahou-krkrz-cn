@@ -202,21 +202,34 @@ def media_closure() -> dict[str, Path]:
     return out
 
 
-def build_payload(platform: str) -> tuple[dict[str, bytes], dict]:
+def build_payload(platform: str, version_code: int = 5002,
+                  version_name: str = "R006-0.1", schema: str = "",
+                  small: bool = False) -> tuple[dict[str, bytes], dict]:
     if platform not in ("android", "host"):
         raise ValueError(platform)
     cfg_info = cases()
     all_cases, tables = cfg_info
+    if small:
+        # One case, two frames: used only to prove the real host lifecycle and a
+        # real write failure without waiting for the full 62-frame fixture.
+        first = dict(all_cases[0])
+        first["times"] = list(first["times"][:2])
+        all_cases = [first]
     plan = bench_plan()
     for index, entry in enumerate(plan):
         entry["seq"] = index
         entry["duration"] = 1000 if entry["phase"] == "drift" else 3000
     table_hashes = {k: table_sha(v) for k, v in tables.items()}
+    if not schema:
+        schema = ("R006-android-1" if platform == "android" else "R006-host-proto-1")
+    if small:
+        schema = schema + "-small"
 
     config = dict(
-        schema="R005-android-1" if platform == "android" else "R005-host-proto-1",
+        schema=schema,
         app_id="org.tsukiotome.shutterdiag",
-        version_name="R005-0.1",
+        version_name=version_name,
+        version_code=version_code,
         build_id="",
         canvas=[1280, 720],
         abi="arm64-v8a" if platform == "android" else "host-x86_64",
@@ -269,6 +282,13 @@ def build_payload(platform: str) -> tuple[dict[str, bytes], dict]:
         files[name] = path.read_bytes()
     for name, path in ui_media_closure().items():
         files[name] = path.read_bytes()
+    if platform == "host":
+        # The APK gets these from assets/; the Windows host reads them from the
+        # test XP3 instead of copying a full data directory.
+        core_res = ENV / "krkrz_dev/src/core/resource"
+        for path in core_res.rglob("*"):
+            if path.is_file():
+                files[path.relative_to(core_res).as_posix()] = path.read_bytes()
 
     if platform == "android":
         main_window = decode_text(files["system/MainWindow.tjs"])
@@ -284,8 +304,11 @@ def build_payload(platform: str) -> tuple[dict[str, bytes], dict]:
     config["fixture_sha256"] = sha256_path(FIXTURE)
     config["production_sha256"] = sha256_path(AUDIT / "krkr/system/qlie_abmp.ks")
     config["runtime_production_sha256"] = sha256_path(PC_DATA / "system/qlie_abmp.ks")
-    lib_dir = PREBUILT if PREBUILT.is_dir() else PREBUILT_FALLBACK
-    config["engine_sha256"] = sha256_path(lib_dir / "libkrkrz.so")
+    if platform == "android":
+        lib_dir = PREBUILT if PREBUILT.is_dir() else PREBUILT_FALLBACK
+        config["engine_sha256"] = sha256_path(lib_dir / "libkrkrz.so")
+    else:
+        config["engine_sha256"] = sha256_path(AUDIT / "runtime/run/tvpwin32.exe")
     config["data_xp3_sha256"] = "external_manifest_sha256"
     config["build_id"] = "PENDING"
 
@@ -306,6 +329,69 @@ def write_data_xp3(files: dict[str, bytes], dest: Path) -> dict:
                 for name, data in sorted(files.items())}
     return {"path": str(dest), "bytes": dest.stat().st_size, "sha256": sha256_path(dest),
             "file_count": len(files), "files": manifest}
+
+
+def prepare_payload(platform: str, work: Path, build_id: str, *,
+                    version_code: int = 5002, version_name: str = "R006-0.1",
+                    schema: str = "", small: bool = False) -> tuple[dict[str, bytes], dict, dict, dict]:
+    """Build the XP3 twice so AfterInit carries the final build id.
+
+    The XP3 container hash cannot be embedded in its own bytes. The launcher /
+    host runner writes the final hash into diag/request.tjs as
+    TSUKI_DIAG_DATA_SHA; the fixture emits that runtime value in SD_INPUT.
+    """
+    files, info = build_payload(platform, version_code=version_code,
+                                version_name=version_name, schema=schema, small=small)
+    config = info["config"]
+    config["build_id"] = build_id
+    config["data_xp3_sha256"] = "pending_external_request"
+    files["AfterInit.tjs"] = ("global.SD_CFG=" + tjs_literal(config) + ";\n" +
+                              FIXTURE.read_text(encoding="utf-8")).encode("utf-8")
+    encode_unicode_scripts(files)
+    xp3 = write_data_xp3(files, work / "data.xp3")
+    identity = {
+        "schema": "R006-diagnostic-1",
+        "app_id": "org.tsukiotome.shutterdiag",
+        "version_name": version_name,
+        "version_code": version_code,
+        "target_sdk": 36,
+        "min_sdk": 29,
+        "abi": "arm64-v8a" if platform == "android" else "host-x86_64",
+        "canvas": "1280x720",
+        "build_id": build_id,
+        "built_at": now_bj(),
+        "host_platform": platform,
+        "fixture_sha256": config["fixture_sha256"],
+        "source": {
+            "fixture": str(FIXTURE),
+            "fixture_sha256": config["fixture_sha256"],
+            "production_module": str(AUDIT / "krkr/system/qlie_abmp.ks"),
+            "production_sha256": config["production_sha256"],
+            "runtime_production": str(PC_DATA / "system/qlie_abmp.ks"),
+            "runtime_production_sha256": config["runtime_production_sha256"],
+            "production_default_planned": False,
+        },
+        "tables": {k: {"seed": hex(seed), "count": len(table), "sha256": info["table_hashes"][k]}
+                   for (k, seed), table in zip([("T1", 0x5A17E001), ("T2", 0x5A17E002)],
+                                               [random_table(0x5A17E001), random_table(0x5A17E002)])},
+        "images": {"A": {"storage": IMAGE_A, "sha256": config["image_a_sha256"]},
+                   "B": {"storage": IMAGE_B, "sha256": config["image_b_sha256"]}},
+        "native": {"libkrkrz.so": {"sha256": config["engine_sha256"]}}
+                  if platform == "host" else {},
+        "benchmark": {"plan": info["plan"], "duration_ms": 3000, "drift_ms": 1000},
+        "correctness": {"cases": len(config["cases"]), "frames": info["frame_count"]},
+        "expected_media": info["media"],
+        "device_result": "awaiting_device",
+        "android_pass_claimed": False,
+        "data_xp3_sha256": xp3["sha256"],
+        "data_xp3_bytes": xp3["bytes"],
+        "data_xp3_file_count": xp3["file_count"],
+    }
+    (work / "diag-identity.json").write_text(json.dumps(identity, ensure_ascii=False, indent=2),
+                                            encoding="utf-8")
+    (work / "data-files.json").write_text(json.dumps(xp3["files"], ensure_ascii=False, indent=2),
+                                         encoding="utf-8")
+    return files, info, xp3, identity
 
 
 def stage_project(work: Path, files: dict[str, bytes], xp3: dict, info: dict, identity: dict) -> Path:
@@ -361,16 +447,32 @@ def stage_project(work: Path, files: dict[str, bytes], xp3: dict, info: dict, id
 
 
 def ensure_diag_keystore(project: Path) -> Path:
-    """Project-local throwaway key: never uses or modifies ~/.android."""
+    """Reuse one project-external debug key so R006 updates the R005 install.
+
+    The key never lives in ~/.android and is never the formal game signature.
+    """
     store = project / "diag-debug.jks"
     if store.is_file():
         return store
+    stable = Path("D:/Projects/tsuki-otome/.local/shutterdiag-signing/diag-debug.jks")
+    r005 = Path("D:/Projects/tsuki-otome/.local/R005-android-20261126-1/project/diag-debug.jks")
+    if stable.is_file():
+        store.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(stable, store)
+        return store
+    if r005.is_file():
+        stable.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(r005, stable)
+        shutil.copy2(stable, store)
+        return store
+    stable.parent.mkdir(parents=True, exist_ok=True)
     keytool = JDK / "bin/keytool.exe"
-    cmd = [str(keytool), "-genkeypair", "-keystore", str(store), "-storepass", "shutterdiag",
+    cmd = [str(keytool), "-genkeypair", "-keystore", str(stable), "-storepass", "shutterdiag",
            "-keypass", "shutterdiag", "-alias", "shutterdiag", "-keyalg", "RSA",
            "-keysize", "2048", "-validity", "3650",
            "-dname", "CN=R005 Shutter Diagnostic, O=TsukiOtome, C=CN"]
     subprocess.run(cmd, check=True, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    shutil.copy2(stable, store)
     return store
 
 
@@ -400,11 +502,30 @@ def run_gradle(project: Path, gradle_home: Path, log: Path, task="assembleDebug"
         return proc.wait()
 
 
+def _formal_stat(path: Path) -> dict:
+    if not path.is_file():
+        return dict(exists=False, bytes=None, mtime=None, sha256=None)
+    size = path.stat().st_size
+    return dict(exists=True, bytes=size, mtime=path.stat().st_mtime,
+                sha256=sha256_path(path) if size < 50 * 1024 * 1024 else None)
+
+
+def _has_zip64_marker(path: Path) -> bool:
+    with path.open("rb") as handle:
+        handle.seek(0, 2)
+        size = handle.tell()
+        handle.seek(max(0, size - 4096))
+        tail = handle.read()
+    return b"PK\x06\x06" in tail or b"PK\x06\x07" in tail
+
+
 def validate_apk(apk: Path, work: Path) -> dict:
     aapt = BUILD_TOOLS / "aapt2.exe"
     zipalign = BUILD_TOOLS / "zipalign.exe"
     apksigner = BUILD_TOOLS / "apksigner.bat"
     readelf = NDK_BIN / "llvm-readelf.exe"
+    identity_path = work / "diag-identity.json"
+    identity = json.loads(identity_path.read_text(encoding="utf-8")) if identity_path.is_file() else {}
     result: dict = {"apk": str(apk), "bytes": apk.stat().st_size, "sha256": sha256_path(apk)}
     badging = subprocess.check_output([str(aapt), "dump", "badging", str(apk)], text=True, encoding="utf-8",
                                       errors="replace")
@@ -427,6 +548,30 @@ def validate_apk(apk: Path, work: Path) -> dict:
                                               "compress_type": i.compress_type}
                                          for i in z.infolist()
                                          if i.filename == "assets/tsuki-shutterdiag/data.xp3"), None)
+        data_bytes = z.read("assets/tsuki-shutterdiag/data.xp3") if result["has_data_xp3"] else b""
+        result["data_xp3_actual_sha256"] = sha256_bytes(data_bytes)
+        result["data_identity_ok"] = bool(identity.get("data_xp3_sha256")
+                                          and result["data_xp3_actual_sha256"] == identity["data_xp3_sha256"])
+        try:
+            from xp3_reader import XP3Reader
+            inner = XP3Reader(data_bytes)
+            result["after_init_present"] = "AfterInit.tjs" in inner.files
+            after = decode_text(inner.read("AfterInit.tjs")) if result["after_init_present"] else ""
+            fixture = FIXTURE.read_text(encoding="utf-8")
+            result["fixture_embedded"] = fixture in after
+            result["fixture_identity_ok"] = bool(identity.get("source", {}).get("fixture_sha256")
+                                                and sha256_path(FIXTURE) == identity["source"]["fixture_sha256"])
+        except Exception as exc:
+            result["xp3_read_error"] = str(exc)
+            result["after_init_present"] = False
+            result["fixture_embedded"] = False
+            result["fixture_identity_ok"] = False
+        native_identity = identity.get("native", {})
+        result["native_identity_ok"] = all(
+            native_identity.get(name, {}).get("sha256") == sha256_bytes(z.read("lib/arm64-v8a/" + name))
+            for name in ("libkrkrz.so", "libSDL3.so", "libc++_shared.so")
+            if "lib/arm64-v8a/" + name in names)
+        result["zip64_marker"] = _has_zip64_marker(apk)
         result["top_level_bytes"] = {}
         for i in z.infolist():
             top = i.filename.split("/")[0]
@@ -460,13 +605,19 @@ def validate_apk(apk: Path, work: Path) -> dict:
     result["elf"] = elf
     result["expected_package"] = "org.tsukiotome.shutterdiag"
     result["package_ok"] = result["package"] == "org.tsukiotome.shutterdiag"
-    result["version_ok"] = result["version_code"] == 5001 and result["version_name"] == "R005-0.1"
+    result["version_ok"] = (result["version_code"] == identity.get("version_code", 5002)
+                            and result["version_name"] == identity.get("version_name", "R006-0.1"))
     result["target_ok"] = result["target_sdk"] == 36
+    result["cert_ok"] = "CN=R005 Shutter Diagnostic" in result["apksigner_stdout"]
+    result["v2_ok"] = "APK Signature Scheme v2): true" in result["apksigner_stdout"]
     result["abi_ok"] = sorted(result["libs"]) == sorted(["lib/arm64-v8a/libkrkrz.so", "lib/arm64-v8a/libSDL3.so",
                                                          "lib/arm64-v8a/libc++_shared.so"])
     result["alignment_ok"] = result["zipalign_16k_exit"] == 0 and all(v["all_16k"] for v in elf.values())
     result["ok"] = bool(result["package_ok"] and result["version_ok"] and result["target_ok"] and
                         result["abi_ok"] and result["has_data_xp3"] and result["has_identity"] and
+                        result["data_identity_ok"] and result["fixture_identity_ok"] and
+                        result["fixture_embedded"] and result["native_identity_ok"] and
+                        not result["zip64_marker"] and result["cert_ok"] and result["v2_ok"] and
                         result["alignment_ok"] and result["apksigner_exit"] == 0 and not result["x86_entries"])
     return result
 
@@ -480,92 +631,60 @@ def main() -> int:
     ap.add_argument("--stage-only", action="store_true")
     ap.add_argument("--skip-build", action="store_true")
     ap.add_argument("--export-root", default=str(ENV / "shutter-android-diagnostic"))
+    ap.add_argument("--version-code", type=int, default=5002)
+    ap.add_argument("--version-name", default="R006-0.1")
+    ap.add_argument("--schema", default="")
+    ap.add_argument("--small", action="store_true")
     args = ap.parse_args()
 
     stamp = datetime.now(BJT).strftime("%Y%m%d-%H%M%S")
-    rnd = args.round or f"R005-android-{stamp}"
+    rnd = args.round or f"R006-android-{stamp}"
     work = Path(args.work) if args.work else Path("D:/Projects/tsuki-otome/.local") / rnd
     work.mkdir(parents=True, exist_ok=True)
-    print(f"[r005] work={work}")
+    print(f"[r006] work={work}")
 
-    files, info = build_payload(args.platform)
+    files, info, xp3, identity = prepare_payload(
+        args.platform, work, f"R006-{stamp}", version_code=args.version_code,
+        version_name=args.version_name, schema=args.schema, small=args.small)
     xp3_path = work / "data.xp3"
-    xp3 = write_data_xp3(files, xp3_path)
-    print(f"[r005] data.xp3 bytes={xp3['bytes']} files={xp3['file_count']}")
-    config = info["config"]
-    identity = {
-        "schema": "R005-diagnostic-1",
-        "app_id": "org.tsukiotome.shutterdiag",
-        "version_name": "R005-0.1",
-        "version_code": 5001,
-        "target_sdk": 36,
-        "min_sdk": 29,
-        "abi": "arm64-v8a",
-        "canvas": "1280x720",
-        "build_id": f"R005-{stamp}",
-        "built_at": now_bj(),
-        "host_platform": args.platform,
-        "source": {
-            "fixture": str(FIXTURE),
-            "fixture_sha256": config["fixture_sha256"],
-            "production_module": str(AUDIT / "krkr/system/qlie_abmp.ks"),
-            "production_sha256": config["production_sha256"],
-            "runtime_production": str(PC_DATA / "system/qlie_abmp.ks"),
-            "runtime_production_sha256": config["runtime_production_sha256"],
-            "production_default_planned": False,
-        },
-        "tables": {k: {"seed": hex(seed), "count": len(table), "sha256": info["table_hashes"][k]}
-                   for (k, seed), table in zip([("T1", 0x5A17E001), ("T2", 0x5A17E002)],
-                                               [random_table(0x5A17E001), random_table(0x5A17E002)])},
-        "images": {"A": {"storage": IMAGE_A, "sha256": config["image_a_sha256"]},
-                   "B": {"storage": IMAGE_B, "sha256": config["image_b_sha256"]}},
-        "benchmark": {"plan": info["plan"], "duration_ms": 3000, "drift_ms": 1000},
-        "correctness": {"cases": len(config["cases"]), "frames": info["frame_count"]},
-        "expected_media": info["media"],
-        "device_result": "awaiting_device",
-        "android_pass_claimed": False,
-    }
-    config["build_id"] = identity["build_id"]
-    config["data_xp3_sha256"] = xp3["sha256"]
-    # rebuild AfterInit now that the data hash/build id are known
-    files, info = build_payload(args.platform)
-    cfg2 = info["config"]
-    for key in ("build_id", "data_xp3_sha256", "engine_sha256", "fixture_sha256",
-                "production_sha256", "runtime_production_sha256"):
-        cfg2[key] = config[key]
-    files["AfterInit.tjs"] = ("global.SD_CFG=" + tjs_literal(cfg2) + ";\n" +
-                              FIXTURE.read_text(encoding="utf-8")).encode("utf-8")
-    encode_unicode_scripts(files)
-    xp3 = write_data_xp3(files, xp3_path)
-    identity["data_xp3_sha256"] = xp3["sha256"]
-    identity["data_xp3_bytes"] = xp3["bytes"]
-    identity["data_xp3_file_count"] = xp3["file_count"]
-    print(f"[r005] data.xp3 final sha256={xp3['sha256']}")
+    print(f"[r006] data.xp3 bytes={xp3['bytes']} files={xp3['file_count']} sha256={xp3['sha256']}")
 
     project = stage_project(work, files, xp3, info, identity)
     ensure_diag_keystore(project)
     (work / "stage.json").write_text(json.dumps({
         "generated": now_bj(), "work": str(work), "project": str(project),
         "data_xp3": xp3, "identity": identity}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("[r005] staged project")
+    print("[r006] staged project")
     if args.stage_only or args.platform != "android":
         print(str(work))
         return 0
 
+    formal_paths = [ENV / "probe/app-config.json", UPSTREAM / "app-config.json",
+                    Path("D:/Game/TsukiOtome_Android_Full/0.3.0-integrated/TsukiOtome-Android-0.3.0-Full.apk")]
+    formal_before = {str(path): _formal_stat(path) for path in formal_paths}
+
     build_log = work / "build.log"
     if not args.skip_build:
         code = run_gradle(project, Path(args.gradle_home), build_log)
-        print(f"[r005] gradle exit={code}")
+        print(f"[r006] gradle exit={code}")
         if code != 0:
             return code
     apk_candidates = sorted(project.glob("app/build/outputs/apk/debug/*.apk"), key=lambda p: p.stat().st_mtime)
     if not apk_candidates:
-        print("[r005] no APK", file=sys.stderr)
+        print("[r006] no APK", file=sys.stderr)
         return 2
     apk = apk_candidates[-1]
     validation = validate_apk(apk, work)
+    formal_after = {str(path): _formal_stat(path) for path in formal_paths}
+    validation["formal_before"] = formal_before
+    validation["formal_after"] = formal_after
+    validation["formal_untouched"] = all(
+        formal_before[key].get("sha256") == formal_after[key].get("sha256")
+        and formal_before[key].get("mtime") == formal_after[key].get("mtime")
+        for key in formal_before)
+    validation["ok"] = bool(validation["ok"] and validation["formal_untouched"])
     (work / "apk-validation.json").write_text(json.dumps(validation, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[r005] apk={apk} bytes={validation['bytes']} sha256={validation['sha256']} ok={validation['ok']}")
+    print(f"[r006] apk={apk} bytes={validation['bytes']} sha256={validation['sha256']} ok={validation['ok']}")
     if not validation["ok"]:
         return 3
 
@@ -574,7 +693,8 @@ def main() -> int:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir()
-    shutil.copy2(apk, out / "TsukiOtome-ShutterDiag-R005-debug.apk")
+    apk_name = "TsukiOtome-ShutterDiag-R006-debug.apk"
+    shutil.copy2(apk, out / apk_name)
     shutil.copy2(work / "apk-validation.json", out / "apk-validation.json")
     shutil.copy2(work / "data.xp3", out / "data.xp3")
     shutil.copy2(work / "diag-identity.json", out / "diag-identity.json")
@@ -585,12 +705,12 @@ def main() -> int:
                     ignore=shutil.ignore_patterns("assets", "jniLibs"))
     (out / "round.json").write_text(json.dumps({
         "round": rnd, "generated": now_bj(), "work": str(work),
-        "apk": str(out / "TsukiOtome-ShutterDiag-R005-debug.apk"),
+        "apk": str(out / apk_name),
         "apk_sha256": validation["sha256"], "apk_bytes": validation["bytes"],
         "data_xp3_sha256": xp3["sha256"],
         "publication_note": "diagnostic APK; device outcome awaiting_user; not the formal delivery",
     }, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[r005] round staged at {out}")
+    print(f"[r006] round staged at {out}")
     return 0
 
 
