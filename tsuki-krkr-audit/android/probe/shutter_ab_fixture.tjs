@@ -396,19 +396,23 @@ global.SHAB.cbInit=function(){
  global.SHAB.registerOwner(global.SHAB.a);
  global.SHAB.registerOwner(global.SHAB.b);
  global.SHAB.repA=[];global.SHAB.repB=[];
+ var memberCount=(cfg.replace_all===true?global.QABMP.data(global.SHAB.key).members.count:0);
  if(cfg.kind=="rebind"){
   global.SHAB.srcA=global.QABMP.layer(1,1);global.SHAB.srcA.loadImages(cfg.image_a);global.SHAB.srcA.qRevision=1;
   global.SHAB.src1=global.SHAB.srcA;
   global.SHAB.srcB=global.QABMP.layer(1,1);global.SHAB.srcB.loadImages(cfg.image_b);global.SHAB.srcB.qRevision=1;
   global.SHAB.src2=global.SHAB.srcB;
   global.SHAB.repA[0]=global.SHAB.srcA;global.SHAB.repB[0]=global.SHAB.srcA;
+  if(memberCount>0)for(var i=0;i<memberCount;i++){global.SHAB.repA[i]=global.SHAB.srcA;global.SHAB.repB[i]=global.SHAB.srcA;}
   global.SHAB.c1=global.SHAB.owner("C1",cfg);global.SHAB.c1.qName=void;
   global.SHAB.c2=global.SHAB.owner("C2",cfg);global.SHAB.c2.qName=void;
   global.SHAB.registerOwner(global.SHAB.c1);global.SHAB.registerOwner(global.SHAB.c2);
   global.SHAB.r1=[];global.SHAB.r2=[];
   global.SHAB.r1[0]=global.SHAB.srcA;global.SHAB.r2[0]=global.SHAB.srcB;
+  if(memberCount>0)for(var i=0;i<memberCount;i++){global.SHAB.r1[i]=global.SHAB.srcA;global.SHAB.r2[i]=global.SHAB.srcB;}
  }else{
   global.SHAB.repA[0]=cfg.image_a;global.SHAB.repB[0]=cfg.image_a;
+  if(memberCount>0)for(var i=0;i<memberCount;i++){global.SHAB.repA[i]=cfg.image_a;global.SHAB.repB[i]=cfg.image_a;}
  }
  global.SHAB.cbReset();
  var traces=cfg.times.count*2+(cfg.kind=="cancel"?2:0);

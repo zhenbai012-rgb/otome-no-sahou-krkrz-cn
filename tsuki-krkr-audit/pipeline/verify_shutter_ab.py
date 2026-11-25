@@ -177,7 +177,8 @@ def bench_plan():
 
 def cases():
     t1, t2 = random_table(0x5A17E001), random_table(0x5A17E002)
-    base = dict(matrix=IDENTITY, rgba=[255, 255, 255, 255], add=[0, 0, 0], image_b='', rebind_index=-1, seek=0)
+    base = dict(matrix=IDENTITY, rgba=[255, 255, 255, 255], add=[0, 0, 0], image_b='', rebind_index=-1, seek=0,
+                replace_all=False)
     out = [
         dict(base, case_id='c1-advance-t1-ec01', kind='advance', table_id='T1', table=t1,
              image_a=IMAGE_A, times=list(TIMES)),
@@ -186,9 +187,12 @@ def cases():
         dict(base, case_id='c3-seek-t2-ec01', kind='advance', table_id='T2', table=t2,
              image_a=IMAGE_A, times=[0, 500, 1500, 3000, 0, 250, 1250, 500, 3000, 16], seek=1),
         dict(base, case_id='c4-rebind-t1', kind='rebind', table_id='T1', table=t1,
-             image_a=IMAGE_A, image_b=IMAGE_B, times=[0, 750, 1500, 750, 1500, 3000], rebind_index=2),
+             image_a=IMAGE_A, image_b=IMAGE_B, times=[0, 750, 1500, 750, 1500, 3000], rebind_index=2,
+             replace_all=True),
         dict(base, case_id='c5-cancel-t1', kind='cancel', table_id='T1', table=t1,
              image_a=IMAGE_A, times=[0, 300, 900]),
+        dict(base, case_id='c6-replace-all-t1', kind='advance', table_id='T1', table=t1,
+             image_a=IMAGE_A, times=[0, 500, 1500, 3000], replace_all=True),
     ]
     return out, {'T1': t1, 'T2': t2}
 
@@ -1062,6 +1066,7 @@ def validate_correctness_run(run_dir, expected, log, proc_info):
         na, ca, ea, sa = _validate_trace(traces.get((sid, 'A'), {}), spec, frame, failures, f'{sid}/A')
         nb, cb, eb, sb = _validate_trace(traces.get((sid, 'B'), {}), spec, frame, failures, f'{sid}/B')
         for path_name, node_list in (('A', na), ('B', nb)):
+            images = []
             for node in node_list:
                 src = node.get('src', '')
                 if not src.startswith('image:'):
@@ -1069,12 +1074,17 @@ def validate_correctness_run(run_dir, expected, log, proc_info):
                 name = decode_source(src.split(':', 1)[1])
                 if name is None:
                     continue
+                images.append(name)
                 path = PC_DATA / name
                 if not path.is_file():
                     fail('source_file_missing', f'{sid}/{path_name} {name}')
                     continue
                 sha = _source_sha(name)
                 frame.setdefault('source_files', {})[name] = sha
+            if case.get('replace_all'):
+                expected_image = case['image_b'] if (case['kind'] == 'rebind' and int(frame.get('revision', 0)) >= 2 and case.get('image_b')) else case['image_a']
+                if expected_image not in images:
+                    fail('source_override_not_exercised', f'{sid}/{path_name} expected {expected_image}')
         total_node_records += len(na) + len(nb)
         total_event_records += len(ea) + len(eb)
         total_sound_records += len(sa) + len(sb)
@@ -1392,7 +1402,7 @@ def case_config(case):
                 table=case['table'], image_a=case['image_a'], image_b=case['image_b'],
                 times=case['times'], rebind_index=case['rebind_index'], seek=case['seek'],
                 matrix=case['matrix'], rgba=case['rgba'], add=case['add'],
-                alphabet=source_alphabet())
+                replace_all=case.get('replace_all', False), alphabet=source_alphabet())
 
 
 def run_correctness_case(round_dir, case, timeout, mode='correctness', inject=''):
