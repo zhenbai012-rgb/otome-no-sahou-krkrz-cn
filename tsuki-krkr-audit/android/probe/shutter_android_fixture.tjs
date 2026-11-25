@@ -1,0 +1,848 @@
+// R005 Android shutter diagnostic fixture. Test-only and self-contained.
+//
+// This file is the payload executed as AfterInit.tjs. The builder prepends
+// `global.SD_CFG = %[...]` with the fixed tables/plan/identity. It never edits
+// the production QABMP module and never enables planned outside a B pass.
+//
+// Modes (process environment, selected by the Java launcher):
+//   TSUKI_DIAG_MODE = correctness | benchmark
+//   TSUKI_DIAG_RUN  = run identifier (safe [A-Za-z0-9_-])
+// Output is written under System.exePath + "diag/<run>/", which is inside the
+// app's private files directory on Android.
+//
+// Failure is sticky. All result files are bounded: correctness images are only
+// written in correctness mode; benchmark rows are appended per pass and the
+// result trace is rewritten per pass. No image capture or per-frame logging is
+// performed in benchmark mode.
+
+if (typeof global.SD_CFG == "undefined") {
+    global.Debug.message("SD_FAIL missing_config");
+    global.System.exit(1);
+}
+
+kag.visible = false;
+
+global.SD = %[];
+global.SD.failed = false;
+global.SD.failText = "";
+global.SD.finishing = false;
+global.SD.stage = "boot";
+global.SD.ok = true;
+global.SD.lines = [];
+global.SD.traceRecords = [];
+global.SD.temps = [];
+global.SD.owners = [];
+global.SD.exitTicks = 0;
+
+global.SD.pad = function (n) { return n < 10 ? "0" + n : "" + n; };
+global.SD.enc = function (s) {
+    var d = "0123456789abcdefghijklmnopqrstuvwxyz", out = "", a = global.SD.alphabet;
+    s = "" + s;
+    for (var i = 0; i < s.length; i++) {
+        var idx = a.indexOf(s.substr(i, 1));
+        if (idx < 0) out += "!!!";
+        else out += d.substr(int(idx / 1296), 1) + d.substr(int(idx / 36) % 36, 1) + d.substr(idx % 36, 1);
+    }
+    return out;
+};
+global.SD.addLine = function (s) { global.SD.lines.push("" + s); };
+global.SD.stat = function () {
+    var s = global.QABMP.stats;
+    return %[raster: int(s.raster), paint_ops: int(s.paint), resize: int(s.resize),
+        loads: int(s.loads), planned: int(s.planned), pixels: int(s.pixels), shared: int(s.shared)];
+};
+global.SD.delta = function (a, b) {
+    return "raster=" + (b.raster - a.raster) + " paint_ops=" + (b.paint_ops - a.paint_ops) +
+        " resize=" + (b.resize - a.resize) + " loads=" + (b.loads - a.loads) +
+        " planned=" + (b.planned - a.planned) + " pixels=" + (b.pixels - a.pixels) +
+        " shared=" + (b.shared - a.shared);
+};
+global.SD.mem = function () {
+    var v = -1;
+    try { if (typeof global.System.getMemoryUsage != "undefined") v = int(global.System.getMemoryUsage()); } catch (e) { v = -1; }
+    return v;
+};
+global.SD.muted = function () {
+    try { return int(global.WaveSoundBuffer.globalVolume == 0); } catch (e) { return -1; }
+};
+global.SD.renderStats = function () {
+    var r = void;
+    if (typeof global.System.renderStats == "undefined") return %[supported: 0, texUs: -1, texUploads: -1, texBytes: -1, frames: -1];
+    try { r = global.System.renderStats; } catch (e) { r = void; }
+    if (r === void || r === null) return %[supported: 0, texUs: -1, texUploads: -1, texBytes: -1, frames: -1];
+    var keys = ["texUploadUs", "texUploads", "texUploadBytes", "frames"];
+    for (var i = 0; i < keys.count; i++) {
+        if (r[keys[i]] === void) return %[supported: 0, texUs: -1, texUploads: -1, texBytes: -1, frames: -1];
+    }
+    return %[supported: 1, texUs: int(r.texUploadUs), texUploads: int(r.texUploads),
+        texBytes: int(r.texUploadBytes), frames: int(r.frames)];
+};
+global.SD.rsDelta = function (a, b) {
+    if (a.supported != 1 || b.supported != 1) return "rs_supported=0";
+    return "rs_tex_us=" + (b.texUs - a.texUs) + " rs_uploads=" + (b.texUploads - a.texUploads) +
+        " rs_bytes=" + (b.texBytes - a.texBytes) + " rs_frames=" + (b.frames - a.frames);
+};
+global.SD.addError = function (list, msg) {
+    var text = "" + msg;
+    for (var i = 0; i < list.count; i++) if (list[i] == text) return list;
+    list.push(text);
+    return list;
+};
+
+// ---------------------------------------------------------------- I/O helpers
+// Write a compact ASCII text payload into a BMP32 using the same 3-chars-per-
+// pixel scheme as the host fixture. This is the only reliable text writer that
+// does not depend on a TJS TextStream class being registered.
+global.SD.ALPHA = " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~";
+global.SD.hash = function (text) {
+    var h = 5381;
+    for (var i = 0; i < text.length; i++) {
+        var c = global.SD.ALPHA.indexOf(text.substr(i, 1));
+        if (c < 0) c = 0;
+        h = (h * 33 + c) & 0x7fffffff;
+    }
+    return h;
+};
+global.SD.writeText = function (text, target) {
+    if (typeof global.QABMP == "undefined") return false;
+    var n = text.length, w = 256, h = global.Math.max(1, int(global.Math.ceil(n / 3.0 / w)));
+    var l = global.QABMP.layer(w, h);
+    global.SD.temps.push(l);
+    try { l.face = global.dfOpaque; } catch (e0) { }
+    for (var y = 0; y < h; y++) {
+        for (var x = 0; x < w; x++) {
+            var i = (y * w + x) * 3;
+            if (i >= n) break;
+            var c0 = global.SD.ALPHA.indexOf(text.substr(i, 1)); if (c0 < 0) c0 = 0;
+            var c1 = 0, c2 = 0;
+            if (i + 1 < n) { c1 = global.SD.ALPHA.indexOf(text.substr(i + 1, 1)); if (c1 < 0) c1 = 0; }
+            if (i + 2 < n) { c2 = global.SD.ALPHA.indexOf(text.substr(i + 2, 1)); if (c2 < 0) c2 = 0; }
+            l.fillRect(x, y, 1, 1, 0xff000000 | (c0 << 16) | (c1 << 8) | c2);
+        }
+    }
+    var ok = true;
+    try { l.saveLayerImage(target, "bmp32"); } catch (e) { ok = false; global.SD.addLine("SD_FILE_FAIL path=" + target + " error=" + e); }
+    // The temporary layer stays registered until cleanup; invalidate immediately.
+    try { if (l isvalid) invalidate l; } catch (e2) { ok = false; global.SD.addLine("SD_FILE_RELEASE_FAIL path=" + path); }
+    if (ok) {
+        var keep = [];
+        for (var i = 0; i < global.SD.temps.count; i++) if (global.SD.temps[i] !== l) keep.push(global.SD.temps[i]);
+        global.SD.temps = keep;
+    }
+    return ok;
+};
+global.SD.flush = function (suffix) {
+    var text = "";
+    for (var i = 0; i < global.SD.lines.count; i++) text += (i ? "|" : "") + global.SD.lines[i];
+    var target = "result.trace.bmp";
+    if (suffix !== void && ("" + suffix) != "") target = "" + suffix;
+    return global.SD.writeText(text + "|END", global.SD.base + target);
+};
+global.SD.flushTraces = function (suffix) {
+    // Length-prefixed records: T|<count>|sample|lenA|textA|lenB|textB|...
+    var text = "T|" + global.SD.traceRecords.count + "|";
+    for (var i = 0; i < global.SD.traceRecords.count; i++) {
+        var r = global.SD.traceRecords[i];
+        text += r.sample + "|" + r.a.length + "|" + r.a + "|" + r.b.length + "|" + r.b + "|";
+    }
+    var target = "traces.bmp";
+    if (suffix !== void && ("" + suffix) != "") target = "" + suffix;
+    return global.SD.writeText(text + "END", global.SD.base + target);
+};
+
+// --------------------------------------------------------------- trace hooks
+global.SD.buildTrace = function (owner) {
+    var text = "N";
+    for (var i = 0; i < owner.qTrace.count; i++) text += "|" + owner.qTrace[i];
+    text += "#C";
+    if (owner.qClockPaths !== void) {
+        for (var i = 0; i < owner.qClockPaths.count; i++) {
+            var k = owner.qClockPaths[i], cl = owner.clocks[k];
+            if (cl === void) continue;
+            var tracks = "";
+            for (var j = 0; j < cl.tracks.count; j++) {
+                var v = cl.tracks[j];
+                tracks += (j ? "," : "") + int(v.time) + ":" + int(v.delay) + ":" + int(v.key);
+            }
+            var motionName = (cl.motion === void || cl.motion.name === void) ? "" : cl.motion.name;
+            text += "|k=" + global.SD.enc(k) + ";m=" + global.SD.enc(motionName) + ";in=" + int(cl.input) + ";tr=" + tracks;
+        }
+    }
+    text += "#E";
+    for (var i = 0; i < owner.qEvents.count; i++) {
+        var e = owner.qEvents[i];
+        text += "|e=" + e.kind + ";tr=" + e.track + ";t=" + e.time + ";key=" + e.key + ";st=" + global.SD.enc(e.storage) + ";v=" + e.volume;
+    }
+    text += "#S";
+    for (var i = 0; i < owner.qSound.count; i++) {
+        var s = owner.qSound[i];
+        text += "|k=" + global.SD.enc(s.path) + ";tr=" + s.track + ";st=" + global.SD.enc(s.storage) + ";v=" + s.volume + ";t=" + s.time + ";played=" + int(s.played);
+    }
+    return text;
+};
+global.SD.installHooks = function () {
+    if (global.SD.hooksInstalled) return;
+    global.SD.hooksInstalled = true;
+    global.SD.origEmit = global.QABMP.emit;
+    global.QABMP.emit = function (owner, src, rect, mat, opacity, blend, dst) {
+        var before = owner.nodeIndex;
+        var r = global.SD.origEmit(owner, src, rect, mat, opacity, blend, dst);
+        if (owner.qName !== void && owner.nodeIndex > before) {
+            var rev = (typeof src.qRevision == "undefined" ? -1 : int(src.qRevision));
+            owner.qTrace.push("n=" + before + ";src=" + global.SD.sourceId(owner, src) + ";rev=" + rev +
+                ";w=" + int(src.imageWidth) + ";h=" + int(src.imageHeight) + ";rect=" + rect.join(",") +
+                ";mat=" + mat.join(",") + ";o=" + int(opacity) + ";b=" + int(blend));
+        }
+        return r;
+    };
+    global.SD.origClock = global.QABMP.clockStep;
+    global.QABMP.clockStep = function (owner, path, m, time, values, size) {
+        var r = global.SD.origClock(owner, path, m, time, values, size);
+        if (owner.qName !== void) {
+            if (owner.qClockPaths === void) owner.qClockPaths = [];
+            var known = false;
+            for (var i = 0; i < owner.qClockPaths.count; i++) if (owner.qClockPaths[i] == path) known = true;
+            if (!known) owner.qClockPaths.push(path);
+            if (owner.qLastKeys === void) owner.qLastKeys = %[];
+            for (var i = 0; i < r.tracks.count; i++) {
+                var v = r.tracks[i], track = m.layers[i], k = (v.key >= 0 && v.key < track.frames.count) ? track.frames[v.key] : void;
+                var slot = path + "/" + i, prev = owner.qLastKeys[slot];
+                if (k !== void && prev !== v.key) {
+                    if (k[52] != 0) {
+                        var csnd = (owner.soundBundle === void || owner.soundBundle.sounds === void) ? void : owner.soundBundle.sounds[int(k[53])];
+                        var cst = (csnd === void || csnd.storage === void) ? "" : csnd.storage;
+                        owner.qEvents.push(%[kind: int(k[52]), track: i, time: int(time), key: int(v.key), storage: cst, volume: int(k[54])]);
+                    }
+                    if (k[52] == 8) {
+                        var snd = (owner.soundBundle === void || owner.soundBundle.sounds === void) ? void : owner.soundBundle.sounds[int(k[53])];
+                        var st = (snd === void || snd.storage === void) ? "" : snd.storage;
+                        owner.qSound.push(%[path: path, track: i, storage: st, volume: int(k[54]), time: int(time), played: (owner.soundBundle !== void)]);
+                    }
+                }
+                owner.qLastKeys[slot] = v.key;
+            }
+        }
+        return r;
+    };
+};
+global.SD.sourceId = function (owner, src) {
+    var q = global.QABMP;
+    if (global.SD.srcA !== void && src === global.SD.srcA) return "image:" + global.SD.enc(global.SD.rebound ? global.SD.image_b : global.SD.image_a);
+    if (global.SD.srcB !== void && src === global.SD.srcB) return "image:" + global.SD.enc(global.SD.image_b);
+    if (owner.paintKeys !== void) {
+        for (var i = 0; i < owner.paintKeys.count; i++) {
+            var k = owner.paintKeys[i], c = owner.paint[k];
+            if (c !== void && c.layer === src) return "paint:" + global.SD.enc(k) + ":" + global.SD.enc(c.sig === void ? "" : c.sig);
+        }
+    }
+    if (owner.videoKeys !== void) {
+        for (var i = 0; i < owner.videoKeys.count; i++) {
+            var k = owner.videoKeys[i];
+            if (owner.video[k] === src) return "layer:" + global.SD.enc(k);
+        }
+    }
+    if (q.cache !== void && q.cache.keys !== void) {
+        for (var i = 0; i < q.cache.keys.count; i++) {
+            var k = q.cache.keys[i];
+            if (q.raw[k] === src) return "image:" + global.SD.enc(k);
+        }
+    }
+    if (src.qTestId !== void) return "test:" + int(src.qTestId);
+    return "unknown";
+};
+
+// ------------------------------------------------------------------- owners
+global.SD.owner = function (name, cfg) {
+    var o = %[live: true, project: true, priority: 4000000, paint: %[], qName: name,
+        qTrace: [], qSound: [], qEvents: [], qClockPaths: [], qLastKeys: %[], qSrcSeq: 0];
+    if (cfg.matrix !== void) o.matrix = cfg.matrix;
+    return o;
+};
+global.SD.resetTrace = function (o) { o.qTrace = []; o.qSound = []; o.qEvents = []; };
+global.SD.registerOwner = function (o) { global.SD.owners.push(o); };
+global.SD.hideOthers = function (keep) {
+    for (var i = 0; i < global.SD.owners.count; i++) {
+        var o = global.SD.owners[i];
+        if (o !== keep && o.root !== void) o.root.visible = false;
+    }
+};
+global.SD.releaseSounds = function (o, label) {
+    var errors = [], keep = [];
+    if (o.sounds === void) return errors;
+    for (var j = 0; j < o.sounds.count; j++) {
+        var s = o.sounds[j], ok = true;
+        try { s.stop(); } catch (e) { ok = false; global.SD.addError(errors, label + "stop" + j + ":" + e); }
+        try { if (s isvalid) invalidate s; } catch (e) { ok = false; global.SD.addError(errors, label + "inv" + j + ":" + e); }
+        if (!ok) keep.push(s);
+    }
+    if (keep.count) o.sounds = keep; else o.sounds = void;
+    return errors;
+};
+global.SD.releaseTemp = function (l) {
+    if (l === void) return true;
+    var ok = true;
+    try { if (l isvalid) invalidate l; } catch (e) { ok = false; }
+    if (ok) {
+        var keep = [];
+        for (var i = 0; i < global.SD.temps.count; i++) if (global.SD.temps[i] !== l) keep.push(global.SD.temps[i]);
+        global.SD.temps = keep;
+    }
+    return ok;
+};
+global.SD.cleanup = function () {
+    var errors = [];
+    if (global.SD.handler !== void) {
+        try { global.System.removeContinuousHandler(global.SD.onFrame); } catch (e) { global.SD.addError(errors, "handler:" + e); }
+        global.SD.handler = void;
+    }
+    if (global.SD.timer !== void) {
+        try { global.SD.timer.enabled = false; } catch (e) { global.SD.addError(errors, "timer:" + e); }
+        global.SD.timer = void;
+    }
+    for (var i = 0; i < global.SD.temps.count; i++) {
+        var t = global.SD.temps[i];
+        try { if (t isvalid) invalidate t; } catch (e) { global.SD.addError(errors, "temp" + i + ":" + e); }
+    }
+    global.SD.temps = [];
+    var keep = [];
+    for (var i = 0; i < global.SD.owners.count; i++) {
+        var o = global.SD.owners[i], released = true;
+        var se = global.SD.releaseSounds(o, "sound" + i + ".");
+        for (var j = 0; j < se.count; j++) { released = false; global.SD.addError(errors, se[j]); }
+        try { global.QABMP.release(o); } catch (e) { released = false; global.SD.addError(errors, "release" + i + ":" + e); }
+        if (o.root !== void) { released = false; global.SD.addError(errors, "root" + i + "_not_released"); }
+        if (o.nodes !== void && o.nodes.count != 0) { released = false; global.SD.addError(errors, "nodes" + i + "_left"); }
+        if (o.sounds !== void && o.sounds.count != 0) { released = false; global.SD.addError(errors, "sounds" + i + "_left"); }
+        if (!released) keep.push(o);
+    }
+    global.SD.owners = keep;
+    var singles = ["dst", "srcA", "srcB"];
+    for (var i = 0; i < singles.count; i++) {
+        var key = singles[i], v = global.SD[key];
+        if (v !== void) {
+            try { if (v isvalid) invalidate v; } catch (e) { global.SD.addError(errors, key + ":" + e); }
+            global.SD[key] = void;
+        }
+    }
+    if (typeof global.QABMP != "undefined") global.QABMP.plannedEnabled = false;
+    return errors;
+};
+
+// ------------------------------------------------------------------ lifecycle
+global.SD.fail = function (msg) {
+    if (global.SD.failed && global.SD.finishing) return;
+    global.SD.failed = true;
+    if (global.SD.failText == "") global.SD.failText = "" + msg;
+    global.Debug.message("SD_FAIL " + msg);
+    global.SD.finish(false);
+};
+global.System.exceptionHandler = function (e) {
+    var m = (typeof e == "String" ? e : (e !== void && e.message !== void ? e.message : "object"));
+    global.SD.fail("exception " + m);
+    return true;
+};
+global.SD.finish = function (ok) {
+    if (global.SD.finishing) return;
+    global.SD.finishing = true;
+    global.SD.ok = ok && !global.SD.failed;
+    if (typeof global.QABMP == "undefined") {
+        global.Debug.message("SD_FAIL no_qabmp init=" + global.SD.failText);
+        global.System.exit(1);
+        return;
+    }
+    var errors = global.SD.cleanup();
+    var clean = (errors.count == 0);
+    if (!clean) global.SD.ok = false;
+    global.SD.addLine("SD_CLEAN ok=" + int(clean) + " errors=" + global.SD.errText(errors) +
+        " planned=" + int(global.QABMP.plannedEnabled) + " owners=" + global.SD.owners.count +
+        " temps=" + global.SD.temps.count + " muted=" + global.SD.muted());
+    global.SD.addLine("SD_END ok=" + int(global.SD.ok) + " mode=" + global.SD.mode +
+        " failed=" + int(global.SD.failed) + " error=" + (global.SD.failText == "" ? "none" : global.SD.enc(global.SD.failText)));
+    global.SD.flush("result.trace.bmp");
+    global.Debug.message("SD_END ok=" + int(global.SD.ok) + " mode=" + global.SD.mode +
+        " failed=" + int(global.SD.failed) + " error=" + (global.SD.failText == "" ? "none" : global.SD.failText));
+    global.SD.stage = "exit";
+    global.SD.exitTicks = 0;
+    try {
+        global.SD.exitTimer = new global.Timer(global.SD.exitTick, "");
+        global.SD.exitTimer.interval = 40;
+        global.SD.exitTimer.enabled = true;
+    } catch (e) {
+        global.Debug.message("SD_FAIL exit_timer " + e);
+        global.System.exit(global.SD.ok ? 0 : 1);
+    }
+};
+global.SD.errText = function (errors) {
+    var text = "";
+    for (var i = 0; i < errors.count; i++) text += (i ? ";" : "") + errors[i];
+    return text == "" ? "none" : text;
+};
+global.SD.ready = function () {
+    if (typeof global.SHAB_SYSTEM_READY == "undefined" || !global.SHAB_SYSTEM_READY) return false;
+    if (typeof global.QABMP == "undefined" || typeof global.QTransitions == "undefined") return false;
+    if (global.QABMP.render === void || global.QABMP.cache === void) return false;
+    return true;
+};
+
+// ------------------------------------------------------------------- config
+global.SD.mode = "";
+global.SD.runId = "";
+(function () {
+    // The launcher writes diag/request.tjs before starting the engine. This is
+    // independent of System.readEnvValue, which is absent from some host builds
+    // and is only a secondary path on Android.
+    try {
+        var reqCandidates = [global.System.exePath + "diag/request.tjs", "diag/request.tjs"];
+        if (global.System.exePath.substr(0, 7) != "file://") reqCandidates.push("file://" + global.System.exePath + "diag/request.tjs");
+        var reqLoaded = false, reqError = "";
+        for (var ri = 0; ri < reqCandidates.count; ri++) {
+            try { global.Scripts.execStorage(reqCandidates[ri]); reqLoaded = true; break; }
+            catch (re) { reqError = "" + re; }
+        }
+        global.Debug.message("SD_REQUEST loaded=" + int(reqLoaded) + " error=" + reqError);
+    } catch (e) {
+        global.Debug.message("SD_REQUEST_FILE_ABSENT " + e);
+    }
+    var m = (typeof global.TSUKI_DIAG_MODE == "undefined" ? "" : "" + global.TSUKI_DIAG_MODE);
+    var r = (typeof global.TSUKI_DIAG_RUN == "undefined" ? "" : "" + global.TSUKI_DIAG_RUN);
+    if (m == "") {
+        try { var em = global.System.readEnvValue("TSUKI_DIAG_MODE"); if (em !== void) m = "" + em; } catch (e2) { }
+    }
+    if (r == "") {
+        try { var er = global.System.readEnvValue("TSUKI_DIAG_RUN"); if (er !== void) r = "" + er; } catch (e3) { }
+    }
+    global.SD.mode = (m == "" ? "missing" : m);
+    global.SD.runId = (r == "" ? "local" : r);
+})();
+global.SD.base = global.System.exePath + "diag/" + global.SD.runId + "/";
+global.SD.alphabet = global.SD_CFG.alphabet;
+global.SD.image_a = global.SD_CFG.image_a;
+global.SD.image_b = global.SD_CFG.image_b;
+global.SD.targetHz = 60;
+if (typeof global.TSUKI_DIAG_HZ != "undefined") global.SD.targetHz = int(global.TSUKI_DIAG_HZ);
+if (global.SD.targetHz < 30) global.SD.targetHz = 30;
+if (global.SD.targetHz > 120) global.SD.targetHz = 120;
+global.SD.frameGateMs = int(global.Math.floor(1000.0 / global.SD.targetHz));
+
+global.SD.init = function () {
+    global.SD.addLine("SD_RESULT schema=" + global.SD_CFG.schema + " mode=" + global.SD.mode +
+        " run=" + global.SD.runId + " app=" + global.SD_CFG.app_id + " version=" + global.SD_CFG.version_name +
+        " build=" + global.SD_CFG.build_id + " canvas=" + global.SD_CFG.canvas[0] + "x" + global.SD_CFG.canvas[1] +
+        " abi=" + global.SD_CFG.abi);
+    global.SD.addLine("SD_INPUT fixture_sha256=" + global.SD_CFG.fixture_sha256 +
+        " production_sha256=" + global.SD_CFG.production_sha256 +
+        " engine_sha256=" + global.SD_CFG.engine_sha256 +
+        " data_identity=external_manifest_sha256" +
+        " table_T1=" + global.SD_CFG.table_sha.T1 + " table_T2=" + global.SD_CFG.table_sha.T2 +
+        " image_a=" + global.SD_CFG.image_a_sha256 + " image_b=" + global.SD_CFG.image_b_sha256);
+    global.SD.addLine("SD_CLOCK tick_ms=1 timer=continuous stats=cumulative_delta file=bmp32_text");
+    var ogl = -1;
+    if (typeof global.System.openGLESVersion != "undefined") ogl = int(global.System.openGLESVersion);
+    var plat = (typeof global.System.platformTag == "undefined" ? "" : "" + global.System.platformTag);
+    global.SD.addLine("SD_PLATFORM platform=" + plat + " openGLES=" + ogl + " os=" + global.System.osName +
+        " processors=" + global.System.processorNum + " exe_bits=" + global.System.exeBits);
+    try {
+        if (typeof global.WaveSoundBuffer != "undefined") global.WaveSoundBuffer.globalVolume = 0;
+    } catch (e) { }
+    global.SD.addLine("SD_MUTE muted=" + global.SD.muted() + " decode=unchanged");
+    global.SD.startStats = global.SD.renderStats();
+    global.QABMP.plannedEnabled = false;
+    global.SD.key = global.QABMP.alias("motion/シャッター縦");
+    if (global.SD.key === void) { global.SD.fail("alias_missing"); return; }
+    global.SD.dst = global.QABMP.layer(1, 1);
+    global.Debug.message("SD_READY ready=1 mode=" + global.SD.mode + " run=" + global.SD.runId +
+        " key=" + global.SD.enc(global.SD.key) + " muted=" + global.SD.muted() +
+        " memory_supported=" + int(global.SD.mem() >= 0) + " renderStats_supported=" + global.SD.startStats.supported);
+    try { global.Debug.startLogToFile(); } catch (e) { }
+    if (global.SD.mode == "correctness") global.SD.cbInit();
+    else if (global.SD.mode == "benchmark") global.SD.bmInit();
+    else { global.SD.fail("unknown_mode " + global.SD.mode); }
+};
+
+// --------------------------------------------------------------- correctness
+global.SD.cbInit = function () {
+    global.SD.cfg = global.SD_CFG;
+    global.SD.caseIndex = 0;
+    global.SD.curIdx = 0;
+    global.SD.curTime = 0;
+    global.SD.curReenter = 0;
+    global.SD.phase = "idle";
+    global.SD.installHooks();
+    global.Debug.message("SD_CB_BEGIN cases=" + global.SD.cfg.cases.count + " frames_expected=" + global.SD.cfg.frame_count);
+    global.SD.beginCase();
+};
+global.SD.beginCase = function () {
+    if (global.SD.caseIndex >= global.SD.cfg.cases.count) {
+        global.SD.cbFinish();
+        return;
+    }
+    var c = global.SD.cfg.cases[global.SD.caseIndex];
+    global.SD.case = c;
+    global.SD.case_id = c.case_id;
+    global.SD.kind = c.kind;
+    global.SD.times = c.times;
+    global.SD.rebind_index = c.rebind_index;
+    global.SD.curIdx = 0;
+    global.SD.curTime = 0;
+    global.SD.curReenter = 0;
+    global.SD.rebound = false;
+    global.SD.phase = "A";
+    global.SD.traceRecords = [];
+    global.QABMP.random = [];
+    var table = global.SD.cfg.tables[c.table_id];
+    for (var i = 0; i < table.count; i++) global.QABMP.random.push(int(table[i]));
+    var memberCount = (c.replace_all === true ? global.QABMP.data(global.SD.key).members.count : 0);
+    global.SD.a = global.SD.owner("A", c);
+    global.SD.b = global.SD.owner("B", c);
+    global.SD.registerOwner(global.SD.a);
+    global.SD.registerOwner(global.SD.b);
+    global.SD.repA = []; global.SD.repB = [];
+    if (global.SD.kind == "rebind") {
+        global.SD.srcA = global.QABMP.layer(1, 1); global.SD.srcA.loadImages(c.image_a); global.SD.srcA.qRevision = 1;
+        global.SD.srcB = global.QABMP.layer(1, 1); global.SD.srcB.loadImages(c.image_b); global.SD.srcB.qRevision = 1;
+        global.SD.repA[0] = global.SD.srcA; global.SD.repB[0] = global.SD.srcA;
+        if (memberCount > 0) for (var i = 0; i < memberCount; i++) { global.SD.repA[i] = global.SD.srcA; global.SD.repB[i] = global.SD.srcA; }
+        global.SD.c1 = global.SD.owner("C1", c); global.SD.c1.qName = void;
+        global.SD.c2 = global.SD.owner("C2", c); global.SD.c2.qName = void;
+        global.SD.registerOwner(global.SD.c1); global.SD.registerOwner(global.SD.c2);
+        global.SD.r1 = []; global.SD.r2 = [];
+        global.SD.r1[0] = global.SD.srcA; global.SD.r2[0] = global.SD.srcB;
+        if (memberCount > 0) for (var i = 0; i < memberCount; i++) { global.SD.r1[i] = global.SD.srcA; global.SD.r2[i] = global.SD.srcB; }
+    } else {
+        global.SD.repA[0] = c.image_a; global.SD.repB[0] = c.image_a;
+        if (memberCount > 0) for (var i = 0; i < memberCount; i++) { global.SD.repA[i] = c.image_a; global.SD.repB[i] = c.image_a; }
+    }
+    global.Debug.message("SD_CASE_BEGIN case=" + c.case_id + " kind=" + c.kind + " frames=" + c.times.count);
+};
+global.SD.cbReset = function () {
+    global.SD.curIdx = 0;
+    global.SD.curTime = 0;
+    global.SD.curReenter = 0;
+    global.SD.phase = "A";
+};
+global.SD.saveImage = function (layer, base) {
+    try { layer.saveLayerImage(base + ".png", "png"); return "png"; }
+    catch (e) {
+        try { layer.saveLayerImage(base + ".bmp", "bmp32"); return "bmp32"; }
+        catch (e2) { global.SD.fail("save_image " + base + " " + e2); return "failed"; }
+    }
+};
+global.SD.captureSide = function (o, planned, side, sample) {
+    global.SD.resetTrace(o);
+    global.QABMP.plannedEnabled = planned;
+    var s0 = global.SD.stat(), t0 = global.System.getTickCount();
+    global.QABMP.render(o, global.SD.key, global.SD.curTime, global.SD.dst, [], (side == "A" ? global.SD.repA : global.SD.repB), 0, global.SD.case.rgba, global.SD.case.add);
+    var t1 = global.System.getTickCount();
+    var snap = global.QTransitions.snapshot();
+    global.SD.temps.push(snap);
+    var t2 = global.System.getTickCount();
+    var ok = true;
+    var fmt = global.SD.saveImage(snap, global.SD.base + "frames/" + sample + "_" + side);
+    if (fmt == "failed") ok = false;
+    global.SD.releaseTemp(snap);
+    if (o.root !== void) o.root.visible = false;
+    var s1 = global.SD.stat();
+    global.QABMP.plannedEnabled = false;
+    // The snapshot object is a native layer wrapper; property probes can raise
+    // in older hosts, so the fixed canvas identity comes from the build config.
+    var sw = int(global.SD_CFG.canvas[0]), sh = int(global.SD_CFG.canvas[1]);
+    global.SD.last = %[side: side, sample: sample, t: global.SD.curTime,
+        render_ms: t1 - t0, snapshot_ms: t2 - t1, planned: s1.planned - s0.planned,
+        nodes: o.nodeIndex, fmt: fmt, sw: sw, sh: sh,
+        trace: global.SD.buildTrace(o), trace_hash: 0,
+        clocks: (o.qClockPaths === void ? 0 : o.qClockPaths.count), events: o.qEvents.count, sounds: o.qSound.count];
+    global.SD.last.trace_hash = global.SD.hash(global.SD.last.trace);
+    return ok;
+};
+global.SD.emitFrame = function () {
+    var a = global.SD.lastA, b = global.SD.lastB, r = global.SD.traceRecords;
+    var sample = a.sample, ta = a.trace.length, tb = b.trace.length;
+    var diff = (a.trace == b.trace) ? 0 : 1;
+    r.push(%[sample: sample, a: a.trace, b: b.trace]);
+    global.SD.addLine("SD_FRAME sample=" + sample + " idx=" + (global.SD.curReenter ? "reenter" : a.idx) +
+        " t=" + a.t + " reenter=" + int(global.SD.curReenter) + " revision=" + global.SD.revOf() +
+        " fmtA=" + a.fmt + " fmtB=" + b.fmt + " renderA_ms=" + a.render_ms + " snapA_ms=" + a.snapshot_ms +
+        " renderB_ms=" + b.render_ms + " snapB_ms=" + b.snapshot_ms + " plannedA=" + a.planned + " plannedB=" + b.planned +
+        " nodesA=" + a.nodes + " nodesB=" + b.nodes + " canvasA=" + a.sw + "x" + a.sh + " canvasB=" + b.sw + "x" + b.sh +
+        " clocksA=" + a.clocks + " clocksB=" + b.clocks +
+        " eventsA=" + a.events + " eventsB=" + b.events + " soundsA=" + a.sounds + " soundsB=" + b.sounds +
+        " traceA=" + a.trace_hash + " traceB=" + b.trace_hash + " traceA_len=" + ta + " traceB_len=" + tb +
+        " trace_diff=" + diff + " memory=" + global.SD.mem());
+    if (diff) { global.SD.failed = true; global.SD.failText = "trace_semantics " + sample; global.Debug.message("SD_FAIL trace_semantics " + sample); }
+    if (!global.SD.curReenter) global.SD.curIdx++;
+};
+global.SD.revOf = function () {
+    if (global.SD.kind != "rebind" || global.SD.srcA === void) return 0;
+    return int(global.SD.srcA.qRevision);
+};
+global.SD.cbA = function () {
+    var i = global.SD.curIdx, t = int(global.SD.times[i]);
+    var sample = global.SD.case_id + "-" + global.SD.pad(i);
+    global.SD.curTime = t; global.SD.curReenter = 0;
+    if (global.SD.kind == "rebind" && i == int(global.SD.rebind_index) && global.SD.rebound !== true) {
+        global.SD.rebound = true;
+        global.SD.srcA.loadImages(global.SD.image_b);
+        global.SD.srcA.qRevision = int(global.SD.srcA.qRevision) + 1;
+        global.Debug.message("SD_REBIND sample=" + sample + " revision=" + int(global.SD.srcA.qRevision));
+    }
+    var ok = global.SD.captureSide(global.SD.a, false, "A", sample);
+    global.SD.lastA = global.SD.last; global.SD.lastA.idx = i;
+    if (!ok) return;
+    global.SD.phase = "B";
+};
+global.SD.cbB = function () {
+    var sample = global.SD.case_id + "-" + global.SD.pad(global.SD.curIdx);
+    var ok = global.SD.captureSide(global.SD.b, true, "B", sample);
+    global.SD.lastB = global.SD.last;
+    if (!ok) return;
+    if (global.SD.kind == "rebind") { global.SD.phase = "C1"; return; }
+    global.SD.emitFrame();
+    global.SD.phase = "A";
+};
+global.SD.cbControls = function () {
+    var sample = global.SD.case_id + "-" + global.SD.pad(global.SD.curIdx);
+    if (global.SD.phase == "C1") {
+        global.QABMP.plannedEnabled = false;
+        global.QABMP.render(global.SD.c1, global.SD.key, global.SD.curTime, global.SD.dst, [], global.SD.r1, 0, global.SD.case.rgba, global.SD.case.add);
+        var s1 = global.QTransitions.snapshot(); global.SD.temps.push(s1);
+        global.SD.saveImage(s1, global.SD.base + "frames/" + sample + "_C1");
+        global.SD.releaseTemp(s1); global.SD.c1.root.visible = false;
+        global.SD.phase = "C2"; return;
+    }
+    if (global.SD.phase == "C2") {
+        global.QABMP.plannedEnabled = false;
+        global.QABMP.render(global.SD.c2, global.SD.key, global.SD.curTime, global.SD.dst, [], global.SD.r2, 0, global.SD.case.rgba, global.SD.case.add);
+        var s2 = global.QTransitions.snapshot(); global.SD.temps.push(s2);
+        global.SD.saveImage(s2, global.SD.base + "frames/" + sample + "_C2");
+        global.SD.releaseTemp(s2); global.SD.c2.root.visible = false;
+        global.SD.emitFrame();
+        global.SD.phase = "A"; return;
+    }
+};
+global.SD.cbCancel = function () {
+    global.Debug.message("SD_CANCEL begin=1");
+    var errs = global.SD.cleanup();
+    global.Debug.message("SD_CANCEL done=1 errors=" + errs.count + " owners=" + global.SD.owners.count);
+    if (errs.count) { global.SD.fail("cancel_cleanup"); return; }
+    global.SD.dst = global.QABMP.layer(1, 1);
+    global.SD.na = global.SD.owner("A2", global.SD.case);
+    global.SD.nb = global.SD.owner("B2", global.SD.case);
+    global.SD.registerOwner(global.SD.na); global.SD.registerOwner(global.SD.nb);
+    global.SD.phase = "reA";
+};
+global.SD.cbReenterA = function () {
+    var sample = global.SD.case_id + "-reenter";
+    global.SD.curIdx = 0; global.SD.curTime = 0; global.SD.curReenter = 1;
+    var ok = global.SD.captureSide(global.SD.na, false, "A", sample);
+    global.SD.lastA = global.SD.last; global.SD.lastA.idx = "reenter";
+    if (!ok) return;
+    global.SD.phase = "reB";
+};
+global.SD.cbReenterB = function () {
+    var sample = global.SD.case_id + "-reenter";
+    var ok = global.SD.captureSide(global.SD.nb, true, "B", sample);
+    global.SD.lastB = global.SD.last;
+    if (!ok) return;
+    global.SD.emitFrame();
+    // The cancel case leaves the normal endCase path; flush the re-entry record
+    // here so the trace archive still has all four samples.
+    global.SD.flushTraces("traces-" + global.SD.case_id + ".bmp");
+    global.SD.traceRecords = [];
+    global.SD.phase = "nextCase";
+};
+global.SD.cbFinish = function () {
+    global.SD.addLine("SD_CB_DONE cases=" + global.SD.caseIndex + " frames=" + global.SD.cfg.frame_count);
+    global.SD.finish(true);
+};
+global.SD.cbStep = function () {
+    if (global.SD.failed) return;
+    if (global.SD.phase == "A") {
+        if (global.SD.curIdx >= global.SD.times.count) { global.SD.phase = "endCase"; return; }
+        global.SD.cbA();
+        return;
+    }
+    if (global.SD.phase == "B") { global.SD.cbB(); return; }
+    if (global.SD.phase == "C1" || global.SD.phase == "C2") { global.SD.cbControls(); return; }
+    if (global.SD.phase == "endCase") {
+        // The cancel case keeps accumulating normal + re-entry records and
+        // flushes once after cbReenterB; flushing here would drop the first three.
+        if (global.SD.kind == "cancel") { global.SD.phase = "cancel"; return; }
+        global.SD.flushTraces("traces-" + global.SD.case_id + ".bmp");
+        global.SD.traceRecords = [];
+        global.QABMP.plannedEnabled = false;
+        global.SD.phase = "nextCase";
+        return;
+    }
+    if (global.SD.phase == "cancel") { global.SD.cbCancel(); return; }
+    if (global.SD.phase == "reA") { global.SD.cbReenterA(); return; }
+    if (global.SD.phase == "reB") { global.SD.cbReenterB(); return; }
+    if (global.SD.phase == "nextCase") {
+        global.SD.caseIndex++;
+        global.SD.beginCase();
+        return;
+    }
+};
+
+// ----------------------------------------------------------------- benchmark
+global.SD.bmInit = function () {
+    var cfg = global.SD_CFG;
+    global.SD.cfg = cfg;
+    global.QABMP.random = [];
+    for (var i = 0; i < cfg.tables[cfg.bench.table_id].count; i++) global.QABMP.random.push(int(cfg.tables[cfg.bench.table_id][i]));
+    global.SD.a = global.SD.owner("A", cfg.bench); global.SD.a.qName = void;
+    global.SD.b = global.SD.owner("B", cfg.bench); global.SD.b.qName = void;
+    global.SD.registerOwner(global.SD.a);
+    global.SD.registerOwner(global.SD.b);
+    global.SD.rep = []; global.SD.rep[0] = cfg.bench.image;
+    global.SD.pass = 0;
+    global.SD.passStarted = false;
+    global.SD.frameRows = [];
+    global.Debug.message("SD_BM_BEGIN plan=" + cfg.bench.plan.count + " duration_ms=" + cfg.bench.duration +
+        " drift_ms=" + cfg.bench.drift_duration + " table=" + cfg.bench.table_id +
+        " target_hz=" + global.SD.targetHz + " frame_gate_ms=" + global.SD.frameGateMs +
+        " muted=" + global.SD.muted());
+};
+global.SD.bmPassStart = function () {
+    var cfg = global.SD_CFG, entry = cfg.bench.plan[global.SD.pass];
+    var o = (entry.path == "A" ? global.SD.a : global.SD.b);
+    var other = (entry.path == "A" ? global.SD.b : global.SD.a);
+    global.QABMP.plannedEnabled = (entry.path == "B");
+    if (other.root !== void) other.root.visible = false;
+    if (o.root !== void) o.root.visible = false;
+    o.clocks = %[];
+    var resetErrors = global.SD.releaseSounds(o, "bm_reset.");
+    if (resetErrors.count) { global.SD.fail("bm_reset_sound " + global.SD.errText(resetErrors)); return false; }
+    global.SD.passEntry = entry;
+    global.SD.passDuration = (entry.phase == "drift") ? int(cfg.bench.drift_duration) : int(cfg.bench.duration);
+    global.SD.passStartTick = -1;
+    global.SD.passLastTick = -1;
+    global.SD.passFrames = 0;
+    global.SD.passZero = 0;
+    global.SD.passSum = 0;
+    global.SD.passMax = 0;
+    global.SD.passFirstAnim = -1;
+    global.SD.passLastAnim = -1;
+    global.SD.passSkipped = 0;
+    global.SD.passPrevAnim = -1;
+    global.SD.passLastRenderTick = -1;
+    global.SD.frameRows = [];
+    global.SD.passS0 = global.SD.stat();
+    global.SD.passR0 = global.SD.renderStats();
+    global.SD.passCache0 = int(global.QABMP.cache.bytes);
+    global.SD.passMem0 = global.SD.mem();
+    global.SD.passStarted = true;
+    global.Debug.message("SD_BM_PASS_BEGIN seq=" + entry.seq + " phase=" + entry.phase + " pass=" + entry.pass + " path=" + entry.path +
+        " duration=" + global.SD.passDuration + " planned=" + int(global.QABMP.plannedEnabled) +
+        " rs_supported=" + global.SD.passR0.supported);
+    return true;
+};
+global.SD.bmFrame = function (tick) {
+    var entry = global.SD.passEntry;
+    if (global.SD.passStartTick < 0) global.SD.passStartTick = tick;
+    // One animation sample per target display frame. Extra event-loop ticks are
+    // skipped, never used to catch up; a slow frame renders once at the then-
+    // current monotonic time.
+    if (global.SD.passLastRenderTick >= 0 &&
+        (tick - global.SD.passLastRenderTick) < global.SD.frameGateMs) return;
+    var elapsed = tick - global.SD.passStartTick;
+    var dur = global.SD.passDuration;
+    var anim = elapsed > dur ? dur : elapsed;
+    var o = (entry.path == "A" ? global.SD.a : global.SD.b);
+    var tickGap = (global.SD.passLastTick < 0 ? 0 : tick - global.SD.passLastTick);
+    if (global.SD.passPrevAnim >= 0 && anim - global.SD.passPrevAnim > 40) global.SD.passSkipped++;
+    var t0 = global.System.getTickCount();
+    global.QABMP.render(o, global.SD.key, anim, global.SD.dst, [], global.SD.rep);
+    var t1 = global.System.getTickCount();
+    var ms = t1 - t0;
+    if (ms == 0) global.SD.passZero++;
+    global.SD.passSum += ms;
+    if (ms > global.SD.passMax) global.SD.passMax = ms;
+    if (global.SD.passFirstAnim < 0) global.SD.passFirstAnim = anim;
+    global.SD.passLastAnim = anim;
+    global.SD.frameRows.push("SD_BM_FRAME seq=" + entry.seq + " phase=" + entry.phase + " pass=" + entry.pass + " path=" + entry.path +
+        " n=" + global.SD.passFrames + " anim_ms=" + anim + " tick_ms=" + tick + " gap_ms=" + tickGap +
+        " render_ms=" + ms + " planned=" + int(global.QABMP.plannedEnabled) + " mem=" + global.SD.mem());
+    global.SD.passLastTick = tick;
+    global.SD.passPrevAnim = anim;
+    global.SD.passLastRenderTick = tick;
+    global.SD.passFrames++;
+    if (elapsed >= dur) global.SD.bmPassEnd(tick);
+};
+global.SD.bmPassEnd = function (tick) {
+    var entry = global.SD.passEntry;
+    var o = (entry.path == "A" ? global.SD.a : global.SD.b);
+    var s1 = global.SD.stat(), r1 = global.SD.renderStats();
+    var stopErrors = global.SD.releaseSounds(o, "bm_pass.");
+    var cache1 = int(global.QABMP.cache.bytes);
+    var mem1 = global.SD.mem();
+    var rows = global.SD.frameRows.join("|");
+    global.QABMP.plannedEnabled = false;
+    global.SD.addLine("SD_BM_PASS seq=" + entry.seq + " phase=" + entry.phase + " pass=" + entry.pass + " path=" + entry.path +
+        " frames=" + global.SD.passFrames + " duration_ms=" + global.SD.passDuration +
+        " target_hz=" + global.SD.targetHz + " frame_gate_ms=" + global.SD.frameGateMs +
+        " wall_ms=" + (tick - global.SD.passStartTick) + " sum_render_ms=" + global.SD.passSum +
+        " zero_ms=" + global.SD.passZero + " max_render_ms=" + global.SD.passMax +
+        " first_anim_ms=" + global.SD.passFirstAnim + " last_anim_ms=" + global.SD.passLastAnim +
+        " skipped_gt40ms=" + global.SD.passSkipped + " " + global.SD.delta(global.SD.passS0, s1) + " " +
+        global.SD.rsDelta(global.SD.passR0, r1) + " cache0=" + global.SD.passCache0 + " cache1=" + cache1 +
+        " nodes=" + o.nodeIndex + " paint_entries=" + (o.paintKeys === void ? 0 : o.paintKeys.count) +
+        " sounds=" + (o.sounds === void ? 0 : o.sounds.count) + " memory0=" + global.SD.passMem0 + " memory1=" + mem1 +
+        " muted=" + global.SD.muted() + " planned_after=" + int(global.QABMP.plannedEnabled) +
+        " rs_supported=" + global.SD.passR0.supported +
+        " rs_effective=" + int(global.SD.passR0.supported == 1 && (r1.frames - global.SD.passR0.frames > 0 || r1.texUs - global.SD.passR0.texUs > 0 || r1.texBytes - global.SD.passR0.texBytes > 0)));
+    if (global.SD.passFrames > 0) global.SD.addLine("SD_BM_ROWS seq=" + entry.seq + " pass=" + entry.pass + " path=" + entry.path + "|" + rows);
+    global.SD.flush("result.trace.bmp");
+    global.Debug.message("SD_BM_PASS_END seq=" + entry.seq + " phase=" + entry.phase + " pass=" + entry.pass + " path=" + entry.path +
+        " frames=" + global.SD.passFrames + " sum_ms=" + global.SD.passSum + " zero=" + global.SD.passZero +
+        " max=" + global.SD.passMax + " errors=" + global.SD.errText(stopErrors));
+    global.QABMP.plannedEnabled = false;
+    global.SD.passStarted = false;
+    global.SD.pass++;
+    if (stopErrors.count) { global.SD.fail("bm_sound " + global.SD.errText(stopErrors)); }
+};
+global.SD.bmStep = function (tick) {
+    if (global.SD.failed) return;
+    if (global.SD.pass >= global.SD.cfg.bench.plan.count) {
+        global.SD.addLine("SD_BM_DONE passes=" + global.SD.pass + " expected=" + global.SD.cfg.bench.plan.count);
+        global.SD.finish(true);
+        return;
+    }
+    if (!global.SD.passStarted) {
+        if (!global.SD.bmPassStart()) return;
+        // The first frame is rendered at animation time 0 in the same tick.
+        global.SD.bmFrame(tick);
+        return;
+    }
+    global.SD.bmFrame(tick);
+};
+
+// ---------------------------------------------------------------- main tick
+global.SD.exitTick = function () {
+    var q = global.SD;
+    q.exitTicks++;
+    if (q.exitTicks < 5) return;
+    if (q.exitTimer !== void) { try { q.exitTimer.enabled = false; } catch (e) { } }
+    global.System.exit(q.ok ? 0 : 1);
+};
+global.SD.onFrame = function (tick) {
+    var q = global.SD;
+    if (q.stage == "exit") return;
+    if (q.stage == "boot") {
+        if (!q.ready()) return;
+        q.stage = "run";
+        try { q.init(); } catch (e) { q.fail("init " + e); }
+        return;
+    }
+    if (q.stage != "run" || q.finishing) return;
+    if (q.mode == "correctness") q.cbStep();
+    else if (q.mode == "benchmark") q.bmStep(tick);
+};
+global.SD.onFrameAdded = false;
+try {
+    global.System.addContinuousHandler(global.SD.onFrame);
+    global.SD.onFrameAdded = true;
+} catch (e) {
+    global.Debug.message("SD_FAIL continuous_handler " + e);
+    global.System.exit(1);
+}
+global.Debug.message("SD_BOOT mode=" + global.SD.mode + " run=" + global.SD.runId + " base=" + global.SD.enc(global.SD.base));
