@@ -1,0 +1,142 @@
+{
+  "engine_launches": 0,
+  "trace_cases": [
+    {
+      "case": "c1-advance-t1-ec01",
+      "frames": 19,
+      "traces": 38,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c2-advance-t2-idea",
+      "frames": 19,
+      "traces": 38,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c3-seek-t2-ec01",
+      "frames": 10,
+      "traces": 20,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c4-rebind-t1",
+      "frames": 6,
+      "traces": 12,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c5-cancel-t1",
+      "frames": 4,
+      "traces": 8,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c6-replace-all-t1",
+      "frames": 4,
+      "traces": 8,
+      "raw_AB_semantics_equal": true
+    }
+  ],
+  "hashes": {
+    "source-inputs.json": true,
+    "correctness.json": true,
+    "benchmark.csv": true,
+    "profile.json": true,
+    "decision.json": true,
+    "candidate-comparison.json": true
+  },
+  "source_gate": {
+    "accepted": true,
+    "reasons": []
+  },
+  "csv": {
+    "rows": 1062,
+    "pairs": [
+      {
+        "a": 2101,
+        "b": 1654,
+        "ratio": 0.7872441694431224,
+        "p95_ratio": 0.8648648648648649
+      },
+      {
+        "a": 2492,
+        "b": 1655,
+        "ratio": 0.6641252006420546,
+        "p95_ratio": 0.6666666666666666
+      },
+      {
+        "a": 2207,
+        "b": 1728,
+        "ratio": 0.7829632985953784,
+        "p95_ratio": 0.8222222222222222
+      },
+      {
+        "a": 2239,
+        "b": 1670,
+        "ratio": 0.7458686913800804,
+        "p95_ratio": 0.6808510638297872
+      }
+    ],
+    "typical_reduction": 0.25665435931629876,
+    "p95_regression": -0.24846335697399535,
+    "drift": 0.08823529411764706
+  },
+  "production_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+  "runtime_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+  "r003_archive_sha256": "088bbdba3f07d292cdfe6361fef9c2298f0d9ac6e2f893900d70e2a5ca775c0a",
+  "manifest_before_overwritten_after_cases": false,
+  "first_run": {
+    "rows": 1062,
+    "typical_reduction": 0.12666524357095865,
+    "drift": 0.13157894736842105
+  },
+  "manifests": {
+    "before": "2026-11-26T06:13:24+08:00",
+    "after": "2026-11-26T06:14:36+08:00",
+    "inputs_equal": true
+  },
+  "targeted_receipts": [
+    {
+      "case": "gate_clock_frame_mismatch",
+      "expected_exit": 3,
+      "expected_reason": "trace clocks != frame clocks count",
+      "actual_exit": 3,
+      "ok": true,
+      "stdout": "GATE_PROBE launched=0\nGATE_REJECTED launched=0 engine_calls=0",
+      "stderr": "{\"ok\": false, \"gate\": \"rejected\", \"reasons\": [\"c1-advance-t1-ec01/c1-advance-t1-ec01-00/A: trace clocks != frame clocks count\", \"c1-advance-t1-ec01/c1-advance-t1-ec01-00/B: trace clocks != frame clocks count\", \"aggregate frames_ok 62 != actual 61\", \"not every frame passed the core record contract\"]}"
+    },
+    {
+      "case": "gate_ab_semantics",
+      "expected_exit": 3,
+      "expected_reason": "trace archive A/B semantics differ",
+      "actual_exit": 3,
+      "ok": true,
+      "stdout": "GATE_PROBE launched=0\nGATE_REJECTED launched=0 engine_calls=0",
+      "stderr": "{\"ok\": false, \"gate\": \"rejected\", \"reasons\": [\"c1-advance-t1-ec01: trace archive A/B semantics differ c1-advance-t1-ec01-00\"]}"
+    },
+    {
+      "case": "input_changed_midrun",
+      "expected_exit": 1,
+      "expected_reason": "INPUTS_CHANGED_MIDRUN PASS",
+      "actual_exit": 1,
+      "ok": true,
+      "stdout": "[correctness] c1-advance-t1-ec01 ...\n[correctness] c1-advance-t1-ec01: PASS frames=19 []\n[correctness] c2-advance-t2-idea ...\n[correctness] c2-advance-t2-idea: PASS frames=19 []\n[correctness] c3-seek-t2-ec01 ...\n[correctness] c3-seek-t2-ec01: PASS frames=10 []\n[correctness] c4-rebind-t1 ...\n[correctness] c4-rebind-t1: PASS frames=6 []\n[correctness] c5-cancel-t1 ...\n[correctness] c5-cancel-t1: PASS frames=4 []\n[correctness] c6-replace-all-t1 ...\n[correctness] c6-replace-all-t1: PASS frames=4 []\n{\"ok\": false, \"round\": \"D:\\\\Dev\\\\TsukiAndroid\\\\shutter-ab-contract\\\\_selftest\\\\fe5e0efd\\\\input_changed_midrun\", \"removed\": [], \"failures\": []}\nINPUTS_CHANGED_MIDRUN PASS {\"cli_exit\": 1, \"report_ok\": false, \"report_complete\": false, \"partial\": false, \"inputs_same_after\": false, \"fake_cases\": 6, \"before_sha256\": \"ce96f2cb7a1ff175\", \"after_sha256\": \"60c3dae8ec3f8890\", \"before_file_unchanged\": true, \"before_input_preserved\": true, \"after_input_changed\": true, \"report_binds_before_file\": true}",
+      "stderr": ""
+    }
+  ],
+  "archive_sha256": "c76adf78d14aa2a762784f4f21f980b1aa6c3aa2beba43eafcf0822a34624ed3",
+  "raw_benchmark_validation": {
+    "first": {
+      "ok": true,
+      "passes": 12,
+      "failures": []
+    },
+    "retest": {
+      "ok": true,
+      "passes": 12,
+      "failures": []
+    }
+  },
+  "archive_files_verified": 59
+}

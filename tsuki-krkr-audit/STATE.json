@@ -3,10 +3,10 @@
   "t3_collaboration": {
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
-    "latest_review": "docs/t3-collab/R003-review-2026-11-26.md",
-    "review_verdict": "REWORK_minimal_input_boundary",
-    "current_task": "docs/t3-collab/R004-task-dsh-2026-11-26.md",
-    "scope": "Fix measurement failure gates, trace completeness and lifecycle; production planned remains disabled; no native/GPU/APK work"
+    "latest_review": "docs/t3-collab/R004-review-2026-11-26.md",
+    "review_verdict": "ACCEPT_HOST_CANDIDATE_WITH_VARIANCE_LIMIT",
+    "current_task": "docs/t3-collab/R005-task-dsh-2026-11-26.md",
+    "scope": "Host measurement repairs accepted; prepare isolated Android shutter diagnostic APK and existing backend counters; production planned stays disabled"
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",
