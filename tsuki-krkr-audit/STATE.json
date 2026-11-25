@@ -3,9 +3,9 @@
   "t3_collaboration": {
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
-    "latest_review": "docs/t3-collab/R004-review-2026-11-26.md",
-    "review_verdict": "ACCEPT_HOST_CANDIDATE_WITH_VARIANCE_LIMIT",
-    "current_task": "docs/t3-collab/R005-task-dsh-2026-11-26.md",
+    "latest_review": "docs/t3-collab/R005-review-2026-11-26.md",
+    "review_verdict": "REWORK_ANDROID_DIAGNOSTIC_PROTOCOL",
+    "current_task": "docs/t3-collab/R006-task-dsh-2026-11-26.md",
     "scope": "Host measurement repairs accepted; prepare isolated Android shutter diagnostic APK and existing backend counters; production planned stays disabled"
   },
   "target_contract": {

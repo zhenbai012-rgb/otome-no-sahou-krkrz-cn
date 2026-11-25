@@ -1,0 +1,54 @@
+{
+  "engine_launches": 0,
+  "probes": {
+    "positive": {
+      "accepted": true,
+      "failures": []
+    },
+    "failure_then_success": {
+      "accepted": true,
+      "failures": []
+    },
+    "cleanup_error": {
+      "accepted": true,
+      "failures": []
+    },
+    "all_times_frozen": {
+      "accepted": true,
+      "failures": []
+    },
+    "negative_render": {
+      "accepted": true,
+      "failures": []
+    },
+    "duplicate_key": {
+      "accepted": true,
+      "failures": []
+    }
+  },
+  "apk_sha256": "140c722d165fba0c632825b3bc013124c8c5025ceb5238fddcd63476f728f6d6",
+  "data_sha256": "be7c66f47d2aca5b0e20fb56eccf89957b2e716d66a82233b4e736fdabddf92a",
+  "native": {
+    "lib/arm64-v8a/libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+    "lib/arm64-v8a/libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+    "lib/arm64-v8a/libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+  },
+  "data_identity_matches": true,
+  "correctness_protocol_probes": {
+    "positive": {
+      "accepted": true,
+      "failures": [],
+      "image_comparison_stubbed": true
+    },
+    "all_times_zero": {
+      "accepted": true,
+      "failures": [],
+      "image_comparison_stubbed": true
+    },
+    "duplicate_sample": {
+      "accepted": true,
+      "failures": [],
+      "image_comparison_stubbed": true
+    }
+  }
+}
