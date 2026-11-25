@@ -1,7 +1,7 @@
 import os, re, collections, json
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
+ROOT = Path(__file__).resolve().parents[1]
 MERGED = ROOT / "scenario_merged"
 
 CMD = re.compile(r"^\s*([\\^])([A-Za-z_][A-Za-z0-9_]*)\s*,?(.*)$")

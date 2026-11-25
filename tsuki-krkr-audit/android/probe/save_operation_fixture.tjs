@@ -8,7 +8,7 @@ global.SaveOp.key=function(n){var d=global.Scripts.evalStorage(global.SaveOp.fil
 global.SaveOp.proof=function(n,name){global.Storages.copyFile(global.SaveOp.file(n),global.kag.saveDataLocation+"/"+name+".kdt",false);};
 global.SaveOp.tap=function(x,y){var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),lx=x,ly=y,q=h;while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);};
 global.SaveOp.slot=function(i){global.SaveOp.tap(i<5?350:790,130+(i%5)*120);if(global.QReader.modal=="dialog" && global.QReader.dialogKind=="message"){global.SaveOp.check(global.QReader.dialogText=="数据已复制。" && global.QReader.noticeTimer.interval==global.SourceSave.copy_notice_ms,"copy_uses_source_message_and_duration");global.QReader.noticeTimer.onTimer();}};
-global.SaveOp.open=function(mode){global.SL.open(mode);global.SaveOp.tap(530,60);};
+global.SaveOp.open=function(mode){global.SL.open(mode);if(global.SL.page!=0)global.SaveOp.tap(global.SourceSaveVisual.save.pages[0][0],global.SourceSaveVisual.save.pages[0][1]);};
 global.SaveOp.answer=function(yes){global.SaveOp.tap(yes?580:710,340);};
 global.SaveOp.tick=function(){
  var t=global.SaveOp;
@@ -44,7 +44,7 @@ global.SaveOp.tick=function(){
   t.slot(0);t.check(global.SL.opMode=="copydest" && global.SL.copySource==0 && global.SL.slots[0].on.visible,"copy_source_selected");global.QReader.capture("copy-destination");
   t.slot(1);t.check(global.SL.has(1) && global.SL.opMode=="copysrc","copy_empty_destination_no_prompt");
   t.check(t.key(1)==t.key(0) && global.kag.bookMarkDates[1]==global.kag.bookMarkDates[0],"copy_preserves_reader_position_and_date");
-  t.slot(0);t.tap(990,60);t.check(global.SL.page==1 && global.SL.opMode=="copydest","copy_destination_can_change_page");
+  t.slot(0);t.tap(global.SourceSaveVisual.save.next[0],global.SourceSaveVisual.save.next[1]);t.check(global.SL.page==1 && global.SL.opMode=="copydest","copy_destination_can_change_page");
   t.slot(0);t.check(global.SL.has(10),"copy_across_pages");
   t.tap(1040,690);t.check(global.SL.isOpen && global.SL.opMode=="","cancel_exits_operation_first");
   t.tap(1040,690);t.check(!global.SL.isOpen,"second_cancel_returns_to_story");

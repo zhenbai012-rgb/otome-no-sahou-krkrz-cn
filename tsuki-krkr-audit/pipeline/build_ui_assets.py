@@ -235,7 +235,21 @@ def copy_icons():
         if p.exists():
             shutil.copy2(p, DST / name.lower())
             n += 1
+    from qlie_templates import virtual_file
+    for source, target in (("script/view/ViewZoom_n.png", "view_zoom.png"),
+                           ("script/view/ViewBack_n.png", "view_back.png")):
+        p = virtual_file(source)
+        if p is not None:
+            shutil.copy2(p, DST / target)
+            n += 1
     return n
+
+
+def build_sysaux_hit():
+    """Transparent 3-frame strip: ButtonLayer supplies hit/hover/press only."""
+    out = DST / "sysaux_hit.png"
+    Image.new("RGBA", (36 * 3, 36), (0, 0, 0, 0)).save(out)
+    return out
 
 
 def build_flash():
@@ -256,7 +270,7 @@ def build_ui_init():
         '[position layer=message0 page=fore frame="msgwindow" '
         'left=0 top=420 width=1280 height=300 '
         'marginl=175 margint=44 marginr=175 marginb=60 visible=true]',
-        '[glyph page="click.png" fix=true left=960 top=528]',
+        "; CursorImage/Click.b is created by QMesWait; no static [glyph].",
         "[return]",
     ]
     p = DATA / "scenario" / "ui_init.ks"
@@ -297,7 +311,9 @@ global.SysButtons.setLayout = function(mode)
 {
 	var p=global.SysButtons.ORIGINS[mode=="full"?0:1];
 	global.SysButtons.LEFT=p[0];global.SysButtons.TOP=p[1];
+	if(global.SysButtons.auxLayout)global.SysButtons.auxLayout(mode);
 };
+global.SysButtons.visibleFlag = true;
 global.SysButtons.QUICK   = 100;       // 快速存档槽位：100 个正常格之外的 data100
 global.SysButtons.ZORDER  = 1900000;   // 高于 message0(1000000)，低于消息履历(2000000)
 global.SysButtons.SEBUF   = 5;         // 界面音专用缓冲，避开语音(0)与剧本 SE(1..3)
@@ -307,7 +323,7 @@ global.SysButtons.inited  = false;
 
 class SysButtonLayer extends ButtonLayer
 {
-	var act;
+	var act, spec, animOwner, containerKey, replacements, baseX, baseY, auxClickUntil, auxStateStart, auxMotionName, auxAlpha, auxTarget, auxFrom, auxStart, auxTime;
 
 	function SysButtonLayer(win, par, action)
 	{
@@ -317,7 +333,7 @@ class SysButtonLayer extends ButtonLayer
 
 	function onExecute(x, y, button, shift)
 	{
-		if(button == global.mbLeft) global.SysButtons.exec(this.act);
+		if(button == global.mbLeft) global.SysButtons.exec(this.act, this);
 	}
 
 	function onMouseEnter()
@@ -332,6 +348,8 @@ class SysButtonLayer extends ButtonLayer
 		global.SysButtons.se("sys_onclick02.wav");
 	}
 }
+
+global.SysButtonLayer = SysButtonLayer;
 
 global.SysButtons.se = function(name)
 {
@@ -350,12 +368,14 @@ global.SysButtons.hit = function(x, y)
 		var l=global.SysButtons.layers[i];
 		if(l.visible && x>=l.left && x<l.left+l.width && y>=l.top && y<l.top+l.height)return true;
 	}
+	if(global.SysButtons.auxHit && global.SysButtons.auxHit(x,y))return true;
 	return false;
 };
 
-global.SysButtons.exec = function(act)
+global.SysButtons.exec = function(act, source)
 {
 	global.SysButtons.se("sys_onclick.wav");
+	if(act.indexOf("aux:") == 0) { global.SysButtons.execAux(act.substr(4), source); return; }
 
 	if(act == "qsave")
 	{
@@ -365,7 +385,7 @@ global.SysButtons.exec = function(act)
 	}
 	if(act == "qload")
 	{
-		try { global.kag.loadBookMark(global.SysButtons.QUICK); }
+		try { global.SL.loadSlot(global.SysButtons.QUICK); }
 		catch(e) { global.SysButtons.dbg("qload 失败: " + e.message); }
 		return;
 	}
@@ -388,7 +408,7 @@ global.SysButtons.exec = function(act)
 	}
 	if(act == "skip")
 	{
-		if(global.kag.skipMode) global.kag.cancelSkip(); else global.kag.skipToStop();
+		global.QReader.toggleButtonSkip();
 		return;
 	}
 	if(act == "auto")
@@ -510,10 +530,12 @@ global.SysButtons.setVisible = function(b)
 	// 存档画面打开时整条按钮要收起来：它比画面层低，虽然被挡住，
 	// 但层的命中测试不看遮挡关系，不收起来会误触 QSave 之类。
 	var i;
+	global.SysButtons.visibleFlag = b;
 	for(i = 0; i < global.SysButtons.layers.count; ++i)
 	{
 		try { global.SysButtons.layers[i].visible = b; } catch(e) { }
 	}
+	if(global.SysButtons.auxVisible)global.SysButtons.auxVisible(b);
 };
 
 global.SysButtons.init();
@@ -522,6 +544,202 @@ global.SysButtons.init();
 
 [return]
 """
+
+
+def _sys_aux_data():
+    """Original SysButton[0,1,11..13] layout position, container and slots."""
+    from source_ui_assets import objects, values
+    wanted = (0, 1, 11, 12, 13)
+    result = {}
+    cursor = {}
+    for flavor in ('avg', 'avg2'):
+        for mode in ('window', 'full'):
+            rows = objects(f'{flavor}/window/layout_{mode}.s')
+            result[(flavor, mode)] = []
+            for idx in wanted:
+                o = next(x for x in rows if x['name'] == f'SysButton[{idx}]')
+                p = values(o, 'p')[-1]
+                slots = [''] * 3
+                for slot, filename in values(o, 'li'):
+                    # Missing loose PNGs (Voice/Title) keep the container's
+                    # original embedded member; do not invent a replacement.
+                    from qlie_templates import virtual_file
+                    if virtual_file(flavor + '/window/' + filename) is not None:
+                        slots[int(slot)] = filename
+                while slots and slots[-1] == '':
+                    slots.pop()
+                us = values(o, 'us')
+                result[(flavor, mode)].append(dict(
+                    id=idx, x=int(p[0]), y=int(p[1]),
+                    container='avg/window/' + values(o, 'l')[-1][0].lower(),
+                    group=us[0][0] if us else '',
+                    callback=us[0][1].lstrip('@!') if us and len(us[0]) > 1 else '',
+                    slots=slots))
+            c = next(x for x in rows if x['name'] == 'CursorImage')
+            cp = values(c, 'p')[-1]
+            cursor[(flavor, mode)] = [int(cp[0]), int(cp[1])]
+    for mode in ('window', 'full'):
+        assert result[('avg', mode)] == result[('avg2', mode)], ('AVG/AVG2 SysButton layout differs', mode)
+        assert cursor[('avg', mode)] == cursor[('avg2', mode)], ('AVG/AVG2 CursorImage differs', mode)
+    return result, cursor
+
+
+def build_sysaux_tjs():
+    aux, cursor = _sys_aux_data()
+
+    def entries(mode):
+        return ',\n'.join(
+            '\t%%[ id: %d, x: %d, y: %d, container: "%s", group: "%s", callback: "%s", slots: [%s] ]'
+            % (o['id'], o['x'], o['y'], o['container'], o['group'], o['callback'],
+               ','.join('"%s"' % s for s in o['slots'])) for o in aux[('avg', mode)])
+
+    template = '''
+
+// ---- Original auxiliary SysButton[0,1,11..13] and wait cursor ------------
+global.SysButtons.AUX = [
+@WINDOW_ENTRIES@
+];
+global.SysButtons.AUX_ORIGINS = %[
+	window: [ @WINDOW_ORIGINS@ ],
+	full:   [ @FULL_ORIGINS@ ]
+];
+global.QMesWaitData = %[
+	positions: %[ window: [@CURSOR_WINDOW@], full: [@CURSOR_FULL@] ],
+	anchor: [70,70], size: [32,33], priority: 1550
+];
+global.SysButtons.auxLayers = [];
+
+global.SysButtons.execAux = function(callback, source)
+{
+	if(typeof global.QReader == "undefined") return;
+	if(global.QReader.modal != "" || global.System.getTickCount() < global.QReader.inputUntil) return;
+	if(source !== void) source.auxClickUntil = global.System.getTickCount() + 260;
+	global.SysButtons.se("sys_onclick.wav");
+	if(typeof global.QSystem != "undefined") global.QSystem.dispatch(callback);
+	else global.SysButtons.dbg("QSystem missing for " + callback);
+};
+
+global.SysButtons.setupExtras = function()
+{
+	for(var i = 0; i < global.SysButtons.AUX.count; ++i)
+	{
+		var o = global.SysButtons.AUX[i];
+		var b = new global.SysButtonLayer(global.kag, global.kag.fore.base, "aux:" + o.callback);
+		b.loadImages("sysaux_hit.png");
+		b.spec = o; b.baseX = o.x; b.baseY = o.y; b.auxClickUntil = 0; b.auxStateStart = global.System.getTickCount(); b.auxMotionName = "";
+		b.containerKey = global.QABMPData.aliases[o.container];
+		if(b.containerKey === void) throw "Original SysButton container missing: " + o.container;
+		b.animOwner = %[live: true, project: false, priority: 950000 + 1550 + o.id];
+		b.replacements = %[];
+		for(var j = 0; j < o.slots.count; ++j)
+		{
+			var name = o.slots[j];
+			if(name == "") continue;
+			var storage = global.QABMPData.window_replacements[name.toLowerCase()];
+			if(storage !== void) b.replacements[j] = storage;
+		}
+		b.absolute = 950000 + 1550 + o.id;
+		b.visible = false;
+		b.setPos(o.x - 18, o.y - 18);
+		global.SysButtons.auxLayers.push(b);
+	}
+	global.SysButtons.auxLayout("window");
+};
+
+global.SysButtons.auxLayout = function(mode)
+{
+	var rows = global.SysButtons.AUX_ORIGINS[mode == "full" ? "full" : "window"];
+	for(var i = 0; i < global.SysButtons.auxLayers.count; ++i)
+	{
+		var l = global.SysButtons.auxLayers[i], p = rows[i];
+		l.baseX = p[0]; l.baseY = p[1];
+		l.setPos(p[0] - 18, p[1] - 18);
+	}
+};
+
+global.SysButtons.auxVisible = function(b)
+{
+	if(b)
+	{
+		var now = global.System.getTickCount();
+		global.SysButtons.refreshAux(now, typeof global.QReader != "undefined" ? global.QReader.toolbarOffset(now) : 0);
+		return;
+	}
+	for(var i = 0; i < global.SysButtons.auxLayers.count; ++i)
+	{
+		var l = global.SysButtons.auxLayers[i];
+		l.visible = false; if(l.animOwner.root !== void) l.animOwner.root.visible = false;
+	}
+};
+
+global.SysButtons.auxHit = function(x, y)
+{
+	for(var i = 0; i < global.SysButtons.auxLayers.count; ++i)
+	{
+		var l = global.SysButtons.auxLayers[i];
+		if(l.visible && l.enabled && x >= l.left && x < l.left + l.width && y >= l.top && y < l.top + l.height) return true;
+	}
+	return false;
+};
+
+global.SysButtons.refreshAux = function(now)
+{
+	if(typeof global.QReader == "undefined") return;
+	var q = global.QReader;
+	var show = global.SysButtons.visibleFlag && q.sourceMessageShow && !global.kag.messageLayerHiding &&
+	           q.frameMode=="window" && q.modal == "" && !(typeof global.CFG != "undefined" && global.CFG.isOpen) &&
+	           !(typeof global.SL != "undefined" && global.SL.isOpen) &&
+	           !(typeof global.QTransitions != "undefined" && global.QTransitions.locked());
+	var fadeTime=250;
+	if(typeof global.QReaderData!="undefined")fadeTime=global.QReaderData.interface_hide.time;
+	if(!(+q.setting("SysEffectSpeed")))fadeTime=0;
+	var hideTarget=(typeof q.toolbar!="undefined" && q.toolbar.to!=0);
+	for(var i=0;i<global.SysButtons.auxLayers.count;++i)
+	{
+		var l=global.SysButtons.auxLayers[i];
+		var target=show && !hideTarget ? 255 : 0;
+		if(l.auxAlpha===void){l.auxAlpha=target;l.auxTarget=target;l.auxFrom=target;l.auxStart=now;l.auxTime=fadeTime;}
+		if(target!=l.auxTarget){
+			l.auxFrom=l.auxAlpha;l.auxTarget=target;l.auxStart=now;l.auxTime=fadeTime;
+			global.SysButtons.dbg("aux fade slot="+i+" from="+l.auxFrom+" to="+target+" ms="+fadeTime);
+		}
+		else if(l.auxTime>0 && now-l.auxStart>=l.auxTime)l.auxAlpha=l.auxTarget;
+		else if(l.auxTime>0){var fp=global.Math.min(1,global.Math.max(0,(now-l.auxStart)/l.auxTime));l.auxAlpha=int(l.auxFrom+(l.auxTarget-l.auxFrom)*fp);}
+		else l.auxAlpha=l.auxTarget;
+		var on=show && l.auxAlpha>0;
+		if(hideTarget && fadeTime==0)on=false;
+		if(q.frameMode!="window"){on=false;l.auxAlpha=0;l.auxTarget=0;}
+		l.visible=on;l.enabled=on && now>=q.inputUntil;
+		if(!on){
+			l.Butt_mouseOn=false;l.Butt_mouseDown=false;l.auxClickUntil=0;
+			if(l.animOwner.root!==void){l.animOwner.root.visible=false;l.animOwner.root.opacity=0;}
+			continue;
+		}
+		if(l.animOwner.root!==void)l.animOwner.root.opacity=255;
+		// i<2 || i>10: aux buttons only change colour alpha, never position.
+		l.setPos(l.baseX-18,l.baseY-18);
+		var motion="*OffMouse";
+		if(!l.enabled)motion="*Disable";
+		else if(l.auxClickUntil>now)motion="*OnClick";
+		else if(l.Butt_mouseDown)motion="*OnMouseDown";
+		else if(l.Butt_mouseOn)motion="*OnMouse";
+		if(l.auxMotionName!=motion){l.auxMotionName=motion;l.auxStateStart=now;}
+		var bundle=global.QABMP.data(l.containerKey),mi=-1;
+		for(var j=0;j<bundle.motions.count;++j)if(bundle.motions[j].name==motion){mi=j;break;}
+		if(mi<0)for(var j=0;j<bundle.motions.count;++j)if(bundle.motions[j].name=="*OffMouse"){mi=j;break;}
+		l.animOwner.matrix=global.QABMP.pose(l.baseX,l.baseY,0,1,1,1,0,0,0,0,0);
+		global.QABMP.render(l.animOwner,l.containerKey,now-l.auxStateStart,void,[],l.replacements,mi,[255,255,255,l.auxAlpha]);
+	}
+};
+global.SysButtons.auxTick = function(now, dy) { global.SysButtons.refreshAux(now, dy); };
+
+'''
+    template = template.replace('@WINDOW_ENTRIES@', entries('window'))
+    template = template.replace('@WINDOW_ORIGINS@', ', '.join('[%d,%d]' % (o['x'], o['y']) for o in aux[('avg', 'window')]))
+    template = template.replace('@FULL_ORIGINS@', ', '.join('[%d,%d]' % (o['x'], o['y']) for o in aux[('avg', 'full')]))
+    template = template.replace('@CURSOR_WINDOW@', '%d,%d' % tuple(cursor[('avg', 'window')]))
+    template = template.replace('@CURSOR_FULL@', '%d,%d' % tuple(cursor[('avg', 'full')]))
+    return template
 
 
 def build_sysbuttons_ks():
@@ -551,6 +769,10 @@ def build_sysbuttons_ks():
     p = SYS / "sysbuttons.ks"
     SYS.mkdir(parents=True, exist_ok=True)
     p.write_text(text, encoding="utf-8")
+    # Auxiliary buttons are a pure TJS data/runtime include, loaded by
+    # qlie_reader.ks after sysbuttons.ks has exported SysButtonLayer.
+    aux = build_sysaux_tjs()
+    (SYS / "qlie_sysaux_data.tjs").write_text(aux + "\nglobal.SysButtons.setupExtras();\n", encoding="utf-8")
     return p
 
 
@@ -566,12 +788,6 @@ def build_sysbuttons_ks():
 SLSRC = ROOT / "extracted" / "data11" / "script" / "saveload"
 CFGSRC = ROOT / "extracted" / "data11" / "script" / "config"
 
-# 原版保存画面槽位框里烘死了「・Title・」「・Date・」占位文字，是设计稿残留；
-# 真机上这两行要放实际存档信息，所以把占位像素按面板填充色抹平。
-SL_FILL = (42, 24, 43, 128)
-SL_TEXT_BOX = (186, 6, 425, 113)
-
-
 def _strip3(a, b):
     """把「普通图 / 点亮图」拼成 ButtonLayer 认的 3 帧横排。"""
     s = Image.new("RGBA", (a.width * 3, a.height), (0, 0, 0, 0))
@@ -581,44 +797,11 @@ def _strip3(a, b):
     return s
 
 
-def clean_slot_frame(im):
-    """把槽位框右侧文字区抹成纯面板填充色。
-
-    美术里烘死了「・Title・」「・Date・」以及它们下面的细横线（设计稿残留），
-    真机上这一区要放实际存档信息。面板是单一平涂色 (42,24,43,128)，
-    所以整块填成该色即可，不用逐个像素判色（按颜色判会漏掉抗锯齿边缘
-    和更暗的横线，实测会留下虚线残影）。
-    """
-    im = im.copy()
-    px = im.load()
-    x0, y0, x1, y1 = SL_TEXT_BOX
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            px[x, y] = SL_FILL
-    return im
-
-
-def opaque_panel(im):
-    """把面板内部的不透明度过 50% 的像素提成完全不透明。
-
-    KAG3 的 ButtonLayer 默认 hitType=htMask，逐像素按 alpha 判命中；面板填充是
-    alpha 128 的半透明色，会被判定成「透明」→ 整个槽位点不动（实测点边框也不
-    响应）。存档槽位是规规矩矩的矩形按钮，把面板做实后命中区与视觉一致。
-    """
-    im = im.copy()
-    px = im.load()
-    for y in range(4, 116):
-        for x in range(4, 431):
-            r, g, b, a = px[x, y]
-            if a > 0:
-                px[x, y] = (r, g, b, a if a >= 200 else 255)
-    return im
-
-
 def build_saveload_assets():
     import fix_dpng
 
-    SLSRC.mkdir(parents=True, exist_ok=True)
+    from qlie_templates import virtual_file
+    def original(name):return virtual_file("script/saveload/"+name)
     made = 0
 
     def put(im, name):
@@ -626,27 +809,19 @@ def build_saveload_assets():
         im.save(DST / name)
         made += 1
 
-    # 底图：QLIE 的 DPNG 差分容器 -> 标准 PNG
-    # 原图 alpha 是 238（设计上要透一点背景），但这是全屏模态界面，
-    # 留着会让正文文字以 7% 透出来（实测能看到「前略。」的重影），
-    # 所以铺满不透明。
-    for src, dst in (("save_back.png", "sl_save_back.png"),
-                     ("load_back.png", "sl_load_back.png")):
-        blob = fix_dpng.convert((SLSRC / src).read_bytes())
-        im = Image.open(io.BytesIO(blob)).convert("RGBA")
-        im.putalpha(255)
-        im.save(DST / dst)
-        made += 1
-
-    # 槽位框：普通 / 点亮。ButtonLayer 按 width/3 切帧，所以必须给 3 帧横排，
-    # 单帧图会被切成三分之一宽（第一版就是这么被裁成 145px 的）。
-    slot = load_abmp(SLSRC / "save_data.b")      # 5 帧，顺序见文件头注释
-    s_normal = opaque_panel(clean_slot_frame(slot[0]))
-    s_on = opaque_panel(clean_slot_frame(slot[1]))
-    put(_strip3(s_normal, s_on), "sl_slot3.png")
-    put(s_normal, "sl_slot.png")                 # 留单帧，供静态预览工具用
-    put(s_on, "sl_slot_on.png")
-    put(slot[2], "sl_nodata.png")                # 160x90 空位占位图
+    # Keep original RGBA, including the intended translucency, labels and rules.
+    for mode in ("save", "load"):
+        blob=fix_dpng.convert(original(mode+"_back.png").read_bytes())
+        put(Image.open(io.BytesIO(blob)).convert("RGBA"),"sl_"+mode+"_back.png")
+        slot=load_abmp(original(mode+"_data.b"))
+        put(slot[0],"sl_"+mode+"_slot.png")
+        put(slot[1],"sl_"+mode+"_slot_on.png")
+        if mode=="save":
+            s_normal=slot[0]
+            put(_strip3(slot[0],slot[1]),"sl_slot3.png")
+            put(slot[0],"sl_slot.png")
+            put(slot[1],"sl_slot_on.png")
+            put(slot[2],"sl_nodata.png")
 
     # 槽位点击层：435x120 × 3 帧，全幅 alpha=1 的白。
     # 为什么不用槽位框本身接点击：框有圆角、右上缺口，htMask 只认像素，
@@ -658,28 +833,28 @@ def build_saveload_assets():
     put(_strip3(hit_f, hit_f.copy()), "sl_hit.png")
 
     # 页码：第 1 页用 Button_Page.b 的两帧，第 2..10 页用散图
-    pb = load_abmp(SLSRC / "button_page.b")
+    pb = load_abmp(original("button_page.b"))
     put(_strip3(pb[0], pb[1]), "sl_pg1.png")
     put(pb[1], "sl_pgon1.png")                   # 当前页高亮用点亮帧
     for i in range(2, 11):
-        a = Image.open(SLSRC / ("page%02d01.png" % i)).convert("RGBA")
-        b = Image.open(SLSRC / ("page%02d02.png" % i)).convert("RGBA")
+        a = Image.open(original("page%02d01.png" % i)).convert("RGBA")
+        b = Image.open(original("page%02d02.png" % i)).convert("RGBA")
         put(_strip3(a, b), "sl_pg%d.png" % i)
         put(b, "sl_pgon%d.png" % i)
 
-    put(_strip3(Image.open(SLSRC / "pageprev01.png").convert("RGBA"),
-                Image.open(SLSRC / "pageprev02.png").convert("RGBA")), "sl_prev.png")
-    put(_strip3(Image.open(SLSRC / "pagenext01.png").convert("RGBA"),
-                Image.open(SLSRC / "pagenext02.png").convert("RGBA")), "sl_next.png")
+    put(_strip3(Image.open(original("pageprev01.png")).convert("RGBA"),
+                Image.open(original("pageprev02.png")).convert("RGBA")), "sl_prev.png")
+    put(_strip3(Image.open(original("pagenext01.png")).convert("RGBA"),
+                Image.open(original("pagenext02.png")).convert("RGBA")), "sl_next.png")
 
     # 底部系统按钮：Button_Sys.b 底座 + Sys_*.png 文字层
     # 注意尺寸：load/save 的标签是 132x31，与 Button_Sys.b 完全一致，可以叠；
     # copy/delete 的标签是 136x27，本身就是完整按钮图（解包里没有对应底座），
     # 直接单独用，硬叠会因为尺寸不同而抛错。
-    bsys = load_abmp(SLSRC / "button_sys.b")
+    bsys = load_abmp(original("button_sys.b"))
 
     def sys_btn(name, i):
-        lab = Image.open(SLSRC / ("sys_%s%02d.png" % (name, i))).convert("RGBA")
+        lab = Image.open(original("sys_%s%02d.png" % (name, i))).convert("RGBA")
         if lab.size == bsys[i - 1].size:
             return Image.alpha_composite(bsys[i - 1], lab)
         return lab
@@ -689,7 +864,7 @@ def build_saveload_assets():
 
     # 確認メッセージ：解包里同样没有 Sys_Dialog01/02.png，
     # 原版会回落到 button_dialog.b 的底座（166x27，字烘在底图上）。
-    bdlg = load_abmp(SLSRC / "button_dialog.b")
+    bdlg = load_abmp(original("button_dialog.b"))
     put(_strip3(bdlg[0], bdlg[1]), "sl_btn_dialog.png")
 
     # Cancel：data7 / data11 两套 saveload 目录全树搜过，都没有 Sys_Cancel01/02.png。
@@ -699,10 +874,10 @@ def build_saveload_assets():
     put(_strip3(bsys[0], bsys[1]), "sl_btn_cancel.png")
 
     # F1..F5 快捷键提示：layout_save.s 的 ShortCutImage，\p,160,100，23x506 竖排
-    put(Image.open(SLSRC / "save_shotcut.png").convert("RGBA"), "sl_shotcut.png")
+    put(Image.open(original("save_shotcut.png")).convert("RGBA"), "sl_shotcut.png")
 
     # 标题：「Save」「Load」（cation.b 前两帧，实测 76x35 / 85x37）
-    cap = load_abmp(SLSRC / "cation.b")
+    cap = load_abmp(original("cation.b"))
     put(cap[0], "sl_cap_save.png")
     put(cap[1], "sl_cap_load.png")
     # 第 3 帧是删除模式的提示条「▽削除するデータを選んでください」（405x30）
@@ -747,13 +922,13 @@ global.SL.PAGE_Y      = 40;
 global.SL.PREV_X      = 465;
 global.SL.NEXT_X      = 960;
 global.SL.SYS_Y       = 690;
-global.SL.THUMB_X     = 10;
-global.SL.THUMB_Y     = 15;
+global.SL.THUMB_X     = global.SourceSaveVisual.thumbnail_offset[0];
+global.SL.THUMB_Y     = global.SourceSaveVisual.thumbnail_offset[1];
 global.SL.THUMB_W     = 160;
 global.SL.THUMB_H     = 90;
-global.SL.TEXT_X      = 186;
-global.SL.TEXT_Y      = 10;
-global.SL.TEXT_W      = 238;
+global.SL.TEXT_X      = global.SourceSaveVisual.text_offset[0];
+global.SL.TEXT_Y      = global.SourceSaveVisual.text_offset[1];
+global.SL.TEXT_W      = 300; // Original \ts,0,0,300,100
 global.SL.SEBUF       = 5;
 
 // 以下坐标全部抄自 layout_save.s 的 \p,x,y,pri，不要按截图微调
@@ -875,6 +1050,24 @@ global.SL.newButton = function(z, act, arg)
 	return b;
 };
 
+// Native coordinates locate the ABMP anchor, not its bitmap's upper left.
+global.SL.placePage=function(l,p){var a=global.SourceSaveVisual.page_anchor,o=global.SourceSaveVisual.page_offset;l.setPos(int(p[0]+o[0]-l.width*a[0]/100),int(p[1]+o[1]-l.height*a[1]/100));};
+// common.s F7: white, bold, AA=2, 16-pixel cells, pitch 7; rows 2/4 use x-size 11.
+// KAG drawText expects 24-bit RGB; QLIE's ARGB FF prefix is not a KAG color.
+global.SL.drawMeta=function(tx,rows){
+ var f=global.SourceSaveVisual.text,factor=1<<f.antialias;
+ var hi=new global.Layer(global.kag,global.kag.fore.base);hi.visible=false;hi.setImageSize(tx.width*factor,f.size*factor);hi.setSize(tx.width*factor,f.size*factor);hi.face=global.dfAlpha;
+ hi.font.face=global.CFG.fontFace();hi.font.height=f.size*factor;hi.font.bold=(f.style&1)!=0;
+ for(var r=0;r<4;r++){
+  hi.fillRect(0,0,hi.width,hi.height,0);var x=0,s=rows[r];
+  for(var i=0;i<s.length;i++){var ch=s.charAt(i),code=#ch;hi.drawText(int(x*factor),0,ch,f.color,255,false);x+=f.size*((code<0x80 || (code>=0xff61 && code<=0xff9f))?0.5:1);}
+  var indent=(r==0 || r==2)?f.indent:0,width=(r==1 || r==3)?int(tx.width*f.narrow_width/f.size):tx.width;
+  tx.stretchCopy(indent,f.pitch[1]+r*(f.size+f.pitch[1]),width,f.size,hi,0,0,hi.width,hi.height,global.stAreaAvg);
+ }
+ invalidate hi;
+ tx.holdAlpha=true;tx.face=global.dfMain;tx.fillRect(0,0,tx.width,tx.height,f.color);tx.holdAlpha=false;tx.face=global.dfAlpha;
+};
+
 global.SL.build = function()
 {
 	if(global.SL.built) return true;
@@ -903,8 +1096,8 @@ global.SL.build = function()
 	// 所以槽位点击交给 leftClickHook 按矩形判区，见下方 hitSlot。
 	for(i = 0; i < global.SL.PER_PAGE; ++i)
 	{
-		sx = global.SL.SLOT_X[i \ 5];
-		sy = global.SL.SLOT_Y[i % 5];
+		sx = global.SourceSaveVisual.save.slots[i][0];
+		sy = global.SourceSaveVisual.save.slots[i][1];
 
 		b = global.SL.newLayer(100 + i);
 		b.loadImages("sl_slot.png");
@@ -945,26 +1138,26 @@ global.SL.build = function()
 	// 页码：上一页 / 1..10 / 下一页
 	b = global.SL.newButton(400, "prev", -1);
 	b.loadImages("sl_prev.png");
-	b.setPos(global.SL.PREV_X, global.SL.PAGE_Y);
+	global.SL.placePage(b, global.SourceSaveVisual.save.previous);
 
 	for(i = 0; i < global.SL.PAGE_COUNT; ++i)
 	{
 		b = global.SL.newButton(401 + i, "page", i);
 		b.loadImages("sl_pg" + (i + 1) + ".png");
-		b.setPos(global.SL.PAGE_LEFT + i * global.SL.PAGE_STEP, global.SL.PAGE_Y);
+		global.SL.placePage(b, global.SourceSaveVisual.save.pages[i]);
 		global.SL.pages.push(b);
 
 		// 当前页高亮：单独一层放点亮图，盖在同位置的普通图之上
 		l = global.SL.newLayer(430 + i);
 		l.loadImages("sl_pgon" + (i + 1) + ".png");
 		global.SL.fit(l);
-		l.setPos(global.SL.PAGE_LEFT + i * global.SL.PAGE_STEP, global.SL.PAGE_Y);
+		global.SL.placePage(l, global.SourceSaveVisual.save.pages[i]);
 		global.SL.hls.push(l);
 	}
 
 	b = global.SL.newButton(420, "next", 1);
 	b.loadImages("sl_next.png");
-	b.setPos(global.SL.NEXT_X, global.SL.PAGE_Y);
+	global.SL.placePage(b, global.SourceSaveVisual.save.next);
 
 	// 底部 5 键 —— 顺序与坐标全抄 layout_save.s 的 SysButton[0..4]
 	//   Copy 280 / Delete 430 / Dialog 600 / Change 870 / Cancel 1020，y=690
@@ -1012,8 +1205,12 @@ global.SL.hoverSlot = function(i, on)
 	try
 	{
 		if(i < 0 || i >= global.SL.slots.count) return;
+		var s=global.SL.slots[i];
+        if(!global.SL.isOpen){s.on.visible=false;s.frame.visible=false;return;}
+        if(on && !s.hit.enabled)return;
 		var n=global.SL.page*global.SL.PER_PAGE+i;
-		global.SL.slots[i].on.visible = on || n==global.SL.copySource || n==global.SL.copyDest;
+		var active=on || n==global.SL.copySource || n==global.SL.copyDest;
+		global.SL.slots[i].on.visible=active;global.SL.slots[i].frame.visible=!active;
 	}
 	catch(e) { }
 };
@@ -1089,6 +1286,9 @@ global.SL.refresh = function()
 	var caption=global.SL.opMode=="delete"?"del":(global.SL.opMode==""?global.SL.mode:global.SL.opMode);
 	global.SL.cap.loadImages("sl_cap_"+caption+".png");
 	global.SL.fit(global.SL.cap);
+    var co=global.SourceSaveVisual.caption_offsets[caption=="del"?"delete":caption],cp=global.SourceSaveVisual[global.SL.mode].caption;
+    global.SL.cap.setPos(cp[0]+co[0],cp[1]+co[1]);
+    for(var bi=0;bi<global.SL.buttons.count;bi++){var b=global.SL.buttons[bi];if(b.act=="prev" || b.act=="next")global.SL.placePage(b,global.SourceSaveVisual[global.SL.mode][b.act=="prev"?"previous":"next"]);}
 	global.SL.back.loadImages("sl_" + global.SL.mode + "_back.png");
 	global.SL.fit(global.SL.back);
 	global.SL.chg.loadImages(global.SL.mode == "save" ? "sl_btn_load.png"
@@ -1114,6 +1314,9 @@ global.SL.refresh = function()
 		if(global.SL.opMode=="copydest")locked=false;
 		s.hit.enabled=!locked;
 		s.on.visible=(n==global.SL.copySource || n==global.SL.copyDest);
+		s.frame.loadImages("sl_"+global.SL.mode+"_slot.png");global.SL.fit(s.frame);
+		s.on.loadImages("sl_"+global.SL.mode+"_slot_on.png");global.SL.fit(s.on);
+		s.frame.visible=!s.on.visible;
 
 		tx = s.text;
 		tx.face = global.dfAlpha;
@@ -1132,11 +1335,7 @@ global.SL.refresh = function()
 			//   line1 路线名（缩进） line2 场景名 line3 日期时间（缩进） line4 预览文本
 			// 原版没有「No.N」这种序号，那是移植时自加的。
 			rt = global.SL.splitMeta(nm);
-			tx.font.height = 16;
-			tx.drawText(0,  7, rt[0], 0xffe6dcf2, 235);
-			tx.drawText(0, 32, rt[1], 0xffffffff, 255);
-			tx.drawText(0, 57, global.SL.fmtDate(d), 0xffe6dcf2, 235);
-			tx.drawText(0, 82, rt[2], 0xffcbbde0, 225);
+            global.SL.drawMeta(tx,[rt[0],rt[1],global.SL.fmtDate(d),rt[2]]);
 			global.SL.loadThumb(s,n);
 		}
 		tx.visible = true;
@@ -1210,55 +1409,65 @@ global.SL.hitSlot = function(x, y)
 	if(!global.SL.isOpen) return -1;
 	for(i = 0; i < global.SL.PER_PAGE; ++i)
 	{
-		sx = global.SL.SLOT_X[i \ 5];
-		sy = global.SL.SLOT_Y[i % 5];
+		sx = global.SourceSaveVisual.save.slots[i][0];
+		sy = global.SourceSaveVisual.save.slots[i][1];
 		if(x >= sx && x < sx + 435 && y >= sy && y < sy + 120) return i;
 	}
 	return -1;
 };
 
+// QSlots is loaded from system/qslots.tjs.
+
 global.SL.has = function(n) {
- return n>=0 && n<global.SL.PAGE_COUNT*global.SL.PER_PAGE && global.kag.bookMarkDates[n]!==void && global.kag.bookMarkDates[n]!="";
+ global.QSlots.ensure();
+ return n>=0 && n<=101 && global.QSlots.has(n);
 };
 global.SL.resetMode = function() {global.SL.opMode="";global.SL.delMode=false;global.SL.copySource=-1;global.SL.copyDest=-1;};
 global.SL.pageKey=function(mode){return global.SourceSave.page_keys[mode];};
 global.SL.lastPage=function(mode){var n=+global.sf[global.SL.pageKey(mode)];return int(global.Math.max(0,global.Math.min(global.SL.PAGE_COUNT-1,int(n))));};
 global.SL.rememberPage=function(){global.sf[global.SL.pageKey(global.SL.mode)]=global.SL.page;global.kag.saveSystemVariables();};
 global.SL.clearCaches = function() {try{global.Storages.clearStorageCaches();}catch(e){}global.System.clearGraphicCache();};
+global.SL.lastError = "";
+global.SL.opSeq = 0;
+global.SL.diag = function(op,stage,detail) {
+ global.Debug.message("SAVE_OP_DIAG op="+op+" stage="+stage+" "+detail);
+};
+global.SL.noteError = function(stage,e) {
+ var msg=stage+": "+(e===void?"unknown":(e.message===void?e:e.message));
+ if(global.SL.lastError=="")global.SL.lastError=msg;
+ global.SL.dbg(msg);
+};
 global.SL.removeFile = function(file) {
- if(global.Storages.isExistentStorage(file) && !global.Storages.deleteFile(file))throw new global.Exception("deleteFile: "+file);
+ if(!global.Storages.isExistentStorage(file))return true;
+ var ok=global.Storages.deleteFile(file);
+ global.SL.diag(global.SL.opSeq,"deleteFile","path="+file+" ret="+ok+" type="+(typeof ok)+" existsAfter="+int(global.Storages.isExistentStorage(file)));
+ if(!ok && global.Storages.isExistentStorage(file))throw new global.Exception("deleteFile: "+file);
+ return true;
 };
 global.SL.copyFile = function(from,to) {
- if(!global.Storages.copyFile(from,to,false))throw new global.Exception("copyFile: "+from+" -> "+to);
+ var srcExists=global.Storages.isExistentStorage(from);
+ global.SL.diag(global.SL.opSeq,"copyFile","from="+from+" to="+to+" srcExists="+int(srcExists)+" dstExistsBefore="+int(global.Storages.isExistentStorage(to)));
+ if(!srcExists)throw new global.Exception("copyFile source missing: "+from);
+ var ok=global.Storages.copyFile(from,to,false);
+ global.SL.diag(global.SL.opSeq,"copyFileResult","ret="+ok+" type="+(typeof ok)+" dstExistsAfter="+int(global.Storages.isExistentStorage(to)));
+ if(!ok || !global.Storages.isExistentStorage(to))throw new global.Exception("copyFile failed: "+from+" -> "+to);
+ return true;
 };
 global.SL.copySlot = function(from,to) {
- if(!global.SL.has(from) || to<0 || to>=100)return false;
+ global.QSlots.ensure();
+ if(!global.QSlots.has(from) || to<0 || to>=102)return false;
  if(from==to)return true;
- var src=global.kag.getBookMarkFileNameAtNum(from),dest=global.kag.getBookMarkFileNameAtNum(to),thumb=global.SL.thumbFile(to);
- var hadData=global.Storages.isExistentStorage(dest),hadPic=global.Storages.isExistentStorage(thumb),backup=dest+".tsuki-copy-backup",backupPic=thumb+".tsuki-copy-backup";
- if(hadData)global.SL.copyFile(dest,backup);
- if(hadPic)global.SL.copyFile(thumb,backupPic);
- try {
-  global.SL.copyFile(src,dest);
-  var pic=global.SL.thumbFile(from),legacy=global.kag.saveDataLocation+"/sl"+from+".bmp";
-  if(!global.Storages.isExistentStorage(pic) && global.Storages.isExistentStorage(legacy))pic=legacy;
-  if(global.Storages.isExistentStorage(pic))global.SL.copyFile(pic,thumb);
-  else global.SL.removeFile(thumb);
- } catch(e) {
-  if(hadData)global.SL.copyFile(backup,dest);else global.SL.removeFile(dest);
-  if(hadPic)global.SL.copyFile(backupPic,thumb);else global.SL.removeFile(thumb);
-  global.SL.removeFile(backup);global.SL.removeFile(backupPic);global.SL.clearCaches();throw e;
- }
- global.SL.removeFile(backup);global.SL.removeFile(backupPic);
- global.SL.removeFile(global.kag.saveDataLocation+"/sl"+to+".bmp");
- global.kag.bookMarkNames[to]=global.kag.bookMarkNames[from];global.kag.bookMarkDates[to]=global.kag.bookMarkDates[from];
- global.kag.saveSystemVariables();global.SL.clearCaches();return true;
+ var rid=global.QSlots.index.slots[("" + from)],r=global.QSlots.resolve(from);
+ if(!global.QSlots.commit(to,rid,r))throw new global.Exception("slot copy index commit failed");
+ global.SL.diag(++global.SL.opSeq,"copyDone","from="+from+" to="+to+" record="+rid+" (no file copy)");
+ return true;
 };
 global.SL.deleteSlot = function(n) {
- if(!global.SL.has(n))return false;
- global.SL.removeFile(global.SL.thumbFile(n));global.SL.removeFile(global.kag.saveDataLocation+"/sl"+n+".bmp");
- global.SL.removeFile(global.kag.getBookMarkFileNameAtNum(n));global.SL.clearCaches();
- global.kag.bookMarkNames[n]="";global.kag.bookMarkDates[n]="";global.kag.saveSystemVariables();return true;
+ global.QSlots.ensure();
+ if(!global.QSlots.has(n))return false;
+ if(!global.QSlots.erase(n))throw new global.Exception("slot erase index commit failed");
+ global.SL.diag(++global.SL.opSeq,"softDeleteDone","slot="+n+" (no file delete)");
+ return true;
 };
 global.SL.cancelPending = function() {
  global.SL.pending=false;global.SL.pendingOp=void;
@@ -1273,10 +1482,10 @@ global.SL.executePending = function() {
    if(!global.SL.lastThumbSaved){global.SL.toast("存档已保存，缩略图写入失败");global.SL.refresh();return;}
    global.SL.refresh();global.SL.close();return; // main_save.s Func_Save -> FreeInterface -> return to story
   }
-  if(op.kind=="load") {if(typeof global.QTransitions!="undefined")global.QTransitions.prepareLoad();global.SL.close(false);if(!global.kag.loadBookMark(op.n))throw new global.Exception("bookmark load failed");return;}
+  if(op.kind=="load") {if(typeof global.QTransitions!="undefined")global.QTransitions.prepareLoad();global.SL.close(false);if(!global.SL.loadSlot(op.n))throw new global.Exception("bookmark load failed");return;}
   if(op.kind=="delete")global.SL.deleteSlot(op.n);
   if(op.kind=="copy") {global.SL.copySlot(op.from,op.n);global.SL.resetMode();global.SL.opMode="copysrc";if(global.SL.confirm)global.QReader.notice(global.SourceSave.prompts.copied,global.SourceSave.copy_notice_ms);}
- } catch(e) {global.SL.dbg(op.kind+": "+e.message);global.SL.toast("操作失败，请查看诊断日志");if(op.kind=="copy"){global.SL.resetMode();global.SL.opMode="copysrc";}}
+ } catch(e) {global.SL.dbg(op.kind+": "+global.SL.lastError+" / "+e.message);global.SL.toast("操作失败，请查看诊断日志");if(op.kind=="copy"){global.SL.resetMode();global.SL.opMode="copysrc";}}
  if(global.SL.isOpen)global.SL.refresh();
 };
 global.SL.request = function(kind,n,from=-1) {
@@ -1317,33 +1526,63 @@ global.SL.onButton = function(act, arg)
 
 // ---------------------------------------------------------------- 抓图 --
 
-global.SL.thumbFile = function(n) { return global.kag.saveDataLocation+"/tsuki-sl"+n+".bmp"; };
+global.SL.thumbFile = function(n) {
+ var r=global.QSlots.resolve(n);
+ return r!==void?r.thumb:global.kag.saveDataLocation+"/tsuki-sl"+n+".bmp";
+};
+global.SL.loadSlot = function(n) { global.QSlots.ensure(); return global.QSlots.has(n) && global.QSlots.loadSlot(n); };
 global.SL.loadThumb = function(s,n) {
- var file=global.SL.thumbFile(n),legacy=global.kag.saveDataLocation+"/sl"+n+".bmp";
+ var r=global.QSlots.resolve(n),file=r!==void?r.thumb:global.SL.thumbFile(n),legacy=global.kag.saveDataLocation+"/sl"+n+".bmp";
  if(!global.Storages.isExistentStorage(file) && global.Storages.isExistentStorage(legacy))file=legacy;
+ var rid=r===void?"":r.id;
+ if(s.thumbRecord!==rid){s.thumbRecord=rid;try{global.Storages.clearStorageCaches();}catch(e){}global.System.clearGraphicCache();}
  global.SL.thumbTo(s,file);
+};
+global.SL.pad2 = function(n) {return n<10?"0"+n:""+n;};
+global.SL.bookDate = function(ms) {
+ if(ms===void || ms===null || ms<=0)throw new global.Exception("invalid bookmark storeTime");
+ if(typeof global.Date=="undefined")throw new global.Exception("global.Date missing");
+ var d=new global.Date();d.setTime(ms);
+ if(typeof d.getYear=="undefined" || typeof d.getMonth=="undefined" || typeof d.getDate=="undefined" || typeof d.getHours=="undefined" || typeof d.getMinutes=="undefined")throw new global.Exception("Date interface unavailable");
+ return d.getYear()+"/"+global.SL.pad2(d.getMonth()+1)+"/"+global.SL.pad2(d.getDate())+" "+global.SL.pad2(d.getHours())+":"+global.SL.pad2(d.getMinutes());
 };
 global.SL.saveSlot = function(n, capture=false)
 {
- global.SL.lastThumbSaved=false;
+ global.SL.lastThumbSaved=false;global.SL.lastError="";global.QSlots.ensure();
+ // Preflight the date interface before either bookmark or thumbnail is written.
+ if(typeof global.Date=="undefined")throw new global.Exception("global.Date missing");
+ global.SL.bookDate(1);
+ var pos=global.QSlots.alloc();if(pos<0)throw new global.Exception("record pool full: no free slot");
+ var data=global.QSlots.recordPath(pos),thumb=global.QSlots.thumbPath(pos),rid="r"+pos+"_"+global.QSlots.index.seq+"_"+global.System.getTickCount();
  if(capture)global.SL.capture();
- var previous=global.kag.currentPageName,sn=typeof global.SceneName=="undefined"?"":global.SceneName,preview=global.SL.preview(),ok=false;
+ var previous=global.kag.currentPageName,sn=typeof global.SceneName=="undefined"?"":global.SceneName,preview=global.SL.preview(),ok=false,oldThumb=global.kag.saveThumbnail;
  if(sn===void || sn===null)sn="";
  try {
   global.kag.currentPageName=global.SL.currentRoute()+global.SL.SEP+sn+global.SL.SEP+preview;
-  global.kag.storeFlags();ok=global.kag.saveBookMark(n);
-  if(ok){global.SL.lastThumbSaved=global.SL.writeThumb(n);global.kag.saveSystemVariables();}
- } catch(e) {global.kag.currentPageName=previous;throw e;}
- global.kag.currentPageName=previous;return ok;
+  global.kag.storeFlags();global.kag.saveThumbnail=false;
+  ok=global.kag.saveBookMarkToFile(data,true);
+  global.kag.saveThumbnail=oldThumb;
+  if(!ok)throw new global.Exception("saveBookMarkToFile failed");
+  if(!global.Storages.isExistentStorage(data))throw new global.Exception("record file missing after write");
+  var time=+global.kag.pcflags.storeTime;
+  if(time<=0)throw new global.Exception("bookmark storeTime missing");
+  var dateText=global.SL.bookDate(time);
+  var tok=global.SL.writeThumbFile(thumb);global.SL.lastThumbSaved=tok;
+  if(!tok)throw new global.Exception("record thumbnail failed");
+  var meta=%[id:rid,pos:pos,data:data,thumb:thumb,name:global.kag.currentPageName,date:dateText,time:time,chapter:sn,route:global.SL.currentRoute(),text:preview];
+  if(!global.QSlots.commit(n,rid,meta))throw new global.Exception("slot index commit failed");
+  global.SL.diag(0,"recordSaved","slot="+n+" rid="+rid+" data="+data+" thumb="+thumb+" name="+meta.name);
+ } catch(e) {global.kag.saveThumbnail=oldThumb;global.kag.currentPageName=previous;global.SL.lastError=""+e;global.SL.diag(0,"recordSaveError","slot="+n+" rid="+rid+" "+e);throw e;}
+ global.kag.currentPageName=previous;return true;
 };
 global.SL.capture = function()
 {
  if(global.SL.snap!==null){invalidate global.SL.snap;global.SL.snap=null;}
  var full=void,small=void;
  try {
-  full=new global.Layer(global.kag,global.kag.fore.base);full.visible=false;
-  full.setImageSize(global.kag.scWidth,global.kag.scHeight);full.face=global.dfAlpha;
-  full.piledCopy(0,0,global.kag.fore.base,0,0,global.kag.scWidth,global.kag.scHeight);
+  // Original SaveThumPriority=999 excludes message/UI objects at 1000+.
+  // Share the scene-only capture path used by original scene transitions.
+  full=global.QFx.snapshot();
   small=new global.Layer(global.kag,global.kag.fore.base);small.visible=false;
   small.setImageSize(global.SL.THUMB_W,global.SL.THUMB_H);small.face=global.dfAlpha;
   small.stretchCopy(0,0,global.SL.THUMB_W,global.SL.THUMB_H,full,0,0,global.kag.scWidth,global.kag.scHeight,global.stLinear);
@@ -1351,12 +1590,13 @@ global.SL.capture = function()
  } catch(e) {global.SL.dbg("capture: "+e.message);}
  if(full!==void)invalidate full;if(small!==void)invalidate small;
 };
-global.SL.writeThumb = function(n)
+global.SL.writeThumb = function(n) { return global.SL.writeThumbFile(global.SL.thumbFile(n)); };
+global.SL.writeThumbFile = function(file)
 {
  if(global.SL.snap===null)return false;
  var check=void,ok=false;
  try {
-  var file=global.SL.thumbFile(n);global.SL.snap.saveLayerImage(file,"bmp24");
+  global.SL.snap.saveLayerImage(file,"bmp24");
   // Older desktop validation cores lack this API; pixel readback below still
   // rejects stale/invalid data. Android's pinned core implements both calls.
   try {global.Storages.clearStorageCaches();}catch(cacheError){global.SL.dbg("storage cache reset unavailable: "+cacheError.message);}
@@ -1365,13 +1605,36 @@ global.SL.writeThumb = function(n)
   if(check.imageWidth!=global.SL.THUMB_W || check.imageHeight!=global.SL.THUMB_H)throw new global.Exception("thumbnail dimensions");
   for(var y=0;y<global.SL.THUMB_H;y++)for(var x=0;x<global.SL.THUMB_W;x++)
    if((check.getMainPixel(x,y)&0xffffff)!=(global.SL.snap.getMainPixel(x,y)&0xffffff))throw new global.Exception("thumbnail pixels");
-  ok=true;global.SL.dbg("thumbnail slot="+n+" path="+file+" decoded=1 pixels=verified");
+  ok=true;global.SL.dbg("thumbnail path="+file+" decoded=1 pixels=verified");
  } catch(e) {global.SL.dbg("writeThumb: "+e.message);}
  if(check!==void)invalidate check;return ok;
 };
 
 // ---------------------------------------------------------------- 开关 --
 
+global.SL.storageSelfTest = function() {
+ var dir=global.kag.saveDataLocation,stamp=global.System.getTickCount();
+ var a=dir+"/tsuki_storage_test_"+stamp+"_a.bmp",b=dir+"/tsuki_storage_test_"+stamp+"_b.bmp";
+ global.SL.diag(0,"storageSelfTestStart","saveData="+dir+" a="+a);
+ try{
+  var l=global.QABMP.layer(2,2);l.fillRect(0,0,2,2,0xff123456);l.saveLayerImage(a,"bmp32");invalidate l;
+  var e1=global.Storages.isExistentStorage(a);
+  var c=global.Storages.copyFile(a,b,false),e2=global.Storages.isExistentStorage(b);
+  var d1=global.Storages.deleteFile(a),e3=global.Storages.isExistentStorage(a);
+  var d2=global.Storages.deleteFile(b),e4=global.Storages.isExistentStorage(b);
+  global.SL.diag(0,"storageSelfTestResult","writeExists="+int(e1)+" copyRet="+c+" copyExists="+int(e2)+" deleteA="+d1+" aAfter="+int(e3)+" deleteB="+d2+" bAfter="+int(e4));
+ }catch(e){global.SL.diag(0,"storageSelfTestError",""+e);}
+};
+global.SL.failOpen = function(prevModal, prevVisible)
+{
+ try{global.SL.setVisible(false);}catch(e){}
+ if(global.SL.snap!==null){invalidate global.SL.snap;global.SL.snap=null;}
+ global.SL.isOpen=false;global.SL.pending=false;global.SL.resetMode();
+ var title=typeof global.QTitle!="undefined" && global.QTitle.active;
+ global.QReader.modal=title?"title":prevModal;
+ try{global.SysButtons.setVisible(title?false:prevVisible);}catch(e){}
+ global.SL.dbg("open failed; restored modal="+global.QReader.modal);
+};
 global.SL.open = function(mode)
 {
 	// 这两条 dbg 是刻意保留的（每次开画面两行日志）：
@@ -1379,7 +1642,15 @@ global.SL.open = function(mode)
 	// 在函数末尾打一条日志，一旦中途抛错就一行都不留，无法区分「没被调用」
 	// 和「进去了但中途死了」。留头尾两条，以后一眼能判定。
 	global.SL.dbg("open enter mode=" + mode + " isOpen=" + global.SL.isOpen + " built=" + global.SL.built);
-	if(global.SL.isOpen) { global.SL.dbg("open abort: already open"); return; }
+	if(global.SL.isOpen) { global.SL.dbg("open abort: already open"); return false; }
+	var prevModal=global.QReader.modal,prevVisible=global.SysButtons.visibleFlag;
+	if(typeof global.QSlots=="undefined" || typeof global.QSlots.ready=="undefined" || !global.QSlots.ready()){
+		global.QBoot.error+="save-open:index-not-ready;";
+		global.SL.failOpen(prevModal,prevVisible);
+		global.QReader.notice("存档索引未加载，无法打开存读档。",1500);
+		return false;
+	}
+	try{global.QSlots.ensure();}catch(e){global.QBoot.error+="save-open:"+e+";";global.SL.failOpen(prevModal,prevVisible);global.QReader.notice("存档索引读取失败，无法打开存读档。",1500);return false;}
 
 	// 读档会重建 fore/back 的层，我们挂在 fore.base 下的层可能一起失效；
 	// 每次打开前确认一次，失效就整组重建。
@@ -1398,7 +1669,8 @@ global.SL.open = function(mode)
 		}
 	}
 
-	if(!global.SL.build()) return;
+	if(!global.SL.build()){global.SL.failOpen(prevModal,prevVisible);return false;}
+	try{
 
 	global.SL.mode = mode;
 	global.SL.page = global.SL.lastPage(mode);
@@ -1414,6 +1686,7 @@ global.SL.open = function(mode)
 	global.SL.isOpen = true;
 	global.SL.setVisible(true);
 	global.SL.dbg("open done mode=" + mode + " layers=" + global.SL.layers.count);
+	}catch(e){global.QBoot.error+="save-open:"+e+";";global.Debug.message("SL_OPEN_FAIL "+e);global.SL.failOpen(prevModal,prevVisible);throw e;}
 };
 
 global.SL.close = function()
@@ -1449,11 +1722,15 @@ catch(e) { global.SL.dbg("leftClickHook 注册失败: " + e.message); }
 
 def build_saveload_ks():
     p = SYS / "saveload.ks"
+    (SYS / "qslots.tjs").write_text((Path(__file__).resolve().parent / "qslots_runtime.tjs").read_text(encoding="utf-8"), encoding="utf-8")
+    (SYS / "qslots_ops.tjs").write_text((Path(__file__).resolve().parent / "qslots_ops_runtime.tjs").read_text(encoding="utf-8"), encoding="utf-8")
     SYS.mkdir(parents=True, exist_ok=True)
     from save_contract import build
     from build_qlie_effect_assets import tjs
     contract=build()
-    text=SL_TJS.replace("// @SOURCE_SAVE_CONTRACT@","global.SourceSave="+tjs(contract)+";")
+    from save_visual_contract import build as visual
+    contract_text="global.SourceSaveVisual="+tjs(visual())+";\n"
+    text=SL_TJS.replace("// @SOURCE_SAVE_CONTRACT@",contract_text+"global.SourceSave="+tjs(contract)+";")
     p.write_text(text, encoding="utf-8")
     return p
 
@@ -2430,6 +2707,7 @@ def main():
     se = copy_sys_se()
     ic = copy_icons()
     fl = build_flash()
+    ah = build_sysaux_hit()
     ui = build_ui_init()
     sb = build_sysbuttons_ks()
     sl = build_saveload_assets()

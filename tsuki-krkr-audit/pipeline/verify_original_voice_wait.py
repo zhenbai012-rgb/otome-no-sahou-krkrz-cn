@@ -5,7 +5,7 @@ from pathlib import Path
 import shutil
 import subprocess
 
-from stage_android_probe import write_xp3
+from host_process import write_test_xp3 as write_xp3
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'runtime/run/data'

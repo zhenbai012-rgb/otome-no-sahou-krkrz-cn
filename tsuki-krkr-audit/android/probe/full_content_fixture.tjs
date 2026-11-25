@@ -1,0 +1,23 @@
+// Test-only chapter entry sampling. Original production waits stay untouched.
+kag.visible=false;
+global.FC=%[at:0,started:global.System.getTickCount(),phase:0,chapterAt:0,last:"",entered:[]];
+global.System.exceptionHandler=function(e){var message=""+e;try{if(e.message!==void)message=e.message;}catch(ignored){}global.Debug.message("FULL_FAIL "+message);global.System.exit();return true;};
+global.FC.check=function(ok,name){if(!ok)throw name;global.Debug.message("FULL_CHECK "+name);};
+global.FC.next=function(){var t=global.FC;if(t.at>=global.FCFiles.count){t.check(global.WaveSoundBuffer.globalVolume==0,"host_audio_muted");global.Debug.message("FULL_PASS chapters="+t.entered.count);global.System.exit();return;}var file=global.FCFiles[t.at++];global.QTitle.clearStory();global.QReader.modal="";global.QReader.current=void;t.last=file;t.chapterAt=global.System.getTickCount();global.Debug.message("FULL_RESOURCE "+global.Storages.getPlacedPath("scenario/"+file+".ks"));try{global.kag.process("scenario/"+file+".ks","*MAIN",false);}catch(e){global.Debug.message("FULL_FAIL entry_open "+file+" "+e);global.System.exit();}};
+global.FC.tick=function(){var t=global.FC,now=global.System.getTickCount();if(now-t.started>780000)throw "full entry timeout "+t.last;
+ if(typeof global.QMedia=="undefined")return;
+ if(t.phase==0){
+  t.check(global.QReader.units("本編/l99_01a").count>0,"final_main_route_reader_metadata");
+  t.check(global.QReader.units("アフター/haas06").count>0,"final_after_reader_metadata");
+  t.check(global.QReader.units("エイプリル/aeon0000").count>0,"april_first_reader_metadata");
+  global.QRoutes.run("value","!GameValueInit");global.CFG.vals.SceneSkipMenu=0;global.CFG.vals.SysEffectSpeed=0;global.CFG.vals.EffectSpeed=0;global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);global.sf.qSceneSeen=%[];
+  global.QScenes.complete=function(){}; // avoid test-created scene autosaves.
+  global.QReader.sceneStart=function(){};
+  t.nativeEnd=global.QFx.endUnit;global.QFx.endUnit=function(){global.FC.nativeEnd();global.QFx.unitWait=0;global.QTransitions.stop();};
+  t.phase=1;t.next();return;
+ }
+ if(now-t.chapterAt>18000)throw "chapter did not reach first native reading wait: "+t.last+" modal="+global.QReader.modal;
+ if(global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable)return;
+ var cur=global.QReader.current;t.check(cur.key==t.last+":0","entry_"+t.last);t.entered.push(t.last);t.next();
+};
+global.FC.timer=new Timer(global.FC.tick,"");global.FC.timer.interval=20;global.FC.timer.enabled=true;

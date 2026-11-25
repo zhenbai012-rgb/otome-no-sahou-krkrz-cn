@@ -1,0 +1,35 @@
+// Fixed-story long skip: measure cooperative batches and stop response.
+kag.visible=false;global.SB=%[start:global.System.getTickCount(),stage:"start",t0:0,stats0:void,units0:0,key0:"",stopAt:0,checks:0];
+global.System.exceptionHandler=function(e){global.Debug.message("SKIP_BUDGET_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.SB.check=function(b,s){if(!b)throw s;global.Debug.message("SKIP_BUDGET_CHECK "+s);global.SB.checks++;};
+global.SB.tick=function(){
+ var t=global.SB,now=global.System.getTickCount();
+ if(now-t.start>90000){global.Debug.message("SKIP_BUDGET_FAIL timeout stage="+t.stage+" current="+(global.QReader.current===void?"none":global.QReader.current.key)+" modal="+global.QReader.modal+" waiting="+int(global.kag.clickWaiting)+" stable="+int(global.kag.inStable));global.System.exit();return;}
+ if(typeof global.QReader=="undefined"||typeof global.QSkipStats=="undefined")return;
+ if(t.stage=="start"){
+  if(global.QReader.modal=="scene"){if(!t.sceneRequested && !global.QTransitions.locked() && global.QTransitions.time==0 && global.QTransitions.sink===void){t.sceneRequested=true;global.QScenes.choose(false);}return;}
+  t.sceneRequested=false;
+  if(global.QReader.current===void)return;
+  if(!global.kag.clickWaiting||global.QTransitions.locked()||global.QTransitions.time>0)return;
+  t.units0=global.QSkipStats.units;t.stats0=%[y:global.QSkipStats.yields,b:global.QSkipStats.batches];
+  t.key0=global.QReader.current.key;t.t0=now;
+  global.CFG.vals["SkipMode"]=0;global.SB.check(global.QReader.startButtonSkip(),"button_skip_started");
+  t.stage="running";return;
+ }
+ if(t.stage=="running"){
+  if(now-t.t0<20000)return;
+  t.check(global.QSkipStats.yields>t.stats0.y,"budget_yield_observed");
+  t.check(global.QSkipStats.units-t.units0>10,"units_advanced");
+  t.check(global.QReader.current!==void && global.QReader.current.key!=t.key0,"story_advanced");
+  global.QReader.stopButtonSkip("fixture");t.stopAt=now;t.stage="stopped";return;
+ }
+ if(t.stage=="stopped"){
+  if(global.kag.skipMode!=0 && now-t.stopAt<200)return;
+  var stopMs=now-t.stopAt;
+  t.check(global.kag.skipMode==0,"skip_stop_state");
+  t.check(stopMs<200,"skip_stop_under_200ms");
+  global.Debug.message("SKIP_BUDGET_STATS units="+(global.QSkipStats.units-t.units0)+" yields="+(global.QSkipStats.yields-t.stats0.y)+" batches="+(global.QSkipStats.batches-t.stats0.b)+" stopMs="+stopMs+" final="+(global.QReader.current===void?"none":global.QReader.current.key));
+  global.Debug.message("SKIP_BUDGET_PASS checks="+t.checks);global.System.exit();
+ }
+};
+global.SB.timer=new global.Timer(global.SB.tick,"");global.SB.timer.interval=26;global.SB.timer.enabled=true;

@@ -50,7 +50,10 @@ def translate(expr, declared=None):
             elif prev_tok == "dot":
                 out.append(text)          # 属性名，不加前缀
             else:
-                out.append(PREFIX + text)
+                # QLIE exposes ResultStr's default member as slot zero. TJS
+                # arrays have no matching scalar string comparison behavior.
+                suffix='[0]' if text=='ResultStr' and not expr[pos:].lstrip().startswith('[') else ''
+                out.append(PREFIX + text + suffix)
         else:                              # 运算符
             if text == "&":
                 out.append("&&")           # QLIE 把单 & 当布尔与
@@ -88,7 +91,7 @@ def translate_assign(stmt):
     if rhs == "":
         return None
     if op == "=":
-        return tname, translate(rhs)
+        return tname, f"{PREFIX}{tname} = {translate(rhs)}"
     return tname, f"{PREFIX}{tname} {op[0]}= {translate(rhs)}"
 
 

@@ -1,0 +1,90 @@
+// Native hits, late hover callbacks, original scene capture and config previews.
+kag.visible=false;global.sf.qSceneSeen=%[];
+global.RF=%[stage:0,started:System.getTickCount(),checks:0,fontIndex:0,fontOrder:["宋体","微软雅黑","黑体","宋体"]];
+System.exceptionHandler=function(e){Debug.message("REPORTED_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
+global.RF.check=function(ok,name){global.Debug.message("REPORTED_CHECK "+name+"="+int(ok));global.RF.checks++;};
+global.RF.save=function(l,name){l.saveLayerImage(global.kag.saveDataLocation+"/"+name+".bmp","bmp32");};
+global.RF.saveText=function(l,name){var copy=new global.Layer(global.kag,global.kag.fore.base);copy.visible=false;copy.setImageSize(l.width,l.height);copy.setSize(l.width,l.height);copy.piledCopy(0,0,l,0,0,l.width,l.height);global.RF.save(copy,name);invalidate copy;};
+global.RF.shot=function(name){var l=global.QTransitions.snapshot();global.RF.save(l,name);invalidate l;};
+global.RF.tap=function(l=void){
+ var p=global.kag.primaryLayer,point=void;
+ if(l===void)point=[640,360];else for(var j=1;j<4 && point===void;j++)for(var i=1;i<4;i++){var x=l.left+int(l.width*i/4),y=l.top+int(l.height*j/4);if(p.getLayerAt(x,y)===l){point=[x,y];break;}}
+ if(point===void)return false;
+ var h=p.getLayerAt(point[0],point[1]),x=point[0],y=point[1],q=h;while(q!==p && q!==null){x-=q.left;y-=q.top;q=q.parent;}
+ try{h.onMouseDown(x,y,global.mbLeft,0);h.onMouseUp(x,y,global.mbLeft,0);}catch(e){global.Debug.message("REPORTED_POINTER_REJECTED");return false;}return true;
+};
+global.RF.control=function(action,arg=void){for(var i=0;i<global.CFG.buttons.count;i++){var a=global.CFG.buttons[i];if(a.source.action==action && (arg===void || +a.source.argument==arg))return a.layer;}throw "config control missing "+action;};
+global.RF.scene=function(name,thumb=false){
+ // Independent reference for original SaveThumPriority=999: omit UI and text.
+ var hidden=[],lists=[global.kag.fore.messages,global.SysButtons.layers,global.SL.layers];
+ for(var j=0;j<lists.count;j++)for(var i=0;i<lists[j].count;i++){var l=lists[j][i];hidden.push([l,l.visible]);l.visible=false;}
+ var f=global.QReader.frame;hidden.push([f,f.visible]);f.visible=false;
+ if(typeof global.QMesWait!="undefined" && global.QMesWait.owner!==void && global.QMesWait.owner.root!==void){var cursor=global.QMesWait.owner.root;hidden.push([cursor,cursor.visible]);cursor.visible=false;}
+ var full=new global.Layer(global.kag,global.kag.fore.base);full.visible=false;full.setImageSize(1280,720);full.setSize(1280,720);full.piledCopy(0,0,global.kag.fore.base,0,0,1280,720);
+ if(thumb){var small=new global.Layer(global.kag,global.kag.fore.base);small.visible=false;small.setImageSize(160,90);small.stretchCopy(0,0,160,90,full,0,0,1280,720,global.stLinear);global.RF.save(small,name);invalidate small;}else global.RF.save(full,name);
+ invalidate full;for(var i=0;i<hidden.count;i++)hidden[i][0].visible=hidden[i][1];
+};
+global.RF.tick=function(){
+ var t=global.RF,now=global.System.getTickCount();if(now-t.started>50000)throw "reported UI timeout "+t.stage;
+ if(typeof global.QReader=="undefined")return;
+ if(global.System.getArgument("-reported-restart")=="1"){
+  if(global.QReader.current===void || !global.kag.inStable)return;
+  var face=global.CFG.fontFace();t.check(global.CFG.vals.FontName=="宋体" && +global.CFG.vals.FontChosen && ["SimSun","宋体"].find(face)>=0 && global.kag.chDefaultFace==face && global.kag.fore.messages[0].fontFace==face,"font_choice_applied_after_restart");
+  global.Debug.message("REPORTED_RESTART_DONE");global.System.exit();return;
+ }
+ if(t.stage==0){
+  if(global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable || global.QTransitions.locked())return;
+  global.CFG.vals.InterfaceHide=0;global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);global.SL.confirm=false;
+  var index=+global.QReader.current.key.split(":")[1];if(index<13){t.tap();return;}if(!t.settle){t.settle=now;return;}if(now-t.settle<1000)return;
+  // Actual original effect01/フラッシュ at its first white key, with the same
+  // source blend and object matrix used by the story call at c00_01b:171.
+  global.QFx.effectUpdate(%[file:"effect/effect01",motion:"フラッシュ",show:"true",x:"0",y:"0"]);global.QFx.effectTimer.enabled=false;
+  t.scene("source-flash");global.QFx.effectUpdate(%[file:"none",motion:"def"]);
+  t.scene("expected-thumb",true);t.shot("story-before-save");global.SL.open("save");global.SL.page=0;global.SL.refresh();t.stage=1;return;
+ }
+ if(t.stage==1){
+  if(global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+  global.SL.slots[0].hit.onMouseEnter();t.check(t.tap(global.SL.slots[0].hit),"native_save_hit");t.check(!global.SL.isOpen && global.SL.has(0),"save_returns_to_story");
+  var saved=new global.Layer(global.kag,global.kag.fore.base);saved.visible=false;saved.loadImages(global.SL.thumbFile(0));t.save(saved,"tsuki-sl0");invalidate saved;
+  // Reproduce the real delayed leave callback after the menu was hidden.
+  global.SL.slots[0].hit.onMouseLeave();t.after=now;t.stage=2;return;
+ }
+ if(t.stage==2){
+  if(now-t.after<200 || global.QTransitions.time>0 || global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+  var hidden=true;for(var i=0;i<global.SL.layers.count;i++)if(global.SL.layers[i].visible)hidden=false;t.check(hidden,"no_save_art_after_late_mouse_leave");t.shot("story-after-save");
+  global.CFG.open();t.stage=20;return;
+ }
+ if(t.stage==20){if(global.QTransitions.locked() || global.QTransitions.sink!==void)return;t.check(t.tap(t.control("PageChange",1)),"native_text_settings_tab");t.stage=3;return;}
+ if(t.stage==3){
+  if(global.CFG.page!="text" || global.QTransitions.time>0 || global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+  var win=void;for(var i=0;i<global.CFG.extraLayers.count;i++)if(global.CFG.extraLayers[i].window)win=global.CFG.extraLayers[i].layer;
+  t.check(win!==void && win.visible,"window_preview_layer_visible");global.CFG.previewTexts[1].visible=false;t.shot("window-shown");win.visible=false;t.shot("window-without");win.visible=true;global.CFG.previewTexts[1].visible=true;
+  t.shot("config-before-scene-capture");global.SL.capture();t.save(global.SL.snap,"config-scene-thumb");t.shot("config-after-scene-capture");
+  t.saveText(global.CFG.previewTexts[0],"font-before");t.check(t.tap(t.control("SetFont")),"native_open_font_picker");t.stage=4;return;
+ }
+ if(t.stage==4){
+  if(global.QReader.modal!="dialog" || global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+  var oldButtons=0,chosen=void,name=t.fontOrder[t.fontIndex];
+  for(var i=0;i<global.QReader.dialogLayers.count;i++){var l=global.QReader.dialogLayers[i];if(l instanceof "QSourceButton" && (l.spec.action=="yes" || l.spec.action=="no"))oldButtons++;if(l instanceof "QFontChoice" && l.fontName==name)chosen=l;}
+  t.check(oldButtons==0,"font_picker_has_no_yes_no_placeholders_"+t.fontIndex);if(t.fontIndex==0)t.shot("font-picker");
+  t.check(chosen!==void && t.tap(chosen),"font_native_rectangular_hit_"+t.fontIndex);t.clicked=now;t.stage=5;return;
+ }
+ if(t.stage==5){
+  if(global.QReader.modal=="dialog"){if(now-t.clicked>800)global.QReader.cancelDialog();return;}
+  if(now<global.QReader.inputUntil || global.QTransitions.time>0 || global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+  var name=t.fontOrder[t.fontIndex],alias=name=="宋体"?"SimSun":name=="黑体"?"SimHei":"Microsoft YaHei",face=global.CFG.fontFace();
+  t.check(global.CFG.vals.FontName==name && [name,alias].find(face)>=0 && global.kag.chDefaultFace==face && global.kag.fore.messages[0].fontFace==face,"font_applied_to_real_text_renderer_"+t.fontIndex);
+  t.saveText(global.CFG.previewTexts[0],"font-choice-"+t.fontIndex);
+  if(t.fontIndex<t.fontOrder.count-1){t.fontIndex++;t.tap(t.control("SetFont"));t.stage=4;return;}
+  t.saveText(global.CFG.previewTexts[0],"font-after");t.tap(t.control("SetFont"));t.stage=6;return;
+ }
+ if(t.stage==6){
+  if(global.QReader.modal!="dialog" || global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+  var cancel=void;for(var i=0;i<global.QReader.dialogLayers.count;i++){var l=global.QReader.dialogLayers[i];if(l instanceof "QFontChoice" && l.fontName=="")cancel=l;}
+  t.check(cancel!==void && t.tap(cancel),"font_picker_visible_cancel");if(cancel===void)global.QReader.cancelDialog();t.stage=7;return;
+ }
+ if(t.stage==7){
+  if(global.QReader.modal=="dialog")return;t.check(global.CFG.vals.FontName=="宋体","font_cancel_keeps_choice");global.CFG.close();t.check(global.WaveSoundBuffer.globalVolume==0,"host_audio_muted");global.Debug.message("REPORTED_UI_DONE");global.System.exit();
+ }
+};
+global.RF.timer=new Timer(global.RF.tick,"");global.RF.timer.interval=40;global.RF.timer.enabled=true;

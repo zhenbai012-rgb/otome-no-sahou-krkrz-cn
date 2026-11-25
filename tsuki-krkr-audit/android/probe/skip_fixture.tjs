@@ -1,0 +1,27 @@
+kag.visible=false;global.SK=%[stage:"run",started:global.System.getTickCount(),at:0,key:""];
+global.System.exceptionHandler=function(e){global.Debug.message("SKIP_TEST_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.SK.check=function(b,s){if(!b)throw s;global.Debug.message("SKIP_TEST_CHECK "+s);};
+global.SK.tap=function(x,y){var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),q=h,lx=x,ly=y;while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);};
+global.SK.tapSkip=function(){var l=global.SysButtons.layers[6];global.SK.tap(l.left+int(l.width/2),l.top+int(l.height/2));};
+global.SK.tick=function(){
+ var t=global.SK,now=global.System.getTickCount();
+ if(now-t.started>30000){global.Debug.message("SKIP_TEST_FAIL timeout stage="+t.stage);global.System.exit();return;}
+ if(typeof global.SL=="undefined"||typeof global.QReader=="undefined")return;
+ if(t.stage=="run"){
+  if(global.QReader.modal=="scene"){global.QScenes.choose(false);return;}
+  if(global.QReader.current===void){if(!t.launched){t.launched=true;global.kag.process("scenario/本編/c00_01a.ks","*MAIN",false);}return;}
+  if(global.QReader.modal!=""||!global.kag.clickWaiting||global.QTransitions.locked())return;
+  global.CFG.vals.InterfaceHide=0;global.CFG.vals.SkipMode=0;global.QReader.setToolbar(false,now);global.QReader.tickToolbar(now,0);
+  t.key=global.QReader.current.key;t.tapSkip();
+  t.check(global.QReader.skipButtonActive && global.kag.skipMode==3,"button_skip_start");
+  t.check(global.QReader.current.key==t.key,"skip_start_no_chapter_jump");
+  t.at=now;t.stage="stop";return;
+ }
+ if(t.stage=="stop"){
+  if(now-t.at<250)return;
+  t.tapSkip();t.check(!global.QReader.skipButtonActive && global.kag.skipMode==0,"button_skip_stop");
+  global.QReader.auto=false;global.QReader.startButtonSkip();t.check(global.QReader.skipButtonActive,"pointer_over_skip_not_blocked");
+  global.QReader.stopButtonSkip("test");global.Debug.message("SKIP_TEST_PASS");global.System.exit();
+ }
+};
+global.SK.timer=new global.Timer(global.SK.tick,"");global.SK.timer.interval=25;global.SK.timer.enabled=true;

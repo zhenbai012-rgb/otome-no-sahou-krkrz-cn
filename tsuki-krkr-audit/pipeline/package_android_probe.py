@@ -15,7 +15,8 @@ def sha(path):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def main():
+def main(related=False,menu_style=False,secondary_bg=False,cleanup=False):
+    focused=menu_style or secondary_bg or cleanup
     global DELIVERY
     config = json.loads((PROJECT / "app-config.json").read_text(encoding="utf-8"))
     if config["versionCode"] > 1:
@@ -30,30 +31,66 @@ def main():
     from verify_packaged_runtime import verify_apk
     if not verify_apk(apk)['ok']:
         raise RuntimeError('Actual packaged scripts or verified inputs are stale')
-    runtime_report=PROJECT.parent/'packaged-host-contract/result.json'
-    runtime=json.loads(runtime_report.read_text(encoding='utf-8'))
-    if not runtime['ok'] or runtime['apk_sha256']!=report['sha256']:
-        raise RuntimeError('Actual APK payload must pass its runtime check')
-    input_report=PROJECT.parent/'story-input-contract/result.json'
-    story_input=json.loads(input_report.read_text(encoding='utf-8'))
-    if not story_input['ok'] or story_input['apk_sha256']!=report['sha256']:
-        raise RuntimeError('Actual APK story pointer input must pass before delivery')
-    thumbnail_report=PROJECT.parent/'save-thumbnail-contract/result.json'
-    thumbnail=json.loads(thumbnail_report.read_text(encoding='utf-8'))
-    if not thumbnail['ok'] or thumbnail['apk_sha256']!=report['sha256']:
-        raise RuntimeError('Actual save thumbnails and restart check must pass before delivery')
-    operations_report=PROJECT.parent/'save-operation-contract/result.json'
-    operations=json.loads(operations_report.read_text(encoding='utf-8'))
-    if not operations['ok'] or operations['staged'] or operations['apk_sha256']!=report['sha256']:
-        raise RuntimeError('Actual APK save/copy/delete/confirmation must pass before delivery')
-    for name in ('result.json','legacy-result.json'):
-        resume=json.loads((PROJECT.parent/'read-resume-contract'/name).read_text(encoding='utf-8'))
-        if not resume['ok'] or resume['staged'] or resume['apk_sha256']!=report['sha256']:
-            raise RuntimeError('Actual APK visible text, delayed resume, next click and old save must pass')
-    transitions_path=PROJECT.parent/'ui-transition-contract/result.json'
-    transitions=json.loads(transitions_path.read_text(encoding='utf-8'))
-    if not transitions['ok'] or transitions['staged'] or transitions['apk_sha256']!=report['sha256']:
-        raise RuntimeError('Actual APK original transitions, native hits, waits and intermediate pixels must pass')
+    if related or focused:
+        from fidelity_workflow import plan,editable_inputs
+        workflow=json.loads((ROOT/'build/fidelity/latest-run.json').read_text(encoding='utf-8'))
+        mode='candidate-cleanup' if cleanup else ('candidate-secondary-bg' if secondary_bg else ('candidate-menu-style' if menu_style else 'candidate-related'))
+        if (workflow.get('mode')!=mode or not workflow.get('host_steps_passed') or
+            workflow.get('editable_inputs')!=editable_inputs() or
+            [(s['name'],s['exit_code']) for s in workflow['steps']]!=[(n,0) for n,_ in plan(mode)]):
+            raise RuntimeError('Current related-change workflow must pass before publishing')
+    if cleanup:
+        cleanup_report=PROJECT.parent/'cleanup-contract/result.json'
+        cleanup_result=json.loads(cleanup_report.read_text(encoding='utf-8'))
+        if not cleanup_result['ok'] or cleanup_result['staged'] or cleanup_result['apk_sha256']!=report['sha256']:
+            raise RuntimeError('Actual APK original cleanup programs must pass')
+        transitions_path=PROJECT.parent/'ui-transition-contract/result.json'
+        transitions=json.loads(transitions_path.read_text(encoding='utf-8'))
+        if not transitions['ok'] or transitions['staged'] or transitions['apk_sha256']!=report['sha256']:
+            raise RuntimeError('Affected actual APK scene transitions must pass')
+    elif secondary_bg:
+        secondary_report=PROJECT.parent/'secondary-anchor-contract/result.json'
+        secondary=json.loads(secondary_report.read_text(encoding='utf-8'))
+        if not secondary['ok'] or secondary['source_sha256']!=sha(ROOT/'krkr/system/qlie_effects.ks'):
+            raise RuntimeError('Current secondary background source anchor check must pass')
+    elif menu_style:
+        menu_report=PROJECT.parent/'menu-style-contract/result.json'
+        menu=json.loads(menu_report.read_text(encoding='utf-8'))
+        if not menu['ok'] or menu['staged'] or menu['apk_sha256']!=report['sha256']:
+            raise RuntimeError('Actual APK menu style and native tab state pixels must pass')
+        menu_negative=PROJECT.parent/'menu-style-contract/negative-result.json'
+        if not json.loads(menu_negative.read_text(encoding='utf-8'))['expected_rejection_passed']:
+            raise RuntimeError('Old menu style/tab clipping must be rejected')
+    else:
+        if not related:
+            runtime_report=PROJECT.parent/'packaged-host-contract/result.json'
+            runtime=json.loads(runtime_report.read_text(encoding='utf-8'))
+            if not runtime['ok'] or runtime['apk_sha256']!=report['sha256']:
+                raise RuntimeError('Actual APK payload must pass its runtime check')
+        input_report=PROJECT.parent/'story-input-contract/result.json'
+        story_input=json.loads(input_report.read_text(encoding='utf-8'))
+        if not story_input['ok'] or story_input['apk_sha256']!=report['sha256']:
+            raise RuntimeError('Actual APK story pointer input must pass before delivery')
+        if not related:
+            thumbnail_report=PROJECT.parent/'save-thumbnail-contract/result.json'
+            thumbnail=json.loads(thumbnail_report.read_text(encoding='utf-8'))
+            if not thumbnail['ok'] or thumbnail['apk_sha256']!=report['sha256']:
+                raise RuntimeError('Actual save thumbnails and restart check must pass before delivery')
+            operations_report=PROJECT.parent/'save-operation-contract/result.json'
+            operations=json.loads(operations_report.read_text(encoding='utf-8'))
+            if not operations['ok'] or operations['staged'] or operations['apk_sha256']!=report['sha256']:
+                raise RuntimeError('Actual APK save/copy/delete/confirmation must pass before delivery')
+        for name in ('result.json','legacy-result.json'):
+            resume=json.loads((PROJECT.parent/'read-resume-contract'/name).read_text(encoding='utf-8'))
+            if not resume['ok'] or resume['staged'] or resume['apk_sha256']!=report['sha256']:
+                raise RuntimeError('Actual APK visible text, delayed resume, next click and old save must pass')
+        transitions_path=PROJECT.parent/'ui-transition-contract/result.json'
+        transitions=json.loads(transitions_path.read_text(encoding='utf-8'))
+        if not transitions['ok'] or transitions['staged'] or transitions['apk_sha256']!=report['sha256']:
+            raise RuntimeError('Actual APK original transitions, native hits, waits and intermediate pixels must pass')
+        scene_negative=PROJECT.parent/'ui-transition-contract/scene-negative-result.json'
+        if not json.loads(scene_negative.read_text(encoding='utf-8'))['expected_rejection_passed']:
+            raise RuntimeError('Old scene message-box regression must be rejected')
     DELIVERY.mkdir(parents=True, exist_ok=True)
     shutil.copy2(apk, DELIVERY / apk.name)
     resources = PROJECT / "archive/data.xp3"
@@ -67,34 +104,58 @@ def main():
         if z.testzip() is not None:
             raise RuntimeError("Resource ZIP CRC check failed")
     shutil.copy2(ROOT / "android/probe/真机测试说明.md", DELIVERY / "先读我-真机测试说明.md")
-    shutil.copy2(validation, DELIVERY / "APK-Validation.json")
-    shutil.copy2(PROJECT / "build-inputs.json", DELIVERY / "Build-Inputs.json")
-    shutil.copy2(PROJECT / "probe-assets.json", DELIVERY / "Probe-Assets.json")
-    shutil.copy2(PROJECT / "native-optimization-validation.json", DELIVERY / "Native-Optimization-Validation.json")
-    shutil.copy2(PROJECT / "bmp-storage-validation.json", DELIVERY / "BMP-Storage-Validation.json")
-    for folder,title in [('reader-settings-contract','Reader-Settings-Validation.json'),('prologue-contract','Prologue-Validation.json')]:
-        shutil.copy2(PROJECT.parent/folder/'result.json',DELIVERY/title)
-    shutil.copy2(PROJECT.parent/'reader-diagnostics-contract/result.json',DELIVERY/'Reader-Diagnostics-Validation.json')
-    shutil.copy2(runtime_report,DELIVERY/'Packaged-Runtime-Validation.json')
-    shutil.copy2(input_report,DELIVERY/'Story-Input-Validation.json')
-    shutil.copy2(thumbnail_report,DELIVERY/'Save-Thumbnail-Validation.json')
-    shutil.copy2(operations_report,DELIVERY/'Save-Operation-Validation.json')
-    shutil.copy2(transitions_path,DELIVERY/'UI-Transition-Validation.json')
-    shutil.copy2(PROJECT.parent/'ui-transition-contract/negative-result.json',DELIVERY/'Old-Missing-Transition-Rejection.json')
-    shutil.copy2(ROOT/'build/fidelity/ui-transition-source.json',DELIVERY/'UI-Transition-Source.json')
-    for name,title in [('result.json','Read-Resume-Validation.json'),('legacy-result.json','Legacy-Read-Resume-Validation.json'),('negative-result.json','Old-Read-Rewind-Rejection.json')]:
-        shutil.copy2(PROJECT.parent/'read-resume-contract'/name,DELIVERY/title)
-    shutil.copy2(PROJECT.parent/'save-operation-contract/negative-result.json',DELIVERY/'Old-Save-Operation-Rejection.json')
-    shutil.copy2(ROOT/'build/fidelity/save-operation-source.json',DELIVERY/'Save-Operation-Source.json')
-    shutil.copy2(ROOT/'build/fidelity/include-alias-audit.json',DELIVERY/'Include-Alias-Audit.json')
-    shutil.copy2(PROJECT.parent/'save-thumbnail-contract/negative-result.json',DELIVERY/'Old-Save-Thumbnail-Rejection.json')
-    shutil.copy2(PROJECT.parent/'log-scroll-contract/hidden-negative-result.json',DELIVERY/'Old-Invisible-Thumb-Rejection.json')
-    shutil.copy2(PROJECT.parent/'story-input-contract/negative-result.json',DELIVERY/'Old-Story-Input-Rejection.json')
-    shutil.copy2(PROJECT.parent/'log-scroll-contract/negative-result.json',DELIVERY/'Old-Log-Scroll-Rejection.json')
-    shutil.copy2(PROJECT/'host-verified-inputs.json',DELIVERY/'Host-Verified-Inputs.json')
-    shutil.copy2(PROJECT/'probe-content-manifest.json',DELIVERY/'Resource-Content-Manifest.json')
-    shutil.copy2(ROOT/'build/fidelity/latest-run.json',DELIVERY/'Workflow-Validation.json')
-    shutil.copy2(ROOT/'build/fidelity/stale-payload-regression.json',DELIVERY/'Old-Payload-Rejection.json')
+    if cleanup:
+        proofs=[(validation,'APK-Validation.json'),(PROJECT/'build-inputs.json','Build-Inputs.json'),
+            (PROJECT/'probe-assets.json','Probe-Assets.json'),(cleanup_report,'Cleanup-Validation.json'),
+            (transitions_path,'Affected-Transitions-Validation.json'),
+            (ROOT/'build/fidelity/cleanup-source.json','Cleanup-Source.json'),
+            (ROOT/'build/fidelity/include-alias-audit.json','Include-Alias-Audit.json'),
+            (PROJECT/'host-verified-inputs.json','Host-Verified-Inputs.json'),
+            (PROJECT/'probe-content-manifest.json','Resource-Content-Manifest.json'),
+            (ROOT/'build/fidelity/latest-run.json','Workflow-Validation.json')]
+    elif secondary_bg:
+        proofs=[(validation,'APK-Validation.json'),(PROJECT/'build-inputs.json','Build-Inputs.json'),
+            (PROJECT/'probe-assets.json','Probe-Assets.json'),(secondary_report,'Secondary-Anchor-Validation.json'),
+            (PROJECT/'host-verified-inputs.json','Host-Verified-Inputs.json'),
+            (PROJECT/'probe-content-manifest.json','Resource-Content-Manifest.json'),
+            (ROOT/'build/fidelity/latest-run.json','Workflow-Validation.json')]
+    elif menu_style:
+        proofs=[(validation,'APK-Validation.json'),(PROJECT/'build-inputs.json','Build-Inputs.json'),
+            (PROJECT/'probe-assets.json','Probe-Assets.json'),(menu_report,'Menu-Style-Validation.json'),
+            (menu_negative,'Old-Menu-Style-Rejection.json'),(ROOT/'build/reader-contract.json','Menu-Text-Source.json'),
+            (ROOT/'build/source-config/runtime-report.json','Config-Source.json'),
+            (PROJECT/'host-verified-inputs.json','Host-Verified-Inputs.json'),
+            (PROJECT/'probe-content-manifest.json','Resource-Content-Manifest.json'),
+            (ROOT/'build/fidelity/latest-run.json','Workflow-Validation.json')]
+    else:
+        proofs=[(validation,'APK-Validation.json'),(PROJECT/'build-inputs.json','Build-Inputs.json'),
+            (PROJECT/'probe-assets.json','Probe-Assets.json'),(input_report,'Story-Input-Validation.json'),
+            (transitions_path,'UI-Transition-Validation.json'),(scene_negative,'Old-Scene-Regression-Rejection.json'),
+            (ROOT/'build/fidelity/ui-transition-source.json','UI-Transition-Source.json'),
+            (PROJECT.parent/'read-resume-contract/result.json','Read-Resume-Validation.json'),
+            (PROJECT.parent/'read-resume-contract/legacy-result.json','Legacy-Read-Resume-Validation.json'),
+            (PROJECT/'host-verified-inputs.json','Host-Verified-Inputs.json'),
+            (PROJECT/'probe-content-manifest.json','Resource-Content-Manifest.json'),
+            (ROOT/'build/fidelity/latest-run.json','Workflow-Validation.json')]
+    if not related and not focused:
+        proofs.extend([(PROJECT/'native-optimization-validation.json','Native-Optimization-Validation.json'),
+            (PROJECT/'bmp-storage-validation.json','BMP-Storage-Validation.json'),
+            (PROJECT.parent/'reader-settings-contract/result.json','Reader-Settings-Validation.json'),
+            (PROJECT.parent/'prologue-contract/result.json','Prologue-Validation.json'),
+            (PROJECT.parent/'reader-diagnostics-contract/result.json','Reader-Diagnostics-Validation.json'),
+            (runtime_report,'Packaged-Runtime-Validation.json'),(thumbnail_report,'Save-Thumbnail-Validation.json'),
+            (operations_report,'Save-Operation-Validation.json'),
+            (PROJECT.parent/'ui-transition-contract/negative-result.json','Old-Missing-Transition-Rejection.json'),
+            (PROJECT.parent/'read-resume-contract/negative-result.json','Old-Read-Rewind-Rejection.json'),
+            (PROJECT.parent/'save-operation-contract/negative-result.json','Old-Save-Operation-Rejection.json'),
+            (ROOT/'build/fidelity/save-operation-source.json','Save-Operation-Source.json'),
+            (ROOT/'build/fidelity/include-alias-audit.json','Include-Alias-Audit.json'),
+            (PROJECT.parent/'save-thumbnail-contract/negative-result.json','Old-Save-Thumbnail-Rejection.json'),
+            (PROJECT.parent/'log-scroll-contract/hidden-negative-result.json','Old-Invisible-Thumb-Rejection.json'),
+            (PROJECT.parent/'story-input-contract/negative-result.json','Old-Story-Input-Rejection.json'),
+            (PROJECT.parent/'log-scroll-contract/negative-result.json','Old-Log-Scroll-Rejection.json'),
+            (ROOT/'build/fidelity/stale-payload-regression.json','Old-Payload-Rejection.json')])
+    for source,name in proofs:shutil.copy2(source,DELIVERY/name)
     # Include the covered build-time parser source and all port changes needed
     # to review the format work; original game assets are not in this source ZIP.
     source_zip=DELIVERY/('Migration-Source-'+config['versionName']+'.zip')
@@ -111,6 +172,7 @@ def main():
             z.write(ROOT/name,name)
         z.write(release_notes,release_notes.relative_to(ROOT).as_posix())
         z.write(ROOT/'build/fidelity/ui-transition-source.json','build/fidelity/ui-transition-source.json')
+        if cleanup:z.write(ROOT/'build/fidelity/cleanup-source.json','build/fidelity/cleanup-source.json')
         for p in (ROOT/'build/prologue-events').glob('*'):
             if p.is_file():z.write(p,p.relative_to(ROOT).as_posix())
     shutil.copy2(release_notes,DELIVERY/'本轮修复与未完成项.md')
@@ -124,4 +186,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+    parser=argparse.ArgumentParser();parser.add_argument("--related",action="store_true");parser.add_argument("--menu-style",action="store_true");parser.add_argument("--secondary-bg",action="store_true");parser.add_argument("--cleanup",action="store_true")
+    args=parser.parse_args();main(args.related,args.menu_style,args.secondary_bg,args.cleanup)

@@ -6,7 +6,7 @@ from pathlib import Path
 from actor_contract import read
 from qlie_templates import virtual_file
 from build_qlie_effect_assets import tjs
-from source_ui_assets import Assets,objects
+from source_ui_assets import Assets,objects,values
 from qlie_animation import parse_animation
 from qlie_abdata import read_image_members13
 
@@ -72,10 +72,33 @@ def build():
             step=step,center_x=1280/2,center_y=(720-reserved)/2,source=p.relative_to(ROOT).as_posix(),
             hover_animation_complete=False)
     data['scene_menu']=[]
+    data['scene_text']={}
+    font_config=Path('D:/Game/近月少女的礼仪/近月少女的礼仪/GameData/System/config.txt')
+    initial=dict(l.split('=',1) for l in read(font_config).splitlines() if '=' in l and not l.startswith('//'))
+    data['scene_menu_font']=dict(font_slot=0,style=int(initial['Font[0].Style']),antialias=int(initial['Font[0].AA']),
+        style_color=int(initial['Font[0].StyleColor'].replace('$','0x'),0),pitch=[0,8],first_line_leading=0,
+        settings_source='script/config/main.s',initial_source=str(font_config),initial_sha256=hashlib.sha256(font_config.read_bytes()).hexdigest(),
+        reset_default_source='script/config/default.txt',
+        style_bits=dict(bold=1,shadow=2,outline=4,wide_outline=8),shadow_offset=[3,3],shadow_alpha=102)
+    scene_main=read(virtual_file('script/sceneskipmenu/main.s'))
     for src in objects('script/sceneskipmenu/layout.s'):
         if src['name'] in ['SkipMenu_BG','SkipMenu_TempIcon']:continue
         o=assets.object(src,'script/sceneskipmenu')
         if o:data['scene_menu'].append(o)
+        if values(src,'ts'):
+            area=list(map(int,values(src,'ts')[-1]))
+            fmt=values(src,'o')[-1][0]
+            size=int(re.search(r'\[s,(\d+),',fmt)[1])
+            refresh=re.search(r'\\scp,'+re.escape(src['name'])+r'\s*\n(.*?)(?=\n\s*\\(?:scp|var|sub),|\Z)',scene_main,re.S)
+            centered='[pc,' in (refresh[1] if refresh else fmt)
+            data['scene_text'][src['name']]=dict(area=area,font_size=size,align='center' if centered else 'left',
+                source=src['source'],line=src['line'],refresh_source='script/sceneskipmenu/main.s')
+    message_source=virtual_file('avg/imoscripter_message.s')
+    default_block=re.search(r'^@@!Imo_Message_DefaultParam\n(.*?)(?=^@@!|\Z)',read(message_source),re.M|re.S)[1]
+    data['message_initial_show']=re.search(r'\\v,"show","([^"]+)"',default_block)[1]=='true'
+    data['message_visibility_source']=dict(source=message_source.relative_to(ROOT).as_posix(),
+        sha256=hashlib.sha256(message_source.read_bytes()).hexdigest(),default_handler='Imo_Message_DefaultParam',
+        text_handler='Imo_Message_Refresh_Before')
     data['scenes']={}
     from convert_s3 import SRC,decode_script,scenario_lines,split_params,resolve
     for path in sorted(SRC.rglob('*.s')):
@@ -109,8 +132,9 @@ def build():
     refs=['script/log/main.s','script/log/layout.s','script/dialog/main.s','script/dialog/layout_yesno.s','script/dialog/layout_message.s','misc/misc.s','misc/voicefiletonametable.txt',
           'script/config/main.s','script/config/table_name.txt','script/config/table_testvoice.txt','avg/imoscripter_custom.s',
           'avg/avgsystem_custom.s','avg/avgsystem_selectobject.s','avg/avgsystem.s','avg2/avgsystem_custom.s',
-          'script/sceneskipmenu/main.s','script/sceneskipmenu/layout.s','script/sceneskipmenu/icontable.txt']
+          'script/sceneskipmenu/main.s','script/sceneskipmenu/layout.s','script/sceneskipmenu/icontable.txt','avg/imoscripter_message.s']
     data['sources']={n:dict(source=(p:=virtual_file(n)).relative_to(ROOT).as_posix(),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for n in refs}
+    data['sources']['engine/font_slot0']=dict(source=str(font_config),sha256=hashlib.sha256(font_config.read_bytes()).hexdigest())
     (ROOT/'runtime/run/data/system/qlie_reader_data.tjs').write_text('global.QReaderData='+tjs(data)+';\n',encoding='utf-8')
     units=json.loads((ROOT/'build/reader-units.json').read_text(encoding='utf-8'))
     # Desktop/all-story runtime must not silently discard every later chapter.

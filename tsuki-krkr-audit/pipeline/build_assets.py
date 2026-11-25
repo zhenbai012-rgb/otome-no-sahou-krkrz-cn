@@ -11,7 +11,7 @@
 import os, json, re
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
+ROOT = Path(__file__).resolve().parents[1]
 E = ROOT / "extracted"
 OUT = ROOT / "asset_index.json"
 

@@ -29,7 +29,9 @@ global.QChoice.pick=function(i){
  var q=global.QChoice,file=q.file,group=q.group;
  global.sf.qChoiceSeen[file+"#"+group+":"+i]=1;global.kag.saveSystemVariables();
  global.QReader.trace("choice","file="+file+" group="+group+" option="+i);
- global.QChoice.close();global.kag.process("scenario/"+file+".ks","*Qsel"+group+"_"+i);
+ global.QChoice.close();
+ if(typeof global.QRoutes!="undefined"){global.QRoutes.choose(file,group,i);return;}
+ global.kag.process("scenario/"+file+".ks","*Qsel"+group+"_"+i);
 };
 class QChoiceHit extends Layer {
  var index,down=false;

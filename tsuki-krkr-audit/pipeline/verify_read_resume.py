@@ -10,7 +10,8 @@ import subprocess
 import uuid
 from PIL import Image,ImageChops
 from portable_scripts import encode_unicode_scripts
-from stage_android_probe import write_xp3,scoped_reader_files,CHAPTERS
+from host_process import write_test_xp3 as write_xp3
+from stage_android_probe import scoped_reader_files,CHAPTERS
 from verify_packaged_host import desktop_payload
 
 ROOT=Path(__file__).resolve().parents[1]

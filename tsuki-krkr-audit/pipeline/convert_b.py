@@ -1,7 +1,7 @@
 import os, subprocess, shutil, sys, json, tempfile
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
+ROOT = Path(__file__).resolve().parents[1]
 EXTRACTED = ROOT / "extracted"
 TOOL = ROOT / "tools" / "msg-tool" / "msg_tool.exe"
 

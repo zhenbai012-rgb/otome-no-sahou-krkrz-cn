@@ -1,9 +1,9 @@
-; engine include skipped: AVG2/header.s
 
 *MAIN
-[eval exp='"Scenario\\RootAfter.s"']
-[eval exp='"Scenario\\selectAfter.s"']
-[if exp="Q.Afteropen==1"]
+[eval exp='global.QChapter.enter("avg2")']
+[eval exp='Q._RouteFile = "Scenario\RootAfter.s"']
+[eval exp='Q._SelectFile = "Scenario\selectAfter.s"']
+[if exp='Q.Afteropen==1']
 [qlie tag="sysjmp" name="RouteSelect"]
 [endif]
 
@@ -11,23 +11,23 @@
 [jump target="*MAIN" storage="scenario/アフター/as_00.ks"]
 
 *AS_00_end
-[eval exp="1"]
+[eval exp='Q.Afteropen = 1']
 
 *!RouteSelect
-[qlie tag="syssub" name="Avg_Free"]
+[eval exp='global.QChapter.leave("avg2")']
 [qlie tag="syssub" name="SubTop"]
 [qop name="case" arg="ResultBtnStr[0]"]
-[eval exp='Q.ResultStr[0] = "MIZ"	\\jmp']
-[eval exp='Q.ResultStr[0] = "LUN"	\\jmp']
-[eval exp='Q.ResultStr[0] = "UFJ"	\\jmp']
-[eval exp='Q.ResultStr[0] = "MIN"	\\jmp']
-[eval exp='Q.ResultStr[0] = "APR"	\\jmp']
+[eval exp='Q.ResultStr[0] = "MIZ"	\jmp']
+[eval exp='Q.ResultStr[0] = "LUN"	\jmp']
+[eval exp='Q.ResultStr[0] = "UFJ"	\jmp']
+[eval exp='Q.ResultStr[0] = "MIN"	\jmp']
+[eval exp='Q.ResultStr[0] = "APR"	\jmp']
 
 *After_miz
 [eval exp='Q.declare(Q, "l", "int", "#SystemVoiceEnable_MIZ")']
-[if exp="Q.mizclearflag==0"]
-[eval exp='"悙曚"']
-[eval exp='"悙曚"']
+[if exp='Q.mizclearflag==0']
+[eval exp='Q.SystemVoice = "悙曚"']
+[eval exp='Q.InterfaceDesign = "悙曚"']
 [endif]
 
 *HAAS01
@@ -62,16 +62,16 @@
 [call target="*MAIN" storage="scenario/aftered_movie.ks"]
 
 *HAAS06_end_skip
-[eval exp="1"]
-[eval exp="1"]
-; engine include skipped: AVG2/footer.s
+[eval exp='Q.SPOpenflag = 1']
+[eval exp='Q.AfterClear = 1']
+[eval exp='global.QChapter.leave("avg2")']
 [eval exp='Q.copy(Q, "sys", "\\r")']
 
 *After_lun
 [eval exp='Q.declare(Q, "l", "int", "#SystemVoiceEnable_LUN")']
-[if exp="Q.lunclearflag==0"]
-[eval exp='"ルナ"']
-[eval exp='"ルナ"']
+[if exp='Q.lunclearflag==0']
+[eval exp='Q.SystemVoice = "ルナ"']
+[eval exp='Q.InterfaceDesign = "ルナ"']
 [endif]
 
 *L31_01A
@@ -297,16 +297,16 @@
 *L33_02C1_end_skip
 
 *L33_02C2_end_skip
-[eval exp="1"]
-[eval exp="1"]
-; engine include skipped: AVG2/footer.s
+[eval exp='Q.AfterClear = 1']
+[eval exp='Q.SPOpenflag = 1']
+[eval exp='global.QChapter.leave("avg2")']
 [eval exp='Q.copy(Q, "sys", "\\r")']
 
 *After_you
 [eval exp='Q.declare(Q, "l", "int", "#SystemVoiceEnable_UFJ")']
-[if exp="Q.yurclearflag==0"]
-[eval exp='"ユルシュール"']
-[eval exp='"ユルシュール"']
+[if exp='Q.yurclearflag==0']
+[eval exp='Q.SystemVoice = "ユルシュール"']
+[eval exp='Q.InterfaceDesign = "ユルシュール"']
 [endif]
 
 *U31_01A
@@ -376,16 +376,16 @@
 [call target="*MAIN" storage="scenario/aftered_movie.ks"]
 
 *U32_04A_end_skip
-[eval exp="1"]
-[eval exp="1"]
-; engine include skipped: AVG2/footer.s
+[eval exp='Q.AfterClear = 1']
+[eval exp='Q.SPOpenflag = 1']
+[eval exp='global.QChapter.leave("avg2")']
 [eval exp='Q.copy(Q, "sys", "\\r")']
 
 *After_min
 [eval exp='Q.declare(Q, "l", "int", "#SystemVoiceEnable_MIN")']
-[if exp="Q.minclearflag==0"]
-[eval exp='"柀"']
-[eval exp='"柀"']
+[if exp='Q.minclearflag==0']
+[eval exp='Q.SystemVoice = "柀"']
+[eval exp='Q.InterfaceDesign = "柀"']
 [endif]
 
 *YAAS01
@@ -425,11 +425,11 @@
 [call target="*MAIN" storage="scenario/aftered_movie.ks"]
 
 *YAAS07_end_skip
-[eval exp="1"]
-[eval exp="1"]
-; engine include skipped: AVG2/footer.s
+[eval exp='Q.AfterClear = 1']
+[eval exp='Q.SPOpenflag = 1']
+[eval exp='global.QChapter.leave("avg2")']
 [eval exp='Q.copy(Q, "sys", "\\r")']
 
 *GoApril
-; engine include skipped: AVG2/footer.s
+[eval exp='global.QChapter.leave("avg2")']
 [jump target="*MAIN" storage="scenario/AprilTitle/main.ks"]

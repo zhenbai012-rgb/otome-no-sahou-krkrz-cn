@@ -4,17 +4,30 @@ import argparse,hashlib,json,shutil,subprocess,uuid,math,struct
 from pathlib import Path
 from PIL import Image,ImageChops
 from verify_packaged_host import desktop_payload
-from stage_android_probe import write_xp3
+from host_process import write_test_xp3 as write_xp3
 from portable_scripts import encode_unicode_scripts
 from staged_payload import overlay
 ROOT=Path(__file__).resolve().parents[1]
 WORK=Path('D:/Dev/TsukiAndroid/ui-transition-contract')
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--staged',action='store_true');p.add_argument('--apk',type=Path);p.add_argument('--expect-missing',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--staged',action='store_true');p.add_argument('--apk',type=Path);p.add_argument('--expect-missing',action='store_true');p.add_argument('--expect-scene-regression',action='store_true');a=p.parse_args()
     apk=a.apk or Path(json.loads(Path('D:/Dev/TsukiAndroid/probe/apk-validation.json').read_text())['apk'])
+    # FreshPackage retires the previous build output. Source-only overlays
+    # may use the last delivered adapter baseline, verified by its saved hash.
+    if a.staged and a.apk is None and not apk.is_file():
+        baseline=json.loads((ROOT/'STATE.json').read_text(encoding='utf-8'))['android_probe']
+        apk=Path(baseline['apk'])
+        assert hashlib.sha256(apk.read_bytes()).hexdigest()==baseline['apk_sha256']
     files,_=desktop_payload(apk)
     if a.staged:overlay(files)
-    files['AfterInit.tjs']=(ROOT/'android/probe/ui_transition_fixture.tjs').read_bytes();encode_unicode_scripts(files)
+    from source_ui_assets import objects,values
+    expected={}
+    for o in objects('script/sceneskipmenu/layout.s'):
+        if not values(o,'ts'):continue
+        x,y,*_=map(int,values(o,'p')[-1]);dx,dy,w,h=map(int,values(o,'ts')[-1])
+        expected[o['name']]=dict(x=x+dx,y=y+dy,width=w,height=h)
+    from build_qlie_effect_assets import tjs
+    files['AfterInit.tjs']=('global.UITSceneText='+tjs(expected)+';\n'+(ROOT/'android/probe/ui_transition_fixture.tjs').read_text(encoding='utf-8')).encode('utf-8');encode_unicode_scripts(files)
     WORK.mkdir(exist_ok=True);run=WORK/uuid.uuid4().hex;run.mkdir();data=run/'userdata';data.mkdir()
     exe=run/'ui-transition.exe';shutil.copy2(ROOT/'runtime/run/tvpwin32.exe',exe);shutil.copytree(ROOT/'runtime/run/plugin',run/'plugin')
     write_xp3(run/'data.xp3',files)
@@ -26,10 +39,25 @@ def main():
     if a.expect_missing:
         result=dict(expected_rejection_passed='UI_TRANSITION_FAIL source_transition_runtime_present' in log,run=str(run),apk_sha256=hashlib.sha256(apk.read_bytes()).hexdigest())
         (WORK/'negative-result.json').write_text(json.dumps(result,indent=2));print(result);assert result['expected_rejection_passed'],log[-4000:];return
+    if a.expect_scene_regression:
+        result=dict(expected_rejection_passed='UI_TRANSITION_FAIL scene_original_message_hidden_before_body' in log,
+                    run=str(run),apk_sha256=hashlib.sha256(apk.read_bytes()).hexdigest(),reason='Original message default false violated before any body text')
+        (WORK/'scene-negative-result.json').write_text(json.dumps(result,indent=2));print(result);assert result['expected_rejection_passed'],log[-4000:];return
     assert 'UI_TRANSITION_PASS' in log and 'UI_TRANSITION_FAIL' not in log,log[-6500:]
     checks={}
+    checks['host_test_audio_muted']='HOST_AUDIO_MUTED final mixer=0' in log
+    with Image.open(data/'scene-menu.bmp') as im:
+        e=expected['SkipMenu_Scene'];box=im.convert('RGB').crop((e['x'],e['y'],e['x']+e['width'],e['y']+e['height']))
+        # Original [pc,...] centers glyphs inside the declared \ts area.
+        white=box.point(lambda v:255 if v>210 else 0).convert('RGB')
+        from PIL import ImageChops as C
+        r,g,b=white.split();bounds=C.multiply(C.multiply(r,g),b).getbbox()
+        checks['scene_title_original_pc_center']=bounds is not None and abs((bounds[0]+bounds[2])/2-e['width']/2)<=4
+    with Image.open(data/'shutter-composite.bmp') as shown,Image.open(data/'shutter-without-messages.bmp') as hidden:
+        checks['shutter_composite_has_no_message_box']=ImageChops.difference(shown.convert('RGB'),hidden.convert('RGB')).getbbox() is None
     with Image.open(data/'shutter-old.bmp') as old,Image.open(data/'shutter-mid.bmp') as mid:
-        old=old.convert('RGBA');mid=mid.convert('RGBA');dy=360*(0.5**2.4)
+        # The direct-tile renderer uses KAG's integer Layer.setPos coordinates.
+        old=old.convert('RGBA');mid=mid.convert('RGBA');dy=int(360*(0.5**2.4))
         errors=[]
         for x in range(120,1120,80):
             for y in [80,160,240,480,560,640]:

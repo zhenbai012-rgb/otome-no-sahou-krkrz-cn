@@ -61,9 +61,10 @@ def coverage(name,params,assets):
 def main():
     global OUT
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--scope',choices=['prologue','all'],default='prologue')
+    parser.add_argument('--scope',choices=['prologue','all','expansion'],default='prologue')
     args=parser.parse_args()
     if args.scope=='all':OUT=ROOT/'build/all-events'
+    if args.scope=='expansion':OUT=ROOT/'build/expansion-events'
     OUT.mkdir(parents=True,exist_ok=True)
     assets=load_assets();units=[];sources={};missing_includes=[]
     def read(path,parent=None,depth=0,flavor=None):
@@ -85,6 +86,9 @@ def main():
                     events.append(event)
                     if name=='include':
                         target=pos[0] if pos else rest
+                        from cleanup_contract import canonical
+                        original=canonical(target)
+                        if original is not None:target=original
                         if target.lower() in includes:children.append((includes[target.lower()],n))
                         else:missing_includes.append(dict(source=str(path.relative_to(ROOT)),line=n,target=target))
                 elif not line.strip().startswith(('\\','@',';','％')):texts.append(line)
@@ -99,6 +103,9 @@ def main():
             else:flush()
         flush()
     entries=sorted(SRC.rglob('*.s')) if args.scope=='all' else [ROOT/f'scenario_cn/本編/c00_01{p}.s' for p in 'abc']
+    if args.scope=='expansion':
+        scope=json.loads((ROOT/'android/probe/content-scope.json').read_text(encoding='utf8'))
+        entries=[SRC/n.removeprefix('scenario/').replace('.ks','.s') for n in scope['added_chapters']]
     for path in entries:read(path)
     counts=Counter(e['status'] for u in units for e in u['events'])
     report=dict(schema=1,scope=args.scope,entry_files=len(entries),basis='Original Chinese script + recursively expanded original include/template definitions',

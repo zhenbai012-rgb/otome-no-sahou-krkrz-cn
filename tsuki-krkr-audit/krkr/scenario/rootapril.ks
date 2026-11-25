@@ -1,10 +1,10 @@
-; engine include skipped: AVG2/header.s
 
 *MAIN
-[eval exp='"Scenario\\RootApril.s"']
-[eval exp='"Scenario\\selectApril.s"']
+[eval exp='global.QChapter.enter("avg2")']
+[eval exp='Q._RouteFile = "Scenario\RootApril.s"']
+[eval exp='Q._SelectFile = "Scenario\selectApril.s"']
 [qop name="vexs" arg="AEON0000Skip"]
-[if exp="Q.ResultInt[0]==0"]
+[if exp='Q.ResultInt[0]==0']
 [jump target="*MAIN" storage="scenario/エイプリル/aeon0000.ks"]
 [else]
 [qop name="del" arg="AEON0000Skip"]

@@ -1,0 +1,48 @@
+global.kag.visible=false;global.sf.qSceneSeen=%[];
+global.sf.sourceConfig=%[SceneSkipMenu:0,TextSpeed:0,SysEffectSpeed:0,EffectSpeed:0,InterfaceHide:0];
+global.Portrait=%[stage:0,start:global.System.getTickCount(),at:0,expected:"",target:-1];
+global.System.exceptionHandler=function(e){global.Debug.message("PORTRAIT_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.Portrait.check=function(b,n){global.Debug.message("PORTRAIT_CHECK "+n+"="+int(b));if(!b)throw new global.Exception(n);};
+global.Portrait.tap=function(x,y){var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),q=h,lx=x,ly=y;while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);};
+global.Portrait.shot=function(n,l=void){var own=l===void;if(own)l=global.QTransitions.snapshot();l.saveLayerImage(global.System.dataPath+n+".bmp","bmp32");if(own)invalidate l;};
+global.Portrait.tick=function(){
+ var t=global.Portrait,now=global.System.getTickCount();if(now-t.start>40000)throw new global.Exception("timeout_"+t.stage);
+ if(typeof global.QReader=="undefined" || typeof global.QTransitions=="undefined" || global.QReader.current===void)return;
+ var q=typeof global.QFaces=="undefined"?void:global.QFaces,c=global.QReader.current;
+ if(global.QTransitions.locked() || global.QTransitions.sink!==void || !global.kag.inStable || !global.kag.clickWaiting)return;
+ if(q===void){t.check(false,"exact_source_portrait_present");return;}
+ if(t.stage==0){
+  if(c.name=="大藏里想奈" && c.text.indexOf("什么事")>=0){
+   t.check(q.shown && q.layer.visible,"portrait_visible_when_actor_is_hidden");
+   t.check(q.sourceFile.toLowerCase()=="大蔵りそな/res_f_0_0_01","exact_auto_actor_expression_file");
+   t.check(q.props.x==188 && q.props.y==720 && q.props.alignx=="center" && q.props.aligny=="bottom","original_template_anchor_position");
+   t.check(!global.kag.fore.layers[1].visible,"hidden_main_actor_does_not_hide_portrait");
+   t.shot("portrait-first",q.layer);t.shot("name-first",global.QReader.nameLayer);t.shot("story-first");
+   var scene=global.QFx.snapshot();t.shot("scene-with-portrait-hidden-by-priority",scene);invalidate scene;
+   q.layer.visible=false;var scene=global.QFx.snapshot();t.shot("scene-with-portrait-already-hidden",scene);invalidate scene;q.sync();
+   t.check(q.layer.visible,"scene_capture_restores_portrait_visibility");
+   t.stage=1;t.tap(640,350);return;
+  }
+  t.tap(640,350);return;
+ }
+ if(t.stage==1){t.check(!q.shown && !q.layer.visible,"disp_once_hides_on_narration");t.stage=2;t.tap(640,350);return;}
+ if(t.stage==2){
+  t.check(q.sourceFile.toLowerCase()=="大蔵りそな/res_f_0_0_08" && q.layer.visible,"expression_follows_source_actor_change");
+  t.shot("portrait-changed",q.layer);t.shot("name-changed",global.QReader.nameLayer);t.target=+c.key.split(":")[1];
+  t.check(global.SL.saveSlot(8,true),"saved_portrait_through_current_logical_slot");t.shot("body-before",global.kag.fore.messages[0]);
+  global.QReader.setName(c.name);t.shot("body-after-name",global.kag.fore.messages[0]);
+  global.QReader.logOpen();t.at=now;t.stage=3;return;
+ }
+ if(t.stage==3){if(now-t.at<50)return;t.check(!q.layer.visible,"portrait_hidden_in_log");global.QReader.logClose();t.at=now;t.stage=4;return;}
+ if(t.stage==4){if(now-t.at<250)return;t.check(q.layer.visible,"portrait_restored_after_log");t.stage=5;t.tap(640,350);return;}
+ if(t.stage==5){global.SL.confirm=false;global.SL.open("load");global.SL.page=0;global.SL.refresh();t.stage=6;return;}
+ if(t.stage==6){var b=global.SL.slots[8].hit;t.stage=7;t.at=now;t.tap(b.left+b.width/2,b.top+b.height/2);return;}
+ if(t.stage==7){
+  if(now-t.at<650)return;
+  t.check(+c.key.split(":")[1]==t.target,"loaded_same_reading_unit");
+  t.check(q.layer.visible && q.sourceFile.toLowerCase()=="大蔵りそな/res_f_0_0_08","portrait_and_expression_restore");t.shot("portrait-loaded",q.layer);t.shot("name-loaded",global.QReader.nameLayer);
+  global.QFaces.onRestore(%[],false,%[]);t.check(q.layer.visible && q.sourceFile.toLowerCase()=="大蔵りそな/res_f_0_0_08","old_bookmark_rebuilds_from_restored_actor");
+  global.Debug.message("PORTRAIT_PASS");global.System.exit();
+ }
+};
+global.Portrait.timer=new global.Timer(global.Portrait.tick,"");global.Portrait.timer.interval=30;global.Portrait.timer.enabled=true;

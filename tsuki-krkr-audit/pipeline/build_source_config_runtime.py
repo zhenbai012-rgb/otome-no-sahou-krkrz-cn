@@ -90,6 +90,15 @@ def build():
                 check=next((m for m in anim['motions'] if m['name']=='*OnCheck'),None)
                 checked=next((t['frames'][0][9] for t in check['layers'] if t['enabled'] and t['channel']==0 and t['frames'][0][1]==4),key[9]) if check else key[9]
                 item['selected']=bitmap(pressed)[0] if pressed else bitmap(base_path,checked)[0]
+                # Each native motion is centered using its own bitmap extent.
+                # Page_Basic01 is 130x26; Page_Basic02 is 138x34.
+                item['button_states']={}
+                for state,mname in [('normal','*OffMouse'),('checked','*OnCheck'),('pressed','*OnMouseDown')]:
+                    sm=next((m for m in anim['motions'] if m['name']==mname),motion)
+                    sk=next((t['frames'][0] for t in sm['layers'] if t['enabled'] and t['channel']==0 and t['frames'][0][1]==4),key)
+                    if sk[36:38]!=[100,100] or sk[41]!=0:raise ValueError('Button state transform needs decoding: '+mname)
+                    override=slots.get(sk[9]);image,ss=bitmap(override) if override else bitmap(base_path,sk[9])
+                    item['button_states'][state]=dict(storage=image,size=ss,anchor=sk[28:30],offset=sk[33:35],opacity=sk[49],motion=mname)
                 lock=next((m for m in anim['motions'] if m['name']=='*OnLock'),None)
                 item['locked_mul']=next((t['frames'][0][48] for t in lock['layers'] if t['enabled'] and t['channel']==0 and t['frames'][0][1]==4),0xffffff) if lock else 0xffffff
                 item['native_motions']=[m['name'] for m in anim['motions']]

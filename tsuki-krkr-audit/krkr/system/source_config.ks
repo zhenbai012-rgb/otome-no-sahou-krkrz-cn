@@ -30,6 +30,9 @@ for(var di=0;di<global.SourceConfig.defaultKeys.count;di++) {
     var key=global.SourceConfig.defaultKeys[di];global.CFG.vals[key]=global.SourceConfig.defaults[key];
     if(global.sf.sourceConfig!==void && global.sf.sourceConfig[key]!==void) global.CFG.vals[key]=global.sf.sourceConfig[key];
 }
+// Host family names can be localized, unlike Android's registered aliases.
+// Keep the accepted default until an explicit font choice (or a saved nondefault).
+global.CFG.vals.FontChosen=global.sf.sourceConfig!==void && +global.sf.sourceConfig.FontChosen?1:0;
 global.CFG.voiceScroll=+global.CFG.vals.VoiceScrollIndex;global.CFG.termPage=+global.CFG.vals.ConfigTermPage;
 global.CFG.scrollFrom=global.CFG.voiceScroll;global.CFG.scrollStart=0;global.CFG.scrollTime=0;
 global.CFG.persist=function() {
@@ -41,7 +44,7 @@ global.CFG.apply=function(action,save=true) {
     var v=+global.CFG.vals[global.CFG.valueKey(action)];
     if(action=="TextSpeed") { global.kag.userChSpeed=v; global.kag.setUserSpeed(); }
     if(action=="Screen") global.kag.fullScreen=(v!=0);
-    if(action=="WindowAlpha" && global.QReader.frameMode=="full")global.QReader.setFrame("full");
+    if(action=="WindowAlpha")global.QReader.setFrame(global.QReader.frameMode);
     if(action=="FontName") {
         global.kag.chDefaultFace=global.CFG.fontFace();global.kag.setMessageLayerUserFont();
         for(var mi=0;mi<global.kag.fore.messages.count;mi++)global.kag.fore.messages[mi].setFont(%[face:global.CFG.fontFace()]);
@@ -93,7 +96,7 @@ global.CFG.action=function(o) {
     }
 };
 class SourceConfigButton extends Layer {
-    var source,normal,selected,pressed=false;
+    var source,normal,selected,pressed=false,statePart;
     function SourceConfigButton(o) {
         super.Layer(global.kag,global.kag.fore.base);source=o;normal=o.storage;selected=o.selected;
         visible=false;absolute=2200000+o.priority+200;loadImages(normal);
@@ -102,7 +105,17 @@ class SourceConfigButton extends Layer {
                global.CFG.integer(o.y+o.offset[1]-imageHeight*o.anchor[1]/100.0));
         opacity=o.opacity;hitType=global.htMask;enabled=global.CFG.canOperate(o);
     }
-    function onMouseDown(x,y,button,shift) { if(button==global.mbLeft) {global.QReader.trace("config_touch","action="+source.action+" argument="+source.argument);pressed=true;loadImages(selected);for(var i=0;i<global.CFG.buttons.count;i++)if(global.CFG.buttons[i].layer===this)global.CFG.buttons[i].lastStorage=void;} }
+    function positionState() {
+        var p=statePart===void?source:statePart;
+        var yy=source.y+p.offset[1]-imageHeight*p.anchor[1]/100.0;
+        if(parent===global.CFG.voiceRoot)yy-=global.SourceConfig.voice_clip.top+global.CFG.scrollValue();
+        setPos(int(source.x+p.offset[0]-imageWidth*p.anchor[0]/100.0),int(yy));
+    }
+    function setSourceState(state) {
+        statePart=source.button_states===void?source:source.button_states[state];
+        loadImages(statePart.storage);setSize(imageWidth,imageHeight);positionState();opacity=statePart.opacity;
+    }
+    function onMouseDown(x,y,button,shift) { if(button==global.mbLeft) {global.QReader.trace("config_touch","action="+source.action+" argument="+source.argument);pressed=true;setSourceState("pressed");for(var i=0;i<global.CFG.buttons.count;i++)if(global.CFG.buttons[i].layer===this)global.CFG.buttons[i].lastStorage=void;} }
     function onMouseUp(x,y,button,shift) {
         if(button==global.mbLeft && pressed) {
             pressed=false;
@@ -184,12 +197,13 @@ global.CFG.refresh=function() {
         if(o.action=="PageChange")checked=(global.CFG.page==["basic","text","sound","voice","term"][+o.argument]);
         else if(o.action=="VoiceCharaMute")checked=(+global.CFG.vals["VoiceMute_"+o.argument])!=0;
         else {var value=global.CFG.vals[global.CFG.valueKey(o.action=="SKipMode"?"SkipMode":o.action)];checked=value!==void && (""+value)==(""+o.argument);}
-        var storage=checked?o.selected:o.storage,enabled=global.CFG.canOperate(o);
-        if(a.lastStorage!=storage || a.lastEnabled!=enabled) {
-            a.layer.loadImages(storage);
+        var state=a.layer.pressed?"pressed":(checked?"checked":"normal"),storage=o.button_states===void?o.storage:o.button_states[state].storage,enabled=global.CFG.canOperate(o);
+        if(a.lastState!=state || a.lastStorage!=storage || a.lastEnabled!=enabled) {
+            a.layer.setSourceState(state);
             if(!enabled && o.locked_mul!==void) {var n=o.locked_mul;a.layer.adjustGamma(1,0,(n>>16)&255,1,0,(n>>8)&255,1,0,n&255);}
-            a.lastStorage=storage;a.lastEnabled=enabled;
+            a.lastStorage=storage;a.lastEnabled=enabled;a.lastState=state;
         }
+        a.layer.positionState();
         a.layer.enabled=enabled;
     }
     for(var i=0;i<global.CFG.sliders.count;i++) {
@@ -250,7 +264,13 @@ global.CFG.close=function() {
 };
 
 global.CFG.fontFace=function() {
- var n=global.CFG.vals.FontName;if(n=="黑体")return "SimHei";if(n=="宋体")return "SimSun";if(n=="微软雅黑")return "Microsoft YaHei";return n;
+ var n=global.CFG.vals.FontName,alias=n;
+ if(n=="黑体")alias="SimHei";if(n=="宋体")alias="SimSun";if(n=="微软雅黑")alias="Microsoft YaHei";
+ if(!+global.CFG.vals.FontChosen && n==global.SourceConfig.defaults.FontName)return alias;
+ if(global.CFG.fontFamilies===void)global.CFG.fontFamilies=global.kag.fore.base.font.getList(0);
+ if(global.CFG.fontFamilies.find(alias)>=0)return alias;
+ if(global.CFG.fontFamilies.find(n)>=0)return n;
+ return alias;
 };
 global.CFG.resetPage=function() {
  var groups=%[basic:["Interlace","FPS","SysEffectSpeed","EffectSpeed","SceneSkipMenu","SkipMode","AutoSaveScene","SelectedColor","KeepSkip","KeepAutoPlay","CursorAutoMove","CursorHideTime","InterfaceHide"],
@@ -258,7 +278,7 @@ global.CFG.resetPage=function() {
  sound:["MasterVolume","BGMVolume","VoiceVolume","SEVolume","SysSEVolume","MovieVolume","MasterVolumeMute","SystemVoice"]];
  if(global.CFG.page=="voice") {
   for(var i=0;i<global.SourceConfig.voice_names.count;i++) {var n=global.SourceConfig.voice_names[i];global.CFG.vals["Voice_"+n]=100;global.CFG.vals["VoiceMute_"+n]=0;}
- } else {var keys=groups[global.CFG.page];for(var i=0;i<keys.count;i++)global.CFG.vals[keys[i]]=global.SourceConfig.defaults[keys[i]];}
+ } else {var keys=groups[global.CFG.page];for(var i=0;i<keys.count;i++)global.CFG.vals[keys[i]]=global.SourceConfig.defaults[keys[i]];if(global.CFG.page=="text")global.CFG.vals.FontChosen=0;}
  global.CFG.apply("TextSpeed",false);global.CFG.apply("MasterVolume",false);global.CFG.apply("WindowAlpha",false);global.CFG.apply("FontName",false);
  global.CFG.persist();global.CFG.refresh();
 };
@@ -268,7 +288,7 @@ global.CFG.buildPreviews=function() {
   var parts=global.SourceConfig.preview_parts[i],origin=xy[i];
   for(var j=0;j<parts.count;j++) {
    var p=parts[j];if(p.track=="Text")continue;
-   var o=%[x:origin[0],y:origin[1],priority:100,parts:[p]],l=global.QReader.makeArt(o,2200000)[0];
+   var o=%[x:origin[0],y:origin[1],priority:100+j,parts:[p]],l=global.QReader.makeArt(o,2200000)[0];
    global.CFG.extraLayers.push(%[page:"text",layer:l,window:p.track=="Window"]);
   }
   var p=parts[parts.count-1],l=global.QReader.textLayer(origin[0]+p.offset[0],origin[1]+p.offset[1],400,100);l.absolute=2200300;
@@ -286,18 +306,55 @@ global.CFG.refreshPreviews=function() {
  }
  if(global.CFG.page=="term" && global.CFG.previewTerm!=global.CFG.termPage) {global.QReader.writeText(global.CFG.termCounter,"",""+(global.CFG.termPage+1)+"/9");global.CFG.previewTerm=global.CFG.termPage;}
 };
+// The original SetFont calls dlgs.f (a Windows system font dialog).
+// Mobile adaptation: original game dialog/choice art, real rectangular hits,
+// packaged font families and a separate cancel action; no Yes/No placeholders.
 class QFontChoice extends Layer {
- var fontName;
- function QFontChoice(n,x) {
-  super.Layer(global.kag,global.kag.fore.base);fontName=n;setImageSize(150,40);setSize(150,40);setPos(x,295);absolute=2402050;face=global.dfAlpha;fillRect(0,0,150,40,0);font.face=global.CFG.fontFace();font.height=24;drawText(8,6,n,0xffffff,255);hitType=global.htMask;hitThreshold=0;visible=true;
+ var fontName,label,down=false;
+ function QFontChoice(n,text,x,y,w,h) {
+  super.Layer(global.kag,global.kag.fore.base);fontName=n;label=text;
+  setImageSize(w,h);setSize(w,h);setPos(int(x-w/2),int(y-h/2));absolute=2402050;
+  face=global.dfAlpha;hitType=global.htMask;hitThreshold=0;enabled=true;draw(false);visible=true;
  }
- function onMouseUp(x,y,b,shift) {if(b==global.mbLeft){global.CFG.vals.FontName=fontName;global.CFG.apply("FontName");global.QReader.closeDialog();global.CFG.refresh();}}
+ function draw(pressed){
+  var parts=global.QReaderData.choice.avg.states[pressed?"pressed":"normal"][0],raw=global.QABMP.image(parts[0].storage);
+  var edge=global.Math.min(height,int(width/3));fillRect(0,0,width,height,0x01000000);
+  stretchCopy(0,0,edge,height,raw,0,0,raw.imageHeight,raw.imageHeight,global.stLinear);
+  stretchCopy(edge,0,width-edge*2,height,raw,raw.imageHeight,0,raw.imageWidth-raw.imageHeight*2,raw.imageHeight,global.stLinear);
+  stretchCopy(width-edge,0,edge,height,raw,raw.imageWidth-raw.imageHeight,0,raw.imageHeight,raw.imageHeight,global.stLinear);
+  font.face=global.CFG.fontFace();font.height=global.SourceConfig.preview_sizes[1];font.bold=false;
+  drawText(int((width-label.length*font.height)/2),int((height-font.height)/2),label,0xffffff,255);
+ }
+ function onMouseDown(x,y,b,shift){if(b==global.mbLeft && !global.QReader.dialogClosing && !global.QTransitions.locked()){down=true;draw(true);}}
+ function onMouseLeave(){down=false;draw(false);}
+ function onMouseUp(x,y,b,shift){
+  if(b!=global.mbLeft || !down)return;down=false;draw(false);
+  if(x<0 || y<0 || x>=width || y>=height)return;
+  if(fontName==""){global.QReader.closeDialog();return;}
+  global.CFG.pendingFont=fontName;
+  global.QReader.closeDialog(function(){global.CFG.vals.FontName=global.CFG.pendingFont;global.CFG.vals.FontChosen=1;global.CFG.apply("FontName");global.CFG.previewFont=void;global.CFG.refresh();});
+ }
 }
+
 global.CFG.chooseFont=function() {
- global.QReader.confirm("请选择字体",function(){global.CFG.apply("FontName");});
- var names=["黑体","宋体","微软雅黑"];
- for(var i=0;i<names.count;i++)global.QReader.dialogLayers.push(new global.QFontChoice(names[i],420+155*i));
+ var objects=[],frame=void,row=void;
+ for(var i=0;i<global.QReaderData.dialog.count;i++){
+  var o=global.QReaderData.dialog[i];if(o.name=="DialogWindow")frame=o;if(o.action=="yes")row=o;
+ }
+ var fw=frame.parts[0].size[0],fh=frame.parts[0].size[1];
+ for(var i=0;i<global.QReaderData.dialog.count;i++){
+  var o=global.QReaderData.dialog[i];if(o.action!="")continue;
+  if(o.name=="DialogMessage"){var copy=%[];(global.Dictionary.assign incontextof copy)(o);copy.y=frame.y-fh/4;objects.push(copy);}else objects.push(o);
+ }
+ global.QReader.dialogClosing=false;global.QReader.dialogPrevious=global.QReader.modal;global.QReader.modal="dialog";global.QReader.dialogKind="font";
+ global.QReader.dialogCallback=void;global.QReader.dialogCancel=void;global.QReader.dialogText="请选择字体";
+ global.QReader.drawDialog("请选择字体",objects);
+ var names=["黑体","宋体","微软雅黑"],step=fw/names.count,width=int(step-row.parts[0].size[1]/2),height=row.parts[0].size[1];
+ for(var i=0;i<names.count;i++)global.QReader.dialogLayers.push(new global.QFontChoice(names[i],names[i],frame.x+(i-1)*step,frame.y,width,height));
+ global.QReader.dialogLayers.push(new global.QFontChoice("","取消",frame.x,frame.y+fh/3,width,height));
+ if(+global.QReader.setting("SysEffectSpeed"))global.QTransitions.lock(global.QTransitionData.flow.dialog.enter_wait);
 };
+
 global.kag.leftClickHook.push(function() {return global.CFG.isOpen;});
 global.CFG.apply("TextSpeed",false);
 global.CFG.apply("MasterVolume",false);

@@ -1,0 +1,9 @@
+kag.visible=false;global.SBMP=%[done:false];
+global.SBMP.tick=function(){
+ if(global.SBMP.done)return;global.SBMP.done=true;
+ var l=global.QABMP.layer(2,2);l.face=global.dfAlpha;l.fillRect(0,0,2,2,0x80ff0000);
+ var ok=l.saveLayerImage("D:/Dev/TsukiAndroid/shutter-ab-contract/save-test.bmp","bmp32");
+ global.Debug.message("SBMP_SAVE ok="+int(ok)+" path=D:/Dev/TsukiAndroid/shutter-ab-contract/save-test.bmp");
+ global.System.exit();
+};
+global.SBMP.timer=new global.Timer(global.SBMP.tick,"");global.SBMP.timer.interval=50;global.SBMP.timer.enabled=true;

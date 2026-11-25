@@ -46,7 +46,7 @@ def exact_storage(name):
     for ext in ('.png','.b','.argb','.ogv','.bmp','.jpg'):
         p=virtual_file('立ち絵/'+name+ext)
         if p is None or p.stat().st_size==0:continue
-        if ext=='.b':return None
+        if ext=='.b':return '@abmp:'+hashlib.sha256(p.read_bytes()).hexdigest()[:24]
         rel=p.relative_to(ROOT/'extracted').as_posix() if 'extracted' in p.parts else p.relative_to(ROOT).as_posix()
         mapped=png_map().get(rel,png_map().get(rel.lower(),rel))
         q=ROOT/mapped if mapped.startswith('dpng_fixed/') else p
@@ -58,7 +58,10 @@ def tuple_name(state):
     parts=[]
     for i in range(7):
         v=state.get('file'+str(i),'none')
-        if v.lower()=='none':break
+        if v.lower()=='none':
+            # Native 01SubFile permanently clears all following tuple fields.
+            for j in range(i,7):state['file'+str(j)]='none'
+            break
         parts.append(v)
     return ''.join(parts)
 

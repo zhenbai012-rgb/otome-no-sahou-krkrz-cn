@@ -1,0 +1,58 @@
+// Only save/load appearance and the native controls affected by its layout.
+kag.visible=false;
+global.SV=%[stage:0,started:System.getTickCount(),count:0];
+System.exceptionHandler=function(e){Debug.message("SAVE_VISUAL_ERROR "+(typeof e=="String"?e:e.message));System.exit();return true;};
+global.SV.check=function(ok,name){global.Debug.message("SAVE_VISUAL_CHECK "+name+"="+int(ok));global.SV.count++;};
+global.SV.save=function(l,name){l.saveLayerImage(global.kag.saveDataLocation+"/"+name+".bmp","bmp32");};
+global.SV.shot=function(name){var l=global.QTransitions.snapshot();global.SV.save(l,name);invalidate l;};
+global.SV.button=function(act,arg=void){for(var i=0;i<global.SL.buttons.count;i++){var b=global.SL.buttons[i];if(b.act==act && (arg===void || b.arg==arg))return b;}throw "save button missing "+act;};
+global.SV.tap=function(l){
+ var p=global.kag.primaryLayer;
+ for(var yy=1;yy<4;yy++)for(var xx=1;xx<4;xx++){
+  var x=l.left+int(l.width*xx/4),y=l.top+int(l.height*yy/4);
+  if(p.getLayerAt(x,y)!==l)continue;
+  l.onMouseDown(x-l.left,y-l.top,global.mbLeft,0);l.onMouseUp(x-l.left,y-l.top,global.mbLeft,0);return;
+ }
+ throw "native save target occluded "+l.act;
+};
+global.SV.geometry=function(mode){
+ var t=global.SV,e=global.SVExpected[mode];
+ for(var i=0;i<10;i++){
+  var b=global.SL.pages[i],p=e.pages[i],hl=global.SL.hls[i];
+  t.check(b.left==p[0]-20 && b.top==p[1]-20 && b.width==40 && b.height==40,mode+"_page_"+i+"_anchor");
+  t.check(hl.left==b.left && hl.top==b.top,mode+"_page_"+i+"_highlight_anchor");
+ }
+ for(var j=0;j<2;j++){var act=j==0?"prev":"next",p=j==0?e.previous:e.next,b=t.button(act);t.check(b.left==p[0]-20 && b.top==p[1]-20,mode+"_"+act+"_anchor");}
+ var p=e.caption,o=global.SVExpected.caption_offsets[mode];t.check(global.SL.cap.left==p[0]+o[0] && global.SL.cap.top==p[1]+o[1],mode+"_caption_container_offset");
+};
+global.SV.empty=function(mode){
+ var t=global.SV,s=global.SL.slots[1];
+ t.save(s.frame,mode+"-slot");t.save(s.thumb,mode+"-nodata");t.save(global.SL.back,mode+"-back");
+ t.shot(mode+"-shown");s.frame.visible=false;s.thumb.visible=false;t.shot(mode+"-without-slot");s.frame.visible=true;s.thumb.visible=true;
+ // Native hover must replace the normal panel, never stack two translucent fills.
+ global.SL.hoverSlot(1,true);t.shot(mode+"-hover");t.check(s.hit.enabled?(!s.frame.visible && s.on.visible):(s.frame.visible && !s.on.visible),mode+"_hover_single_frame");global.SL.hoverSlot(1,false);
+ t.check(s.thumb.left==global.SVExpected[mode].slots[1][0]+global.SVExpected.thumbnail_offset[0],mode+"_thumbnail_original_offset");
+};
+global.SV.tick=function(){
+ var t=global.SV,now=global.System.getTickCount();if(now-t.started>25000)throw "save visual timeout "+t.stage;
+ if(typeof global.QReader=="undefined" || global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable || global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+ if(t.stage==0){global.CFG.vals.SysEffectSpeed=0;global.CFG.vals.InterfaceHide=0;global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);global.SL.confirm=false;global.SL.open("save");global.SL.page=0;global.SL.refresh();t.stage=1;return;}
+ if(t.stage==1){
+  t.geometry("save");t.empty("save");t.tap(t.button("page",1));t.check(global.SL.page==1,"native_page_selection");t.stage=2;return;
+ }
+ if(t.stage==2){
+  t.shot("selected-page-2");t.tap(t.button("cancel"));global.SL.open("save");t.check(global.SL.page==1,"save_page_remembered");t.tap(t.button("page",0));t.tap(global.SL.slots[0].hit);t.check(!global.SL.isOpen && global.SL.has(0),"native_empty_slot_saves_and_returns");t.stage=3;return;
+ }
+ if(t.stage==3){
+  global.SL.open("save");var s=global.SL.slots[0];t.save(s.text,"metadata");t.shot("metadata-shown");s.text.visible=false;t.shot("metadata-without");s.text.visible=true;
+  t.check(s.text.left==global.SVExpected.save.slots[0][0]+global.SVExpected.text_offset[0] && s.text.top==global.SVExpected.save.slots[0][1]+global.SVExpected.text_offset[1],"metadata_original_draw_offset");
+  t.tap(t.button("change"));t.check(global.SL.mode=="load","native_change_to_load");t.geometry("load");t.empty("load");t.stage=4;return;
+ }
+ if(t.stage==4){
+  t.tap(t.button("page",2));t.tap(t.button("prev"));t.check(global.SL.page==1,"native_previous_page");t.tap(t.button("next"));t.check(global.SL.page==2,"native_next_page");t.tap(t.button("cancel"));global.SL.open("load");t.check(global.SL.page==2,"load_page_remembered");t.tap(t.button("page",0));t.tap(global.SL.slots[0].hit);t.stage=5;t.loaded=now;return;
+ }
+ if(t.stage==5){
+  if(now-t.loaded<700)return;t.check(!global.SL.isOpen && global.QReader.current.key=="本編/c00_01a:0","native_populated_slot_loads");t.check(global.WaveSoundBuffer.globalVolume==0,"host_audio_muted");global.Debug.message("SAVE_VISUAL_DONE checks="+t.count);global.System.exit();
+ }
+};
+global.SV.timer=new Timer(global.SV.tick,"");global.SV.timer.interval=50;global.SV.timer.enabled=true;

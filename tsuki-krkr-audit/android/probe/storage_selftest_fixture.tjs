@@ -1,0 +1,40 @@
+// Test-only: storage temp-file self-test and slot copy/delete rollback.
+kag.visible=false;
+global.ST=%[stage:"boot",started:global.System.getTickCount(),checks:0];
+global.System.exceptionHandler=function(e){global.Debug.message("STORAGE_TEST_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.ST.check=function(b,s){if(!b)throw s;global.Debug.message("STORAGE_TEST_CHECK "+s);global.ST.checks++;};
+global.ST.make=function(n,name,date){
+ var f=global.kag.getBookMarkFileNameAtNum(n),t=global.SL.thumbFile(n),l=global.QABMP.layer(2,2);
+ l.fillRect(0,0,2,2,0xff123456);l.saveLayerImage(f,"bmp32");l.fillRect(0,0,2,2,0xff654321);l.saveLayerImage(t,"bmp32");invalidate l;
+ global.kag.bookMarkNames[n]=name;global.kag.bookMarkDates[n]=date;
+};
+global.ST.clean=function(n){try{global.SL.removeFile(global.kag.getBookMarkFileNameAtNum(n));}catch(e){}try{global.SL.removeFile(global.SL.thumbFile(n));}catch(e){}try{global.SL.removeFile(global.kag.getBookMarkFileNameAtNum(n)+".tsuki-del-backup");}catch(e){}try{global.SL.removeFile(global.SL.thumbFile(n)+".tsuki-del-backup");}catch(e){}global.kag.bookMarkNames[n]="";global.kag.bookMarkDates[n]="";};
+global.ST.tick=function(){
+ var t=global.ST;
+ if(global.System.getTickCount()-t.started>30000){global.Debug.message("STORAGE_TEST_FAIL timeout");global.System.exit();return;}
+ if(typeof global.SL=="undefined"||typeof global.QABMP=="undefined"||global.QABMPData===void)return;
+ if(t.stage=="boot"){
+  Scripts.execStorage("host_storage.tjs");
+  global.SL.storageSelfTest();
+  var f50=global.kag.getBookMarkFileNameAtNum(50);t.clean(50);t.make(50,"del","2026-01-01");
+  global.SL.deleteSlot(50);
+  t.check(!global.Storages.isExistentStorage(f50) && !global.SL.has(50),"delete_removes_data_and_index");
+  var f51=global.kag.getBookMarkFileNameAtNum(51),th51=global.SL.thumbFile(51);t.clean(51);t.make(51,"rollback","2026-01-02");
+  var nativeDel=global.Storages.deleteFile;
+  global.Storages.deleteFile=function(p){if(p==f51)return false;return nativeDel(p);};
+  var failed=false;try{global.SL.deleteSlot(51);}catch(e){failed=true;}
+  global.Storages.deleteFile=nativeDel;
+  t.check(failed && global.Storages.isExistentStorage(f51) && global.Storages.isExistentStorage(th51) && global.SL.has(51),"delete_failure_rolls_back_all_files");
+  t.clean(51);
+  var f52=global.kag.getBookMarkFileNameAtNum(52),f53=global.kag.getBookMarkFileNameAtNum(53),th53=global.SL.thumbFile(53);t.clean(52);t.clean(53);t.make(52,"src","2026-01-03");t.make(53,"old","2026-01-04");
+  var nativeCopy=global.Storages.copyFile;
+  global.Storages.copyFile=function(a,b,fail){if(a==global.SL.thumbFile(52) && b==th53)return false;return nativeCopy(a,b,fail);};
+  failed=false;try{global.SL.copySlot(52,53);}catch(e){failed=true;}
+  global.Storages.copyFile=nativeCopy;
+  t.check(failed && global.SL.has(53) && global.kag.bookMarkNames[53]=="old","copy_failure_keeps_destination_index");
+  try{global.SL.removeFile(f53);}catch(e){}try{global.SL.removeFile(th53);}catch(e){}t.clean(53);
+  t.clean(52);
+  global.Debug.message("STORAGE_TEST_PASS checks="+t.checks);global.System.exit();
+ }
+};
+global.ST.timer=new global.Timer(global.ST.tick,"");global.ST.timer.interval=100;global.ST.timer.enabled=true;

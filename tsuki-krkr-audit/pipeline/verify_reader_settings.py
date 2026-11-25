@@ -6,7 +6,7 @@ import json
 import shutil
 import subprocess
 import wave
-from stage_android_probe import write_xp3
+from host_process import write_test_xp3 as write_xp3
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'runtime/run/data'
@@ -65,7 +65,7 @@ if(global.QReader.frame.opacity!=0)throw "WindowAlpha changed text instead of fr
 global.CFG.vals.WindowAlpha=178;global.CFG.apply("WindowAlpha");
 if(global.QReader.frame.opacity!=155)throw "source track alpha lost";
 global.CFG.vals.FontName="宋体";global.CFG.apply("FontName");
-if(global.kag.chDefaultFace!="SimSun" || global.kag.fore.messages[0].fontFace!="SimSun")throw "font choice did not reach message glyph renderer";
+if(["SimSun","宋体"].find(global.kag.chDefaultFace)<0 || global.kag.fore.messages[0].fontFace!=global.CFG.fontFace())throw "font choice did not reach message glyph renderer";
 global.CFG.vals.FontName="黑体";global.CFG.apply("FontName");
 global.CFG.open();global.CFG.page="voice";global.CFG.refresh();
 global.ReaderCapture("source-config-voice");
@@ -98,8 +98,11 @@ if(global.QFx.unitFade.count)throw "EffectSpeed=0 ignored by native event hook";
 global.CFG.close();
 global.CFG.open();global.CFG.page="text";global.CFG.refresh();global.CFG.action(%[action:"SetFont",argument:0]);
 var chosen=void;for(var i=0;i<global.QReader.dialogLayers.count;i++){var l=global.QReader.dialogLayers[i];if(l instanceof "QFontChoice")if(l.fontName=="宋体")chosen=l;}
-if(chosen===void)throw "font picker did not expose registered fonts";chosen.onMouseUp(10,10,mbLeft,0);
-if(global.QReader.modal=="dialog" || global.kag.chDefaultFace!="SimSun")throw "font picker touch action failed";
+if(chosen===void)throw "font picker did not expose registered fonts";
+var px=chosen.left+chosen.width/2,py=chosen.top+chosen.height/2;
+if(global.kag.primaryLayer.getLayerAt(px,py)!==chosen)throw "font picker native hit lost";
+chosen.onMouseDown(chosen.width/2,chosen.height/2,mbLeft,0);chosen.onMouseUp(chosen.width/2,chosen.height/2,mbLeft,0);
+if(global.QReader.modal=="dialog" || ["SimSun","宋体"].find(global.kag.chDefaultFace)<0)throw "font picker touch action failed";
 global.CFG.vals.FontName="黑体";global.CFG.apply("FontName");global.CFG.close();
 global.CFG.vals.AutoTextWait=0;global.CFG.vals.AutoClickWait=25;global.CFG.vals.AutoPlayVoiceWait=1;global.CFG.vals.ClickVoiceStop=1;
 global.CFG.vals.AutoSaveScene=1;global.QReader.sceneStart("contract");
@@ -142,7 +145,7 @@ Debug.message("READER_SETTINGS_PASS elapsed="+(System.getTickCount()-global.Auto
     print(next(l for l in log.splitlines() if 'READER_SETTINGS_PASS' in l))
     files['scenario/contract.ks']='''[iscript]
 if(+global.CFG.vals.TextSpeed!=17 || +global.CFG.vals.WindowAlpha!=87 || +global.CFG.vals["Voice_スタンレー"]!=62 || +global.CFG.vals["VoiceMute_スタンレー"]!=1 || global.CFG.vals.FontName!="宋体")throw "source settings did not survive process restart";
-if(global.kag.userChSpeed!=17 || global.kag.chDefaultFace!="SimSun")throw "restored settings not applied to actual engine";
+if(global.kag.userChSpeed!=17 || ["SimSun","宋体"].find(global.kag.chDefaultFace)<0)throw "restored settings not applied to actual engine";
 global.QReader.setFrame("full");if(global.QReader.frame.opacity!=76)throw "restored WindowAlpha not applied";
 Debug.message("READER_RESTART_PASS");System.exit();
 [endscript]

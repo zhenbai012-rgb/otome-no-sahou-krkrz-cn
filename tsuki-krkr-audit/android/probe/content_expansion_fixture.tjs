@@ -1,0 +1,65 @@
+// Traverse only the new batch and the preceding chapter's last reading unit.
+// Test-only waits are accelerated; production files retain original timings.
+kag.visible=false;global.sf.qSceneSeen=%[];
+global.EX=%[stage:0,started:System.getTickCount(),seen:%[],sampled:%[],sections:[],settled:0,last:"",ended:false];
+System.exceptionHandler=function(e){Debug.message("EXPANSION_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
+global.EX.check=function(ok,name){if(!ok)throw name;global.Debug.message("EXPANSION_CHECK "+name);};
+global.EX.tap=function(l=void){
+ var p=global.kag.primaryLayer,x=l===void?640:l.left+int(l.width/2),y=l===void?360:l.top+int(l.height/2),h=p.getLayerAt(x,y),xx=x,yy=y,q=h;
+ if(l!==void)global.EX.check(h===l,"native_save_slot_target");
+ while(q!==p && q!==null){xx-=q.left;yy-=q.top;q=q.parent;}
+ h.onMouseDown(xx,yy,global.mbLeft,0);h.onMouseUp(xx,yy,global.mbLeft,0);
+};
+global.EX.shot=function(name){var l=global.QTransitions.snapshot();l.saveLayerImage(global.kag.saveDataLocation+"/"+name+".bmp","bmp32");invalidate l;};
+global.EX.capture=function(name){
+ global.kag.fore.messages[0].saveLayerImage(global.kag.saveDataLocation+"/"+name+"-text.bmp","bmp32");
+ global.kag.fore.base.saveLayerImage(global.kag.saveDataLocation+"/"+name+"-background.bmp","bmp32");
+ for(var id=1;id<=2;id++)global.kag.fore.layers[id].saveLayerImage(global.kag.saveDataLocation+"/"+name+"-actor"+id+".bmp","bmp32");
+};
+global.EX.background=function(file){
+ var t=global.EX,r=global.QImages.get(1),name=file.split("/")[1];
+ t.check(r.loaded==global.EXExpected.backgrounds[file],"source_background_resource_"+name);
+ t.check(r.to[0]==640 && r.to[1]==360 && r.to[2]==100 && r.to[3]==100 && r.props.alignx=="center" && r.props.aligny=="center","source_background_anchor_"+name);
+ global.kag.fore.base.saveLayerImage(global.kag.saveDataLocation+"/"+name+"-base.bmp","bmp32");
+ t.shot(name+"-shown");var previous=[];
+ for(var id=2;id<=4;id++){var rr=global.QImages.get(id),l=global.kag.fore.layers[id+9];previous.push(l.visible);if(rr.loaded=="")l.visible=false;}
+ t.shot(name+"-without-empty");for(var id=2;id<=4;id++)global.kag.fore.layers[id+9].visible=previous[id-2];
+ t.sampled[file]=true;
+};
+global.EX.tick=function(){
+ var t=global.EX,now=global.System.getTickCount(),restart=global.System.getArgument("-expansion-restart")=="1";
+ if(now-t.started>145000)throw "expansion timeout stage "+t.stage+" unit "+(global.QReader.current===void?"none":global.QReader.current.key);
+ if(typeof global.QReader=="undefined")return;
+ if(!t.initialized){
+  global.CFG.vals.SysEffectSpeed=0;global.CFG.vals.EffectSpeed=0;global.CFG.vals.InterfaceHide=0;global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);global.SL.confirm=false;
+  t.nativeUnit=global.QReader.unit;global.QReader.unit=function(file,index){global.EX.nativeUnit(file,index);if(global.EXExpected.counts[file]!==void){global.EX.check(global.QReader.current.key==file+":"+index,"unit_source_metadata_"+file+":"+index);global.EX.seen[file+":"+index]=1;}};t.initialized=true;
+ }
+ if(t.ended){
+  if(!global.QTitle.active)return;
+  for(var f=0;f<global.EXExpected.files.count;f++){var file=global.EXExpected.files[f];for(var i=0;i<global.EXExpected.counts[file];i++)t.check(t.seen[file+":"+i]==1,"visited_"+file+":"+i);t.check(t.sampled[file],"source_background_sampled_"+file);}
+  t.check(t.sections.join(",")==global.EXExpected.chapters.join(","),"source_chapter_order");t.check(global.WaveSoundBuffer.globalVolume==0,"host_audio_muted");global.Debug.message("EXPANSION_PASS");global.System.exit();return;
+ }
+ if(global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable || global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+ var cur=global.QReader.current,key=cur.key,file=key.split(":")[0],index=+key.split(":")[1];
+ if(t.stage==0 && restart){global.SL.open("load");global.SL.page=0;global.SL.refresh();t.tap(global.SL.slots[2].hit);t.loaded=now;t.stage=5;return;}
+ if(t.stage==5){if(now-t.loaded<1000)return;t.check(key=="本編/c02_02a:20" && global.QReader.armed,"new_chapter_bookmark_after_restart");t.capture("restart");t.stage=6;t.tap();return;}
+ if(t.stage==6){if(key=="本編/c02_02a:20")return;t.check(key=="本編/c02_02a:21","new_chapter_next_click_after_restart");global.Debug.message("EXPANSION_RESTART_PASS");global.System.exit();return;}
+ if(t.stage==2){
+  if(key=="本編/c02_02a:20")return;t.check(key=="本編/c02_02a:21","advance_before_new_chapter_load");global.SL.open("load");global.SL.page=0;global.SL.refresh();t.tap(global.SL.slots[2].hit);t.stage=3;t.loaded=now;return;
+ }
+ if(t.stage==3){if(now-t.loaded<1000)return;t.check(key=="本編/c02_02a:20" && global.QReader.armed,"new_chapter_load_restores_text_wait");t.capture("loaded");t.stage=4;t.tap();return;}
+ if(t.stage==4){if(key=="本編/c02_02a:20")return;t.check(key=="本編/c02_02a:21","new_chapter_next_click_after_load");t.stage=1;}
+ var target=global.EXExpected.backgrounds[file],r=global.QImages.get(1);
+ if(!t.sampled[file] && target!==void && r.loaded==target){
+  if(t.last!=key){t.last=key;t.settled=now;return;}if(now-t.settled<1100)return;t.background(file);
+ }
+ if(t.stage==0)t.stage=1;
+ if(t.stage==1 && key=="本編/c02_02a:20"){
+  if(t.saved){t.tap();return;}
+  if(t.last!=key){t.last=key;t.settled=now;return;}if(now-t.settled<1100)return;
+  t.capture("before");global.SL.open("save");global.SL.page=0;global.SL.refresh();t.tap(global.SL.slots[2].hit);
+  t.check(!global.SL.isOpen && global.SL.has(2),"new_chapter_native_save");t.saved=true;t.stage=2;t.tap();return;
+ }
+ t.tap();
+};
+global.EX.timer=new Timer(global.EX.tick,"");global.EX.timer.interval=20;global.EX.timer.enabled=true;

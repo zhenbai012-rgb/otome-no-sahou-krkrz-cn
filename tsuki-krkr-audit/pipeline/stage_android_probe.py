@@ -1,7 +1,7 @@
-"""Pack the three prologue sections and source-backed UI for an Android probe.
+"""Pack the explicit chapter scope and original assets for an Android candidate.
 
-No image/audio resampling. The only scenario boundary change is c02_01a,
-which is an explicit end-of-probe screen. PC data is read-only.
+Existing accepted chapters stay byte-identical. Only END_BOUNDARY is replaced
+with the explicit candidate ending; source scenario files remain untouched.
 """
 import hashlib
 import argparse
@@ -25,16 +25,16 @@ END_BOUNDARY=CONTENT_SCOPE['end_boundary']
 if END_BOUNDARY in CHAPTERS or not END_BOUNDARY.startswith('scenario/') or '..' in END_BOUNDARY.split('/'):
     raise RuntimeError('Probe end boundary must be explicit and outside included chapters')
 
-def reader_units_for_scope():
+def reader_units_for_scope(chapters=None):
     all_units=json.loads((ROOT/'build/reader-units.json').read_text(encoding='utf-8'))
-    keys=[n.removeprefix('scenario/').removesuffix('.ks') for n in CHAPTERS]
+    keys=[n.removeprefix('scenario/').removesuffix('.ks') for n in (CHAPTERS if chapters is None else chapters)]
     if missing:=[key for key in keys if key not in all_units]:
         raise RuntimeError('Content scope has no reader metadata: '+repr(missing))
     return {key:all_units[key] for key in keys}
 
-def scoped_reader_files():
+def scoped_reader_files(chapters=None):
     from build_qlie_effect_assets import tjs
-    units=reader_units_for_scope()
+    units=reader_units_for_scope(chapters)
     data=json.loads((ROOT/'build/reader-contract.json').read_text(encoding='utf-8'))['layout']
     data['scenes']={k:v for k,v in data['scenes'].items() if k in units}
     if any(not v['background'] for v in data['scenes'].values()):raise RuntimeError('Selected scene-menu background unresolved')
@@ -43,8 +43,26 @@ def scoped_reader_files():
         for c in text:h=(h*33+ord(c))&0x7fffffff
         return h
     data['expected_text_hashes']={k:[text_hash(e['text']) for e in entries] for k,entries in units.items()}
-    return {'system/qlie_reader_units.tjs':('global.QReaderUnits='+tjs(units)+';\n').encode('utf-8'),
-            'system/qlie_reader_data.tjs':('global.QReaderData='+tjs(data)+';\n').encode('utf-8')}
+    result={'system/qlie_reader_data.tjs':('global.QReaderData='+tjs(data)+';\n').encode('utf-8')}
+    if CONTENT_SCOPE.get('kind')=='full-content':
+        counts={k:len(v) for k,v in units.items()};paths={}
+        for key,entries in units.items():
+            path='system/reader/'+hashlib.sha256(key.encode('utf8')).hexdigest()[:20]+'.tjs';paths[key]=path
+            result[path]=('global.QReaderUnits['+tjs(key)+']='+tjs(entries)+';\n').encode('utf8')
+        result['system/qlie_reader_units.tjs']=('global.QReaderUnits=%[];global.QReaderCounts='+tjs(counts)+';global.QReaderPaths='+tjs(paths)+';global.QReaderUnitCache=[];\n').encode('utf8')
+    else:result['system/qlie_reader_units.tjs']=('global.QReaderUnits='+tjs(units)+';\n').encode('utf-8')
+    return result
+
+def chapter_resource_paths(chapter):
+    references=set(re.findall(r'storage="([^"\n]+)"',chapter))
+    references.update(re.findall(r'QReader\.playVoice\("([^"\n]+)"\)',chapter))
+    references.update(re.findall(r'"(?:file|storage|rep[0-3])"\s*=>\s*"((?:data\d+|dpng_fixed)/[^"\n]+)"',chapter))
+    return sorted(n for n in references if not n.endswith('.ks'))
+
+
+def end_script():
+    return "*MAIN\n[eval exp='global.QScenes.complete();global.QTitle.open(false);']\n[s]\n".encode('utf8')
+
 
 def block(tag, data):
     return tag + struct.pack("<Q", len(data)) + data
@@ -79,7 +97,7 @@ def main(require_host_checks=False):
         if not receipt_path.exists():raise RuntimeError('Run fidelity_workflow.py host or candidate before packaging')
         receipt=json.loads(receipt_path.read_text(encoding='utf-8'))
         if not receipt.get('ok') or receipt['inputs']!=editable_inputs():raise RuntimeError('Host-verified source inputs are stale')
-    for name in ['qlie_reader.ks','qlie_save_state.ks','qlie_transitions.ks','qlie_choice.ks','qlie_scene_menu.ks','qlie_images.ks','qlie_actors.ks','qlie_effects.ks']:
+    for name in ['qlie_faces.ks','qlie_reader.ks','qlie_save_state.ks','qlie_transitions.ks','qlie_choice.ks','qlie_scene_menu.ks','qlie_images.ks','qlie_actors.ks','qlie_effects.ks']:
         if (ROOT/'krkr/system'/name).read_bytes()!=(PC_DATA/'system'/name).read_bytes():
             raise RuntimeError('Runtime module is stale; run stage_run.py: '+name)
     for chapter in CHAPTERS:
@@ -119,8 +137,7 @@ def main(require_host_checks=False):
     startup = ('// Android compatibility probe; PC baseline is unchanged.\n'
                'global.TsukiTouchInput=true;\nSystem.drawThreadNum=4;\n'
                'Debug.logLocation = System.dataPath;\nDebug.startLogToFile();\n'
-               'Debug.message("TSUKI_FONT registered=" + Font.addFont("fonts/simhei.ttf").join(","));\n' + startup)
-    startup='Font.addFont("fonts/simsun.ttc");Font.addFont("fonts/msyh.ttc");\n'+startup
+               'Debug.message("TSUKI_FONT lazy fonts.json");\n' + startup)
     files["startup.tjs"] = startup.encode("utf-8")
     files["fonts/simhei.ttf"] = Path(r"C:\Windows\Fonts\simhei.ttf").read_bytes()
     files["fonts/simsun.ttc"]=Path(r'C:\Windows\Fonts\simsun.ttc').read_bytes()
@@ -140,27 +157,16 @@ def main(require_host_checks=False):
     files["scenario/reader_diagnostics.ks"]=(ROOT/'android/probe/reader_diagnostics.ks').read_bytes()
     files["scenario/log_scroll_diagnostics.ks"]=(ROOT/'android/probe/log_scroll_diagnostics.ks').read_bytes()
     files["video/op1.ogv"] = Path(r"D:\Game\近月少女的礼仪\近月少女的礼仪\GameData\movie\op1.ogv").read_bytes()
-    files[END_BOUNDARY] = (
-        '*MAIN\n[cm]\n[eval exp=\'global.QScenes.complete();global.QReader.auto=false;global.QReader.armed=false;global.QReader.updateAutoButton();global.QReader.setFrame("window");\']\n[position layer=message0 page=fore frame="msgwindow" left=0 top=420 '
-        'width=1280 height=300 marginl=175 margint=44 marginr=175 marginb=60 visible=true]\n'
-        '本次序章三节验证版到此结束。完整游戏仍在按 PC 中文版一比一复刻。\n[p]\n'
-        '[link storage="scenario/first.ks"]重新开始小样[endlink]\n[s]\n').encode("utf-8")
+    files[END_BOUNDARY] = end_script()
 
     missing = []
     # Literal KAG storage arguments cover this chapter's graphics, voices,
     # effects and music. System assets are already included above.
     chapter = '\n'.join(files[p].decode("utf-8") for p in CHAPTERS)
-    references=set(re.findall(r'storage="([^"\n]+)"',chapter))
-    references.update(re.findall(r'QReader\.playVoice\("([^"\n]+)"\)',chapter))
-    references.update(re.findall(r'"(?:file|storage)"\s*=>\s*"((?:data\d+|dpng_fixed)/[^"\n]+)"',chapter))
-    for relative in references:
-        if relative.endswith(".ks"):
-            continue
+    for relative in chapter_resource_paths(chapter):
         p = PC_DATA / relative
-        if not p.is_file():
-            missing.append(relative)
-        else:
-            files[relative] = p.read_bytes()
+        if not p.is_file():missing.append(relative)
+        else:files[relative] = p.read_bytes()
     # UI voice-preview samples, when referenced by literal path.
     for content in tuple(files.values()):
         if len(content) > 500_000:
@@ -184,16 +190,15 @@ def main(require_host_checks=False):
         "version":app_config['versionName'],"versionCode":app_config['versionCode'],
         "game_id": "tsukiotome-cn", "kind": "compatibility-probe", "schema": 1,
         "chapter": CHAPTER, "chapters": CHAPTERS, "engine_api_target": 36,
-        "pc_reference": "近月少女的礼仪_v1.0.exe", "quality": "original media bytes, no resampling",
+        "pc_reference": "近月少女的礼仪_v1.0.exe", "quality": "Original source assets; embedded logo decoded to frames at its original frame rate; other OGG bytes retained",
         "generated_script_encoding":"UTF-16LE with BOM; Unicode codepoints preserved", "encoded_script_files":encoded_scripts,
         "known_limits": ["Only chapters declared in content-scope.json are included", "Current PC port behavior is not fully equivalent",
-                         "Quality/interlace and return-title config actions remain deferred",
+                         "Quality/interlace and full unlock/font/frame flows remain incomplete",
                          "Source Log, Auto, character voices and most settings are connected; full font/frame dialog options and some UI animation remain incomplete",
                          "Interface designs/system voices support their initial default only; complete unlock flows remain unfinished",
                          "Native choice hover/enter animation, scene-menu fades/summary and all original save-history integration remain partial",
                          "Scene auto-save writes slot101; its original load-list presentation is not yet implemented",
-                         "BG1 2D motion is source-driven; remaining object animation, color/rotation and concurrent transition behavior are incomplete",
-                         "Copy save action is unfinished",
+                         "BG1-4 share retained transforms; ABMP per-key generators and some 3D/ordered effects remain incomplete",
                          "Original OP is included as a separate, unverified codec test",
                          "Android runtime/device verification pending"],
         "files": {name: {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}

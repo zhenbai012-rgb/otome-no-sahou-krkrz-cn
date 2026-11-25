@@ -1,7 +1,7 @@
 import os, re, collections
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
+ROOT = Path(__file__).resolve().parents[1]
 MERGED = ROOT / "scenario_merged"
 
 WANT = ["if", "cal", "scp", "gvar", "svar", "var", "a", "ans", "for", "vexs",

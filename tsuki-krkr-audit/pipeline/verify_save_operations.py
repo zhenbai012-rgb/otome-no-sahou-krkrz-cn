@@ -9,7 +9,8 @@ import subprocess
 import uuid
 from build_host_storage import build
 from portable_scripts import encode_unicode_scripts
-from stage_android_probe import write_xp3,scoped_reader_files,CHAPTERS
+from host_process import write_test_xp3 as write_xp3
+from stage_android_probe import scoped_reader_files,CHAPTERS
 from verify_packaged_host import desktop_payload
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -25,7 +26,7 @@ def main():
         from staged_payload import overlay
         overlay(files)
         assert (ROOT/'runtime/run/data/system/qlie_reader.ks').read_bytes()==(ROOT/'krkr/system/qlie_reader.ks').read_bytes(),'Stage the current reader before testing'
-        for name in ['system/saveload.ks','system/qlie_reader.ks','system/qlie_save_state.ks',*CHAPTERS]:
+        for name in ['system/saveload.ks','system/sysbuttons.ks','system/qlie_reader.ks','system/qlie_save_state.ks',*CHAPTERS]:
             files[name]=(ROOT/'runtime/run/data'/name).read_bytes()
         files.update(scoped_reader_files())
         for path in (ROOT/'runtime/run/data/image/qreader').glob('*.png'):files['image/qreader/'+path.name]=path.read_bytes()

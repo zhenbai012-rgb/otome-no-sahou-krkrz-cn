@@ -1,0 +1,30 @@
+// Test-only: title Load menu opens, loads a thumbnail, closes/reopens.
+kag.visible=false;global.LM=%[stage:"boot",started:global.System.getTickCount(),checks:0];
+global.System.exceptionHandler=function(e){global.Debug.message("LOAD_MENU_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.LM.check=function(b,s){if(!b)throw s;global.Debug.message("LOAD_MENU_CHECK "+s);global.LM.checks++;};
+global.LM.tick=function(){
+ var t=global.LM,now=global.System.getTickCount();
+ if(now-t.started>30000){global.Debug.message("LOAD_MENU_FAIL timeout");global.System.exit();return;}
+ if(typeof global.QTitle=="undefined"||typeof global.SL=="undefined"||typeof global.QSlots=="undefined")return;
+ if(global.QTitle.active&&global.QTitle.phase=="logo"){global.QTitle.open(false);return;}
+ if(!global.QTitle.active||global.QTitle.phase!="title"||global.QTransitions.locked()||global.QTransitions.sink!==void)return;
+ if(t.stage=="boot"){
+  global.QSlots.load();global.QSlots.erase(0);global.QSlots.erase(1);
+  global.QSlots.commit(0,0,%[id:"r0",pos:0,data:global.kag.saveDataLocation+"/data0.kdt",thumb:"image/sl_nodata.png",name:"A",date:"2026/01/01 00:00",time:1,chapter:"c",route:"r",text:"a"]);
+  global.QReader.modal="load";t.check(global.SL.open("load")!==false && global.SL.isOpen,"load_menu_opens_with_save");
+  t.check(global.SL.slots[0].thumbFile!="","thumbnail_path_loaded");
+  global.SL.close();t.check(!global.SL.isOpen,"load_menu_closes");t.stage="second";t.at=now;return;
+ }
+ if(t.stage=="second"){
+  if(now-t.at<300)return;
+  global.QReader.modal="load";t.check(global.SL.open("load")!==false && global.SL.isOpen,"load_menu_reopens");
+  global.SL.close();t.stage="empty";t.at=now;return;
+ }
+ if(t.stage=="empty"){
+  if(now-t.at<300)return;
+  global.QSlots.erase(0);
+  global.QReader.modal="load";t.check(global.SL.open("load")!==false && global.SL.isOpen,"load_menu_opens_empty");
+  global.SL.close();global.Debug.message("LOAD_MENU_PASS checks="+t.checks);global.System.exit();
+ }
+};
+global.LM.timer=new global.Timer(global.LM.tick,"");global.LM.timer.interval=25;global.LM.timer.enabled=true;

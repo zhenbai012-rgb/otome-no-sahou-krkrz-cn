@@ -1,0 +1,34 @@
+kag.visible=false;global.AB=%[stage:0,start:global.System.getTickCount(),times:[0,16,33,100,250,499,500,999,1000,1499,1500,1999,2000,2749,2750,2999,3000,3001]];
+global.System.exceptionHandler=function(e){global.Debug.message("AB_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.AB.pix=function(l){var h=5381;for(var y=0;y<720;y+=8)for(var x=0;x<1280;x+=8){h=(h*33+l.getMainPixel(x,y))&0x7fffffff;}return h;};
+global.AB.tick=function(){
+ var t=global.AB,now=global.System.getTickCount();if(now-t.start>30000){global.Debug.message("AB_FAIL timeout");global.System.exit();return;}
+ if(typeof global.QABMP=="undefined"||typeof global.QTransitions=="undefined")return;
+ if(t.stage!=0)return;t.stage=1;
+ var key=global.QABMP.alias("motion/シャッター縦"),rep=%[],outA=global.QABMP.layer(1280,720),outB=global.QABMP.layer(1280,720);
+ rep[0]="dpng_fixed/data2/画像/bg/ec01.png";
+ var ra=%[live:true,project:true,priority:4000000,paint:%[]],rb=%[live:true,project:true,priority:4000000,paint:%[]];var dummy=global.QABMP.layer(1,1);
+ for(var i=0;i<t.times.count;i++){
+  var time=t.times[i],res=[];
+  for(var order=0;order<2;order++){
+   global.QABMP.plannedEnabled=(order==1);
+   var before=global.System.getTickCount();
+   var own=order==1?rb:ra;if(own.root!==void)own.root.visible=true;global.QABMP.render(own,key,time,dummy,[],rep);var snap=global.QTransitions.snapshot();if(order==1)outB=snap;else outA=snap;own.root.visible=false;
+   var ms=global.System.getTickCount()-before;
+   var snapMs=global.System.getTickCount()-before-ms;
+   res.push(%[ms:ms,snap:snapMs,hash:global.AB.pix(order==1?outB:outA),planned:global.QABMP.stats.planned===void?0:global.QABMP.stats.planned]);
+  }
+  var max=0,count=0,first="";
+  for(var y=0;y<720;y++)for(var x=0;x<1280;x++){
+   var pa=outA.getMainPixel(x,y),pb=outB.getMainPixel(x,y),d=pa^pb;
+   if(d){
+    count++;if(first=="")first=x+","+y;
+    for(var sh=0;sh<32;sh+=8){var v=global.Math.abs(((pa>>>sh)&255)-((pb>>>sh)&255));if(v>max)max=v;}
+   }
+  }
+  global.Debug.message("AB_FRAME t="+time+" refMs="+res[0].ms+" planMs="+res[1].ms+" refHash="+res[0].hash+" planHash="+res[1].hash+" diff="+count+" max="+max+" first="+first+" planned="+res[1].planned);
+  global.QABMP.plannedEnabled=false;
+ }
+ global.Debug.message("AB_PASS");global.System.exit();
+};
+global.AB.timer=new global.Timer(global.AB.tick,"");global.AB.timer.interval=40;global.AB.timer.enabled=true;

@@ -1,5 +1,5 @@
 // Real story + real native layer hits. Test clock sampling changes no source times.
-kag.visible=false;global.sf.qSceneSeen=%[];global.sf.qSceneSeen["本編/c00_01a"]=1;
+kag.visible=false;global.sf.qSceneSeen=%[];global.sf.qSceneSeen["本編/c00_01a#0"]=1;
 global.UIT=%[stage:0,start:System.getTickCount(),at:0,checks:0];
 System.exceptionHandler=function(e){Debug.message("UI_TRANSITION_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
 global.UIT.check=function(ok,s){if(!ok)throw new global.Exception(s);global.Debug.message("UI_TRANSITION_CHECK "+s);global.UIT.checks++;};
@@ -21,6 +21,14 @@ global.UIT.tick=function(){
   global.CFG.vals.SysEffectSpeed=100;global.CFG.vals.EffectSpeed=100;global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);global.CFG.vals.InterfaceHide=0;global.SL.confirm=false;
   if(!global.QScenes.active)return;if(now-global.QTransitions.started<220)return;
   t.check(global.QReader.current===void,"scene_menu_before_first_body");
+  t.check(!global.kag.fore.messages[0].visible,"scene_original_message_hidden_before_body");
+  var found=0;
+  for(var i=0;i<global.QScenes.layers.count;i++){
+   var l=global.QScenes.layers[i];if(typeof l.qSourceName=="undefined")continue;var f=global.UITSceneText[l.qSourceName];if(f===void)continue;
+   t.check(l.left==f.x && l.top==f.y && l.width==f.width && l.height==f.height,"scene_source_geometry_"+l.qSourceName);found++;
+  }
+  t.check(found==3,"scene_all_source_text_areas_present");
+  var shot=global.QTransitions.snapshot();t.save(shot,"scene-menu");invalidate shot;
   for(var i=0;i<global.QScenes.layers.count;i++){var l=global.QScenes.layers[i];if(l instanceof "QSourceButton" && l.spec.name=="SkipMenu_Button[1]"){t.button(l);t.at=global.System.getTickCount();t.stage=1;return;}}
   throw "scene No not found";
  }
@@ -28,14 +36,27 @@ global.UIT.tick=function(){
   if(global.QTransitions.last.name!="アニメーション/シャッターオープン縦")return;
   t.check(global.QReader.current===void,"source_autowait_delays_body");
   t.check(global.QTransitions.last.time==300 && global.QTransitions.last.source_depth==250,"source_shutter_clock");
-  global.QTransitions.timer.enabled=false;t.save(global.QTransitions.old,"shutter-old");global.QTransitions.draw(global.QTransitions.started+150);t.save(global.QTransitions.canvas,"shutter-mid");global.QTransitions.timer.enabled=true;t.stage=2;return;
+  global.QTransitions.timer.enabled=false;t.save(global.QTransitions.old,"shutter-old");
+  global.QTransitions.draw(global.QTransitions.started+150);
+  // Direct tile drawing intentionally leaves canvas transparent. Capture the
+  // complete owned output, including those native layers, for pixel checks.
+  var mid=global.QABMP.layer(1280,720);mid.fillRect(0,0,1280,720,0);
+  mid.operateRect(0,0,global.QTransitions.canvas,0,0,1280,720,global.omAlpha,255);
+  for(var pi=0;pi<global.QTransitions.planes.count;pi++){var pc=global.QTransitions.planes[pi];if(pc!==void && pc.tile.visible)mid.operateRect(pc.tile.left,pc.tile.top,pc.tile,0,0,pc.tile.imageWidth,pc.tile.imageHeight,global.omAlpha,pc.tile.opacity);}
+  t.save(mid,"shutter-mid");invalidate mid;
+  var shot=global.QTransitions.snapshot();t.save(shot,"shutter-composite");invalidate shot;
+  var states=[];for(var i=0;i<global.kag.fore.messages.count;i++){var l=global.kag.fore.messages[i];states.push(l.visible);l.visible=false;}
+  var shot=global.QTransitions.snapshot();t.save(shot,"shutter-without-messages");invalidate shot;
+  for(var i=0;i<states.count;i++)global.kag.fore.messages[i].visible=states[i];
+  t.check(!states[0],"scene_message_stays_hidden_during_shutter");
+  global.QTransitions.timer.enabled=true;t.stage=2;return;
  }
  if(t.stage==2){
   if(global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable || global.QTransitions.time>0)return;
   t.check(global.QReader.current.key=="本編/c00_01a:0","first_body_after_shutter");t.key=global.QReader.current.key;
-  t.save(global.kag.fore.messages[0],"load-before-text");global.SL.open("save");t.mid("save-enter",300,250);t.block();t.at=global.System.getTickCount();t.stage=3;return;
+  t.save(global.kag.fore.messages[0],"load-before-text");global.SL.open("save");t.block();t.mid("save-enter",300,250);t.at=global.System.getTickCount();t.stage=3;return;
  }
- if(t.stage==3){if(now-t.at<340)return;t.check(!global.QTransitions.locked() && global.QTransitions.canvas===void,"enter_cleanup_unlock");t.tap(350,130);t.check(!global.SL.isOpen,"native_save_returns_to_story");t.mid("save-leave",200,200);t.block();t.at=global.System.getTickCount();t.stage=4;return;}
+ if(t.stage==3){if(now-t.at<340)return;t.check(!global.QTransitions.locked() && global.QTransitions.canvas===void,"enter_cleanup_unlock");t.tap(350,130);t.check(!global.SL.isOpen,"native_save_returns_to_story");t.block();t.mid("save-leave",200,200);t.at=global.System.getTickCount();t.stage=4;return;}
  if(t.stage==4){if(now-t.at<240)return;t.tap(640,360);t.at=global.System.getTickCount();t.stage=5;return;}
  if(t.stage==5){
   if(global.QReader.current.key==t.key || !global.kag.clickWaiting || !global.kag.inStable)return;
@@ -44,20 +65,22 @@ global.UIT.tick=function(){
  if(t.stage==6){if(now-t.at<340)return;t.tap(350,130);t.at=global.System.getTickCount();t.stage=7;return;}
  if(t.stage==7){
   if(global.QTransitions.last.name!="read_restore" || global.QTransitions.canvas===void)return;
-  t.mid("read-restore",500,500);t.check(global.QTransitions.canvas.opacity==127,"read_restore_half_opacity");t.block();
-  global.QReader.auto=true;global.QReader.armed=true;global.QReader.due=0;global.QReader.tick();t.check(global.QReader.armed,"auto_respects_restore_wait");global.QReader.auto=false;t.at=global.System.getTickCount();t.stage=8;return;
+  // Check live input/Auto before synchronous bitmap writes can consume the
+  // real 500ms wait. Intermediate pixel sampling is a separate assertion.
+  t.block();global.QReader.auto=true;global.QReader.armed=true;global.QReader.due=0;global.QReader.tick();t.check(global.QReader.armed,"auto_respects_restore_wait");global.QReader.auto=false;
+  t.mid("read-restore",500,500);t.check(global.QTransitions.canvas.opacity==127,"read_restore_half_opacity");t.at=global.System.getTickCount();t.stage=8;return;
  }
  if(t.stage==8){
   if(now-t.at<650 || !global.kag.clickWaiting || !global.kag.inStable)return;
   t.check(global.QReader.current.key==t.key,"restore_wait_resumes_saved_unit");t.save(global.kag.fore.messages[0],"load-after-text");
-  global.CFG.open();t.mid("config-enter",250,250);t.block();t.at=global.System.getTickCount();t.stage=9;return;
+  global.CFG.open();t.block();t.mid("config-enter",250,250);t.at=global.System.getTickCount();t.stage=9;return;
  }
  if(t.stage==9){
   if(now-t.at<300)return;
   if(!t.configPaged){for(var i=0;i<global.CFG.buttons.count;i++){var b=global.CFG.buttons[i];if(b.source.action=="PageChange" && b.source.argument=="1"){t.button(b.layer);t.check(global.QTransitions.last.name=="config_page" && global.QTransitions.last.time==250,"native_config_page_source_250ms");t.configPaged=true;t.at=global.System.getTickCount();return;}}throw "config page native button missing";}
   global.kag.internalOnKeyDown(27,0);t.check(!global.CFG.isOpen,"native_escape_config_close");t.mid("config-leave",200,200);t.at=global.System.getTickCount();t.stage=10;return;
  }
- if(t.stage==10){if(now-t.at<240)return;global.QReader.logOpen();t.mid("log-enter",300,250);t.block();t.at=global.System.getTickCount();t.stage=11;return;}
+ if(t.stage==10){if(now-t.at<240)return;global.QReader.logOpen();t.block();t.mid("log-enter",300,250);t.at=global.System.getTickCount();t.stage=11;return;}
  if(t.stage==11){if(now-t.at<340)return;global.kag.onPrimaryRightClick();t.check(global.QReader.modal=="","native_right_log_close");t.mid("log-leave",200,200);t.at=global.System.getTickCount();t.stage=12;return;}
  if(t.stage==12){
   if(now-t.at<240)return;
@@ -65,8 +88,13 @@ global.UIT.tick=function(){
  }
  if(t.stage==13){
   if(now-t.at<280)return;
+  // Wait for the native timer to remove the entry input sink. Its callback
+  // and this fixture timer may arrive in either order within one frame.
+  if(global.QTransitions.sink!==void || global.QTransitions.locked())return;
   t.check(global.QReader.modal=="dialog","dialog_source_show_wait");
-  t.tap(580,340);t.check(global.QReader.dialogClosing && t.callbackAt===void,"dialog_callback_waits_for_disable");
+  var yes=void;for(var i=0;i<global.QReader.dialogLayers.count;i++){var l=global.QReader.dialogLayers[i];if(l instanceof "QSourceButton" && l.spec.action=="yes")yes=l;}
+  if(yes===void)throw "dialog source yes button missing";t.button(yes);
+  t.check(global.QReader.dialogClosing && t.callbackAt===void,"dialog_callback_waits_for_disable");
   t.check(global.QTransitions.locked(),"dialog_exit_wait_blocks");
   var count=0;for(var i=0;i<global.QReader.uiMotions.count;i++){var r=global.QReader.uiMotions[i];if(r.leave){t.check(r.part.leave.time==200,"dialog_original_disable_200ms");global.QReader.drawUI(r,r.start+100);count++;}}
   t.check(count>=2,"dialog_original_back_frame_disable");t.at=global.System.getTickCount();t.stage=14;return;
@@ -78,10 +106,14 @@ global.UIT.tick=function(){
  }
  if(t.stage==15){
   if(now-t.at<115)return;if(now-t.at>=150)throw "lock observation too late";
+  // Both native timers may be dispatched in either order in this frame.
+  // Evaluate the production clock at real now before inspecting cleanup;
+  // no artificial time advance or source duration change is involved.
+  global.QTransitions.tick();
   t.check(global.QTransitions.canvas===void && global.QTransitions.locked(),"input_wait_can_outlast_animation");t.at=global.System.getTickCount();t.stage=16;return;
  }
  if(t.stage==16){if(now-t.at<70)return;t.check(!global.QTransitions.locked() && global.QTransitions.sink===void,"independent_wait_cleanup");t.tap(640,360);t.stage=17;return;}
- if(t.stage==17){if(global.QReader.current.key==t.key)return;t.check(global.QReader.current.key=="本編/c00_01a:1","next_native_click_continues_once");global.Debug.message("UI_TRANSITION_PASS checks="+t.checks);global.System.exit();}
+ if(t.stage==17){if(global.QReader.current.key==t.key)return;t.check(global.QReader.current.key=="本編/c00_01a:1","next_native_click_continues_once");t.check(global.WaveSoundBuffer.globalVolume==0,"host_final_mixer_remains_muted_after_settings");global.Debug.message("UI_TRANSITION_PASS checks="+t.checks);global.System.exit();}
  if(t.stage==18){
   if(now-t.at<340)return;
   for(var i=0;i<global.SL.buttons.count;i++){var b=global.SL.buttons[i];if(b.act=="page" && b.arg==1){t.button(b);t.check(global.SL.page==1 && global.QTransitions.last.time==200,"native_save_page_source_200ms");t.at=global.System.getTickCount();t.stage=19;return;}}throw "save page native button missing";

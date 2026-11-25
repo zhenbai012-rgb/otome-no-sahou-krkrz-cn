@@ -2,9 +2,107 @@
 [iscript]
 Scripts.execStorage("system/qlie_reader_data.tjs");Scripts.execStorage("system/qlie_reader_units.tjs");
 Scripts.execStorage("system/source_config_data.tjs");
+global.QBoot=%[aux:false,qslots:false,ops:false,error:""];
+try{Scripts.execStorage("system/qlie_sysaux_data.tjs");global.QBoot.aux=true;}catch(e){global.QBoot.error+="aux:"+e+";";global.Debug.message("SYSaux_LOAD_FAIL "+e);}
+try{Scripts.execStorage("system/qslots.tjs");global.QBoot.qslots=(typeof global.QSlots!="undefined");}catch(e){global.QBoot.error+="qslots:"+e+";";global.Debug.message("QSLOTS_LOAD_FAIL "+e);}
+if(global.QBoot.qslots){try{Scripts.execStorage("system/qslots_ops.tjs");global.QBoot.ops=(typeof global.QSlots.ready!="undefined");}catch(e){global.QBoot.error+="ops:"+e+";";global.Debug.message("QSLOTS_OPS_LOAD_FAIL "+e);}}
+global.Debug.message("QLIE_BOOT aux="+int(global.QBoot.aux)+" qslots="+int(global.QBoot.qslots)+" ops="+int(global.QBoot.ops)+" ready="+(typeof global.QSlots.ready)+" err="+global.QBoot.error);
 global.QReader=%[history:[],current:void,auto:false,armed:false,due:0,start:0,modal:"",logLayers:[],logRows:[],logVoices:[],logPos:0,dialogLayers:[],dialogCallback:void,muted:%[],seen:%[],voiceStorage:"",lastInput:0];
+global.QReader.units=function(file){
+ if(global.QReaderUnits[file]!==void)return global.QReaderUnits[file];
+ if(typeof global.QReaderPaths=="undefined" || global.QReaderPaths[file]===void)return void;
+ global.Scripts.execStorage(global.QReaderPaths[file]);global.QReaderUnitCache.push(file);
+ while(global.QReaderUnitCache.count>3){var old=global.QReaderUnitCache.shift();delete global.QReaderUnits[old];}
+ return global.QReaderUnits[file];
+};
+// Original MesWait cursor: one Click.b object, anchor 70% and priority 1550.
+// The source timeline owns the 500ms entrance, the -10/+10 degree swing and
+// the 2500ms jump back to the 500ms key. The clock is never reset per frame.
+global.QMesWait=%[mode:"none",start:0,owner:void,key:"",ctx:void];
+global.QMesWait.init=function(){
+ var q=global.QMesWait,d=global.QMesWaitData;
+ if(q.owner!==void)return;
+ if(d===void || global.QABMPData===void)throw "MesWait data missing";
+ var key=global.QABMPData.aliases["avg/window/click.b"];
+ if(key===void)throw "Original Click.b is not staged";
+ q.key=key;q.ctx=global.QABMP.data(key);
+ q.owner=%[live:true,project:false,priority:950000+d.priority];
+};
+global.QMesWait.motion=function(name){
+ var q=global.QMesWait;for(var i=0;i<q.ctx.motions.count;i++)if(q.ctx.motions[i].name==name)return i;return -1;
+};
+global.QMesWait.set=function(mode){
+ var q=global.QMesWait;if(q.mode==mode)return;
+ q.mode=mode;q.start=global.System.getTickCount();
+};
+global.QMesWait.draw=function(now){
+ var q=global.QMesWait;if(q.owner===void)return;
+ var d=global.QMesWaitData,show=q.mode!="none" && global.QReader.sourceMessageShow && !global.kag.messageLayerHiding &&
+  global.QReader.modal=="" && !(typeof global.CFG!="undefined" && global.CFG.isOpen) &&
+  !(typeof global.SL!="undefined" && global.SL.isOpen) && now>=global.QReader.inputUntil;
+ if(!show){if(q.owner.root!==void)q.owner.root.visible=false;return;}
+ var pos=d.positions[global.QReader.frameMode=="full"?"full":"window"];
+ q.owner.matrix=global.QABMP.pose(pos[0],pos[1],0,1,1,1,0,0,0,0,0);
+ var motion=q.motion(q.mode);if(motion<0)throw "Click.b motion missing: "+q.mode;
+ global.QABMP.render(q.owner,q.key,now-q.start,void,[],%[],motion);
+};
+// KAG's native ClickGlyphLayer is a second wait marker. Keep its click-wait
+// state machine, but suppress only the glyph drawing; QMesWait/Click.b is the
+// single original marker in both window and full modes.
+if(typeof global.MessageLayer!="undefined"){
+ global.MessageLayer.showLineBreakGlyph=function(g){};
+ global.MessageLayer.showPageBreakGlyph=function(g){};
+}
+if(typeof global.kag!="undefined"){
+ if(global.kag.lineBreak!==void)global.kag.lineBreak.visible=false;
+ if(global.kag.pageBreak!==void)global.kag.pageBreak.visible=false;
+ // Existing message instances may already carry the native methods.
+ for(var mi=0;mi<global.kag.fore.messages.count;++mi){
+  var ml=global.kag.fore.messages[mi];
+  ml.showLineBreakGlyph=function(g){};
+  ml.showPageBreakGlyph=function(g){};
+ }
+}
+global.QMesWait.tick=function(now){
+ var q=global.QMesWait;if(q.ctx===void)q.init();
+ var mode="none";
+ if(global.kag.skipMode)mode="skip";
+ else if(global.QReader.auto)mode="auto";
+ else if(global.kag.clickWaiting && global.QReader.armed)mode="click";
+ q.set(mode);q.draw(now);
+};
+
+global.QReader.sourceMessageShow=false;
+// Original Imo_Message_Free deletes the message object at Avg_Free. Keep the
+// reader's text/history/current metadata, but hide its live surfaces; the next
+// chapter's allset and first reading unit rebuild them.
+global.QReader.chapterLeave=function(){
+ var q=global.QReader;q.sourceMessageShow=false;
+ for(var i=0;i<global.kag.fore.messages.count;i++)global.kag.fore.messages[i].visible=false;
+ if(q.frame!==void)q.frame.visible=false;
+ if(q.nameLayer!==void)q.nameLayer.visible=false;
+};
+global.QReader.applyMessage=function(parts,hasText){
+ for(var i=0;i<parts.count;i++){var p=parts[i];if(p.clear=="def")global.QReader.sourceMessageShow=false;if(p.show!==void)global.QReader.sourceMessageShow=p.show=="true";}
+ if(hasText)global.QReader.sourceMessageShow=true;
+ global.kag.fore.messages[0].visible=global.QReader.sourceMessageShow;
+ if(!global.QReader.sourceMessageShow)global.QReader.frame.visible=false;
+ if(typeof global.QReader.nameLayer!="undefined")global.QReader.nameLayer.visible=global.QReader.sourceMessageShow && global.QReader.frameMode=="window";
+};
+// Native Imo_Message_DefaultParam starts hidden, independently of the frame
+// template. Imo_Message_Refresh_Before shows it when a unit has actual text.
+for(var i=0;i<global.kag.fore.messages.count;i++)global.kag.fore.messages[i].visible=global.QReaderData.message_initial_show;
 global.QReader.voice=%[serial:0,storage:"",started:0,duration:0,cancelled:true,pausedMs:0,lastPoll:0,lastStatus:"",maxPosition:0];
-global.QReader.trace=function(event,detail="") {global.Debug.message("TSUKI_READER "+event+" "+detail);};
+global.QReader.traceCounts=%[];
+global.QReader.traceMax=%[voice_state:12,voice_start:40,voice_stop:40,arm:40,story_click:40,ui_text:30,scene_start:30];
+global.QReader.trace=function(event,detail="") {
+ if(event!="skip_start" && event!="skip_stop" && event!="skip_unread_stop" && event!="scene_choose" && event!="auto_toggle"){
+  var limit=global.QReader.traceMax[event]===void?20:+global.QReader.traceMax[event];
+  var n=global.QReader.traceCounts[event]===void?0:+global.QReader.traceCounts[event];
+  if(n>=limit)return;global.QReader.traceCounts[event]=n+1;
+ }
+ global.Debug.message("TSUKI_READER "+event+" "+detail);
+};
 global.QReader.hash=function(s) {var h=0;for(var i=0;i<s.length;i++)h=(h*33+(#s.charAt(i)))&0x7fffffff;return h;};
 global.QReader.codes=function(s) {var a=[];for(var i=0;i<s.length && i<24;i++)a.push(#s.charAt(i));return a.join(",");};
 global.QReader.bitmapHash=function(l,w,h){var n=0;for(var y=0;y<h;y++)for(var x=0;x<w;x++)n=(n*33+l.getMainPixel(x,y))&0x7fffffff;return n;};
@@ -69,15 +167,45 @@ global.QReader.playTestVoice=function(storage) {
  var name=global.QReader.voiceName(storage),v=global.QReader.setting("Voice_"+name);
  global.kag.se[15].play(%[storage:storage]);global.kag.se[15].setOptions(%[volume:v===void?100:+v]);
 };
+global.QReader.stopButtonSkip=function(reason) {
+ if(!global.QReader.skipButtonActive)return;
+ global.QReader.skipButtonActive=false;
+ global.kag.cancelSkip();
+ global.QReader.trace("skip_stop","reason="+reason+" unit="+(global.QReader.current===void?"none":global.QReader.current.key));
+};
+global.QReader.startButtonSkip=function() {
+ if(global.QReader.modal!="" || (typeof global.CFG!="undefined" && global.CFG.isOpen) || (typeof global.SL!="undefined" && global.SL.isOpen))return false;
+ global.QReader.auto=false;global.QReader.updateAutoButton();
+ if(global.kag.skipMode)global.kag.cancelSkip();
+ global.kag.skipMode=3;global.kag.actualChSpeed=0;
+ global.QReader.skipButtonActive=true;
+ global.QReader.trace("skip_start","unit="+(global.QReader.current===void?"none":global.QReader.current.key)+" mode="+global.QReader.setting("SkipMode")+" seen="+(global.QReader.current!==void && global.QReader.seen[global.QReader.current.key]?1:0)+" waiting="+int(global.kag.clickWaiting));
+ // Do not emulate onPrimaryClick: the pointer is still over the Skip button.
+ if(global.kag.clickWaiting && global.kag.inStable)global.kag.conductor.trigger("click");
+ return true;
+};
+global.QReader.toggleButtonSkip=function() {
+ if(global.QReader.skipButtonActive)global.QReader.stopButtonSkip("button");
+ else global.QReader.startButtonSkip();
+};
 global.QReader.unit=function(file,index) {
- if(global.QReaderUnits[file]===void || global.QReaderUnits[file][index]===void) {global.Debug.message("QLIE_READER_UNIT_MISSING "+file+":"+index);return;}
- var entry=%[];(global.Dictionary.assign incontextof entry)(global.QReaderUnits[file][index]);entry.key=file+":"+index;
+ var units=global.QReader.units(file);if(units===void || units[index]===void) {global.Debug.message("QLIE_READER_UNIT_MISSING "+file+":"+index);return;}
+ var entry=%[];(global.Dictionary.assign incontextof entry)(units[index]);entry.key=file+":"+index;
  if(global.QReaderData.expected_text_hashes!==void && global.QReaderData.expected_text_hashes[file]!==void)
   if(global.QReader.hash(entry.text)!=global.QReaderData.expected_text_hashes[file][index])global.QReader.trace("text_integrity_failed","unit="+entry.key);
  global.QReader.current=entry;global.QReader.start=global.System.getTickCount();global.QReader.armed=false;
+ global.kag.fore.messages[0].visible=true;
+ global.QReader.sourceMessageShow=true;
+ if(!global.QReader.frame.visible)global.QReader.setFrame(entry.mode);
+ global.QReader.setName(entry.name);
  global.QReader.history.push(entry);
+ if(typeof global.QPerf!="undefined" && global.QPerf.marks.story_first_unit===void)global.QPerf.mark("story_first_unit");
  if(global.QReader.history.count>global.QReaderData.log_limit)global.QReader.history.shift();
- if(global.kag.skipMode && +global.QReader.setting("SkipMode")==1 && !global.QReader.seen[entry.key])global.kag.cancelSkip();
+ if(global.kag.skipMode && +global.QReader.setting("SkipMode")==1 && !global.QReader.seen[entry.key]){
+  global.QReader.trace("skip_unread_stop","unit="+entry.key+" mode="+global.kag.skipMode);
+  if(global.QReader.skipButtonActive)global.QReader.stopButtonSkip("unread");
+  else global.kag.cancelSkip();
+ }
 };
 global.QReader.arm=function() {
  if(global.QReader.current===void)return;
@@ -96,6 +224,7 @@ global.QReader.after=function() {
 global.QReader.toggleAuto=function() {
  if(global.kag.autoMode)global.kag.cancelAutoMode();
  if(global.kag.skipMode)global.kag.cancelSkip();
+ if(!global.QReader.auto && global.QReader.skipButtonActive)global.QReader.stopButtonSkip("auto");
  global.QReader.auto=!global.QReader.auto;
  // Remain at the current click wait; the timer resumes its conductor directly,
  // so the system-button hit filter cannot swallow Auto's first advance.
@@ -106,7 +235,7 @@ global.QReader.toggleAuto=function() {
 global.QReader.choiceStart=function() {
  global.QReader.armed=false;
  if(!(+global.QReader.setting("KeepAutoPlay"))) {global.QReader.auto=false;global.QReader.updateAutoButton();}
- if(!(+global.QReader.setting("KeepSkip")) && global.kag.skipMode)global.kag.cancelSkip();
+ if(!(+global.QReader.setting("KeepSkip")) && global.kag.skipMode){if(global.QReader.skipButtonActive)global.QReader.stopButtonSkip("choice");else global.kag.cancelSkip();}
 };
 global.QReader.updateAutoButton=function() {
  if(typeof global.SysButtons=="undefined")return;
@@ -116,18 +245,31 @@ global.QReader.updateAutoButton=function() {
 };
 global.QReader.tick=function() {
  var now=global.System.getTickCount(),pl=global.kag.primaryLayer;
+ if(global.QReader.uiSuppressed){try{global.SysButtons.setVisible(false);}catch(e){}}
+ if(typeof global.QTransitions!="undefined" && (global.QTransitions.locked() || global.QTransitions.time>0) && global.kag.skipMode && !global.QReader.skipButtonActive)global.kag.cancelSkip();
+ if(global.QReader.modal=="scene" && global.kag.skipMode){if(global.QReader.skipButtonActive)global.QReader.stopButtonSkip("scene_modal");else global.kag.cancelSkip();}
  global.QReader.pollVoice(now);
  if(typeof global.QScenes!="undefined" && global.QScenes.active && global.SysButtons.layers[0].visible)global.SysButtons.setVisible(false);
  if(global.QReader.auto && global.kag.autoMode) {global.kag.cancelAutoMode();global.QReader.trace("native_auto_cancelled");}
  global.QReader.tickUI(now);
  global.QReader.tickToolbar(now,pl.cursorY);
+ if(typeof global.QMesWait!="undefined")global.QMesWait.tick(now);
+ // Native ClickGlyphLayer is kept for click state, never for drawing.
+ if(global.kag.lineBreak!==void)global.kag.lineBreak.visible=false;
+ if(global.kag.pageBreak!==void)global.kag.pageBreak.visible=false;
  if(typeof global.CFG!="undefined")global.CFG.tickScroll(now);
  if(global.QReader.readDirty && now-global.QReader.lastSeenSave>5000 && !global.QImages.timer.enabled && !global.QActors.timer.enabled && global.QFx.ruleTime==0) {global.kag.saveSystemVariables();global.QReader.lastSeenSave=now;global.QReader.readDirty=false;}
- if(global.QReader.frameMode=="full")global.QReader.frame.visible=!global.kag.messageLayerHiding && global.QReader.modal=="" && !(typeof global.CFG!="undefined" && global.CFG.isOpen) && !(typeof global.SL!="undefined" && global.SL.isOpen);
+ var interfaceVisible=global.QReader.sourceMessageShow && !global.kag.messageLayerHiding && global.QReader.modal=="" && !(typeof global.CFG!="undefined" && global.CFG.isOpen) && !(typeof global.SL!="undefined" && global.SL.isOpen);
+ global.QReader.frame.visible=interfaceVisible;
+ global.QReader.nameLayer.visible=interfaceVisible && global.QReader.frameMode=="window";
+ if(typeof global.QFaces!="undefined")global.QFaces.sync();
  if(pl.cursorX!=global.QReader.lastX || pl.cursorY!=global.QReader.lastY) {global.QReader.lastX=pl.cursorX;global.QReader.lastY=pl.cursorY;global.QReader.lastInput=now;}
  var idle=+global.QReader.setting("CursorHideTime");if(idle>0 && now-global.QReader.lastInput>=idle)global.kag.hideMouseCursor();
- if(global.QReader.pendingAutoSave && global.kag.clickWaiting && global.kag.inStable && global.QReader.modal=="" && !global.CFG.isOpen) {
-  global.QReader.pendingAutoSave=false;global.SL.saveSlot(101,true);global.Debug.message("QLIE_AUTO_SAVE scene slot=101");
+ if(global.QReader.pendingAutoSave && global.kag.clickWaiting && global.kag.inStable && global.QReader.modal=="" && !global.CFG.isOpen && !(typeof global.QTransitions!="undefined" && (global.QTransitions.locked() || global.QTransitions.time>0)) && now>=(global.QReader.autoSaveRetryAt===void?0:global.QReader.autoSaveRetryAt)) {
+  try{
+   if(global.SL.saveSlot(101,true)){global.QReader.pendingAutoSave=false;global.QReader.autoSaveRetryAt=0;global.Debug.message("QLIE_AUTO_SAVE scene slot=101 ok");}
+   else{global.QReader.autoSaveRetryAt=now+5000;global.Debug.message("QLIE_AUTO_SAVE scene slot=101 failed");}
+  }catch(e){global.QReader.autoSaveRetryAt=now+5000;global.Debug.message("QLIE_AUTO_SAVE scene slot=101 error "+e);}
  }
  if(!global.QReader.auto || !global.QReader.armed || global.QReader.modal!="" || now<global.QReader.inputUntil)return;
  if(typeof global.QTransitions!="undefined" && global.QTransitions.locked())return;
@@ -156,6 +298,7 @@ global.QReader.tickToolbar=function(now,y) {
  if(now-b.lastCheck>=d.check_interval) {b.lastCheck=now;global.QReader.setToolbar((+global.QReader.setting("InterfaceHide")) && y<=d.threshold_y,now);}
  var dy=global.QReader.toolbarOffset(now);
  for(var i=0;i<global.SysButtons.layers.count;i++)global.SysButtons.layers[i].setPos(global.SysButtons.LEFT+i*global.SysButtons.STEP,int(global.SysButtons.TOP+dy));
+ if(global.SysButtons.auxTick)global.SysButtons.auxTick(now,dy);
 };
 global.QReader.timer=new global.Timer(global.QReader.tick,'');global.QReader.timer.interval=1000.0/60;global.QReader.timer.enabled=true;
 
@@ -167,13 +310,19 @@ global.QReader.textLayer=function(x,y,w,h) {
  l.userFace=global.kag.chDefaultFace;l.defaultFace=global.kag.chDefaultFace;l.defaultAntialiased=global.kag.chDefaultAntialiased;
  return l;
 };
+global.QLIESplitR=function(text) {
+ var out=[],start=0,idx;
+ while((idx=text.indexOf("[r]",start))>=0){out.push(text.substring(start,idx));start=idx+3;}
+ out.push(text.substring(start));
+ return out;
+};
 global.QReader.writeText=function(l,name,text,size=24,align=void) {
  var face=typeof global.CFG=="undefined"?global.kag.chDefaultFace:global.CFG.fontFace();
  l.userFace=face;l.defaultFace=face;l.defaultAntialiased=global.kag.chDefaultAntialiased;
  l.setDefaultFont(%[face:face,size:size,color:0xffffff,bold:false]);
  l.clear();l.setFont(%[face:face,size:size,color:0xffffff,bold:false]);l.setStyle(%[linespacing:8,pitch:0,align:align]);
  if(name!="") {l.setFont(%[color:0xffd87b]);var n="【"+name+"】";for(var i=0;i<n.length;i++)l.processCh(n.charAt(i));l.reline();l.setFont(%[color:0xffffff]);}
- var parts=text.split("[r]");
+ var parts=global.QLIESplitR(text);
  for(var j=0;j<parts.count;j++) {
   var s=parts[j],at=0;
   while(at<s.length) {
@@ -248,9 +397,9 @@ global.QReader.logBuild=function() {
    var l=new global.QSourceButton(o,function(s){
     if(s.action=="Cancel")global.QReader.logClose();
     else if(s.action=="UpDown")global.QReader.logMove(+s.argument);
-    else if(s.action=="Quit")global.QReader.confirm("要退出游戏吗？",function(){global.System.exit();});
+    else if(s.action=="Quit")global.QReader.confirm("要退出游戏吗？",function(){if(typeof global.QTitle!="undefined")global.QTitle.sequence("quit");else global.System.exit();});
     else if(s.action=="Reset")global.QReader.confirm("返回标题画面吗？",function(){global.QReader.returnTitle();});
-   });if(o.action=="Reset"){l.enabled=false;l.opacity=100;}if(o.action=="UpDown")global.QReader.logArrows.push(l);global.QReader.logLayers.push(l);
+   });if(o.action=="UpDown")global.QReader.logArrows.push(l);global.QReader.logLayers.push(l);
   } else {var art=global.QReader.makeArt(o,2300000);for(var j=0;j<art.count;j++)global.QReader.logLayers.push(art[j]);}
  }
 };
@@ -365,6 +514,8 @@ global.QReader.logOpen=function() {
  global.QReader.logSaved=[];
  for(var i=0;i<global.kag.fore.messages.count;i++){var l=global.kag.fore.messages[i];global.QReader.logSaved.push([l,l.visible]);l.visible=false;}
  global.QReader.frame.visible=false;
+ global.QReader.nameLayer.visible=false;
+ if(typeof global.QFaces!="undefined")global.QFaces.layer.visible=false;
  global.QReader.logScroll.drag=false;global.SysButtons.setVisible(false);global.QReader.logRefresh(true);
  global.QReader.capture("log");
 };
@@ -377,6 +528,7 @@ global.QReader.logClose=function() {
  for(var i=0;i<global.QReader.logSaved.count;i++)global.QReader.logSaved[i][0].visible=global.QReader.logSaved[i][1];
  global.SysButtons.setVisible(true);global.QReader.start=global.System.getTickCount();global.QReader.arm();
  if(global.QReader.frameMode=="full" && global.QReader.modal=="")global.QReader.setFrame("full");
+ if(typeof global.QFaces!="undefined")global.QFaces.sync();
 };
 global.QReader.confirm=function(text,fn,cancel=void) {
  global.QReader.dialogClosing=false;
@@ -423,24 +575,43 @@ global.QReader.closeDialog=function(fn=void) {
 global.QReader.cancelDialog=function() {if(global.QReader.dialogKind=="message")return;global.QReader.closeDialog(global.QReader.dialogCancel);};
 global.QReader.returnTitle=function() {global.QReader.auto=false;global.QReader.modal="";global.QReader.logClose();global.CFG.close();global.QTitle.open();};
 global.QReader.frame=new global.Layer(global.kag,global.kag.fore.base);global.QReader.frame.visible=false;global.QReader.frame.absolute=950000;global.QReader.frameMode="window";
+global.QReader.frame.type=global.ltAlpha;global.QReader.frame.holdAlpha=false;
 // This is only the original visual frame. Let input reach the KAG story layer;
 // its default alpha hit test otherwise swallows clicks across the full screen.
 global.QReader.frame.hitType=global.htMask;global.QReader.frame.hitThreshold=256;
+global.QReader.nameLayer=global.QReader.textLayer(300,530,400,50);global.QReader.nameLayer.absolute=1000010;
+global.QReader.setName=function(name){
+ var s=global.QSceneData.window_frame.name;
+ var l=global.QScenes.text(%[x:s.position[0],y:s.position[1],name:"NameText"],%[area:[0,0,s.size[0],s.size[1]],font_size:s.font_size,align:"left"],name==""?"":"【"+name+"】",global.QFaceData.name_font);
+ invalidate global.QReader.nameLayer;global.QReader.nameLayer=l;l.absolute=1000010;
+ l.visible=global.QReader.frameMode=="window" && global.QReader.sourceMessageShow;
+};
 global.QReader.setFrame=function(mode) {
  global.QReader.frameMode=mode;
  if(mode=="full") {
   var l=global.QReader.frame;l.loadImages("image/msgfull_native.png");l.setSize(1280,720);l.setPos(0,0);
   l.opacity=int(global.QSceneData.full_frame.track_alpha*(+global.QReader.setting("WindowAlpha"))/255.0);l.visible=true;
- } else global.QReader.frame.visible=false;
+ } else {
+  var l=global.QReader.frame;l.setImageSize(1280,720);l.setSize(1280,720);l.setPos(0,0);l.face=global.dfAlpha;l.fillRect(0,0,1280,720,0);l.opacity=255;
+  var parts=global.QSceneData.window_frame.parts;
+  if(typeof global.QReader.windowArt=="undefined"){global.QReader.windowArt=[];for(var i=0;i<parts.count;i++){var raw=new global.Layer(global.kag,global.kag.fore.base);raw.visible=false;raw.loadImages(parts[i].storage);global.QReader.windowArt.push(raw);}}
+  for(var i=0;i<parts.count;i++){var p=parts[i],raw=global.QReader.windowArt[i],x=p.offset[0]-p.size[0]*p.anchor[0]/100,y=p.offset[1]-p.size[1]*p.anchor[1]/100;
+   l.operateRect(x,y,raw,0,0,p.size[0],p.size[1],global.omAlpha,int(p.opacity*(p.track=="Back"?(+global.QReader.setting("WindowAlpha"))/255.0:1)));
+  }
+  l.visible=global.QReader.sourceMessageShow;
+ }
+ if(typeof global.QReader.nameLayer!="undefined")global.QReader.nameLayer.visible=mode=="window" && global.QReader.sourceMessageShow;
 };
 global.QReader.copyHistory=function(items) {var a=[];for(var i=0;i<items.count;i++){var e=%[];(global.Dictionary.assign incontextof e)(items[i]);a.push(e);}return a;};
-global.QReader.onStore=function(flags,options) {flags.qlieReader=%[history:global.QReader.copyHistory(global.QReader.history),current:global.QReader.current,frameMode:global.QReader.frameMode];};
+global.QReader.onStore=function(flags,options) {flags.qlieReader=%[history:global.QReader.copyHistory(global.QReader.history),current:global.QReader.current,frameMode:global.QReader.frameMode,sourceMessageShow:global.QReader.sourceMessageShow];};
 global.QReader.onRestore=function(flags,clear,options) {
  global.QReader.history=flags.qlieReader===void?[]:global.QReader.copyHistory(flags.qlieReader.history);
  global.QReader.current=flags.qlieReader===void?void:flags.qlieReader.current;global.QReader.start=global.System.getTickCount();global.QReader.armed=false;
+ global.QReader.sourceMessageShow=flags.qlieReader===void?false:(flags.qlieReader.sourceMessageShow===void?global.QReader.current!==void:flags.qlieReader.sourceMessageShow);
  global.QReader.auto=false;global.QReader.updateAutoButton();
  if(global.kag.autoMode)global.kag.cancelAutoMode();global.QReader.stopVoice("restore");
  if(flags.qlieReader!==void)global.QReader.setFrame(flags.qlieReader.frameMode);
+ global.QReader.setName(global.QReader.current===void?"":global.QReader.current.name);
 };
 global.kag.addPlugin(global.QReader);
 global.kag.leftClickHook.push(function(){
@@ -455,6 +626,7 @@ global.kag.leftClickHook.push(function(){
 global.QReader.cancelMenu=function() {
  if(typeof global.QTransitions!="undefined" && global.QTransitions.locked())return true;
  if(global.QReader.modal=="dialog"){global.QReader.cancelDialog();return true;}
+ if(global.QReader.modal=="view"){global.QSystem.viewClose();return true;}
  if(global.QReader.modal=="log"){global.QReader.logClose();return true;}
  if(global.QReader.modal=="scene"){global.QScenes.choose(false);return true;}
  if(global.QReader.modal!="")return true;
@@ -471,6 +643,7 @@ global.kag.onMouseWheel=function(shift,delta,x,y) {
 };
 if(typeof global.kag.showHistoryMenuItem!="undefined")global.kag.showHistoryMenuItem.command=function(sender){global.QReader.logOpen();};
 if(typeof global.kag.autoModeMenuItem!="undefined")global.kag.autoModeMenuItem.command=function(sender){global.QReader.toggleAuto();};
+if(typeof global.QPerf!="undefined")global.QPerf.mark("reader_loaded");
 [endscript]
 [call storage="system/qlie_save_state.ks"]
 [return]

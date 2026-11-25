@@ -1,0 +1,37 @@
+// Test-only QSlots index: copy-by-reference, soft delete, restart readback.
+kag.visible=false;
+global.QT=%[stage:"boot",started:global.System.getTickCount(),checks:0];
+global.System.exceptionHandler=function(e){global.Debug.message("QSLOTS_TEST_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.QT.check=function(b,s){if(!b)throw s;global.Debug.message("QSLOTS_TEST_CHECK "+s);global.QT.checks++;};
+global.QT.tick=function(){
+ var t=global.QT;
+ if(global.System.getTickCount()-t.started>20000){global.Debug.message("QSLOTS_TEST_FAIL timeout");global.System.exit();return;}
+ if(typeof global.QSlots=="undefined")return;
+ if(t.stage=="boot"){
+  var td=global.SL.bookDate(1);
+  t.check(td.indexOf("/")>0 && td.indexOf(":")>0,"book_date_interface");
+  var seen=%[],seenT=%[];
+  for(var rp=0;rp<104;rp++){
+   var pd=global.QSlots.recordPath(rp),pt=global.QSlots.thumbPath(rp);
+   t.check(seen[pd]===void && seenT[pt]===void && pd.substring(pd.length-4)==".kdt" && pt.substring(pt.length-4)==".bmp","record_path_"+rp);
+   seen[pd]=1;seenT[pt]=1;
+  }
+  t.check(global.QSlots.recordPath(0).indexOf("slot-rec-000.kdt")>=0 && global.QSlots.recordPath(2).indexOf("slot-rec-002.kdt")>=0 && global.QSlots.recordPath(103).indexOf("slot-rec-103.kdt")>=0,"record_path_samples");
+  global.QSlots.load();
+  var meta=%[id:"r0",pos:0,data:global.kag.saveDataLocation+"/fake-record.kdt",thumb:global.kag.saveDataLocation+"/fake-record.bmp",name:"A",date:"2026/01/01 00:00",time:1,chapter:"c",route:"r",text:"a"];
+  t.check(global.QSlots.commit(0,"r0",meta),"slot0_commit");
+  t.check(global.QSlots.copy(0,1),"copy_a_to_b");
+  t.check(global.QSlots.has(0) && global.QSlots.has(1),"copy_both_present");
+  global.Storages.copyFile=function(){throw new global.Exception("copyFile must not be called");};
+  global.Storages.deleteFile=function(){throw new global.Exception("deleteFile must not be called");};
+  global.Storages.moveFile=function(){throw new global.Exception("moveFile must not be called");};
+  t.check(global.QSlots.copy(0,2),"copy_under_broken_filesystem");
+  t.check(global.QSlots.erase(0),"soft_delete_a");
+  t.check(!global.QSlots.has(0) && global.QSlots.has(1) && global.QSlots.has(2),"delete_keeps_other_refs");
+  global.QSlots.index=void;global.QSlots.other=void;global.QSlots.load();
+  t.check(!global.QSlots.has(0) && global.QSlots.has(1) && global.QSlots.has(2),"index_survives_reload");
+  t.check(global.QSlots.resolve(1).name=="A" && global.QSlots.resolve(2).name=="A","copy_preserves_metadata");
+  global.Debug.message("QSLOTS_TEST_PASS checks="+t.checks);global.System.exit();
+ }
+};
+global.QT.timer=new global.Timer(global.QT.tick,"");global.QT.timer.interval=100;global.QT.timer.enabled=true;

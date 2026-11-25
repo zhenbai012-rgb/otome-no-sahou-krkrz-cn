@@ -1,4 +1,4 @@
-import os, shutil, sys
+import os, shutil, sys, json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -13,19 +13,28 @@ STALE = RUN / "_stale"
 
 
 def retire(path):
-    """把旧装配目录改名让位，而不是递归删除。
+    """保留一份可替换的装配备份，不累积每次运行的大目录。
 
-    run/data 下有指向 extracted 的目录联接，rmtree 会抛异常被吞、
-    装配静默中止；且环境对单轮批量删除有保护。rename 零删除、可回溯。
+    仅清理已验证位于 _stale 内的 previous；目录联接只移除联接本身。
+    原始解包数据、历史目录、用户存档均不在清理范围。
     """
     if not os.path.lexists(str(path)):
         return True
     STALE.mkdir(parents=True, exist_ok=True)
-    n = 1
-    while os.path.lexists(str(STALE / ("%s_%03d" % (path.name, n)))):
-        n += 1
+    previous=STALE/(path.name+'_previous')
+    if os.path.lexists(previous):
+        # One reusable staging backup. Never traverse directory junctions into
+        # extracted source resources, nor touch historical unmarked folders.
+        absolute=Path(os.path.abspath(previous))
+        if absolute.parent!=STALE.resolve():raise RuntimeError('Staging backup escaped _stale')
+        if previous.is_junction() or previous.is_symlink():
+            if previous.is_symlink():previous.unlink()
+            else:os.rmdir(previous)
+        else:
+            if not previous.resolve().is_relative_to(STALE.resolve()):raise RuntimeError('Resolved staging backup escaped _stale')
+            shutil.rmtree(previous)
     try:
-        os.rename(str(path), str(STALE / ("%s_%03d" % (path.name, n))))
+        os.rename(str(path), str(previous))
         return True
     except OSError as e:
         # 引擎仍在运行（--no-wait）时目录被占用：不删除，
@@ -35,6 +44,8 @@ def retire(path):
 
 
 def main():
+    from build_qlie_raster import build
+    build()
     # 不整目录删除：run/data 下有指向 extracted 的目录联接，删不掉会静默中止
     if RUN.exists():
         for junk in ("data/scenario",):
@@ -79,7 +90,7 @@ def main():
             else:
                 shutil.copy2(item, dst)
 
-    for f in ("qlie_init.ks", "macros.ks", "qlie_images.ks", "qlie_actors.ks", "qlie_effects.ks", "qlie_reader.ks", "qlie_save_state.ks", "qlie_transitions.ks", "qlie_choice.ks", "qlie_scene_menu.ks"):
+    for f in ("qlie_media.ks", "qlie_routes.ks", "qlie_faces.ks", "qlie_init.ks", "macros.ks", "qlie_images.ks", "qlie_actors.ks", "qlie_effects.ks", "qlie_reader.ks", "qlie_save_state.ks", "qlie_transitions.ks", "qlie_choice.ks", "qlie_scene_menu.ks", "qlie_cleanup.ks", "qlie_abmp.ks", "qlie_title.ks", "qlie_audio.ks", "qlie_system.ks"):
         src = PROJ / "system" / f
         if src.exists():
             shutil.copy2(src, data / "system" / f)
@@ -91,18 +102,34 @@ def main():
         '[title name="月に寄りそう乙女の作法"]',
         '[call storage="system/qlie_init.ks"]',
         '[call storage="system/macros.ks"]',
+        '[call storage="system/qlie_abmp.ks"]',
         '[call storage="system/qlie_images.ks"]',
         '[call storage="system/qlie_actors.ks"]',
         '[call storage="system/qlie_effects.ks"]',
         '[call storage="scenario/ui_init.ks"]',
         '[call storage="system/sysbuttons.ks"]',
         '[call storage="system/qlie_reader.ks"]',
+        '[call storage="system/qlie_faces.ks"]',
         '[call storage="system/qlie_choice.ks"]',
         '[call storage="system/qlie_scene_menu.ks"]',
         '[call storage="system/saveload.ks"]',
         '[call storage="system/config.ks"]',
         '[call storage="system/qlie_transitions.ks"]',
+        '[call storage="system/qlie_cleanup.ks"]',
+        '[call storage="system/qlie_audio.ks"]',
+        '[call storage="system/qlie_title.ks"]',
+        '[call storage="system/qlie_routes.ks"]',
+        '[call storage="system/qlie_media.ks"]',
+        '[call storage="system/qlie_system.ks"]',
+        '[if exp="global.QSystem.resumePending()"]',
+        '[eval exp="global.QSystem.resumeArrange()"]',
+        '[s]',
+        '[endif]',
         '[deffont face=&global.CFG.fontFace() size=24 color=0xffffff bold=false]',
+        "[if exp=\"typeof global.TsukiSkipTitle=='undefined' || !global.TsukiSkipTitle\"]",
+        '[eval exp="global.QTitle.open(true)"]',
+        '[s]',
+        '[endif]',
         '[call storage="scenario/本編/c00_01a.ks" target="*MAIN"]',
         "",
     ])
@@ -123,12 +150,16 @@ def main():
     # 用目录联接把解包资源挂到 data/ 下（不占空间）。
     # 必须在装配里做：否则每次重建环境后资源路径全部失效。
     import subprocess
-    for d in ("data1", "data2", "data3", "data5", "data9", "data10",
+    for d in ("data1", "data2", "data3", "data5", "data7", "data9", "data10",
               "data11", "data12", "data13", "data14", "data15"):
         link = data / d
         target = ROOT / "extracted" / d
-        if link.exists() or link.is_symlink():
+        if link.resolve()==target.resolve():
             continue
+        if os.path.lexists(link):
+            if not link.resolve().is_relative_to(ROOT.resolve()):
+                raise RuntimeError('Resource staging path escaped workspace: '+str(link))
+            if not retire(link):raise RuntimeError('Cannot retire copied resource tree: '+str(link))
         if target.is_dir():
             subprocess.run(["cmd", "/c", "mklink", "/J", str(link), str(target)],
                            capture_output=True)
@@ -137,6 +168,9 @@ def main():
 
     # DPNG 转换后的标准 PNG 副本
     link = data / "dpng_fixed"
+    if os.path.lexists(link) and link.resolve()!=(ROOT/"dpng_fixed").resolve():
+        if not link.resolve().is_relative_to(ROOT.resolve()):raise RuntimeError('DPNG staging path escaped workspace')
+        if not retire(link):raise RuntimeError('Cannot retire copied DPNG tree')
     if not link.exists() and (ROOT / "dpng_fixed").is_dir():
         subprocess.run(["cmd", "/c", "mklink", "/J", str(link),
                         str(ROOT / "dpng_fixed")], capture_output=True)
@@ -156,6 +190,21 @@ def main():
     actor_contract.build()
     import scene_contract
     scene_contract.build()
+    import face_contract
+    face_contract.build()
+    import route_contract
+    route_contract.build()
+    import media_contract
+    media_contract.build()
+    import abmp_contract
+    abmp_contract.build()
+    if json.loads((ROOT/'android/probe/content-scope.json').read_text(encoding='utf8')).get('kind')=='full-content':
+        import filter_contract
+        filter_contract.build()
+    import title_contract
+    title_contract.build()
+    import cleanup_contract
+    cleanup_contract.build()
     import build_reader_runtime
     build_reader_runtime.build()
     import transition_contract

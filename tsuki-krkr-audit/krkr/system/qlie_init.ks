@@ -9,6 +9,12 @@
 
 [iscript]
 
+global.QPerf=%[start:global.System.getTickCount(),marks:%[]];
+global.QPerf.mark=function(name){
+ var ms=global.System.getTickCount()-global.QPerf.start;
+ global.QPerf.marks[name]=ms;
+ global.Debug.message("QLIE_PERF "+name+"="+ms);
+};
 global.Q = %[
 	"_list"        => "",
 	"_lastCopy"    => "",
@@ -62,6 +68,7 @@ Q.copy = function(t, dest, src) {
 	t._lastCopy = dest + " <- " + src;
 };
 
+if(typeof global.QPerf!="undefined")global.QPerf.mark("init_loaded");
 [endscript]
 
 [return]

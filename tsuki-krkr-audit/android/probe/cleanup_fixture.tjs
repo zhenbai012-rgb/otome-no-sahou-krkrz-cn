@@ -1,0 +1,79 @@
+// Runs only the original cleanup includes and their immediate consumers.
+kag.visible=false;global.sf.qSceneSeen=%[];
+System.exceptionHandler=function(e){Debug.message("CLEANUP_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
+global.CUT=%[checks:0,flavor:"",expected:void,old:void,music:void,started:0];
+global.CUT.check=function(ok,name){if(!ok)throw new global.Exception(name);global.Debug.message("CLEANUP_CHECK "+global.CUT.flavor+" "+name);global.CUT.checks++;};
+global.CUT.save=function(l,name){l.saveLayerImage(global.kag.saveDataLocation+"/"+global.CUT.flavor+"-"+name+".bmp","bmp32");};
+global.CUT.setup=function(flavor){
+ var t=global.CUT;t.flavor=flavor;global.CFG.vals.EffectSpeed=100;global.CFG.vals.ClickVoiceStop=0;
+ global.QFx.releaseScene();global.QTransitions.stop();
+ for(var i=0;i<global.SysButtons.layers.count;i++)global.SysButtons.layers[i].visible=false;
+ global.QImages.update(1,%[clear:"def",file:global.CUTAssets.bg,show:"true",x:640,y:360,align:"center:center"]);
+ for(var i=2;i<=4;i++){var l=global.kag.fore.layers[i+9];l.setImageSize(1280,720);l.setSize(1280,720);l.setPos(0,0);l.visible=true;l.face=global.dfAlpha;l.fillRect(0,0,1280,720,0);l.fillRect(i*90,360,60,60,0xff112200+i*400);}
+ for(var i=1;i<=10;i++){
+  var r=global.QActors.get(i,flavor);r.props.show="true";r.props.x=999;r.props.time="600";
+  var l=global.kag.fore.layers[i];l.setImageSize(80,80);l.setSize(80,80);l.setPos(i*95,500);l.face=global.dfAlpha;l.fillRect(0,0,80,80,0xff990000+i*256);l.visible=true;
+ }
+ var m=global.kag.fore.messages[0];m.clear();m.visible=true;m.processCh("old");global.QReader.setFrame("full");
+ global.QCleanup.states=%[];global.QCleanup.stateKeys=[];
+ global.kag.bgm.play(%[storage:global.CUTAssets.music,loop:true]);global.kag.bgm.setVolume(100000);
+ t.music=global.kag.bgm.currentBuffer;
+ global.QCleanup.noteAudio(flavor,"music01",%[file:"original"]);
+ for(var i=0;i<=3;i++)global.kag.se[i].play(%[storage:global.CUTAssets.voice,loop:true]);
+ global.kag.se[0].pan=36;
+ global.QReader.voice.cancelled=false;t.started=global.System.getTickCount();
+};
+global.CUT.hidden=function(){
+ var t=global.CUT,m=global.kag.fore.messages[0];
+ t.check(!m.visible && !global.QReader.frame.visible,"source_message_hidden_and_frame_hidden");
+ t.check(global.QImages.get(1).loaded==global.CUTAssets.bg,"first_include_keeps_background");
+ t.check(global.kag.fore.layers[1].visible && global.kag.fore.layers[10].visible,"first_include_keeps_actors");
+ t.check(global.kag.se[1].status!="play" && global.kag.se[2].status!="play","sound_one_two_stopped");
+ t.check((global.kag.se[3].status=="play")== (t.flavor=="avg"),"driver_specific_sound_three");
+ t.check(global.QReader.voice.cancelled==(t.flavor=="avg2"),"format_reset_stops_voice_only_in_avg2");
+ t.check(global.kag.se[0].pan==(t.flavor=="avg2"?0:36),"source_format_pan_reset");
+ t.check(t.music.status=="play" && t.music.volume>0,"music_not_cut_at_cleanup");
+ t.at=global.System.getTickCount();t.volume=t.music.volume;
+};
+global.CUT.midAudio=function(){
+ var t=global.CUT;t.check(t.music.volume>0 && t.music.volume<t.volume,"actual_original_music_fades_over_time");
+ t.check(global.WaveSoundBuffer.globalVolume==0,"host_audio_muted");
+};
+global.CUT.audioEnd=function(){
+ var t=global.CUT;t.check(t.music.status!="play" && t.music.volume==0,"music_fade_completed");
+ var p=global.QCleanup.states[t.flavor+":music01"];
+ t.check(+p.time==(t.flavor=="avg2"?500:1000),"driver_source_music_fade_duration");
+ // Make the remaining old frame distinguishable from a black clear.
+ t.expected=global.QFx.snapshot();t.save(t.expected,"expected-capture");
+};
+global.CUT.cleaned=function(){
+ var t=global.CUT,q=global.QFx;
+ t.check(q.rulePending && q.oldScene!==void && q.oldScene.visible,"catch_keeps_old_scene_visible");
+ t.old=q.oldScene;t.save(q.oldScene,"actual-capture");
+ var shot=global.QTransitions.snapshot();t.save(shot,"presented-capture");invalidate shot;
+ t.check(global.QImages.get(1).loaded=="" && global.kag.fore.base.getMainPixel(20,20)==0,"underlying_primary_cleared");
+ for(var i=1;i<=10;i++){
+  if(i<=(t.flavor=="avg"?7:10)){
+   t.check(!global.kag.fore.layers[i].visible && global.QActors.get(i,t.flavor).props.file0==global.QActorData.defaults[t.flavor].file0,"actor_reset_"+i);
+  }else t.check(global.kag.fore.layers[i].visible,"undeclared_actor_not_cleared_"+i);
+ }
+ for(var i=2;i<=4;i++)t.check(global.kag.fore.layers[i+9].visible==(t.flavor=="avg2" && i>2),"driver_background_reset_"+i);
+ if(t.flavor=="avg"){
+  var l=global.kag.fore.messages[0];t.save(l,"message-after-clear");l.clear();t.save(l,"message-reference-clear");
+ }
+ global.QFx.beginScene();t.check(global.QFx.oldScene===t.old,"second_capture_retains_first_pending_capture");
+ global.QImages.update(1,%[file:global.CUTAssets.bg,show:"true",x:640,y:360,align:"center:center",time:0]);
+ global.QFx.prepareUnit(t.flavor,[],[%[fade:"overlap:180"]]);global.QFx.endUnit();
+ t.check(global.QFx.oldScene===t.old && global.QFx.ruleTime==180,"next_transition_consumes_original_capture");
+ // New text must restore the approved full-screen frame after hide.
+ global.QReader.unit("本編/c00_01a",0);t.check(global.kag.fore.messages[0].visible && global.QReader.frame.visible,"new_body_restores_message_frame");
+ global.kag.fore.messages[0].visible=false;global.QReader.frame.visible=false;
+};
+global.CUT.finished=function(){
+ var t=global.CUT;global.QFx.tick();t.check(global.QFx.oldScene===void && !global.QFx.rulePending,"transition_releases_pending_capture");
+ var f=%[];global.QCleanup.onStore(f,void);global.QCleanup.states=%[];global.QCleanup.stateKeys=[];global.QCleanup.onRestore(f,true,void);
+ t.check(global.QCleanup.states[t.flavor+":music01"]!==void,"cleanup_state_restores");
+ global.QFx.prepareUnit(t.flavor,[],[%[fade:"catch"]]);global.QFx.endUnit();
+ global.QFx.prepareUnit(t.flavor,[],[%[fade:"cut"]]);global.QFx.endUnit();t.check(global.QFx.oldScene===void,"cut_releases_capture");
+ invalidate t.expected;t.expected=void;global.QReader.frame.visible=false;
+};

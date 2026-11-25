@@ -86,8 +86,18 @@ def parse_animation(raw):
                 # V18 migration: compact flags and nested motion selectors.
                 if key[1] in (3,4,7,13,18,19):key[97],key[10]=key[10],0
                 old=key[94];key[94]=(3 if old&1 else 0)|(4 if old&2 else 0)|(8 if old&4 else 0)
-                if key[1] in (20,21):raise ValueError('Generator-key promotion not implemented')
+                if key[1] in (20,21):key[103]=50
                 track['frames'].append(key)
+            # Original V18->V25 migration (5B4518) carries generator fields
+            # into every following key of the same track, including sentinels.
+            generator=False
+            for key in track['frames']:
+                kind=key[1]
+                if kind in (20,21) or generator:
+                    for dst,src in zip(range(107,115),[20,21,22,51,24,25,26,27]):key[dst]=key[src]
+                    key[104:107]=[key[18],key[19],0xf0 if key[94]&8 else (0x0f if key[94]&4 else 0)]
+                    key[18:28]=[0]*10;key[51]=0;generator=generator or kind in (20,21)
+                else:key[104:107]=[0,100,255]
             motion['layers'].append(track)
         motion['duration_ms']=max((t['frames'][-1][0] for t in motion['layers'] if t['frames']),default=0)
         motions.append(motion)

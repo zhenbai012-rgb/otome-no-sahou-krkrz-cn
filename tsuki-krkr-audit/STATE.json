@@ -2,43 +2,47 @@
   "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",
-    "delivery": "独立安卓 APK 加首次导入的资源包，之后离线运行",
+    "delivery": "单个完整安卓 APK，全部资源内置；首次自动准备，之后离线启动",
     "devices": "小米 14 与用户所述小米平板，Android 16，用户手动安装测试",
     "save_migration_required": false,
     "order": "先安卓小样，后补齐完整功能与还原度",
     "document": "docs/目标与安卓小样验收.md",
     "implementation_basis": "以解包内容、原始脚本、素材及参数为制作依据；录屏仅作验证，不以手绘或视觉近似代替原数据",
     "effect_method": "查看原脚本、递归 include、对应 AVG/AVG2 模板、默认值、对象状态与动画容器，判断何时有什么效果。截图仅验收，不能据静态画面决定短暂效果的存在或估参数。见 AGENTS.md。",
-    "field_verification": "字段已读到或标签能执行不代表参数生效。纳入修复范围的字段必须追到原处理器/模板/容器，并验证实际像素、矩阵或状态；缺失精确差分不可用相似表情替换。"
+    "field_verification": "字段已读到或标签能执行不代表参数生效。纳入修复范围的字段必须追到原处理器/模板/容器，并验证实际像素、矩阵或状态；缺失精确差分不可用相似表情替换。",
+    "progress_strategy": "用户认可0.1.25为当前基线；优先批量推进后续剧情，仅修明确缺陷和新增内容涉及的部分，不反复全面返修已满意画面。",
+    "future_work_split": {
+      "effective_after": "本次全剧情候选交付后",
+      "implementation": "dsh",
+      "assistant_role": "列原作依据、制作方法和验收条件；最后验收",
+      "requested_on": "2026-11-23",
+      "this_round": "用户于2026-11-25明确要求当前助手亲自整体验收并封装单APK，已执行；之后按用户最新指示"
+    }
   },
   "android_probe": {
-    "phase": "source_transitions_device_check",
-    "document": "docs/安卓小样构建记录.md",
+    "phase": "integrated_full_apk",
+    "document": "docs/全游戏验收与单APK交付-2026-11-25.md",
     "work_root": "D:/Dev/TsukiAndroid",
-    "apk": "D:/Game/TsukiOtome_Android_Probe/0.1.15-probe/TsukiOtome-Android-Probe-0.1.15-probe-debug.apk",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.3.0-integrated\\TsukiOtome-Android-0.3.0-Full.apk",
     "host_checks_passed": true,
     "device_boot_verified": true,
     "device_boot_version": "0.1-probe on Xiaomi 14 / Android 16, user confirmed Chinese body text",
-    "device_issue": "0.1.14跳过No分屏及读档动画真机失败证据保留；0.1.15实际包主机检查已通过，Android16本版待用户验收。",
+    "device_issue": "本版实际APK已校验；Android16真机安装/触屏/帧率待设备确认，未逐句手动通关全部剧情",
     "device_verified": false,
     "pc_chinese_1to1_verified": false,
     "font_fix_device_verified": true,
     "text_layout_document": "docs/文本分段与分页修复.md",
     "text_layout_device_verified": false,
-    "version": "0.1.15-probe",
-    "scope": [
-      "c00_01a",
-      "c00_01b",
-      "c00_01c"
-    ],
+    "version": "0.3.0-integrated",
+    "scope": "all 280 original scenarios; android/probe/content-scope.json",
     "opening_effects_device_confirmed_version": "0.1.3-probe",
     "settings_device_verified": false,
     "actor_state_device_confirmed_version": "0.1.5-probe",
     "expression_fade_device_confirmed_version": "0.1.6-probe",
     "visual_device_confirmed_version": "0.1.7-probe",
     "reader_device_verified": false,
-    "apk_sha256": "df0e3bc20552bd4ff9988d95cea39421493442346796cfd5b818ece2501ce8fa",
-    "apk_bytes": 230527167,
+    "apk_sha256": "ff2c4d54d48f2da796201d9402e2d7e619e20003cf1f678c060afaf338c72bdf",
+    "apk_bytes": 4251902713,
     "manual_story_device_verified": false,
     "save_thumbnail_device_verified": false,
     "log_swipe_device_verified": false,
@@ -47,14 +51,42 @@
     "save_page_memory_device_verified": false,
     "scene_no_transition_device_verified": false,
     "read_transition_device_verified": false,
-    "menu_transitions_device_verified": false
+    "menu_transitions_device_verified": false,
+    "scene_title_layout_device_verified": false,
+    "menu_font_device_verified": false,
+    "config_tab_visual_device_verified": false,
+    "body_text_device_confirmed_version": "0.1.16-probe",
+    "secondary_bg_anchor_device_verified": false,
+    "animation_performance_device_verified": false,
+    "title_button_single_entry_device_verified": false,
+    "title_intro_device_verified": false,
+    "title_30fps_device_verified": false,
+    "story_background_device_verified": false,
+    "save_menu_visual_device_verified": false,
+    "new_chapters_device_verified": false,
+    "reported_fixes_device_verified": false,
+    "window_transition_device_verified": false,
+    "portrait_device_verified": false,
+    "aux_candidate": {
+      "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+      "apk_sha256": "cc4afd15b4e7710f337d662881e9236930d39994bf9511b3a09e831a312544cf",
+      "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+      "resources_sha256": "3abb7c0b002f9028671872e6edbdab3d06dccb2521a607c66300bbdd7899026c",
+      "device_verified": false
+    },
+    "five_fixes_candidate": {
+      "apk_sha256": "9976cb386a9cdcde523ec096fad8b5a57bf930cf8ef0cdf5be993605f8a65a94",
+      "device_verified": false
+    },
+    "version_code": 32,
+    "external_zip_required": false
   },
   "branch_point": "2026-11-11T22:27:00+08:00",
-  "status": "android_0115_original_transitions_ready_for_device",
-  "headline": "0.1.15：按原脚本与ABM补跳过No分屏、OnLoad500ms和共用菜单/确认框时序。40步流程、23项APK检查、实际APK18项像素及34项独立动画断言通过；652剧情anime/53菜单fdi清单明确缺口，Android16待验收。",
-  "entry_point": "docs/原动画与菜单转场修复-2026-11-15.md",
-  "first_command": "py -3.14 -X utf8 pipeline/test_text_boundaries.py",
-  "runtime_command": "python pipeline/run_game.py",
+  "status": "integrated_apk_delivered_host_verified",
+  "headline": "0.3.0 全剧情单 APK 已签名校验，固定静音预览同步；Android16真机待确认",
+  "entry_point": "docs/全游戏验收与单APK交付-2026-11-25.md",
+  "first_command": "py -3.14 -X utf8 pipeline/build_integrated_apk.py --verify \"D:\\Game\\TsukiOtome_Android_Full\\0.3.0-integrated\\TsukiOtome-Android-0.3.0-Full.apk\"",
+  "runtime_command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File D:/Dev/TsukiAndroid/preview/Launch-Preview.ps1",
   "engine": "PC validation: KiriKiri Z 1.4.0r2 / KAG 3.32; Android: pinned public core 2.6.5 / SDL 3.4.4 / ARM64 / target 36",
   "static_checks": {
     "scenario_files": 280,
@@ -109,12 +141,20 @@
     "0.1.8候选：修复旧资源复用并直接验证APK内部；Log/编码/Auto与原选项银行/场景跳过接线，21步工作流/20项APK检查和实际随包内容诊断通过；Android16待验收。",
     "0.1.9：底纹htMask/256显式穿透，不改图像/透明度/层序或原效果；旧APK负例复现，新实际包连续12单元/菜单返回/Auto取消51项断言及22步工作流通过，真机待复测。",
     "0.1.10：原Log滑轨容器几何/398行程/刷新同步/抓取偏移/200ms插值/按下与锁定；56项共用诊断、旧0.1.9负例和23步工作流/20项APK检查通过，手机待验收。",
-    "0.1.11：修复相对缩略图路径/吞错/覆盖缓存，正常/快速/场景槽共用保存；原滑块track+10与最终合成差分，手机文字区单指滑动保留头像点击；26步工作流与实际APK/第二进程通过，真机待验收。"
+    "0.1.11：修复相对缩略图路径/吞错/覆盖缓存，正常/快速/场景槽共用保存；原滑块track+10与最终合成差分，手机文字区单指滑动保留头像点击；26步工作流与实际APK/第二进程通过，真机待验收。",
+    "0.1.16：从原show=false默认及Refresh_Before正文显示规则修复开场快门露框；从SceneSkip layout/main提取文字区、字号、原pc居中和优先级。实际APK相关验证通过，未扩大为全量或真机通过。",
+    "0.1.17：按启动F0 Style5/AA2/Color565787处理菜单栅格与首行；原页签130x26/138x34按各状态锚点重设边界，最终合成匹配原PNG。实际APK28项相关检查通过；正文模块和真实文字RGBA与0.1.16相同，Android16待复测。",
+    "0.1.18：按原bg02持续状态和实际图片尺寸换算中心锚点，修正楼梯转角CG下移；白底/A/B/C完整像素、恢复回调及主背景未变的小检查通过，实际APK内容校验通过，未跑全量。",
+    "0.1.19：按AVG/AVG2原程序接通两份收尾include共376处调用，捕获保留/下一转场消费、文字/角色/背景状态复位、原OGG淡出；9步相关工作流及实际APK检查通过，完整快门动画和全路线仍未完成。",
+    "0.1.23：原eff.fdi 1000ms和Pan Z入场真正绘制；原程序4DC4F0投影对照；源整数鼠标缓动；标题30Hz期限与共用原生栅格；4000花瓣取样和8帧RGBA一致，实际APK20项相关步骤通过，手机待验。",
+    "0.1.24：空辅助背景file:none/show:true不再绘制不透明黑画布。旧0.1.23最终合成负例拒绝；实际APK标题Start进入酒窖、辅助背景有图/隐藏/清空、真实存读恢复均验最终RGBA，8项相关步骤通过；真机待验。",
+    "0.1.26保留0.1.25基线，接入二月三节399单元和291次语音调用；动画依赖按章节清单收集，实际包相关遍历和保存恢复通过。",
+    "0.1.27：存档关闭后迟到hover不再显示槽框；按原SaveThumPriority=999捕获无字场景；原click等待可点击结束且保留3秒；kind1/14整范围固体矩形修复四分之一闪白；原素材字体选项、真实字体应用及窗口预览顺序。33专项、相关缩略图/复制删除/转场/输入/标题入场通过，Android16待验。"
   ],
   "blocking_now": [
-    "尚未完成全部原指令、设置、菜单时序和全路线",
-    "376处已核实include的执行语义尚未接入",
-    "0.1.13新功能未作Android物理设备验收"
+    "全部原指令、设置、菜单时序和全路线尚未完成",
+    "快门ABM/三维/嵌套/生成器渲染仍有缺口；376处接入不等于完整收尾动画通过",
+    "各版新功能缺少完整Android物理设备验收记录"
   ],
   "remaining": [
     {
@@ -425,11 +465,8 @@
     "read_resume_old_apk_rejected": true
   },
   "next_tasks": [
-    "Android16覆盖安装0.1.14：读取旧档与新档，检查整页正文/下一点击/退出重启及存读页独立记忆",
-    "沿已核实的两个include追查catch捕获、格式复位、音频淡出与对象清理，验证后统一接入376处调用",
-    "继续补画质底层语义、字体样式、窗口设计/系统语音解锁与原返回标题",
-    "补快速/自动存档轮换列表和原菜单/对话框出入动画",
-    "完善原选项掩码/动画、复杂检查点/回放与全路线驱动，再扩展内容"
+    "按docs/后续dsh制作与验收清单.md选择一项，先给dsh具体制作清单，再验收其交付",
+    "先处理Android16用户的具体反馈，仅检查涉及修改和调用方"
   ],
   "reader_settings": {
     "host_verified": true,
@@ -485,18 +522,18 @@
     "reader_units": 41882,
     "expanded_caret_calls": 53172,
     "feature_groups": 2023,
-    "unresolved_include_references": 376,
-    "unresolved_include_unique_targets": 2,
+    "unresolved_include_references": 0,
+    "unresolved_include_unique_targets": 0,
     "full_source_runtime_coverage": false,
     "android_touch_driver_complete": false,
     "intermediate_event_executor_complete": false,
     "host_report": "build/fidelity/latest-run.json",
     "validation": "build/fidelity/workflow-validation.json",
     "host_steps_passed": true,
-    "candidate_dry_run_steps": 37,
+    "candidate_dry_run_steps": 6,
     "candidate_apk_built_this_turn": true,
     "diagnostic_fixture": "android/probe/reader_diagnostics.ks",
-    "last_run": "build/fidelity/latest-run.json",
+    "last_run": "build/fidelity/runs/20261117-101530-candidate-title-controls/report.json",
     "shipped_diagnostics_host_verified": true,
     "actual_apk_payload_runtime_host_verified": true,
     "packaged_file_hashes_verified": true,
@@ -509,12 +546,1176 @@
     "save_operation_fixture": "android/probe/save_operation_fixture.tjs",
     "save_operations_actual_apk_verified": true,
     "include_alias_identity_verified": true,
-    "include_alias_runtime_enabled": false,
+    "include_alias_runtime_enabled": true,
     "read_resume_fixture": "android/probe/read_resume_fixture.tjs",
     "read_resume_actual_apk_verified": true,
     "legacy_read_resume_actual_apk_verified": true,
     "independent_page_restart_verified": true,
     "old_read_rewind_rejected": true,
-    "old_encoding_payload_rejected": true
+    "old_encoding_payload_rejected": true,
+    "validation_scope": "仅四份原收尾程序、捕获交接及受影响场景转场；构建/实际APK内容共9步",
+    "full_suite_run_this_revision": false,
+    "related_steps_passed": true,
+    "host_audio_muted": true,
+    "default_test_policy": "仅修改相关检查，测试静音",
+    "current_scope": "原版标题控件与机器指令、花瓣嵌套取时、绘制周期和关联转场/输入/读档",
+    "full_suite_run": false
+  },
+  "scene_menu_fix_0_1_16": {
+    "source_default": "avg/imoscripter_message.s:89 show=false; Refresh_Before text forces true",
+    "source_title": "script/sceneskipmenu/layout.s p=200,218,920 ts=0,0,900,50; main.s [pc,%s]",
+    "related_report": "build/fidelity/runs/20261116-102757-candidate-related/report.json",
+    "old_0115_rejected": true,
+    "actual_apk_ui_checks": 21,
+    "actual_apk_unique_assertions": 41,
+    "android_verified": false
+  },
+  "menu_style_fix_0_1_17": {
+    "source_font_slot": {
+      "slot": 0,
+      "style": 5,
+      "aa": 2,
+      "color": "565787",
+      "source": "D:/Game/近月少女的礼仪/近月少女的礼仪/GameData/System/config.txt"
+    },
+    "mobile_selected_font_family_preserved": true,
+    "kag_first_line_leading_removed": true,
+    "tab_normal": [
+      130,
+      26
+    ],
+    "tab_selected": [
+      138,
+      34
+    ],
+    "tab_anchor": [
+      50,
+      50
+    ],
+    "actual_apk_checks": 28,
+    "body_rgba_unchanged": true,
+    "body_reader_module_unchanged": true,
+    "old_0116_rejected": true,
+    "report": "build/fidelity/runs/20261116-112907-candidate-menu-style/report.json",
+    "android_verified": false
+  },
+  "secondary_bg_anchor_fix_0_1_18": {
+    "source": "scenario_cn/本編/c00_01b.s:1144; AVG $base_bg x640/y360/align=center:center",
+    "scope": "bg02普通图像加载后及源状态恢复回调；主背景渲染器不变",
+    "report": "D:/Dev/TsukiAndroid/secondary-anchor-contract/result.json",
+    "full_rgb_checks": [
+      "BG_wh",
+      "ZZZ07A",
+      "ZZZ07B",
+      "ZZZ07C"
+    ],
+    "legacy_source_restore_callback_checked": true,
+    "android_verified": false
+  },
+  "cleanup_fix_0_1_19": {
+    "program_variants": 4,
+    "lowered_source_calls": 376,
+    "scope": "原include的隐藏/复位/声音/捕获；不代表调用者原快门ABM已还原",
+    "actual_apk_assertions": 66,
+    "actual_apk_pixel_and_source_checks": {
+      "avg_actual-capture_rgb_exact": true,
+      "avg_presented-capture_rgb_exact": true,
+      "avg2_actual-capture_rgb_exact": true,
+      "avg2_presented-capture_rgb_exact": true,
+      "source_clear_removes_actual_message_pixels": true,
+      "all_376_call_sites_lowered": true
+    },
+    "affected_transition_checks": 21,
+    "report": "D:/Dev/TsukiAndroid/cleanup-contract/result.json",
+    "full_suite_run": false,
+    "android_verified": false
+  },
+  "in_progress": "本次候选已交付；后续由当前助手出有原作依据、具体做法和验收条件的清单，dsh制作后由当前助手验收",
+  "previous_candidates": [
+    {
+      "version": "0.1.19-probe",
+      "apk": "D:/Game/TsukiOtome_Android_Probe/0.1.19-probe/TsukiOtome-Android-Probe-0.1.19-probe-debug.apk",
+      "sha256": "cef949e3d96cb4dc2448e212e9ea5c1803697316dcb0c62f151ccb0990845921",
+      "phase": "common_cleanup_source_programs"
+    },
+    {
+      "version": "0.1.20-probe",
+      "apk": "D:/Game/TsukiOtome_Android_Probe/0.1.20-probe/TsukiOtome-Android-Probe-0.1.20-probe-debug.apk",
+      "sha256": "bc50432e98eaf8d54cce307990d0750a4b7ec5d3843984b28030827c0c8d9b45",
+      "phase": "prologue_batch_candidate",
+      "device_feedback": "用户报告开屏/标题/Load卡顿、标题按钮持续翻飞；本轮修复，手机待验"
+    },
+    {
+      "version": "0.1.21-probe",
+      "apk": "D:/Game/TsukiOtome_Android_Probe/0.1.21-probe/TsukiOtome-Android-Probe-0.1.21-probe-debug.apk",
+      "sha256": "7ffc2072c43438ed5b63ce82fc56e2002091840d82cd0ea6d6804be9459b1782",
+      "phase": "animation_performance_candidate",
+      "device_feedback": "用户提供原版/移植录屏，报告仍卡顿，标题与左下角标志持续重播入场。0.1.22改按本游戏原引擎控制函数修复。"
+    },
+    {
+      "phase": "content_expansion_candidate",
+      "document": "docs/安卓小样构建记录.md",
+      "work_root": "D:/Dev/TsukiAndroid",
+      "apk": "D:/Game/TsukiOtome_Android_Probe/0.1.26-probe/TsukiOtome-Android-Probe-0.1.26-probe-debug.apk",
+      "host_checks_passed": true,
+      "device_boot_verified": true,
+      "device_boot_version": "0.1-probe on Xiaomi 14 / Android 16, user confirmed Chinese body text",
+      "device_issue": "0.1.25获用户认可作为制作基线。0.1.26在其上增加二月三节399单元；实际APK连续遍历、背景及存读恢复通过，Android16新增章节待验。",
+      "device_verified": false,
+      "pc_chinese_1to1_verified": false,
+      "font_fix_device_verified": true,
+      "text_layout_document": "docs/文本分段与分页修复.md",
+      "text_layout_device_verified": false,
+      "version": "0.1.26-probe",
+      "scope": [
+        "c00_01a",
+        "c00_01b",
+        "c00_01c",
+        "c02_01a",
+        "c02_02a",
+        "c02_03a"
+      ],
+      "opening_effects_device_confirmed_version": "0.1.3-probe",
+      "settings_device_verified": false,
+      "actor_state_device_confirmed_version": "0.1.5-probe",
+      "expression_fade_device_confirmed_version": "0.1.6-probe",
+      "visual_device_confirmed_version": "0.1.7-probe",
+      "reader_device_verified": false,
+      "apk_sha256": "bd542816b44c4fea5a9fa42c3b94903a72cbff84cbe0d180e42c4a7c8ab98a8e",
+      "apk_bytes": 470947099,
+      "manual_story_device_verified": false,
+      "save_thumbnail_device_verified": false,
+      "log_swipe_device_verified": false,
+      "save_operations_device_verified": false,
+      "read_resume_device_verified": false,
+      "save_page_memory_device_verified": false,
+      "scene_no_transition_device_verified": false,
+      "read_transition_device_verified": false,
+      "menu_transitions_device_verified": false,
+      "scene_title_layout_device_verified": false,
+      "menu_font_device_verified": false,
+      "config_tab_visual_device_verified": false,
+      "body_text_device_confirmed_version": "0.1.16-probe",
+      "secondary_bg_anchor_device_verified": false,
+      "animation_performance_device_verified": false,
+      "title_button_single_entry_device_verified": false,
+      "title_intro_device_verified": false,
+      "title_30fps_device_verified": false,
+      "story_background_device_verified": false,
+      "save_menu_visual_device_verified": false,
+      "new_chapters_device_verified": false
+    }
+  ],
+  "prologue_batch_0_1_20": {
+    "scope": [
+      "c00_01a",
+      "c00_01b",
+      "c00_01c"
+    ],
+    "reader_units": 795,
+    "source_and_actual_apk_workflow": "candidate-prologue",
+    "workflow_steps": 17,
+    "test_only_retry": {
+      "original_report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\build\\fidelity\\runs\\20261116-213405-candidate-prologue\\report.json",
+      "original_sha256": "6bc0c7b8eea881346e3e449b1e5739eeb56819bb482cbf6e1c38b69da15b8a32",
+      "changed_inputs": [
+        "android/probe/title_fixture.tjs"
+      ],
+      "production_inputs_unchanged": true,
+      "apk_unchanged_sha256": "195b055bca041994bcdb2e4a8a98b36df80db13ce72b61db5a78a093ae03a6e8",
+      "metadata_rebuild_reason": "Host receipt is itself a hashed build input; rebuild and verify its new binding, with production XP3 unchanged.",
+      "runtime_xp3_unchanged": true
+    },
+    "actual_apk_reports": {
+      "title-contract": "D:\\Dev\\TsukiAndroid\\title-contract\\result.json",
+      "prologue-media-contract": "D:\\Dev\\TsukiAndroid\\prologue-media-contract\\result.json",
+      "prologue-contract": "D:\\Dev\\TsukiAndroid\\prologue-contract\\result.json",
+      "story-input-contract": "D:\\Dev\\TsukiAndroid\\story-input-contract\\result.json",
+      "read-resume-contract": "D:\\Dev\\TsukiAndroid\\read-resume-contract\\result.json",
+      "ui-transition-contract": "D:\\Dev\\TsukiAndroid\\ui-transition-contract\\result.json"
+    },
+    "full_old_suite_run": false,
+    "host_audio_muted": true,
+    "android_device_verified": false,
+    "reference_method": "原脚本/模板/容器；截图仅验收；不将主机通过记成完整复刻",
+    "subsequent_device_feedback": "动画卡顿与标题按钮反复入场，不能用上一轮主机通过覆盖真机失败。见0.1.21记录。"
+  },
+  "animation_performance_0_1_21": {
+    "workflow_steps": 12,
+    "actual_apk_metrics": [
+      {
+        "version": 0,
+        "case": 0,
+        "ms": 3321,
+        "pixels": 224737556,
+        "raster": 3053
+      },
+      {
+        "version": 0,
+        "case": 1,
+        "ms": 50,
+        "pixels": 168300,
+        "raster": 60
+      },
+      {
+        "version": 0,
+        "case": 2,
+        "ms": 230,
+        "pixels": 55296000,
+        "raster": 60
+      },
+      {
+        "version": 1,
+        "case": 0,
+        "ms": 1352,
+        "pixels": 4092536,
+        "raster": 107
+      },
+      {
+        "version": 1,
+        "case": 1,
+        "ms": 18,
+        "pixels": 0,
+        "raster": 0
+      },
+      {
+        "version": 1,
+        "case": 2,
+        "ms": 14,
+        "pixels": 0,
+        "raster": 0
+      }
+    ],
+    "native_identity_rgba_exact": true,
+    "baseline_rgb_rounding_max": 2,
+    "baseline_alpha_exact": true,
+    "source_button_enable_end_ms": 500,
+    "host_audio_muted": true,
+    "android_device_verified": false,
+    "actual_apk_sha256": "7ffc2072c43438ed5b63ce82fc56e2002091840d82cd0ea6d6804be9459b1782",
+    "subsequent_feedback": "用户仍报告卡顿、主标题与左下角标志重播。旧版自比无法发现错误源语义；已由0.1.22原机器指令对照取代。"
+  },
+  "title_controls_0_1_22": {
+    "workflow_steps": 16,
+    "original_executable_control_oracle": {
+      "ok": true,
+      "jobs": 20,
+      "oracle": "Original executable function 0x4e8890",
+      "oracle_exe_sha256": "36338e96aeeaf4273fd10f21e9671f21a1df0f279a8c928becc2e3b4b46160e8",
+      "run": "D:\\Dev\\TsukiAndroid\\title-control-contract\\d42b44abdc1c4b4494c0f60b25bed4a6",
+      "staged": false,
+      "apk_sha256": "7dd74065f6c807c71955f86d6ca11053843d0af134f6f2e887d7a51fc66848d2",
+      "host_audio_muted": true,
+      "android_device_verified": false
+    },
+    "frame_driver": {
+      "ok": true,
+      "metrics": [
+        {
+          "driver": "legacy_timer",
+          "callbacks": 39,
+          "present_cycles": 8,
+          "max_callbacks_per_present": 6
+        },
+        {
+          "driver": "frame_clock",
+          "callbacks": 43,
+          "present_cycles": 43,
+          "max_callbacks_per_present": 1
+        }
+      ],
+      "run": "D:\\Dev\\TsukiAndroid\\animation-driver-contract\\e03fdae359cd4d66a8abea2a2ded8591",
+      "staged": false,
+      "apk_sha256": "7dd74065f6c807c71955f86d6ca11053843d0af134f6f2e887d7a51fc66848d2",
+      "host_audio_muted": true,
+      "android_device_verified": false
+    },
+    "temporal_pixel_checks": {
+      "source_temporal_pixels_main-logo": true,
+      "source_control_visible_main-logo": true,
+      "source_temporal_pixels_copyright": true,
+      "source_control_visible_copyright": true,
+      "source_temporal_pixels_new-mark": true,
+      "source_control_visible_new-mark": true,
+      "source_temporal_pixels_enable-button": true,
+      "source_control_visible_enable-button": true,
+      "source_temporal_pixels_petals": true,
+      "source_control_visible_petals": true
+    },
+    "machine_code_functions": [
+      "4E8890",
+      "4EBBB4",
+      "4F962C"
+    ],
+    "original_abi": "event1: field53 target; field54 skip flag; field55 target table",
+    "old_0_1_21_rejected": true,
+    "host_audio_muted": true,
+    "android_device_verified": false,
+    "actual_apk_sha256": "7dd74065f6c807c71955f86d6ca11053843d0af134f6f2e887d7a51fc66848d2"
+  },
+  "title_entry_validation": {
+    "workflow": "build/fidelity/latest-run.json",
+    "steps": 20,
+    "full_suite_run": false,
+    "apk_sha256": "b5a0dc2fdb80ebf8e09d67633d921ba399cd11b320c3ee18f730c3806eadf3dd",
+    "host_metrics": {
+      "frames": 119,
+      "duration_ms": 3967,
+      "present_fps": 29.997479203428284,
+      "p95_gap_ms": 35,
+      "max_gap_ms": 38,
+      "max_draw_ms": 32
+    },
+    "android_device_verified": false,
+    "desktop_preview": "D:/Dev/TsukiAndroid/preview/0.1.23/Tsuki-Preview.exe"
+  },
+  "story_background_validation": {
+    "workflow": "build/fidelity/latest-run.json",
+    "steps": 8,
+    "full_suite_run": false,
+    "apk_sha256": "9433eda7a1f0e1bc8964d71efc92e2d5b4a1f7e6b76a5b8ac7496d93fbfc6c6d",
+    "final_rgba_differences": {
+      "entry": {
+        "max_channel_difference": 0,
+        "changed_bbox": null
+      },
+      "cleared": {
+        "max_channel_difference": 0,
+        "changed_bbox": null
+      },
+      "loaded": {
+        "max_channel_difference": 0,
+        "changed_bbox": null
+      }
+    },
+    "old_0123_rejected": true,
+    "android_device_verified": false,
+    "desktop_preview": "D:/Dev/TsukiAndroid/preview/0.1.24/Tsuki-Preview.exe"
+  },
+  "accepted_content_baseline": {
+    "version": "0.1.25-probe",
+    "date": "2026-11-17",
+    "apk_sha256": "615439f400b424ced77b6fd28c512899f1a664318943cd560c7cf10cfecdd759",
+    "document": "workflow/content-baseline-0.1.25.json",
+    "scope": "用户认可当前表现和继续制作基线；不扩大为所有功能或Android16完整验收"
+  },
+  "content_expansion_validation": {
+    "version": "0.1.26-probe",
+    "workflow": "build/fidelity/runs/20261117-160956-candidate-content-batch/report.json",
+    "workflow_steps": 10,
+    "new_units": 399,
+    "total_units": 1194,
+    "new_voice_calls": 291,
+    "chapters": [
+      "scenario/本編/c02_01a.ks",
+      "scenario/本編/c02_02a.ks",
+      "scenario/本編/c02_03a.ks"
+    ],
+    "next_boundary": "scenario/本編/c03_01a.ks",
+    "pointer_and_source_assertions": 820,
+    "baseline_files_identical": 2109,
+    "background_max_channel_differences": {
+      "c02_01a": 1,
+      "c02_02a": 1,
+      "c02_03a": 1
+    },
+    "saved_text_background_actor_rgba_identical": true,
+    "second_process_restore": true,
+    "full_suite_run": false,
+    "host_audio_muted": true,
+    "android_device_verified": false,
+    "apk_sha256": "bd542816b44c4fea5a9fa42c3b94903a72cbff84cbe0d180e42c4a7c8ab98a8e",
+    "desktop_preview": "D:/Dev/TsukiAndroid/preview/0.1.26/Tsuki-Preview.exe"
+  },
+  "reported_fixes_validation": {
+    "version": "0.1.27-probe",
+    "workflow": "build/fidelity/runs/20261117-174413-candidate-reported-fixes/report.json",
+    "workflow_steps": 12,
+    "checks": 33,
+    "wait_elapsed_ms": {
+      "click": 781,
+      "only": 305,
+      "natural": 3019
+    },
+    "full_canvas_flash": true,
+    "default_font_preview_pixels_unchanged": true,
+    "three_real_font_rasters": true,
+    "window_preview_final_composite": true,
+    "scope_units": 1194,
+    "reader_data_unchanged": true,
+    "full_suite_run": false,
+    "host_audio_muted": true,
+    "host_title_metrics": {
+      "frames": 119,
+      "duration_ms": 3967,
+      "present_fps": 29.997479203428284,
+      "p95_gap_ms": 35,
+      "max_gap_ms": 35,
+      "max_draw_ms": 28
+    },
+    "retry_history": [
+      {
+        "name": "affected-apk-save-thumbnails",
+        "command": [
+          "C:\\Users\\27828\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+          "-X",
+          "utf8",
+          "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\verify_save_thumbnails.py"
+        ],
+        "exit_code": 1,
+        "seconds": 35.12,
+        "log": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\build\\fidelity\\runs\\20261117-174413-candidate-reported-fixes\\affected-apk-save-thumbnails.log",
+        "log_sha256": "1e0cd43ee4e1abe18322122a12f7df161bfdfab709e7ae73624ae5ebd00b598e"
+      }
+    ],
+    "android_device_verified": false,
+    "apk_sha256": "3887b8b1be00a8a7b9e0d274c4fa33b8409d28ae6b2c03bc0eaaf19aa052e1b7",
+    "desktop_preview": "D:/Dev/TsukiAndroid/preview/0.1.27/Tsuki-Preview.exe"
+  },
+  "window_transition_validation": {
+    "version": "0.1.28-probe",
+    "workflow": "build/fidelity/runs/20261117-224924-candidate-window-transition/report.json",
+    "workflow_steps": 10,
+    "checks": {
+      "early_click_cut_clears_menu_transition": true,
+      "native_click_interrupt_path_exercised": true,
+      "closed_scene_menu_has_no_controls": true,
+      "runtime_window_geometry": true,
+      "original_default_window_bank_zero": true,
+      "separate_source_name_layer_visible": true,
+      "source_name_geometry": true,
+      "body_excludes_name_text": true,
+      "window_mode_and_name_restore": true,
+      "transition_touches_fewer_pixels_without_timing_change": true,
+      "source_cut_resets_all_capture_planes": true,
+      "old_window_bookmark_layout_migrated": true,
+      "old_window_bookmark_separate_name_restored": true,
+      "date_ending_has_no_stale_menu_snapshot": true,
+      "transition_pixels_equivalent_0": true,
+      "transition_pixels_equivalent_1": true,
+      "transition_pixels_equivalent_2": true,
+      "transition_pixels_equivalent_3": true,
+      "yellow_window_source_rgba": true,
+      "old_window_bookmark_text_pixels_restored": true
+    },
+    "scope_units": 1194,
+    "story_text_and_pagination_unchanged": true,
+    "window_display_name_separated": true,
+    "old_window_bookmark_layout_migration": true,
+    "performance_attempt": "bounded dirty clear/composite; same source timing, two-stage alpha, four intermediate RGBA comparisons",
+    "full_suite_run": false,
+    "host_audio_muted": true,
+    "android_device_verified": false,
+    "apk_sha256": "8be97d9f62b1a3dabd55a96066e131bc5c35926ace370634da7d258d3edaf469",
+    "desktop_preview": "D:/Dev/TsukiAndroid/preview/current/Tsuki-Preview.exe"
+  },
+  "test_storage_policy": {
+    "test_archives_removed_at_exit": true,
+    "marked_random_runs_per_suite": 2,
+    "bmp_lossless_png_preserves_alpha": true,
+    "staging_backups_per_name": 1,
+    "gradle_package_retirement_disabled": true,
+    "fixed_desktop_preview": "D:/Dev/TsukiAndroid/preview/current",
+    "user_saves_untouched": true,
+    "existing_unmarked_directories_untouched": true,
+    "old_build_backup_cleanup_rejected_by_policy": "D:/Dev/TsukiAndroid/retired-package/4cd8980e83c44cf3a63679bba3fd761d"
+  },
+  "portrait_validation": {
+    "version": "0.1.29-probe",
+    "workflow": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\build\\fidelity\\runs\\20261118-000121-candidate-portrait\\report.json",
+    "workflow_steps": 10,
+    "checks": {
+      "portrait_visible_when_actor_is_hidden": true,
+      "exact_auto_actor_expression_file": true,
+      "original_template_anchor_position": true,
+      "hidden_main_actor_does_not_hide_portrait": true,
+      "scene_capture_restores_portrait_visibility": true,
+      "disp_once_hides_on_narration": true,
+      "expression_follows_source_actor_change": true,
+      "portrait_hidden_in_log": true,
+      "portrait_restored_after_log": true,
+      "loaded_same_reading_unit": true,
+      "portrait_and_expression_restore": true,
+      "old_bookmark_rebuilds_from_restored_actor": true,
+      "source_portrait_rgba_and_anchor_first": true,
+      "actual_name_has_source_pink_outline_first": true,
+      "source_portrait_rgba_and_anchor_changed": true,
+      "actual_name_has_source_pink_outline_changed": true,
+      "loaded_portrait_pixels": true,
+      "loaded_name_pixels": true,
+      "body_text_unchanged": true,
+      "thumbnail_excludes_portrait": true
+    },
+    "exact_scoped_portrait_files": 66,
+    "name_font": {
+      "font_slot": 1,
+      "style": 13,
+      "antialias": 2,
+      "style_color": 8871284,
+      "pitch": [
+        0,
+        8
+      ],
+      "first_line_leading": 0,
+      "style_bits": {
+        "bold": 1,
+        "shadow": 2,
+        "outline": 4,
+        "wide_outline": 8
+      },
+      "shadow_offset": [
+        3,
+        3
+      ],
+      "shadow_alpha": 102,
+      "source": "D:\\Game\\近月少女的礼仪\\近月少女的礼仪\\GameData\\System\\config.txt",
+      "sha256": "a8bb522e61d1380e4ea688d6bcc335828270aa9c3f89c2181233507b67671906"
+    },
+    "story_text_and_pagination_unchanged": true,
+    "full_suite_run": false,
+    "host_audio_muted": true,
+    "android_device_verified": false,
+    "apk_sha256": "03bc8114ecac24dc6f36c0a9a5810ad4543be95d704ad576c5cd432624e0e621",
+    "desktop_preview": "D:/Dev/TsukiAndroid/preview/current/Tsuki-Preview.exe",
+    "desktop_preview_update_pending": true,
+    "desktop_preview_launcher": "D:/Dev/TsukiAndroid/preview/Launch-Preview.ps1",
+    "desktop_preview_pending_archive": "D:/Dev/TsukiAndroid/preview/current/data.pending.xp3"
+  },
+  "full_content_work": {
+    "status": "candidate_delivered",
+    "reference_version": "0.1.29-probe",
+    "source_scripts": 280,
+    "story_units": 41882,
+    "scope": "197 main / 63 after / 9 april plus original route/select/movie helpers",
+    "work_directory": "build/full-content",
+    "audit": "build/full-content/audit.json",
+    "routing_basis": "original root*.s label fall-through and include_route.s; flat flow is insufficient for mutually exclusive branches",
+    "no_final_package_published": false,
+    "version": "0.2.0-full-content",
+    "directory": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-full-content",
+    "resource_bundle": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-full-content\\TsukiOtome-Resources-0.2.0.zip",
+    "native_new_entries": 263,
+    "host_audio_muted": true,
+    "verified_inputs": "build/full-content/verified-inputs.json",
+    "package_validation": "D:\\Dev\\TsukiAndroid\\probe\\apk-validation.json",
+    "device_verified": false,
+    "complete_visual_fidelity_verified": false
+  },
+  "full_content_delivery": {
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-full-content\\TsukiOtome-Android-0.2.0.apk",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-full-content\\TsukiOtome-Resources-0.2.0.zip",
+    "source": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-full-content\\Migration-Source-0.2.0.zip",
+    "host_runtime_verified": true,
+    "actual_packaged_read_verified": true,
+    "android_device_verified": false,
+    "aux_candidate": {
+      "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+      "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+      "host_runtime_verified": true,
+      "actual_packaged_read_verified": false,
+      "android_device_verified": false,
+      "apk_sha256": "cc4afd15b4e7710f337d662881e9236930d39994bf9511b3a09e831a312544cf",
+      "resources_sha256": "3abb7c0b002f9028671872e6edbdab3d06dccb2521a607c66300bbdd7899026c"
+    }
+  },
+  "chapter_lifecycle_fix": {
+    "version": "0.2.0-full-content",
+    "status": "fresh_flow_fixed_old_saves_not_migrated",
+    "source_audit": "build/full-content/chapter-lifecycle-audit.json",
+    "host_report": "D:/Dev/TsukiAndroid/chapter-carry-contract/result.json",
+    "packaged_report": "D:/Dev/TsukiAndroid/chapter-carry-contract/packaged-result.json",
+    "checks": 47,
+    "fade_catch_preserved": true,
+    "old_bad_saves_migrated": false,
+    "luna_avatar_at_c02_03a_86": "absent_in_pc_source",
+    "face_default_file_added": false,
+    "doc": "docs/跨章节人物状态泄漏修复-2026-11-23.md",
+    "changed_sources": {
+      "pipeline/convert_s3.py": "edeec42976a76bafbd5312a89d356d16d4e9532e0b3597f14870133a1e46010a",
+      "krkr/system/qlie_routes.ks": "40019577f3c462e7844626871a3f34cfed49788b90df6d42825eb0d1ca8e510b",
+      "krkr/system/qlie_actors.ks": "c1b31a38ff8858f65d1ea39a6e1f7b13cff9478b4b497fd078860275d5dbe7a5",
+      "krkr/system/qlie_images.ks": "560322da0b298dfcb14233ba7dfb7709f48c0b234169c997c3cfb054eed0e2c5",
+      "krkr/system/qlie_faces.ks": "5ae62f1176b0fc24182a347b7a4cae57c3ae49683bcd351d9ad637a52c2df111",
+      "krkr/system/qlie_reader.ks": "3b724a94905d9a0b6573cfa0954a1ff1ea2d617b547ae3f42b913fea6831703b",
+      "krkr/system/qlie_effects.ks": "dd5d4ed681e29b1e03b5180187c835f6bc28901a1a462c4b3e3961e009d56d16",
+      "krkr/system/qlie_audio.ks": "ecfc14d3187363af10e16aaef66ee04cbaac070337874cae1765359f1edf9067",
+      "krkr/system/qlie_cleanup.ks": "94977f9dff93982e528ffe12bd05b14b42d6010bb00d5f230beadfe068c44c86"
+    }
+  },
+  "desktop_preview_sync": {
+    "version": "0.2.0-full-content",
+    "shortcut": "%USERPROFILE%/Desktop/近月少女的礼仪-移植预览（静音）.lnk",
+    "launcher": "D:/Dev/TsukiAndroid/preview/Launch-Preview.ps1",
+    "directory": "D:\\Dev\\TsukiAndroid\\preview\\current",
+    "data_xp3": {
+      "bytes": 5948738705,
+      "sha256": "29cc7e809f3a3134be9270307f011ce8856a53f0a3120dd98cc7d458a197c917"
+    },
+    "patch_xp3": {
+      "bytes": 84115753,
+      "sha256": "a488e3196f28525bce842b427586645f269a1d0e7fd716a8c7833e465964eaf2"
+    },
+    "source_apk_sha256": "644d253c0c1ad10407d39775fa32d69a4cc4ec15a6ca183cfc2bd0028a7c358b",
+    "pending_until_current_preview_closes": false,
+    "existing_saves_preserved": true,
+    "host_mixer_muted": true,
+    "updated_at": "2026-11-25T22:33:00+08:00",
+    "shortcut_description": "近月少女的礼仪 0.3.0 全剧情预览（静音，第二轮候选）"
+  },
+  "aux_buttons_2026_11_23": {
+    "version": "0.2.0-full-content",
+    "variant": "aux-buttons-2026-11-23",
+    "status": "host_checks_passed_android_pending",
+    "document": "docs/辅助按钮与等待标记-2026-11-23.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37869722,
+    "apk_sha256": "cc4afd15b4e7710f337d662881e9236930d39994bf9511b3a09e831a312544cf",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6195804005,
+    "resources_sha256": "3abb7c0b002f9028671872e6edbdab3d06dccb2521a607c66300bbdd7899026c",
+    "host_checks": {
+      "sysaux": 43,
+      "suspend_two_process": true,
+      "chapter_carry": 47,
+      "related_sealed": true
+    },
+    "actual_apk_validation": true,
+    "actual_resource_package_validation": true,
+    "android_device_verified": false,
+    "complete_visual_fidelity_verified": false,
+    "old_bad_saves_migrated": false,
+    "scope": "five aux SysButtons + View + SceneTop + system suspend + Click.b cursor only; body/portrait/frame/bottom nine unchanged",
+    "changed_sources": {
+      "pipeline/build_ui_assets.py": "2e83e96e7a48c1dbb15b0535f8975e9aa05fb1608dcc3e6a1ff7f64aa5436659",
+      "pipeline/convert_s3.py": "cdb90f4c260d906ea9611b4edf776937460236ba9f8041cef397a2b109e1e2e4",
+      "pipeline/compile_full_content.py": "98bca4059ac2911c84ce826d782ce2428cfd7343892b14284c707bc293b5d280",
+      "pipeline/stage_run.py": "5d2a47ab91536a64d6a5f02b7374b5c65a99451448c86d888e99548295c2947b",
+      "pipeline/stage_full_content.py": "6e4e294e77f8f34a3786c0681e52de75f1a1233ff21f3ac9c08b02385f2d0126",
+      "pipeline/full_content_workflow.py": "4bed774140728d854668f13ba6d5874fe7e524607cf381e9d54e3fa4c54677ec",
+      "krkr/system/qlie_reader.ks": "f24b49169c47bad86b335cb74638137d6e400b0366aa31dd9744f5fc9d2b8a35",
+      "krkr/system/qlie_system.ks": "bac50629d9a3c20e35176013026641fe137e5d800f71c1e0becae60c8a6c5606",
+      "krkr/system/qlie_save_state.ks": "0d1ccba6c57605c24caf1e63f6635284e2e2ebebc7406f67e8d2bfb7cd139b6d",
+      "krkr/system/qlie_scene_menu.ks": "8434b5642dfe03cec2a832f0f55bf6991d557dbf1accf63fec866ece26628ddd"
+    },
+    "actual_apk_runtime_aux_check": false,
+    "note": "Host checks cover source/reader; actual APK signature/embedded inputs and external two-XP3 package verified. Full packaged aux fixture not rerun."
+  },
+  "five_fixes_2026_11_24": {
+    "status": "host_checks_passed_android_pending",
+    "document": "docs/五项修正-2026-11-24.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37869735,
+    "apk_sha256": "8900585ab6bd4bd8d652f123a607fdd686abc41f9d1d45c55ee90fba46b54c4e",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6199958808,
+    "resources_sha256": "e1b0a2a832a5bf6117f3847c31761b77d1a2e5c5044e23e501f976d46e3b8fb7",
+    "duplicate_marker": {
+      "root_cause": "native KAG pageBreak ClickGlyphLayer at MessageLayer",
+      "fixed": true,
+      "pageVisible": false
+    },
+    "aux_fade": {
+      "fixed_position": true,
+      "alpha_by_hide_progress": true,
+      "bottom_nine_offset": true,
+      "linear_alpha": true,
+      "note": "aux fade uses linear alpha over the same 250ms; bottom nine keep outquart offset"
+    },
+    "title_skip": {
+      "phases": "early/mid/late",
+      "checks": 33
+    },
+    "save_copy_delete": {
+      "hardened": true,
+      "actual_device_failure_log": false,
+      "rollback_checks": "pending actual package"
+    },
+    "perf": {
+      "instrumented": true,
+      "android_device_metrics": false,
+      "title_resize_high": true
+    },
+    "checks": {
+      "sysaux": 47,
+      "title_skip": 33,
+      "suspend_two_process": true,
+      "chapter_carry": 47,
+      "related_sealed": true
+    },
+    "android_device_verified": false,
+    "complete_visual_fidelity_verified": false
+  },
+  "title_clock_storage_startup_2026_11_24": {
+    "status": "host_checks_passed_android_pending",
+    "document": "docs/标题时钟与启动优化-2026-11-24.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37765331,
+    "apk_sha256": "a1ae7d711b961ca9231246cd8f8e8fa127435fc926c5b2a00116ac50d060f40c",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6205149527,
+    "resources_sha256": "7917fc4fe7c10c9afaf7b5afd0a9e41d749af0707752eb661e15cff580da1d5e",
+    "title_clock": {
+      "fixed": true,
+      "checks": 42,
+      "background_time_continues": true,
+      "config_pause_resume": true
+    },
+    "storage": {
+      "copy_readback_verify": true,
+      "delete_backup_restore": true,
+      "diagnostics": true,
+      "android_self_test": false,
+      "real_device_failure_log": false
+    },
+    "startup": {
+      "stage_logs": true,
+      "title_assets_staged": true,
+      "fonts_lazy": true,
+      "abmp_split": false,
+      "android_cold_start_evidence": false
+    },
+    "android_device_verified": false,
+    "complete_visual_fidelity_verified": false
+  },
+  "qslots_soft_delete_2026_11_24": {
+    "status": "partial_two_file_index_not_met",
+    "document": "docs/槽位索引与软删除-2026-11-24.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37765331,
+    "apk_sha256": "ed5e2faf3349253d60af0ee1ec0347dcca76ae403e0e16db125b736a42cee5a6",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6239398962,
+    "resources_sha256": "9cfb0cfb196e8a823a57196f74b94bb2a496c65225cb135261675c5857f4848d",
+    "qslots": {
+      "soft_delete": true,
+      "copy_by_reference": true,
+      "fixed_pool": 104,
+      "two_file_index": false,
+      "index_backend": "global.sf.qSlotsIndex",
+      "host_index_checks": 8,
+      "real_sl_save_checks": false,
+      "scope_global_fixed": true,
+      "load_menu_checks": 5,
+      "boot_gate": true,
+      "open_failure_restore": true,
+      "actual_saveload_patch_checked": true
+    },
+    "title_clock": {
+      "checks": 42,
+      "monotonic": true,
+      "config_pause_resume": true
+    },
+    "auto_save_result_checked": true,
+    "android_device_verified": false
+  },
+  "four_fixes_2026_11_24": {
+    "status": "partial_skip_scene_midframe_unverified",
+    "document": "docs/四项修正-2026-11-24.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37873663,
+    "apk_sha256": "e06593088f65cf46b745e0a50dfb82a5fd38a733b23e16c465d8ca062570650a",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6244589558,
+    "resources_sha256": "cc541f4330d8ba2feb048787b51b9ffda5286291f57d2ffc740e64d13ff040cb",
+    "title_split": true,
+    "title_pixel_verified": false,
+    "skip_button_state": true,
+    "skip_actual_verified": false,
+    "scene_visit_lock": true,
+    "scene_flash_verified": false,
+    "aux_rgba_fade": true,
+    "aux_midframe_verified": false,
+    "android_device_verified": false
+  },
+  "save_date_path_fix_2026_11_24": {
+    "status": "host_verified_android_pending",
+    "document": "docs/新增存档修复-2026-11-24.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37765331,
+    "apk_sha256": "2a44d6fc04e75523c8d35e9e01012df800e5e7445ec17c6c10e9c19948126212",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6249778865,
+    "resources_sha256": "6c43997da7bd8a1aa5edfc8e363d92972e0bba96cbc6a2ef234a48092bbd23cd",
+    "date_fix": {
+      "global_date": true,
+      "getYear": true,
+      "no_tick_fallback": true,
+      "preflight": true
+    },
+    "record_paths": {
+      "pad_substring": true,
+      "checked_positions": 104,
+      "unique": true
+    },
+    "tests": {
+      "qslots": 114,
+      "qslots_save": 11,
+      "chapter_carry": 47,
+      "sysaux": 47,
+      "title_skip": 42,
+      "load_menu": 5
+    },
+    "android_device_verified": false
+  },
+  "abmp_shard_startup_2026_11_24": {
+    "status": "host_verified_android_pending",
+    "document": "docs/启动分片加载修复-2026-11-24.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37873672,
+    "apk_sha256": "112290afb3ccc590601a2addd62ecac5e79295d4f1ffeafd3f3283e15cb4c2c2",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6263671316,
+    "resources_sha256": "938e1c54f1eac050951f3d64f27f150445551a37138282b0d109f208053783a6",
+    "timings_ms": {
+      "abmp_data": 1,
+      "abmp_loaded": 31,
+      "reader_loaded": 288,
+      "system_loaded": 480,
+      "logo_first_frame": 498,
+      "title_first_frame": 1004
+    },
+    "index_bytes": 14120,
+    "shard_loader_global_scripts": true,
+    "unicode_alias_literal": true,
+    "tests": {
+      "title_skip": 42,
+      "sysaux": 47,
+      "load_menu": 5,
+      "qslots": 114,
+      "chapter_carry": 47,
+      "qslots_save": 11
+    },
+    "android_device_verified": false
+  },
+  "static_effect_alias_fallback_2026_11_25": {
+    "status": "host_verified_android_pending",
+    "document": "docs/静态特效别名回退-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37873666,
+    "apk_sha256": "445bfee75ffc5faf1f5d79d9450692c19fbf799d4ad7dfaed2919d02575525b8",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6264710046,
+    "resources_sha256": "eeb61ee1273902c7f3906dde6ebd0f0aae667dd84a5adbe909520385effc52c9",
+    "tests": {
+      "effect_static": 8
+    },
+    "static_effects": [
+      "effect/回想_白枠",
+      "ev_after/UFJ38C",
+      "ev_after/UFJ38D"
+    ],
+    "android_device_verified": false
+  },
+  "checkpoint_seen_fix_2026_11_25": {
+    "status": "host_verified_android_pending",
+    "document": "docs/章节checkpoint已读修复-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37873695,
+    "apk_sha256": "ddb8fd8085812b4148a3c272bd5157c5f3903d79923d25747cdc103fecf85e05",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6265753351,
+    "resources_sha256": "a87b15f4ed4fe5fcc4a661054f87931a9849a235ba93e7cfbb3dad72fbd8eb9d",
+    "checkpoint_key": "file#index",
+    "reset_on_title_start_continue_load": true,
+    "tests": {
+      "scene_seen": 8,
+      "title_skip": 42,
+      "chapter_carry": 47
+    },
+    "actual_ui_reentry_verified": false,
+    "old_bad_flag_removed": false,
+    "android_device_verified": false
+  },
+  "motion_alias_error_wrap_2026_11_25": {
+    "status": "partial_motion_draw_unverified",
+    "document": "docs/动作名称与异常包装-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37765331,
+    "apk_sha256": "2c3f7424facd295d20ed90e04ba2da6cffaacb9d8865f223a694142eba8e5780",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6267824945,
+    "resources_sha256": "78c793aff168a206786f205b50f9a515006e42ec4b9b6c64a30f710c84ec0663",
+    "fixed_aliases": [
+      "テキスト振動",
+      "テキスト振動継続",
+      "ドクン"
+    ],
+    "unresolved": [
+      "h10_02a:effect/フラッシュ+フラッシュ点滅",
+      "yaas05:effect/黒帯+振動"
+    ],
+    "effect_scan": {
+      "requests": 1630,
+      "explicit_missing": 1
+    },
+    "tests": {
+      "title_skip": 42,
+      "chapter_carry": 47,
+      "motion_draw": false
+    },
+    "android_device_verified": false
+  },
+  "transition_transaction_2026_11_25": {
+    "status": "partial_no_acceptance_run",
+    "document": "docs/转场事务与快照隔离-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37765331,
+    "apk_sha256": "6d92b4fca79e35085f322eaef79c47b29fe38d668819c5af07293e53d6c6181a",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6268863773,
+    "resources_sha256": "b3a68a3dc95f17172413c811b092cdda92f56d09841624f8629ac6e2a284d002",
+    "implemented": [
+      "started_after_prepare",
+      "snapshot_excludes_transition",
+      "pure_translate_fast_path",
+      "sceneOldVisit_check",
+      "pending_resume_after_transition",
+      "autosave_during_transition_guard"
+    ],
+    "pending": [
+      "transaction_ids",
+      "no_target_ready_fallback",
+      "rule_wipe_scaling_paths",
+      "deferred_day_night",
+      "ui_acceptance"
+    ],
+    "ui_transition_test": "blocked_by_desktop_payload_missing_KAGParserEx",
+    "android_device_verified": false
+  },
+  "scene_no_handoff_2026_11_25": {
+    "status": "host_evidence_partial",
+    "document": "docs/章节询问退场承接-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37765331,
+    "apk_sha256": "f52549683722190ddaf05c62fe7007beac93d773bde08b9337d00a3bb66a2f3d",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6270940614,
+    "resources_sha256": "c4931bce554756677089cde16ffce6bf0a1ff610361a43413e9e9436bd441b2a",
+    "aeons_hold": {
+      "held": true,
+      "fade0_old_visible": true,
+      "fades": 3
+    },
+    "split_hold": {
+      "held": true,
+      "split_300": true
+    },
+    "ui_suppressed": true,
+    "pixel_comparison": false,
+    "ui_transition_test": "blocked_by_desktop_payload",
+    "android_device_verified": false
+  },
+  "save_entry_axis_fix_2026_11_25": {
+    "status": "partial_shutter_not_improved",
+    "document": "docs/存档入场与合页坐标-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37765331,
+    "apk_sha256": "a872085955e0796d9c2ff9433932696fbdecf8e4af167a459ba1503ffcad92d4",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6277167369,
+    "resources_sha256": "6afe991bc27ea35248b373e6f5f65a364ed1a3bd4876285327bd0f0bca77ccc0",
+    "save_entry": {
+      "no_old_layer_after_239": true,
+      "pure_ui_disabled": true
+    },
+    "shutter": {
+      "resize_before": 100,
+      "resize_after": "20-35",
+      "raster": "~100",
+      "frame_ms": "30-34",
+      "instruction_replay": false
+    },
+    "tests": {
+      "title_skip": 42
+    },
+    "android_device_verified": false
+  },
+  "restore_emit_aux_2026_11_25": {
+    "status": "host_partial_shutter_open",
+    "document": "docs/恢复共用绘制与辅助按钮-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Android-0.2.0-aux.apk",
+    "apk_bytes": 37765331,
+    "apk_sha256": "e998c724428a4f4b722dbad93c669f3ad0f2b9366574fc53ea8f56d74a373985",
+    "resources": "D:\\Game\\TsukiOtome_Android_Full\\0.2.0-aux-buttons\\TsukiOtome-Resources-0.2.0.zip",
+    "resources_bytes": 6279242908,
+    "resources_sha256": "2554ae9e649f5015222ccbda4808e45ee75a0f331abc683cf121ecab2ce4b47c",
+    "save_entry_fixed": true,
+    "aux_full_hidden": true,
+    "aux_window_visible": true,
+    "shutter_instruction_replay": false,
+    "shutter_perf": "raster~100, 30-34ms",
+    "tests": {
+      "title_skip": 42,
+      "sysaux": 57
+    },
+    "android_device_verified": false
+  },
+  "integrated_delivery_2026_11_25": {
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.3.0-integrated\\TsukiOtome-Android-0.3.0-Full.apk",
+    "sha256": "ff2c4d54d48f2da796201d9402e2d7e619e20003cf1f678c060afaf338c72bdf",
+    "bytes": 4251902713,
+    "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\build\\integrated-acceptance\\acceptance-summary.json",
+    "single_apk": true,
+    "source_fingerprint_verified": true,
+    "actual_patch_resume_verified": true,
+    "android_physical_verified": false,
+    "old_delivery_preserved": true
+  },
+  "android_taskbook_2026_11_25": {
+    "status": "source_partial_build_blocked_network",
+    "document": "docs/安卓性能与全屏及衣远入口修正-实施报告-2026-11-25.md",
+    "baseline_apk_sha256": "e998c724428a4f4b722dbad93c669f3ad0f2b9366574fc53ea8f56d74a373985",
+    "new_apk_built": false,
+    "new_preview_built": false,
+    "completed": [
+      "duplicate_emitQuad_removed",
+      "conductor_verbose_disabled",
+      "log_to_file_gated",
+      "fullscreen_source_patch",
+      "aux_fullscreen_hidden",
+      "april_minimal_audio_cleanup"
+    ],
+    "pending": [
+      "skip_budget",
+      "gpu_commands",
+      "shutter_instruction_cache",
+      "bgm51_audio_table",
+      "device_fullscreen_touch",
+      "device_fps"
+    ],
+    "tests": {
+      "title_skip": 42,
+      "sysaux": 58,
+      "save_entry": true
+    },
+    "build_error": "vcpkg curl error 7 during configureCMakeDebug arm64-v8a (two attempts)",
+    "android_device_verified": false
+  },
+  "integrated_build_resume_2026_11_25": {
+    "status": "new_apk_built_device_pending",
+    "document": "docs/性能续作-构建解阻与单APK更新-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.3.0-integrated\\TsukiOtome-Android-0.3.0-Full.apk",
+    "apk_bytes": 4251902713,
+    "apk_sha256": "05c9d5e61f95d8cf290e2fcfa3551d428371d9090a86b4635413464d61d1a3f4",
+    "previous_apk_sha256": "ff2c4d54d48f2da796201d9402e2d7e619e20003cf1f678c060afaf338c72bdf",
+    "previous_backup": "TsukiOtome-Android-0.3.0-Full.prev.apk",
+    "build_unblock": [
+      "pwsh_path_preflight",
+      "offline_fetchcontent_sources",
+      "proxy_parameterized"
+    ],
+    "included": [
+      "single_emitQuad",
+      "conductor_tkdlNone",
+      "log_gate",
+      "fullscreen_edge_to_edge",
+      "aux_fullscreen_hidden",
+      "april_audio_cleanup"
+    ],
+    "pending": [
+      "skip_budget",
+      "shutter_instruction_cache",
+      "gpu_commands",
+      "bgm51_audio",
+      "device_fps",
+      "device_fullscreen_touch"
+    ],
+    "android_device_verified": false
+  },
+  "round2_build_incremental_2026_11_25": {
+    "status": "candidate_built_device_pending",
+    "document": "docs/性能第二轮-构建与增量更新-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.3.0-integrated\\TsukiOtome-Android-0.3.0-Full.apk",
+    "apk_bytes": 4251902713,
+    "apk_sha256": "644d253c0c1ad10407d39775fa32d69a4cc4ec15a6ca183cfc2bd0028a7c358b",
+    "patch_sha256": "640661454b1b6cc9e17e6dbe980a1b9960bb4fe40db9c0956d2df20d6ae3cbf2",
+    "previous_apk_sha256": "05c9d5e61f95d8cf290e2fcfa3551d428371d9090a86b4635413464d61d1a3f4",
+    "build_unblock": [
+      "pwsh_preflight",
+      "offline_fetchcontent",
+      "proxy_parameterized"
+    ],
+    "incremental_prepare": true,
+    "trace_limited": true,
+    "pending": [
+      "skip_budget",
+      "shutter_command_plan",
+      "device_fps",
+      "bgm51_audio",
+      "device_fullscreen"
+    ],
+    "android_device_verified": false
+  },
+  "round2_review_reply_2026_11_25": {
+    "status": "candidate_built_host_partial",
+    "document": "docs/性能第二轮复核回复-2026-11-25.md",
+    "apk": "D:\\Game\\TsukiOtome_Android_Full\\0.3.0-integrated\\TsukiOtome-Android-0.3.0-Full.apk",
+    "apk_bytes": 4251902713,
+    "apk_sha256": "27fe413414c208094456eb96441309a45ff645d518cb10abda6c17f5c2f189f5",
+    "patch_sha256": "4c98f37c410bf92c87286550596ff59873ed90ef732f0fefd8e178c21f7f6a3c",
+    "preview_patch_sha256": "6c7fe3688b742964bb60228ab8bd62bb1c8aa8841ad1748262b304dc0eb7a8b9",
+    "incremental_pending_recovery": true,
+    "skip_budget": {
+      "ms": 6,
+      "units": 48,
+      "scope": "global.kag.skipMode 1-4"
+    },
+    "shutter_command_plan": "blocked_1.7s_sync_and_runtime_random",
+    "tests": {
+      "title_skip": 42,
+      "sysaux": 58,
+      "skip_budget": "blocked"
+    },
+    "android_device_verified": false,
+    "skip_long_test": "blocked_c00_01a_transition",
+    "skip_20s": {
+      "units": 7943,
+      "yields": 732,
+      "batches": 732,
+      "stop_ms": 25,
+      "final": "本編/c00_01b:0",
+      "mode": "all"
+    },
+    "skip_pending": [
+      "unread_stop",
+      "choice",
+      "scene_no",
+      "state_equivalence",
+      "physical_input"
+    ],
+    "incremental_fault_injection": "host_not_run"
+  },
+  "shutter_particle_plan_pilot_2026_11_26": {
+    "status": "code_added_disabled_no_gain",
+    "document": "docs/合页粒子计划试点报告-2026-11-26.md",
+    "planned_enabled": false,
+    "planned_hits": 2,
+    "observed_ms": "60-80 planned; 30-145 baseline noisy",
+    "raster": 103,
+    "apk_built": false,
+    "android_device_verified": false
+  },
+  "shutter_ab_2026_11_26": {
+    "status": "pixel_equal_12of18_faster_not_retained",
+    "document": "docs/合页粒子同进程AB-2026-11-26.md",
+    "pixel_diff": 0,
+    "rounds": [
+      [
+        70.0,
+        53.0,
+        249,
+        76,
+        12
+      ],
+      [
+        67.0,
+        55.5,
+        262,
+        128,
+        12
+      ]
+    ],
+    "planned_enabled": false,
+    "no_apk": true
   }
 }

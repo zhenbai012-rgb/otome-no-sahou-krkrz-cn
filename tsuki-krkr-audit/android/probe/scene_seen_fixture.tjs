@@ -1,0 +1,27 @@
+// Exercise checkpoint boundary/seen semantics without opening the full story.
+kag.visible=false;global.SS=%[done:false];
+global.System.exceptionHandler=function(e){global.Debug.message("SCENE_SEEN_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.SS.check=function(b,s){if(!b)throw s;global.Debug.message("SCENE_SEEN_CHECK "+s);};
+global.SS.tick=function(){
+ var q=global.QScenes,seen=global.sf.qSceneSeen;
+ if(typeof q=="undefined")return;
+ global.SS.done=true;
+ var A="TEST/SCENE_A",B="TEST/SCENE_B";
+ seen[A+"#2"]=void;seen[A+"#3"]=void;seen[B+"#0"]=void;
+ q.resetFlow();q.checkpoint(A,0,2);q.judge(A);
+ global.SS.check(global.Q.ResultInt==0,"unread_reentry_no_prompt");
+ global.SS.check(seen[A+"#2"]===void,"unread_not_marked_complete");
+ q.resetFlow();q.checkpoint(A,0,2);q.judge(A);
+ global.SS.check(global.Q.ResultInt==0 && seen[A+"#2"]===void,"second_reentry_still_unread");
+ q.resetFlow();q.checkpoint(A,0,3);q.resetFlow();q.checkpoint(B,0,0);
+ global.SS.check(seen[A+"#3"]===void,"entering_other_does_not_complete");
+ seen[A+"#2"]=void;q.resetFlow();q.checkpoint(A,0,2);q.checkpoint(A,0,3);
+ global.SS.check(seen[A+"#2"]==1,"next_checkpoint_completes_previous");
+ q.resetFlow();q.checkpoint(A,0,2);q.judge(A);
+ global.SS.check(global.Q.ResultInt==1,"completed_reentry_prompts");
+ seen[A+"#4"]=1;q.resetFlow();q.checkpoint(A,1,4);q.judge(A);
+ global.SS.check(global.Q.ResultInt==0,"lock_blocks_prompt");
+ q.resetFlow();global.SS.check(q.current=="" && q.pending=="","load_title_reset_context");
+ global.Debug.message("SCENE_SEEN_PASS");global.System.exit();
+};
+global.SS.timer=new global.Timer(global.SS.tick,"");global.SS.timer.interval=50;global.SS.timer.enabled=true;

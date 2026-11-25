@@ -1,0 +1,20 @@
+kag.visible=false;global.QM=%[checks:0,started:global.System.getTickCount()];
+global.System.exceptionHandler=function(e){global.Debug.message("MOTION_FAIL "+(typeof e=="String"?e:(e.message===void?"":e.message)));global.System.exit();return true;};
+global.QM.check=function(b,s){if(!b)throw s;global.Debug.message("MOTION_CHECK "+s);global.QM.checks++;};
+global.QM.draw=function(file,motion){
+ global.QFx.effectUpdate(%[file:file,motion:motion,x:"0",y:"0",z:"0",pri:"0",alpha:"255",blend:"normal",show:"true"],"effect");
+ var r=global.QFx.effects.effect;return r;
+};
+global.QM.tick=function(){
+ var t=global.QM,now=global.System.getTickCount();
+ if(now-t.started>20000){global.Debug.message("MOTION_FAIL timeout");global.System.exit();return;}
+ if(typeof global.QFx=="undefined"||typeof global.QABMP=="undefined")return;
+ if(global.QTransitions!==void&&global.QTransitions.locked())return;
+ if(t.stage===void){t.stage=1;t.pending=t.draw("effect/TextAnimation","テキスト振動継続");t.at=now;return;}
+ if(t.stage==1){if(now-t.at<120)return;t.check(t.pending.motionName=="テキスト振動継続","textani_continuous_motion");t.check(t.pending.owner.nodes!==void&&t.pending.owner.nodes.count>0,"textani_continuous_draw");t.stage=2;}
+ var r=t.draw("effect/effect01","ドクン");t.check(r.owner.nodes!==void&&r.owner.nodes.count>0,"flash_container_dokun");
+ var msg="";try{t.draw("effect/フラッシュ","フラッシュ点滅");}catch(e){msg=(typeof e=="String"?e:(e.message===void?"":e.message));}
+ t.check(msg.indexOf("effect/フラッシュ")>=0 && msg.indexOf("フラッシュ点滅")>=0,"missing_motion_reported");
+ global.Debug.message("MOTION_PASS checks="+t.checks);global.System.exit();
+};
+global.QM.timer=new global.Timer(global.QM.tick,"");global.QM.timer.interval=50;global.QM.timer.enabled=true;

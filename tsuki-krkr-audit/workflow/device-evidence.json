@@ -1,7 +1,7 @@
 {
-  "version": "0.1.14-probe",
-  "apk_sha256": "431b64ddab3839ff9b28607e96f36f16e63f0107f67586b07560cdfc33d270a8",
-  "source": "User reference video 2026-11-14 230303.mp4 and complaint in this conversation",
+  "version": "0.1.16-probe",
+  "apk_sha256": "da8825e60a417c38d1259749d5fae9ff341a77b8f4f0ad5cf0fa324d890328d4",
+  "source": "用户2026-11-16三张截图：86bb7bf6、cae76863为手机问题，9b53bedd为PC参考。",
   "results": {
     "visual": {
       "status": "unknown",
@@ -45,7 +45,7 @@
     },
     "scene_no_transition": {
       "status": "fail",
-      "evidence": "跳过选否后应有上下分屏动画，移植遗漏。"
+      "evidence": "No 后快门打开时露出紫色消息框；0.1.15 真机失败，原版消息对象默认 show=false。"
     },
     "read_transition": {
       "status": "fail",
@@ -54,6 +54,22 @@
     "menu_transitions": {
       "status": "unknown",
       "evidence": "本次共用菜单补入场/离场及确认框时序，待新APK真机验收。"
+    },
+    "scene_title_layout": {
+      "status": "partial",
+      "evidence": "章节标题居中未新增问题；少年时代文字仍偏低、菜单字边偏硬。"
+    },
+    "menu_font_style": {
+      "status": "fail",
+      "evidence": "用户要求菜单字边更贴近PC，正文文字很好，明确不改正文。"
+    },
+    "config_tab_visual": {
+      "status": "fail",
+      "evidence": "当前设置页标签选中后变低且丢边；原素材普通130x26、选中138x34，旧运行时仅换图没有重算边界。"
+    },
+    "body_text_visual": {
+      "status": "pass",
+      "evidence": "用户明确说正文的文字很好不用管；仅限该项，不能扩大为全部画面通过。"
     }
   },
   "history": [
@@ -62,7 +78,147 @@
     "workflow/device-evidence-0.1.10.json",
     "workflow/device-evidence-0.1.11.json",
     "workflow/device-evidence-0.1.12.json",
-    "workflow/device-evidence-0.1.13.json"
+    "workflow/device-evidence-0.1.13.json",
+    {
+      "version": "0.1.14-probe",
+      "apk_sha256": "431b64ddab3839ff9b28607e96f36f16e63f0107f67586b07560cdfc33d270a8",
+      "source": "User reference video 2026-11-14 230303.mp4 and complaint in this conversation",
+      "results": {
+        "visual": {
+          "status": "unknown",
+          "evidence": "0.1.7 visual pass remains historical; no complete new visual acceptance"
+        },
+        "manual_story": {
+          "status": "unknown",
+          "evidence": "0.1.8 body click failed; 0.1.9 screenshot is later in story, but user has not explicitly confirmed the input gate"
+        },
+        "log": {
+          "status": "unknown",
+          "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+        },
+        "settings": {
+          "status": "unknown",
+          "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+        },
+        "auto_voice_wait": {
+          "status": "unknown",
+          "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+        },
+        "save_thumbnails": {
+          "status": "acknowledged",
+          "evidence": "用户在0.1.12交付后表示完成得很好，并要求继续制作；未逐项说明安装、覆盖和重启结果，因此不扩大为全部真机门禁通过。"
+        },
+        "log_swipe": {
+          "status": "unknown",
+          "evidence": "用户新增要求：手机Log触屏上下滑动；尚无真机验收"
+        },
+        "save_operations": {
+          "status": "unknown",
+          "evidence": "0.1.13新增复制/删除/确认/原保存后返回；尚无手机验收。"
+        },
+        "read_resume": {
+          "status": "fail",
+          "evidence": "用户截图：背景与立绘恢复，正文回到前略。旧0.1.13实际包经延迟运行检查复现回到MAIN。"
+        },
+        "save_page_memory": {
+          "status": "fail",
+          "evidence": "用户反馈每次进入存档页均回到第一页；原main_save/main_load分别保留SavePageIndex/LoadPageIndex。"
+        },
+        "scene_no_transition": {
+          "status": "fail",
+          "evidence": "No 后快门打开时露出紫色消息框；0.1.15 真机失败，原版消息对象默认 show=false。"
+        },
+        "read_transition": {
+          "status": "fail",
+          "evidence": "读档转场生硬，缺原OnLoad500ms渐入。"
+        },
+        "menu_transitions": {
+          "status": "unknown",
+          "evidence": "本次共用菜单补入场/离场及确认框时序，待新APK真机验收。"
+        },
+        "scene_title_layout": {
+          "status": "fail",
+          "evidence": "场景标题偏左；原 layout.s 的 ts=0,0,900,50、p=200,218,920，main.s 以 [pc,%s] 居中。"
+        }
+      },
+      "full_game_1to1_verified": false
+    },
+    {
+      "version": "0.1.15-probe",
+      "apk_sha256": "df0e3bc20552bd4ff9988d95cea39421493442346796cfd5b818ece2501ce8fa",
+      "source": "User video 637a6e1e107e67341977a4fd8d139ca7.mp4 and original screenshot 39c5d1f7, feedback continued 2026-11-16",
+      "results": {
+        "visual": {
+          "status": "unknown",
+          "evidence": "0.1.7 visual pass remains historical; no complete new visual acceptance"
+        },
+        "manual_story": {
+          "status": "unknown",
+          "evidence": "0.1.8 body click failed; 0.1.9 screenshot is later in story, but user has not explicitly confirmed the input gate"
+        },
+        "log": {
+          "status": "unknown",
+          "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+        },
+        "settings": {
+          "status": "unknown",
+          "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+        },
+        "auto_voice_wait": {
+          "status": "unknown",
+          "evidence": "没有0.1.11该项的明确真机验收；旧版结果保留在history。"
+        },
+        "save_thumbnails": {
+          "status": "acknowledged",
+          "evidence": "用户在0.1.12交付后表示完成得很好，并要求继续制作；未逐项说明安装、覆盖和重启结果，因此不扩大为全部真机门禁通过。"
+        },
+        "log_swipe": {
+          "status": "unknown",
+          "evidence": "用户新增要求：手机Log触屏上下滑动；尚无真机验收"
+        },
+        "save_operations": {
+          "status": "unknown",
+          "evidence": "0.1.13新增复制/删除/确认/原保存后返回；尚无手机验收。"
+        },
+        "read_resume": {
+          "status": "fail",
+          "evidence": "用户截图：背景与立绘恢复，正文回到前略。旧0.1.13实际包经延迟运行检查复现回到MAIN。"
+        },
+        "save_page_memory": {
+          "status": "fail",
+          "evidence": "用户反馈每次进入存档页均回到第一页；原main_save/main_load分别保留SavePageIndex/LoadPageIndex。"
+        },
+        "scene_no_transition": {
+          "status": "fail",
+          "evidence": "No 后快门打开时露出紫色消息框；0.1.15 真机失败，原版消息对象默认 show=false。"
+        },
+        "read_transition": {
+          "status": "fail",
+          "evidence": "读档转场生硬，缺原OnLoad500ms渐入。"
+        },
+        "menu_transitions": {
+          "status": "unknown",
+          "evidence": "本次共用菜单补入场/离场及确认框时序，待新APK真机验收。"
+        },
+        "scene_title_layout": {
+          "status": "partial",
+          "evidence": "章节标题居中未新增问题；少年时代文字仍偏低、菜单字边偏硬。"
+        },
+        "menu_font_style": {
+          "status": "fail",
+          "evidence": "用户要求菜单字边更贴近PC，正文文字很好，明确不改正文。"
+        },
+        "config_tab_visual": {
+          "status": "fail",
+          "evidence": "当前设置页标签选中后变低且丢边；原素材普通130x26、选中138x34，旧运行时仅换图没有重算边界。"
+        },
+        "body_text_visual": {
+          "status": "pass",
+          "evidence": "用户明确说正文的文字很好不用管；仅限该项，不能扩大为全部画面通过。"
+        }
+      },
+      "full_game_1to1_verified": false
+    }
   ],
   "full_game_1to1_verified": false
 }

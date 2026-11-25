@@ -2,7 +2,7 @@ import os, json, sys
 from pathlib import Path
 from PIL import Image
 
-ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
+ROOT = Path(__file__).resolve().parents[1]
 EXTRACTED = ROOT / "extracted"
 
 def main():

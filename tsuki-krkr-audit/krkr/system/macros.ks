@@ -21,13 +21,8 @@
 [endmacro]
 
 
-; ---------- 表情贴图（^face）----------
-; QLIE 的 face 是叠在角色上的小图，层位未定，v0 静默跳过
-[macro name="faceimg"]
-[endmacro]
-
-[macro name="facehide"]
-[endmacro]
+; ^face 由转换器在原 Chara8e 刷新后交给 QFaces.refresh。
+; 原脚本定义的是独立头像对象，不是叠在立绘上的表情贴图。
 
 
 ; ---------- 特效 ----------

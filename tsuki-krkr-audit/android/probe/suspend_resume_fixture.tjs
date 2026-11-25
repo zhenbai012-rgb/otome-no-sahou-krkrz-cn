@@ -1,0 +1,16 @@
+// Test-only: after process restart, first.ks has scheduled resumeArrange().
+kag.visible=false;
+global.sr=%[started:global.System.getTickCount()];
+global.System.exceptionHandler=function(e){global.Debug.message("SUSPEND_RESUME_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.sr.tick=function(){
+ var t=global.sr,now=global.System.getTickCount();
+ if(now-t.started>20000){global.Debug.message("SUSPEND_RESUME_FAIL timeout");global.System.exit();return;}
+ if(typeof global.QReader=="undefined"||typeof global.QSystem=="undefined")return;
+ if(now-t.started>1000 && now-t.started<1040)global.Debug.message("SUSPEND_RESUME_STATE flag="+global.sf.tsukiSuspendFlag+" timer="+(global.QSystem.resumeTimer!==void)+" enabled="+(global.QSystem.resumeTimer!==void?int(global.QSystem.resumeTimer.enabled):-1)+" current="+(global.QReader.current===void?"none":global.QReader.current.key)+" modal="+global.QReader.modal);
+ if(global.QReader.current!==void && global.QReader.current.key=="本編/c02_03a:2" && global.QReader.modal=="" && global.kag.inStable){
+  global.Debug.message("SUSPEND_RESUME_OK "+global.QReader.current.key+" flag="+global.sf.tsukiSuspendFlag);
+  global.Debug.message("SX_PASS");
+  global.System.exit();
+ }
+};
+global.sr.timer=new global.Timer(global.sr.tick,"");global.sr.timer.interval=20;global.sr.timer.enabled=true;

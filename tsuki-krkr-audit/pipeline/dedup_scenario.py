@@ -1,7 +1,7 @@
 import os, hashlib, json, shutil
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
+ROOT = Path(__file__).resolve().parents[1]
 EXTRACTED = ROOT / "extracted"
 OUT = ROOT / "scenario_merged"
 

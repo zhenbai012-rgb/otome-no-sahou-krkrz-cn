@@ -1,0 +1,29 @@
+// Verify static effect fallback after an alias miss.
+kag.visible=false;global.ES=%[stage:"boot",started:global.System.getTickCount(),checks:0];
+global.System.exceptionHandler=function(e){global.Debug.message("EFFECT_STATIC_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.ES.check=function(b,s){if(!b)throw s;global.Debug.message("EFFECT_STATIC_CHECK "+s);global.ES.checks++;};
+global.ES.draw=function(name){
+ var r=%[name:"effect",owner:%[live:true,priority:0],start:global.System.getTickCount(),motionName:"0",props:%[file:name,x:"0",y:"0",z:"0",pri:"0",alpha:"255",blend:"normal"]];
+ global.QFx.effectDraw(r);
+ return r;
+};
+global.ES.tick=function(){
+ var t=global.ES,now=global.System.getTickCount();
+ if(now-t.started>20000){global.Debug.message("EFFECT_STATIC_FAIL timeout");global.System.exit();return;}
+ if(typeof global.QFx=="undefined"||typeof global.QABMP=="undefined"||typeof global.QABMPData=="undefined")return;
+ if(global.QTransitions!==void&&global.QTransitions.locked())return;
+ if(t.stage=="boot"){
+  var names=["effect/回想_白枠","ev_after/UFJ38C","ev_after/UFJ38D"];
+  for(var i=0;i<names.count;i++){
+   var r=t.draw(names[i]);
+   t.check(r.owner.nodes!==void && r.owner.nodes.count>0,"static_draw_"+i);
+   t.check(global.QABMPData.aliasState.story=="done","alias_state_done_"+i);
+  }
+  var key=global.QABMP.alias("立ち絵/motion/motion01.b");
+  t.check(key!==void && global.QABMP.data(key).members.count>0,"story_alias_after_static");
+  var threw=false;try{global.QABMP.alias("effect/__missing_effect__");}catch(e){threw=true;}
+  t.check(!threw,"missing_alias_returns_void");
+  global.Debug.message("EFFECT_STATIC_PASS checks="+t.checks);global.System.exit();
+ }
+};
+global.ES.timer=new global.Timer(global.ES.tick,"");global.ES.timer.interval=50;global.ES.timer.enabled=true;

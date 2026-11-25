@@ -1,7 +1,7 @@
 import os, re, collections, json
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
+ROOT = Path(__file__).resolve().parents[1]
 KRKR = ROOT / "krkr"
 
 # KAG3 内置标签：优先从引擎源码动态提取，避免静态表过时

@@ -1,0 +1,179 @@
+// Test-only cross-chapter state check. Starts at the real c02_02a MAIN and
+// follows the original footer -> route -> c02_03a entry -> Luna CG -> unit 86.
+// It never calls QTitle.clearStory(); the source-level chapter lifecycle must
+// be the only reset.
+kag.visible=false;
+global.TsukiSkipTitle=true;
+global.sf.qSceneSeen=%[];
+global.CC=%[stage:"start",started:System.getTickCount(),startedStory:false,at:0,sub:0,
+            entered:false,saved:false,checks:0,last:""];
+global.System.exceptionHandler=function(e){var m=(typeof e=="String"?e:(e.message===void?""+e:e.message));global.Debug.message("CC_FAIL "+m);global.System.exit();return true;};
+global.CC.check=function(ok,name){if(!ok)throw name;global.CC.checks++;global.Debug.message("CC_CHECK "+name);};
+global.CC.tap=function(x=640,y=360){
+ var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),q=h,lx=x,ly=y;
+ while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}
+ p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);
+};
+global.CC.faceFrom=function(slot){
+ var r=global.QActors.records[slot];if(r===void)return "";
+ var s="";
+ for(var j=0;j<7;j++){
+  var v=r.props["file"+j];if(v===void || v=="none" || v=="")break;
+  s+=v;
+ }
+ return s.replace(/_L_/gi,"_F_").replace(/_M_/gi,"_F_").replace(/_S_/gi,"_F_");
+};
+global.CC.actorFile=function(slot){
+ var r=global.QActors.records[slot];if(r===void)return "";
+ var v=r.props.file0;return (v===void || v=="none")?"":v;
+};
+global.CC.atUnit=function(key,file,unit){return key==file+":"+unit;};
+global.CC.start=function(){
+ var t=global.CC;
+ t.check(global.QReader.units("本編/c02_02a").count==81,"c02_02a_reader_units");
+ t.check(global.QReader.units("本編/c02_03a").count==179,"c02_03a_reader_units");
+ global.CFG.vals.SysEffectSpeed=0;global.CFG.vals.EffectSpeed=0;global.CFG.vals.TextSpeed=0;
+ global.CFG.vals.SceneSkipMenu=0;global.CFG.vals.InterfaceHide=0;global.CFG.apply("TextSpeed",false);
+ global.SL.confirm=false;global.QReader.modal="";
+ global.QScenes.complete=function(){};global.QReader.sceneStart=function(){};
+ t.nativeEnd=global.QFx.endUnit;
+ global.QFx.endUnit=function(){global.CC.nativeEnd();global.QFx.unitWait=0;};
+ global.QTitle.clearStory=function(){throw "QTitle.clearStory used by chapter test";};
+ global.QRoutes.route="root";global.QRoutes.home="本編/c02_02a";global.QRoutes.selectFile="select";
+ global.QRoutes.params=[];global.QRoutes.stack=[];
+ global.QRoutes.run("value","!GameValueInit");
+ global.kag.process("scenario/本編/c02_02a.ks","*MAIN",false);
+ t.startedStory=true;
+};
+global.CC.tick=function(){
+ var t=global.CC,now=global.System.getTickCount();
+ if(now-t.started>180000)throw "chapter carry timeout stage "+t.stage+" unit "+(global.QReader.current===void?"none":global.QReader.current.key);
+ if(typeof global.QReader=="undefined" || typeof global.QChapter=="undefined" || typeof global.QRoutes=="undefined")return;
+ if(!t.startedStory){
+  // The test host can still reach first.ks before the title is skipped. Close
+  // the title surface only; QTitle.clearStory is deliberately not called so a
+  // pre-clean cannot hide the cross-chapter leak.
+  if(typeof global.QTitle!="undefined" && global.QTitle.active){global.QTitle.close();global.QReader.modal="";}
+  t.start();return;
+ }
+ if(global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable || global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+ var key=global.QReader.current.key;
+ if(t.last!=key){t.last=key;}
+
+ if(t.stage=="start"){
+  if(!t.atUnit(key,"本編/c02_02a",80)){t.tap();return;}
+  var r=global.QActors.records[2];
+  t.check(r!==void,"c02_02a_slot2_present");
+  t.check(r.props.file0=="朝日/" && r.props.file5=="05","c02_02a_slot2_asahi_tuple");
+  t.check(r.props.show=="false" && r.loaded!="","c02_02a_slot2_hidden_with_file");
+  t.check(!global.kag.fore.layers[2].visible,"c02_02a_slot2_layer_hidden");
+  t.stage="entry";t.tap();return;
+ }
+ if(t.stage=="entry"){
+  if(key.indexOf("本編/c02_03a:")<0)return;
+  t.check(global.QChapter.initialized,"chapter_initialized_after_entry");
+  var r=global.QActors.records[2];
+  t.check(r===void || (r.loaded=="" && r.props.file0=="none"),"c02_03a_slot2_empty_after_allset");
+  t.check(!global.kag.fore.layers[2].visible,"c02_03a_slot2_layer_not_visible");
+  t.stage="face18";t.tap();return;
+ }
+ if(t.stage=="face18"){
+  if(!t.atUnit(key,"本編/c02_03a",18)){t.tap();return;}
+  var expected=t.faceFrom(3);
+  t.check(expected!="" && global.QFaces.shown && global.QFaces.layer.visible,"asahi_face_visible_while_main_hidden");
+  t.check(global.QFaces.sourceFile.toLowerCase()==expected.toLowerCase(),"asahi_face_uses_current_slot3_expression");
+  t.check(global.QFaces.sourceFile.toLowerCase().indexOf("asa_f_2_0_05")<0,"stale_asahi_face_05_not_selected");
+  t.check(!global.kag.fore.layers[3].visible,"hidden_asahi_main_layer_stays_hidden");
+  t.stage="cg81";t.tap();return;
+ }
+ if(t.stage=="cg81"){
+  if(!t.atUnit(key,"本編/c02_03a",81)){t.tap();return;}
+  // The Luna CG clears chara01 and chara03; the old c02_02a slot 2 must be
+  // empty too. Therefore this Asahi line has no sprite and no auto face.
+  t.check(t.actorFile(2)=="","cg_slot2_no_actor_file");
+  t.check(t.actorFile(3)=="","cg_slot3_no_actor_file");
+  t.check(!global.kag.fore.layers[2].visible && !global.kag.fore.layers[3].visible,"cg_actor_layers_hidden");
+  t.check(!global.QFaces.shown && !global.QFaces.layer.visible,"cg_no_stale_asahi_face");
+  t.stage="quote86";t.tap();return;
+ }
+ if(t.stage=="quote86"){
+  if(!t.atUnit(key,"本編/c02_03a",86)){t.tap();return;}
+  t.check(global.QReader.current.text.indexOf("八千代，我还是觉得她就可以了")>=0,"quoted_unit_text");
+  var r=global.QActors.records[2];
+  t.check(r===void || r.loaded=="","quoted_slot2_no_loaded_image");
+  t.check(!global.kag.fore.layers[2].visible,"quoted_slot2_layer_hidden");
+  var luna="";
+  for(var i=0;i<global.QActors.records.count;i++){
+   var rr=global.QActors.records[i];if(rr===void)continue;
+   var tuple="";
+   for(var j=0;j<7;j++){var v=rr.props["file"+j];if(v===void||v=="none"||v=="")break;tuple+=v;}
+   if(tuple.indexOf("ルナ")>=0)luna=tuple;
+  }
+  t.check(luna=="","no_luna_actor_file_at_86");
+  t.check(!global.QFaces.shown && !global.QFaces.layer.visible,"no_luna_face_at_86");
+  t.stage="menu";t.sub=0;t.at=now;return;
+ }
+ // Menu return, save at 86, advance to 87, load back to 86.
+ if(t.stage=="menu"){
+  if(t.sub==0){global.QReader.logOpen();t.sub=1;t.at=now;return;}
+  if(t.sub==1){if(now-t.at<150)return;t.check(!global.QFaces.layer.visible,"face_hidden_in_log");global.QReader.logClose();t.sub=2;t.at=now;return;}
+  if(t.sub==2){if(now-t.at<300)return;t.check(t.atUnit(key,"本編/c02_03a",86),"same_unit_after_log");t.check(!global.QFaces.shown && !global.QFaces.layer.visible,"face_hidden_after_log");t.sub=3;return;}
+  if(t.sub==3){global.SL.confirm=false;global.SL.open("save");global.SL.page=0;global.SL.refresh();t.sub=4;t.at=now;return;}
+  if(t.sub==4){if(now-t.at<300 || !global.SL.isOpen)return;var hit=global.SL.slots[2].hit;t.tap(hit.left+int(hit.width/2),hit.top+int(hit.height/2));t.sub=5;t.at=now;return;}
+  if(t.sub==5){if(global.SL.isOpen)return;t.check(global.SL.has(2),"native_save_slot86");t.saved=true;t.sub=6;t.at=now;return;}
+  if(t.sub==6){if(now-t.at<300)return;t.tap();t.sub=7;return;}
+  if(t.sub==7){if(!t.atUnit(key,"本編/c02_03a",87))return;t.check(!global.QFaces.shown && !global.QFaces.layer.visible,"no_face_at_87_after_cg");t.sub=8;return;}
+  if(t.sub==8){global.SL.open("load");global.SL.page=0;global.SL.refresh();t.sub=9;t.at=now;return;}
+  if(t.sub==9){if(now-t.at<300 || !global.SL.isOpen)return;var hit=global.SL.slots[2].hit;t.tap(hit.left+int(hit.width/2),hit.top+int(hit.height/2));t.sub=10;t.at=now;return;}
+  if(t.sub==10){
+   if(now-t.at<700)return;
+   t.check(t.atUnit(key,"本編/c02_03a",86),"load_back_to_86");
+   var r=global.QActors.records[2];t.check(r===void || r.loaded=="","loaded_slot2_empty");
+   t.check(!global.kag.fore.layers[2].visible,"loaded_slot2_layer_hidden");
+   t.check(!global.QFaces.shown && !global.QFaces.layer.visible,"loaded_face_hidden");
+   t.check(global.QChapter.initialized && global.QChapter.restored,"load_marks_restored");
+   t.stage="afterload";t.sub=0;t.at=now;return;
+  }
+ }
+ if(t.stage=="afterload"){
+  if(t.sub==0){if(now-t.at<300)return;t.tap();t.sub=1;return;}
+  if(t.sub==1){if(!t.atUnit(key,"本編/c02_03a",87))return;t.stage="aftercg131";return;}
+ }
+ if(t.stage=="aftercg131"){
+  if(!t.atUnit(key,"本編/c02_03a",131)){t.tap();return;}
+  var expected=t.faceFrom(3);
+  t.check(expected!="" && global.QFaces.shown && global.QFaces.layer.visible,"asahi_face_visible_after_cg");
+  t.check(global.QFaces.sourceFile.toLowerCase()==expected.toLowerCase(),"asahi_face_current_after_cg");
+  t.check(!global.kag.fore.layers[3].visible,"hidden_asahi_main_layer_stays_hidden");
+  t.stage="aftercg135";t.tap();return;
+ }
+ if(t.stage=="aftercg135"){
+  if(!t.atUnit(key,"本編/c02_03a",135)){t.tap();return;}
+  var expected=t.faceFrom(2);
+  t.check(expected!="" && global.QFaces.shown && global.QFaces.layer.visible,"yachiyo_face_visible_after_cg");
+  t.check(global.QFaces.sourceFile.toLowerCase()==expected.toLowerCase(),"yachiyo_face_current_after_cg");
+  t.check(global.kag.fore.layers[1].visible && global.kag.fore.layers[2].visible,"normal_sprites_visible_after_cg");
+  t.check(!global.kag.fore.layers[3].visible,"hidden_asahi_layer_stays_hidden_after_cg");
+  t.stage="abmp";return;
+ }
+ if(t.stage=="abmp"){
+  // Exercise the ABMP actor root/sub path; the story segment itself uses PNG
+  // actors, so this is a controlled check of the same lifecycle release.
+  var keyabmp="d542bff20d9deb6d351eb07d";
+  global.QActors.update(7,%[base:"motion/motion01",file0:"emotions/",file1:"？",x:"240",y:"640",rotz:"90",storage:"@abmp:"+keyabmp,show:"true",hide:"false"],"avg2");
+  var r=global.QActors.records[7];
+  t.check(r!==void && r.loaded=="@abmp:"+keyabmp,"abmp_actor_loaded");
+  t.check(r.animOwner.root!==void && r.animOwner.root.visible,"abmp_actor_root_visible");
+  global.QActors.update(7,%[hide:"true"],"avg2");
+  t.check(!global.kag.fore.layers[7].visible,"abmp_actor_normal_layer_hidden");
+  t.check(r.animOwner.root===void || !r.animOwner.root.visible,"abmp_actor_root_hidden");
+  global.QChapter.leave("avg2");
+  t.check(r.animOwner.root===void,"abmp_actor_root_released_on_chapter_leave");
+  t.check(!global.kag.fore.layers[7].visible,"abmp_actor_layer_cleared_on_chapter_leave");
+  t.check(global.QActors.records.count==0,"actor_records_cleared_on_chapter_leave");
+  t.check(global.WaveSoundBuffer.globalVolume==0,"host_audio_muted");
+  global.Debug.message("CC_PASS checks="+t.checks);
+  global.System.exit();
+ }
+};
+global.CC.timer=new Timer(global.CC.tick,"");global.CC.timer.interval=20;global.CC.timer.enabled=true;

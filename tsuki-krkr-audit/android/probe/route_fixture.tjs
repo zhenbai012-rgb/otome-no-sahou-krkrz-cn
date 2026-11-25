@@ -1,0 +1,25 @@
+global.Debug.message("ROUTE_SKIP typeof="+(typeof global.TsukiSkipTitle)+" value="+global.TsukiSkipTitle);
+global.kag.visible=false;global.RouteCheck=%[done:false,start:global.System.getTickCount(),got:"",label:"",title:false];
+global.System.exceptionHandler=function(e){global.Debug.message("ROUTE_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.RouteCheck.check=function(b,n){global.Debug.message("ROUTE_CHECK "+n+"="+int(b));if(!b)throw new global.Exception(n);};
+global.RouteCheck.tick=function(){var t=global.RouteCheck;if(t.done)return;if(global.System.getTickCount()-t.start>20000)throw "timeout";if(typeof global.QRoutes=="undefined")return;t.done=true;
+ var q=global.QRoutes;q.move=function(f,l="MAIN"){f=global.QRoutes.norm(f);if(global.QRouteData.programs[f]!==void){global.QRoutes.run(f,l);return;}global.RouteCheck.got=f;global.RouteCheck.label=l;};
+ global.QTitle.open=function(logo=false){global.RouteCheck.title=true;};q.openSelect=function(){global.RouteCheck.got="route-select";};q.persist=function(){};
+ q.run("value","!GameValueInit");t.check(global.Q.lunflag==0 && global.Q.After_Flag.count==16,"source_variable_initialization");
+ q.choose("本編/c04_02c0",1,0);t.check(t.got=="本編/c04_02c1" && global.Q.yurflag==1,"native_option_zero_source_flag_and_branch");
+ q.choose("本編/c04_02c0",1,1);t.check(t.got=="本編/c04_02c2" && global.Q.mizflag==1,"native_option_one_source_flag_and_branch");
+ q.advance("本編/c04_02c1");t.check(t.got=="本編/c04_02c9","branch_one_merges_without_playing_branch_two");
+ q.advance("本編/c04_02c2");t.check(t.got=="本編/c04_02c9","branch_two_source_merge");
+ global.Q.lunflag=2;q.branch("本編/c07_01a0",1);t.check(t.got=="本編/c07_01a1","source_luna_threshold_below_three");
+ global.Q.lunflag=3;q.branch("本編/c07_01a0",1);t.check(t.got=="本編/c07_01a0" && t.label.toLowerCase()=="c07_01a0_branch1_1","source_luna_threshold_unlocks_home_option");
+ global.Q.RouteName="ルナ";q.routeSplit();t.check(t.got=="本編/l07_01a","source_luna_route");global.Q.RouteName="";
+ global.Q.minflag=0;global.Q.mizflag=0;global.Q.yurflag=0;q.routeSplit();t.check(t.got=="本編/c07_bad01","source_bad_end");
+ global.Q.minflag=2;global.Q.mizflag=2;global.Q.yurflag=2;q.routeSplit();t.check(t.got=="本編/h07_01a","source_tie_priority_mizuho");
+ global.Q.yurflag=3;q.routeSplit();t.check(t.got=="本編/u07_01a","source_yurushiru_route");global.Q.minflag=4;q.routeSplit();t.check(t.got=="本編/y07_01a","source_minato_route");
+ global.Q.Afteropen=0;q.start("rootafter");t.check(t.got=="アフター/as_00","source_after_intro");q.advance("アフター/as_00");t.check(t.got=="route-select" && global.Q.Afteropen==1,"source_after_route_menu");
+ for(var i=0;i<4;i++){var code=["LUN","MIN","UFJ","MIZ"][i],expected=["l31_01a","yaas01","u31_01a","haas01"][i];global.Q.ResultBtnStr[0]=code;q.run("rootafter",void,q.uiReturn.pc);t.check(t.got=="アフター/"+expected,"source_after_route_"+code);}
+ global.Q.ResultBtnStr[0]="APR";q.run("rootafter",void,q.uiReturn.pc);t.check(t.got=="script/apriltitle/main","source_april_uses_original_special_title");
+ q.start("rootapril");t.check(t.got=="エイプリル/aeon0000","source_april_first_chapter_not_flat_flow");q.route="rootafter";q.advance("アフター/haas06");t.check(t.got=="aftered_movie" && q.stack.count==1,"source_endroll_return_continuation");var r=q.stack.pop();q.run(r.file,void,r.pc);t.check(t.title && global.Q.AfterClear==1,"source_after_clear_and_return_title");
+ global.Debug.message("ROUTE_PASS");global.System.exit();
+};
+global.RouteCheck.timer=new global.Timer(global.RouteCheck.tick,"");global.RouteCheck.timer.interval=50;global.RouteCheck.timer.enabled=true;

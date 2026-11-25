@@ -1,6 +1,6 @@
-; engine include skipped: AVG/header.s
 
 *MAIN
+[eval exp='global.QChapter.enter("avg")']
 
 *C00_01A
 [jump target="*MAIN" storage="scenario/本編/c00_01a.ks"]
@@ -345,16 +345,16 @@
 [jump target="*MAIN" storage="scenario/本編/c07_bad02.ks"]
 
 *C07_BAD02_end
-[eval exp="1"]
+[eval exp='Q.badendflag = 1']
 [eval exp='Q.copy(Q, "sys", "\\r")']
 
 *GomizRoute
 
 *H07_01A
 [eval exp='Q.declare(Q, "l", "int", "#SystemVoiceEnable_MIZ")']
-[if exp="Q.mizclearflag==0"]
-[eval exp='"悙曚"']
-[eval exp='"悙曚"']
+[if exp='Q.mizclearflag==0']
+[eval exp='Q.SystemVoice = "悙曚"']
+[eval exp='Q.InterfaceDesign = "悙曚"']
 [endif]
 [jump target="*MAIN" storage="scenario/本編/h07_01a.ks"]
 
@@ -540,17 +540,17 @@
 [jump target="*MAIN" storage="scenario/本編/h_ep.ks"]
 
 *H_EP_end
-[eval exp="1"]
-[eval exp="1"]
+[eval exp='Q.mizclearflag = 1']
+[eval exp='Q.SPOpenflag = 1']
 [eval exp='Q.copy(Q, "sys", "\\r")']
 
 *GoLunRoute
 
 *L07_01A
 [eval exp='Q.declare(Q, "l", "int", "#SystemVoiceEnable_LUN")']
-[if exp="Q.lunclearflag==0"]
-[eval exp='"ルナ"']
-[eval exp='"ルナ"']
+[if exp='Q.lunclearflag==0']
+[eval exp='Q.SystemVoice = "ルナ"']
+[eval exp='Q.InterfaceDesign = "ルナ"']
 [endif]
 [jump target="*MAIN" storage="scenario/本編/l07_01a.ks"]
 
@@ -803,17 +803,17 @@
 [jump target="*MAIN" storage="scenario/本編/l99_01a.ks"]
 
 *L99_01A_end
-[eval exp="1"]
-[eval exp="1"]
+[eval exp='Q.lunclearflag = 1']
+[eval exp='Q.SPOpenflag = 1']
 [eval exp='Q.copy(Q, "sys", "\\r")']
 
 *GoYouRoute
 
 *U07_01A
 [eval exp='Q.declare(Q, "l", "int", "#SystemVoiceEnable_UFJ")']
-[if exp="Q.yurclearflag==0"]
-[eval exp='"ユルシュール"']
-[eval exp='"ユルシュール"']
+[if exp='Q.yurclearflag==0']
+[eval exp='Q.SystemVoice = "ユルシュール"']
+[eval exp='Q.InterfaceDesign = "ユルシュール"']
 [endif]
 [jump target="*MAIN" storage="scenario/本編/u07_01a.ks"]
 
@@ -971,17 +971,17 @@
 [jump target="*MAIN" storage="scenario/本編/u99_01a.ks"]
 
 *U99_01A_end
-[eval exp="1"]
-[eval exp="1"]
+[eval exp='Q.yurclearflag = 1']
+[eval exp='Q.SPOpenflag = 1']
 [eval exp='Q.copy(Q, "sys", "\\r")']
 
 *GominRoute
 
 *Y07_01A
 [eval exp='Q.declare(Q, "l", "int", "#SystemVoiceEnable_MIN")']
-[if exp="Q.minclearflag==0"]
-[eval exp='"柀"']
-[eval exp='"柀"']
+[if exp='Q.minclearflag==0']
+[eval exp='Q.SystemVoice = "柀"']
+[eval exp='Q.InterfaceDesign = "柀"']
 [endif]
 [jump target="*MAIN" storage="scenario/本編/y07_01a.ks"]
 
@@ -1104,6 +1104,6 @@
 [jump target="*MAIN" storage="scenario/本編/y_ep.ks"]
 
 *Y_EP_end
-[eval exp="1"]
-[eval exp="1"]
+[eval exp='Q.minclearflag = 1']
+[eval exp='Q.SPOpenflag = 1']
 [eval exp='Q.copy(Q, "sys", "\\r")']

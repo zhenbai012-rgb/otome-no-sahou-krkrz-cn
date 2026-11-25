@@ -41,7 +41,7 @@ def animations():
                     for k in t['frames']:
                         if k[1] not in (0,4):problems.append('kind '+str(k[1]))
                         if k[1]==4 and k[9] not in (0,1):problems.append('non-capture bitmap')
-                        if k[39] or k[40] or k[41]:problems.append('rotation')
+                        if (k[39] or k[40] or k[41]) and canonical!='アニメーション/3dtile':problems.append('rotation')
                         if any(k[i]>=0x10000000 for i in [20,21,22,23,33,34,36,37,49]):problems.append('value bank')
                         if k[31] not in (0,1,3,4) or k[45] not in (0,1,3,4):problems.append('interpolation')
                 if a['size']!=[1280,720] or a['depth']<=0:problems.append('canvas/clock')

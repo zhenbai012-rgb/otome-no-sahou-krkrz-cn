@@ -43,8 +43,8 @@ global.ReadResume.tick=function(){
  if(t.stage==4){
   if(index==t.target)return;t.check(index==t.target+1,"next_click_continues_saved_story");t.capture("resume-next");
   if(mode=="restart" || mode=="legacy-read"){global.Debug.message("READ_RESUME_RESTART_PASS");global.System.exit();return;}
-  global.SL.open("save");t.tap(510+45*6+20,60);global.SL.close();global.SL.open("save");t.check(global.SL.page==6,"save_page_remembered");
-  global.SL.close();global.SL.open("load");t.tap(510+45*3+20,60);global.SL.close();global.SL.open("load");t.check(global.SL.page==3,"load_page_remembered");
+  global.SL.open("save");var b=global.SL.pages[6];t.tap(b.left+b.width/2,b.top+b.height/2);global.SL.close();global.SL.open("save");t.check(global.SL.page==6,"save_page_remembered");
+  global.SL.close();global.SL.open("load");var b=global.SL.pages[3];t.tap(b.left+b.width/2,b.top+b.height/2);global.SL.close();global.SL.open("load");t.check(global.SL.page==3,"load_page_remembered");
   global.SL.onButton("change",0);t.check(global.SL.mode=="save" && global.SL.page==6,"save_load_pages_independent");global.SL.close();
   global.Debug.message("READ_RESUME_WRITE_PASS");global.System.exit();return;
  }

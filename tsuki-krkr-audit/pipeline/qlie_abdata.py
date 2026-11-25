@@ -96,7 +96,7 @@ def read_first_abdata(raw):
     return tag, decompress_1pc(packed)
 
 
-def read_image_members13(raw):
+def read_image_members13(raw,with_end=False):
     """Read abimage10/abimgdat13 or 14, retaining native attributes.
 
     Structure follows GARbro ArcABMP.cs (MIT, attribution above). Unknown
@@ -117,4 +117,26 @@ def read_image_members13(raw):
         name=take(word()).decode('cp932');identity=take(word()).decode('ascii')
         flags=take(12 if tag==b'abimgdat13' else 76);kind=take(1)[0];size=int.from_bytes(take(4),'little')
         members.append(dict(slot=slot,name=name,identity=identity,flags=flags.hex(),kind=kind,data=take(size)))
+    return (members,at) if with_end else members
+
+
+def read_sound_members10(raw):
+    """Read the optional absound10 tail using its original indexed lengths."""
+    _,at=read_image_members13(raw,with_end=True)
+    if at==len(raw):return []
+    def take(n):
+        nonlocal at
+        if at+n>len(raw):raise ValueError('Truncated ABMP sound index')
+        b=raw[at:at+n];at+=n;return b
+    def word():return int.from_bytes(take(2),'little')
+    if take(16).rstrip(b'\0')!=b'absound10':raise ValueError('Unknown ABMP trailing section')
+    members=[]
+    for slot in range(take(1)[0]):
+        tag=take(16).rstrip(b'\0')
+        if tag not in (b'absnddat10',b'absnddat11'):raise ValueError('Unsupported ABMP sound record')
+        name=take(word()).decode('cp932')
+        if tag!=b'absnddat10':take(word())
+        kind=take(1)[0];size=int.from_bytes(take(4),'little')
+        members.append(dict(slot=slot,name=name,kind=kind,data=take(size)))
+    if at!=len(raw):raise ValueError('Unexpected data after ABMP sound index')
     return members

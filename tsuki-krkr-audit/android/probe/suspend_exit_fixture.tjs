@@ -1,0 +1,23 @@
+// Test-only: reach a voiced unit, then save the independent suspend bookmark.
+kag.visible=false;
+global.sx=%[stage:"start",started:global.System.getTickCount(),at:0];
+global.System.exceptionHandler=function(e){global.Debug.message("SUSPEND_EXIT_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.sx.tap=function(x,y){var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),q=h,lx=x,ly=y;while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);};
+global.sx.tick=function(){
+ var t=global.sx,now=global.System.getTickCount();
+ if(now-t.started>30000){global.Debug.message("SUSPEND_EXIT_FAIL timeout");global.System.exit();return;}
+ if(typeof global.QReader=="undefined"||typeof global.QSystem=="undefined")return;
+ if(t.stage=="start"){
+  global.CFG.vals.SysEffectSpeed=0;global.CFG.vals.TextSpeed=0;global.SL.confirm=false;global.QReader.modal="";
+  global.QScenes.complete=function(){};global.QReader.sceneStart=function(){};
+  t.nativeEnd=global.QFx.endUnit;global.QFx.endUnit=function(){global.sx.nativeEnd();global.QFx.unitWait=0;};
+  global.kag.process("scenario/本編/c02_03a.ks","*MAIN",false);t.stage="run";t.tap(640,360);return;
+ }
+ if(global.QReader.current===void||!global.kag.clickWaiting||!global.kag.inStable||global.QTransitions.locked())return;
+ if(t.stage=="run"){
+  if(global.QReader.current.key!="本編/c02_03a:2"){t.tap(640,360);return;}
+  global.Debug.message("SUSPEND_EXIT_AT "+global.QReader.current.key);
+  global.QSystem.suspendNow();t.stage="done";return;
+ }
+};
+global.sx.timer=new global.Timer(global.sx.tick,"");global.sx.timer.interval=20;global.sx.timer.enabled=true;

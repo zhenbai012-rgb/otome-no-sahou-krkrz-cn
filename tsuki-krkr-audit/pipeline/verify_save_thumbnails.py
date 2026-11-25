@@ -8,7 +8,7 @@ import shutil
 import subprocess
 import uuid
 from PIL import Image,ImageChops,ImageStat
-from stage_android_probe import write_xp3
+from host_process import write_test_xp3 as write_xp3
 from verify_packaged_host import desktop_payload
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -47,7 +47,9 @@ def main():
             assert error<8,(i,error)
     with Image.open(data/'tsuki-save-visible-thumb.bmp') as shown,Image.open(data/'tsuki-save-without-thumb.bmp') as hidden:
         box=ImageChops.difference(shown.convert('RGB'),hidden.convert('RGB')).getbbox()
-        assert box==(660,565,820,655),box
+        from save_visual_contract import build as save_visual
+        visual=save_visual();sx,sy=visual['load']['slots'][9];dx,dy=visual['thumbnail_offset']
+        assert box==(sx+dx,sy+dy,sx+dx+160,sy+dy+90),box
     saved=(data/'tsuki-sl99.bmp').read_bytes()
     restart=launch('restart')
     assert 'SAVE_THUMB_RESTART_PASS' in restart and 'SAVE_THUMB_FAIL' not in restart,restart[-5000:]

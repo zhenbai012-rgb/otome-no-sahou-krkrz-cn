@@ -5,7 +5,8 @@ from pathlib import Path
 import shutil
 import subprocess
 from PIL import Image,ImageChops
-from stage_android_probe import write_xp3,scoped_reader_files,reader_units_for_scope
+from host_process import write_test_xp3 as write_xp3
+from stage_android_probe import scoped_reader_files,reader_units_for_scope
 from portable_scripts import encode_unicode_scripts
 
 ROOT=Path(__file__).resolve().parents[1]

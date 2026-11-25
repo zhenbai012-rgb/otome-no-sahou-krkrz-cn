@@ -1,6 +1,3 @@
-
-*TOP
-
 *MAIN
-[qlie tag="syssub" name="EndRoll"]
-[return]
+[eval exp="global.QMedia.startRoll(global.QRoutes.endrollName)"]
+[s]

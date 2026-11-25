@@ -1,7 +1,7 @@
 ; Destination-engine adapter for original dat save/load semantics.
 ; Capture real MessageLayer operations; never redraw from guessed screenshots.
 [iscript]
-global.QSave=%[original:%[],pages:%[],keys:[],depth:%[],replaying:false];
+global.QSave=%[original:%[],pages:%[],keys:[],depth:%[],replaying:false,storeKind:"read"];
 // Generated recovery labels have no QLIE page/read/speed semantics. Native
 // KAG's normal label callback resets nowait and its separate read tracking.
 global.QSave.nativeLabel=global.kag.onConductorLabel;
@@ -48,10 +48,10 @@ class QSaveTextParser extends KAGParser {
  function QSaveTextParser(text){super.KAGParser();ignoreCR=global.ignoreCR;content=text;loadScenario("tsuki-restored-text");}
  function onScenarioLoad(name){return content;}
 }
-global.QSave.legacyText=function(current) {
- var sep=current.key.indexOf(":"),file=current.key.substr(0,sep),index=+current.key.substr(sep+1),units=global.QReaderUnits[file];
+global.QSave.legacyText=function(current,font=void) {
+ var sep=current.key.indexOf(":"),file=current.key.substr(0,sep),index=+current.key.substr(sep+1),units=global.QReader.units(file);
  if(units===void || units[index]===void || units[index].text!=current.text)throw new global.Exception("Legacy save text does not match source");
- var l=global.kag.current;l.clear();
+ var l=global.kag.current;l.clear();if(font!==void)l.setFont(font);
  for(var i=+units[index].pageStart;i<=index;i++) {
   var text=units[i].display+(i<index && units[i].mode=="full"?"[r]":""),parser=new global.QSaveTextParser(text),tag=void;
   while((tag=parser.getNextTag())!==void) {
@@ -69,9 +69,19 @@ global.QSave.legacyText=function(current) {
 global.QSave.onStore=function(flags,options) {
  global.QSave.bindAll();
  flags.qlieText=global.QSave.clone(%[schema:1,pages:global.QSave.pages,keys:global.QSave.keys]);
+ flags.qlieBookmarkKind=global.QSave.storeKind;
 };
 global.QSave.onRestore=function(flags,clear,options) {
  global.QSave.bindAll();
+ if(flags.qlieBookmarkKind=="scene"){
+  // SceneTop restores the conductor position saved at ^savescene; it must
+  // not be redirected to the old reading unit or replay the previous text.
+  global.QReader.current=void;global.QReader.history=[];global.QReader.sourceMessageShow=false;
+  global.QReader.auto=false;global.QReader.armed=false;
+  if(global.QReader.frame!==void)global.QReader.frame.visible=false;
+  global.QReader.trace("scene_top_restore");
+  return;
+ }
  if(flags.qlieReader===void || flags.qlieReader.current===void)return;
  var current=flags.qlieReader.current,sep=current.key.indexOf(":"),label="*__tsuki_read_"+current.key.substr(sep+1);
  // KAG restore intentionally seeks a label, not saved curLine/curPos. Keep
@@ -84,6 +94,18 @@ global.QSave.onRestore=function(flags,clear,options) {
   catch(e){global.QSave.replaying=false;throw e;}
   global.QSave.replaying=false;global.QSave.pages=saved.pages;
  } else global.QSave.legacyText(current);
+ // A 0.1.27 cls bookmark could store the previous chapter's full-screen
+ // position and inline name. Rebuild only that proven layout defect from the
+ // same original reading unit, after the saved layer operations are replayed.
+ if(current.mode=="window"){
+  var l=global.kag.fore.messages[0],g=global.QSceneData.window_frame,x=g.body[0],y=g.body[1];
+  if(l.marginL!=x || l.marginT!=y-8 || l.frameGraphic!="" || flags.qlieReader.frameMode!="window"){
+   var font=%[face:l.fontFace,size:l._fontSize,color:l.chColor,bold:l.bold];
+   l.setPosition(%[left:0,top:0,width:1280,height:720,marginl:x,margint:y-8,marginr:1280-x-g.textarea[0],marginb:22,frame:"",opacity:0]);
+   global.QSave.legacyText(current,font);global.QReader.setFrame("window");global.QReader.setName(current.name);
+   global.QReader.trace("window_bookmark_migrated",current.key);
+  }
+ }
  global.QReader.trace("read_restore","unit="+current.key+" label="+label+" schema="+(flags.qlieText===void?0:flags.qlieText.schema));
 };
 global.QSave.bindAll();global.kag.addPlugin(global.QSave);

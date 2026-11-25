@@ -1,0 +1,38 @@
+kag.visible=false;global.QSV=%[stage:"run",started:global.System.getTickCount(),at:0,key:""];
+global.System.exceptionHandler=function(e){global.Debug.message("QSLOTS_SAVE_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.QSV.check=function(b,s){if(!b)throw s;global.Debug.message("QSLOTS_SAVE_CHECK "+s);};
+global.QSV.tap=function(x,y){var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),q=h,lx=x,ly=y;while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);};
+global.QSV.tick=function(){
+ var t=global.QSV,now=global.System.getTickCount();
+ if(now-t.started>30000){global.Debug.message("QSLOTS_SAVE_FAIL timeout stage="+t.stage+" current="+(global.QReader===void||global.QReader.current===void?"none":global.QReader.current.key)+" modal="+global.QReader.modal);global.System.exit();return;}
+ if(typeof global.SL=="undefined"||typeof global.QSlots=="undefined")return;
+ if(global.QReader.current===void){
+  if(!t.startedStory){t.startedStory=true;global.kag.process("scenario/本編/c00_01a.ks","*MAIN",false);}
+  return;
+ }
+ if(global.QReader.modal=="scene"){global.QScenes.choose(false);return;}
+ if(!global.kag.clickWaiting||!global.kag.inStable||global.QTransitions.locked())return;
+ if(t.stage=="run"){
+  if(global.QReader.current.key!="本編/c00_01a:3"){t.tap(640,360);return;}
+  global.QSlots.load();if(global.QSlots.has(0))global.QSlots.erase(0);if(global.QSlots.has(1))global.QSlots.erase(1);
+  t.key=global.QReader.current.key;t.check(global.SL.saveSlot(0,true),"save_slot0");t.check(global.QSlots.has(0),"slot0_index");
+  t.check(global.SL.copySlot(0,1),"copy_slot0_to_1");t.check(global.QSlots.has(1),"slot1_index");
+  t.stage="advance";t.tap(640,360);return;
+ }
+ if(t.stage=="advance"){
+  if(global.QReader.current.key=="本編/c00_01a:3"){t.tap(640,360);return;}
+  t.check(global.QReader.current.key!=t.key,"advanced_for_overwrite");
+  t.check(global.SL.saveSlot(0,true),"overwrite_slot0");
+  t.check(global.QSlots.resolve(1).data!=global.QSlots.resolve(0).data,"copy_independent_record");
+  t.check(global.SL.deleteSlot(0),"soft_delete_slot0");
+  t.check(!global.QSlots.has(0) && global.QSlots.has(1),"delete_keeps_slot1");
+  t.check(global.SL.loadSlot(1),"load_copied_slot");
+  t.stage="verify";t.at=now;return;
+ }
+ if(t.stage=="verify"){
+  if(now-t.at<500)return;
+  t.check(global.QReader.current!==void && global.QReader.current.key==t.key,"copied_slot_restores_original");
+  global.Debug.message("QSLOTS_SAVE_PASS");global.System.exit();
+ }
+};
+global.QSV.timer=new global.Timer(global.QSV.tick,"");global.QSV.timer.interval=20;global.QSV.timer.enabled=true;

@@ -84,8 +84,18 @@ def main():
               "build_inputs_current": not stale_inputs,
               "native_optimization_contract":optimized.get('ok') is True and len(optimized.get('hot_files',{}))==4,
               "android_bmp_storage_contract":bmp.get('ok') is True and bmp.get('source_sha256')==hashlib.sha256(bmp_source.read_bytes()).hexdigest()}
-    from verify_packaged_runtime import verify_apk
-    payload=verify_apk(apk);checks.update(payload['checks'])
+    scope=json.loads((Path(__file__).resolve().parents[1]/'android/probe/content-scope.json').read_text(encoding='utf8'))
+    if scope.get('kind')=='full-content':
+        from verify_full_package import verify_resources
+        payload=verify_resources()
+        previous=Path('D:/Game/TsukiOtome_Android_Probe/0.1.29-probe/TsukiOtome-Android-Probe-0.1.29-probe-debug.apk')
+        previous_signature=run([str(BUILD_TOOLS/'apksigner.bat'),'verify','--print-certs',str(previous)])
+        def certificate(result):return re.findall(r'certificate SHA-256 digest: (\w+)',result['output'])
+        checks['same_signer_as_previous_phone_apk']=previous_signature['ok'] and bool(certificate(signature)) and certificate(signature)==certificate(previous_signature)
+    else:
+        from verify_packaged_runtime import verify_apk
+        payload=verify_apk(apk)
+    checks.update(payload['checks'])
     from verify_bmp_storage import verify_apk_writer
     native_bmp=verify_apk_writer(apk);checks['actual_apk_bmp_native_writer']=native_bmp['ok']
     report = {"ok": all(checks.values()), "apk": str(apk), "bytes": apk.stat().st_size,

@@ -42,11 +42,26 @@ def full_frame():
                 effective_tint_alpha=tint_alpha,config_source=config.relative_to(ROOT).as_posix(),
                 config_sha256=hashlib.sha256(config.read_bytes()).hexdigest()),member['data']
 
+def window_frame():
+    from source_ui_assets import Assets,objects,values
+    p=virtual_file('avg/window/windowframe_window.b');raw=p.read_bytes();a=parse_animation(raw)
+    assets=Assets('message-window');parts=assets.parts(p,bank=0)
+    text=next(v for v in parts if v['track']=='Text')
+    layout=objects('avg/window/layout_window.s')
+    name=next(o for o in layout if o['name']=='NameText')
+    cursor=next(o for o in layout if o['name']=='CursorImage')
+    name_pos=list(map(int,values(name,'p')[-1][:2]));name_size=list(map(int,values(name,'ts')[-1][2:]))
+    return dict(source=p.relative_to(ROOT).as_posix(),sha256=hashlib.sha256(raw).hexdigest(),bank=0,
+        parts=[v for v in parts if v['track']!='Text'],body=text['offset'],textarea=[920,300],
+        name=dict(position=name_pos,size=name_size,font_size=20,color=0xffffff),cursor=list(map(int,values(cursor,'p')[-1][:2])),
+        source_layout=name['source'],design_source='avg/imoscripter_custom.s:Imo_Interface_Design',
+        template_source='avg/imoscripter_template_message.txt:$window01')
+
 def build():
     from build_qlie_effect_assets import tjs
     frame,_=full_frame()
     data=dict(fade_events={f:fade_events(f) for f in ('avg','avg2')},
-              image_defaults={f:image_defaults(f) for f in ('avg','avg2')},full_frame=frame)
+              image_defaults={f:image_defaults(f) for f in ('avg','avg2')},full_frame=frame,window_frame=window_frame())
     paths=['avg/imoscripter_custom.s','avg/imoscripter_sentence.s','avg/imoscripter_image.s',
            'avg/imoscripter_fadeeventlist.txt','avg/imoscripter_template_sentence.txt',
            'avg2/imoscripter_fadeeventlist.txt','avg2/imoscripter_template_sentence.txt']

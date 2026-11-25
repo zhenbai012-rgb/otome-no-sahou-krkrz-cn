@@ -1,0 +1,45 @@
+// Reach the actual background through the native title Start hit target.
+kag.visible=false;global.TsukiSkipTitle=false;global.sf.qSceneSeen=%[];
+System.exceptionHandler=function(e){Debug.message("STORY_BG_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
+global.SBG=%[stage:0,started:System.getTickCount(),settle:0,checks:0];
+global.SBG.check=function(ok,s){if(!ok)throw s;global.SBG.checks++;global.Debug.message("STORY_BG_CHECK "+s);};
+global.SBG.tap=function(x,y,wanted=void){var p=global.kag.primaryLayer,h=p.getLayerAt(x,y),lx=x,ly=y,q=h;if(wanted!==void)global.SBG.check(h===wanted,"native_title_start_hit");while(q!==p && q!==null){lx-=q.left;ly-=q.top;q=q.parent;}p.setCursorPos(x,y);h.onMouseDown(lx,ly,global.mbLeft,0);h.onMouseUp(lx,ly,global.mbLeft,0);};
+global.SBG.capture=function(name){
+ var t=global.SBG,base=global.kag.fore.base,r=global.QImages.get(1);
+ t.check(r.loaded=="data2/画像/bg/bg34d.png" && r.props.show=="true","original_cellar_resource_"+name);
+ base.saveLayerImage(global.System.exePath+name+"-base.bmp","bmp32");r.raw.saveLayerImage(global.System.exePath+name+"-source.bmp","bmp32");
+ var shown=global.QTransitions.snapshot();shown.saveLayerImage(global.System.exePath+name+"-shown.bmp","bmp32");invalidate shown;
+ // Independent reference: the original file:none objects have no image to
+ // submit. Leave the real main BG, frame, text, effects and controls intact.
+ var previous=[];for(var id=2;id<=4;id++){var l=global.kag.fore.layers[id+9];previous.push(l.visible);l.visible=false;}
+ var reference=global.QTransitions.snapshot();reference.saveLayerImage(global.System.exePath+name+"-without-empty.bmp","bmp32");invalidate reference;
+ for(var id=2;id<=4;id++)global.kag.fore.layers[id+9].visible=previous[id-2];
+ global.Debug.message("STORY_BG_EMPTY "+name+" "+previous.join(","));
+};
+global.SBG.tick=function(){
+ var t=global.SBG,now=global.System.getTickCount();if(now-t.started>35000)throw "story BG timeout "+t.stage;
+ if(typeof global.QTitle=="undefined")return;
+ if(t.stage==0){if(!global.QTitle.active)return;global.QTitle.open(false);global.QTitle.started-=6500;global.QTitle.tick();global.CFG.vals.TextSpeed=0;global.CFG.apply("TextSpeed",false);global.SL.confirm=false;t.stage=1;return;}
+ if(t.stage==1){for(var i=0;i<global.QTitle.buttons.count;i++){var b=global.QTitle.buttons[i];if(b.spec.action=="Start" && b.shown && b.enabled){t.tap(b.left+int(b.width/2),b.top+int(b.height/2),b);t.stage=2;return;}}return;}
+ if(global.QReader.current===void || !global.kag.clickWaiting || !global.kag.inStable || global.QTransitions.locked() || global.QTransitions.sink!==void)return;
+ var index=+global.QReader.current.key.split(":")[1];
+ if(t.stage==2){
+  if(index<10){t.tap(640,360);return;}if(!t.settle){t.settle=now;return;}if(now-t.settle<700)return;
+  t.check(index==10 && !global.QTitle.active,"start_enters_cellar_story");t.capture("entry");
+  // Exercise empty -> image -> hidden -> image -> none for each source slot.
+  for(var id=2;id<=4;id++){
+   global.QImages.update(id,%[clear:"def",file:"data2/画像/bg/bg34d.png",show:"true",x:640,y:360,align:"center:center"]);
+   var l=global.kag.fore.layers[id+9];t.check(l.visible,"nonempty_auxiliary_visible_"+id);
+   global.QImages.update(id,%[show:"false"]);t.check(!l.visible,"hidden_nonempty_auxiliary_"+id);
+   global.QImages.update(id,%[show:"true"]);t.check(l.visible,"reshown_nonempty_auxiliary_"+id);
+   global.QImages.clear(id);
+  }
+  t.capture("cleared");global.SL.open("save");global.SL.page=0;global.SL.refresh();t.stage=20;return;
+ }
+ if(t.stage==20){t.tap(350,130);t.check(!global.SL.isOpen,"save_returns_to_story");t.stage=21;return;}
+ if(t.stage==21){t.tap(640,360);t.stage=3;return;}
+ if(t.stage==3){if(index==10)return;t.check(index==11,"advance_before_load");global.SL.open("load");global.SL.page=0;global.SL.refresh();t.stage=30;return;}
+ if(t.stage==30){t.tap(350,130);t.loaded=now;t.stage=4;return;}
+ if(t.stage==4){if(now-t.loaded<900)return;t.check(index==10 && global.QReader.armed,"bookmark_restores_original_wait");t.capture("loaded");t.check(global.WaveSoundBuffer.globalVolume==0,"host_audio_muted");global.Debug.message("STORY_BG_PASS checks="+t.checks);global.System.exit();}
+};
+global.SBG.timer=new Timer(global.SBG.tick,"");global.SBG.timer.interval=60;global.SBG.timer.enabled=true;

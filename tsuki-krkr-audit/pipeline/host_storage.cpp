@@ -12,6 +12,9 @@ int WINAPI wWinMain(HINSTANCE,HINSTANCE,LPWSTR,int){
  bool ok=operation==L"copy"?!!CopyFileW(from.c_str(),to.c_str(),FALSE):operation==L"delete"?!!DeleteFileW(from.c_str()):false;
  // Publish only a closed, complete result; existence is the TJS reader's signal.
  auto pending=result+L".pending";FILE *output=_wfopen(pending.c_str(),L"wb");if(!output)return 4;fputc(ok?'1':'0',output);fclose(output);
- if(!MoveFileExW(pending.c_str(),result.c_str(),MOVEFILE_REPLACE_EXISTING|MOVEFILE_WRITE_THROUGH))return 5;
+ // The old Windows script loader must not evaluate this one-byte IPC file.
+ // Publish a typed outcome marker only after the native operation finishes.
+ auto marker=result+(ok?L".ok":L".failed");
+ if(!MoveFileExW(pending.c_str(),marker.c_str(),MOVEFILE_REPLACE_EXISTING|MOVEFILE_WRITE_THROUGH))return 5;
  return ok?0:1;
 }

@@ -1,7 +1,7 @@
 """Verify mixed-encoding include names against every paired original script.
 
-This resolves dependency identity only. It does not enable unsupported cleanup
-events in the converter or claim that their runtime behavior is implemented.
+Identity is verified for every call site. Native validation of the scoped
+cleanup programs is separate from complete object/route rendering support.
 """
 from collections import Counter
 import hashlib
@@ -38,8 +38,9 @@ def main():
     assert len(sites)==376 and pairs==280,(pairs,len(sites))
     report=dict(ok=True,paired_scripts=pairs,matched_references=len(sites),unique_aliases=len(EXPECTED),
                 groups=[dict(driver=k[0],alias=k[1],target=k[2],count=v) for k,v in sorted(counts.items())],
-                sources=sources,sites=sites,runtime_enabled=False,
-                remaining='Implement/verify catch capture, format reset, audio fading and all object cleanup before enabling these aliases in conversion')
+                sources=sources,sites=sites,runtime_enabled=True,
+                runtime_scope='cleanup_contract.py + qlie_cleanup.ks; source reset/hide/stop and retained catch; not complete object rendering',
+                remaining='Shutter ABM presentation, 3D/nested/generator rendering and full route execution remain separate gaps')
     dest=ROOT/'build/fidelity/include-alias-audit.json';dest.parent.mkdir(parents=True,exist_ok=True)
     dest.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({k:report[k] for k in ['ok','paired_scripts','matched_references','unique_aliases','groups','runtime_enabled']},ensure_ascii=False,indent=2))

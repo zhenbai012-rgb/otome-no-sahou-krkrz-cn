@@ -9,7 +9,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import zipfile
-from stage_android_probe import write_xp3
+from host_process import write_test_xp3 as write_xp3
 from verify_packaged_runtime import verify_apk
 from xp3_reader import XP3Reader
 from PIL import Image,ImageChops
@@ -24,6 +24,7 @@ def desktop_payload(apk):
     archive=XP3Reader(raw)
     files={n:archive.read(n) for n in archive.files}
     startup=files['startup.tjs'].decode('utf-16')
+    startup='global.TsukiSkipTitle=true;\n'+startup
     assert startup.count('Plugins.link("KAGParserEx.dll");')==1
     startup=startup.replace('Plugins.link("KAGParserEx.dll");',
                             'Plugins.link("KAGParser.dll");Plugins.link("wuvorbis.dll");')
@@ -71,7 +72,8 @@ def main():
     report=dict(ok=ok,apk_sha256=validation['sha256'],resource_sha256=hashlib.sha256(raw).hexdigest(),
         source='Actual assets/data.xp3 from verified APK',
         test_only_adapters=['Desktop KAGParser and Vorbis DLLs','Identical installed Windows fonts instead of Android font registration',
-                            'Diagnostic entry and exception handler','WM_NULL heartbeat for the hidden legacy Win32 event loop; no input or script/timing changes'],
+                            'Diagnostic entry and exception handler','WaveSoundBuffer.globalVolume=0 in isolated test startup; channel settings and real audio decoding/timing unchanged',
+                            'WM_NULL heartbeat for the hidden legacy Win32 event loop; no input or script/timing changes'],
         unicode_default='Shift_JIS',native_menu_shim_unchanged=True,
         original_media_and_font_bytes_unchanged=True,scrollbar_composite_visible=visible,
         log_swipe_assertions=log.count('diag_pass log_swipe_'),android_device_verified=False)

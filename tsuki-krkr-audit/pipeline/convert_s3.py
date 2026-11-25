@@ -8,7 +8,7 @@ v3 相对 v2 补齐：
   - 文件跳转：\\sub,@@!FilejumpName + \\jmp,ResultStr[0],_RouteFile -> [qfilejump]
   - 每个文件开头写入 [qself]，供流程表定位
 """
-import os, re, json, sys
+import os, re, json, sys, tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -17,7 +17,7 @@ from qlie_templates import expand as expand_template,include_files,driver
 from actor_contract import defaults as actor_defaults,exact_storage,tuple_name,name_style
 from scene_contract import image_defaults
 
-ROOT = Path(r"C:\Users\27828\Desktop\woork\tsuki-krkr-audit")
+ROOT = Path(__file__).resolve().parents[1]
 # 默认用汉化版中文剧本；QLIE_SRC=scenario_merged 可切回日文原版
 _DEFAULT_SRC = "scenario_cn" if (ROOT / "scenario_cn").is_dir() else "scenario_merged"
 SRC = ROOT / os.environ.get("QLIE_SRC", _DEFAULT_SRC)
@@ -88,10 +88,14 @@ def resolve(assets, kind, name):
         hit = tbl.get(key) or tbl.get(key.split("/")[-1])
         if hit and asset_ok(hit):
             return hit, True
+        try:real=str(name).encode('gb18030').decode('cp932').replace('\\','/').lower()
+        except UnicodeError:real=''
+        hit=tbl.get(real) or tbl.get(real.split('/')[-1])
+        if hit and asset_ok(hit):return hit,True
         return name, False
     if kind == "voice":
         k2 = key[3:] if key.startswith("ap_") else key
-        hit = tbl.get(k2) or tbl.get(key)
+        hit = tbl.get(key) or tbl.get(k2)
         return (hit, True) if hit else (name, False)
     stem = key[:-4] if key.endswith(".ogg") else key
     hit = tbl.get(stem) or tbl.get(key)
@@ -182,34 +186,10 @@ def page_label(text, n=14):
     return s[:n]
 
 
-EVAL_RE = re.compile(r'^\[eval exp="(.*)"\]$')
-
-
-def fix_eval_quotes(line):
-    """[eval exp="…\"…"] 里的转义引号在 KAG 不可靠，改用单引号定界。"""
-    m = EVAL_RE.match(line.strip())
-    if not m:
-        return line
-    expr = m.group(1)
-    if '\\"' not in expr:
-        return line
-    expr = expr.replace('\\"', '"')
-    return "[eval exp='" + expr + "']"
-
-
-EVAL_RE = re.compile(r'^\[eval exp="(.*)"\]$')
-
-
-def fix_eval_quotes(line):
-    """[eval exp="…\"…"] 里的转义引号在 KAG 不可靠，改用单引号定界。"""
-    m = EVAL_RE.match(line.strip())
-    if not m:
-        return line
-    expr = m.group(1)
-    if '\\"' not in expr:
-        return line
-    expr = expr.replace('\\"', '"')
-    return "[eval exp='" + expr + "']"
+def expression_tag(expression, tag="eval"):
+    """Encode a TJS expression as one native KAG attribute (backtick escapes)."""
+    value=expression.replace('`','``').replace("'","`'")
+    return "["+tag+" exp='"+value+"']"
 
 
 def convert_text(line):
@@ -272,6 +252,7 @@ class Converter:
         self.res = res or {}
         self.unresolved = {}
         self.selfname = ""
+        self.scene_checkpoints = 0
         self.pending_filejump = False
         self.shadow = {}
         self.last_storage = {}
@@ -279,16 +260,20 @@ class Converter:
         self.counts = {}
         self.missing = []
         self.actor_missing = []
+        self.optional_voice=[]
         self.reader_units={}
         # imoscripter_template_message.txt: $full01=mode:stack / $window01=mode:cls
         self.msg_mode = "window"
         self.flavor = 'avg'
+        self.chapter_header = False
+        self.full_content=json.loads((ROOT/'android/probe/content-scope.json').read_text(encoding='utf8')).get('kind')=='full-content'
 
     def set_msg_mode(self, mode, out):
         """按模板切换消息层框体与清屏模式（KAG3 [position].frame 支持换框体图）。"""
-        if mode == self.msg_mode:
+        if mode == self.msg_mode and getattr(self,'msg_applied',False):
             return
         self.msg_mode = mode
+        self.msg_applied = True
         out.append("[cm]")
         self.text_page_start=len(self.reader_units.get(self.selfname,[]))
         if mode == "full":
@@ -297,10 +282,14 @@ class Converter:
                        'marginl=180 margint=48 marginr=180 marginb=60 visible=true]')
             out.append('[eval exp=\'global.QReader.setFrame("full")\']')
         else:
-            out.append('[position layer=message0 page=fore frame="msgwindow" '
-                       'left=0 top=420 width=1280 height=300 '
-                       'marginl=180 margint=44 marginr=180 marginb=60 visible=true]')
+            from scene_contract import window_frame
+            geometry=window_frame();x,y=geometry['body'];w,h=geometry['textarea']
+            out.append(f'[position layer=message0 page=fore frame="" opacity=0 '
+                       f'left=0 top=0 width=1280 height=720 '
+                       f'marginl={x} margint={y-8} marginr={1280-x-w} marginb=22 visible=true]')
             out.append('[eval exp=\'global.QReader.setFrame("window")\']')
+            # Original CursorImage/Click.b handles the wait marker in both
+            # modes; no KAG static glyph may remain as a second marker.
         self.bump("msgmode_" + mode)
 
     def bump(self, k, n=1):
@@ -313,7 +302,8 @@ class Converter:
             if style['rgb'] is not None:
                 space='　' if style['indent'] else ''
                 return f'[font color=0x{style["rgb"]:06x}]{space}【{speaker}】[font color=0x{style["body_rgb"]:06x}][r]'
-        return f'[font size=20 color=0xffffff]【{speaker}】[resetfont][r]'
+        # Original cls mode writes the speaker to the separate NameText object.
+        return ''
 
     def miss(self, kind, name):
         k = f"{kind}:{name}"
@@ -370,13 +360,22 @@ class Converter:
 
     # ---------------- 立绘 / 背景 ----------------
     def emit_chara(self, layer, kv, flags, out):
+        from source_value_aliases import native
+        kv={k:native(k,v) if k in ('motion','base') else v for k,v in kv.items()}
+        kv={k:v.split(':')[0] if re.fullmatch(r'file[0-6]',k) else v for k,v in kv.items()}
         st=self.shadow.setdefault(layer,dict(actor_defaults(self.flavor)))
         if kv.get('clear')=='def':st.clear();st.update(actor_defaults(self.flavor))
         st.update(kv);props=dict(kv)
-        if any('file'+str(i) in kv for i in range(7)) or kv.get('clear')=='def':
+        # Native 00BaseFile/01SubFile re-run on every refresh. A show/hide
+        # transition must therefore rebuild the image from the retained tuple;
+        # otherwise hide:false leaves only attributes restored and the layer
+        # blank. file0:none still resolves to the empty storage.
+        reload_image=(any('file'+str(i) in kv for i in range(7)) or kv.get('clear')=='def'
+                      or 'show' in kv or 'hide' in kv)
+        if reload_image:
             name=tuple_name(st)
-            storage=exact_storage(name) if name else ''
-            if storage is None:
+            storage=exact_storage(name) if name and st.get('hide')!='true' else ''
+            if name and st.get('hide')!='true' and storage is None:
                 self.missing.append(name)
                 self.actor_missing.append(dict(script=self.selfname,layer=layer,name=name,params=kv))
                 self.bump('actor_exact_resource_deferred');storage=''
@@ -395,50 +394,35 @@ class Converter:
             out.append('[eval exp="global.QFx.playFlash()"]')
             self.bump("bg_source_animation")
             return
-        # bg01 is drawn into the base bitmap. Its children (text/UI/sprites)
-        # are not scaled. Position-only commands retain the loaded source.
-        if layer == 1:
-            props=dict(kv)
-            if 'file' in props and props['file'].lower()!='none':
+        # All background objects use the same retained-source renderer. Prefer
+        # the original .b before extracted preview JPG/PNG representations.
+        props=dict(kv)
+        if 'file' in props and props['file'].lower()!='none':
+            from abmp_contract import scene_container
+            container=scene_container(props['file'])
+            if container is not None:
+                import hashlib
+                props['file']='@abmp:'+hashlib.sha256(container.read_bytes()).hexdigest()[:24]
+            else:
                 img,ok=resolve(self.res,'img',props['file'])
                 if not ok:
                     self.miss('img',props['file']);self.bump('bg_missing')
-                    out.append('; QLIE_BG_DEFERRED '+json.dumps(props,ensure_ascii=False))
-                    return
+                    out.append('; QLIE_BG_DEFERRED '+json.dumps(props,ensure_ascii=False));return
                 props['file']=img
-            from build_qlie_effect_assets import tjs
-            out.append("[eval exp='global.QImages.update(%d, %s)']" % (layer,tjs(props)))
-            self.bump('bg_source_object')
-            return props
-        hide = (kv.get("clear") == "def"
-                or kv.get("show", "").lower() == "false"
-                or not kv.get("file") or str(kv.get("file")).lower() == "none")
-        if hide:
-            out.append(f'[layopt layer={kag_layer} page={page} visible=false]')
-            self.bump("bg_hide")
-            return
-        img, ok = resolve(self.res, "img", kv["file"])
-        if not ok:
-            # 不输出 [image]：KAG3 加载不存在的文件会抛异常中断脚本
-            self.miss("img", kv["file"])
-            out.append(f'[layopt layer={kag_layer} page={page} visible=false]')
-            self.bump("bg_missing")
-            return
-        out.append(f'[layopt layer={kag_layer} page={page} visible=true]')
-        attrs = [f'layer={kag_layer}', f'page={page}', f'storage="{esc(img)}"']
-        if "x" in kv or "y" in kv:
-            px = kv.get("x", 0)
-            py = kv.get("y", 0)
-            out.append(f'[layopt layer={kag_layer} page={page} left={px} top={py}]')
-        if "alpha" in kv:
-            attrs.append(f'opacity={kv["alpha"]}')
-        out.append("[image " + " ".join(attrs) + "]")
-        self.bump("bg")
-
+        for i in range(4):
+            field='rep'+str(i)
+            if field in props and props[field].lower()!='none':
+                img,ok=resolve(self.res,'img',props[field])
+                if not ok:raise ValueError('Original background replacement missing: '+props[field])
+                props[field]=img
+        from build_qlie_effect_assets import tjs
+        out.append("[eval exp='global.QImages.update(%d, %s)']" % (layer,tjs(props)))
+        self.bump('bg_source_object');return props
     # ---------------- 主转换 ----------------
     def convert_lines(self, text, out, selfname, depth=0):
         if depth==0:
             self.selfname=selfname
+            self.scene_checkpoints=0
             self.text_page_start=0
         block_open = False
         pending = []
@@ -446,8 +430,13 @@ class Converter:
         graphics=[]
         graphic_events=[]
         sentence_commands=[]
+        message_commands=[]
+        face_commands=[]
+        audio_commands=[]
+        cleanup_programs=[]
         voices=[]
         unit_voice=""
+        speaker_identity=""
         state = {"last": None}
         sel = {"n": 0, "counts": []}
 
@@ -458,14 +447,15 @@ class Converter:
                 state["last"] = "[cm]"
 
         def flush():
-            nonlocal block_open, speaker_prefix, unit_voice
-            if graphics or sentence_commands:
+            nonlocal block_open, speaker_prefix, speaker_identity, unit_voice
+            refreshed=bool(graphics or sentence_commands or cleanup_programs or message_commands or audio_commands or face_commands)
+            if refreshed:
                 from build_qlie_effect_assets import tjs
                 # Native pending tables refresh each object once per sentence,
                 # in image-then-Chara8e order. Merge incremental fields first.
                 jobs={}
                 for e in graphic_events:
-                    if e['kind']=='actor' or (e['id']==1 and e.get('render',True)):
+                    if e.get('render',True) and e['kind'] in ('actor','image'):
                         job=jobs.setdefault((e['kind'],e['id']),dict(kind=e['kind'],id=e['id'],props={}))
                         if e['props'].get('clear')=='def':
                             job['props'].clear()
@@ -474,8 +464,15 @@ class Converter:
                 # Original EventSentenceRefresh prepares music/sound before
                 # image/chara refresh. Loading audio after starting p4's clock
                 # loses the beginning of a short movement on the first play.
+                if audio_commands:
+                    out.append("[eval exp='global.QAudio.refresh(%s, %s)']" % (json.dumps(self.flavor),tjs(audio_commands)))
                 out.append("[eval exp='global.QFx.prepareUnit(%s, %s, %s)']" %
                            (json.dumps(self.flavor),tjs(graphic_events),tjs(sentence_commands)))
+                if cleanup_programs:
+                    out.append("[eval exp='global.QCleanup.refresh(%s, %s, %s)']" %
+                               (json.dumps(self.flavor),tjs(cleanup_programs),'true' if pending else 'false'))
+                if message_commands:
+                    out.append("[eval exp='global.QReader.applyMessage(%s, %s)']" % (tjs(message_commands),'true' if pending else 'false'))
                 images=[];actors=[]
                 for key in sorted(jobs,key=lambda k:(k[0]=='actor',k[1])):
                     job=jobs[key]
@@ -485,15 +482,22 @@ class Converter:
                 out.extend(images)
                 out.extend(l for l in graphics if 'global.QActors.update(' not in l and 'global.QImages.update(' not in l)
                 out.extend(actors)
+                out.append("[eval exp='global.QFaces.refresh(%s, %s, %s)']" % (tjs(face_commands),json.dumps(speaker_identity,ensure_ascii=False),json.dumps(self.flavor)))
                 # Native voice playback follows image/chara refresh, while
                 # music and SE refresh precede it (custom.s:252..269).
                 out.extend(voices);voices.clear()
                 out.append('[eval exp="global.QFx.endUnit()"]')
-                out.extend(['[if exp="global.QFx.unitWait>0"]','[wait time=&global.QFx.unitWait canskip=false]','[endif]'])
-                graphics.clear();graphic_events.clear();sentence_commands.clear()
+                out.extend(['[if exp="global.QFx.unitWait>0"]','[wait time=&global.QFx.unitWait canskip=&global.QFx.unitWaitCanSkip]','[endif]'])
+                graphics.clear();graphic_events.clear();sentence_commands.clear();cleanup_programs.clear();message_commands.clear()
+                audio_commands.clear()
+                face_commands.clear()
+            elif pending:
+                from build_qlie_effect_assets import tjs
+                out.append("[eval exp='global.QFaces.refresh([], %s, %s)']" % (json.dumps(speaker_identity,ensure_ascii=False),json.dumps(self.flavor)))
             out.extend(voices);voices.clear()
             if not pending:
                 speaker_prefix = ""
+                speaker_identity=""
                 unit_voice=""
                 return
             # Imo_FormatModeMulti inserts ReturnCode=[n] between source lines.
@@ -505,6 +509,7 @@ class Converter:
             out.append("[eval exp='global.QReader.unit(%s, %d)']" % (json.dumps(selfname,ensure_ascii=False),unit_number))
             pending.clear()
             speaker_prefix = ""
+            speaker_identity=""
             unit_voice=""
             block_open = True
             if self.msg_mode == "full":
@@ -540,7 +545,19 @@ class Converter:
             inc = INCLUDE_RE.match(s)
             if inc:
                 flush()
-                out.append("; engine include skipped: " + inc.group(1).replace("\\", "/"))
+                target=inc.group(1).replace("\\","/").strip()
+                base=target.rsplit("/",1)[-1].lower()
+                if base=="header.s" and depth==0:
+                    # Original header runs before @@MAIN and calls Avg_Create.
+                    # The generated *MAIN entry performs the same runtime call.
+                    self.chapter_header=True
+                    self.bump("chapter_header")
+                    continue
+                if base=="footer.s" and depth==0:
+                    out.append("[eval exp='global.QChapter.leave(%s)']" % json.dumps(self.flavor))
+                    self.bump("chapter_footer")
+                    continue
+                out.append("; engine include skipped: " + target)
                 self.bump("engine_include_skipped")
                 continue
 
@@ -551,6 +568,7 @@ class Converter:
                 if name:
                     out.append("")
                     out.append("*" + name)
+                    self.msg_applied=False
                 self.bump("label")
                 continue
 
@@ -560,8 +578,13 @@ class Converter:
                     vn = s[1:].strip()
                     vp, vok = resolve(self.res, "voice", vn)
                     if not vok:
-                        self.miss("voice", vn)
-                        self.bump("voice_missing")
+                        from qlie_templates import virtual_file
+                        from actor_contract import read
+                        setting=virtual_file(self.flavor+'/setting.txt')
+                        if self.full_content and re.search(r'^VoiceFileError=0\s*$',read(setting),re.M):
+                            self.optional_voice.append(dict(script=selfname,name=vn,source=setting.relative_to(ROOT).as_posix(),reason='Original VoiceFileError=0: native FileSerch returns empty; no substitute clip'))
+                            self.bump('source_absent_optional_voice')
+                        else:self.miss("voice", vn);self.bump("voice_missing")
                     else:
                         unit_voice=vp
                         voices.append("[eval exp='global.QReader.playVoice(%s)']" % json.dumps(vp,ensure_ascii=False))
@@ -574,6 +597,7 @@ class Converter:
                     # 自报姓名后剧本改用不带 ＠ 的【スタンレー】。
                     # QLIE_KEEP_FULL_NAME=1 可保留完整【A＠B】。
                     speaker = nm.group(1).strip()
+                    speaker_identity=speaker
                     if "＠" in speaker and not os.environ.get("QLIE_KEEP_FULL_NAME"):
                         speaker = speaker.split("＠", 1)[1].strip()
                         self.bump("speaker_display_name")
@@ -597,6 +621,12 @@ class Converter:
             if sig == '^' and CHARA_RE.match(name):
                 expanded,_=expand_template('chara8e',rest,self.flavor)
                 kv,flags,pos=split_params(expanded)
+            if sig=='^' and name=='message':
+                expanded,_=expand_template('message',rest,self.flavor)
+                kv,flags,pos=split_params(expanded)
+            if sig=='^' and name=='face':
+                expanded,_=expand_template('face',rest,self.flavor)
+                kv,flags,pos=split_params(expanded)
 
             cm, bgm, sem = CHARA_RE.match(name), BG_RE.match(name), SE_RE.match(name)
 
@@ -608,31 +638,24 @@ class Converter:
                 graphic_events.append(dict(kind='image',id=int(bgm.group(1)),props=props or dict(kv),render=props is not None))
             elif sig == "^" and sem:
                 ch = int(sem.group(1))
-                f = kv.get("file") or (pos[0] if pos else "")
-                if f and f.lower() != "none":
-                    aud, ok = resolve(self.res, "se", f)
-                    if not ok:
-                        # 不输出 [playse]：KAG3 加载不存在的音频会抛异常中断脚本
-                        self.miss("se", f)
-                        self.bump("se_missing")
-                    else:
-                        attrs = [f'storage="{esc(aud)}"', f'buf="{ch}"']
-                        for k in ("vol", "loop", "time", "delay", "pan", "voltype", "seek"):
-                            if k in kv:
-                                attrs.append(f'{k}="{esc(kv[k])}"')
-                        out.append("[playse " + " ".join(attrs) + "]")
-                        self.bump("se")
-                else:
-                    out.append(f'[stopse buf="{ch}"]')
-                    self.bump("se_stop")
+                from build_qlie_effect_assets import tjs
+                audio,_=expand_template('sound',rest,self.flavor)
+                audio_kv=split_params(audio)[0]
+                if audio_kv.get('file','none')!='none':
+                    aud,ok=resolve(self.res,'se',audio_kv['file'])
+                    if not ok:self.miss('se',audio_kv['file'])
+                    else:audio_kv['storage']=aud
+                audio_commands.append(dict(name=name,props=audio_kv))
+                self.bump('source_audio');continue
             elif name == "sentence":
                 sentence_commands.append(sentence_params(rest,self.flavor))
                 self.bump("sentence")
             elif name == "message":
+                message_commands.append(kv)
                 # ^message,$full01 / $window01 是模板里的模式切换指令
-                if "$full" in rest.lower():
+                if kv.get('mode')=='stack':
                     self.set_msg_mode("full", out)
-                elif "$window" in rest.lower():
+                elif kv.get('mode')=='cls':
                     self.set_msg_mode("window", out)
                 # Imo_Message_Refresh_Before forces show=true when this unit
                 # has text. show:false hides interface objects; it is not cc.
@@ -642,7 +665,8 @@ class Converter:
                     state["last"] = "[cm]"
                     block_open = False
                 if "fontsize" in kv:
-                    out.append(f'[font size="{esc(kv["fontsize"])}"]')
+                    size=kv['fontsize'].split(':')[0]
+                    if size.isdecimal():out.append(f'[font size="{esc(size)}"]')
                 if kv.get("show", "").lower() == "true":
                     out.append("[msgshow]")
                 self.bump("message")
@@ -654,55 +678,37 @@ class Converter:
                     self.set_msg_mode("window", out)
                 self.bump("layout")
             elif name == "face":
-                if kv.get("clear") == "def" or kv.get("show", "").lower() == "false":
-                    out.append("[facehide]")
-                    self.bump("face_hide")
-                elif kv:
-                    attrs = [f'{k}="{esc(v)}"' for k, v in kv.items()]
-                    out.append("[faceimg " + " ".join(attrs) + "]")
-                    self.bump("face")
-                else:
-                    self.bump("face_noop")
+                if self.full_content and 'file' in kv:
+                    from source_value_aliases import native
+                    kv['file']=native('file',kv['file'])
+                face_commands.append(kv);self.bump('face_source_object')
             elif name == "music01":
-                f = kv.get("file")
-                if f and f.lower() != "none":
-                    aud, ok = resolve(self.res, "music", f)
-                    if not ok:
-                        self.miss("music", f)
-                        self.bump("bgm_missing")
-                    else:
-                        attrs = [f'storage="{esc(aud)}"']
-                        for k in ("vol", "loop", "time", "pan", "voltype"):
-                            if k in kv:
-                                attrs.append(f'{k}="{esc(kv[k])}"')
-                        out.append("[playbgm " + " ".join(attrs) + "]")
-                        self.bump("bgm")
-                else:
-                    out.append("[stopbgm]")
-                    self.bump("bgm_stop")
+                from build_qlie_effect_assets import tjs
+                audio,_=expand_template('music',rest,self.flavor)
+                audio_kv=split_params(audio)[0]
+                if audio_kv.get('file','none')!='none':
+                    aud,ok=resolve(self.res,'music',audio_kv['file'])
+                    if not ok:self.miss('music',audio_kv['file'])
+                    else:audio_kv['storage']=aud
+                audio_commands.append(dict(name=name,props=audio_kv))
+                self.bump('source_audio');continue
             elif name in ("effect", "ef01", "ef02", "textani"):
-                if not kv and not pos:
-                    self.bump("fx_noop")
-                else:
-                    # 直接输出 KAG3 原生标签，不经 [fx] 宏展开。
-                    # 宏里 [if exp="mp.xxx==..."] 实测条件恒真（voice 宏也
-                    # 曾因参数替换失败而绕过），会把所有特效分支一次全触发。
-                    mo = kv.get("motion", "")
-                    lines = []
-                    if (mo == "def" or kv.get("clear") == "def"
-                            or str(kv.get("file", "")).lower() == "none"
-                            or kv.get("show", "").lower() == "false"):
-                        lines.append("[freeimage layer=15 page=fore]")
-                        lines.append("[layopt layer=15 page=fore visible=false]")
-                        self.bump("fx_clear")
-                    if mo and mo != "def":
-                        # effect01.b motion names do not define timing or
-                        # amplitude. Retain the original request for the
-                        # general animation player, never invent a quake.
-                        lines.append("[eval exp='global.QFx.deferEffect(%s)']" % json.dumps(rest,ensure_ascii=False))
-                        self.bump("fx_source_deferred")
-                    out.extend(lines)
-                    self.bump("fx")
+                from build_qlie_effect_assets import tjs
+                expanded,_=expand_template('image',rest,self.flavor)
+                props=split_params(expanded)[0]
+                from source_value_aliases import native
+                for field in ('file','base','motion'):
+                    if field in props and props[field] not in ('none','def',''):
+                        props[field]=native(field,props[field])
+                for field in ('rep0','rep1','rep2','rep3'):
+                    if field in props and props[field] not in ('none','pass'):
+                        storage,found=resolve(self.res,'img',props[field])
+                        if found:props[field]=storage
+                        else:self.miss('img',props[field])
+                graphics.append("[eval exp='global.QFx.effectUpdate(%s,%s)']" % (tjs(props),json.dumps(name)))
+                if props.get('motion','def') not in ('def','フラッシュ'):
+                    graphics.append("[eval exp='global.QFx.deferEffect(%s)']" % tjs(props))
+                self.bump('effect_source_retained')
             elif name == "camera":
                 # 转换期直接出 [quake]/[stopquake]，不走 [camera] 宏：
                 # 宏里靠 [if exp="mp.xxx==..."] 分支实测条件恒真，会把所有
@@ -723,10 +729,15 @@ class Converter:
                 n = sel["counts"][-1][0] if sel["counts"] else 1
                 out.append(f"*Qseldone_{n}")
                 self.bump("selectjmp")
+            elif name=='branch1' and self.full_content:
+                self.bump('source_branch_prepare')
+            elif name=='branchjmp' and self.full_content:
+                out.append("[eval exp='global.QRoutes.branch(%s,1)']" % json.dumps(selfname,ensure_ascii=False));out.append('[s]');self.bump('source_branch_dispatch')
 
             elif name == "checkpoint":
                 out.append('[savepoint arg="' + esc(",".join(pos)) + '"]')
-                out.append("[eval exp='global.QScenes.checkpoint(%s, %d)']" % (json.dumps(selfname,ensure_ascii=False),int(pos[0]) if pos and pos[0].isdigit() else 0))
+                out.append("[eval exp='global.QScenes.checkpoint(%s, %d, %d)']" % (json.dumps(selfname,ensure_ascii=False),int(pos[0]) if pos and pos[0].isdigit() else 0,self.scene_checkpoints))
+                self.scene_checkpoints+=1
                 self.bump("checkpoint")
             elif name == "savescene":
                 out.append('[scenetitle arg="' + esc("|".join(pos)) + '"]')
@@ -736,9 +747,28 @@ class Converter:
                 title = (pos[0] if pos else "").replace('"', "").replace("\\", "").strip()
                 if title:
                     out.append("[eval exp='global.SceneName = \"%s\"']" % title)
+                # Original Avg_SaveTextScene runs Misc_SceneTopSave after the
+                # scene title/date update. Keep it independent of AutoSave.
+                out.append("[eval exp='global.QSystem.sceneCheckpoint(%s)']" % json.dumps(selfname,ensure_ascii=False))
                 self.bump("savescene")
             elif name == "include":
                 target = pos[0] if pos else rest
+                from cleanup_contract import canonical,program
+                source_name=canonical(target)
+                if source_name is not None:
+                    cleanup_programs.append(source_name)
+                    for command in program(self.flavor,source_name)['commands']:
+                        cn,cp=command['name'],command['props']
+                        if cn=='sentence':sentence_commands.append(cp)
+                        elif CHARA_RE.fullmatch(cn):
+                            num=int(cn[5:]);self.shadow[num]=dict(actor_defaults(self.flavor))
+                            graphic_events.append(dict(kind='actor',id=num,props=dict(clear='def',storage=''),render=False))
+                        elif BG_RE.fullmatch(cn):
+                            graphic_events.append(dict(kind='image',id=int(cn[2:]),props=cp,render=False))
+                    if any(c['name']=='message' and c['props'].get('clear')=='def' for c in program(self.flavor,source_name)['commands']):
+                        self.text_page_start=len(self.reader_units.get(selfname,[]))
+                    self.bump('source_cleanup_include')
+                    continue
                 body = self.includes.get(target.lower())
                 if body is not None and depth < 4:
                     self.convert_lines(decode_script(body), out, selfname, depth + 1)
@@ -747,6 +777,10 @@ class Converter:
                 else:
                     out.append(f'[qlie tag="include" arg="{esc(target)}"]')
                     self.bump("include_missing")
+            elif name in ('ev01','ev02','Filedmon') and self.full_content:
+                # No matching project object or rep.a registration in either
+                # original driver; Imo_FormatModeMulti ignores unknown ^ text.
+                self.bump('source_unregistered_directive_ignored')
             elif name in ("savefilter", "format", "layout", "Filedmon", "branch1", "branchjmp"):
                 out.append(f'[qlie tag="{name}" arg="{esc(",".join(pos) or rest)}"]')
                 self.bump("qlie_passthrough")
@@ -754,7 +788,7 @@ class Converter:
             elif sig == "\\" and name in ("gvar", "svar", "var"):
                 if len(pos) >= 2:
                     scope = "g" if name == "gvar" else "l"
-                    out.append(f'[eval exp="Q.declare(Q, \\"{scope}\\", \\"{esc(pos[0])}\\", \\"{esc(",".join(pos[1:]))}\\")"]')
+                    out.append(expression_tag("Q.declare(Q, "+", ".join(json.dumps(v,ensure_ascii=False) for v in (scope,pos[0],",".join(pos[1:])))+")"))
                     self.bump("qdecl")
                 else:
                     out.append(f'[qlie tag="{name}" raw="{esc(rest)}"]')
@@ -763,7 +797,7 @@ class Converter:
             elif sig == "\\" and name == "cal":
                 got = translate_assign(rest)
                 if got:
-                    out.append(f'[eval exp="{esc(got[1])}"]')
+                    out.append(expression_tag(got[1]))
                     self.bump("qset")
                 else:
                     out.append(f'[qlie tag="cal" raw="{esc(rest)}"]')
@@ -776,21 +810,30 @@ class Converter:
                 else:
                     parts = raw.split(",", 1)
                     dest, src = (parts[0], parts[1] if len(parts) > 1 else "")
-                out.append(f'[eval exp="Q.copy(Q, \\"{esc(dest.strip())}\\", \\"{esc(src.strip())}\\")"]')
+                if self.full_content and dest.strip()=="llog" and src.strip()==r'\?k':
+                    # Native llog.?k gates the forced first OP viewing. Scene
+                    # completion is stored only after leaving this source file.
+                    out.append("[eval exp='global.Q.ResultInt=[global.sf.qSceneSeen[%s]?1:0]']" % json.dumps(selfname,ensure_ascii=False))
+                    self.bump('source_movie_read_log');continue
+                if self.full_content and dest.strip()=="sys" and src.strip()==r'\?sr':
+                    out.append('[eval exp="global.Q.ResultStr[0]=global.QRoutes.replayLabel===void?\'\':global.QRoutes.replayLabel"]')
+                    self.bump('source_replay_query');continue
+                out.append(expression_tag("Q.copy(Q, "+json.dumps(dest.strip(),ensure_ascii=False)+", "+json.dumps(src.strip(),ensure_ascii=False)+")"))
                 self.bump("qscp")
 
             elif sig == "\\" and name == "a":
-                out.append(f'[eval exp="Q.push(Q, {esc(translate(pos[0]) if pos else chr(34)+chr(34))})"]')
+                out.append(expression_tag("Q.push(Q, "+(translate(pos[0]) if pos else chr(34)+chr(34))+")"))
                 self.bump("qpush")
 
             elif sig == "\\" and name == "ans":
-                out.append(f'[eval exp="Q.ResultStr[0] = {esc(pos[0] if pos else chr(34)+chr(34))}"]')
+                out.append(expression_tag("Q.ResultStr[0] = "+(pos[0] if pos else chr(34)+chr(34))))
                 self.bump("qans")
 
             elif sig == "\\" and name == "if":
                 cond = ",".join(pos)
                 cond = re.sub(r"\\then\s*$", "", cond).strip().strip(",")
-                out.append(f'[if exp="{esc(translate(cond))}"]')
+                expression=translate(cond)
+                out.append(expression_tag(expression,"if"))
                 self.bump("if")
             elif sig == "\\" and name == "else":
                 out.append("[else]")
@@ -806,7 +849,17 @@ class Converter:
                 target = pos[0] if pos else ""
                 extra = pos[1:]
                 fname = (extra[0] if extra else "").strip().strip('"')
-                if name == "sub" and target == "@@!FilejumpName":
+                if name == "sub" and target == "@@!Avg_Create":
+                    # Original Avg_Create is guarded by Avg_InitFlag and is
+                    # also called mid-chapter by the scene-skip branches.
+                    out.append("[eval exp='global.QChapter.enter(%s)']" % json.dumps(self.flavor))
+                    self.bump("chapter_create_call")
+                elif name == "sub" and target == "@@!Avg_Free":
+                    # Original Avg_Free releases the chapter objects before the
+                    # route jump; keep it at the actual source position.
+                    out.append("[eval exp='global.QChapter.leave(%s)']" % json.dumps(self.flavor))
+                    self.bump("chapter_free_call")
+                elif name == "sub" and target == "@@!FilejumpName":
                     self.pending_filejump = True
                     self.bump("qfilejump")
                 elif name=="sub" and target=="@@!SceneSkipjudge":
@@ -815,9 +868,14 @@ class Converter:
                 elif name=="sub" and target=="@@!SceneSkipMenu":
                     out.append('[qscene file="%s"]' % selfname)
                     self.bump('source_scene_start')
+                elif name=='sub' and target=='@@!Avg2_MovieExcute' and self.full_content:
+                    out.extend(['[eval exp="global.QMedia.beforeMovie()"]','[video slot=0 mode=layer visible=true left=0 top=0 width=1280 height=720 loop=false]','[openvideo slot=0 storage="movie/op1.ogv"]','[videolayer slot=0 layer=14 page=fore channel=1]','[eval exp="global.QMedia.movieVolume()"]','[playvideo slot=0]','[wait time=4000 canskip=false]','[wv slot=0 canskip='+('false' if len(extra)>2 else 'true')+']','[stopvideo slot=0]','[clearvideolayer slot=0 channel=1]','[eval exp="global.QMedia.afterMovie()"]'])
+                    self.bump('source_theora_movie')
                 elif target == "@@!SelectReturn":
                     out.append("[return]")
                     self.bump("select_return")
+                elif name=='jmp' and target=='@@RouteBunki' and self.full_content:
+                    out.append('[eval exp="global.QRoutes.routeSplit()"]');out.append('[s]');self.bump('source_route_split')
                 elif target.startswith("@@!"):
                     out.append(f'[qlie tag="sys{name}" name="{esc(target[3:])}"]')
                     self.bump("syscall")
@@ -839,7 +897,9 @@ class Converter:
                 else:
                     vm = VARJMP_RE.match(",".join(pos))
                     nxt = self.flow.get(self.selfname.lower())
-                    if name == "jmp" and self.pending_filejump and nxt:
+                    if name=='jmp' and self.pending_filejump and self.full_content:
+                        self.pending_filejump=False;out.append("[eval exp='global.QRoutes.advance(%s)']" % json.dumps(selfname,ensure_ascii=False));out.append('[s]');self.bump('source_route_end')
+                    elif name == "jmp" and self.pending_filejump and nxt:
                         self.pending_filejump = False
                         out.append(f'[jump storage="{esc(to_storage(nxt))}" target="*MAIN"]')
                         self.bump("qjump_static")
@@ -850,6 +910,13 @@ class Converter:
                         out.append(f'[qlie tag="{name}" raw="{esc(",".join(pos))}"]')
                         self.bump("jmp_dynamic")
 
+            elif sig=='\\' and name in ('wait','clk') and self.full_content and rest:
+                delay=rest.split(',')[0]
+                if re.fullmatch(r'[0-9*+\- ]+',delay):out.append('[wait time="'+str(eval(delay,{'__builtins__':{}}))+'" canskip='+('true' if name=='clk' else 'false')+']');self.bump('source_native_wait')
+                else:raise ValueError('Unresolved native wait: '+rest)
+            elif name in ('nativeclipstart','nativeclipend') and self.full_content:
+                out.append(expression_tag('global.QMedia.'+('startNativeClip' if name=='nativeclipstart' else 'endNativeClip')+'()'))
+                self.bump('source_direct_abmp_movie')
             elif name == "env":
                 # 中文版独有的环境层清屏指令；引擎侧无对应层，静默跳过
                 out.append(f'[qop name="env" arg="{esc(rest)}"]')
@@ -922,23 +989,52 @@ class Converter:
         rel = dst.relative_to(OUT).with_suffix("")
         selfname = str(rel).replace("\\", "/")
         text = decode_script(src.read_bytes())
+        if self.full_content and selfname=='本編/l12_04b':
+            # This scene uses the engine image/sound objects directly. Keep
+            # its native container, audio-start synchronization and subsequent
+            # 5000 / sentence waits; do not translate its loop as an empty qop.
+            text=re.sub(r'\r+\n','\n',text)
+            start=text.index('\\scp,snd[0]');end=text.index('\\wait,5000',start)
+            block=text[start:end]
+            assert 'L12_04B_base.b' in block and 'ShinyMoon_Short_puls_BGM54.ogg' in block
+            assert '\\if,ResultInt[0]>0' in block and '\\scp,Imo_Image[0]\n' in block
+            text=text[:start]+'^nativeclipstart\n'+text[end:]
+            text=text.replace('\\sub,@@!Avg_OnMovieEnd','^nativeclipend')
         self.flavor=driver(text)
         self.includes=build_include_index(self.flavor)
         self.selfname = selfname
         self.text_page_start=0
         self.pending_filejump = False
+        self.chapter_header = False
         self.msg_mode = "window"   # 每个 .ks 独立重置，避免模式串味
+        self.msg_applied=False
         # Compilation order is not the game's route order. A missing file
         # tuple must never borrow a sprite from a different compiled script.
         self.shadow = {}
         self.last_storage = {}
         out = []
         self.convert_lines(text, out, selfname)
-        out = [fix_eval_quotes(ln) for ln in out]
-        out = [fix_eval_quotes(ln) for ln in out]
         out = self.balance(out)
+        if self.chapter_header:
+            main=next((i for i,line in enumerate(out) if line.strip()=="*MAIN"),None)
+            if main is None:
+                raise ValueError("Chapter header requires a *MAIN entry: "+selfname)
+            # Header execution is before @@MAIN in QLIE. KAG chapter entry and
+            # every [jump target="*MAIN"] start here, while unit-label restores
+            # do not, which is the required chapter-boundary-only behavior.
+            out.insert(main+1,"[eval exp='global.QChapter.enter(%s)']" % json.dumps(self.flavor))
         dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.write_text("\n".join(out) + "\n", encoding="utf-8")
+        rendered="\n".join(out) + "\n"
+        raw=rendered.encode('utf-8')
+        # Idempotent builds should not reopen hundreds of unchanged scripts
+        # for truncation. Publish changed generated output only after close.
+        if not dst.exists() or dst.read_text(encoding='utf-8')!=rendered:
+            with tempfile.NamedTemporaryFile(dir=dst.parent,prefix=dst.name+'.',suffix='.tmp',delete=False) as f:
+                temp=Path(f.name);f.write(raw)
+            try:os.replace(temp,dst)
+            except BaseException:
+                temp.unlink(missing_ok=True)
+                raise
 
     def run(self):
         files = sorted(SRC.rglob("*.s"))

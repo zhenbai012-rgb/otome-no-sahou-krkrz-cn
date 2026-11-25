@@ -21,10 +21,14 @@ def replace_once(path, old, new):
 
 
 def main():
+    from build_qlie_raster import patch as patch_raster
+    patch_raster()
     from patch_qlie_transition import patch
     patch()
     from patch_bmp_storage import patch as patch_bmp
     patch_bmp()
+    from patch_packed_images import patch as patch_images
+    patch_images()
     PROJECT.mkdir(exist_ok=True)
     shutil.copy2(ROOT / "android/probe/app-config.json", PROJECT / "app-config.json")
     shutil.copytree(ROOT / "android/probe/android-res", PROJECT / "android-res", dirs_exist_ok=True)
@@ -43,44 +47,26 @@ def main():
             f.write('\ndistributionSha256Sum=b266d5ff6b90eada6dc3b20cb090e3731302e553a27c5d3e4df1f0d76beaff06\n')
     # One ABI for the first two ARM64 devices. Keep the upstream emulator ABI out
     # of this initial build; it can be enabled separately for emulator testing.
-    replace_once(UPSTREAM / "app/build.gradle", "abiFilters 'arm64-v8a', 'x86_64'",
-                 "abiFilters 'arm64-v8a' // Tsuki ARM64 probe")
-    replace_once(UPSTREAM / "app/build.gradle", '    defaultConfig {',
-                 '    defaultConfig {\n        ndk { abiFilters "arm64-v8a" }')
-    replace_once(UPSTREAM / "app/build.gradle",
-                 "'-DANDROID_STL=c++_shared',",
-                 "'-DANDROID_STL=c++_shared',\n                          '-DVCPKG_HOST_TRIPLET=x86-mingw-static',")
-    # Native engine settings dialogs are not used by this game's custom KAG UI.
-    # This removes only the engine's optional desktop-style dialog toolkit.
-    replace_once(UPSTREAM / "app/src/main/cpp/CMakeLists.txt",
-                 'option(KRKRZ_USE_ELEMENTS "embed Elements dialog UI" ON)',
-                 'option(KRKRZ_USE_ELEMENTS "embed Elements dialog UI" OFF)')
-    replace_once(UPSTREAM / "app/src/main/cpp/CMakeLists.txt",
-                 'project(krkrz_android)',
-                 'project(krkrz_android)\nadd_compile_options(-Wno-compound-token-split-by-macro)')
-    cmake=UPSTREAM/'app/src/main/cpp/CMakeLists.txt'
-    if '# Tsuki optimized native runtime' not in cmake.read_text(encoding='utf-8'):
-        with cmake.open('a',encoding='utf-8') as f:
-            f.write('\n# Tsuki optimized native runtime; retain debug APK signing and logs.\n'
-                    'target_compile_options(krkrz PRIVATE $<$<CONFIG:Debug>:-O2>)\n')
-    # The template manifest also lists desktop video dependencies. The pinned
-    # core's Android movie backend uses MediaCodec and vendored libyuv instead;
-    # use the core manifest so we build its real dependencies, not unused codecs.
-    shutil.copy2(ENV / "krkrz_dev/src/core/vcpkg.json", UPSTREAM / "app/src/main/cpp/vcpkg.json")
-    # CMake 3.22 shallow-clones every HarfBuzz branch. Its official release
-    # archive is the same pinned version and avoids that large, slow clone.
-    common = ENV / "krkrz_dev/cmake/CommonExternals.cmake"
-    if 'URL "file:///D:/Dev/TsukiAndroid/downloads/harfbuzz-13.1.1.tar.xz"' in common.read_text(encoding="utf-8"):
-        replace_once(common, 'URL "file:///D:/Dev/TsukiAndroid/downloads/harfbuzz-13.1.1.tar.xz"',
-                     'URL "D:/Dev/TsukiAndroid/downloads/harfbuzz-13.1.1.tar.xz"')
-    replace_once(common,
-                 'GIT_REPOSITORY https://github.com/harfbuzz/harfbuzz.git\n'
-                 '        GIT_TAG ${HB_VERSION}\n        GIT_SHALLOW TRUE',
-                 'URL "D:/Dev/TsukiAndroid/downloads/harfbuzz-13.1.1.tar.xz"\n'
-                 '        URL_HASH SHA256=e7f3b8bac3fdcc529985be8e84fbd65c675ac47ee58512b15a5dd620c79ffe2a')
+    gradle=UPSTREAM / "app/build.gradle"
+    gt=gradle.read_text(encoding="utf-8")
+    if "FETCHCONTENT_SOURCE_DIR_KRKRZ_OGG" not in gt:
+        base="arguments '-DANDROID_STL=c++_shared',"
+        if gt.count(base)!=1: raise RuntimeError("Unexpected Gradle CMake arguments")
+        args=("arguments '-DANDROID_STL=c++_shared',\n"
+              "                          '-DFETCHCONTENT_SOURCE_DIR_SHEENBIDI=D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/2d3y3a5c/x86_64/_deps/sheenbidi-src',\n"
+              "                          '-DFETCHCONTENT_SOURCE_DIR_PICOJSON=D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/2d3y3a5c/x86_64/_deps/picojson-src',\n"
+              "                          '-DFETCHCONTENT_SOURCE_DIR_KRKRZ_OGG=D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/2d3y3a5c/x86_64/_deps/krkrz_ogg-src',\n"
+              "                          '-DFETCHCONTENT_SOURCE_DIR_KRKRZ_VORBIS=D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/2d3y3a5c/x86_64/_deps/krkrz_vorbis-src',\n"
+              "                          '-DFETCHCONTENT_SOURCE_DIR_HARFBUZZ_SOURCE=D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/2d3y3a5c/x86_64/_deps/harfbuzz_source-src',")
+        gradle.write_text(gt.replace(base,args),encoding="utf-8")
     shutil.copytree(ROOT / "android/java", UPSTREAM / "app/src/main/java", dirs_exist_ok=True)
     notices=PROJECT/'resource/licenses'
     notices.mkdir(parents=True,exist_ok=True)
+    webp_sources=list((ENV/'vcpkg/buildtrees/libwebp/src').glob('*/COPYING'))
+    if webp_sources:
+        shutil.copy2(webp_sources[0],notices/'libwebp-COPYING.txt')
+        for name in ('PATENTS','AUTHORS'):
+            if (webp_sources[0].parent/name).is_file():shutil.copy2(webp_sources[0].parent/name,notices/('libwebp-'+name+'.txt'))
     shutil.copy2(ROOT/'licenses/CrySirror-MPL-2.0.txt',notices/'CrySirror-MPL-2.0.txt')
     (notices/'Tsuki-Source-Formats.txt').write_text(
         'ABLayer18 compact-field parser adapted from xmoezzz/CrySirror, MPL-2.0.\n'
@@ -125,10 +111,13 @@ def main():
                                      "Android wrapper uses the pinned core dependency manifest"],
                 "optional_a11y_plugin": "disabled: its Android bridge requires APIs absent from the public 2.6.5 core",
                 "standard": "PC Chinese version, 1:1; this is only a compatibility probe"}
-    source_inputs=[ROOT/'android/native/qlie_rule_blend.h',ROOT/'pipeline/patch_qlie_transition.py',
+    source_inputs=[ROOT/'android/native/packed_image.h',ROOT/'android/native/packed_image_tvp.h',ROOT/'pipeline/patch_packed_images.py',ROOT/'pipeline/pack_lossless_images.py',ROOT/'pipeline/stage_integrated.py',
+                   ENV/'krkrz_dev/src/core/common/visual/LoadPNG.cpp',ENV/'krkrz_dev/src/core/vcpkg.json',
+                   ROOT/'android/native/qlie_quad.h',ROOT/'pipeline/build_qlie_raster.py',ROOT/'pipeline/qlie_raster_plugin.cpp',ENV/'krkrz_dev/src/core/common/visual/LayerIntf.cpp',ROOT/'android/native/qlie_rule_blend.h',ROOT/'pipeline/patch_qlie_transition.py',
                    ROOT/'pipeline/patch_bmp_storage.py',ROOT/'pipeline/verify_bmp_storage.py',
                    ROOT/'pipeline/save_contract.py',ROOT/'pipeline/verify_save_operations.py',
                    ROOT/'pipeline/verify_read_resume.py',ROOT/'android/probe/read_resume_fixture.tjs',
+                   ROOT/'android/probe/chapter_carry_fixture.tjs',
                    ROOT/'krkr/system/qlie_save_state.ks',
                    ENV/'krkrz_dev/src/plugins/KAGParserEx/KAGParser.cpp',
                    ROOT/'pipeline/audit_include_aliases.py',ROOT/'build/fidelity/include-alias-audit.json',
@@ -164,6 +153,34 @@ def main():
     transition_sources=json.loads((ROOT/'build/fidelity/ui-transition-source.json').read_text(encoding='utf-8'))
     source_inputs.extend(ROOT/p for p in transition_sources['source_inputs'])
     source_inputs.extend(ROOT/p for p in original_save['source_inputs'])
+    reader_sources=json.loads((ROOT/'build/reader-contract.json').read_text(encoding='utf-8'))['sources']
+    source_inputs.extend(ROOT/item['source'] for item in reader_sources.values())
+    source_inputs.extend([ROOT/'pipeline/verify_menu_style.py',ROOT/'android/probe/menu_style_fixture.tjs'])
+    source_inputs.append(ROOT/'pipeline/verify_secondary_anchor.py')
+    source_inputs.extend([ROOT/'pipeline/cleanup_contract.py',ROOT/'pipeline/verify_cleanup.py',
+        ROOT/'android/probe/cleanup_fixture.tjs',ROOT/'krkr/system/qlie_cleanup.ks',
+        ROOT/'build/fidelity/cleanup-source.json',ROOT/'runtime/run/data/system/qlie_cleanup_data.tjs'])
+    cleanup=json.loads((ROOT/'build/fidelity/cleanup-source.json').read_text(encoding='utf-8'))
+    source_inputs.extend(ROOT/p for p in cleanup['sources'])
+    source_inputs.extend([ROOT/'pipeline/abmp_contract.py',ROOT/'pipeline/title_contract.py',ROOT/'pipeline/source_value_aliases.py',
+        ROOT/'krkr/system/qlie_abmp.ks',ROOT/'krkr/system/qlie_title.ks',ROOT/'krkr/system/qlie_audio.ks',
+        ROOT/'runtime/run/data/system/qlie_abmp_data.tjs',ROOT/'runtime/run/data/system/qlie_title_data.tjs',
+        ROOT/'build/fidelity/abmp-source.json',ROOT/'build/fidelity/title-source.json'])
+    for manifest_name in ('abmp-source.json','title-source.json'):
+        refs=json.loads((ROOT/'build/fidelity'/manifest_name).read_text(encoding='utf-8'))['sources']
+        source_inputs.extend(ROOT/(value['source'] if isinstance(value,dict) else name) for name,value in refs.items())
+    scope=json.loads((ROOT/'android/probe/content-scope.json').read_text(encoding='utf8'))
+    if scope.get('kind')=='full-content':
+        source_inputs.extend(ROOT/'pipeline'/n for n in (
+            'compile_full_content.py','full_payload.py','stage_full_content.py',
+            'route_contract.py','media_contract.py','filter_contract.py','qlie_expr.py',
+            'verify_full_content.py','verify_full_expressions.py','verify_full_media.py',
+            'verify_full_resume.py','verify_full_package.py','full_content_workflow.py','verify_full_movie.py','verify_android_apk.py',
+            'verify_chapter_carry.py','audit_chapter_lifecycle.py'))
+        source_inputs.extend((ROOT/'krkr/system').glob('*.ks'))
+        source_inputs.extend([ROOT/'build/full-content/verified-inputs.json',
+                              ROOT/'build/full-content/package.json'])
+        manifest['standard']='PC Chinese source; all-story candidate, device and complete visual fidelity not yet certified'
     manifest['source_inputs']={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in source_inputs}
     manifest['upstream_changes'].append('Opt-in qlie_power universal transition: original mask formula, default KAG path preserved')
     manifest['upstream_changes'].append('Native krkrz Debug target uses -O2; original mask alpha table computed 256 times per frame rather than per pixel')
