@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "updated_date": "2026-11-26",
+  "project_root": "D:/Projects/tsuki-otome",
+  "artifact_root": "D:/Dev/TsukiAndroid",
+  "goal_map": "docs/t3-collab/goal-map.md",
+  "authoritative_scope": "docs/合页性能优化-固定执行规程-dsh-2026-11-26.md#7",
+  "parent_thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3",
+  "roles": {"spec_review": "codex:gpt-6.1-sol/high", "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"},
+  "phase": "R001_task_prepared",
+  "current_round": "R001",
+  "active_writer_task": null,
+  "active_writer_thread": null,
+  "rounds": [{
+    "round": "R001",
+    "task": "docs/t3-collab/R001-task-dsh-2026-11-26.md",
+    "report": "docs/t3-collab/R001-report-2026-11-26.md",
+    "review": "docs/t3-collab/R001-review-2026-11-26.md",
+    "source_baseline_commit": "3e0fe1b",
+    "task_baseline_commit": null,
+    "task_id": null,
+    "status": "prepared_not_dispatched"
+  }],
+  "preflight": {
+    "branch": "tsuki-otome",
+    "head_before_collab_docs": "3e0fe1b",
+    "worktree_clean_before_collab_docs": true,
+    "other_t3_threads_or_delegates": 0,
+    "related_engine_or_python_processes": 0,
+    "other_git_worktrees_exist": true,
+    "android_root_is_git": false,
+    "provider_cross_delegation_supported": true,
+    "requested_model_available": true,
+    "runner_mode_parameters_implemented_at_baseline": false,
+    "production_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "tool_host_recovery": "Matched official codex.exe SHA256, copied installed codex-code-mode-host.exe into .local/bin; functions.exec restored",
+    "separate_collaboration_guide": "not_found_path_asked_async"
+  },
+  "planned_enabled": false,
+  "old_performance_data_valid": false,
+  "android_device_verified_this_work": false,
+  "next_action": "Record task baseline commit, dispatch exactly one DSH task, persist taskId; obey returned next and review actual evidence before a new round"
+}
