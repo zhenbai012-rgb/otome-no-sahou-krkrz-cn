@@ -1,0 +1,326 @@
+{
+  "engine_launches": 0,
+  "trace_cases": [
+    {
+      "case": "c1-advance-t1-ec01",
+      "frames": 19,
+      "traces": 38,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c2-advance-t2-idea",
+      "frames": 19,
+      "traces": 38,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c3-seek-t2-ec01",
+      "frames": 10,
+      "traces": 20,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c4-rebind-t1",
+      "frames": 6,
+      "traces": 12,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c5-cancel-t1",
+      "frames": 4,
+      "traces": 8,
+      "raw_AB_semantics_equal": true
+    },
+    {
+      "case": "c6-replace-all-t1",
+      "frames": 4,
+      "traces": 8,
+      "raw_AB_semantics_equal": true
+    }
+  ],
+  "hashes": {
+    "source-inputs.json": true,
+    "correctness.json": true,
+    "benchmark.csv": true,
+    "profile.json": true,
+    "decision.json": true,
+    "candidate-comparison.json": true
+  },
+  "source_gate": {
+    "accepted": true,
+    "reasons": []
+  },
+  "csv": {
+    "rows": 1062,
+    "pairs": [
+      {
+        "a": 1840,
+        "b": 1563,
+        "ratio": 0.8494565217391304,
+        "p95_ratio": 0.8571428571428571
+      },
+      {
+        "a": 1831,
+        "b": 1569,
+        "ratio": 0.8569087930092846,
+        "p95_ratio": 0.8571428571428571
+      },
+      {
+        "a": 1801,
+        "b": 1552,
+        "ratio": 0.8617434758467518,
+        "p95_ratio": 0.8571428571428571
+      },
+      {
+        "a": 1824,
+        "b": 1574,
+        "ratio": 0.8629385964912281,
+        "p95_ratio": 0.8571428571428571
+      }
+    ],
+    "typical_reduction": 0.1422545694876467,
+    "p95_regression": -0.1428571428571429,
+    "drift": 0.0
+  },
+  "rerun_probes": {
+    "schema": "R003-1",
+    "round": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R003-correctness-20261126-054058-55285479",
+    "engine_launches": 0,
+    "correctness_sha256": "0c465751322355966e692409af97d4e42297799816a48e94ccdf1229a828451b",
+    "selftest_sha256": "a5a9134e39008bf3f59da902dc8164915bec25539f5b82620feb08a67b8dac25",
+    "gate_probes": {
+      "positive": {
+        "accepted": true,
+        "expected_accepted": true,
+        "pass_": true,
+        "reasons": []
+      },
+      "clock_mismatch": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "reasons": [
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: clock.equal not true",
+          "aggregate frames_ok 62 != actual 61",
+          "not every frame passed the core record contract"
+        ]
+      },
+      "sound_mismatch": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "reasons": [
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: sounds.equal not true",
+          "aggregate frames_ok 62 != actual 61",
+          "not every frame passed the core record contract"
+        ]
+      },
+      "nonzero_diff_with_equal_true": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "reasons": [
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: diff_pixels=1 != 0",
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: max_rgba=[1, 0, 0, 0] != [0,0,0,0]",
+          "aggregate frames_ok 62 != actual 61",
+          "not every frame passed the core record contract"
+        ]
+      },
+      "missing_nodes_and_clock_counts": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "reasons": [
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: nodes.count_a missing",
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: nodes.count_b missing",
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: nodes.sha256_a missing",
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: nodes.sha256_b missing",
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: node counts not integers",
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: node hashes missing/malformed",
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: clock.count_a missing",
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00: clock.count_b missing"
+        ]
+      },
+      "rebind_control_mismatch": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "reasons": [
+          "c4-rebind-t1/c4-rebind-t1-00: rebind control mismatch",
+          "aggregate frames_ok 62 != actual 61",
+          "not every frame passed the core record contract"
+        ]
+      },
+      "missing_trace_receipt": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "reasons": [
+          "c1-advance-t1-ec01/c1-advance-t1-ec01-00/A: trace receipt missing",
+          "c1-advance-t1-ec01: trace archive nodes c1-advance-t1-ec01-00/A",
+          "c1-advance-t1-ec01: trace archive clocks c1-advance-t1-ec01-00/A",
+          "c1-advance-t1-ec01: trace archive events c1-advance-t1-ec01-00/A",
+          "c1-advance-t1-ec01: trace archive sounds c1-advance-t1-ec01-00/A",
+          "c1-advance-t1-ec01: trace archive text hash c1-advance-t1-ec01-00/A",
+          "c1-advance-t1-ec01: trace archive parsed nodes c1-advance-t1-ec01-00/A 101",
+          "c1-advance-t1-ec01: trace archive parsed clocks c1-advance-t1-ec01-00/A 1"
+        ]
+      },
+      "selftest_child_failed_with_outer_ok": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "reasons": [
+          "selftest positive failed",
+          "selftest positive actual_exit 1 != 0",
+          "selftest positive positive case non-zero"
+        ]
+      }
+    },
+    "benchmark_probes": {
+      "positive": {
+        "accepted": true,
+        "expected_accepted": true,
+        "pass_": true,
+        "failures": []
+      },
+      "late_exception": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "host_exception: count=1"
+        ]
+      },
+      "negative_ms": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "pass_total: warmup/0/A",
+          "negative_ms: warmup/0/A ms=-1"
+        ]
+      },
+      "cleanup_errors_with_ok1": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "cleanup_errors: release_failed"
+        ]
+      },
+      "ready_false": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "ready_state: ready=0",
+          "ready_state: system_ready=0"
+        ]
+      },
+      "missing_begin": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "begin_marker: BM_BEGIN  count=0"
+        ]
+      },
+      "negative_cache": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "negative_value: cache0=-1",
+          "negative_counter: cache0=-1",
+          "negative_value: cache1=-1",
+          "negative_counter: cache1=-1",
+          "negative_value: cache0=-1"
+        ]
+      },
+      "negative_loads": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "negative_value: loads=-1",
+          "negative_counter: loads=-1",
+          "negative_value: loads=-1",
+          "negative_counter: loads=-1",
+          "negative_value: loads=-1"
+        ]
+      }
+    },
+    "correctness_probes": {
+      "positive": {
+        "accepted": true,
+        "expected_accepted": true,
+        "pass_": true,
+        "failures": []
+      },
+      "missing_all_trace": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "trace_missing: s-00/A,s-00/B,s-01/A,s-01/B",
+          "s-00/A: wrong sample/path None/None",
+          "s-00/A: idx None != 0",
+          "s-00/A: case None"
+        ]
+      },
+      "wrong_time": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "frame_time: s-01 777 != 500",
+          "s-01/A: t 777 != 500",
+          "s-01/B: t 777 != 500"
+        ]
+      },
+      "late_exception": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "host_exception: count=1"
+        ]
+      },
+      "cleanup_error_then_success": {
+        "accepted": false,
+        "expected_accepted": false,
+        "pass_": true,
+        "failures": [
+          "cleanup_duplicate: 2 SHAB_CLEAN markers",
+          "cleanup_missing: SHAB_CLEAN  count=2"
+        ]
+      }
+    },
+    "path_probes": {
+      "contract_root": {
+        "rejected": true,
+        "error": "Refusing contract root itself: D:\\Dev\\TsukiAndroid\\shutter-ab-contract"
+      },
+      "unmarked_dir": {
+        "rejected": true,
+        "error": "selftest dir must be a direct child of D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\_selftest: D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R003-GPT-review-2wzd4en2"
+      },
+      "selftest_nested_dir": {
+        "rejected": true,
+        "error": "selftest dir must be a direct child of D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\_selftest: D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\_selftest"
+      }
+    },
+    "groups_ok": {
+      "gate_probes": true,
+      "benchmark_probes": true,
+      "correctness_probes": true,
+      "path_probes": true
+    },
+    "ok": true
+  },
+  "production_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+  "runtime_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+  "archive_sha256": "088bbdba3f07d292cdfe6361fef9c2298f0d9ac6e2f893900d70e2a5ca775c0a",
+  "manifest_before_overwritten_after_cases": true
+}

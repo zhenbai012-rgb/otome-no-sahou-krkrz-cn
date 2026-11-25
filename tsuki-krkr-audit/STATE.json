@@ -3,9 +3,9 @@
   "t3_collaboration": {
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
-    "latest_review": "docs/t3-collab/R002-review-2026-11-26.md",
-    "review_verdict": "REWORK",
-    "current_task": "docs/t3-collab/R003-task-dsh-2026-11-26.md",
+    "latest_review": "docs/t3-collab/R003-review-2026-11-26.md",
+    "review_verdict": "REWORK_minimal_input_boundary",
+    "current_task": "docs/t3-collab/R004-task-dsh-2026-11-26.md",
     "scope": "Fix measurement failure gates, trace completeness and lifecycle; production planned remains disabled; no native/GPU/APK work"
   },
   "target_contract": {

@@ -949,7 +949,7 @@ def core_frame_failures(record, spec, case, code):
                 if entry.get('nodes') != nodes.get(f'count_{"a" if path == "A" else "b"}'):
                     failures.append(f'{label}: trace nodes != frame nodes count')
             for key in ('clocks', 'events', 'sounds'):
-                group = record.get(key)
+                group = record.get('clock' if key == 'clocks' else key)
                 if isinstance(group, dict) and entry.get(key) != group.get(f'count_{"a" if path == "A" else "b"}'):
                     failures.append(f'{label}: trace {key} != frame {key} count')
 
@@ -1021,6 +1021,10 @@ def verify_trace_archive(run_dir, archive, expected_frames, frames_by_id, failur
             failures.append(f'{code}: trace archive duplicate {key[0]}/{key[1]}')
         index[key] = item
     for frame in expected_frames:
+        sample = frame['sample_id']
+        a_item, b_item = index.get((sample, 'A')), index.get((sample, 'B'))
+        if a_item is not None and b_item is not None and a_item.get('text') != b_item.get('text'):
+            failures.append(f'{code}: trace archive A/B semantics differ {sample}')
         for path_name in ('A', 'B'):
             sample = frame['sample_id']
             item = index.get((sample, path_name))
@@ -1926,7 +1930,7 @@ def cmd_correctness(args):
     else:
         round_dir = new_round('R003-correctness', 'correctness')
         meta = {}
-    write_manifest(round_dir)
+    before_path, before = write_manifest(round_dir, refresh=True)
     all_cases, tables = cases()
     partial = False
     if args.only_case:
@@ -1945,7 +1949,7 @@ def cmd_correctness(args):
         print(f"[correctness] {case['case_id']}: {'PASS' if result['ok'] else 'FAIL'} "
               f"frames={len(result['frames'])} {result['failures'][:3]}", flush=True)
         ok = ok and result['ok']
-    before_path, before = write_manifest(round_dir, refresh=True)
+    before = load_manifest(round_dir)
     after_path, after = write_manifest(round_dir, 'input_manifest.after.json', refresh=True)
     inputs_same = before['inputs'] == after['inputs']
     if not inputs_same:
@@ -2379,6 +2383,7 @@ def cmd_benchmark(args):
         validation['ok'] = False
         validation['failures'].append('inputs_changed_during_benchmark')
         decision = 'inconclusive'
+        complete = False
     decision_data = dict(
         schema=SCHEMA, decision=decision, reasons=decision_reasons, route=None, complete=complete,
         route_note='No segmented profile evidence; S/R/C cannot be selected from a single total.',
