@@ -19,6 +19,12 @@ per-case exit codes; benchmark READY/BEGIN/cleanup/cache/loads/RSS semantics are
 parsed instead of counted; trace contents are archived per round so declared
 N/C/E/S counts can be re-verified; and input fingerprints are re-read at the
 before/after boundaries instead of being served from the build cache.
+
+R004 keeps the same R003-1 schema and adds three targeted boundary negatives:
+a mid-run input change must leave the pre-run manifest intact (CLI non-zero,
+complete=false), a frame clock summary that disagrees with its trace/archive
+clock count must be rejected, and an archive whose A/B per-path receipts are
+self-consistent but whose semantic texts differ must be rejected.
 """
 import argparse
 import copy
@@ -60,7 +66,7 @@ PRODUCTION = AUDIT / 'krkr/system/qlie_abmp.ks'
 ABMP_SOURCE = AUDIT / 'build/fidelity/abmp-source.json'
 ENGINE = ROOT / 'runtime/run/tvpwin32.exe'
 RASTER = ROOT / 'runtime/run/plugin/qlieRaster.dll'
-TASK_DOC = AUDIT / 'docs/t3-collab/R003-task-dsh-2026-11-26.md'
+TASK_DOC = AUDIT / 'docs/t3-collab/R004-task-dsh-2026-11-26.md'
 R002_TASK = AUDIT / 'docs/t3-collab/R002-task-dsh-2026-11-26.md'
 R002_REPORT = AUDIT / 'docs/t3-collab/R002-report-2026-11-26.md'
 R002_REVIEW = AUDIT / 'docs/t3-collab/R002-review-2026-11-26.md'
@@ -1772,6 +1778,10 @@ def candidate_comparison(round_dir, mode):
                                 'strict benchmark READY/BEGIN/cleanup/cache/loads/RSS parsing',
                                 'per-round gzip trace receipts re-parsed by the gate',
                                 'real input fingerprint refresh at before/after boundaries',
+                                'pre-run manifest fixed before the first engine and re-loaded after cases',
+                                'trace clock summary bound to the archived C count',
+                                'archived A/B semantic texts compared directly per sample',
+                                'R004 targeted negatives: mid-run input change, clock association, A/B semantics',
                                 'real helper-level release failure injection and sticky cleanup ledger',
                                 'bounded marked selftest/work directories'],
                 not_executed=['segmented profile', 'native/GPU route S/R/C', 'Android device measurement', 'full APK rebuild'])
@@ -2514,6 +2524,9 @@ SELFTEST_CASES = [
     ('gate_selftest_child_failed', 3, 'selftest positive failed'),
     ('gate_selftest_missing_case', 3, 'selftest missing cases'),
     ('gate_selftest_duplicate_case', 3, 'selftest duplicate cases'),
+    ('gate_clock_frame_mismatch', 3, 'trace clocks != frame clocks count'),
+    ('gate_ab_semantics', 3, 'trace archive A/B semantics differ'),
+    ('input_changed_midrun', 1, 'INPUTS_CHANGED_MIDRUN PASS'),
 ]
 
 
@@ -2821,15 +2834,130 @@ def _fake_round(base, name, variant):
         after['inputs']['payload']['key_hashes']['scenario/first.ks'] = '0' * 64
         after_path.write_text(json.dumps(after, ensure_ascii=False, indent=2), encoding='utf8')
         report['input_manifest_after_sha256'] = sha256_path(after_path)
+    if variant == 'gate_clock_frame_mismatch':
+        # Summary says two clocks per path; each receipt and its archived raw text
+        # still say one. Only the summary<->trace association can catch this; the
+        # R003 defect read record['clocks'] (absent) and skipped the comparison.
+        report['cases'][0]['frames'][0]['clock'] = dict(equal=True, count_a=2, count_b=2)
+    if variant == 'gate_ab_semantics':
+        # Keep every per-path receipt byte-for-byte consistent with its own raw
+        # text and N/C/E/S counts; only the A/B semantic text differs.
+        case_id = all_cases[0]['case_id']
+        frames0 = expected_frames(all_cases[0])
+        sample0 = frames0[0]['sample_id']
+        records = _fake_trace_records(all_cases[0], frames0)
+        changed_text = None
+        for record in records:
+            if record['sample'] == sample0 and record['path'] == 'B':
+                record['text'] = record['text'].replace('v=0', 'v=1')
+                changed_text = record['text']
+        frame0 = report['cases'][0]['frames'][0]
+        encoded = changed_text.encode('utf8')
+        frame0['traces']['B'].update(bytes=len(encoded), text_sha256=sha256_bytes(encoded))
+        report['cases'][0]['checks']['trace_archive'] = write_trace_archive(
+            path / 'cases' / case_id, records)
     (path / 'correctness.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf8')
     return path
 
 
+def _targeted_gate_isolation(variant, path):
+    """Prove the two gate negatives fail only on their targeted association."""
+    all_cases, _ = cases()
+    case = all_cases[0]
+    frames = expected_frames(case)
+    report = json.loads((Path(path) / 'correctness.json').read_text(encoding='utf8'))
+    case_report = report['cases'][0]
+    frame0 = case_report['frames'][0]
+    frames_by_id = {f['sample_id']: f for f in case_report['frames']}
+    archive_failures = []
+    verify_trace_archive(Path(path) / 'cases' / case['case_id'],
+                         case_report['checks'].get('trace_archive'), frames,
+                         frames_by_id, archive_failures, case['case_id'])
+    core = core_frame_failures(frame0, frames[0], case, 'direct')
+    detail = json.dumps(dict(core=core, archive=archive_failures), ensure_ascii=False)
+    if variant == 'gate_clock_frame_mismatch':
+        hits = [item for item in core if 'trace clocks != frame clocks count' in item]
+        return len(hits) == 2 and len(core) == 2 and not archive_failures, detail
+    hits = [item for item in archive_failures if 'trace archive A/B semantics differ' in item]
+    return not core and len(hits) == 1 and len(archive_failures) == 1, detail
+
+
+def _input_changed_midrun_child(base):
+    """Zero-engine negative: an input changes after the before manifest is fixed."""
+    base = _ensure_selftest_base(base)
+    child = _ensure_selftest_child(Path(base) / 'input_changed_midrun')
+    if child.exists():
+        raise ValueError(f'refusing to remove unmarked input-change fixture: {child}')
+    child.mkdir(parents=True)
+    (child / '.shutter-ab-round.json').write_text(json.dumps(
+        dict(schema=SCHEMA, round=child.name, role='correctness', created=now_bj()),
+        ensure_ascii=False), encoding='utf8')
+    task_copy = child / 'task-copy.md'
+    shutil.copy2(TASK_DOC, task_copy)
+    original = dict(TASK_DOC=TASK_DOC, run_correctness_case=globals()['run_correctness_case'],
+                    retain_rounds=globals()['retain_rounds'])
+    state = dict(captured=None, before_sha=None, calls=0)
+
+    def fake_case(round_dir, case, timeout, mode='correctness', inject=''):
+        if state['captured'] is None:
+            manifest = Path(round_dir) / 'input_manifest.json'
+            state['captured'] = sha256_path(manifest)
+            state['before_sha'] = json.loads(
+                manifest.read_text(encoding='utf8'))['inputs']['task']['sha256']
+            task_copy.write_text(task_copy.read_text(encoding='utf8') + '\nmid-run input change\n',
+                                 encoding='utf8')
+        state['calls'] += 1
+        frames = [dict(sample_id=f['sample_id'], ok=True, traces={'A': {}, 'B': {}})
+                  for f in expected_frames(case)]
+        return dict(ok=True, failures=[], checks={'cleanup_ok': True},
+                    engine=dict(returncode=0, timed_out=False, host_exception_count=0,
+                                host_audio_muted=True, log=None, payload_hashes={}),
+                    frames=frames)
+
+    globals()['TASK_DOC'] = task_copy
+    globals()['run_correctness_case'] = fake_case
+    globals()['retain_rounds'] = lambda keep=2, protect=None: []
+    try:
+        code = cmd_correctness(argparse.Namespace(round=str(child), timeout=1, only_case=None))
+    finally:
+        globals()['TASK_DOC'] = original['TASK_DOC']
+        globals()['run_correctness_case'] = original['run_correctness_case']
+        globals()['retain_rounds'] = original['retain_rounds']
+    report = json.loads((child / 'correctness.json').read_text(encoding='utf8'))
+    before = json.loads((child / 'input_manifest.json').read_text(encoding='utf8'))
+    after = json.loads((child / 'input_manifest.after.json').read_text(encoding='utf8'))
+    before_sha = before['inputs']['task']['sha256']
+    after_sha = after['inputs']['task']['sha256']
+    current_before_sha256 = sha256_path(child / 'input_manifest.json')
+    facts = dict(
+        cli_exit=code, report_ok=report.get('ok'), report_complete=report.get('complete'),
+        partial=report.get('partial'), inputs_same_after=report.get('inputs_same_after'),
+        fake_cases=state['calls'], before_sha256=before_sha[:16], after_sha256=after_sha[:16],
+        before_file_unchanged=state['captured'] == current_before_sha256,
+        before_input_preserved=before_sha == state['before_sha'],
+        after_input_changed=after_sha != before_sha,
+        report_binds_before_file=report.get('input_manifest_sha256') == current_before_sha256)
+    passed = (code == 1 and facts['report_ok'] is False and facts['report_complete'] is False
+              and facts['partial'] is False and facts['inputs_same_after'] is False
+              and facts['before_file_unchanged'] and facts['before_input_preserved']
+              and facts['after_input_changed'] and facts['report_binds_before_file'])
+    print('INPUTS_CHANGED_MIDRUN ' + ('PASS ' if passed else 'FAIL ')
+          + json.dumps(facts, ensure_ascii=False))
+    return 1 if passed else 4
+
+
 def _selftest_child(variant, base):
     base = _ensure_selftest_base(base)
+    if variant == 'input_changed_midrun':
+        return _input_changed_midrun_child(base)
     if variant.startswith('gate_'):
         path = _fake_round(base, variant, variant)
         report = _fake_selftest_report()
+        if variant in ('gate_clock_frame_mismatch', 'gate_ab_semantics'):
+            isolated, detail = _targeted_gate_isolation(variant, path)
+            if not isolated:
+                print('TARGET_NOT_ISOLATED ' + detail)
+                return 4
         if variant == 'gate_stale_selftest':
             report['validator_sha256'] = '0' * 64
         if variant == 'gate_selftest_child_failed':
