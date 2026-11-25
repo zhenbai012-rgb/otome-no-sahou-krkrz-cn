@@ -1,0 +1,131 @@
+{
+  "round": "R001",
+  "generated_beijing": "2026-11-26T02:40:00+08:00",
+  "task": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R001-task-dsh-2026-11-26.md",
+    "sha256_received": "2bc2c33f8cfa59c2e561bcce7a6313fb922a0c2cd5dce7c80860cc319823da85",
+    "sha256_initial_note": "The first read was 94 lines without section 6; that exact byte version was not saved. git c549bd2 contains an earlier 55-line draft, not that version.",
+    "guidance_path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\guidance-source-2026-11-26.md",
+    "guidance_sha256": "71a823ea09157c5d5f04a7acc06d3110518cb8cfb2a3954dcdba70bc6aecd183",
+    "guidance_section_read": "8"
+  },
+  "identity": {
+    "provider_instance": "deepseek-harness",
+    "driver_kind": "acpRegistry",
+    "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
+    "executed_model": "unknown",
+    "task_id": "node:delegated-task:command%3Amcp%3A39db7222-472e-4334-9737-59ae292cbde8%3Adelegate-task%3Atsuki-R001-c549bd2-dsh-flash1017",
+    "thread_id": "thread:delegated-task:command%3Amcp%3A39db7222-472e-4334-9737-59ae292cbde8%3Adelegate-task%3Atsuki-R001-c549bd2-dsh-flash1017",
+    "parent_thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3",
+    "baseline_commit": "c549bd23822a64e29cb49528b0d052fb2262417c"
+  },
+  "production": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+    "sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "unchanged": true,
+    "planned_default": false,
+    "apk_built": false,
+    "android_device_tested": false
+  },
+  "artifacts": {
+    "round_dir": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R001-correctness-20261126-023711-07b520d9",
+    "source-inputs.json": {
+      "bytes": 10822,
+      "sha256": "71555ddd8ddcc57a51a873fd0211565961d3dced7758fbdb54df95e83620b273"
+    },
+    "correctness.json": {
+      "bytes": 2078231,
+      "sha256": "d32748045dec1260b089e95f476fab2f54e6701608bb9c8cff82932307ae90b6"
+    },
+    "benchmark.csv": {
+      "bytes": 88869,
+      "sha256": "8a5968be5ccbf84c6e263c617720970907142cbc74ea0100cc60dcd592f4cca0",
+      "data_rows": 1062
+    },
+    "profile.json": {
+      "bytes": 644,
+      "sha256": "7ba6d12fb545a1c1d5a9518e044a037a3dc755ec9c71b0802e808fc537a0d8f6",
+      "status": "not_run"
+    },
+    "decision.json": {
+      "bytes": 3731,
+      "sha256": "9c7beedf59c13420154fcdc5d1cb883e1590f0c5a00bf4c6f365b4f00831e111"
+    },
+    "candidate-comparison.json": {
+      "bytes": 1085,
+      "sha256": "cbe004a1fc3ce49e640cbdee7b1416a1563e3c4f32193c4041cc75573eb3ab67"
+    },
+    "benchmark-passes.json": {
+      "bytes": 79371,
+      "sha256": "0cb56ffdbfbbf955bbf3a0af053e832bf88d36a76d1b1ed806bb43ab92382b67"
+    },
+    "selftest.json": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\selftest.json",
+      "bytes": 8235,
+      "sha256": "f407f19381b4c74eeec04719c8385fabb81c7d9954998cfe1825976c78d58891"
+    },
+    "retained_failed_round": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R001-correctness-20261126-023415-bea1f1ad",
+      "reason": "c2 text-channel node trace corrupted at the log tail; kept as host-defect evidence after the binary trace channel replaced it"
+    }
+  },
+  "correctness": {
+    "ok": true,
+    "cases": 5,
+    "frames": 58,
+    "node_records": 7576,
+    "root_control_events": 38,
+    "sound_events": 18,
+    "planned_particle_hits_b": 74,
+    "all_frames_diff_pixels_zero": true,
+    "all_frames_max_rgba_zero": true,
+    "random_tables": {
+      "T1": "5609ed64c057f1280b9eac5da4d6003d675f1089e1b98bae14079acf71e24610",
+      "T2": "0cee46e76dc0625922588d54203ed7c82b8f89af5718655f5eea6e67b0658d96"
+    },
+    "images": {
+      "A": "c1e923fcd21ff5ab6e1513593e688007512736a31b85c8aabf26de76cb4f4edd",
+      "B": "6fc8562f64ba6cd1b2bf8835d1ea53621788ea7fe7ad9ce4a6194ceec5728302"
+    },
+    "rebind": "same source Layer, qRevision 1->2, matches fresh image2 control after swap and fresh image1 before",
+    "cancel": "5 pre-release frames, owner release errors=0, then new-owner re-entry A/B equal",
+    "host_buttonlayer_finalize_exception": true,
+    "host_finalize_note": "Known legacy KAG shutdown defect after System.exit; outside fixture cleanup and render timing; recorded in every case, not masked."
+  },
+  "benchmark": {
+    "ok": true,
+    "process_returncode": 0,
+    "engine_duration_s": 22.525,
+    "host_audio_muted": true,
+    "formal_passes": 8,
+    "warmup_passes": 2,
+    "drift_passes": 2,
+    "frames_per_formal_pass": 100,
+    "frames_per_drift_pass": 31,
+    "planned_hits_total_b": 540,
+    "pair_ratios": [0.8601, 0.8555, 0.8593, 0.8506],
+    "improved_pairs": 4,
+    "typical_reduction": 0.14362292576105096,
+    "bootstrap_95_ci_ratio": [0.8467442139345245, 0.8674517321648637],
+    "p95_regression": -0.1425675675675675,
+    "drift_percent": 0.027777777777777776,
+    "drift_stable": true,
+    "rss_kb_formal": [109924, 110116, 110116, 110144, 110144, 110144, 110156, 110208],
+    "rss_growth_note": "about +0.26% across formal passes; second-half median within 10% of first half",
+    "cache_bytes_constant": 4428836,
+    "clock_resolution_ms": 1,
+    "zero_ms_frames_per_formal_pass": [5, 7, 8, 7, 7, 6, 6, 7],
+    "long_frame_threshold_ms": 33.333,
+    "decision": "host_candidate",
+    "route": null,
+    "route_note": "No segmented profile in R001; S/R/C cannot be chosen from one total."
+  },
+  "not_executed": [
+    "segmented profile / high-resolution production probes",
+    "native or GPU S/R/C implementation",
+    "Android diagnostic package and physical-device measurement",
+    "full APK rebuild or repackaging"
+  ],
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R001-report-2026-11-26.md",
+  "verdict": "pending GPT review; DSH does not self-accept"
+}
