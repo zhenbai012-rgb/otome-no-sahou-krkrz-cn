@@ -14,6 +14,10 @@ global.SHAB.cleaning=false;
 global.SHAB.failed=false;
 global.SHAB.failText="";
 global.SHAB.cleanErrors=[];
+global.SHAB.injectReleaseOnce=false;
+global.SHAB.injectTraceOnce=false;
+global.SHAB.injectSingleOnce=false;
+global.SHAB.injectSoundOnce=false;
 global.SHAB.exitTicks=0;
 global.SHAB.uiReleased=0;
 global.SHAB.readyLogged=false;
@@ -47,12 +51,33 @@ global.SHAB.muted=function(){return int(global.WaveSoundBuffer.globalVolume==0);
 
 global.SHAB.registerOwner=function(o){global.SHAB.owners.push(o);};
 global.SHAB.registerTemp=function(l){global.SHAB.temps.push(l);return l;};
+global.SHAB.addError=function(list,msg){
+ var text=""+msg;
+ for(var i=0;i<list.count;i++)if(list[i]==text)return list;
+ list.push(text);
+ return list;
+};
 global.SHAB.releaseTemp=function(l){
- if(l===void)return;
- try{if(l isvalid)invalidate l;}catch(e){global.SHAB.cleanErrors.push("temp:"+e);}
- var keep=[];
- for(var i=0;i<global.SHAB.temps.count;i++)if(global.SHAB.temps[i]!==l)keep.push(global.SHAB.temps[i]);
- global.SHAB.temps=keep;
+ if(l===void)return true;
+ var ok=true;
+ try{
+  if(l isvalid){
+   if(global.SHAB.inject=="release-temp" && global.SHAB.injectReleaseOnce!==true){
+    global.SHAB.injectReleaseOnce=true;
+    throw "injected releaseTemp invalidate failure";
+   }
+   invalidate l;
+  }
+ }catch(e){
+  ok=false;
+  global.SHAB.addError(global.SHAB.cleanErrors,"temp:"+e);
+ }
+ if(ok){
+  var keep=[];
+  for(var i=0;i<global.SHAB.temps.count;i++)if(global.SHAB.temps[i]!==l)keep.push(global.SHAB.temps[i]);
+  global.SHAB.temps=keep;
+ }
+ return ok;
 };
 
 // Identity of a draw source, using the real semantic source (image cache key,
@@ -179,18 +204,24 @@ global.SHAB.writeTrace=function(owner,sample,path){
  }
  var name=sample+"_"+path+"_trace.bmp";
  try{
+  if(global.SHAB.inject=="trace" && global.SHAB.injectTraceOnce!==true){
+   global.SHAB.injectTraceOnce=true;
+   throw "injected trace save failure";
+  }
   l.saveLayerImage(global.System.exePath+"frames/"+name,"bmp32");
  }catch(e){
-  global.SHAB.releaseTemp(l);
+  // The temporary trace layer is already registered. Trigger the real
+  // failure path here; cleanup (not this function) must release it.
   global.SHAB.fail("trace_save "+sample+" "+path+" "+e);
-  return;
+  return false;
  }
- global.SHAB.releaseTemp(l);
+ if(!global.SHAB.releaseTemp(l))return true;
  global.Debug.message("CB_TRACE sample="+sample+" path="+path+" case="+global.SHAB.case_id+
   " idx="+global.SHAB.curIdx+" t="+global.SHAB.curTime+" reenter="+int(global.SHAB.curReenter)+
   " file=frames/"+name+" bytes="+n+" hash="+global.SHAB.hash(text)+
   " nodes="+owner.qTrace.count+" clocks="+(owner.qClockPaths===void?0:owner.qClockPaths.count)+
   " events="+owner.qEvents.count+" sounds="+owner.qSound.count);
+ return true;
 };
 global.SHAB.ALPHA=" !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~";
 global.SHAB.hash=function(text){
@@ -223,44 +254,72 @@ global.SHAB.capture=function(owner,name){
 };
 
 // ------------------------------------------------------------------ cleanup
+global.SHAB.releaseSounds=function(o,label){
+ var errors=[],keep=[];
+ if(o.sounds===void)return errors;
+ for(var j=0;j<o.sounds.count;j++){
+  var s=o.sounds[j],ok=true;
+  if(global.SHAB.inject=="sound" && global.SHAB.injectSoundOnce!==true){
+   global.SHAB.injectSoundOnce=true;
+   ok=false;
+   global.SHAB.addError(errors,label+"stop"+j+":injected sound stop failure");
+  }else{
+   try{s.stop();}catch(e){ok=false;global.SHAB.addError(errors,label+"stop"+j+":"+e);}
+  }
+  try{if(s isvalid)invalidate s;}catch(e){ok=false;global.SHAB.addError(errors,label+"inv"+j+":"+e);}
+  if(!ok)keep.push(s);
+ }
+ if(keep.count)o.sounds=keep;
+ else o.sounds=void;
+ return errors;
+};
+
 global.SHAB.cleanup=function(){
  if(global.SHAB.cleaning)return global.SHAB.cleanErrors;
  global.SHAB.cleaning=true;
  var errors=[];
- if(global.SHAB.timer!==void){try{global.SHAB.timer.enabled=false;}catch(e){errors.push("timer:"+e);}}
+ if(global.SHAB.timer!==void){try{global.SHAB.timer.enabled=false;}catch(e){global.SHAB.addError(errors,"timer:"+e);}}
  // Temporary layers first: a failed capture/save must not leak a snapshot.
  var tempKeep=[];
  for(var i=0;i<global.SHAB.temps.count;i++){
   var t=global.SHAB.temps[i],ok=true;
-  try{if(t isvalid)invalidate t;}catch(e){ok=false;errors.push("temp"+i+":"+e);}
+  try{if(t isvalid)invalidate t;}catch(e){ok=false;global.SHAB.addError(errors,"temp"+i+":"+e);}
   if(!ok)tempKeep.push(t);
  }
  global.SHAB.temps=tempKeep;
- // Owners stay in the ledger until every root/node is actually gone.
+ // Owners stay in the ledger until every root/node/sound is actually gone.
  var keep=[];
  for(var i=0;i<global.SHAB.owners.count;i++){
   var o=global.SHAB.owners[i],released=true;
-  if(o.sounds!==void){
-   for(var j=0;j<o.sounds.count;j++){
-    var s=o.sounds[j];
-    try{s.stop();}catch(e){released=false;errors.push("stop"+i+"."+j+":"+e);}
-    try{if(s isvalid)invalidate s;}catch(e){released=false;errors.push("invsound"+i+"."+j+":"+e);}
-   }
-   o.sounds=[];
-  }
-  try{global.QABMP.release(o);}catch(e){released=false;errors.push("release"+i+":"+e);}
-  if(o.root!==void){released=false;errors.push("root"+i+"_not_released");}
-  if(o.nodes!==void && o.nodes.count!=0){released=false;errors.push("nodes"+i+"_left");}
-  if(o.sounds!==void && o.sounds.count!=0){released=false;errors.push("sounds"+i+"_left");}
+  var soundErrors=global.SHAB.releaseSounds(o,"sound"+i+".");
+  for(var j=0;j<soundErrors.count;j++){released=false;global.SHAB.addError(errors,soundErrors[j]);}
+  try{global.QABMP.release(o);}catch(e){released=false;global.SHAB.addError(errors,"release"+i+":"+e);}
+  if(o.root!==void){released=false;global.SHAB.addError(errors,"root"+i+"_not_released");}
+  if(o.nodes!==void && o.nodes.count!=0){released=false;global.SHAB.addError(errors,"nodes"+i+"_left");}
+  if(o.sounds!==void && o.sounds.count!=0){released=false;global.SHAB.addError(errors,"sounds"+i+"_left");}
   if(!released)keep.push(o);
  }
  global.SHAB.owners=keep;
  var singles=["dst","src1","src2"];
  for(var i=0;i<singles.count;i++){
   var key=singles[i],v=global.SHAB[key];
-  if(v!==void){try{if(v isvalid)invalidate v;}catch(e){errors.push(key+":"+e);}global.SHAB[key]=void;}
+  if(v!==void){
+   var vok=true;
+   try{
+    if(v isvalid){
+     if(global.SHAB.inject=="single" && global.SHAB.injectSingleOnce!==true){
+      global.SHAB.injectSingleOnce=true;
+      throw "injected single invalidate failure";
+     }
+     invalidate v;
+    }
+   }catch(e){vok=false;global.SHAB.addError(errors,key+":"+e);}
+   if(vok)global.SHAB[key]=void;
+  }
  }
  if(global.QABMP!==void)global.QABMP.plannedEnabled=false;
+ // Sticky ledger: a later successful cleanup cannot erase an earlier failure.
+ for(var i=0;i<global.SHAB.cleanErrors.count;i++)global.SHAB.addError(errors,global.SHAB.cleanErrors[i]);
  global.SHAB.cleanErrors=errors;
  global.SHAB.cleaning=false;
  return errors;
@@ -274,15 +333,18 @@ global.SHAB.releaseUI=function(){
   if(global.SysButtons.auxLayers!==void)lists.push(global.SysButtons.auxLayers);
  }
  for(var i=0;i<lists.count;i++){
+  var kept=[];
   for(var j=0;j<lists[i].count;j++){
-   var l=lists[i][j];
-   try{if(l isvalid){invalidate l;n++;}}catch(e){errors.push("ui"+i+"."+j+":"+e);}
+   var l=lists[i][j],ok=true;
+   try{if(l isvalid){invalidate l;n++;}}catch(e){ok=false;errors.push("ui"+i+"."+j+":"+e);}
+   if(!ok)kept.push(l);
   }
+  lists[i]=kept;
  }
  // Stop later UI ticks from indexing the now-invalid handles.
  if(global.SysButtons!==void){
-  if(global.SysButtons.layers!==void)global.SysButtons.layers=[];
-  if(global.SysButtons.auxLayers!==void)global.SysButtons.auxLayers=[];
+  if(global.SysButtons.layers!==void)global.SysButtons.layers=lists[0];
+  if(global.SysButtons.auxLayers!==void)global.SysButtons.auxLayers=lists[lists.count-1];
  }
  global.SHAB.uiReleased=n;
  return errors;
@@ -292,9 +354,12 @@ global.SHAB.reportCleanup=function(){
  var errors=global.SHAB.cleanup();
  var text="";
  for(var i=0;i<errors.count;i++)text+=(i?";":"")+errors[i];
+ var singles=0;
+ var keys=["dst","src1","src2"];
+ for(var i=0;i<keys.count;i++)if(global.SHAB[keys[i]]!==void)singles++;
  global.Debug.message("SHAB_CLEAN ok="+int(errors.count==0)+" errors="+text+
   " planned="+int(global.QABMP.plannedEnabled)+" owners="+global.SHAB.owners.count+
-  " temps="+global.SHAB.temps.count);
+  " temps="+global.SHAB.temps.count+" singles="+singles);
  return errors;
 };
 
@@ -350,7 +415,8 @@ global.SHAB.ready=function(){
  if(global.QABMP.render===void || global.QABMP.cache===void)return false;
  global.SHAB.readyLogged=true;
  global.Debug.message("SHAB_READY ready=1 system_ready=1 qabmp=1 transitions=1 muted="+global.SHAB.muted()+
-  " buttons="+(global.SysButtons===void || global.SysButtons.layers===void?-1:global.SysButtons.layers.count));
+  " buttons="+(global.SysButtons===void || global.SysButtons.layers===void?-1:global.SysButtons.layers.count)+
+  " memory_supported="+int(global.SHAB.mem()>=0));
  return true;
 };
 
@@ -375,6 +441,10 @@ global.SHAB.cbReset=function(){
 };
 global.SHAB.cbInit=function(){
  var cfg=global.SHAB;
+ global.SHAB.injectReleaseOnce=false;
+ global.SHAB.injectTraceOnce=false;
+ global.SHAB.injectSingleOnce=false;
+ global.SHAB.injectSoundOnce=false;
  global.QABMP.random=[];
  for(var i=0;i<cfg.table.count;i++)global.QABMP.random.push(int(cfg.table[i]));
  global.SHAB.case_id=cfg.case_id;
@@ -434,10 +504,11 @@ global.SHAB.cbA=function(){
  var t2=global.System.getTickCount();
  var ok=true;
  try{sa.saveLayerImage(global.System.exePath+"frames/"+sample+"_A.bmp","bmp32");}catch(e){ok=false;global.SHAB.fail("save_A "+sample+" "+e);}
+ if(!ok)return;
  global.SHAB.releaseTemp(sa);
  if(a.root!==void)a.root.visible=false;
  var p1=global.SHAB.stat();
- global.SHAB.writeTrace(a,sample,"A");
+ if(!global.SHAB.writeTrace(a,sample,"A"))return;
  global.SHAB.rec=%[sample:sample,idx:i,time:t,render_a_ms:(t1-t0),snapshot_a_ms:(t2-t1),
   planned_a:(p1.planned-p0.planned),nodes_a:a.nodeIndex,cut:ok];
  global.SHAB.phase="B";
@@ -456,10 +527,11 @@ global.SHAB.cbB=function(){
  var u2=global.System.getTickCount();
  var ok=true;
  try{sb.saveLayerImage(global.System.exePath+"frames/"+sample+"_B.bmp","bmp32");}catch(e){ok=false;global.SHAB.fail("save_B "+sample+" "+e);}
+ if(!ok)return;
  global.SHAB.releaseTemp(sb);
  if(b.root!==void)b.root.visible=false;
  var q1=global.SHAB.stat();
- global.SHAB.writeTrace(b,sample,"B");
+ if(!global.SHAB.writeTrace(b,sample,"B"))return;
  global.QABMP.plannedEnabled=false;
  var r=global.SHAB.rec;
  r.render_b_ms=u1-u0;r.snapshot_b_ms=u2-u1;r.planned_b=q1.planned-q0.planned;r.nodes_b=b.nodeIndex;r.cut_b=ok;
@@ -487,7 +559,7 @@ global.SHAB.cbControls=function(){
  if(global.SHAB.phase=="C1"){
   global.QABMP.render(global.SHAB.c1,global.SHAB.key,t,global.SHAB.dst,[],global.SHAB.r1,0,cfg.rgba,cfg.add);
   var s1=global.QTransitions.snapshot();global.SHAB.registerTemp(s1);
-  try{s1.saveLayerImage(global.System.exePath+"frames/"+sample+"_C1.bmp","bmp32");}catch(e){global.SHAB.fail("save_C1 "+e);}
+  try{s1.saveLayerImage(global.System.exePath+"frames/"+sample+"_C1.bmp","bmp32");}catch(e){global.SHAB.fail("save_C1 "+e);return;}
   global.SHAB.releaseTemp(s1);global.SHAB.c1.root.visible=false;
   global.SHAB.phase="C2";
   return;
@@ -495,7 +567,7 @@ global.SHAB.cbControls=function(){
  if(global.SHAB.phase=="C2"){
   global.QABMP.render(global.SHAB.c2,global.SHAB.key,t,global.SHAB.dst,[],global.SHAB.r2,0,cfg.rgba,cfg.add);
   var s2=global.QTransitions.snapshot();global.SHAB.registerTemp(s2);
-  try{s2.saveLayerImage(global.System.exePath+"frames/"+sample+"_C2.bmp","bmp32");}catch(e){global.SHAB.fail("save_C2 "+e);}
+  try{s2.saveLayerImage(global.System.exePath+"frames/"+sample+"_C2.bmp","bmp32");}catch(e){global.SHAB.fail("save_C2 "+e);return;}
   global.SHAB.releaseTemp(s2);global.SHAB.c2.root.visible=false;
   global.SHAB.phase="emit";
   return;
@@ -534,10 +606,10 @@ global.SHAB.cbReenterA=function(){
  var st=global.QTransitions.snapshot();
  global.SHAB.registerTemp(st);
  var t2=global.System.getTickCount();
- try{st.saveLayerImage(global.System.exePath+"frames/"+sample+"_A.bmp","bmp32");}catch(e){global.SHAB.fail("save_reA "+e);}
+ try{st.saveLayerImage(global.System.exePath+"frames/"+sample+"_A.bmp","bmp32");}catch(e){global.SHAB.fail("save_reA "+e);return;}
  global.SHAB.releaseTemp(st);na.root.visible=false;
  var p1=global.SHAB.stat();
- global.SHAB.writeTrace(na,sample,"A");
+ if(!global.SHAB.writeTrace(na,sample,"A"))return;
  global.SHAB.rec=%[sample:sample,idx:"reenter",time:0,render_a_ms:(t1-t0),snapshot_a_ms:(t2-t1),
   planned_a:(p1.planned-p0.planned),nodes_a:na.nodeIndex];
  global.SHAB.phase="reB";
@@ -553,10 +625,10 @@ global.SHAB.cbReenterB=function(){
  var st=global.QTransitions.snapshot();
  global.SHAB.registerTemp(st);
  var u2=global.System.getTickCount();
- try{st.saveLayerImage(global.System.exePath+"frames/"+sample+"_B.bmp","bmp32");}catch(e){global.SHAB.fail("save_reB "+e);}
+ try{st.saveLayerImage(global.System.exePath+"frames/"+sample+"_B.bmp","bmp32");}catch(e){global.SHAB.fail("save_reB "+e);return;}
  global.SHAB.releaseTemp(st);nb.root.visible=false;
  var q1=global.SHAB.stat();
- global.SHAB.writeTrace(nb,sample,"B");
+ if(!global.SHAB.writeTrace(nb,sample,"B"))return;
  global.QABMP.plannedEnabled=false;
  var r=global.SHAB.rec;
  r.render_b_ms=u1-u0;r.snapshot_b_ms=u2-u1;r.planned_b=q1.planned-q0.planned;r.nodes_b=nb.nodeIndex;
@@ -625,15 +697,13 @@ global.SHAB.bmPassStart=function(){
  if(other.root!==void)other.root.visible=false;
  if(o.root!==void)o.root.visible=false;
  o.clocks=%[];
- if(o.sounds!==void){
-  for(var j=0;j<o.sounds.count;j++){try{o.sounds[j].stop();}catch(e){global.SHAB.fail("bm_reset_stop "+e);}
-   try{if(o.sounds[j] isvalid)invalidate o.sounds[j];}catch(e){global.SHAB.fail("bm_reset_inv "+e);}}
-  o.sounds=void;
- }
+ var resetErrors=global.SHAB.releaseSounds(o,"bm_reset.");
+ if(resetErrors.count){global.SHAB.fail("bm_reset_sound "+resetErrors.join(";"));return false;}
  var times=(entry.phase=="drift"?cfg.drift_times:cfg.times);
  global.SHAB.passAcc=%[entry:entry,times:times,rows:"",total:0,zeros:0,wall0:global.System.getTickCount(),
   s0:global.SHAB.stat(),cache0:int(global.QABMP.cache.bytes),sounds:(o.sounds===void?0:o.sounds.count)];
  global.SHAB.frame=0;
+ return true;
 };
 global.SHAB.bmFrame=function(){
  var cfg=global.SHAB,acc=global.SHAB.passAcc,entry=acc.entry;
@@ -653,14 +723,7 @@ global.SHAB.bmPassEnd=function(){
  var cfg=global.SHAB,acc=global.SHAB.passAcc,entry=acc.entry;
  var o=(entry.path=="A"?global.SHAB.a:global.SHAB.b);
  var wall1=global.System.getTickCount(),s1=global.SHAB.stat(),sounds=(o.sounds===void?0:o.sounds.count);
- var stopErrors=[];
- if(o.sounds!==void){
-  for(var j=0;j<o.sounds.count;j++){
-   try{o.sounds[j].stop();}catch(e){stopErrors.push("stop"+j+":"+e);}
-   try{if(o.sounds[j] isvalid)invalidate o.sounds[j];}catch(e){stopErrors.push("inv"+j+":"+e);}
-  }
-  o.sounds=void;
- }
+ var stopErrors=global.SHAB.releaseSounds(o,"bm_pass.");
  if(stopErrors.count){global.SHAB.fail("bm_sound "+stopErrors.join(";"));return;}
  var paintn=(o.paintKeys===void?0:o.paintKeys.count);
  global.Debug.message("BM_PASS phase="+entry.phase+" pass="+entry.pass+" path="+entry.path+
@@ -687,7 +750,8 @@ global.SHAB.bmTick=function(){
  }
  if(q.failed || q.phase=="finished")return;
  if(q.pass>=q.plan.count){q.finish("BM",true);q.phase="finished";return;}
- if(q.passAcc===void)q.bmPassStart();
+ if(q.passAcc===void){if(!q.bmPassStart())return;}
+ if(q.failed)return;
  q.bmFrame();
 };
 
@@ -698,14 +762,6 @@ global.SHAB.smokeTick=function(){
  if(!q.beginLogged){
   q.beginLogged=true;
   q.cbInit();
-  if(q.inject=="sound"){
-   var o=q.owner("INJ",q);
-   o.sounds=[%[stop:function(){throw "injected stop failure";}]];
-   q.registerOwner(o);
-   var errs=q.cleanup();
-   global.Debug.message("SMOKE_INJECT sound errors="+errs.count);
-   q.fail("injected_sound_cleanup");
-  }
   return;
  }
  if(q.failed)return;
@@ -724,11 +780,6 @@ global.SHAB.tick=function(){
   // Deliberately fail between registration and invalidate: cleanup must
   // still release this temporary snapshot and the CLI must be non-zero.
   q.fail("injected_capture_exception");
-  return;
- }
- if(injectMode && q.inject=="trace" && q.phase=="A" && q.curIdx==0 && q.injectedTrace!==true){
-  q.injectedTrace=true;
-  q.fail("injected_trace_exception");
   return;
  }
  if(q.mode=="correctness"){
