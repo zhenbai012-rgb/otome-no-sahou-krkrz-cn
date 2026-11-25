@@ -1,5 +1,13 @@
 {
   "project": "月に寄りそう乙女の作法 (QLIE) -> KiriKiri Z / KAG3 移植",
+  "t3_collaboration": {
+    "state": "docs/t3-collab/state.json",
+    "goals": "docs/t3-collab/goal-map.md",
+    "latest_review": "docs/t3-collab/R001-review-2026-11-26.md",
+    "review_verdict": "REWORK",
+    "current_task": "docs/t3-collab/R002-task-dsh-2026-11-26.md",
+    "scope": "Fix measurement failure gates, trace completeness and lifecycle; production planned remains disabled; no native/GPU/APK work"
+  },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",
     "delivery": "单个完整安卓 APK，全部资源内置；首次自动准备，之后离线启动",

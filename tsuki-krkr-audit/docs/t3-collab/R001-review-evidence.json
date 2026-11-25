@@ -1,0 +1,452 @@
+{
+  "candidate_commit": "299d4feefefa4af8c06305592e993ecb30d9e948",
+  "artifact_hashes": {
+    "source-inputs.json": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R001-correctness-20261126-023711-07b520d9\\source-inputs.json",
+      "expected": "71555ddd8ddcc57a51a873fd0211565961d3dced7758fbdb54df95e83620b273",
+      "actual": "71555ddd8ddcc57a51a873fd0211565961d3dced7758fbdb54df95e83620b273",
+      "matches": true
+    },
+    "correctness.json": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R001-correctness-20261126-023711-07b520d9\\correctness.json",
+      "expected": "d32748045dec1260b089e95f476fab2f54e6701608bb9c8cff82932307ae90b6",
+      "actual": "d32748045dec1260b089e95f476fab2f54e6701608bb9c8cff82932307ae90b6",
+      "matches": true
+    },
+    "benchmark.csv": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R001-correctness-20261126-023711-07b520d9\\benchmark.csv",
+      "expected": "8a5968be5ccbf84c6e263c617720970907142cbc74ea0100cc60dcd592f4cca0",
+      "actual": "8a5968be5ccbf84c6e263c617720970907142cbc74ea0100cc60dcd592f4cca0",
+      "matches": true
+    },
+    "profile.json": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R001-correctness-20261126-023711-07b520d9\\profile.json",
+      "expected": "7ba6d12fb545a1c1d5a9518e044a037a3dc755ec9c71b0802e808fc537a0d8f6",
+      "actual": "7ba6d12fb545a1c1d5a9518e044a037a3dc755ec9c71b0802e808fc537a0d8f6",
+      "matches": true
+    },
+    "decision.json": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R001-correctness-20261126-023711-07b520d9\\decision.json",
+      "expected": "9c7beedf59c13420154fcdc5d1cb883e1590f0c5a00bf4c6f365b4f00831e111",
+      "actual": "9c7beedf59c13420154fcdc5d1cb883e1590f0c5a00bf4c6f365b4f00831e111",
+      "matches": true
+    },
+    "candidate-comparison.json": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R001-correctness-20261126-023711-07b520d9\\candidate-comparison.json",
+      "expected": "cbe004a1fc3ce49e640cbdee7b1416a1563e3c4f32193c4041cc75573eb3ab67",
+      "actual": "cbe004a1fc3ce49e640cbdee7b1416a1563e3c4f32193c4041cc75573eb3ab67",
+      "matches": true
+    },
+    "benchmark-passes.json": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R001-correctness-20261126-023711-07b520d9\\benchmark-passes.json",
+      "expected": "0cb56ffdbfbbf955bbf3a0af053e832bf88d36a76d1b1ed806bb43ab92382b67",
+      "actual": "0cb56ffdbfbbf955bbf3a0af053e832bf88d36a76d1b1ed806bb43ab92382b67",
+      "matches": true
+    },
+    "selftest.json": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\selftest.json",
+      "expected": "f407f19381b4c74eeec04719c8385fabb81c7d9954998cfe1825976c78d58891",
+      "actual": "f407f19381b4c74eeec04719c8385fabb81c7d9954998cfe1825976c78d58891",
+      "matches": true
+    }
+  },
+  "input_hashes": {
+    "runner": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\verify_shutter_ab.py",
+      "actual": "e4fa5d5e3e0ffb66e9ca4d0fec93c995f5f58b665df28099ec329a7407ad0165",
+      "expected": "e4fa5d5e3e0ffb66e9ca4d0fec93c995f5f58b665df28099ec329a7407ad0165",
+      "matches": true
+    },
+    "fixture": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\android\\probe\\shutter_ab_fixture.tjs",
+      "actual": "1f43180d5aca9a808a9a087d420d1075a77a90bee0d72be497ce0c89dd88564b",
+      "expected": "1f43180d5aca9a808a9a087d420d1075a77a90bee0d72be497ce0c89dd88564b",
+      "matches": true
+    },
+    "production": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+      "actual": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+      "expected": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+      "matches": true
+    },
+    "engine": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\runtime\\run\\tvpwin32.exe",
+      "actual": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f",
+      "expected": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f",
+      "matches": true
+    },
+    "raster": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\runtime\\run\\plugin\\qlieRaster.dll",
+      "actual": "f3a2dc4ae871762d50f997b20f3995c0787eb7abc4e0f1c3dbb46e7626a0bd86",
+      "expected": "f3a2dc4ae871762d50f997b20f3995c0787eb7abc4e0f1c3dbb46e7626a0bd86",
+      "matches": true
+    },
+    "abmp_source": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\build\\fidelity\\abmp-source.json",
+      "actual": "345700249adc3818bf85a16f852c5cac04adb493f0d50f54c328e0c8293d8c55",
+      "expected": "345700249adc3818bf85a16f852c5cac04adb493f0d50f54c328e0c8293d8c55",
+      "matches": true
+    }
+  },
+  "correctness_cases": [
+    {
+      "case": "c1-advance-t1-ec01",
+      "frames": 19,
+      "reported_ok": true,
+      "all_rgba_zero": true,
+      "host_finalize_exception": true,
+      "missing_trace_frames": [],
+      "trace_vs_node_count_discrepancies": []
+    },
+    {
+      "case": "c2-advance-t2-idea",
+      "frames": 19,
+      "reported_ok": true,
+      "all_rgba_zero": true,
+      "host_finalize_exception": true,
+      "missing_trace_frames": [],
+      "trace_vs_node_count_discrepancies": []
+    },
+    {
+      "case": "c3-seek-t2-ec01",
+      "frames": 10,
+      "reported_ok": true,
+      "all_rgba_zero": true,
+      "host_finalize_exception": true,
+      "missing_trace_frames": [],
+      "trace_vs_node_count_discrepancies": []
+    },
+    {
+      "case": "c4-rebind-t1",
+      "frames": 6,
+      "reported_ok": true,
+      "all_rgba_zero": true,
+      "host_finalize_exception": true,
+      "missing_trace_frames": [],
+      "trace_vs_node_count_discrepancies": []
+    },
+    {
+      "case": "c5-cancel-t1",
+      "frames": 4,
+      "reported_ok": true,
+      "all_rgba_zero": true,
+      "host_finalize_exception": true,
+      "missing_trace_frames": [
+        {
+          "sample": "c5-cancel-t1-reenter",
+          "reenter": 1,
+          "rgba_zero": true,
+          "nodes_a": "101",
+          "nodes_b": "101",
+          "recorded_nodes_a": 0,
+          "trace_records": 0
+        }
+      ],
+      "trace_vs_node_count_discrepancies": [
+        {
+          "sample": "c5-cancel-t1-reenter",
+          "reenter": 1,
+          "rgba_zero": true,
+          "nodes_a": "101",
+          "nodes_b": "101",
+          "recorded_nodes_a": 0,
+          "trace_records": 0
+        }
+      ]
+    }
+  ],
+  "benchmark": {
+    "rows": 1062,
+    "passes": [
+      {
+        "phase": "warmup",
+        "pass_id": 0,
+        "path": "A",
+        "frames": 100,
+        "total": 2062,
+        "median": 21.0,
+        "p95": 38,
+        "max": 137,
+        "long_frames": 21,
+        "zero_frames": 6,
+        "strictly_increasing": true,
+        "rss_kb": 102312,
+        "loads": 0,
+        "cache0": 0,
+        "cache1": 4428836
+      },
+      {
+        "phase": "warmup",
+        "pass_id": 0,
+        "path": "B",
+        "frames": 100,
+        "total": 1686,
+        "median": 18.0,
+        "p95": 33,
+        "max": 37,
+        "long_frames": 3,
+        "zero_frames": 7,
+        "strictly_increasing": true,
+        "rss_kb": 109576,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "drift",
+        "pass_id": 0,
+        "path": "A",
+        "frames": 31,
+        "total": 1145,
+        "median": 36,
+        "p95": 45,
+        "max": 48,
+        "long_frames": 25,
+        "zero_frames": 0,
+        "strictly_increasing": true,
+        "rss_kb": 109924,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "formal",
+        "pass_id": 1,
+        "path": "A",
+        "frames": 100,
+        "total": 2116,
+        "median": 24.0,
+        "p95": 40,
+        "max": 44,
+        "long_frames": 34,
+        "zero_frames": 5,
+        "strictly_increasing": true,
+        "rss_kb": 109924,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "formal",
+        "pass_id": 2,
+        "path": "B",
+        "frames": 100,
+        "total": 1820,
+        "median": 21.5,
+        "p95": 34,
+        "max": 42,
+        "long_frames": 9,
+        "zero_frames": 7,
+        "strictly_increasing": true,
+        "rss_kb": 110116,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "formal",
+        "pass_id": 3,
+        "path": "B",
+        "frames": 100,
+        "total": 1687,
+        "median": 18.0,
+        "p95": 32,
+        "max": 37,
+        "long_frames": 4,
+        "zero_frames": 8,
+        "strictly_increasing": true,
+        "rss_kb": 110116,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "formal",
+        "pass_id": 4,
+        "path": "A",
+        "frames": 100,
+        "total": 1972,
+        "median": 21.0,
+        "p95": 37,
+        "max": 40,
+        "long_frames": 21,
+        "zero_frames": 7,
+        "strictly_increasing": true,
+        "rss_kb": 110144,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "formal",
+        "pass_id": 5,
+        "path": "A",
+        "frames": 100,
+        "total": 1976,
+        "median": 21.0,
+        "p95": 38,
+        "max": 39,
+        "long_frames": 21,
+        "zero_frames": 7,
+        "strictly_increasing": true,
+        "rss_kb": 110144,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "formal",
+        "pass_id": 6,
+        "path": "B",
+        "frames": 100,
+        "total": 1698,
+        "median": 18.0,
+        "p95": 32,
+        "max": 34,
+        "long_frames": 1,
+        "zero_frames": 6,
+        "strictly_increasing": true,
+        "rss_kb": 110144,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "formal",
+        "pass_id": 7,
+        "path": "B",
+        "frames": 100,
+        "total": 1663,
+        "median": 18.0,
+        "p95": 33,
+        "max": 35,
+        "long_frames": 4,
+        "zero_frames": 6,
+        "strictly_increasing": true,
+        "rss_kb": 110156,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "formal",
+        "pass_id": 8,
+        "path": "A",
+        "frames": 100,
+        "total": 1955,
+        "median": 21.0,
+        "p95": 38,
+        "max": 40,
+        "long_frames": 20,
+        "zero_frames": 7,
+        "strictly_increasing": true,
+        "rss_kb": 110208,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      },
+      {
+        "phase": "drift",
+        "pass_id": 1,
+        "path": "A",
+        "frames": 31,
+        "total": 1085,
+        "median": 35,
+        "p95": 40,
+        "max": 41,
+        "long_frames": 18,
+        "zero_frames": 0,
+        "strictly_increasing": true,
+        "rss_kb": 110208,
+        "loads": 0,
+        "cache0": 4428836,
+        "cache1": 4428836
+      }
+    ],
+    "pairs": [
+      {
+        "a": 1,
+        "b": 2,
+        "a_total": 2116,
+        "b_total": 1820,
+        "ratio": 0.8601134215500945,
+        "p95_ratio": 0.85
+      },
+      {
+        "a": 4,
+        "b": 3,
+        "a_total": 1972,
+        "b_total": 1687,
+        "ratio": 0.8554766734279919,
+        "p95_ratio": 0.8648648648648649
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "a_total": 1976,
+        "b_total": 1698,
+        "ratio": 0.8593117408906883,
+        "p95_ratio": 0.8421052631578947
+      },
+      {
+        "a": 8,
+        "b": 7,
+        "a_total": 1955,
+        "b_total": 1663,
+        "ratio": 0.8506393861892583,
+        "p95_ratio": 0.868421052631579
+      }
+    ],
+    "typical_reduction": 0.14362292576105096,
+    "p95_regression": -0.1425675675675675,
+    "drift_percent": 0.027777777777777776,
+    "note": "Arithmetic verification only; not an acceptance of runner lifecycle or prerequisite gates."
+  },
+  "negative_probes": [
+    {
+      "name": "control",
+      "actual_ok": true,
+      "failures": [],
+      "expected_ok": true
+    },
+    {
+      "name": "missing_all_trace",
+      "actual_ok": true,
+      "failures": [],
+      "expected_ok": false
+    },
+    {
+      "name": "wrong_time",
+      "actual_ok": true,
+      "failures": [],
+      "expected_ok": false
+    },
+    {
+      "name": "late_exception",
+      "actual_ok": true,
+      "failures": [],
+      "expected_ok": false
+    },
+    {
+      "name": "cleanup_error_then_success",
+      "actual_ok": true,
+      "failures": [],
+      "expected_ok": false
+    },
+    {
+      "name": "benchmark_negative_ms_consistent_total",
+      "actual_ok": true,
+      "failures": [],
+      "expected_ok": false
+    },
+    {
+      "name": "failed_correctness_gate",
+      "actual_launch_attempted": true,
+      "expected_launch_attempted": false,
+      "note": "Intercepted before subprocess creation; no engine launched."
+    }
+  ],
+  "engine_runs_by_review": 0,
+  "review_verdict": "REWORK",
+  "production_changed_by_review": false
+}
