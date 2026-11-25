@@ -45,7 +45,7 @@
       },
       "replacement_and_revision": {
         "c4_rebind": "replace_all=true; revision 1->2; A/B node traces equal and IMAGE_A/IMAGE_B exercised",
-        "c6_replace_all": "replace_all=true; all top-level members overridden; IMAGE_A appears in every A/B node trace"
+        "c6_replace_all": "replace_all=true; all top-level members overridden; every frame's A/B node sources contain IMAGE_A at least once"
       }
     },
     "benchmark": {
