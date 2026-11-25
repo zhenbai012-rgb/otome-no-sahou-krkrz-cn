@@ -1,0 +1,233 @@
+{
+  "schema": "R003-artifacts-1",
+  "round": "R003",
+  "generated_beijing": "2026-11-26T05:56:00+08:00",
+  "task": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R003-task-dsh-2026-11-26.md",
+    "sha256": "73ff5edee65df09896dd6775110e56eab333a3e28d7176f2752e710ee5c076fb",
+    "lines": 47
+  },
+  "baseline_commit": "0db81d0980151c4575ecc05b2ca197c85ab210e7",
+  "source_baseline_commit": "5e5e0c7d83e340fd195d30929540600172b3dfa4",
+  "implementation_commit": "7198e85b4fd327c7d7cc8506dc2096f71238e77c",
+  "implementation_commit_note": "pipeline/verify_shutter_ab.py, android/probe/shutter_ab_fixture.tjs and docs/t3-collab/R003-gate-probes.py only",
+  "report_commit_note": "R003-report-2026-11-26.md and this manifest are the following docs-only commit; final HEAD is returned with the handoff",
+  "files_changed": [
+    "D:/Projects/tsuki-otome/tsuki-krkr-audit/pipeline/verify_shutter_ab.py",
+    "D:/Projects/tsuki-otome/tsuki-krkr-audit/android/probe/shutter_ab_fixture.tjs",
+    "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R003-gate-probes.py"
+  ],
+  "production": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+    "sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "runtime_copy": "D:/Projects/tsuki-otome/tsuki-krkr-audit/runtime/run/data/system/qlie_abmp.ks",
+    "runtime_copy_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "planned_default": false,
+    "changed": false
+  },
+  "final_round": {
+    "path": "D:/Dev/TsukiAndroid/shutter-ab-contract/R003-correctness-20261126-054058-55285479",
+    "marker": ".shutter-ab-round.json",
+    "role": "correctness",
+    "schema": "R003-1",
+    "inputs_sha256": "929152251a70a900086b0d1f551f0840086e851824e54c3bc41efbeea2e856c5",
+    "correctness": {
+      "ok": true,
+      "complete": true,
+      "partial": false,
+      "cases": 6,
+      "frames": 62,
+      "traces": 124,
+      "host_exceptions": 0,
+      "aggregate": {
+        "frames_expected": 62,
+        "frames_actual": 62,
+        "frames_ok": 62,
+        "traces_expected": 124,
+        "traces_actual": 124,
+        "traces_ok": 124,
+        "cleanup_ok": 6,
+        "trace_archives": 6
+      },
+      "per_case": {
+        "c1-advance-t1-ec01": {"frames": 19, "traces": 38, "trace_archive": "cases/c1-advance-t1-ec01/trace-records.ndjson.gz"},
+        "c2-advance-t2-idea": {"frames": 19, "traces": 38, "trace_archive": "cases/c2-advance-t2-idea/trace-records.ndjson.gz"},
+        "c3-seek-t2-ec01": {"frames": 10, "traces": 20, "trace_archive": "cases/c3-seek-t2-ec01/trace-records.ndjson.gz"},
+        "c4-rebind-t1": {"frames": 6, "traces": 12, "trace_archive": "cases/c4-rebind-t1/trace-records.ndjson.gz"},
+        "c5-cancel-t1": {"frames": 4, "traces": 8, "trace_archive": "cases/c5-cancel-t1/trace-records.ndjson.gz"},
+        "c6-replace-all-t1": {"frames": 4, "traces": 8, "trace_archive": "cases/c6-replace-all-t1/trace-records.ndjson.gz"}
+      },
+      "trace_archive_hashes": {
+        "c1-advance-t1-ec01": {"bytes": 176695, "sha256": "8353eee6179daf8d8f36ed1f944495fc6fea2d8e767e5e457bcc08d483e49d71"},
+        "c2-advance-t2-idea": {"bytes": 170194, "sha256": "f3e163e75406e9ddb1254a327d55e424e50aba4fd50e09350eb248eb26edab11"},
+        "c3-seek-t2-ec01": {"bytes": 106645, "sha256": "af667bb63652839b6707ea8c4667b638ac85ccf6962e442495781752bc9ff3cc"},
+        "c4-rebind-t1": {"bytes": 58503, "sha256": "871852d5dccae2462e0d3450a475ade0e5c70bb31d436c6bf7af11882c87a67f"},
+        "c5-cancel-t1": {"bytes": 66504, "sha256": "ed4473dda874ea5c97b8e6537c7cd8497fe6a5365611bad11a3f0cd2bdd75731"},
+        "c6-replace-all-t1": {"bytes": 38262, "sha256": "676b91a1a028d818de859b581f9c4acd9149764131f52345d667142c837181db"}
+      },
+      "replacement_and_revision": {
+        "c4_rebind": "replace_all=true; revision 1->2; every non-reenter frame has rebind control match and zero diff",
+        "c6_replace_all": "replace_all=true; all top-level members overridden; every frame's A/B node sources contain IMAGE_A at least once"
+      },
+      "receipts": "每帧 A/B trace 收据含 declared/parsed N/C/E/S counts、bytes、text_sha256；gzip 归档由 gate 重新解析"
+    },
+    "benchmark": {
+      "ok": true,
+      "passes": 12,
+      "formal_passes": 8,
+      "warmup_passes": 2,
+      "drift_passes": 2,
+      "csv_rows": 1062,
+      "pairs": [
+        {"pair": [1, 2], "a_total_ms": 1840, "b_total_ms": 1563, "ratio": 0.8494565217391304},
+        {"pair": [4, 3], "a_total_ms": 1831, "b_total_ms": 1569, "ratio": 0.8569087930092846},
+        {"pair": [5, 6], "a_total_ms": 1801, "b_total_ms": 1552, "ratio": 0.8617434758467518},
+        {"pair": [8, 7], "a_total_ms": 1824, "b_total_ms": 1574, "ratio": 0.8629385964912281}
+      ],
+      "typical_reduction": 0.1422545694876467,
+      "p95_regression": -0.1428571428571429,
+      "drift_percent": 0.0,
+      "drift_pre_median_ms": 32,
+      "drift_post_median_ms": 32,
+      "rss_values_kb": [113948, 114012, 114012, 114012, 114012, 114012, 114012, 114024],
+      "rss_complete": true,
+      "rss_ok": true,
+      "cache_values": [4428836, 4428836, 4428836, 4428836, 4428836, 4428836, 4428836, 4428836],
+      "cache_ok": true,
+      "memory_supported": false,
+      "planned_a": 0,
+      "planned_b_each_b_pass": 108,
+      "formal_loads": 0,
+      "host_exceptions": 0,
+      "ready": {"ready": 1, "system_ready": 1, "qabmp": 1, "transitions": 1, "muted": 1, "buttons": 9, "memory_supported": 0},
+      "begin": {"plan": 12, "frames": 100, "drift": 31},
+      "decision": "host_candidate",
+      "decision_complete": true,
+      "limits": ["System.getMemoryUsage unsupported; private-memory conclusion limited"]
+    },
+    "main_artifacts": {
+      "source-inputs.json": {"bytes": 22307, "sha256": "aad9e780350c6f7d60bae17b3b5ad4cbf1e29f99b9fe4bd2b23d9ba3c3887abd"},
+      "correctness.json": {"bytes": 220760, "sha256": "0c465751322355966e692409af97d4e42297799816a48e94ccdf1229a828451b"},
+      "benchmark.csv": {"bytes": 91603, "sha256": "a4d8476e73f82f0510d48f354fd1ac4fbe6eb814504fd9493fdfab65b6a212b4"},
+      "profile.json": {"bytes": 998, "sha256": "a9510e37ee12eade436de46d891d208be78f4b96343c13a6322ae2f6cc880cc3", "status": "not_run"},
+      "decision.json": {"bytes": 4325, "sha256": "169d83bc671778ed9639ebe7cf427898237c09c93a485699ccd65bd0f4290ad0"},
+      "candidate-comparison.json": {"bytes": 1459, "sha256": "9b9d2b46304fb437f5a1fb6e32d04b9cadb498fdebc778a52899098851f07f34", "status": "measurement_only"}
+    },
+    "binding": {
+      "input_manifest.json": {"bytes": 16030, "sha256": "3ea69ac14070f4f26ecfcd1f199a6d0f329c7b245a25ab4b769a5c3ca2fc79e8"},
+      "input_manifest.after.json": {"bytes": 16030, "sha256": "97058a43d49fa9823628a48e99784840afe43e57fe4cd1b620c82433eddc60ef"},
+      "input_manifest.benchmark.json": {"bytes": 16030, "sha256": "99ae410f71c3e2bc7eee4deba3397a467646cf3df52d903d7c6ac09c179f6216"},
+      "benchmark_payload_equals_correctness": true,
+      "benchmark_passes_json": {"bytes": 86887, "sha256": "dfd6f1389679a3bddc4512714f26a1abd601e846c662480106d43c94591f710e"},
+      "benchmark_log": {"path": "benchmark/stdout.txt", "bytes": 804997, "sha256": "6b2f7688d85814151a53d6ed743cc7301bc49a7b9180d065b1dabda69c0d3e95"}
+    }
+  },
+  "selftest": {
+    "path": "D:/Dev/TsukiAndroid/shutter-ab-contract/selftest.json",
+    "bytes": 33002,
+    "sha256": "a5a9134e39008bf3f59da902dc8164915bec25539f5b82620feb08a67b8dac25",
+    "ok": true,
+    "cases": 49,
+    "negative_cases": 46,
+    "validator_sha256": "f9a3adb3752210e7d15df89bbfeb1af45cd4c4bf49cbf4800d8c71663cb90ddd",
+    "fixture_sha256": "e4a6fa29504ad4ed40a2bed4f1a001c9cc33b2daffa1fa7e25784688bff12c83",
+    "inputs_sha256": "929152251a70a900086b0d1f551f0840086e851824e54c3bc41efbeea2e856c5",
+    "gate_negative_probes_launched_zero": true
+  },
+  "gate_probes": {
+    "path": "D:/Dev/TsukiAndroid/shutter-ab-contract/R003-gate-probes.json",
+    "bytes": 7500,
+    "sha256": "8a0770ae386342596430d50af0e776c3d90e2d3013f4edb9035f7e1d0040954e",
+    "ok": true,
+    "groups": {
+      "gate_probes": true,
+      "benchmark_probes": true,
+      "correctness_probes": true,
+      "path_probes": true
+    },
+    "counts": {"gate": 8, "benchmark": 8, "correctness": 5, "path": 3}
+  },
+  "smoke": {
+    "root": "D:/Dev/TsukiAndroid/shutter-ab-contract/R003-small-evidence",
+    "normal": {
+      "path": "D:/Dev/TsukiAndroid/shutter-ab-contract/R003-small-evidence/normal/smoke.json",
+      "bytes": 10286, "sha256": "f6aefe89fe23a995e7a9f0077055d1a5e5a9989e865ab7e451c8816e09696c4d",
+      "exit": 0, "host_exceptions": 0, "no_exception": true
+    },
+    "capture": {
+      "path": "D:/Dev/TsukiAndroid/shutter-ab-contract/R003-small-evidence/capture/smoke.json",
+      "bytes": 4122, "sha256": "abf8426f7c482275dec961f148ded6b593d0704ea61751616e4d545ba47018eb",
+      "exit": 1, "expected_nonzero": true, "host_exceptions": 0
+    },
+    "trace": {
+      "path": "D:/Dev/TsukiAndroid/shutter-ab-contract/R003-small-evidence/trace/smoke.json",
+      "bytes": 4118, "sha256": "0637c9c701284773bb5bb71819d098d4e7990b46b24e95b49eae4362f14fce24",
+      "exit": 1, "expected_nonzero": true, "host_exceptions": 0
+    },
+    "release-temp": {
+      "path": "D:/Dev/TsukiAndroid/shutter-ab-contract/R003-small-evidence/release-temp/smoke.json",
+      "bytes": 10641, "sha256": "2065c0b128ff4e9a3fda2aa17757ba6d5a8f7c54544a79f80faac4e31cdda4dd",
+      "exit": 1, "expected_nonzero": true, "host_exceptions": 0,
+      "evidence": "SHAB_CLEAN ok=0 errors=temp:injected releaseTemp invalidate failure planned=0 owners=0 temps=0 singles=0"
+    },
+    "single": {
+      "path": "D:/Dev/TsukiAndroid/shutter-ab-contract/R003-small-evidence/single/smoke.json",
+      "bytes": 10650, "sha256": "173aa71cd70ec58d6a06bd8679f33755035adef29ea3d81a9cb8e11c47a152a5",
+      "exit": 1, "expected_nonzero": true, "host_exceptions": 0,
+      "evidence": "SHAB_CLEAN ok=0 errors=dst:injected single invalidate failure planned=0 owners=0 temps=0 singles=1"
+    }
+  },
+  "hashes": {
+    "runner": "D:/Projects/tsuki-otome/tsuki-krkr-audit/pipeline/verify_shutter_ab.py",
+    "runner_sha256": "f9a3adb3752210e7d15df89bbfeb1af45cd4c4bf49cbf4800d8c71663cb90ddd",
+    "fixture": "D:/Projects/tsuki-otome/tsuki-krkr-audit/android/probe/shutter_ab_fixture.tjs",
+    "fixture_sha256": "e4a6fa29504ad4ed40a2bed4f1a001c9cc33b2daffa1fa7e25784688bff12c83",
+    "gate_probe_script": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R003-gate-probes.py",
+    "gate_probe_script_sha256": "bdd577b17789c4860c1b8f2703c6885edf062e0c97462fb6758d8e54cf21d8f7",
+    "report": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R003-report-2026-11-26.md",
+    "report_sha256": "611fa144cf7445769d46895690a6ec7fc78251f67e6d2a111a6140b349fd7eaf",
+    "engine_sha256": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f",
+    "raster_sha256": "f3a2dc4ae871762d50f997b20f3995c0787eb7abc4e0f1c3dbb46e7626a0bd86",
+    "abmp_source_sha256": "345700249adc3818bf85a16f852c5cac04adb493f0d50f54c328e0c8293d8c55",
+    "r001_original_evidence": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R001-original-evidence.zip",
+    "r001_original_evidence_sha256": "56ab611cee45e3a94cd4e72e353f02022952ac9ba7605ae7e3638044f5fcb550",
+    "r002_original_evidence": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R002-original-evidence.zip",
+    "r002_original_evidence_sha256": "85c51813874d461b1e8523565ac8baa1187fb7eb21c33887736580932e9c587b"
+  },
+  "archive": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R003-original-evidence.zip",
+    "bytes": 4855228,
+    "files": 75,
+    "sha256": "088bbdba3f07d292cdfe6361fef9c2298f0d9ac6e2f893900d70e2a5ca775c0a"
+  },
+  "commands": [
+    {"command": "py -3.14 -X utf8 pipeline/verify_shutter_ab.py --selftest", "exit": 0, "time": "2026-11-26T05:40:55+08:00"},
+    {"command": "py -3.14 -X utf8 pipeline/verify_shutter_ab.py --mode smoke", "exit": 0, "time": "2026-11-26T05:45:55+08:00"},
+    {"command": "py -3.14 -X utf8 pipeline/verify_shutter_ab.py --mode smoke --inject capture", "exit": 1, "expected_nonzero": true, "time": "2026-11-26T05:46:14+08:00"},
+    {"command": "py -3.14 -X utf8 pipeline/verify_shutter_ab.py --mode smoke --inject trace", "exit": 1, "expected_nonzero": true, "time": "2026-11-26T05:46:33+08:00"},
+    {"command": "py -3.14 -X utf8 pipeline/verify_shutter_ab.py --mode smoke --inject release-temp", "exit": 1, "expected_nonzero": true, "time": "2026-11-26T05:46:52+08:00"},
+    {"command": "py -3.14 -X utf8 pipeline/verify_shutter_ab.py --mode smoke --inject single", "exit": 1, "expected_nonzero": true, "time": "2026-11-26T05:47:13+08:00"},
+    {"command": "py -3.14 -X utf8 pipeline/verify_shutter_ab.py --mode correctness --timeout 600", "exit": 0, "time": "2026-11-26T05:40:58+08:00..05:42:12+08:00"},
+    {"command": "py -3.14 -X utf8 pipeline/verify_shutter_ab.py --mode benchmark --round D:/Dev/TsukiAndroid/shutter-ab-contract/R003-correctness-20261126-054058-55285479 --gate-only --gate-probe", "exit": 0, "time": "2026-11-26T05:42:15+08:00"},
+    {"command": "py -3.14 -X utf8 pipeline/verify_shutter_ab.py --mode benchmark --round D:/Dev/TsukiAndroid/shutter-ab-contract/R003-correctness-20261126-054058-55285479 --timeout 600", "exit": 0, "time": "2026-11-26T05:42:21+08:00..05:43:10+08:00"},
+    {"command": "py -3.14 -X utf8 docs/t3-collab/R003-gate-probes.py D:/Dev/TsukiAndroid/shutter-ab-contract/R003-correctness-20261126-054058-55285479 D:/Dev/TsukiAndroid/shutter-ab-contract/selftest.json", "exit": 0, "time": "2026-11-26T05:45:32+08:00"}
+  ],
+  "attempts": [
+    {"issue": "selftest benchmark_positive mode token", "detail": "SHAB_MODE uses a bare benchmark token; validator now accepts token or mode=benchmark"},
+    {"issue": "selftest benchmark_cleanup_errors mutation", "detail": "mutation ran before the SHAB_CLEAN append; moved after append"},
+    {"issue": "first full benchmark KeyError zero_ms", "detail": "numeric fields moved into numeric dict but CSV still read top-level; added total_ms/zero_ms/wall_ms; reran full correctness+benchmark without selecting data"},
+    {"issue": "first correctness prefix R002-correctness", "detail": "renamed to R003-correctness and reran selftest+correctness; only final R003 round used"},
+    {"issue": "smoke rounds rotated away", "detail": "re-ran each smoke, copied compact evidence to R003-small-evidence, then removed only the temporary smoke round; final benchmark round preserved"},
+    {"issue": "sound failure injection", "detail": "fake sound handles produced host-level exceptions; --inject sound removed; releaseSounds keep/sticky logic remains, sound-failure injection is untested and not claimed as passed"}
+  ],
+  "not_run": [
+    "Android device or emulator",
+    "APK packaging",
+    "native/GPU/S/R/C route",
+    "segmented production profile",
+    "sound-failure injection",
+    "production planned default enable",
+    "full regression outside the measurement/lifecycle scope"
+  ],
+  "verdict_suggestion": "host_candidate only; GPT review required; production planned remains false"
+}
