@@ -1,0 +1,5 @@
+# Reproducible hashes: these sources are consumed byte-for-byte by the engine,
+# the XP3 fingerprint and the asset receipts. Never apply CRLF conversion.
+android/** -text
+pipeline/*.py -text
+krkr/system/*.ks -text
