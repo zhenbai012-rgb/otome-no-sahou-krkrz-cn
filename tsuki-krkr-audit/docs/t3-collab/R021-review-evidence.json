@@ -1,0 +1,262 @@
+{
+  "schema": "R021-GPT-review-1",
+  "gpu_runs_started_by_reviewer": 0,
+  "engines_started_by_reviewer": 0,
+  "android_verified": false,
+  "cases": [
+    {
+      "label": "t0",
+      "raw_sha256": "0c660f2bd3eff3150dd0040789abe2291613b9af319df870203d4f77a4913a5f",
+      "cpu_bmp_sha256": "f7c4136f2287d873050cda681893bbf44849bccc774f1f41f0c65fe081abd8a3",
+      "diff_pixels": 921600,
+      "rgb_diff_pixels": 921600,
+      "alpha_diff_pixels": 921600,
+      "max_channel": 255,
+      "first_xy": [
+        0,
+        0
+      ],
+      "cpu_rgba": [
+        242,
+        221,
+        238,
+        255
+      ],
+      "gpu_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpu_nonzero_rgb_pixels": 0,
+      "gpu_alpha_values": [
+        0
+      ],
+      "report_matches": true
+    },
+    {
+      "label": "t1500",
+      "raw_sha256": "afd2db0e57b3ce78cf71bccf177831cc12bc25ed63f988a7d0a71cdd507491a7",
+      "cpu_bmp_sha256": "f01b653ff9c598d90cc680c6d2327144ef8358958782cfe35139213d83fe4824",
+      "diff_pixels": 921600,
+      "rgb_diff_pixels": 921600,
+      "alpha_diff_pixels": 921600,
+      "max_channel": 255,
+      "first_xy": [
+        0,
+        0
+      ],
+      "cpu_rgba": [
+        202,
+        190,
+        200,
+        255
+      ],
+      "gpu_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpu_nonzero_rgb_pixels": 719,
+      "gpu_alpha_values": [
+        0
+      ],
+      "report_matches": true
+    },
+    {
+      "label": "t3500",
+      "raw_sha256": "bc0f42cbbc4d644ea8b0a8e941ac2bef776a56c6ebd9b6c3d4222c09c92600cc",
+      "cpu_bmp_sha256": "271747f627ff1dc607ad44f82e788fe626c4741f6952b6ac6b63cb423dac6b7b",
+      "diff_pixels": 921600,
+      "rgb_diff_pixels": 921600,
+      "alpha_diff_pixels": 921600,
+      "max_channel": 255,
+      "first_xy": [
+        0,
+        0
+      ],
+      "cpu_rgba": [
+        254,
+        253,
+        253,
+        255
+      ],
+      "gpu_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpu_nonzero_rgb_pixels": 719,
+      "gpu_alpha_values": [
+        0
+      ],
+      "report_matches": true
+    },
+    {
+      "label": "t500",
+      "raw_sha256": "15f474791b6f89bda87dbb3dcf9ddde5f2def8e46010b3451acac6f04e5c4d8b",
+      "cpu_bmp_sha256": "6dae6197650caa74d21abcc7b581c7f6c83698dafffe62c4d8d9c36c58f7b71e",
+      "diff_pixels": 921600,
+      "rgb_diff_pixels": 921600,
+      "alpha_diff_pixels": 921600,
+      "max_channel": 255,
+      "first_xy": [
+        0,
+        0
+      ],
+      "cpu_rgba": [
+        222,
+        207,
+        209,
+        255
+      ],
+      "gpu_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpu_nonzero_rgb_pixels": 1279,
+      "gpu_alpha_values": [
+        0
+      ],
+      "report_matches": true
+    },
+    {
+      "label": "t5200",
+      "raw_sha256": "004409532587c5f366d86a10ea1545437b2ff2a2e82daa4b8c8877ba56dd6b8e",
+      "cpu_bmp_sha256": "3393e59c646b75eb9d64c051614e4845f80047d4f102a6b9495ff1d1d6843905",
+      "diff_pixels": 921600,
+      "rgb_diff_pixels": 921600,
+      "alpha_diff_pixels": 921600,
+      "max_channel": 255,
+      "first_xy": [
+        0,
+        0
+      ],
+      "cpu_rgba": [
+        250,
+        239,
+        247,
+        255
+      ],
+      "gpu_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpu_nonzero_rgb_pixels": 719,
+      "gpu_alpha_values": [
+        0
+      ],
+      "report_matches": true
+    },
+    {
+      "label": "t6000",
+      "raw_sha256": "004409532587c5f366d86a10ea1545437b2ff2a2e82daa4b8c8877ba56dd6b8e",
+      "cpu_bmp_sha256": "d2f6c097fe0d107e91ea1cd3df95f2f42967baa657051d9f264d28c7b81b0912",
+      "diff_pixels": 921600,
+      "rgb_diff_pixels": 921600,
+      "alpha_diff_pixels": 921600,
+      "max_channel": 255,
+      "first_xy": [
+        0,
+        0
+      ],
+      "cpu_rgba": [
+        250,
+        239,
+        247,
+        255
+      ],
+      "gpu_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpu_nonzero_rgb_pixels": 719,
+      "gpu_alpha_values": [
+        0
+      ],
+      "report_matches": true
+    }
+  ],
+  "native_files": [
+    {
+      "path": "common/visual/LayerIntf.cpp",
+      "matches": true,
+      "sha256": "fc2e749051e4aed4406b663ec10cfaf825e57bede441c5a9441ee938d6e2b3d2"
+    },
+    {
+      "path": "common/visual/LayerManager.cpp",
+      "matches": true,
+      "sha256": "7ad4274fe4bc8376f6fbdd1526181f270755fa3a6ba7e94ab83984cce7184a63"
+    },
+    {
+      "path": "common/visual/LayerManager.h",
+      "matches": true,
+      "sha256": "81dd99ec5d1684850432c014665836b1084ff542fe612492119deadbdc3ed5de"
+    },
+    {
+      "path": "common/visual/tsuki_title_gpu.h",
+      "matches": true,
+      "sha256": "dc941f19ca0488c81f8a37d336cd063f41b3b437438225ecb64765182fa1cccc"
+    },
+    {
+      "path": "common/visual/tsuki_title_gpu_gl.h",
+      "matches": true,
+      "sha256": "0bcccae2809e98fb68276ac510eb2a95f52f37542929ba36a78b3c94e9958dfb"
+    },
+    {
+      "path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "matches": true,
+      "sha256": "8d00235519affe7e9e89efca7fa36d1962f0971915850fd2836c0e0e4a2fffc6"
+    }
+  ],
+  "tjs_files": [
+    {
+      "path": "krkr/system/qlie_abmp.ks",
+      "matches": true,
+      "sha256": "0286a14bb46726195ac2770779a9de245ec85f6dbcaba11c1c7d1268b38bef15"
+    },
+    {
+      "path": "krkr/system/qlie_title.ks",
+      "matches": true,
+      "sha256": "9651c07304efbeb075ef5a38985db4151a9ce7789d35d289047035f436a33e03"
+    }
+  ],
+  "native_lib": {
+    "sha256": "3edc6500a4a80aaba09863f8ff45aa38eae7e3ac8e1de113a34914d5fb8d7385",
+    "bytes": 98274120,
+    "matches": true
+  },
+  "capture": {
+    "sha256": "5a56c6cb782e4a36c8f2f8e06b991602f86a044ac385574091a9231f18ab5c8d",
+    "op_lines": 63,
+    "petal_op_lines": 0,
+    "diagnostic": "DIAG=v107=80,v108=0,v109=0,v110=24,v9=10 depth=0 extra0=0 motions=2 plan=-1 sakura=b0afdd05b53e09f19e9ece62",
+    "host_capture_is_gpu_on": false
+  },
+  "capture_source_binding": {
+    "qlie_abmp.ks": true,
+    "qlie_title.ks": true
+  },
+  "review_findings": [
+    "capture clears AB.petals immediately before dump, so zero captured PETAL records is not a measured native GPU count",
+    "harness parser only admits LAYER and constructs op.petal=false; petal shader was compiled but never tested with a petal op",
+    "capture dump traverses children, checks only child.visible and does not reproduce full parent opacity/clip/actual renderer sort",
+    "native GPU driver context/counters not sampled by Windows host; registered/submitted/drawn=0 cannot be claimed as measured Android runtime",
+    "depth<=0 makes current simpleParticlePlan return false and current tg branch aborts; this proves current hook inaccessible, not impossibility of registration on generic recursion",
+    "renderOnly only gates sound event creation; clock/tree controller side effects are not generally bypassed",
+    "same file source hashes verified; no algorithm or probe changed during review"
+  ],
+  "task_id": "node:delegated-task:command%3Amcp%3A49be430e-434b-4167-b3ac-fa98a58b307e%3Adelegate-task%3Atsuki-R021-final-title-direct-GPU-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3A49be430e-434b-4167-b3ac-fa98a58b307e%3Adelegate-task%3Atsuki-R021-final-title-direct-GPU-dsh-flash1017",
+  "default_gpu_false": true,
+  "verdict": "STOP_DIRECT_GPU_TWO_ROUNDS_NO_EQUIVALENT_HOTSPOT_NO_APK",
+  "remaining_implementation_rounds": 0
+}

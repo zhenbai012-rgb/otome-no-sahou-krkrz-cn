@@ -11,13 +11,17 @@
 
 ## 当前主线（2026-11-26）
 
-标题樱花/合页热点生产优化与系统语音补全。2026-11-26 23:05用户新授权：标题上限60Hz，按审核修改建议开始制作。R018已复核并由GPT小修原random全解锁门槛/声音页重置同步，升级候选v35已交用户，Android待反馈。R019复核不支持默认开启，预加载实验已缺省false并停止调优，用户无需为此重装v36。R020首轮GPU链存在注册生命周期、shader/格式和整帧回退阻塞，无GPU像素/APK；GPT补完默认关闭CPU六图等价。当前唯一实施任务R021：标题樱花直接GPU第2/2最后实现轮（正常帧零回读、完整RGBA零容差），必须真实运行生产shader/有序合成与回退，不只补CPU探针；不实现合页/其他族、不恢复旧atlas、不自开R022。最新授权及任务：
+标题樱花/合页热点生产优化与系统语音补全。2026-11-26 23:05用户新授权后，R018语音/标题60Hz上限已交v35候选，Android待反馈；R019预加载默认false且结束。R020/R021新直接GPU两轮已完成并复核，仍无精确GPU热点/可玩新包/手机收益，按两轮上限停止，当前无writer，**禁止R022或换编号延续同一问题**。等待具体外部技术建议/新路线决定。当前正式卡点报告：
+
+`tsuki-krkr-audit/docs/t3-collab/R021-review-2026-11-27.md`
+
+R021真实桌面GL仅执行了普通LAYER组合，六图全RGBA不等；捕获前清空petal映射、harness只接受LAYER，不能把petal=0当成Android/native运行计数。源码登记点因depth=0快路径拒绝而不可达，但未证明必须改变原粒子算法。不要复述DSH未经独立支持的根因。GPU缺省false，实验源/native默认输出封存，不得混入正式包；不恢复旧atlas/预取/planned/R015。最新授权及最后任务（已停止，不能重派）：
 
 `tsuki-krkr-audit/docs/t3-collab/USER-DECISION-2026-11-26-hotspots-systemvoice.md`
 
 `tsuki-krkr-audit/docs/t3-collab/R021-task-dsh-2026-11-27.md`
 
-R018当前可安装身份以`R018-reviewed-artifacts.json`为准（f0d4cf55…升级包），需要手机已由v34准备完整data；旧DSH-original c142…包已替代。标题上限60不等于真实60FPS。语音按原表，save/title/continue空项静音，random需四人全解锁；原24个事件OGG已补入patch。详细裁决见`R018-review-2026-11-27.md`。R019封存v36默认关闭，原default-on包不交用户，详见`R019-review-2026-11-27.md`。R020/21从v35 CPU/语音/60Hz运行基线实现，不丢这些修订；旧R017 native已归档撤销，用户既有dirty不覆盖，最后轮纯差量补丁/原始数据与实际源绑定以R020-review和R021任务为准。
+R018当前可安装身份以`R018-reviewed-artifacts.json`为准（f0d4cf55…升级包），需要手机已由v34准备完整data；旧DSH-original c142…包已替代。标题上限60不等于真实60FPS。语音按原表，save/title/continue空项静音，random需四人全解锁；原24个事件OGG已补入patch。详细裁决见`R018-review-2026-11-27.md`。R019封存v36默认关闭，原default-on包不交用户，详见`R019-review-2026-11-27.md`。R020/21无交付APK，默认构建输出库为未验收实验，不得误作v35原e024…CPU库；用户既有dirty不覆盖、不reset/stash，审查路径和实际SHA见最终R021-review/evidence。标题/合页卡顿没有解决，不降低画质或RGBA要求。
 
 下述为旧R spike的有效失败边界和历史决定，新授权不恢复失败atlas桥接：
 

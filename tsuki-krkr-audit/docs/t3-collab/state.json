@@ -10,7 +10,7 @@
     "spec_review": "codex:gpt-6.1-sol/high",
     "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
   },
-  "phase": "R021_prepared_last_title_direct_GPU_round2",
+  "phase": "direct_GPU_stopped_two_rounds_no_equivalent_hotspot",
   "dispatch_client_request_id": "tsuki-R021-final-title-direct-GPU-dsh-flash1017",
   "current_round": "R021",
   "active_writer_task": null,
@@ -428,12 +428,23 @@
     {
       "round": "R021",
       "task": "docs/t3-collab/R021-task-dsh-2026-11-27.md",
-      "status": "prepared",
+      "status": "completed_reviewed_stopped",
       "route": "last_title_direct_GPU_production_repair_and_real_execution",
       "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
       "source_baseline_commit": "a8260b8",
       "requires_production_diff": true,
-      "new_direct_gpu_round": 2
+      "new_direct_gpu_round": 2,
+      "task_id": "node:delegated-task:command%3Amcp%3A49be430e-434b-4167-b3ac-fa98a58b307e%3Adelegate-task%3Atsuki-R021-final-title-direct-GPU-dsh-flash1017",
+      "thread_id": "thread:delegated-task:command%3Amcp%3A49be430e-434b-4167-b3ac-fa98a58b307e%3Adelegate-task%3Atsuki-R021-final-title-direct-GPU-dsh-flash1017",
+      "task_baseline_commit": "e7627b4",
+      "dispatch_time": "2026-11-27T01:41:18.873239+08:00",
+      "executed_model": null,
+      "review": "docs/t3-collab/R021-review-2026-11-27.md",
+      "review_evidence": "docs/t3-collab/R021-review-evidence.json",
+      "verdict": "STOP_DIRECT_GPU_TWO_ROUNDS_NO_EQUIVALENT_HOTSPOT_NO_APK",
+      "implementation_commit": "9f2cf9f",
+      "report": "docs/t3-collab/R021-report-2026-11-27.md",
+      "final_document_commit": "ba69883"
     }
   ],
   "preflight": {
@@ -454,25 +465,26 @@
   "planned_enabled": false,
   "old_performance_data_valid": false,
   "android_device_verified_this_work": false,
-  "next_action": "Delegate final direct GPU round: repair production registration/shader/formats/ordered replay/dirty regions/capture; actual GPU execution and exact pixels required, no R022.",
+  "next_action": "Submit R021 self-contained failure/handoff report; wait for concrete external advice or new route decision. No R022, no further same GPU algorithm/tool work under exhausted budget. R018 v35 remains available for user device feedback.",
   "round": "R021",
   "task_path": "docs/t3-collab/R021-task-dsh-2026-11-27.md",
-  "report_path": "docs/t3-collab/R020-report-2026-11-27.md",
-  "review_path": "docs/t3-collab/R020-review-2026-11-27.md",
+  "report_path": "docs/t3-collab/R021-report-2026-11-27.md",
+  "review_path": "docs/t3-collab/R021-review-2026-11-27.md",
   "baseline_commit": "edbeea7",
   "candidate_commit": "0287ebe",
-  "task_id": "node:delegated-task:command%3Amcp%3A494b91ca-f6b0-4a15-a965-f2039121542c%3Adelegate-task%3Atsuki-R020-title-direct-GPU-dsh-flash1017",
-  "child_thread_id": "thread:delegated-task:command%3Amcp%3A494b91ca-f6b0-4a15-a965-f2039121542c%3Adelegate-task%3Atsuki-R020-title-direct-GPU-dsh-flash1017",
+  "task_id": "node:delegated-task:command%3Amcp%3A49be430e-434b-4167-b3ac-fa98a58b307e%3Adelegate-task%3Atsuki-R021-final-title-direct-GPU-dsh-flash1017",
+  "child_thread_id": "thread:delegated-task:command%3Amcp%3A49be430e-434b-4167-b3ac-fa98a58b307e%3Adelegate-task%3Atsuki-R021-final-title-direct-GPU-dsh-flash1017",
   "active_run": null,
-  "verdict": "REWORK_R021_LAST_DIRECT_GPU_ROUND_DEFAULT_OFF",
+  "verdict": "STOP_DIRECT_GPU_TWO_ROUNDS_NO_EQUIVALENT_HOTSPOT_NO_APK",
   "blockers": [
-    "R020 GPU registration and shader path cannot currently produce a correct frame",
-    "No GPU pixel/performance or Android evidence"
+    "No proven reachable production GPU title-petal submission",
+    "Shared compositor fails full RGBA on captured LAYER corpus; capture/parser do not test actual petal path or native render order",
+    "No Android frame distribution, resource, fallback or GPU equivalence acceptance"
   ],
-  "updated_at": "2026-11-27T01:40:46.077714+08:00",
+  "updated_at": "2026-11-27T02:40:51.525635+08:00",
   "guidance_path": "docs/t3-collab/guidance-source-2026-11-26.md",
   "guidance_sha256": "71a823ea09157c5d5f04a7acc06d3110518cb8cfb2a3954dcdba70bc6aecd183",
-  "latest_review_verdict": "REWORK_R021_LAST_DIRECT_GPU_ROUND_DEFAULT_OFF",
+  "latest_review_verdict": "STOP_DIRECT_GPU_TWO_ROUNDS_NO_EQUIVALENT_HOTSPOT_NO_APK",
   "host_measurement_mainline_complete": true,
   "device_request": {
     "apk": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
@@ -527,7 +539,7 @@
     "review_due_hours_after_return": 24,
     "return_zip_sha256": "820c1209a7d8e8608eec38acacf0c5255ad4cd0e6f97ada5b9b4515addd2fcb8"
   },
-  "device_normal_title_flag_off_user_confirmed": true,
+  "device_normal_title_flag_off_user_confirmed": false,
   "R_spike": {
     "started_at": "2026-11-26T20:32:45+08:00",
     "deadline": "2026-11-29T20:32:45+08:00",
@@ -579,7 +591,7 @@
     "gpu_pixel_tolerance_approved": false,
     "normal_frame_gpu_readback_allowed": false,
     "new_direct_gpu_max_implementation_rounds": 2,
-    "new_direct_gpu_rounds_used": 1,
+    "new_direct_gpu_rounds_used": 2,
     "old_atlas_stopped": true,
     "media_strategy": "playable update reuses v34 verified prepared media; final full single APK requirement retained",
     "R018_review": "docs/t3-collab/R018-review-2026-11-27.md",
@@ -594,7 +606,15 @@
     "R020_review": "docs/t3-collab/R020-review-2026-11-27.md",
     "new_direct_gpu_last_round": true,
     "CPU_R020_default_off_six_frames_exact": true,
-    "GPU_R020_pixels": "not_run"
+    "GPU_R020_pixels": "not_run",
+    "remaining_direct_GPU_implementation_rounds": 0,
+    "R021_review": "docs/t3-collab/R021-review-2026-11-27.md",
+    "new_direct_gpu_status": "stopped_after_two_implementation_rounds",
+    "new_direct_gpu_stopped_at": "2026-11-27T02:40:51.525635+08:00",
+    "GPU_default": false,
+    "normal_frame_GPU_readback_device_verified": false,
+    "performance_goal_achieved": false,
+    "next_implementation_requires_new_decision": true
   },
   "current_playable_device_request": {
     "apk": "E:/tsuki-r018-20261126-1/TsukiOtome-Android-0.3.3-r018-Upgrade.apk",
@@ -606,5 +626,11 @@
     "review": "docs/t3-collab/R018-review-2026-11-27.md",
     "scope": "Normal title/input; selected unlocked role system voice/volume; no old shutter benchmark retest",
     "Android_verified": false
-  }
+  },
+  "unaccepted_native_build": {
+    "path": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
+    "sha256": "3edc6500a4a80aaba09863f8ff45aa38eae7e3ac8e1de113a34914d5fb8d7385",
+    "status": "experimental_do_not_package_as_accepted_runtime"
+  },
+  "last_user_confirmed_normal_title_version_code": 34
 }
