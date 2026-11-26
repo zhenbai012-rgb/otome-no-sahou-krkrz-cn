@@ -1,7 +1,7 @@
 {
   "schema": "R010-artifacts-1",
   "round": "R010",
-  "generated_at": "2026-11-26T16:22:02+08:00",
+  "generated_at": "2026-11-26T16:24:31+08:00",
   "task": {
     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R010-task-dsh-2026-11-26.md",
     "bytes": 8199,
@@ -9,8 +9,8 @@
   },
   "report": {
     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R010-report-2026-11-26.md",
-    "bytes": 21591,
-    "sha256": "21c548383f797fd22e1bca5b29fe9b6d5ded935347e9b422d61c45d16472c065"
+    "bytes": 21472,
+    "sha256": "e00243d215316b41a82df857c9ef75c9152268f54192bffbdfb0d5ab36c25225"
   },
   "baseline_commit": "b10b4f7",
   "task_commit": "725a400",
