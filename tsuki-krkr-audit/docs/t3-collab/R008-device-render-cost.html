@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><style>
+:root{font-family:var(--font-sans);color:var(--foreground)}body{margin:0}svg{width:100%;height:235px;display:block}text{fill:var(--foreground);font-family:var(--font-sans);font-size:15px}.muted{fill:var(--muted-foreground)}p{font-size:13px;line-height:1.6;margin:0;color:var(--muted-foreground)}.bar{fill:var(--chart-1)}.grid{stroke:var(--border)}.target{stroke:var(--warning);stroke-dasharray:5 4}</style>
+<svg viewBox="0 0 620 235" role="img" aria-label="小米14，正式A路径按动画时间分段：render中位耗时分别69.5、38和3毫秒。">
+<text x="45" y="19">单次 render 中位耗时（毫秒）</text>
+<path class="grid" d="M45 45H605M45 115H605M45 185H605"/>
+<text class="muted" x="3" y="50">80</text><text class="muted" x="3" y="120">40</text><text class="muted" x="12" y="190">0</text>
+<path class="target" d="M45 155.8H605"/><text class="muted" x="455" y="148">60Hz：16.7ms</text>
+<rect class="bar" x="104" y="63.4" width="85" height="121.6"/><text x="120" y="55">69.5</text>
+<rect class="bar" x="290" y="118.5" width="85" height="66.5"/><text x="312" y="110">38</text>
+<rect class="bar" x="476" y="179.75" width="85" height="5.25"/><text x="512" y="174">3</text>
+<text x="88" y="210">动画 0–1 秒</text><text x="274" y="210">动画 1–2 秒</text><text x="460" y="210">动画 2–3 秒</text>
+<text class="muted" x="108" y="231">52次采样</text><text class="muted" x="294" y="231">83次采样</text><text class="muted" x="476" y="231">219次采样</text>
+</svg><p>小米14 / Android16，R008真实时钟基准，正式A路径。前段调用明显较慢；采样时间与数量随实际运行变化，此图不表示整场景FPS，也不用于宣称A/B提速。</p></html>

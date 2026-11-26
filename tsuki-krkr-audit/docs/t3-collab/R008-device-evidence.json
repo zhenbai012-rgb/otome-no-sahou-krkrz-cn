@@ -1,0 +1,994 @@
+{
+  "source": "E:\\app\\uuyc\\GameViewer\\Download\\TsukiOtome-ShutterDiag-R008-23127PN0CC.zip",
+  "source_sha256": "8c2022085092b28f5fb0eb1cc291cbb5cfb23f10cb72d5851e11aca91d5123b7",
+  "engine_launches": 0,
+  "identity_exact_apk": true,
+  "hash_receipts_verified": 163,
+  "export": {
+    "ok": true,
+    "failures": [],
+    "synthetic": false,
+    "device_pass": false,
+    "runs": [
+      "20261126-151152"
+    ],
+    "excluded_runs": [
+      {
+        "run": "20261126-135737",
+        "classification": "excluded",
+        "reasons": [
+          "identity_build_mismatch",
+          "data_xp3_sha256_mismatch",
+          "version_code_mismatch",
+          "fixture_sha256_mismatch"
+        ]
+      }
+    ],
+    "format_ok": true,
+    "no_current_run": false,
+    "files": 164,
+    "bytes": 134053537,
+    "note": "Export consistency only; device PASS remains a user/GPT decision."
+  },
+  "strict_benchmark": {
+    "ok": true,
+    "content_ok": true,
+    "strict": true,
+    "complete": true,
+    "device_pass": false,
+    "failures": [],
+    "mode": "benchmark",
+    "passes": 12,
+    "frames": 923,
+    "zero_ms": 0,
+    "console_probe": {
+      "schema": "R008-console-probe-1",
+      "file_logging_supported": "0",
+      "set_ok": "1",
+      "start_log_called": "1",
+      "readback": "empty",
+      "readback_len": "0",
+      "error": "none"
+    },
+    "formal": {
+      "1": {
+        "path": "A",
+        "seq": 3,
+        "frames": 96,
+        "sum_ms": 1780,
+        "median_ms": 2.0,
+        "zero_ms": 0,
+        "max_ms": 82,
+        "rows": 96
+      },
+      "2": {
+        "path": "B",
+        "seq": 4,
+        "frames": 86,
+        "sum_ms": 1880,
+        "median_ms": 4.0,
+        "zero_ms": 0,
+        "max_ms": 74,
+        "rows": 86
+      },
+      "3": {
+        "path": "B",
+        "seq": 5,
+        "frames": 93,
+        "sum_ms": 1867,
+        "median_ms": 4.0,
+        "zero_ms": 0,
+        "max_ms": 76,
+        "rows": 93
+      },
+      "4": {
+        "path": "A",
+        "seq": 6,
+        "frames": 86,
+        "sum_ms": 1889,
+        "median_ms": 4.0,
+        "zero_ms": 0,
+        "max_ms": 80,
+        "rows": 86
+      },
+      "5": {
+        "path": "A",
+        "seq": 7,
+        "frames": 88,
+        "sum_ms": 1897,
+        "median_ms": 4.0,
+        "zero_ms": 0,
+        "max_ms": 79,
+        "rows": 88
+      },
+      "6": {
+        "path": "B",
+        "seq": 8,
+        "frames": 90,
+        "sum_ms": 1863,
+        "median_ms": 4.0,
+        "zero_ms": 0,
+        "max_ms": 72,
+        "rows": 90
+      },
+      "7": {
+        "path": "B",
+        "seq": 9,
+        "frames": 92,
+        "sum_ms": 1887,
+        "median_ms": 4.0,
+        "zero_ms": 0,
+        "max_ms": 71,
+        "rows": 92
+      },
+      "8": {
+        "path": "A",
+        "seq": 10,
+        "frames": 84,
+        "sum_ms": 1880,
+        "median_ms": 4.0,
+        "zero_ms": 0,
+        "max_ms": 118,
+        "rows": 84
+      }
+    },
+    "pairs": [
+      {
+        "a": 1,
+        "b": 2,
+        "a_frames": 96,
+        "b_frames": 86,
+        "a_sum_ms": 1780,
+        "b_sum_ms": 1880,
+        "ratio": 1.0561797752808988,
+        "a_median_ms": 2.0,
+        "b_median_ms": 4.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      },
+      {
+        "a": 4,
+        "b": 3,
+        "a_frames": 86,
+        "b_frames": 93,
+        "a_sum_ms": 1889,
+        "b_sum_ms": 1867,
+        "ratio": 0.988353626257279,
+        "a_median_ms": 4.0,
+        "b_median_ms": 4.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "a_frames": 88,
+        "b_frames": 90,
+        "a_sum_ms": 1897,
+        "b_sum_ms": 1863,
+        "ratio": 0.9820769636267791,
+        "a_median_ms": 4.0,
+        "b_median_ms": 4.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      },
+      {
+        "a": 8,
+        "b": 7,
+        "a_frames": 84,
+        "b_frames": 92,
+        "a_sum_ms": 1880,
+        "b_sum_ms": 1887,
+        "ratio": 1.0037234042553191,
+        "a_median_ms": 4.0,
+        "b_median_ms": 4.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      }
+    ],
+    "drift_medians": [
+      65.0,
+      67.5
+    ],
+    "drift_ratio": 0.038461538461538464,
+    "rs_supported": 1,
+    "rs_effective": [
+      1
+    ],
+    "rs_observation": "observed",
+    "target_hz": 60,
+    "call_cost_ms": {
+      "n": 923,
+      "min": 1,
+      "p50": 4.0,
+      "p95": 70.0,
+      "max": 289,
+      "zero": 0
+    },
+    "real_frame_intervals_ms": {
+      "n": 911,
+      "median": 18.0,
+      "max": 301
+    },
+    "note": "Protocol/data validation only; no retain/reject decision, no host_candidate, no S/R/C selection. Different frame counts or sampling times are not a same-workload comparison.",
+    "console": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R008-android-20261126-1\\device-return\\runs\\20261126-151152\\console.logcat.txt",
+      "sd_end_count": 1,
+      "sd_clean_count": 1,
+      "source_kind": "android_logcat",
+      "complete": true,
+      "provenance": {
+        "schema": "R008-console-source-1",
+        "run": "20261126-151152",
+        "mode": "benchmark",
+        "generated_at": "2026-11-26T15:13:02+08:00",
+        "platform": "android",
+        "engine_file_logging": {
+          "supported": false,
+          "reason": "libkrkrz.so has no krkr.console.log/Logging-to strings and TVPStartLogToFile/TVPSetLogLocation/TVPOnError are single-ret stubs; TVP_USE_LOGCORE is mobile-off. Android engine logs go to logcat.",
+          "evidence": {
+            "schema": "R008-console-engine-probe-1",
+            "platform": "android",
+            "libkrkrz_sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+            "libkrkrz_bytes": 15826576,
+            "has_console_filename_string": false,
+            "has_logging_to_string": false,
+            "symbols": {
+              "TVPStartLogToFile": {
+                "present": true,
+                "size": 4,
+                "mangled": "_Z17TVPStartLogToFileb",
+                "instructions": 1,
+                "stub_ret": true
+              },
+              "TVPSetLogLocation": {
+                "present": true,
+                "size": 4,
+                "mangled": "_Z17TVPSetLogLocationRKN3TJS10tTJSStringE",
+                "instructions": 1,
+                "stub_ret": true
+              },
+              "TVPOnError": {
+                "present": true,
+                "size": 4,
+                "mangled": "_Z10TVPOnErrorv",
+                "instructions": 1,
+                "stub_ret": true
+              }
+            },
+            "file_logging_supported": false,
+            "reason": "libkrkrz.so has no krkr.console.log/Logging-to strings and TVPStartLogToFile/TVPSetLogLocation/TVPOnError are single-ret stubs; TVP_USE_LOGCORE is mobile-off. Android engine logs go to logcat.",
+            "source": {
+              "engine": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\stripped_native_libs\\debug\\stripDebugDebugSymbols\\out\\lib\\arm64-v8a\\libkrkrz.so",
+              "log_impl": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\utils\\LogImpl.cpp",
+              "logcore": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\utils\\LogCore.cpp",
+              "probe_command": "D:\\Dev\\TsukiAndroid\\sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\llvm-readelf.exe --dyn-syms D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\stripped_native_libs\\debug\\stripDebugDebugSymbols\\out\\lib\\arm64-v8a\\libkrkrz.so; D:\\Dev\\TsukiAndroid\\sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\llvm-objdump.exe -d --start-address=<sym> --stop-address=<sym+size>"
+            }
+          }
+        },
+        "file_search": [
+          {
+            "path": "/data/user/0/org.tsukiotome.shutterdiag/files/tsuki-shutterdiag/savedata/krkr.console.log",
+            "exists": false,
+            "readable": false,
+            "bytes": -1,
+            "mtime": -1
+          },
+          {
+            "path": "/data/user/0/org.tsukiotome.shutterdiag/files/tsuki-shutterdiag/krkr.console.log",
+            "exists": false,
+            "readable": false,
+            "bytes": -1,
+            "mtime": -1
+          },
+          {
+            "path": "/data/user/0/org.tsukiotome.shutterdiag/files/krkr.console.log",
+            "exists": false,
+            "readable": false,
+            "bytes": -1,
+            "mtime": -1
+          },
+          {
+            "path": "/data/user/0/org.tsukiotome.shutterdiag/cache/krkr.console.log",
+            "exists": false,
+            "readable": false,
+            "bytes": -1,
+            "mtime": -1
+          }
+        ],
+        "found": true,
+        "complete": true,
+        "capture": {
+          "kind": "android_logcat",
+          "method": "logcat -d -v threadtime -t 50000",
+          "command": "/system/bin/logcat -d -v threadtime -t 50000",
+          "pid": 22681,
+          "uid": 10446,
+          "run_requested_at_ms": 1795677112605,
+          "capture_exit_code": -999,
+          "raw_truncated": false,
+          "errors": "",
+          "path": "/data/user/0/org.tsukiotome.shutterdiag/files/tsuki-shutterdiag/diag/20261126-151152/console.logcat.txt",
+          "bytes": 123723,
+          "sha256": "97d5f1f16745f692f07639c24ef4f3d9b3178e0eefc3237e1435aeee45176feb",
+          "lines": 815,
+          "engine_tag_lines": 514,
+          "has_engine_tag": true,
+          "non_sd_engine_lines": 467,
+          "has_non_sd_engine_line": true,
+          "sd_end_count": 1,
+          "sd_clean_count": 1,
+          "has_sd_end": true,
+          "has_sd_clean": true,
+          "truncated": false,
+          "first_line": "11-26 15:11:52.359 22681 22681 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'org.tsukiotome.shutterdiag/jp.wamsoft.krkrz.shutterdiag.ShutterDiagActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=739423146, downTime=739423146, phoneEventTime=1795677112345 } moveCount:0",
+          "last_line": "11-26 15:12:57.243 22681 30278 I ome.shutterdiag: hook_module_exit libgui_unisoc_utils.so over, handle:0x0",
+          "complete": true
+        },
+        "note": "Android engine file logging is stubbed in this libkrkrz.so; this is the diagnostic app's own logcat (same UID/PID), not a fabricated file."
+      }
+    },
+    "process": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R008-android-20261126-1\\device-return\\runs\\20261126-151152\\process.json",
+      "exit_code": 0,
+      "timed_out": false,
+      "state": "known",
+      "raw": {
+        "schema": "R008-device-process-1",
+        "run": "20261126-151152",
+        "source": "ApplicationExitInfo",
+        "match_rule": "exit_ms_in_[request,next_request)_earliest_unused",
+        "window_start_ms": 1795677112000,
+        "window_end_ms": 1795677182980,
+        "candidate_count": 2,
+        "observed": true,
+        "exit_code": 0,
+        "reason": "EXIT_SELF",
+        "reason_code": 1,
+        "status": 0,
+        "timestamp_ms": 1795677177298,
+        "exit_self": true
+      }
+    },
+    "checkpoint": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R008-android-20261126-1\\device-return\\runs\\20261126-151152\\progress.txt",
+      "count": 17,
+      "last": {
+        "seq": "17",
+        "stage": "exit",
+        "mode": "benchmark",
+        "run": "20261126-151152",
+        "ticks": "64091",
+        "done": "0",
+        "total": "62",
+        "phase": "exit",
+        "ok": "1"
+      },
+      "final_stage": "exit"
+    },
+    "platform": {
+      "platform": "android",
+      "openGLES": "320",
+      "os_enc": "01902202702e02h00100n00f00i00f00i00k00p00e01u02701x02b02802201x00i00l00e00i00i00e02000h01w00k01x00m00m00q01v01w01x00p00m00e01u01v00i00l00m00j00q00l00j00j",
+      "os_len": "51",
+      "processors": "8",
+      "exe_bits": "64",
+      "os_text": "Linux 6.1.138-android14-11-g0c3d559bcd85-ab14529422",
+      "legacy": "0"
+    },
+    "schema": "R008-android-1",
+    "summary": {
+      "ok": "1",
+      "mode": "benchmark",
+      "failed": "0",
+      "error": "none"
+    },
+    "last_checkpoint": {
+      "seq": "17",
+      "stage": "exit",
+      "mode": "benchmark",
+      "run": "20261126-151152",
+      "ticks": "64091",
+      "done": "0",
+      "total": "62",
+      "phase": "exit",
+      "ok": "1"
+    }
+  },
+  "passes": [
+    {
+      "seq": 0,
+      "phase": "warmup",
+      "path": "A",
+      "pass_number": 0,
+      "frames": 88,
+      "sum_ms": 1884,
+      "median_ms": 4.0,
+      "p95_ms": 63,
+      "max_ms": 289,
+      "wall_ms": 3021,
+      "rs_tex_us": 38576,
+      "rs_bytes": 53263152,
+      "rs_uploads": 3030,
+      "rs_frames": 93,
+      "raster": 2343,
+      "resize": 2260,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.020475583864118897,
+      "planned": 0,
+      "planned_after": 0
+    },
+    {
+      "seq": 1,
+      "phase": "warmup",
+      "path": "B",
+      "pass_number": 0,
+      "frames": 91,
+      "sum_ms": 1887,
+      "median_ms": 4,
+      "p95_ms": 63,
+      "max_ms": 90,
+      "wall_ms": 3009,
+      "rs_tex_us": 38777,
+      "rs_bytes": 64574736,
+      "rs_uploads": 2604,
+      "rs_frames": 94,
+      "raster": 2595,
+      "resize": 2528,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.02054954954954955,
+      "planned": 52,
+      "planned_after": 0
+    },
+    {
+      "seq": 2,
+      "phase": "drift",
+      "path": "A",
+      "pass_number": 0,
+      "frames": 15,
+      "sum_ms": 990,
+      "median_ms": 65,
+      "p95_ms": 77,
+      "max_ms": 79,
+      "wall_ms": 1050,
+      "rs_tex_us": 3287,
+      "rs_bytes": 40663040,
+      "rs_uploads": 14,
+      "rs_frames": 14,
+      "raster": 1488,
+      "resize": 1479,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.00332020202020202,
+      "planned": 0,
+      "planned_after": 0
+    },
+    {
+      "seq": 3,
+      "phase": "formal",
+      "path": "A",
+      "pass_number": 1,
+      "frames": 96,
+      "sum_ms": 1780,
+      "median_ms": 2.0,
+      "p95_ms": 72,
+      "max_ms": 82,
+      "wall_ms": 3009,
+      "rs_tex_us": 30406,
+      "rs_bytes": 62644424,
+      "rs_uploads": 3862,
+      "rs_frames": 99,
+      "raster": 2813,
+      "resize": 2687,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.017082022471910114,
+      "planned": 0,
+      "planned_after": 0
+    },
+    {
+      "seq": 4,
+      "phase": "formal",
+      "path": "B",
+      "pass_number": 2,
+      "frames": 86,
+      "sum_ms": 1880,
+      "median_ms": 4.0,
+      "p95_ms": 64,
+      "max_ms": 74,
+      "wall_ms": 3005,
+      "rs_tex_us": 42317,
+      "rs_bytes": 67256452,
+      "rs_uploads": 2915,
+      "rs_frames": 95,
+      "raster": 2702,
+      "resize": 2630,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.02250904255319149,
+      "planned": 54,
+      "planned_after": 0
+    },
+    {
+      "seq": 5,
+      "phase": "formal",
+      "path": "B",
+      "pass_number": 3,
+      "frames": 93,
+      "sum_ms": 1867,
+      "median_ms": 4,
+      "p95_ms": 62,
+      "max_ms": 76,
+      "wall_ms": 3011,
+      "rs_tex_us": 40331,
+      "rs_bytes": 64306792,
+      "rs_uploads": 3027,
+      "rs_frames": 96,
+      "raster": 2655,
+      "resize": 2566,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.021602035350830207,
+      "planned": 53,
+      "planned_after": 0
+    },
+    {
+      "seq": 6,
+      "phase": "formal",
+      "path": "A",
+      "pass_number": 4,
+      "frames": 86,
+      "sum_ms": 1889,
+      "median_ms": 4.0,
+      "p95_ms": 71,
+      "max_ms": 80,
+      "wall_ms": 3012,
+      "rs_tex_us": 36749,
+      "rs_bytes": 60889452,
+      "rs_uploads": 2784,
+      "rs_frames": 92,
+      "raster": 2448,
+      "resize": 2386,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.01945420857596612,
+      "planned": 0,
+      "planned_after": 0
+    },
+    {
+      "seq": 7,
+      "phase": "formal",
+      "path": "A",
+      "pass_number": 5,
+      "frames": 88,
+      "sum_ms": 1897,
+      "median_ms": 4.0,
+      "p95_ms": 71,
+      "max_ms": 79,
+      "wall_ms": 3002,
+      "rs_tex_us": 34867,
+      "rs_bytes": 58956252,
+      "rs_uploads": 2790,
+      "rs_frames": 92,
+      "raster": 2446,
+      "resize": 2377,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.018380073800738007,
+      "planned": 0,
+      "planned_after": 0
+    },
+    {
+      "seq": 8,
+      "phase": "formal",
+      "path": "B",
+      "pass_number": 6,
+      "frames": 90,
+      "sum_ms": 1863,
+      "median_ms": 4.0,
+      "p95_ms": 67,
+      "max_ms": 72,
+      "wall_ms": 3007,
+      "rs_tex_us": 42128,
+      "rs_bytes": 64129300,
+      "rs_uploads": 3010,
+      "rs_frames": 95,
+      "raster": 2654,
+      "resize": 2572,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.0226129898013956,
+      "planned": 53,
+      "planned_after": 0
+    },
+    {
+      "seq": 9,
+      "phase": "formal",
+      "path": "B",
+      "pass_number": 7,
+      "frames": 92,
+      "sum_ms": 1887,
+      "median_ms": 4.0,
+      "p95_ms": 63,
+      "max_ms": 71,
+      "wall_ms": 3010,
+      "rs_tex_us": 36500,
+      "rs_bytes": 66741308,
+      "rs_uploads": 2740,
+      "rs_frames": 94,
+      "raster": 2652,
+      "resize": 2560,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.019342872284048754,
+      "planned": 53,
+      "planned_after": 0
+    },
+    {
+      "seq": 10,
+      "phase": "formal",
+      "path": "A",
+      "pass_number": 8,
+      "frames": 84,
+      "sum_ms": 1880,
+      "median_ms": 4.0,
+      "p95_ms": 74,
+      "max_ms": 118,
+      "wall_ms": 3011,
+      "rs_tex_us": 35163,
+      "rs_bytes": 56905644,
+      "rs_uploads": 2903,
+      "rs_frames": 93,
+      "raster": 2405,
+      "resize": 2338,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.01870372340425532,
+      "planned": 0,
+      "planned_after": 0
+    },
+    {
+      "seq": 11,
+      "phase": "drift",
+      "path": "A",
+      "pass_number": 1,
+      "frames": 14,
+      "sum_ms": 948,
+      "median_ms": 67.5,
+      "p95_ms": 80,
+      "max_ms": 82,
+      "wall_ms": 1025,
+      "rs_tex_us": 3123,
+      "rs_bytes": 38261760,
+      "rs_uploads": 13,
+      "rs_frames": 13,
+      "raster": 1387,
+      "resize": 1379,
+      "loads": 0,
+      "upload_cpu_us_over_render_us": 0.0032943037974683545,
+      "planned": 0,
+      "planned_after": 0
+    }
+  ],
+  "formal_trajectory_differences": [
+    {
+      "a_seq": 3,
+      "b_seq": 4,
+      "a_frames": 96,
+      "b_frames": 86,
+      "exact_same_trajectory": false,
+      "note": "Different callback counts/times: no fixed-workload speedup from sum ratios"
+    },
+    {
+      "a_seq": 6,
+      "b_seq": 5,
+      "a_frames": 86,
+      "b_frames": 93,
+      "exact_same_trajectory": false,
+      "note": "Different callback counts/times: no fixed-workload speedup from sum ratios"
+    },
+    {
+      "a_seq": 7,
+      "b_seq": 8,
+      "a_frames": 88,
+      "b_frames": 90,
+      "exact_same_trajectory": false,
+      "note": "Different callback counts/times: no fixed-workload speedup from sum ratios"
+    },
+    {
+      "a_seq": 10,
+      "b_seq": 9,
+      "a_frames": 84,
+      "b_frames": 92,
+      "exact_same_trajectory": false,
+      "note": "Different callback counts/times: no fixed-workload speedup from sum ratios"
+    }
+  ],
+  "independent_drift": {
+    "medians": [
+      65,
+      67.5
+    ],
+    "ratio": 0.038461538461538464
+  },
+  "raw_exit_history": {
+    "schema": "R008-app-exit-history-1",
+    "observed_at": "2026-11-26T15:13:02+08:00",
+    "package": "org.tsukiotome.shutterdiag",
+    "history": [
+      {
+        "timestamp_ms": 1795677180015,
+        "reason_code": 10,
+        "reason": "USER_REQUESTED",
+        "status": 0,
+        "importance": 400,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": "[FORCE STOP] stop org.tsukiotome.shutterdiag due to SwipeUpClean"
+      },
+      {
+        "timestamp_ms": 1795677177298,
+        "reason_code": 1,
+        "reason": "EXIT_SELF",
+        "status": 0,
+        "importance": 100,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": ""
+      },
+      {
+        "timestamp_ms": 1795673020132,
+        "reason_code": 10,
+        "reason": "USER_REQUESTED",
+        "status": 0,
+        "importance": 400,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": "[FORCE STOP] stop org.tsukiotome.shutterdiag due to SwipeUpClean"
+      },
+      {
+        "timestamp_ms": 1795672781423,
+        "reason_code": 1,
+        "reason": "EXIT_SELF",
+        "status": 0,
+        "importance": 100,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": ""
+      },
+      {
+        "timestamp_ms": 1795655500674,
+        "reason_code": 10,
+        "reason": "USER_REQUESTED",
+        "status": 0,
+        "importance": 400,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": "[FORCE STOP] stop org.tsukiotome.shutterdiag due to SwipeUpClean"
+      },
+      {
+        "timestamp_ms": 1795653687005,
+        "reason_code": 10,
+        "reason": "USER_REQUESTED",
+        "status": 0,
+        "importance": 400,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": "[FORCE STOP] stop org.tsukiotome.shutterdiag due to SwipeUpClean"
+      },
+      {
+        "timestamp_ms": 1795653663967,
+        "reason_code": 10,
+        "reason": "USER_REQUESTED",
+        "status": 0,
+        "importance": 400,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": "[FORCE STOP] stop org.tsukiotome.shutterdiag due to SwipeUpClean"
+      },
+      {
+        "timestamp_ms": 1795653576609,
+        "reason_code": 1,
+        "reason": "EXIT_SELF",
+        "status": 0,
+        "importance": 100,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": ""
+      },
+      {
+        "timestamp_ms": 1795653507645,
+        "reason_code": 10,
+        "reason": "USER_REQUESTED",
+        "status": 0,
+        "importance": 400,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": "[FORCE STOP] stop org.tsukiotome.shutterdiag due to OneKeyClean"
+      },
+      {
+        "timestamp_ms": 1795653494317,
+        "reason_code": 10,
+        "reason": "USER_REQUESTED",
+        "status": 0,
+        "importance": 400,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": "[FORCE STOP] stop org.tsukiotome.shutterdiag due to SwipeUpClean"
+      }
+    ],
+    "assignment_rule": "exit_ms in [run requested_at, next run requested_at); earliest unused candidate per run; each exit assigned once",
+    "assignments": {
+      "20261126-135737": 1795672781423,
+      "20261126-151152": 1795677177298
+    },
+    "unassigned": [
+      {
+        "timestamp_ms": 1795677180015,
+        "reason": "USER_REQUESTED",
+        "unassigned_reason": "outside_run_window_or_extra_candidate"
+      },
+      {
+        "timestamp_ms": 1795673020132,
+        "reason": "USER_REQUESTED",
+        "unassigned_reason": "outside_run_window_or_extra_candidate"
+      },
+      {
+        "timestamp_ms": 1795655500674,
+        "reason": "USER_REQUESTED",
+        "unassigned_reason": "before_first_request"
+      },
+      {
+        "timestamp_ms": 1795653687005,
+        "reason": "USER_REQUESTED",
+        "unassigned_reason": "before_first_request"
+      },
+      {
+        "timestamp_ms": 1795653663967,
+        "reason": "USER_REQUESTED",
+        "unassigned_reason": "before_first_request"
+      },
+      {
+        "timestamp_ms": 1795653576609,
+        "reason": "EXIT_SELF",
+        "unassigned_reason": "before_first_request"
+      },
+      {
+        "timestamp_ms": 1795653507645,
+        "reason": "USER_REQUESTED",
+        "unassigned_reason": "before_first_request"
+      },
+      {
+        "timestamp_ms": 1795653494317,
+        "reason": "USER_REQUESTED",
+        "unassigned_reason": "before_first_request"
+      }
+    ]
+  },
+  "terminal": [
+    "SD_BM_DONE passes=12 expected=12",
+    "SD_CLEAN ok=1 errors=none planned=0 owners=0 temps=0 singles=0 muted=1",
+    "SD_END ok=1 mode=benchmark failed=0 error=none"
+  ],
+  "import": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R008-android-20261126-1\\device-return",
+  "performance_decision": "No fixed-workload benefit claim; no S/R/C route before segmented costs",
+  "baseline_A_time_bands": [
+    {
+      "low_ms": 0,
+      "high_ms": 1000,
+      "n": 52,
+      "median_ms": 69.5,
+      "max_ms": 118
+    },
+    {
+      "low_ms": 1000,
+      "high_ms": 2000,
+      "n": 83,
+      "median_ms": 38,
+      "max_ms": 65
+    },
+    {
+      "low_ms": 2000,
+      "high_ms": 3001,
+      "n": 219,
+      "median_ms": 3,
+      "max_ms": 4
+    }
+  ],
+  "source_comparison": [
+    {
+      "repo": "zeas2/Kirikiroid2",
+      "commit": "d1c2b1259423542c893e0b65eaeb46c848848f2b",
+      "path": "src/core/visual/ogl/RenderManager_ogl.cpp",
+      "source": "https://raw.githubusercontent.com/zeas2/Kirikiroid2/d1c2b1259423542c893e0b65eaeb46c848848f2b/src/core/visual/ogl/RenderManager_ogl.cpp",
+      "sha256": "9d9a674b88b8136ca796524878dd548714f2c37d0afd7ca375b0f588606ebeff",
+      "bytes": 144807,
+      "local": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R008-android-20261126-1\\source-comparison\\zeas2-RenderManager_ogl.cpp",
+      "hits": [
+        [
+          873,
+          "glTexSubImage2D(GL_TEXTURE_2D,"
+        ],
+        [
+          1166,
+          "glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, texinfo.Width, texinfo.Height, pixfmt, GL_UNSIGNED_BYTE, pix);"
+        ],
+        [
+          1176,
+          "// if size is same, is's better to use glTexSubImage2D"
+        ],
+        [
+          1455,
+          "glTexSubImage2D(GL_TEXTURE_2D,"
+        ],
+        [
+          1566,
+          "glTexSubImage2D(GL_TEXTURE_2D,"
+        ],
+        [
+          2095,
+          "glDrawArrays(GL_TRIANGLES, 0, 6);"
+        ],
+        [
+          3337,
+          "OperateRect(method, testtex1, testtex1, rc, tRenderTexRectArray(&src_tex[0], src_tex.size()));"
+        ],
+        [
+          3598,
+          "glDrawArrays(GL_TRIANGLES, 0, 6);"
+        ],
+        [
+          3633,
+          "virtual void OperateRect(iTVPRenderMethod* _method,"
+        ],
+        [
+          3733,
+          "glDrawArrays(GL_TRIANGLES, 0, 6);"
+        ],
+        [
+          3759,
+          "// src x dst -> tar todo: OperateTriangles"
+        ],
+        [
+          3760,
+          "virtual void OperateTriangles(iTVPRenderMethod* _method, int nTriangles,"
+        ],
+        [
+          3855,
+          "// \t\t\tglDrawArrays(GL_TRIANGLE_STRIP, 0, 4);"
+        ],
+        [
+          3872,
+          "glDrawArrays(GL_TRIANGLES, 0, ptcount);"
+        ],
+        [
+          3930,
+          "virtual void OperatePerspective(iTVPRenderMethod* _method, int nQuads, iTVPTexture2D *_tar,"
+        ],
+        [
+          3967,
+          "// pass to OperateTriangles"
+        ],
+        [
+          3991,
+          "OperateTriangles(method, nQuads * 2, _tar, reftar, rcclip, &pttar[0], textures);"
+        ]
+      ]
+    },
+    {
+      "repo": "renpy/renpy",
+      "commit": "28cae7246ebdd3e80c566a1f72d64f4f69e2bf35",
+      "path": "renpy/gl2/gl2shader.pyx",
+      "source": "https://raw.githubusercontent.com/renpy/renpy/28cae7246ebdd3e80c566a1f72d64f4f69e2bf35/renpy/gl2/gl2shader.pyx",
+      "sha256": "48aae2014e4d4a6483d069d51b80022453b30dc62aa3693bcb5abfc313f8dc6f",
+      "bytes": 25699,
+      "local": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R008-android-20261126-1\\source-comparison\\renpy-gl2shader.pyx",
+      "hits": [
+        [
+          423,
+          "cdef inline void draw_mesh_elements(GLStateCache cache, GLuint ibo, Mesh mesh) noexcept nogil:"
+        ],
+        [
+          427,
+          "glDrawElements(GL_TRIANGLES, 3 * mesh.triangles, GL_UNSIGNED_INT, NULL)"
+        ],
+        [
+          429,
+          "glDrawElements(GL_TRIANGLES, 3 * mesh.triangles, GL_UNSIGNED_INT, mesh.triangle)"
+        ],
+        [
+          695,
+          "mesh.upload_buffers(cache, &vbo, &abo, &ibo)"
+        ],
+        [
+          742,
+          "draw_mesh_elements(cache, ibo, mesh)"
+        ],
+        [
+          789,
+          "draw_mesh_elements(cache, ibo, mesh)"
+        ]
+      ]
+    }
+  ]
+}

@@ -4,15 +4,17 @@
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
     "latest_review": "docs/t3-collab/R008-review-2026-11-26.md",
-    "review_verdict": "ACCEPT_FOR_XIAOMI14_BENCHMARK_COLLECTION_WITH_HOST_REVIEW_FIX",
-    "current_task": "docs/t3-collab/R008-task-dsh-2026-11-26.md",
+    "review_verdict": "DEVICE_BENCHMARK_PROTOCOL_ACCEPTED_PERFORMANCE_INCONCLUSIVE",
+    "current_task": "docs/t3-collab/R009-task-dsh-2026-11-26.md",
     "scope": "Host measurement repairs accepted; prepare isolated Android shutter diagnostic APK and existing backend counters; production planned stays disabled",
-    "phase": "awaiting_xiaomi14_benchmark_export",
+    "phase": "R009_source_comparison_and_profile_design",
     "diagnostic_apk": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/TsukiOtome-ShutterDiag-R008-debug.apk",
     "diagnostic_apk_sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43",
-    "latest_device_review": "docs/t3-collab/R007-device-return-review-2026-11-26.md",
+    "latest_device_review": "docs/t3-collab/R008-device-review-2026-11-26.md",
     "device_correctness_verified": false,
-    "device_pixel_trace_verified": true
+    "device_pixel_trace_verified": true,
+    "device_benchmark_protocol_verified": true,
+    "device_benchmark_frames": 923
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",
