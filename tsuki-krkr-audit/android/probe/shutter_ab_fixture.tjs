@@ -317,7 +317,7 @@ global.SHAB.cleanup=function(){
    if(vok)global.SHAB[key]=void;
   }
  }
- if(global.QABMP!==void)global.QABMP.plannedEnabled=false;
+ if(global.QABMP!==void)global.QABMP.setPlannedEnabled(false);
  // Sticky ledger: a later successful cleanup cannot erase an earlier failure.
  for(var i=0;i<global.SHAB.cleanErrors.count;i++)global.SHAB.addError(errors,global.SHAB.cleanErrors[i]);
  global.SHAB.cleanErrors=errors;
@@ -495,7 +495,7 @@ global.SHAB.cbA=function(){
  var sample=cfg.case_id+"-"+global.SHAB.pad(i);
  global.SHAB.curTime=t;global.SHAB.curReenter=0;
  global.SHAB.resetTrace(a);
- global.QABMP.plannedEnabled=false;
+ global.QABMP.setPlannedEnabled(false);
  var p0=global.SHAB.stat(),t0=global.System.getTickCount();
  global.QABMP.render(a,global.SHAB.key,t,global.SHAB.dst,[],global.SHAB.repA,0,cfg.rgba,cfg.add);
  var t1=global.System.getTickCount();
@@ -518,7 +518,7 @@ global.SHAB.cbB=function(){
  var cfg=global.SHAB,b=global.SHAB.b,i=global.SHAB.curIdx,t=global.SHAB.curTime;
  var sample=cfg.case_id+"-"+global.SHAB.pad(i);
  global.SHAB.resetTrace(b);
- global.QABMP.plannedEnabled=true;
+ global.QABMP.setPlannedEnabled(cfg.kind=="toggle"?((i%2)==1):true);
  var q0=global.SHAB.stat(),u0=global.System.getTickCount();
  global.QABMP.render(b,global.SHAB.key,t,global.SHAB.dst,[],global.SHAB.repB,0,cfg.rgba,cfg.add);
  var u1=global.System.getTickCount();
@@ -532,7 +532,7 @@ global.SHAB.cbB=function(){
  if(b.root!==void)b.root.visible=false;
  var q1=global.SHAB.stat();
  if(!global.SHAB.writeTrace(b,sample,"B"))return;
- global.QABMP.plannedEnabled=false;
+ global.QABMP.setPlannedEnabled(false);
  var r=global.SHAB.rec;
  r.render_b_ms=u1-u0;r.snapshot_b_ms=u2-u1;r.planned_b=q1.planned-q0.planned;r.nodes_b=b.nodeIndex;r.cut_b=ok;
  global.SHAB.rec=r;
@@ -599,7 +599,7 @@ global.SHAB.cbReenterA=function(){
  var sample=cfg.case_id+"-reenter";
  global.SHAB.curIdx="reenter";global.SHAB.curTime=0;global.SHAB.curReenter=1;
  global.SHAB.resetTrace(na);
- global.QABMP.plannedEnabled=false;
+ global.QABMP.setPlannedEnabled(false);
  var p0=global.SHAB.stat(),t0=global.System.getTickCount();
  global.QABMP.render(na,global.SHAB.key,0,global.SHAB.dst,[],global.SHAB.repA,0,cfg.rgba,cfg.add);
  var t1=global.System.getTickCount();
@@ -618,7 +618,7 @@ global.SHAB.cbReenterB=function(){
  var cfg=global.SHAB,nb=global.SHAB.nb;
  var sample=cfg.case_id+"-reenter";
  global.SHAB.resetTrace(nb);
- global.QABMP.plannedEnabled=true;
+ global.QABMP.setPlannedEnabled(true);
  var q0=global.SHAB.stat(),u0=global.System.getTickCount();
  global.QABMP.render(nb,global.SHAB.key,0,global.SHAB.dst,[],global.SHAB.repB,0,cfg.rgba,cfg.add);
  var u1=global.System.getTickCount();
@@ -629,7 +629,7 @@ global.SHAB.cbReenterB=function(){
  global.SHAB.releaseTemp(st);nb.root.visible=false;
  var q1=global.SHAB.stat();
  if(!global.SHAB.writeTrace(nb,sample,"B"))return;
- global.QABMP.plannedEnabled=false;
+ global.QABMP.setPlannedEnabled(false);
  var r=global.SHAB.rec;
  r.render_b_ms=u1-u0;r.snapshot_b_ms=u2-u1;r.planned_b=q1.planned-q0.planned;r.nodes_b=nb.nodeIndex;
  global.SHAB.rec=r;
@@ -693,7 +693,7 @@ global.SHAB.bmInit=function(){
 global.SHAB.bmPassStart=function(){
  var cfg=global.SHAB,entry=cfg.plan[global.SHAB.pass];
  var o=(entry.path=="A"?global.SHAB.a:global.SHAB.b),other=(entry.path=="A"?global.SHAB.b:global.SHAB.a);
- global.QABMP.plannedEnabled=(entry.path=="B");
+ global.QABMP.setPlannedEnabled(entry.path=="B");
  if(other.root!==void)other.root.visible=false;
  if(o.root!==void)o.root.visible=false;
  o.clocks=%[];
@@ -733,7 +733,7 @@ global.SHAB.bmPassEnd=function(){
   " muted="+global.SHAB.muted());
  global.SHAB.pass++;
  global.SHAB.passAcc=void;
- global.QABMP.plannedEnabled=false;
+ global.QABMP.setPlannedEnabled(false);
  if(global.SHAB.pass>=cfg.plan.count){
   global.SHAB.finish("BM",true);
   global.SHAB.phase="finished";

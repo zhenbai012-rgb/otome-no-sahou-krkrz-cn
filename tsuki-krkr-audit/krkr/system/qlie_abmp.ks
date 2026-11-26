@@ -8,9 +8,21 @@ Scripts.execStorage("system/qlie_abmp_data.tjs");
 if(typeof global.QPerf!="undefined")global.QPerf.mark("abmp_data_loaded");
 if(typeof global.Layer.qlieQuad=="undefined")global.Plugins.link("qlieRaster.dll");
 if(typeof global.QPerf!="undefined")global.QPerf.mark("abmp_plugin_loaded");
-global.QABMP=%[plannedEnabled:false,raw:%[],random:[],instances:[],timer:void,stats:%[raster:0,pixels:0,paint:0,resize:0,loads:0,shared:0,planned:0]];
+// R012 production candidate entry. Default-off and reversible: startup may set
+// global.TsukiShutterPlanned=true, and the setter below is the single supported
+// runtime switch. It only flips the flag; it must not reset animation clocks,
+// random tables, owners or queued events. The verified shutter key gate in
+// QABMP.tree scopes the candidate, so other ABMP containers are untouched.
+if(typeof global.TsukiShutterPlanned=="undefined")global.TsukiShutterPlanned=false;
+global.QABMP=%[plannedEnabled:global.TsukiShutterPlanned===true,raw:%[],random:[],instances:[],timer:void,stats:%[raster:0,pixels:0,paint:0,resize:0,loads:0,shared:0,planned:0]];
 for(var i=0;i<1024;i++)global.QABMP.random.push(int(global.Math.random()*16777216));
 global.QABMP.layer=function(w,h){var l=new global.Layer(global.kag,global.kag.fore.base);l.visible=false;l.hitThreshold=256;l.setImageSize(global.Math.max(1,w),global.Math.max(1,h));l.setSize(global.Math.max(1,w),global.Math.max(1,h));l.face=global.dfAlpha;l.holdAlpha=false;l.qRevision=0;return l;};
+global.QABMP.setPlannedEnabled=function(enabled){
+ enabled=(enabled===true);
+ global.TsukiShutterPlanned=enabled;
+ global.QABMP.plannedEnabled=enabled;
+ return enabled;
+};
 global.QABMP.cache=%[keys:[],used:%[],bytes:0,limit:67108864];
 global.QABMP.image=function(storage){var q=global.QABMP,c=q.cache,l=q.raw[storage],now=global.System.getTickCount();c.used[storage]=now;if(l===void){l=q.layer(1,1);l.loadImages(storage);l.qCacheBytes=l.imageWidth*l.imageHeight*4;q.raw[storage]=l;c.keys.push(storage);c.bytes+=l.qCacheBytes;if(c.bytes>c.limit){var keep=[];for(var i=0;i<c.keys.count;i++){var k=c.keys[i],old=q.raw[k];if(k!=storage && now-(+c.used[k])>1000 && c.bytes>c.limit){c.bytes-=old.qCacheBytes;invalidate old;delete q.raw[k];delete c.used[k];}else keep.push(k);}c.keys=keep;}}return l;};
 // ABLayer solid rectangles have physical dimensions, not a one-pixel texture.

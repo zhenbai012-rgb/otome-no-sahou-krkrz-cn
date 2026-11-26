@@ -66,7 +66,7 @@ PRODUCTION = AUDIT / 'krkr/system/qlie_abmp.ks'
 ABMP_SOURCE = AUDIT / 'build/fidelity/abmp-source.json'
 ENGINE = ROOT / 'runtime/run/tvpwin32.exe'
 RASTER = ROOT / 'runtime/run/plugin/qlieRaster.dll'
-TASK_DOC = AUDIT / 'docs/t3-collab/R004-task-dsh-2026-11-26.md'
+TASK_DOC = AUDIT / 'docs/t3-collab/R012-task-dsh-2026-11-26.md'
 R002_TASK = AUDIT / 'docs/t3-collab/R002-task-dsh-2026-11-26.md'
 R002_REPORT = AUDIT / 'docs/t3-collab/R002-report-2026-11-26.md'
 R002_REVIEW = AUDIT / 'docs/t3-collab/R002-review-2026-11-26.md'
@@ -78,7 +78,11 @@ R001_REPORT = AUDIT / 'docs/t3-collab/R001-report-2026-11-26.md'
 R001_REVIEW = AUDIT / 'docs/t3-collab/R001-review-2026-11-26.md'
 R001_ZIP = AUDIT / 'docs/t3-collab/R001-original-evidence.zip'
 R002_ZIP = AUDIT / 'docs/t3-collab/R002-original-evidence.zip'
-PRODUCTION_SHA = '0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5'
+PRODUCTION_SHA = '751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2'
+PRODUCTION_BASELINE_SHA = '0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5'
+PRODUCTION_EXPECTED_SOURCE = ('R012 production candidate: qlie_abmp.ks at task 7f2560a / source baseline f4901e5; '
+                              'default-false TsukiShutterPlanned + QABMP.setPlannedEnabled; planned functions byte-identical '
+                              '(particlesPlanned 2d60dcd0..., particleLeafFast 0f90805c...)')
 R001_ZIP_SHA = '56ab611cee45e3a94cd4e72e353f02022952ac9ba7605ae7e3638044f5fcb550'
 R002_ZIP_SHA = '85c51813874d461b1e8523565ac8baa1187fb7eb21c33887736580932e9c587b'
 
@@ -216,6 +220,8 @@ def cases():
              image_a=IMAGE_A, times=[0, 300, 900]),
         dict(base, case_id='c6-replace-all-t1', kind='advance', table_id='T1', table=t1,
              image_a=IMAGE_A, times=[0, 500, 1500, 3000], replace_all=True),
+        dict(base, case_id='c7-toggle-t1', kind='toggle', table_id='T1', table=t1,
+             image_a=IMAGE_A, times=[0, 250, 500, 750, 1000, 1500, 2000, 2500, 3000]),
     ]
     return out, {'T1': t1, 'T2': t2}
 
@@ -492,6 +498,8 @@ def input_inputs(refresh=False):
                     fixture=str(FIXTURE), fixture_sha256=sha256_path(FIXTURE),
                     production=str(PRODUCTION), production_sha256=sha256_path(PRODUCTION),
                     production_expected=PRODUCTION_SHA,
+                    production_expected_source=PRODUCTION_EXPECTED_SOURCE,
+                    production_baseline_sha256=PRODUCTION_BASELINE_SHA,
                     production_unchanged=(sha256_path(PRODUCTION) == PRODUCTION_SHA),
                     abmp_source=str(ABMP_SOURCE), abmp_source_sha256=sha256_path(ABMP_SOURCE),
                     engine=str(ENGINE), engine_sha256=sha256_path(ENGINE),
@@ -510,7 +518,10 @@ def input_inputs(refresh=False):
         benchmark=dict(times=bench_times(), drift_times=drift_times(), plan=bench_plan(), table_id='T1',
                        image=IMAGE_A, image_sha256=image_info(IMAGE_A)['sha256']),
         payload=info,
-        scope=dict(production_module_untouched=True, planned_default=False, apk_built=False,
+        scope=dict(production_module_untouched=False, production_candidate=True,
+                   production_selector='global.TsukiShutterPlanned / global.QABMP.setPlannedEnabled',
+                   production_scope_key='1be2e8efa5133184d067155f', planned_default=False,
+                   planned_default_after=False, apk_built=False,
                    android_device_tested=False, native_or_gpu_added=False),
     )
 
@@ -1708,6 +1719,7 @@ def validate_benchmark_run(run_dir, expected, log, proc_info):
         fail('marker_order', 'BM_PASS after SHAB_CLEAN')
     expected_count = len(expected['times'])
     expected_drift = len(expected['drift_times'])
+    sample_points = []
     for got in passes:
         want = expected_drift if got['phase'] == 'drift' else expected_count
         if len(got['frames']) != want:
@@ -1715,8 +1727,21 @@ def validate_benchmark_run(run_dir, expected, log, proc_info):
         times = [t for t, _ in got['frames']]
         if times != (expected['drift_times'] if got['phase'] == 'drift' else expected['times']):
             fail('pass_times', f"{got['phase']}/{got['pass_']}/{got['path']}")
+        sample_points.append(dict(phase=got['phase'], pass_=got['pass_'], path=got['path'],
+                                  points=len(times),
+                                  times_sha256=sha256_bytes(json.dumps(times).encode('utf8'))))
         if got['muted'] != '1':
             fail('pass_muted', f"{got['phase']}/{got['pass_']}/{got['path']}")
+    checks['sample_plan'] = dict(
+        times=expected['times'], drift_times=expected['drift_times'],
+        times_sha256=sha256_bytes(json.dumps(expected['times']).encode('utf8')),
+        drift_times_sha256=sha256_bytes(json.dumps(expected['drift_times']).encode('utf8')),
+        points_per_pass=sample_points,
+        policy='same fixed precomputed 0-3000ms array, one render per point, same order/table/image/owner reset')
+    formal_hashes = {p['times_sha256'] for p in sample_points if p['phase'] == 'formal'}
+    formal_points = {p['points'] for p in sample_points if p['phase'] == 'formal'}
+    if len(formal_hashes) != 1 or len(formal_points) != 1:
+        fail('sample_plan_mismatch', f'formal times hashes={len(formal_hashes)} counts={len(formal_points)}')
 
     formal = [p for p in passes if p['phase'] == 'formal']
     if len(formal) != 8:
@@ -1768,23 +1793,20 @@ def profile_stub(round_dir, reason):
 
 def candidate_comparison(round_dir, mode):
     source = Path(round_dir) / 'source-inputs.json'
-    data = dict(status='measurement_only', production_candidate=False, mode=mode,
+    data = dict(status='production_candidate_measured', production_candidate=True, mode=mode,
                 source_inputs=str(source), source_inputs_sha256=sha256_path(source) if source.is_file() else None,
-                production_files_changed=[], production_sha256=sha256_path(PRODUCTION),
-                production_sha256_expected=PRODUCTION_SHA, planned_default=False, apk_built=False,
+                production_files_changed=['krkr/system/qlie_abmp.ks'], production_sha256=sha256_path(PRODUCTION),
+                production_sha256_expected=PRODUCTION_SHA,
+                production_expected_source=PRODUCTION_EXPECTED_SOURCE,
+                production_baseline_sha256=PRODUCTION_BASELINE_SHA,
+                planned_default=False, planned_default_after=False, apk_built=False,
                 android_device_tested=False, changed_files=[str(Path(__file__)), str(FIXTURE)],
-                actual_changes=['shared core frame-record contract for validator and gate',
-                                'complete fixed selftest receipt with per-case exit truth',
-                                'strict benchmark READY/BEGIN/cleanup/cache/loads/RSS parsing',
-                                'per-round gzip trace receipts re-parsed by the gate',
-                                'real input fingerprint refresh at before/after boundaries',
-                                'pre-run manifest fixed before the first engine and re-loaded after cases',
-                                'trace clock summary bound to the archived C count',
-                                'archived A/B semantic texts compared directly per sample',
-                                'R004 targeted negatives: mid-run input change, clock association, A/B semantics',
-                                'real helper-level release failure injection and sticky cleanup ledger',
-                                'bounded marked selftest/work directories'],
-                not_executed=['segmented profile', 'native/GPU route S/R/C', 'Android device measurement', 'full APK rebuild'])
+                actual_changes=['production default-false global.TsukiShutterPlanned + unified QABMP.setPlannedEnabled',
+                                'fixture A/B paths drive the same production setter (A=false/B=true)',
+                                'c7-toggle case exercises planned-on/off alternation against the original path',
+                                'planned function content fingerprints unchanged from source baseline',
+                                'fixed 0-3000ms sample array hash/point-count receipt'],
+                not_executed=['Android device measurement', 'full APK rebuild', 'native/GPU rewrite'])
     (Path(round_dir) / 'candidate-comparison.json').write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf8')
     return data
 
@@ -1837,9 +1859,11 @@ def source_inputs(round_dir, extra=None):
             mode_started_beijing=extra.get('started'), finished_beijing=now_bj()),
         inputs=inputs,
         inputs_sha256=canonical_sha(inputs),
-        scope=dict(production_module_untouched=True, planned_default=False, planned_enabled_actual=False,
-                   profile='not_run', apk_built=False, android_device_tested=False,
-                   native_or_gpu_added=False, full_regression=False,
+        scope=dict(production_module_untouched=False, production_candidate=True,
+                   production_selector='global.TsukiShutterPlanned / global.QABMP.setPlannedEnabled',
+                   production_scope_key='1be2e8efa5133184d067155f', planned_default=False,
+                   planned_enabled_actual=False, profile='not_run', apk_built=False,
+                   android_device_tested=False, native_or_gpu_added=False, full_regression=False,
                    untested=['Android device/APK', 'native/GPU S-R-C route', 'segmented production profile',
                              'full project regression']),
         archive_checks=dict(r001=dict(path=str(R001_ZIP), expected=R001_ZIP_SHA,
@@ -2397,7 +2421,10 @@ def cmd_benchmark(args):
     decision_data = dict(
         schema=SCHEMA, decision=decision, reasons=decision_reasons, route=None, complete=complete,
         route_note='No segmented profile evidence; S/R/C cannot be selected from a single total.',
-        planned_default_after=False, production_untouched=True, gate_ok=True,
+        planned_default_after=False, production_untouched=False, production_candidate=True,
+        production_sha256=sha256_path(PRODUCTION), production_sha256_expected=PRODUCTION_SHA,
+        production_expected_source=PRODUCTION_EXPECTED_SOURCE,
+        sample_plan=validation['checks'].get('sample_plan'), gate_ok=True,
         drift=dict(pre_median_ms=pre_median, post_median_ms=post_median, percent=drift_pct, stable=stable,
                    policy='>10% marks unstable; no best-run selection; no automatic retest'),
         pairs=pair_stats, pairing=[list(p) for p in PAIRS], improved_pairs=improved, typical_reduction=typical,
