@@ -1,0 +1,91 @@
+{
+  "schema": "R019-review-1",
+  "android_verified": false,
+  "engines_launched": 0,
+  "frame_gaps": {
+    "on_logo": {
+      "n": 920,
+      "p50": 17.0,
+      "p95": 17.0,
+      "max": 67,
+      "over33": 5,
+      "over50": 3
+    },
+    "on_title": {
+      "n": 92,
+      "p50": 32.0,
+      "p95": 34.0,
+      "max": 76,
+      "over33": 6,
+      "over50": 1
+    },
+    "off_logo": {
+      "n": 911,
+      "p50": 17.0,
+      "p95": 17.0,
+      "max": 310,
+      "over33": 2,
+      "over50": 2
+    },
+    "off_title": {
+      "n": 77,
+      "p50": 37.0,
+      "p95": 43.0,
+      "max": 80,
+      "over33": 77,
+      "over50": 1
+    }
+  },
+  "rgba": [
+    {
+      "time": 0,
+      "diff_pixels": 0,
+      "max": 0
+    },
+    {
+      "time": 1500,
+      "diff_pixels": 0,
+      "max": 0
+    },
+    {
+      "time": 3500,
+      "diff_pixels": 0,
+      "max": 0
+    },
+    {
+      "time": 5200,
+      "diff_pixels": 0,
+      "max": 0
+    },
+    {
+      "time": 6000,
+      "diff_pixels": 0,
+      "max": 0
+    }
+  ],
+  "child_apk_sha256": "2a9d288caef58d316013ac56e8cdbbe5d0c3bee690e2e7a4456c0c06bce9791a",
+  "native": {
+    "lib/arm64-v8a/libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+    "lib/arm64-v8a/libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+    "lib/arm64-v8a/libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+  },
+  "changed": [
+    "scenario/first.ks",
+    "system/qlie_title.ks",
+    "system/tsuki_accept_config.tjs"
+  ],
+  "added": [
+    "system/qlie_preload.ks"
+  ],
+  "R018_voices_unchanged": true,
+  "CPU_abmp_unchanged": true,
+  "child_preload_default_true": true,
+  "source_findings": [
+    "prepareTitleAll contains synchronous while pump(8) loop",
+    "release only clears pin; does not free resident prefetch assets",
+    "trim evicts insertion order, not actual least recently used; drop lacks active-source ownership check",
+    "CPU cached bitmap bytes are not process RSS or peak transient memory",
+    "alias enqueue occurs before budgeted pump and can synchronously load shards"
+  ],
+  "verdict": "EXPERIMENTAL_DEFAULT_OFF_NO_MORE_PRELOAD_TUNING"
+}

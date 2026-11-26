@@ -18,7 +18,9 @@
 ; A single non-preemptible decode can exceed the slice; that is recorded as
 ; overBudget rather than described as a hard realtime guarantee.
 [iscript]
-if(typeof global.TsukiBudgetPreload=="undefined")global.TsukiBudgetPreload=true;
+// R019 review: experimental only. Frame/cancellation/memory evidence does not
+// justify enabling prefetch by default; retain the original demand path.
+if(typeof global.TsukiBudgetPreload=="undefined")global.TsukiBudgetPreload=false;
 global.QPreload=%[
  enabled:global.TsukiBudgetPreload===true,
  limit:134217728,
