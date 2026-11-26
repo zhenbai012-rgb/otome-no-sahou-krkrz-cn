@@ -1,0 +1,61 @@
+{
+  "candidate": "b10b4f7",
+  "engine_launches": 0,
+  "costmap_csv_rows_equal": true,
+  "formal_aggregate": {
+    "A": {
+      "passes": 4,
+      "frames": 354,
+      "wall_ms": 12034,
+      "sum_render_ms": 7446,
+      "render_scope_pct_of_wall": 61.87,
+      "upload_us": 137185,
+      "upload_pct_of_wall": 1.14,
+      "raster": 10112,
+      "resize": 9788,
+      "resize_per_raster": 0.968,
+      "pixels": 44893810,
+      "pixels_per_raster": 4439.7,
+      "paint": 0,
+      "shared": 0,
+      "planned": 0
+    },
+    "B": {
+      "passes": 4,
+      "frames": 361,
+      "wall_ms": 12033,
+      "sum_render_ms": 7497,
+      "render_scope_pct_of_wall": 62.3,
+      "upload_us": 161276,
+      "upload_pct_of_wall": 1.34,
+      "raster": 10663,
+      "resize": 10328,
+      "resize_per_raster": 0.969,
+      "pixels": 49067124,
+      "pixels_per_raster": 4601.6,
+      "paint": 0,
+      "shared": 0,
+      "planned": 213
+    }
+  },
+  "invariants": {
+    "formal_frames": 715,
+    "all_render_nonzero": true,
+    "paint_ops_total": 0,
+    "shared_total": 0,
+    "planned_A_total": 0,
+    "planned_B_total": 213
+  },
+  "actual_native_sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+  "native_get_render_stats_disassembly": "0x644f60..0x645010: real loads of 17 counters; no all-zero stub",
+  "gl_show_source_read": true,
+  "gl_show_instrumented_at_baseline": false,
+  "report_original_sha256": "5fa2522c9264caad2172147fc7d6a614c77643dda5e77df663d4a740af3d1b6f",
+  "report_after_parent_corrections_sha256": "3705da110f200a4aa3991e2cc14a7d604fbebf8146b75392998eda9bb451a718",
+  "corrections": [
+    "A t0 render max=118ms, not82",
+    "No cache-hit percentage from all-window calls versus one timestamp nodes",
+    "P0 skipped; corrected P1 scoped counters/strict conservation/residual coverage/native sentinels"
+  ],
+  "verdict": "ACCEPT_RESEARCH_WITH_CORRECTED_P1"
+}
