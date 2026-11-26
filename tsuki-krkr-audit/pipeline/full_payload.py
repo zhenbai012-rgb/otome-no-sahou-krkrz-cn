@@ -40,7 +40,11 @@ def collect(android=False):
     files['fonts.json']=json.dumps({'fonts':[{'file':'fonts/'+f,'family':n} for f,n in [('simhei.ttf','SimHei'),('simsun.ttc','SimSun'),('msyh.ttc','Microsoft YaHei')]]}).encode('utf8')
     if android:
         startup=scripts['startup.tjs'].decode('utf8').replace('Plugins.link("KAGParser.dll");','Plugins.link("KAGParserEx.dll");').replace('Plugins.link("menu.dll");','Scripts.execStorage("system/android_menu_state.tjs");')
-        startup='global.TsukiTouchInput=true;System.drawThreadNum=4;Debug.logLocation=System.dataPath;if(global.TsukiLogToFile===true)Debug.startLogToFile();\n'+startup
+        # Tracked production bootstrap source. Inlined (not execStorage) so the
+        # guarded prefix is the first TJS on the device; the security-sensitive
+        # optional-global read must not live only in this generator.
+        prefix=(ROOT/'krkr/system/tsuki_android_startup.tjs').read_text(encoding='utf8').rstrip('\n')+'\n'
+        startup=prefix+startup
         for name in ('simhei.ttf','simsun.ttc','msyh.ttc'):
             files['fonts/'+name]=Path('C:/Windows/Fonts')/name;startup='Font.addFont("fonts/'+name+'");\n'+startup
         scripts['startup.tjs']=startup.encode('utf8')

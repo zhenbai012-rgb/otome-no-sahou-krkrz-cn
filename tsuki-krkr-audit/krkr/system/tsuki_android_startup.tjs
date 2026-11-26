@@ -1,0 +1,17 @@
+// Android production bootstrap prefix.
+//
+// This file is inlined verbatim by pipeline/full_payload.py immediately after
+// the three Font.addFont calls and before the shared KAG startup.tjs, so it is
+// the earliest TJS executed on the device. It must never read an optional
+// global member directly: a missing member aborts startup.tjs before
+// Initialize.tjs / AfterInit.tjs / scenario/first.ks (R013 v33 aborted at
+// startup.tjs(4) with "TsukiLogToFile" not found).
+//
+// TsukiLogToFile is an optional diagnostic switch. Absent means false; explicit
+// false keeps it off; explicit true calls Debug.startLogToFile() exactly as the
+// old expression did.
+global.TsukiTouchInput = true;
+System.drawThreadNum = 4;
+Debug.logLocation = System.dataPath;
+if (typeof global.TsukiLogToFile === "undefined") global.TsukiLogToFile = false;
+if (global.TsukiLogToFile === true) Debug.startLogToFile();

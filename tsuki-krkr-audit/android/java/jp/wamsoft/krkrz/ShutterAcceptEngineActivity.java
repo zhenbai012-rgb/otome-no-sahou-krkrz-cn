@@ -15,4 +15,19 @@ public class ShutterAcceptEngineActivity extends KrkrzActivity {
     protected String[] getArguments() {
         return new String[0];
     }
+
+    /**
+     * A startup failure returns SDL's native main and destroys this Activity
+     * without running the fixture's System.exit(). The process would then stay
+     * cached, and the launcher's acceptEngineRunning() gate (process presence)
+     * would wait until the 90 s phase timeout instead of chaining
+     * correctness -> fixed-trajectory A/B. This process hosts only this one
+     * one-shot Activity, so terminate it after teardown. The launcher and the
+     * normal KrkrzActivity run in the main process and are not touched.
+     */
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        android.os.Process.killProcess(android.os.Process.myPid());
+    }
 }
