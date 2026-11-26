@@ -76,7 +76,8 @@
     "native_project_only": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R021-native-project.patch",
     "native_note": "Only the project GPU files (LayerIntf/LayerManager.{cpp,h}/SDLOGL/tsuki_title_gpu_gl.h) are in this patch. It is a worktree-vs-HEAD diff and therefore also carries the still-uncommitted R020 hunks for those same files; unrelated user dirty files (CMakeLists/StorageIntf/GraphicsLoader/LoadPNG/TransIntf/storage.cpp/vcpkg.json) are excluded. The core worktree has no R020 commit, so an exact R020-only baseline does not exist in git.",
     "tjs_exact_delta": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R021-tjs-before-after.patch",
-    "tjs_before_source": "D:/Projects/tsuki-otome/.local/r020-host/prod-patch.xp3 (R020 TJS built there)"
+    "tjs_before_source": "D:/Projects/tsuki-otome/.local/r020-host/prod-patch.xp3 (R020 TJS built there)",
+    "native_patch_bytes": 70247
   },
   "real_gpu_execution": {
     "platform": "Desktop WGL / OpenGL 4.6.0 NVIDIA 616.56 (GeForce GTX 1650 Ti), 32-bit Mingw",
