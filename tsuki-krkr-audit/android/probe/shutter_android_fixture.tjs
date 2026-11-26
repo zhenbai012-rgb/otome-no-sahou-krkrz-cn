@@ -271,7 +271,8 @@ global.SD.checkpoint = function (stage, extra) {
     q.seq++;
     var line = "SD_CKPT seq=" + q.seq + " stage=" + stage + " mode=" + q.mode +
         " run=" + q.runId + " ticks=" + global.System.getTickCount() +
-        " done=" + q.doneFrames + " total=" + q.totalFrames + (extra ? " " + extra : "");
+        " done=" + q.doneFrames + " total=" + q.totalFrames +
+        ((extra !== void && ("" + extra) != "") ? " " + extra : "");
     q.ckpt.push(line);
     if (q.ckpt.count > q.ckptCap) q.ckpt = [line];
     var fmt = q.writeProgress();
@@ -1081,7 +1082,7 @@ global.SD.emitPair = function (sample) {
     // rewriting it per frame would dominate the I/O budget.
     q.writeResult(false);
     if (q.failed && !q.finishing) { q.finish(false); return; }
-    q.checkpoint("stage", "phase=frame_done sample=" + sample + " done=" + q.doneFrames);
+    q.checkpoint("stage", "phase=frame_done sample=" + sample);
 };
 global.SD.revOf = function () {
     if (global.SD.kind != "rebind" || global.SD.srcA === void) return 0;
@@ -1299,7 +1300,7 @@ global.SD.bmPassEnd = function (tick) {
         for (var ri = 0; ri < global.SD.frameRows.count; ri++) global.SD.addLine(global.SD.frameRows[ri]);
     }
     var wrote = (global.SD.writeResult(false) != "failed");
-    global.SD.checkpoint("stage", "phase=benchmark_pass_end seq=" + entry.seq + " pass=" + entry.pass +
+    global.SD.checkpoint("stage", "phase=benchmark_pass_end pass_seq=" + entry.seq + " pass=" + entry.pass +
         " frames=" + global.SD.passFrames);
     global.Debug.message("SD_BM_PASS_END seq=" + entry.seq + " phase=" + entry.phase + " pass=" + entry.pass + " path=" + entry.path +
         " frames=" + global.SD.passFrames + " sum_ms=" + global.SD.passSum + " zero=" + global.SD.passZero +
