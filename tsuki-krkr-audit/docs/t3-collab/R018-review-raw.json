@@ -1,0 +1,281 @@
+{
+  "engines_launched_by_reparse": 0,
+  "android_device_verified": false,
+  "rgba": [
+    {
+      "time": 0,
+      "diff_pixels": 0,
+      "max": 0,
+      "new_rgba_sha256": "e96a809b65d2833031a59468a0895483a53871e15876ca979e1fd4ee113bcca3",
+      "old_rgba_sha256": "e96a809b65d2833031a59468a0895483a53871e15876ca979e1fd4ee113bcca3"
+    },
+    {
+      "time": 500,
+      "diff_pixels": 0,
+      "max": 0,
+      "new_rgba_sha256": "32956f8a851b0168c7636c0f3552d50cf4732dfeabe9f531549d987ecf525b82",
+      "old_rgba_sha256": "32956f8a851b0168c7636c0f3552d50cf4732dfeabe9f531549d987ecf525b82"
+    },
+    {
+      "time": 1500,
+      "diff_pixels": 0,
+      "max": 0,
+      "new_rgba_sha256": "b613b095062f1198842c34a67e4cb6db6c686de35efd794d11b7bc5688436ad7",
+      "old_rgba_sha256": "b613b095062f1198842c34a67e4cb6db6c686de35efd794d11b7bc5688436ad7"
+    },
+    {
+      "time": 3500,
+      "diff_pixels": 0,
+      "max": 0,
+      "new_rgba_sha256": "3e4d428ffb981c19fcadd25b17ca207e2794d8deb7a49b4675ddd35c1477d37e",
+      "old_rgba_sha256": "3e4d428ffb981c19fcadd25b17ca207e2794d8deb7a49b4675ddd35c1477d37e"
+    },
+    {
+      "time": 5200,
+      "diff_pixels": 0,
+      "max": 0,
+      "new_rgba_sha256": "fa52009980be1354b68564d30ecb9d2fe5fc2f0fc5a156a864837bd4b7a07b18",
+      "old_rgba_sha256": "fa52009980be1354b68564d30ecb9d2fe5fc2f0fc5a156a864837bd4b7a07b18"
+    },
+    {
+      "time": 6000,
+      "diff_pixels": 0,
+      "max": 0,
+      "new_rgba_sha256": "d02a6299b1e78f723ec10070b95777d6f8de343d316e70a65919250f19288d95",
+      "old_rgba_sha256": "d02a6299b1e78f723ec10070b95777d6f8de343d316e70a65919250f19288d95"
+    }
+  ],
+  "logs": {
+    "seed-new": {
+      "sha256": "9c90529e58323b2b23808861db5b0e4310232fa1f20ea7e015ae244a9217760b",
+      "pass_lines": 0,
+      "distinct_pass_names": 0,
+      "exception_blocks": 2,
+      "reported_fail": null,
+      "persist_fail": null,
+      "missing_fail": null
+    },
+    "seed-old": {
+      "sha256": "7863761e4ff4a51d0567ef0475cd2ae7ac05580c7960457a6ed6724dab77080f",
+      "pass_lines": 0,
+      "distinct_pass_names": 0,
+      "exception_blocks": 2,
+      "reported_fail": null,
+      "persist_fail": null,
+      "missing_fail": null
+    },
+    "sysvoice-neg": {
+      "sha256": "a3ac69ec6b67da5a606fc265d5a5f216a0edaed857ce84486b891ab607442984",
+      "pass_lines": 0,
+      "distinct_pass_names": 0,
+      "exception_blocks": 2,
+      "reported_fail": null,
+      "persist_fail": null,
+      "missing_fail": "0"
+    },
+    "sysvoice2": {
+      "sha256": "661f540b5eef8539081e5ceeb14a8fddf6c23d84e281a44891a5688fd2ba045a",
+      "pass_lines": 51,
+      "distinct_pass_names": 50,
+      "exception_blocks": 2,
+      "reported_fail": "0",
+      "persist_fail": null,
+      "missing_fail": null
+    },
+    "sysvoice_read": {
+      "sha256": "687b36d4e1d17bf18706982cf41548f7ee3ef09c588b0b67a34821889e094a70",
+      "pass_lines": 0,
+      "distinct_pass_names": 0,
+      "exception_blocks": 2,
+      "reported_fail": null,
+      "persist_fail": "0",
+      "missing_fail": null
+    },
+    "title-new": {
+      "sha256": "2352bf1e1b6e8f0f496129bd8f46f54a10e869321a980563dde524fb9db566c6",
+      "pass_lines": 0,
+      "distinct_pass_names": 0,
+      "exception_blocks": 2,
+      "reported_fail": "0",
+      "persist_fail": null,
+      "missing_fail": null,
+      "cadence": {
+        "ticks": 109,
+        "mean_hz": 33.951587551084565,
+        "p50": 29.0,
+        "p95": 33.0,
+        "max": 35,
+        "over50": 0
+      }
+    },
+    "title-old": {
+      "sha256": "0a0941859b8135932de65441ef4f77085c3129599bed694ad51fb2b0b202cc1c",
+      "pass_lines": 0,
+      "distinct_pass_names": 0,
+      "exception_blocks": 2,
+      "reported_fail": "1",
+      "persist_fail": null,
+      "missing_fail": null,
+      "cadence": {
+        "ticks": 96,
+        "mean_hz": 29.987373737373737,
+        "p50": 33.0,
+        "p95": 34.0,
+        "max": 35,
+        "over50": 0
+      }
+    },
+    "title-pause": {
+      "sha256": "959626f2bb61411d1542b59e7995bf802ce0027692640ee84a89ed2ebafb8f50",
+      "pass_lines": 0,
+      "distinct_pass_names": 0,
+      "exception_blocks": 2,
+      "reported_fail": "0",
+      "persist_fail": null,
+      "missing_fail": null
+    }
+  },
+  "child_apk": {
+    "sha256": "c142c01148f8a99c8c652f68d5b4d0c2b48d64ba390209df2c4784e6c57ae2d5",
+    "bytes": 40733381
+  },
+  "manifest": {
+    "schema": 1,
+    "game_id": "tsukiotome-cn",
+    "version": "0.3.3-r018",
+    "scenarios": 280,
+    "reading_units": 41882,
+    "requires_existing_media": true,
+    "archives": [
+      {
+        "name": "data.xp3",
+        "bytes": 4206065114,
+        "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56",
+        "parts": [],
+        "requires_existing": true
+      },
+      {
+        "name": "patch.xp3",
+        "bytes": 8219823,
+        "sha256": "3385503313712fcadb0c9cbcf2a9473867b5e28626f2ef0443c4cf63fe4f9e0f",
+        "parts": [
+          "part00.bin"
+        ]
+      }
+    ]
+  },
+  "native": {
+    "lib/arm64-v8a/libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+    "lib/arm64-v8a/libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+    "lib/arm64-v8a/libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+  },
+  "voices": {
+    "data7/ボイス/lun_sp02.ogg": {
+      "sha256": "ef40de3c00ac6f4466af257fcd486059168095b6cad5d4316ad430e0bb4a77d3",
+      "matches_original": true
+    },
+    "data7/ボイス/lun_sp03.ogg": {
+      "sha256": "c0d7e784626afcfc02a538ce84e3ce068bf60525867dec245de35ce91e6fdf30",
+      "matches_original": true
+    },
+    "data7/ボイス/lun_sp04.ogg": {
+      "sha256": "5a6de4b9fedb27c9819da78719b61acb6236c5707b22b8fd9c440ef4b960603c",
+      "matches_original": true
+    },
+    "data7/ボイス/lun_sp05.ogg": {
+      "sha256": "461617e9843308a31b200925922003bdbad117d0f5ad282df5bb9cd57f0fd097",
+      "matches_original": true
+    },
+    "data7/ボイス/lun_sp06.ogg": {
+      "sha256": "e14b147919269f5cde2d69203b95507a005411449ed2514b8542b73c8733ee30",
+      "matches_original": true
+    },
+    "data7/ボイス/lun_sp07.ogg": {
+      "sha256": "b74d895f489da4dec8e3b064771b8b2cc41052107011282c2a74953bc2f5b4ff",
+      "matches_original": true
+    },
+    "data7/ボイス/min_sp02.ogg": {
+      "sha256": "f15d0e7de215469d2d5f60bb5edfdfb80cb094d0ee477323a9d5851cba117c59",
+      "matches_original": true
+    },
+    "data7/ボイス/min_sp03.ogg": {
+      "sha256": "2100282dc68b93818e2866e461c6bff1892006ef2318020b01eca709585a2606",
+      "matches_original": true
+    },
+    "data7/ボイス/min_sp04.ogg": {
+      "sha256": "792dfc7372d77c3fd9303c86c3d4d3473ee17f9839daf8b77d6931db7b33eddf",
+      "matches_original": true
+    },
+    "data7/ボイス/min_sp05.ogg": {
+      "sha256": "196a052b75cb3c35df2229401597d7c1965584a3bfd6c24021182d56e5fc6c9d",
+      "matches_original": true
+    },
+    "data7/ボイス/min_sp06.ogg": {
+      "sha256": "c55f8eff8b778cb577bfdd36d3e21c25e4761d63ddb9decc422e3a2caa05bd75",
+      "matches_original": true
+    },
+    "data7/ボイス/min_sp07.ogg": {
+      "sha256": "4dc89c170ed93d7aac6401eee1819c245e308c588e9ca336414a1413ac0e56d1",
+      "matches_original": true
+    },
+    "data7/ボイス/miz_sp02.ogg": {
+      "sha256": "8e5b82b2f24f49c5b5fbab4111ee2803f4165bb6322ca05c71d0a1c3f4d63017",
+      "matches_original": true
+    },
+    "data7/ボイス/miz_sp03.ogg": {
+      "sha256": "732c6b2b7e39d06906593686aef75758b58e701b62faf22718e927a7afc8aa58",
+      "matches_original": true
+    },
+    "data7/ボイス/miz_sp04.ogg": {
+      "sha256": "7e73521a6336a8a0acdc6f7ba74a27ef256bec6817ae6d58d2dd022ac4fa89a1",
+      "matches_original": true
+    },
+    "data7/ボイス/miz_sp05.ogg": {
+      "sha256": "fe07af8ab3fd89caea32d7dd7404fe480956ea2e3578c1e866f105c620bc0a4a",
+      "matches_original": true
+    },
+    "data7/ボイス/miz_sp06.ogg": {
+      "sha256": "2a6c75cf36bf94071fad022e7d343a0b77c107d79528b631c126b3fcb74989ff",
+      "matches_original": true
+    },
+    "data7/ボイス/miz_sp07.ogg": {
+      "sha256": "ae86ded1f2008684190de2b7777ec5f451672b870f3bb46b0581f3e0a144b793",
+      "matches_original": true
+    },
+    "data7/ボイス/ufj_sp02.ogg": {
+      "sha256": "41a14260cf833974a8580be4c7a1563c498bb1d12ad2c063f595bebb24463d43",
+      "matches_original": true
+    },
+    "data7/ボイス/ufj_sp03.ogg": {
+      "sha256": "06f64b25c46c81082057e38c6bff54a3fa381788c64025cdd548a80ebccba569",
+      "matches_original": true
+    },
+    "data7/ボイス/ufj_sp04.ogg": {
+      "sha256": "a1d04fff54c9ee40bed62b40cf97f42fbcbfde7beab1205d6ecf1ab005c59818",
+      "matches_original": true
+    },
+    "data7/ボイス/ufj_sp05.ogg": {
+      "sha256": "3addef37636bf5b2ec81fed899466ddc805b7ba9cc2266dea28d2f0e6b0a1655",
+      "matches_original": true
+    },
+    "data7/ボイス/ufj_sp06.ogg": {
+      "sha256": "e9a4e769ab624ad7bae9d2db12e1ac6b1f4897ac0b7f89779b88cb50d78cf507",
+      "matches_original": true
+    },
+    "data7/ボイス/ufj_sp07.ogg": {
+      "sha256": "4b85bb6d00042df70579f5cee5dcdfd33dc4cb2cf6b5f13497c50bab7d1fdbd0",
+      "matches_original": true
+    }
+  },
+  "changed_scripts": [
+    "scenario/first.ks",
+    "startup.tjs",
+    "system/config.ks",
+    "system/qlie_routes.ks",
+    "system/qlie_title.ks",
+    "system/saveload.ks",
+    "system/source_config.ks",
+    "system/tsuki_accept_config.tjs"
+  ],
+  "old_abmp_preserved": true
+}

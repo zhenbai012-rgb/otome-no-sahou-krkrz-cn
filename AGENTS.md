@@ -11,11 +11,13 @@
 
 ## 当前主线（2026-11-26）
 
-标题樱花/合页热点生产优化与系统语音补全。2026-11-26 23:05用户新授权：标题上限60Hz，按审核修改建议开始制作。当前唯一实施任务R018：先系统语音补全+标题60Hz，GPU/native暂不实施；下一步预算预加载，再单热点直接GPU候选。最新授权及任务：
+标题樱花/合页热点生产优化与系统语音补全。2026-11-26 23:05用户新授权：标题上限60Hz，按审核修改建议开始制作。R018已复核并由GPT小修原random全解锁门槛/声音页重置同步，升级候选v35可交用户，Android未测。当前唯一实施任务R019预算预加载（GPU/native暂不实施）；随后单热点直接GPU候选。最新授权及任务：
 
 `tsuki-krkr-audit/docs/t3-collab/USER-DECISION-2026-11-26-hotspots-systemvoice.md`
 
-`tsuki-krkr-audit/docs/t3-collab/R018-task-dsh-2026-11-26.md`
+`tsuki-krkr-audit/docs/t3-collab/R019-task-dsh-2026-11-27.md`
+
+R018当前可安装身份以`R018-reviewed-artifacts.json`为准（f0d4cf55…升级包），需要手机已由v34准备完整data；旧DSH-original c142…包已替代。标题上限60不等于真实60FPS。语音按原表，save/title/continue空项静音，random需四人全解锁；原24个事件OGG已补入patch。详细裁决见`R018-review-2026-11-27.md`。本轮预加载不得丢这些修订，不得混入主仓未交R017 ABMP/native。
 
 下述为旧R spike的有效失败边界和历史决定，新授权不恢复失败atlas桥接：
 

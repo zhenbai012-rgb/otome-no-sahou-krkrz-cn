@@ -19,8 +19,9 @@
     "00:20:24 R018_REVIEW_END checks=13 fail=0"
   ],
   "checks_ok": true,
-  "host_finalize_exceptions": 2,
+  "host_finalize_exceptions": 1,
   "host_muted": true,
   "log": "D:\\Projects\\tsuki-otome\\.local\\R018-review-targeted\\checks3\\stdout.txt",
-  "patch_sha256": "79d42364d6bd6cde1e91ebe2c7156b02eae0ce1239c24844c08f216e4d56fc1b"
+  "patch_sha256": "79d42364d6bd6cde1e91ebe2c7156b02eae0ce1239c24844c08f216e4d56fc1b",
+  "exception_blocks": 2
 }

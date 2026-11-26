@@ -8,7 +8,7 @@
 
 标题上限60不等于手机稳定60帧；须区分动画更新、render完成与present间隔。GPU实验默认关闭，未批准像素容差，完整RGBA零差异及事件/层级/混合/UV/半像素等价要求继续有效。不微调planned、不恢复R015，不重测R008/R009/R014、不跑旧完整62/71帧或Windows12pass。
 
-系统语音按最终有效原表与真实事件：config/load/start/quit/album有模板，save/title/continue为空时静音；原默认none。角色解锁按存在性与原持久化语义；random遵循原randomlist和避免连续重复。snd[15]与Logo/试听协调，不占剧情snd[0]；通用stop250ms，设置退出按原200ms；不能任意统一。使用真实OGG，主机静音且不冒充真机播放通过。
+系统语音按最终有效原表与真实事件：config/load/start/quit/album有模板，save/title/continue为空时静音；原默认none。角色解锁按存在性与原持久化语义；random遵循原randomlist和避免连续重复。2026-11-27完整核对原config/main.s:396–401补正：random按钮需四角色全部解锁，不是任一角色。snd[15]与Logo/试听协调，不占剧情snd[0]；通用stop250ms，设置退出按原200ms；不能任意统一。使用真实OGG，主机静音且不冒充真机播放通过。
 
 预加载是首次停顿辅助，不能把动画前1秒负担直接说成冷加载。缓存100–150MiB作为可调总新增驻留预算而非各缓存单独配额；单帧2–3ms是调度目标，不承诺不可分解decode/compile必在预算内完成。须取消、让出、与现有缓存协作，不推进随机/时钟/事件。
 

@@ -1,0 +1,74 @@
+{
+  "production_review_fix_commit": "bacdfb8",
+  "apk": {
+    "apk": "E:\\tsuki-r018-20261126-1\\TsukiOtome-Android-0.3.3-r018-Upgrade.apk",
+    "bytes": 40733381,
+    "sha256": "f0d4cf5560861349904b98d1ae3decf39e6c8173df8a40018021c305bcd60664",
+    "android_device_verified": false,
+    "requires_existing_media": true,
+    "standalone_complete_apk": false,
+    "zip64_eocd": false,
+    "alignment_16kb_verified": true,
+    "signature_verified": true,
+    "signing_cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+    "package": "local.tsukiotome.probe",
+    "version_code": 35,
+    "version_name": "0.3.3-r018",
+    "target_sdk": 36,
+    "native_libraries": {
+      "libSDL3.so": {
+        "bytes": 2358640,
+        "sha256": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753"
+      },
+      "libc++_shared.so": {
+        "bytes": 1253544,
+        "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+      },
+      "libkrkrz.so": {
+        "bytes": 15826576,
+        "sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+      }
+    },
+    "native_identity_matches_v34": true,
+    "patch": {
+      "bytes": 8219930,
+      "sha256": "f402d0aecbbc5aa076e97d304f6e65abcfda1e9351287b6ce7d5a3fe31778124",
+      "entries": 875,
+      "scripts": 875
+    },
+    "data_xp3": null,
+    "data_xp3_reuse_only": true,
+    "media_dependency": {
+      "name": "data.xp3",
+      "bytes": 4206065114,
+      "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56",
+      "parts": [],
+      "requires_existing": true
+    },
+    "upgrade_shell": true,
+    "device_untested": [
+      "install over v34",
+      "media reuse",
+      "system voice",
+      "title 60Hz",
+      "touch",
+      "thermal",
+      "save persistence"
+    ]
+  },
+  "original_child_apk": "E:\\tsuki-r018-20261126-1\\TsukiOtome-Android-0.3.3-r018-DSH-original.apk",
+  "original_child_sha256": "c142c01148f8a99c8c652f68d5b4d0c2b48d64ba390209df2c4784e6c57ae2d5",
+  "android_device_verified": false,
+  "source_bindings": {
+    "qlie_title.ks": true,
+    "source_config.ks": true,
+    "qlie_routes.ks": true,
+    "qlie_sysvoice.ks": true,
+    "qlie_sysvoice_data.tjs": true,
+    "saveload.ks": true,
+    "config_alias": true
+  },
+  "actual_script_count": 851,
+  "actual_voice_count": 24,
+  "verification_note": "Child patch scripts=875 metadata counted all entries; actual851 scripts+24 original OGG. No claim of device pass."
+}
