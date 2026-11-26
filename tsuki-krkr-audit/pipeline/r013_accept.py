@@ -19,7 +19,7 @@ from pathlib import Path
 AUDIT = Path(__file__).resolve().parents[1]
 RUNTIME = AUDIT / "runtime/run/data"
 PC_DATA = AUDIT / "runtime/run/data"
-STAGE = Path("D:/Dev/TsukiAndroid/probe/integrated")
+STAGE = Path("D:/Dev/TsukiAndroid/r013-stage")
 WORK = AUDIT / "build/integrated-acceptance"
 
 APP_ID = "local.tsukiotome.probe"

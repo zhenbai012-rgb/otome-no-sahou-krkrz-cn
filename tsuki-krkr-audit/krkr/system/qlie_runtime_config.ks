@@ -39,6 +39,9 @@ global.TsukiRuntimeConfig.apply = function () {
 	cfg.path = "";
 	cfg.value = "false";
 	cfg.warnings = [];
+	// Reject/absent paths must also turn off a previously enabled runtime flag.
+	if (typeof global.QABMP != "undefined" && global.QABMP.setPlannedEnabled !== void)
+		global.QABMP.setPlannedEnabled(false);
 
 	var path = "";
 	try {
@@ -77,13 +80,15 @@ global.TsukiRuntimeConfig.apply = function () {
 		eq = line.indexOf("=");
 		if (eq < 0) {
 			cfg.warnings.push("malformed_line_" + i);
-			continue;
+			cfg.source = "rejected_line";
+			return false;
 		}
 		key = line.substring(0, eq).replace(/^[ \t]+|[ \t]+$/g, "");
 		value = line.substring(eq + 1).replace(/^[ \t]+|[ \t]+$/g, "");
 		if (key != "shutter_planned") {
 			cfg.warnings.push("unknown_key_" + i);
-			continue;
+			cfg.source = "rejected_key";
+			return false;
 		}
 		if (sawValue) {
 			// 重复键按非法处理：显式拒绝，不做“后者覆盖前者”。

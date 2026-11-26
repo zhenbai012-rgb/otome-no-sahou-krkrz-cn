@@ -28,7 +28,7 @@ WORK = AUDIT / "build/integrated-acceptance/r013"
 PAYLOAD = AUDIT / "build/integrated-acceptance/r013-payload.json"
 RECEIPT = AUDIT / "build/integrated-acceptance/R013-targeted-receipt.json"
 PROJECT = Path("D:/Dev/TsukiAndroid/r013-android")
-OUT = Path("E:/tsuki-r013-20261126-1")
+OUT = Path("E:/tsuki-r013-20261126-2")
 BASE_GLOB = "build/android/app/outputs/apk/debug/*.apk"
 ENV = Path("D:/Dev/TsukiAndroid")
 JAVA = ENV / "jdk/jdk-21.0.13+9/bin/java.exe"
@@ -319,6 +319,7 @@ def main() -> int:
         print("aligning", flush=True)
         run([ALIGN, "-P", "16", "-f", "4", unsigned, aligned], WORK / "align-build.log")
         zip32(aligned)
+        unsigned.unlink()  # Only two current-build APK files coexist at peak.
         print("signing", flush=True)
         run([JAVA, "-Xmx1024m", "-jar", SIGNER, "sign",
              "--ks", KEYSTORE, "--ks-key-alias", "androiddebugkey",

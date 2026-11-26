@@ -71,6 +71,7 @@ public class TsukiLauncherActivity extends Activity {
     private long progressAt;
     private boolean busy;
     private boolean transitioning;
+    private boolean launcherResumed;
     private static final Object EMBEDDED_IO_LOCK = new Object();
     private final Handler handler = new Handler(Looper.getMainLooper());
 
@@ -442,7 +443,7 @@ public class TsukiLauncherActivity extends Activity {
     }
 
     private void maybeAdvanceAccept() {
-        if (isFinishing() || isDestroyed()) return;
+        if (!launcherResumed || isFinishing() || isDestroyed()) return;
         String phase = getSharedPreferences(PREFS, MODE_PRIVATE).getString(PREF_PHASE, "");
         if (phase.isEmpty()) { transitioning = false; return; }
         File root = resourceRoot();
@@ -451,6 +452,13 @@ public class TsukiLauncherActivity extends Activity {
         String base = getSharedPreferences(PREFS, MODE_PRIVATE).getString(PREF_BASE_RUN, "");
         long started = getSharedPreferences(PREFS, MODE_PRIVATE).getLong(PREF_PHASE_START, 0);
         File dir = new File(new File(root, "accept"), run);
+        // A final result precedes System.exit(). Never launch another SDL engine
+        // in the same process while the previous Activity/process still exists.
+        if (acceptEngineRunning()) {
+            setStatus("等待验收引擎退出后收集结果；若长时间无响应，请返回该引擎关闭后再打开启动器导出。");
+            handler.postDelayed(this::maybeAdvanceAccept, PHASE_POLL_MS);
+            return;
+        }
         String state = resultState(resultFile(dir));
         if ("done".equals(state)) {
             transitioning = false;
@@ -467,17 +475,7 @@ public class TsukiLauncherActivity extends Activity {
         }
         if (System.currentTimeMillis() - started > PHASE_TIMEOUT_MS) {
             transitioning = false;
-            if (phase.equals("correctness")) {
-                try {
-                    setStatus("正确性阶段超时（未发现完整结果），继续运行固定轨迹阶段。");
-                    startAcceptPhase(root, "fixedab", base + "-fixedab", base);
-                    return;
-                } catch (Exception e) {
-                    finishAcceptance("固定轨迹阶段启动失败：" + e.getMessage(), false);
-                    return;
-                }
-            }
-            finishAcceptance("验收超时或已取消；测试进程已结束，计划开关保持关闭。", false);
+            finishAcceptance("验收未产出完整结果或已取消；计划开关保持关闭，请导出 ZIP。", false);
             return;
         }
         handler.postDelayed(this::maybeAdvanceAccept, PHASE_POLL_MS);
@@ -493,19 +491,7 @@ public class TsukiLauncherActivity extends Activity {
     private String resultState(File result) {
         if (!result.isFile()) return "missing";
         try {
-            // SD_EOF is the last record; read only the tail so a large trace stays bounded.
-            long size = result.length();
-            long start = Math.max(0, size - 256 * 1024);
-            byte[] raw;
-            try (java.io.RandomAccessFile raf = new java.io.RandomAccessFile(result, "r")) {
-                raf.seek(start);
-                raw = new byte[(int) (size - start)];
-                raf.readFully(raw);
-            }
-            String text;
-            if (raw.length >= 2 && (raw[0] & 0xff) == 0xff && (raw[1] & 0xff) == 0xfe)
-                text = new String(raw, 2, raw.length - 2, StandardCharsets.UTF_16LE);
-            else text = new String(raw, StandardCharsets.UTF_8);
+            String text = AcceptanceResultTail.read(result);
             if (!text.contains("SD_EOF")) return "partial";
             if (!text.contains("SD_END ok=")) return "partial";
             return "done";
@@ -537,8 +523,27 @@ public class TsukiLauncherActivity extends Activity {
 
     @Override protected void onResume() {
         super.onResume();
+        launcherResumed = true;
         transitioning = false;
         maybeAdvanceAccept();
+    }
+
+    @Override protected void onPause() {
+        launcherResumed = false;
+        handler.removeCallbacksAndMessages(null);
+        super.onPause();
+    }
+
+    private boolean acceptEngineRunning() {
+        android.app.ActivityManager manager = (android.app.ActivityManager)
+                getSystemService(ACTIVITY_SERVICE);
+        List<android.app.ActivityManager.RunningAppProcessInfo> processes =
+                manager == null ? null : manager.getRunningAppProcesses();
+        if (processes == null) return true; // Unknown is never evidence of exit.
+        String expected = getPackageName() + ":shutteraccept";
+        for (android.app.ActivityManager.RunningAppProcessInfo process : processes)
+            if (expected.equals(process.processName)) return true;
+        return false;
     }
 
     private void writeAtomic(File target, byte[] data) throws Exception {

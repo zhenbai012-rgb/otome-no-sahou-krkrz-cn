@@ -145,6 +145,7 @@ def main() -> int:
         launcher=dict(
             source="android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java",
             sha256=sha(AUDIT / "android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java"),
+            result_tail_sha256=sha(AUDIT / "android/java/jp/wamsoft/krkrz/AcceptanceResultTail.java"),
             accept_engine_sha256=sha(AUDIT / "android/java/jp/wamsoft/krkrz/ShutterAcceptEngineActivity.java"),
             ui_label="合页优化（实验）",
             default=False,

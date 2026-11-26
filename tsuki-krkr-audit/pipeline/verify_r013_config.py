@@ -7,8 +7,9 @@ qlie_runtime_config modules in the production order and records the resulting
 QABMP state. Nothing in runtime/run is modified; the test archive and config live
 in a marked disposable workspace.
 
-Cases: absent, false, true, invalid value, unknown key, duplicate key, missing '='.
-Only `true` may enable planned; every rejected form must stay false.
+Cases: absent, false, true, invalid value, unknown key, duplicate key, missing '=',
+mixed unknown/malformed input and line limit. Each starts with planned=true;
+only exact `true` may leave it enabled, including every early-return branch.
 """
 from __future__ import annotations
 
@@ -22,7 +23,7 @@ from pathlib import Path
 AUDIT = Path(__file__).resolve().parents[1]
 DATA = AUDIT / "runtime/run/data"
 WORK = Path("D:/Dev/TsukiAndroid/r013-config-contract")
-OUT = AUDIT / "build/integrated-acceptance/R013-config-check.json"
+OUT = AUDIT / "build/integrated-acceptance/R013-config-review-check.json"
 
 sys.path.insert(0, str(AUDIT / "pipeline"))
 from host_process import wait_engine, write_test_xp3  # noqa: E402
@@ -30,6 +31,7 @@ from host_process import wait_engine, write_test_xp3  # noqa: E402
 FIRST = """[call storage="system/qlie_init.ks"]
 [call storage="system/macros.ks"]
 [call storage="system/qlie_abmp.ks"]
+[eval exp="global.QABMP.setPlannedEnabled(true)"]
 [call storage="system/qlie_runtime_config.ks"]
 [iscript]
 var __a=[];
@@ -48,9 +50,12 @@ CASES = [
     ("false", "shutter_planned=false\n", 0, "file"),
     ("true", "shutter_planned=true\n", 1, "file"),
     ("invalid_value", "shutter_planned=TRUE\n", 0, "rejected_value"),
-    ("unknown_key", "shutter_other=true\n", 0, "default_empty"),
+    ("unknown_key", "shutter_other=true\n", 0, "rejected_key"),
     ("duplicate", "shutter_planned=true\nshutter_planned=false\n", 0, "rejected_duplicate"),
-    ("missing_equals", "shutter_planned\n", 0, "default_empty"),
+    ("missing_equals", "shutter_planned\n", 0, "rejected_line"),
+    ("mixed_unknown", "shutter_planned=true\nother=false\n", 0, "rejected_key"),
+    ("mixed_malformed", "shutter_planned=true\nbroken\n", 0, "rejected_line"),
+    ("line_limit", "# line\n" * 65 + "shutter_planned=true\n", 0, "rejected_limit"),
 ]
 
 
