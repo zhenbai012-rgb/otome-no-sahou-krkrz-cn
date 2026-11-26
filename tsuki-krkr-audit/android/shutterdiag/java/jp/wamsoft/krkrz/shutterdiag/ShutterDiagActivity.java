@@ -1,7 +1,9 @@
 package jp.wamsoft.krkrz.shutterdiag;
 
 import android.app.Activity;
+import android.app.ActivityManager;
 import android.app.AlertDialog;
+import android.app.ApplicationExitInfo;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Build;
@@ -53,6 +55,9 @@ public class ShutterDiagActivity extends Activity {
     private static final int EXPORT = 21;
     private static final int MAX_RUNS = 2;
     private static final String RUN_MARKER = ".shutterdiag-run.json";
+    private static final String RUN_SCHEMA = "R007-diagnostic-run-1";
+    private static final String REQUEST_SCHEMA = "R007-run-request-1";
+    private static final String EXPORT_SCHEMA = "R007-android-export-1";
 
     private TextView status;
     private final List<Button> buttons = new ArrayList<>();
@@ -101,6 +106,7 @@ public class ShutterDiagActivity extends Activity {
         scroll.addView(box);
         setContentView(scroll);
         archiveConsoleLog();
+        observeProcessHistory();
         status.setText("状态：" + latestRunSummary());
     }
 
@@ -144,7 +150,8 @@ public class ShutterDiagActivity extends Activity {
             JSONObject j = new JSONObject(new String(readLimited(new FileInputStream(marker),
                     1024 * 1024), StandardCharsets.UTF_8));
             return getPackageName().equals(j.optString("app_id"))
-                    && "R006-diagnostic-run-1".equals(j.optString("schema"));
+                    && ("R006-diagnostic-run-1".equals(j.optString("schema"))
+                        || RUN_SCHEMA.equals(j.optString("schema")));
         } catch (Exception e) {
             return false;
         }
@@ -176,7 +183,7 @@ public class ShutterDiagActivity extends Activity {
             if (!summaries.isDirectory() && !summaries.mkdirs()) return;
             JSONObject summary = new JSONObject();
             summary.put("run", run.getName());
-            summary.put("schema", "R006-compact-run-summary-1");
+            summary.put("schema", "R007-compact-run-summary-1");
             summary.put("removed_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
             File request = new File(run, "run-request.json");
             if (request.isFile()) {
@@ -257,7 +264,7 @@ public class ShutterDiagActivity extends Activity {
                 assertOwnedPath(root, run);
                 if (!new File(run, "frames").mkdirs()) throw new Exception("无法创建结果目录");
                 JSONObject marker = new JSONObject();
-                marker.put("schema", "R006-diagnostic-run-1");
+                marker.put("schema", RUN_SCHEMA);
                 marker.put("app_id", getPackageName());
                 marker.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
                 marker.put("version_name", getPackageManager().getPackageInfo(getPackageName(), 0).versionName);
@@ -275,7 +282,7 @@ public class ShutterDiagActivity extends Activity {
                 writeFile(new File(runsDir, "request.tjs"),
                         requestTjs.getBytes(StandardCharsets.UTF_8));
                 JSONObject request = deviceInfo();
-                request.put("schema", "R006-run-request-1");
+                request.put("schema", REQUEST_SCHEMA);
                 request.put("mode", mode);
                 request.put("run", runId);
                 request.put("identity_build", identity.optString("build_id", ""));
@@ -387,27 +394,213 @@ public class ShutterDiagActivity extends Activity {
 
     private void archiveConsoleLog() {
         try {
-            File root = diagRoot();
-            File log = new File(root, "krkr.console.log");
-            if (!log.isFile()) return;
-            File runs = new File(root, "diag");
-            File[] dirs = runs.listFiles(File::isDirectory);
-            if (dirs == null || dirs.length == 0) return;
-            List<File> owned = new ArrayList<>();
-            for (File dir : dirs) if (isOwnedRun(dir)) owned.add(dir);
-            if (owned.isEmpty()) return;
-            assertOwnedPath(diagRoot(), owned.get(0));
-            owned.sort((a, b) -> Long.compare(b.lastModified(), a.lastModified()));
-            File target = new File(owned.get(0), "krkr.console.log");
-            if (!target.isFile()) {
-                try (InputStream in = new FileInputStream(log); OutputStream out = new FileOutputStream(target)) {
-                    byte[] buffer = new byte[1 << 20];
-                    int n;
-                    while ((n = in.read(buffer)) > 0) out.write(buffer, 0, n);
-                }
+            // LogCore writes TVPLogLocation + "/krkr.console.log".  The engine's
+            // Debug.logLocation is System.dataPath, which is <app>/savedata on
+            // this build, not the launcher root the R006 code assumed.
+            File source = findConsoleLog();
+            if (source == null) return;
+            File run = latestOwnedRun();
+            if (run == null) return;
+            File target = new File(run, "krkr.console.log");
+            if (!target.isFile() || target.length() != source.length()
+                    || target.lastModified() < source.lastModified()) {
+                copyFile(source, target);
             }
+            JSONObject meta = new JSONObject();
+            meta.put("schema", "R007-console-source-1");
+            meta.put("source_path", source.getAbsolutePath());
+            meta.put("bytes", source.length());
+            meta.put("mtime", source.lastModified());
+            meta.put("sha256", sha256(source));
+            meta.put("copied_to", target.getAbsolutePath());
+            meta.put("found_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
+            writeFile(new File(run, "console-source.json"),
+                    meta.toString(2).getBytes(StandardCharsets.UTF_8));
         } catch (Exception e) {
             Log.w(TAG, "console log archive failed", e);
+        }
+    }
+
+    private File latestOwnedRun() {
+        File runs = new File(diagRoot(), "diag");
+        File[] dirs = runs.listFiles(File::isDirectory);
+        if (dirs == null) return null;
+        File best = null;
+        for (File dir : dirs) {
+            if (!isOwnedRun(dir)) continue;
+            if (best == null || dir.lastModified() > best.lastModified()) best = dir;
+        }
+        return best;
+    }
+
+    private File findConsoleLog() {
+        // Scan only this diagnostic app's private directories, never external
+        // storage or the formal game's data.
+        List<File> candidates = new ArrayList<>();
+        File root = diagRoot();
+        candidates.add(new File(root, "savedata/krkr.console.log"));
+        candidates.add(new File(root, "krkr.console.log"));
+        candidates.add(new File(getFilesDir(), "krkr.console.log"));
+        candidates.add(new File(getCacheDir(), "krkr.console.log"));
+        collectConsoleLogs(root, 0, candidates);
+        File best = null;
+        for (File file : candidates) {
+            try {
+                if (file.isFile() && file.canRead()
+                        && (best == null || file.lastModified() > best.lastModified())) {
+                    best = file;
+                }
+            } catch (Exception ignored) {
+            }
+        }
+        return best;
+    }
+
+    private void collectConsoleLogs(File dir, int depth, List<File> out) {
+        if (dir == null || depth > 3) return;
+        File[] children = dir.listFiles();
+        if (children == null) return;
+        for (File child : children) {
+            try {
+                if (java.nio.file.Files.isSymbolicLink(child.toPath())) continue;
+            } catch (Exception ignored) {
+                continue;
+            }
+            if (child.isDirectory()) {
+                collectConsoleLogs(child, depth + 1, out);
+            } else if ("krkr.console.log".equals(child.getName())) {
+                out.add(child);
+            }
+        }
+    }
+
+    private static void copyFile(File source, File target) throws Exception {
+        try (InputStream in = new FileInputStream(source);
+             OutputStream out = new FileOutputStream(target)) {
+            byte[] buffer = new byte[1 << 20];
+            int n;
+            while ((n = in.read(buffer)) > 0) out.write(buffer, 0, n);
+        }
+    }
+
+    private void observeProcessHistory() {
+        // ApplicationExitInfo is the only real process-terminal evidence on
+        // Android.  Never synthesize exit 0: a missing or non-self exit stays
+        // observed=false / exit_code=null.
+        try {
+            JSONArray history = exitHistory();
+            JSONObject dump = new JSONObject();
+            dump.put("schema", "R007-app-exit-history-1");
+            dump.put("observed_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
+            dump.put("package", getPackageName());
+            dump.put("history", history);
+            writeFile(new File(diagRoot(), "app-exit-history.json"),
+                    dump.toString(2).getBytes(StandardCharsets.UTF_8));
+            File runs = new File(diagRoot(), "diag");
+            File[] dirs = runs.listFiles(File::isDirectory);
+            if (dirs == null) return;
+            for (File run : dirs) {
+                if (!isOwnedRun(run)) continue;
+                long created = runCreatedAt(run);
+                JSONObject match = null;
+                long matchTs = Long.MAX_VALUE;
+                for (int i = 0; i < history.length(); i++) {
+                    JSONObject item = history.optJSONObject(i);
+                    if (item == null) continue;
+                    long ts = item.optLong("timestamp_ms", -1);
+                    if (ts < created - 5000 || ts > created + 6L * 3600 * 1000) continue;
+                    if (ts < matchTs) {
+                        matchTs = ts;
+                        match = item;
+                    }
+                }
+                JSONObject obs = new JSONObject();
+                obs.put("schema", "R007-process-observation-1");
+                obs.put("run", run.getName());
+                obs.put("source", "ApplicationExitInfo");
+                obs.put("observed", match != null);
+                obs.put("exit_code", JSONObject.NULL);
+                if (match != null) {
+                    boolean self = match.optInt("reason_code", -1) == ApplicationExitInfo.REASON_EXIT_SELF;
+                    obs.put("reason", match.optString("reason", "UNKNOWN"));
+                    obs.put("reason_code", match.optInt("reason_code", -1));
+                    obs.put("status", match.optInt("status", -1));
+                    obs.put("timestamp_ms", matchTs);
+                    obs.put("exit_self", self);
+                    if (self) {
+                        obs.put("exit_code", match.optInt("status", -1));
+                        if (match.optInt("status", -1) == 0) {
+                            JSONObject proc = new JSONObject(obs.toString());
+                            proc.put("schema", "R007-device-process-1");
+                            writeFile(new File(run, "process.json"),
+                                    proc.toString(2).getBytes(StandardCharsets.UTF_8));
+                        }
+                    }
+                } else {
+                    obs.put("reason", "no-matching-exit-info");
+                }
+                writeFile(new File(run, "process-observation.json"),
+                        obs.toString(2).getBytes(StandardCharsets.UTF_8));
+            }
+        } catch (Exception e) {
+            Log.w(TAG, "application exit history failed", e);
+        }
+    }
+
+    private long runCreatedAt(File run) {
+        try {
+            JSONObject marker = new JSONObject(new String(readLimited(
+                    new FileInputStream(new File(run, RUN_MARKER)), 1024 * 1024), StandardCharsets.UTF_8));
+            String text = marker.optString("created_at", "");
+            if (!text.isEmpty()) {
+                return new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).parse(text).getTime();
+            }
+        } catch (Exception ignored) {
+        }
+        return run.lastModified();
+    }
+
+    private JSONArray exitHistory() {
+        JSONArray out = new JSONArray();
+        if (Build.VERSION.SDK_INT < 30) return out;
+        try {
+            ActivityManager am = (ActivityManager) getSystemService(ACTIVITY_SERVICE);
+            if (am == null) return out;
+            List<ApplicationExitInfo> list = am.getHistoricalProcessExitReasons(getPackageName(), 0, 10);
+            for (ApplicationExitInfo info : list) {
+                JSONObject item = new JSONObject();
+                item.put("timestamp_ms", info.getTimestamp());
+                item.put("reason_code", info.getReason());
+                item.put("reason", exitReasonName(info.getReason()));
+                item.put("status", info.getStatus());
+                item.put("importance", info.getImportance());
+                item.put("process_name", info.getProcessName() == null ? "" : info.getProcessName());
+                String description = info.getDescription();
+                item.put("description", description == null ? "" : description);
+                out.put(item);
+            }
+        } catch (Exception e) {
+            Log.w(TAG, "exit history unavailable", e);
+        }
+        return out;
+    }
+
+    private static String exitReasonName(int reason) {
+        switch (reason) {
+            case ApplicationExitInfo.REASON_EXIT_SELF: return "EXIT_SELF";
+            case ApplicationExitInfo.REASON_SIGNALED: return "SIGNALED";
+            case ApplicationExitInfo.REASON_LOW_MEMORY: return "LOW_MEMORY";
+            case ApplicationExitInfo.REASON_CRASH: return "CRASH";
+            case ApplicationExitInfo.REASON_CRASH_NATIVE: return "CRASH_NATIVE";
+            case ApplicationExitInfo.REASON_ANR: return "ANR";
+            case ApplicationExitInfo.REASON_INITIALIZATION_FAILURE: return "INITIALIZATION_FAILURE";
+            case ApplicationExitInfo.REASON_PERMISSION_CHANGE: return "PERMISSION_CHANGE";
+            case ApplicationExitInfo.REASON_EXCESSIVE_RESOURCE_USAGE: return "EXCESSIVE_RESOURCE_USAGE";
+            case ApplicationExitInfo.REASON_USER_REQUESTED: return "USER_REQUESTED";
+            case ApplicationExitInfo.REASON_USER_STOPPED: return "USER_STOPPED";
+            case ApplicationExitInfo.REASON_DEPENDENCY_DIED: return "DEPENDENCY_DIED";
+            case ApplicationExitInfo.REASON_OTHER: return "OTHER";
+            default: return "UNKNOWN_" + reason;
         }
     }
 
@@ -422,7 +615,9 @@ public class ShutterDiagActivity extends Activity {
             owned.sort((a, b) -> Long.compare(b.lastModified(), a.lastModified()));
             File run = owned.get(0);
             String line = lastEndLine(new File(run, "krkr.console.log"));
-            File result = new File(run, "result.trace.bmp");
+            if (line.isEmpty()) line = lastEndLine(findConsoleLog());
+            File result = new File(run, "result.trace.txt");
+            if (!result.isFile()) result = new File(run, "result.trace.bmp");
             return "最近一次 " + run.getName() + (line.isEmpty() ? "（状态见导出结果）" : "，" + line)
                     + (result.isFile() ? "，结果 " + result.length() / 1024 + " KiB" : "，未发现结果文件");
         } catch (Exception e) {
@@ -431,7 +626,7 @@ public class ShutterDiagActivity extends Activity {
     }
 
     private String lastEndLine(File log) {
-        if (!log.isFile()) return "";
+        if (log == null || !log.isFile()) return "";
         try {
             byte[] raw = readLimited(new FileInputStream(log), 8 * 1024 * 1024);
             String text;
@@ -476,7 +671,7 @@ public class ShutterDiagActivity extends Activity {
         Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
         i.addCategory(Intent.CATEGORY_OPENABLE);
         i.setType("application/zip");
-        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterDiag-R006-" + Build.MODEL + ".zip");
+        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterDiag-R007-" + Build.MODEL + ".zip");
         startActivityForResult(i, EXPORT);
     }
 
@@ -507,13 +702,15 @@ public class ShutterDiagActivity extends Activity {
     }
 
     private void exportZip(Uri uri) throws Exception {
+        archiveConsoleLog();
+        observeProcessHistory();
         OutputStream raw = getContentResolver().openOutputStream(uri, "wt");
         if (raw == null) throw new Exception("无法创建导出文件");
         File root = diagRoot();
         JSONObject identity = readIdentity();
         JSONObject device = deviceInfo();
         JSONObject manifest = new JSONObject();
-        manifest.put("schema", "R006-android-export-1");
+        manifest.put("schema", EXPORT_SCHEMA);
         manifest.put("exported_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
         manifest.put("app_id", getPackageName());
         manifest.put("version_name", getPackageManager().getPackageInfo(getPackageName(), 0).versionName);
@@ -563,6 +760,8 @@ public class ShutterDiagActivity extends Activity {
             }
             File log = new File(root, "krkr.console.log");
             if (log.isFile()) addFile(zip, "console/krkr.console.log", log, hashes);
+            File history = new File(root, "app-exit-history.json");
+            if (history.isFile()) addFile(zip, "console/app-exit-history.json", history, hashes);
             addBytes(zip, "hashes.json", hashes.toString(2).getBytes(StandardCharsets.UTF_8), null);
         }
     }

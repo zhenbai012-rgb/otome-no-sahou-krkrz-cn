@@ -34,6 +34,7 @@ global.SD.ok = true;
 global.SD.lines = [];
 global.SD.traceRecords = [];
 global.SD.temps = [];
+global.SD.screens = [];
 global.SD.owners = [];
 global.SD.errors = [];
 global.SD.cleanErrors = [];
@@ -98,9 +99,14 @@ global.SD.addError = function (list, msg) {
 };
 
 // ---------------------------------------------------------------- I/O helpers
-// Write a compact ASCII text payload into a BMP32 using the same 3-chars-per-
-// pixel scheme as the host fixture. This is the only reliable text writer that
-// does not depend on a TJS TextStream class being registered.
+// R007: use the engine's existing native text I/O instead of one fillRect per
+// three characters.  Array.save/Array.load are implemented in
+// core/common/tjs2/tjsArray.cpp through TJSCreateTextStreamForWrite (UTF-16LE
+// with BOM, one array element per line).  That path exists in the same core the
+// Android libkrkrz.so was built from; R007 proves it on the actual host payload
+// before relying on it.  The old 3-chars-per-pixel BMP32 writer remains only as
+// a bounded fallback for result/progress/trace archives, never for the bulk
+// per-pixel path once the probe passes.
 global.SD.ALPHA = " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~";
 global.SD.hash = function (text) {
     var h = 5381;
@@ -111,7 +117,33 @@ global.SD.hash = function (text) {
     }
     return h;
 };
-global.SD.writeText = function (text, target) {
+global.SD.textEnabled = false;
+global.SD.io = %[text: 0, load: 0, roundtrip: 0, directory: 0, missing_dir: 0, error: ""];
+global.SD.repeat = function (s, n) {
+    var out = "";
+    for (var i = 0; i < n; i++) out += s;
+    return out;
+};
+global.SD.writeNativeText = function (lines, target) {
+    try {
+        var a = [];
+        for (var i = 0; i < lines.count; i++) a.push("" + lines[i]);
+        a.save(target);
+        return true;
+    } catch (e) {
+        global.SD.io.error = "" + e;
+        global.Debug.message("SD_TEXT_FAIL path=" + target + " error=" + e);
+        return false;
+    }
+};
+global.SD.readNativeText = function (target) {
+    var a = [];
+    a.load(target);
+    return a;
+};
+global.SD.writeTextBmp = function (text, target) {
+    // Bounded fallback only.  It is intentionally still bounded by the file
+    // format; every caller passes small result/progress/trace payloads.
     if (typeof global.QABMP == "undefined") {
         global.SD.addError(global.SD.errors, "write_no_qabmp:" + target);
         return false;
@@ -152,35 +184,283 @@ global.SD.writeText = function (text, target) {
     }
     return ok;
 };
-global.SD.flush = function (suffix) {
+global.SD.writeText = function (lines, base) {
+    // base has no extension.  Returns "txt", "bmp" or "failed".
+    if (global.SD.textEnabled) {
+        if (global.SD.writeNativeText(lines, base + ".txt")) return "txt";
+        global.SD.textEnabled = false;
+        global.SD.addLine("SD_IO_FALLBACK base=" + base);
+        global.Debug.message("SD_IO_FALLBACK base=" + base);
+    }
     var text = "";
-    for (var i = 0; i < global.SD.lines.count; i++) text += (i ? "|" : "") + global.SD.lines[i];
-    var target = "result.trace.bmp";
-    if (suffix !== void && ("" + suffix) != "") target = "" + suffix;
-    var ok = global.SD.writeText(text + "|END", global.SD.base + target);
-    if (!ok) {
+    for (var i = 0; i < lines.count; i++) text += (i ? "|" : "") + lines[i];
+    return global.SD.writeTextBmp(text + "|END", base + ".bmp") ? "bmp" : "failed";
+};
+global.SD.joinLines = function (lines) {
+    var text = "";
+    for (var i = 0; i < lines.count; i++) text += (i ? "|" : "") + lines[i];
+    return text;
+};
+global.SD.writeResult = function (final) {
+    var lines = [];
+    for (var i = 0; i < global.SD.lines.count; i++) lines.push("" + global.SD.lines[i]);
+    var total = lines.count + 1;
+    lines.push((final === true ? "SD_EOF" : "SD_PARTIAL") + " schema=R007-result-1 lines=" + total);
+    var fmt = global.SD.writeText(lines, global.SD.base + "result.trace");
+    global.SD.resultFmt = fmt;
+    if (fmt == "failed") {
         global.SD.failed = true;
         global.SD.ok = false;
-        global.Debug.message("SD_FAIL flush " + target);
+        global.Debug.message("SD_FAIL result_write");
     }
-    return ok;
+    return fmt;
+};
+global.SD.flush = function (suffix) {
+    return global.SD.writeResult(true);
 };
 global.SD.flushTraces = function (suffix) {
-    // Length-prefixed records: T|<count>|sample|lenA|textA|lenB|textB|...
-    var text = "T|" + global.SD.traceRecords.count + "|";
+    var stem = "traces";
+    if (suffix !== void && ("" + suffix) != "") stem = "" + suffix;
+    var lines = ["T|" + global.SD.traceRecords.count];
     for (var i = 0; i < global.SD.traceRecords.count; i++) {
         var r = global.SD.traceRecords[i];
-        text += r.sample + "|" + r.a.length + "|" + r.a + "|" + r.b.length + "|" + r.b + "|";
+        lines.push("T|" + r.sample + "|" + r.a.length + "|" + r.a + "|" + r.b.length + "|" + r.b);
     }
-    var target = "traces.bmp";
-    if (suffix !== void && ("" + suffix) != "") target = "" + suffix;
-    var ok = global.SD.writeText(text + "END", global.SD.base + target);
-    if (!ok) {
+    lines.push("END");
+    var fmt = global.SD.writeText(lines, global.SD.base + stem);
+    global.SD.traceFmt = fmt;
+    // Compatibility fallback archive in the original single-line BMP layout.
+    if (fmt == "bmp") {
+        var text = "T|" + global.SD.traceRecords.count + "|";
+        for (var i = 0; i < global.SD.traceRecords.count; i++) {
+            var r = global.SD.traceRecords[i];
+            text += r.sample + "|" + r.a.length + "|" + r.a + "|" + r.b.length + "|" + r.b + "|";
+        }
+        global.SD.writeTextBmp(text + "END", global.SD.base + stem + ".bmp");
+    }
+    if (fmt == "failed") {
         global.SD.failed = true;
         global.SD.ok = false;
-        global.Debug.message("SD_FAIL flush_traces " + target);
+        global.Debug.message("SD_FAIL flush_traces " + stem);
     }
-    return ok;
+    return fmt != "failed";
+};
+
+// --------------------------------------------------- checkpoints / progress UI
+// Persistent checkpoint: every stage transition rewrites progress.txt through
+// Array.save, so a sudden process death still leaves the exact last stage on
+// disk.  Nothing here is a fixed sleep; ticks are supplied by the engine.
+global.SD.seq = 0;
+global.SD.ckpt = [];
+global.SD.ckptCap = 2000;
+global.SD.doneFrames = 0;
+global.SD.totalFrames = 0;
+global.SD.startTicks = 0;
+global.SD.resultFmt = "";
+global.SD.traceFmt = "";
+global.SD.writeProgress = function () {
+    var q = global.SD, lines = ["SD_CKPT_HEADER schema=R007-progress-1 run=" + q.runId + " mode=" + q.mode];
+    for (var i = 0; i < q.ckpt.count; i++) lines.push(q.ckpt[i]);
+    var total = lines.count + 1;
+    lines.push("SD_CKPT_EOF lines=" + total);
+    return q.writeText(lines, q.base + "progress");
+};
+global.SD.checkpoint = function (stage, extra) {
+    var q = global.SD;
+    if (q.base === void) return;
+    q.seq++;
+    var line = "SD_CKPT seq=" + q.seq + " stage=" + stage + " mode=" + q.mode +
+        " run=" + q.runId + " ticks=" + global.System.getTickCount() +
+        " done=" + q.doneFrames + " total=" + q.totalFrames + (extra ? " " + extra : "");
+    q.ckpt.push(line);
+    if (q.ckpt.count > q.ckptCap) q.ckpt = [line];
+    var fmt = q.writeProgress();
+    if (fmt == "failed") global.Debug.message("SD_PROGRESS_FAIL stage=" + stage);
+    if (stage == "begin" || stage == "finish" || stage == "exit" || stage == "fail" || stage == "stage")
+        global.Debug.message(line);
+};
+global.SD.progress = void;
+global.SD.progressInit = function () {
+    var q = global.SD;
+    try {
+        var l = new global.Layer(global.kag, global.kag.fore.base);
+        l.setImageSize(1280, 720);
+        l.setSize(1280, 720);
+        l.setPos(0, 0);
+        l.absolute = 9000001;
+        l.hitThreshold = 256;
+        l.type = global.ltAlpha;
+        l.visible = true;
+        q.progress = l;
+    } catch (e) {
+        q.progress = void;
+        global.Debug.message("SD_PROGRESS_UI_FAIL " + e);
+    }
+    q.progressUpdate("R007 correctness: preparing");
+};
+global.SD.progressUpdate = function (text) {
+    var q = global.SD, p = q.progress;
+    if (p === void) return;
+    try {
+        p.face = global.dfAlpha;
+        p.fillRect(0, 0, 1280, 720, 0);
+        p.face = global.dfOpaque;
+        p.fillRect(16, 16, 860, 76, 0xE0101418);
+        p.fillRect(16, 16, 860, 4, 0xFF3FA9F5);
+        var total = q.totalFrames > 0 ? q.totalFrames : 1;
+        var done = q.doneFrames > total ? total : q.doneFrames;
+        p.fillRect(16, 74, 860, 8, 0xFF303840);
+        if (done > 0) p.fillRect(16, 74, int(860 * done / total), 8, 0xFF3FA9F5);
+        p.face = global.dfAlpha;
+        p.drawText(30, 26, text, 0xFFFFFFFF, 255);
+        p.drawText(30, 48, "frames " + done + " / " + total + "   stage " + (q.phase === void ? "?" : q.phase), 0xFFB8C4D0, 255);
+    } catch (e) {
+        global.Debug.message("SD_PROGRESS_DRAW_FAIL " + e);
+    }
+};
+
+// ------------------------------------------------------- native text I/O probe
+// The same payload proves the exact Array.save/load path used for result,
+// traces and checkpoints: Unicode/long-line roundtrip plus two write negatives.
+global.SD.ioProbe = function () {
+    var q = global.SD, lines = ["R007-IO-1", "ascii-line", "中文与日本語の長い行",
+        q.repeat("x", 3000), "tail"];
+    q.io.error = "";
+    var target = q.base + "io-roundtrip.txt";
+    var saved = q.writeNativeText(lines, target);
+    q.io.text = int(saved);
+    // Array.load is not guaranteed in every prebuilt engine; when it exists we
+    // additionally roundtrip in-engine.  The verifier always re-reads the file
+    // independently and compares the exact five lines, so text is enabled on a
+    // successful native save even when in-engine load is absent.
+    var probe = [];
+    var loadSupported = (typeof probe.load != "undefined");
+    q.io.load_supported = int(loadSupported);
+    var loaded = false, same = false;
+    if (saved && loadSupported) {
+        try {
+            var a = q.readNativeText(target);
+            loaded = true;
+            if (a.count == lines.count) {
+                same = true;
+                for (var i = 0; i < lines.count; i++) if (("" + a[i]) != lines[i]) same = false;
+            }
+        } catch (e) { q.io.error = "load:" + e; }
+    }
+    q.io.load = int(loaded);
+    q.io.roundtrip = int(same);
+    // Deliberately throwing here would make the engine log a full exception
+    // dump into the native console and pollute the terminal-evidence check.
+    // The real write-failure negative is exercised by the host runner
+    // (--inject result-dir) and by the verifier's selftest instead.
+    q.textEnabled = saved;
+    q.addLine("SD_IO schema=R007-io-probe-1 text_save=" + q.io.text + " load_supported=" + q.io.load_supported +
+        " text_load=" + q.io.load + " roundtrip=" + q.io.roundtrip +
+        " enabled=" + int(q.textEnabled) +
+        " probe_file=io-roundtrip.txt error=" + (q.io.error == "" ? "none" : q.enc(q.io.error)));
+    global.Debug.message("SD_IO schema=R007-io-probe-1 text_save=" + q.io.text + " load_supported=" + q.io.load_supported +
+        " text_load=" + q.io.load + " roundtrip=" + q.io.roundtrip + " enabled=" + int(q.textEnabled) +
+        " error=" + q.io.error);
+    return q.textEnabled;
+};
+
+// ----------------------------------------------------------- capture (R007)
+// A and B are rendered and saved inside the SAME continuous-handler callback
+// into fresh 1280x720 layers owned by the fixture.  The old code snapshotted
+// kag.fore.base in two different ticks; that layer does not yet contain the
+// just-rendered owner and the visible startup UI differs between ticks, so the
+// device compared ambient title-screen frames instead of the shutter output.
+// Both sides start from the identical transparent alpha canvas, so alpha
+// blending is preserved and any remaining difference comes from the animation
+// path only.  The progress layer lives on its own layer and is never part of
+// these canvases.
+global.SD.newCanvas = function () {
+    var l = global.QABMP.layer(1280, 720);
+    global.SD.temps.push(l);
+    return l;
+};
+global.SD.newScreen = function () {
+    // Offscreen owner: the live render's binder root is moved under this layer
+    // and Complete() composes only that root's children.  Ambient title/system
+    // UI on kag.fore.base is therefore never part of the A/B image, while the
+    // production live path (including projected quads) is unchanged.
+    var l = global.QABMP.layer(1280, 720);
+    l.visible = false;
+    l.type = global.ltAlpha;
+    global.SD.screens.push(l);
+    return l;
+};
+global.SD.clearScreen = function (screen) {
+    screen.face = global.dfAlpha;
+    screen.fillRect(0, 0, 1280, 720, 0);
+};
+global.SD.renderLive = function (owner, screen, planned, reps) {
+    var q = global.SD;
+    q.clearScreen(screen);
+    global.QABMP.plannedEnabled = planned;
+    global.QABMP.render(owner, q.key, q.curTime, screen, [], reps, 0, q.case.rgba, q.case.add);
+    if (owner.root !== void) {
+        owner.root.visible = true;
+        if (owner.root.parent !== screen) owner.root.parent = screen;
+    }
+    var snap = q.newCanvas();
+    snap.piledCopy(0, 0, screen, 0, 0, 1280, 720);
+    if (owner.root !== void) owner.root.visible = false;
+    global.QABMP.plannedEnabled = false;
+    return snap;
+};
+global.SD.renderSide = function (owner, screen, planned, reps) {
+    return global.SD.renderLive(owner, screen, planned, reps);
+};
+global.SD.saveCanvas = function (layer, base) {
+    try { layer.saveLayerImage(base + ".png", "png"); return "png"; }
+    catch (e) {
+        try { layer.saveLayerImage(base + ".bmp", "bmp32"); return "bmp32"; }
+        catch (e2) { global.SD.fail("save_image " + base + " " + e2); return "failed"; }
+    }
+};
+global.SD.capturePair = function (sample) {
+    var q = global.SD;
+    q.checkpoint("stage", "phase=pair_begin sample=" + sample + " idx=" + q.curIdx + " t=" + q.curTime);
+    q.resetTrace(q.a); q.resetTrace(q.b);
+    var s0 = q.stat(), t0 = global.System.getTickCount();
+    var da = q.renderSide(q.a, q.screenA, false, q.repA);
+    var t1 = global.System.getTickCount();
+    var sA = q.stat().planned;
+    var traceA = q.buildTrace(q.a);
+    var db = q.renderSide(q.b, q.screenB, true, q.repB);
+    var t2 = global.System.getTickCount();
+    var traceB = q.buildTrace(q.b);
+    var plannedA = sA - s0.planned;
+    var plannedB = q.stat().planned - sA;
+    q.checkpoint("stage", "phase=pair_rendered sample=" + sample);
+    var fmtA = q.saveCanvas(da, q.base + "frames/" + sample + "_a");
+    var fmtB = q.saveCanvas(db, q.base + "frames/" + sample + "_b");
+    if (!q.releaseTemp(da)) { q.fail("canvas_release_a " + sample); return false; }
+    if (!q.releaseTemp(db)) { q.fail("canvas_release_b " + sample); return false; }
+    if (q.finishing) return false;
+    q.lastA = %[side: "A", sample: sample, idx: (q.curReenter ? "reenter" : q.curIdx), t: q.curTime,
+        reenter: q.curReenter, render_ms: t1 - t0, snapshot_ms: t2 - t1, planned: plannedA,
+        nodes: q.a.nodeIndex, fmt: fmtA, sw: 1280, sh: 720,
+        trace: traceA, trace_hash: q.hash(traceA),
+        clocks: (q.a.qClockPaths === void ? 0 : q.a.qClockPaths.count),
+        events: q.a.qEvents.count, sounds: q.a.qSound.count];
+    q.lastB = %[side: "B", sample: sample, idx: (q.curReenter ? "reenter" : q.curIdx), t: q.curTime,
+        reenter: q.curReenter, render_ms: t2 - t1, snapshot_ms: 0, planned: plannedB,
+        nodes: q.b.nodeIndex, fmt: fmtB, sw: 1280, sh: 720,
+        trace: traceB, trace_hash: q.hash(traceB),
+        clocks: (q.b.qClockPaths === void ? 0 : q.b.qClockPaths.count),
+        events: q.b.qEvents.count, sounds: q.b.qSound.count];
+    q.checkpoint("stage", "phase=pair_saved sample=" + sample + " fmtA=" + fmtA + " fmtB=" + fmtB);
+    return true;
+};
+global.SD.controlImage = function (owner, screen, reps, sample, suffix) {
+    var q = global.SD;
+    q.resetTrace(owner);
+    var d = q.renderLive(owner, screen, false, reps);
+    var fmt = q.saveCanvas(d, q.base + "frames/" + sample + "_" + suffix);
+    q.releaseTemp(d);
+    return fmt;
 };
 
 // --------------------------------------------------------------- trace hooks
@@ -216,15 +496,28 @@ global.SD.buildTrace = function (owner) {
 global.SD.installHooks = function () {
     if (global.SD.hooksInstalled) return;
     global.SD.hooksInstalled = true;
+    global.SD.recordEmit = function (owner, src, rect, mat, opacity, blend, slot) {
+        var rev = (typeof src.qRevision == "undefined" ? -1 : int(src.qRevision));
+        owner.qTrace.push("n=" + slot + ";src=" + global.SD.sourceId(owner, src) + ";rev=" + rev +
+            ";w=" + int(src.imageWidth) + ";h=" + int(src.imageHeight) + ";rect=" + rect.join(",") +
+            ";mat=" + mat.join(",") + ";o=" + int(opacity) + ";b=" + int(blend));
+    };
     global.SD.origEmit = global.QABMP.emit;
     global.QABMP.emit = function (owner, src, rect, mat, opacity, blend, dst) {
+        // Non-live owners draw straight into dst and do not retain a node slot,
+        // so record the emit explicitly; the trace must still describe every
+        // emitted source exactly like the live benchmark path.
+        if (owner.qName !== void && !owner.live) {
+            var slot = owner.nodeIndex;
+            var r0 = global.SD.origEmit(owner, src, rect, mat, opacity, blend, dst);
+            global.SD.recordEmit(owner, src, rect, mat, opacity, blend, slot);
+            owner.nodeIndex = slot + 1;
+            return r0;
+        }
         var before = owner.nodeIndex;
         var r = global.SD.origEmit(owner, src, rect, mat, opacity, blend, dst);
         if (owner.qName !== void && owner.nodeIndex > before) {
-            var rev = (typeof src.qRevision == "undefined" ? -1 : int(src.qRevision));
-            owner.qTrace.push("n=" + before + ";src=" + global.SD.sourceId(owner, src) + ";rev=" + rev +
-                ";w=" + int(src.imageWidth) + ";h=" + int(src.imageHeight) + ";rect=" + rect.join(",") +
-                ";mat=" + mat.join(",") + ";o=" + int(opacity) + ";b=" + int(blend));
+            global.SD.recordEmit(owner, src, rect, mat, opacity, blend, before);
         }
         return r;
     };
@@ -290,6 +583,12 @@ global.SD.owner = function (name, cfg) {
         qTrace: [], qSound: [], qEvents: [], qClockPaths: [], qLastKeys: %[], qSrcSeq: 0];
     if (cfg.matrix !== void) o.matrix = cfg.matrix;
     return o;
+};
+global.SD.captureOwner = function (name, cfg) {
+    // Correctness owners stay live so the production emit path (including
+    // projected quads) runs unchanged; renderLive moves their binder root onto
+    // a fixture-owned offscreen screen and snapshots only that subtree.
+    return global.SD.owner(name, cfg);
 };
 global.SD.resetTrace = function (o) { o.qTrace = []; o.qSound = []; o.qEvents = []; };
 global.SD.registerOwner = function (o) { global.SD.owners.push(o); };
@@ -443,14 +742,31 @@ global.SD.finish = function (ok) {
     }
     global.SD.finishing = true;
     global.SD.ok = ok && !global.SD.failed;
+    global.SD.checkpoint("finish", "requested_ok=" + int(ok) + " failed=" + int(global.SD.failed));
     if (typeof global.QABMP == "undefined") {
         global.Debug.message("SD_FAIL no_qabmp init=" + global.SD.failText);
         global.System.exit(1);
         return;
     }
-    var errors = global.SD.cleanup();
-    var ui = global.SD.releaseUI();
+    var errors = [];
+    try { errors = global.SD.cleanup(); }
+    catch (ce) {
+        global.SD.addError(errors, "cleanup_exception:" + ce);
+        global.SD.addLine("SD_FAIL cleanup_exception=" + ce);
+    }
+    var ui = [];
+    try { ui = global.SD.releaseUI(); }
+    catch (ue) { global.SD.addError(errors, "ui_release_exception:" + ue); }
     for (var i = 0; i < ui.count; i++) global.SD.addError(errors, ui[i]);
+    // Offscreen capture screens are fixture-owned and are not part of the
+    // owner/temp ledger; release them explicitly at finish only (cancel keeps
+    // them for the re-entry half).
+    for (var si = 0; si < global.SD.screens.count; si++) {
+        var sc = global.SD.screens[si];
+        try { if (sc isvalid) invalidate sc; }
+        catch (se) { global.SD.addError(errors, "screen" + si + ":" + se); }
+    }
+    global.SD.screens = [];
     var clean = (errors.count == 0);
     if (!clean) global.SD.ok = false;
     global.SD.addLine("SD_CLEAN ok=" + int(clean) + " errors=" + global.SD.errText(errors) +
@@ -463,13 +779,30 @@ global.SD.finish = function (ok) {
         " planned=" + int(global.QABMP.plannedEnabled) + " owners=" + global.SD.owners.count +
         " temps=" + global.SD.temps.count + " singles=" + global.SD.singleCount() +
         " muted=" + global.SD.muted());
-    var wrote = global.SD.flush("result.trace.bmp");
-    if (!wrote) {
+    // Persist the final result before the exit timer.  A failure to write is
+    // sticky but must never prevent the process from exiting.
+    // The native console is copied by the launcher/host runner after the engine
+    // exits.  Reading the open log from inside the engine raises on Windows
+    // (share mode) and pollutes the very console being collected, so the
+    // fixture never touches it.
+    try {
+        if (global.SD.traceRecords !== void && global.SD.traceRecords.count > 0) {
+            global.SD.flushTraces("traces-" + global.SD.case_id);
+            global.SD.traceRecords = [];
+        }
+    } catch (te) { global.Debug.message("SD_FLUSH_TRACE_FAIL " + te); }
+    try {
+        var wrote = global.SD.writeResult(true);
+        if (wrote != "failed") global.SD.ok = global.SD.ok;
+    } catch (we) {
+        global.SD.failed = true;
         global.SD.ok = false;
-        global.Debug.message("SD_FAIL final_write result.trace.bmp");
+        global.Debug.message("SD_FAIL final_write " + we);
     }
+    global.SD.checkpoint("finish_written", "result_fmt=" + global.SD.resultFmt);
     global.Debug.message("SD_END ok=" + int(global.SD.ok) + " mode=" + global.SD.mode +
         " failed=" + int(global.SD.failed) + " error=" + (global.SD.failText == "" ? "none" : global.SD.failText));
+    if (global.SD.progress !== void) { try { global.SD.progress.visible = false; } catch (pe) { } }
     global.SD.stage = "exit";
     global.SD.exitTicks = 0;
     try {
@@ -486,11 +819,71 @@ global.SD.errText = function (errors) {
     for (var i = 0; i < errors.count; i++) text += (i ? ";" : "") + errors[i];
     return text == "" ? "none" : text;
 };
+global.SD.archiveConsole = function () {
+    // Copy the actual native console (LogCore's TVPLogLocation) into the run
+    // while the engine is still alive.  The Android launcher also searches its
+    // private data directory, but this guarantees the export carries the log
+    // even when the engine's dataPath is not the launcher's assumed root.
+    var q = global.SD, dp = "" + global.System.dataPath;
+    var last = dp.substr(dp.length - 1, 1);
+    if (dp != "" && last != "/" && last != "\\") dp += "/";
+    var candidates = [dp + "krkr.console.log",
+        "" + global.System.exePath + "savedata/krkr.console.log",
+        "" + global.System.exePath + "krkr.console.log"];
+    for (var i = 0; i < candidates.count; i++) {
+        try {
+            var a = [];
+            a.load(candidates[i]);
+            if (a.count > 0) {
+                a.save(q.base + "native-console.txt");
+                q.addLine("SD_CONSOLE copied=1 lines=" + a.count + " src=" + q.enc(candidates[i]));
+                global.Debug.message("SD_CONSOLE copied=1 lines=" + a.count + " src=" + candidates[i]);
+                return candidates[i];
+            }
+        } catch (e) { }
+    }
+    q.addLine("SD_CONSOLE copied=0 lines=0 src=none");
+    return "";
+};
+global.SD.readyState = function () {
+    var r = %[system: 0, qabmp: 0, reader: 0, ui: 0, kag: 0, transition: 0, title: 0];
+    if (typeof global.SHAB_SYSTEM_READY != "undefined" && global.SHAB_SYSTEM_READY) r.system = 1;
+    if (typeof global.QABMP != "undefined" && global.QABMP.render !== void && global.QABMP.cache !== void &&
+        typeof global.QTransitions != "undefined") r.qabmp = 1;
+    if (typeof global.QReader != "undefined" && global.QReader.modal !== void) r.reader = 1;
+    if (typeof global.SysButtons != "undefined" && global.SysButtons.inited === true) r.ui = 1;
+    if (typeof global.kag != "undefined" && global.kag.inStable) r.kag = 1;
+    if (typeof global.QTransitions != "undefined" && int(global.QTransitions.time) == 0 &&
+        !global.QTransitions.locked() && global.QTransitions.sink === void) r.transition = 1;
+    if (typeof global.QTitle == "undefined" || !global.QTitle.active || global.QTitle.introDone === true) r.title = 1;
+    return r;
+};
+global.SD.readyCount = 0;
+global.SD.readyFrames = 0;
+global.SD.readyForced = 0;
+global.SD.readyStateLast = %[];
 global.SD.ready = function () {
-    if (typeof global.SHAB_SYSTEM_READY == "undefined" || !global.SHAB_SYSTEM_READY) return false;
-    if (typeof global.QABMP == "undefined" || typeof global.QTransitions == "undefined") return false;
-    if (global.QABMP.render === void || global.QABMP.cache === void) return false;
-    return true;
+    var r = global.SD.readyState();
+    global.SD.readyStateLast = r;
+    global.SD.readyFrames++;
+    if (r.system && r.qabmp && r.reader && r.ui && r.kag && r.transition && r.title) {
+        // Two consecutive engine frames, not a fixed sleep.  A state that appears
+        // for a single tick (mid-initialisation) never starts the measurement.
+        // kag.inStable is required; clickWaiting is recorded but not required
+        // because this fixture stops at a plain [s] stop.
+        global.SD.readyCount++;
+        return global.SD.readyCount >= 2;
+    }
+    global.SD.readyCount = 0;
+    // Bounded safety net only: if kag.inStable/clickWaiting never becomes true
+    // in this diagnostic entry (title/menu entry), proceed after ~10 s of
+    // frames with the other real states and record that the KAG wait state was
+    // not observed.  It is recorded, never silently treated as stable.
+    if (global.SD.readyFrames > 600 && r.system && r.qabmp && r.reader && r.ui && r.transition && r.title) {
+        global.SD.readyForced = 1;
+        return true;
+    }
+    return false;
 };
 
 // ------------------------------------------------------------------- config
@@ -536,53 +929,78 @@ if (global.SD.targetHz > 120) global.SD.targetHz = 120;
 global.SD.frameGateMs = int(global.Math.floor(1000.0 / global.SD.targetHz));
 
 global.SD.init = function () {
-    global.SD.addLine("SD_RESULT schema=" + global.SD_CFG.schema + " mode=" + global.SD.mode +
-        " run=" + global.SD.runId + " app=" + global.SD_CFG.app_id + " version=" + global.SD_CFG.version_name +
+    var q = global.SD;
+    q.totalFrames = int(global.SD_CFG.frame_count);
+    q.startTicks = global.System.getTickCount();
+    q.addLine("SD_RESULT schema=" + global.SD_CFG.schema + " mode=" + q.mode +
+        " run=" + q.runId + " app=" + global.SD_CFG.app_id + " version=" + global.SD_CFG.version_name +
         " version_code=" + global.SD_CFG.version_code +
         " build=" + global.SD_CFG.build_id + " canvas=" + global.SD_CFG.canvas[0] + "x" + global.SD_CFG.canvas[1] +
         " abi=" + global.SD_CFG.abi);
-    global.SD.addLine("SD_INPUT fixture_sha256=" + global.SD_CFG.fixture_sha256 +
+    q.addLine("SD_INPUT fixture_sha256=" + global.SD_CFG.fixture_sha256 +
         " production_sha256=" + global.SD_CFG.production_sha256 +
         " runtime_production_sha256=" + global.SD_CFG.runtime_production_sha256 +
         " engine_sha256=" + global.SD_CFG.engine_sha256 +
-        " data_xp3_sha256=" + global.SD.dataSha +
+        " data_xp3_sha256=" + q.dataSha +
         " table_T1=" + global.SD_CFG.table_sha.T1 + " table_T2=" + global.SD_CFG.table_sha.T2 +
         " image_a=" + global.SD_CFG.image_a_sha256 + " image_b=" + global.SD_CFG.image_b_sha256);
-    global.SD.addLine("SD_CLOCK tick_ms=1 timer=continuous stats=cumulative_delta file=bmp32_text");
+    q.addLine("SD_CLOCK tick_ms=1 timer=continuous stats=cumulative_delta file=array_save_text");
     var ogl = -1;
     if (typeof global.System.openGLESVersion != "undefined") ogl = int(global.System.openGLESVersion);
     var plat = (typeof global.System.platformTag == "undefined" ? "" : "" + global.System.platformTag);
-    global.SD.addLine("SD_PLATFORM platform=" + plat + " openGLES=" + ogl + " os=" + global.System.osName +
-        " processors=" + global.System.processorNum + " exe_bits=" + global.System.exeBits);
+    if (plat == "") plat = "unknown";
+    var osText = "" + global.System.osName;
+    // Free-text fields are encoded, never emitted raw: the R006 device value
+    // contained a space (Linux kernel version) that broke strict field parsing.
+    q.addLine("SD_PLATFORM platform=" + plat + " openGLES=" + ogl + " os_enc=" + q.enc(osText) +
+        " os_len=" + osText.length + " processors=" + global.System.processorNum +
+        " exe_bits=" + global.System.exeBits);
     try {
         if (typeof global.WaveSoundBuffer != "undefined") global.WaveSoundBuffer.globalVolume = 0;
     } catch (e) { }
-    global.SD.addLine("SD_MUTE muted=" + global.SD.muted() + " decode=unchanged");
-    global.SD.startStats = global.SD.renderStats();
-    global.QABMP.plannedEnabled = false;
-    global.SD.key = global.QABMP.alias("motion/シャッター縦");
-    if (global.SD.key === void) { global.SD.fail("alias_missing"); return; }
-    global.SD.dst = global.QABMP.layer(1, 1);
-    global.Debug.message("SD_READY ready=1 mode=" + global.SD.mode + " run=" + global.SD.runId +
-        " key=" + global.SD.enc(global.SD.key) + " muted=" + global.SD.muted() +
-        " memory_supported=" + int(global.SD.mem() >= 0) + " renderStats_supported=" + global.SD.startStats.supported);
+    q.addLine("SD_MUTE muted=" + q.muted() + " decode=unchanged");
+    q.key = global.QABMP.alias("motion/シャッター縦");
+    q.addLine("SD_CAPTURE schema=R007-capture-1 source=fixture_owned_canvas pairs_per_callback=1 " +
+        "canvas=1280x720 progress_layer_excluded=1 base=transparent_alpha");
+    q.addLine("SD_READY ready=1 mode=" + q.mode + " run=" + q.runId +
+        " key=" + (q.key === void ? "missing" : q.enc("motion/シャッター縦")) +
+        " muted=" + q.muted() + " sysbuttons_inited=" + int(typeof global.SysButtons != "undefined" && global.SysButtons.inited === true) +
+        " kag_stable=" + int(typeof global.kag != "undefined" && global.kag.inStable) +
+        " kag_click_waiting=" + int(typeof global.kag != "undefined" && global.kag.clickWaiting) +
+        " modal=" + q.enc("" + (typeof global.QReader != "undefined" && global.QReader.modal !== void ? global.QReader.modal : "undef")) +
+        " transitions_time=" + int(typeof global.QTransitions != "undefined" ? global.QTransitions.time : -1) +
+        " ready_frames=" + int(q.readyFrames) + " ready_forced=" + int(q.readyForced));
     try { global.Debug.startLogToFile(); } catch (e) { }
-    if (global.SD.mode == "correctness") global.SD.cbInit();
-    else if (global.SD.mode == "benchmark") global.SD.bmInit();
-    else { global.SD.fail("unknown_mode " + global.SD.mode); }
+    q.ioProbe();
+    q.progressInit();
+    q.checkpoint("begin", "phase=init");
+    global.QABMP.plannedEnabled = false;
+    if (q.key === void) { q.fail("alias_missing"); return; }
+    q.dst = global.QABMP.layer(1, 1);
+    global.Debug.message("SD_RUN_BEGIN mode=" + q.mode + " run=" + q.runId +
+        " key=" + q.enc(q.key) + " muted=" + q.muted() +
+        " memory_supported=" + int(q.mem() >= 0) + " renderStats_supported=" + q.renderStats().supported);
+    if (q.mode == "correctness") q.cbInit();
+    else if (q.mode == "benchmark") q.bmInit();
+    else { q.fail("unknown_mode " + q.mode); }
 };
 
 // --------------------------------------------------------------- correctness
 global.SD.cbInit = function () {
-    global.SD.cfg = global.SD_CFG;
-    global.SD.caseIndex = 0;
-    global.SD.curIdx = 0;
-    global.SD.curTime = 0;
-    global.SD.curReenter = 0;
-    global.SD.phase = "idle";
-    global.SD.installHooks();
-    global.Debug.message("SD_CB_BEGIN cases=" + global.SD.cfg.cases.count + " frames_expected=" + global.SD.cfg.frame_count);
-    global.SD.beginCase();
+    var q = global.SD;
+    q.cfg = global.SD_CFG;
+    q.caseIndex = 0;
+    q.curIdx = 0;
+    q.curTime = 0;
+    q.curReenter = 0;
+    q.phase = "idle";
+    q.screenA = q.newScreen();
+    q.screenB = q.newScreen();
+    q.screenC1 = q.newScreen();
+    q.screenC2 = q.newScreen();
+    q.installHooks();
+    global.Debug.message("SD_CB_BEGIN cases=" + q.cfg.cases.count + " frames_expected=" + q.cfg.frame_count);
+    q.beginCase();
 };
 global.SD.beginCase = function () {
     if (global.SD.caseIndex >= global.SD.cfg.cases.count) {
@@ -605,8 +1023,8 @@ global.SD.beginCase = function () {
     var table = global.SD.cfg.tables[c.table_id];
     for (var i = 0; i < table.count; i++) global.QABMP.random.push(int(table[i]));
     var memberCount = (c.replace_all === true ? global.QABMP.data(global.SD.key).members.count : 0);
-    global.SD.a = global.SD.owner("A", c);
-    global.SD.b = global.SD.owner("B", c);
+    global.SD.a = global.SD.captureOwner("A", c);
+    global.SD.b = global.SD.captureOwner("B", c);
     global.SD.registerOwner(global.SD.a);
     global.SD.registerOwner(global.SD.b);
     global.SD.repA = []; global.SD.repB = [];
@@ -615,8 +1033,8 @@ global.SD.beginCase = function () {
         global.SD.srcB = global.QABMP.layer(1, 1); global.SD.srcB.loadImages(c.image_b); global.SD.srcB.qRevision = 1;
         global.SD.repA[0] = global.SD.srcA; global.SD.repB[0] = global.SD.srcA;
         if (memberCount > 0) for (var i = 0; i < memberCount; i++) { global.SD.repA[i] = global.SD.srcA; global.SD.repB[i] = global.SD.srcA; }
-        global.SD.c1 = global.SD.owner("C1", c); global.SD.c1.qName = void;
-        global.SD.c2 = global.SD.owner("C2", c); global.SD.c2.qName = void;
+        global.SD.c1 = global.SD.captureOwner("C1", c); global.SD.c1.qName = void;
+        global.SD.c2 = global.SD.captureOwner("C2", c); global.SD.c2.qName = void;
         global.SD.registerOwner(global.SD.c1); global.SD.registerOwner(global.SD.c2);
         global.SD.r1 = []; global.SD.r2 = [];
         global.SD.r1[0] = global.SD.srcA; global.SD.r2[0] = global.SD.srcB;
@@ -626,6 +1044,9 @@ global.SD.beginCase = function () {
         if (memberCount > 0) for (var i = 0; i < memberCount; i++) { global.SD.repA[i] = c.image_a; global.SD.repB[i] = c.image_a; }
     }
     global.Debug.message("SD_CASE_BEGIN case=" + c.case_id + " kind=" + c.kind + " frames=" + c.times.count);
+    global.SD.checkpoint("case_begin", "phase=case_begin case=" + c.case_id + " kind=" + c.kind +
+        " frames=" + c.times.count);
+    global.SD.progressUpdate("R007 correctness " + c.case_id + " begin");
 };
 global.SD.cbReset = function () {
     global.SD.curIdx = 0;
@@ -633,194 +1054,127 @@ global.SD.cbReset = function () {
     global.SD.curReenter = 0;
     global.SD.phase = "A";
 };
-global.SD.saveImage = function (layer, base) {
-    try { layer.saveLayerImage(base + ".png", "png"); return "png"; }
-    catch (e) {
-        try { layer.saveLayerImage(base + ".bmp", "bmp32"); return "bmp32"; }
-        catch (e2) { global.SD.fail("save_image " + base + " " + e2); return "failed"; }
-    }
-};
-global.SD.newDest = function () {
-    var l = global.QABMP.layer(1, 1);
-    global.SD.temps.push(l);
-    return l;
-};
-global.SD.captureSide = function (o, planned, side, sample) {
-    global.SD.resetTrace(o);
-    global.QABMP.plannedEnabled = planned;
-    global.SD.hideOthers(o);
-    var dst = global.SD.newDest();
-    var s0 = global.SD.stat(), t0 = global.System.getTickCount();
-    global.QABMP.render(o, global.SD.key, global.SD.curTime, dst, [], (side == "A" ? global.SD.repA : global.SD.repB), 0, global.SD.case.rgba, global.SD.case.add);
-    var t1 = global.System.getTickCount();
-    var snap = global.QTransitions.snapshot();
-    global.SD.temps.push(snap);
-    global.SD.releaseTemp(dst);
-    var t2 = global.System.getTickCount();
-    var ok = true;
-    var fmt = global.SD.saveImage(snap, global.SD.base + "frames/" + sample + "_" + side);
-    if (fmt == "failed") ok = false;
-    if (!global.SD.releaseTemp(snap)) { global.SD.fail("snapshot_release " + sample); return false; }
-    if (global.SD.finishing) return false;
-    if (o.root !== void) o.root.visible = false;
-    var s1 = global.SD.stat();
-    global.QABMP.plannedEnabled = false;
-    // The snapshot object is a native layer wrapper; property probes can raise
-    // in older hosts, so the fixed canvas identity comes from the build config.
-    var sw = int(global.SD_CFG.canvas[0]), sh = int(global.SD_CFG.canvas[1]);
-    global.SD.last = %[side: side, sample: sample, t: global.SD.curTime,
-        render_ms: t1 - t0, snapshot_ms: t2 - t1, planned: s1.planned - s0.planned,
-        nodes: o.nodeIndex, fmt: fmt, sw: sw, sh: sh,
-        trace: global.SD.buildTrace(o), trace_hash: 0,
-        clocks: (o.qClockPaths === void ? 0 : o.qClockPaths.count), events: o.qEvents.count, sounds: o.qSound.count];
-    global.SD.last.trace_hash = global.SD.hash(global.SD.last.trace);
-    return ok;
-};
-global.SD.emitFrame = function () {
-    var a = global.SD.lastA, b = global.SD.lastB, r = global.SD.traceRecords;
-    var sample = a.sample, ta = a.trace.length, tb = b.trace.length;
+global.SD.emitPair = function (sample) {
+    var q = global.SD, a = q.lastA, b = q.lastB, r = q.traceRecords;
+    var ta = a.trace.length, tb = b.trace.length;
     var diff = (a.trace == b.trace) ? 0 : 1;
     r.push(%[sample: sample, a: a.trace, b: b.trace]);
-    global.SD.addLine("SD_FRAME sample=" + sample + " idx=" + (global.SD.curReenter ? "reenter" : a.idx) +
-        " t=" + a.t + " reenter=" + int(global.SD.curReenter) + " revision=" + global.SD.revOf() +
+    q.addLine("SD_FRAME sample=" + sample + " idx=" + (q.curReenter ? "reenter" : a.idx) +
+        " t=" + a.t + " reenter=" + int(q.curReenter) + " revision=" + q.revOf() +
         " fmtA=" + a.fmt + " fmtB=" + b.fmt + " renderA_ms=" + a.render_ms + " snapA_ms=" + a.snapshot_ms +
         " renderB_ms=" + b.render_ms + " snapB_ms=" + b.snapshot_ms + " plannedA=" + a.planned + " plannedB=" + b.planned +
         " nodesA=" + a.nodes + " nodesB=" + b.nodes + " canvasA=" + a.sw + "x" + a.sh + " canvasB=" + b.sw + "x" + b.sh +
         " clocksA=" + a.clocks + " clocksB=" + b.clocks +
         " eventsA=" + a.events + " eventsB=" + b.events + " soundsA=" + a.sounds + " soundsB=" + b.sounds +
         " traceA=" + a.trace_hash + " traceB=" + b.trace_hash + " traceA_len=" + ta + " traceB_len=" + tb +
-        " trace_diff=" + diff + " memory=" + global.SD.mem());
-    if (diff) { global.SD.failed = true; global.SD.failText = "trace_semantics " + sample; global.Debug.message("SD_FAIL trace_semantics " + sample); }
-    if (!global.SD.curReenter) global.SD.curIdx++;
+        " trace_diff=" + diff + " memory=" + q.mem());
+    if (diff) {
+        q.failed = true;
+        q.failText = "trace_semantics " + sample;
+        global.Debug.message("SD_FAIL trace_semantics " + sample);
+    }
+    if (!q.curReenter) q.curIdx++;
+    q.doneFrames++;
+    q.progressUpdate("R007 correctness " + sample + " A/B same callback");
+    // Persist the partial result after every sample.  The trace archive is
+    // written at case end (and on failure) because each archive is multi-MB and
+    // rewriting it per frame would dominate the I/O budget.
+    q.writeResult(false);
+    if (q.failed && !q.finishing) { q.finish(false); return; }
+    q.checkpoint("stage", "phase=frame_done sample=" + sample + " done=" + q.doneFrames);
 };
 global.SD.revOf = function () {
     if (global.SD.kind != "rebind" || global.SD.srcA === void) return 0;
     return int(global.SD.srcA.qRevision);
 };
-global.SD.cbA = function () {
-    var i = global.SD.curIdx, t = int(global.SD.times[i]);
-    var sample = global.SD.case_id + "-" + global.SD.pad(i);
-    global.SD.curTime = t; global.SD.curReenter = 0;
-    if (global.SD.kind == "rebind" && i == int(global.SD.rebind_index) && global.SD.rebound !== true) {
-        global.SD.rebound = true;
-        global.SD.srcA.loadImages(global.SD.image_b);
-        global.SD.srcA.qRevision = int(global.SD.srcA.qRevision) + 1;
-        global.Debug.message("SD_REBIND sample=" + sample + " revision=" + int(global.SD.srcA.qRevision));
-    }
-    var ok = global.SD.captureSide(global.SD.a, false, "A", sample);
-    global.SD.lastA = global.SD.last; global.SD.lastA.idx = i;
-    if (!ok) return;
-    global.SD.phase = "B";
-};
-global.SD.cbB = function () {
-    var sample = global.SD.case_id + "-" + global.SD.pad(global.SD.curIdx);
-    var ok = global.SD.captureSide(global.SD.b, true, "B", sample);
-    global.SD.lastB = global.SD.last;
-    if (!ok) return;
-    if (global.SD.kind == "rebind") { global.SD.phase = "C1"; return; }
-    global.SD.emitFrame();
-    global.SD.phase = "A";
-};
-global.SD.cbControls = function () {
-    var sample = global.SD.case_id + "-" + global.SD.pad(global.SD.curIdx);
-    if (global.SD.phase == "C1") {
-        global.QABMP.plannedEnabled = false;
-        global.SD.hideOthers(global.SD.c1);
-        var d1 = global.SD.newDest();
-        global.QABMP.render(global.SD.c1, global.SD.key, global.SD.curTime, d1, [], global.SD.r1, 0, global.SD.case.rgba, global.SD.case.add);
-        var s1 = global.QTransitions.snapshot(); global.SD.temps.push(s1);
-        global.SD.releaseTemp(d1);
-        global.SD.saveImage(s1, global.SD.base + "frames/" + sample + "_C1");
-        global.SD.releaseTemp(s1); if (global.SD.c1.root !== void) global.SD.c1.root.visible = false;
-        global.SD.phase = "C2"; return;
-    }
-    if (global.SD.phase == "C2") {
-        global.QABMP.plannedEnabled = false;
-        global.SD.hideOthers(global.SD.c2);
-        var d2 = global.SD.newDest();
-        global.QABMP.render(global.SD.c2, global.SD.key, global.SD.curTime, d2, [], global.SD.r2, 0, global.SD.case.rgba, global.SD.case.add);
-        var s2 = global.QTransitions.snapshot(); global.SD.temps.push(s2);
-        global.SD.releaseTemp(d2);
-        global.SD.saveImage(s2, global.SD.base + "frames/" + sample + "_C2");
-        global.SD.releaseTemp(s2); if (global.SD.c2.root !== void) global.SD.c2.root.visible = false;
-        global.SD.emitFrame();
-        global.SD.phase = "A"; return;
-    }
-};
 global.SD.cbCancel = function () {
+    var q = global.SD;
     global.Debug.message("SD_CANCEL begin=1");
-    var errs = global.SD.cleanup();
+    var errs = [];
+    try { errs = q.cleanup(); }
+    catch (e) {
+        errs = ["cleanup_exception:" + e];
+        q.addError(q.errors, "cleanup_exception:" + e);
+    }
     var clean = (errs.count == 0);
-    global.SD.addLine("SD_CANCEL ok=" + int(clean) + " errors=" + global.SD.errText(errs) +
-        " owners=" + global.SD.owners.count + " temps=" + global.SD.temps.count +
+    q.addLine("SD_CANCEL ok=" + int(clean) + " errors=" + q.errText(errs) +
+        " owners=" + q.owners.count + " temps=" + q.temps.count +
         " planned=" + int(global.QABMP.plannedEnabled));
-    global.Debug.message("SD_CANCEL done=1 ok=" + int(clean) + " errors=" + global.SD.errText(errs) +
-        " owners=" + global.SD.owners.count + " temps=" + global.SD.temps.count);
-    if (!clean) { global.SD.fail("cancel_cleanup"); return; }
+    global.Debug.message("SD_CANCEL done=1 ok=" + int(clean) + " errors=" + q.errText(errs) +
+        " owners=" + q.owners.count + " temps=" + q.temps.count);
+    if (!clean) { q.fail("cancel_cleanup"); return; }
     // cleanup removed the continuous handler; re-register explicitly for the
     // reentry half, never as a second concurrent handler.
     try {
-        global.System.addContinuousHandler(global.SD.onFrame);
-        global.SD.handlerRegistered = true;
+        global.System.addContinuousHandler(q.onFrame);
+        q.handlerRegistered = true;
     } catch (e) {
-        global.SD.fail("cancel_readd_handler " + e);
+        q.fail("cancel_readd_handler " + e);
         return;
     }
-    global.SD.dst = global.QABMP.layer(1, 1);
-    global.SD.na = global.SD.owner("A2", global.SD.case);
-    global.SD.nb = global.SD.owner("B2", global.SD.case);
-    global.SD.registerOwner(global.SD.na); global.SD.registerOwner(global.SD.nb);
-    global.SD.phase = "reA";
+    q.dst = global.QABMP.layer(1, 1);
+    q.na = q.captureOwner("A2", q.case);
+    q.nb = q.captureOwner("B2", q.case);
+    q.registerOwner(q.na); q.registerOwner(q.nb);
+    // capturePair renders through q.a/q.b; point them at the re-entry owners.
+    q.a = q.na;
+    q.b = q.nb;
+    q.phase = "reenter";
 };
-global.SD.cbReenterA = function () {
-    var sample = global.SD.case_id + "-reenter";
-    global.SD.curIdx = 0; global.SD.curTime = 0; global.SD.curReenter = 1;
-    var ok = global.SD.captureSide(global.SD.na, false, "A", sample);
-    global.SD.lastA = global.SD.last; global.SD.lastA.idx = "reenter";
-    if (!ok) return;
-    global.SD.phase = "reB";
-};
-global.SD.cbReenterB = function () {
-    var sample = global.SD.case_id + "-reenter";
-    var ok = global.SD.captureSide(global.SD.nb, true, "B", sample);
-    global.SD.lastB = global.SD.last;
-    if (!ok) return;
-    global.SD.emitFrame();
-    // The cancel case leaves the normal endCase path; flush the re-entry record
-    // here so the trace archive still has all four samples.
-    global.SD.flushTraces("traces-" + global.SD.case_id + ".bmp");
-    global.SD.traceRecords = [];
-    global.SD.phase = "nextCase";
+global.SD.cbReenter = function () {
+    var q = global.SD, sample = q.case_id + "-reenter";
+    q.curIdx = 0; q.curTime = 0; q.curReenter = 1;
+    if (!q.capturePair(sample)) return;
+    q.emitPair(sample);
+    q.flushTraces("traces-" + q.case_id);
+    q.traceRecords = [];
+    q.phase = "nextCase";
 };
 global.SD.cbFinish = function () {
-    global.SD.addLine("SD_CB_DONE cases=" + global.SD.caseIndex + " frames=" + global.SD.cfg.frame_count);
-    global.SD.finish(true);
+    var q = global.SD;
+    q.addLine("SD_CB_DONE cases=" + q.caseIndex + " frames=" + q.doneFrames +
+        " expected=" + q.cfg.frame_count);
+    q.checkpoint("done", "phase=done cases=" + q.caseIndex + " frames=" + q.doneFrames);
+    q.finish(true);
 };
 global.SD.cbStep = function () {
-    if (global.SD.failed || global.SD.finishing) return;
-    if (global.SD.phase == "A") {
-        if (global.SD.curIdx >= global.SD.times.count) { global.SD.phase = "endCase"; return; }
-        global.SD.cbA();
+    var q = global.SD;
+    if (q.failed || q.finishing) return;
+    if (q.phase == "A") {
+        if (q.curIdx >= q.times.count) { q.phase = "endCase"; return; }
+        var i = q.curIdx, sample = q.case_id + "-" + q.pad(i);
+        q.curTime = int(q.times[i]);
+        q.curReenter = 0;
+        if (q.kind == "rebind" && i == int(q.rebind_index) && q.rebound !== true) {
+            q.rebound = true;
+            q.srcA.loadImages(q.image_b);
+            q.srcA.qRevision = int(q.srcA.qRevision) + 1;
+            global.Debug.message("SD_REBIND sample=" + sample + " revision=" + int(q.srcA.qRevision));
+        }
+        if (!q.capturePair(sample)) return;
+        if (q.kind == "rebind") {
+            q.controlImage(q.c1, q.screenC1, q.r1, sample, "c1");
+            q.controlImage(q.c2, q.screenC2, q.r2, sample, "c2");
+        }
+        q.emitPair(sample);
         return;
     }
-    if (global.SD.phase == "B") { global.SD.cbB(); return; }
-    if (global.SD.phase == "C1" || global.SD.phase == "C2") { global.SD.cbControls(); return; }
-    if (global.SD.phase == "endCase") {
-        // The cancel case keeps accumulating normal + re-entry records and
-        // flushes once after cbReenterB; flushing here would drop the first three.
-        if (global.SD.kind == "cancel") { global.SD.phase = "cancel"; return; }
-        global.SD.flushTraces("traces-" + global.SD.case_id + ".bmp");
-        global.SD.traceRecords = [];
+    if (q.phase == "endCase") {
+        // The cancel case flushes after its re-entry pair; all other cases
+        // already wrote A/B in one callback and now close the case archive.
+        if (q.kind == "cancel") { q.phase = "cancel"; return; }
+        q.flushTraces("traces-" + q.case_id);
+        q.traceRecords = [];
         global.QABMP.plannedEnabled = false;
-        global.SD.phase = "nextCase";
+        q.checkpoint("case_done", "phase=case_done case=" + q.case_id);
+        q.phase = "nextCase";
         return;
     }
-    if (global.SD.phase == "cancel") { global.SD.cbCancel(); return; }
-    if (global.SD.phase == "reA") { global.SD.cbReenterA(); return; }
-    if (global.SD.phase == "reB") { global.SD.cbReenterB(); return; }
-    if (global.SD.phase == "nextCase") {
-        global.SD.caseIndex++;
-        global.SD.beginCase();
+    if (q.phase == "cancel") { q.cbCancel(); return; }
+    if (q.phase == "reenter") { q.cbReenter(); return; }
+    if (q.phase == "nextCase") {
+        q.caseIndex++;
+        q.beginCase();
         return;
     }
 };
@@ -937,8 +1291,16 @@ global.SD.bmPassEnd = function (tick) {
         " rs_supported=" + global.SD.passR0.supported +
         " rs_effective=" + int(global.SD.passR0.supported == 1 && (r1.frames - global.SD.passR0.frames > 0 || r1.texUs - global.SD.passR0.texUs > 0 || r1.texBytes - global.SD.passR0.texBytes > 0)) +
         " errors=" + global.SD.errText(stopErrors));
-    if (global.SD.passFrames > 0) global.SD.addLine("SD_BM_ROWS seq=" + entry.seq + " pass=" + entry.pass + " path=" + entry.path + "|" + rows);
-    var wrote = global.SD.flush("result.trace.bmp");
+    if (global.SD.passFrames > 0) {
+        global.SD.addLine("SD_BM_ROWS seq=" + entry.seq + " pass=" + entry.pass + " path=" + entry.path +
+            " count=" + global.SD.frameRows.count);
+        // One physical line per frame: Array.save writes lines, so embedding the
+        // rows in one pipe-joined line would hide them from a text reader.
+        for (var ri = 0; ri < global.SD.frameRows.count; ri++) global.SD.addLine(global.SD.frameRows[ri]);
+    }
+    var wrote = (global.SD.writeResult(false) != "failed");
+    global.SD.checkpoint("stage", "phase=benchmark_pass_end seq=" + entry.seq + " pass=" + entry.pass +
+        " frames=" + global.SD.passFrames);
     global.Debug.message("SD_BM_PASS_END seq=" + entry.seq + " phase=" + entry.phase + " pass=" + entry.pass + " path=" + entry.path +
         " frames=" + global.SD.passFrames + " sum_ms=" + global.SD.passSum + " zero=" + global.SD.passZero +
         " max=" + global.SD.passMax + " errors=" + global.SD.errText(stopErrors));
@@ -952,6 +1314,7 @@ global.SD.bmStep = function (tick) {
     if (global.SD.failed || global.SD.finishing) return;
     if (global.SD.pass >= global.SD.cfg.bench.plan.count) {
         global.SD.addLine("SD_BM_DONE passes=" + global.SD.pass + " expected=" + global.SD.cfg.bench.plan.count);
+        global.SD.checkpoint("done", "phase=benchmark_done passes=" + global.SD.pass);
         global.SD.finish(true);
         return;
     }
@@ -970,6 +1333,7 @@ global.SD.exitTick = function () {
     q.exitTicks++;
     if (q.exitTicks < 5) return;
     if (q.exitTimer !== void) { try { q.exitTimer.enabled = false; } catch (e) { } }
+    q.checkpoint("exit", "phase=exit ok=" + int(q.ok));
     global.System.exit(q.ok ? 0 : 1);
 };
 global.SD.onFrame = function (tick) {
@@ -982,8 +1346,16 @@ global.SD.onFrame = function (tick) {
         return;
     }
     if (q.stage != "run" || q.finishing) return;
-    if (q.mode == "correctness") q.cbStep();
-    else if (q.mode == "benchmark") q.bmStep(tick);
+    // A sticky failure from a write/checkpoint must still reach the terminal
+    // path; otherwise the app would sit on a black screen forever (the exact
+    // R006 symptom: no result, no trace, no terminal record).
+    if (q.failed && !q.finishing) { q.finish(false); return; }
+    try {
+        if (q.mode == "correctness") q.cbStep();
+        else if (q.mode == "benchmark") q.bmStep(tick);
+    } catch (e2) {
+        q.fail("frame_exception " + e2);
+    }
 };
 global.SD.onFrameAdded = false;
 try {

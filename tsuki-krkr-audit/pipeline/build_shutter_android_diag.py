@@ -202,9 +202,9 @@ def media_closure() -> dict[str, Path]:
     return out
 
 
-def build_payload(platform: str, version_code: int = 5002,
-                  version_name: str = "R006-0.1", schema: str = "",
-                  small: bool = False) -> tuple[dict[str, bytes], dict]:
+def build_payload(platform: str, version_code: int = 5003,
+                  version_name: str = "R007-0.1", schema: str = "",
+                  small: bool = False, only_case: str = "", max_frames: int = 0) -> tuple[dict[str, bytes], dict]:
     if platform not in ("android", "host"):
         raise ValueError(platform)
     cfg_info = cases()
@@ -215,13 +215,20 @@ def build_payload(platform: str, version_code: int = 5002,
         first = dict(all_cases[0])
         first["times"] = list(first["times"][:2])
         all_cases = [first]
+    elif only_case:
+        picked = [dict(c) for c in all_cases if c["case_id"] == only_case]
+        if not picked:
+            raise ValueError("unknown case " + only_case)
+        all_cases = picked
+    if max_frames > 0:
+        all_cases = [dict(all_cases[0], times=list(all_cases[0]["times"])[:max_frames])]
     plan = bench_plan()
     for index, entry in enumerate(plan):
         entry["seq"] = index
         entry["duration"] = 1000 if entry["phase"] == "drift" else 3000
     table_hashes = {k: table_sha(v) for k, v in tables.items()}
     if not schema:
-        schema = ("R006-android-1" if platform == "android" else "R006-host-proto-1")
+        schema = ("R007-android-1" if platform == "android" else "R007-host-proto-1")
     if small:
         schema = schema + "-small"
 
@@ -332,8 +339,9 @@ def write_data_xp3(files: dict[str, bytes], dest: Path) -> dict:
 
 
 def prepare_payload(platform: str, work: Path, build_id: str, *,
-                    version_code: int = 5002, version_name: str = "R006-0.1",
-                    schema: str = "", small: bool = False) -> tuple[dict[str, bytes], dict, dict, dict]:
+                    version_code: int = 5003, version_name: str = "R007-0.1",
+                    schema: str = "", small: bool = False,
+                    only_case: str = "", max_frames: int = 0) -> tuple[dict[str, bytes], dict, dict, dict]:
     """Build the XP3 twice so AfterInit carries the final build id.
 
     The XP3 container hash cannot be embedded in its own bytes. The launcher /
@@ -341,7 +349,8 @@ def prepare_payload(platform: str, work: Path, build_id: str, *,
     TSUKI_DIAG_DATA_SHA; the fixture emits that runtime value in SD_INPUT.
     """
     files, info = build_payload(platform, version_code=version_code,
-                                version_name=version_name, schema=schema, small=small)
+                                version_name=version_name, schema=schema, small=small,
+                                only_case=only_case, max_frames=max_frames)
     config = info["config"]
     config["build_id"] = build_id
     config["data_xp3_sha256"] = "pending_external_request"
@@ -350,7 +359,7 @@ def prepare_payload(platform: str, work: Path, build_id: str, *,
     encode_unicode_scripts(files)
     xp3 = write_data_xp3(files, work / "data.xp3")
     identity = {
-        "schema": "R006-diagnostic-1",
+        "schema": "R007-diagnostic-1",
         "app_id": "org.tsukiotome.shutterdiag",
         "version_name": version_name,
         "version_code": version_code,
@@ -411,6 +420,9 @@ def stage_project(work: Path, files: dict[str, bytes], xp3: dict, info: dict, id
                                                encoding="utf-8")
     build_gradle = (DIAG_TEMPLATE / "gradle/app.build.gradle").read_text(encoding="utf-8")
     build_gradle = build_gradle.replace("{{UPSTREAM}}", UPSTREAM.as_posix())
+    build_gradle = build_gradle.replace("versionCode 5002", f"versionCode {identity['version_code']}")
+    build_gradle = build_gradle.replace("versionName 'R006-0.1'",
+                                        f"versionName '{identity['version_name']}'")
     (project / "app/build.gradle").write_text(build_gradle, encoding="utf-8")
     (project / "app/src/main/AndroidManifest.xml").write_text(
         (DIAG_TEMPLATE / "AndroidManifest.xml").read_text(encoding="utf-8"), encoding="utf-8")
@@ -605,8 +617,8 @@ def validate_apk(apk: Path, work: Path) -> dict:
     result["elf"] = elf
     result["expected_package"] = "org.tsukiotome.shutterdiag"
     result["package_ok"] = result["package"] == "org.tsukiotome.shutterdiag"
-    result["version_ok"] = (result["version_code"] == identity.get("version_code", 5002)
-                            and result["version_name"] == identity.get("version_name", "R006-0.1"))
+    result["version_ok"] = (result["version_code"] == identity.get("version_code", 5003)
+                            and result["version_name"] == identity.get("version_name", "R007-0.1"))
     result["target_ok"] = result["target_sdk"] == 36
     result["cert_ok"] = "CN=R005 Shutter Diagnostic" in result["apksigner_stdout"]
     result["v2_ok"] = "APK Signature Scheme v2): true" in result["apksigner_stdout"]
@@ -631,30 +643,33 @@ def main() -> int:
     ap.add_argument("--stage-only", action="store_true")
     ap.add_argument("--skip-build", action="store_true")
     ap.add_argument("--export-root", default=str(ENV / "shutter-android-diagnostic"))
-    ap.add_argument("--version-code", type=int, default=5002)
-    ap.add_argument("--version-name", default="R006-0.1")
+    ap.add_argument("--version-code", type=int, default=5003)
+    ap.add_argument("--version-name", default="R007-0.1")
     ap.add_argument("--schema", default="")
     ap.add_argument("--small", action="store_true")
+    ap.add_argument("--only-case", default="")
+    ap.add_argument("--max-frames", type=int, default=0)
     args = ap.parse_args()
 
     stamp = datetime.now(BJT).strftime("%Y%m%d-%H%M%S")
-    rnd = args.round or f"R006-android-{stamp}"
+    rnd = args.round or f"R007-android-{stamp}"
     work = Path(args.work) if args.work else Path("D:/Projects/tsuki-otome/.local") / rnd
     work.mkdir(parents=True, exist_ok=True)
-    print(f"[r006] work={work}")
+    print(f"[r007] work={work}")
 
     files, info, xp3, identity = prepare_payload(
-        args.platform, work, f"R006-{stamp}", version_code=args.version_code,
-        version_name=args.version_name, schema=args.schema, small=args.small)
+        args.platform, work, f"R007-{stamp}", version_code=args.version_code,
+        version_name=args.version_name, schema=args.schema, small=args.small,
+        only_case=args.only_case, max_frames=args.max_frames)
     xp3_path = work / "data.xp3"
-    print(f"[r006] data.xp3 bytes={xp3['bytes']} files={xp3['file_count']} sha256={xp3['sha256']}")
+    print(f"[r007] data.xp3 bytes={xp3['bytes']} files={xp3['file_count']} sha256={xp3['sha256']}")
 
     project = stage_project(work, files, xp3, info, identity)
     ensure_diag_keystore(project)
     (work / "stage.json").write_text(json.dumps({
         "generated": now_bj(), "work": str(work), "project": str(project),
         "data_xp3": xp3, "identity": identity}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("[r006] staged project")
+    print("[r007] staged project")
     if args.stage_only or args.platform != "android":
         print(str(work))
         return 0
@@ -666,12 +681,12 @@ def main() -> int:
     build_log = work / "build.log"
     if not args.skip_build:
         code = run_gradle(project, Path(args.gradle_home), build_log)
-        print(f"[r006] gradle exit={code}")
+        print(f"[r007] gradle exit={code}")
         if code != 0:
             return code
     apk_candidates = sorted(project.glob("app/build/outputs/apk/debug/*.apk"), key=lambda p: p.stat().st_mtime)
     if not apk_candidates:
-        print("[r006] no APK", file=sys.stderr)
+        print("[r007] no APK", file=sys.stderr)
         return 2
     apk = apk_candidates[-1]
     validation = validate_apk(apk, work)
@@ -684,7 +699,7 @@ def main() -> int:
         for key in formal_before)
     validation["ok"] = bool(validation["ok"] and validation["formal_untouched"])
     (work / "apk-validation.json").write_text(json.dumps(validation, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[r006] apk={apk} bytes={validation['bytes']} sha256={validation['sha256']} ok={validation['ok']}")
+    print(f"[r007] apk={apk} bytes={validation['bytes']} sha256={validation['sha256']} ok={validation['ok']}")
     if not validation["ok"]:
         return 3
 
@@ -693,7 +708,7 @@ def main() -> int:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir()
-    apk_name = "TsukiOtome-ShutterDiag-R006-debug.apk"
+    apk_name = "TsukiOtome-ShutterDiag-R007-debug.apk"
     shutil.copy2(apk, out / apk_name)
     shutil.copy2(work / "apk-validation.json", out / "apk-validation.json")
     shutil.copy2(work / "data.xp3", out / "data.xp3")
@@ -710,7 +725,7 @@ def main() -> int:
         "data_xp3_sha256": xp3["sha256"],
         "publication_note": "diagnostic APK; device outcome awaiting_user; not the formal delivery",
     }, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[r006] round staged at {out}")
+    print(f"[r007] round staged at {out}")
     return 0
 
 

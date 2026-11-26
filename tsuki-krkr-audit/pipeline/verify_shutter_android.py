@@ -52,6 +52,7 @@ from verify_shutter_ab import (  # noqa: E402
     expected_frames as r004_expected_frames,
     load_bmp32,
     parse_trace_text,
+    source_alphabet,
     trace_hash,
     write_trace_bmp,
 )
@@ -77,6 +78,67 @@ TRACE_SECTIONS = ("nodes", "clocks", "events", "sounds")
 _HEX64 = re.compile(r"^[0-9a-f]{64}$")
 _CHUNK = 4 * 1024 * 1024
 PRODUCTION_SHA = "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5"
+IO_PROBE_LINES = ["R007-IO-1", "ascii-line", "中文与日本語の長い行", "x" * 3000, "tail"]
+PLATFORM_SCHEMA = "R007-platform-1"
+
+
+def _decode_enc(text: str) -> str:
+    """Decode the fixture's 3-character base36 alphabet encoding."""
+    alphabet = source_alphabet()
+    if not text or len(text) % 3:
+        raise ValueError("encoded field length is not a multiple of 3")
+    out = []
+    for i in range(0, len(text), 3):
+        triple = text[i:i + 3]
+        if "!" in triple:
+            raise ValueError("unencodable character marker")
+        value = int(triple, 36)
+        if value >= len(alphabet):
+            raise ValueError("encoded index out of alphabet")
+        out.append(alphabet[value])
+    return "".join(out)
+
+
+def _encode_enc(text: str) -> str:
+    alphabet = source_alphabet()
+    digits = "0123456789abcdefghijklmnopqrstuvwxyz"
+    out = []
+    for ch in text:
+        value = alphabet.index(ch)
+        out.append(digits[value // 1296] + digits[(value // 36) % 36] + digits[value % 36])
+    return "".join(out)
+
+
+def _read_text_bom(path: Path) -> str:
+    raw = path.read_bytes()
+    if raw.startswith(b"\xff\xfe"):
+        return raw[2:].decode("utf-16-le", errors="strict")
+    if raw.startswith(b"\xfe\xff"):
+        return raw[2:].decode("utf-16-be", errors="strict")
+    return raw.decode("utf-8-sig", errors="strict")
+
+
+def _text_lines(path: Path) -> list[str]:
+    return [line for line in _read_text_bom(path).splitlines() if line != ""]
+
+
+def _newest(paths: list[Path]) -> Path | None:
+    existing = [path for path in paths if path.is_file()]
+    if not existing:
+        return None
+    return max(existing, key=lambda path: path.stat().st_mtime_ns)
+
+
+def _result_path(run: Path) -> Path | None:
+    return _newest([run / "result.trace.txt", run / "result.trace.bmp"])
+
+
+def _trace_path(run: Path, case: str) -> Path | None:
+    return _newest([run / f"traces-{case}.txt", run / f"traces-{case}.bmp"])
+
+
+def _progress_path(run: Path) -> Path | None:
+    return _newest([run / "progress.txt", run / "progress.bmp"])
 
 
 # ---------------------------------------------------------------------------
@@ -109,11 +171,57 @@ def _split_terminal(text: str, marker: str) -> str:
 
 
 def decode_result(path: Path) -> list[str]:
+    if path.suffix.lower() == ".txt":
+        lines = _text_lines(path)
+        if not lines or not (lines[-1].startswith("SD_EOF ") or lines[-1].startswith("SD_PARTIAL ")):
+            raise ValueError("result text terminator missing")
+        return lines
     payload = _split_terminal(_text_from_bmp(path), "|END")
     return [line for line in payload.split("|") if line]
 
 
 def decode_traces(path: Path) -> list[dict]:
+    if path.suffix.lower() == ".txt":
+        lines = _text_lines(path)
+        if len(lines) < 2 or lines[-1] != "END":
+            raise ValueError("trace text terminator missing")
+        if not lines[0].startswith("T|"):
+            raise ValueError("bad trace header")
+        try:
+            count = int(lines[0][2:])
+        except ValueError as exc:
+            raise ValueError("bad trace count") from exc
+        records: list[dict] = []
+        for line in lines[1:-1]:
+            if not line.startswith("T|"):
+                raise ValueError("bad trace record prefix")
+            pos = 2
+            nxt = line.index("|", pos)
+            sample = line[pos:nxt]
+            pos = nxt + 1
+            nxt = line.index("|", pos)
+            na = int(line[pos:nxt])
+            pos = nxt + 1
+            if na < 0 or pos + na > len(line):
+                raise ValueError("bad A trace length")
+            a = line[pos:pos + na]
+            pos += na
+            if pos >= len(line) or line[pos] != "|":
+                raise ValueError("missing A delimiter")
+            pos += 1
+            nxt = line.index("|", pos)
+            nb = int(line[pos:nxt])
+            pos = nxt + 1
+            if nb < 0 or pos + nb > len(line):
+                raise ValueError("bad B trace length")
+            b = line[pos:pos + nb]
+            pos += nb
+            if pos != len(line):
+                raise ValueError("trailing trace payload")
+            records.append(dict(sample=sample, a=a, b=b))
+        if len(records) != count:
+            raise ValueError(f"trace count {len(records)} != declared {count}")
+        return records
     payload = _split_terminal(_text_from_bmp(path), "END")
     if not payload.startswith("T|"):
         raise ValueError("bad trace header")
@@ -194,6 +302,112 @@ def _one(lines: list[str], prefix: str, failures: list[str]) -> dict:
         failures.append(f"{prefix}: record count {len(found)} != 1")
         return {}
     return _fields(found[0], failures, prefix)
+
+
+def _parse_platform_line(line: str, schema: str) -> dict:
+    """Strict R007 platform line, plus a narrowly scoped R006 legacy reader.
+
+    R006 wrote the raw OS string (`Linux 6.1.138-android14...`) which contains
+    spaces.  Only that historical schema may consume bare version-like tokens
+    after `os=`; every other malformed field is still rejected.
+    """
+    if schema.startswith("R007"):
+        fields = parse_fields(line)
+        if "os" in fields:
+            raise ValueError("R007 SD_PLATFORM must not contain a raw os field")
+        if not fields.get("os_enc"):
+            raise ValueError("R007 SD_PLATFORM os_enc missing")
+        length = fields.get("os_len")
+        if length is None or not re.match(r"^\d+$", length):
+            raise ValueError("R007 SD_PLATFORM os_len missing/malformed")
+        text = _decode_enc(fields["os_enc"])
+        if len(text) != int(length):
+            raise ValueError(f"os_len {length} != decoded {len(text)}")
+        if not text or any(ord(ch) < 32 or ord(ch) > 126 for ch in text):
+            raise ValueError("decoded os text is empty or outside printable ASCII")
+        fields["os_text"] = text
+        fields["legacy"] = "0"
+        return fields
+    # Legacy R006: os=<free text with spaces> only.
+    tokens = line.split(" ")
+    out: dict = {}
+    os_parts: list[str] = []
+    in_os = False
+    for index, token in enumerate(tokens):
+        if index == 0 or token == "":
+            continue
+        if in_os and "=" not in token:
+            if schema.startswith("R007"):
+                raise ValueError(f"field without '=': {token!r}")
+            if not re.match(r"^[0-9A-Za-z._+-]+$", token):
+                raise ValueError(f"illegal legacy OS token {token!r}")
+            os_parts.append(token)
+            continue
+        if "=" not in token:
+            raise ValueError(f"field without '=': {token!r}")
+        key, value = token.split("=", 1)
+        if key in out:
+            raise ValueError(f"duplicate field {key!r}")
+        out[key] = value
+        if key == "os":
+            in_os = True
+    if "os" not in out:
+        raise ValueError("legacy SD_PLATFORM os field missing")
+    out["os_text"] = " ".join([out["os"]] + os_parts)
+    out["legacy"] = "1"
+    return out
+
+
+def _platform(lines: list[str], schema: str, failures: list[str], code: str) -> dict:
+    found = _marker_lines(lines, "SD_PLATFORM")
+    if len(found) != 1:
+        failures.append(f"{code}: SD_PLATFORM record count {len(found)} != 1")
+        return {}
+    try:
+        return _parse_platform_line(found[0], schema)
+    except ValueError as exc:
+        failures.append(f"{code}: SD_PLATFORM {exc}")
+        return {}
+
+
+def _check_checkpoint(run: Path, failures: list[str], strict: bool) -> dict:
+    path = _progress_path(run)
+    if path is None:
+        if strict:
+            failures.append("checkpoint: progress.txt missing")
+        return {"present": False}
+    try:
+        if path.suffix.lower() == ".txt":
+            lines = _text_lines(path)
+        else:
+            lines = [line for line in _split_terminal(_text_from_bmp(path), "|END").split("|") if line]
+    except (ValueError, OSError) as exc:
+        failures.append(f"checkpoint: unreadable {exc}")
+        return {"present": True, "path": str(path)}
+    records = []
+    for line in lines:
+        if line.startswith("SD_CKPT "):
+            try:
+                records.append(parse_fields(line))
+            except ValueError as exc:
+                failures.append(f"checkpoint: parse {exc}")
+                return {"present": True, "path": str(path)}
+    eof = [line for line in lines if line.startswith("SD_CKPT_EOF ")]
+    if path.suffix.lower() == ".txt":
+        if len(eof) != 1:
+            failures.append(f"checkpoint: EOF count {len(eof)} != 1")
+        else:
+            try:
+                declared = int(eof[0].split("lines=", 1)[1])
+            except (IndexError, ValueError):
+                declared = -1
+            if declared != len(lines):
+                failures.append(f"checkpoint: EOF lines {declared} != {len(lines)}")
+    last = records[-1] if records else {}
+    if strict and last.get("stage") not in ("exit", "finish_written"):
+        failures.append(f"checkpoint: final stage {last.get('stage')!r} is not terminal")
+    return {"present": True, "path": str(path), "count": len(records),
+            "last": last, "final_stage": last.get("stage", "")}
 
 
 def _sha256_path(path: Path) -> str:
@@ -315,8 +529,8 @@ def _check_end(lines: list[str], failures: list[str], mode: str) -> dict:
 
 
 def _read_console(run: Path) -> tuple[str | None, Path | None]:
-    candidates = [run / "krkr.console.log", run / "console.txt",
-                  run / "savedata" / "krkr.console.log",
+    candidates = [run / "krkr.console.log", run / "native-console.txt",
+                  run / "console.txt", run / "savedata" / "krkr.console.log",
                   run / "console" / "krkr.console.log"]
     for path in candidates:
         if path.is_file():
@@ -377,32 +591,88 @@ def _check_console(run: Path, failures: list[str], mode: str,
             "sd_end_count": len(ends), "sd_clean_count": len(cleans)}
 
 
+def _check_io_probe(run: Path, lines: list[str], failures: list[str]) -> dict:
+    fields = _one(lines, "SD_IO", failures)
+    if fields:
+        for key in ("text_save", "enabled"):
+            if fields.get(key) != "1":
+                failures.append(f"io: SD_IO {key}={fields.get(key)!r} != 1")
+    path = run / "io-roundtrip.txt"
+    if not path.is_file():
+        failures.append("io: io-roundtrip.txt missing")
+        return {"present": False}
+    try:
+        raw = path.read_bytes()
+        if not raw.startswith(b"\xff\xfe"):
+            failures.append("io: probe file is not UTF-16LE+BOM")
+        text = raw[2:].decode("utf-16-le")
+        got = text.splitlines()
+    except (OSError, UnicodeDecodeError) as exc:
+        failures.append(f"io: probe unreadable {exc}")
+        return {"present": True, "path": str(path)}
+    if got != IO_PROBE_LINES:
+        failures.append(f"io: probe content mismatch lines={len(got)}")
+    return {"present": True, "path": str(path), "bytes": len(raw),
+            "sha256": _sha256_bytes(raw), "lines": len(got),
+            "load_supported": fields.get("load_supported"),
+            "roundtrip": fields.get("roundtrip")}
+
+
+def _image_content(path: Path) -> tuple[int, str]:
+    image = load_rgba(path)
+    nonzero = int(np.count_nonzero(image[:, :, 3]))
+    return nonzero, _sha256_bytes(image.tobytes())
+
+
 def _check_process(run: Path, failures: list[str], strict: bool,
                    expected_engine_sha: str | None = None) -> dict:
     path = run / "process.json"
-    if not path.is_file():
-        if strict:
-            failures.append("process: process.json missing (incomplete terminal evidence)")
-        return {"present": False}
-    try:
-        proc = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, ValueError) as exc:
-        failures.append(f"process: unreadable {exc}")
-        return {"present": True, "path": str(path)}
-    if proc.get("timed_out") is True:
-        failures.append("process: timed_out=true")
-    try:
-        exit_code = int(proc.get("exit_code"))
-    except (TypeError, ValueError):
-        failures.append(f"process: exit_code={proc.get('exit_code')!r}")
-        exit_code = None
-    if exit_code not in (None, 0):
-        failures.append(f"process: exit_code={exit_code} != 0")
-    if expected_engine_sha and proc.get("engine_sha256"):
-        if proc["engine_sha256"] != expected_engine_sha:
-            failures.append("process: engine sha256 differs from identity")
-    return {"present": True, "path": str(path), "exit_code": exit_code,
-            "timed_out": bool(proc.get("timed_out")), "raw": proc}
+    obs_path = run / "process-observation.json"
+    if path.is_file():
+        try:
+            proc = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            failures.append(f"process: unreadable {exc}")
+            return {"present": True, "path": str(path), "state": "unknown"}
+        if proc.get("timed_out") is True:
+            failures.append("process: timed_out=true")
+        try:
+            exit_code = int(proc.get("exit_code"))
+        except (TypeError, ValueError):
+            failures.append(f"process: exit_code={proc.get('exit_code')!r}")
+            exit_code = None
+        if exit_code not in (None, 0):
+            failures.append(f"process: exit_code={exit_code} != 0")
+        if expected_engine_sha and proc.get("engine_sha256"):
+            if proc["engine_sha256"] != expected_engine_sha:
+                failures.append("process: engine sha256 differs from identity")
+        state = "known" if exit_code is not None else "unknown"
+        if strict and state != "known":
+            failures.append("process: exit state unknown (no fabricated exit 0)")
+        return {"present": True, "path": str(path), "exit_code": exit_code,
+                "timed_out": bool(proc.get("timed_out")), "state": state, "raw": proc}
+    if obs_path.is_file():
+        try:
+            obs = json.loads(obs_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            failures.append(f"process: observation unreadable {exc}")
+            return {"present": True, "path": str(obs_path), "state": "unknown"}
+        observed = obs.get("observed") is True
+        try:
+            exit_code = int(obs.get("exit_code")) if obs.get("exit_code") is not None else None
+        except (TypeError, ValueError):
+            exit_code = None
+        state = "known" if observed and exit_code is not None else "unknown"
+        if state == "known" and exit_code != 0:
+            failures.append(f"process: observed exit_code={exit_code} != 0")
+        if strict and state != "known":
+            failures.append(f"process: ApplicationExitInfo unknown reason={obs.get('reason')!r}")
+        return {"present": True, "path": str(obs_path), "exit_code": exit_code,
+                "reason": obs.get("reason"), "state": state, "raw": obs}
+    if strict:
+        failures.append("process: process.json/process-observation.json missing "
+                        "(incomplete terminal evidence; no fabricated exit)")
+    return {"present": False, "state": "unknown"}
 
 
 # ---------------------------------------------------------------------------
@@ -617,8 +887,8 @@ def _validate_trace_text(text: str, failures: list[str], code: str,
 
 
 def _load_trace_archive(run: Path, case: str) -> list[dict] | None:
-    path = run / f"traces-{case}.bmp"
-    if not path.is_file():
+    path = _trace_path(run, case)
+    if path is None:
         return None
     try:
         return decode_traces(path)
@@ -632,24 +902,39 @@ def _load_trace_archive(run: Path, case: str) -> list[dict] | None:
 def validate_correctness(run: Path, identity: dict | None, *,
                          strict: bool = True, console_text: str | None = None) -> dict:
     failures: list[str] = []
-    result_path = run / "result.trace.bmp"
-    if not result_path.is_file():
-        return dict(ok=False, failures=["result.trace.bmp missing"], mode="correctness")
+    result_path = _result_path(run)
+    if result_path is None:
+        return dict(ok=False, failures=["result.trace.txt/.bmp missing"], mode="correctness",
+                    complete=False, device_pass=False)
     try:
         lines = decode_result(result_path)
     except (ValueError, OSError) as exc:
-        return dict(ok=False, failures=[f"result parse: {exc}"], mode="correctness")
+        return dict(ok=False, failures=[f"result parse: {exc}"], mode="correctness",
+                    complete=False, device_pass=False)
     _check_fail_markers(lines, failures, "result")
     header = _one(lines, "SD_RESULT", failures)
     input_fields = _one(lines, "SD_INPUT", failures)
     _one(lines, "SD_CLOCK", failures)
-    _one(lines, "SD_PLATFORM", failures)
+    platform = _platform(lines, header.get("schema", ""), failures, "result")
     if header.get("mode") != "correctness":
         failures.append("mode != correctness")
     if header.get("canvas") != "1280x720":
         failures.append("canvas != 1280x720")
     request = _load_request(run)
     _identity_binding(header, input_fields, identity, request, failures, strict)
+    is_r007 = str(header.get("schema", "")).startswith("R007")
+    io_probe = _check_io_probe(run, lines, failures) if is_r007 else {}
+    checkpoint = _check_checkpoint(run, failures, strict) if is_r007 else {"present": False}
+    if is_r007 and result_path.suffix.lower() == ".txt":
+        if not lines[-1].startswith("SD_EOF "):
+            failures.append(f"result: text terminator {lines[-1][:40]!r} is not SD_EOF")
+        else:
+            try:
+                declared = int(lines[-1].split("lines=", 1)[1])
+            except (IndexError, ValueError):
+                declared = -1
+            if declared != len(lines):
+                failures.append(f"result: EOF lines {declared} != {len(lines)}")
 
     frames: list[dict] = []
     frame_lines: list[tuple[int, str]] = []
@@ -778,6 +1063,9 @@ def validate_correctness(run: Path, identity: dict | None, *,
     image_pairs = 0
     diff_frames = 0
     controls = 0
+    content_frames = 0
+    node_frames = 0
+    signatures: set[str] = set()
     for frame in frames:
         sample = frame.get("sample", "")
         a = _image_path(run, sample, "a", frame.get("fmtA"))
@@ -786,7 +1074,24 @@ def validate_correctness(run: Path, identity: dict | None, *,
             failures.append(f"missing image pair {sample}")
             continue
         image_pairs += 1
-        cmp = compare_images(a, b)
+        try:
+            aa = load_rgba(a)
+            bb = load_rgba(b)
+            if aa.shape[:2] != (CANVAS[1], CANVAS[0]) or bb.shape[:2] != (CANVAS[1], CANVAS[0]):
+                failures.append(f"canvas shape {sample}")
+                continue
+            cmp = compare_rgba(aa, bb)
+            if int(np.count_nonzero(aa[:, :, 3])) > 0:
+                content_frames += 1
+            signatures.add(_sha256_bytes(aa.tobytes()))
+        except (OSError, ValueError) as exc:
+            failures.append(f"image unreadable {sample}: {exc}")
+            continue
+        try:
+            if int(frame.get("nodesA", "0")) > 0 and int(frame.get("nodesB", "0")) > 0:
+                node_frames += 1
+        except ValueError:
+            pass
         if not cmp.get("equal"):
             diff_frames += 1
             failures.append(f"RGBA mismatch {sample} diff={cmp.get('diff_pixels')} max={cmp.get('max_rgba')}")
@@ -812,6 +1117,16 @@ def validate_correctness(run: Path, identity: dict | None, *,
         failures.append(f"image pairs {image_pairs} != {len(EXPECTED_SEQUENCE)}")
     if controls != 6:
         failures.append(f"rebind controls {controls} != 6")
+    # Non-degeneracy: the old capture compared ambient title-screen snapshots;
+    # a constant or fully transparent sequence must never pass as animation.
+    # Applied to the R007 contract; legacy synthetic fixtures keep their checks.
+    if is_r007:
+        if content_frames < max(1, len(EXPECTED_SEQUENCE) // 2):
+            failures.append(f"content frames {content_frames} < {max(1, len(EXPECTED_SEQUENCE) // 2)}")
+        if len(signatures) < 2:
+            failures.append(f"image sequence has {len(signatures)} distinct frame(s)")
+        if node_frames == 0:
+            failures.append("no frame emitted any animation node")
 
     done = _one(lines, "SD_CB_DONE", failures)
     if done:
@@ -821,14 +1136,127 @@ def validate_correctness(run: Path, identity: dict | None, *,
             failures.append("SD_CB_DONE frames != expected")
     _check_clean(lines, failures)
     end = _check_end(lines, failures, "correctness")
-    _check_process(run, failures, strict,
-                   (identity or {}).get("native", {}).get("libkrkrz.so", {}).get("sha256"))
+    process = _check_process(run, failures, strict,
+                             (identity or {}).get("native", {}).get("libkrkrz.so", {}).get("sha256"))
     console = _check_console(run, failures, "correctness", end, strict)
-    return dict(ok=not failures, failures=failures, mode="correctness",
-                frames=len(frames), traces=trace_total, image_pairs=image_pairs,
-                diff_frames=diff_frames, controls=controls, planned_a=planned_a,
-                planned_b=planned_b, trace_counts=trace_counts,
-                console=console, summary=end)
+    complete = bool(not failures and result_path.suffix.lower() == ".txt"
+                    and checkpoint.get("final_stage") in ("exit", "finish_written")
+                    and process.get("state") == "known")
+    return dict(ok=not failures, complete=complete, device_pass=False, failures=failures,
+                mode="correctness", frames=len(frames), traces=trace_total,
+                image_pairs=image_pairs, diff_frames=diff_frames, controls=controls,
+                content_frames=content_frames, distinct_images=len(signatures),
+                planned_a=planned_a, planned_b=planned_b, trace_counts=trace_counts,
+                console=console, process=process, checkpoint=checkpoint, io=io_probe,
+                platform=platform, schema=header.get("schema"), summary=end,
+                last_checkpoint=checkpoint.get("last", {}))
+
+
+# ---------------------------------------------------------------------------
+# small / partial-run smoke validation (no full 62-frame claim)
+# ---------------------------------------------------------------------------
+def validate_smoke(run: Path, identity: dict | None = None, *,
+                   strict_terminal: bool = True,
+                   expected_frames: int | None = None) -> dict:
+    """Validate format/lifecycle of a small or partial run without claiming the
+    full protocol.  With strict_terminal=False it reports the last checkpoint
+    and never turns missing terminal evidence into a device pass."""
+    failures: list[str] = []
+    result_path = _result_path(run)
+    if result_path is None:
+        cp = _check_checkpoint(run, failures, False)
+        return dict(ok=False, complete=False, device_pass=False,
+                    failures=["result.trace.txt/.bmp missing"] + failures,
+                    mode="smoke", checkpoint=cp, last_checkpoint=cp.get("last", {}))
+    try:
+        lines = decode_result(result_path)
+    except (ValueError, OSError) as exc:
+        return dict(ok=False, complete=False, device_pass=False,
+                    failures=[f"result parse: {exc}"], mode="smoke")
+    _check_fail_markers(lines, failures, "result")
+    header = _one(lines, "SD_RESULT", failures)
+    _one(lines, "SD_INPUT", failures)
+    platform = _platform(lines, header.get("schema", ""), failures, "result")
+    io_probe = _check_io_probe(run, lines, failures)
+    checkpoint = _check_checkpoint(run, failures, strict_terminal)
+    frames: list[dict] = []
+    for line in lines:
+        if line.startswith("SD_FRAME "):
+            frames.append(_fields(line, failures, "SD_FRAME"))
+    if not frames:
+        failures.append("smoke: no SD_FRAME records")
+    if expected_frames is not None and len(frames) != expected_frames:
+        failures.append(f"smoke: frames {len(frames)} != {expected_frames}")
+    content = 0
+    nodes = 0
+    signatures: set[str] = set()
+    by_case: dict[str, list[str]] = {}
+    for frame in frames:
+        sample = frame.get("sample", "")
+        case = next((name for name in CASE_MAP if sample.startswith(name + "-")), "")
+        if sample:
+            by_case.setdefault(case, []).append(sample)
+        a = _image_path(run, sample, "a", frame.get("fmtA"))
+        b = _image_path(run, sample, "b", frame.get("fmtB"))
+        if a is None or b is None:
+            failures.append(f"smoke: missing image pair {sample}")
+            continue
+        try:
+            aa = load_rgba(a)
+            bb = load_rgba(b)
+            if int(np.count_nonzero(aa[:, :, 3])) > 0:
+                content += 1
+            signatures.add(_sha256_bytes(aa.tobytes()))
+            if int(frame.get("nodesA", "0")) > 0 and int(frame.get("nodesB", "0")) > 0:
+                nodes += 1
+            if not compare_rgba(aa, bb).get("equal"):
+                failures.append(f"smoke: RGBA mismatch {sample}")
+        except (OSError, ValueError) as exc:
+            failures.append(f"smoke: image unreadable {sample}: {exc}")
+    if content == 0:
+        failures.append("smoke: all frames are fully transparent")
+    if len(signatures) < 2 and len(frames) > 1:
+        failures.append("smoke: image sequence is constant")
+    if nodes == 0 and frames:
+        failures.append("smoke: no animation node emitted")
+    for case, samples in by_case.items():
+        if not case:
+            failures.append(f"smoke: unknown sample case {samples[0]!r}")
+            continue
+        records = _load_trace_archive(run, case)
+        if records is None:
+            failures.append(f"smoke: traces-{case}.txt/.bmp missing/unreadable")
+            continue
+        if [r["sample"] for r in records] != samples:
+            failures.append(f"smoke: {case} trace sample order differs")
+        for rec in records:
+            if not rec["a"] or not rec["b"]:
+                failures.append(f"smoke: empty trace {rec['sample']}")
+            elif rec["a"] != rec["b"]:
+                failures.append(f"smoke: A/B trace differs {rec['sample']}")
+    terminal = False
+    if strict_terminal:
+        _check_clean(lines, failures)
+        end = _check_end(lines, failures, header.get("mode", "correctness"))
+        process = _check_process(run, failures, True,
+                                 (identity or {}).get("native", {}).get("libkrkrz.so", {}).get("sha256"))
+        console = _check_console(run, failures, header.get("mode", "correctness"), end, True)
+        terminal = bool(result_path.suffix.lower() == ".txt" and lines[-1].startswith("SD_EOF "))
+        if not terminal:
+            failures.append("smoke: result is not SD_EOF-terminated")
+    else:
+        process = _check_process(run, failures, False)
+        console = _check_console(run, failures, header.get("mode", "correctness"), {}, False)
+        terminal = bool(lines and lines[-1].startswith("SD_EOF "))
+    complete = bool(not failures and terminal and process.get("state") == "known")
+    return dict(ok=not failures, complete=complete, device_pass=False, failures=failures,
+                mode="smoke", result=str(result_path), frames=len(frames),
+                content_frames=content, distinct_images=len(signatures),
+                node_frames=nodes, io=io_probe, checkpoint=checkpoint,
+                platform=platform, process=process, console=console,
+                last_checkpoint=checkpoint.get("last", {}),
+                note="Smoke/partial validation only; not the full 62-frame protocol "
+                     "and never an Android PASS.")
 
 
 # ---------------------------------------------------------------------------
@@ -841,17 +1269,21 @@ def _clamp(value: int, low: int, high: int) -> int:
 def validate_benchmark(run: Path, identity: dict | None, *,
                        strict: bool = True) -> dict:
     failures: list[str] = []
-    result_path = run / "result.trace.bmp"
-    if not result_path.is_file():
-        return dict(ok=False, failures=["result.trace.bmp missing"], mode="benchmark")
+    result_path = _result_path(run)
+    if result_path is None:
+        return dict(ok=False, complete=False, device_pass=False,
+                    failures=["result.trace.txt/.bmp missing"], mode="benchmark")
     try:
         lines = decode_result(result_path)
     except (ValueError, OSError) as exc:
-        return dict(ok=False, failures=[f"result parse: {exc}"], mode="benchmark")
+        return dict(ok=False, complete=False, device_pass=False,
+                    failures=[f"result parse: {exc}"], mode="benchmark")
     _check_fail_markers(lines, failures, "result")
     header = _one(lines, "SD_RESULT", failures)
     input_fields = _one(lines, "SD_INPUT", failures)
-    _one(lines, "SD_PLATFORM", failures)
+    platform = _platform(lines, header.get("schema", ""), failures, "result")
+    is_r007 = str(header.get("schema", "")).startswith("R007")
+    checkpoint = _check_checkpoint(run, failures, strict) if is_r007 else {"present": False}
     begin = _one(lines, "SD_BM_BEGIN", failures)
     done = _one(lines, "SD_BM_DONE", failures)
     if header.get("mode") != "benchmark":
@@ -1115,10 +1547,14 @@ def validate_benchmark(run: Path, identity: dict | None, *,
             max=values[-1], zero=sum(1 for v in values if v == 0))
     _check_clean(lines, failures)
     end = _check_end(lines, failures, "benchmark")
-    _check_process(run, failures, strict,
-                   (identity or {}).get("native", {}).get("libkrkrz.so", {}).get("sha256"))
+    process = _check_process(run, failures, strict,
+                             (identity or {}).get("native", {}).get("libkrkrz.so", {}).get("sha256"))
     console = _check_console(run, failures, "benchmark", end, strict)
-    return dict(ok=not failures, failures=failures, mode="benchmark",
+    complete = bool(not failures and result_path.suffix.lower() == ".txt"
+                    and checkpoint.get("final_stage") in ("exit", "finish_written")
+                    and process.get("state") == "known")
+    return dict(ok=not failures, complete=complete, device_pass=False, failures=failures,
+                mode="benchmark",
                 passes=len(passes), frames=total_frames, zero_ms=zero_ms,
                 formal=formal, pairs=pairs, drift_medians=drift,
                 drift_ratio=drift_ratio, rs_supported=rs_supported,
@@ -1132,7 +1568,9 @@ def validate_benchmark(run: Path, identity: dict | None, *,
                 note="Protocol/data validation only; no retain/reject decision, no host_candidate, "
                      "no S/R/C selection. Different frame counts or sampling times are not a "
                      "same-workload comparison.",
-                console=console, summary=end)
+                console=console, process=process, checkpoint=checkpoint,
+                platform=platform, schema=header.get("schema"), summary=end,
+                last_checkpoint=checkpoint.get("last", {}))
 
 
 # ---------------------------------------------------------------------------
@@ -1201,7 +1639,8 @@ def validate_export(path: Path, identity: dict | None = None, *,
         if not isinstance(manifest, dict) or not isinstance(hashes, dict):
             return dict(ok=False, failures=["manifest/hashes not objects"],
                         synthetic=synthetic, device_pass=False)
-        if not str(manifest.get("schema", "")).startswith(("R005-android-export", "R006-android-export")):
+        if not str(manifest.get("schema", "")).startswith(("R005-android-export", "R006-android-export",
+                                                           "R007-android-export")):
             if not synthetic:
                 failures.append("manifest schema not accepted")
         names_set = set(names)
@@ -1270,12 +1709,16 @@ def validate_export(path: Path, identity: dict | None = None, *,
                 continue
             prefix = f"runs/{run_name}/"
             request_name = prefix + "run-request.json"
-            result_name = prefix + "result.trace.bmp"
+            result_name = None
+            for candidate in (prefix + "result.trace.txt", prefix + "result.trace.bmp"):
+                if candidate in names_set:
+                    result_name = candidate
+                    break
             if request_name not in names_set:
                 failures.append(f"run {run_name}: run-request.json missing")
                 continue
-            if result_name not in names_set:
-                failures.append(f"run {run_name}: result.trace.bmp missing")
+            if result_name is None:
+                failures.append(f"run {run_name}: result.trace.txt/.bmp missing")
                 continue
             try:
                 request = json.loads(archive.read(request_name))
@@ -1293,7 +1736,7 @@ def validate_export(path: Path, identity: dict | None = None, *,
             if not synthetic and device and isinstance(request.get("device"), dict):
                 if request["device"].get("model") != device.get("model"):
                     failures.append(f"run {run_name}: request device mismatch")
-        if "console/krkr.console.log" not in names_set:
+        if "console/krkr.console.log" not in names_set and "console/native-console.txt" not in names_set:
             if not synthetic:
                 failures.append("console/krkr.console.log missing")
         if failures:
@@ -1442,6 +1885,136 @@ def _probe(results: list[dict], name: str, result: dict, needle: str) -> None:
                         expected_failure_contains=needle,
                         failure_reason_present=hit, failures=failures[:8],
                         pass_=(not accepted and hit) if needle else accepted))
+
+
+def _expect_raise(fn, code: str) -> dict:
+    try:
+        fn()
+        return {"ok": True, "failures": []}
+    except ValueError as exc:
+        return {"ok": False, "failures": [f"{code}: {exc}"]}
+
+
+def _write_smoke_run(root: Path, *, different: bool) -> None:
+    root.mkdir(parents=True, exist_ok=True)
+    frames = root / "frames"
+    frames.mkdir(exist_ok=True)
+    samples = ["c1-advance-t1-ec01-00", "c1-advance-t1-ec01-01"]
+    colors = [(10, 20, 30, 255), (200, 100, 50, 255)] if different else [(10, 20, 30, 255)] * 2
+    for sample, color in zip(samples, colors):
+        for side in ("a", "b"):
+            Image.new("RGBA", CANVAS, color).save(frames / f"{sample}_{side}.png")
+    os_text = "Linux 6.1.138-android14-11-g0c3d559bcd85-ab14529422"
+    lines = [
+        "SD_RESULT schema=R007-android-1 mode=correctness run=r1 app=org.tsukiotome.shutterdiag "
+        "version=R007-0.1 version_code=5003 build=b canvas=1280x720 abi=arm64-v8a",
+        "SD_INPUT fixture_sha256=" + "a" * 64 + " production_sha256=" + PRODUCTION_SHA +
+        " runtime_production_sha256=" + PRODUCTION_SHA + " engine_sha256=" + "b" * 64 +
+        " data_xp3_sha256=" + "c" * 64 + " table_T1=" + "d" * 64 + " table_T2=" + "e" * 64 +
+        " image_a=" + "f" * 64 + " image_b=" + "0" * 64,
+        f"SD_PLATFORM platform=android openGLES=320 os_enc={_encode_enc(os_text)} "
+        f"os_len={len(os_text)} processors=8 exe_bits=64",
+        "SD_IO schema=R007-io-probe-1 text_save=1 load_supported=1 text_load=1 roundtrip=1 "
+        "enabled=1 probe_file=io-roundtrip.txt error=none",
+    ]
+    for index, sample in enumerate(samples):
+        lines.append(f"SD_FRAME sample={sample} idx={index} t={index} reenter=0 revision=0 "
+                     "fmtA=png fmtB=png renderA_ms=1 snapA_ms=0 renderB_ms=1 snapB_ms=0 "
+                     "plannedA=0 plannedB=1 nodesA=1 nodesB=1 canvasA=1280x720 canvasB=1280x720 "
+                     "clocksA=1 clocksB=1 eventsA=0 eventsB=0 soundsA=0 soundsB=0 "
+                     "traceA=1 traceB=1 traceA_len=10 traceB_len=10 trace_diff=0 memory=-1")
+    total = len(lines) + 1
+    lines.append(f"SD_EOF schema=R007-result-1 lines={total}")
+    (root / "result.trace.txt").write_bytes(b"\xff\xfe" + "\r\n".join(lines).encode("utf-16-le") + "\r\n".encode("utf-16-le"))
+    probe = b"\xff\xfe" + "\r\n".join(IO_PROBE_LINES).encode("utf-16-le") + "\r\n".encode("utf-16-le")
+    (root / "io-roundtrip.txt").write_bytes(probe)
+    trace_lines = ["T|2"]
+    for sample in samples:
+        text = "N|n=0;src=test:1;rev=0;w=1;h=1;rect=0,0,1,1;mat=1,0,0,0,1,0,0,0,1,0,0,0;o=255;b=0#C#E#S"
+        trace_lines.append(f"T|{sample}|{len(text)}|{text}|{len(text)}|{text}")
+    trace_lines.append("END")
+    (root / "traces-c1-advance-t1-ec01.txt").write_bytes(
+        b"\xff\xfe" + "\r\n".join(trace_lines).encode("utf-16-le") + "\r\n".encode("utf-16-le"))
+    progress = ["SD_CKPT_HEADER schema=R007-progress-1 run=r1 mode=correctness",
+                "SD_CKPT seq=1 stage=exit mode=correctness run=r1 ticks=1 done=2 total=2",
+                "SD_CKPT_EOF lines=3"]
+    (root / "progress.txt").write_bytes(
+        b"\xff\xfe" + "\r\n".join(progress).encode("utf-16-le") + "\r\n".encode("utf-16-le"))
+
+
+def _r007_selftest_probes(results: list[dict], base: Path) -> None:
+    os_text = "Linux 6.1.138-android14-11-g0c3d559bcd85-ab14529422"
+    encoded = _encode_enc(os_text)
+    good = (f"SD_PLATFORM platform=android openGLES=320 os_enc={encoded} "
+            f"os_len={len(os_text)} processors=8 exe_bits=64")
+    parsed = _parse_platform_line(good, "R007-android-1")
+    results.append(dict(probe="platform/r007_encoded_positive",
+                        accepted=parsed.get("os_text") == os_text, expected="accept",
+                        expected_failure_contains="", failure_reason_present=True,
+                        failures=[] if parsed.get("os_text") == os_text else ["os mismatch"],
+                        pass_=parsed.get("os_text") == os_text))
+    raw = ("SD_PLATFORM platform=android openGLES=320 os=Linux 6.1.138-android14-11 "
+           "processors=8 exe_bits=64")
+    res = _expect_raise(lambda: _parse_platform_line(raw, "R007-android-1"), "raw os")
+    _probe(results, "platform/r007_raw_os_rejected", res, "raw os")
+    bad = good.replace("os_enc=" + encoded, "os_enc=zzz")
+    res = _expect_raise(lambda: _parse_platform_line(bad, "R007-android-1"), "index")
+    _probe(results, "platform/r007_bad_index_rejected", res, "index")
+    short = good.replace("os_len=" + str(len(os_text)), "os_len=3")
+    res = _expect_raise(lambda: _parse_platform_line(short, "R007-android-1"), "os_len")
+    _probe(results, "platform/r007_len_mismatch_rejected", res, "os_len")
+    legacy = _parse_platform_line(raw, "R006-android-1")
+    results.append(dict(probe="platform/r006_legacy_accepted",
+                        accepted=legacy.get("os_text") == "Linux 6.1.138-android14-11",
+                        expected="accept", expected_failure_contains="",
+                        failure_reason_present=True,
+                        failures=[] if legacy.get("os_text") == "Linux 6.1.138-android14-11" else ["legacy mismatch"],
+                        pass_=legacy.get("os_text") == "Linux 6.1.138-android14-11"))
+    illegal = "SD_PLATFORM platform=android openGLES=320 os=Linux $(rm) processors=8"
+    res = _expect_raise(lambda: _parse_platform_line(illegal, "R006-android-1"), "legacy OS")
+    _probe(results, "platform/r006_illegal_rejected", res, "legacy OS")
+
+    io_dir = base / "io-positive"
+    io_dir.mkdir(parents=True, exist_ok=True)
+    (io_dir / "io-roundtrip.txt").write_bytes(
+        b"\xff\xfe" + "\r\n".join(IO_PROBE_LINES).encode("utf-16-le") + "\r\n".encode("utf-16-le"))
+    io_lines = ["SD_IO schema=R007-io-probe-1 text_save=1 load_supported=1 text_load=1 "
+                "roundtrip=1 enabled=1 probe_file=io-roundtrip.txt error=none"]
+    ok_fail: list[str] = []
+    _check_io_probe(io_dir, io_lines, ok_fail)
+    _probe(results, "io/r007_probe_positive", {"ok": not ok_fail, "failures": ok_fail}, "")
+    mutated = list(IO_PROBE_LINES)
+    mutated[2] = "中文与日本語の長い行X"
+    (io_dir / "io-roundtrip.txt").write_bytes(
+        b"\xff\xfe" + "\r\n".join(mutated).encode("utf-16-le") + "\r\n".encode("utf-16-le"))
+    fail: list[str] = []
+    _check_io_probe(io_dir, io_lines, fail)
+    _probe(results, "io/r007_probe_mutated_rejected",
+           {"ok": not fail, "failures": fail}, "content mismatch")
+
+    cp_dir = base / "checkpoint-stale"
+    cp_dir.mkdir(parents=True, exist_ok=True)
+    stale = ["SD_CKPT_HEADER schema=R007-progress-1 run=r1 mode=correctness",
+             "SD_CKPT seq=1 stage=stage mode=correctness run=r1 ticks=1 done=0 total=2",
+             "SD_CKPT_EOF lines=3"]
+    (cp_dir / "progress.txt").write_bytes(
+        b"\xff\xfe" + "\r\n".join(stale).encode("utf-16-le") + "\r\n".encode("utf-16-le"))
+    fail = []
+    _check_checkpoint(cp_dir, fail, True)
+    _probe(results, "checkpoint/stale_stage_rejected", {"ok": not fail, "failures": fail}, "final stage")
+    fail = []
+    _check_checkpoint(cp_dir, fail, False)
+    _probe(results, "checkpoint/stale_stage_incomplete_accepted",
+           {"ok": not fail, "failures": fail}, "")
+
+    smoke_pos = base / "smoke-positive"
+    _write_smoke_run(smoke_pos, different=True)
+    _probe(results, "smoke/positive",
+           validate_smoke(smoke_pos, strict_terminal=False, expected_frames=2), "")
+    smoke_neg = base / "smoke-constant"
+    _write_smoke_run(smoke_neg, different=False)
+    _probe(results, "smoke/constant_images_rejected",
+           validate_smoke(smoke_neg, strict_terminal=False, expected_frames=2), "constant")
 
 
 def run_selftest() -> int:
@@ -1606,6 +2179,7 @@ def run_selftest() -> int:
                       missing_request=True)
         _probe(results, "export/missing_request", validate_export(export_missing, bm_identity, synthetic=True),
                "run-request")
+        _r007_selftest_probes(results, base)
     finally:
         shutil.rmtree(base, ignore_errors=True)
     ok = all(item["pass_"] for item in results)
@@ -1727,6 +2301,11 @@ def main() -> int:
                         help="parse a synthetic ZIP without claiming a device result")
     parser.add_argument("--allow-incomplete", action="store_true",
                         help="debug only: do not require process.json/console")
+    parser.add_argument("--smoke", action="store_true",
+                        help="small/partial run: format, I/O, A/B and checkpoint only")
+    parser.add_argument("--strict-terminal", dest="strict_terminal", action="store_true", default=True)
+    parser.add_argument("--no-strict-terminal", dest="strict_terminal", action="store_false")
+    parser.add_argument("--expected-frames", type=int, default=None)
     args = parser.parse_args()
     if args.selftest:
         return run_selftest()
@@ -1741,24 +2320,37 @@ def main() -> int:
         run = Path(args.run)
         if not run.is_dir():
             parser.error(f"run directory missing: {run}")
-        try:
-            lines = decode_result(run / "result.trace.bmp")
-            header = parse_fields(next(line for line in lines if line.startswith("SD_RESULT ")))
-        except (OSError, ValueError, StopIteration) as exc:
-            result = dict(ok=False, failures=[f"run incomplete: {exc}"], run=str(run))
-            text = json.dumps(result, ensure_ascii=False, indent=2)
-            if args.json_out:
-                Path(args.json_out).write_text(text, encoding="utf-8")
-            print(text)
-            return 1
-        mode = args.mode if args.mode != "auto" else header.get("mode", "")
-        if mode == "correctness":
-            result = validate_correctness(run, identity, strict=not args.allow_incomplete)
-        elif mode == "benchmark":
-            result = validate_benchmark(run, identity, strict=not args.allow_incomplete)
+        if args.smoke:
+            result = validate_smoke(run, identity, strict_terminal=args.strict_terminal,
+                                    expected_frames=args.expected_frames)
         else:
-            result = dict(ok=False, failures=["unknown mode"])
+            result_path = _result_path(run)
+            try:
+                if result_path is None:
+                    raise ValueError("result.trace.txt/.bmp missing")
+                lines = decode_result(result_path)
+                header = parse_fields(next(line for line in lines if line.startswith("SD_RESULT ")))
+            except (OSError, ValueError, StopIteration) as exc:
+                result = dict(ok=False, complete=False, device_pass=False,
+                              failures=[f"run incomplete: {exc}"], run=str(run))
+                text = json.dumps(result, ensure_ascii=False, indent=2)
+                if args.json_out:
+                    Path(args.json_out).write_text(text, encoding="utf-8")
+                print(text)
+                return 1
+            mode = args.mode if args.mode != "auto" else header.get("mode", "")
+            if mode == "correctness":
+                result = validate_correctness(run, identity, strict=not args.allow_incomplete)
+            elif mode == "benchmark":
+                result = validate_benchmark(run, identity, strict=not args.allow_incomplete)
+            else:
+                result = dict(ok=False, complete=False, device_pass=False, failures=["unknown mode"])
         result["run"] = str(run)
+    result["device_pass"] = False
+    result.setdefault("complete", False)
+    if args.allow_incomplete:
+        result["note_incomplete"] = ("--allow-incomplete: format checks only; complete/device_pass "
+                                     "stay false and this is never a device PASS")
     text = json.dumps(result, ensure_ascii=False, indent=2)
     if args.json_out:
         Path(args.json_out).write_text(text, encoding="utf-8")
