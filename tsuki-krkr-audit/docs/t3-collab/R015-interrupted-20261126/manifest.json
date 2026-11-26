@@ -1,0 +1,25 @@
+{
+  "task": "R015",
+  "status": "interrupted_by_user_scope_replaced",
+  "tested": false,
+  "files": [
+    {
+      "path": "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+      "interrupted_sha256": "5660916ec590fc309e61457c999295f273f098c00c854d9c3592c17f39a954ad",
+      "restored_baseline": "0e6b773",
+      "restored_sha256": "34b14ac0b55483a6a15586ed698774f1565af44b5f138a6a28d6e9d28f6504f8"
+    },
+    {
+      "path": "tsuki-krkr-audit/android/probe/shutter_ab_fixture.tjs",
+      "interrupted_sha256": "7c424b750930fe40ac22313904983b867941e543f2c961fde4862dcc41546bcb",
+      "restored_baseline": "0e6b773",
+      "restored_sha256": "1cb4d95eb08390b6436245aca64becdc3e460b73b5c113f51b4dd83bf05b7ad2"
+    },
+    {
+      "path": "tsuki-krkr-audit/pipeline/verify_shutter_ab.py",
+      "interrupted_sha256": "dafcfacbbdff615a308260e71707e2e93c19b2d3c8291130763197f1bcbd66ad",
+      "restored_baseline": "0e6b773",
+      "restored_sha256": "ded02f165cd3a41199899a3c3df2e6da4c7ea716bf36fb6c20018e656ddf8143"
+    }
+  ]
+}

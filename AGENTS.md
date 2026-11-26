@@ -13,11 +13,11 @@
 
 合页（`motion/シャッター縦`）生产优化。用户最新决定为：
 
-`tsuki-krkr-audit/docs/t3-collab/USER-DECISION-2026-11-26-optimization-sprint.md`
+`tsuki-krkr-audit/docs/t3-collab/USER-DECISION-2026-11-26-R-render-spike.md`
 
-R004/R008/R009已有证据直接采信，不重测旧证据。R011为最后工具轮（90分钟硬限）；下一轮R012起每轮必须有生产diff，不能继续纯日志/纯门禁/纯测量器。路线A已获小米14同轨迹数据，71帧像素/事件等价但典型改善7.25%低于10%，planned保持默认false，不再微调。当前转B：按精确尺寸复用同owner已有图层，减少resize，默认关闭实验。不等待完美分段。
+R008/R009/R014已有证据直接采信，不重测旧证据。用户已停止planned微优化及R015尺寸复用，唯一主线转R：仅合页根motion/シャッター縦+P_Light/P_Sakura的native GPU有序绘制spike。CPU fallback完整保留，flag默认false；不改原时长/画质/分辨率/花瓣数/随机表/仿射UV/层级/事件。最多3天或2个实现轮（R016/R017），先到者止；不能用近似画面替代完整RGBA等价。
 
-当前任务与运行writer见`tsuki-krkr-audit/docs/t3-collab/state.json`；具体生产任务见`R015-task-dsh-2026-11-26.md`。R014手机已确认关闭实验开关能到标题，完整正确性及fixedab串联数据已收回独立复核；继续B生产实验。固定执行规程继续作为正确性/计时方法参考，其§7“下一轮仅修测量器”是已完成的历史范围，不再阻止用户已授权的生产实验。
+当前任务与运行writer见`tsuki-krkr-audit/docs/t3-collab/state.json`；具体生产任务见`R016-task-dsh-2026-11-26.md`。R015已中断并取消，未提交改动归档隔离，不恢复该writer。验收优先小米14前1000ms帧时间p95/max/长帧数；禁止纯工具轮、重跑完整62帧或Windows12pass、复制4.25GB媒体、clean/全量native重建。用户已授权直接修改该native热路径；旧“先测量/暂不GPU”条款不再阻止本spike。
 
 ## 工作根
 

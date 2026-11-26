@@ -45,6 +45,8 @@
 
 ## 协同指导书来源与核对
 
+2026-11-26最新用户决定：停止planned微优化/尺寸复用，转唯一R GPU根绘制spike。R015用户Stop后已task_status核实interrupted、task_cancel封止，3份未提交实现归档并恢复已验CPU基线，见R015-interrupted-review。R016/R017最多两实现轮，72小时绝对截止2026-11-29 20:32:45+08；完整RGBA/事件不降级、默认false/CPU fallback。G05用前1s帧时间p95/max/长帧分布验收，不把异步提交时间当执行完成；G04本spike复用原data/增量可玩升级，最终单APK完整内置目标不变。当前任务R016，state唯一writer。
+
 2026-11-26 R014真机复核更新：小米14用户确认普通标题恢复；ZIP原始71对完整RGBA、142 trace、12 pass/1062同轨迹点及两run日志/cleanup已独立核对。A典型改善7.2474%、3/4对改善、漂移1.6393%，低于10%；planned保持false，不再重测/微调，转R015唯一B候选“精确尺寸复用既有owner.nodes减少resize”。手机memory=-1及未导出明确exit status如实保留，不扩工具修复。详见R014-device-review/evidence与R015-task。
 
 2026-11-26 R014复核更新：共同Android启动前缀缺省global读取已修，实际v34完整APK反解与生产源/主机三态输入一致；847脚本、完整media/native未变。三态仅证明越过启动异常并到first.ks，主机退出-999及标题闭包缺项保留，不称完整正常启动通过。交付E:/tsuki-r014-20261126-1，先由小米14确认普通启动，再一次自动A/B；手机收益仍未知，planned=false。详见R014-review/evidence。
