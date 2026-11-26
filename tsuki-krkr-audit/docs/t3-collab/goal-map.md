@@ -45,6 +45,8 @@
 
 ## 协同指导书来源与核对
 
+2026-11-26 R014真机复核更新：小米14用户确认普通标题恢复；ZIP原始71对完整RGBA、142 trace、12 pass/1062同轨迹点及两run日志/cleanup已独立核对。A典型改善7.2474%、3/4对改善、漂移1.6393%，低于10%；planned保持false，不再重测/微调，转R015唯一B候选“精确尺寸复用既有owner.nodes减少resize”。手机memory=-1及未导出明确exit status如实保留，不扩工具修复。详见R014-device-review/evidence与R015-task。
+
 2026-11-26 R014复核更新：共同Android启动前缀缺省global读取已修，实际v34完整APK反解与生产源/主机三态输入一致；847脚本、完整media/native未变。三态仅证明越过启动异常并到first.ks，主机退出-999及标题闭包缺项保留，不称完整正常启动通过。交付E:/tsuki-r014-20261126-1，先由小米14确认普通启动，再一次自动A/B；手机收益仍未知，planned=false。详见R014-review/evidence。
 
 2026-11-26 R013真机回传：实际v33/APK身份匹配，但共同startup第4行读取缺失TsukiLogToFile，在Initialize/QABMP前退出。没有正确性帧或benchmark，不判A收益。G04/G06候选启动失败，撤回R013继续安装请求；R014生产启动修复后再交完整可玩包，默认false，不开新诊断工具主线。原始定位见R013-device-review/evidence。
