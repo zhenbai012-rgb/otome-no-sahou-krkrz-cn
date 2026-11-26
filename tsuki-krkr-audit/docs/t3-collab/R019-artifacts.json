@@ -118,6 +118,8 @@
     "title_off_log_sha256": "6ed26c003c3e5f4fd2d8812fc8be8455b0c40bd6859017014942517c4561ba21",
     "logic_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/logic/stdout.txt",
     "logic_log_sha256": "715d87e865aca2d7008db44ce6f7c096240d9e52759f42aa5b9f5a97226b8c88",
+    "cfgload_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/cfgload/stdout.txt",
+    "cfgload_log_sha256": "fa9eac3095d9c591cfbc1973a315f2a57ebec38ec8401ed296883e4843dc9699",
     "rgba_bmp_on": [
       "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-on/px_0.bmp",
       "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-on/px_1500.bmp",
@@ -168,7 +170,15 @@
     "cancel": {"phase": "idle", "pending": 0, "units_after_cancel": 0},
     "background_release": {"pending_before": 1, "pending_after": 0, "phase": "idle"},
     "lru": {"retained": 23, "bytes": 36551088, "evicted": 23, "raw_dropped": true, "prepared_cleared": true, "reload_raw_back": true, "alias_ready_after_reload": true, "cache_before_reload": 0},
-    "random_calls_during_preload": 0
+    "random_calls_during_preload": 0,
+    "cfgload_smoke": {
+      "title": "title,1",
+      "config_open": "cfg=1,pre=idle,gen=5",
+      "config_close": "cfg=0,modal=title,pre=title_idle",
+      "load_open": "sl=1,pre=idle,gen=7",
+      "load_close": "sl=0,modal=title,pre=title_idle,pending=13",
+      "failed": false
+    }
   },
   "packaged_checks": {
     "abmp_is_v34": true,
