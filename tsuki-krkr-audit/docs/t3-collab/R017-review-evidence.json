@@ -1,0 +1,825 @@
+{
+  "schema": "R017-GPT-review-1",
+  "engines_launched": 0,
+  "native_builds": 0,
+  "manifest": [
+    {
+      "name": "R017-native-atlas.patch",
+      "sha256": "413fb8991c9bc34253045c07dc39d95198c96d0c707a3232c1336cff71327b4b",
+      "bytes": 102336,
+      "matches": true
+    },
+    {
+      "name": "R017-native-build.json",
+      "sha256": "2e6d23ee986c4d497dae4723e8d812819824ddc89aeef1e1a627312f46f0d32a",
+      "bytes": 2045,
+      "matches": true
+    },
+    {
+      "name": "R017-node-oracle.json",
+      "sha256": "b1e31737ea09f3b43a94ab163e46ff09e352d1235884a4829dce382e0e732f8d",
+      "bytes": 14386,
+      "matches": true
+    },
+    {
+      "name": "R017-host-c1-19.json",
+      "sha256": "40e842cc2848da930238c8555c9c99310ac1dd80cbbdcf5be91a6f4964694749",
+      "bytes": 612,
+      "matches": true
+    },
+    {
+      "name": "R017-fallback-replay.json",
+      "sha256": "dd09b05f799c06f2496a2ae75cd37c47c0ccea1e2314b849193d47ddbecd351a",
+      "bytes": 868,
+      "matches": true
+    },
+    {
+      "name": "R017-production-tjs.patch",
+      "sha256": "c74b132e01592b62699eeb4ce01265b3ae93a5b02d7019012d397a011610ab0a",
+      "bytes": 18491,
+      "matches": true
+    },
+    {
+      "name": "R017-frame-csv-schema.json",
+      "sha256": "ff5fa6d28544c99d013ce7799ed355693ff6b6376c10d4cc1f1fcb987445c139",
+      "bytes": 1941,
+      "matches": true
+    }
+  ],
+  "production_sha256": "fd07399ed17dbe0796d9abb76dcaff65f88790792ed585fbc75f09fd464ecec1",
+  "default_gpu_false": true,
+  "embedded_sources": [
+    {
+      "archive": "D:\\Projects\\tsuki-otome\\.local\\R017-node-oracle-final2\\data.xp3",
+      "archive_sha256": "86782bdc5bd19c53a3c3c335f2a3a15d264b31d0b75e3828f8f5c3d292d224a2",
+      "module": "system/qlie_abmp.ks",
+      "module_sha256": "fd07399ed17dbe0796d9abb76dcaff65f88790792ed585fbc75f09fd464ecec1",
+      "text_matches": true
+    },
+    {
+      "archive": "D:\\Projects\\tsuki-otome\\.local\\R017-host-c1-19-final\\data.xp3",
+      "archive_sha256": "8bedc87c142f41d5b5c26a65d7712c1a82373c444ca9e905ba7a8a5070f8c353",
+      "module": "system/qlie_abmp.ks",
+      "module_sha256": "e76bd340fa02caa7f83e760fac7049eb13195680ca87e2f6bf2589c888751117",
+      "text_matches": true
+    },
+    {
+      "archive": "D:\\Projects\\tsuki-otome\\.local\\R017-mock-fallback3\\data.xp3",
+      "archive_sha256": "41d550ef3c93c24fa950de4d76b4b6ede8ec2d76203a0db316ceefea0660ab41",
+      "module": "system/qlie_abmp.ks",
+      "module_sha256": "e76bd340fa02caa7f83e760fac7049eb13195680ca87e2f6bf2589c888751117",
+      "text_matches": true
+    }
+  ],
+  "node_cases": [
+    {
+      "name": "projected_identity",
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max": 0,
+      "first": null,
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        79,
+        0,
+        79,
+        66,
+        0,
+        66
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "bbox": [
+        0,
+        0,
+        79,
+        66
+      ]
+    },
+    {
+      "name": "projected_fractional_translate",
+      "diff_pixels": 79,
+      "diff_channels": 193,
+      "max": 2,
+      "first": {
+        "xy": [
+          9,
+          0
+        ],
+        "cpu_rgba": [
+          145,
+          145,
+          145,
+          0
+        ],
+        "gpu_rgba": [
+          146,
+          146,
+          146,
+          0
+        ]
+      },
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0.5,
+        0.25,
+        79.5,
+        0.25,
+        79.5,
+        66.25,
+        0.5,
+        66.25
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "bbox": [
+        0,
+        0,
+        80,
+        67
+      ]
+    },
+    {
+      "name": "projected_scaled_rotate",
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max": 0,
+      "first": null,
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0.25,
+        4.5,
+        60.75,
+        -3.5,
+        82.5,
+        70.25,
+        18.0,
+        80.0
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "bbox": [
+        10,
+        0,
+        93,
+        80
+      ]
+    },
+    {
+      "name": "projected_out_of_bounds_uv",
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max": 0,
+      "first": null,
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        72,
+        1,
+        74,
+        58,
+        2,
+        60
+      ],
+      "rect": [
+        -7,
+        -5,
+        79,
+        66
+      ],
+      "bbox": [
+        2,
+        2,
+        76,
+        62
+      ]
+    },
+    {
+      "name": "projected_thin_near_edge",
+      "diff_pixels": 1,
+      "diff_channels": 2,
+      "max": 1,
+      "first": {
+        "xy": [
+          12,
+          0
+        ],
+        "cpu_rgba": [
+          255,
+          251,
+          252,
+          0
+        ],
+        "gpu_rgba": [
+          255,
+          252,
+          253,
+          0
+        ]
+      },
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        78,
+        0,
+        78,
+        1,
+        0,
+        1
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "bbox": [
+        0,
+        20,
+        78,
+        21
+      ]
+    },
+    {
+      "name": "projected_ec02_crop_rotate",
+      "diff_pixels": 4,
+      "diff_channels": 9,
+      "max": 1,
+      "first": {
+        "xy": [
+          244,
+          81
+        ],
+        "cpu_rgba": [
+          245,
+          193,
+          220,
+          0
+        ],
+        "gpu_rgba": [
+          244,
+          192,
+          219,
+          0
+        ]
+      },
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        509,
+        35,
+        469,
+        291,
+        15,
+        271
+      ],
+      "rect": [
+        100,
+        80,
+        640,
+        360
+      ],
+      "bbox": [
+        11,
+        9,
+        520,
+        300
+      ]
+    },
+    {
+      "name": "affine_identity",
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max": 0,
+      "first": null,
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "bbox": [
+        0,
+        0,
+        79,
+        66
+      ]
+    },
+    {
+      "name": "affine_translate_fractional",
+      "diff_pixels": 57,
+      "diff_channels": 70,
+      "max": 1,
+      "first": {
+        "xy": [
+          7,
+          18
+        ],
+        "cpu_rgba": [
+          255,
+          254,
+          254,
+          0
+        ],
+        "gpu_rgba": [
+          255,
+          253,
+          254,
+          0
+        ]
+      },
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0.5,
+        0.25
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "bbox": [
+        0,
+        0,
+        80,
+        67
+      ]
+    },
+    {
+      "name": "affine_scale_rotate",
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max": 0,
+      "first": null,
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        0.62,
+        0.19,
+        -0.21,
+        0.71,
+        14.25,
+        0.5
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "bbox": [
+        16,
+        12,
+        80,
+        75
+      ]
+    },
+    {
+      "name": "affine_ec02_crop",
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max": 0,
+      "first": null,
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        100,
+        80,
+        640,
+        360
+      ],
+      "bbox": [
+        0,
+        0,
+        640,
+        360
+      ]
+    },
+    {
+      "name": "c1_transform_aff79",
+      "diff_pixels": 2,
+      "diff_channels": 4,
+      "max": 1,
+      "first": {
+        "xy": [
+          20,
+          6
+        ],
+        "cpu_rgba": [
+          255,
+          225,
+          241,
+          0
+        ],
+        "gpu_rgba": [
+          255,
+          226,
+          241,
+          0
+        ]
+      },
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        -0.42681366238850027,
+        -0.27086418660723466,
+        0.27086418660723466,
+        -0.42681366238850027,
+        34.20708381926488,
+        49.74078347576739
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "bbox": [
+        653,
+        340,
+        706,
+        390
+      ]
+    },
+    {
+      "name": "c1_transform_aff51",
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max": 0,
+      "first": null,
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        -0.46491682465386175,
+        -0.19086589730613496,
+        0.19086589730613496,
+        -0.46491682465386175,
+        23.766450038177936,
+        38.85645223989894
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        0,
+        0,
+        51,
+        61
+      ],
+      "bbox": [
+        669,
+        344,
+        705,
+        383
+      ]
+    },
+    {
+      "name": "c1_transform_proj79",
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max": 0,
+      "first": null,
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0.8534754957003088,
+        13.37222600278028,
+        35.515634097597285,
+        0.8646670146712836,
+        42.1655648332179,
+        30.91659809160018,
+        7.960697779473776,
+        43.69775285595364
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "bbox": [
+        624,
+        336,
+        667,
+        380
+      ]
+    },
+    {
+      "name": "c1_transform_bg0",
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max": 0,
+      "first": null,
+      "gpu_equals_plan": true,
+      "report_counts_match": true,
+      "mat": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -307.159914295278
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        0,
+        0,
+        1280,
+        360
+      ],
+      "bbox": [
+        0,
+        0,
+        1280,
+        53
+      ]
+    }
+  ],
+  "cpu_regression": {
+    "frames": 38,
+    "identical": 38,
+    "changes": []
+  },
+  "forced_failure": {
+    "frames": 38,
+    "identical": 37,
+    "changes": [
+      {
+        "name": "c1-advance-t1-ec01-00_a.png",
+        "diff_pixels": 71677,
+        "max": 255,
+        "bbox_exclusive": [
+          99,
+          318,
+          1181,
+          401
+        ],
+        "first_xy": [
+          766,
+          318
+        ],
+        "reference_rgba": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_rgba": [
+          253,
+          253,
+          253,
+          2
+        ]
+      }
+    ]
+  },
+  "native_sources": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "sha256": "6146b6a97abd41378d36ddb7946c04aa8ec407384c6413adf88d5d917741758d",
+      "matches": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "sha256": "d3fb870c2622ab8d82b814e06faa0b0957b10d17ec5221019bb8cc8c78018bc8",
+      "matches": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_qlie_gpu.h",
+      "sha256": "f5d3e0806c7f224e1848b1062e0ee70e351789382c8b0f24474c5048d1814007",
+      "matches": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_qlie_atlas_plan.h",
+      "sha256": "b2fd1c4502ddf1efeac0efc137999ca10548deb8faf59ae68d0440190e81343c",
+      "matches": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_qlie_atlas_shader.h",
+      "sha256": "7d13b5cbceb3b7e8c38d1f1c2b1ad321001215ecdb0ce9e522e2ed4576ce845a",
+      "matches": true
+    }
+  ],
+  "native_library": {
+    "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+    "sha256": "aff4de87e72da9c7f18abeac460c4009def39eabf1dddea779a27f5677d1df98",
+    "bytes": 98275984,
+    "matches": true
+  },
+  "source_findings": {
+    "duplicate_replay_push_sites": [
+      233,
+      324,
+      374
+    ],
+    "affine_replay_after_projection": true,
+    "no_claim_of_root_cause_for_LSB": true,
+    "line_references": {
+      "gpuAppend_replay_push": 233,
+      "emit_replay_push": 324,
+      "emitQuad_replay_push": 374,
+      "emit_projection_start": 306,
+      "emit_projection_reassign": 309
+    }
+  },
+  "verdict": "STOP_R_SPIKE_TWO_ROUNDS_NON_EQUIVALENT_GPU_DEFAULT_OFF",
+  "android_frame_csv": "not_run",
+  "native_patch_reverse_check": {
+    "strict_exit": 1,
+    "strict_failed_headers": [
+      "tsuki_qlie_gpu.h",
+      "tsuki_qlie_atlas_plan.h",
+      "tsuki_qlie_atlas_shader.h"
+    ],
+    "ignore_whitespace_exit": 0
+  },
+  "task_status": "completed",
+  "active_writer": null,
+  "remaining_implementation_rounds": 0,
+  "checked_at": "2026-11-26T22:25:06.142508+08:00",
+  "source_sha_bound": true,
+  "independent_recompute_script": "docs/t3-collab/R017-review-recompute.py",
+  "actual_run_archive_checks": [
+    {
+      "work": "R017-host-c1-19-final",
+      "run_archive": "D:\\Projects\\tsuki-otome\\.local\\R017-host-c1-19-final\\run-correctness\\data.xp3",
+      "run_sha256": "8bedc87c142f41d5b5c26a65d7712c1a82373c444ca9e905ba7a8a5070f8c353",
+      "matches_checked_archive": true
+    },
+    {
+      "work": "R017-mock-fallback3",
+      "run_archive": "D:\\Projects\\tsuki-otome\\.local\\R017-mock-fallback3\\run-correctness\\data.xp3",
+      "run_sha256": "41d550ef3c93c24fa950de4d76b4b6ede8ec2d76203a0db316ceefea0660ab41",
+      "matches_checked_archive": true
+    }
+  ]
+}

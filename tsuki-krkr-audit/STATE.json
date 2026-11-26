@@ -3,11 +3,11 @@
   "t3_collaboration": {
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
-    "latest_review": "docs/t3-collab/R016-review-2026-11-26.md",
-    "review_verdict": "REWORK_R017_LAST_IMPLEMENTATION_ROUND_DEFAULT_OFF",
+    "latest_review": "docs/t3-collab/R017-review-2026-11-26.md",
+    "review_verdict": "STOP_R_SPIKE_TWO_ROUNDS_NON_EQUIVALENT_GPU_DEFAULT_OFF",
     "current_task": "docs/t3-collab/R017-task-dsh-2026-11-26.md",
-    "scope": "Last implementation round: exact GPU node raster with one atlas readback and original KAG integer composition. R016 non-equivalent; no phone gain or APK. Default false; hard deadline unchanged.",
-    "phase": "R017_last_GPU_node_atlas_bridge",
+    "scope": "GPU R016/R017 two-round spike stopped: exactness failed, no Android frame evidence or new APK. GPU default false. Current v34 CPU playable title user-confirmed; stutter unresolved. Wait for external advice/new route decision.",
+    "phase": "R_spike_stopped_after_two_rounds_non_equivalent",
     "diagnostic_apk": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/TsukiOtome-ShutterDiag-R008-debug.apk",
     "diagnostic_apk_sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43",
     "latest_device_review": "docs/t3-collab/R014-device-review-2026-11-26.md",
@@ -20,7 +20,10 @@
     "production_diff_required": true,
     "playable_candidate_apk": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
     "playable_candidate_sha256": "020e4f9bebb3d25898bd8081ab551a017e87cac82d0ac34bd5199f8f1b64434c",
-    "device_normal_title_flag_off_user_confirmed": true
+    "device_normal_title_flag_off_user_confirmed": true,
+    "active_writer": null,
+    "remaining_R_implementation_rounds": 0,
+    "failure_handoff": "docs/t3-collab/R017-review-2026-11-26.md"
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",

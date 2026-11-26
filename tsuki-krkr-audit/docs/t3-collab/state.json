@@ -10,7 +10,7 @@
     "spec_review": "codex:gpt-6.1-sol/high",
     "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
   },
-  "phase": "R017_ready_last_GPU_implementation",
+  "phase": "R_spike_stopped_after_two_rounds_non_equivalent",
   "dispatch_client_request_id": "tsuki-R017-final-GPU-atlas-bridge-dsh-flash1017",
   "current_round": "R017",
   "active_writer_task": null,
@@ -349,13 +349,23 @@
     {
       "round": "R017",
       "task": "docs/t3-collab/R017-task-dsh-2026-11-26.md",
-      "status": "ready_to_delegate",
+      "status": "completed_reviewed_stopped",
       "source_baseline_commit": "ba0d253",
       "native_baseline": "R016 native patch/current preserved dirty tree",
       "route": "R_GPU_node_raster_atlas_bridge_preserve_KAG_compositor",
       "requires_production_diff": true,
       "R_implementation_round": 2,
-      "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]"
+      "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+      "task_id": "node:delegated-task:command%3Amcp%3Ae247de27-8458-4b3c-8b00-457b4704c454%3Adelegate-task%3Atsuki-R017-final-GPU-atlas-bridge-dsh-flash1017",
+      "thread_id": "thread:delegated-task:command%3Amcp%3Ae247de27-8458-4b3c-8b00-457b4704c454%3Adelegate-task%3Atsuki-R017-final-GPU-atlas-bridge-dsh-flash1017",
+      "task_baseline_commit": "edbeea7",
+      "dispatch_time": "2026-11-26T21:25:08.738282+08:00",
+      "executed_model": null,
+      "report": "docs/t3-collab/R017-report-2026-11-26.md",
+      "review": "docs/t3-collab/R017-review-2026-11-26.md",
+      "review_evidence": "docs/t3-collab/R017-review-evidence.json",
+      "candidate_commit": "b9a48d6",
+      "verdict": "STOP_R_SPIKE_TWO_ROUNDS_NON_EQUIVALENT_GPU_DEFAULT_OFF"
     }
   ],
   "preflight": {
@@ -376,25 +386,26 @@
   "planned_enabled": false,
   "old_performance_data_valid": false,
   "android_device_verified_this_work": false,
-  "next_action": "Delegate sole final R implementation: actual source-bound entry/fallback, exact GPU node raster atlas with original KAG integer compositing, real-format shared shaders/oracles, incremental playable collection candidate if exact. No third round; default false and fixed deadline.",
+  "next_action": "Submit concrete R017 failure report; wait for external advice or a new specific route decision. No R018, no more GPU algorithm changes under this timebox, no planned tuning or R015 resume.",
   "round": "R017",
   "task_path": "docs/t3-collab/R017-task-dsh-2026-11-26.md",
-  "report_path": "docs/t3-collab/R016-report-2026-11-26.md",
-  "review_path": "docs/t3-collab/R016-review-2026-11-26.md",
-  "baseline_commit": "df90f2c",
+  "report_path": "docs/t3-collab/R017-report-2026-11-26.md",
+  "review_path": "docs/t3-collab/R017-review-2026-11-26.md",
+  "baseline_commit": "edbeea7",
   "candidate_commit": "0287ebe",
-  "task_id": "node:delegated-task:command%3Amcp%3A6d588e7c-f441-46eb-80ac-3d9ca691ec66%3Adelegate-task%3Atsuki-R016-native-GPU-shutter-spike-dsh-flash1017",
-  "child_thread_id": "thread:delegated-task:command%3Amcp%3A6d588e7c-f441-46eb-80ac-3d9ca691ec66%3Adelegate-task%3Atsuki-R016-native-GPU-shutter-spike-dsh-flash1017",
+  "task_id": "node:delegated-task:command%3Amcp%3Ae247de27-8458-4b3c-8b00-457b4704c454%3Adelegate-task%3Atsuki-R017-final-GPU-atlas-bridge-dsh-flash1017",
+  "child_thread_id": "thread:delegated-task:command%3Amcp%3Ae247de27-8458-4b3c-8b00-457b4704c454%3Adelegate-task%3Atsuki-R017-final-GPU-atlas-bridge-dsh-flash1017",
   "active_run": null,
-  "verdict": "REWORK_R017_LAST_IMPLEMENTATION_ROUND_DEFAULT_OFF",
+  "verdict": "STOP_R_SPIKE_TWO_ROUNDS_NON_EQUIVALENT_GPU_DEFAULT_OFF",
   "blockers": [
-    "R016 GPU input texture format/sampler mismatch, coverage/UV and root alpha composition non-equivalence",
-    "No Android frame distribution or GPU pixel evidence yet"
+    "Five desktop node sentinels are not full RGBA equivalent",
+    "Forced native failure replay has 71677 differing RGBA pixels in one frame; duplicate replay append and affine reprojection found",
+    "Android GLES/frame distribution/resource equivalence not run"
   ],
-  "updated_at": "2026-11-26T21:24:03.189318+08:00",
+  "updated_at": "2026-11-26T22:25:06.142508+08:00",
   "guidance_path": "docs/t3-collab/guidance-source-2026-11-26.md",
   "guidance_sha256": "71a823ea09157c5d5f04a7acc06d3110518cb8cfb2a3954dcdba70bc6aecd183",
-  "latest_review_verdict": "REWORK_R017_LAST_IMPLEMENTATION_ROUND_DEFAULT_OFF",
+  "latest_review_verdict": "STOP_R_SPIKE_TWO_ROUNDS_NON_EQUIVALENT_GPU_DEFAULT_OFF",
   "host_measurement_mainline_complete": true,
   "device_request": {
     "apk": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
@@ -432,9 +443,10 @@
     "wait_for_5007": false,
     "A_decision": "below_threshold_keep_false_no_more_tuning",
     "A_phone_typical_reduction": 0.07247410516871433,
-    "B_decision": "cancelled_by_user_before_test_no_resume"
+    "B_decision": "cancelled_by_user_before_test_no_resume",
+    "R_decision": "stopped_after_two_rounds_non_equivalent_no_APK_no_phone_gain"
   },
-  "production_sha256": "751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2",
+  "production_sha256": "fd07399ed17dbe0796d9abb76dcaff65f88790792ed585fbc75f09fd464ecec1",
   "previous_device_request": {
     "apk": "E:\\tsuki-r013-20261126-2\\TsukiOtome-Android-0.3.1-r013-Full.apk",
     "sha256": "c9fd50819b161532f0ca863c4dcbd8402ef93abc4839746dd18e8da1ff774498",
@@ -460,7 +472,7 @@
     ],
     "scope": "motion/shutter root + P_Light + P_Sakura only",
     "default_enabled": false,
-    "cpu_fallback": true,
+    "cpu_fallback": "Original CPU code retained; GPU-on native-failure replay is defective; default-off CPU PNGs match baseline",
     "frame_window_ms": [
       0,
       1000
@@ -475,9 +487,16 @@
     "last_implementation_round": true,
     "bridge_strategy": "GPU per-node raster into atlas, one readback, original retained nodes + CPU KAG compositing",
     "GPU_enabled": false,
-    "Android_frame_data_available": false
+    "Android_frame_data_available": false,
+    "status": "stopped_two_rounds_non_equivalent",
+    "completed_implementation_rounds": 2,
+    "remaining_implementation_rounds": 0,
+    "stopped_at": "2026-11-26T22:25:06.142508+08:00",
+    "stop_reason": "Two implementation rounds exhausted before absolute deadline; exactness and phone acceptance not achieved"
   },
-  "production_source_raw_sha256": "ea48ea8ecfcf9b33f21309574fd00f39b52032fc54b049adaeda3cf9476e3b5d",
+  "production_source_raw_sha256": "fd07399ed17dbe0796d9abb76dcaff65f88790792ed585fbc75f09fd464ecec1",
   "production_runtime_raw_sha256": "751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2",
-  "cpu_source_runtime_equal_after_eol_normalization": false
+  "cpu_source_runtime_equal_after_eol_normalization": false,
+  "review_evidence": "docs/t3-collab/R017-review-evidence.json",
+  "last_device_candidate_runtime_source_sha256": "751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2"
 }
