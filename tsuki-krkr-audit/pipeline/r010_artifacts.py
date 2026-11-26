@@ -65,6 +65,7 @@ def main() -> int:
         "report": info(AUDIT / "docs/t3-collab/R010-report-2026-11-26.md"),
         "baseline_commit": "b10b4f7",
         "task_commit": "725a400",
+        "code_commit": "f219789",
         "main_repo_head_before_commit": "725a400",
         "provider": "deepseek-harness / acpRegistry",
         "requested_model": ["qw", "deepseek-v4.1-flash-1017"],

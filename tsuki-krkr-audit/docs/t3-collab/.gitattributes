@@ -1,0 +1,3 @@
+# Preserve the exported native patch byte-for-byte (mixed CRLF/LF context lines
+# must match the dirty upstream trees). Do not let core.autocrlf rewrite it.
+*.patch -text

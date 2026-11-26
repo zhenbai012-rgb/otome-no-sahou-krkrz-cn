@@ -2,28 +2,28 @@ diff --git a/CMakeLists.txt b/CMakeLists.txt
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
 @@ -234,6 +234,11 @@
- # Switch 等で他コアが使われずメインだけ詰まる現象の調査用。
- # OFF (デフォルト): カウンタ操作が完全に消えるので実 build に影響なし。
- option(KRKRZ_DRAW_STATS "collect DrawThreadPool usage stats (atomic counters)" OFF)
-+
-+# R010 diagnostic-only QLIE per-op raster/emit probe (six native operations,
-+# emit/emitQuad attribution, relative ns clock). Default OFF: the production
-+# source has no timing code in the render path unless this flag is defined.
-+option(KRKRZ_QLIE_PROBE "enable the R010 QLIE raster/emit diagnostic probe" OFF)
- 
- # SDL3 内部の malloc/calloc/realloc/free を SDL_SetMemoryFunctions で
- # 本体側に redirect し GlobalAllocStats の Sdl collector に集計する機能。
+ # Switch 等で他コアが使われずメインだけ詰まる現象の調査用。
+ # OFF (デフォルト): カウンタ操作が完全に消えるので実 build に影響なし。
+ option(KRKRZ_DRAW_STATS "collect DrawThreadPool usage stats (atomic counters)" OFF)
++
++# R010 diagnostic-only QLIE per-op raster/emit probe (six native operations,
++# emit/emitQuad attribution, relative ns clock). Default OFF: the production
++# source has no timing code in the render path unless this flag is defined.
++option(KRKRZ_QLIE_PROBE "enable the R010 QLIE raster/emit diagnostic probe" OFF)
+ 
+ # SDL3 内部の malloc/calloc/realloc/free を SDL_SetMemoryFunctions で
+ # 本体側に redirect し GlobalAllocStats の Sdl collector に集計する機能。
 @@ -523,6 +528,10 @@
- 
- if (KRKRZ_DRAW_STATS)
- list(APPEND KRKRZ_DEFINES KRKRZ_DRAW_STATS)
-+endif()
-+
-+if (KRKRZ_QLIE_PROBE)
-+list(APPEND KRKRZ_DEFINES KRKRZ_QLIE_PROBE)
- endif()
- 
- if (KRKRZ_SDLMEMORY_STAT)
+ 
+ if (KRKRZ_DRAW_STATS)
+ list(APPEND KRKRZ_DEFINES KRKRZ_DRAW_STATS)
++endif()
++
++if (KRKRZ_QLIE_PROBE)
++list(APPEND KRKRZ_DEFINES KRKRZ_QLIE_PROBE)
+ endif()
+ 
+ if (KRKRZ_SDLMEMORY_STAT)
 diff --git a/common/base/SystemIntf.cpp b/common/base/SystemIntf.cpp
 --- a/common/base/SystemIntf.cpp
 +++ b/common/base/SystemIntf.cpp
