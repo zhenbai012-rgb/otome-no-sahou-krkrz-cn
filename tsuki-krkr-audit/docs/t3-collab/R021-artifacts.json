@@ -1,0 +1,108 @@
+{
+  "schema": "R021-artifacts-1",
+  "round": "R021",
+  "date": "2026-11-27",
+  "identity": {
+    "role": "sole DSH implementation sub-agent (no recursive delegation)",
+    "harness": "deepseek-harness/acpRegistry",
+    "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
+    "executed_model": "unknown (no provider backing field exposed in this session)",
+    "parent_thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3",
+    "task_id_from_collab_state": null,
+    "thread_id_from_collab_state": null,
+    "collab_state_note": "docs/t3-collab/state.json R021 entry still says status=prepared with no task_id/thread_id; read back before writing this report.",
+    "task_document": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R021-task-dsh-2026-11-27.md",
+    "task_commit": "e7627b4dfa1c508048f0ac45a0ee7367202fdb7d",
+    "production_baseline_commit": "a8260b8"
+  },
+  "native_build": {
+    "build_dir": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+    "command": "ninja krkrz (incremental; 4 steps, no clean)",
+    "result": "exit 0; [3/4] LayerIntf.cpp.o, [4/4] link libkrkz.so",
+    "log": "D:/Projects/tsuki-otome/.local/r021-build-2.log",
+    "so": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
+    "so_bytes": 98273960,
+    "so_sha256": "2AB8E38A73A79B58D4ECD94CFFA44BA706D76E5792C13E93BA8A642DB81E8BD9",
+    "toolchain": "Android NDK 28.2.13676358 clang++, arm64-v8a, target android29"
+  },
+  "native_files_after": [
+    {"path": "common/visual/LayerIntf.cpp", "bytes": 339624, "sha256": "FC2E749051E4AED4406B663EC10CFAF825E57BEDE441C5A9441EE938D6E2B3D2"},
+    {"path": "common/visual/LayerManager.cpp", "bytes": 31489, "sha256": "7AD4274FE4BC8376F6FBDD1526181F270755FA3A6BA7E94AB83984CCE7184A63"},
+    {"path": "common/visual/LayerManager.h", "bytes": 21347, "sha256": "81DD99EC5D1684850432C014665836B1084FF542FE612492119DEADBDC3ED5DE"},
+    {"path": "common/visual/tsuki_title_gpu.h", "bytes": 13838, "sha256": "DC941F19CA0488C81F8A37D336CD063F41B3B437438225ECB64765182FA1CCCC"},
+    {"path": "common/visual/tsuki_title_gpu_gl.h", "bytes": 26849, "sha256": "0BCCCAE2809E98FB68276AC510EB2A95F52F37542929BA36A78B3C94E9958DFB"},
+    {"path": "sdl3/visual/SDLOGLDrawDevice.cpp", "bytes": 40461, "sha256": "8D00235519AFFE7E9E89EFCA7FA36D1962F0971915850FD2836C0E0E4A2FFFC6"}
+  ],
+  "tjs_files_after": [
+    {"path": "krkr/system/qlie_abmp.ks", "bytes": 41836, "sha256": "0286A14BB46726195AC2770779A9DE245EC85F6DBCABA11C1C7D1268B38BEF15"},
+    {"path": "krkr/system/qlie_title.ks", "bytes": 22262, "sha256": "9651C07304EFBEB075EF5A38985DB4151A9CE7789D35D289047035F436A33E03"}
+  ],
+  "patches": {
+    "native_project_only": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R021-native-project.patch",
+    "native_note": "Only the project GPU files (LayerIntf/LayerManager.{cpp,h}/SDLOGL/tsuki_title_gpu_gl.h) are in this patch. It is a worktree-vs-HEAD diff and therefore also carries the still-uncommitted R020 hunks for those same files; unrelated user dirty files (CMakeLists/StorageIntf/GraphicsLoader/LoadPNG/TransIntf/storage.cpp/vcpkg.json) are excluded. The core worktree has no R020 commit, so an exact R020-only baseline does not exist in git.",
+    "tjs_exact_delta": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R021-tjs-before-after.patch",
+    "tjs_before_source": "D:/Projects/tsuki-otome/.local/r020-host/prod-patch.xp3 (R020 TJS built there)"
+  },
+  "real_gpu_execution": {
+    "platform": "Desktop WGL / OpenGL 4.6.0 NVIDIA 616.56 (GeForce GTX 1650 Ti), 32-bit Mingw",
+    "not_android": true,
+    "shared_body": "common/visual/tsuki_title_gpu_gl.h is included unchanged by SDLOGLDrawDevice.cpp and by pipeline/r021_title_gpu_harness.cpp; only the #version header and GL entry resolution differ",
+    "shader_build": "LayerProgram/PetalProgram/PresentProgram linked; programs_built=1",
+    "shader_compile_evidence": {
+      "selftest_1x1_opaque_white": "ok=1, readback ffffffff, gl error 0",
+      "draws": 63,
+      "uploads": 63,
+      "upload_bytes": 109630108,
+      "gl_errors": 0
+    },
+    "op_source": "real Windows KAG title (R020 TJS order) 6 fixed poses [0,500,1500,3500,5200,6000]; visible leaf layers dumped with position/type/opacity + CPU snapshot oracle",
+    "op_counts": {"t0": 7, "t500": 7, "t1500": 7, "t3500": 10, "t5200": 15, "t6000": 17},
+    "comparison": "FAIL (full RGBA not equal)",
+    "cases": [
+      {"label": "t0", "diff_pixels": 921600, "max_channel": 255},
+      {"label": "t500", "diff_pixels": 921600, "max_channel": 255},
+      {"label": "t1500", "diff_pixels": 921600, "max_channel": 255},
+      {"label": "t3500", "diff_pixels": 921600, "max_channel": 255},
+      {"label": "t5200", "diff_pixels": 921600, "max_channel": 255},
+      {"label": "t6000", "diff_pixels": 921600, "max_channel": 255}
+    ],
+    "first_diff_t0": {"pixel": [0, 0], "cpu_bgra": [238, 221, 242, 255], "gpu_bgra": [0, 0, 0, 0]},
+    "first_diff_t3500": {"pixel": [0, 0], "cpu_bgra": [253, 253, 254, 255], "gpu_bgra": [0, 0, 0, 0]},
+    "result_json": "D:/Projects/tsuki-otome/.local/r021-host/harness-result.json",
+    "ops_log": "D:/Projects/tsuki-otome/.local/r021-host/capture-ops.txt",
+    "capture_log": "D:/Projects/tsuki-otome/.local/r021-host/capture.log",
+    "captured_images": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r021-capture/r021cap",
+    "harness_source": "D:/Projects/tsuki-otome/tsuki-krkr-audit/pipeline/r021_title_gpu_harness.cpp",
+    "harness_exe": "D:/Projects/tsuki-otome/.local/r021-host/r021_harness.exe"
+  },
+  "decisive_production_blocker": {
+    "finding": "The real title P_Sakura ABMP bundle has depth=0, so QABMP.simpleParticlePlan() returns false; QABMP.particles() therefore calls particleLeaf() (returns false) and renders each of the 80 particle instances through the generic nested tree. No per-petal emit/node exists, so neither the R020 particleLeafFast registration nor any per-petal GPU submission can ever run for the title.",
+    "diagnostic": "DIAG=v107=80,v108=0,v109=0,v110=24,v9=10 depth=0 extra0=0 motions=2 plan=-1 sakura=b0afdd05b53e09f19e9ece62",
+    "consequence": "63 real ordered ops over 6 poses contained 0 petal ops; production petals_registered/submitted/drawn = 0. The direct-GPU P_Sakura acceleration premise is not reachable without changing the production ABMP particle evaluation (which would need its own pixel-equivalence round).",
+    "not_fixed_in_R021": true
+  },
+  "android": "not_run (no device/emulator; Device hub disabled in this environment)",
+  "performance": "not_run (no Android frame timing; desktop necessary-condition only)",
+  "readback": {
+    "normal_frame_gpu_to_cpu": "production path has no glReadPixels/glFinish; harness uses glReadPixels only to capture/compare",
+    "counts": "normal readback = 0 by source path; not measured on device"
+  },
+  "apk": {
+    "built": false,
+    "reason": "No exact GPU frame (full RGBA first-diff) and no real per-petal GPU hit; shipping would be an approximate package."
+  },
+  "commands": {
+    "native_build": "cd D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a && ninja krkrz",
+    "harness_build": "g++ -O2 -std=c++17 -DTSUKI_TITLE_GL_DESKTOP -o .local/r021-host/r021_harness.exe tsuki-krkr-audit/pipeline/r021_title_gpu_harness.cpp -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual -lopengl32 -lgdi32 -luser32",
+    "harness_run": ".local/r021-host/r021_harness.exe --ops .local/r021-host/capture-ops.txt --dir D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r021-capture/r021cap --out .local/r021-host/harness-result.json",
+    "capture_host_run": "py -3.14 -X utf8 .local/r021-host/capture.py"
+  },
+  "not_tested": [
+    "Android GLES compilation/run of the shared GLSL",
+    "Android normal-frame readback count and frame timing",
+    "petal affine GPU equivalence on a real per-petal op (no such production op exists)",
+    "full title capture/transition/logo/button GPU path",
+    "context loss on device",
+    "dirty-region retention across frames on device"
+  ]
+}

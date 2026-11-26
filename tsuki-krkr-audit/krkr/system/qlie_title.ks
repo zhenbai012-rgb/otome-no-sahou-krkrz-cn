@@ -224,8 +224,11 @@ global.QTitle.tick=function(){
 global.QTitle.cpuPoseForCapture=function(){
  var q=global.QTitle;
  if(!q.active || q.phase!="title" || q.owner===void || q.bgElapsed===void || q.gpuUsed!==true)return;
- global.QABMP.titleGpuArmed=0;global.QABMP.titleGpuFailed=false;
+ // Render-only rebuild at the frozen pose: no clock step, no random advance,
+ // no event/tree side effects, and sounds suppressed while renderOnly is set.
+ global.QABMP.titleGpuArmed=0;global.QABMP.titleGpuFailed=false;global.QABMP.renderOnly=true;
  try{global.QABMP.render(q.owner,global.QABMPData.aliases['script/title/back.b'],q.bgElapsed,q.surface,q.gpuValues);}catch(e){global.Debug.message("TITLE_GPU_CAPTURE_FAIL "+e);}
+ global.QABMP.renderOnly=false;
  q.gpuUsed=false;
 };
 if(typeof global.QTransitions!="undefined" && typeof global.QTransitions.before=="function"){
