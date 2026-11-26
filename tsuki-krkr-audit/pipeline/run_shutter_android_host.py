@@ -129,7 +129,7 @@ def main() -> int:
     build_id = f"R008-HOST-{stamp}"
     if args.mode == "profile":
         files, info, xp3, identity = builder.prepare_payload(
-            "host", work, build_id, version_code=5006, version_name="R010-0.1",
+            "host", work, build_id, version_code=5007, version_name="R011-0.1",
             profile=True)
         identity["schema"] = "R010-diagnostic-1"
     else:

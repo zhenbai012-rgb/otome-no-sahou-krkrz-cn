@@ -1,0 +1,23 @@
+{
+  "round": "R011-host-syntax-1",
+  "work": "D:\\Projects\\tsuki-otome\\.local\\R011-host-syntax-1",
+  "run": "D:\\Projects\\tsuki-otome\\.local\\R011-host-syntax-1\\run-profile\\diag\\host-profile-20261126-164342",
+  "mode": "profile",
+  "small": false,
+  "inject": "none",
+  "exit_code": 1,
+  "timed_out": false,
+  "elapsed_ms": 8526,
+  "data_xp3_sha256": "8613a92938264bf045853dcf45e90c6e243fcdc0dda9d1f45c521f578b26c243",
+  "identity": "D:\\Projects\\tsuki-otome\\.local\\R011-host-syntax-1\\diag-identity.json",
+  "schema": "R011-host-syntax-1",
+  "result_sha256": "35165045a71345dbf9e60138c34eb5e836ebb1cd926d2846c21c85ade073d7c7",
+  "result_lines": 12,
+  "result_probe_unsupported": true,
+  "result_clean": "SD_CLEAN ok=0 errors=probe_unsupported planned=0 owners=0 temps=0 singles=0 screens=0 muted=1",
+  "result_end": "SD_END ok=0 mode=profile failed=1 error=02902b02801v01y01s02e02702c02e02902902802b02d01y01x",
+  "tjs_syntax_exception": false,
+  "note": "Host tvpwin32 lacks the R011 native probe; early probe_unsupported after full script parse is expected, not Android evidence.",
+  "evidence_result": "D:\\Projects\\tsuki-otome\\.local\\R011-host-syntax-1\\run-profile\\diag\\host-profile-20261126-164342\\result.trace.txt",
+  "evidence_console": "D:\\Projects\\tsuki-otome\\.local\\R011-host-syntax-1\\run-profile\\diag\\host-profile-20261126-164342\\krkr.console.log"
+}

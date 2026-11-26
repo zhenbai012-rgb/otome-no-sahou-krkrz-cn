@@ -1,0 +1,26 @@
+{
+  "schema": "R011-native-build-1",
+  "incremental_steps": [
+    "Building CXX object krkrz/CMakeFiles/krkrz.dir/common/base/SystemIntf.cpp.o",
+    "Linking CXX shared library out/libkrkrz.so"
+  ],
+  "build_log": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R010-native-20261126-1\\build\\build-r011-incremental.log",
+  "build_log_sha256": "2ba4bafd32232abfcea6500c279307326342a46760dc4bfba2a521fabc4dc8e5",
+  "unstripped": {
+    "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R010-native-20261126-1\\build\\native\\out\\libkrkrz.so",
+    "bytes": 98154016,
+    "sha256": "0a615b960699b247c25aca32fa692a22aee360a6dde353b6f2135317599f8209"
+  },
+  "stripped": {
+    "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-native-20261126-1\\libs-stripped\\libkrkrz.so",
+    "bytes": 15845888,
+    "sha256": "b57b3cfc9b3626e2234dfb2db7e1c53281270186f5e823223378903360c3e544"
+  },
+  "patch": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R011-native-probe.patch",
+    "bytes": 34512,
+    "sha256": "a74d854cbffcf7b842d67f77d061fac3ad3885c043824812536f6bdb1b24eb76"
+  },
+  "strip_command": "llvm-strip --strip-unneeded libkrkrz.so",
+  "strip_equivalence_check": "same command reproduced R010 stripped lib f8299bff... from R010 unstripped 622eecf0..."
+}

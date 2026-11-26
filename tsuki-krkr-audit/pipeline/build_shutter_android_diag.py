@@ -851,8 +851,8 @@ def main() -> int:
     if args.baseline_json:
         baseline = json.loads(Path(args.baseline_json).read_text(encoding="utf-8"))
     if args.profile:
-        version_code = 5006 if args.version_code is None else args.version_code
-        version_name = args.version_name or "R010-0.1"
+        version_code = 5007 if args.version_code is None else args.version_code
+        version_name = args.version_name or "R011-0.1"
         app_id = args.app_id or PROFILE_APP_ID
         asset_root = args.asset_root or PROFILE_ASSET_ROOT
     else:
@@ -862,7 +862,7 @@ def main() -> int:
         asset_root = args.asset_root
 
     stamp = datetime.now(BJT).strftime("%Y%m%d-%H%M%S")
-    tag = "R010" if args.profile else "R008"
+    tag = "R011" if args.profile else "R008"
     rnd = args.round or f"{tag}-android-{stamp}"
     work = Path(args.work) if args.work else Path("D:/Projects/tsuki-otome/.local") / rnd
     work.mkdir(parents=True, exist_ok=True)

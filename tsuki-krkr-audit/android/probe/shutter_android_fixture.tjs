@@ -44,6 +44,13 @@ global.SD.uiReleased = 0;
 global.SD.exitTicks = 0;
 global.SD.timing = false;
 global.SD.prPassDrainPending = 0;
+global.SD.prPassTailC0 = void;
+global.SD.prPassTailStartTick = -1;
+global.SD.prPassTailTicks = 0;
+global.SD.prPassTailMaxTicks = 120;
+global.SD.prPassTailShowDelta = 0;
+global.SD.prPassTailChildrenDelta = 0;
+global.SD.prPassTailAdvance = 0;
 
 global.SD.pad = function (n) { return n < 10 ? "0" + n : "" + n; };
 global.SD.enc = function (s) {
@@ -581,6 +588,11 @@ global.SD.installHooks = function () {
         }
         return r;
     };
+    // R011: remember exactly the wrappers this fixture installed, so cleanup
+    // restores only its own hooks and never silently overwrites a foreign one.
+    global.SD.wrappedEmitQuad = global.QABMP.emitQuad;
+    global.SD.wrappedEmit = global.QABMP.emit;
+    global.SD.wrappedClock = global.QABMP.clockStep;
 };
 global.SD.sourceId = function (owner, src) {
     var q = global.QABMP;
@@ -683,6 +695,44 @@ global.SD.releaseUI = function () {
     for (var i = 0; i < errors.count; i++) global.SD.addError(global.SD.errors, errors[i]);
     return errors;
 };
+global.SD.restoreHooks = function (errors) {
+    var q = global.SD;
+    if (!q.hooksInstalled) return;
+    q.hooksInstalled = false;
+    if (typeof global.QABMP == "undefined") return;
+    var keys = [["emit", "origEmit", "wrappedEmit"],
+                ["emitQuad", "origEmitQuad", "wrappedEmitQuad"],
+                ["clockStep", "origClock", "wrappedClock"]];
+    for (var i = 0; i < keys.count; i++) {
+        var key = keys[i][0], orig = keys[i][1], wrap = keys[i][2];
+        var cur = global.QABMP[key], mine = q[wrap], saved = q[orig];
+        if (mine !== void && cur === mine) {
+            global.QABMP[key] = saved;
+        } else if (cur !== saved) {
+            q.addError(errors, "hook_" + key + "_not_owned");
+        }
+        q[wrap] = void;
+    }
+};
+global.SD.prProbeClose = function (errors) {
+    var q = global.SD;
+    q.timing = false;
+    if (typeof global.System.qlieProbeStats == "undefined") return;
+    var ops = void, guard = 0;
+    try { ops = q.prOps(); } catch (e0) { q.addError(errors, "probe_read:" + e0); return; }
+    if (ops === void) return;
+    while (ops.depth > 0 && guard < 4) {
+        try { global.System.qlieProbeEnd(); }
+        catch (e1) { q.addError(errors, "probe_end:" + e1); break; }
+        guard++;
+        try { ops = q.prOps(); }
+        catch (e2) { q.addError(errors, "probe_read2:" + e2); break; }
+        if (ops === void) break;
+    }
+    if (ops !== void && (ops.depth != 0 || ops.enabled != 0)) {
+        q.addError(errors, "probe_close_pending");
+    }
+};
 global.SD.cleanup = function () {
     if (global.SD.cleaning) return global.SD.cleanErrors;
     global.SD.cleaning = true;
@@ -701,6 +751,10 @@ global.SD.cleanup = function () {
         try { global.SD.exitTimer.enabled = false; } catch (e) { global.SD.addError(errors, "exit_timer:" + e); }
         global.SD.exitTimer = void;
     }
+    // R011: stop measurement, close an active interval, and restore only the
+    // wrappers this fixture installed before releasing any owned object.
+    global.SD.prProbeClose(errors);
+    global.SD.restoreHooks(errors);
     // Temporary layers: a failed invalidate stays in the ledger for a retry.
     var tempKeep = [];
     for (var i = 0; i < global.SD.temps.count; i++) {
@@ -789,20 +843,22 @@ global.SD.finish = function (ok) {
     try { ui = global.SD.releaseUI(); }
     catch (ue) { global.SD.addError(errors, "ui_release_exception:" + ue); }
     for (var i = 0; i < ui.count; i++) global.SD.addError(errors, ui[i]);
-    // Offscreen capture screens are fixture-owned and are not part of the
-    // owner/temp ledger; release them explicitly at finish only (cancel keeps
-    // them for the re-entry half).
+    // Offscreen capture screens are fixture-owned; a failed invalidate stays in
+    // the ledger so cleanup can retry instead of pretending the count is zero.
+    var screenKeep = [];
     for (var si = 0; si < global.SD.screens.count; si++) {
-        var sc = global.SD.screens[si];
+        var sc = global.SD.screens[si], screenOk = true;
         try { if (sc isvalid) invalidate sc; }
-        catch (se) { global.SD.addError(errors, "screen" + si + ":" + se); }
+        catch (se) { screenOk = false; global.SD.addError(errors, "screen" + si + ":" + se); }
+        if (!screenOk) screenKeep.push(sc);
     }
-    global.SD.screens = [];
+    global.SD.screens = screenKeep;
     var clean = (errors.count == 0);
     if (!clean) global.SD.ok = false;
     global.SD.addLine("SD_CLEAN ok=" + int(clean) + " errors=" + global.SD.errText(errors) +
         " planned=" + int(global.QABMP.plannedEnabled) + " owners=" + global.SD.owners.count +
         " temps=" + global.SD.temps.count + " singles=" + global.SD.singleCount() +
+        " screens=" + global.SD.screens.count +
         " muted=" + global.SD.muted());
     global.SD.addLine("SD_END ok=" + int(global.SD.ok) + " mode=" + global.SD.mode +
         " failed=" + int(global.SD.failed) + " error=" + (global.SD.failText == "" ? "none" : global.SD.enc(global.SD.failText)));
@@ -1171,6 +1227,9 @@ global.SD.cbCancel = function () {
         q.fail("cancel_readd_handler " + e);
         return;
     }
+    // R011 cleanup restored the hooks; the correctness re-entry half still
+    // needs them, so reinstall against the restored originals.
+    q.installHooks();
     q.dst = global.QABMP.layer(1, 1);
     q.na = q.captureOwner("A2", q.case);
     q.nb = q.captureOwner("B2", q.case);
@@ -1452,6 +1511,40 @@ global.SD.prCDelta = function (a, b) {
     }
     return text;
 };
+global.SD.prPreflight = function () {
+    // R011: a real no-assignment control preflight. TJS must execute the native
+    // call even when the return value is discarded (result == null), so this is
+    // deliberately `System.qlieProbeBegin();`, not an assignment. The first
+    // begin also triggers the native one-time clock calibration.
+    var q = global.SD;
+    if (typeof global.System.qlieProbeBegin == "undefined" ||
+        typeof global.System.qlieProbeEnd == "undefined") {
+        q.fail("probe_control_missing");
+        return false;
+    }
+    var before = q.prOps();
+    if (before === void) { q.fail("probe_unsupported_preflight"); return false; }
+    global.System.qlieProbeBegin();
+    var on = q.prOps();
+    var beginOk = (on !== void && on.enabled == 1 && on.depth == 1);
+    global.System.qlieProbeEnd();
+    var off = q.prOps();
+    var endOk = (off !== void && off.enabled == 0 && off.depth == 0);
+    var beginDelta = (on === void || off === void) ? -1 : (off.beginCount - before.beginCount);
+    var endDelta = (on === void || off === void) ? -1 : (off.endCount - before.endCount);
+    q.addLine("SD_PR_PREFLIGHT noassign=1 begin_enabled=" + int(on === void ? -1 : on.enabled) +
+        " begin_depth=" + int(on === void ? -1 : on.depth) +
+        " end_enabled=" + int(off === void ? -1 : off.enabled) +
+        " end_depth=" + int(off === void ? -1 : off.depth) +
+        " begin_delta=" + beginDelta + " end_delta=" + endDelta +
+        " interval_errors=" + int(off === void ? -1 : off.intervalErrors));
+    global.Debug.message("SD_PR_PREFLIGHT noassign=1 begin=" + int(beginOk) + " end=" + int(endOk));
+    if (!beginOk || !endOk || beginDelta != 1 || endDelta != 1) {
+        q.fail("probe_preflight_invalid");
+        return false;
+    }
+    return true;
+};
 global.SD.prCalibrate = function () {
     var q = global.SD, n = int(q.cfg.profile.calibration_pairs);
     if (n < 100) n = 100;
@@ -1470,26 +1563,44 @@ global.SD.prCalibrate = function () {
     q.calStatsReadNs = r1 - r0;
     q.calOpsOk = (ops === void ? 0 : 1);
     q.calCOk = (cs === void ? 0 : 1);
+    if (ops === void) { q.fail("probe_calibration_unavailable"); return; }
+    var loops = int(ops.clockPairLoops), total = int(ops.clockPairTotalNs), pair = int(ops.clockPairNs);
+    var consistent = (loops > 0 && total > 0 && pair > 0 && pair == int(total / loops));
     q.addLine("SD_PR_CALIB pairs=" + n + " tjs_pair_total_ns=" + q.calPairTotalNs +
         " tjs_pair_ns=" + q.calPairNs + " stats_read_ns=" + q.calStatsReadNs +
-        " probe_clock_pair_ns=" + int(ops.clockPairNs) +
-        " probe_clock_pair_total_ns=" + ops.clockPairTotalNs +
-        " probe_clock_pair_loops=" + ops.clockPairLoops +
+        " probe_clock_pair_ns=" + pair +
+        " probe_clock_pair_total_ns=" + total +
+        " probe_clock_pair_loops=" + loops +
+        " probe_clock_pair_consistent=" + int(consistent) +
         " probe_ops_supported=" + q.calOpsOk + " renderstats_detailed_supported=" + q.calCOk);
     global.Debug.message("SD_PR_CALIB pairs=" + n + " tjs_pair_ns=" + q.calPairNs +
-        " stats_read_ns=" + q.calStatsReadNs + " probe=" + q.calOpsOk + " c=" + q.calCOk);
+        " stats_read_ns=" + q.calStatsReadNs + " probe=" + q.calOpsOk + " c=" + q.calCOk +
+        " native_pair=" + pair + " native_total=" + total + " native_loops=" + loops);
+    if (!consistent || q.calPairNs <= 0 || q.calPairTotalNs <= 0) {
+        q.fail("probe_calibration_invalid");
+    }
 };
 global.SD.prDropOwner = function (o) {
-    var q = global.SD, keep = [];
-    try { global.QABMP.release(o); } catch (e) { q.addError(q.errors, "pr_drop_owner:" + e); }
+    var q = global.SD, released = true;
+    try { global.QABMP.release(o); } catch (e) { released = false; q.addError(q.errors, "pr_drop_owner:" + e); }
+    if (o.root !== void) { released = false; q.addError(q.errors, "pr_drop_owner_root"); }
+    if (o.nodes !== void && o.nodes.count != 0) { released = false; q.addError(q.errors, "pr_drop_owner_nodes"); }
+    if (o.sounds !== void && o.sounds.count != 0) { released = false; q.addError(q.errors, "pr_drop_owner_sounds"); }
+    if (!released) return false;
+    var keep = [];
     for (var i = 0; i < q.owners.count; i++) if (q.owners[i] !== o) keep.push(q.owners[i]);
     q.owners = keep;
+    return true;
 };
 global.SD.prDropScreen = function (s) {
-    var q = global.SD, keep = [];
+    var q = global.SD, released = true;
+    try { if (s isvalid) invalidate s; }
+    catch (e) { released = false; q.addError(q.errors, "pr_drop_screen:" + e); }
+    if (!released) return false;
+    var keep = [];
     for (var i = 0; i < q.screens.count; i++) if (q.screens[i] !== s) keep.push(q.screens[i]);
     q.screens = keep;
-    try { if (s isvalid) invalidate s; } catch (e) { q.addError(q.errors, "pr_drop_screen:" + e); }
+    return true;
 };
 global.SD.prSentinel = function (on) {
     var q = global.SD, sc = q.cfg.profile.sentinel, c = sc.case;
@@ -1542,9 +1653,10 @@ global.SD.prSentinel = function (on) {
         }
         if (o.root !== void) o.root.visible = false;
     }
-    q.prDropOwner(o);
-    q.prDropScreen(screen);
+    var ownerDropped = q.prDropOwner(o);
+    var screenDropped = q.prDropScreen(screen);
     global.QABMP.plannedEnabled = false;
+    if (!ownerDropped || !screenDropped) q.fail("pr_sentinel_release");
 };
 
 global.SD.prPassStart = function () {
@@ -1566,6 +1678,13 @@ global.SD.prPassStart = function () {
     q.prPassLastAnim = -1;
     q.prPassSkipped = 0;
     q.prPassDrainPending = 0;
+    q.prPassTailC0 = void;
+    q.prPassTailStartTick = -1;
+    q.prPassTailTicks = 0;
+    q.prPassTailMaxTicks = 120;
+    q.prPassTailShowDelta = 0;
+    q.prPassTailChildrenDelta = 0;
+    q.prPassTailAdvance = 0;
     q.prRep = [];
     q.prRep[0] = cfg.image;
     q.prPassStat0 = q.stat();
@@ -1695,11 +1814,47 @@ global.SD.prFrame = function (tick) {
     if ((ops1.beginCount - prev.beginCount) != 1 || (ops1.endCount - prev.endCount) != 1) {
         q.prFrameFail("probe_interval_count"); return;
     }
-    if (elapsed >= dur) { q.prPassDrainPending = 1; return; }
+    if (elapsed >= dur) {
+        // Snapshot C immediately after the final render, then wait for the
+        // subsequent handler tick(s) to show real frameShow progress before the
+        // final pass snapshot. A fixed sleep or a mere drain tick is not enough.
+        q.prPassTailC0 = q.prCStats();
+        if (q.prPassTailC0 === void) { q.prFrameFail("c_tail_snapshot"); return; }
+        q.prPassTailStartTick = tick;
+        q.prPassTailTicks = 0;
+        q.prPassTailShowDelta = 0;
+        q.prPassTailChildrenDelta = 0;
+        q.prPassTailAdvance = 0;
+        q.prPassDrainPending = 1;
+        return;
+    }
 };
-global.SD.prPassEnd = function (tick) {
+global.SD.prTailStep = function (tick) {
+    var q = global.SD;
+    if (q.prPassTailC0 === void) { q.fail("c_tail_snapshot_missing"); return; }
+    q.prPassTailTicks++;
+    var c = q.prCStats();
+    if (c === void) { q.fail("c_tail_snapshot_unreadable"); return; }
+    if (c.frameShowNs > q.prPassTailC0.frameShowNs) {
+        q.prPassTailShowDelta = c.frameShowNs - q.prPassTailC0.frameShowNs;
+        q.prPassTailChildrenDelta =
+            (c.showClearNs + c.showTexNs + c.showOverlayNs + c.showPresentNs) -
+            (q.prPassTailC0.showClearNs + q.prPassTailC0.showTexNs +
+             q.prPassTailC0.showOverlayNs + q.prPassTailC0.showPresentNs);
+        q.prPassTailAdvance = 1;
+        q.prPassDrainPending = 0;
+        q.prPassEnd(tick, c);
+        return;
+    }
+    if (q.prPassTailTicks >= q.prPassTailMaxTicks ||
+        (tick - q.prPassTailStartTick) > 2500) {
+        q.fail("c_tail_timeout ticks=" + q.prPassTailTicks +
+            " drain_ms=" + (tick - q.prPassTailStartTick));
+    }
+};
+global.SD.prPassEnd = function (tick, cFinal) {
     var q = global.SD, o = q.prOwner, cfg = q.cfg.profile;
-    var c1 = q.prCStats(), s1 = q.stat(), ops1 = q.prOps();
+    var c1 = (cFinal === void ? q.prCStats() : cFinal), s1 = q.stat(), ops1 = q.prOps();
     var cache1 = int(global.QABMP.cache.bytes), mem1 = q.mem();
     var drainTicks = (q.prPassLastRenderTick < 0 ? 0 : tick - q.prPassLastRenderTick);
     var cValid = q.prCValid(q.prPassC0, c1);
@@ -1711,6 +1866,8 @@ global.SD.prPassEnd = function (tick) {
     var emitDepthErrors = (ops1 === void ? -1 : ops1.emitDepthErrors);
     if (c1 === void || q.prPassC0 === void) cValid = 0;
     if (drainTicks < 1) cValid = 0;
+    if (q.prPassTailAdvance != 1 || q.prPassTailTicks < 1 ||
+        q.prPassTailShowDelta <= 0) cValid = 0;
     var ctext = (q.prPassC0 === void || c1 === void) ? " c_unsupported=1" : q.prCDelta(q.prPassC0, c1);
     var opTotals = (ops1 === void || q.prPassOps0 === void) ? " op_unsupported=1" :
         (" op_quad_ns=" + (ops1.quadNs - q.prPassOps0.quadNs) +
@@ -1734,6 +1891,12 @@ global.SD.prPassEnd = function (tick) {
         " skipped_gt40ms=" + q.prPassSkipped +
         " start_tick=" + q.prPassStartTick + " last_render_tick=" + q.prPassLastRenderTick +
         " end_tick=" + tick + " drain_ticks=" + drainTicks +
+        " c_tail_advance=" + q.prPassTailAdvance +
+        " c_tail_wait_ticks=" + q.prPassTailTicks +
+        " c_tail_max_ticks=" + q.prPassTailMaxTicks +
+        " c_tail_start_tick=" + q.prPassTailStartTick +
+        " c_tail_show_delta_ns=" + q.prPassTailShowDelta +
+        " c_tail_show_children_delta_ns=" + q.prPassTailChildrenDelta +
         " c_valid=" + cValid + " c_renders=" + q.prPassFrames +
         " c_interval=pass_accumulated_not_per_present" + ctext + opTotals +
         " depth=" + (ops1 === void ? -1 : ops1.depth) + " enabled=" + (ops1 === void ? -1 : ops1.enabled) +
@@ -1753,6 +1916,8 @@ global.SD.prPassEnd = function (tick) {
     for (var i = 0; i < q.prFrameRows.count; i++) q.addLine(q.prFrameRows[i]);
     q.prFrameRows = [];
     if (c1 === void || q.prPassC0 === void || cValid != 1 || drainTicks < 1 ||
+        q.prPassTailAdvance != 1 || q.prPassTailTicks < 1 ||
+        q.prPassTailShowDelta <= 0 ||
         ops1 === void || ops1.depth != 0 || ops1.enabled != 0 ||
         intervalErrors != 0 || nested != 0 || threadMismatch != 0 ||
         emitDepth != 0 || quadDepth != 0 || emitDepthErrors != 0) {
@@ -1789,7 +1954,7 @@ global.SD.prInit = function () {
     q.addLine("SD_PROFILE_BEGIN schema=" + cfg.schema + " passes=" + int(cfg.passes) +
         " duration_ms=" + int(cfg.duration_ms) + " table=" + cfg.table_id +
         " image=" + q.enc(cfg.image) + " planned=0 capture=none");
-    q.progressUpdate("R010 profile 2x3s");
+    q.progressUpdate("R011 profile 2x3s");
     // Test UI is drawn once, then hidden for the whole measured profile so it
     // cannot contribute composition/upload work to the C counters.
     if (q.progress !== void) { try { q.progress.visible = false; } catch (pe) { } }
@@ -1798,7 +1963,11 @@ global.SD.prInit = function () {
     q.prOwner = q.owner("P", cfg);
     q.prOwner.qName = void;
     q.registerOwner(q.prOwner);
+    q.checkpoint("stage", "phase=probe_preflight");
+    if (!q.prPreflight()) return;
+    q.checkpoint("stage", "phase=probe_calibrate");
     q.prCalibrate();
+    if (q.failed || q.finishing) return;
     q.checkpoint("stage", "phase=sentinel_off");
     q.prSentinel(false);
     if (q.failed || q.finishing) return;
@@ -1833,7 +2002,7 @@ global.SD.onFrame = function (tick) {
         if (q.mode == "correctness") q.cbStep();
         else if (q.mode == "benchmark") q.bmStep(tick);
         else if (q.mode == "profile") {
-            if (q.prPassDrainPending) { q.prPassDrainPending = 0; q.prPassEnd(tick); return; }
+            if (q.prPassDrainPending) { q.prTailStep(tick); return; }
             if (!q.prPassStarted) {
                 if (!q.prPassStart()) return;
                 q.prFrame(tick);

@@ -91,7 +91,7 @@ public class ShutterDiagActivity extends Activity {
         note.setTextSize(13);
         box.addView(note);
 
-        addButton(box, "运行 R010 分段诊断（2 哨兵 + 2×3 秒）", () -> startEngine("profile"));
+        addButton(box, "运行 R011 分段诊断（2 哨兵 + 2×3 秒）", () -> startEngine("profile"));
         addButton(box, "导出最近结果（ZIP）", this::pickExport);
         addButton(box, "删除本诊断包的本地结果", this::confirmClear);
 
@@ -987,7 +987,7 @@ public class ShutterDiagActivity extends Activity {
         Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
         i.addCategory(Intent.CATEGORY_OPENABLE);
         i.setType("application/zip");
-        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterProf-R010-" + Build.MODEL + ".zip");
+        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterProf-R011-" + Build.MODEL + ".zip");
         startActivityForResult(i, EXPORT);
     }
 

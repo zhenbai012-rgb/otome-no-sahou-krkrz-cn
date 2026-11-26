@@ -1,0 +1,30 @@
+{
+  "positive_fake_3s": {
+    "accepted": true,
+    "failures": []
+  },
+  "late_sd_fail": {
+    "accepted": true,
+    "failures": []
+  },
+  "duplicate_pass_1": {
+    "accepted": true,
+    "failures": []
+  },
+  "frozen_anim": {
+    "accepted": true,
+    "failures": []
+  },
+  "missing_eof": {
+    "accepted": true,
+    "failures": []
+  },
+  "mode_benchmark": {
+    "accepted": true,
+    "failures": []
+  },
+  "duplicate_planned": {
+    "accepted": true,
+    "failures": []
+  }
+}

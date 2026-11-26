@@ -1,0 +1,14 @@
+{
+  "apk": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-android-20261126-1\\TsukiOtome-ShutterProf-R011-debug.apk",
+  "device_pass": false,
+  "bytes": 136652951,
+  "sha256": "9f22420a70d120bccda1563b8a1a686bd6df9a62cac00ce9292e8ece425fe65d",
+  "data_xp3_sha256": "69bede4b32b7c65272fcf92d29cfdca2d88ed90f124307b2449f357983803da3",
+  "native": {
+    "libkrkrz.so": "b57b3cfc9b3626e2234dfb2db7e1c53281270186f5e823223378903360c3e544",
+    "libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+    "libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+  },
+  "ok": true,
+  "failures": []
+}

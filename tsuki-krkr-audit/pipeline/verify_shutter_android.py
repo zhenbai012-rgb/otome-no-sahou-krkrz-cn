@@ -81,6 +81,7 @@ PRODUCTION_SHA = "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666
 IO_PROBE_LINES = ["R007-IO-1", "ascii-line", "中文与日本語の長い行", "x" * 3000, "tail"]
 PLATFORM_SCHEMA = "R007-platform-1"
 CONSOLE_SOURCE_SCHEMA = "R008-console-source-1"
+CONSOLE_SOURCE_SCHEMAS = (CONSOLE_SOURCE_SCHEMA, "R010-console-source-1")
 CONSOLE_PROBE_SCHEMA = "R008-console-probe-1"
 _THREADTIME = re.compile(
     r"^\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2}\.\d{3}\s+(\d+)\s+(\d+)\s+[VDIWEF]\s+(\S+)\s*:?\s?(.*)$")
@@ -316,15 +317,15 @@ def _parse_platform_line(line: str, schema: str) -> dict:
     spaces.  Only that historical schema may consume bare version-like tokens
     after `os=`; every other malformed field is still rejected.
     """
-    if schema.startswith(("R007", "R008")):
+    if schema.startswith(("R007", "R008", "R010")):
         fields = parse_fields(line)
         if "os" in fields:
-            raise ValueError("R007/R008 SD_PLATFORM must not contain a raw os field")
+            raise ValueError("R007/R008/R010 SD_PLATFORM must not contain a raw os field")
         if not fields.get("os_enc"):
-            raise ValueError("R007/R008 SD_PLATFORM os_enc missing")
+            raise ValueError("R007/R008/R010 SD_PLATFORM os_enc missing")
         length = fields.get("os_len")
         if length is None or not re.match(r"^\d+$", length):
-            raise ValueError("R007/R008 SD_PLATFORM os_len missing/malformed")
+            raise ValueError("R007/R008/R010 SD_PLATFORM os_len missing/malformed")
         text = _decode_enc(fields["os_enc"])
         if len(text) != int(length):
             raise ValueError(f"os_len {length} != decoded {len(text)}")
@@ -593,7 +594,7 @@ def _host_non_sd_lines(text: str) -> list[str]:
 def _check_console_provenance(run: Path, provenance: dict, text: str, path: Path | None,
                               request: dict | None, schema: str, failures: list[str],
                               strict: bool) -> dict:
-    if provenance.get("schema") != CONSOLE_SOURCE_SCHEMA:
+    if provenance.get("schema") not in CONSOLE_SOURCE_SCHEMAS:
         failures.append(f"console: provenance schema {provenance.get('schema')!r}")
     if strict and provenance.get("found") is not True:
         failures.append("console: provenance found != true")
@@ -730,10 +731,10 @@ def _check_console(run: Path, failures: list[str], mode: str,
         # Legacy R005-R007 host files had no provenance sidecar; keep their
         # previous "console present and parsed" semantics. R008 must carry
         # console-source.json or it is not complete.
-        result["complete"] = not schema.startswith("R008")
-        if schema.startswith("R008") and strict:
+        result["complete"] = not schema.startswith(("R008", "R010"))
+        if schema.startswith(("R008", "R010")) and strict:
             failures.append("console: provenance console-source.json missing")
-    if path is not None and path.name == "native-console.txt" and schema.startswith("R008") and strict:
+    if path is not None and path.name == "native-console.txt" and schema.startswith(("R008", "R010")) and strict:
         failures.append("console: fixture/TJS native-console.txt is not a complete engine console")
     return result
 

@@ -1,0 +1,234 @@
+{
+  "schema": "R011-artifacts-1",
+  "round": "R011",
+  "generated_at": "2026-11-26T16:56:00+08:00",
+  "task": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R011-task-dsh-2026-11-26.md",
+    "bytes": 6276,
+    "sha256": "d875279a7dab7d6651e4f8b108719fc070ea13fc05b9828df493bec9fa239d2e"
+  },
+  "report": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R011-report-2026-11-26.md",
+    "bytes": 14153,
+    "sha256": "ab7a863601bde3fc3b7d8bc05356f7bfcb533953ebaa55d821dd3d608dcbd069"
+  },
+  "baseline_commit": "05492d0",
+  "task_commit": "cc9545f",
+  "start_head": "cc9545f1bddad4729f27d92233d7429ae3142196",
+  "provider": "deepseek-harness / acpRegistry",
+  "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
+  "executed_model": "unknown",
+  "compliance": {
+    "last_tool_fix_round": true,
+    "scope": "Only blockers for one automatic 5007 collection; no algorithm/production optimization and no pure-tool R012.",
+    "user_test_not_notified": true,
+    "android_run": false,
+    "device_pass_claimed": false,
+    "production_module_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "production_planned_default": false,
+    "formal_untouched": true
+  },
+  "native": {
+    "snapshot": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R010-native-20261126-1",
+    "original_worktrees_read_only": true,
+    "incremental_build_steps": [
+      "Building CXX object krkrz/CMakeFiles/krkrz.dir/common/base/SystemIntf.cpp.o",
+      "Linking CXX shared library out\\libkrkrz.so"
+    ],
+    "build_log": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R010-native-20261126-1\\build\\build-r011-incremental.log",
+      "bytes": 484,
+      "sha256": "2ba4bafd32232abfcea6500c279307326342a46760dc4bfba2a521fabc4dc8e5"
+    },
+    "unstripped": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R010-native-20261126-1\\build\\native\\out\\libkrkrz.so",
+      "bytes": 98154016,
+      "sha256": "0a615b960699b247c25aca32fa692a22aee360a6dde353b6f2135317599f8209"
+    },
+    "stripped": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-native-20261126-1\\libs-stripped\\libkrkrz.so",
+      "bytes": 15845888,
+      "sha256": "b57b3cfc9b3626e2234dfb2db7e1c53281270186f5e823223378903360c3e544",
+      "strip_command": "llvm-strip --strip-unneeded libkrkrz.so",
+      "strip_equivalence": "same command reproduced R010 stripped f8299bff591f02b4d1c6e5fe51619985bbd429df591b8f3c9fe7737b3759feac from R010 unstripped 622eecf0a12c2c08c502e2fe762566d74cda5e2ad678f9f69dfff9a46af52a85"
+    },
+    "patch": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R011-native-probe.patch",
+      "bytes": 34512,
+      "sha256": "a74d854cbffcf7b842d67f77d061fac3ad3885c043824812536f6bdb1b24eb76",
+      "apply_check_exit": 0,
+      "applied_file_hashes_match_snapshot": true
+    },
+    "host_unit_test": {
+      "command": "g++ -std=c++17 -O2 -I <snapshot>/common/utils android/probe/r010_probe_host_test.cpp -pthread",
+      "exit": 0,
+      "stdout": "R010_PROBE_TEST PASS"
+    }
+  },
+  "fixture_and_validator": {
+    "fixture": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\android\\probe\\shutter_android_fixture.tjs",
+      "bytes": 100362,
+      "sha256": "ca24984846c9ced27404ec1042405b8d10f513adf9f32fce9fe77a44742ab8e5"
+    },
+    "validator": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\verify_r010_profile.py",
+      "bytes": 74151,
+      "sha256": "6536f28fb451795a266d4f12727021187b49dd71f701d0423116beae85291405"
+    },
+    "shared_strict_gates": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\verify_shutter_android.py",
+      "bytes": 148407,
+      "sha256": "8b534015993e30db55fda83b02f11257042adc96c6c52422ae31a4dc2bae953a"
+    },
+    "builder": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\build_shutter_android_diag.py",
+      "bytes": 47588,
+      "sha256": "2e8934b16a6d9b9548144334a854cd4e13ec7247b21f3c58a379b4d4aedc468e"
+    },
+    "host_runner": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\run_shutter_android_host.py",
+      "bytes": 11561,
+      "sha256": "09a79f1767d3ef514c59d332335114cb4ab7a56f36d981cffbc20192e6dbb86d"
+    },
+    "android_activity": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\android\\shutterdiag\\java\\jp\\wamsoft\\krkrz\\shutterdiag\\ShutterDiagActivity.java",
+      "bytes": 61464,
+      "sha256": "cb3746045fc1efc6480105ad766804a798329bc926eb48ee303cddb4bc6709e3"
+    },
+    "selftest": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R011-selftest.json",
+      "bytes": 46619,
+      "sha256": "e7b4d9e446a651dfc7c43d4e5753b816b60977f26de42f3561aa48991d5182ea",
+      "cases": 12,
+      "all_pass": true,
+      "positive_ok": true,
+      "positive_complete": true
+    },
+    "old_validator_replay": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R011-replay-r010.json",
+      "bytes": 506,
+      "sha256": "8f64c3b818e77d71f9dd4501d6adda75d0f703ebe2590b56a2459db1d57f62c2",
+      "all_seven_accepted_by_old_validator": true
+    },
+    "host_syntax": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R011-host-syntax.json",
+      "bytes": 1408,
+      "sha256": "04cee68376b6dd903d5fdcf2c70ba8f74312fdcdcde396bd654e1d6b6b0b67d0",
+      "engine_exit": 1,
+      "timed_out": false,
+      "result": "SD_CLEAN ok=0 errors=probe_unsupported; no TJS syntax exception",
+      "is_android_evidence": false
+    },
+    "native_build_summary": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R011-native-build.json",
+      "bytes": 1321,
+      "sha256": "6412dd5277347fbffd71c556877544fc2188e7ee505cb894042818740ba7b201"
+    }
+  },
+  "apk": {
+    "delivery": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-android-20261126-1\\TsukiOtome-ShutterProf-R011-debug.apk",
+      "bytes": 136652951,
+      "sha256": "9f22420a70d120bccda1563b8a1a686bd6df9a62cac00ce9292e8ece425fe65d"
+    },
+    "package": "org.tsukiotome.shutterprof",
+    "version_code": 5007,
+    "version_name": "R011-0.1",
+    "target_sdk": 36,
+    "min_sdk": 29,
+    "abi": "arm64-v8a",
+    "signature": "CN=R005 Shutter Diagnostic (original diagnostic key)",
+    "zipalign_16k_exit": 0,
+    "apksigner_exit": 0,
+    "zip64_marker": false,
+    "validation": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-android-20261126-1\\apk-validation.json",
+      "bytes": 6375,
+      "sha256": "1faed92f10babeb8519ad3947027ce29e87004a187e7713289b11bf2c0008514",
+      "ok": true,
+      "formal_untouched": true,
+      "native_identity_ok": true,
+      "data_identity_ok": true,
+      "fixture_identity_ok": true,
+      "fixture_embedded": true,
+      "profile_identity_ok": true,
+      "console_engine_ok": true
+    },
+    "identity": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-android-20261126-1\\diag-identity.json",
+      "bytes": 7584,
+      "sha256": "a555b97895ee4c11a89d1944a4762d490162261022d8bd604d0e1e0041fec4a3"
+    },
+    "data_xp3": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-android-20261126-1\\data.xp3",
+      "bytes": 98522594,
+      "sha256": "69bede4b32b7c65272fcf92d29cfdca2d88ed90f124307b2449f357983803da3",
+      "file_count": 746,
+      "files_manifest": {
+        "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-android-20261126-1\\data-files.json",
+        "bytes": 124940,
+        "sha256": "c0e97109d2694c516f82c63bbca74c40501d2cd6e1fc9e4545486932058cf858"
+      }
+    },
+    "native": {
+      "libkrkrz.so": {"bytes": 15845888, "sha256": "b57b3cfc9b3626e2234dfb2db7e1c53281270186f5e823223378903360c3e544"},
+      "libSDL3.so": {"bytes": 2358640, "sha256": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753"},
+      "libc++_shared.so": {"bytes": 1253544, "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"}
+    },
+    "round": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-android-20261126-1\\round.json",
+      "bytes": 569,
+      "sha256": "a1236879497bbf3b6b0702ede3b45ce8345b22d9e5c03265196aa2bb81d8a4fd"
+    },
+    "validation_apk_check": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R011-apk-check.json",
+      "bytes": 667,
+      "sha256": "6b2c014f43d881aaefe8e9043c1d02c70e27023531b1c53f83a9a99bf238df5d",
+      "ok": true
+    },
+    "build_log": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R011-android-20261126-1\\build.log",
+      "bytes": 3183,
+      "sha256": "472768a1d1dce0a6ae231dbe451d48e0217b84dda6f309177ea9d656e9056568"
+    }
+  },
+  "device": {
+    "status": "not_tested_no_device_attached",
+    "adb_devices": "empty",
+    "apk_not_installed": true,
+    "automatic_collection_executed": false,
+    "single_collection_ready": true,
+    "android_pass_claimed": false,
+    "expected_after_user_single_click": [
+      "runs/<run>/result.trace.txt (UTF-16LE; unique terminal SD_EOF)",
+      "runs/<run>/frames/sentinel_off_t0.png",
+      "runs/<run>/frames/sentinel_on_t0.png",
+      "runs/<run>/frames/sentinel_off_t500.png",
+      "runs/<run>/frames/sentinel_on_t500.png",
+      "console/console.logcat.txt + console-source.json",
+      "console/app-exit-history.json / process-observation.json / run-request.json / progress.txt"
+    ]
+  },
+  "known_limitations": [
+    "Android not installed/run/collected; no device RGBA or C/op values.",
+    "No automatic collection performed; APK is ready for one GPT-reviewed collection.",
+    "Skipped per user decision: old 62-frame run, Windows 12-pass, full old selftest, full 4.25GB APK, GPU/production optimization, S/R/C route.",
+    "Skipped broader log/field gates: SD_IO/SD_CONSOLE_PROBE item-by-item review, some auxiliary R010 fields, exhaustive per-pass C attribution, non-critical resource cross-tables.",
+    "Synthetic positive is protocol-only; shares withheld for synthetic runs.",
+    "The 5007 build succeeded from the workspace staging path after AAPT2 stableIds EINVAL on D:/Dev paths; this is a host build-path/AV issue, not a source/native failure."
+  ],
+  "failure_attempts": [
+    "Old validator accepted all seven R010 bad paths (see R011-replay-r010.json).",
+    "New validator fixed three implementation errors before 12/12: Failures .append adapter, begin_pos/list index, synthetic PASS/ROWS frame ordering.",
+    "Gradle/AAPT2 stableIds.txt EINVAL on D:/Dev R011 work dir; reproduced on shorter D:/Dev path; succeeded from workspace staging path.",
+    "First direct Gradle retry used a nonexistent sdk/JDK path and fell back to jdk-26/jlink failure; corrected to D:/Dev/TsukiAndroid/jdk/jdk-21.0.13+9.",
+    "APK checker initially decoded UTF-16LE AfterInit.tjs as UTF-8; fixed BOM decoding, APK unchanged."
+  ],
+  "not_claimed": [
+    "No Android PASS, no device pixel equivalence, no device C/op data.",
+    "No S/R/C route selected; no production optimization.",
+    "No pure-tool R012 started.",
+    "No notification to the user for testing before GPT review."
+  ]
+}
