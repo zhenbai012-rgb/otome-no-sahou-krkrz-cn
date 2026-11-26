@@ -628,6 +628,32 @@ def _check_console_provenance(run: Path, provenance: dict, text: str, path: Path
             failures.append("console: no SDL/engine logcat lines")
         elif not any(not message.startswith("SD_") for message in messages):
             failures.append("console: logcat contains only SD_* fixture events")
+        if strict:
+            actual_request = request or _load_json(run / "run-request.json") or {}
+            expected_run = actual_request.get("run") or run.name
+            expected_pid = actual_request.get("pid", -1)
+            for raw_line in text.splitlines():
+                match = _THREADTIME.match(raw_line)
+                if match and int(match.group(1)) != int(expected_pid):
+                    failures.append("console: raw logcat pid differs from run-request pid")
+                    break
+            # END alone cannot show that the ring buffer retained the start.
+            # Bind both existing fixture start markers to this exact run.
+            for marker in ("SD_BOOT", "SD_RUN_BEGIN"):
+                starts = [message for message in messages if message.startswith(marker + " ")]
+                if len(starts) != 1:
+                    failures.append(f"console: {marker} count {len(starts)} != 1")
+                    continue
+                try:
+                    fields = parse_fields(starts[0])
+                except ValueError as exc:
+                    failures.append(f"console: {marker} parse {exc}")
+                    continue
+                if fields.get("run") != expected_run:
+                    failures.append(f"console: {marker} run differs from run-request")
+                expected_mode = actual_request.get("mode")
+                if expected_mode and fields.get("mode") != expected_mode:
+                    failures.append(f"console: {marker} mode differs from run-request")
     elif kind in ("logcore_file", "windows_console_file"):
         if supported is not True:
             failures.append("console: host LogCore source claims unsupported file logging")
@@ -2351,12 +2377,15 @@ def _write_console_probe_run(root: Path, *, non_sd: bool = True,
     root.mkdir(parents=True, exist_ok=True)
     lines = [
         "11-26 13:57:40.000  1234  1234 I SDL/APP : TVP Log system initialized with level: 2",
-        "11-26 13:57:40.100  1234  1234 I SDL/APP : SD_BOOT mode=correctness",
         "11-26 13:57:40.200  1234  1234 I SDL/APP : SD_CLEAN ok=1 errors=none planned=0 owners=0 temps=0 singles=0 muted=1",
         "11-26 13:57:40.300  1234  1234 I SDL/APP : SD_END ok=1 mode=correctness failed=0 error=none",
     ]
     if not non_sd:
         lines = lines[1:]
+    lines[0:0] = [
+        f"11-26 13:57:39.000  1234  1234 I SDL/APP : SD_BOOT mode=correctness run={root.name}",
+        f"11-26 13:57:39.100  1234  1234 I SDL/APP : SD_RUN_BEGIN mode=correctness run={root.name}",
+    ]
     text = "\n".join(lines) + "\n"
     console = root / "console.logcat.txt"
     console.write_bytes(text.encode("utf-8"))

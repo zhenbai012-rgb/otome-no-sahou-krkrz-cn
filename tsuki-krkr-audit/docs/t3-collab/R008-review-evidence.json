@@ -1,0 +1,245 @@
+{
+  "apk_sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43",
+  "fixture_embedded": true,
+  "native": {
+    "lib/arm64-v8a/libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+    "lib/arm64-v8a/libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+    "lib/arm64-v8a/libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+  },
+  "console_engine": {
+    "schema": "R008-console-engine-probe-1",
+    "platform": "android",
+    "libkrkrz_sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+    "libkrkrz_bytes": 15826576,
+    "has_console_filename_string": false,
+    "has_logging_to_string": false,
+    "symbols": {
+      "TVPStartLogToFile": {
+        "present": true,
+        "size": 4,
+        "mangled": "_Z17TVPStartLogToFileb",
+        "instructions": 1,
+        "stub_ret": true
+      },
+      "TVPSetLogLocation": {
+        "present": true,
+        "size": 4,
+        "mangled": "_Z17TVPSetLogLocationRKN3TJS10tTJSStringE",
+        "instructions": 1,
+        "stub_ret": true
+      },
+      "TVPOnError": {
+        "present": true,
+        "size": 4,
+        "mangled": "_Z10TVPOnErrorv",
+        "instructions": 1,
+        "stub_ret": true
+      }
+    },
+    "file_logging_supported": false,
+    "reason": "libkrkrz.so has no krkr.console.log/Logging-to strings and TVPStartLogToFile/TVPSetLogLocation/TVPOnError are single-ret stubs; TVP_USE_LOGCORE is mobile-off. Android engine logs go to logcat.",
+    "source": {
+      "engine": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\stripped_native_libs\\debug\\stripDebugDebugSymbols\\out\\lib\\arm64-v8a\\libkrkrz.so",
+      "log_impl": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\utils\\LogImpl.cpp",
+      "logcore": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\utils\\LogCore.cpp",
+      "probe_command": "D:\\Dev\\TsukiAndroid\\sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\llvm-readelf.exe --dyn-syms D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\stripped_native_libs\\debug\\stripDebugDebugSymbols\\out\\lib\\arm64-v8a\\libkrkrz.so; D:\\Dev\\TsukiAndroid\\sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\llvm-objdump.exe -d --start-address=<sym> --stop-address=<sym+size>"
+    }
+  },
+  "host_smoke": {
+    "ok": true,
+    "content_ok": true,
+    "strict": true,
+    "complete": true,
+    "device_pass": false,
+    "failures": [],
+    "mode": "smoke",
+    "result": "D:\\Projects\\tsuki-otome\\r008-host-small-1\\run-correctness\\diag\\host-correctness-20261126-142930\\result.trace.txt",
+    "frames": 2,
+    "content_frames": 2,
+    "distinct_images": 2,
+    "node_frames": 2,
+    "io": {
+      "present": true,
+      "path": "D:\\Projects\\tsuki-otome\\r008-host-small-1\\run-correctness\\diag\\host-correctness-20261126-142930\\io-roundtrip.txt",
+      "bytes": 6088,
+      "sha256": "8ed1a5a3da215553e46379c13fa169f54892f45b1d538b86c8acbdbf53b039b7",
+      "lines": 5,
+      "load_supported": "1",
+      "roundtrip": "1"
+    },
+    "checkpoint": {
+      "present": true,
+      "path": "D:\\Projects\\tsuki-otome\\r008-host-small-1\\run-correctness\\diag\\host-correctness-20261126-142930\\progress.txt",
+      "count": 15,
+      "last": {
+        "seq": "15",
+        "stage": "exit",
+        "mode": "correctness",
+        "run": "host-correctness-20261126-142930",
+        "ticks": "17765699",
+        "done": "2",
+        "total": "2",
+        "phase": "exit",
+        "ok": "1"
+      },
+      "final_stage": "exit"
+    },
+    "platform": {
+      "platform": "unknown",
+      "openGLES": "-1",
+      "os_enc": "01k02202701x02802g02c00101b01h00100i00h00f00h00f00i00n00j00l001",
+      "os_len": "21",
+      "processors": "8",
+      "exe_bits": "32",
+      "os_text": "Windows NT 10.0.1624 ",
+      "legacy": "0"
+    },
+    "process": {
+      "present": true,
+      "path": "D:\\Projects\\tsuki-otome\\r008-host-small-1\\run-correctness\\diag\\host-correctness-20261126-142930\\process.json",
+      "exit_code": 0,
+      "timed_out": false,
+      "state": "known",
+      "raw": {
+        "schema": "R008-host-process-1",
+        "command": [
+          "D:\\Projects\\tsuki-otome\\r008-host-small-1\\run-correctness\\tvpwin32.exe"
+        ],
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_ms": 9773,
+        "engine": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\runtime\\run\\tvpwin32.exe",
+        "engine_sha256": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f",
+        "started_at": "2026-11-26T14:29:41+08:00",
+        "pid": 18108
+      }
+    },
+    "console": {
+      "present": true,
+      "path": "D:\\Projects\\tsuki-otome\\r008-host-small-1\\run-correctness\\diag\\host-correctness-20261126-142930\\krkr.console.log",
+      "sd_end_count": 1,
+      "sd_clean_count": 1,
+      "source_kind": "logcore_file",
+      "complete": true,
+      "provenance": {
+        "schema": "R008-console-source-1",
+        "run": "host-correctness-20261126-142930",
+        "mode": "correctness",
+        "generated_at": "2026-11-26T14:29:41+08:00",
+        "platform": "host",
+        "engine_file_logging": {
+          "supported": true,
+          "reason": "Windows host uses LogCore (TVP_USE_LOGCORE on); krkr.console.log is a real file",
+          "evidence": {
+            "schema": "R008-console-engine-probe-1",
+            "platform": "host",
+            "file_logging_supported": true,
+            "reason": "Windows host uses LogCore (TVP_USE_LOGCORE on); krkr.console.log is a real file",
+            "source": {
+              "log_impl": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\utils\\LogCore.cpp"
+            }
+          }
+        },
+        "file_search": [
+          {
+            "path": "D:\\Projects\\tsuki-otome\\r008-host-small-1\\run-correctness\\diag\\host-correctness-20261126-142930\\krkr.console.log",
+            "exists": true,
+            "bytes": 32938
+          }
+        ],
+        "note": "Windows host LogCore console. Not Android evidence and not a performance result.",
+        "found": true,
+        "complete": true,
+        "capture": {
+          "kind": "logcore_file",
+          "method": "LogCore TVPLogStreamHolder",
+          "command": "engine Debug.startLogToFile",
+          "pid": -1,
+          "errors": "",
+          "path": "D:\\Projects\\tsuki-otome\\r008-host-small-1\\run-correctness\\diag\\host-correctness-20261126-142930\\krkr.console.log",
+          "bytes": 32938,
+          "sha256": "e474ae135296be9203230a0747fc924426184264f9cda32162fd697ac9f04ea4",
+          "lines": 148,
+          "engine_tag_lines": 148,
+          "has_engine_tag": true,
+          "non_sd_engine_lines": 128,
+          "has_non_sd_engine_line": true,
+          "sd_end_count": 1,
+          "sd_clean_count": 1,
+          "has_sd_end": true,
+          "has_sd_clean": true,
+          "truncated": false,
+          "first_line": "==============================================================================",
+          "last_line": "14:29:41 SD_CKPT seq=15 stage=exit mode=correctness run=host-correctness-20261126-142930 ticks=17765699 done=2 total=2 phase=exit ok=1",
+          "complete": true
+        }
+      }
+    },
+    "console_probe": {
+      "schema": "R008-console-probe-1",
+      "file_logging_supported": "1",
+      "set_ok": "1",
+      "start_log_called": "1",
+      "readback": "01z02202501y00r00g00g00f00g01x00g02902b02802301y01w02d02c00g02d02c02e02402200e02802d02802601y00g02b00h00h00p00e02102802c02d00e02c02601u02502500e00i00g02b02e02700e01w02802b02b01y01w02d02701y02c02c00g02c01u02f01y01x01u02d01u00g",
+      "readback_len": "75",
+      "error": "none"
+    },
+    "last_checkpoint": {
+      "seq": "15",
+      "stage": "exit",
+      "mode": "correctness",
+      "run": "host-correctness-20261126-142930",
+      "ticks": "17765699",
+      "done": "2",
+      "total": "2",
+      "phase": "exit",
+      "ok": "1"
+    },
+    "note": "Smoke/partial validation only; not the full 62-frame protocol and never an Android PASS."
+  },
+  "targeted_logcat_probes": {
+    "positive": {
+      "accepted": true,
+      "failures": []
+    },
+    "missing_begin": {
+      "accepted": false,
+      "failures": [
+        "console: SD_RUN_BEGIN count 0 != 1"
+      ]
+    },
+    "foreign_pid": {
+      "accepted": false,
+      "failures": [
+        "console: raw logcat pid differs from run-request pid"
+      ]
+    },
+    "wrong_run": {
+      "accepted": false,
+      "failures": [
+        "console: SD_BOOT run differs from run-request",
+        "console: SD_RUN_BEGIN run differs from run-request"
+      ]
+    }
+  },
+  "selftest": {
+    "ok": true,
+    "probes": 62,
+    "path": "D:\\Projects\\tsuki-otome\\.local\\R008-review-selftest-final.json",
+    "sha256": "83b04b0ba1baa6e7ce1d86da676d3d11b84e037b1aa2afb4da8bbfdb62d43d77"
+  },
+  "first_review_selftest": {
+    "ok": false,
+    "failed": [
+      "console/logcat_engine_line_positive"
+    ],
+    "reason": "duplicate SD_BOOT in synthetic helper, corrected"
+  },
+  "java_checks": 29,
+  "apk_signature_verified": true,
+  "zipalign_exit": 0,
+  "native_stub_disassembly_ret": true,
+  "host_review_fix_only_no_apk_rebuild": true,
+  "validator_sha256": "0821e9ef3a88a0c600154d39cfa08187377d33ef9268b54d9ea17585346e23cc",
+  "engine_launches_by_gpt": 0
+}
