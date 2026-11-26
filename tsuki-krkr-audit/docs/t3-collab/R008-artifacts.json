@@ -7,7 +7,8 @@
     "commit": "d77e2454865c2ad9e2292c16524556a8f5681652",
     "source_baseline_commit": "80c53d5",
     "task_sha256": "7bb11d82492641183ba3e686063b51f43cce60e1599f162f77013aef1194ea81",
-    "candidate_commit": "c0a0f5f9ef3d7b431e8fc678c492cecd8fb288c9"
+    "candidate_commit": "345e11a4269f87dbf8d5c82534f091402773f966",
+    "preceding_code_commit": "c0a0f5f9ef3d7b431e8fc678c492cecd8fb288c9"
   },
   "provider": {
     "requested": "deepseek-harness/acpRegistry, model [\"qw\",\"deepseek-v4.1-flash-1017\"], shared",
@@ -139,7 +140,7 @@
     "tsuki-krkr-audit/android/shutterdiag/gradle/app.build.gradle": "f10ead133514de4e7eaadc1257bf474b46063330fe3a06326f90c98f1d3c768f",
     "tsuki-krkr-audit/pipeline/build_shutter_android_diag.py": "15e0ce4208f11e30ca3713e494ed7d28fde8715ac74749afd39ddd0c1a360b8b",
     "tsuki-krkr-audit/pipeline/run_shutter_android_host.py": "a9459d56a0264580ab532130146398b38e5e95e6352d6382a2114248dfadb2fd",
-    "tsuki-krkr-audit/pipeline/verify_shutter_android.py": "c1bd5c7465cb6e9690263b7e53c2b49456f9e4ee55832986f787bad6e4101932"
+    "tsuki-krkr-audit/pipeline/verify_shutter_android.py": "73ae51866684c00cb22220bfae361f7f7b96a0ca79956a9424bd6cef2103f3ad"
   },
   "commands": [
     {
