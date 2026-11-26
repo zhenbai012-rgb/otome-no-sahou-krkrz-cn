@@ -4,14 +4,15 @@
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
     "latest_review": "docs/t3-collab/R007-review-2026-11-26.md",
-    "review_verdict": "ACCEPT_FOR_XIAOMI14_CORRECTNESS_RETEST",
-    "current_task": "docs/t3-collab/R007-task-dsh-2026-11-26.md",
+    "review_verdict": "DEVICE_PIXEL_TRACE_EQUIVALENCE_CONFIRMED_LOGGING_INCOMPLETE",
+    "current_task": "docs/t3-collab/R008-task-dsh-2026-11-26.md",
     "scope": "Host measurement repairs accepted; prepare isolated Android shutter diagnostic APK and existing backend counters; production planned stays disabled",
-    "phase": "awaiting_xiaomi14_correctness_export",
+    "phase": "R008_logging_and_export_provenance",
     "diagnostic_apk": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\review-fix\\TsukiOtome-ShutterDiag-R007-0.2-debug.apk",
     "diagnostic_apk_sha256": "68b5ef15d4c552f7f3d49d23eeb618278c1e20dbe7c837dca5e40fdb957bf913",
-    "latest_device_review": "docs/t3-collab/R006-device-review-2026-11-26.md",
-    "device_correctness_verified": false
+    "latest_device_review": "docs/t3-collab/R007-device-return-review-2026-11-26.md",
+    "device_correctness_verified": false,
+    "device_pixel_trace_verified": true
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",

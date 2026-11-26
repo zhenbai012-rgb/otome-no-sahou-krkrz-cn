@@ -1,0 +1,980 @@
+{
+  "source": "E:\\app\\uuyc\\GameViewer\\Download\\TsukiOtome-ShutterDiag-R007-23127PN0CC.zip",
+  "source_sha256": "91275cfd22c3d8899ffa583df7b9e5285ec5ba513c06dbea781eeb4f39c11ef1",
+  "engine_launches": 0,
+  "hash_failures": [],
+  "manifest": {
+    "device": {
+      "model": "23127PN0CC",
+      "manufacturer": "Xiaomi",
+      "device": "houji",
+      "android": "16",
+      "sdk": 36,
+      "page_size": 4096,
+      "abis": "arm64-v8a",
+      "package": "org.tsukiotome.shutterdiag",
+      "version_name": "R007-0.1",
+      "version_code": 5003,
+      "display_width": 1200,
+      "display_height": 2670,
+      "display_density_dpi": 480,
+      "refresh_hz": 120.00000762939453
+    },
+    "apk_sha256": "d7b3cbb575a3fdacb55390bd7b0aaf83dea8f5711f462318ab2d0b837811ab98",
+    "latest_run": "20261126-135737",
+    "runs": [
+      "20261126-083831",
+      "20261126-135737"
+    ]
+  },
+  "apk_identity_exact": true,
+  "export_validation": {
+    "ok": false,
+    "failures": [
+      "run 20261126-083831: request build mismatch",
+      "run 20261126-083831: request data hash mismatch",
+      "console/krkr.console.log missing"
+    ],
+    "synthetic": false,
+    "device_pass": false,
+    "runs": [
+      "20261126-083831",
+      "20261126-135737"
+    ]
+  },
+  "strict_correctness": {
+    "ok": false,
+    "complete": false,
+    "device_pass": false,
+    "failures": [
+      "console: missing complete console log"
+    ],
+    "mode": "correctness",
+    "frames": 62,
+    "traces": 62,
+    "image_pairs": 62,
+    "diff_frames": 0,
+    "controls": 6,
+    "content_frames": 62,
+    "distinct_images": 39,
+    "planned_a": 0,
+    "planned_b": 81,
+    "trace_counts": {
+      "nodes": 8298,
+      "clocks": 124,
+      "events": 46,
+      "sounds": 22
+    },
+    "console": {
+      "present": false
+    },
+    "process": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737\\process.json",
+      "exit_code": 0,
+      "timed_out": false,
+      "state": "known",
+      "raw": {
+        "schema": "R007-device-process-1",
+        "run": "20261126-135737",
+        "source": "ApplicationExitInfo",
+        "observed": true,
+        "exit_code": 0,
+        "reason": "EXIT_SELF",
+        "reason_code": 1,
+        "status": 0,
+        "timestamp_ms": 1795672781423,
+        "exit_self": true
+      }
+    },
+    "checkpoint": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737\\progress.txt",
+      "count": 264,
+      "last": {
+        "seq": "264",
+        "stage": "exit",
+        "mode": "correctness",
+        "run": "20261126-135737",
+        "ticks": "123148",
+        "done": "62",
+        "total": "62"
+      },
+      "final_stage": "exit"
+    },
+    "io": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737\\io-roundtrip.txt",
+      "bytes": 6078,
+      "sha256": "0d29afcb477ce5ce244ed64cf28194a0e7ed96a18f311c896a651ffd25c2ddfe",
+      "lines": 5,
+      "load_supported": "1",
+      "roundtrip": "1"
+    },
+    "platform": {
+      "platform": "android",
+      "openGLES": "320",
+      "os_enc": "01902202702e02h00100n00f00i00f00i00k00p00e01u02701x02b02802201x00i00l00e00i00i00e02000h01w00k01x00m00m00q01v01w01x00p00m00e01u01v00i00l00m00j00q00l00j00j",
+      "os_len": "51",
+      "processors": "8",
+      "exe_bits": "64",
+      "os_text": "Linux 6.1.138-android14-11-g0c3d559bcd85-ab14529422",
+      "legacy": "0"
+    },
+    "schema": "R007-android-1",
+    "summary": {
+      "ok": "1",
+      "mode": "correctness",
+      "failed": "0",
+      "error": "none"
+    },
+    "last_checkpoint": {
+      "seq": "264",
+      "stage": "exit",
+      "mode": "correctness",
+      "run": "20261126-135737",
+      "ticks": "123148",
+      "done": "62",
+      "total": "62"
+    }
+  },
+  "nonterminal_diagnostic": {
+    "ok": true,
+    "complete": true,
+    "device_pass": false,
+    "failures": [],
+    "mode": "correctness",
+    "frames": 62,
+    "traces": 62,
+    "image_pairs": 62,
+    "diff_frames": 0,
+    "controls": 6,
+    "content_frames": 62,
+    "distinct_images": 39,
+    "planned_a": 0,
+    "planned_b": 81,
+    "trace_counts": {
+      "nodes": 8298,
+      "clocks": 124,
+      "events": 46,
+      "sounds": 22
+    },
+    "console": {
+      "present": false
+    },
+    "process": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737\\process.json",
+      "exit_code": 0,
+      "timed_out": false,
+      "state": "known",
+      "raw": {
+        "schema": "R007-device-process-1",
+        "run": "20261126-135737",
+        "source": "ApplicationExitInfo",
+        "observed": true,
+        "exit_code": 0,
+        "reason": "EXIT_SELF",
+        "reason_code": 1,
+        "status": 0,
+        "timestamp_ms": 1795672781423,
+        "exit_self": true
+      }
+    },
+    "checkpoint": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737\\progress.txt",
+      "count": 264,
+      "last": {
+        "seq": "264",
+        "stage": "exit",
+        "mode": "correctness",
+        "run": "20261126-135737",
+        "ticks": "123148",
+        "done": "62",
+        "total": "62"
+      },
+      "final_stage": "exit"
+    },
+    "io": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737\\io-roundtrip.txt",
+      "bytes": 6078,
+      "sha256": "0d29afcb477ce5ce244ed64cf28194a0e7ed96a18f311c896a651ffd25c2ddfe",
+      "lines": 5,
+      "load_supported": "1",
+      "roundtrip": "1"
+    },
+    "platform": {
+      "platform": "android",
+      "openGLES": "320",
+      "os_enc": "01902202702e02h00100n00f00i00f00i00k00p00e01u02701x02b02802201x00i00l00e00i00i00e02000h01w00k01x00m00m00q01v01w01x00p00m00e01u01v00i00l00m00j00q00l00j00j",
+      "os_len": "51",
+      "processors": "8",
+      "exe_bits": "64",
+      "os_text": "Linux 6.1.138-android14-11-g0c3d559bcd85-ab14529422",
+      "legacy": "0"
+    },
+    "schema": "R007-android-1",
+    "summary": {
+      "ok": "1",
+      "mode": "correctness",
+      "failed": "0",
+      "error": "none"
+    },
+    "last_checkpoint": {
+      "seq": "264",
+      "stage": "exit",
+      "mode": "correctness",
+      "run": "20261126-135737",
+      "ticks": "123148",
+      "done": "62",
+      "total": "62"
+    }
+  },
+  "pixel_pairs": [
+    {
+      "sample": "c1-advance-t1-ec01-00",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "c9a15f97464496dfa811885f82370d29a64c5093b5de9b6f48c63f775aa91dff"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-01",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "b9239ac095e7f3d6a2727001c61b928034132ca5f5fec524244603a77c3d8049"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-02",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "046eacccb7d0bdf266e4abfce2bf4e8995154e7b945325cc5105d0884d68b036"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-03",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "53ef65aa4192b1d1b080ebbd467a4ff60cde6922078d45d0dfbfa442ea10821d"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-04",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "cb3146a86ee0cabc736f7c6f8833dc05d91d20d5e04a7ed85121c62482732880"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-05",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "7864b8bd825b83deb98eb67e9696e65049ae0b38f911e911183473d6b841d89f"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-06",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "474afdf3f29e0d5e529757f5997795d896c177d33ed8ebc4ee30a84254390b26"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-07",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "78860c2b9cf9a2d65d4121bcf745f75d9b1077c4335c0710f1a052755d77120f"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-08",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "fdceea33b9a7b605e8372ac2b62f1ac7246dd98ab1bb4203eaf6bba3914ca19c"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-09",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "e9e76880fe49bef04fc4b1ded8ebaf26d6c4f20ace748e3ca70f2441a42e085d"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-10",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "8ca3fff90903eb451780b1adc06ce4f4d5560cb1edf076270737d7346f7097c7"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-11",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "bbc772e99e86b44e49970a44e4f5c6af319dced493f982f9a32dad319b111360"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-12",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-13",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-14",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-15",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-16",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-17",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    },
+    {
+      "sample": "c1-advance-t1-ec01-18",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    },
+    {
+      "sample": "c2-advance-t2-idea-00",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "894f3e8e2889c6a391924cc00e5c404a6b22788b42ef740f8bc199410e04253d"
+    },
+    {
+      "sample": "c2-advance-t2-idea-01",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "38df59eaa137836d9d7d05963b64f9788e2981785bd8b977fbcd76f186956d46"
+    },
+    {
+      "sample": "c2-advance-t2-idea-02",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "742d9c36877bd223cbe4387223ab883530b513461cb83a28be4a3fb283a651e5"
+    },
+    {
+      "sample": "c2-advance-t2-idea-03",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "7693535f9600849fcdc0bb779f26870e9d4a849370d4b4ad8ad0b0b8f2be29bd"
+    },
+    {
+      "sample": "c2-advance-t2-idea-04",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "4da9a63b531a7a644b49c68435bd7acffe996eba4c5c32827542e806f83b8a2d"
+    },
+    {
+      "sample": "c2-advance-t2-idea-05",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "04632c705a4a8c156f4c5449ea79e6afe74cd4fe768e1064c2e63c627509458c"
+    },
+    {
+      "sample": "c2-advance-t2-idea-06",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "6b7c93de108d0c10d37ca22a284ca4c45d872218937f1ea4499ce7e0ceff0ce8"
+    },
+    {
+      "sample": "c2-advance-t2-idea-07",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "498b8e84e61dbbf6e5dc3af141fb542674b7410b178ae1819dce49123e5b756b"
+    },
+    {
+      "sample": "c2-advance-t2-idea-08",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "e4441b0fd583c92396f00741948e39a129f04e6bffd48e9323b14d67836d57f7"
+    },
+    {
+      "sample": "c2-advance-t2-idea-09",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "90f4bb2fd863863b78dbca40e5bd2261815acc5bb2cbc524e03293ce36a1136a"
+    },
+    {
+      "sample": "c2-advance-t2-idea-10",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "75d346e44531dc48f9fe90644a42835de508c0599a92543d28661f92c31a2c8e"
+    },
+    {
+      "sample": "c2-advance-t2-idea-11",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "525c4b6df2c9506391e146db721662b797133ad3136f0a1e7b3cb60a76efe193"
+    },
+    {
+      "sample": "c2-advance-t2-idea-12",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9a0a29582f81cb2d7e230d0bce5f434ea4d387dc5f574f6ed05987add3130b47"
+    },
+    {
+      "sample": "c2-advance-t2-idea-13",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9a0a29582f81cb2d7e230d0bce5f434ea4d387dc5f574f6ed05987add3130b47"
+    },
+    {
+      "sample": "c2-advance-t2-idea-14",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9a0a29582f81cb2d7e230d0bce5f434ea4d387dc5f574f6ed05987add3130b47"
+    },
+    {
+      "sample": "c2-advance-t2-idea-15",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9a0a29582f81cb2d7e230d0bce5f434ea4d387dc5f574f6ed05987add3130b47"
+    },
+    {
+      "sample": "c2-advance-t2-idea-16",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9a0a29582f81cb2d7e230d0bce5f434ea4d387dc5f574f6ed05987add3130b47"
+    },
+    {
+      "sample": "c2-advance-t2-idea-17",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9a0a29582f81cb2d7e230d0bce5f434ea4d387dc5f574f6ed05987add3130b47"
+    },
+    {
+      "sample": "c2-advance-t2-idea-18",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9a0a29582f81cb2d7e230d0bce5f434ea4d387dc5f574f6ed05987add3130b47"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-00",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9cc94bb0d0e98f9281a0cf7a2f699c0f2bc83aa7f8e86327db41fe252ec86528"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-01",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "b17e68d302b0612fe350d8c95ab591711686b71ef1d09d7446fcff025331e130"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-02",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "e4f0e0153e8671e338a62590cfde70f5cca98d83e89eb702ff4dfacb9bed082b"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-03",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-04",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9cc94bb0d0e98f9281a0cf7a2f699c0f2bc83aa7f8e86327db41fe252ec86528"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-05",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "9e849d4fd7628eaa82ed8d6c897e6637fa31aff07bd134022b4f402c732afc5e"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-06",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "5d5f6d3e2feba7238db11a22a64b6f435e327bbc2f4f7e33ba050209eb9f922e"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-07",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "b17e68d302b0612fe350d8c95ab591711686b71ef1d09d7446fcff025331e130"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-08",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    },
+    {
+      "sample": "c3-seek-t2-ec01-09",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "32ad0bd191085b55b877cecbf80b0f29c8e426873ac23c3cb08569b834a552aa"
+    },
+    {
+      "sample": "c4-rebind-t1-00",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "80897ac617c2b748b934e408dea1b7fe76bdeebb3dde5ca37d4f7341bc44c0b5"
+    },
+    {
+      "sample": "c4-rebind-t1-01",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "b3d21e1c024b52dd06e6d85d5c0b2d418c2e057a0e08eca1e3aa82530149f330"
+    },
+    {
+      "sample": "c4-rebind-t1-02",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "736141d9e9ef57f1c268b0526cc69e13b2f764c4288698690d477be70d56ba5e"
+    },
+    {
+      "sample": "c4-rebind-t1-03",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "df5611f19264220952b15126717127481508b85ded7f4e08e44d6e7d6ece32d8"
+    },
+    {
+      "sample": "c4-rebind-t1-04",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "736141d9e9ef57f1c268b0526cc69e13b2f764c4288698690d477be70d56ba5e"
+    },
+    {
+      "sample": "c4-rebind-t1-05",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "e64f00bfd1e753aa01ef204194ce5f102d588383d50871198c9fd32e30f6e226"
+    },
+    {
+      "sample": "c5-cancel-t1-00",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "c9a15f97464496dfa811885f82370d29a64c5093b5de9b6f48c63f775aa91dff"
+    },
+    {
+      "sample": "c5-cancel-t1-01",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "44655796cddbe082bd18d43be795e6c05d662ac3c9e278cca9852f07bf2c6d20"
+    },
+    {
+      "sample": "c5-cancel-t1-02",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "363d67c49e9712fd4588d61ed27eff70fbb1678dce5a1b67e0d194aad86b4daf"
+    },
+    {
+      "sample": "c5-cancel-t1-reenter",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "c9a15f97464496dfa811885f82370d29a64c5093b5de9b6f48c63f775aa91dff"
+    },
+    {
+      "sample": "c6-replace-all-t1-00",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "80897ac617c2b748b934e408dea1b7fe76bdeebb3dde5ca37d4f7341bc44c0b5"
+    },
+    {
+      "sample": "c6-replace-all-t1-01",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "474afdf3f29e0d5e529757f5997795d896c177d33ed8ebc4ee30a84254390b26"
+    },
+    {
+      "sample": "c6-replace-all-t1-02",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "bbc772e99e86b44e49970a44e4f5c6af319dced493f982f9a32dad319b111360"
+    },
+    {
+      "sample": "c6-replace-all-t1-03",
+      "diff_pixels": 0,
+      "max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgba_sha256": "f9da4e6202803961f536dd1c40b1014bbcfd7438c38f25efd52bc34e7c48cee6"
+    }
+  ],
+  "pairs": 62,
+  "diff_pairs": 0,
+  "terminal": [
+    "SD_IO schema=R007-io-probe-1 text_save=1 load_supported=1 text_load=1 roundtrip=1 enabled=1 probe_file=io-roundtrip.txt error=none",
+    "SD_CB_DONE cases=6 frames=62 expected=62",
+    "SD_CLEAN ok=1 errors=none planned=0 owners=0 temps=0 singles=0 muted=1",
+    "SD_END ok=1 mode=correctness failed=0 error=none",
+    "SD_EOF schema=R007-result-1 lines=75"
+  ],
+  "checkpoint_summary": {
+    "count": 264,
+    "first": {
+      "seq": "1",
+      "stage": "begin",
+      "mode": "correctness",
+      "run": "20261126-135737",
+      "ticks": "25695",
+      "done": "0",
+      "total": "62"
+    },
+    "last": {
+      "seq": "264",
+      "stage": "exit",
+      "mode": "correctness",
+      "run": "20261126-135737",
+      "ticks": "123148",
+      "done": "62",
+      "total": "62"
+    },
+    "elapsed_ms": 97453
+  },
+  "frame_render_timing_is_not_benchmark": true,
+  "exit_crosscheck": {
+    "requested_at": "2026-11-26T13:57:37+08:00",
+    "process": {
+      "schema": "R007-device-process-1",
+      "run": "20261126-135737",
+      "source": "ApplicationExitInfo",
+      "observed": true,
+      "exit_code": 0,
+      "reason": "EXIT_SELF",
+      "reason_code": 1,
+      "status": 0,
+      "timestamp_ms": 1795672781423,
+      "exit_self": true
+    },
+    "after_request": true,
+    "seconds_after_request": 124.423,
+    "matching_raw_history": [
+      {
+        "timestamp_ms": 1795672781423,
+        "reason_code": 1,
+        "reason": "EXIT_SELF",
+        "status": 0,
+        "importance": 100,
+        "process_name": "org.tsukiotome.shutterdiag",
+        "description": ""
+      }
+    ]
+  },
+  "import": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126"
+}
