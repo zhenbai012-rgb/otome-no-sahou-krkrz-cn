@@ -11,11 +11,13 @@
 
 ## 当前主线（2026-11-26）
 
-合页（`motion/シャッター縦`）性能优化。唯一权威任务书：
+合页（`motion/シャッター縦`）生产优化。用户最新决定为：
 
-`tsuki-krkr-audit/docs/合页性能优化-固定执行规程-dsh-2026-11-26.md`
+`tsuki-krkr-audit/docs/t3-collab/USER-DECISION-2026-11-26-optimization-sprint.md`
 
-最新复核（GPT，2026-11-26 01:06）的结论：上一轮性能报告与源码不一致，计时无效。**唯一交付范围是修正测量器的失败判定与资源释放，并按该文档第 3 节跑完 benchmark；暂不新增 native/GPU 实现，不再改 planned 算法。**
+R004/R008/R009已有证据直接采信，不重测旧证据。R011为最后工具轮（90分钟硬限）；下一轮R012起每轮必须有生产diff，不能继续纯日志/纯门禁/纯测量器。GPT已选路线A：接通existing planned生产候选，默认false，用同工作量/同动画时间轨迹A/B验收；未达标留false并当天转B，不反复微调planned。不等待完美分段。
+
+当前任务与运行writer见`tsuki-krkr-audit/docs/t3-collab/state.json`；具体生产任务见`R012-task-dsh-2026-11-26.md`。固定执行规程继续作为正确性/计时方法参考，其§7“下一轮仅修测量器”是已完成的历史范围，不再阻止用户已授权的生产实验。
 
 ## 工作根
 

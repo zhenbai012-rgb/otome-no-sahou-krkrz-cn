@@ -3,18 +3,21 @@
   "t3_collaboration": {
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
-    "latest_review": "docs/t3-collab/R010-review-2026-11-26.md",
-    "review_verdict": "REWORK_PROFILE_GATES_AND_NATIVE_VOID_CALL",
-    "current_task": "docs/t3-collab/R011-task-dsh-2026-11-26.md",
+    "latest_review": "docs/t3-collab/R011-review-2026-11-26.md",
+    "review_verdict": "ACCEPT_ONE_SHOT_COLLECTION_WITH_KNOWN_LIMITATIONS",
+    "current_task": "docs/t3-collab/R012-task-dsh-2026-11-26.md",
     "scope": "Host measurement repairs accepted; prepare isolated Android shutter diagnostic APK and existing backend counters; production planned stays disabled",
-    "phase": "R011_targeted_profile_repair",
+    "phase": "R012_production_planned_A",
     "diagnostic_apk": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/TsukiOtome-ShutterDiag-R008-debug.apk",
     "diagnostic_apk_sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43",
     "latest_device_review": "docs/t3-collab/R008-device-review-2026-11-26.md",
     "device_correctness_verified": false,
     "device_pixel_trace_verified": true,
     "device_benchmark_protocol_verified": true,
-    "device_benchmark_frames": 923
+    "device_benchmark_frames": 923,
+    "user_decision": "docs/t3-collab/USER-DECISION-2026-11-26-optimization-sprint.md",
+    "tool_rounds_closed": true,
+    "production_diff_required": true
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",
