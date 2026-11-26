@@ -20,10 +20,7 @@ if(typeof global.TsukiShutterPlanned=="undefined")global.TsukiShutterPlanned=fal
 // random tables, owners or queued events. A native failure disables the flag
 // and replays the same ordered list through the CPU path once.
 if(typeof global.TsukiShutterGpu=="undefined")global.TsukiShutterGpu=false;
-global.QABMP.gpuEnabled=global.TsukiShutterGpu===true;
-global.QABMP.gpuKey="1be2e8efa5133184d067155f";
-global.QABMP.gpuFailed=false;
-global.QABMP=%[plannedEnabled:global.TsukiShutterPlanned===true,raw:%[],random:[],instances:[],timer:void,stats:%[raster:0,pixels:0,paint:0,resize:0,loads:0,shared:0,planned:0,gpuFrames:0,gpuQuads:0,gpuFallbacks:0]];
+global.QABMP=%[plannedEnabled:global.TsukiShutterPlanned===true,gpuEnabled:global.TsukiShutterGpu===true,gpuKey:"1be2e8efa5133184d067155f",gpuFailed:false,raw:%[],random:[],instances:[],timer:void,stats:%[raster:0,pixels:0,paint:0,resize:0,loads:0,shared:0,planned:0,gpuFrames:0,gpuQuads:0,gpuFallbacks:0]];
 for(var i=0;i<1024;i++)global.QABMP.random.push(int(global.Math.random()*16777216));
 global.QABMP.layer=function(w,h){var l=new global.Layer(global.kag,global.kag.fore.base);l.visible=false;l.hitThreshold=256;l.setImageSize(global.Math.max(1,w),global.Math.max(1,h));l.setSize(global.Math.max(1,w),global.Math.max(1,h));l.face=global.dfAlpha;l.holdAlpha=false;l.qRevision=0;return l;};
 global.QABMP.setPlannedEnabled=function(enabled){
