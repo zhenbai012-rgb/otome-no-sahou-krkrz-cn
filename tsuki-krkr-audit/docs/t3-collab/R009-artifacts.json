@@ -1,0 +1,344 @@
+{
+  "schema": "R009-artifacts-1",
+  "round": "R009",
+  "generated_at": "2026-11-26T15:40:00+08:00",
+  "status": "design_and_readonly_evidence_complete_awaiting_gpt_review",
+  "provider": {
+    "harness": "deepseek-harness / acpRegistry",
+    "mode": "shared",
+    "recursive_delegation": false,
+    "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
+    "executed_model": null,
+    "executed_model_note": "unknown; state.json executed_model is null"
+  },
+  "task": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R009-task-dsh-2026-11-26.md",
+    "bytes": 5762,
+    "sha256": "9323f846d578dc71564a4c87b9d90538bddc45edfd302910bea633611274051f"
+  },
+  "baseline": {
+    "source_commit": "3a15ef1267d5f806eb62c7a5f50e74559b04f6b3",
+    "source_commit_short": "3a15ef1",
+    "task_evidence_commit": "cc214e0f4fbdeefc500de801e93b096faa89b63a",
+    "task_evidence_commit_short": "cc214e0",
+    "production_module": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+      "bytes": 38381,
+      "sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+      "matches_r008_identity": true,
+      "diff_since_3a15ef1": false
+    },
+    "fixture": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/android/probe/shutter_android_fixture.tjs",
+      "bytes": 68513,
+      "sha256": "59d6a65afa91550225104982fa07741006e6de062b7b9b3253dea178a497e7b2"
+    }
+  },
+  "inputs": {
+    "original_zip": {
+      "path": "E:/app/uuyc/GameViewer/Download/TsukiOtome-ShutterDiag-R008-23127PN0CC.zip",
+      "bytes": 134053537,
+      "sha256": "8c2022085092b28f5fb0eb1cc291cbb5cfb23f10cb72d5851e11aca91d5123b7"
+    },
+    "apk": {
+      "path": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/TsukiOtome-ShutterDiag-R008-debug.apk",
+      "bytes": 136554163,
+      "sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43"
+    },
+    "data_xp3": {
+      "path": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/data.xp3",
+      "bytes": 98443434,
+      "sha256": "5e9283ee7dc6e5f802a24fd0409bcbf24f4546738ed898539acd1eff77ac8d08"
+    },
+    "benchmark_raw_csv": {
+      "path": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/device-return/benchmark-raw.csv",
+      "bytes": 35258,
+      "sha256": "1b21cf6e0e2f0a2aa6472117a71d041363f90b5560f76ce46fd44df1fb28902f"
+    },
+    "result_trace": {
+      "path": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/device-return/runs/20261126-151152/result.trace.txt",
+      "bytes": 231788,
+      "sha256": "ddcd9977efdfaed913b554fb4d87e328e37667476472a8e280405d8e8ff5abff",
+      "encoding": "UTF-16LE with BOM"
+    },
+    "console_logcat": {
+      "path": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/device-return/runs/20261126-151152/console.logcat.txt",
+      "bytes": 123723,
+      "sha256": "97d5f1f16745f692f07639c24ef4f3d9b3178e0eefc3237e1435aeee45176feb",
+      "source_kind": "android_logcat"
+    },
+    "r008_device_evidence": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R008-device-evidence.json",
+      "bytes": 29567,
+      "sha256": "fa1f51be244a956fd503827c665f6930f9d4822c4cad15534e8dcf67bf28a14a"
+    },
+    "r008_device_review": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R008-device-review-2026-11-26.md",
+      "bytes": 6164,
+      "sha256": "790bd6de507e196cf4d9e89988200134ecf25bb0d95bcf54c9a289ed1e3aa1df"
+    }
+  },
+  "cost_map": {
+    "method": "formal passes only; per-pass additive decomposition; no A/B total comparison; no rerun",
+    "script": "docs/t3-collab/R009-costmap.py",
+    "csv": "docs/t3-collab/R009-costmap.csv",
+    "formal_frames": 715,
+    "a_formal_aggregate": {
+      "passes": 4,
+      "frames": 354,
+      "wall_ms": 12034,
+      "sum_render_ms": 7446,
+      "render_scope_pct_of_wall": 61.87,
+      "upload_us": 137185,
+      "upload_pct_of_wall": 1.14,
+      "raster": 10112,
+      "resize": 9788,
+      "resize_per_raster": 0.968,
+      "pixels": 44893810,
+      "pixels_per_raster": 4439.7,
+      "paint": 0,
+      "shared": 0,
+      "planned": 0
+    },
+    "a_formal_bands": [
+      {"band": "0-1000ms", "n": 52, "median_ms": 69.5, "p95_ms": 77.95, "max_ms": 82, "sum_ms": 3608, "over_16_7ms": 52},
+      {"band": "1000-2000ms", "n": 83, "median_ms": 38, "p95_ms": 61.8, "max_ms": 65, "sum_ms": 3223, "over_16_7ms": 83},
+      {"band": "2000-3001ms", "n": 219, "median_ms": 3, "p95_ms": 4.0, "max_ms": 4, "sum_ms": 615, "over_16_7ms": 0}
+    ],
+    "a_formal_passes": [
+      {"seq": 3, "pass": 1, "frames": 96, "wall_ms": 3009, "sum_render_ms": 1780, "render_scope_pct_of_wall": 59.16, "outside_render_upper_bound_ms": 1229, "median_render_ms": 2.0, "p95_render_ms": 72.5, "max_render_ms": 82, "raster": 2813, "resize": 2687, "paint": 0, "shared": 0, "pixels": 12309000, "pixels_per_raster": 4375.8, "resize_per_raster": 0.955, "upload_us": 30406, "uploads": 3862, "upload_bytes": 62644424, "upload_pct_of_wall": 1.011},
+      {"seq": 6, "pass": 4, "frames": 86, "wall_ms": 3012, "sum_render_ms": 1889, "render_scope_pct_of_wall": 62.72, "outside_render_upper_bound_ms": 1123, "median_render_ms": 4.0, "p95_render_ms": 70.75, "max_render_ms": 80, "raster": 2448, "resize": 2386, "paint": 0, "shared": 0, "pixels": 11239625, "pixels_per_raster": 4591.4, "resize_per_raster": 0.975, "upload_us": 36749, "uploads": 2784, "upload_bytes": 60889452, "upload_pct_of_wall": 1.22},
+      {"seq": 7, "pass": 5, "frames": 88, "wall_ms": 3002, "sum_render_ms": 1897, "render_scope_pct_of_wall": 63.19, "outside_render_upper_bound_ms": 1105, "median_render_ms": 4.0, "p95_render_ms": 70.65, "max_render_ms": 79, "raster": 2446, "resize": 2377, "paint": 0, "shared": 0, "pixels": 10750408, "pixels_per_raster": 4395.1, "resize_per_raster": 0.972, "upload_us": 34867, "uploads": 2790, "upload_bytes": 58956252, "upload_pct_of_wall": 1.161},
+      {"seq": 10, "pass": 8, "frames": 84, "wall_ms": 3011, "sum_render_ms": 1880, "render_scope_pct_of_wall": 62.44, "outside_render_upper_bound_ms": 1131, "median_render_ms": 4.0, "p95_render_ms": 73.4, "max_render_ms": 118, "raster": 2405, "resize": 2338, "paint": 0, "shared": 0, "pixels": 10594777, "pixels_per_raster": 4405.3, "resize_per_raster": 0.972, "upload_us": 35163, "uploads": 2903, "upload_bytes": 56905644, "upload_pct_of_wall": 1.168}
+    ],
+    "observations": [
+      "render scope is 59.16-63.19% of each A formal pass wall; remaining wall is an upper bound on Update/Show/present/dispatch/idle, not a measured segment",
+      "upload-call CPU is 30.4-36.7 ms per A pass (1.01-1.22% wall); it is not GPU time and excludes staging memcpy",
+      "raster 2405-2813/pass, resize/raster 0.955-0.975, average 4376-4591 px/raster: almost every re-raster is accompanied by a node size change",
+      "0-2 s of animation accounts for 91.7% of A render sum; tail 2-3 s is 3 ms median",
+      "paint and shared are zero across formal passes: tint and 1:1 fast path are not exercised by this fixture",
+      "A/B totals differ in frame counts and sampling; no benefit claim"
+    ],
+    "unsupported_or_unknown": [
+      "split of render scope into TJS residual vs CPU raster/alloc",
+      "GL Show/present time on Android",
+      "GPU execution time",
+      "tint (copyRect+adjustGamma) and 1:1 shared path cost",
+      "memory/RSS (R008 memory=-1)",
+      "whether the real shutter scene has the same rgba/tint/work distribution as the fixture"
+    ],
+    "performance_decision": "No S/R/C selection; upload-call CPU excluded as dominant, composition/present and S/R split remain unmeasured"
+  },
+  "source_comparison": {
+    "sources_json": {
+      "path": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/source-comparison/sources.json",
+      "bytes": 3408,
+      "sha256": "263f11615f5d07d7410f51725925ee1760ec220d3a07a65ad8c2add5c4803fd3"
+    },
+    "kirikiroid2": {
+      "repo": "zeas2/Kirikiroid2",
+      "commit": "d1c2b1259423542c893e0b65eaeb46c848848f2b",
+      "path": "src/core/visual/ogl/RenderManager_ogl.cpp",
+      "local": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/source-comparison/zeas2-RenderManager_ogl.cpp",
+      "bytes": 144807,
+      "sha256": "9d9a674b88b8136ca796524878dd548714f2c37d0afd7ca375b0f588606ebeff",
+      "functions": {
+        "OperateRect": 3633,
+        "OperateTriangles": 3760,
+        "OperatePerspective": 3930,
+        "glDrawArrays_quad": 3733,
+        "glDrawArrays_triangles": 3872
+      },
+      "mapping": "one textured quad/triangle batch per draw; no CPU per-pixel transform; OperatePerspective uses cv::getPerspectiveTransform + shader matrix, not a drop-in for QLIE corner projection + affine UV"
+    },
+    "renpy": {
+      "repo": "renpy/renpy",
+      "commit": "28cae7246ebdd3e80c566a1f72d64f4f69e2bf35",
+      "path": "renpy/gl2/gl2shader.pyx",
+      "local": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/source-comparison/renpy-gl2shader.pyx",
+      "bytes": 25699,
+      "sha256": "48aae2014e4d4a6483d069d51b80022453b30dc62aa3693bcb5abfc313f8dc6f",
+      "functions": {
+        "Program.draw": 680,
+        "mesh.upload_buffers": 695,
+        "set_blend": 740,
+        "draw_mesh_elements": 742,
+        "glDrawElements": 427
+      },
+      "mapping": "mesh/VBO + indexed draw; mechanism reference only, not a drop-in for QLIE layer/alpha/snapshot semantics"
+    }
+  },
+  "installed_library": {
+    "path": "D:/Projects/tsuki-otome/r009-work/lib/arm64-v8a/libkrkrz.so",
+    "source_in_apk": "lib/arm64-v8a/libkrkrz.so",
+    "bytes": 15826576,
+    "sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+    "krkrz_draw_stats": "ON",
+    "krkrz_enable_memory_overlay": "ON",
+    "evidence": {
+      "TVPGetRenderStats_offset": "0x644f60",
+      "TVPGetRenderStats_size": 176,
+      "TVPGetRenderStats_reads": "17 u64 counters at g_render_stats (0xf38000+0x7c8) + steady_clock::now",
+      "TVPGetTexUploadStats_offset": "0x644d48",
+      "TVPGetDrawThreadStats_offset": "0x644c58",
+      "tjs_names_utf16": ["setMemoryOverlay", "setDrawStatsLog", "renderStats", "renderStatsReset", "texUploadUsePBO"],
+      "format_strings": ["DrawStats:", "RenderStats:", "ShowStats:", "FrameStats:", "LayerStats:", "LayerExStats:", "TexUp:", "Layer CmpW:"]
+    },
+    "tjs_exposure": {
+      "System.renderStats": ["texUploadUs", "texUploads", "texUploadBytes", "frames"],
+      "detailed_snapshot_tjs_binding": false,
+      "detailed_snapshot_callers": ["sdl3/visual/MemoryOverlayRender.cpp", "common/visual/opengl/MemoryOverlayGL.cpp"],
+      "source": "common/base/SystemIntf.cpp:972-1008"
+    },
+    "android_draw_device": {
+      "default": "tTVPSDLOGLDrawDevice",
+      "source": "sdl3/environ/app.cpp:1236-1237",
+      "show_instrumented": false,
+      "show_source": "sdl3/visual/SDLOGLDrawDevice.cpp:71-128",
+      "instrumented_show_only_in": "sdl3/visual/SDLDrawDevice.cpp:372,389,398,567,579"
+    },
+    "clock": {
+      "native_high_res": "std::chrono::steady_clock ns",
+      "tjs_visible": "System.getTickCount() -> TVPGetTickCount() -> SDL_GetTicks() ms",
+      "tjs_high_res": false
+    },
+    "fine_grained_counters": {
+      "quad_affine_fill_resize_timing": false,
+      "tjs_qabmp_stats": ["raster", "pixels", "paint", "resize", "loads", "shared", "planned"],
+      "note": "QABMP.stats are cumulative TJS counts, not per-op times; paint only increments on tint; shared only on 1:1"
+    }
+  },
+  "design": {
+    "p0": {
+      "native_changes": false,
+      "fixture_mode": "profile",
+      "duration": "2 x 3000 ms, planned=false",
+      "capture": "System.setMemoryOverlay(true)+System.setDrawStatsLog(true); per-frame QABMP.stats and renderStats deltas; buffer in memory and write once per pass",
+      "answers": ["layer composition", "staging/upload call CPU", "draw thread utilization", "frame Update/Dispatch", "raster/resize call density"],
+      "cannot_answer": ["S vs R split", "GL present/GPU", "per-op timing"]
+    },
+    "p1": {
+      "native_changes": true,
+      "changes": [
+        "extend System.renderStats with existing TVPRenderStatsSnapshot fields (us)",
+        "add 5 existing-scope timers to SDLOGLDrawDevice::Show",
+        "add TVPQLieRasterStats timers at qlieQuad/AffineCopy/setImageSize/fillRect/copyRect/adjustGamma",
+        "add System.getProfilerTick() ns steady_clock"
+      ],
+      "default_off": "KRKRZ_QLIE_PROBE=OFF; diagnostic build ON",
+      "units": "ns for op timers; us for TJS exposure",
+      "threading": "TJS/main thread entry; AffineBlt/Fill may use DrawThreadPool worker waits included in wall ns; no per-worker double count",
+      "nesting": {
+        "complete_for_window_includes": ["tex_update", "tex_render", "layer_complete"],
+        "upload_nested_in_tex_render": true,
+        "op_timers_mutually_exclusive": true
+      },
+      "invariants": [
+        "render_ns >= quad+affine+fill+resize+copy+gamma",
+        "frameUpdateUs >= layerCmpWUs",
+        "layerCmpWUs >= texUpdateUs + texRenderUs",
+        "frameShowUs >= showClear+showTex+showOverlay+showPresent",
+        "no negative residual beyond 1 ms timer tolerance"
+      ],
+      "decision_rules": {
+        "R_primary": "R_share >= 50% render and S_residual < 40%",
+        "S_primary": "S_residual >= 50% render and R_share < 40%",
+        "C_primary": "C_share >= 40% wall or C_present >= 25% wall",
+        "no_route": "none of the above in both passes"
+      }
+    },
+    "profile_vs_benchmark_isolation": "separate TSUKI_DIAG_MODE=profile, separate output profile.trace, benchmark plan/validator untouched, planned=false"
+  },
+  "repo_safety": {
+    "main_repo": {
+      "path": "D:/Projects/tsuki-otome",
+      "branch": "tsuki-otome",
+      "head": "cc214e0",
+      "dirty": ["state.json (GPT)", "untracked r008-* from prior round"],
+      "commit_policy": "only explicit R009 files; no state.json, no GPT task/review, no r008-*"
+    },
+    "krkrz_dev": {
+      "path": "D:/Dev/TsukiAndroid/krkrz_dev",
+      "head": "21d20e9745e13c9ffe68ae2eb012548afe73aaa8",
+      "dirty": ["cmake/CommonExternals.cmake", "src/core"]
+    },
+    "core": {
+      "path": "D:/Dev/TsukiAndroid/krkrz_dev/src/core",
+      "head": "7d91ba56bcfe241df349b01badd915a156bc47cf",
+      "modified": ["CMakeLists.txt", "common/base/StorageIntf.cpp", "common/visual/GraphicsLoaderIntf.cpp", "common/visual/LayerIntf.cpp", "common/visual/LoadPNG.cpp", "common/visual/TransIntf.cpp", "sdl3/base/storage.cpp", "vcpkg.json"],
+      "untracked": ["common/visual/packed_image.h", "common/visual/packed_image_tvp.h", "common/visual/tsuki_qlie_quad.h", "common/visual/tsuki_qlie_rule_blend.h"],
+      "critical": "tsuki_qlie_quad.h and the LayerIntf qlieQuad registration are uncommitted; git worktree/checkout would lose them"
+    },
+    "krkrz_android": {
+      "path": "D:/Dev/TsukiAndroid/krkrz_android",
+      "head": "eff2b17b5df37af29681cc4872da6b5b0bd94d63",
+      "modified_count": 9,
+      "untracked": ["app/src/main/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java"],
+      "draw_stats_flag": "-DKRKRZ_DRAW_STATS=ON in dirty app/build.gradle; core option default OFF"
+    },
+    "isolated_build_plan": {
+      "snapshot_root": "D:/Projects/tsuki-otome/r010-profile-src",
+      "dev_snapshot": "r010-profile-src/krkrz_dev (robocopy, include uncommitted files; exclude .git/build/vcpkg_installed)",
+      "android_snapshot": "r010-profile-src/krkrz_android (source only; exclude .cxx/build/.gradle)",
+      "manifest": "per-file SHA-256 + 3 repo HEADs + git diff --stat + untracked hashes",
+      "apk_project": "copy of r008-android-build-1/project with new jniLibs libkrkrz.so, fixture, identity",
+      "app_id": "org.tsukiotome.shutterprof",
+      "version_code": 5006,
+      "signing": "separate debug key; never formal release key",
+      "formal_protection": "do not touch D:/Game/.../0.3.0-integrated APK, R008 dir, probe build outputs, user saves",
+      "commit_policy": "native snapshot isolated; if accepted later, explicit paths per repo, never git add -A"
+    }
+  },
+  "files_written": {
+    "report": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R009-report-2026-11-26.md",
+      "bytes": 41520,
+      "sha256": "5fa2522c9264caad2172147fc7d6a614c77643dda5e77df663d4a740af3d1b6f"
+    },
+    "costmap_script": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R009-costmap.py",
+      "bytes": 8046,
+      "sha256": "bfab141a667bfdd565e39364e36be293b58d84ca60e97772e1a9c78a275990df"
+    },
+    "costmap_csv": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R009-costmap.csv",
+      "bytes": 1223,
+      "sha256": "2cda1a397a9eac13ac3bc0b54cf47a37b9b0b994d4c10a4bf05a83517b5dd61c"
+    },
+    "costmap_json_workcopy": {
+      "path": "D:/Projects/tsuki-otome/r009-work/R009-costmap.json",
+      "note": "regenerable by R009-costmap.py; not committed"
+    }
+  },
+  "commands_run": [
+    "git -C D:/Projects/tsuki-otome rev-parse --abbrev-ref HEAD",
+    "git -C D:/Projects/tsuki-otome rev-parse 3a15ef1 cc214e0",
+    "git -C D:/Projects/tsuki-otome diff --stat 3a15ef1 -- tsuki-krkr-audit/krkr/system/qlie_abmp.ks tsuki-krkr-audit/android/probe/shutter_android_fixture.tjs",
+    "git -C D:/Dev/TsukiAndroid/krkrz_dev status --porcelain; git -C krkrz_dev/src/core status --porcelain; git -C krkrz_android status --porcelain",
+    "tar -xf .../TsukiOtome-ShutterDiag-R008-debug.apk -C r009-work lib/arm64-v8a/libkrkrz.so",
+    "llvm-readelf --dyn-syms .../libkrkrz.so",
+    "llvm-objdump -d --start-address=0x644f60 --stop-address=0x645010 .../libkrkrz.so",
+    "llvm-strings -a .../libkrkrz.so (grep DrawStats/RenderStats/ShowStats/FrameStats/LayerStats/LayerExStats)",
+    "py -3.14 -X utf8 R009-costmap.py D:/Projects/tsuki-otome/r009-work",
+    "Get-FileHash <task/production/fixture/CSV/trace/logcat/lib/APK/data.xp3/source files> -Algorithm SHA256"
+  ],
+  "not_done": [
+    "no engine launch, no adb install/run, no device profile",
+    "no native interface addition, no CMake/NDK/Gradle build, no APK build",
+    "no 12-pass benchmark rerun, no 62-frame correctness rerun",
+    "no GL Show/present measurement, no GPU timing",
+    "no tint/shared-path coverage, no per-op timing",
+    "no memory/RSS verification",
+    "no production algorithm/planned change"
+  ],
+  "next_round_requirements": [
+    "GPT review of the P0/P1 design, especially field names, nesting/additivity, and build isolation",
+    "decide P0-only (C + S/R combined) or P0+P1 (S/R/C split); P0-only cannot select S/R/C",
+    "P0: fixture-only profile mode, 2x3s, existing lib, new app id/version/key, export profile.trace + logcat",
+    "P1 if approved: patch isolated snapshot, build OFF and ON, verify symbols/strings, inject ON lib into APK copy, rerun same 6s profile",
+    "acceptance per report section 4.4: no negative residual, nonzero meaningful counters, two-pass agreement, probe overhead <2%",
+    "no user retest of the old benchmark; only the new 6s profile",
+    "retest related pixels only if rendering code changed; timers/log-only changes keep R007/R008 correctness evidence"
+  ],
+  "stop": "Awaiting GPT review; no implementation or new APK before approval."
+}
