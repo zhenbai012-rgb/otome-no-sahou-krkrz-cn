@@ -79,7 +79,7 @@
       "common/visual/LayerIntf.cpp.o",
       "sdl3/visual/SDLOGLDrawDevice.cpp.o"
     ],
-    "link_count": 2,
+    "link_count": 3,
     "clean_or_full_rebuild": false,
     "global_flags_added": false,
     "media_copied": false,

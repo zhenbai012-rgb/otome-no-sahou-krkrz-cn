@@ -13,7 +13,7 @@
     "krkrz/CMakeFiles/krkrz.dir/common/visual/LayerIntf.cpp.o",
     "krkrz/CMakeFiles/krkrz.dir/sdl3/visual/SDLOGLDrawDevice.cpp.o"
   ],
-  "link_steps": 2,
+  "link_steps": 3,
   "clean_or_full_rebuild": false,
   "global_flags_added_or_changed": false,
   "media_copied": false,
