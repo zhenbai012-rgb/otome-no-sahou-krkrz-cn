@@ -1,0 +1,42 @@
+{
+  "schema": "R010-baseline-1",
+  "round": "R007",
+  "device": "Xiaomi14 Android16",
+  "run": "20261126-135737",
+  "case": "c1-advance-t1-ec01",
+  "case_source": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/device-imports/R007-return-xiaomi14-20261126/runs/20261126-135737/frames",
+  "copy_dir": "D:/Dev/TsukiAndroid/shutter-native-profile/R010-native-20261126-1/baseline",
+  "note": "Only these two accepted R007 c1 frames are used. R007 sample 00 is t=0; sample 06 is the TIMES[6]=500 heavy-load point. R007 A and B PNG bytes are identical for both samples (verified: 00_a == 00_b and 06_a == 06_b).",
+  "points": [
+    {
+      "label": "t0",
+      "index": 0,
+      "time_ms": 0,
+      "file": "c1-advance-t1-ec01-00_a.png",
+      "source": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/device-imports/R007-return-xiaomi14-20261126/runs/20261126-135737/frames/c1-advance-t1-ec01-00_a.png",
+      "copy": "D:/Dev/TsukiAndroid/shutter-native-profile/R010-native-20261126-1/baseline/c1-advance-t1-ec01-00_a.png",
+      "bytes": 45282,
+      "sha256": "7ac57dcdfebfb9e93715c6ff0d8b8069cd2b40ab2eb524542a106c1fca1390ee",
+      "rgba_sha256": "c9a15f97464496dfa811885f82370d29a64c5093b5de9b6f48c63f775aa91dff",
+      "width": 1280,
+      "height": 720,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "label": "t500",
+      "index": 6,
+      "time_ms": 500,
+      "file": "c1-advance-t1-ec01-06_a.png",
+      "source": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/device-imports/R007-return-xiaomi14-20261126/runs/20261126-135737/frames/c1-advance-t1-ec01-06_a.png",
+      "copy": "D:/Dev/TsukiAndroid/shutter-native-profile/R010-native-20261126-1/baseline/c1-advance-t1-ec01-06_a.png",
+      "bytes": 1589099,
+      "sha256": "243d5dbcd2382e8eb3f386e5d9b3d792c95b54cf5fc6b1bce7febd1b62228057",
+      "rgba_sha256": "474afdf3f29e0d5e529757f5997795d896c177d33ed8ebc4ee30a84254390b26",
+      "width": 1280,
+      "height": 720,
+      "alpha_min": 255,
+      "alpha_max": 255
+    }
+  ]
+}

@@ -42,6 +42,8 @@ global.SD.cleaning = false;
 global.SD.handlerRegistered = false;
 global.SD.uiReleased = 0;
 global.SD.exitTicks = 0;
+global.SD.timing = false;
+global.SD.prPassDrainPending = 0;
 
 global.SD.pad = function (n) { return n < 10 ? "0" + n : "" + n; };
 global.SD.enc = function (s) {
@@ -504,21 +506,49 @@ global.SD.installHooks = function () {
             ";mat=" + mat.join(",") + ";o=" + int(opacity) + ";b=" + int(blend));
     };
     global.SD.origEmit = global.QABMP.emit;
+    global.SD.origEmitQuad = global.QABMP.emitQuad;
+    // R010: narrow inclusive timing for qlieQuad-emitted projected nodes. The
+    // wrapper only observes; the original function and its exception path are
+    // unchanged (the same exception is re-thrown after the leave call).
+    global.QABMP.emitQuad = function (owner, src, rect, mat, opacity, blend, dst) {
+        var q = global.SD, on = (q.timing === true), e0 = 0;
+        if (on) {
+            e0 = global.System.getProfilerTick();
+            global.System.qlieProbeQuadEnter();
+            q.frameQuadCalls++;
+        }
+        var r;
+        try { r = q.origEmitQuad(owner, src, rect, mat, opacity, blend, dst); }
+        catch (qe) { if (on) q.endQuad(e0); throw qe; }
+        if (on) q.endQuad(e0);
+        return r;
+    };
     global.QABMP.emit = function (owner, src, rect, mat, opacity, blend, dst) {
+        var q = global.SD, on = (q.timing === true), e0 = 0;
+        if (on) {
+            e0 = global.System.getProfilerTick();
+            global.System.qlieProbeEmitEnter();
+            q.frameEmitCalls++;
+        }
+        var r;
         // Non-live owners draw straight into dst and do not retain a node slot,
         // so record the emit explicitly; the trace must still describe every
         // emitted source exactly like the live benchmark path.
         if (owner.qName !== void && !owner.live) {
             var slot = owner.nodeIndex;
-            var r0 = global.SD.origEmit(owner, src, rect, mat, opacity, blend, dst);
-            global.SD.recordEmit(owner, src, rect, mat, opacity, blend, slot);
+            try { r = q.origEmit(owner, src, rect, mat, opacity, blend, dst); }
+            catch (ee) { if (on) q.endEmit(e0); throw ee; }
+            if (on) q.endEmit(e0);
+            q.recordEmit(owner, src, rect, mat, opacity, blend, slot);
             owner.nodeIndex = slot + 1;
-            return r0;
+            return r;
         }
         var before = owner.nodeIndex;
-        var r = global.SD.origEmit(owner, src, rect, mat, opacity, blend, dst);
+        try { r = q.origEmit(owner, src, rect, mat, opacity, blend, dst); }
+        catch (ee2) { if (on) q.endEmit(e0); throw ee2; }
+        if (on) q.endEmit(e0);
         if (owner.qName !== void && owner.nodeIndex > before) {
-            global.SD.recordEmit(owner, src, rect, mat, opacity, blend, before);
+            q.recordEmit(owner, src, rect, mat, opacity, blend, before);
         }
         return r;
     };
@@ -932,6 +962,10 @@ global.SD.frameGateMs = int(global.Math.floor(1000.0 / global.SD.targetHz));
 global.SD.init = function () {
     var q = global.SD;
     q.totalFrames = int(global.SD_CFG.frame_count);
+    if (q.mode == "profile" && global.SD_CFG.profile !== void) {
+        q.totalFrames = int(global.SD_CFG.profile.passes) *
+            int(global.SD_CFG.profile.duration_ms / q.frameGateMs);
+    }
     q.startTicks = global.System.getTickCount();
     q.addLine("SD_RESULT schema=" + global.SD_CFG.schema + " mode=" + q.mode +
         " run=" + q.runId + " app=" + global.SD_CFG.app_id + " version=" + global.SD_CFG.version_name +
@@ -1006,6 +1040,7 @@ global.SD.init = function () {
         " memory_supported=" + int(q.mem() >= 0) + " renderStats_supported=" + q.renderStats().supported);
     if (q.mode == "correctness") q.cbInit();
     else if (q.mode == "benchmark") q.bmInit();
+    else if (q.mode == "profile") q.prInit();
     else { q.fail("unknown_mode " + q.mode); }
 };
 
@@ -1351,7 +1386,427 @@ global.SD.bmStep = function (tick) {
     global.SD.bmFrame(tick);
 };
 
-// ---------------------------------------------------------------- main tick
+// ----------------------------------------------------------------- R010 profile
+// Two accepted R007 RGBA sentinels (c1 sample 00 / 06) are rendered by the new
+// library with the probe OFF and ON; both full 1280x720 RGBA PNGs are written.
+// The sentinel owners are released immediately afterwards. Then two 3 s profile
+// passes run with planned=false, no screenshot/readback and memory-buffered rows.
+global.SD.prSetRandom = function (tableId) {
+    var table = global.SD_CFG.tables[tableId];
+    global.QABMP.random = [];
+    for (var i = 0; i < table.count; i++) global.QABMP.random.push(int(table[i]));
+};
+global.SD.prOps = function () {
+    var s = void;
+    if (typeof global.System.qlieProbeStats == "undefined") return void;
+    try { s = global.System.qlieProbeStats; } catch (e) { s = void; }
+    if (s === void || s === null || int(s.supported) != 1) return void;
+    return %[quadNs: s.quadNs, quadCalls: s.quadCalls, quadPixels: s.quadPixels,
+        affineNs: s.affineNs, affineCalls: s.affineCalls, affinePixels: s.affinePixels,
+        fillNs: s.fillNs, fillCalls: s.fillCalls, fillPixels: s.fillPixels,
+        resizeNs: s.resizeNs, resizeCalls: s.resizeCalls, resizePixels: s.resizePixels,
+        copyNs: s.copyNs, copyCalls: s.copyCalls, copyPixels: s.copyPixels,
+        gammaNs: s.gammaNs, gammaCalls: s.gammaCalls, gammaPixels: s.gammaPixels,
+        emitOpNs: s.emitOpNs, quadOpNs: s.quadOpNs, outsideOpNs: s.outsideOpNs,
+        depth: int(s.depth), enabled: int(s.enabled), ownerThread: int(s.ownerThread),
+        intervalErrors: int(s.intervalErrors), nestedSkips: int(s.nestedSkips),
+        outsideCalls: int(s.outsideCalls), threadMismatch: int(s.threadMismatch),
+        beginCount: s.beginCount, endCount: s.endCount,
+        emitEnterCount: s.emitEnterCount, emitLeaveCount: s.emitLeaveCount,
+        emitDepthErrors: int(s.emitDepthErrors), emitDepth: int(s.emitDepth), quadDepth: int(s.quadDepth),
+        clockPairNs: s.clockPairNs, clockPairTotalNs: s.clockPairTotalNs, clockPairLoops: s.clockPairLoops];
+};
+global.SD.prCStats = function () {
+    var r = void;
+    if (typeof global.System.renderStats == "undefined") return void;
+    try { r = global.System.renderStats; } catch (e) { r = void; }
+    if (r === void || r === null || int(r.supported) != 1) return void;
+    var keys = ["texUpdateNs", "texRenderNs", "texBytes", "texRects", "texRenderFrames",
+        "showClearNs", "showTexNs", "showOverlayNs", "showPresentNs",
+        "frameUpdateNs", "frameShowNs", "frameDispatchNs",
+        "layerCmpWns", "layerCmpNs", "layerDrawNs", "layerBefNs", "layerAftNs"];
+    var out = %[];
+    for (var i = 0; i < keys.count; i++) {
+        if (r[keys[i]] === void) return void;
+        out[keys[i]] = r[keys[i]];
+    }
+    return out;
+};
+global.SD.prCKeys = ["texUpdateNs", "texRenderNs", "texBytes", "texRects", "texRenderFrames",
+    "showClearNs", "showTexNs", "showOverlayNs", "showPresentNs",
+    "frameUpdateNs", "frameShowNs", "frameDispatchNs",
+    "layerCmpWns", "layerCmpNs", "layerDrawNs", "layerBefNs", "layerAftNs"];
+global.SD.prCValid = function (a, b) {
+    if (a === void || b === void) return 0;
+    for (var i = 0; i < global.SD.prCKeys.count; i++) {
+        var k = global.SD.prCKeys[i];
+        if (b[k] < a[k]) return 0;
+    }
+    return 1;
+};
+global.SD.prCDelta = function (a, b) {
+    var text = "";
+    for (var i = 0; i < global.SD.prCKeys.count; i++) {
+        var k = global.SD.prCKeys[i];
+        text += " c_" + k + "=" + (b[k] - a[k]);
+    }
+    return text;
+};
+global.SD.prCalibrate = function () {
+    var q = global.SD, n = int(q.cfg.profile.calibration_pairs);
+    if (n < 100) n = 100;
+    var t0 = global.System.getProfilerTick(), a = 0, b = 0;
+    for (var i = 0; i < n; i++) {
+        a = global.System.getProfilerTick();
+        b = global.System.getProfilerTick();
+    }
+    var t1 = global.System.getProfilerTick();
+    q.calPairTotalNs = t1 - t0;
+    q.calPairNs = int(q.calPairTotalNs / n);
+    var r0 = global.System.getProfilerTick();
+    var ops = q.prOps();
+    var cs = q.prCStats();
+    var r1 = global.System.getProfilerTick();
+    q.calStatsReadNs = r1 - r0;
+    q.calOpsOk = (ops === void ? 0 : 1);
+    q.calCOk = (cs === void ? 0 : 1);
+    q.addLine("SD_PR_CALIB pairs=" + n + " tjs_pair_total_ns=" + q.calPairTotalNs +
+        " tjs_pair_ns=" + q.calPairNs + " stats_read_ns=" + q.calStatsReadNs +
+        " probe_clock_pair_ns=" + int(ops.clockPairNs) +
+        " probe_clock_pair_total_ns=" + ops.clockPairTotalNs +
+        " probe_clock_pair_loops=" + ops.clockPairLoops +
+        " probe_ops_supported=" + q.calOpsOk + " renderstats_detailed_supported=" + q.calCOk);
+    global.Debug.message("SD_PR_CALIB pairs=" + n + " tjs_pair_ns=" + q.calPairNs +
+        " stats_read_ns=" + q.calStatsReadNs + " probe=" + q.calOpsOk + " c=" + q.calCOk);
+};
+global.SD.prDropOwner = function (o) {
+    var q = global.SD, keep = [];
+    try { global.QABMP.release(o); } catch (e) { q.addError(q.errors, "pr_drop_owner:" + e); }
+    for (var i = 0; i < q.owners.count; i++) if (q.owners[i] !== o) keep.push(q.owners[i]);
+    q.owners = keep;
+};
+global.SD.prDropScreen = function (s) {
+    var q = global.SD, keep = [];
+    for (var i = 0; i < q.screens.count; i++) if (q.screens[i] !== s) keep.push(q.screens[i]);
+    q.screens = keep;
+    try { if (s isvalid) invalidate s; } catch (e) { q.addError(q.errors, "pr_drop_screen:" + e); }
+};
+global.SD.prSentinel = function (on) {
+    var q = global.SD, sc = q.cfg.profile.sentinel, c = sc.case;
+    q.frameEmitNs = 0; q.frameEmitCalls = 0;
+    q.frameQuadNs = 0; q.frameQuadCalls = 0;
+    q.prSetRandom(c.table_id);
+    var o = q.captureOwner("S" + (on ? "on" : "off"), c);
+    q.registerOwner(o);
+    var screen = q.newScreen();
+    var rep = [];
+    rep[0] = c.image_a;
+    var offLabel = (on ? "on" : "off");
+    for (var i = 0; i < c.times.count; i++) {
+        var time = int(c.times[i]);
+        var point = void, pi = -1;
+        for (var p = 0; p < sc.points.count; p++) if (i == int(sc.points[p].index)) { point = sc.points[p]; pi = p; }
+        q.clearScreen(screen);
+        global.QABMP.plannedEnabled = false;
+        var t0 = -1, t1 = -1;
+        if (on) {
+            q.timing = true;
+            t0 = global.System.qlieProbeBegin();
+        }
+        try { global.QABMP.render(o, q.key, time, screen, [], rep, 0, c.rgba, c.add); }
+        catch (re) {
+            if (on) { q.timing = false; global.System.qlieProbeEnd(); }
+            throw re;
+        }
+        if (on) {
+            t1 = global.System.qlieProbeEnd();
+            q.timing = false;
+        }
+        if (o.root !== void) {
+            o.root.visible = true;
+            if (o.root.parent !== screen) o.root.parent = screen;
+        }
+        if (point !== void) {
+            var snap = q.newCanvas();
+            snap.piledCopy(0, 0, screen, 0, 0, 1280, 720);
+            var file = "frames/sentinel_" + offLabel + "_" + point.label;
+            var fmt = q.saveCanvas(snap, q.base + file);
+            q.releaseTemp(snap);
+            q.addLine("SD_PR_SENTINEL phase=" + offLabel + " point=" + point.label + " index=" + i +
+                " time_ms=" + time + " fmt=" + fmt + " file=" + file + ".png w=1280 h=720 " +
+                "baseline_sha256=" + point.baseline_sha256 +
+                " baseline_source=" + q.enc(point.baseline_source) +
+                " render_ns=" + (on ? (t1 - t0) : -1));
+            global.Debug.message("SD_PR_SENTINEL phase=" + offLabel + " point=" + point.label +
+                " fmt=" + fmt + " time=" + time);
+        }
+        if (o.root !== void) o.root.visible = false;
+    }
+    q.prDropOwner(o);
+    q.prDropScreen(screen);
+    global.QABMP.plannedEnabled = false;
+};
+
+global.SD.prPassStart = function () {
+    var q = global.SD, cfg = q.cfg.profile, o = q.prOwner;
+    global.QABMP.plannedEnabled = false;
+    if (o.root !== void) o.root.visible = false;
+    o.clocks = %[];
+    var errs = q.releaseSounds(o, "pr_pass.");
+    if (errs.count) { q.fail("pr_pass_sound " + q.errText(errs)); return false; }
+    q.prFrameRows = [];
+    q.prPassNo = q.pass + 1;
+    q.prPassFrames = 0;
+    q.prPassStartTick = -1;
+    q.prPassLastTick = -1;
+    q.prPassLastRenderTick = -1;
+    q.prPassSumRenderNs = 0;
+    q.prPassMaxRenderNs = 0;
+    q.prPassFirstAnim = -1;
+    q.prPassLastAnim = -1;
+    q.prPassSkipped = 0;
+    q.prPassDrainPending = 0;
+    q.prRep = [];
+    q.prRep[0] = cfg.image;
+    q.prPassStat0 = q.stat();
+    q.prPassC0 = q.prCStats();
+    q.prPassOps0 = q.prOps();
+    q.prevStat = q.prPassStat0;
+    q.prevOps = q.prPassOps0;
+    q.prPassCache0 = int(global.QABMP.cache.bytes);
+    q.prPassMem0 = q.mem();
+    q.prPassStarted = true;
+    q.addLine("SD_PR_PASS_BEGIN pass=" + q.prPassNo + " duration_ms=" + int(cfg.duration_ms) +
+        " target_hz=" + global.SD.targetHz + " frame_gate_ms=" + global.SD.frameGateMs +
+        " planned=" + int(global.QABMP.plannedEnabled) +
+        " probe_ops_supported=" + (q.prPassOps0 === void ? 0 : 1) +
+        " renderstats_detailed_supported=" + (q.prPassC0 === void ? 0 : 1));
+    return true;
+};
+global.SD.endEmit = function (e0) {
+    var e1 = global.System.getProfilerTick();
+    global.System.qlieProbeEmitLeave();
+    global.SD.frameEmitNs += e1 - e0;
+};
+global.SD.endQuad = function (e0) {
+    var e1 = global.System.getProfilerTick();
+    global.System.qlieProbeQuadLeave();
+    global.SD.frameQuadNs += e1 - e0;
+};
+global.SD.prFrameFail = function (msg) {
+    var q = global.SD;
+    for (var i = 0; i < q.prFrameRows.count; i++) q.addLine(q.prFrameRows[i]);
+    q.fail(msg);
+};
+global.SD.prFrame = function (tick) {
+    var q = global.SD, cfg = q.cfg.profile, o = q.prOwner;
+    if (q.prPassStartTick < 0) q.prPassStartTick = tick;
+    if (q.prPassLastRenderTick >= 0 &&
+        (tick - q.prPassLastRenderTick) < q.frameGateMs) return;
+    var elapsed = tick - q.prPassStartTick;
+    var dur = int(cfg.duration_ms);
+    var anim = elapsed > dur ? dur : elapsed;
+    var tickGap = (q.prPassLastTick < 0 ? 0 : tick - q.prPassLastTick);
+    if (q.prPassLastAnim >= 0 && anim - q.prPassLastAnim > 40) q.prPassSkipped++;
+    q.frameEmitNs = 0; q.frameEmitCalls = 0;
+    q.frameQuadNs = 0; q.frameQuadCalls = 0;
+    q.timing = true;
+    var t0 = global.System.qlieProbeBegin();
+    try { global.QABMP.render(o, q.key, anim, q.dst, [], q.prRep); }
+    catch (re) {
+        q.timing = false;
+        global.System.qlieProbeEnd();
+        throw re;
+    }
+    var t1 = global.System.qlieProbeEnd();
+    q.timing = false;
+    var renderNs = t1 - t0;
+    var r0 = global.System.getProfilerTick();
+    var ops1 = q.prOps();
+    var s1 = q.stat();
+    var readNs = global.System.getProfilerTick() - r0;
+    if (ops1 === void) { q.addLine("SD_PR_FAIL frame probe_missing"); q.fail("probe_missing_frame"); return; }
+    var prev = q.prevOps, prevS = q.prevStat;
+    var quadNs = ops1.quadNs - prev.quadNs, quadCalls = ops1.quadCalls - prev.quadCalls;
+    var affineNs = ops1.affineNs - prev.affineNs, affineCalls = ops1.affineCalls - prev.affineCalls;
+    var fillNs = ops1.fillNs - prev.fillNs, fillCalls = ops1.fillCalls - prev.fillCalls;
+    var resizeNs = ops1.resizeNs - prev.resizeNs, resizeCalls = ops1.resizeCalls - prev.resizeCalls;
+    var copyNs = ops1.copyNs - prev.copyNs, copyCalls = ops1.copyCalls - prev.copyCalls;
+    var gammaNs = ops1.gammaNs - prev.gammaNs, gammaCalls = ops1.gammaCalls - prev.gammaCalls;
+    var opSum = quadNs + affineNs + fillNs + resizeNs + copyNs + gammaNs;
+    var emitNs = q.frameEmitNs, quadEmitNs = q.frameQuadNs;
+    var emitOp = ops1.emitOpNs - prev.emitOpNs;
+    var quadOp = ops1.quadOpNs - prev.quadOpNs;
+    var outsideOp = ops1.outsideOpNs - prev.outsideOpNs;
+    var residual = renderNs - opSum;
+    var emitResidual = emitNs - emitOp - quadOp;
+    var quadResidual = quadEmitNs - quadOp;
+    var outsideResidual = (renderNs - emitNs) - outsideOp;
+    var row = "SD_PR_FRAME pass=" + q.prPassNo + " n=" + q.prPassFrames +
+        " anim_ms=" + anim + " tick_ms=" + tick + " gap_ms=" + tickGap +
+        " render_ns=" + renderNs +
+        " quad_ns=" + quadNs + " quad_calls=" + quadCalls + " quad_px=" + (ops1.quadPixels - prev.quadPixels) +
+        " affine_ns=" + affineNs + " affine_calls=" + affineCalls + " affine_px=" + (ops1.affinePixels - prev.affinePixels) +
+        " fill_ns=" + fillNs + " fill_calls=" + fillCalls + " fill_px=" + (ops1.fillPixels - prev.fillPixels) +
+        " resize_ns=" + resizeNs + " resize_calls=" + resizeCalls + " resize_px=" + (ops1.resizePixels - prev.resizePixels) +
+        " copy_ns=" + copyNs + " copy_calls=" + copyCalls + " copy_px=" + (ops1.copyPixels - prev.copyPixels) +
+        " gamma_ns=" + gammaNs + " gamma_calls=" + gammaCalls + " gamma_px=" + (ops1.gammaPixels - prev.gammaPixels) +
+        " op_sum_ns=" + opSum + " residual_ns=" + residual +
+        " emit_ns=" + emitNs + " emit_calls=" + q.frameEmitCalls +
+        " emit_quad_ns=" + quadEmitNs + " emit_quad_calls=" + q.frameQuadCalls +
+        " emit_residual_ns=" + emitResidual + " emit_quad_residual_ns=" + quadResidual +
+        " outside_residual_ns=" + outsideResidual +
+        " emit_op_ns=" + emitOp + " quad_op_ns=" + quadOp + " outside_op_ns=" + outsideOp +
+        " depth=" + ops1.depth + " enabled=" + ops1.enabled + " owner_thread=" + ops1.ownerThread +
+        " interval_errors=" + ops1.intervalErrors + " nested_skips=" + ops1.nestedSkips +
+        " thread_mismatch=" + ops1.threadMismatch +
+        " begin_count=" + (ops1.beginCount - prev.beginCount) + " end_count=" + (ops1.endCount - prev.endCount) +
+        " emit_leave_delta=" + (ops1.emitLeaveCount - prev.emitLeaveCount) +
+        " emit_enter_delta=" + (ops1.emitEnterCount - prev.emitEnterCount) +
+        " emit_depth=" + ops1.emitDepth + " quad_depth=" + ops1.quadDepth +
+        " stats_read_ns=" + readNs +
+        " raster=" + (s1.raster - prevS.raster) + " pixels=" + (s1.pixels - prevS.pixels) +
+        " paint_ops=" + (s1.paint_ops - prevS.paint_ops) + " resize=" + (s1.resize - prevS.resize) +
+        " loads=" + (s1.loads - prevS.loads) + " shared=" + (s1.shared - prevS.shared) +
+        " planned=" + int(global.QABMP.plannedEnabled) + " planned_counter=" + (s1.planned - prevS.planned) +
+        " nodes=" + o.nodeIndex + " cache=" + int(global.QABMP.cache.bytes) +
+        " sounds=" + (o.sounds === void ? 0 : o.sounds.count) + " mem=" + q.mem();
+    q.prFrameRows.push(row);
+    q.prevOps = ops1; q.prevStat = s1;
+    q.prPassSumRenderNs += renderNs;
+    if (renderNs > q.prPassMaxRenderNs) q.prPassMaxRenderNs = renderNs;
+    if (q.prPassFirstAnim < 0) q.prPassFirstAnim = anim;
+    q.prPassLastAnim = anim;
+    q.prPassLastTick = tick;
+    q.prPassLastRenderTick = tick;
+    q.prPassFrames++;
+    q.doneFrames++;
+    // Sticky hard failures: preserve the row above, never clamp a negative.
+    if (renderNs <= 0) { q.prFrameFail("nonpositive_render_ns"); return; }
+    if (quadNs < 0 || affineNs < 0 || fillNs < 0 || resizeNs < 0 || copyNs < 0 || gammaNs < 0) {
+        q.prFrameFail("negative_op_ns"); return;
+    }
+    if (residual < 0) { q.prFrameFail("negative_residual_ns"); return; }
+    if (emitResidual < 0) { q.prFrameFail("negative_emit_residual_ns"); return; }
+    if (quadResidual < 0) { q.prFrameFail("negative_quad_residual_ns"); return; }
+    if (outsideResidual < 0) { q.prFrameFail("negative_outside_residual_ns"); return; }
+    if (ops1.depth != 0 || ops1.enabled != 0) { q.prFrameFail("probe_depth_not_zero"); return; }
+    if (ops1.intervalErrors != 0) { q.prFrameFail("probe_interval_error"); return; }
+    if ((ops1.beginCount - prev.beginCount) != 1 || (ops1.endCount - prev.endCount) != 1) {
+        q.prFrameFail("probe_interval_count"); return;
+    }
+    if (elapsed >= dur) { q.prPassDrainPending = 1; return; }
+};
+global.SD.prPassEnd = function (tick) {
+    var q = global.SD, o = q.prOwner, cfg = q.cfg.profile;
+    var c1 = q.prCStats(), s1 = q.stat(), ops1 = q.prOps();
+    var cache1 = int(global.QABMP.cache.bytes), mem1 = q.mem();
+    var drainTicks = (q.prPassLastRenderTick < 0 ? 0 : tick - q.prPassLastRenderTick);
+    var cValid = q.prCValid(q.prPassC0, c1);
+    var intervalErrors = (ops1 === void ? -1 : ops1.intervalErrors);
+    var nested = (ops1 === void ? -1 : ops1.nestedSkips);
+    var threadMismatch = (ops1 === void ? -1 : ops1.threadMismatch);
+    var emitDepth = (ops1 === void ? -1 : ops1.emitDepth);
+    var quadDepth = (ops1 === void ? -1 : ops1.quadDepth);
+    var emitDepthErrors = (ops1 === void ? -1 : ops1.emitDepthErrors);
+    if (c1 === void || q.prPassC0 === void) cValid = 0;
+    if (drainTicks < 1) cValid = 0;
+    var ctext = (q.prPassC0 === void || c1 === void) ? " c_unsupported=1" : q.prCDelta(q.prPassC0, c1);
+    var opTotals = (ops1 === void || q.prPassOps0 === void) ? " op_unsupported=1" :
+        (" op_quad_ns=" + (ops1.quadNs - q.prPassOps0.quadNs) +
+         " op_affine_ns=" + (ops1.affineNs - q.prPassOps0.affineNs) +
+         " op_fill_ns=" + (ops1.fillNs - q.prPassOps0.fillNs) +
+         " op_resize_ns=" + (ops1.resizeNs - q.prPassOps0.resizeNs) +
+         " op_copy_ns=" + (ops1.copyNs - q.prPassOps0.copyNs) +
+         " op_gamma_ns=" + (ops1.gammaNs - q.prPassOps0.gammaNs) +
+         " op_emit_ns=" + (ops1.emitOpNs - q.prPassOps0.emitOpNs) +
+         " op_quad_attrib_ns=" + (ops1.quadOpNs - q.prPassOps0.quadOpNs) +
+         " op_outside_ns=" + (ops1.outsideOpNs - q.prPassOps0.outsideOpNs) +
+         " probe_clock_pair_ns=" + int(ops1.clockPairNs) +
+         " probe_clock_pair_total_ns=" + ops1.clockPairTotalNs);
+    var wall = (q.prPassStartTick < 0 ? 0 : tick - q.prPassStartTick);
+    q.addLine("SD_PR_PASS pass=" + q.prPassNo +
+        " frames=" + q.prPassFrames + " duration_ms=" + int(cfg.duration_ms) +
+        " target_hz=" + global.SD.targetHz + " frame_gate_ms=" + global.SD.frameGateMs +
+        " wall_ms=" + wall + " sum_render_ns=" + q.prPassSumRenderNs +
+        " max_render_ns=" + q.prPassMaxRenderNs +
+        " first_anim_ms=" + q.prPassFirstAnim + " last_anim_ms=" + q.prPassLastAnim +
+        " skipped_gt40ms=" + q.prPassSkipped +
+        " start_tick=" + q.prPassStartTick + " last_render_tick=" + q.prPassLastRenderTick +
+        " end_tick=" + tick + " drain_ticks=" + drainTicks +
+        " c_valid=" + cValid + " c_renders=" + q.prPassFrames +
+        " c_interval=pass_accumulated_not_per_present" + ctext + opTotals +
+        " depth=" + (ops1 === void ? -1 : ops1.depth) + " enabled=" + (ops1 === void ? -1 : ops1.enabled) +
+        " interval_errors=" + intervalErrors + " nested_skips=" + nested +
+        " thread_mismatch=" + threadMismatch + " emit_depth=" + emitDepth + " quad_depth=" + quadDepth +
+        " emit_depth_errors=" + emitDepthErrors +
+        " raster=" + (s1.raster - q.prPassStat0.raster) + " pixels=" + (s1.pixels - q.prPassStat0.pixels) +
+        " paint_ops=" + (s1.paint_ops - q.prPassStat0.paint_ops) +
+        " resize=" + (s1.resize - q.prPassStat0.resize) + " loads=" + (s1.loads - q.prPassStat0.loads) +
+        " shared=" + (s1.shared - q.prPassStat0.shared) + " planned=" + int(global.QABMP.plannedEnabled) +
+        " planned_counter=" + (s1.planned - q.prPassStat0.planned) +
+        " cache0=" + q.prPassCache0 + " cache1=" + cache1 +
+        " nodes=" + o.nodeIndex + " sounds=" + (o.sounds === void ? 0 : o.sounds.count) +
+        " memory0=" + q.prPassMem0 + " memory1=" + mem1 +
+        " muted=" + q.muted());
+    q.addLine("SD_PR_ROWS pass=" + q.prPassNo + " count=" + q.prFrameRows.count);
+    for (var i = 0; i < q.prFrameRows.count; i++) q.addLine(q.prFrameRows[i]);
+    q.prFrameRows = [];
+    if (c1 === void || q.prPassC0 === void || cValid != 1 || drainTicks < 1 ||
+        ops1 === void || ops1.depth != 0 || ops1.enabled != 0 ||
+        intervalErrors != 0 || nested != 0 || threadMismatch != 0 ||
+        emitDepth != 0 || quadDepth != 0 || emitDepthErrors != 0) {
+        q.fail("pass_structure_invalid");
+        return;
+    }
+    var stopErrors = q.releaseSounds(o, "pr_pass_end.");
+    if (stopErrors.count) { q.fail("pr_pass_sound_end " + q.errText(stopErrors)); return; }
+    q.prPassStarted = false;
+    q.prPassDrainPending = 0;
+    q.pass++;
+    q.writeResult(false);
+    q.checkpoint("stage", "phase=profile_pass_end pass=" + q.prPassNo + " frames=" + q.prPassFrames +
+        " c_valid=" + cValid);
+    global.Debug.message("SD_PR_PASS_END pass=" + q.prPassNo + " frames=" + q.prPassFrames +
+        " sum_render_ns=" + q.prPassSumRenderNs + " c_valid=" + cValid);
+    if (q.pass >= int(cfg.passes)) {
+        q.addLine("SD_PR_DONE passes=" + q.pass + " expected=" + int(cfg.passes));
+        q.checkpoint("done", "phase=profile_done passes=" + q.pass);
+        q.finish(true);
+    }
+};
+global.SD.prInit = function () {
+    var q = global.SD, cfg;
+    q.cfg = global.SD_CFG;
+    cfg = q.cfg.profile;
+    q.timing = false;
+    q.prFrameRows = [];
+    q.pass = 0;
+    q.prDrainPending = 0;
+    var ops = q.prOps(), cs = q.prCStats();
+    if (ops === void) { q.fail("probe_unsupported"); return; }
+    if (cs === void) { q.fail("renderstats_detailed_unsupported"); return; }
+    q.addLine("SD_PROFILE_BEGIN schema=" + cfg.schema + " passes=" + int(cfg.passes) +
+        " duration_ms=" + int(cfg.duration_ms) + " table=" + cfg.table_id +
+        " image=" + q.enc(cfg.image) + " planned=0 capture=none");
+    q.progressUpdate("R010 profile 2x3s");
+    // Test UI is drawn once, then hidden for the whole measured profile so it
+    // cannot contribute composition/upload work to the C counters.
+    if (q.progress !== void) { try { q.progress.visible = false; } catch (pe) { } }
+    q.installHooks();
+    q.prSetRandom(cfg.table_id);
+    q.prOwner = q.owner("P", cfg);
+    q.prOwner.qName = void;
+    q.registerOwner(q.prOwner);
+    q.prCalibrate();
+    q.checkpoint("stage", "phase=sentinel_off");
+    q.prSentinel(false);
+    if (q.failed || q.finishing) return;
+    q.checkpoint("stage", "phase=sentinel_on");
+    q.prSentinel(true);
+    if (q.failed || q.finishing) return;
+    q.checkpoint("stage", "phase=profile_begin");
+};
 global.SD.exitTick = function () {
     var q = global.SD;
     q.exitTicks++;
@@ -1377,6 +1832,15 @@ global.SD.onFrame = function (tick) {
     try {
         if (q.mode == "correctness") q.cbStep();
         else if (q.mode == "benchmark") q.bmStep(tick);
+        else if (q.mode == "profile") {
+            if (q.prPassDrainPending) { q.prPassDrainPending = 0; q.prPassEnd(tick); return; }
+            if (!q.prPassStarted) {
+                if (!q.prPassStart()) return;
+                q.prFrame(tick);
+                return;
+            }
+            q.prFrame(tick);
+        }
     } catch (e2) {
         q.fail("frame_exception " + e2);
     }

@@ -105,7 +105,7 @@ def write_console_source(run_dir: Path, run_id: str, mode: str, console_path: Pa
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--mode", choices=["correctness", "benchmark"], default="correctness")
+    parser.add_argument("--mode", choices=["correctness", "benchmark", "profile"], default="correctness")
     parser.add_argument("--round", default="")
     parser.add_argument("--work", default="")
     parser.add_argument("--run-id", default="")
@@ -127,10 +127,16 @@ def main() -> int:
         dict(schema="R006-diagnostic-work-1", round=rnd, created=now_bj())), encoding="utf-8")
 
     build_id = f"R008-HOST-{stamp}"
-    files, info, xp3, identity = builder.prepare_payload(
-        "host", work, build_id, version_code=5005, version_name="R008-0.1",
-        small=args.small, only_case=args.only_case, max_frames=args.max_frames)
-    identity["schema"] = "R008-diagnostic-1"
+    if args.mode == "profile":
+        files, info, xp3, identity = builder.prepare_payload(
+            "host", work, build_id, version_code=5006, version_name="R010-0.1",
+            profile=True)
+        identity["schema"] = "R010-diagnostic-1"
+    else:
+        files, info, xp3, identity = builder.prepare_payload(
+            "host", work, build_id, version_code=5005, version_name="R008-0.1",
+            small=args.small, only_case=args.only_case, max_frames=args.max_frames)
+        identity["schema"] = "R008-diagnostic-1"
     identity["host_platform"] = "host"
     identity["console_engine"] = {
         "schema": "R008-console-engine-probe-1",

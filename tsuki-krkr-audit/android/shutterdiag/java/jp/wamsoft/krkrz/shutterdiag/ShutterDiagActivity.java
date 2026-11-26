@@ -46,27 +46,23 @@ import java.util.zip.ZipOutputStream;
 import jp.wamsoft.krkrz.KrkrzActivity;
 
 /**
- * R005 shutter diagnostic launcher. Independent application id and resource set.
- *
- * It never touches the formal game's save data or package. The engine runs only
- * this diagnostic XP3. Correctness and benchmark are separate engine processes;
- * each process writes bounded raw files into its own run directory. Because the
- * engine exits the process after writing results, the user reopens this screen
- * to export. Nothing is uploaded.
+ * R010 profile-only shutter diagnostic launcher. Independent application id and
+ * resource set. It renders two accepted R007 RGBA sentinels with the native probe
+ * OFF/ON, releases them, then runs 2×3 s profile with no screenshots.
  */
 public class ShutterDiagActivity extends Activity {
-    private static final String TAG = "ShutterDiag";
-    private static final String ROOT = "tsuki-shutterdiag";
+    private static final String TAG = "ShutterProf";
+    private static final String ROOT = "tsuki-shutterprof";
     private static final int EXPORT = 21;
     private static final int MAX_RUNS = 2;
-    private static final String RUN_MARKER = ".shutterdiag-run.json";
-    private static final String RUN_SCHEMA = "R008-diagnostic-run-1";
-    private static final String REQUEST_SCHEMA = "R008-run-request-1";
-    private static final String EXPORT_SCHEMA = "R008-android-export-1";
-    private static final String RUN_IDENTITY_SCHEMA = "R008-run-identity-1";
-    private static final String CONSOLE_SOURCE_SCHEMA = "R008-console-source-1";
-    private static final String EXIT_HISTORY_SCHEMA = "R008-app-exit-history-1";
-    private static final String PROCESS_OBS_SCHEMA = "R008-process-observation-1";
+    private static final String RUN_MARKER = ".shutterprof-run.json";
+    private static final String RUN_SCHEMA = "R010-diagnostic-run-1";
+    private static final String REQUEST_SCHEMA = "R010-run-request-1";
+    private static final String EXPORT_SCHEMA = "R010-android-export-1";
+    private static final String RUN_IDENTITY_SCHEMA = "R010-run-identity-1";
+    private static final String CONSOLE_SOURCE_SCHEMA = "R010-console-source-1";
+    private static final String EXIT_HISTORY_SCHEMA = "R010-app-exit-history-1";
+    private static final String PROCESS_OBS_SCHEMA = "R010-process-observation-1";
     private static final int LOGCAT_MAX_BYTES = 8 * 1024 * 1024;
     private static final int LOGCAT_MAX_LINES = 50000;
 
@@ -95,8 +91,7 @@ public class ShutterDiagActivity extends Activity {
         note.setTextSize(13);
         box.addView(note);
 
-        addButton(box, "运行正确性检查（6 案例 / 62 帧）", () -> startEngine("correctness"));
-        addButton(box, "运行 3 秒基准（ABBAABBA，约 1 分钟）", () -> startEngine("benchmark"));
+        addButton(box, "运行 R010 分段诊断（2 哨兵 + 2×3 秒）", () -> startEngine("profile"));
         addButton(box, "导出最近结果（ZIP）", this::pickExport);
         addButton(box, "删除本诊断包的本地结果", this::confirmClear);
 
@@ -165,9 +160,7 @@ public class ShutterDiagActivity extends Activity {
             JSONObject j = new JSONObject(new String(readLimited(new FileInputStream(marker),
                     1024 * 1024), StandardCharsets.UTF_8));
             return getPackageName().equals(j.optString("app_id"))
-                    && ("R006-diagnostic-run-1".equals(j.optString("schema"))
-                        || "R007-diagnostic-run-1".equals(j.optString("schema"))
-                        || RUN_SCHEMA.equals(j.optString("schema")));
+                    && RUN_SCHEMA.equals(j.optString("schema"));
         } catch (Exception e) {
             return false;
         }
@@ -199,7 +192,7 @@ public class ShutterDiagActivity extends Activity {
             if (!summaries.isDirectory() && !summaries.mkdirs()) return;
             JSONObject summary = new JSONObject();
             summary.put("run", run.getName());
-            summary.put("schema", "R008-compact-run-summary-1");
+            summary.put("schema", "R010-compact-run-summary-1");
             summary.put("removed_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
             File request = new File(run, "run-request.json");
             if (request.isFile()) {
@@ -248,7 +241,7 @@ public class ShutterDiagActivity extends Activity {
         s.append("\n引擎库 ").append(shortHash(id.optString("engine_sha256", "")));
         s.append("，数据 ").append(id.optLong("data_xp3_bytes", 0) / (1024 * 1024)).append(" MiB");
         s.append("  ").append(shortHash(id.optString("data_xp3_sha256", "")));
-        s.append("\nplanned 生产默认=false；本包只在 B 测试实例期间临时启用并恢复。");
+        s.append("\nplanned 恒=false；本包只做分段诊断，不启用绘制 overlay、不截图 profile。");
         return s.toString();
     }
 
@@ -347,9 +340,7 @@ public class ShutterDiagActivity extends Activity {
                 intent.putExtra(KrkrzActivity.EXTRA_ASSET_ROOT, root.getAbsolutePath() + "/");
                 intent.addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION);
                 runOnUiThread(() -> {
-                    status.setText("诊断运行中：" + (mode.equals("benchmark")
-                            ? "基准约 1 分钟，请保持前台并勿触碰；结束后应用自动关闭。"
-                            : "正确性检查约数十秒；结束后应用自动关闭。"));
+                    status.setText("诊断运行中：2 个 RGBA 哨兵 + 2×3 秒 profile，请保持前台并勿触碰；结束后应用自动关闭。");
                     startActivity(intent);
                 });
             } catch (Exception e) {
@@ -843,7 +834,7 @@ public class ShutterDiagActivity extends Activity {
                         if (assigned.status == 0) {
                             keepProcess = true;
                             JSONObject proc = new JSONObject(obs.toString());
-                            proc.put("schema", "R008-device-process-1");
+                            proc.put("schema", "R010-device-process-1");
                             writeFile(new File(run, "process.json"),
                                     proc.toString(2).getBytes(StandardCharsets.UTF_8));
                         }
@@ -996,7 +987,7 @@ public class ShutterDiagActivity extends Activity {
         Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
         i.addCategory(Intent.CATEGORY_OPENABLE);
         i.setType("application/zip");
-        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterDiag-R008-" + Build.MODEL + ".zip");
+        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterProf-R010-" + Build.MODEL + ".zip");
         startActivityForResult(i, EXPORT);
     }
 
