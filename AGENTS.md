@@ -11,13 +11,19 @@
 
 ## 当前主线（2026-11-26）
 
-合页（`motion/シャッター縦`）生产优化。用户最新决定为：
+标题樱花/合页热点生产优化与系统语音补全。2026-11-26 23:05用户新授权：标题上限60Hz，按审核修改建议开始制作。当前唯一实施任务R018：先系统语音补全+标题60Hz，GPU/native暂不实施；下一步预算预加载，再单热点直接GPU候选。最新授权及任务：
+
+`tsuki-krkr-audit/docs/t3-collab/USER-DECISION-2026-11-26-hotspots-systemvoice.md`
+
+`tsuki-krkr-audit/docs/t3-collab/R018-task-dsh-2026-11-26.md`
+
+下述为旧R spike的有效失败边界和历史决定，新授权不恢复失败atlas桥接：
 
 `tsuki-krkr-audit/docs/t3-collab/USER-DECISION-2026-11-26-R-render-spike.md`
 
 R008/R009/R014已有证据直接采信，不重测旧证据。用户已停止planned微优化及R015尺寸复用，唯一主线转R：仅合页根motion/シャッター縦+P_Light/P_Sakura的native GPU有序绘制spike。CPU fallback完整保留，flag默认false；不改原时长/画质/分辨率/花瓣数/随机表/仿射UV/层级/事件。最多3天或2个实现轮（R016/R017），先到者止；不能用近似画面替代完整RGBA等价。
 
-R016/R017两轮已完成并复核，R spike因完整RGBA不等价停止，未交v35、未取得手机帧时间收益。当前无实现writer，禁止开R018或以新编号继续同一GPU问题；等待具体外部建议/新路线决定。详见`tsuki-krkr-audit/docs/t3-collab/R017-review-2026-11-26.md`与`state.json`。R017默认关闭CPU图像38/38相同，但启用GPU后的失败回放有一帧不等，发现重复追加回放/仿射二次投影；不得称可靠fallback。实验源/native dirty保留供审查，不发布或覆盖正式库。用户现有v34仍走CPU，关闭实验可进标题，卡顿未解决。R015取消不恢复，planned不再微调。完整RGBA及前1000ms帧时间目标不降低；禁止纯工具轮、重跑旧全量测试、复制4.25GB媒体或clean/全量native重建。
+R016/R017两轮已完成并复核，旧R spike因完整RGBA不等价停止，未交v35、未取得手机帧时间收益；不得借R018修补旧atlas问题。详见`tsuki-krkr-audit/docs/t3-collab/R017-review-2026-11-26.md`与`state.json`。R017默认关闭CPU图像38/38相同，但启用GPU后的失败回放有一帧不等，发现重复追加回放/仿射二次投影；不得称可靠fallback。实验源/native dirty保留供审查，不发布或覆盖正式库。用户现有v34仍走CPU，关闭实验可进标题，卡顿未解决。R015取消不恢复，planned不再微调。完整RGBA及前1000ms帧时间目标不降低；禁止纯工具轮、重跑旧全量测试、复制4.25GB媒体或clean/全量native重建。writer以协同state为准；新直接GPU阶段最多两实现轮，未批准像素容差，默认关闭。
 
 ## 工作根
 

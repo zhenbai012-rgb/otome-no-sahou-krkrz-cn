@@ -45,6 +45,8 @@
 
 ## 协同指导书来源与核对
 
+2026-11-26 23:05 用户授权审核建议开始制作并明确标题上限60Hz。当前R018先补原语义系统语音+60Hz，使用v34 CPU实际patch作为封装基线，不混R017实验native/脚本；允许需已有v34完整资源的正常可玩增量升级候选，最终独立完整单APK目标不变。系统语音遵循空save/title、default none、存在性解锁、原random与200/250ms不同退出语义。下一步预算预加载，再单族零正常帧回读GPU；旧R两轮仍停止，不恢复atlas，详见新USER-DECISION-hotspots-systemvoice及R018-task。
+
 2026-11-26 R017最终复核：清单/实际三XP3新源/五native源和库已独立核对，原始14哨兵复算9全等5不等；GPU与共享plan一致不证明host或Android等价。默认关闭CPU的38图全等；失败回退1图完整RGBA差异71677像素，修正原报告alpha-only bbox。源码重复回放追加与已投影mat二次投影已定位但不再修改。R016/R017两实现轮已尽，R停止，无writer、不发v35、不开R018，详见R017-review/evidence。实验代码封存、v34 CPU仍可用但卡顿未解决；用户/外部建议决定新路线后再调度，不恢复R015或planned微调。
 
 2026-11-26 R016复核：native两TU增量实现有真实diff，但GPU不等价/无设备数据。原CPU19点XP3装旧runtime，源绑定结论撤回；初始化小错由GPT修复并以实际新源2点验证。桌面差异重现、真实格式/四角/回放/GL状态/源缓存问题交R017最后轮，选GPU节点atlas bridge保留旧KAG合成，避免透明root预合成改变舍入；绝对截止不变，GPU仍false，不提前要求用户安装。
