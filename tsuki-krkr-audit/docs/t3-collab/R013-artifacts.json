@@ -114,6 +114,7 @@
       "request_consumed": true,
       "host_only": true
     },
+    "raw_host_traces": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R013-host-raw/",
     "pixel_compare": {
       "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R013-host-pixel-compare.json",
       "sha256": "51aa05f0d8ee8490b865ae557006e0b52b2477a8e20d01b81373be5403f82885",
@@ -164,6 +165,7 @@
       "first_ks": "c81c2ae4331f3d500fd415049bc44539b9290d2d87a4ff6d7f55ed06e11cfd66"
     },
     "validation": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/r013/apk-validation.json",
+    "validation_sha256": "34141e95bc60fc4bd8901616842c1f971091380afcb175216915f3cdc97909c7",
     "android_device_verified": false
   },
   "formal_apk_untouched": {
