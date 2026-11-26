@@ -14,7 +14,16 @@ global.CFG.canOperate=function(o) {
     if(a=="PageInit" && global.CFG.page=="term")return false;
     if(a=="PageChange" && +o.argument==4)return global.QReader.flag("TermPageEnable");
     if(a=="InterfaceDesign")return o.argument=="def";
-    if(a=="SystemVoice")return o.argument=="none";
+    if(a=="SystemVoice"){
+        // Original config/main.s: the four character buttons are enabled by
+        // \vexs,#SystemVoiceEnable_<role> (existence; a declared 0 counts),
+        // random needs at least one enabled role, none is always available.
+        if(o.argument=="none")return true;
+        if(typeof global.QSysVoice=="undefined")return false;
+        if(o.argument=="random")return global.QSysVoice.anyUnlocked();
+        var code=global.QSysVoiceData.names[o.argument];
+        return code!==void && code!="" && global.QSysVoice.unlocked(code);
+    }
     if(a=="VoiceCharaTest")return global.QReaderData.initial_voice_enabled.find(o.argument)>=0 || +global.CFG.vals["VoiceSeen_"+o.argument];
     return o.action=="PageChange" || o.action=="Cancel" || o.action=="Screen" ||
            o.action=="TextSpeed" || o.action=="MasterVolumeMute" ||
@@ -78,7 +87,7 @@ global.CFG.action=function(o) {
         var prompts=%[basic:"要将图像设定初始化吗？",text:"要将文本设置初始化吗？",sound:"要将声音设置初始化吗？",voice:"要将语音设置初始化吗？"];
         global.QReader.confirm(prompts[global.CFG.page],function(){global.CFG.resetPage();});return;
     }
-    if(action=="Quit") {global.QReader.confirm("要退出游戏吗？",function(){global.System.exit();});return;}
+    if(action=="Quit") {if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("quit");global.QReader.confirm("要退出游戏吗？",function(){if(typeof global.QSysVoice!="undefined")global.QSysVoice.stop(200);global.System.exit();});return;}
     if(action=="SetFont") {global.CFG.chooseFont();return;}
     if(action=="VoiceCharaTest") {var file=global.QReaderData.voice_tests[o.argument];if(file!="")global.QReader.playTestVoice(file);return;}
     if(action=="VoiceCharaMute") {var k="VoiceMute_"+o.argument;global.CFG.vals[k]=(+global.CFG.vals[k])?0:1;global.CFG.apply(action);global.CFG.refresh();return;}
@@ -87,7 +96,11 @@ global.CFG.action=function(o) {
     if(action=="TermPageNext" || action=="TermPagePrev") {global.CFG.termPage=(global.CFG.termPage+(action=="TermPageNext"?1:8))%9;global.CFG.refresh();return;}
     // Flow actions requiring the original title/confirmation screens are not
     // substituted with another destination. They remain in the deferred list.
-    if(action=="InterfaceDesign" || action=="SystemVoice") {global.CFG.vals[action]=o.argument;global.CFG.apply(action);global.CFG.refresh();return;}
+    if(action=="InterfaceDesign" || action=="SystemVoice") {
+        if(action=="SystemVoice" && typeof global.QSysVoice!="undefined")global.QSysVoice.setSelected(o.argument);
+        else global.CFG.vals[action]=o.argument;
+        global.CFG.apply(action);global.CFG.refresh();return;
+    }
     if(o.argument!==void && o.argument!="") {
         var k=global.CFG.valueKey(action=="SKipMode"?"SkipMode":action);
         if(global.SourceConfig.defaults[k]!==void) {
@@ -201,6 +214,7 @@ global.CFG.refresh=function() {
         if(a.lastState!=state || a.lastStorage!=storage || a.lastEnabled!=enabled) {
             a.layer.setSourceState(state);
             if(!enabled && o.locked_mul!==void) {var n=o.locked_mul;a.layer.adjustGamma(1,0,(n>>16)&255,1,0,(n>>8)&255,1,0,n&255);}
+            else if(enabled && o.locked_mul!==void) a.layer.adjustGamma(1,0,255,1,0,255,1,0,255);
             a.lastStorage=storage;a.lastEnabled=enabled;a.lastState=state;
         }
         a.layer.positionState();
@@ -246,6 +260,8 @@ global.CFG.tickScroll=function(now) {
 };
 global.CFG.open=function() {
     if(global.CFG.isOpen)return;
+    // Original config/main.s InterfaceCreate: SystemVoice_Play "config".
+    if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("config");
     global.CFG.build();global.CFG.saved=[];
     for(var i=0;i<global.kag.fore.messages.count;i++) {
         var l=global.kag.fore.messages[i];global.CFG.saved.push([l,l.visible]);l.visible=false;

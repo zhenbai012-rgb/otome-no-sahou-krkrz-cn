@@ -45,6 +45,11 @@ def collect(android=False):
         # optional-global read must not live only in this generator.
         prefix=(ROOT/'krkr/system/tsuki_android_startup.tjs').read_text(encoding='utf8').replace('\r\n','\n').rstrip('\n')+'\n'
         startup=prefix+startup
+        # R018: patch-side system-voice OGGs live under data7/ボイス. The data
+        # bootstrap mounts patch script dirs only, so the patch startup adds the
+        # exact media mounts before KAG initialises.
+        startup=('Storages.addAutoPath(global.TsukiScriptArchive+"data7/");\n'
+                 'Storages.addAutoPath(global.TsukiScriptArchive+"data7/ボイス/");\n')+startup
         for name in ('simhei.ttf','simsun.ttc','msyh.ttc'):
             files['fonts/'+name]=Path('C:/Windows/Fonts')/name;startup='Font.addFont("fonts/'+name+'");\n'+startup
         scripts['startup.tjs']=startup.encode('utf8')

@@ -72,6 +72,7 @@ public class TsukiLauncherActivity extends Activity {
     private boolean busy;
     private boolean transitioning;
     private boolean launcherResumed;
+    private boolean upgradeNeedsV34;
     private static final Object EMBEDDED_IO_LOCK = new Object();
     private final Handler handler = new Handler(Looper.getMainLooper());
 
@@ -125,11 +126,12 @@ public class TsukiLauncherActivity extends Activity {
         JSONObject manifest = new JSONObject(manifestText);
         if (manifest.getInt("schema") != 1 || !"tsukiotome-cn".equals(manifest.getString("game_id")))
             throw new Exception("内置资源清单格式不支持");
+        upgradeNeedsV34=manifest.optBoolean("requires_existing_media",false);
         LinearLayout box = new LinearLayout(this);box.setOrientation(LinearLayout.VERTICAL);
         int pad=(int)(24*getResources().getDisplayMetrics().density);box.setPadding(pad,pad,pad,pad);
         TextView title=new TextView(this);title.setText("近月少女的礼仪");title.setTextSize(24);box.addView(title);
         TextView version=new TextView(this);
-        version.setText("0.3.1 全剧情候选 · 合页优化实验");
+        version.setText("0.3.3 系统语音与标题60Hz · 升级候选\n需要手机已安装并准备过 v34（0.3.2-r014）");
         version.setTextSize(13);
         box.addView(version);
         status=new TextView(this);status.setText("正在检查内置资源…");box.addView(status);
@@ -206,6 +208,7 @@ public class TsukiLauncherActivity extends Activity {
         }
         boolean[] reuse=new boolean[archives.length()];
         long pendingBytes=0;
+        boolean requiresExisting=false;
         for(int i=0;i<archives.length();i++){
             JSONObject a=archives.getJSONObject(i);String name=a.getString("name");
             if(!name.matches("[A-Za-z0-9_-]+\\.xp3"))throw new Exception("内置资源路径无效");
@@ -215,8 +218,14 @@ public class TsukiLauncherActivity extends Activity {
             boolean same=p!=null&&p.optLong("bytes")==a.getLong("bytes")
                     &&p.optString("sha256").equals(a.getString("sha256"));
             reuse[i]=same&&f.isFile()&&f.length()==a.getLong("bytes");
-            if(!reuse[i])pendingBytes+=a.getLong("bytes");
+            if(!reuse[i] && a.optBoolean("requires_existing",false)
+                    && a.optJSONArray("parts")!=null && a.optJSONArray("parts").length()==0){
+                requiresExisting=true;
+            }
+            if(!reuse[i] && !requiresExisting)pendingBytes+=a.getLong("bytes");
         }
+        if(requiresExisting)
+            throw new Exception("此升级包需要手机已安装 v34（0.3.2-r014）并完成一次资源准备。请先安装 v34 并启动到标题，再覆盖安装本包；存档保留。");
         // Recover leftovers before the space check so a restart can reclaim
         // partial writes instead of permanently refusing on their bytes.
         for(int i=0;i<archives.length();i++){
@@ -299,7 +308,9 @@ public class TsukiLauncherActivity extends Activity {
     private void runImported() {
         File root = resourceRoot();
         if (root == null) {
-            new AlertDialog.Builder(this).setMessage("请先导入本版本配套的剧情资源包。以后无需再次导入。")
+            new AlertDialog.Builder(this).setMessage(upgradeNeedsV34
+                    ? "此升级包需要手机已安装 v34（0.3.2-r014）并完成一次资源准备。\n请先安装 v34 并启动到标题，再覆盖安装本包；存档保留。"
+                    : "请先导入本版本配套的剧情资源包。以后无需再次导入。")
                     .setPositiveButton("确定", null).show();
             return;
         }

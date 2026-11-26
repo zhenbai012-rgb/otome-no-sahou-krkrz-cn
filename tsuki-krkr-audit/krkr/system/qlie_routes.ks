@@ -57,7 +57,7 @@ global.QRoutes.run=function(file,label=void,from=void){
  if(pc===void)throw "Missing original route label: "+file+":"+label;
  for(var steps=0;pc<p.ops.count && steps<4096;steps++){
   var o=p.ops[pc++],a=o.args;
-  if(o.tag=="eval"){q.eval(o.expr);continue;}
+  if(o.tag=="eval"){q.eval(o.expr);if(o.expr.indexOf("Q.SystemVoice=")==0 && typeof global.QSysVoice!="undefined")global.QSysVoice.adoptRoute(global.Q.SystemVoice);continue;}
   if(o.tag=="if"){if(!q.eval(o.expr))pc=o.end;continue;}
   if(o.tag=="else"){pc=o.end;continue;}
   if(o.tag=="end" || o.tag=="caseelse")continue;

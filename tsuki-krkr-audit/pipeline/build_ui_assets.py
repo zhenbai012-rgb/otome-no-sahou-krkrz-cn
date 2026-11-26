@@ -1643,6 +1643,10 @@ global.SL.open = function(mode)
 	// 和「进去了但中途死了」。留头尾两条，以后一眼能判定。
 	global.SL.dbg("open enter mode=" + mode + " isOpen=" + global.SL.isOpen + " built=" + global.SL.built);
 	if(global.SL.isOpen) { global.SL.dbg("open abort: already open"); return false; }
+	// Original saveload main_save/main_load CreateInterface calls
+	// SystemVoice_Play "save"/"load" at this point; "save" is empty in the
+	// original table and therefore silent, "load" plays the selected role.
+	if(typeof global.QSysVoice!="undefined")global.QSysVoice.play(mode=="save"?"save":"load");
 	var prevModal=global.QReader.modal,prevVisible=global.SysButtons.visibleFlag;
 	if(typeof global.QSlots=="undefined" || typeof global.QSlots.ready=="undefined" || !global.QSlots.ready()){
 		global.QBoot.error+="save-open:index-not-ready;";
@@ -1731,7 +1735,7 @@ def build_saveload_ks():
     from save_visual_contract import build as visual
     contract_text="global.SourceSaveVisual="+tjs(visual())+";\n"
     text=SL_TJS.replace("// @SOURCE_SAVE_CONTRACT@",contract_text+"global.SourceSave="+tjs(contract)+";")
-    p.write_text(text, encoding="utf-8")
+    p.write_text(text, encoding="utf-8", newline="\n")
     return p
 
 

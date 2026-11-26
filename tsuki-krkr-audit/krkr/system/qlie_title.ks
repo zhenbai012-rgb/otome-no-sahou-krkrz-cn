@@ -75,7 +75,7 @@ global.QTitle.open=function(logo=false){
  else global.QTitle.prepareTitleAll();
  // InterfaceCreate loads its assets before the original zero/clock sequence.
  var ready=global.System.getTickCount(),setup=ready-q.started;q.started=ready;for(var i=0;i<q.buttons.count;i++)q.buttons[i].showAt+=setup;
- q.timer.interval=1000.0/(logo?60:30);global.QTitle.tick();
+ q.timer.interval=1000.0/60;global.QTitle.tick();
  if(typeof global.QPerf!="undefined")global.QPerf.mark(logo?"logo_first_frame":"title_first_frame");
  // The first complete title frame is prepared before the original zero/fdi.
  var displayed=global.System.getTickCount(),firstDraw=displayed-q.started;q.started=displayed;for(var i=0;i<q.buttons.count;i++)q.buttons[i].showAt+=firstDraw;
@@ -129,6 +129,7 @@ global.QTitle.latest=function(){
 global.QTitle.action=function(o){
  var q=global.QTitle;if(!q.active || q.pending!="" || global.QReader.modal!="title")return;
  if(o.action=="Start"){
+  if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("start");
   var old=global.QTransitions.before();global.kag.bgm.fadeOut(%[time:global.QTitleData.start_fade]);
   global.QScenes.resetFlow();global.QTitle.hide();
   global.QTransitions.play("title_start",global.QTitleData.start_fade,old,void,global.QTitleData.start_wait,"");
@@ -141,8 +142,8 @@ global.QTitle.action=function(o){
   if(slot<0){global.QReader.notice(global.QTitleData.no_save,1000);return;}
   q.continueSlot=slot;global.QReader.confirm(global.QTitleData.continue_question,function(){if(typeof global.QScenes!="undefined")global.QScenes.resetFlow();global.kag.loadBookMark(global.QTitle.continueSlot);});return;
  }
- if(o.action=="Quit"){global.QReader.confirm(global.QTitleData.quit_question,function(){global.QTitle.sequence("quit");});return;}
- if(o.action=="After"){global.QTitle.close();global.QTitle.clearStory();global.QRoutes.start("rootafter");return;}
+ if(o.action=="Quit"){if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("quit");global.QReader.confirm(global.QTitleData.quit_question,function(){global.QTitle.sequence("quit");});return;}
+ if(o.action=="After"){if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("start");global.QTitle.close();global.QTitle.clearStory();global.QRoutes.start("rootafter");return;}
 };
 global.QTitle.hide=function(){var q=global.QTitle;if(q.owner!==void && q.owner.root!==void)q.owner.root.visible=false;if(q.newOwner!==void && q.newOwner.root!==void)q.newOwner.root.visible=false;for(var i=0;i<q.buttons.count;i++){q.buttons[i].enabled=false;q.buttons[i].visible=false;if(q.buttons[i].animOwner.root!==void)q.buttons[i].animOwner.root.visible=false;}};
 global.QTitle.sequence=function(action){
@@ -154,7 +155,7 @@ global.QTitle.sequence=function(action){
 };
 global.QTitle.returnToTitle=function(){global.QReader.confirm(global.QTitleData.reset_question,function(){global.QTitle.sequence("reset");});};
 global.QReader.returnTitle=function(){global.QTitle.sequence("reset");};
-global.QTitle.nativeConfigAction=global.CFG.action;global.CFG.action=function(o){if(o.action=="Quit"){global.QReader.confirm(global.QTitleData.quit_question,function(){global.QTitle.sequence("quit");});return;}global.QTitle.nativeConfigAction(o);};
+global.QTitle.nativeConfigAction=global.CFG.action;global.CFG.action=function(o){if(o.action=="Quit"){if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("quit");global.QReader.confirm(global.QTitleData.quit_question,function(){if(typeof global.QSysVoice!="undefined")global.QSysVoice.stop(200);global.QTitle.sequence("quit");});return;}global.QTitle.nativeConfigAction(o);};
 global.QTitle.nativeCFGClose=global.CFG.close;global.CFG.close=function(){global.QTitle.nativeCFGClose();if(global.QTitle.active){global.QReader.modal="title";global.SysButtons.setVisible(false);}};
 global.QTitle.nativeSLClose=global.SL.close;global.SL.close=function(animate=true){global.QTitle.nativeSLClose(animate);if(global.QTitle.active){global.QReader.modal="title";global.SysButtons.setVisible(false);}};
 global.QTitle.nativeButtons=global.SysButtons.exec;global.SysButtons.exec=function(action){if(action=="back"){global.QTitle.returnToTitle();return;}global.QTitle.nativeButtons(action);};
