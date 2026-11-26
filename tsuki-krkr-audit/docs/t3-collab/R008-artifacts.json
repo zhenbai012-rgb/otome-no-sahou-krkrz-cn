@@ -8,7 +8,8 @@
     "source_baseline_commit": "80c53d5",
     "task_sha256": "7bb11d82492641183ba3e686063b51f43cce60e1599f162f77013aef1194ea81",
     "candidate_commit": "345e11a4269f87dbf8d5c82534f091402773f966",
-    "preceding_code_commit": "c0a0f5f9ef3d7b431e8fc678c492cecd8fb288c9"
+    "preceding_code_commit": "c0a0f5f9ef3d7b431e8fc678c492cecd8fb288c9",
+    "apk_source_code_commit": "c0a0f5f9ef3d7b431e8fc678c492cecd8fb288c9"
   },
   "provider": {
     "requested": "deepseek-harness/acpRegistry, model [\"qw\",\"deepseek-v4.1-flash-1017\"], shared",
