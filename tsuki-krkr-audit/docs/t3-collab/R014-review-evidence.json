@@ -1,0 +1,102 @@
+{
+  "engine_launches": 0,
+  "android_device_verified": false,
+  "source_commit": "08a2fd8",
+  "raw_startup_cases": {
+    "fixed_missing": {
+      "log_sha256": "0c77f80709752cccf3cb5a00e676e9018b143921bcc6948abde957c48cb7485e",
+      "reached_runtime_config": true,
+      "log_api_calls": 0,
+      "exception_headers": [
+        "19:40:23 ==== An exception occured at afterinit.tjs(25)[(function expression) (anonymous)], VM ip = 58 ====",
+        "19:40:23 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "19:40:24 ==== An exception occured at qlie_abmp.ks(27)[(function expression) (anonymous)], VM ip = 70 ===="
+      ],
+      "exit_code": -999,
+      "scope": "optional-global startup semantics only; title rendering not accepted"
+    },
+    "fixed_false": {
+      "log_sha256": "48df5d1182cb42c21f2d0033bba006e45008dd4d6823164660de52bf2279dddb",
+      "reached_runtime_config": true,
+      "log_api_calls": 0,
+      "exception_headers": [
+        "19:40:48 ==== An exception occured at afterinit.tjs(25)[(function expression) (anonymous)], VM ip = 58 ====",
+        "19:40:48 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "19:40:49 ==== An exception occured at qlie_abmp.ks(27)[(function expression) (anonymous)], VM ip = 70 ===="
+      ],
+      "exit_code": -999,
+      "scope": "optional-global startup semantics only; title rendering not accepted"
+    },
+    "fixed_true": {
+      "log_sha256": "a2192c3e5cfdeed3b07bf0060b94c95651f0689ae6b33f85cd606a5371ca858e",
+      "reached_runtime_config": true,
+      "log_api_calls": 1,
+      "exception_headers": [
+        "19:41:13 ==== An exception occured at afterinit.tjs(25)[(function expression) (anonymous)], VM ip = 58 ====",
+        "19:41:13 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "19:41:14 ==== An exception occured at qlie_abmp.ks(27)[(function expression) (anonymous)], VM ip = 70 ===="
+      ],
+      "exit_code": -999,
+      "scope": "optional-global startup semantics only; title rendering not accepted"
+    },
+    "old_missing": {
+      "log_sha256": "024e0cc74a400c0065537794b3ab5f43dfc2c3a1ce6e221843d034bbb43baa52",
+      "reached_runtime_config": false,
+      "log_api_calls": 0,
+      "exception_headers": [
+        "19:41:38 ==== An exception occured at startup.tjs(9)[(top level script) global], VM ip = 204 ===="
+      ],
+      "exit_code": -999,
+      "scope": "optional-global startup semantics only; title rendering not accepted"
+    }
+  },
+  "actual_apk": {
+    "path": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
+    "bytes": 4251787545,
+    "sha256": "020e4f9bebb3d25898bd8081ab551a017e87cac82d0ac34bd5199f8f1b64434c",
+    "startup_sha256": "a7cbfbb3e8ec2f593481f7f1c05e68ce596a7c9b79368d83daa51268b20aec13",
+    "source_prefix_inlined": true,
+    "scripts": 849,
+    "changed_scripts": [
+      "startup.tjs",
+      "system/tsuki_accept_config.tjs"
+    ],
+    "native_sha256": {
+      "libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+      "libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+      "libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+    },
+    "archives": [
+      {
+        "name": "data.xp3",
+        "bytes": 4206065114,
+        "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56"
+      },
+      {
+        "name": "patch.xp3",
+        "bytes": 7815856,
+        "sha256": "b0aaae9f268a361e87d4cdd65eda7a0a221c9d6e38285b7cb975d990658056b1"
+      }
+    ],
+    "own_process_teardown_in_dex": true
+  },
+  "host_fixture_missing_title_asset": {
+    "key": "image/qabmp/movie_db62bf21bc745254/00001.png",
+    "present_in_complete_media": true,
+    "bytes": 4346
+  },
+  "verdict": "ACCEPT_STARTUP_REPAIR_FOR_DEVICE_RETEST_NOT_ANDROID_PASS",
+  "sdk_checks": {
+    "zipalign_16kb_exit": 0,
+    "apksigner_exit": 0,
+    "signature_v3": true,
+    "signing_cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+    "aapt_package": "local.tsukiotome.probe",
+    "version_code": 34,
+    "version_name": "0.3.2-r014",
+    "target_sdk": 36,
+    "arm64_only": true,
+    "actual_manifest_engine_process": ":shutteraccept",
+    "actual_manifest_exported": false
+  }
+}

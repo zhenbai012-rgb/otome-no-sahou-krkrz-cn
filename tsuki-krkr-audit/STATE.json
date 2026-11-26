@@ -3,11 +3,11 @@
   "t3_collaboration": {
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
-    "latest_review": "docs/t3-collab/R013-review-2026-11-26.md",
-    "review_verdict": "DEVICE_BOOT_FAILED_BEFORE_QABMP",
+    "latest_review": "docs/t3-collab/R014-review-2026-11-26.md",
+    "review_verdict": "ACCEPT_STARTUP_REPAIR_FOR_DEVICE_RETEST_NOT_ANDROID_PASS",
     "current_task": "docs/t3-collab/R014-task-dsh-2026-11-26.md",
-    "scope": "R013 device startup aborts before QABMP on missing TsukiLogToFile. Repair production bootstrap and rebuild complete playable candidate; planned false; no performance verdict.",
-    "phase": "R014_production_startup_repair",
+    "scope": "Missing optional global fixed in real Android bootstrap; host prefix semantics and exact APK verified, full Android startup untested. User checks normal launch first then one automatic fixedab. Planned false.",
+    "phase": "R014_startup_repair_accepted_for_device_retest",
     "diagnostic_apk": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/TsukiOtome-ShutterDiag-R008-debug.apk",
     "diagnostic_apk_sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43",
     "latest_device_review": "docs/t3-collab/R013-device-review-2026-11-26.md",
@@ -18,8 +18,8 @@
     "user_decision": "docs/t3-collab/USER-DECISION-2026-11-26-optimization-sprint.md",
     "tool_rounds_closed": true,
     "production_diff_required": true,
-    "playable_candidate_apk": "E:\\tsuki-r013-20261126-2\\TsukiOtome-Android-0.3.1-r013-Full.apk",
-    "playable_candidate_sha256": "c9fd50819b161532f0ca863c4dcbd8402ef93abc4839746dd18e8da1ff774498"
+    "playable_candidate_apk": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
+    "playable_candidate_sha256": "020e4f9bebb3d25898bd8081ab551a017e87cac82d0ac34bd5199f8f1b64434c"
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",

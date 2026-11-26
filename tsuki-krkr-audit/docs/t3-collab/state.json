@@ -10,7 +10,7 @@
     "spec_review": "codex:gpt-6.1-sol/high",
     "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
   },
-  "phase": "R014_ready_production_startup_repair",
+  "phase": "R014_reviewed_production_startup_repair_awaiting_device",
   "dispatch_client_request_id": "tsuki-R014-production-startup-crash-dsh-flash1017",
   "current_round": "R014",
   "active_writer_task": null,
@@ -278,11 +278,27 @@
     {
       "round": "R014",
       "task": "docs/t3-collab/R014-task-dsh-2026-11-26.md",
-      "status": "ready_to_delegate",
+      "status": "completed_reviewed_awaiting_device",
       "source_baseline_commit": "be5629d",
       "requires_production_diff": true,
       "route": "A_shared_production_startup_repair",
-      "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]"
+      "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+      "task_id": "node:delegated-task:command%3Amcp%3Aa10727df-b648-40df-8e8a-3a202c7fb277%3Adelegate-task%3Atsuki-R014-production-startup-crash-dsh-flash1017",
+      "thread_id": "thread:delegated-task:command%3Amcp%3Aa10727df-b648-40df-8e8a-3a202c7fb277%3Adelegate-task%3Atsuki-R014-production-startup-crash-dsh-flash1017",
+      "task_baseline_commit": "97cf6d3",
+      "dispatch_time": "2026-11-26T19:27:06.028941+08:00",
+      "executed_model": null,
+      "report": "docs/t3-collab/R014-report-2026-11-26.md",
+      "review": "docs/t3-collab/R014-review-2026-11-26.md",
+      "review_evidence": "docs/t3-collab/R014-review-evidence.json",
+      "candidate_commit": "0287ebe",
+      "production_commits": [
+        "ed222ea",
+        "08a2fd8"
+      ],
+      "verdict": "ACCEPT_STARTUP_REPAIR_FOR_DEVICE_RETEST_NOT_ANDROID_PASS",
+      "apk": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
+      "apk_sha256": "020e4f9bebb3d25898bd8081ab551a017e87cac82d0ac34bd5199f8f1b64434c"
     }
   ],
   "preflight": {
@@ -303,37 +319,34 @@
   "planned_enabled": false,
   "old_performance_data_valid": false,
   "android_device_verified_this_work": false,
-  "next_action": "Delegate sole DSH writer to fix the shared production Android startup missing optional global, validate real bootstrap semantics and rebuild complete playable APK; default false; no diagnostic-only package.",
+  "next_action": "User overlays v34 complete APK and first checks normal launch with experiment off. If launch fails, export existing ZIP without further acceptance run. If title works, exit/reopen launcher and run one automatic correctness+fixedab then export. Phone gain unknown, planned false.",
   "round": "R014",
   "task_path": "docs/t3-collab/R014-task-dsh-2026-11-26.md",
-  "report_path": "docs/t3-collab/R013-report-2026-11-26.md",
-  "review_path": "docs/t3-collab/R013-review-2026-11-26.md",
-  "baseline_commit": "f5ecf0a",
-  "candidate_commit": "10e4744",
-  "task_id": "node:delegated-task:command%3Amcp%3A914a04db-87f6-4904-aec2-37405acdc217%3Adelegate-task%3Atsuki-R013-playable-production-A-dsh-flash1017",
-  "child_thread_id": "thread:delegated-task:command%3Amcp%3A914a04db-87f6-4904-aec2-37405acdc217%3Adelegate-task%3Atsuki-R013-playable-production-A-dsh-flash1017",
+  "report_path": "docs/t3-collab/R014-report-2026-11-26.md",
+  "review_path": "docs/t3-collab/R014-review-2026-11-26.md",
+  "baseline_commit": "97cf6d3",
+  "candidate_commit": "0287ebe",
+  "task_id": "node:delegated-task:command%3Amcp%3Aa10727df-b648-40df-8e8a-3a202c7fb277%3Adelegate-task%3Atsuki-R014-production-startup-crash-dsh-flash1017",
+  "child_thread_id": "thread:delegated-task:command%3Amcp%3Aa10727df-b648-40df-8e8a-3a202c7fb277%3Adelegate-task%3Atsuki-R014-production-startup-crash-dsh-flash1017",
   "active_run": null,
-  "verdict": "DEVICE_BOOT_FAILED_BEFORE_QABMP",
-  "blockers": [
-    "startup.tjs:4 reads missing global.TsukiLogToFile before Initialize/AfterInit/QABMP; no device correctness/performance evidence"
-  ],
-  "updated_at": "2026-11-26T19:26:31.366538+08:00",
+  "verdict": "ACCEPT_STARTUP_REPAIR_FOR_DEVICE_RETEST_NOT_ANDROID_PASS",
+  "blockers": [],
+  "updated_at": "2026-11-26T19:57:09.747927+08:00",
   "guidance_path": "docs/t3-collab/guidance-source-2026-11-26.md",
   "guidance_sha256": "71a823ea09157c5d5f04a7acc06d3110518cb8cfb2a3954dcdba70bc6aecd183",
-  "latest_review_verdict": "DEVICE_BOOT_FAILED_BEFORE_QABMP",
+  "latest_review_verdict": "ACCEPT_STARTUP_REPAIR_FOR_DEVICE_RETEST_NOT_ANDROID_PASS",
   "host_measurement_mainline_complete": true,
   "device_request": {
-    "apk": "E:\\tsuki-r013-20261126-2\\TsukiOtome-Android-0.3.1-r013-Full.apk",
-    "sha256": "c9fd50819b161532f0ca863c4dcbd8402ef93abc4839746dd18e8da1ff774498",
-    "version_code": 33,
+    "apk": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
+    "sha256": "020e4f9bebb3d25898bd8081ab551a017e87cac82d0ac34bd5199f8f1b64434c",
+    "version_code": 34,
     "devices": [
       "Xiaomi14 Android16"
     ],
-    "mode": "one_click_complete_playable_correctness_fixedab",
-    "status": "device_returned_boot_failed_do_not_retest_R013",
-    "steps": "docs/t3-collab/R013-device-steps-2026-11-26.md",
-    "review_due_hours_after_return": 24,
-    "return_zip_sha256": "820c1209a7d8e8608eec38acacf0c5255ad4cd0e6f97ada5b9b4515addd2fcb8"
+    "mode": "normal_launch_first_then_one_click_correctness_fixedab",
+    "status": "released_for_user_device_retest",
+    "steps": "docs/t3-collab/R014-device-steps-2026-11-26.md",
+    "review_due_hours_after_return": 24
   },
   "latest_device_review": "docs/t3-collab/R013-device-review-2026-11-26.md",
   "device_evidence": "docs/t3-collab/R013-device-evidence.json",
@@ -359,15 +372,16 @@
   },
   "production_sha256": "751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2",
   "previous_device_request": {
-    "apk": "D:/Dev/TsukiAndroid/shutter-native-profile/R011-android-20261126-1/TsukiOtome-ShutterProf-R011-debug.apk",
-    "sha256": "9f22420a70d120bccda1563b8a1a686bd6df9a62cac00ce9292e8ece425fe65d",
-    "version_code": 5007,
+    "apk": "E:\\tsuki-r013-20261126-2\\TsukiOtome-Android-0.3.1-r013-Full.apk",
+    "sha256": "c9fd50819b161532f0ca863c4dcbd8402ef93abc4839746dd18e8da1ff774498",
+    "version_code": 33,
     "devices": [
       "Xiaomi14 Android16"
     ],
-    "mode": "one_click_profile_last_tool_exception",
-    "status": "superseded_not_required",
-    "steps": "docs/t3-collab/R011-device-steps-2026-11-26.md",
-    "review_due_hours_after_return": 24
+    "mode": "one_click_complete_playable_correctness_fixedab",
+    "status": "device_returned_boot_failed_do_not_retest_R013",
+    "steps": "docs/t3-collab/R013-device-steps-2026-11-26.md",
+    "review_due_hours_after_return": 24,
+    "return_zip_sha256": "820c1209a7d8e8608eec38acacf0c5255ad4cd0e6f97ada5b9b4515addd2fcb8"
   }
 }

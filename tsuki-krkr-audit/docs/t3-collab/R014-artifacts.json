@@ -7,8 +7,8 @@
   },
   "report": {
     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R014-report-2026-11-26.md",
-    "sha256": "6bbdf7d8badaa04362d42c5a8cabcbbb046d183065f07f67bdf84cd776f46d5a",
-    "bytes": 14434
+    "sha256": "f8119604e7effabaa87f1f55d2ae0912b44bf6d61c75ea05cb126c2c1df32bab",
+    "bytes": 14856
   },
   "provider": {
     "driver": "acpRegistry",
@@ -356,5 +356,13 @@
     "android_device_verified": false,
     "performance_verdict": false,
     "android_pass": false
+  },
+  "gpt_review": {
+    "verdict": "ACCEPT_STARTUP_REPAIR_FOR_DEVICE_RETEST_NOT_ANDROID_PASS",
+    "review": "docs/t3-collab/R014-review-2026-11-26.md",
+    "evidence": "docs/t3-collab/R014-review-evidence.json",
+    "evidence_sha256": "0fc24fd1beeee9aa1f60ed74a9a27b77e662da254a289df54a914de95131d732",
+    "host_startup_scope": "Prefix semantics accepted; all four cases timeout -999, normal title/game not accepted",
+    "android_device_verified": false
   }
 }
