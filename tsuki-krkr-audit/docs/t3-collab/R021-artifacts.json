@@ -22,10 +22,10 @@
     "build_dir": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
     "command": "ninja krkrz (incremental; 4 steps, no clean)",
     "result": "exit 0; [3/4] LayerIntf.cpp.o, [4/4] link libkrkz.so",
-    "log": "D:/Projects/tsuki-otome/.local/r021-build-2.log",
+    "log": "D:/Projects/tsuki-otome/.local/r021-build-3.log",
     "so": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
-    "so_bytes": 98273960,
-    "so_sha256": "2AB8E38A73A79B58D4ECD94CFFA44BA706D76E5792C13E93BA8A642DB81E8BD9",
+    "so_bytes": 98274120,
+    "so_sha256": "3EDC6500A4A80AABA09863F8FF45AA38EAE7E3AC8E1DE113A34914D5FB8D7385",
     "toolchain": "Android NDK 28.2.13676358 clang++, arm64-v8a, target android29"
   },
   "native_files_after": [
