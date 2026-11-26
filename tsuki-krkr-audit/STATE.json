@@ -3,11 +3,11 @@
   "t3_collaboration": {
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
-    "latest_review": "docs/t3-collab/R012-review-2026-11-26.md",
-    "review_verdict": "ACCEPT_HOST_PRODUCTION_CANDIDATE_DEFAULT_FALSE",
+    "latest_review": "docs/t3-collab/R013-review-2026-11-26.md",
+    "review_verdict": "ACCEPT_PLAYABLE_CANDIDATE_FOR_ONE_SHOT_DEVICE_AB",
     "current_task": "docs/t3-collab/R013-task-dsh-2026-11-26.md",
-    "scope": "Production planned route A accepted on host fixed trajectory; integrate actual runtime configuration and complete playable single APK with one-click phone A/B; default false until phone decision.",
-    "phase": "R013_playable_production_integration",
+    "scope": "Production route A default-false playable complete candidate accepted for one-shot device fixed-trajectory A/B; no further diagnostic-only package. Android untested.",
+    "phase": "R013_accepted_playable_candidate_awaiting_device",
     "diagnostic_apk": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/TsukiOtome-ShutterDiag-R008-debug.apk",
     "diagnostic_apk_sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43",
     "latest_device_review": "docs/t3-collab/R008-device-review-2026-11-26.md",
@@ -17,7 +17,9 @@
     "device_benchmark_frames": 923,
     "user_decision": "docs/t3-collab/USER-DECISION-2026-11-26-optimization-sprint.md",
     "tool_rounds_closed": true,
-    "production_diff_required": true
+    "production_diff_required": true,
+    "playable_candidate_apk": "E:\\tsuki-r013-20261126-2\\TsukiOtome-Android-0.3.1-r013-Full.apk",
+    "playable_candidate_sha256": "c9fd50819b161532f0ca863c4dcbd8402ef93abc4839746dd18e8da1ff774498"
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",
@@ -60,7 +62,7 @@
     "expression_fade_device_confirmed_version": "0.1.6-probe",
     "visual_device_confirmed_version": "0.1.7-probe",
     "reader_device_verified": false,
-    "apk_sha256": "ff2c4d54d48f2da796201d9402e2d7e619e20003cf1f678c060afaf338c72bdf",
+    "apk_sha256": "27fe413414c208094456eb96441309a45ff645d518cb10abda6c17f5c2f189f5",
     "apk_bytes": 4251902713,
     "manual_story_device_verified": false,
     "save_thumbnail_device_verified": false,
@@ -98,7 +100,8 @@
       "device_verified": false
     },
     "version_code": 32,
-    "external_zip_required": false
+    "external_zip_required": false,
+    "historical_apk_sha256_unverified": "ff2c4d54d48f2da796201d9402e2d7e619e20003cf1f678c060afaf338c72bdf"
   },
   "branch_point": "2026-11-11T22:27:00+08:00",
   "status": "integrated_apk_delivered_host_verified",

@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "round": "R013",
+  "generated": "2026-11-26T18:18:00+08:00",
+  "identity": {
+    "task": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R013-task-dsh-2026-11-26.md",
+      "sha256": "9334e589202034565c677cadfe44145cb50eef8f614785c498e5e856bc8c6f17",
+      "lines": 43
+    },
+    "task_baseline_commit": "f5ecf0a",
+    "source_baseline_commit": "6e53a58",
+    "production_commit": "dd23f56",
+    "implementation_commits": [
+      "587d96a",
+      "08deba7",
+      "39d9313"
+    ],
+    "provider": "deepseek-harness",
+    "driver": "acpRegistry",
+    "requested_model": [
+      "qw",
+      "deepseek-v4.1-flash-1017"
+    ],
+    "executed_model": "unknown",
+    "mode": "shared, no recursive delegation"
+  },
+  "production": {
+    "config_module": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/krkr/system/qlie_runtime_config.ks",
+      "sha256": "ffebab7b76f28f874c8dd7aeac839394a6c5dfcbda72a7fc0b18da39473366da",
+      "bytes": 3990
+    },
+    "planned_switch": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+      "sha256": "751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2",
+      "bytes": 39069,
+      "r012_commit": "27c00dc",
+      "algorithm_unchanged": true
+    },
+    "first_ks_chain": {
+      "generator": "D:/Projects/tsuki-otome/tsuki-krkr-audit/pipeline/stage_run.py",
+      "config_call": "[call storage=\"system/qlie_runtime_config.ks\"]",
+      "acceptance_guard": "TsukiAcceptanceActive + TsukiAcceptanceReady",
+      "default": false
+    }
+  },
+  "launcher": {
+    "java": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java",
+      "sha256": "d7e35882f7ca340e30edb09fadc42175d8b27d60b5979506b98ceb316b21cce8",
+      "bytes": 40035
+    },
+    "accept_engine": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/ShutterAcceptEngineActivity.java",
+      "process": ":shutteraccept"
+    },
+    "toggle_label": "合页优化（实验）",
+    "toggle_default": false,
+    "request_one_shot": true
+  },
+  "acceptance_entry": {
+    "dispatcher": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/android/probe/accept_afterinit.tjs",
+      "sha256": "7a35d505f04ef04d4c3027e0d164cdecadc4c3ca76ac13d9dcc7a5835b5adee7",
+      "bytes": 2118
+    },
+    "fixture": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/android/probe/tsuki_accept_fixture.tjs",
+      "sha256": "39e3e253202c98020472879f26e0afb694028c6475a936590bf56d1898d5e817",
+      "bytes": 103204,
+      "generator": "D:/Projects/tsuki-otome/tsuki-krkr-audit/pipeline/make_r013_accept_fixture.py",
+      "modes": [
+        "correctness",
+        "fixedab"
+      ],
+      "production_setter_only": true
+    },
+    "fixed_times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac",
+    "fixed_points": 100,
+    "fixed_drift_sha256": "f974c96d7863c3a7e3f7cc04064f193357a09ae7349b2947e5c1c0f213fadb01",
+    "fixed_drift_points": 31,
+    "plan_passes": 12,
+    "plan": "2 warmup + 8 formal (ABBA x2) + 2 drift",
+    "result_paths": [
+      "accept/<run>/result.trace.txt",
+      "accept/<run>/frames/*.png"
+    ]
+  },
+  "targeted_receipt": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R013-targeted-receipt.json",
+    "sha256": "2d98bba048611bbaee7531b92576b4c06ac9372ef4500c2e941108124d6d6b93",
+    "bytes": 101169,
+    "old_scripts": 845,
+    "new_scripts": 849,
+    "changed": [
+      "scenario/first.ks",
+      "system/qlie_abmp.ks"
+    ],
+    "added": [
+      "system/qlie_runtime_config.ks",
+      "AfterInit.tjs",
+      "system/tsuki_accept_config.tjs",
+      "system/tsuki_accept_fixture.tjs"
+    ],
+    "unchanged_old_scripts": 843
+  },
+  "host_validation": {
+    "config_check": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R013-config-check.json",
+      "sha256": "5c2beae95dfe76ed721e07dead12e0aed8897e9d635c68602b010e3e9250feb1",
+      "ok": true,
+      "cases": 7,
+      "true_enabled": true,
+      "rejections_fall_back_false": true,
+      "host_audio_muted": true
+    },
+    "acceptance_smoke": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R013-accept-host-smoke.json",
+      "sha256": "68912679b662bc78486da6f500a5b06e35d1a28178c48f204dcb689cbdb64fcf",
+      "ok": true,
+      "normal_launch_no_test": true,
+      "correctness_frames": 71,
+      "correctness_sd_end_ok": true,
+      "correctness_config_applied_false": true,
+      "fixedab_passes": 12,
+      "fixedab_formal_passes": 8,
+      "fixedab_formal_frames": 100,
+      "fixed_hashes_in_trace": true,
+      "request_consumed": true,
+      "host_only": true
+    },
+    "raw_host_traces": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R013-host-raw/",
+    "pixel_compare": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R013-host-pixel-compare.json",
+      "sha256": "51aa05f0d8ee8490b865ae557006e0b52b2477a8e20d01b81373be5403f82885",
+      "pairs": 71,
+      "identical": 71,
+      "different": []
+    },
+    "counts_reproduced_from_r012": {
+      "raster": 5379,
+      "resize": 5051,
+      "pixels": 24407455,
+      "loads": 0,
+      "cache_bytes": 4428836,
+      "planned_a": 0,
+      "planned_b": 108
+    }
+  },
+  "apk": {
+    "path": "E:/tsuki-r013-20261126-1/TsukiOtome-Android-0.3.1-r013-Full.apk",
+    "bytes": 4251775257,
+    "sha256": "39da443525ec672507d8564193a689f560bc2f540701d4eb9290f20323605e8d",
+    "package": "local.tsukiotome.probe",
+    "version_code": 33,
+    "version_name": "0.3.1-r013",
+    "target_sdk": 36,
+    "signature": {
+      "v3": true,
+      "v2": false,
+      "v1": false,
+      "cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686"
+    },
+    "alignment_16kb": true,
+    "zip64": false,
+    "abi": "arm64-v8a",
+    "scripts": 849,
+    "script_fingerprint_matches_receipt": true,
+    "native_identity_matches_base": true,
+    "archives": {
+      "data.xp3": {
+        "bytes": 4206065114,
+        "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56"
+      },
+      "patch.xp3": {
+        "bytes": 7815328,
+        "sha256": "b73ef888b235ce2c0409605dcab45c26475084bedd680e2dc7ce62889266e0fa"
+      }
+    },
+    "native": {
+      "libkrkrz.so": {
+        "bytes": 15826576,
+        "sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+      },
+      "libSDL3.so": {
+        "bytes": 2358640,
+        "sha256": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753"
+      },
+      "libc++_shared.so": {
+        "bytes": 1253544,
+        "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+      }
+    },
+    "embedded": {
+      "AfterInit": "dd8903da3e2bc4d69b74175144285ca510ad297a792dcb4977fc6395cc8e9b33",
+      "accept_fixture": "f06fe1c94fa904bd75cafc2a6d911546a4da05789b4fe79f55f8b173f044c391",
+      "accept_config": "05116d3087cfee1f386b69cf2aa02fc5bfd44e3bf7405f97aaf92938a9a7ce2d",
+      "runtime_config": "8c90e1e71b5f181e16046caf09a6d2cc819440733404673356fa6d7dc2bb28d9",
+      "planned_switch": "cecee33df560eb736a982ddc26ae2d994531d8e4791819058c04fcabcf013e37",
+      "first_ks": "c81c2ae4331f3d500fd415049bc44539b9290d2d87a4ff6d7f55ed06e11cfd66"
+    },
+    "validation": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/r013/apk-validation.json",
+    "validation_sha256": "34141e95bc60fc4bd8901616842c1f971091380afcb175216915f3cdc97909c7",
+    "android_device_verified": false
+  },
+  "formal_apk_untouched": {
+    "path": "D:/Game/TsukiOtome_Android_Full/0.3.0-integrated/TsukiOtome-Android-0.3.0-Full.apk",
+    "bytes": 4251902713,
+    "sha256": "27fe413414c208094456eb96441309a45ff645d518cb10abda6c17f5c2f189f5",
+    "note": "Measured this round; historical STATE sha256 ff2c4d54... was ambiguous and is not used."
+  },
+  "r012_reference": {
+    "host_typical_reduction": 0.1429678699648792,
+    "pairs_ms": [
+      [
+        1650,
+        1414
+      ],
+      [
+        1648,
+        1409
+      ],
+      [
+        1652,
+        1419
+      ],
+      [
+        1660,
+        1423
+      ]
+    ],
+    "drift": 0.03571428571428571,
+    "rss_late_over_early_median": 1.001344485,
+    "rss_first_to_last_pct": 0.3183,
+    "reproduced_this_round": false,
+    "note": "Quoted from the accepted R012 review; host Windows acceptance smoke in R013 is script validation, not a new performance measurement."
+  },
+  "phone": {
+    "apk_released_to_user": false,
+    "phone_gain_verified": false,
+    "planned_default_enabled": false,
+    "device_untested": [
+      "install",
+      "launch",
+      "touch",
+      "background",
+      "thermal",
+      "save/load",
+      "export",
+      "phone A/B"
+    ]
+  },
+  "report": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R013-report-2026-11-26.md",
+  "verdict": "HOST_PRODUCTION_CONFIG_AND_PLAYABLE_APK_DELIVERED_PHONE_UNMEASURED_FLAG_FALSE"
+}

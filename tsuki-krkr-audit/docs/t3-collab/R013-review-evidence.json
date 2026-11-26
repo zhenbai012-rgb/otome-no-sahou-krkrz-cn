@@ -1,0 +1,83 @@
+{
+  "engine_launches": 0,
+  "android_device_verified": false,
+  "raw_cases": [
+    {
+      "case": "traces-c1-advance-t1-ec01",
+      "frames": 19,
+      "trace_text_sha256": "21cb2db70031c7cafd37f51f374cf4d47452f230bd920a185e1cee2e9e0373a0"
+    },
+    {
+      "case": "traces-c2-advance-t2-idea",
+      "frames": 19,
+      "trace_text_sha256": "39f402878b436ffeaffec2606c8ff04a00bf463b81e14f29d62cebc24dbf44c0"
+    },
+    {
+      "case": "traces-c3-seek-t2-ec01",
+      "frames": 10,
+      "trace_text_sha256": "1d00d305810e05d61f2c0e27e37388d4f41a6cce6897ea63d147161981fbd19f"
+    },
+    {
+      "case": "traces-c4-rebind-t1",
+      "frames": 6,
+      "trace_text_sha256": "1313c155ef87fb3e315eadffcd7bef8e29270f64c7632003151e8e24a3f83b44"
+    },
+    {
+      "case": "traces-c5-cancel-t1",
+      "frames": 4,
+      "trace_text_sha256": "602e2486ddfd8dac4997d98270c238eb08415fa6a94baf44c524ca341705cab3"
+    },
+    {
+      "case": "traces-c6-replace-all-t1",
+      "frames": 4,
+      "trace_text_sha256": "ce8a368112b9cc2cfd2e69159909a87d4fabfad167367ce7d9d595550279254a"
+    },
+    {
+      "case": "traces-c7-toggle-t1",
+      "frames": 9,
+      "trace_text_sha256": "cc72cb31383f2572d761dfd6c8a83df2fa414c6e684e70d77077c0891767a21f"
+    }
+  ],
+  "original_pixels_retained": false,
+  "full_rgba_result_receipt": {
+    "pairs": 71,
+    "sha256": "51aa05f0d8ee8490b865ae557006e0b52b2477a8e20d01b81373be5403f82885"
+  },
+  "host_fixed_workload": {
+    "passes": 12,
+    "points": 1062,
+    "formal_points": 100,
+    "order": "ABBAABBA",
+    "same_trajectory": true,
+    "same_raster_resize_pixels_loads": true,
+    "phone_gain": null
+  },
+  "apk": {
+    "path": "E:\\tsuki-r013-20261126-2\\TsukiOtome-Android-0.3.1-r013-Full.apk",
+    "bytes": 4251779353,
+    "sha256": "c9fd50819b161532f0ca863c4dcbd8402ef93abc4839746dd18e8da1ff774498",
+    "archives": [
+      {
+        "name": "data.xp3",
+        "bytes": 4206065114,
+        "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56"
+      },
+      {
+        "name": "patch.xp3",
+        "bytes": 7815415,
+        "sha256": "b65c4f23a96574c38e87c3ff5525cdc2b542008af281bb36faa9e5cae31cca71"
+      }
+    ],
+    "native_sha256": {
+      "libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+      "libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+      "libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+    },
+    "scripts": 849,
+    "unchanged_old_scripts": 843,
+    "review_fix_class_present": true
+  },
+  "formal_sha256": "27fe413414c208094456eb96441309a45ff645d518cb10abda6c17f5c2f189f5",
+  "targeted_receipt_sha256": "e7db5177cb5eda62f9bc25d60e573a0f7d4ab1717ae7ba98ae729511e21e94b6",
+  "runtime_config_source_sha256": "7d3396f826d2de75407ed6367dc543ef1bc9c03c50ae4c6ba0a068efee1ca26e"
+}

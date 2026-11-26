@@ -28,6 +28,9 @@ Java 源文件（同时提交在本仓库 `android/java/jp/wamsoft/krkrz/`）：
 - `TsukiLauncherActivity.java`：候选开关“合页优化（实验）”（默认关）、一次自动验收、
   结果导出；正常开始游戏保留。
 - `ShutterAcceptEngineActivity.java`：独立进程引擎宿主。
+- `AcceptanceResultTail.java`：有界读取大结果文件时保留文件头编码及UTF-16对齐；与启动器一起复制进隔离工程。
+
+GPT复核后的交付仅使用 `E:/tsuki-r013-20261126-2/`；候选staging为 `D:/Dev/TsukiAndroid/r013-stage`（媒体只硬链接）。目录1保留为未接受历史产物，不用于安装。复核及真机步骤见 `docs/t3-collab/R013-review-2026-11-26.md` 与 `R013-device-steps-2026-11-26.md`。
 
 ## 构建命令（本机实测）
 
