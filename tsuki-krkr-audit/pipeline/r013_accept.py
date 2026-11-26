@@ -61,7 +61,9 @@ def tjs_literal(value, indent: int = 0) -> str:
     if isinstance(value, (int, float)):
         return repr(value)
     if isinstance(value, str):
-        return json.dumps(value, ensure_ascii=True)
+        # TJS has no \uXXXX escape in string literals; the XP3 script is UTF-16LE,
+        # so real Unicode characters must be emitted.
+        return json.dumps(value, ensure_ascii=False)
     if isinstance(value, list):
         if not value:
             return "[]"
@@ -69,7 +71,7 @@ def tjs_literal(value, indent: int = 0) -> str:
     if isinstance(value, dict):
         if not value:
             return "%[]"
-        parts = [json.dumps(str(k), ensure_ascii=True) + " => " + tjs_literal(v, indent + 1)
+        parts = [json.dumps(str(k), ensure_ascii=False) + " => " + tjs_literal(v, indent + 1)
                  for k, v in value.items()]
         return "%[" + ",".join(parts) + "]"
     raise TypeError(type(value))

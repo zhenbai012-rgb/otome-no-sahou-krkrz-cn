@@ -952,6 +952,9 @@ global.SD.readyFrames = 0;
 global.SD.readyForced = 0;
 global.SD.readyStateLast = %[];
 global.SD.ready = function () {
+    // first.ks sets this only after every production module is loaded and
+    // the conductor is about to stop at [s]; no title/UI state is needed.
+    if (global.TsukiAcceptanceReady === true) return true;
     var r = global.SD.readyState();
     global.SD.readyStateLast = r;
     global.SD.readyFrames++;
@@ -994,13 +997,13 @@ global.SD.runId = "";
     } catch (e) {
         global.Debug.message("SD_REQUEST_FILE_ABSENT " + e);
     }
-    var m = (typeof global.TSUKI_DIAG_MODE == "undefined" ? "" : "" + global.TSUKI_DIAG_MODE);
-    var r = (typeof global.TSUKI_DIAG_RUN == "undefined" ? "" : "" + global.TSUKI_DIAG_RUN);
+    var m = (typeof global.TSUKI_ACCEPT_MODE == "undefined" ? "" : "" + global.TSUKI_ACCEPT_MODE);
+    var r = (typeof global.TSUKI_ACCEPT_RUN == "undefined" ? "" : "" + global.TSUKI_ACCEPT_RUN);
     if (m == "") {
-        try { var em = global.System.readEnvValue("TSUKI_DIAG_MODE"); if (em !== void) m = "" + em; } catch (e2) { }
+        try { var em = global.System.readEnvValue("TSUKI_ACCEPT_MODE"); if (em !== void) m = "" + em; } catch (e2) { }
     }
     if (r == "") {
-        try { var er = global.System.readEnvValue("TSUKI_DIAG_RUN"); if (er !== void) r = "" + er; } catch (e3) { }
+        try { var er = global.System.readEnvValue("TSUKI_ACCEPT_RUN"); if (er !== void) r = "" + er; } catch (e3) { }
     }
     global.SD.mode = (m == "" ? "missing" : m);
     global.SD.runId = (r == "" ? "local" : r);
@@ -1330,6 +1333,10 @@ global.SD.bmInit = function () {
     global.SD.addLine("SD_BM_BEGIN plan=" + cfg.bench.plan.count + " duration_ms=" + cfg.bench.duration +
         " drift_ms=" + cfg.bench.drift_duration + " table=" + cfg.bench.table_id +
         " target_hz=" + global.SD.targetHz + " frame_gate_ms=" + global.SD.frameGateMs +
+        " fixed=" + int(global.SD.fixed) +
+        " times=" + global.SD.fixedTimes.count + " drift_times=" + global.SD.fixedDrift.count +
+        " times_sha256=" + (cfg.bench.fixed_times_sha256 === void ? "" : cfg.bench.fixed_times_sha256) +
+        " drift_sha256=" + (cfg.bench.fixed_drift_sha256 === void ? "" : cfg.bench.fixed_drift_sha256) +
         " muted=" + global.SD.muted());
     global.Debug.message("SD_BM_BEGIN plan=" + cfg.bench.plan.count + " duration_ms=" + cfg.bench.duration +
         " drift_ms=" + cfg.bench.drift_duration + " table=" + cfg.bench.table_id +

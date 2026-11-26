@@ -451,7 +451,7 @@ public class TsukiLauncherActivity extends Activity {
         String base = getSharedPreferences(PREFS, MODE_PRIVATE).getString(PREF_BASE_RUN, "");
         long started = getSharedPreferences(PREFS, MODE_PRIVATE).getLong(PREF_PHASE_START, 0);
         File dir = new File(new File(root, "accept"), run);
-        String state = resultState(new File(dir, "result.trace"));
+        String state = resultState(resultFile(dir));
         if ("done".equals(state)) {
             transitioning = false;
             if (phase.equals("correctness")) {
@@ -481,6 +481,12 @@ public class TsukiLauncherActivity extends Activity {
             return;
         }
         handler.postDelayed(this::maybeAdvanceAccept, PHASE_POLL_MS);
+    }
+
+    /** The fixture's text writer appends .txt; accept both names for older runs. */
+    private File resultFile(File runDir) {
+        File txt = new File(runDir, "result.trace.txt");
+        return txt.isFile() ? txt : new File(runDir, "result.trace");
     }
 
     /** "done" only when the fixture wrote its final SD_EOF/SD_END record. */
@@ -517,10 +523,10 @@ public class TsukiLauncherActivity extends Activity {
         transitioning = false;
         boolean correctnessOk = false, fixedOk = false;
         if (root != null) {
-            correctnessOk = "done".equals(resultState(new File(new File(new File(root, "accept"),
-                    base + "-correctness"), "result.trace")));
-            fixedOk = "done".equals(resultState(new File(new File(new File(root, "accept"),
-                    base + "-fixedab"), "result.trace")));
+            correctnessOk = "done".equals(resultState(resultFile(new File(new File(root, "accept"),
+                    base + "-correctness"))));
+            fixedOk = "done".equals(resultState(resultFile(new File(new File(root, "accept"),
+                    base + "-fixedab"))));
         }
         String summary = "验收完成：正确性=" + (correctnessOk ? "已产出完整结果" : "失败/未产出")
                 + "，固定轨迹 A/B=" + (fixedOk ? "已产出完整结果" : "失败/未产出")

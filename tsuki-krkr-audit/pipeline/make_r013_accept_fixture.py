@@ -115,6 +115,12 @@ def main() -> int:
     text = text.replace('"diag/request.tjs"', '"accept/request.tjs"')
     text = text.replace('global.System.exePath + "diag/request.tjs"', 'global.System.exePath + "accept/request.tjs"')
 
+    # The R013 dispatcher/Java write TSUKI_ACCEPT_*, not the old R011 diag names.
+    text = text.replace("TSUKI_DIAG_MODE", "TSUKI_ACCEPT_MODE")
+    text = text.replace("TSUKI_DIAG_RUN", "TSUKI_ACCEPT_RUN")
+    if "TSUKI_DIAG_MODE" in text or "TSUKI_DIAG_RUN" in text:
+        raise SystemExit("old diag mode names remain")
+
     # 6) bounded fixed mode: selection and logging.
     text = sub_once(
         text,
@@ -127,6 +133,25 @@ def main() -> int:
         "    global.SD.pass = 0;",
         "fixed arrays",
     )
+    text = sub_once(
+        text,
+        '    global.SD.addLine("SD_BM_BEGIN plan=" + cfg.bench.plan.count + " duration_ms=" + cfg.bench.duration +\n'
+        '        " drift_ms=" + cfg.bench.drift_duration + " table=" + cfg.bench.table_id +\n'
+        '        " target_hz=" + global.SD.targetHz + " frame_gate_ms=" + global.SD.frameGateMs +\n'
+        '        " muted=" + global.SD.muted());\n'
+        "    global.Debug.message(\"SD_BM_BEGIN",
+        '    global.SD.addLine("SD_BM_BEGIN plan=" + cfg.bench.plan.count + " duration_ms=" + cfg.bench.duration +\n'
+        '        " drift_ms=" + cfg.bench.drift_duration + " table=" + cfg.bench.table_id +\n'
+        '        " target_hz=" + global.SD.targetHz + " frame_gate_ms=" + global.SD.frameGateMs +\n'
+        '        " fixed=" + int(global.SD.fixed) +\n'
+        '        " times=" + global.SD.fixedTimes.count + " drift_times=" + global.SD.fixedDrift.count +\n'
+        '        " times_sha256=" + (cfg.bench.fixed_times_sha256 === void ? "" : cfg.bench.fixed_times_sha256) +\n'
+        '        " drift_sha256=" + (cfg.bench.fixed_drift_sha256 === void ? "" : cfg.bench.fixed_drift_sha256) +\n'
+        '        " muted=" + global.SD.muted());\n'
+        "    global.Debug.message(\"SD_BM_BEGIN",
+        "trace fixed hashes",
+    )
+
     text = sub_once(
         text,
         '        " muted=" + global.SD.muted());\n'
@@ -186,6 +211,17 @@ def main() -> int:
         '        " frames=" + global.SD.passFrames + " duration_ms=" + global.SD.passDuration +\n'
         '        " fixed=" + int(global.SD.fixed) + " sample_count=" + global.SD.passTimes.count +',
         "fixed pass log",
+    )
+
+    # 7b) deterministic acceptance readiness marker from the generated first.ks.
+    text = sub_once(
+        text,
+        "global.SD.ready = function () {",
+        "global.SD.ready = function () {\n"
+        "    // first.ks sets this only after every production module is loaded and\n"
+        "    // the conductor is about to stop at [s]; no title/UI state is needed.\n"
+        "    if (global.TsukiAcceptanceReady === true) return true;",
+        "acceptance readiness",
     )
 
     # 8) frame dispatch must route fixedab to the benchmark state machine.

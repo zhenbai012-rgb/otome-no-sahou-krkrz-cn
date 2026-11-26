@@ -135,6 +135,7 @@ def main():
         '[call storage="scenario/本編/c00_01a.ks" target="*MAIN"]',
         '[else]',
         '; R013 acceptance run: modules are loaded, hand control to the fixture.',
+        '[eval exp="global.TsukiAcceptanceReady=true"]',
         '[s]',
         '[endif]',
         "",
