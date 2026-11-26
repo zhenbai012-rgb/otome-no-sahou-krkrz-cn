@@ -77,6 +77,21 @@ with zipfile.ZipFile(ZIP) as z:
             traces.append(sample)
     assert len(set(traces))==len(traces)==71 and set(traces)==set(frames)
     out['correctness']=dict(frames=71,traces=142,full_rgba_equal=True,trace_semantics_equal=True,distinct_rgba_frames=len(hashes),pixels=pixels,clean_release_both_runs=True)
+    # Rebind controls prove that both paths consumed the replacement, rather
+    # than merely agreeing on the same stale source pixels.
+    controls=[];pixel_by_sample={p['sample']:p for p in pixels}
+    for sample,f in frames.items():
+        if not sample.startswith('c4-rebind-'):continue
+        cs=[]
+        for suffix in ('c1','c2'):
+            with Image.open(io.BytesIO(z.read(roots['correctness']+'frames/'+sample+'_'+suffix+'.png'))) as im:
+                assert im.size==(1280,720)
+                cs.append(sha(im.convert('RGBA').tobytes()))
+        revision=int(f['revision']);assert revision in (1,2)
+        assert pixel_by_sample[sample]['rgba_sha256']==cs[revision-1]
+        controls.append(dict(sample=sample,revision=revision,expected_control=revision,controls_differ=cs[0]!=cs[1]))
+    assert len(controls)==6 and any(c['controls_differ'] for c in controls)
+    out['correctness']['rebind_controls']=controls
     ps=[fields(l) for l in raw['fixedab'] if l.startswith('SD_BM_PASS ')]
     fr=[fields(l) for l in raw['fixedab'] if l.startswith('SD_BM_FRAME ')]
     assert len(ps)==12 and len(fr)==1062
