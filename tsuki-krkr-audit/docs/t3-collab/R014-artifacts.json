@@ -1,0 +1,360 @@
+{
+  "schema": "R014-artifacts-1",
+  "round": "R014",
+  "task": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R014-task-dsh-2026-11-26.md",
+    "sha256": "8e067cb4b2561e2e5e7e10d64b7e1d2877d3921f1d3fbec4fa8823a0394f351c"
+  },
+  "report": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R014-report-2026-11-26.md",
+    "sha256": "6bbdf7d8badaa04362d42c5a8cabcbbb046d183065f07f67bdf84cd776f46d5a",
+    "bytes": 14434
+  },
+  "provider": {
+    "driver": "acpRegistry",
+    "provider": "deepseek-harness",
+    "mode": "shared/full-access",
+    "requested": [
+      "qw",
+      "deepseek-v4.1-flash-1017"
+    ],
+    "executed": "unknown",
+    "delegation": "single writer, no recursive delegation"
+  },
+  "baseline": {
+    "task_commit": "97cf6d3e315657c4914e6b4be876adfbf27aec98",
+    "source_baseline": "be5629d",
+    "parent_narrow_fix": "10e4744",
+    "production_commits": [
+      "ed222ea",
+      "08a2fd8"
+    ]
+  },
+  "times": {
+    "received": "2026-11-26T19:27:00+08:00",
+    "production_diff": "2026-11-26T19:30:08+08:00",
+    "startup_check": "2026-11-26T19:41:00+08:00",
+    "receipt_and_stage": "2026-11-26T19:43:52+08:00",
+    "apk_signed": "2026-11-26T19:46:11+08:00",
+    "report": "2026-11-26T19:50:00+08:00"
+  },
+  "production_diff": [
+    {
+      "path": "tsuki-krkr-audit/krkr/system/tsuki_android_startup.tjs",
+      "status": "new",
+      "bytes": 896,
+      "sha256": "280f04b75b13900dea6df629deedc0af8e5a85840c5997a2addf13903e8bbf69",
+      "change": "tracked Android bootstrap prefix; typeof guard, default false, explicit true preserved"
+    },
+    {
+      "path": "tsuki-krkr-audit/pipeline/full_payload.py",
+      "status": "modified",
+      "sha256": "51dade027969e3a571a22ee4c7841217f2be6aaab04e2ac771f172ab1e94a4a1",
+      "change": "inline the tracked prefix after Font.addFont and before the shared startup.tjs"
+    },
+    {
+      "path": "tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/ShutterAcceptEngineActivity.java",
+      "status": "modified",
+      "sha256": "73bfef7f8a805cb54e74232354c88c4fc0505db922b815ca106672470ed0f826",
+      "change": "onDestroy ends the dedicated :shutteraccept process"
+    },
+    {
+      "path": "tsuki-krkr-audit/pipeline/verify_r014_startup.py",
+      "status": "new",
+      "sha256": "0920614bd174748d5eacb2951d17786dbe41cae82dfa95e935de1de6d6ffb3b6",
+      "change": "host three-state and old-expression negative check"
+    },
+    {
+      "path": "tsuki-krkr-audit/pipeline/r014_accept.py",
+      "status": "new",
+      "sha256": "c6acb2c2b96692a9b4927cda1d845dc0f9d810a7fb1de1270558b96ccfc79313",
+      "change": "R014 identity and startup prefix source"
+    },
+    {
+      "path": "tsuki-krkr-audit/pipeline/stage_r014_candidate.py",
+      "status": "new",
+      "sha256": "67ac19dd994e39cf89c28f235b7a5796b3a617a5ea8ba488139d54bddc68281d",
+      "change": "targeted receipt extending the R013 849-script baseline"
+    },
+    {
+      "path": "tsuki-krkr-audit/pipeline/build_r014_apk.py",
+      "status": "new",
+      "sha256": "943804a4f6d95a04706f0d211ec64ab13c45e8a21125a2f0aa987bdce30874bf",
+      "change": "streaming embed/align/sign/verify for v34"
+    },
+    {
+      "path": "tsuki-krkr-audit/android/r014/app-config.json",
+      "status": "new",
+      "sha256": "df7b2341efeda1ce5fec78bb65c7967aa63aae1664566b700b2ae0f762ba1191",
+      "change": "versionCode 34 / 0.3.2-r014"
+    }
+  ],
+  "device_error": {
+    "zip": "C:/Users/27828/.t3/userdata/attachments/26424315-2d0b-41e5-bb94-a2ef253127e3-580361a7-a458-4e62-97ec-cb180c3e719e-zip.zip",
+    "zip_bytes": 395026,
+    "zip_sha256": "820c1209a7d8e8608eec38acacf0c5255ad4cd0e6f97ada5b9b4515addd2fcb8",
+    "evidence": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R013-device-evidence.json",
+    "evidence_sha256": "c6317f65b3e2a20aac4ee3b09a2d8b451858063efe8b98585e6b7f095ff27219",
+    "time": "2026-11-26 19:20:26.262",
+    "pid": 3839,
+    "tid": 9077,
+    "script": "startup.tjs(4)",
+    "vm_ip": "0x89",
+    "expression": "if(global.TsukiLogToFile===true)Debug.startLogToFile();",
+    "member": "TsukiLogToFile",
+    "error": "未找到 Member \"TsukiLogToFile\"",
+    "before": [
+      "Initialize",
+      "AfterInit",
+      "QABMP"
+    ],
+    "fonts_loaded": [
+      "simsun.ttc",
+      "simhei.ttf",
+      "msyh.ttc"
+    ]
+  },
+  "lifecycle": {
+    "process": "local.tsukiotome.probe:shutteraccept",
+    "finished_main": "19:20:26.368",
+    "on_destroy": "19:20:26.991",
+    "sdl_thread_ends": "19:20:26.995",
+    "system_exit_in_failure_path": false,
+    "process_death_recorded_by_log_end": false,
+    "launcher_gate": "acceptEngineRunning() by process presence",
+    "phase_timeout_ms": 90000,
+    "fix": "ShutterAcceptEngineActivity.onDestroy -> android.os.Process.killProcess(myPid())",
+    "apk_dex_proof": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R014-dex-proof.txt",
+    "apk_dex_proof_sha256": "0b00a3ebd51152a06fbd205353c9134c8fad01655ccb354a6c53545ec2df4f21",
+    "android_device_verified": false
+  },
+  "startup_validation": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R014-startup-check.json",
+    "sha256": "54c38ea473877ce53216069e5a3ffd993361ebe264e8ef814f4f8b2689816679",
+    "host_only": true,
+    "android_device_verified": false,
+    "actual_android_startup_sha256": "a7cbfbb3e8ec2f593481f7f1c05e68ce596a7c9b79368d83daa51268b20aec13",
+    "apk_embedded_startup_sha256": "a7cbfbb3e8ec2f593481f7f1c05e68ce596a7c9b79368d83daa51268b20aec13",
+    "same_bytes_in_apk_and_host_test": true,
+    "prefix_sha256": "280f04b75b13900dea6df629deedc0af8e5a85840c5997a2addf13903e8bbf69",
+    "inlined_verbatim": true,
+    "cases": {
+      "fixed_missing": {
+        "reached_first_ks": true,
+        "member_error": false,
+        "log_switch_calls": 0,
+        "tsr_cfg": [
+          "19:40:23 TSR_CFG planned=0 source=default_absent path=file://./d/dev/tsukiandroid/r014-startup-host/tsuki-runtime.cfg"
+        ]
+      },
+      "fixed_false": {
+        "reached_first_ks": true,
+        "member_error": false,
+        "log_switch_calls": 0,
+        "tsr_cfg": [
+          "19:40:48 TSR_CFG planned=0 source=default_absent path=file://./d/dev/tsukiandroid/r014-startup-host/tsuki-runtime.cfg"
+        ]
+      },
+      "fixed_true": {
+        "reached_first_ks": true,
+        "member_error": false,
+        "log_switch_calls": 1,
+        "tsr_cfg": [
+          "19:41:13 TSR_CFG planned=0 source=default_absent path=file://./d/dev/tsukiandroid/r014-startup-host/tsuki-runtime.cfg"
+        ]
+      },
+      "old_missing": {
+        "reached_first_ks": false,
+        "member_error": true,
+        "log_switch_calls": 0,
+        "tsr_cfg": []
+      }
+    },
+    "ok": true,
+    "substitutions": [
+      "Font.addFont (Windows engine has no such API) -> TSR_FONT_PLATFORM_STUB message",
+      "KAGParserEx.dll -> KAGParser.dll (Windows plugin name)",
+      "Android native Vorbis marker -> wuvorbis.dll; op1.webm -> op1.ogv (host decoder)",
+      "krdstheora.dll linked in the host prelude",
+      "Debug.startLogToFile wrapped by a counting spy (records that the true branch called it)"
+    ],
+    "not_substituted": [
+      "TJS global property read and typeof/conditional expressions",
+      "production Android bootstrap prefix text",
+      "AfterInit dispatcher, runtime config, first.ks and system modules"
+    ],
+    "old_expression_negative": {
+      "fails": true,
+      "reaches_first_ks": false,
+      "device_line": 4,
+      "host_line": 6
+    }
+  },
+  "candidate": {
+    "stage": "D:/Dev/TsukiAndroid/r014-stage",
+    "stage_marker": "D:/Dev/TsukiAndroid/r014-stage/.r014-stage.json",
+    "receipt": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R014-targeted-receipt.json",
+      "sha256": "93f40335ade5efaea5375368674403110ddde4f9d20375f8a396b749daf3c1c4",
+      "bytes": 103223
+    },
+    "payload": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/r014-payload.json",
+      "sha256": "828c6199b1b194247b90954140482dcb50eaa3b0266b75456861fa6b421528dc",
+      "bytes": 93241
+    },
+    "scripts": 849,
+    "changed": [
+      "startup.tjs",
+      "system/tsuki_accept_config.tjs"
+    ],
+    "added": [],
+    "unchanged": 847,
+    "archives": {
+      "data.xp3": {
+        "bytes": 4206065114,
+        "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56"
+      },
+      "patch.xp3": {
+        "bytes": 7815856,
+        "sha256": "b0aaae9f268a361e87d4cdd65eda7a0a221c9d6e38285b7cb975d990658056b1"
+      }
+    },
+    "embedded": {
+      "startup": "a7cbfbb3e8ec2f593481f7f1c05e68ce596a7c9b79368d83daa51268b20aec13",
+      "AfterInit": "dd8903da3e2bc4d69b74175144285ca510ad297a792dcb4977fc6395cc8e9b33",
+      "accept_config": "1cb902a33494dd13ee10c160b76c436eaa0315b333f439e2e02fbd7c99287c26",
+      "accept_fixture": "f06fe1c94fa904bd75cafc2a6d911546a4da05789b4fe79f55f8b173f044c391",
+      "runtime_config": "a43364b46406ac4a60df3cdd7bb9e4cb97172157dcebbe2774a108e583ea2df8",
+      "planned_switch": "cecee33df560eb736a982ddc26ae2d994531d8e4791819058c04fcabcf013e37",
+      "first_ks": "c81c2ae4331f3d500fd415049bc44539b9290d2d87a4ff6d7f55ed06e11cfd66"
+    },
+    "planned_default_false": true,
+    "native_rebuilt": false,
+    "algorithm_changed": false,
+    "first_ks_unchanged": true
+  },
+  "apk": {
+    "path": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
+    "bytes": 4251787545,
+    "sha256": "020e4f9bebb3d25898bd8081ab551a017e87cac82d0ac34bd5199f8f1b64434c",
+    "package": "local.tsukiotome.probe",
+    "version_code": 34,
+    "version_name": "0.3.2-r014",
+    "signature_verified": true,
+    "signature_schemes": {
+      "v1": false,
+      "v2": false,
+      "v3": true
+    },
+    "signing_cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+    "alignment_16kb_verified": true,
+    "zip64_eocd": false,
+    "target_sdk": 36,
+    "native_libraries": {
+      "libSDL3.so": {
+        "bytes": 2358640,
+        "sha256": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753"
+      },
+      "libc++_shared.so": {
+        "bytes": 1253544,
+        "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+      },
+      "libkrkrz.so": {
+        "bytes": 15826576,
+        "sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+      }
+    },
+    "archives": [
+      {
+        "name": "data.xp3",
+        "bytes": 4206065114,
+        "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56",
+        "parts": [
+          "part00.bin",
+          "part01.bin",
+          "part02.bin",
+          "part03.bin",
+          "part04.bin",
+          "part05.bin",
+          "part06.bin",
+          "part07.bin"
+        ]
+      },
+      {
+        "name": "patch.xp3",
+        "bytes": 7815856,
+        "sha256": "b0aaae9f268a361e87d4cdd65eda7a0a221c9d6e38285b7cb975d990658056b1",
+        "parts": [
+          "part08.bin"
+        ]
+      }
+    ],
+    "scripts": 849,
+    "embedded": {
+      "startup": "a7cbfbb3e8ec2f593481f7f1c05e68ce596a7c9b79368d83daa51268b20aec13",
+      "AfterInit": "dd8903da3e2bc4d69b74175144285ca510ad297a792dcb4977fc6395cc8e9b33",
+      "accept_config": "1cb902a33494dd13ee10c160b76c436eaa0315b333f439e2e02fbd7c99287c26",
+      "accept_fixture": "f06fe1c94fa904bd75cafc2a6d911546a4da05789b4fe79f55f8b173f044c391",
+      "runtime_config": "a43364b46406ac4a60df3cdd7bb9e4cb97172157dcebbe2774a108e583ea2df8",
+      "planned_switch": "cecee33df560eb736a982ddc26ae2d994531d8e4791819058c04fcabcf013e37",
+      "first_ks": "c81c2ae4331f3d500fd415049bc44539b9290d2d87a4ff6d7f55ed06e11cfd66"
+    },
+    "startup_prefix": {
+      "production_prefix": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\tsuki_android_startup.tjs",
+      "prefix_sha256": "280f04b75b13900dea6df629deedc0af8e5a85840c5997a2addf13903e8bbf69",
+      "inlined_verbatim": true,
+      "default": false
+    },
+    "validation": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/r014/apk-validation.json",
+      "sha256": "94711b32abfed20942e693028d93604fc9c34f19b0ceb7ff25e902c0686d7947"
+    },
+    "startup_readback": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/build/integrated-acceptance/R014-apk-startup.json",
+      "sha256": "a2bf6feae1d64289aa9541b5c50cb80480c64d26410d0f0b607d3c2bcd4d05db",
+      "prefix_statement_line": 16,
+      "old_unguarded": false,
+      "guarded": true,
+      "default_false": true
+    },
+    "sha256_txt": {
+      "path": "E:/tsuki-r014-20261126-1/SHA256.txt",
+      "sha256": "6d8eccaa6a9971af11c3a381c97bbe14187a5d3e85f29f13d6d76f4b6ad58988"
+    },
+    "android_device_verified": false
+  },
+  "large_file_policy": {
+    "r013_dir1": "E:/tsuki-r013-20261126-1 big APK retired after marker/manifest check; small json/hash kept",
+    "r013_dir2": "E:/tsuki-r013-20261126-2 failed APK preserved",
+    "formal_0_3_0_untouched": "D:/Game/TsukiOtome_Android_Full/0.3.0-integrated/TsukiOtome-Android-0.3.0-Full.apk",
+    "unsigned_aligned_removed": true,
+    "data_hardlink_reused": true
+  },
+  "referenced_not_rerun": {
+    "r012_host_typical_reduction": 0.1429678699648792,
+    "r013_correctness_frames": 71,
+    "note": "Quoted from accepted R012/R013 evidence only; not re-run this round. The 71 frames / 14.30% are not new R014 measurements.",
+    "old_selftests_52_62": "not run",
+    "full_story_regression": "not run"
+  },
+  "untested": [
+    "Android install",
+    "Android launch",
+    "touch",
+    "normal-game both flags",
+    "correctness -> fixedab automatic chaining",
+    "result ZIP export",
+    "phone performance/memory/thermal",
+    "Android log-file behavior of Debug.startLogToFile",
+    "Android first unpack of the 4.25 GB APK"
+  ],
+  "verdict": {
+    "production_startup_fix": "implemented and host-verified",
+    "complete_playable_candidate": true,
+    "planned_enabled": false,
+    "android_device_verified": false,
+    "performance_verdict": false,
+    "android_pass": false
+  }
+}
