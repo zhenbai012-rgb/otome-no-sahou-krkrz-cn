@@ -43,7 +43,7 @@ def collect(android=False):
         # Tracked production bootstrap source. Inlined (not execStorage) so the
         # guarded prefix is the first TJS on the device; the security-sensitive
         # optional-global read must not live only in this generator.
-        prefix=(ROOT/'krkr/system/tsuki_android_startup.tjs').read_text(encoding='utf8').rstrip('\n')+'\n'
+        prefix=(ROOT/'krkr/system/tsuki_android_startup.tjs').read_text(encoding='utf8').replace('\r\n','\n').rstrip('\n')+'\n'
         startup=prefix+startup
         for name in ('simhei.ttf','simsun.ttc','msyh.ttc'):
             files['fonts/'+name]=Path('C:/Windows/Fonts')/name;startup='Font.addFont("fonts/'+name+'");\n'+startup

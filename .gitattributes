@@ -1,0 +1,3 @@
+# The Android bootstrap prefix is inlined byte-for-byte into startup.tjs and
+# bound by SHA-256 in the R014 receipt. Keep its checkout bytes stable.
+tsuki-krkr-audit/krkr/system/tsuki_android_startup.tjs text eol=lf

@@ -44,4 +44,4 @@ def config_script(config: dict) -> bytes:
 
 
 def startup_prefix_text() -> str:
-    return STARTUP_PREFIX.read_text(encoding="utf-8").rstrip("\n") + "\n"
+    return STARTUP_PREFIX.read_text(encoding="utf-8").replace("\r\n", "\n").rstrip("\n") + "\n"
