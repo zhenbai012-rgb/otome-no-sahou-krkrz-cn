@@ -15,6 +15,7 @@ class QTitleButton extends QSourceButton {
 }
 global.QTitle.close=function(){
  var q=global.QTitle;q.active=false;q.timer.enabled=false;
+ if(typeof global.QPreload!="undefined")global.QPreload.cancel("title_close",false);
  if(q.owner!==void)global.QABMP.release(q.owner);q.owner=void;if(q.newOwner!==void)global.QABMP.release(q.newOwner);q.newOwner=void;
  for(var i=0;i<q.buttons.count;i++)invalidate q.buttons[i];q.buttons=[];
  for(var i=0;i<q.layers.count;i++)invalidate q.layers[i];q.layers=[];
@@ -40,13 +41,39 @@ global.QTitle.skipIntro=function(){
  q.newAt=now+q.buttons.count*global.QTitleData.button_step+global.QTitleData.new_delay;
  global.Debug.message("TITLE_SKIP_INTRO animBase="+q.animBase+" runBase="+q.runBase);
 };
+global.QTitle.titleReplacementImages=function(){
+ var out=[];
+ for(var i=0;i<global.QTitleData.buttons.count;i++){var r=global.QTitleData.buttons[i].replacements;for(var j=0;j<16;j++)if(r[j]!==void)out.push(r[j]);}
+ return out;
+};
+// R019: while the original logo is playing, expand the title bundles into
+// single-image units so each 2.5ms pump only performs one non-preemptible
+// decode. The old recursive QABMP.prepare whole-bundle call remains the
+// default-false/no-extension path for A/B and fallback.
 global.QTitle.initTitlePrep=function(){
- var q=global.QTitle,list=[%[kind:"alias",v:'script/title/back.b'],%[kind:"alias",v:'script/title/button.b'],%[kind:"alias",v:'script/title/new.b']];
+ var q=global.QTitle;
+ if(typeof global.QPreload!="undefined" && global.QPreload.enabled){
+  q.titlePrep=%[list:[],index:0,coop:true];
+  global.QPreload.enqueueAlias('script/title/back.b');
+  global.QPreload.enqueueAlias('script/title/button.b');
+  global.QPreload.enqueueAlias('script/title/new.b');
+  var imgs=global.QTitle.titleReplacementImages();
+  for(var i=0;i<imgs.count;i++)global.QPreload.enqueueImage(imgs[i],"",'script/title/button.b');
+  // After the title static queue: shared shutter members only. Queue order is
+  // FIFO, so these start only once the title bundles are expanded/loaded.
+  try{
+   global.QABMP.alias('motion/シャッター縦');
+   global.QPreload.enqueueAlias('motion/シャッター縦',["Light","P_Light","P_Sakura"]);
+  }catch(e){global.Debug.message("QPRELOAD_SHUTTER_ALIAS_FAIL "+e);}
+  return;
+ }
+ var list=[%[kind:"alias",v:'script/title/back.b'],%[kind:"alias",v:'script/title/button.b'],%[kind:"alias",v:'script/title/new.b']];
  for(var i=0;i<global.QTitleData.buttons.count;i++){var r=global.QTitleData.buttons[i].replacements;for(var j=0;j<16;j++)if(r[j]!==void)list.push(%[kind:"image",v:r[j]]);}
  q.titlePrep=%[list:list,index:0];
 };
 global.QTitle.prepareTitleStep=function(){
  var q=global.QTitle;if(q.titlePrep===void)global.QTitle.initTitlePrep();
+ if(q.titlePrep.coop===true)return global.QPreload.pump(global.QPreload.sliceMs);
  if(q.titlePrep.index>=q.titlePrep.list.count)return true;
  var it=q.titlePrep.list[q.titlePrep.index++];
  try{if(it.kind=="alias")global.QABMP.prepare(global.QABMPData.aliases[it.v]);else global.QABMP.image(it.v);}catch(e){global.Debug.message("TITLE_PREP_FAIL "+it.v+" "+e);}
@@ -54,7 +81,26 @@ global.QTitle.prepareTitleStep=function(){
 };
 global.QTitle.prepareTitleAll=function(){
  var q=global.QTitle;if(q.titlePrep===void)global.QTitle.initTitlePrep();
+ if(q.titlePrep.coop===true){while(typeof global.QPreload!="undefined" && global.QPreload.enabled && !global.QPreload.pump(8)){}return;}
  while(!global.QTitle.prepareTitleStep()){}
+};
+// Title first frame is already up: spend spare title-idle time on the shared
+// shutter static members (P_Light / P_Sakura and the non-replaced Light image).
+// rep0 scene captures and the EC01/EC02 replacement members are deliberately
+// excluded; they are dynamic per scene.
+global.QTitle.initIdlePrep=function(){
+ var q=global.QTitle;
+ if(typeof global.QPreload=="undefined" || !global.QPreload.enabled)return false;
+ global.QPreload.begin("title_idle");
+ global.QPreload.enqueueAlias('script/title/button.b');
+ global.QPreload.enqueueAlias('script/title/new.b');
+ var imgs=global.QTitle.titleReplacementImages();
+ for(var i=0;i<imgs.count;i++)global.QPreload.enqueueImage(imgs[i],"",'script/title/button.b');
+ try{
+  global.QABMP.alias('motion/シャッター縦');
+  global.QPreload.enqueueAlias('motion/シャッター縦',["Light","P_Light","P_Sakura"]);
+ }catch(e){global.Debug.message("QPRELOAD_SHUTTER_ALIAS_FAIL "+e);}
+ return true;
 };
 global.QTitle.open=function(logo=false){
  var captured=logo?void:global.QTransitions.before();
@@ -69,10 +115,20 @@ global.QTitle.open=function(logo=false){
   global.sf.qTitleVisits=(+global.sf.qTitleVisits)+1;
   for(var i=0;i<global.QTitleData.buttons.count;i++)q.buttons.push(new global.QTitleButton(global.QTitleData.buttons[i],q.started+global.QTitleData.intro_wait+i*global.QTitleData.button_step));
  }
- if(logo)global.QABMP.prepare(global.QABMPData.aliases['script/logo/logo.b']);
- // Title assets are prepared in bounded steps while the logo plays. If the
- // user skips early, the same preparation completes before the title clock.
- else global.QTitle.prepareTitleAll();
+ if(logo){
+  if(typeof global.QPreload!="undefined")global.QPreload.begin("logo");
+  global.QABMP.prepare(global.QABMPData.aliases['script/logo/logo.b']);
+  global.QTitle.initTitlePrep();
+ }
+ // Title assets are prepared in bounded 2.5ms steps while the logo plays. If
+ // the user skips early, only the first-frame background bundle is completed
+ // synchronously; buttons/new continue in title-idle slices.
+ else{
+  if(typeof global.QPreload!="undefined" && global.QPreload.enabled){
+   global.QPreload.cancel("title_open",false);
+   if(!global.QPreload.aliasReady('script/title/back.b'))global.QABMP.prepare(global.QABMPData.aliases['script/title/back.b']);
+  }else global.QTitle.prepareTitleAll();
+ }
  // InterfaceCreate loads its assets before the original zero/clock sequence.
  var ready=global.System.getTickCount(),setup=ready-q.started;q.started=ready;for(var i=0;i<q.buttons.count;i++)q.buttons[i].showAt+=setup;
  q.timer.interval=1000.0/60;global.QTitle.tick();
@@ -80,9 +136,11 @@ global.QTitle.open=function(logo=false){
  // The first complete title frame is prepared before the original zero/fdi.
  var displayed=global.System.getTickCount(),firstDraw=displayed-q.started;q.started=displayed;for(var i=0;i<q.buttons.count;i++)q.buttons[i].showAt+=firstDraw;
  if(!logo)global.QTransitions.play("title_intro",global.QTitleData.intro_fade,captured,void,0,"");
+ if(!logo && typeof global.QPreload!="undefined" && global.QPreload.enabled)global.QTitle.initIdlePrep();
  q.timer.enabled=true;
 };
 global.QTitle.tick=function(){
+ var tickStart=global.System.getTickCount();
  var q=global.QTitle;if(!q.active)return;var now=global.System.getTickCount(),elapsed=now-q.started;
  if(q.pending!="" && now>=q.due){var pending=q.pending;q.pending="";if(pending=="start"){global.kag.bgm.stop();global.QTitle.close();global.QTitle.clearStory();global.QReader.modal="";global.QReader.history=[];global.QReader.current=void;global.QScenes.current="";global.SysButtons.setVisible(true);if(typeof global.QRoutes!="undefined")global.QRoutes.start("root",true);else global.kag.process("scenario/本編/c00_01a.ks","*MAIN",false);return;}if(pending=="quit"){global.System.exit();return;}if(pending=="reset"){global.QTitle.open(false);return;}}
  if(q.pending!="")return;
@@ -106,7 +164,10 @@ global.QTitle.tick=function(){
   var introEnd=q.started+global.QTitleData.intro_wait+q.buttons.count*global.QTitleData.button_step;
   if(q.introSkipped ? now>=q.newAt : now>=introEnd)q.introDone=true;
  }
- if(q.phase=="logo"){q.logoFrames++;if(q.logoFrames%6==0)global.QTitle.prepareTitleStep();}
+ if(q.phase=="logo"){
+  q.logoFrames++;
+  if(typeof global.QPreload=="undefined" || !global.QPreload.enabled){if(q.logoFrames%6==0)global.QTitle.prepareTitleStep();}
+ }
  var alias=q.phase=="logo"?"script/logo/logo.b":"script/title/back.b";
  var values=[0,0,0];if(q.phase=="title"){var n=global.QTitleData.mouse_smoothing;q.mouseX=int((q.mouseX*n+global.kag.primaryLayer.cursorX)/(n+1));values[0]=(q.mouseX-640)*global.QTitleData.mouse_value_scale;}
  global.QABMP.render(q.owner,global.QABMPData.aliases[alias],bgElapsed,q.surface,values);
@@ -121,6 +182,10 @@ global.QTitle.tick=function(){
    if(now>=newStart && +global.sf.qTitleVisits<global.QTitleData.new_visit_limit){var o=global.QTitleData.arts[0];if(q.newOwner===void)q.newOwner=%[live:true,project:true,priority:2000000+o.priority,matrix:global.QABMP.pose(o.x,o.y,0,1,1,1,0,0,0)];global.QABMP.render(q.newOwner,global.QABMPData.aliases['script/title/new.b'],now-newStart,q.surface);}
  }
  global.SysButtons.setVisible(false);
+ if(typeof global.QPreload!="undefined" && global.QPreload.enabled){
+  global.QPreload.lastFrameMs=global.System.getTickCount()-tickStart;
+  global.QPreload.pumpFrame(2.5,q.phase=="logo"?33.0:20.0);
+ }
 };
 global.QTitle.latest=function(){
  if(typeof global.QSlots!="undefined"){global.QSlots.ensure();return global.QSlots.latest();}
@@ -129,24 +194,27 @@ global.QTitle.latest=function(){
 global.QTitle.action=function(o){
  var q=global.QTitle;if(!q.active || q.pending!="" || global.QReader.modal!="title")return;
  if(o.action=="Start"){
+  if(typeof global.QPreload!="undefined")global.QPreload.cancel("title_start",true);
   if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("start");
   var old=global.QTransitions.before();global.kag.bgm.fadeOut(%[time:global.QTitleData.start_fade]);
   global.QScenes.resetFlow();global.QTitle.hide();
   global.QTransitions.play("title_start",global.QTitleData.start_fade,old,void,global.QTitleData.start_wait,"");
   q.pending="start";q.due=global.System.getTickCount()+global.QTitleData.start_wait;return;
  }
- if(o.action=="Config"){global.QReader.modal="config";global.CFG.open();return;}
- if(o.action=="Load"){global.QReader.modal="load";global.SL.open("load");return;}
+ if(o.action=="Config"){if(typeof global.QPreload!="undefined")global.QPreload.cancel("title_config",false);global.QReader.modal="config";global.CFG.open();return;}
+ if(o.action=="Load"){if(typeof global.QPreload!="undefined")global.QPreload.cancel("title_load",false);global.QReader.modal="load";global.SL.open("load");return;}
  if(o.action=="Continue"){
+  if(typeof global.QPreload!="undefined")global.QPreload.cancel("title_continue",true);
   var slot=global.QTitle.latest();
   if(slot<0){global.QReader.notice(global.QTitleData.no_save,1000);return;}
   q.continueSlot=slot;global.QReader.confirm(global.QTitleData.continue_question,function(){if(typeof global.QScenes!="undefined")global.QScenes.resetFlow();global.kag.loadBookMark(global.QTitle.continueSlot);});return;
  }
- if(o.action=="Quit"){if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("quit");global.QReader.confirm(global.QTitleData.quit_question,function(){global.QTitle.sequence("quit");});return;}
- if(o.action=="After"){if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("start");global.QTitle.close();global.QTitle.clearStory();global.QRoutes.start("rootafter");return;}
+ if(o.action=="Quit"){if(typeof global.QPreload!="undefined")global.QPreload.cancel("title_quit",false);if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("quit");global.QReader.confirm(global.QTitleData.quit_question,function(){global.QTitle.sequence("quit");});return;}
+ if(o.action=="After"){if(typeof global.QPreload!="undefined")global.QPreload.cancel("title_after",true);if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("start");global.QTitle.close();global.QTitle.clearStory();global.QRoutes.start("rootafter");return;}
 };
 global.QTitle.hide=function(){var q=global.QTitle;if(q.owner!==void && q.owner.root!==void)q.owner.root.visible=false;if(q.newOwner!==void && q.newOwner.root!==void)q.newOwner.root.visible=false;for(var i=0;i<q.buttons.count;i++){q.buttons[i].enabled=false;q.buttons[i].visible=false;if(q.buttons[i].animOwner.root!==void)q.buttons[i].animOwner.root.visible=false;}};
 global.QTitle.sequence=function(action){
+ if(typeof global.QPreload!="undefined")global.QPreload.cancel("title_sequence",true);
  var old=global.QTransitions.before();global.kag.bgm.fadeOut(%[time:300]);for(var i=0;i<global.kag.se.count;i++)global.kag.se[i].fadeOut(%[time:300]);
  global.QTitle.hide();global.QTitle.clearStory();
  global.QTitle.active=true;global.QTitle.pending=action;global.QTitle.due=global.System.getTickCount()+500;global.QTitle.timer.enabled=true;
@@ -156,8 +224,8 @@ global.QTitle.sequence=function(action){
 global.QTitle.returnToTitle=function(){global.QReader.confirm(global.QTitleData.reset_question,function(){global.QTitle.sequence("reset");});};
 global.QReader.returnTitle=function(){global.QTitle.sequence("reset");};
 global.QTitle.nativeConfigAction=global.CFG.action;global.CFG.action=function(o){if(o.action=="Quit"){if(typeof global.QSysVoice!="undefined")global.QSysVoice.play("quit");global.QReader.confirm(global.QTitleData.quit_question,function(){if(typeof global.QSysVoice!="undefined")global.QSysVoice.stop(200);global.QTitle.sequence("quit");});return;}global.QTitle.nativeConfigAction(o);};
-global.QTitle.nativeCFGClose=global.CFG.close;global.CFG.close=function(){global.QTitle.nativeCFGClose();if(global.QTitle.active){global.QReader.modal="title";global.SysButtons.setVisible(false);}};
-global.QTitle.nativeSLClose=global.SL.close;global.SL.close=function(animate=true){global.QTitle.nativeSLClose(animate);if(global.QTitle.active){global.QReader.modal="title";global.SysButtons.setVisible(false);}};
+global.QTitle.nativeCFGClose=global.CFG.close;global.CFG.close=function(){global.QTitle.nativeCFGClose();if(global.QTitle.active){global.QReader.modal="title";global.SysButtons.setVisible(false);if(typeof global.QPreload!="undefined" && global.QPreload.enabled)global.QTitle.initIdlePrep();}};
+global.QTitle.nativeSLClose=global.SL.close;global.SL.close=function(animate=true){global.QTitle.nativeSLClose(animate);if(global.QTitle.active){global.QReader.modal="title";global.SysButtons.setVisible(false);if(typeof global.QPreload!="undefined" && global.QPreload.enabled)global.QTitle.initIdlePrep();}};
 global.QTitle.nativeButtons=global.SysButtons.exec;global.SysButtons.exec=function(action){if(action=="back"){global.QTitle.returnToTitle();return;}global.QTitle.nativeButtons(action);};
 global.QTitle.onRestore=function(flags,clear,options){if(global.QTitle.active)global.QTitle.close();global.QReader.modal="";global.SysButtons.setVisible(true);};
 global.QTitle.timer=new global.QFrameClock(global.QTitle.tick);global.QTitle.timer.interval=1000.0/60;global.QTitle.timer.enabled=false;
