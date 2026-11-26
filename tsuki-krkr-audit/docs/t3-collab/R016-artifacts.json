@@ -11,7 +11,10 @@
   "performance_target_met": false,
   "apk_built": false,
   "provider": "deepseek-harness / acpRegistry",
-  "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
+  "requested_model": [
+    "qw",
+    "deepseek-v4.1-flash-1017"
+  ],
   "executed_model": "unknown",
   "started_at": "2026-11-26T20:42:00+08:00",
   "finished_at": "2026-11-26T21:10:00+08:00",
@@ -121,16 +124,108 @@
     "gl_renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2",
     "not_android_gles": true,
     "results": [
-      {"name": "projected/identity", "exact": true, "diff_pixels": 0, "pixels": 5214},
-      {"name": "projected/fractional_translate", "exact": false, "diff_pixels": 926, "pixels": 5360, "max_channel_diff": 129, "first_diff_pixel": [0, 0], "stage": "coverage/UV/7bit-sample"},
-      {"name": "projected/scaled_rotate", "exact": false, "diff_pixels": 3, "pixels": 6640, "max_channel_diff": 2, "first_diff_pixel": [30, 0], "stage": "coverage/UV/7bit-sample"},
-      {"name": "projected/out_of_bounds_uv", "exact": true, "diff_pixels": 0, "pixels": 4440},
-      {"name": "projected/thin_near_edge", "exact": false, "diff_pixels": 1, "pixels": 78, "max_channel_diff": 1, "first_diff_pixel": [12, 0], "stage": "coverage/UV/7bit-sample"},
-      {"name": "projected/ec02_crop_rotate", "exact": false, "diff_pixels": 145, "pixels": 148119, "max_channel_diff": 255, "first_diff_pixel": [11, 11], "stage": "coverage/UV/7bit-sample"},
-      {"name": "affine/identity", "exact": false, "diff_pixels": 467, "pixels": 5214, "max_channel_diff": 2, "first_diff_pixel": [78, 0], "stage": "coverage/8bit-bilinear"},
-      {"name": "affine/translate", "exact": false, "diff_pixels": 311, "pixels": 5360, "max_channel_diff": 1, "first_diff_pixel": [14, 1], "stage": "coverage/8bit-bilinear"},
-      {"name": "affine/scale", "exact": false, "diff_pixels": 1840, "pixels": 4422, "max_channel_diff": 255, "first_diff_pixel": [65, 0], "stage": "coverage/8bit-bilinear"},
-      {"name": "affine/ec02_crop", "exact": true, "diff_pixels": 0, "pixels": 230400}
+      {
+        "name": "projected/identity",
+        "exact": true,
+        "diff_pixels": 0,
+        "pixels": 5214
+      },
+      {
+        "name": "projected/fractional_translate",
+        "exact": false,
+        "diff_pixels": 926,
+        "pixels": 5360,
+        "max_channel_diff": 129,
+        "first_diff_pixel": [
+          0,
+          0
+        ],
+        "stage": "coverage/UV/7bit-sample"
+      },
+      {
+        "name": "projected/scaled_rotate",
+        "exact": false,
+        "diff_pixels": 3,
+        "pixels": 6640,
+        "max_channel_diff": 2,
+        "first_diff_pixel": [
+          30,
+          0
+        ],
+        "stage": "coverage/UV/7bit-sample"
+      },
+      {
+        "name": "projected/out_of_bounds_uv",
+        "exact": true,
+        "diff_pixels": 0,
+        "pixels": 4440
+      },
+      {
+        "name": "projected/thin_near_edge",
+        "exact": false,
+        "diff_pixels": 1,
+        "pixels": 78,
+        "max_channel_diff": 1,
+        "first_diff_pixel": [
+          12,
+          0
+        ],
+        "stage": "coverage/UV/7bit-sample"
+      },
+      {
+        "name": "projected/ec02_crop_rotate",
+        "exact": false,
+        "diff_pixels": 145,
+        "pixels": 148119,
+        "max_channel_diff": 255,
+        "first_diff_pixel": [
+          11,
+          11
+        ],
+        "stage": "coverage/UV/7bit-sample"
+      },
+      {
+        "name": "affine/identity",
+        "exact": false,
+        "diff_pixels": 467,
+        "pixels": 5214,
+        "max_channel_diff": 2,
+        "first_diff_pixel": [
+          78,
+          0
+        ],
+        "stage": "coverage/8bit-bilinear"
+      },
+      {
+        "name": "affine/translate",
+        "exact": false,
+        "diff_pixels": 311,
+        "pixels": 5360,
+        "max_channel_diff": 1,
+        "first_diff_pixel": [
+          14,
+          1
+        ],
+        "stage": "coverage/8bit-bilinear"
+      },
+      {
+        "name": "affine/scale",
+        "exact": false,
+        "diff_pixels": 1840,
+        "pixels": 4422,
+        "max_channel_diff": 255,
+        "first_diff_pixel": [
+          65,
+          0
+        ],
+        "stage": "coverage/8bit-bilinear"
+      },
+      {
+        "name": "affine/ec02_crop",
+        "exact": true,
+        "diff_pixels": 0,
+        "pixels": 230400
+      }
     ],
     "exact_all": false
   },
@@ -176,5 +271,14 @@
     "GL float /255 blend vs TVP integer /256 alpha and screen",
     "root FBO composited over transparent then alpha-over scene when BG does not cover the screen"
   ],
-  "stop": "GPT review only; no user notification, no automatic R017, flag false."
+  "stop": "GPT review only; no user notification, no automatic R017, flag false.",
+  "GPT_review": {
+    "verdict": "REWORK_R017_LAST_IMPLEMENTATION_ROUND_DEFAULT_OFF",
+    "source_small_fix_commit": "ba0d253",
+    "source_sha256_after_small_fix": "ea48ea8ecfcf9b33f21309574fd00f39b52032fc54b049adaeda3cf9476e3b5d",
+    "review": "docs/t3-collab/R016-review-2026-11-26.md",
+    "evidence": "docs/t3-collab/R016-review-evidence.json",
+    "old_host19_new_source_claim_withdrawn": true,
+    "report_sha256_after_review_note": "f7905f4d826b479215ccb5012837f4e66b199516a23ad1eff584d5b4308a17cb"
+  }
 }

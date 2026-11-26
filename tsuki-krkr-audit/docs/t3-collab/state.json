@@ -4,15 +4,15 @@
   "project_root": "D:/Projects/tsuki-otome",
   "artifact_root": "D:/Dev/TsukiAndroid",
   "goal_map": "docs/t3-collab/goal-map.md",
-  "authoritative_scope": "docs/t3-collab/R016-task-dsh-2026-11-26.md",
+  "authoritative_scope": "docs/t3-collab/R017-task-dsh-2026-11-26.md",
   "parent_thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3",
   "roles": {
     "spec_review": "codex:gpt-6.1-sol/high",
     "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
   },
-  "phase": "R016_ready_native_GPU_spike",
-  "dispatch_client_request_id": "tsuki-R016-native-GPU-shutter-spike-dsh-flash1017",
-  "current_round": "R016",
+  "phase": "R017_ready_last_GPU_implementation",
+  "dispatch_client_request_id": "tsuki-R017-final-GPU-atlas-bridge-dsh-flash1017",
+  "current_round": "R017",
   "active_writer_task": null,
   "active_writer_thread": null,
   "rounds": [
@@ -326,12 +326,36 @@
     {
       "round": "R016",
       "task": "docs/t3-collab/R016-task-dsh-2026-11-26.md",
-      "status": "ready_to_delegate",
+      "status": "completed_reviewed_rework_last_round",
       "source_baseline_commit": "0e6b773",
       "route": "R_GPU_shutter_root_spike",
       "requires_production_diff": true,
       "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
-      "R_implementation_round": 1
+      "R_implementation_round": 1,
+      "task_id": "node:delegated-task:command%3Amcp%3A6d588e7c-f441-46eb-80ac-3d9ca691ec66%3Adelegate-task%3Atsuki-R016-native-GPU-shutter-spike-dsh-flash1017",
+      "thread_id": "thread:delegated-task:command%3Amcp%3A6d588e7c-f441-46eb-80ac-3d9ca691ec66%3Adelegate-task%3Atsuki-R016-native-GPU-shutter-spike-dsh-flash1017",
+      "task_baseline_commit": "df90f2c",
+      "dispatch_time": "2026-11-26T20:42:54.765434+08:00",
+      "executed_model": null,
+      "candidate_commit": "6331816",
+      "parent_small_fix_commit": "ba0d253",
+      "report": "docs/t3-collab/R016-report-2026-11-26.md",
+      "review": "docs/t3-collab/R016-review-2026-11-26.md",
+      "review_evidence": "docs/t3-collab/R016-review-evidence.json",
+      "verdict": "EXPERIMENTAL_NON_EQUIVALENT_ANDROID_UNTESTED",
+      "gpu_enabled": false,
+      "host19_new_source_claim_valid": false
+    },
+    {
+      "round": "R017",
+      "task": "docs/t3-collab/R017-task-dsh-2026-11-26.md",
+      "status": "ready_to_delegate",
+      "source_baseline_commit": "ba0d253",
+      "native_baseline": "R016 native patch/current preserved dirty tree",
+      "route": "R_GPU_node_raster_atlas_bridge_preserve_KAG_compositor",
+      "requires_production_diff": true,
+      "R_implementation_round": 2,
+      "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]"
     }
   ],
   "preflight": {
@@ -352,22 +376,25 @@
   "planned_enabled": false,
   "old_performance_data_valid": false,
   "android_device_verified_this_work": false,
-  "next_action": "Delegate sole DSH for root-scoped GPU submission spike. CPU fallback/default-off; no planned/B tuning, full62 or Windows12pass, media copy or full native rebuild. Incremental native; exact affine UV/RGBA/events and front1s frame distribution. Max R016/R017 and deadline fixed.",
-  "round": "R016",
-  "task_path": "docs/t3-collab/R016-task-dsh-2026-11-26.md",
-  "report_path": "docs/t3-collab/R014-report-2026-11-26.md",
-  "review_path": "docs/t3-collab/R014-review-2026-11-26.md",
-  "baseline_commit": "ff84b18",
+  "next_action": "Delegate sole final R implementation: actual source-bound entry/fallback, exact GPU node raster atlas with original KAG integer compositing, real-format shared shaders/oracles, incremental playable collection candidate if exact. No third round; default false and fixed deadline.",
+  "round": "R017",
+  "task_path": "docs/t3-collab/R017-task-dsh-2026-11-26.md",
+  "report_path": "docs/t3-collab/R016-report-2026-11-26.md",
+  "review_path": "docs/t3-collab/R016-review-2026-11-26.md",
+  "baseline_commit": "df90f2c",
   "candidate_commit": "0287ebe",
-  "task_id": "node:delegated-task:command%3Amcp%3A61925403-e6bd-443e-a7e9-972262ca1e34%3Adelegate-task%3Atsuki-R015-production-B-size-reuse-dsh-flash1017",
-  "child_thread_id": "thread:delegated-task:command%3Amcp%3A61925403-e6bd-443e-a7e9-972262ca1e34%3Adelegate-task%3Atsuki-R015-production-B-size-reuse-dsh-flash1017",
+  "task_id": "node:delegated-task:command%3Amcp%3A6d588e7c-f441-46eb-80ac-3d9ca691ec66%3Adelegate-task%3Atsuki-R016-native-GPU-shutter-spike-dsh-flash1017",
+  "child_thread_id": "thread:delegated-task:command%3Amcp%3A6d588e7c-f441-46eb-80ac-3d9ca691ec66%3Adelegate-task%3Atsuki-R016-native-GPU-shutter-spike-dsh-flash1017",
   "active_run": null,
-  "verdict": "USER_REPLACED_B_WITH_R_GPU_SPIKE",
-  "blockers": [],
-  "updated_at": "2026-11-26T20:40:02.408264+08:00",
+  "verdict": "REWORK_R017_LAST_IMPLEMENTATION_ROUND_DEFAULT_OFF",
+  "blockers": [
+    "R016 GPU input texture format/sampler mismatch, coverage/UV and root alpha composition non-equivalence",
+    "No Android frame distribution or GPU pixel evidence yet"
+  ],
+  "updated_at": "2026-11-26T21:24:03.189318+08:00",
   "guidance_path": "docs/t3-collab/guidance-source-2026-11-26.md",
   "guidance_sha256": "71a823ea09157c5d5f04a7acc06d3110518cb8cfb2a3954dcdba70bc6aecd183",
-  "latest_review_verdict": "USER_REPLACED_B_WITH_R_GPU_SPIKE",
+  "latest_review_verdict": "REWORK_R017_LAST_IMPLEMENTATION_ROUND_DEFAULT_OFF",
   "host_measurement_mainline_complete": true,
   "device_request": {
     "apk": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
@@ -426,7 +453,7 @@
     "started_at": "2026-11-26T20:32:45+08:00",
     "deadline": "2026-11-29T20:32:45+08:00",
     "max_implementation_rounds": 2,
-    "current_implementation_round": 1,
+    "current_implementation_round": 2,
     "rounds": [
       "R016",
       "R017"
@@ -444,9 +471,13 @@
     "requires_long_frame_reduction": true,
     "full_rgba_events_required": true,
     "no_full62_or_windows12pass": true,
-    "no_full_native_rebuild": true
+    "no_full_native_rebuild": true,
+    "last_implementation_round": true,
+    "bridge_strategy": "GPU per-node raster into atlas, one readback, original retained nodes + CPU KAG compositing",
+    "GPU_enabled": false,
+    "Android_frame_data_available": false
   },
-  "production_source_raw_sha256": "34b14ac0b55483a6a15586ed698774f1565af44b5f138a6a28d6e9d28f6504f8",
+  "production_source_raw_sha256": "ea48ea8ecfcf9b33f21309574fd00f39b52032fc54b049adaeda3cf9476e3b5d",
   "production_runtime_raw_sha256": "751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2",
-  "cpu_source_runtime_equal_after_eol_normalization": true
+  "cpu_source_runtime_equal_after_eol_normalization": false
 }

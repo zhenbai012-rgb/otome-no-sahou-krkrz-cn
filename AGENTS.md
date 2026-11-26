@@ -17,7 +17,7 @@
 
 R008/R009/R014已有证据直接采信，不重测旧证据。用户已停止planned微优化及R015尺寸复用，唯一主线转R：仅合页根motion/シャッター縦+P_Light/P_Sakura的native GPU有序绘制spike。CPU fallback完整保留，flag默认false；不改原时长/画质/分辨率/花瓣数/随机表/仿射UV/层级/事件。最多3天或2个实现轮（R016/R017），先到者止；不能用近似画面替代完整RGBA等价。
 
-当前任务与运行writer见`tsuki-krkr-audit/docs/t3-collab/state.json`；具体生产任务见`R016-task-dsh-2026-11-26.md`。R015已中断并取消，未提交改动归档隔离，不恢复该writer。验收优先小米14前1000ms帧时间p95/max/长帧数；禁止纯工具轮、重跑完整62帧或Windows12pass、复制4.25GB媒体、clean/全量native重建。用户已授权直接修改该native热路径；旧“先测量/暂不GPU”条款不再阻止本spike。
+当前任务与运行writer见`tsuki-krkr-audit/docs/t3-collab/state.json`；具体生产任务见`R017-task-dsh-2026-11-26.md`。R016复核不等价且原19点host装入旧模块，不能当新实现通过；R017为最后实现轮，改用GPU节点raster atlas一次回读，保留原KAG整数合成/ltBinder，默认关闭。R015已取消不恢复。验收优先小米14前1000ms帧时间p95/max/长帧数；禁止纯工具轮、重跑完整62帧或Windows12pass、复制4.25GB媒体、clean/全量native重建。用户已授权直接修改该native热路径；旧“先测量/暂不GPU”条款不再阻止本spike。
 
 ## 工作根
 

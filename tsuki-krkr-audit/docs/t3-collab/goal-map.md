@@ -45,6 +45,8 @@
 
 ## 协同指导书来源与核对
 
+2026-11-26 R016复核：native两TU增量实现有真实diff，但GPU不等价/无设备数据。原CPU19点XP3装旧runtime，源绑定结论撤回；初始化小错由GPT修复并以实际新源2点验证。桌面差异重现、真实格式/四角/回放/GL状态/源缓存问题交R017最后轮，选GPU节点atlas bridge保留旧KAG合成，避免透明root预合成改变舍入；绝对截止不变，GPU仍false，不提前要求用户安装。
+
 2026-11-26最新用户决定：停止planned微优化/尺寸复用，转唯一R GPU根绘制spike。R015用户Stop后已task_status核实interrupted、task_cancel封止，3份未提交实现归档并恢复已验CPU基线，见R015-interrupted-review。R016/R017最多两实现轮，72小时绝对截止2026-11-29 20:32:45+08；完整RGBA/事件不降级、默认false/CPU fallback。G05用前1s帧时间p95/max/长帧分布验收，不把异步提交时间当执行完成；G04本spike复用原data/增量可玩升级，最终单APK完整内置目标不变。当前任务R016，state唯一writer。
 
 2026-11-26 R014真机复核更新：小米14用户确认普通标题恢复；ZIP原始71对完整RGBA、142 trace、12 pass/1062同轨迹点及两run日志/cleanup已独立核对。A典型改善7.2474%、3/4对改善、漂移1.6393%，低于10%；planned保持false，不再重测/微调，转R015唯一B候选“精确尺寸复用既有owner.nodes减少resize”。手机memory=-1及未导出明确exit status如实保留，不扩工具修复。详见R014-device-review/evidence与R015-task。
