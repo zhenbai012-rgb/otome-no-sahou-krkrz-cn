@@ -1,0 +1,45 @@
+{
+  "schema": "R016-native-before-1",
+  "core_head": "7d91ba56bcfe241df349b01badd915a156bc47cf",
+  "preexisting_dirty_before_r016": {
+    "modified": [
+      "CMakeLists.txt",
+      "common/base/StorageIntf.cpp",
+      "common/visual/GraphicsLoaderIntf.cpp",
+      "common/visual/LayerIntf.cpp",
+      "common/visual/LoadPNG.cpp",
+      "common/visual/TransIntf.cpp",
+      "sdl3/base/storage.cpp",
+      "vcpkg.json"
+    ],
+    "untracked": [
+      "common/visual/packed_image.h",
+      "common/visual/packed_image_tvp.h",
+      "common/visual/tsuki_qlie_quad.h",
+      "common/visual/tsuki_qlie_rule_blend.h"
+    ]
+  },
+  "r016_targets_before": [
+    {
+      "path": "common/visual/LayerIntf.cpp",
+      "bytes": 335647,
+      "sha256": "5c4c8eaff7c1237591b6c4cbbce44909000612d3a4284253c8c35ea46c66552b"
+    },
+    {
+      "path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "bytes": 21355,
+      "sha256": "ff89682b9c0c9b62d31d5668a23ae0eeb022573fa6b50c41789ad62697284be5"
+    },
+    {
+      "path": "common/visual/tsuki_qlie_gpu.h",
+      "bytes": 0,
+      "sha256": null,
+      "note": "new file in R016"
+    }
+  ],
+  "preexisting_dirty_changes_untouched": true,
+  "before_byte_copies": ".local/r016-stage/before/ (not committed; hashes above are the binding identity)",
+  "isolation_note": "R016 changes were applied on top of the existing dirty tree; no reset/stash/checkout, no clean/full rebuild. R016-native-gpu.patch is the only R016 native delta and reverse-applies to the current tree.",
+  "build_cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "media": "data.xp3 not copied or rebuilt; no 4.25 GB media touched."
+}

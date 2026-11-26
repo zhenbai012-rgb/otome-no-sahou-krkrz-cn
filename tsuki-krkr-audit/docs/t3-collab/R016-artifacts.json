@@ -42,6 +42,11 @@
   },
   "native": {
     "root": "D:/Dev/TsukiAndroid/krkrz_dev/src/core",
+    "core_head": "7d91ba56bcfe241df349b01badd915a156bc47cf",
+    "dirty_baseline": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R016-native-before.json",
+      "note": "pre-existing dirty files and the exact before hashes; R016 applied on top without reset/stash/checkout"
+    },
     "patch": {
       "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R016-native-gpu.patch",
       "bytes": 29990,
