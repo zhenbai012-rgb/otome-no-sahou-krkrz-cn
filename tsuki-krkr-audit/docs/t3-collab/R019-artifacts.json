@@ -105,7 +105,7 @@
   },
   "evidence": {
     "summary": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/evidence/R019-evidence.json",
-    "summary_sha256": "d83fb82b51dee0e765584ab0d484080ecf0017dcf70e889699ac60f8fdcf0c21",
+    "summary_sha256": "162498ae7bc55a3614bc59c7df66f19ecb79ef1f10d3f0e49d295b720e636827",
     "title_frame_gaps_csv": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/evidence/title_frame_gaps.csv",
     "title_frame_gaps_sha256": "f2f5a58d6238ced4b1554736c958d96312a3aee0aa7050ffc240023a32aa3823",
     "title_rgba_compare": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/evidence/title_rgba_compare.json",
@@ -116,9 +116,9 @@
     "title_on_log_sha256": "62644ac1f2431fcfe158dfacbe9fd214cfc3a169fd4357ba69346d5210583e38",
     "title_off_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-off/stdout.txt",
     "title_off_log_sha256": "6ed26c003c3e5f4fd2d8812fc8be8455b0c40bd6859017014942517c4561ba21",
-    "logic_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/logic/stdout.txt",
+    "logic_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/evidence/logic.stdout.txt",
     "logic_log_sha256": "715d87e865aca2d7008db44ce6f7c096240d9e52759f42aa5b9f5a97226b8c88",
-    "cfgload_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/cfgload/stdout.txt",
+    "cfgload_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/evidence/cfgload.stdout.txt",
     "cfgload_log_sha256": "fa9eac3095d9c591cfbc1973a315f2a57ebec38ec8401ed296883e4843dc9699",
     "rgba_bmp_on": [
       "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-on/px_0.bmp",
