@@ -1,0 +1,537 @@
+{
+  "schema": 1,
+  "round": "R012",
+  "generated": "2026-11-26T17:12:00+08:00",
+  "identity": {
+    "task": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R012-task-dsh-2026-11-26.md",
+      "sha256": "9375c3294003c97bfbcb33ac358aa03d8526d352e5af237111c8000d43d806ff",
+      "lines": 35
+    },
+    "source_baseline": "f4901e5",
+    "task_commit": "7f2560a",
+    "production_commit": "27c00dc",
+    "provider": "deepseek-harness",
+    "driver": "acpRegistry",
+    "requested_model": [
+      "qw",
+      "deepseek-v4.1-flash-1017"
+    ],
+    "executed_model": "unknown",
+    "task_id": "node:delegated-task:command%3Amcp%3A8cbda69e-c390-4c89-93c2-c1f6f325ff73%3Adelegate-task%3Atsuki-R012-production-planned-A-dsh-flash1017",
+    "thread_id": "thread:delegated-task:command%3Amcp%3A8cbda69e-c390-4c89-93c2-c1f6f325ff73%3Adelegate-task%3Atsuki-R012-production-planned-A-dsh-flash1017",
+    "session_start_beijing": "2026-11-26T16:56:00+08:00",
+    "benchmark_start_beijing": "2026-11-26T17:10:59+08:00",
+    "benchmark_finish_beijing": "2026-11-26T17:11:51+08:00"
+  },
+  "production": {
+    "file": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+    "sha256": "751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2",
+    "baseline_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "commit": "27c00dc",
+    "default": false,
+    "selector": "global.TsukiShutterPlanned + global.QABMP.setPlannedEnabled",
+    "scope_key": "1be2e8efa5133184d067155f",
+    "fallback": "particlesPlanned false -> original QABMP.particles path",
+    "function_fingerprints": {
+      "particlesPlanned": {
+        "baseline": "2d60dcd07a653504ac80bab2e834810359780e8afbce0fb2cd3a20555eafe855",
+        "current": "2d60dcd07a653504ac80bab2e834810359780e8afbce0fb2cd3a20555eafe855",
+        "identical": true
+      },
+      "particleLeafFast": {
+        "baseline": "0f90805cacb51710c24b3b463e4c3ce7716280d1b040d68e9d0a6cca3caf6ffa",
+        "current": "0f90805cacb51710c24b3b463e4c3ce7716280d1b040d68e9d0a6cca3caf6ffa",
+        "identical": true
+      }
+    }
+  },
+  "test_entry": {
+    "fixture": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\android\\probe\\shutter_ab_fixture.tjs",
+      "sha256": "1cb4d95eb08390b6436245aca64becdc3e460b73b5c113f51b4dd83bf05b7ad2"
+    },
+    "validator": {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\verify_shutter_ab.py",
+      "sha256": "ded02f165cd3a41199899a3c3df2e6da4c7ea716bf36fb6c20018e656ddf8143"
+    }
+  },
+  "selftest": {
+    "path": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\selftest.json",
+    "sha256": "7d2a0f4d65bcda51f50618718a9b884ab799e4d0d8a548548994be116cd9d0a2",
+    "ok": true,
+    "cases": 52,
+    "generated": "2026-11-26T17:09:24+08:00"
+  },
+  "correctness": {
+    "round": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R003-correctness-20261126-170933-83b272a9",
+    "ok": true,
+    "complete": true,
+    "partial": false,
+    "aggregate": {
+      "frames_expected": 71,
+      "frames_actual": 71,
+      "frames_ok": 71,
+      "traces_expected": 142,
+      "traces_actual": 142,
+      "traces_ok": 142,
+      "host_exceptions": 0,
+      "cleanup_ok": 7,
+      "trace_archives": 7
+    },
+    "production_sha256": "751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2",
+    "receipt": {
+      "bytes": 252821,
+      "sha256": "d60a49e4e421a0f598adccb29047d4484c8b6b05df1e9e114e65f7a165b22afb"
+    },
+    "cases": [
+      {
+        "case_id": "c1-advance-t1-ec01",
+        "frames": 19,
+        "planned_b": 23,
+        "nodes": 2358,
+        "events": 6,
+        "sounds": 2
+      },
+      {
+        "case_id": "c2-advance-t2-idea",
+        "frames": 19,
+        "planned_b": 23,
+        "nodes": 2334,
+        "events": 6,
+        "sounds": 2
+      },
+      {
+        "case_id": "c3-seek-t2-ec01",
+        "frames": 10,
+        "planned_b": 14,
+        "nodes": 1458,
+        "events": 16,
+        "sounds": 8
+      },
+      {
+        "case_id": "c4-rebind-t1",
+        "frames": 6,
+        "planned_b": 8,
+        "nodes": 822,
+        "events": 8,
+        "sounds": 4
+      },
+      {
+        "case_id": "c5-cancel-t1",
+        "frames": 4,
+        "planned_b": 8,
+        "nodes": 806,
+        "events": 4,
+        "sounds": 4
+      },
+      {
+        "case_id": "c6-replace-all-t1",
+        "frames": 4,
+        "planned_b": 5,
+        "nodes": 520,
+        "events": 6,
+        "sounds": 2
+      },
+      {
+        "case_id": "c7-toggle-t1",
+        "frames": 9,
+        "planned_b": 5,
+        "nodes": 1124,
+        "events": 6,
+        "sounds": 2
+      }
+    ]
+  },
+  "benchmark": {
+    "round": "D:\\Dev\\TsukiAndroid\\shutter-ab-contract\\R003-correctness-20261126-170933-83b272a9",
+    "decision": "host_candidate",
+    "complete": true,
+    "gate_ok": true,
+    "improved_pairs": 4,
+    "typical_reduction": 0.1429678699648792,
+    "p95_regression": -0.1108870967741935,
+    "drift": {
+      "pre_median_ms": 28,
+      "post_median_ms": 29,
+      "percent": 0.03571428571428571,
+      "stable": true,
+      "policy": ">10% marks unstable; no best-run selection; no automatic retest"
+    },
+    "sample_plan": {
+      "times": [
+        0,
+        33,
+        67,
+        100,
+        133,
+        167,
+        200,
+        233,
+        250,
+        267,
+        300,
+        333,
+        367,
+        400,
+        433,
+        467,
+        499,
+        500,
+        533,
+        567,
+        600,
+        633,
+        667,
+        700,
+        733,
+        767,
+        800,
+        833,
+        867,
+        900,
+        933,
+        967,
+        999,
+        1000,
+        1033,
+        1067,
+        1100,
+        1133,
+        1167,
+        1200,
+        1233,
+        1249,
+        1250,
+        1267,
+        1300,
+        1333,
+        1367,
+        1400,
+        1433,
+        1467,
+        1500,
+        1533,
+        1567,
+        1600,
+        1633,
+        1667,
+        1700,
+        1733,
+        1767,
+        1800,
+        1833,
+        1867,
+        1900,
+        1933,
+        1967,
+        1999,
+        2000,
+        2033,
+        2067,
+        2100,
+        2133,
+        2167,
+        2200,
+        2233,
+        2267,
+        2300,
+        2333,
+        2367,
+        2400,
+        2433,
+        2467,
+        2500,
+        2533,
+        2567,
+        2600,
+        2633,
+        2667,
+        2700,
+        2733,
+        2749,
+        2750,
+        2767,
+        2800,
+        2833,
+        2867,
+        2900,
+        2933,
+        2967,
+        2999,
+        3000
+      ],
+      "drift_times": [
+        0,
+        33,
+        67,
+        100,
+        133,
+        167,
+        200,
+        233,
+        267,
+        300,
+        333,
+        367,
+        400,
+        433,
+        467,
+        500,
+        533,
+        567,
+        600,
+        633,
+        667,
+        700,
+        733,
+        767,
+        800,
+        833,
+        867,
+        900,
+        933,
+        967,
+        1000
+      ],
+      "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac",
+      "drift_times_sha256": "f974c96d7863c3a7e3f7cc04064f193357a09ae7349b2947e5c1c0f213fadb01",
+      "points_per_pass": [
+        {
+          "phase": "warmup",
+          "pass_": 0,
+          "path": "A",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "warmup",
+          "pass_": 0,
+          "path": "B",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "drift",
+          "pass_": 0,
+          "path": "A",
+          "points": 31,
+          "times_sha256": "f974c96d7863c3a7e3f7cc04064f193357a09ae7349b2947e5c1c0f213fadb01"
+        },
+        {
+          "phase": "formal",
+          "pass_": 1,
+          "path": "A",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "formal",
+          "pass_": 2,
+          "path": "B",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "formal",
+          "pass_": 3,
+          "path": "B",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "formal",
+          "pass_": 4,
+          "path": "A",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "formal",
+          "pass_": 5,
+          "path": "A",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "formal",
+          "pass_": 6,
+          "path": "B",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "formal",
+          "pass_": 7,
+          "path": "B",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "formal",
+          "pass_": 8,
+          "path": "A",
+          "points": 100,
+          "times_sha256": "e1afa6c4ff14906278c37999701226051a4514303c5e5028c74476157cdb1fac"
+        },
+        {
+          "phase": "drift",
+          "pass_": 1,
+          "path": "A",
+          "points": 31,
+          "times_sha256": "f974c96d7863c3a7e3f7cc04064f193357a09ae7349b2947e5c1c0f213fadb01"
+        }
+      ],
+      "policy": "same fixed precomputed 0-3000ms array, one render per point, same order/table/image/owner reset"
+    },
+    "pairs": [
+      {
+        "a_pass": 1,
+        "b_pass": 2,
+        "a_total": 1650,
+        "b_total": 1414,
+        "ratio": 0.8569696969696969,
+        "improved": true,
+        "a_median": 18.0,
+        "b_median": 15.0,
+        "a_p95": 31,
+        "b_p95": 27,
+        "a_max": 35,
+        "b_max": 29,
+        "a_long": 1,
+        "b_long": 0
+      },
+      {
+        "a_pass": 4,
+        "b_pass": 3,
+        "a_total": 1648,
+        "b_total": 1409,
+        "ratio": 0.8549757281553398,
+        "improved": true,
+        "a_median": 18.0,
+        "b_median": 15.0,
+        "a_p95": 31,
+        "b_p95": 28,
+        "a_max": 35,
+        "b_max": 29,
+        "a_long": 1,
+        "b_long": 0
+      },
+      {
+        "a_pass": 5,
+        "b_pass": 6,
+        "a_total": 1652,
+        "b_total": 1419,
+        "ratio": 0.8589588377723971,
+        "improved": true,
+        "a_median": 18.0,
+        "b_median": 15.0,
+        "a_p95": 32,
+        "b_p95": 28,
+        "a_max": 33,
+        "b_max": 30,
+        "a_long": 0,
+        "b_long": 0
+      },
+      {
+        "a_pass": 8,
+        "b_pass": 7,
+        "a_total": 1660,
+        "b_total": 1423,
+        "ratio": 0.8572289156626506,
+        "improved": true,
+        "a_median": 18.0,
+        "b_median": 15.0,
+        "a_p95": 31,
+        "b_p95": 28,
+        "a_max": 34,
+        "b_max": 30,
+        "a_long": 1,
+        "b_long": 0
+      }
+    ],
+    "counts": {
+      "A": {
+        "raster": 5379,
+        "paint_ops": 0,
+        "resize": 5051,
+        "loads": 0,
+        "planned": 0,
+        "pixels": 24407455,
+        "shared": 0
+      },
+      "B": {
+        "raster": 5379,
+        "paint_ops": 0,
+        "resize": 5051,
+        "loads": 0,
+        "planned": 108,
+        "pixels": 24407455,
+        "shared": 0
+      }
+    },
+    "resources": {
+      "rss_values_kb": [
+        114344,
+        114536,
+        114548,
+        114608,
+        114664,
+        114696,
+        114696,
+        114708
+      ],
+      "rss_ok": true,
+      "cache_values": [
+        4428836,
+        4428836,
+        4428836,
+        4428836,
+        4428836,
+        4428836,
+        4428836,
+        4428836
+      ],
+      "cache_ok": true,
+      "memory_supported": false,
+      "memory_note": "System.getMemoryUsage unavailable; external RSS used"
+    },
+    "receipt": {
+      "bytes": 9348,
+      "sha256": "135a8c006d627b1e7988411317698d6a12d8234efde16c9fca97610eeee48488"
+    },
+    "passes": {
+      "bytes": 91839,
+      "sha256": "264bb226d482b6c219ffb875fcf6db9602ff50b221527597a13de848f3589032"
+    },
+    "csv": {
+      "bytes": 91803,
+      "sha256": "0c775491857a5fd57903e6b7e28b5bd3b2157ac8c9c1046d19129047aeb44d9f"
+    }
+  },
+  "phone": {
+    "apk_delivered": false,
+    "device_tested": false,
+    "auto_ab_entry_present": false,
+    "blockers": [
+      "playable launcher has no automatic same-trajectory A/B/export entry; host fixture is AfterInit-only",
+      "stage_integrated --scripts-only binds all 845 scripts to full-content verified-inputs; a targeted one-script acceptance receipt and build-script change are required",
+      "full 4.25GB APK rebuild peak needs about 12.75GB; D free ~15.57GB; not produced without a phone A/B entry",
+      "formal 4.25GB APK not overwritten"
+    ],
+    "decision": "flag false; default-on threshold (phone same-trajectory >=10% + full equivalence) not measured"
+  },
+  "untested": [
+    "Android 16 device install/run/touch/fps",
+    "phone same-trajectory A/B and pixel/event/resource equivalence",
+    "full 4.25GB APK build/sign/alignment/embedded script fingerprint",
+    "native/GPU rewrite",
+    "segmented S/R/C profile",
+    "full regression",
+    "old 62-frame / old 52 selftest (intentionally not rerun)"
+  ],
+  "report": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R012-report-2026-11-26.md",
+    "sha256": "adaa2159d5381c1035b87b12c468bb85bf8892953a085dfbee8f692ba216a29d"
+  }
+}
