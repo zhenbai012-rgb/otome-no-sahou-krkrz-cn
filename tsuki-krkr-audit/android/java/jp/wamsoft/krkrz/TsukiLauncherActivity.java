@@ -6,7 +6,11 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.os.SystemClock;
 import android.widget.Button;
+import android.widget.CheckBox;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
@@ -23,24 +27,52 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
+import java.text.SimpleDateFormat;
 import java.util.ArrayList;
+import java.util.Date;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
+import java.util.Locale;
 import java.util.Set;
 import java.util.UUID;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 import java.util.zip.ZipOutputStream;
 
-/** Test delivery shell. The in-game UI remains the PC-port UI, not this screen. */
+/**
+ * Delivery launcher + one-shot R013 acceptance.
+ *
+ * Normal play: the optional "合页优化（实验）" checkbox is written to
+ * tsuki-runtime.cfg and the game starts through the ordinary KrkrzActivity.
+ * Default is off, and the value is applied by the real first.ks config module.
+ *
+ * Acceptance: one button writes an independent accept/request.tjs and starts
+ * ShutterAcceptEngineActivity in the :shutteraccept process. That process runs
+ * correctness, exits, then the launcher starts the fixed-trajectory A/B phase.
+ * When both phases finish the launcher is back, so the user can export the ZIP
+ * or start the normal game. A request is consumed once; normal starts delete any
+ * stale request first.
+ */
 public class TsukiLauncherActivity extends Activity {
     private static final int IMPORT = 10, EXPORT = 11;
     private static final String PREFS = "tsuki-launcher";
+    private static final String PREF_SHUTTER = "shutterPlanned";
+    private static final String PREF_PHASE = "acceptPhase";
+    private static final String PREF_PHASE_RUN = "acceptPhaseRun";
+    private static final String PREF_BASE_RUN = "acceptBaseRun";
+    private static final String PREF_PHASE_START = "acceptPhaseStartMs";
+    private static final long PHASE_TIMEOUT_MS = 90000;
+    private static final long PHASE_POLL_MS = 3000;
+    private static final String RUN_SCHEMA = "R013-accept-run-1";
     private final List<Button> buttons = new ArrayList<>();
     private TextView status;
+    private CheckBox shutterToggle;
     private long progressAt;
+    private boolean busy;
+    private boolean transitioning;
     private static final Object EMBEDDED_IO_LOCK = new Object();
+    private final Handler handler = new Handler(Looper.getMainLooper());
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -95,13 +127,43 @@ public class TsukiLauncherActivity extends Activity {
         LinearLayout box = new LinearLayout(this);box.setOrientation(LinearLayout.VERTICAL);
         int pad=(int)(24*getResources().getDisplayMetrics().density);box.setPadding(pad,pad,pad,pad);
         TextView title=new TextView(this);title.setText("近月少女的礼仪");title.setTextSize(24);box.addView(title);
+        TextView version=new TextView(this);
+        version.setText("0.3.1 全剧情候选 · 合页优化实验");
+        version.setTextSize(13);
+        box.addView(version);
         status=new TextView(this);status.setText("正在检查内置资源…");box.addView(status);
+
+        shutterToggle = new CheckBox(this);
+        shutterToggle.setText("合页优化（实验）");
+        shutterToggle.setChecked(getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_SHUTTER, false));
+        shutterToggle.setOnCheckedChangeListener((v, checked) -> {
+            getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(PREF_SHUTTER, checked).commit();
+            setStatus("合页优化（实验）已" + (checked ? "开启" : "关闭") + "。下次「开始游戏」生效。");
+        });
+        box.addView(shutterToggle);
+        TextView toggleNote=new TextView(this);
+        toggleNote.setTextSize(12);
+        toggleNote.setText("默认关闭。关闭时走原绘制路径；开启后仅对已验证的合页动画使用实验路径，"
+                + "动画时长、画质、分辨率和花瓣数不变。该开关只影响随后启动的正常游戏，不影响验收过程。");
+        box.addView(toggleNote);
+
         addButton(box,"开始游戏",this::runImported);
-        addButton(box,"导出诊断日志",()->{
+        addButton(box,"运行一次自动验收（正确性 + 固定轨迹 A/B）",this::startAcceptance);
+        addButton(box,"导出结果（ZIP）",()->{
             Intent i=new Intent(Intent.ACTION_CREATE_DOCUMENT);i.addCategory(Intent.CATEGORY_OPENABLE);
-            i.setType("application/zip");i.putExtra(Intent.EXTRA_TITLE,"Tsuki-Android-Diagnostics.zip");
+            i.setType("application/zip");i.putExtra(Intent.EXTRA_TITLE,"TsukiOtome-R013-Acceptance.zip");
             startActivityForResult(i,EXPORT);
         });
+
+        TextView boundary=new TextView(this);
+        boundary.setTextSize(12);
+        boundary.setText("\n验收在同一 APK 内运行：先完整像素/事件正确性，再固定 100 点轨迹 A/B，"
+                + "结束后回到本页，可继续开始游戏或导出。验收过程自动静音；不会修改存档。"
+                + "\n设备：" + Build.MANUFACTURER + " " + Build.MODEL + "，Android "
+                + Build.VERSION.RELEASE + "（API " + Build.VERSION.SDK_INT + "），"
+                + String.join(",", Build.SUPPORTED_ABIS) + "。");
+        box.addView(boundary);
+
         for(Button b:buttons)b.setEnabled(false);setContentView(box);
         getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         new Thread(()->{
@@ -109,16 +171,15 @@ public class TsukiLauncherActivity extends Activity {
                 synchronized(EMBEDDED_IO_LOCK) { prepareIntegrated(manifest,manifestText); }
                 runOnUiThread(()->{
                     getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-                    status.setText("全部剧情与音画资源已就绪，可直接离线游玩。");
+                    setStatus("全部剧情与音画资源已就绪，可直接离线游玩。");
                     for(Button b:buttons)b.setEnabled(true);
-                    if(!isFinishing()&&!isDestroyed())runImported();
                 });
             } catch(Exception e) {
                 android.util.Log.e("TsukiLauncher","integrated preparation failed",e);
                 runOnUiThread(()->{
                     getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-                    status.setText("资源准备未完成："+e.getMessage()+"\n关闭后重开可继续。存档不受影响。");
-                    buttons.get(1).setEnabled(true);
+                    setStatus("资源准备未完成："+e.getMessage()+"\n关闭后重开可继续。存档不受影响。");
+                    buttons.get(0).setEnabled(true);
                 });
             }
         },"TsukiEmbeddedResources").start();
@@ -216,22 +277,271 @@ public class TsukiLauncherActivity extends Activity {
     private void addButton(LinearLayout box, String text, Runnable action) {
         Button b = new Button(this);
         b.setText(text);
-        b.setOnClickListener(v -> action.run());
+        b.setOnClickListener(v -> { if (!busy) action.run(); });
         buttons.add(b);
         box.addView(b);
     }
 
-    private void runImported() {
+    private void setStatus(String text) {
+        if (status != null) status.setText(text);
+    }
+
+    // ------------------------------------------------------------- normal play
+    private File resourceRoot() {
         String path = getSharedPreferences(PREFS, MODE_PRIVATE).getString("resourceRoot", "");
+        if (path.isEmpty()) return null;
         File root = new File(path);
-        if (path.isEmpty() || !new File(root, "data.xp3").isFile()) {
+        if (!new File(root, "data.xp3").isFile()) return null;
+        return root;
+    }
+
+    private void runImported() {
+        File root = resourceRoot();
+        if (root == null) {
             new AlertDialog.Builder(this).setMessage("请先导入本版本配套的剧情资源包。以后无需再次导入。")
                     .setPositiveButton("确定", null).show();
             return;
         }
+        boolean planned = shutterToggle != null && shutterToggle.isChecked();
+        try {
+            writeRuntimeConfig(root, planned);
+            clearAcceptRequest(root);
+        } catch (Exception e) {
+            new AlertDialog.Builder(this).setMessage("无法写入运行配置：" + e.getMessage())
+                    .setPositiveButton("确定", null).show();
+            return;
+        }
+        setStatus("已启动正常游戏：合页优化（实验）=" + (planned ? "开" : "关") + "，默认关闭。");
         Intent i = new Intent(this, KrkrzActivity.class);
         i.putExtra(KrkrzActivity.EXTRA_ASSET_ROOT, root.getAbsolutePath() + "/");
         startActivity(i);
+    }
+
+    /** Strict UTF-16LE text consumed by system/qlie_runtime_config.ks via Array.load. */
+    private void writeRuntimeConfig(File root, boolean planned) throws Exception {
+        String text = "# TsukiOtome R013 runtime config\n"
+                + "# accepted values: only exact lowercase true/false\n"
+                + "shutter_planned=" + (planned ? "true" : "false") + "\n";
+        File target = new File(root, "tsuki-runtime.cfg");
+        File pending = new File(root, "tsuki-runtime.cfg.pending");
+        try (FileOutputStream out = new FileOutputStream(pending)) {
+            out.write(0xff); out.write(0xfe);
+            out.write(text.getBytes(StandardCharsets.UTF_16LE));
+            out.getFD().sync();
+        }
+        android.system.Os.rename(pending.getAbsolutePath(), target.getAbsolutePath());
+    }
+
+    private void clearAcceptRequest(File root) {
+        File request = new File(new File(root, "accept"), "request.tjs");
+        if (request.isFile()) request.delete();
+    }
+
+    // --------------------------------------------------------------- acceptance
+    private void startAcceptance() {
+        if (busy || transitioning) return;
+        File root = resourceRoot();
+        if (root == null) {
+            new AlertDialog.Builder(this).setMessage("请先准备内置资源，再运行自动验收。")
+                    .setPositiveButton("确定", null).show();
+            return;
+        }
+        String phase = getSharedPreferences(PREFS, MODE_PRIVATE).getString(PREF_PHASE, "");
+        if (!phase.isEmpty()) {
+            setStatus("已有验收正在进行或等待恢复：" + phase + "。请稍候或重新打开应用。");
+            return;
+        }
+        try {
+            File accept = new File(root, "accept");
+            if (!accept.isDirectory() && !accept.mkdirs()) throw new Exception("无法创建验收目录");
+            rotateAcceptRuns(accept);
+            String base = "R013-" + new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(new Date());
+            writeRuntimeConfig(root, false); // test process must start from the production default
+            getSharedPreferences(PREFS, MODE_PRIVATE).edit()
+                    .putString(PREF_BASE_RUN, base).commit();
+            startAcceptPhase(root, "correctness", base + "-correctness", base);
+        } catch (Exception e) {
+            android.util.Log.e("TsukiLauncher", "acceptance start failed", e);
+            setStatus("验收启动失败：" + e.getMessage());
+        }
+    }
+
+    private void rotateAcceptRuns(File accept) {
+        File[] dirs = accept.listFiles(File::isDirectory);
+        if (dirs == null) return;
+        for (File dir : dirs) {
+            File marker = new File(dir, "run-request.json");
+            if (!marker.isFile()) continue;
+            try {
+                JSONObject j = new JSONObject(new String(readLimited(new FileInputStream(marker), 1024 * 1024),
+                        StandardCharsets.UTF_8));
+                if (!RUN_SCHEMA.equals(j.optString("schema"))) continue;
+                for (File f : dir.listFiles() != null ? dir.listFiles() : new File[0]) f.delete();
+                dir.delete();
+            } catch (Exception ignored) {
+            }
+        }
+    }
+
+    private void startAcceptPhase(File root, String mode, String runId, String base) throws Exception {
+        writeRuntimeConfig(root, false);
+        writeAcceptRequest(root, mode, runId);
+        writeRunRequest(root, mode, runId, base);
+        getSharedPreferences(PREFS, MODE_PRIVATE).edit()
+                .putString(PREF_PHASE, mode)
+                .putString(PREF_PHASE_RUN, runId)
+                .putLong(PREF_PHASE_START, System.currentTimeMillis())
+                .commit();
+        transitioning = true;
+        setStatus(mode.equals("correctness")
+                ? "验收 1/2：完整正确性运行中，请保持前台，勿触碰。结束后自动进入 2/2。"
+                : "验收 2/2：固定 100 点轨迹 A/B 运行中，请保持前台，勿触碰。");
+        Intent i = new Intent(this, ShutterAcceptEngineActivity.class);
+        i.putExtra(KrkrzActivity.EXTRA_ASSET_ROOT, root.getAbsolutePath() + "/");
+        i.addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION);
+        startActivity(i);
+        handler.postDelayed(this::maybeAdvanceAccept, PHASE_POLL_MS);
+    }
+
+    /** Fixed identifiers only; the engine dispatcher rejects any other mode. */
+    private void writeAcceptRequest(File root, String mode, String runId) throws Exception {
+        String text = "global.TSUKI_ACCEPT_MODE=" + tjsQuote(mode) + ";"
+                + "global.TSUKI_ACCEPT_RUN=" + tjsQuote(runId) + ";\n";
+        writeAtomic(new File(new File(root, "accept"), "request.tjs"),
+                text.getBytes(StandardCharsets.UTF_8));
+    }
+
+    private void writeRunRequest(File root, String mode, String runId, String base) throws Exception {
+        JSONObject j = new JSONObject();
+        j.put("schema", RUN_SCHEMA);
+        j.put("mode", mode);
+        j.put("run", runId);
+        j.put("base_run", base);
+        j.put("app_id", getPackageName());
+        j.put("version_name", getPackageManager().getPackageInfo(getPackageName(), 0).versionName);
+        j.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
+        j.put("requested_at_ms", System.currentTimeMillis());
+        j.put("requested_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
+        j.put("launcher_pid", android.os.Process.myPid());
+        j.put("engine_process", ":shutteraccept");
+        j.put("model", Build.MODEL);
+        j.put("manufacturer", Build.MANUFACTURER);
+        j.put("android", Build.VERSION.RELEASE);
+        j.put("sdk", Build.VERSION.SDK_INT);
+        j.put("abis", String.join(",", Build.SUPPORTED_ABIS));
+        j.put("runtime_config", "shutter_planned=false");
+        File dir = new File(new File(root, "accept"), runId);
+        if (!dir.isDirectory() && !dir.mkdirs()) throw new Exception("无法创建验收运行目录");
+        if (mode.equals("correctness") && !new File(dir, "frames").isDirectory()
+                && !new File(dir, "frames").mkdirs()) throw new Exception("无法创建像素目录");
+        writeAtomic(new File(dir, "run-request.json"), j.toString(2).getBytes(StandardCharsets.UTF_8));
+    }
+
+    private static String tjsQuote(String value) {
+        return "\"" + value.replace("\\", "\\\\").replace("\"", "\\\"") + "\"";
+    }
+
+    private void maybeAdvanceAccept() {
+        if (isFinishing() || isDestroyed()) return;
+        String phase = getSharedPreferences(PREFS, MODE_PRIVATE).getString(PREF_PHASE, "");
+        if (phase.isEmpty()) { transitioning = false; return; }
+        File root = resourceRoot();
+        if (root == null) { finishAcceptance("资源目录不可用", false); return; }
+        String run = getSharedPreferences(PREFS, MODE_PRIVATE).getString(PREF_PHASE_RUN, "");
+        String base = getSharedPreferences(PREFS, MODE_PRIVATE).getString(PREF_BASE_RUN, "");
+        long started = getSharedPreferences(PREFS, MODE_PRIVATE).getLong(PREF_PHASE_START, 0);
+        File dir = new File(new File(root, "accept"), run);
+        String state = resultState(new File(dir, "result.trace"));
+        if ("done".equals(state)) {
+            transitioning = false;
+            if (phase.equals("correctness")) {
+                try {
+                    startAcceptPhase(root, "fixedab", base + "-fixedab", base);
+                } catch (Exception e) {
+                    finishAcceptance("固定轨迹阶段启动失败：" + e.getMessage(), false);
+                }
+            } else {
+                finishAcceptance(null, true);
+            }
+            return;
+        }
+        if (System.currentTimeMillis() - started > PHASE_TIMEOUT_MS) {
+            transitioning = false;
+            if (phase.equals("correctness")) {
+                try {
+                    setStatus("正确性阶段超时（未发现完整结果），继续运行固定轨迹阶段。");
+                    startAcceptPhase(root, "fixedab", base + "-fixedab", base);
+                    return;
+                } catch (Exception e) {
+                    finishAcceptance("固定轨迹阶段启动失败：" + e.getMessage(), false);
+                    return;
+                }
+            }
+            finishAcceptance("验收超时或已取消；测试进程已结束，计划开关保持关闭。", false);
+            return;
+        }
+        handler.postDelayed(this::maybeAdvanceAccept, PHASE_POLL_MS);
+    }
+
+    /** "done" only when the fixture wrote its final SD_EOF/SD_END record. */
+    private String resultState(File result) {
+        if (!result.isFile()) return "missing";
+        try {
+            // SD_EOF is the last record; read only the tail so a large trace stays bounded.
+            long size = result.length();
+            long start = Math.max(0, size - 256 * 1024);
+            byte[] raw;
+            try (java.io.RandomAccessFile raf = new java.io.RandomAccessFile(result, "r")) {
+                raf.seek(start);
+                raw = new byte[(int) (size - start)];
+                raf.readFully(raw);
+            }
+            String text;
+            if (raw.length >= 2 && (raw[0] & 0xff) == 0xff && (raw[1] & 0xff) == 0xfe)
+                text = new String(raw, 2, raw.length - 2, StandardCharsets.UTF_16LE);
+            else text = new String(raw, StandardCharsets.UTF_8);
+            if (!text.contains("SD_EOF")) return "partial";
+            if (!text.contains("SD_END ok=")) return "partial";
+            return "done";
+        } catch (Exception e) {
+            return "unreadable";
+        }
+    }
+
+    private void finishAcceptance(String message, boolean transitioned) {
+        File root = resourceRoot();
+        String base = getSharedPreferences(PREFS, MODE_PRIVATE).getString(PREF_BASE_RUN, "");
+        if (root != null) clearAcceptRequest(root);
+        getSharedPreferences(PREFS, MODE_PRIVATE).edit()
+                .remove(PREF_PHASE).remove(PREF_PHASE_RUN).remove(PREF_PHASE_START).commit();
+        transitioning = false;
+        boolean correctnessOk = false, fixedOk = false;
+        if (root != null) {
+            correctnessOk = "done".equals(resultState(new File(new File(new File(root, "accept"),
+                    base + "-correctness"), "result.trace")));
+            fixedOk = "done".equals(resultState(new File(new File(new File(root, "accept"),
+                    base + "-fixedab"), "result.trace")));
+        }
+        String summary = "验收完成：正确性=" + (correctnessOk ? "已产出完整结果" : "失败/未产出")
+                + "，固定轨迹 A/B=" + (fixedOk ? "已产出完整结果" : "失败/未产出")
+                + "。可导出 ZIP 或开始游戏。";
+        setStatus(message != null ? message : summary);
+        for (Button b : buttons) b.setEnabled(true);
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        transitioning = false;
+        maybeAdvanceAccept();
+    }
+
+    private void writeAtomic(File target, byte[] data) throws Exception {
+        File pending = new File(target.getParentFile(), target.getName() + ".pending");
+        try (FileOutputStream out = new FileOutputStream(pending)) {
+            out.write(data);
+            out.getFD().sync();
+        }
+        android.system.Os.rename(pending.getAbsolutePath(), target.getAbsolutePath());
     }
 
     @Override protected void onActivityResult(int request, int result, Intent data) {
@@ -239,20 +549,20 @@ public class TsukiLauncherActivity extends Activity {
         if (result != RESULT_OK || data == null || data.getData() == null) return;
         Uri uri = data.getData();
         for (Button b : buttons) b.setEnabled(false);
-        status.setText(request == IMPORT ? "正在导入并校验资源，请稍候…" : "正在导出日志…");
+        setStatus(request == IMPORT ? "正在导入并校验资源，请稍候…" : "正在导出…");
         getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         new Thread(() -> {
             String message;
             try {
                 if (request == IMPORT) { importResources(uri); message = "资源校验通过。可以运行已导入的资源。"; }
-                else { exportDiagnostics(uri); message = "诊断日志已导出。"; }
+                else { exportDiagnostics(uri); message = "结果已导出。请把该 ZIP 交给复核方。"; }
             } catch (Exception e) {
                 android.util.Log.e("TsukiLauncher", "operation failed", e);
                 message = "操作失败：" + e.getMessage();
             }
             final String text = message;
             runOnUiThread(() -> {
-                status.setText(text);
+                setStatus(text);
                 getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
                 for (Button b : buttons) b.setEnabled(true);
             });
@@ -355,14 +665,28 @@ public class TsukiLauncherActivity extends Activity {
             device.put("page_size", android.system.Os.sysconf(android.system.OsConstants._SC_PAGESIZE));
             device.put("abis", String.join(",", Build.SUPPORTED_ABIS));
             device.put("app", getPackageManager().getPackageInfo(getPackageName(), 0).versionName);
+            device.put("app_id", getPackageName());
+            device.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
+            device.put("apk_sha256", sha256(new File(getPackageCodePath())));
+            device.put("shutter_planned_pref",
+                    getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_SHUTTER, false));
+            File root = resourceRoot();
+            if (root != null) {
+                File cfg = new File(root, "tsuki-runtime.cfg");
+                if (cfg.isFile()) addBytes(zip, "runtime/tsuki-runtime.cfg", readFile(cfg, 4096));
+                device.put("runtime_config_present", cfg.isFile());
+            }
             addBytes(zip, "device.json", device.toString(2).getBytes(StandardCharsets.UTF_8));
+            if (root != null) collectLogs(zip, new File(root, "accept"), "accept", 0);
             collectLogs(zip, getFilesDir(), "internal", 0);
             File external = getExternalFilesDir(null);
             if (external != null) collectLogs(zip, external, "external", 0);
+            try (InputStream in = getAssets().open("tsuki/manifest.json")) {
+                addBytes(zip, "tsuki-manifest.json", readLimited(in, 1024 * 1024));
+            } catch (Exception ignored) { }
             try (InputStream in = getAssets().open("build-info.json")) {
                 addBytes(zip, "build-info.json", readLimited(in, 1024 * 1024));
             } catch (Exception ignored) { }
-            // Android gives an ordinary application access to its own logcat output.
             Process process = new ProcessBuilder("logcat", "-d", "-v", "threadtime")
                     .redirectErrorStream(true).start();
             try (InputStream in = process.getInputStream()) {
@@ -377,10 +701,13 @@ public class TsukiLauncherActivity extends Activity {
         if (children == null) return;
         for (File p : children) {
             if (p.isDirectory()) collectLogs(zip, p, prefix + "/" + p.getName(), depth + 1);
-            else if (p.length() <= 20 * 1024 * 1024 &&
+            else if (p.length() <= 24 * 1024 * 1024 &&
                     (p.getName().endsWith(".log") || p.getName().endsWith(".txt") || p.getName().endsWith(".json") ||
+                     p.getName().endsWith(".csv") || p.getName().endsWith(".trace") || p.getName().endsWith(".png") ||
+                     p.getName().startsWith("result.trace") ||
+                     (p.getName().startsWith("tsuki-") && p.getName().endsWith(".cfg")) ||
                      (p.getName().startsWith("tsuki-") && p.getName().endsWith(".bmp"))))
-                addBytes(zip, prefix + "/" + p.getName(), readFile(p, 20 * 1024 * 1024));
+                addBytes(zip, prefix + "/" + p.getName(), readFile(p, 24 * 1024 * 1024));
         }
     }
 

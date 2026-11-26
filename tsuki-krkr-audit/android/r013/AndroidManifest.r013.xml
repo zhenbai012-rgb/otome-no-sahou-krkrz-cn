@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+<!-- OpenGL ES 3.0 -->
+<uses-feature android:glEsVersion="0x00030000" />
+
+<!-- Touchscreen support -->
+<uses-feature
+    android:name="android.hardware.touchscreen"
+    android:required="false" />
+
+<!-- Game controller support -->
+<uses-feature
+    android:name="android.hardware.bluetooth"
+    android:required="false" />
+<uses-feature
+    android:name="android.hardware.gamepad"
+    android:required="false" />
+<uses-feature
+    android:name="android.hardware.usb.host"
+    android:required="false" />
+
+<!-- External mouse input events -->
+<uses-feature
+    android:name="android.hardware.type.pc"
+    android:required="false" />
+
+<!-- Allow access to the vibrator -->
+<uses-permission android:name="android.permission.VIBRATE" />
+
+<application
+    android:appCategory="game"
+    android:allowBackup="true"
+    android:dataExtractionRules="@xml/data_extraction_rules"
+    android:fullBackupContent="@xml/backup_rules"
+    android:icon="@mipmap/ic_launcher"
+    android:label="@string/app_name"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:supportsRtl="true"
+    android:theme="@style/Theme.Krkrz"
+    android:hardwareAccelerated="true"
+    tools:targetApi="35">
+
+    <!-- PLAYGAMES:BEGIN  (app-config.json の cmake.plugins に "playgames" が無いビルドでは build.gradle がこのブロックを除去する。gms リソース/クラスを参照するため) -->
+    <!-- Google Play Games Services: Play Console で発行された App ID を strings.xml の games_app_id に設定する -->
+    <meta-data
+        android:name="com.google.android.gms.games.APP_ID"
+        android:value="@string/games_app_id" />
+    <meta-data
+        android:name="com.google.android.gms.version"
+        android:value="@integer/google_play_services_version" />
+    <!-- PLAYGAMES:END -->
+
+    <!--
+        BootstrapActivity をランチャーにして、assets/*.xp3 を `<filesDir>/assets/`
+        にコピーしてから KrkrzActivity を起動する。USB_DEVICE_ATTACHED の
+        intent もこちらに向けて、ガジェット接続経由の起動でもコピー処理を通す。
+    -->
+    <activity
+        android:name="jp.wamsoft.krkrz.TsukiLauncherActivity"
+        android:exported="true"
+        android:theme="@style/Theme.Krkrz">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+        <intent-filter>
+            <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+        </intent-filter>
+    </activity>
+
+    <activity android:name="jp.wamsoft.krkrz.BootstrapActivity" android:exported="false" />
+    <activity
+        android:name="jp.wamsoft.krkrz.KrkrzActivity"
+        android:screenOrientation="sensorLandscape"
+        android:exported="false"
+        android:configChanges="layoutDirection|locale|orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation"
+        android:preferMinimalPostProcessing="true" />
+
+    <!-- R013 acceptance engine: dedicated process so System.exit() cannot kill
+         the launcher; only reachable from the launcher's one-shot request. -->
+    <activity
+        android:name="jp.wamsoft.krkrz.ShutterAcceptEngineActivity"
+        android:process=":shutteraccept"
+        android:screenOrientation="sensorLandscape"
+        android:exported="false"
+        android:configChanges="layoutDirection|locale|orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation"
+        android:preferMinimalPostProcessing="true" />
+
+    <activity
+        android:name="jp.wamsoft.krkrz.ui.SettingsActivity"
+        android:exported="false"
+        android:parentActivityName="jp.wamsoft.krkrz.KrkrzActivity" />
+    <activity
+        android:name="jp.wamsoft.krkrz.ui.LicenseActivity"
+        android:exported="false"
+        android:parentActivityName="jp.wamsoft.krkrz.KrkrzActivity" />
+    <!-- PLAYGAMES:BEGIN  (playgames 無効ビルドでは build.gradle が除去。実体クラスは app/src/playgames/java 側にしか無いため) -->
+    <activity
+        android:name="jp.wamsoft.krkrz.ui.PlayGamesAdminActivity"
+        android:exported="false"
+        android:parentActivityName="jp.wamsoft.krkrz.KrkrzActivity" />
+    <!-- PLAYGAMES:END -->
+</application>
+
+</manifest>

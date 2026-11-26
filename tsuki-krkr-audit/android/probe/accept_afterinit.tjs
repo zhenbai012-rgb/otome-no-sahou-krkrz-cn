@@ -1,0 +1,53 @@
+// R013 one-shot acceptance dispatcher (runs as AfterInit.tjs in the playable APK).
+//
+// Normal game launch: the launcher has not written accept/request.tjs, the
+// execStorage below fails, this script returns, and the original startup chain
+// (title -> scenario) runs unchanged.
+//
+// Acceptance launch: the launcher writes accept/request.tjs with fixed
+// identifiers, sets the runtime config to shutter_planned=false, and starts the
+// :shutteraccept engine process. We then mark the run active so the generated
+// first.ks stops after loading the production modules, and hand over to the
+// fixture. The fixture itself waits for the real modules/title state, runs the
+// correctness or fixed-trajectory A/B state machine, restores planned=false and
+// exits the :shutteraccept process. The launcher process (and the normal game
+// entry) is not touched.
+(function () {
+    var req = "";
+    try {
+        req = "" + global.System.exePath + "accept/request.tjs";
+    } catch (e) {
+        return;
+    }
+
+    var loaded = false;
+    try {
+        global.Scripts.execStorage(req);
+        loaded = true;
+    } catch (e2) {
+        // Missing request is the normal-play case. Do not log an error here:
+        // every normal launch would otherwise emit an exception.
+        return;
+    }
+    if (!loaded) return;
+
+    var mode = (typeof global.TSUKI_ACCEPT_MODE == "undefined" ? "" : "" + global.TSUKI_ACCEPT_MODE);
+    var run = (typeof global.TSUKI_ACCEPT_RUN == "undefined" ? "" : "" + global.TSUKI_ACCEPT_RUN);
+    if (mode != "correctness" && mode != "fixedab") {
+        global.Debug.message("TSR_ACCEPT bad_mode " + mode);
+        global.System.exit(1);
+        return;
+    }
+
+    global.TsukiAcceptanceActive = true;
+    global.TsukiSkipTitle = true;
+    global.Debug.message("TSR_ACCEPT dispatch mode=" + mode + " run=" + run);
+
+    try {
+        global.Scripts.execStorage("system/tsuki_accept_config.tjs");
+        global.Scripts.execStorage("system/tsuki_accept_fixture.tjs");
+    } catch (e3) {
+        global.Debug.message("TSR_ACCEPT fixture_error " + e3);
+        global.System.exit(1);
+    }
+})();

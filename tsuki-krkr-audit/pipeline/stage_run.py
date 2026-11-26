@@ -126,12 +126,17 @@ def main():
         '[eval exp="global.QSystem.resumeArrange()"]',
         '[s]',
         '[endif]',
+        "[if exp=\"typeof global.TsukiAcceptanceActive=='undefined' || !global.TsukiAcceptanceActive\"]",
         '[deffont face=&global.CFG.fontFace() size=24 color=0xffffff bold=false]',
         "[if exp=\"typeof global.TsukiSkipTitle=='undefined' || !global.TsukiSkipTitle\"]",
         '[eval exp="global.QTitle.open(true)"]',
         '[s]',
         '[endif]',
         '[call storage="scenario/本編/c00_01a.ks" target="*MAIN"]',
+        '[else]',
+        '; R013 acceptance run: modules are loaded, hand control to the fixture.',
+        '[s]',
+        '[endif]',
         "",
     ])
     (scen / "first.ks").write_text(entry, encoding="utf-8")
