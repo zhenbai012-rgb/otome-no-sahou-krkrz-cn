@@ -1,0 +1,42 @@
+﻿[
+    {
+        "path":  "common/visual/LayerIntf.cpp",
+        "sha256":  "C03F24A9B55761EEE857126F5481BB84620A20EFD2871828FFD28C1DEF7753FE",
+        "bytes":  339465
+    },
+    {
+        "path":  "common/visual/LayerManager.cpp",
+        "sha256":  "139E0E251797E62D42A6BB9C733C7208A47C3D8A545E5DCB0F2D8B831358A1D4",
+        "bytes":  31599
+    },
+    {
+        "path":  "common/visual/LayerManager.h",
+        "sha256":  "81DD99EC5D1684850432C014665836B1084FF542FE612492119DEADBDC3ED5DE",
+        "bytes":  21347
+    },
+    {
+        "path":  "sdl3/visual/SDLOGLDrawDevice.cpp",
+        "sha256":  "01E2B1BFC9E6BEE1843372F7C28EC5CEC34B31B8FCDCD624007708598D38D492",
+        "bytes":  50698
+    },
+    {
+        "path":  "common/visual/tsuki_title_gpu.h",
+        "sha256":  "6425373BD0E79E7FC302F684E124830430135BA1F5DB6F023B13E301F4703A34",
+        "bytes":  11619
+    },
+    {
+        "path":  "libkrkrz.so(r020-direct-gpu)",
+        "sha256":  "1A96CE67FD5171D3DF97458A0FCED84161E4ACAABC13D4C04F59BCD718820D14",
+        "bytes":  98124032
+    },
+    {
+        "path":  "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+        "sha256":  "1B072EF1460174BD035C7161BC3CA5F31ABA697784FBC6831DA0ECFEA0173645",
+        "bytes":  40897
+    },
+    {
+        "path":  "tsuki-krkr-audit/krkr/system/qlie_title.ks",
+        "sha256":  "BE16D7AEE9F6CC0F1A4AC56128990AB70DAF3D9BE99A7ACEF316D33DF4F69ABE",
+        "bytes":  21710
+    }
+]

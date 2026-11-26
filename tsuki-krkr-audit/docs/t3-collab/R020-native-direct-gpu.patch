@@ -1,0 +1,1504 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index c91c7c0..1c682d6 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1685,3 +1685,9 @@ if (KRKRZ_BUILD_TESTS AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/tests/CMakeLists.t
+     enable_testing()
+     add_subdirectory(tests)
+ endif()
++
++# Tsuki lossless image transport (Android only).
++if(ANDROID)
++  find_package(WebP CONFIG REQUIRED)
++  target_link_libraries(${EXENAME} PRIVATE WebP::webpdecoder)
++endif()
+diff --git a/common/base/StorageIntf.cpp b/common/base/StorageIntf.cpp
+index c100157..ea351c2 100644
+--- a/common/base/StorageIntf.cpp
++++ b/common/base/StorageIntf.cpp
+@@ -11,6 +11,7 @@
+ #include "tjsCommHead.h"
+ 
+ #include <algorithm>
++#include <cstring>
+ #include <atomic>
+ #include <new>
+ #include <stdexcept>
+@@ -3046,7 +3047,35 @@ TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/copyFile)
+ 	{
+ 		TVPCopyStorageContent(from, to);
+ 		TVPAddAutoPathCacheFile(to);
+-		ret = true;
++		// StorageMemoryStream commits in its destructor and only logs a write
++		// failure, so the copy API's bool alone cannot prove persistence.
++		// Reopen and compare the committed bytes before reporting success.
++		ret = false;
++		try
++		{
++			iTJSBinaryStream *src = TVPCreateStream(from, TJS_BS_READ);
++			iTJSBinaryStream *dst = TVPCreateStream(to, TJS_BS_READ);
++			if(src && dst && src->GetSize() == dst->GetSize())
++			{
++				tjs_uint8 a[1024 * 16], b[1024 * 16];
++				bool same = true;
++				for(;;)
++				{
++					tjs_uint ra = src->Read(a, sizeof a);
++					tjs_uint rb = dst->Read(b, sizeof b);
++					if(ra != rb || (ra && memcmp(a, b, ra) != 0)) { same = false; break; }
++					if(ra == 0) break;
++				}
++				ret = same;
++			}
++			if(src) src->Destruct();
++			if(dst) dst->Destruct();
++		}
++		catch(...)
++		{
++			ret = false;
++		}
++		if(!ret) TVPLOG_ERROR("Storage copy verification failed: {} -> {}", from.AsStdString(), to.AsStdString());
+ 	}
+ 	if(result) *result = ret ? 1 : 0;
+ 	return TJS_S_OK;
+diff --git a/common/visual/GraphicsLoaderIntf.cpp b/common/visual/GraphicsLoaderIntf.cpp
+index 8b77534..90b8583 100644
+--- a/common/visual/GraphicsLoaderIntf.cpp
++++ b/common/visual/GraphicsLoaderIntf.cpp
+@@ -708,6 +708,16 @@ void TVPLoadBMP(void* formatdata, void *callbackdata, tTVPGraphicSizeCallback si
+ 	}
+ 
+ 
++// Tsuki legacy Android thumbnail: 0.1.11 wrote two phantom header bytes.
++    // Accept only our exact 160x90/24-bit uncompressed sidecar signature.
++    // Keep its original pixels; do not replace it with the current scene.
++    if(bi.biSize == 40 && bi.biWidth == 160 && bi.biHeight == 90 &&
++       bi.biPlanes == 1 && bi.biBitCount == 24 && bi.biCompression == BI_RGB &&
++       bi.biClrUsed == 0 && bf.bfReserved1 == 0 && bf.bfReserved2 == 0 &&
++       bf.bfOffBits == 56 && bf.bfSize == 43256 &&
++       src->GetSize() - firstpos == 43254)
++        bf.bfOffBits = 54;
++
+ 	// load palette
+ 	tjs_int palsize = (bi.biBitCount <= 8) ?
+ 		((bi.biClrUsed == 0 ? (1<<bi.biBitCount) : bi.biClrUsed) *
+@@ -796,21 +806,23 @@ void TVPSaveAsBMP( void* formatdata, iTJSBinaryStream* dst, const tTVPBaseBitmap
+ 		// 過剰なので tTVPGraphicHandlerType::Save 側で対象 path の entry のみ
+ 		// 駆逐する形に変更済み。
+ 
++		// Tsuki BMP wire header sizes: serialized fields are 14 + 40 bytes.
++		// sizeof(FILEHEADER) is 16 on Android because of ABI padding.
+ 		// prepare header
+ 		tjs_uint bmppitch = bmp->GetWidth() * pixelbytes;
+ 		bmppitch = (((bmppitch - 1) >> 2) + 1) << 2;
+ 
+ 		TVPWriteLE16(stream, 0x4d42);  /* bfType */
+-		TVPWriteLE32(stream, sizeof(TVP_WIN_BITMAPFILEHEADER) +
+-				sizeof(TVP_WIN_BITMAPINFOHEADER) + bmppitch * bmp->GetHeight() +
++		TVPWriteLE32(stream, 14u +
++				40u + bmppitch * bmp->GetHeight() +
+ 				(pixelbytes == 1 ? 1024 : 0)); /* bfSize */
+ 		TVPWriteLE16(stream, 0); /* bfReserved1 */
+ 		TVPWriteLE16(stream, 0); /* bfReserved2 */
+-		TVPWriteLE32(stream, sizeof(TVP_WIN_BITMAPFILEHEADER) +
+-				sizeof(TVP_WIN_BITMAPINFOHEADER)+
++		TVPWriteLE32(stream, 14u +
++				40u+
+ 				(pixelbytes == 1 ? 1024 : 0)); /* bfOffBits */
+ 
+-		TVPWriteLE32(stream, sizeof(TVP_WIN_BITMAPINFOHEADER)); /* biSize */
++		TVPWriteLE32(stream, 40u); /* biSize */
+ 		TVPWriteLE32(stream, bmp->GetWidth()); /* biWidth */
+ 		TVPWriteLE32(stream, bmp->GetHeight()); /* biHeight */
+ 		TVPWriteLE16(stream, 1); /* biPlanes */
+diff --git a/common/visual/LayerIntf.cpp b/common/visual/LayerIntf.cpp
+index c58fa65..73d6312 100644
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -1,3 +1,5 @@
++#include "tsuki_qlie_quad.h"
++#include "tsuki_title_gpu.h"
+ //---------------------------------------------------------------------------
+ /*
+ 	TVP2 ( T Visual Presenter 2 )  A script authoring tool
+@@ -5969,6 +5971,20 @@ void tTJSNI_BaseLayer::DrawCompleted(const tTVPRect &destrect,
+ 	const tTVPRect &cliprect,
+ 	tTVPLayerType type, tjs_int opacity)
+ {
++	// R020: the primary layer is the real ordered junction.  While a title GPU
++	// frame is armed, every leaf draw is submitted in tree order and never
++	// blended into the CPU DrawBuffer.  Snapshot Complete() uses a different
++	// target and keeps the original CPU path.
++	if(!Parent && Manager && CurrentDrawTarget &&
++		static_cast<tTVPLayerManager *>(Manager)->IsWindowDrawTarget(CurrentDrawTarget))
++	{
++		TsukiTitleGpu::iTitleGpu *title_gpu = TVPGetTitleGpu();
++		if(title_gpu && title_gpu->FrameActive())
++		{
++			title_gpu->SubmitLayer(bmp, destrect, cliprect, static_cast<int>(type), opacity);
++			return;
++		}
++	}
+ 	// called from children to notify that the image drawing is completed.
+ 	// blend the image to the target unless bmp is the same as UpdateBitmapForChild.
+ 	if(DisplayType == ltBinder || MainImage == NULL && DirectTransferToParent)
+@@ -7715,6 +7731,92 @@ TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/stretchCopy)
+ }
+ TJS_END_NATIVE_METHOD_DECL(/*func. name*/stretchCopy)
+ //----------------------------------------------------------------------
++// Tsuki projected-quad method; same entry ABI as the Windows DLL.
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieQuad)
++{
++ if(numparams<20)return TJS_E_BADPARAMCOUNT;
++ double xy[8];for(int i=0;i<8;i++)xy[i]=static_cast<tjs_real>(*param[12+i]);
++ TsukiQlieQuad(reinterpret_cast<uint8_t*>(static_cast<intptr_t>(static_cast<tjs_int64>(*param[0]))),*param[1],*param[2],*param[3],
++  reinterpret_cast<const uint8_t*>(static_cast<intptr_t>(static_cast<tjs_int64>(*param[4]))),*param[5],*param[6],*param[7],
++  static_cast<tjs_real>(*param[8]),static_cast<tjs_real>(*param[9]),static_cast<tjs_real>(*param[10]),static_cast<tjs_real>(*param[11]),xy);
++ return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieQuad)
++//----------------------------------------------------------------------
++// R020 title P_Sakura direct-GPU entries.  All of them are inert unless the
++// SDLOGL device registered a context and the title frame was armed by TJS.
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuReady)
++{
++	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
++	if(result) *result = (g && g->Ready()) ? 1 : 0;
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieTitleGpuReady)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuArm)
++{
++	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
++	if(!g || !g->Ready()) { if(result) *result = 0; return TJS_S_OK; }
++	g->ArmNextFrame();
++	if(result) *result = 1;
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieTitleGpuArm)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuPetal)
++{
++	if(numparams < 19) return TJS_E_BADPARAMCOUNT;
++	if(result) *result = 0;
++	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
++	if(!g || !g->FrameActive()) return TJS_S_OK;
++	tTJSVariantClosure dclo = param[0]->AsObjectClosureNoAddRef();
++	tTJSVariantClosure sclo = param[1]->AsObjectClosureNoAddRef();
++	tTJSNI_BaseLayer *dl = NULL, *sl = NULL;
++	if(!dclo.Object || !sclo.Object) return TJS_S_OK;
++	if(TJS_FAILED(dclo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
++		tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&dl)) || !dl) return TJS_S_OK;
++	if(TJS_FAILED(sclo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
++		tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&sl)) || !sl) return TJS_S_OK;
++	tTVPBaseBitmap *dest = dl->GetMainImage();
++	tTVPBaseBitmap *src = sl->GetMainImage();
++	if(!dest || !src) return TJS_S_OK;
++	const bool ok = g->RegisterPetal(dest, src,
++		static_cast<int>(*param[2]), static_cast<int>(*param[3]),
++		static_cast<int>(*param[4]), static_cast<int>(*param[5]),
++		static_cast<double>(*param[6]), static_cast<double>(*param[7]),
++		static_cast<double>(*param[8]), static_cast<double>(*param[9]),
++		static_cast<double>(*param[10]), static_cast<double>(*param[11]),
++		static_cast<int>(*param[12]), static_cast<int>(*param[13]),
++		static_cast<int>(*param[14]), static_cast<int>(*param[15]),
++		static_cast<int>(*param[16]), static_cast<int>(*param[17]));
++	if(result) *result = ok ? 1 : 0;
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieTitleGpuPetal)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuAbort)
++{
++	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
++	if(g) g->Abort();
++	if(result) *result = 1;
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieTitleGpuAbort)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuStats)
++{
++	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
++	iTJSDispatch2 *array = TJSCreateArrayObject();
++	for(int i = 0; i < 12; ++i)
++	{
++		tTJSVariant value(g ? g->Stat(i) : 0);
++		array->PropSetByNum(TJS_MEMBERENSURE, i, &value, array);
++	}
++	if(result) *result = tTJSVariant(array, array);
++	array->Release();
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieTitleGpuStats)
+ TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/operateStretch)
+ {
+ 	// dx, dy, dw, dh, src, sx, sy, sw, sh, mode=omAuto, opa=255, type=0
+diff --git a/common/visual/LayerManager.cpp b/common/visual/LayerManager.cpp
+index cc9646b..be627af 100644
+--- a/common/visual/LayerManager.cpp
++++ b/common/visual/LayerManager.cpp
+@@ -13,6 +13,7 @@
+ 
+ #include "tjsArray.h"
+ #include "LayerManager.h"
++#include "tsuki_title_gpu.h"
+ #include "MsgIntf.h"
+ #include "LayerBitmapIntf.h"
+ #include "StorageIntf.h"
+@@ -117,6 +118,14 @@ void tTVPLayerManager::DrawCompleted(const tTVPRect &destrect,
+ 		tTVPBaseBitmap *bmp, const tTVPRect &cliprect,
+ 		tTVPLayerType type, tjs_int opacity)
+ {
++	TsukiTitleGpu::iTitleGpu *title_gpu = TVPGetTitleGpu();
++	if(title_gpu && title_gpu->FrameActive())
++	{
++		// The title segment was submitted as ordered ops; keep the CPU target
++		// only for the whole-frame replay fallback.
++		title_gpu->SetCpuTarget(bmp, destrect, cliprect);
++		return;
++	}
+ 	LayerTreeOwner->NotifyBitmapCompleted(this, destrect.left, destrect.top,
+ 		bmp->GetBitmap()->GetBits(), bmp->GetBitmap()->GetBitmapInfomation(), cliprect, type, opacity);
+ }
+diff --git a/common/visual/LayerManager.h b/common/visual/LayerManager.h
+index ca5be32..55ed3c5 100644
+--- a/common/visual/LayerManager.h
++++ b/common/visual/LayerManager.h
+@@ -277,6 +277,12 @@ public:
+ public:
+ 	virtual void TJS_INTF_METHOD SetDesiredLayerType(tTVPLayerType type) { DesiredLayerType = type; }
+ 
++public:
++	bool IsWindowDrawTarget(const tTVPDrawable* target) const
++	{
++		return target == static_cast<const tTVPDrawable*>(this);
++	}
++
+ public: // methods from tTVPDrawable
+ 	virtual tTVPBaseBitmap * GetDrawTargetBitmap(const tTVPRect &rect,
+ 		tTVPRect &cliprect);
+diff --git a/common/visual/LoadPNG.cpp b/common/visual/LoadPNG.cpp
+index 3e9adde..5b2dfc8 100644
+--- a/common/visual/LoadPNG.cpp
++++ b/common/visual/LoadPNG.cpp
+@@ -12,6 +12,10 @@
+ #include "DebugIntf.h"
+ #include "tjsDictionary.h"
+ #include "ScriptMgnIntf.h"
++#ifdef ANDROID
++#include "packed_image_tvp.h"
++#endif
++
+ 
+ bool TVPAcceptSaveAsPNG(void* formatdata, const ttstr & type, class iTJSDispatch2** dic )
+ {
+@@ -184,6 +188,9 @@ void TVPLoadPNG(void* formatdata, void *callbackdata, tTVPGraphicSizeCallback si
+ 	tTVPGraphicScanLineCallback scanlinecallback, tTVPMetaInfoPushCallback metainfopushcallback,
+ 	iTJSBinaryStream *src, tjs_int keyidx,  tTVPGraphicLoadMode mode)
+ {
++#ifdef ANDROID
++	if(TsukiLoadPackedImage(src,callbackdata,sizecallback,scanlinecallback,mode))return;
++#endif
+ 	png_structp png_ptr=NULL;
+ 	png_infop info_ptr=NULL;
+ 	png_infop end_info=NULL;
+@@ -604,6 +611,9 @@ void TVPSaveAsPNG(void* formatdata, iTJSBinaryStream* dst, const tTVPBaseBitmap*
+ 
+ void TVPLoadHeaderPNG(void* formatdata, iTJSBinaryStream *src, iTJSDispatch2** dic )
+ {
++#ifdef ANDROID
++	if(TsukiLoadPackedHeader(src,dic))return;
++#endif
+ 	png_structp png_ptr=NULL;
+ 	png_infop info_ptr=NULL;
+ 	png_infop end_info=NULL;
+diff --git a/common/visual/TransIntf.cpp b/common/visual/TransIntf.cpp
+index aa31a3f..c16cc8a 100644
+--- a/common/visual/TransIntf.cpp
++++ b/common/visual/TransIntf.cpp
+@@ -703,6 +703,8 @@ tjs_error TJS_INTF_METHOD tTVPCrossFadeTransHandler::MakeFinalImage(
+ //---------------------------------------------------------------------------
+ // universal transition handler
+ //---------------------------------------------------------------------------
++#include "tsuki_qlie_rule_blend.h"
++// Tsuki original-power transition
+ class tTVPUniversalTransHandler : public tTVPCrossFadeTransHandler
+ {
+ 	typedef tTVPCrossFadeTransHandler inherited;
+@@ -710,6 +712,8 @@ class tTVPUniversalTransHandler : public tTVPCrossFadeTransHandler
+ 	tjs_int Vague;
+ 	iTVPScanLineProvider * Rule;
+ 	tjs_uint32 BlendTable[256];
++	tjs_int64 QliePower = -1;
++	tjs_uint64 QlieElapsed = 0;
+ 
+ 
+ public:
+@@ -722,6 +726,8 @@ public:
+ 		Vague = vague;
+ 		Rule = rule;
+ 		Rule->AddRef();
++		options->GetAsNumber(TJS_W("qlie_power"), &QliePower);
++		if(QliePower > 256) QliePower = 256;
+ 	}
+ 
+ 	~tTVPUniversalTransHandler()
+@@ -808,6 +814,7 @@ tjs_error TJS_INTF_METHOD tTVPUniversalTransHandler::StartProcess(
+ 	tjs_error er;
+ 	er = inherited::StartProcess(tick);
+ 	if(TJS_FAILED(er)) return er;
++	QlieElapsed = tick - StartTick;
+ 
+ 	// start one frame of the transition
+ 
+@@ -851,6 +858,20 @@ void tTVPUniversalTransHandler::Blend(tTVPDivisibleData *data)
+ 	rule += data->Left * sizeof(tjs_uint8);
+ 
+ 	tjs_int h = data->Height;
++    if(QliePower >= 0) {
++        for(unsigned i=0;i<256;++i) BlendTable[i]=TsukiQlieRuleAlpha(QlieElapsed, Time, i, static_cast<unsigned>(QliePower));
++        while(h--) {
++            auto* out = reinterpret_cast<tjs_uint32*>(dest);
++            const auto* before = reinterpret_cast<const tjs_uint32*>(src1);
++            const auto* after = reinterpret_cast<const tjs_uint32*>(src2);
++            for(tjs_int x=0; x<data->Width; ++x) {
++                const unsigned a=BlendTable[rule[x]];
++                out[x]=TsukiQlieRulePixel(before[x], after[x], a);
++            }
++            dest+=destpitch; src1+=src1pitch; src2+=src2pitch; rule+=rulepitch;
++        }
++        return;
++    }
+ 	if(Vague >= 512)
+ 	{
+ 		if(TVPIsTypeUsingAlpha(DestLayerType))
+diff --git a/common/visual/tsuki_title_gpu.h b/common/visual/tsuki_title_gpu.h
+new file mode 100644
+index 0000000..f23f5ac
+--- /dev/null
++++ b/common/visual/tsuki_title_gpu.h
+@@ -0,0 +1,327 @@
++// R020 narrow direct-GPU path for the title P_Sakura family.
++//
++// This module deliberately does NOT contain the archived R016/R017 atlas
++// bridge: there is no atlas, no GPU->CPU readback, no node-bitmap scatter and
++// no replay list.  It only provides
++//   * the exact TVP InternalAffineBlt scanline plan used by the original
++//     affineCopy (same 16.16 intersection/DDA arithmetic), and
++//   * a tiny interface the SDLOGL draw device implements, so the real KAG
++//     layer tree can submit the ordered title segment on the GPU.
++#pragma once
++
++#include <algorithm>
++#include <cmath>
++#include <cstdint>
++#include <vector>
++
++class tTVPBaseBitmap;
++struct tTVPRect;
++
++namespace TsukiTitleGpu
++{
++struct AffineRow
++{
++    int32_t x0 = 0, x1 = 0;   // destination span, [x0,x1)
++    int32_t sx0 = 0, sy0 = 0; // source 16.16 at x0
++    int32_t sxs = 0, sys = 0; // source 16.16 step per pixel
++};
++
++inline int32_t WrapMul(int32_t a, int32_t b)
++{
++    return static_cast<int32_t>(static_cast<uint32_t>(a) * static_cast<uint32_t>(b));
++}
++inline int32_t WrapAdd(int32_t a, int32_t b)
++{
++    return static_cast<int32_t>(static_cast<uint32_t>(a) + static_cast<uint32_t>(b));
++}
++inline int32_t Div16(int32_t x, int32_t y)
++{
++    return static_cast<int32_t>(static_cast<int64_t>(x) * 65536 / y);
++}
++inline int32_t Mul16(int32_t x, int32_t y)
++{
++    return static_cast<int32_t>(static_cast<int64_t>(x) * y / 65536);
++}
++
++// Replicates tTVPBaseBitmap::AffineBlt(matrix) -> InternalAffineBlt's
++// scanline setup for a destination bitmap of dw x dh and source rectangle
++// (sx,sy,sw,sh).  a,b,c,d,tx,ty follow the TJS affineCopy order:
++//   x' = a*x + c*y + tx,  y' = b*x + d*y + ty
++inline bool BuildAffinePlan(int dw, int dh, int sx, int sy, int sw, int sh,
++                            double a, double b, double c, double d, double tx, double ty,
++                            std::vector<AffineRow> &rows, int32_t &sxstep_out, int32_t &systep_out)
++{
++    rows.assign(static_cast<size_t>(std::max(0, dh)), AffineRow{});
++    sxstep_out = systep_out = 0;
++    if (dw <= 0 || dh <= 0 || sw <= 0 || sh <= 0) return false;
++
++    // AffineBlt(matrix) uses the pixel centres of the source rectangle.
++    const double ulx = a * (-0.5) + c * (-0.5) + tx;
++    const double uly = b * (-0.5) + d * (-0.5) + ty;
++    const double urx = a * (sw - 0.5) + c * (-0.5) + tx;
++    const double ury = b * (sw - 0.5) + d * (-0.5) + ty;
++    const double blx = a * (-0.5) + c * (sh - 0.5) + tx;
++    const double bly = b * (-0.5) + d * (sh - 0.5) + ty;
++
++    const int32_t px0 = static_cast<int32_t>(ulx * 65536.0);
++    const int32_t py0 = static_cast<int32_t>(uly * 65536.0);
++    const int32_t px1 = static_cast<int32_t>(urx * 65536.0);
++    const int32_t py1 = static_cast<int32_t>(ury * 65536.0);
++    const int32_t px3 = static_cast<int32_t>(blx * 65536.0);
++    const int32_t py3 = static_cast<int32_t>(bly * 65536.0);
++
++    int32_t px[4], py[4];
++    px[0] = px0; py[0] = py0;
++    px[1] = px1; py[1] = py1;
++    px[2] = WrapAdd(WrapAdd(px1, -px0), px3);
++    py[2] = WrapAdd(WrapAdd(py1, -py0), py3);
++    px[3] = px3; py[3] = py3;
++
++    const int32_t scanlinestart = std::min(std::min(py[0], py[1]), std::min(py[2], py[3]));
++    const int32_t scanlineend = std::max(std::max(py[0], py[1]), std::max(py[2], py[3]));
++
++    const int32_t rl = sx * 65536 - 32768;
++    const int32_t rt = sy * 65536 - 32768;
++    const int32_t rr = (sx + sw) * 65536 - 32768;
++    const int32_t rb = (sy + sh) * 65536 - 32768;
++
++    const double dv01x = (px[1] - px[0]) * (1.0 / 65536.0);
++    const double dv01y = (py[1] - py[0]) * (1.0 / 65536.0);
++    const double dv02x = (px[2] - px[0]) * (1.0 / 65536.0);
++    const double dv02y = (py[2] - py[0]) * (1.0 / 65536.0);
++
++    int32_t sxstep = 0, systep = 0;
++    if (py[1] == py[0])
++    {
++        if (dv01x == 0.0) return false;
++        sxstep = static_cast<int32_t>((rr - rl) / dv01x);
++        systep = 0;
++    }
++    else if (py[2] == py[0])
++    {
++        if (dv02x == 0.0) return false;
++        sxstep = 0;
++        systep = static_cast<int32_t>((rb - rt) / dv02x);
++    }
++    else
++    {
++        if (dv01y == 0.0 || dv02y == 0.0) return false;
++        const double x01 = dv01x / dv01y;
++        const double s01 = (rr - rl) / dv01y;
++        const double x02 = dv02x / dv02y;
++        const double s02 = (rt - rb) / dv02y;
++        const double len = x01 - x02;
++        if (len == 0.0) return false;
++        sxstep = static_cast<int32_t>(s01 / len);
++        systep = static_cast<int32_t>(s02 / len);
++    }
++    sxstep_out = sxstep;
++    systep_out = systep;
++
++    int32_t yc = static_cast<int32_t>((scanlinestart + 32768) / 65536);
++    int32_t yclim = static_cast<int32_t>((scanlineend + 32768) / 65536);
++    if (yc < 0) yc = 0;
++    if (yclim >= dh) yclim = dh - 1;
++    if (yc >= dh || yclim < 0) return false;
++
++    for (; yc <= yclim; ++yc)
++    {
++        const int32_t yl = static_cast<int32_t>(static_cast<int64_t>(yc) * 65536);
++        if (yl < scanlinestart || yl >= scanlineend) continue;
++
++        int line_code0 = -1;
++        int32_t where0 = 0;
++        for (int code = 0; code < 4; ++code)
++        {
++            const int ip0 = code, ip1 = (code + 1) & 3;
++            if (py[ip0] == yl && py[ip1] == yl)
++            {
++                where0 = px[ip1] > px[ip0] ? 0 : 65536;
++                line_code0 = code + 8;
++                break;
++            }
++            if (py[ip0] <= yl && py[ip1] > yl)
++            {
++                where0 = Div16(yl - py[ip0], py[ip1] - py[ip0]);
++                line_code0 = code;
++                break;
++            }
++            if (py[ip0] > yl && py[ip1] <= yl)
++            {
++                where0 = Div16(py[ip0] - yl, py[ip0] - py[ip1]);
++                line_code0 = code;
++                break;
++            }
++        }
++        if (line_code0 < 0) continue;
++
++        int line_code1 = -1;
++        int32_t where1 = 0;
++        if (line_code0 < 4)
++        {
++            for (int code = 0; code < 4; ++code)
++            {
++                if (code == line_code0) continue;
++                const int ip0 = code, ip1 = (code + 1) & 3;
++                if (py[ip0] == yl && py[ip1] == yl)
++                {
++                    where1 = px[ip1] > px[ip0] ? 0 : 65536;
++                    line_code1 = code + 8;
++                    break;
++                }
++                if (py[ip0] <= yl && py[ip1] > yl)
++                {
++                    where1 = Div16(yl - py[ip0], py[ip1] - py[ip0]);
++                    line_code1 = code;
++                    break;
++                }
++                if (py[ip0] > yl && py[ip1] <= yl)
++                {
++                    where1 = Div16(py[ip0] - yl, py[ip0] - py[ip1]);
++                    line_code1 = code;
++                    break;
++                }
++            }
++        }
++        else
++        {
++            line_code0 &= 3;
++            line_code1 = line_code0;
++            where1 = 65536 - where0;
++        }
++        if (line_code1 < 0) continue;
++        if (line_code1 >= 4) line_code1 &= 3;
++
++        int32_t ll = 0, rrx = 0, sxl = 0, syl = 0, sxr = 0, syr = 0;
++        switch (line_code0)
++        {
++        case 0:
++            ll = WrapAdd(Mul16(px[1] - px[0], where0), px[0]);
++            sxl = WrapAdd(Mul16(rr - rl, where0), rl);
++            syl = rt;
++            break;
++        case 1:
++            ll = WrapAdd(Mul16(px[2] - px[1], where0), px[1]);
++            sxl = rr;
++            syl = WrapAdd(Mul16(rb - rt, where0), rt);
++            break;
++        case 2:
++            ll = WrapAdd(Mul16(px[3] - px[2], where0), px[2]);
++            sxl = WrapAdd(Mul16(rl - rr, where0), rr);
++            syl = rb;
++            break;
++        case 3:
++            ll = WrapAdd(Mul16(px[0] - px[3], where0), px[3]);
++            sxl = rl;
++            syl = WrapAdd(Mul16(rt - rb, where0), rb);
++            break;
++        default:
++            continue;
++        }
++        switch (line_code1)
++        {
++        case 0:
++            rrx = WrapAdd(Mul16(px[1] - px[0], where1), px[0]);
++            sxr = WrapAdd(Mul16(rr - rl, where1), rl);
++            syr = rt;
++            break;
++        case 1:
++            rrx = WrapAdd(Mul16(px[2] - px[1], where1), px[1]);
++            sxr = rr;
++            syr = WrapAdd(Mul16(rb - rt, where1), rt);
++            break;
++        case 2:
++            rrx = WrapAdd(Mul16(px[3] - px[2], where1), px[2]);
++            sxr = WrapAdd(Mul16(rl - rr, where1), rr);
++            syr = rb;
++            break;
++        case 3:
++            rrx = WrapAdd(Mul16(px[0] - px[3], where1), px[3]);
++            sxr = rl;
++            syr = WrapAdd(Mul16(rt - rb, where1), rb);
++            break;
++        default:
++            continue;
++        }
++
++        if (ll > rrx)
++        {
++            std::swap(ll, rrx);
++            std::swap(sxl, sxr);
++            std::swap(syl, syr);
++        }
++
++        const uint32_t u0 = static_cast<uint32_t>(ll) + 0x7FFFFFFFu;
++        int32_t l = static_cast<int32_t>(u0 / 65536u) - 32768 + 1;
++        sxl = WrapAdd(sxl, Mul16(65535 - static_cast<int32_t>(u0 % 65536u), sxstep));
++        syl = WrapAdd(syl, Mul16(65535 - static_cast<int32_t>(u0 % 65536u), systep));
++        const uint32_t u1 = static_cast<uint32_t>(rrx) + 0x7FFFFFFFu;
++        int32_t r = static_cast<int32_t>(u1 / 65536u) - 32768 + 1;
++
++        if (l < 0)
++        {
++            const int32_t dd = -l;
++            sxl = WrapAdd(sxl, WrapMul(dd, sxstep));
++            syl = WrapAdd(syl, WrapMul(dd, systep));
++            l = 0;
++        }
++        if (r > dw) r = dw;
++        if (r <= l) continue;
++
++        AffineRow row;
++        row.x0 = l;
++        row.x1 = r;
++        row.sx0 = sxl;
++        row.sy0 = syl;
++        row.sxs = sxstep;
++        row.sys = systep;
++        rows[static_cast<size_t>(yc)] = row;
++    }
++    return true;
++}
++
++// One GPU-visible draw in the title segment, in real tree order.
++struct TitleOp
++{
++    enum Kind { Layer, Petal } kind = Layer;
++    const tTVPBaseBitmap *src = nullptr;   // layer bitmap or petal source bitmap
++    tTVPBaseBitmap *dest = nullptr;  // petal destination node bitmap (identity)
++    int dest_x = 0, dest_y = 0;            // top-left in the final surface
++    int clip_x = 0, clip_y = 0, clip_w = 0, clip_h = 0; // source rectangle
++    int type = 0;                          // tTVPLayerType
++    int opacity = 255;
++    // petal affine plan / CPU replay data
++    int sx = 0, sy = 0, sw = 0, sh = 0;
++    int bw = 0, bh = 0;
++    double m[6] = {1, 0, 0, 1, 0, 0};
++    std::vector<AffineRow> rows;
++    int32_t sxstep = 0, systep = 0;
++};
++
++class iTitleGpu
++{
++public:
++    virtual ~iTitleGpu() {}
++    virtual bool Ready() const = 0;
++    virtual void ArmNextFrame() = 0;
++    virtual bool FrameActive() const = 0;
++    virtual void BeginFrame(int surface_w, int surface_h) = 0;
++    virtual bool FinishFrame() = 0;
++    virtual bool GpuSurfaceReady() const = 0;
++    virtual void DrawSurface(const float *position, int surface_w, int surface_h) = 0;
++    virtual bool RegisterPetal(tTVPBaseBitmap *dest, const tTVPBaseBitmap *src,
++                               int sx, int sy, int sw, int sh,
++                               double a, double b, double c, double d, double tx, double ty,
++                               int left, int top, int right, int bottom,
++                               int opacity, int blend) = 0;
++    virtual void SubmitLayer(tTVPBaseBitmap *bmp, const tTVPRect &dest,
++                             const tTVPRect &clip, int type, int opacity) = 0;
++    virtual void SetCpuTarget(tTVPBaseBitmap *bmp, const tTVPRect &dest, const tTVPRect &clip) = 0;
++    virtual void Abort() = 0;
++    virtual int Stat(int index) = 0;
++};
++
++} // namespace TsukiTitleGpu
++
++TsukiTitleGpu::iTitleGpu *TVPGetTitleGpu();
++void TVPRegisterTitleGpu(TsukiTitleGpu::iTitleGpu *device);
+\ No newline at end of file
+diff --git a/sdl3/base/storage.cpp b/sdl3/base/storage.cpp
+index c94799c..d04c1c7 100644
+--- a/sdl3/base/storage.cpp
++++ b/sdl3/base/storage.cpp
+@@ -209,7 +209,11 @@ public:
+         std::string path_utf8;
+         TVPUtf16ToUtf8(path_utf8, fname.c_str());
+ 
+-        return SDL_RemoveStoragePath(Storage, path_utf8.c_str());
++        bool removed = SDL_RemoveStoragePath(Storage, path_utf8.c_str());
++        if (!removed) {
++            TVPLOG_ERROR("Failed to remove storage file: {} : {}", path_utf8, SDL_GetError());
++        }
++        return removed;
+     }
+ 
+ 	virtual bool TJS_INTF_METHOD Move(const ttstr & from, const ttstr & to) {
+diff --git a/sdl3/visual/SDLOGLDrawDevice.cpp b/sdl3/visual/SDLOGLDrawDevice.cpp
+index 38f717a..6557ee8 100644
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -34,6 +34,681 @@
+ #include <memory>
+ #endif
+ 
++// ===========================================================================
++// R020 title P_Sakura direct GPU path (ordered segment, normal-frame readback 0)
++//
++// The real KAG layer tree submits its per-leaf draws through
++// tTJSNI_BaseLayer::DrawCompleted to tTVPLayerManager::DrawCompleted.  When the
++// title frame is armed, the primary submit goes into this ordered op list
++// instead of the CPU DrawBuffer.  P_Sakura petals are registered at emit time
++// with the exact TVP InternalAffineBlt scanline plan; every other leaf keeps
++// its original CPU-rasterized bitmap and is composited on the GPU with the
++// original TVP integer blend functions.  Any unsupported type or GL failure
++// replays the same op list through the untouched CPU Blt/AffineBlt path -- the
++// clocks, random table, events and sounds were already advanced exactly once.
++// ===========================================================================
++#include "tsuki_title_gpu.h"
++#include "LayerBitmapIntf.h"
++#include "tvpgl.h"
++#include <cstring>
++#include <string>
++#include <unordered_map>
++#include <vector>
++
++namespace
++{
++using namespace TsukiTitleGpu;
++
++const char *kTsukiTitleVs = R"GLSL(#version 300 es
++precision highp float;
++uniform vec4 uQuad; // top-left x, top y, right x, bottom y (screen-top quad)
++void main(){
++  int id = gl_VertexID;
++  float x = (id == 1 || id == 2 || id == 4) ? uQuad.z : uQuad.x;
++  float y = (id == 2 || id == 4 || id == 5) ? uQuad.y : uQuad.w;
++  gl_Position = vec4(x, y, 0.0, 1.0);
++}
++)GLSL";
++
++const char *kTsukiTitlePresentVs = R"GLSL(#version 300 es
++precision highp float;
++uniform vec4 uRect; // left, screen-bottom y, right, screen-top y (NDC)
++out vec2 vTex;
++void main(){
++  int id = gl_VertexID;
++  // 0=(L,B) 1=(R,B) 2=(R,T) 3=(L,B) 4=(R,T) 5=(L,T)
++  bool right = (id == 1 || id == 2 || id == 4);
++  bool top = (id == 2 || id == 4 || id == 5);
++  float x = right ? uRect.z : uRect.x;
++  float y = top ? uRect.w : uRect.y;
++  vTex = vec2(right ? 1.0 : 0.0, top ? 0.0 : 1.0);
++  gl_Position = vec4(x, y, 0.0, 1.0);
++}
++)GLSL";
++
++const char *kTsukiTitleBlendCommon = R"GLSL(
++precision highp int;
++precision highp float;
++uint packBGRA(uvec4 t){ return t.x | (t.y << 8) | (t.z << 16) | (t.w << 24); }
++uvec4 unpackBGRA(uint c){ return uvec4(c & 0xffu, (c >> 8) & 0xffu, (c >> 16) & 0xffu, (c >> 24) & 0xffu); }
++uint alphaBlend(uint d, uint s, uint a){
++  uint lo = d & 0x00ff00ffu;
++  lo = (lo + (((s & 0x00ff00ffu) - lo) * a >> 8)) & 0x00ff00ffu;
++  uint hi = d & 0x0000ff00u;
++  hi = (hi + (((s & 0x0000ff00u) - hi) * a >> 8)) & 0x0000ff00u;
++  return lo | hi;
++}
++uint addBlend(uint d, uint s, uint a){
++  uint t = (((s & 0x00ff00u) * a >> 8) & 0x00ff00u) + (((s & 0xff00ffu) * a >> 8) & 0xff00ffu);
++  uint tmp = ((d & t) + (((d ^ t) >> 1) & 0x7f7f7f7fu)) & 0x80808080u;
++  tmp = (tmp << 1) - (tmp >> 7);
++  return (d + t - tmp) | tmp;
++}
++uint mulBlend(uint d, uint s, uint a){
++  uint inv = ~s;
++  inv = ~((((inv & 0x00ff00u) * a >> 8) & 0x00ff00u) + (((inv & 0xff00ffu) * a >> 8) & 0xff00ffu));
++  uint tmp = (d & 0xffu) * (inv & 0xffu) & 0xff00u;
++  tmp |= ((d & 0xff00u) >> 8) * (inv & 0xff00u) & 0xff0000u;
++  tmp |= ((d & 0xff0000u) >> 16) * (inv & 0xff0000u) & 0xff000000u;
++  return tmp >> 8;
++}
++uint screenBlend(uint d, uint s, uint a){
++  uint dd = ~d;
++  uint inv = ~s;
++  inv = ~((((inv & 0x00ff00u) * a >> 8) & 0x00ff00u) + (((inv & 0xff00ffu) * a >> 8) & 0xff00ffu));
++  uint tmp = (dd & 0xffu) * (inv & 0xffu) & 0xff00u;
++  tmp |= ((dd & 0xff00u) >> 8) * (inv & 0xff00u) & 0xff0000u;
++  tmp |= ((dd & 0xff0000u) >> 16) * (inv & 0xff0000u) & 0xff000000u;
++  tmp >>= 8;
++  return ~tmp;
++}
++uint applyBlend(uint d, uint s, uint a, int type){
++  if(type == 1) return s;
++  if(type == 2) return alphaBlend(d, s, a);
++  if(type == 3) return addBlend(d, s, a);
++  if(type == 5) return mulBlend(d, s, a);
++  if(type == 11) return screenBlend(d, s, a);
++  return d;
++}
++uint blendARGB(uint b, uint a, uint ratio){
++  uint b2 = b & 0x00ff00ffu;
++  uint t = (b2 + (((a & 0x00ff00ffu) - b2) * ratio >> 8)) & 0x00ff00ffu;
++  uint hi = (b & 0xff00ff00u) >> 8;
++  hi = (hi + ((((a & 0xff00ff00u) >> 8) - hi) * ratio >> 8)) << 8;
++  return t + (hi & 0xff00ff00u);
++}
++)GLSL";
++
++const char *kTsukiTitleLayerFs = R"GLSL(#version 300 es
++precision highp int;
++precision highp float;
++uniform usampler2D uDest;
++uniform usampler2D uSrc;
++uniform ivec4 uOp;
++uniform ivec4 uClip;
++uniform int uType;
++uniform int uOpacity;
++out uvec4 oColor;
++void main(){
++  int x = int(gl_FragCoord.x);
++  int y = int(gl_FragCoord.y);
++  if(x < uOp.x || x >= uOp.x + uOp.z || y < uOp.y || y >= uOp.y + uOp.w) discard;
++  uint d = packBGRA(texelFetch(uDest, ivec2(x, y), 0));
++  uint s = packBGRA(texelFetch(uSrc, ivec2(x - uOp.x, y - uOp.y), 0));
++  uint a = s >> 24;
++  if(uOpacity != 255) a = (a * uint(uOpacity)) >> 8;
++  oColor = unpackBGRA(applyBlend(d, s, a, uType));
++}
++)GLSL";
++
++const char *kTsukiTitlePetalBody = R"GLSL(
++uniform usampler2D uDest;
++uniform usampler2D uSrc;
++uniform usampler2D uPlan;
++uniform ivec4 uOp;
++uniform ivec4 uClip;
++uniform int uType;
++uniform int uOpacity;
++out uvec4 oColor;
++void main(){
++  int x = int(gl_FragCoord.x);
++  int y = int(gl_FragCoord.y);
++  if(x < uOp.x || x >= uOp.x + uOp.z || y < uOp.y || y >= uOp.y + uOp.w) discard;
++  int lx = x - uOp.x, ly = y - uOp.y;
++  uvec4 r0 = texelFetch(uPlan, ivec2(0, ly), 0);
++  uvec4 r1 = texelFetch(uPlan, ivec2(1, ly), 0);
++  int x0 = int(r0.x), x1 = int(r0.y);
++  if(lx < x0 || lx >= x1) discard;
++  uint spx = r1.x + uint(lx - x0) * uint(int(r1.z));
++  uint spy = r1.y + uint(lx - x0) * uint(int(r1.w));
++  int rsx = int(spx + 32768u) >> 16;
++  int rsy = int(spy + 32768u) >> 16;
++  if(rsx < uClip.x || rsx >= uClip.x + uClip.z || rsy < uClip.y || rsy >= uClip.y + uClip.w) discard;
++  int tx = int(spx) >> 16, ty = int(spy) >> 16;
++  uint bx = (spx & 0xffffu) >> 8; bx += bx >> 7;
++  uint by = (spy & 0xffffu) >> 8; by += by >> 7;
++  int cx0 = clamp(tx, uClip.x, uClip.x + uClip.z - 1);
++  int cy0 = clamp(ty, uClip.y, uClip.y + uClip.w - 1);
++  int cx1 = clamp(tx + 1, uClip.x, uClip.x + uClip.z - 1);
++  int cy1 = clamp(ty + 1, uClip.y, uClip.y + uClip.w - 1);
++  uint c00 = packBGRA(texelFetch(uSrc, ivec2(cx0, cy0), 0));
++  uint c01 = packBGRA(texelFetch(uSrc, ivec2(cx1, cy0), 0));
++  uint c10 = packBGRA(texelFetch(uSrc, ivec2(cx0, cy1), 0));
++  uint c11 = packBGRA(texelFetch(uSrc, ivec2(cx1, cy1), 0));
++  uint col = blendARGB(blendARGB(c00, c01, bx), blendARGB(c10, c11, bx), by);
++  uint d = packBGRA(texelFetch(uDest, ivec2(x, y), 0));
++  uint a = col >> 24;
++  if(uOpacity != 255) a = (a * uint(uOpacity)) >> 8;
++  oColor = unpackBGRA(applyBlend(d, col, a, uType));
++}
++)GLSL";
++
++const char *kTsukiTitlePresentFs = R"GLSL(#version 300 es
++precision highp float;
++uniform sampler2D uTex;
++in vec2 vTex;
++out vec4 oColor;
++void main(){ oColor = texture(uTex, vTex).bgra; }
++)GLSL";
++
++GLuint CompileShader(GLenum type, const char *source)
++{
++    GLuint sh = glCreateShader(type);
++    if (!sh) return 0;
++    glShaderSource(sh, 1, &source, nullptr);
++    glCompileShader(sh);
++    GLint ok = 0;
++    glGetShaderiv(sh, GL_COMPILE_STATUS, &ok);
++    if (!ok) { glDeleteShader(sh); return 0; }
++    return sh;
++}
++
++GLuint BuildProgram(const char *vs, const char *fs)
++{
++    GLuint v = CompileShader(GL_VERTEX_SHADER, vs);
++    GLuint f = CompileShader(GL_FRAGMENT_SHADER, fs);
++    if (!v || !f) { if (v) glDeleteShader(v); if (f) glDeleteShader(f); return 0; }
++    GLuint p = glCreateProgram();
++    glAttachShader(p, v);
++    glAttachShader(p, f);
++    glLinkProgram(p);
++    glDeleteShader(v);
++    glDeleteShader(f);
++    GLint ok = 0;
++    glGetProgramiv(p, GL_LINK_STATUS, &ok);
++    if (!ok) { glDeleteProgram(p); return 0; }
++    return p;
++}
++
++class TsukiTitleGpuDevice : public iTitleGpu
++{
++public:
++    struct StatsT
++    {
++        int frames = 0, layers = 0, petals = 0, upload_calls = 0, upload_bytes = 0;
++        int replay_frames = 0, dropped_frames = 0, readback_calls = 0, draws = 0;
++        int gl_errors = 0, aborted = 0, surface_recreates = 0;
++    };
++
++    TsukiTitleGpuDevice() {}
++    ~TsukiTitleGpuDevice() { ReleaseGL(); }
++
++    void SetContext(iTVPGLContext *ctx)
++    {
++        if (ctx == Context) return;
++        ReleaseGL();
++        Context = ctx;
++        Armed = false;
++        Active = false;
++        GpuReady = false;
++        CurW = CurH = 0;
++    }
++
++    void ArmNextFrame() override { Armed = true; }
++    bool Ready() const override { return Context != nullptr; }
++    bool FrameActive() const override { return Active; }
++    bool GpuSurfaceReady() const override { return GpuReady; }
++
++    void BeginFrame(int w, int h) override
++    {
++        Ops.clear();
++        Petals.clear();
++        CpuTarget = nullptr;
++        Replayed = false;
++        Failed = false;
++        GpuReady = false;
++        Active = Armed && Context != nullptr && w > 0 && h > 0;
++        Armed = false;
++        SurfaceW = w;
++        SurfaceH = h;
++        if (Active) Stats.frames++;
++    }
++
++    bool FinishFrame() override
++    {
++        if (!Active) return false;
++        Active = false;
++        bool ok = false;
++        if (!Failed && !Ops.empty() && CpuTarget) ok = Composite();
++        if (!ok)
++        {
++            if (CpuTarget) Replay();
++            else Stats.dropped_frames++;
++            Stats.replay_frames++;
++        }
++        Ops.clear();
++        Petals.clear();
++        return ok;
++    }
++
++    bool RegisterPetal(tTVPBaseBitmap *dest, const tTVPBaseBitmap *src,
++                       int sx, int sy, int sw, int sh,
++                       double a, double b, double c, double d, double tx, double ty,
++                       int left, int top, int right, int bottom,
++                       int opacity, int blend) override
++    {
++        if (!Active || Failed) return false;
++        if (!dest || !src || right <= left || bottom <= top) return false;
++        if (right - left > 512 || bottom - top > 512) return false;
++        if (blend != 0 && blend != 2 && blend != 3 && blend != 7) return false;
++        int type = blend == 7 ? 3 : (blend == 2 ? 11 : (blend == 3 ? 5 : 2));
++        if (opacity < 0 || opacity > 255) return false;
++        PetalRecord rec;
++        rec.src = src;
++        rec.sx = sx; rec.sy = sy; rec.sw = sw; rec.sh = sh;
++        rec.left = left; rec.top = top; rec.right = right; rec.bottom = bottom;
++        rec.type = type; rec.opacity = opacity;
++        rec.m[0] = a; rec.m[1] = b; rec.m[2] = c; rec.m[3] = d; rec.m[4] = tx; rec.m[5] = ty;
++        if (!BuildAffinePlan(right - left, bottom - top, sx, sy, sw, sh,
++                             a, b, c, d, tx, ty, rec.rows, rec.sxstep, rec.systep))
++            return false;
++        Petals[dest] = rec;
++        return true;
++    }
++
++    void SubmitLayer(tTVPBaseBitmap *bmp, const tTVPRect &dest,
++                     const tTVPRect &clip, int type, int opacity) override
++    {
++        if (!Active || Failed || !bmp) return;
++        if (type != 1 && type != 2 && type != 3 && type != 5 && type != 11) { Failed = true; return; }
++        if (type == 1 && opacity != 255) { Failed = true; return; }
++        if (clip.get_width() <= 0 || clip.get_height() <= 0) return;
++        auto it = Petals.find(bmp);
++        TitleOp op;
++        if (it != Petals.end())
++        {
++            const PetalRecord &p = it->second;
++            op.kind = TitleOp::Petal;
++            op.src = p.src;
++            op.dest = bmp;
++            op.dest_x = p.left; op.dest_y = p.top;
++            op.sx = p.sx; op.sy = p.sy; op.sw = p.sw; op.sh = p.sh;
++            op.clip_x = p.sx; op.clip_y = p.sy; op.clip_w = p.sw; op.clip_h = p.sh;
++            op.bw = p.right - p.left; op.bh = p.bottom - p.top;
++            std::memcpy(op.m, p.m, sizeof(op.m));
++            op.type = p.type; op.opacity = p.opacity;
++            op.rows = p.rows; op.sxstep = p.sxstep; op.systep = p.systep;
++            if (p.left < 0 || p.top < 0 || p.right > SurfaceW || p.bottom > SurfaceH) { Failed = true; return; }
++            Stats.petals++;
++        }
++        else
++        {
++            op.kind = TitleOp::Layer;
++            op.src = bmp;
++            op.dest_x = dest.left; op.dest_y = dest.top;
++            op.clip_x = clip.left; op.clip_y = clip.top;
++            op.clip_w = clip.get_width(); op.clip_h = clip.get_height();
++            op.type = type; op.opacity = opacity;
++            if (dest.left < 0 || dest.top < 0 || dest.left + op.clip_w > SurfaceW ||
++                dest.top + op.clip_h > SurfaceH) { Failed = true; return; }
++            Stats.layers++;
++        }
++        Ops.push_back(std::move(op));
++    }
++
++    void SetCpuTarget(tTVPBaseBitmap *bmp, const tTVPRect &dest, const tTVPRect &clip) override
++    {
++        if (!Active) return;
++        CpuTarget = bmp;
++        CpuDest = dest;
++        CpuClip = clip;
++    }
++
++    void Abort() override { Failed = true; }
++    int Stat(int index) override
++    {
++        const int *v = &Stats.frames;
++        return (index >= 0 && index < 12) ? v[index] : 0;
++    }
++
++    tTVPBaseBitmap *ReplayTarget() const { return Replayed ? CpuTarget : nullptr; }
++
++    void DrawSurface(const float *position, int surface_w, int surface_h)
++    {
++        if (!GpuReady || !PresentProgram || !SurfaceTex) return;
++        glBindFramebuffer(GL_FRAMEBUFFER, 0);
++        glViewport(0, 0, surface_w, surface_h);
++        glDisable(GL_BLEND);
++        glDisable(GL_DEPTH_TEST);
++        glDisable(GL_SCISSOR_TEST);
++        glDisable(GL_CULL_FACE);
++        glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
++        glUseProgram(PresentProgram);
++        glActiveTexture(GL_TEXTURE0);
++        glBindTexture(GL_TEXTURE_2D, SurfaceTex);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
++        glUniform1i(glGetUniformLocation(PresentProgram, "uTex"), 0);
++        float left = position ? position[0] : -1.0f;
++        float right = position ? position[4] : 1.0f;
++        float bottom = position ? position[1] : -1.0f;
++        float top = position ? position[3] : 1.0f;
++        glUniform4f(glGetUniformLocation(PresentProgram, "uRect"), left, bottom, right, top);
++        glBindVertexArray(0);
++        glDrawArrays(GL_TRIANGLES, 0, 6);
++        glBindTexture(GL_TEXTURE_2D, 0);
++        glUseProgram(0);
++    }
++
++    void ReleaseGL()
++    {
++        if (SurfaceTex) glDeleteTextures(1, &SurfaceTex);
++        if (ScratchTex) glDeleteTextures(1, &ScratchTex);
++        if (SrcTex) glDeleteTextures(1, &SrcTex);
++        if (PlanTex) glDeleteTextures(1, &PlanTex);
++        if (FboSurface) glDeleteFramebuffers(1, &FboSurface);
++        if (FboScratch) glDeleteFramebuffers(1, &FboScratch);
++        if (LayerProgram) glDeleteProgram(LayerProgram);
++        if (PetalProgram) glDeleteProgram(PetalProgram);
++        if (PresentProgram) glDeleteProgram(PresentProgram);
++        SurfaceTex = ScratchTex = SrcTex = PlanTex = 0;
++        FboSurface = FboScratch = 0;
++        LayerProgram = PetalProgram = PresentProgram = 0;
++        CurW = CurH = 0;
++        SrcW = SrcH = -1;
++        GpuReady = false;
++    }
++
++private:
++    struct PetalRecord
++    {
++        const tTVPBaseBitmap *src = nullptr;
++        int sx = 0, sy = 0, sw = 0, sh = 0;
++        int left = 0, top = 0, right = 0, bottom = 0;
++        int type = 2, opacity = 255;
++        double m[6] = {1, 0, 0, 1, 0, 0};
++        std::vector<AffineRow> rows;
++        int32_t sxstep = 0, systep = 0;
++    };
++
++    iTVPGLContext *Context = nullptr;
++    int SurfaceW = 0, SurfaceH = 0, CurW = 0, CurH = 0;
++    bool Armed = false, Active = false, Failed = false, GpuReady = false, Replayed = false;
++    GLuint SurfaceTex = 0, ScratchTex = 0, SrcTex = 0, PlanTex = 0;
++    GLuint FboSurface = 0, FboScratch = 0;
++    GLuint LayerProgram = 0, PetalProgram = 0, PresentProgram = 0;
++    int SrcW = -1, SrcH = -1;
++    std::vector<TitleOp> Ops;
++    std::unordered_map<const tTVPBaseBitmap *, PetalRecord> Petals;
++    tTVPBaseBitmap *CpuTarget = nullptr;
++    tTVPRect CpuDest, CpuClip;
++    StatsT Stats;
++
++    bool EnsureResources()
++    {
++        if (LayerProgram && PetalProgram && PresentProgram && SurfaceTex) return true;
++        LayerProgram = BuildProgram(kTsukiTitleVs, kTsukiTitleLayerFs);
++        {
++            std::string full = std::string("#version 300 es\n") + kTsukiTitleBlendCommon +
++                               std::string(kTsukiTitlePetalBody);
++            PetalProgram = BuildProgram(kTsukiTitleVs, full.c_str());
++        }
++        PresentProgram = BuildProgram(kTsukiTitlePresentVs, kTsukiTitlePresentFs);
++        if (!LayerProgram || !PetalProgram || !PresentProgram) return false;
++        glGenTextures(1, &SurfaceTex);
++        glGenTextures(1, &ScratchTex);
++        glGenTextures(1, &SrcTex);
++        glGenTextures(1, &PlanTex);
++        glGenFramebuffers(1, &FboSurface);
++        glGenFramebuffers(1, &FboScratch);
++        return SurfaceTex && ScratchTex && SrcTex && PlanTex && FboSurface && FboScratch;
++    }
++
++    bool EnsureSurface()
++    {
++        if (FboSurface && CurW == SurfaceW && CurH == SurfaceH) return true;
++        glBindTexture(GL_TEXTURE_2D, SurfaceTex);
++        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, SurfaceW, SurfaceH, 0, GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
++        glBindFramebuffer(GL_FRAMEBUFFER, FboSurface);
++        glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, SurfaceTex, 0);
++        if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE) return false;
++        glBindTexture(GL_TEXTURE_2D, ScratchTex);
++        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, SurfaceW, SurfaceH, 0, GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
++        glBindFramebuffer(GL_FRAMEBUFFER, FboScratch);
++        glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, ScratchTex, 0);
++        if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE) return false;
++        glBindFramebuffer(GL_FRAMEBUFFER, 0);
++        CurW = SurfaceW; CurH = SurfaceH;
++        SrcW = SrcH = -1;
++        Stats.surface_recreates++;
++        return true;
++    }
++
++    bool UploadRegion(const tTVPBaseBitmap *bmp, int x, int y, int w, int h)
++    {
++        if (!bmp || w <= 0 || h <= 0) return false;
++        const tjs_uint8 *bits = static_cast<const tjs_uint8 *>(bmp->GetScanLine(y));
++        if (!bits) return false;
++        const int pitch = bmp->GetPitchBytes();
++        bits += static_cast<size_t>(x) * 4;
++        glPixelStorei(GL_UNPACK_ALIGNMENT, 4);
++        glPixelStorei(GL_UNPACK_ROW_LENGTH, pitch / 4);
++        glPixelStorei(GL_UNPACK_SKIP_PIXELS, 0);
++        glPixelStorei(GL_UNPACK_SKIP_ROWS, 0);
++        if (w != SrcW || h != SrcH)
++        {
++            glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_RGBA, GL_UNSIGNED_BYTE, bits);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
++            SrcW = w; SrcH = h;
++        }
++        else glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, w, h, GL_RGBA, GL_UNSIGNED_BYTE, bits);
++        glPixelStorei(GL_UNPACK_ROW_LENGTH, 0);
++        Stats.upload_calls++;
++        Stats.upload_bytes += w * h * 4;
++        return glGetError() == GL_NO_ERROR;
++    }
++
++    bool Composite()
++    {
++        if (!EnsureResources() || !EnsureSurface()) { Failed = true; return false; }
++        GLint fbo = 0, viewport[4] = {0, 0, 0, 0}, scissor[4] = {0, 0, 0, 0};
++        GLint program = 0, vao = 0, tex0 = 0, unpack_row = 0, unpack_px = 0, unpack_rowskip = 0, unpack_align = 4;
++        GLint active_tex = GL_TEXTURE0;
++        GLboolean scissor_on = GL_FALSE, blend = GL_FALSE, depth = GL_FALSE, cull = GL_FALSE;
++        glGetIntegerv(GL_FRAMEBUFFER_BINDING, &fbo);
++        glGetIntegerv(GL_VIEWPORT, viewport);
++        glGetIntegerv(GL_SCISSOR_BOX, scissor);
++        scissor_on = glIsEnabled(GL_SCISSOR_TEST);
++        blend = glIsEnabled(GL_BLEND);
++        depth = glIsEnabled(GL_DEPTH_TEST);
++        cull = glIsEnabled(GL_CULL_FACE);
++        glGetIntegerv(GL_CURRENT_PROGRAM, &program);
++        glGetIntegerv(GL_VERTEX_ARRAY_BINDING, &vao);
++        glGetIntegerv(GL_ACTIVE_TEXTURE, &active_tex);
++        glGetIntegerv(GL_TEXTURE_BINDING_2D, &tex0);
++        glGetIntegerv(GL_UNPACK_ROW_LENGTH, &unpack_row);
++        glGetIntegerv(GL_UNPACK_SKIP_PIXELS, &unpack_px);
++        glGetIntegerv(GL_UNPACK_SKIP_ROWS, &unpack_rowskip);
++        glGetIntegerv(GL_UNPACK_ALIGNMENT, &unpack_align);
++        bool ok = true;
++        glBindFramebuffer(GL_FRAMEBUFFER, FboSurface);
++        glViewport(0, 0, SurfaceW, SurfaceH);
++        glDisable(GL_SCISSOR_TEST);
++        glDisable(GL_BLEND);
++        glDisable(GL_DEPTH_TEST);
++        glDisable(GL_CULL_FACE);
++        glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
++        glClearColor(0, 0, 0, 0);
++        glClear(GL_COLOR_BUFFER_BIT);
++        glBindVertexArray(0);
++
++        for (size_t i = 0; i < Ops.size() && ok; ++i)
++        {
++            const TitleOp &op = Ops[i];
++            const int ox = op.dest_x, oy = op.dest_y;
++            const int ow = op.kind == TitleOp::Petal ? op.bw : op.clip_w;
++            const int oh = op.kind == TitleOp::Petal ? op.bh : op.clip_h;
++            if (ow <= 0 || oh <= 0 || ox < 0 || oy < 0 || ox + ow > SurfaceW || oy + oh > SurfaceH)
++            { ok = false; break; }
++            glBindFramebuffer(GL_READ_FRAMEBUFFER, FboSurface);
++            glBindFramebuffer(GL_DRAW_FRAMEBUFFER, FboScratch);
++            glBlitFramebuffer(ox, oy, ox + ow, oy + oh, ox, oy, ox + ow, oy + oh,
++                              GL_COLOR_BUFFER_BIT, GL_NEAREST);
++            glBindFramebuffer(GL_FRAMEBUFFER, FboSurface);
++
++            glActiveTexture(GL_TEXTURE0);
++            glBindTexture(GL_TEXTURE_2D, SrcTex);
++            bool uploaded;
++            if (op.kind == TitleOp::Petal) uploaded = UploadRegion(op.src, op.sx, op.sy, op.sw, op.sh);
++            else uploaded = UploadRegion(op.src, op.clip_x, op.clip_y, op.clip_w, op.clip_h);
++            if (!uploaded) { ok = false; break; }
++
++            if (op.kind == TitleOp::Petal)
++            {
++                std::vector<uint32_t> plan(static_cast<size_t>(op.bh) * 8, 0);
++                for (int row = 0; row < op.bh; ++row)
++                {
++                    const AffineRow &r = op.rows[static_cast<size_t>(row)];
++                    uint32_t *p = &plan[static_cast<size_t>(row) * 8];
++                    p[0] = static_cast<uint32_t>(r.x0);
++                    p[1] = static_cast<uint32_t>(r.x1);
++                    p[2] = static_cast<uint32_t>(r.sx0);
++                    p[3] = static_cast<uint32_t>(r.sy0);
++                    p[4] = static_cast<uint32_t>(r.sxs);
++                    p[5] = static_cast<uint32_t>(r.sys);
++                }
++                glActiveTexture(GL_TEXTURE2);
++                glBindTexture(GL_TEXTURE_2D, PlanTex);
++                glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA32UI, 2, op.bh, 0,
++                             GL_RGBA_INTEGER, GL_UNSIGNED_INT, plan.data());
++                glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
++                glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
++                glActiveTexture(GL_TEXTURE0);
++            }
++
++            glActiveTexture(GL_TEXTURE1);
++            glBindTexture(GL_TEXTURE_2D, ScratchTex);
++            glActiveTexture(GL_TEXTURE0);
++            GLuint prog = op.kind == TitleOp::Petal ? PetalProgram : LayerProgram;
++            glUseProgram(prog);
++            glUniform1i(glGetUniformLocation(prog, "uDest"), 1);
++            glUniform1i(glGetUniformLocation(prog, "uSrc"), 0);
++            if (op.kind == TitleOp::Petal) glUniform1i(glGetUniformLocation(prog, "uPlan"), 2);
++            glUniform4i(glGetUniformLocation(prog, "uOp"), ox, oy, ow, oh);
++            if (op.kind == TitleOp::Petal)
++                glUniform4i(glGetUniformLocation(prog, "uClip"), 0, 0, op.sw, op.sh);
++            else
++                glUniform4i(glGetUniformLocation(prog, "uClip"), 0, 0, op.clip_w, op.clip_h);
++            glUniform1i(glGetUniformLocation(prog, "uType"), op.type);
++            glUniform1i(glGetUniformLocation(prog, "uOpacity"), op.opacity);
++            glUniform4f(glGetUniformLocation(prog, "uQuad"), -1.0f, -1.0f, 1.0f, 1.0f);
++            glEnable(GL_SCISSOR_TEST);
++            glScissor(ox, oy, ow, oh);
++            glBindVertexArray(0);
++            glDrawArrays(GL_TRIANGLES, 0, 6);
++            Stats.draws++;
++            if (glGetError() != GL_NO_ERROR) { Stats.gl_errors++; ok = false; break; }
++        }
++
++        glActiveTexture(GL_TEXTURE0);
++        glBindTexture(GL_TEXTURE_2D, 0);
++        glUseProgram(0);
++        glDisable(GL_SCISSOR_TEST);
++        glBindFramebuffer(GL_FRAMEBUFFER, fbo);
++        glViewport(viewport[0], viewport[1], viewport[2], viewport[3]);
++        glScissor(scissor[0], scissor[1], scissor[2], scissor[3]);
++        if (scissor_on) glEnable(GL_SCISSOR_TEST); else glDisable(GL_SCISSOR_TEST);
++        if (blend) glEnable(GL_BLEND); else glDisable(GL_BLEND);
++        if (depth) glEnable(GL_DEPTH_TEST); else glDisable(GL_DEPTH_TEST);
++        if (cull) glEnable(GL_CULL_FACE); else glDisable(GL_CULL_FACE);
++        glUseProgram(program);
++        glBindVertexArray(vao);
++        glActiveTexture(active_tex);
++        glBindTexture(GL_TEXTURE_2D, tex0);
++        glPixelStorei(GL_UNPACK_ROW_LENGTH, unpack_row);
++        glPixelStorei(GL_UNPACK_SKIP_PIXELS, unpack_px);
++        glPixelStorei(GL_UNPACK_SKIP_ROWS, unpack_rowskip);
++        glPixelStorei(GL_UNPACK_ALIGNMENT, unpack_align);
++        if (!ok) { Failed = true; return false; }
++        GpuReady = true;
++        return true;
++    }
++
++    static tTVPBBBltMethod MethodFor(int type)
++    {
++        switch (type)
++        {
++        case 1: return bmCopy;
++        case 3: return bmAdd;
++        case 5: return bmMul;
++        case 11: return bmScreen;
++        default: return bmAlpha;
++        }
++    }
++
++    void Replay()
++    {
++        if (!CpuTarget) return;
++        CpuTarget->Fill(CpuDest, 0);
++        for (size_t i = 0; i < Ops.size(); ++i)
++        {
++            TitleOp &op = Ops[i];
++            if (op.kind == TitleOp::Petal)
++            {
++                if (!op.dest) continue;
++                op.dest->Fill(tTVPRect(0, 0, op.bw, op.bh), 0);
++                tTVPRect upd;
++                t2DAffineMatrix mat;
++                mat.a = op.m[0]; mat.b = op.m[1]; mat.c = op.m[2];
++                mat.d = op.m[3]; mat.tx = op.m[4]; mat.ty = op.m[5];
++                op.dest->AffineBlt(tTVPRect(0, 0, op.bw, op.bh), op.src,
++                                   tTVPRect(op.sx, op.sy, op.sx + op.sw, op.sy + op.sh),
++                                   mat, bmCopy, 255, &upd, false, stLinear, false, 0);
++                CpuTarget->Blt(op.dest_x, op.dest_y, op.dest, tTVPRect(0, 0, op.bw, op.bh),
++                               MethodFor(op.type), op.opacity, false);
++            }
++            else
++            {
++                CpuTarget->Blt(op.dest_x, op.dest_y, op.src,
++                               tTVPRect(op.clip_x, op.clip_y, op.clip_x + op.clip_w, op.clip_y + op.clip_h),
++                               MethodFor(op.type), op.opacity, false);
++            }
++        }
++        Replayed = true;
++        GpuReady = false;
++    }
++};
++
++TsukiTitleGpuDevice g_tsuki_title_gpu;
++} // namespace
++
++TsukiTitleGpu::iTitleGpu *TVPGetTitleGpu() { return &g_tsuki_title_gpu; }
++void TVPRegisterTitleGpu(TsukiTitleGpu::iTitleGpu *) {}
++void TVPTitleGpuSetContext(iTVPGLContext *ctx) { g_tsuki_title_gpu.SetContext(ctx); }
++void TVPTitleGpuDrawSurface(const float *position, int w, int h) { g_tsuki_title_gpu.DrawSurface(position, w, h); }
++bool TVPTitleGpuGpuReady() { return g_tsuki_title_gpu.GpuSurfaceReady(); }
++void TVPTitleGpuBegin(int w, int h) { g_tsuki_title_gpu.BeginFrame(w, h); }
++bool TVPTitleGpuFinish() { return g_tsuki_title_gpu.FinishFrame(); }
++tTVPBaseBitmap *TVPTitleGpuReplayTarget() { return g_tsuki_title_gpu.ReplayTarget(); }
++int TVPTitleGpuFrameActive() { return g_tsuki_title_gpu.FrameActive() ? 1 : 0; }
++int TVPTitleGpuStat(int i) { return g_tsuki_title_gpu.Stat(i); }
+ //---------------------------------------------------------------------------
+ tTVPSDLOGLDrawDevice::tTVPSDLOGLDrawDevice(iTJSDispatch2 *self)
+  : Owner(nullptr)
+@@ -77,6 +752,15 @@ void TJS_INTF_METHOD tTVPSDLOGLDrawDevice::Show()
+ 
+ 	if (ShowVideo()) {
+ 		// 動画描画した場合はそれだけ
++	} else if (TVPTitleGpuGpuReady()) {
++		tjs_uint32 bg = GetViewportBgColor();
++		glClearColor(((bg >> 16) & 0xff) / 255.0f, ((bg >> 8) & 0xff) / 255.0f,
++		             (bg & 0xff) / 255.0f, ((bg >> 24) & 0xff) / 255.0f);
++		glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
++		TVPDrawGLViewportWallpaper(TextureDrawer, mWallpaperCache, *this,
++			SurfaceWidth, SurfaceHeight);
++		TVPTitleGpuDrawSurface(_position, SurfaceWidth, SurfaceHeight);
++		RenderPartialVideo();
+ 	} else if (TextureInstance) {
+ 		// ビューポート余白の背景色でクリア。
+ 		tjs_uint32 bg = GetViewportBgColor();
+@@ -223,6 +907,7 @@ void tTVPSDLOGLDrawDevice::InitContext(void *nativeWindow)
+ 	GLContext = iTVPGLContext::GetContext(nativeWindow);
+ 
+ 	CreateTexture();
++	TVPTitleGpuSetContext(GLContext);
+ 	TextureDrawer.Init();
+ 
+ #ifdef KRKRZ_HAS_ELEMENTS
+@@ -259,6 +944,7 @@ void tTVPSDLOGLDrawDevice::DoneContext()
+ 	DialogRenderer.reset();
+ #endif
+ 
++	TVPTitleGpuSetContext(nullptr);
+ 	DestroyTexture();
+ 	// ビューポート壁紙テクスチャを context 解放前に破棄。
+ 	mWallpaperCache.Release();
+@@ -349,7 +1035,8 @@ void TJS_INTF_METHOD tTVPSDLOGLDrawDevice::NotifyLayerResize(iTVPLayerManager *
+ 		if (TextureInstance->Resize(w, h)) {
+ 			mTextureUpdateRect.Resize(w, h);
+ 		} else {
+-			DestroyTexture();
++			TVPTitleGpuSetContext(nullptr);
++	DestroyTexture();
+ 			CreateTexture();
+ 		}
+ 	} else {
+@@ -361,6 +1048,9 @@ void TJS_INTF_METHOD tTVPSDLOGLDrawDevice::NotifyLayerResize(iTVPLayerManager *
+ void TJS_INTF_METHOD tTVPSDLOGLDrawDevice::StartBitmapCompletion(iTVPLayerManager * manager)
+ {
+ 	mTextureUpdateRect.Clear();
++	tjs_int gw = 0, gh = 0;
++	GetSrcSize(gw, gh);
++	TVPTitleGpuBegin(gw, gh);
+ }
+ 
+ //---------------------------------------------------------------------------
+@@ -408,9 +1098,21 @@ void TJS_INTF_METHOD tTVPSDLOGLDrawDevice::NotifyBitmapCompleted(iTVPLayerManage
+ //---------------------------------------------------------------------------
+ void TJS_INTF_METHOD tTVPSDLOGLDrawDevice::EndBitmapCompletion(iTVPLayerManager * manager)
+ {
+-	if (TextureInstance) {
+-		mTextureUpdateRect.RenderToTexture(TextureInstance);
++	if (!TextureInstance) return;
++	if (TVPTitleGpuFrameActive()) {
++		if (TVPTitleGpuFinish()) return; // retained on the GPU, zero readback
++		tTVPBaseBitmap *replay = TVPTitleGpuReplayTarget();
++		if (replay) {
++			tjs_int gw = 0, gh = 0;
++			GetSrcSize(gw, gh);
++			mTextureUpdateRect.Update(TextureInstance, 0, 0, gw, gh,
++				static_cast<const tjs_uint8 *>(replay->GetScanLine(0)),
++				replay->GetPitchBytes(), 0, 0);
++			mTextureUpdateRect.RenderToTexture(TextureInstance);
++			return;
++		}
+ 	}
++	mTextureUpdateRect.RenderToTexture(TextureInstance);
+ }
+ 
+ //---------------------------------------------------------------------------
+diff --git a/vcpkg.json b/vcpkg.json
+index 8c33529..112599d 100644
+--- a/vcpkg.json
++++ b/vcpkg.json
+@@ -24,6 +24,10 @@
+         "metal"
+       ],
+       "platform": "osx"
++    },
++    {
++      "name": "libwebp",
++      "default-features": false
+     }
+   ],
+   "builtin-baseline": "ceaa2404d370c7a40fcfb11d747a71c9fd1df044",

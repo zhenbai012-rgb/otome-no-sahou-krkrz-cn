@@ -1,7 +1,7 @@
 ; Original title menu and its source entry/exit timing.
 [iscript]
 Scripts.execStorage("system/qlie_title_data.tjs");
-global.QTitle=%[active:false,phase:"",started:0,owner:void,surface:void,buttons:[],layers:[],timer:void,pending:"",due:0,introSkipped:false,introDone:false,skipElapsed:0,newAt:0];
+global.QTitle=%[active:false,phase:"",started:0,owner:void,surface:void,buttons:[],layers:[],timer:void,pending:"",due:0,introSkipped:false,introDone:false,skipElapsed:0,newAt:0,sakuraKey:void,backCompKey:void,gpuUsed:false,gpuValues:[]];
 class QTitleButton extends QSourceButton {
  var showAt=0,shown=false,hover=false,animOwner=void,animSurface=void,state=0,stateStart=0;
  function QTitleButton(o,at){super.QSourceButton(o,global.QTitle.action);absolute=2000001+o.priority;showAt=at;visible=false;enabled=false;opacity=0;hitType=global.htMask;animOwner=%[live:true,project:true,priority:2000000+o.priority,matrix:global.QABMP.pose(o.x,o.y,0,1,1,1,0,0,0)];animSurface=global.QABMP.layer(1,1);}
@@ -20,6 +20,7 @@ global.QTitle.close=function(){
  for(var i=0;i<q.buttons.count;i++)invalidate q.buttons[i];q.buttons=[];
  for(var i=0;i<q.layers.count;i++)invalidate q.layers[i];q.layers=[];
  if(q.surface!==void)invalidate q.surface;q.surface=void;
+ q.sakuraKey=void;q.backCompKey=void;q.gpuUsed=false;q.gpuValues=[];
 };
 global.QTitle.clearStory=function(){
  global.QReader.auto=false;global.QReader.armed=false;global.QReader.stopVoice("title");global.QReader.sourceMessageShow=false;
@@ -129,6 +130,25 @@ global.QTitle.open=function(logo=false){
    if(!global.QPreload.aliasReady('script/title/back.b'))global.QABMP.prepare(global.QABMPData.aliases['script/title/back.b']);
   }else global.QTitle.prepareTitleAll();
  }
+ // R020: strict whitelist identity, resolved from script/title/back.b itself
+ // (Back_Compo -> P_Sakura), never from a name-only match.
+ q.sakuraKey=void;q.backCompKey=void;
+ if(!logo){
+  try{
+   var bk=global.QABMPData.aliases['script/title/back.b'];
+   var b=global.QABMP.data(bk);
+   for(var ti=0;ti<b.members.count;ti++){
+    var m=b.members[ti];
+    if(m.name=="Back_Compo" && m.nested!==void){
+     q.backCompKey=m.nested;
+     var c=global.QABMP.data(m.nested);
+     for(var tj=0;tj<c.members.count;tj++){var mm=c.members[tj];if(mm.name=="P_Sakura" && mm.nested!==void)q.sakuraKey=mm.nested;}
+    }
+   }
+  }catch(e){global.Debug.message("TITLE_GPU_KEY_FAIL "+e);}
+  if(q.sakuraKey===void)global.Debug.message("TITLE_GPU_DISABLED no P_Sakura identity");
+  else q.owner.titleGpu=true;
+ }
  // InterfaceCreate loads its assets before the original zero/clock sequence.
  var ready=global.System.getTickCount(),setup=ready-q.started;q.started=ready;for(var i=0;i<q.buttons.count;i++)q.buttons[i].showAt+=setup;
  q.timer.interval=1000.0/60;global.QTitle.tick();
@@ -170,7 +190,18 @@ global.QTitle.tick=function(){
  }
  var alias=q.phase=="logo"?"script/logo/logo.b":"script/title/back.b";
  var values=[0,0,0];if(q.phase=="title"){var n=global.QTitleData.mouse_smoothing;q.mouseX=int((q.mouseX*n+global.kag.primaryLayer.cursorX)/(n+1));values[0]=(q.mouseX-640)*global.QTitleData.mouse_value_scale;}
+ // R020: the flag only arms this real title frame; the device intercepts the
+ // exact ordered primary leaves and retains the GPU surface until Show().
+ var armGpu=0;
+ if(typeof global.TsukiTitleGpu!="undefined" && global.TsukiTitleGpu===true && q.phase=="title" && q.owner!==void && q.sakuraKey!==void){
+  armGpu=global.Layer.qlieTitleGpuArm()||0;
+ }
+ global.QABMP.titleGpuArmed=armGpu;
+ global.QABMP.titleGpuFailed=false;
+ q.gpuValues=values;
  global.QABMP.render(q.owner,global.QABMPData.aliases[alias],bgElapsed,q.surface,values);
+ global.QABMP.titleGpuArmed=0;
+ q.gpuUsed=(q.phase=="title" && q.owner.titleGpuActive===true && global.QABMP.titleGpuFailed!==true);
  if(q.phase=="title"){
   q.perfFrames=(q.perfFrames===void?0:q.perfFrames)+1;
   if(q.perfFrames%60==0)global.Debug.message("QLIE_PERF_TITLE frames="+q.perfFrames+" elapsed="+(now-q.started)+" raster="+global.QABMP.stats.raster+" pixels="+global.QABMP.stats.pixels+" resize="+global.QABMP.stats.resize+" loads="+global.QABMP.stats.loads+" shared="+global.QABMP.stats.shared);
@@ -187,6 +218,20 @@ global.QTitle.tick=function(){
   global.QPreload.pumpFrame(2.5,q.phase=="logo"?33.0:20.0);
  }
 };
+// R020: rare capture/transition frames must contain the real petals.  Re-run
+// the same frozen pose on the CPU (same elapsed/values, clocks not advanced)
+// instead of presenting a CPU base without the GPU content.
+global.QTitle.cpuPoseForCapture=function(){
+ var q=global.QTitle;
+ if(!q.active || q.phase!="title" || q.owner===void || q.bgElapsed===void || q.gpuUsed!==true)return;
+ global.QABMP.titleGpuArmed=0;global.QABMP.titleGpuFailed=false;
+ try{global.QABMP.render(q.owner,global.QABMPData.aliases['script/title/back.b'],q.bgElapsed,q.surface,q.gpuValues);}catch(e){global.Debug.message("TITLE_GPU_CAPTURE_FAIL "+e);}
+ q.gpuUsed=false;
+};
+if(typeof global.QTransitions!="undefined" && typeof global.QTransitions.before=="function"){
+ global.QTitle.nativeTransBefore=global.QTransitions.before;
+ global.QTransitions.before=function(){global.QTitle.cpuPoseForCapture();return global.QTitle.nativeTransBefore();};
+}
 global.QTitle.latest=function(){
  if(typeof global.QSlots!="undefined"){global.QSlots.ensure();return global.QSlots.latest();}
  var best=-1,date="";for(var i=0;i<=100;i++){var d=global.kag.bookMarkDates[i];if(d!==void && d!="" && (best<0 || d>date)){best=i;date=d;}}return best;

@@ -1,0 +1,82 @@
+﻿[
+    {
+        "path":  "CMakeLists.txt",
+        "sha256":  "2F9115181F3C503DF61D10ECDD1FC52DF66751BC6DDBB42E69D4350469D543D2",
+        "bytes":  75079
+    },
+    {
+        "path":  "common/base/StorageIntf.cpp",
+        "sha256":  "AE5A3DCB7EA85146013BF60BE6A055E38C7565CDF1616AD8F916F478B595B8C0",
+        "bytes":  103133
+    },
+    {
+        "path":  "common/visual/GraphicsLoaderIntf.cpp",
+        "sha256":  "AE9867DDA459C7A5D81AB37999D0006260D0785A74D7DBA901F883C432A89761",
+        "bytes":  69124
+    },
+    {
+        "path":  "common/visual/LayerIntf.cpp",
+        "sha256":  "6146B6A97ABD41378D36DDB7946C04AA8EC407384C6413ADF88D5D917741758D",
+        "bytes":  343949
+    },
+    {
+        "path":  "common/visual/LoadPNG.cpp",
+        "sha256":  "2C100E894E846CEF645A605FF84E48392072AD59CDF32B71B59CC62539F600C1",
+        "bytes":  24219
+    },
+    {
+        "path":  "common/visual/TransIntf.cpp",
+        "sha256":  "2ED0D7364C0D11E24E72630AE12628DAAC57678535E125CBC66125F7FEC6BE7B",
+        "bytes":  36046
+    },
+    {
+        "path":  "sdl3/base/storage.cpp",
+        "sha256":  "073F1F4308E160111110D51D70B7B3A7FBBF234D2C82E98550C995B7C5181C2A",
+        "bytes":  10478
+    },
+    {
+        "path":  "sdl3/visual/SDLOGLDrawDevice.cpp",
+        "sha256":  "D3FB870C2622AB8D82B814E06FAA0B0957B10D17EC5221019BB8CC8C78018BC8",
+        "bytes":  53044
+    },
+    {
+        "path":  "vcpkg.json",
+        "sha256":  "65B4F528A65561E5FCCA44908C5AF700454A990B5B6FDDB192921A3990314DC7",
+        "bytes":  808
+    },
+    {
+        "path":  "common/visual/packed_image.h",
+        "sha256":  "E39ECB8A6153E1CCCFC21277535817D486F85ACA6149912B9E68899A0456504D",
+        "bytes":  3508
+    },
+    {
+        "path":  "common/visual/packed_image_tvp.h",
+        "sha256":  "BEBD7C1ACC760A04561A763CD1681288EF4FAA253D78D53B06A40C109FCF7EBB",
+        "bytes":  2745
+    },
+    {
+        "path":  "common/visual/tsuki_qlie_atlas_plan.h",
+        "sha256":  "B2FD1C4502DDF1EFEAC0EFC137999CA10548DEB8FAF59AE68D0440190E81343C",
+        "bytes":  23216
+    },
+    {
+        "path":  "common/visual/tsuki_qlie_atlas_shader.h",
+        "sha256":  "7D13B5CBCEB3B7E8C38D1F1C2B1AD321001215ECDB0CE9E522E2ED4576CE845A",
+        "bytes":  5377
+    },
+    {
+        "path":  "common/visual/tsuki_qlie_gpu.h",
+        "sha256":  "F5D3E0806C7F224E1848B1062E0EE70E351789382C8B0F24474C5048D1814007",
+        "bytes":  3338
+    },
+    {
+        "path":  "common/visual/tsuki_qlie_quad.h",
+        "sha256":  "E14851592A138E40EEAB48DB11B1567CC09DC951770860F100A325DFCBCC52F8",
+        "bytes":  2879
+    },
+    {
+        "path":  "common/visual/tsuki_qlie_rule_blend.h",
+        "sha256":  "93483B957BB67205F65D888EA10CDF56366924DEA5941B38BD0B50A6A13CC91C",
+        "bytes":  1108
+    }
+]

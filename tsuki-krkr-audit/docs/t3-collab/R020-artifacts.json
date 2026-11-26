@@ -1,0 +1,90 @@
+{
+  "round": "R020",
+  "date": "2026-11-27",
+  "identity": {
+    "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
+    "executed_model": "unknown",
+    "delegation": "sole implementer, no recursive delegation",
+    "task_id": "node:delegated-task:command%3Amcp%3A494b91ca-f6b0-4a15-a965-f2039121542c%3Adelegate-task%3Atsuki-R020-title-direct-GPU-dsh-flash1017",
+    "thread_id": "thread:delegated-task:command%3Amcp%3A494b91ca-f6b0-4a15-a965-f2039121542c%3Adelegate-task%3Atsuki-R020-title-direct-GPU-dsh-flash1017",
+    "parent_thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3"
+  },
+  "baseline": {
+    "task_commit": "c486bb1eceb05f70bfe08d9f25ebb82ae40f481e",
+    "playable_device_candidate": "E:/tsuki-r018-20261126-1/TsukiOtome-Android-0.3.3-r018-Upgrade.apk",
+    "playable_device_sha256": "f0d4cf5560861349904b98d1ae3decf39e6c8173df8a40018021c305bcd60664",
+    "native_core": "D:/Dev/TsukiAndroid/krkrz_dev/src/core",
+    "ninja_cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a"
+  },
+  "family": {
+    "title_script": "script/title/back.b",
+    "back_bundle_key": "e4114f2f16f4",
+    "back_compo_key": "d431a6a17af0",
+    "p_sakura_key": "b0afdd05b53e",
+    "p_sakura_member": "kind 20 Particle at v42=70, v107=80, v110=24, nested P_Sakura with P_Sakura01/P_Sakura02",
+    "above_layers": ["湊 80", "ルナ 100", "Sakura_Front 100 x2", "花吹雪 200", "Logo/Copyright/AppendLogo 200", "NEW/buttons ~2000000+"],
+    "strict_whitelist": "resolved from back.b -> Back_Compo -> P_Sakura nested key; owner and parent identity checked"
+  },
+  "production_diff": {
+    "main_repo_scripts": {
+      "tsuki-krkr-audit/krkr/system/qlie_abmp.ks": "1B072EF1460174BD035C7161BC3CA5F31ABA697784FBC6831DA0ECFEA0173645",
+      "tsuki-krkr-audit/krkr/system/qlie_title.ks": "F0702E96A14F571FA76FC9F141DCEA460B37024D3BC83351143D53E3FF969B7E"
+    },
+    "native_patch": "tsuki-krkr-audit/docs/t3-collab/R020-native-direct-gpu.patch",
+    "native_new_module": "common/visual/tsuki_title_gpu.h",
+    "native_modified": [
+      "common/visual/LayerIntf.cpp",
+      "common/visual/LayerManager.cpp",
+      "common/visual/LayerManager.h",
+      "sdl3/visual/SDLOGLDrawDevice.cpp"
+    ],
+    "experiment_removed": ["R016/R017 qlieGpuAtlas*", "R016/R017 gpuAppend/gpuReplay/gpuList", "atlas_plan/atlas_shader/qlie_gpu headers"],
+    "sdlogl_pre_r016_byte_identical": true,
+    "readback_normal_frame": 0,
+    "gpu_paths": ["bmCopy", "bmAlpha", "bmAdd", "bmMul", "bmScreen"],
+    "fallback": "same ordered op list replayed with original tTVPBaseBitmap::Blt/AffineBlt into the CPU DrawBuffer"
+  },
+  "build": {
+    "incremental": true,
+    "clean": false,
+    "steps": 4,
+    "result": "Linking CXX shared library ... libkrkrz.so",
+    "so": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
+    "so_bytes": 98124032,
+    "so_sha256": "1A96CE67FD5171D3DF97458A0FCED84161E4ACAABC13D4C04F59BCD718820D14",
+    "symbols": ["TVPGetTitleGpu()", "TsukiTitleGpuDevice::BeginFrame/FinishFrame/SubmitLayer/RegisterPetal/DrawSurface", "TsukiTitleGpu::BuildAffinePlan"]
+  },
+  "verification": {
+    "host_cpu_title_fallback": "partial: ABMP-only replacement PASS; title isolated/combined not completed; see report section 4",
+    "host_cpu_fallback_logs": [
+      ".local/r020-host/probe-both.log",
+      ".local/r020-host/baseline-probe.log",
+      ".local/r020-host/probe-title-only.log",
+      ".local/r020-host/probe-abmp-only.log"
+    ],
+    "real_gpu_pixels": "not_run",
+    "full_rgba": "not_run",
+    "events_layers_matrix": "not_run (GPU)",
+    "normal_readback_count": "source-enforced 0; device CSV not_run",
+    "frame_csv_p50_p95_max": "not_run",
+    "texture_upload_counts_bytes": "not_run",
+    "android_device": "not_run (no device attached)",
+    "apk": "not_built"
+  },
+  "artifacts": {
+    "report": "tsuki-krkr-audit/docs/t3-collab/R020-report-2026-11-27.md",
+    "before_manifest": "tsuki-krkr-audit/docs/t3-collab/R020-native-before-manifest.json",
+    "after_manifest": "tsuki-krkr-audit/docs/t3-collab/R020-native-after-manifest.json",
+    "before_archive": ".local/r020-native-before/",
+    "build_logs": [".local/r020-native-clean-build.log", ".local/r020-build-1.log", ".local/r020-build-2.log", ".local/r020-build-3.log", ".local/r020-build-4.log"],
+    "native_module_snapshot": ".local/r020-title-gpu-block.cpp"
+  },
+  "known_limits": [
+    "GLSL shader never compiled by a real GLES driver in this work",
+    "projected petal quads (mat[6]/[7]!=0) are not GPU; whole frame replays on CPU",
+    "only bmCopy/bmAlpha/bmAdd/bmMul/bmScreen; other types replay",
+    "capture/transition coverage relies on QTransitions.before frozen-pose CPU re-render",
+    "presentation sampling differs from TextureDrawer (linear vs device path) and is unverified",
+    "no APK and no Android evidence"
+  ]
+}
