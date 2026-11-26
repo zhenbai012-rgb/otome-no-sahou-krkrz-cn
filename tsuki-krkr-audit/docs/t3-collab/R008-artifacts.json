@@ -6,7 +6,8 @@
     "path": "docs/t3-collab/R008-task-dsh-2026-11-26.md",
     "commit": "d77e2454865c2ad9e2292c16524556a8f5681652",
     "source_baseline_commit": "80c53d5",
-    "task_sha256": "7bb11d82492641183ba3e686063b51f43cce60e1599f162f77013aef1194ea81"
+    "task_sha256": "7bb11d82492641183ba3e686063b51f43cce60e1599f162f77013aef1194ea81",
+    "candidate_commit": "c0a0f5f9ef3d7b431e8fc678c492cecd8fb288c9"
   },
   "provider": {
     "requested": "deepseek-harness/acpRegistry, model [\"qw\",\"deepseek-v4.1-flash-1017\"], shared",
