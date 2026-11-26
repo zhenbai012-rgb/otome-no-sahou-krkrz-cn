@@ -227,7 +227,7 @@ def main() -> int:
     config["apk"] = dict(baseName="TsukiOtome-Android-R018")
     (PROJECT / "app-config.json").write_text(
         json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
-    launcher = AUDIT / "r018-work/prod/android/jp/wamsoft/krkrz/TsukiLauncherActivity.java"
+    launcher = AUDIT / "android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java"
     shutil.copy2(launcher, PROJECT / "app/src/main/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java")
     base = gradle()
     print("base", base, base.stat().st_size, flush=True)

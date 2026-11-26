@@ -47,11 +47,11 @@ global.QSysVoice.unlocked = function (code) {
 	return false;
 };
 
-global.QSysVoice.anyUnlocked = function () {
+global.QSysVoice.allUnlocked = function () {
 	var codes = ["LUN", "MIN", "UFJ", "MIZ"];
 	for (var i = 0; i < codes.count; i++)
-		if (global.QSysVoice.unlocked(codes[i])) return true;
-	return false;
+		if (!global.QSysVoice.unlocked(codes[i])) return false;
+	return true;
 };
 
 global.QSysVoice.persist = function () {
@@ -100,15 +100,16 @@ global.QSysVoice.resolve = function (event, override) {
 	if (name == "random") {
 		var list = d.randomlist, count = list.count;
 		var previous = global.sf.SystemVoiceRandomNo === void
-			? -1 : int(global.sf.SystemVoiceRandomNo);
+			? 0 : int(global.sf.SystemVoiceRandomNo);
 		var pick = 0;
 		// Original loop repeats until the index differs from the previous one.
-		// The bounded retry only prevents an impossible one-entry table from
-		// hanging; the four-role table behaves exactly as the original.
+		// Bound retries for a broken/fixed RNG; preserve the original
+		// non-repetition rule even if all retries return the previous index.
 		for (var guard = 0; guard < 64; guard++) {
 			pick = int(global.Math.random() * 0xFFFF) % count;
 			if (pick != previous || count <= 1) break;
 		}
+		if (count > 1 && pick == previous) pick = (previous + 1) % count;
 		name = list[pick];
 		global.sf.SystemVoiceRandomNo = pick;
 		global.kag.saveSystemVariables();

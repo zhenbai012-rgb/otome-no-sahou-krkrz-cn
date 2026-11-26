@@ -1,0 +1,26 @@
+{
+  "exit_code": 0,
+  "checks": [
+    "random_unlocked_count_0=1",
+    "random_unlocked_count_1=1",
+    "random_unlocked_count_2=1",
+    "random_unlocked_count_3=1",
+    "random_unlocked_count_4=1",
+    "zero_value_role_enabled=1",
+    "all_exists_across_stores=1",
+    "reset_sound_sync_all_mirrors=1",
+    "reset_sound_silent=1",
+    "original_svar_default_zero_skips_first_role=1",
+    "bounded_rng_does_not_repeat=1",
+    "save_stays_empty=1",
+    "real_ogg_load_play=1"
+  ],
+  "end": [
+    "00:20:24 R018_REVIEW_END checks=13 fail=0"
+  ],
+  "checks_ok": true,
+  "host_finalize_exceptions": 2,
+  "host_muted": true,
+  "log": "D:\\Projects\\tsuki-otome\\.local\\R018-review-targeted\\checks3\\stdout.txt",
+  "patch_sha256": "79d42364d6bd6cde1e91ebe2c7156b02eae0ce1239c24844c08f216e4d56fc1b"
+}

@@ -17,10 +17,11 @@ global.CFG.canOperate=function(o) {
     if(a=="SystemVoice"){
         // Original config/main.s: the four character buttons are enabled by
         // \vexs,#SystemVoiceEnable_<role> (existence; a declared 0 counts),
-        // random needs at least one enabled role, none is always available.
+        // Original sums the four lock states and locks random when any is
+        // locked: all four roles must exist. none is always available.
         if(o.argument=="none")return true;
         if(typeof global.QSysVoice=="undefined")return false;
-        if(o.argument=="random")return global.QSysVoice.anyUnlocked();
+        if(o.argument=="random")return global.QSysVoice.allUnlocked();
         var code=global.QSysVoiceData.names[o.argument];
         return code!==void && code!="" && global.QSysVoice.unlocked(code);
     }
@@ -295,6 +296,7 @@ global.CFG.resetPage=function() {
  if(global.CFG.page=="voice") {
   for(var i=0;i<global.SourceConfig.voice_names.count;i++) {var n=global.SourceConfig.voice_names[i];global.CFG.vals["Voice_"+n]=100;global.CFG.vals["VoiceMute_"+n]=0;}
  } else {var keys=groups[global.CFG.page];for(var i=0;i<keys.count;i++)global.CFG.vals[keys[i]]=global.SourceConfig.defaults[keys[i]];if(global.CFG.page=="text")global.CFG.vals.FontChosen=0;}
+ if(global.CFG.page=="sound" && typeof global.QSysVoice!="undefined")global.QSysVoice.setSelected(global.CFG.vals.SystemVoice);
  global.CFG.apply("TextSpeed",false);global.CFG.apply("MasterVolume",false);global.CFG.apply("WindowAlpha",false);global.CFG.apply("FontName",false);
  global.CFG.persist();global.CFG.refresh();
 };
