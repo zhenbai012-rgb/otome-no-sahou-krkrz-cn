@@ -1,0 +1,148 @@
+{
+  "schema": "R018-artifacts-1",
+  "round": "R018",
+  "generated_at": "2026-11-27T00:20:00+08:00",
+  "task": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R018-task-dsh-2026-11-26.md",
+    "sha256": "12687cfa54ed9a5ca1ff4fcd1f5ddbc4a8b39d80278d9d191ca5225730f48765",
+    "commit": "d647d06",
+    "verified": true
+  },
+  "source_baseline": "b681ce2",
+  "production_commit": "b662079",
+  "provider": {
+    "provider": "deepseek-harness",
+    "driver": "acpRegistry",
+    "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
+    "executed_model": "unknown"
+  },
+  "task_id": "node:delegated-task:command%3Amcp%3A8ba1e577-d273-4cc9-9424-27b4cce99a44%3Adelegate-task%3Atsuki-R018-systemvoice-title60-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3A8ba1e577-d273-4cc9-9424-27b4cce99a44%3Adelegate-task%3Atsuki-R018-systemvoice-title60-dsh-flash1017",
+  "apk": {
+    "path": "E:/tsuki-r018-20261126-1/TsukiOtome-Android-0.3.3-r018-Upgrade.apk",
+    "bytes": 40733381,
+    "sha256": "c142c01148f8a99c8c652f68d5b4d0c2b48d64ba390209df2c4784e6c57ae2d5",
+    "package": "local.tsukiotome.probe",
+    "version_code": 35,
+    "version_name": "0.3.3-r018",
+    "target_sdk": 36,
+    "abi": "arm64-v8a",
+    "signature_cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+    "upgrade_shell": true,
+    "requires_existing_media": true,
+    "standalone_complete_apk": false,
+    "native_libraries": {
+      "libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+      "libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+      "libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+    },
+    "validation": "E:/tsuki-r018-20261126-1/apk-validation.json"
+  },
+  "patch": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/out/patch.xp3",
+    "bytes": 8219823,
+    "sha256": "3385503313712fcadb0c9cbcf2a9473867b5e28626f2ef0443c4cf63fe4f9e0f",
+    "entries": 875,
+    "scripts": 851,
+    "v34_scripts": 849,
+    "changed": [
+      "scenario/first.ks",
+      "startup.tjs",
+      "system/config.ks",
+      "system/qlie_routes.ks",
+      "system/qlie_title.ks",
+      "system/saveload.ks",
+      "system/source_config.ks",
+      "system/tsuki_accept_config.tjs"
+    ],
+    "added_scripts": ["system/qlie_sysvoice.ks", "system/qlie_sysvoice_data.tjs"],
+    "added_media": 24,
+    "r017_abmp_excluded": true,
+    "receipt": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/out/R018-patch.json",
+    "receipt_sha256": "ac7b27d5f3a3caec6c2d28c905fc491dcf0429ad8c5702d91f5f05fbdb9a17c8"
+  },
+  "data_dependency": {
+    "name": "data.xp3",
+    "bytes": 4206065114,
+    "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56",
+    "parts": [],
+    "reuse_only": true,
+    "source": "v34 verified phone media (E:/tsuki-r014-20261126-1/TsukiOtome-Android-0.3.2-r014-Full.apk)",
+    "present_in_apk": false
+  },
+  "voice_media": {
+    "source": "extracted/data7/ボイス (original PC data7; 28 OGGs)",
+    "added_to_patch": "sp02..sp07 for LUN/MIN/UFJ/MIZ (24 files)",
+    "already_in_v34_data": "sp01 logo voices (4 files)",
+    "archive_path": "data7/ボイス/<code>_sp0<1-7>.ogg",
+    "mounts": ["patch.xp3>data7/", "patch.xp3>data7/ボイス/"]
+  },
+  "production_root": "D:/Projects/tsuki-otome",
+  "production_files": {
+    "tsuki-krkr-audit/krkr/system/qlie_sysvoice.ks": "b3aad61f1c0b8f8270f2de831c1b314e5b9ca4e323373a5c0c4894b67461687c",
+    "tsuki-krkr-audit/krkr/system/qlie_sysvoice_data.tjs": "7865381dc470e7eecc33fcb5c01ba9ff5f290934c5fb4ba474805035279bf98c",
+    "tsuki-krkr-audit/krkr/system/qlie_title.ks": "277e28dd2b0d4c2f2f618b8eba02f1446e498de3cdfa771a06d9f0845cb86944",
+    "tsuki-krkr-audit/krkr/system/qlie_routes.ks": "35544eb09a0265764e318cb1f86f1085f3731a0f797a0f8f0b0b678b0c389709",
+    "tsuki-krkr-audit/krkr/system/source_config.ks": "07acbb0e9bd3e4ef5fd642f101e6ba9b986bf96b36ebc3dacb6b7aee745a4400",
+    "tsuki-krkr-audit/pipeline/build_sysvoice_data.py": "cbc009e61728e302acd6017d84a5b43208e22ac3446993e54c679bd0755196d7",
+    "tsuki-krkr-audit/pipeline/build_r018_apk.py": "6aa8d4ccb3ae668a0ab9dd8d68e5ef7f58c77935bfdffefd980c7fb117098e4f",
+    "tsuki-krkr-audit/pipeline/stage_r018_candidate.py": "e02e633c90b343506dbe7ac3cb1849d332ff158d580da259af4566513547b449",
+    "tsuki-krkr-audit/pipeline/r018_host.py": "f339753f9556ad951354cfcda9af8b7ef1a9b9f48b4ce789b564c8356f08177b",
+    "tsuki-krkr-audit/pipeline/stage_run.py": "d36c1553e553999f9f60a69635711a615ba310f98f68db7487d07d123bddea50",
+    "tsuki-krkr-audit/pipeline/full_payload.py": "e41f8e0641fd974a2f55b734c00383028732975523a490559ba3c6329aa11fad",
+    "tsuki-krkr-audit/pipeline/build_ui_assets.py": "a3298432b8b61bb179c8534d7a5bc2eb89b31a33024c1c73db9c3a68fed3d305",
+    "tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java": "b7c1daeae8e6542ec79b644b4584d800c23f90e541ee30496ec491084ce83d24"
+  },
+  "evidence": {
+    "summary": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/evidence/R018-evidence.json",
+    "summary_sha256": "f3ec721dd7ca613a169531b6946d222070f707f57b12ada5fe5c800458517d9e",
+    "sysvoice_matrix_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice2/stdout.txt",
+    "sysvoice_matrix_sha256": "661f540b5eef8539081e5ceeb14a8fddf6c23d84e281a44891a5688fd2ba045a",
+    "sysvoice_persist_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice_read/stdout.txt",
+    "sysvoice_missing_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice-neg/stdout.txt",
+    "title_new_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/title-new/stdout.txt",
+    "title_old_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/title-old/stdout.txt",
+    "title_pixel_new_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/seed-new/stdout.txt",
+    "title_pixel_old_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/seed-old/stdout.txt",
+    "title_tick_intervals_csv": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/evidence/title_tick_intervals.csv",
+    "rgba_bmp_dir_new": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/seed-new",
+    "rgba_bmp_dir_old": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/seed-old"
+  },
+  "host_checks": {
+    "sysvoice_passed": 50,
+    "sysvoice_failed": 0,
+    "persistence_second_process": true,
+    "empty_save_title": true,
+    "missing_file_negative": true,
+    "random_no_repeat": true,
+    "unlock_existence_zero": true,
+    "volume_255_maps_to_local_100": true,
+    "cfg_close_200": true,
+    "generic_stop_250": true,
+    "late_fade_replacement": true,
+    "title_cap_interval_ms": 16.6666666666667,
+    "title_host_actual_hz_new": 33.951587551084565,
+    "title_host_actual_hz_old": 29.987373737373737,
+    "title_full_rgba_equal_times_ms": [0, 500, 1500, 3500, 5200, 6000],
+    "title_pause_resume": true,
+    "deterministic_test_only": "Math.random seeded to 0.25 before ABMP load; mouse cursor fixed at 640"
+  },
+  "android_device_verified": false,
+  "untested": [
+    "install/upgrade over v34 on Xiaomi14 Android16",
+    "reuse of the phone's existing 4.2 GB data.xp3",
+    "audible system-voice playback and volume on device",
+    "title real device update/present FPS and thermal",
+    "device save/system-variable persistence across process restart",
+    "one-shot correctness/fixedab acceptance in this upgrade package",
+    "requires-existing-media missing negative on a real device (DEX strings only)"
+  ],
+  "known_limitations": [
+    "The APK is a normal playable upgrade candidate, not a standalone complete APK; it needs v34 prepared media.",
+    "Host title cap is 60 Hz but actual host updates are ~34 Hz because CPU rendering costs ~29 ms/frame; no Android FPS claim.",
+    "R017 GPU/native atlas experiment and its native library are not included.",
+    "Full RGBA equality is from deterministic host runs with test-only random/cursor fixation; it is not an Android frame comparison.",
+    "saveload.ks has no tracked literal source; it is generated by pipeline/build_ui_assets.py and the packaged text equals the generator output."
+  ],
+  "next": "Stop for GPT independent review. After review: budgeted preloading production round, then one hotspot direct-GPU family (max two implementation rounds). Do not revive R017."
+}
