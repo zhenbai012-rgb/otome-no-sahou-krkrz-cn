@@ -1,0 +1,347 @@
+{
+  "schema": "R007-artifacts-1",
+  "generated": "2026-11-26T13:38:31+08:00",
+  "baseline": {
+    "task_doc": "9b3e5ff",
+    "source": "1222aaf",
+    "branch": "tsuki-otome"
+  },
+  "agent": {
+    "provider": "deepseek-harness",
+    "model": [
+      "qw",
+      "deepseek-v4.1-flash-1017"
+    ],
+    "mode": "shared"
+  },
+  "device_source": {
+    "attachment": "C:\\Users\\27828\\.t3\\userdata\\attachments\\26424315-2d0b-41e5-bb94-a2ef253127e3-6c2b70fc-3b5f-45aa-a739-5da9b9d8de66-zip.zip",
+    "attachment_sha256": "479d8242bb4aa7ec3038efbf411a0aa21db4730462f2f8e1155eb3380b55cb5d",
+    "import_dir": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/device-imports/R007-xiaomi14-20261126",
+    "modified": false,
+    "benchmark_run": "20261126-083831",
+    "benchmark": "12 pass / 663 frames / renderStats observed / no console or process receipt",
+    "correctness_run": "20261126-083942",
+    "correctness": "18 pairs of c1 only; 00 differs, 01..17 equal; no result/trace/console/terminal",
+    "android_pass": false
+  },
+  "root_cause": [
+    "old fixture captured QTransitions.snapshot() of kag.fore.base in two different onFrame ticks; ambient title/system UI changed between the A and B tick, so device frame 00 A showed startup UI and B was black",
+    "old result/trace text was encoded with one fillRect per 3 characters; per-case archives are multi-MB and could not be located when the process stopped",
+    "old sticky-failure path set failed without finish(); onFrame then returned forever (black screen, no result/trace/terminal), reproduced by the injected write failure before the R007 guard",
+    "R006 SD_PLATFORM emitted raw System.osName (contains spaces) and strict field parsing failed",
+    "Debug.logLocation=System.dataPath resolves to app savedata/, so the launcher looked for krkr.console.log in the wrong directory; process exit was never observed"
+  ],
+  "changes": {
+    "capture": "same-callback A/B via live render into fixture-owned offscreen screens (owner subtree only); progress layer excluded; readiness by real state, not sleep",
+    "progress": "visible top bar with sample/frame/stage; per-stage SD_CKPT progress.txt",
+    "io": "native Array.save text (UTF-16LE+BOM) for result/traces/checkpoints; BMP only bounded fallback; io-roundtrip probe with 5 lines including CJK and 3000-char line",
+    "terminal": "SD_EOF result, exit-stage checkpoint, forced finish on sticky failure, ApplicationExitInfo observation (exit_code only for REASON_EXIT_SELF)",
+    "platform": "os_enc/os_len encoded free text; R006 legacy reader narrowly scoped",
+    "logs": "Java searches app-private savedata/root/files/cache and copies real console with console-source.json"
+  },
+  "source_files": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\android\\probe\\shutter_android_fixture.tjs",
+      "bytes": 66848,
+      "sha256": "51254cb5aa6dd3b40d80139519e948706c2f50fd3fdc89212bc989c4ea3f7858"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\android\\shutterdiag\\java\\jp\\wamsoft\\krkrz\\shutterdiag\\ShutterDiagActivity.java",
+      "bytes": 41269,
+      "sha256": "35ac050f143d4162d39b5e9dd5c7a78ea0806abf1a0706bba6bc1fa25f508bd2"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\build_shutter_android_diag.py",
+      "bytes": 36310,
+      "sha256": "5a3f7f38652a38e8b6f8fbe9874231440073957d15b16e603676b2a470847ba3"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\run_shutter_android_host.py",
+      "bytes": 7013,
+      "sha256": "d30101a7356dcb69c3fcab40c35f221d766c9f33fe7589134f2a467d4e41ed02"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\pipeline\\verify_shutter_android.py",
+      "bytes": 114818,
+      "sha256": "ba14523a7be8106b86fa91460770fc85f9b1bc2b6712fb88e206c008fbd10c07"
+    }
+  ],
+  "apk": {
+    "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\TsukiOtome-ShutterDiag-R007-debug.apk",
+    "bytes": 136516549,
+    "sha256": "d7b3cbb575a3fdacb55390bd7b0aaf83dea8f5711f462318ab2d0b837811ab98",
+    "package": "org.tsukiotome.shutterdiag",
+    "version_code": 5003,
+    "version_name": "R007-0.1",
+    "target_sdk": 36,
+    "min_sdk": 29,
+    "abi": "arm64-v8a",
+    "signature": "R005 CN=R005 Shutter Diagnostic",
+    "cert_sha256": "e9b1d0816b7f2aca6946937f59028f6bf7a70d282657d357334882cdc61a9c1b",
+    "native_hashes": {
+      "libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+      "libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+      "libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753"
+    },
+    "validation": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\apk-validation.json",
+      "bytes": 6111,
+      "sha256": "1f87f31d70f2f082ed199a78e5be7d86802d46e8ecf2e79d91780796290f63e2"
+    },
+    "overall_ok": true
+  },
+  "data_xp3": {
+    "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\data.xp3",
+    "bytes": 98440116,
+    "sha256": "b1b124cbff69b96f72f59c24c11d56713443a8bd8d031e28759a38b77676fa25",
+    "files": 746,
+    "role": "diagnostic media closure inside APK"
+  },
+  "evidence": {
+    "small_2frames": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\small-2frames",
+      "bytes": 1230142,
+      "tree_sha256": "b557af831b7cc7f74d55d3cec9cb4c2a8cbc91aec4954bcfb00c5b94b6b20d7c",
+      "files": 13,
+      "kind": "host correctness subset 2 frames"
+    },
+    "c1_tail_19frames": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\c1-tail-19frames",
+      "bytes": 55059007,
+      "tree_sha256": "2303dd9ba08434c13f7a872ee9e76e96a3e2d9f679550f455a84f709d29a66a4",
+      "files": 47,
+      "kind": "host c1 all 19 frames incl t=3001"
+    },
+    "correctness_62frames": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\correctness-62frames",
+      "bytes": 141962246,
+      "tree_sha256": "25bbeb463c498823ec584ad2fbb5e292551e9c7c39196ad962bcd15bdb736304",
+      "files": 150,
+      "kind": "host full correctness once"
+    },
+    "benchmark_12passes": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\benchmark-12passes",
+      "bytes": 438260,
+      "tree_sha256": "6b01811f11af177364798639164d01ab42751a7f46848bc9be208e9af36ecf65",
+      "files": 8,
+      "kind": "host full benchmark once"
+    },
+    "write_failure_negative": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\write-failure-negative",
+      "bytes": 275710,
+      "tree_sha256": "aa710442d1bbb460b0e5bc1718288b96f3d0ca9df24de27f938b1714909b6f04",
+      "files": 11,
+      "kind": "injected result-path write failure"
+    }
+  },
+  "validations": {
+    "small": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\validations\\small-2frames.json",
+      "bytes": 2837,
+      "sha256": "493884fa23f4a4a4d570c2825b1bd98adebfd71a87a9cf03c27100233766295d",
+      "summary": {
+        "ok": true,
+        "complete": true,
+        "device_pass": false,
+        "frames": 2,
+        "content_frames": 2,
+        "distinct_images": 2,
+        "last_checkpoint": {
+          "seq": "15",
+          "stage": "exit",
+          "mode": "correctness",
+          "run": "host-correctness-20261126-132226",
+          "ticks": "13742407",
+          "done": "2",
+          "total": "2"
+        },
+        "failures": []
+      },
+      "run": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\small-2frames\\run"
+    },
+    "c1": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\validations\\c1-tail-19frames.json",
+      "bytes": 2861,
+      "sha256": "7b4f14ac5cb9b4db6dbd4b52111cb6a0eca7a9bf64c750a7bc0afdefd75f89a2",
+      "summary": {
+        "ok": true,
+        "complete": true,
+        "device_pass": false,
+        "frames": 19,
+        "content_frames": 19,
+        "distinct_images": 13,
+        "last_checkpoint": {
+          "seq": "83",
+          "stage": "exit",
+          "mode": "correctness",
+          "run": "host-correctness-20261126-133217",
+          "ticks": "14349123",
+          "done": "19",
+          "total": "19"
+        },
+        "failures": []
+      },
+      "run": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\c1-tail-19frames\\run"
+    },
+    "correctness": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\validations\\correctness-62frames.json",
+      "bytes": 2982,
+      "sha256": "785d61758eeb5022bd099ff5e5a6cb0453e45501caeeafde004915a2de3ae3aa",
+      "summary": {
+        "ok": true,
+        "complete": true,
+        "device_pass": false,
+        "frames": 62,
+        "image_pairs": 62,
+        "traces": 62,
+        "controls": 6,
+        "content_frames": 62,
+        "distinct_images": 39,
+        "last_checkpoint": {
+          "seq": "264",
+          "stage": "exit",
+          "mode": "correctness",
+          "run": "host-correctness-20261126-132733",
+          "ticks": "14082957",
+          "done": "62",
+          "total": "62"
+        },
+        "failures": []
+      },
+      "run": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\correctness-62frames\\run"
+    },
+    "benchmark": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\validations\\benchmark-12passes.json",
+      "bytes": 5861,
+      "sha256": "99c353541266d2ec1d92e1bc1ef10a1a115891724c30197ad1fed563862506a6",
+      "summary": {
+        "ok": true,
+        "complete": true,
+        "device_pass": false,
+        "frames": 1516,
+        "passes": 12,
+        "zero_ms": 570,
+        "rs_supported": 0,
+        "rs_observation": "unsupported",
+        "last_checkpoint": {
+          "seq": "17",
+          "stage": "exit",
+          "mode": "benchmark",
+          "run": "host-benchmark-20261126-132945",
+          "ticks": "14212607",
+          "done": "0",
+          "total": "62"
+        },
+        "failures": []
+      },
+      "run": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\benchmark-12passes\\run"
+    },
+    "write_failure": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\validations\\write-failure-negative.json",
+      "bytes": 939,
+      "sha256": "585cf19f09c226f494ffcb8628ef097fa5d9597e2e14795b488dc4ecb1d5c252",
+      "summary": {
+        "ok": false,
+        "complete": false,
+        "device_pass": false,
+        "last_checkpoint": {
+          "seq": "8",
+          "stage": "exit",
+          "mode": "correctness",
+          "run": "host-correctness-20261126-132512",
+          "ticks": "13907421",
+          "done": "1",
+          "total": "2"
+        },
+        "failures": [
+          "result.trace.txt/.bmp missing"
+        ]
+      },
+      "run": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\write-failure-negative\\run"
+    },
+    "device_r006_legacy": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\validations\\device-r006-benchmark-legacy.json",
+      "bytes": 4425,
+      "sha256": "09af3d29c9bcc8c175a76bf5665c81a43760689c0acf14d4c17106bc27a14b2b",
+      "summary": {
+        "ok": true,
+        "complete": false,
+        "device_pass": false,
+        "frames": 663,
+        "passes": 12,
+        "zero_ms": 0,
+        "rs_supported": 1,
+        "rs_observation": "observed",
+        "last_checkpoint": {},
+        "failures": []
+      },
+      "run": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-xiaomi14-20261126\\runs\\20261126-083831"
+    },
+    "selftest": {
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\validations\\verifier-selftest.json",
+      "bytes": 18226,
+      "sha256": "5513becb0a48e550949c61649293bd2422bda957e63d8e7de13e5ef3b81ebf84",
+      "probes": 50,
+      "ok": true
+    }
+  },
+  "commands": [
+    {
+      "cmd": "py -3.14 -X utf8 pipeline/run_shutter_android_host.py --mode correctness --small --round R007-host-small-4 --timeout 120",
+      "exit": 0
+    },
+    {
+      "cmd": "py -3.14 -X utf8 pipeline/run_shutter_android_host.py --mode correctness --only-case c1-advance-t1-ec01 --round R007-host-c1-2 --timeout 240",
+      "exit": 0
+    },
+    {
+      "cmd": "py -3.14 -X utf8 pipeline/run_shutter_android_host.py --mode correctness --small --inject result-dir --round R007-host-writefail-2 --timeout 60",
+      "exit": 1,
+      "expected": "write failure terminates and leaves exit checkpoint"
+    },
+    {
+      "cmd": "py -3.14 -X utf8 pipeline/run_shutter_android_host.py --mode correctness --round R007-host-full-1 --timeout 300",
+      "exit": 0
+    },
+    {
+      "cmd": "py -3.14 -X utf8 pipeline/run_shutter_android_host.py --mode benchmark --round R007-host-benchmark-2 --timeout 240",
+      "exit": 0
+    },
+    {
+      "cmd": "py -3.14 -X utf8 pipeline/verify_shutter_android.py --selftest",
+      "exit": 0,
+      "probes": 50
+    },
+    {
+      "cmd": "py -3.14 -X utf8 pipeline/build_shutter_android_diag.py --round R007-android-20261126-2 --version-code 5003 --version-name R007-0.1 --schema R007-android-1",
+      "exit": 0
+    }
+  ],
+  "not_tested": [
+    "Android real device R007",
+    "ApplicationExitInfo real reason/status",
+    "R007 device 62 frames and 12 passes",
+    "Android log path presence",
+    "tablet/other device",
+    "formal APK/full APK",
+    "GPU/performance"
+  ],
+  "failed_attempts": [
+    "new Array() throws in the host engine build; replaced with []",
+    "non-live QABMP render rejects projected quads; switched to live render plus off-screen screen",
+    "in-engine Font creation/console read emitted exception dumps; removed",
+    "in-engine write negatives polluted console; moved to host injection and verifier selftest",
+    "embedded SD_BM_ROWS rows were invisible to text readers; split into one line per frame"
+  ],
+  "boundaries": {
+    "production_planned_default": "false",
+    "production_module_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "native_rebuild": false,
+    "full_apk": false,
+    "algorithm_change": false,
+    "performance_decision": "withheld"
+  },
+  "device_pass": false,
+  "commit": "3de66ac"
+}
