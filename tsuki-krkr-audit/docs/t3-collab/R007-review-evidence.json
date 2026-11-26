@@ -1,0 +1,567 @@
+{
+  "engine_launches": 0,
+  "benchmark_probes": {
+    "sticky_failure": {
+      "accepted": false,
+      "failures": [
+        "result: failure marker 'SD_FAIL' in 'SD_FAIL injected_failure'"
+      ]
+    },
+    "cleanup_error": {
+      "accepted": false,
+      "failures": [
+        "pass seq=0: errors='release_failed'",
+        "pass seq=1: errors='release_failed'",
+        "pass seq=2: errors='release_failed'",
+        "pass seq=3: errors='release_failed'",
+        "pass seq=4: errors='release_failed'"
+      ]
+    },
+    "frozen_time": {
+      "accepted": false,
+      "failures": [
+        "pass seq=0/frame 1: tick not strictly increasing",
+        "pass seq=0/frame 1: gap 0 < frame gate 16",
+        "pass seq=0/frame 2: tick not strictly increasing",
+        "pass seq=0/frame 2: gap 0 < frame gate 16",
+        "pass seq=0/frame 3: tick not strictly increasing"
+      ]
+    },
+    "negative_render": {
+      "accepted": false,
+      "failures": [
+        "SD_BM_FRAME: render_ms=-134 < 0",
+        "SD_BM_FRAME: render_ms=-34 < 0",
+        "SD_BM_FRAME: render_ms=-36 < 0",
+        "SD_BM_FRAME: render_ms=-34 < 0",
+        "SD_BM_FRAME: render_ms=-36 < 0"
+      ]
+    },
+    "duplicate_key": {
+      "accepted": false,
+      "failures": [
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'"
+      ]
+    }
+  },
+  "correctness_probes": {
+    "sticky_failure": {
+      "accepted": false,
+      "failures": [
+        "result: failure marker 'SD_FAIL' in 'SD_FAIL injected_failure'",
+        "result: text terminator 'SD_FAIL injected_failure' is not SD_EOF"
+      ]
+    },
+    "cleanup_error": {
+      "accepted": false,
+      "failures": [
+        "SD_CANCEL errors='release_failed'",
+        "clean: SD_CLEAN errors='release_failed'"
+      ]
+    },
+    "wrong_time": {
+      "accepted": false,
+      "failures": [
+        "frame c1-advance-t1-ec01-01: t '0' != 16",
+        "frame c1-advance-t1-ec01-02: t '0' != 33",
+        "frame c1-advance-t1-ec01-03: t '0' != 100",
+        "frame c1-advance-t1-ec01-04: t '0' != 250",
+        "frame c1-advance-t1-ec01-05: t '0' != 499"
+      ]
+    }
+  },
+  "apk_sha256": "d7b3cbb575a3fdacb55390bd7b0aaf83dea8f5711f462318ab2d0b837811ab98",
+  "data_sha256": "b1b124cbff69b96f72f59c24c11d56713443a8bd8d031e28759a38b77676fa25",
+  "native": {
+    "lib/arm64-v8a/libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+    "lib/arm64-v8a/libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+    "lib/arm64-v8a/libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+  },
+  "fixture_embedded": true,
+  "correctness_positive": {
+    "ok": true,
+    "complete": true,
+    "device_pass": false,
+    "failures": [],
+    "mode": "correctness",
+    "frames": 62,
+    "traces": 62,
+    "image_pairs": 62,
+    "diff_frames": 0,
+    "controls": 6,
+    "content_frames": 62,
+    "distinct_images": 39,
+    "planned_a": 0,
+    "planned_b": 81,
+    "trace_counts": {
+      "nodes": 8298,
+      "clocks": 124,
+      "events": 46,
+      "sounds": 22
+    },
+    "console": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\correctness-62frames\\run\\krkr.console.log",
+      "sd_end_count": 1,
+      "sd_clean_count": 1
+    },
+    "process": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\correctness-62frames\\run\\process.json",
+      "exit_code": 0,
+      "timed_out": false,
+      "state": "known",
+      "raw": {
+        "schema": "R007-host-process-1",
+        "command": [
+          "D:\\Projects\\tsuki-otome\\.local\\R007-host-full-1\\run-correctness\\tvpwin32.exe"
+        ],
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_ms": 43602,
+        "engine": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\runtime\\run\\tvpwin32.exe",
+        "engine_sha256": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f",
+        "started_at": "2026-11-26T13:28:18+08:00"
+      }
+    },
+    "checkpoint": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\correctness-62frames\\run\\progress.txt",
+      "count": 264,
+      "last": {
+        "seq": "264",
+        "stage": "exit",
+        "mode": "correctness",
+        "run": "host-correctness-20261126-132733",
+        "ticks": "14082957",
+        "done": "62",
+        "total": "62"
+      },
+      "final_stage": "exit"
+    },
+    "io": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\correctness-62frames\\run\\io-roundtrip.txt",
+      "bytes": 6088,
+      "sha256": "8ed1a5a3da215553e46379c13fa169f54892f45b1d538b86c8acbdbf53b039b7",
+      "lines": 5,
+      "load_supported": "1",
+      "roundtrip": "1"
+    },
+    "platform": {
+      "platform": "unknown",
+      "openGLES": "-1",
+      "os_enc": "01k02202701x02802g02c00101b01h00100i00h00f00h00f00i00n00j00l001",
+      "os_len": "21",
+      "processors": "8",
+      "exe_bits": "32",
+      "os_text": "Windows NT 10.0.1624 ",
+      "legacy": "0"
+    },
+    "schema": "R007-host-proto-1",
+    "summary": {
+      "ok": "1",
+      "mode": "correctness",
+      "failed": "0",
+      "error": "none"
+    },
+    "last_checkpoint": {
+      "seq": "264",
+      "stage": "exit",
+      "mode": "correctness",
+      "run": "host-correctness-20261126-132733",
+      "ticks": "14082957",
+      "done": "62",
+      "total": "62"
+    }
+  },
+  "benchmark_positive": {
+    "ok": true,
+    "complete": true,
+    "device_pass": false,
+    "failures": [],
+    "mode": "benchmark",
+    "passes": 12,
+    "frames": 1516,
+    "zero_ms": 570,
+    "formal": {
+      "1": {
+        "path": "A",
+        "seq": 3,
+        "frames": 140,
+        "sum_ms": 1884,
+        "median_ms": 17.0,
+        "zero_ms": 59,
+        "max_ms": 36,
+        "rows": 140
+      },
+      "2": {
+        "path": "B",
+        "seq": 4,
+        "frames": 153,
+        "sum_ms": 1880,
+        "median_ms": 15.0,
+        "zero_ms": 46,
+        "max_ms": 30,
+        "rows": 153
+      },
+      "3": {
+        "path": "B",
+        "seq": 5,
+        "frames": 152,
+        "sum_ms": 1854,
+        "median_ms": 15.0,
+        "zero_ms": 60,
+        "max_ms": 32,
+        "rows": 152
+      },
+      "4": {
+        "path": "A",
+        "seq": 6,
+        "frames": 139,
+        "sum_ms": 1881,
+        "median_ms": 18.0,
+        "zero_ms": 60,
+        "max_ms": 39,
+        "rows": 139
+      },
+      "5": {
+        "path": "A",
+        "seq": 7,
+        "frames": 139,
+        "sum_ms": 1884,
+        "median_ms": 18.0,
+        "zero_ms": 57,
+        "max_ms": 37,
+        "rows": 139
+      },
+      "6": {
+        "path": "B",
+        "seq": 8,
+        "frames": 152,
+        "sum_ms": 1852,
+        "median_ms": 15.0,
+        "zero_ms": 59,
+        "max_ms": 32,
+        "rows": 152
+      },
+      "7": {
+        "path": "B",
+        "seq": 9,
+        "frames": 151,
+        "sum_ms": 1868,
+        "median_ms": 15.0,
+        "zero_ms": 58,
+        "max_ms": 32,
+        "rows": 151
+      },
+      "8": {
+        "path": "A",
+        "seq": 10,
+        "frames": 139,
+        "sum_ms": 1884,
+        "median_ms": 18.0,
+        "zero_ms": 58,
+        "max_ms": 36,
+        "rows": 139
+      }
+    },
+    "pairs": [
+      {
+        "a": 1,
+        "b": 2,
+        "a_frames": 140,
+        "b_frames": 153,
+        "a_sum_ms": 1884,
+        "b_sum_ms": 1880,
+        "ratio": 0.9978768577494692,
+        "a_median_ms": 17.0,
+        "b_median_ms": 15.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      },
+      {
+        "a": 4,
+        "b": 3,
+        "a_frames": 139,
+        "b_frames": 152,
+        "a_sum_ms": 1881,
+        "b_sum_ms": 1854,
+        "ratio": 0.9856459330143541,
+        "a_median_ms": 18.0,
+        "b_median_ms": 15.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "a_frames": 139,
+        "b_frames": 152,
+        "a_sum_ms": 1884,
+        "b_sum_ms": 1852,
+        "ratio": 0.9830148619957537,
+        "a_median_ms": 18.0,
+        "b_median_ms": 15.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      },
+      {
+        "a": 8,
+        "b": 7,
+        "a_frames": 139,
+        "b_frames": 151,
+        "a_sum_ms": 1884,
+        "b_sum_ms": 1868,
+        "ratio": 0.9915074309978769,
+        "a_median_ms": 18.0,
+        "b_median_ms": 15.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      }
+    ],
+    "drift_medians": [
+      31.0,
+      31.0
+    ],
+    "drift_ratio": 0.0,
+    "rs_supported": 0,
+    "rs_effective": [
+      0
+    ],
+    "rs_observation": "unsupported",
+    "target_hz": 60,
+    "call_cost_ms": {
+      "n": 1516,
+      "min": 0,
+      "p50": 16.0,
+      "p95": 32.0,
+      "max": 134,
+      "zero": 570
+    },
+    "real_frame_intervals_ms": {
+      "n": 1504,
+      "median": 17.0,
+      "max": 136
+    },
+    "note": "Protocol/data validation only; no retain/reject decision, no host_candidate, no S/R/C selection. Different frame counts or sampling times are not a same-workload comparison.",
+    "console": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\benchmark-12passes\\run\\krkr.console.log",
+      "sd_end_count": 1,
+      "sd_clean_count": 1
+    },
+    "process": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\benchmark-12passes\\run\\process.json",
+      "exit_code": 0,
+      "timed_out": false,
+      "state": "known",
+      "raw": {
+        "schema": "R007-host-process-1",
+        "command": [
+          "D:\\Projects\\tsuki-otome\\.local\\R007-host-benchmark-2\\run-benchmark\\tvpwin32.exe"
+        ],
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_ms": 41574,
+        "engine": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\runtime\\run\\tvpwin32.exe",
+        "engine_sha256": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f",
+        "started_at": "2026-11-26T13:30:28+08:00"
+      }
+    },
+    "checkpoint": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\host-evidence\\benchmark-12passes\\run\\progress.txt",
+      "count": 17,
+      "last": {
+        "seq": "17",
+        "stage": "exit",
+        "mode": "benchmark",
+        "run": "host-benchmark-20261126-132945",
+        "ticks": "14212607",
+        "done": "0",
+        "total": "62"
+      },
+      "final_stage": "exit"
+    },
+    "platform": {
+      "platform": "unknown",
+      "openGLES": "-1",
+      "os_enc": "01k02202701x02802g02c00101b01h00100i00h00f00h00f00i00n00j00l001",
+      "os_len": "21",
+      "processors": "8",
+      "exe_bits": "32",
+      "os_text": "Windows NT 10.0.1624 ",
+      "legacy": "0"
+    },
+    "schema": "R007-host-proto-1",
+    "summary": {
+      "ok": "1",
+      "mode": "benchmark",
+      "failed": "0",
+      "error": "none"
+    },
+    "last_checkpoint": {
+      "seq": "17",
+      "stage": "exit",
+      "mode": "benchmark",
+      "run": "host-benchmark-20261126-132945",
+      "ticks": "14212607",
+      "done": "0",
+      "total": "62"
+    }
+  },
+  "android_device_verified": false,
+  "write_failure_process": {
+    "schema": "R007-host-process-1",
+    "command": [
+      "D:\\Projects\\tsuki-otome\\.local\\R007-host-writefail-2\\run-correctness\\tvpwin32.exe"
+    ],
+    "exit_code": 1,
+    "timed_out": false,
+    "elapsed_ms": 9713,
+    "engine": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\runtime\\run\\tvpwin32.exe",
+    "engine_sha256": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f",
+    "started_at": "2026-11-26T13:25:23+08:00"
+  },
+  "write_failure_checkpoint_tail": [
+    "SD_CKPT seq=4 stage=stage mode=correctness run=host-correctness-20261126-132512 ticks=13906972 done=0 total=2",
+    "SD_CKPT seq=5 stage=stage mode=correctness run=host-correctness-20261126-132512 ticks=13907115 done=0 total=2",
+    "SD_CKPT_EOF lines=7"
+  ],
+  "io_raw": {
+    "bytes": 6088,
+    "lines": 5,
+    "long_line_characters": 3000,
+    "sha256": "8ed1a5a3da215553e46379c13fa169f54892f45b1d538b86c8acbdbf53b039b7"
+  },
+  "apk_tools": {
+    "zipalign_exit": 0,
+    "signature_exit": 0,
+    "aapt_exit": 0,
+    "certificate_sha256": "e9b1d0816b7f2aca6946937f59028f6bf7a70d282657d357334882cdc61a9c1b",
+    "version_code": 5003,
+    "abi": "arm64-v8a",
+    "target_sdk": 36
+  },
+  "collection_scope": "isolated live owner subtree; not final whole-scene composition proof",
+  "process_observation_caveat": "Recheck raw exit timestamps against request and next run; Java tolerance permits earlier exits, so process.json alone is not trusted.",
+  "final_review_fix_artifact": {
+    "apk": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\review-fix\\TsukiOtome-ShutterDiag-R007-0.2-debug.apk",
+    "sha256": "68b5ef15d4c552f7f3d49d23eeb618278c1e20dbe7c837dca5e40fdb957bf913",
+    "bytes": 136516577,
+    "version_code": 5004,
+    "version_name": "R007-0.2",
+    "fixture_sha256": "cb997385e2c213a46b5dc65907e0d05fd6d585b9bc2d21f9aac7da1541897132",
+    "data_sha256": "e470f2f9df41014d3c072bf77307a4096e0bc3a33cea24db805d16e7016510e5",
+    "native": {
+      "libkrkrz.so": {
+        "bytes": 15826576,
+        "sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+        "source": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\stripped_native_libs\\debug\\stripDebugDebugSymbols\\out\\lib\\arm64-v8a\\libkrkrz.so"
+      },
+      "libSDL3.so": {
+        "bytes": 2358640,
+        "sha256": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+        "source": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\stripped_native_libs\\debug\\stripDebugDebugSymbols\\out\\lib\\arm64-v8a\\libSDL3.so"
+      },
+      "libc++_shared.so": {
+        "bytes": 1253544,
+        "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+        "source": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\stripped_native_libs\\debug\\stripDebugDebugSymbols\\out\\lib\\arm64-v8a\\libc++_shared.so"
+      }
+    },
+    "validation_ok": true,
+    "small_validation": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\review-fix\\small-validation.json",
+    "original_full_host_evidence_version": "R007-0.1; no render changes in review fix",
+    "device_pass": false,
+    "review_fix": "checkpoint string inclusion; remove duplicate done; rename pass seq to pass_seq",
+    "source_commit": "596269dd3798d0f8064451fca6b3bd15697dda89"
+  },
+  "small_fix_test": {
+    "ok": true,
+    "complete": true,
+    "device_pass": false,
+    "failures": [],
+    "mode": "smoke",
+    "result": "D:\\Projects\\tsuki-otome\\.local\\R007-gpt-checkpoint-fix2\\run-correctness\\diag\\host-correctness-20261126-134607\\result.trace.txt",
+    "frames": 2,
+    "content_frames": 2,
+    "distinct_images": 2,
+    "node_frames": 2,
+    "io": {
+      "present": true,
+      "path": "D:\\Projects\\tsuki-otome\\.local\\R007-gpt-checkpoint-fix2\\run-correctness\\diag\\host-correctness-20261126-134607\\io-roundtrip.txt",
+      "bytes": 6088,
+      "sha256": "8ed1a5a3da215553e46379c13fa169f54892f45b1d538b86c8acbdbf53b039b7",
+      "lines": 5,
+      "load_supported": "1",
+      "roundtrip": "1"
+    },
+    "checkpoint": {
+      "present": true,
+      "path": "D:\\Projects\\tsuki-otome\\.local\\R007-gpt-checkpoint-fix2\\run-correctness\\diag\\host-correctness-20261126-134607\\progress.txt",
+      "count": 15,
+      "last": {
+        "seq": "15",
+        "stage": "exit",
+        "mode": "correctness",
+        "run": "host-correctness-20261126-134607",
+        "ticks": "15162966",
+        "done": "2",
+        "total": "2",
+        "phase": "exit",
+        "ok": "1"
+      },
+      "final_stage": "exit"
+    },
+    "platform": {
+      "platform": "unknown",
+      "openGLES": "-1",
+      "os_enc": "01k02202701x02802g02c00101b01h00100i00h00f00h00f00i00n00j00l001",
+      "os_len": "21",
+      "processors": "8",
+      "exe_bits": "32",
+      "os_text": "Windows NT 10.0.1624 ",
+      "legacy": "0"
+    },
+    "process": {
+      "present": true,
+      "path": "D:\\Projects\\tsuki-otome\\.local\\R007-gpt-checkpoint-fix2\\run-correctness\\diag\\host-correctness-20261126-134607\\process.json",
+      "exit_code": 0,
+      "timed_out": false,
+      "state": "known",
+      "raw": {
+        "schema": "R007-host-process-1",
+        "command": [
+          "D:\\Projects\\tsuki-otome\\.local\\R007-gpt-checkpoint-fix2\\run-correctness\\tvpwin32.exe"
+        ],
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_ms": 10104,
+        "engine": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\runtime\\run\\tvpwin32.exe",
+        "engine_sha256": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f",
+        "started_at": "2026-11-26T13:46:18+08:00"
+      }
+    },
+    "console": {
+      "present": true,
+      "path": "D:\\Projects\\tsuki-otome\\.local\\R007-gpt-checkpoint-fix2\\run-correctness\\diag\\host-correctness-20261126-134607\\krkr.console.log",
+      "sd_end_count": 1,
+      "sd_clean_count": 1
+    },
+    "last_checkpoint": {
+      "seq": "15",
+      "stage": "exit",
+      "mode": "correctness",
+      "run": "host-correctness-20261126-134607",
+      "ticks": "15162966",
+      "done": "2",
+      "total": "2",
+      "phase": "exit",
+      "ok": "1"
+    },
+    "note": "Smoke/partial validation only; not the full 62-frame protocol and never an Android PASS."
+  }
+}

@@ -3,13 +3,13 @@
   "t3_collaboration": {
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
-    "latest_review": "docs/t3-collab/R006-review-2026-11-26.md",
-    "review_verdict": "ACCEPT_FOR_DEVICE_COLLECTION",
+    "latest_review": "docs/t3-collab/R007-review-2026-11-26.md",
+    "review_verdict": "ACCEPT_FOR_XIAOMI14_CORRECTNESS_RETEST",
     "current_task": "docs/t3-collab/R007-task-dsh-2026-11-26.md",
     "scope": "Host measurement repairs accepted; prepare isolated Android shutter diagnostic APK and existing backend counters; production planned stays disabled",
-    "phase": "xiaomi14_correctness_incomplete_repair",
-    "diagnostic_apk": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R006-android-20261126-1/TsukiOtome-ShutterDiag-R006-debug.apk",
-    "diagnostic_apk_sha256": "359ff3d24715193f4e039f80a14632405b725d5e441bd0202f8e040b51d7a820",
+    "phase": "awaiting_xiaomi14_correctness_export",
+    "diagnostic_apk": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R007-android-20261126-1\\review-fix\\TsukiOtome-ShutterDiag-R007-0.2-debug.apk",
+    "diagnostic_apk_sha256": "68b5ef15d4c552f7f3d49d23eeb618278c1e20dbe7c837dca5e40fdb957bf913",
     "latest_device_review": "docs/t3-collab/R006-device-review-2026-11-26.md",
     "device_correctness_verified": false
   },
