@@ -700,8 +700,13 @@ def _check_console(run: Path, failures: list[str], mode: str,
     if provenance is not None:
         result.update(_check_console_provenance(run, provenance, text, path, request, schema,
                                                 failures, strict))
-    elif schema.startswith("R008") and strict:
-        failures.append("console: provenance console-source.json missing")
+    else:
+        # Legacy R005-R007 host files had no provenance sidecar; keep their
+        # previous "console present and parsed" semantics. R008 must carry
+        # console-source.json or it is not complete.
+        result["complete"] = not schema.startswith("R008")
+        if schema.startswith("R008") and strict:
+            failures.append("console: provenance console-source.json missing")
     if path is not None and path.name == "native-console.txt" and schema.startswith("R008") and strict:
         failures.append("console: fixture/TJS native-console.txt is not a complete engine console")
     return result
