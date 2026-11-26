@@ -3,10 +3,13 @@
   "t3_collaboration": {
     "state": "docs/t3-collab/state.json",
     "goals": "docs/t3-collab/goal-map.md",
-    "latest_review": "docs/t3-collab/R005-review-2026-11-26.md",
-    "review_verdict": "REWORK_ANDROID_DIAGNOSTIC_PROTOCOL",
+    "latest_review": "docs/t3-collab/R006-review-2026-11-26.md",
+    "review_verdict": "ACCEPT_FOR_DEVICE_COLLECTION",
     "current_task": "docs/t3-collab/R006-task-dsh-2026-11-26.md",
-    "scope": "Host measurement repairs accepted; prepare isolated Android shutter diagnostic APK and existing backend counters; production planned stays disabled"
+    "scope": "Host measurement repairs accepted; prepare isolated Android shutter diagnostic APK and existing backend counters; production planned stays disabled",
+    "phase": "awaiting_user_device_exports",
+    "diagnostic_apk": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R006-android-20261126-1/TsukiOtome-ShutterDiag-R006-debug.apk",
+    "diagnostic_apk_sha256": "359ff3d24715193f4e039f80a14632405b725d5e441bd0202f8e040b51d7a820"
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",

@@ -1,0 +1,292 @@
+{
+  "engine_launches": 0,
+  "benchmark_probes": {
+    "sticky_failure": {
+      "accepted": false,
+      "failures": [
+        "result: failure marker 'SD_FAIL' in 'SD_FAIL injected_failure'"
+      ]
+    },
+    "cleanup_error": {
+      "accepted": false,
+      "failures": [
+        "pass seq=0: errors='release_failed'",
+        "pass seq=1: errors='release_failed'",
+        "pass seq=2: errors='release_failed'",
+        "pass seq=3: errors='release_failed'",
+        "pass seq=4: errors='release_failed'"
+      ]
+    },
+    "frozen_time": {
+      "accepted": false,
+      "failures": [
+        "pass seq=0/frame 1: tick not strictly increasing",
+        "pass seq=0/frame 1: gap 0 < frame gate 16",
+        "pass seq=0/frame 2: tick not strictly increasing",
+        "pass seq=0/frame 2: gap 0 < frame gate 16",
+        "pass seq=0/frame 3: tick not strictly increasing"
+      ]
+    },
+    "negative_render": {
+      "accepted": false,
+      "failures": [
+        "SD_BM_FRAME: render_ms=-127 < 0",
+        "SD_BM_FRAME: render_ms=-33 < 0",
+        "SD_BM_FRAME: render_ms=-34 < 0",
+        "SD_BM_FRAME: render_ms=-33 < 0",
+        "SD_BM_FRAME: render_ms=-33 < 0"
+      ]
+    },
+    "duplicate_key": {
+      "accepted": false,
+      "failures": [
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'"
+      ]
+    }
+  },
+  "correctness_probes": {
+    "sticky_failure": {
+      "accepted": false,
+      "failures": [
+        "result: failure marker 'SD_FAIL' in 'SD_FAIL injected_failure'"
+      ]
+    },
+    "cleanup_error": {
+      "accepted": false,
+      "failures": [
+        "SD_CANCEL errors='release_failed'",
+        "clean: SD_CLEAN errors='release_failed'"
+      ]
+    },
+    "wrong_time": {
+      "accepted": false,
+      "failures": [
+        "frame c1-advance-t1-ec01-01: t '0' != 16",
+        "frame c1-advance-t1-ec01-02: t '0' != 33",
+        "frame c1-advance-t1-ec01-03: t '0' != 100",
+        "frame c1-advance-t1-ec01-04: t '0' != 250",
+        "frame c1-advance-t1-ec01-05: t '0' != 499"
+      ]
+    }
+  },
+  "apk_sha256": "359ff3d24715193f4e039f80a14632405b725d5e441bd0202f8e040b51d7a820",
+  "data_sha256": "63a60a403ec45fa164601f856c030016d2291cf9b7673531177de7d17b488a3f",
+  "native": {
+    "lib/arm64-v8a/libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+    "lib/arm64-v8a/libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+    "lib/arm64-v8a/libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+  },
+  "fixture_embedded": true,
+  "correctness_positive": {
+    "ok": true,
+    "failures": [],
+    "mode": "correctness",
+    "frames": 62,
+    "traces": 62,
+    "image_pairs": 62,
+    "diff_frames": 0,
+    "controls": 6,
+    "planned_a": 0,
+    "planned_b": 81,
+    "trace_counts": {
+      "nodes": 8298,
+      "clocks": 124,
+      "events": 46,
+      "sounds": 22
+    },
+    "console": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R006-android-20261126-1\\host-protocol\\correctness\\krkr.console.log",
+      "sd_end_count": 1,
+      "sd_clean_count": 1
+    },
+    "summary": {
+      "ok": "1",
+      "mode": "correctness",
+      "failed": "0",
+      "error": "none"
+    }
+  },
+  "benchmark_positive": {
+    "ok": true,
+    "failures": [],
+    "mode": "benchmark",
+    "passes": 12,
+    "frames": 1565,
+    "zero_ms": 609,
+    "formal": {
+      "1": {
+        "path": "A",
+        "seq": 3,
+        "frames": 144,
+        "sum_ms": 1913,
+        "median_ms": 17.0,
+        "zero_ms": 61,
+        "max_ms": 35,
+        "rows": 144
+      },
+      "2": {
+        "path": "B",
+        "seq": 4,
+        "frames": 156,
+        "sum_ms": 1862,
+        "median_ms": 14.0,
+        "zero_ms": 60,
+        "max_ms": 30,
+        "rows": 156
+      },
+      "3": {
+        "path": "B",
+        "seq": 5,
+        "frames": 156,
+        "sum_ms": 1860,
+        "median_ms": 14.0,
+        "zero_ms": 60,
+        "max_ms": 31,
+        "rows": 156
+      },
+      "4": {
+        "path": "A",
+        "seq": 6,
+        "frames": 144,
+        "sum_ms": 1910,
+        "median_ms": 17.0,
+        "zero_ms": 61,
+        "max_ms": 36,
+        "rows": 144
+      },
+      "5": {
+        "path": "A",
+        "seq": 7,
+        "frames": 144,
+        "sum_ms": 1889,
+        "median_ms": 17.0,
+        "zero_ms": 63,
+        "max_ms": 34,
+        "rows": 144
+      },
+      "6": {
+        "path": "B",
+        "seq": 8,
+        "frames": 157,
+        "sum_ms": 1864,
+        "median_ms": 14.0,
+        "zero_ms": 62,
+        "max_ms": 31,
+        "rows": 157
+      },
+      "7": {
+        "path": "B",
+        "seq": 9,
+        "frames": 157,
+        "sum_ms": 1855,
+        "median_ms": 14.0,
+        "zero_ms": 63,
+        "max_ms": 30,
+        "rows": 157
+      },
+      "8": {
+        "path": "A",
+        "seq": 10,
+        "frames": 143,
+        "sum_ms": 1909,
+        "median_ms": 17.0,
+        "zero_ms": 59,
+        "max_ms": 34,
+        "rows": 143
+      }
+    },
+    "pairs": [
+      {
+        "a": 1,
+        "b": 2,
+        "a_frames": 144,
+        "b_frames": 156,
+        "a_sum_ms": 1913,
+        "b_sum_ms": 1862,
+        "ratio": 0.9733403031887088,
+        "a_median_ms": 17.0,
+        "b_median_ms": 14.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      },
+      {
+        "a": 4,
+        "b": 3,
+        "a_frames": 144,
+        "b_frames": 156,
+        "a_sum_ms": 1910,
+        "b_sum_ms": 1860,
+        "ratio": 0.9738219895287958,
+        "a_median_ms": 17.0,
+        "b_median_ms": 14.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "a_frames": 144,
+        "b_frames": 157,
+        "a_sum_ms": 1889,
+        "b_sum_ms": 1864,
+        "ratio": 0.9867654843832716,
+        "a_median_ms": 17.0,
+        "b_median_ms": 14.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      },
+      {
+        "a": 8,
+        "b": 7,
+        "a_frames": 143,
+        "b_frames": 157,
+        "a_sum_ms": 1909,
+        "b_sum_ms": 1855,
+        "ratio": 0.9717129387113672,
+        "a_median_ms": 17.0,
+        "b_median_ms": 14.0,
+        "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+      }
+    ],
+    "drift_medians": [
+      29.0,
+      30.0
+    ],
+    "drift_ratio": 0.034482758620689655,
+    "rs_supported": 0,
+    "rs_effective": [
+      0
+    ],
+    "rs_observation": "unsupported",
+    "target_hz": 60,
+    "call_cost_ms": {
+      "n": 1565,
+      "min": 0,
+      "p50": 15.0,
+      "p95": 31.0,
+      "max": 127,
+      "zero": 609
+    },
+    "real_frame_intervals_ms": {
+      "n": 1553,
+      "median": 16.0,
+      "max": 129
+    },
+    "note": "Protocol/data validation only; no retain/reject decision, no host_candidate, no S/R/C selection. Different frame counts or sampling times are not a same-workload comparison.",
+    "console": {
+      "present": true,
+      "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\R006-android-20261126-1\\host-protocol\\benchmark\\krkr.console.log",
+      "sd_end_count": 1,
+      "sd_clean_count": 1
+    },
+    "summary": {
+      "ok": "1",
+      "mode": "benchmark",
+      "failed": "0",
+      "error": "none"
+    }
+  },
+  "android_device_verified": false
+}
