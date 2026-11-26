@@ -1,0 +1,128 @@
+// R017 node-raster CPU oracle fixture (test-only).
+//
+// Runs the *actual* host CPU rasterizers (Layer.affineCopy and
+// Layer.qlieQuad) for a generated case list, and dumps raw pixels plus the
+// source layers as decimal ARGB lines.  It never touches the GPU bridge.
+if (typeof global.SD_CFG == "undefined") {
+    global.Debug.message("R017_ORACLE missing_config");
+    global.System.exit(2);
+}
+if (typeof global.ORACLE_CASES == "undefined") {
+    global.Scripts.execStorage("oracle/cases.tjs");
+}
+if (typeof global.ORACLE_CASES == "undefined") {
+    global.Debug.message("R017_ORACLE missing_cases");
+    global.System.exit(3);
+}
+
+global.ORACLE = %[];
+global.ORACLE.base = global.System.exePath + "diag/r017-node-oracle/";
+global.ORACLE.sources = %[];
+global.ORACLE.sourceNames = [];
+global.ORACLE.sourcePaths = [];
+
+global.ORACLE.pad8 = function (v) {
+    var hex = "0123456789abcdef", s = "", n = int(v);
+    for (var i = 0; i < 8; i++) { s = hex.substr(n & 15, 1) + s; n = n >> 4; }
+    return s;
+};
+global.ORACLE.dumpLayer = function (layer, path) {
+    var w = int(layer.imageWidth), h = int(layer.imageHeight), lines = [];
+    for (var y = 0; y < h; y++) {
+        var row = "";
+        for (var x = 0; x < w; x++) row += global.ORACLE.pad8(layer.getMainPixel(x, y));
+        lines.push(row);
+    }
+    var a = [];
+    for (var i = 0; i < lines.count; i++) a.push(lines[i]);
+    a.save(path);
+    return w + "x" + h;
+};
+
+global.ORACLE.run = function () {
+try {
+    // Dump each unique source once so the desktop harness uses the exact same
+    // decoded TVP bytes, not a second PNG decoder.
+    for (var i = 0; i < global.ORACLE_CASES.count; i++) {
+        var c = global.ORACLE_CASES[i], sp = "" + c.src;
+        if (global.ORACLE.sources[sp] === void) {
+            global.Debug.message("R017_STEP image_begin " + sp + " exists=" + int(global.Storages.isExistentStorage(sp)));
+            var src = global.QABMP.image(sp);
+            global.Debug.message("R017_STEP image_ok " + int(src.imageWidth) + "x" + int(src.imageHeight));
+            global.ORACLE.sources[sp] = src;
+            global.ORACLE.sourcePaths.push(sp);
+            var si = global.ORACLE.sourceNames.count;
+            global.ORACLE.sourceNames.push("source" + si + ".txt");
+            global.Debug.message("R017_STEP dump_begin " + sp);
+            global.ORACLE.dumpLayer(src, global.ORACLE.base + "source" + si + ".txt");
+            global.Debug.message("R017_STEP dump_ok " + sp);
+        }
+    }
+
+    for (var i = 0; i < global.ORACLE_CASES.count; i++) {
+        var c = global.ORACLE_CASES[i];
+        global.Debug.message("R017_STEP case_begin " + c.name);
+        var src = global.ORACLE.sources["" + c.src];
+        var dst = global.QABMP.layer(int(c.dw), int(c.dh));
+        global.Debug.message("R017_STEP layer_ok " + c.name);
+        dst.face = global.dfAlpha;
+        dst.fillRect(0, 0, int(c.dw), int(c.dh), 0);
+        global.Debug.message("R017_STEP fill_ok " + c.name);
+        if (int(c.mode) == 1) {
+            var xy = c.xy;
+            global.Debug.message("R017_STEP quad_begin " + c.name);
+            global.Layer.qlieQuad(dst.mainImageBufferForWrite, dst.mainImageBufferPitch,
+                dst.imageWidth, dst.imageHeight,
+                src.mainImageBuffer, src.mainImageBufferPitch, src.imageWidth, src.imageHeight,
+                int(c.rect[0]), int(c.rect[1]), int(c.rect[2]), int(c.rect[3]),
+                xy[0], xy[1], xy[2], xy[3], xy[4], xy[5], xy[6], xy[7]);
+            global.Debug.message("R017_STEP quad_ok " + c.name);
+        } else {
+            var m = c.mat;
+            global.Debug.message("R017_STEP affine_begin " + c.name);
+            dst.affineCopy(src, int(c.rect[0]), int(c.rect[1]), int(c.rect[2]), int(c.rect[3]),
+                true, m[0], m[1], m[2], m[3], m[4], m[5], global.stLinear);
+            global.Debug.message("R017_STEP affine_ok " + c.name);
+        }
+        global.ORACLE.dumpLayer(dst, global.ORACLE.base + "pixels/" + c.name + ".txt");
+        try { if (dst isvalid) invalidate dst; } catch (e0) { }
+    }
+
+    var meta = [];
+    meta.push("schema=R017-node-oracle-1");
+    meta.push("cases=" + global.ORACLE_CASES.count);
+    meta.push("sources=" + global.ORACLE.sourceNames.count);
+    for (var i = 0; i < global.ORACLE.sourceNames.count; i++)
+        meta.push("source=" + global.ORACLE.sourceNames[i] + "|" + global.ORACLE.sourcePaths[i]);
+    meta.push("production_sha256=" + global.SD_CFG.production_sha256);
+    meta.push("ORACLE_END");
+    var ma = [];
+    for (var i = 0; i < meta.count; i++) ma.push(meta[i]);
+    ma.save(global.ORACLE.base + "meta.txt");
+} catch (e) {
+    var em = "";
+    try { em = (e === void ? "void" : (typeof e == "String" ? e : (e.message === void ? "" : e.message))); } catch (ignored) { em = ""; }
+    global.Debug.message("R017_ORACLE_FAIL " + em);
+    global.System.exit(4);
+}
+global.Debug.message("R017_ORACLE_DONE");
+global.System.exit(0);
+};
+
+// AfterInit runs before the scenario loads the QLIE system modules.  Defer the
+// oracle until QABMP exists and the patched first.ks reports the same readiness
+// marker the production diagnostics use.
+global.ORACLE.started = false;
+global.ORACLE.tick = function () {
+    if (global.ORACLE.started) return;
+    if (typeof global.QABMP == "undefined") return;
+    if (typeof global.SHAB_SYSTEM_READY != "undefined" && !global.SHAB_SYSTEM_READY) return;
+    global.ORACLE.started = true;
+    global.ORACLE.run();
+};
+try {
+    global.System.addContinuousHandler(global.ORACLE.tick);
+} catch (e3) {
+    global.Debug.message("R017_ORACLE_FAIL handler " + e3);
+    global.System.exit(5);
+}

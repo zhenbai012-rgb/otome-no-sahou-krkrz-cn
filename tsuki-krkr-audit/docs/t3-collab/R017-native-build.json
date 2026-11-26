@@ -1,0 +1,35 @@
+{
+  "schema": "R017-native-build-1",
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "generator": "Ninja (existing CMake cache)",
+  "clean_or_full_rebuild": false,
+  "global_flags_added_or_changed": false,
+  "media_copied": false,
+  "dry_run": "ninja -C <cache> -n krkrz -> [1/3] LayerIntf.o, [2/3] SDLOGLDrawDevice.o, [3/3] link",
+  "build1_failure": "LayerIntf.cpp compile failed from a text-encoding splice; source restored from byte backup and re-spliced binary-safe",
+  "build2": "[1/3] SDLOGLDrawDevice.o [2/3] LayerIntf.o [3/3] link exit 0",
+  "build3": "[1/2] SDLOGLDrawDevice.o [2/2] link exit 0 (final shader/plan)",
+  "rebuilt_tus_final": [
+    "sdl3/visual/SDLOGLDrawDevice.cpp.o"
+  ],
+  "link_steps": 2,
+  "lib": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
+  "lib_bytes": 98275984,
+  "lib_sha256": "aff4de87e72da9c7f18abeac460c4009def39eabf1dddea779a27f5677d1df98",
+  "symbols": [
+    "_Z18TVPGetQLieGpuAtlasv",
+    "_Z25TVPRegisterQLieGpuContextP13iTVPGLContext"
+  ],
+  "before_source_hashes": {
+    "common/visual/LayerIntf.cpp": "bb5b8c124b28a4695705d4dcb37f40f29600f5947c8dde8e44de6376dbbe53bf",
+    "sdl3/visual/SDLOGLDrawDevice.cpp": "08301c1ddccb186d3f32fff565a1f702d514968aa3e385f81556e729ab3b92ec"
+  },
+  "final_source_hashes": {
+    "common/visual/LayerIntf.cpp": "6146b6a97abd41378d36ddb7946c04aa8ec407384c6413adf88d5d917741758d",
+    "sdl3/visual/SDLOGLDrawDevice.cpp": "d3fb870c2622ab8d82b814e06faa0b0957b10d17ec5221019bb8cc8c78018bc8",
+    "common/visual/tsuki_qlie_gpu.h": "f5d3e0806c7f224e1848b1062e0ee70e351789382c8b0f24474c5048d1814007",
+    "common/visual/tsuki_qlie_atlas_plan.h": "b2fd1c4502ddf1efeac0efc137999ca10548deb8faf59ae68d0440190e81343c",
+    "common/visual/tsuki_qlie_atlas_shader.h": "7d13b5cbceb3b7e8c38d1f1c2b1ad321001215ecdb0ce9e522e2ed4576ce845a"
+  },
+  "note": "Existing production cache reused; only the changed TU(s) and link. No clean or full ARM64 rebuild."
+}

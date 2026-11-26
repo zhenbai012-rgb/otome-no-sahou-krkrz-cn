@@ -115,6 +115,7 @@ def main() -> int:
     parser.add_argument("--only-case", default="")
     parser.add_argument("--max-frames", type=int, default=0)
     parser.add_argument("--inject", choices=["none", "result-dir", "frame-dir"], default="none")
+    parser.add_argument("--fixture", default="")
     args = parser.parse_args()
 
     stamp = datetime.now(BJT).strftime("%Y%m%d-%H%M%S")
@@ -130,12 +131,13 @@ def main() -> int:
     if args.mode == "profile":
         files, info, xp3, identity = builder.prepare_payload(
             "host", work, build_id, version_code=5007, version_name="R011-0.1",
-            profile=True)
+            profile=True, fixture_path=args.fixture)
         identity["schema"] = "R010-diagnostic-1"
     else:
         files, info, xp3, identity = builder.prepare_payload(
             "host", work, build_id, version_code=5005, version_name="R008-0.1",
-            small=args.small, only_case=args.only_case, max_frames=args.max_frames)
+            small=args.small, only_case=args.only_case, max_frames=args.max_frames,
+            fixture_path=args.fixture)
         identity["schema"] = "R008-diagnostic-1"
     identity["host_platform"] = "host"
     identity["console_engine"] = {

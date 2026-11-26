@@ -20,9 +20,9 @@ if(typeof global.TsukiShutterPlanned=="undefined")global.TsukiShutterPlanned=fal
 // random tables, owners or queued events. A native failure disables the flag
 // and replays the same ordered list through the CPU path once.
 if(typeof global.TsukiShutterGpu=="undefined")global.TsukiShutterGpu=false;
-global.QABMP=%[plannedEnabled:global.TsukiShutterPlanned===true,gpuEnabled:global.TsukiShutterGpu===true,gpuKey:"1be2e8efa5133184d067155f",gpuFailed:false,raw:%[],random:[],instances:[],timer:void,stats:%[raster:0,pixels:0,paint:0,resize:0,loads:0,shared:0,planned:0,gpuFrames:0,gpuQuads:0,gpuFallbacks:0]];
+global.QABMP=%[plannedEnabled:global.TsukiShutterPlanned===true,gpuEnabled:global.TsukiShutterGpu===true,gpuKey:"1be2e8efa5133184d067155f",gpuFailed:false,raw:%[],random:[],instances:[],timer:void,gpuSerial:0,stats:%[raster:0,pixels:0,paint:0,resize:0,loads:0,shared:0,planned:0,gpuFrames:0,gpuQuads:0,gpuFallbacks:0,gpuEmptyFrames:0]];
 for(var i=0;i<1024;i++)global.QABMP.random.push(int(global.Math.random()*16777216));
-global.QABMP.layer=function(w,h){var l=new global.Layer(global.kag,global.kag.fore.base);l.visible=false;l.hitThreshold=256;l.setImageSize(global.Math.max(1,w),global.Math.max(1,h));l.setSize(global.Math.max(1,w),global.Math.max(1,h));l.face=global.dfAlpha;l.holdAlpha=false;l.qRevision=0;return l;};
+global.QABMP.layer=function(w,h){var l=new global.Layer(global.kag,global.kag.fore.base);l.visible=false;l.hitThreshold=256;l.setImageSize(global.Math.max(1,w),global.Math.max(1,h));l.setSize(global.Math.max(1,w),global.Math.max(1,h));l.face=global.dfAlpha;l.holdAlpha=false;l.qRevision=0;l.qGpuId=++global.QABMP.gpuSerial;return l;};
 global.QABMP.setPlannedEnabled=function(enabled){
  enabled=(enabled===true);
  global.TsukiShutterPlanned=enabled;
@@ -37,12 +37,14 @@ global.QABMP.setGpuEnabled=function(enabled){
  return enabled;
 };
 global.QABMP.gpuStatsGet=function(){
- if(typeof global.Layer.qlieGpuStats=="undefined")return [];
- return global.Layer.qlieGpuStats();
+ if(typeof global.Layer.qlieGpuAtlasStats=="undefined")return [];
+ return global.Layer.qlieGpuAtlasStats();
 };
 global.QABMP.gpuStatsReset=function(){
- if(typeof global.Layer.qlieGpuStatsReset!="undefined")global.Layer.qlieGpuStatsReset();
+ if(typeof global.Layer.qlieGpuAtlasReset!="undefined")global.Layer.qlieGpuAtlasReset();
 };
+global.QABMP.gpuStatsNames=["frames","raster_items","cache_hit_items","draws","fallbacks","empty_frames","upload_calls","upload_bytes","plan_upload_calls","plan_upload_bytes","texture_creates","texture_evictions","readback_calls","readback_bytes","copy_bytes","atlas_bytes","source_cache_bytes","source_cache_peak_bytes","plan_ns","submit_ns","gpu_ns","readback_ns","scatter_ns","total_ns","atlas_w","atlas_h","atlas_used_h"];
+global.QABMP.gpuTraceGet=function(owner){return owner.gpuTrace===void?[]:owner.gpuTrace;};
 global.QABMP.cache=%[keys:[],used:%[],bytes:0,limit:67108864];
 global.QABMP.image=function(storage){var q=global.QABMP,c=q.cache,l=q.raw[storage],now=global.System.getTickCount();c.used[storage]=now;if(l===void){l=q.layer(1,1);l.loadImages(storage);l.qCacheBytes=l.imageWidth*l.imageHeight*4;q.raw[storage]=l;c.keys.push(storage);c.bytes+=l.qCacheBytes;if(c.bytes>c.limit){var keep=[];for(var i=0;i<c.keys.count;i++){var k=c.keys[i],old=q.raw[k];if(k!=storage && now-(+c.used[k])>1000 && c.bytes>c.limit){c.bytes-=old.qCacheBytes;invalidate old;delete q.raw[k];delete c.used[k];}else keep.push(k);}c.keys=keep;}}return l;};
 // ABLayer solid rectangles have physical dimensions, not a one-pixel texture.
@@ -213,70 +215,89 @@ global.QABMP.paint=function(owner,source,rgba,add,key){
  if(cache.sig!=sig || cache.revision!=revision || cache.source!==source){var l=cache.layer;if(l.imageWidth!=source.imageWidth || l.imageHeight!=source.imageHeight)l.setImageSize(source.imageWidth,source.imageHeight);l.face=global.dfAlpha;l.copyRect(0,0,source,0,0,source.imageWidth,source.imageHeight);l.adjustGamma(1,add[0],add[0]+rgba[0],1,add[1],add[1]+rgba[1],1,add[2],add[2]+rgba[2]);l.qRevision++;cache.sig=sig;cache.revision=revision;cache.source=source;global.QABMP.stats.paint++;}
  return cache.layer;
 };
-global.QABMP.gpuAppend=function(owner,src,rect,mat,opacity,blend,projected,left,top,right,bottom,xy){
+global.QABMP.gpuAppend=function(owner,src,rect,mat,opacity,blend,projected,left,top,right,bottom,xy,finalMat,raster,cardId){
  if(owner.gpuSources===void)owner.gpuSources=[];
- if(owner.gpuItems===void)owner.gpuItems=[];
+ if(owner.gpuFlat===void)owner.gpuFlat=[];
+ if(owner.gpuReplay===void)owner.gpuReplay=[];
  var index=-1;for(var i=0;i<owner.gpuSources.count;i++)if(owner.gpuSources[i]===src){index=i;break;}
  if(index<0){owner.gpuSources.push(src);index=owner.gpuSources.count-1;}
- var item=[index,rect[0],rect[1],rect[2],rect[3]];
- for(var i=0;i<8;i++)item.push(xy[i]);
- item.push(int(opacity),blend,projected,left,top,right,bottom);
- for(var i=0;i<12;i++)item.push(mat[i]);
- owner.gpuItems.push(item);
+ // Flat native item: 32 numbers.  finalMat is the exact matrix the CPU node
+ // raster would use (project scaling already applied); the replay entry below
+ // keeps the original matrix so emit() can apply that scaling exactly once.
+ owner.gpuFlat.push(index);
+ owner.gpuFlat.push(rect[0]);owner.gpuFlat.push(rect[1]);owner.gpuFlat.push(rect[2]);owner.gpuFlat.push(rect[3]);
+ owner.gpuFlat.push(projected?1:0);owner.gpuFlat.push(raster?1:0);owner.gpuFlat.push(cardId);
+ owner.gpuFlat.push(left);owner.gpuFlat.push(top);owner.gpuFlat.push(right);owner.gpuFlat.push(bottom);
+ for(var i=0;i<12;i++)owner.gpuFlat.push(finalMat[i]);
+ for(var i=0;i<8;i++)owner.gpuFlat.push(xy[i]);
+ owner.gpuReplay.push([src,[rect[0],rect[1],rect[2],rect[3]],
+  [mat[0],mat[1],mat[2],mat[3],mat[4],mat[5],mat[6],mat[7],mat[8],mat[9],mat[10],mat[11]],
+  int(opacity),blend,projected?1:0]);
 };
 global.QABMP.gpuResetOwner=function(owner){
  if(owner.nodes!==void)for(var i=0;i<owner.nodes.count;i++)invalidate owner.nodes[i];
  owner.nodes=[];owner.nodeIndex=0;
  if(owner.root!==void){invalidate owner.root;owner.root=void;}
- owner.gpuRootMode=false;owner.gpuList=false;owner.gpuSources=[];owner.gpuItems=[];
+ owner.gpuList=false;owner.gpuSources=[];owner.gpuFlat=[];owner.gpuReplay=[];
+ owner.gpuPending=[];owner.gpuRasterCards=[];owner.gpuTrace=[];owner.gpuHitCount=0;
 };
-global.QABMP.gpuReplay=function(owner){
+global.QABMP.gpuReplay=function(owner,list){
  // Rendering-only replay after a native failure: clocks/events already ran
  // once in tree(); this must not advance them or duplicate sounds.
- var items=owner.gpuItems,sources=owner.gpuSources;
  owner.gpuList=false;
  if(owner.nodes===void)owner.nodes=[];
- for(var i=0;i<items.count;i++){
-  var it=items[i],src=sources[it[0]],rect=[it[1],it[2],it[3],it[4]],mat=[];
-  for(var j=0;j<12;j++)mat.push(it[20+j]);
-  if(it[15])global.QABMP.emitQuad(owner,src,rect,mat,it[13],it[14],void);
-  else global.QABMP.emit(owner,src,rect,mat,it[13],it[14],void);
+ for(var i=0;i<list.count;i++){
+  var r=list[i];
+  if(r[5])global.QABMP.emitQuad(owner,r[0],r[1],r[2],r[3],r[4],void);
+  else global.QABMP.emit(owner,r[0],r[1],r[2],r[3],r[4],void);
  }
- for(var i=owner.nodeIndex;i<owner.nodes.count;i++)owner.nodes[i].visible=false;
 };
 global.QABMP.render=function(owner,key,time,dst,values=void,overrides=void,motion=0,rgba=void,add=void){
  if(values===void)values=[];if(overrides===void)overrides=%[];if(rgba===void)rgba=[255,255,255,255];if(add===void)add=[0,0,0];
  owner.paint===void && (owner.paint=%[]);owner.video===void && (owner.video=%[]);
  if(owner.nodes===void)owner.nodes=[];
- var gpu=owner.live && global.QABMP.gpuEnabled && !global.QABMP.gpuFailed && key==global.QABMP.gpuKey && typeof global.Layer.qlieGpuRoot!="undefined";
- if(owner.live && owner.root!==void && (owner.gpuRootMode===true)!=gpu)global.QABMP.gpuResetOwner(owner);
+ var gpu=owner.live && global.QABMP.gpuEnabled && !global.QABMP.gpuFailed && key==global.QABMP.gpuKey && typeof global.Layer.qlieGpuAtlas!="undefined";
  if(owner.live && owner.root===void){
+  // R017 keeps the original ltBinder root and real node layers; the GPU only
+  // fills each node bitmap.  There is no transparent-root premix.
   var root=new global.Layer(global.kag,global.kag.fore.base);
-  if(gpu){root.type=global.ltAlpha;root.face=global.dfAlpha;root.holdAlpha=false;root.setImageSize(1280,720);root.setSize(1280,720);}
-  else{root.type=global.ltBinder;root.setSize(1280,720);}
-  root.setPos(0,0);root.visible=true;root.hitThreshold=256;owner.root=root;owner.gpuRootMode=gpu;
+  root.type=global.ltBinder;root.setSize(1280,720);
+  root.setPos(0,0);root.visible=true;root.hitThreshold=256;owner.root=root;
  }
  if(owner.live){owner.root.visible=true;var priority=owner.priority===void?0:owner.priority;if(owner.root.absolute!=priority)owner.root.absolute=priority;}
  owner.nodeIndex=0;
  if(!owner.live){dst.face=global.dfAlpha;dst.fillRect(0,0,dst.imageWidth,dst.imageHeight,0);dst.qRevision++;}
  if(owner.clocks===void)owner.clocks=%[];
- owner.gpuList=gpu;if(gpu){owner.gpuSources=[];owner.gpuItems=[];}
+ owner.gpuList=gpu;
+ if(gpu){owner.gpuSources=[];owner.gpuFlat=[];owner.gpuReplay=[];owner.gpuPending=[];owner.gpuRasterCards=[];owner.gpuTrace=[];owner.gpuHitCount=0;}
  global.QABMP.tree(owner,key,time,dst,values,overrides,motion,owner.matrix===void?global.QABMP.identity():owner.matrix,rgba,add,0,"root");
  if(gpu){
-  var ok=0;
-  if(owner.gpuItems.count)ok=global.Layer.qlieGpuRoot(owner.root,owner.gpuSources,owner.gpuItems,owner.gpuItems.count,1280,720);
-  if(ok==1){owner.root.update();global.QABMP.stats.gpuFrames++;global.QABMP.stats.gpuQuads+=owner.gpuItems.count;owner.gpuList=false;}
-  else{
-   // Whole-root fallback: keep the already-computed ordered list and replay
-   // it as CPU layers without re-running clocks/events or duplicating audio.
-   var items=owner.gpuItems,sources=owner.gpuSources;
+  var status=2;
+  if(owner.gpuFlat.count)status=global.Layer.qlieGpuAtlas(owner.nodes,owner.gpuSources,owner.gpuFlat,owner.gpuFlat.count/32,2048);
+  if(status==1){
+   // Native wrote every miss bitmap.  Only now publish the cache signature;
+   // a failure leaves the old signatures intact so the replay re-rasterizes.
+   for(var i=0;i<owner.gpuPending.count;i++){
+    var p=owner.gpuPending[i],l=owner.nodes[p[0]];
+    if(l!==void){l.qSignature=p[1];l.qSource=p[2];l.qSourceRevision=p[3];l.update();}
+   }
+   global.QABMP.stats.gpuFrames++;global.QABMP.stats.gpuQuads+=owner.gpuRasterCards.count;
+   owner.gpuList=false;
+  } else if(status==2){
+   // Valid empty (no miss items, or no draws): keep the original empty frame.
+   global.QABMP.stats.gpuEmptyFrames++;
+   owner.gpuList=false;
+  } else {
+   // Whole-root fallback: replay the same ordered list through the untouched
+   // CPU path.  No clock/event/sound is advanced a second time.
+   var replay=owner.gpuReplay;
    global.QABMP.stats.gpuFallbacks++;global.QABMP.gpuFailed=true;global.QABMP.setGpuEnabled(false);
    global.QABMP.gpuResetOwner(owner);
-   owner.gpuSources=sources;owner.gpuItems=items;
-   var root=new global.Layer(global.kag,global.kag.fore.base);root.type=global.ltBinder;root.setSize(1280,720);root.setPos(0,0);root.visible=true;root.hitThreshold=256;
-   owner.root=root;owner.gpuRootMode=false;owner.nodeIndex=0;
-   if(owner.live){var priority=owner.priority===void?0:owner.priority;root.absolute=priority;}
-   global.QABMP.gpuReplay(owner);
+   var root2=new global.Layer(global.kag,global.kag.fore.base);
+   root2.type=global.ltBinder;root2.setSize(1280,720);root2.setPos(0,0);root2.visible=true;root2.hitThreshold=256;
+   owner.root=root2;owner.nodeIndex=0;owner.gpuList=false;
+   if(owner.live){var priority2=owner.priority===void?0:owner.priority;root2.absolute=priority2;}
+   global.QABMP.gpuReplay(owner,replay);
   }
  }
  if(owner.live)for(var i=owner.nodeIndex;i<owner.nodes.count;i++)owner.nodes[i].visible=false;
@@ -293,8 +314,32 @@ global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
  var right=global.Math.min(1280,int(global.Math.ceil(global.Math.max(xs[0],xs[1],xs[2],xs[3])))),bottom=global.Math.min(720,int(global.Math.ceil(global.Math.max(ys[0],ys[1],ys[2],ys[3]))));
  if(right<=left || bottom<=top)return;
  if(owner.gpuList){
-  var xy=[xs[0],ys[0],xs[1],ys[1],xs[2],ys[2],xs[3],ys[3]],mode=owner.blend===void?blend:owner.blend;
-  global.QABMP.gpuAppend(owner,src,rect,mat,int(opacity),mode,0,left,top,right,bottom,xy);
+  var id=owner.nodeIndex++,l=owner.nodes[id];if(l===void){l=global.QABMP.layer(1,1);l.parent=owner.root;owner.nodes[id]=l;}
+  var mode=owner.blend===void?blend:owner.blend;
+  var signature=rect.join(",")+":"+[mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,right-left,bottom-top].join(",");
+  var revision=typeof src.qRevision=="undefined"?global.System.getTickCount():src.qRevision;
+  var gpuHit=(typeof l.qSignature!="undefined" && l.qSignature==signature && l.qSource===src && l.qSourceRevision==revision);
+  var assign=(mat[0]==1 && mat[1]==0 && mat[3]==0 && mat[4]==1 && mat[9]==left && mat[10]==top && rect[0]==0 && rect[1]==0 && right-left==w && bottom-top==h && w==src.imageWidth && h==src.imageHeight);
+  var gxy=[xs[0],ys[0],xs[1],ys[1],xs[2],ys[2],xs[3],ys[3]];
+  owner.gpuReplay.push([src,[rect[0],rect[1],rect[2],rect[3]],
+   [mat[0],mat[1],mat[2],mat[3],mat[4],mat[5],mat[6],mat[7],mat[8],mat[9],mat[10],mat[11]],
+   int(opacity),mode,0]);
+  if(gpuHit){
+   owner.gpuHitCount++;
+  }else if(assign){
+   // Original identity/aligned fast path: share the source bitmap, no raster.
+   l.assignImages(src);l.setSize(w,h);
+   l.qSignature=signature;l.qSource=src;l.qSourceRevision=revision;
+   global.QABMP.stats.shared++;
+  }else{
+   if(l.imageWidth!=right-left || l.imageHeight!=bottom-top){l.setImageSize(right-left,bottom-top);l.setSize(right-left,bottom-top);}
+   l.face=global.dfAlpha;
+   owner.gpuPending.push([id,signature,src,revision]);owner.gpuRasterCards.push(id);
+   global.QABMP.gpuAppend(owner,src,rect,mat,int(opacity),mode,0,left,top,right,bottom,gxy,mat,true,id);
+  }
+  if(owner.gpuTrace!==void)owner.gpuTrace.push([id,0,gpuHit?0:(assign?2:1),src,mat,left,top,right,bottom]);
+  if(l.left!=left || l.top!=top)l.setPos(left,top);l.opacity=int(opacity);if(l.absolute!=id)l.absolute=id;
+  l.type=(mode==7 || mode=="add")?global.ltAdditive:(mode==2?global.ltScreen:(mode==3?global.ltMultiplicative:global.ltAlpha));l.visible=true;
   return;
  }
  var id=owner.nodeIndex++,l=owner.nodes[id];if(l===void){l=global.QABMP.layer(1,1);l.parent=owner.root;owner.nodes[id]=l;}
@@ -321,7 +366,27 @@ global.QABMP.emitQuad=function(owner,src,rect,mat,opacity,blend,dst){
  var xy=global.QABMP.projectQuad(mat,rect[2],rect[3]);if(xy===void)return;
  var left=global.Math.max(0,int(global.Math.floor(global.Math.min(xy[0],xy[2],xy[4],xy[6])))),top=global.Math.max(0,int(global.Math.floor(global.Math.min(xy[1],xy[3],xy[5],xy[7]))));
  var right=global.Math.min(1280,int(global.Math.ceil(global.Math.max(xy[0],xy[2],xy[4],xy[6])))),bottom=global.Math.min(720,int(global.Math.ceil(global.Math.max(xy[1],xy[3],xy[5],xy[7]))));if(right<=left || bottom<=top)return;
- if(owner.gpuList){global.QABMP.gpuAppend(owner,src,rect,mat,int(opacity),blend,1,left,top,right,bottom,xy);return;}
+ if(owner.gpuList){
+  var id=owner.nodeIndex++,l=owner.nodes[id];if(l===void){l=global.QABMP.layer(1,1);l.parent=owner.root;owner.nodes[id]=l;}
+  var rel=[];for(var i=0;i<4;i++){rel.push(xy[i*2]-left);rel.push(xy[i*2+1]-top);}
+  var signature=rect.join(",")+":"+rel.join(",")+":"+(right-left)+","+(bottom-top),revision=typeof src.qRevision=="undefined"?-1:src.qRevision;
+  var gpuHit=(typeof l.qSignature!="undefined" && l.qSignature==signature && l.qSource===src && l.qSourceRevision==revision);
+  owner.gpuReplay.push([src,[rect[0],rect[1],rect[2],rect[3]],
+   [mat[0],mat[1],mat[2],mat[3],mat[4],mat[5],mat[6],mat[7],mat[8],mat[9],mat[10],mat[11]],
+   int(opacity),blend,1]);
+  if(gpuHit){
+   owner.gpuHitCount++;
+  }else{
+   if(l.imageWidth!=right-left || l.imageHeight!=bottom-top){l.setImageSize(right-left,bottom-top);l.setSize(right-left,bottom-top);}
+   l.face=global.dfAlpha;
+   owner.gpuPending.push([id,signature,src,revision]);owner.gpuRasterCards.push(id);
+   global.QABMP.gpuAppend(owner,src,rect,mat,int(opacity),blend,1,left,top,right,bottom,xy,mat,true,id);
+  }
+  if(owner.gpuTrace!==void)owner.gpuTrace.push([id,1,gpuHit?0:1,src,mat,left,top,right,bottom]);
+  if(l.left!=left || l.top!=top)l.setPos(left,top);l.opacity=int(opacity);if(l.absolute!=id)l.absolute=id;
+  l.type=blend==7?global.ltAdditive:(blend==2?global.ltScreen:(blend==3?global.ltMultiplicative:global.ltAlpha));l.visible=true;
+  return;
+ }
  var id=owner.nodeIndex++,l=owner.nodes[id];if(l===void){l=global.QABMP.layer(1,1);l.parent=owner.root;owner.nodes[id]=l;}
  for(var i=0;i<4;i++){xy[i*2]-=left;xy[i*2+1]-=top;}
  var signature=rect.join(",")+":"+xy.join(",")+":"+(right-left)+","+(bottom-top),revision=typeof src.qRevision=="undefined"?-1:src.qRevision;
@@ -353,7 +418,10 @@ global.QABMP.release=function(owner){
  if(owner.paint!==void){var keys=owner.paintKeys===void?[]:owner.paintKeys;for(var i=0;i<keys.count;i++)invalidate owner.paint[keys[i]].layer;}owner.paint=%[];
  if(owner.video!==void){var keys=owner.videoKeys===void?[]:owner.videoKeys;for(var i=0;i<keys.count;i++)invalidate owner.video[keys[i]];}owner.video=%[];owner.videoKeys=[];owner.paintKeys=[];owner.clocks=%[];
  if(owner.subKeys!==void)for(var i=0;i<owner.subKeys.count;i++)global.QABMP.release(owner.subOwners[owner.subKeys[i]]);owner.subOwners=%[];owner.subKeys=[];
- owner.gpuRootMode=false;owner.gpuList=false;owner.gpuSources=[];owner.gpuItems=[];
+ // Explicit owner-release cleanup for the native GPU source cache; no texture
+ // outlives the owner and the cache has its own bytes cap.
+ owner.gpuList=false;owner.gpuSources=[];owner.gpuFlat=[];owner.gpuReplay=[];owner.gpuPending=[];owner.gpuRasterCards=[];owner.gpuTrace=[];
+ if(typeof global.Layer.qlieGpuAtlasPurge!="undefined")global.Layer.qlieGpuAtlasPurge();
 };
 global.QABMP.clockStep=function(owner,path,m,time,values,size){
  var c=owner.clocks[path];

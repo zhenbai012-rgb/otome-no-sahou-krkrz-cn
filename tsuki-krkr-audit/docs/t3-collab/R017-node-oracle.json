@@ -1,0 +1,830 @@
+{
+  "schema": "R017-node-oracle-1",
+  "desktop_gl": "32-bit WGL/OpenGL 3.3 compatibility context",
+  "note": "Desktop GL node raster only; not Android GLES, not the KAG compositor, not phone performance.",
+  "production_tjs_sha256": "fd07399ed17dbe0796d9abb76dcaff65f88790792ed585fbc75f09fd464ecec1",
+  "embedded_production_tjs_sha256": "fd07399ed17dbe0796d9abb76dcaff65f88790792ed585fbc75f09fd464ecec1",
+  "xp3_sha256": "86782bdc5bd19c53a3c3c335f2a3a15d264b31d0b75e3828f8f5c3d292d224a2",
+  "fixture_sha256": "d6cdcccd73ef7d0a02aff1fef34bd965e8803961459750dce2ff2237a71e65e8",
+  "host_exit": 0,
+  "oracle_ok": true,
+  "harness_ok": true,
+  "harness_stdout": "{\n  \"cases\": 14,\n  \"atlas_w\": 2048,\n  \"atlas_h\": 512,\n  \"used_h\": 413,\n  \"draws\": 14,\n  \"readback_bytes\": 3383296,\n  \"plan_upload_bytes\": 125472,\n  \"sources\": 2\n}\n",
+  "cases": [
+    {
+      "name": "projected_identity",
+      "tested": true,
+      "mode": 1,
+      "dw": 79,
+      "dh": 66,
+      "bbox": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        79,
+        0,
+        79,
+        66,
+        0,
+        66
+      ],
+      "pixels": 5214,
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max_channel_diff": 0,
+      "first_diff": null,
+      "exact": true,
+      "plan_diff_pixels": 0,
+      "plan_first_diff": null,
+      "plan_exact": true
+    },
+    {
+      "name": "projected_fractional_translate",
+      "tested": true,
+      "mode": 1,
+      "dw": 80,
+      "dh": 67,
+      "bbox": [
+        0,
+        0,
+        80,
+        67
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0.5,
+        0.25,
+        79.5,
+        0.25,
+        79.5,
+        66.25,
+        0.5,
+        66.25
+      ],
+      "pixels": 5360,
+      "diff_pixels": 79,
+      "diff_channels": 193,
+      "max_channel_diff": 2,
+      "first_diff": {
+        "pixel": [
+          9,
+          0
+        ],
+        "cpu_bgra": [
+          145,
+          145,
+          145,
+          0
+        ],
+        "gpu_bgra": [
+          146,
+          146,
+          146,
+          0
+        ]
+      },
+      "exact": false,
+      "plan_diff_pixels": 79,
+      "plan_first_diff": {
+        "pixel": [
+          9,
+          0
+        ],
+        "cpu_bgra": [
+          145,
+          145,
+          145,
+          0
+        ],
+        "plan_bgra": [
+          146,
+          146,
+          146,
+          0
+        ]
+      },
+      "plan_exact": false
+    },
+    {
+      "name": "projected_scaled_rotate",
+      "tested": true,
+      "mode": 1,
+      "dw": 83,
+      "dh": 80,
+      "bbox": [
+        10,
+        0,
+        93,
+        80
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0.25,
+        4.5,
+        60.75,
+        -3.5,
+        82.5,
+        70.25,
+        18.0,
+        80.0
+      ],
+      "pixels": 6640,
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max_channel_diff": 0,
+      "first_diff": null,
+      "exact": true,
+      "plan_diff_pixels": 0,
+      "plan_first_diff": null,
+      "plan_exact": true
+    },
+    {
+      "name": "projected_out_of_bounds_uv",
+      "tested": true,
+      "mode": 1,
+      "dw": 74,
+      "dh": 60,
+      "bbox": [
+        2,
+        2,
+        76,
+        62
+      ],
+      "rect": [
+        -7,
+        -5,
+        79,
+        66
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        72,
+        1,
+        74,
+        58,
+        2,
+        60
+      ],
+      "pixels": 4440,
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max_channel_diff": 0,
+      "first_diff": null,
+      "exact": true,
+      "plan_diff_pixels": 0,
+      "plan_first_diff": null,
+      "plan_exact": true
+    },
+    {
+      "name": "projected_thin_near_edge",
+      "tested": true,
+      "mode": 1,
+      "dw": 78,
+      "dh": 1,
+      "bbox": [
+        0,
+        20,
+        78,
+        21
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        78,
+        0,
+        78,
+        1,
+        0,
+        1
+      ],
+      "pixels": 78,
+      "diff_pixels": 1,
+      "diff_channels": 2,
+      "max_channel_diff": 1,
+      "first_diff": {
+        "pixel": [
+          12,
+          0
+        ],
+        "cpu_bgra": [
+          252,
+          251,
+          255,
+          0
+        ],
+        "gpu_bgra": [
+          253,
+          252,
+          255,
+          0
+        ]
+      },
+      "exact": false,
+      "plan_diff_pixels": 1,
+      "plan_first_diff": {
+        "pixel": [
+          12,
+          0
+        ],
+        "cpu_bgra": [
+          252,
+          251,
+          255,
+          0
+        ],
+        "plan_bgra": [
+          253,
+          252,
+          255,
+          0
+        ]
+      },
+      "plan_exact": false
+    },
+    {
+      "name": "projected_ec02_crop_rotate",
+      "tested": true,
+      "mode": 1,
+      "dw": 509,
+      "dh": 291,
+      "bbox": [
+        11,
+        9,
+        520,
+        300
+      ],
+      "rect": [
+        100,
+        80,
+        640,
+        360
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        509,
+        35,
+        469,
+        291,
+        15,
+        271
+      ],
+      "pixels": 148119,
+      "diff_pixels": 4,
+      "diff_channels": 9,
+      "max_channel_diff": 1,
+      "first_diff": {
+        "pixel": [
+          244,
+          81
+        ],
+        "cpu_bgra": [
+          220,
+          193,
+          245,
+          0
+        ],
+        "gpu_bgra": [
+          219,
+          192,
+          244,
+          0
+        ]
+      },
+      "exact": false,
+      "plan_diff_pixels": 4,
+      "plan_first_diff": {
+        "pixel": [
+          244,
+          81
+        ],
+        "cpu_bgra": [
+          220,
+          193,
+          245,
+          0
+        ],
+        "plan_bgra": [
+          219,
+          192,
+          244,
+          0
+        ]
+      },
+      "plan_exact": false
+    },
+    {
+      "name": "affine_identity",
+      "tested": true,
+      "mode": 0,
+      "dw": 79,
+      "dh": 66,
+      "bbox": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixels": 5214,
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max_channel_diff": 0,
+      "first_diff": null,
+      "exact": true,
+      "plan_diff_pixels": 0,
+      "plan_first_diff": null,
+      "plan_exact": true
+    },
+    {
+      "name": "affine_translate_fractional",
+      "tested": true,
+      "mode": 0,
+      "dw": 80,
+      "dh": 67,
+      "bbox": [
+        0,
+        0,
+        80,
+        67
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0.5,
+        0.25
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixels": 5360,
+      "diff_pixels": 57,
+      "diff_channels": 70,
+      "max_channel_diff": 1,
+      "first_diff": {
+        "pixel": [
+          7,
+          18
+        ],
+        "cpu_bgra": [
+          254,
+          254,
+          255,
+          0
+        ],
+        "gpu_bgra": [
+          254,
+          253,
+          255,
+          0
+        ]
+      },
+      "exact": false,
+      "plan_diff_pixels": 57,
+      "plan_first_diff": {
+        "pixel": [
+          7,
+          18
+        ],
+        "cpu_bgra": [
+          254,
+          254,
+          255,
+          0
+        ],
+        "plan_bgra": [
+          254,
+          253,
+          255,
+          0
+        ]
+      },
+      "plan_exact": false
+    },
+    {
+      "name": "affine_scale_rotate",
+      "tested": true,
+      "mode": 0,
+      "dw": 64,
+      "dh": 63,
+      "bbox": [
+        16,
+        12,
+        80,
+        75
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "mat": [
+        0.62,
+        0.19,
+        -0.21,
+        0.71,
+        14.25,
+        0.5
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixels": 4032,
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max_channel_diff": 0,
+      "first_diff": null,
+      "exact": true,
+      "plan_diff_pixels": 0,
+      "plan_first_diff": null,
+      "plan_exact": true
+    },
+    {
+      "name": "affine_ec02_crop",
+      "tested": true,
+      "mode": 0,
+      "dw": 640,
+      "dh": 360,
+      "bbox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "rect": [
+        100,
+        80,
+        640,
+        360
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixels": 230400,
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max_channel_diff": 0,
+      "first_diff": null,
+      "exact": true,
+      "plan_diff_pixels": 0,
+      "plan_first_diff": null,
+      "plan_exact": true
+    },
+    {
+      "name": "c1_transform_aff79",
+      "tested": true,
+      "mode": 0,
+      "dw": 53,
+      "dh": 50,
+      "bbox": [
+        653,
+        340,
+        706,
+        390
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "mat": [
+        -0.42681366238850027,
+        -0.27086418660723466,
+        0.27086418660723466,
+        -0.42681366238850027,
+        34.20708381926488,
+        49.74078347576739
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixels": 2650,
+      "diff_pixels": 2,
+      "diff_channels": 4,
+      "max_channel_diff": 1,
+      "first_diff": {
+        "pixel": [
+          20,
+          6
+        ],
+        "cpu_bgra": [
+          241,
+          225,
+          255,
+          0
+        ],
+        "gpu_bgra": [
+          241,
+          226,
+          255,
+          0
+        ]
+      },
+      "exact": false,
+      "plan_diff_pixels": 2,
+      "plan_first_diff": {
+        "pixel": [
+          20,
+          6
+        ],
+        "cpu_bgra": [
+          241,
+          225,
+          255,
+          0
+        ],
+        "plan_bgra": [
+          241,
+          226,
+          255,
+          0
+        ]
+      },
+      "plan_exact": false
+    },
+    {
+      "name": "c1_transform_aff51",
+      "tested": true,
+      "mode": 0,
+      "dw": 36,
+      "dh": 39,
+      "bbox": [
+        669,
+        344,
+        705,
+        383
+      ],
+      "rect": [
+        0,
+        0,
+        51,
+        61
+      ],
+      "mat": [
+        -0.46491682465386175,
+        -0.19086589730613496,
+        0.19086589730613496,
+        -0.46491682465386175,
+        23.766450038177936,
+        38.85645223989894
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixels": 1404,
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max_channel_diff": 0,
+      "first_diff": null,
+      "exact": true,
+      "plan_diff_pixels": 0,
+      "plan_first_diff": null,
+      "plan_exact": true
+    },
+    {
+      "name": "c1_transform_proj79",
+      "tested": true,
+      "mode": 1,
+      "dw": 43,
+      "dh": 44,
+      "bbox": [
+        624,
+        336,
+        667,
+        380
+      ],
+      "rect": [
+        0,
+        0,
+        79,
+        66
+      ],
+      "mat": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "xy": [
+        0.8534754957003088,
+        13.37222600278028,
+        35.515634097597285,
+        0.8646670146712836,
+        42.1655648332179,
+        30.91659809160018,
+        7.960697779473776,
+        43.69775285595364
+      ],
+      "pixels": 1892,
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max_channel_diff": 0,
+      "first_diff": null,
+      "exact": true,
+      "plan_diff_pixels": 0,
+      "plan_first_diff": null,
+      "plan_exact": true
+    },
+    {
+      "name": "c1_transform_bg0",
+      "tested": true,
+      "mode": 0,
+      "dw": 1280,
+      "dh": 53,
+      "bbox": [
+        0,
+        0,
+        1280,
+        53
+      ],
+      "rect": [
+        0,
+        0,
+        1280,
+        360
+      ],
+      "mat": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -307.159914295278
+      ],
+      "xy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixels": 67840,
+      "diff_pixels": 0,
+      "diff_channels": 0,
+      "max_channel_diff": 0,
+      "first_diff": null,
+      "exact": true,
+      "plan_diff_pixels": 0,
+      "plan_first_diff": null,
+      "plan_exact": true
+    }
+  ],
+  "exact": false
+}

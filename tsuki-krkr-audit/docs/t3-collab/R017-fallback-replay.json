@@ -1,0 +1,22 @@
+{
+  "frames": 38,
+  "identical": 37,
+  "different": 1,
+  "missing": [],
+  "differences": [
+    {
+      "frame": "c1-advance-t1-ec01-00_a.png",
+      "changed_bbox": [
+        195,
+        318,
+        1079,
+        399
+      ]
+    }
+  ],
+  "schema": "R017-fallback-replay-1",
+  "mock_fixture": "D:\\Projects\\tsuki-otome\\.local\\r017-mock-fixture.tjs",
+  "mock_fixture_sha256": "0788bd0615114c33b42c84a91acd113fdc0a81b5e3f8cf580dd87aa09f584905",
+  "reference_run": "D:\\Projects\\tsuki-otome\\.local\\R017-host-c1-19-final\\run-correctness\\diag\\host-correctness-20261126-221252",
+  "note": "Mock Layer.qlieGpuAtlas returns 0 on the first render, so the production TJS replays the ordered list through the untouched CPU path. Trace equality was disabled for this test because the replay intentionally emits again; pixel equality is the check."
+}

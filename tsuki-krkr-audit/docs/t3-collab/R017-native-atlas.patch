@@ -1,0 +1,2464 @@
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -7730,139 +7730,173 @@
+  return TJS_S_OK;
+ }
+ TJS_END_NATIVE_STATIC_METHOD_DECL(qlieQuad)
+-//----------------------------------------------------------------------
+-// R016 experimental root-scoped GPU submission.  The TJS caller passes the
+-// target layer, a parallel source-layer array, and a flat numeric item array.
+-// The bridge validates every object and bbox before touching GL; any failure
+-// returns 0 and the caller replays the list through the CPU path.
+-TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuRoot)
+-{
+-	if(numparams < 5) return TJS_E_BADPARAMCOUNT;
+-	if(!result) return TJS_S_OK;
++// R017 GPU node-raster atlas bridge.  The TJS caller passes the original node
++// layer array, a parallel source-layer array and a flat numeric item list.
++// Every object/bbox is validated before GL; any failure returns 0 and TJS
++// replays the same ordered list through the unmodified CPU path.
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuAtlas)
++{
++	if (numparams < 5) return TJS_E_BADPARAMCOUNT;
++	if (!result) return TJS_S_OK;
+ 	*result = 0;
++
++	iTVPQLieGpuAtlas *device = TVPGetQLieGpuAtlas();
++	if (!device) return TJS_S_OK;
++
+ 	auto read_number = [](iTJSDispatch2 *array, int index, double *out) -> bool
+ 	{
+ 		tTJSVariant value;
+-		if(TJS_FAILED(array->PropGetByNum(0, index, &value, array))) return false;
+-		*out = (double)value;
++		if (TJS_FAILED(array->PropGetByNum(0, index, &value, array))) return false;
++		*out = static_cast<double>(value);
+ 		return true;
+ 	};
+-
+-	iTVPQLieGpuRoot *device = TVPGetQLieGpuRoot();
+-	if(!device) return TJS_S_OK;
+-
+-	tTJSVariantClosure target_clo = param[0]->AsObjectClosureNoAddRef();
+-	tTJSNI_BaseLayer *target = NULL;
+-	if(!target_clo.Object || TJS_FAILED(target_clo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
+-		tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&target)) || !target) return TJS_S_OK;
+-	tTVPBaseBitmap *dst = target->GetMainImage();
+-	if(!dst) return TJS_S_OK;
+-	const int dst_w = (int)dst->GetWidth();
+-	const int dst_h = (int)dst->GetHeight();
+-	const int dst_pitch = dst->GetPitchBytes();
+-	if(dst_w <= 0 || dst_h <= 0 || dst_w > 2048 || dst_h > 2048) return TJS_S_OK;
+-
+-	iTJSDispatch2 *sources = param[1]->AsObjectNoAddRef();
+-	iTJSDispatch2 *items = param[2]->AsObjectNoAddRef();
+-	if(!sources || !items) return TJS_S_OK;
+-	tTJSVariant count_value;
+-	if(TJS_FAILED(sources->PropGet(0, TJS_W("count"), NULL, &count_value, sources))) return TJS_S_OK;
+-	const int source_count = (int)count_value;
+-	if(source_count < 0 || source_count > 512) return TJS_S_OK;
+-	if(TJS_FAILED(items->PropGet(0, TJS_W("count"), NULL, &count_value, items))) return TJS_S_OK;
+-	const int item_count = (int)count_value;
+-	if(item_count < 0 || item_count > 4096) return TJS_S_OK;
+-
+-	std::vector<TsukiQlieGpuSource> source_array;
+-	std::vector<TsukiQlieGpuItem> item_array;
+-	source_array.reserve(source_count);
+-	item_array.reserve(item_count);
+-
+-	for(int i = 0; i < source_count; i++)
+-	{
+-		tTJSVariant source_value;
+-		if(TJS_FAILED(sources->PropGetByNum(0, i, &source_value, sources))) return TJS_S_OK;
+-		tTJSVariantClosure source_clo = source_value.AsObjectClosureNoAddRef();
+-		tTJSNI_BaseLayer *source_layer = NULL;
+-		if(!source_clo.Object || TJS_FAILED(source_clo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
+-			tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&source_layer)) || !source_layer) return TJS_S_OK;
+-		tTVPBaseBitmap *bitmap = source_layer->GetMainImage();
+-		if(!bitmap) return TJS_S_OK;
++	auto array_count = [](iTJSDispatch2 *array, int *out) -> bool
++	{
++		tTJSVariant value;
++		if (TJS_FAILED(array->PropGet(0, TJS_W("count"), NULL, &value, array))) return false;
++		*out = static_cast<int>(value);
++		return true;
++	};
++
++	iTJSDispatch2 *dest_array = param[0]->AsObjectNoAddRef();
++	iTJSDispatch2 *source_array = param[1]->AsObjectNoAddRef();
++	iTJSDispatch2 *item_array = param[2]->AsObjectNoAddRef();
++	if (!dest_array || !source_array || !item_array) return TJS_S_OK;
++	const int item_count = static_cast<int>(*param[3]);
++	const int atlas_w = static_cast<int>(*param[4]);
++	if (item_count < 0 || item_count > 4096) return TJS_S_OK;
++
++	int dest_count = 0, source_count = 0, flat_count = 0;
++	if (!array_count(dest_array, &dest_count) || !array_count(source_array, &source_count) ||
++		!array_count(item_array, &flat_count))
++		return TJS_S_OK;
++	if (dest_count < 0 || dest_count > 4096 || source_count < 0 || source_count > 1024) return TJS_S_OK;
++	if (flat_count != item_count * 32) return TJS_S_OK;
++
++	std::vector<TsukiQlieGpuDest> dests;
++	std::vector<TsukiQlieGpuSource> sources;
++	std::vector<TsukiQlieAtlasItem> items;
++	dests.reserve(dest_count);
++	sources.reserve(source_count);
++	items.reserve(item_count);
++
++	for (int i = 0; i < dest_count; ++i)
++	{
++		tTJSVariant value;
++		if (TJS_FAILED(dest_array->PropGetByNum(0, i, &value, dest_array))) return TJS_S_OK;
++		tTJSVariantClosure clo = value.AsObjectClosureNoAddRef();
++		tTJSNI_BaseLayer *layer = NULL;
++		if (!clo.Object || TJS_FAILED(clo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
++			tTJSNC_Layer::ClassID, (iTJSNativeInstance **)&layer)) || !layer)
++			return TJS_S_OK;
++		tTVPBaseBitmap *bitmap = layer->GetMainImage();
++		if (!bitmap) return TJS_S_OK;
++		TsukiQlieGpuDest dest;
++		dest.pixels = reinterpret_cast<uint8_t *>(bitmap->GetScanLineForWrite(0));
++		dest.pitch = bitmap->GetPitchBytes();
++		dest.width = static_cast<int>(bitmap->GetWidth());
++		dest.height = static_cast<int>(bitmap->GetHeight());
++		if (!dest.pixels || dest.pitch <= 0 || dest.width <= 0 || dest.height <= 0) return TJS_S_OK;
++		dests.push_back(dest);
++	}
++
++	for (int i = 0; i < source_count; ++i)
++	{
++		tTJSVariant value;
++		if (TJS_FAILED(source_array->PropGetByNum(0, i, &value, source_array))) return TJS_S_OK;
++		tTJSVariantClosure clo = value.AsObjectClosureNoAddRef();
++		tTJSNI_BaseLayer *layer = NULL;
++		if (!clo.Object || TJS_FAILED(clo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
++			tTJSNC_Layer::ClassID, (iTJSNativeInstance **)&layer)) || !layer)
++			return TJS_S_OK;
++		tTVPBaseBitmap *bitmap = layer->GetMainImage();
++		if (!bitmap) return TJS_S_OK;
+ 		TsukiQlieGpuSource source;
+-		source.pixels = static_cast<const uint8_t *>(bitmap->GetScanLine(0));
++		source.pixels = reinterpret_cast<const uint8_t *>(bitmap->GetScanLine(0));
+ 		source.pitch = bitmap->GetPitchBytes();
+-		source.width = (int)bitmap->GetWidth();
+-		source.height = (int)bitmap->GetHeight();
++		source.width = static_cast<int>(bitmap->GetWidth());
++		source.height = static_cast<int>(bitmap->GetHeight());
++		source.identity = 0;
+ 		source.revision = 0;
+-		tTJSVariant revision_value;
+-		if(TJS_SUCCEEDED(source_clo.Object->PropGet(0, TJS_W("qRevision"), NULL, &revision_value, source_clo.Object)))
+-			source.revision = (uint64_t)(tjs_int64)revision_value;
+-		if(!source.pixels || source.pitch <= 0 || source.width <= 0 || source.height <= 0) return TJS_S_OK;
+-		source_array.push_back(source);
+-	}
+-
+-	for(int i = 0; i < item_count; i++)
+-	{
+-		tTJSVariant item_value;
+-		if(TJS_FAILED(items->PropGetByNum(0, i, &item_value, items))) return TJS_S_OK;
+-		iTJSDispatch2 *item = item_value.AsObjectNoAddRef();
+-		if(!item) return TJS_S_OK;
+-		double field[20];
+-		for(int f = 0; f < 20; f++)
+-			if(!read_number(item, f, &field[f])) return TJS_S_OK;
+-		TsukiQlieGpuItem out;
+-		out.source_index = (int)field[0];
+-		out.uv_x = (float)field[1];
+-		out.uv_y = (float)field[2];
+-		out.uv_w = (float)field[3];
+-		out.uv_h = (float)field[4];
+-		for(int c = 0; c < 4; c++)
+-		{
+-			out.x[c] = (float)field[5 + c * 2];
+-			out.y[c] = (float)field[6 + c * 2];
+-		}
+-		out.opacity = (int)field[13];
+-		out.blend = (int)field[14];
+-		out.projected = (int)field[15];
+-		out.left = (int)field[16];
+-		out.top = (int)field[17];
+-		out.right = (int)field[18];
+-		out.bottom = (int)field[19];
+-		if(out.source_index < 0 || out.source_index >= source_count) return TJS_S_OK;
+-		if(out.opacity < 0) out.opacity = 0;
+-		if(out.opacity > 255) out.opacity = 255;
+-		if(out.left < 0) out.left = 0;
+-		if(out.top < 0) out.top = 0;
+-		if(out.right > dst_w) out.right = dst_w;
+-		if(out.bottom > dst_h) out.bottom = dst_h;
+-		if(out.right <= out.left || out.bottom <= out.top) continue;
+-		item_array.push_back(out);
+-	}
+-
+-	if(item_array.empty()) { *result = 0; return TJS_S_OK; }
+-	const bool ok = device->DrawRoot(static_cast<uint8_t *>(dst->GetScanLineForWrite(0)), dst_pitch,
+-		dst_w, dst_h, source_array.empty() ? NULL : &source_array[0], (int)source_array.size(),
+-		&item_array[0], (int)item_array.size());
+-	*result = ok ? 1 : 0;
++		tTJSVariant id_value, revision_value;
++		if (TJS_SUCCEEDED(clo.Object->PropGet(0, TJS_W("qGpuId"), NULL, &id_value, clo.Object)))
++			source.identity = static_cast<uint64_t>(static_cast<tjs_int64>(id_value));
++		if (TJS_SUCCEEDED(clo.Object->PropGet(0, TJS_W("qRevision"), NULL, &revision_value, clo.Object)))
++			source.revision = static_cast<uint64_t>(static_cast<tjs_int64>(revision_value));
++		if (!source.pixels || source.pitch <= 0 || source.width <= 0 || source.height <= 0 ||
++			source.identity == 0)
++			return TJS_S_OK;
++		sources.push_back(source);
++	}
++
++	double field[32];
++	for (int i = 0; i < item_count; ++i)
++	{
++		for (int f = 0; f < 32; ++f)
++			if (!read_number(item_array, i * 32 + f, &field[f])) return TJS_S_OK;
++		TsukiQlieAtlasItem item;
++		item.source_index = static_cast<int>(field[0]);
++		item.rect[0] = static_cast<int>(field[1]);
++		item.rect[1] = static_cast<int>(field[2]);
++		item.rect[2] = static_cast<int>(field[3]);
++		item.rect[3] = static_cast<int>(field[4]);
++		item.projected = static_cast<int>(field[5]) ? 1 : 0;
++		item.raster = static_cast<int>(field[6]) ? 1 : 0;
++		item.card_id = static_cast<int>(field[7]);
++		item.left = static_cast<int>(field[8]);
++		item.top = static_cast<int>(field[9]);
++		item.right = static_cast<int>(field[10]);
++		item.bottom = static_cast<int>(field[11]);
++		item.dw = item.right - item.left;
++		item.dh = item.bottom - item.top;
++		for (int f = 0; f < 12; ++f) item.mat[f] = field[12 + f];
++		for (int f = 0; f < 8; ++f) item.xy[f] = field[24 + f];
++		if (item.source_index < 0 || item.source_index >= source_count) return TJS_S_OK;
++		if (item.card_id < 0 || item.card_id >= dest_count) return TJS_S_OK;
++		if (item.rect[2] <= 0 || item.rect[3] <= 0) return TJS_S_OK;
++		if (!item.raster) continue;
++		if (item.dw <= 0 || item.dh <= 0 || item.dw > 2048 || item.dh > 2048) return TJS_S_OK;
++		if (dests[item.card_id].width != item.dw || dests[item.card_id].height != item.dh)
++			return TJS_S_OK;
++		items.push_back(item);
++	}
++	// Cache-hit items never reach the raster list, but item_count was consumed
++	// above; the caller needs the same count back for its trace/lifecycle.
++	if (items.empty())
++	{
++		*result = 2;
++		return TJS_S_OK;
++	}
++
++	const int status = device->RasterAtlas(dests.empty() ? NULL : &dests[0], dest_count,
++		sources.empty() ? NULL : &sources[0], source_count,
++		items.empty() ? NULL : &items[0], static_cast<int>(items.size()), atlas_w);
++	*result = status;
+ 	return TJS_S_OK;
+ }
+-TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuRoot)
+-//----------------------------------------------------------------------
+-TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuStats)
+-{
+-	if(!result) return TJS_S_OK;
+-	iTVPQLieGpuRoot *device = TVPGetQLieGpuRoot();
+-	TsukiQlieGpuStats stats;
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuAtlas)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuAtlasStats)
++{
++	if (!result) return TJS_S_OK;
++	iTVPQLieGpuAtlas *device = TVPGetQLieGpuAtlas();
++	TsukiQlieAtlasStats stats;
+ 	std::memset(&stats, 0, sizeof(stats));
+-	if(device) device->GetStats(&stats);
+-	const tjs_int64 values[12] = {
+-		(tjs_int64)stats.frames, (tjs_int64)stats.quads, (tjs_int64)stats.draws,
+-		(tjs_int64)stats.fallbacks, (tjs_int64)stats.upload_calls, (tjs_int64)stats.upload_bytes,
+-		(tjs_int64)stats.texture_creates, (tjs_int64)stats.readback_calls,
+-		(tjs_int64)stats.readback_bytes, (tjs_int64)stats.readback_ns,
+-		(tjs_int64)stats.gpu_ns, (tjs_int64)stats.fbo_creates};
++	if (device) device->GetStats(&stats);
++	const tjs_int64 values[27] = {
++		(tjs_int64)stats.frames, (tjs_int64)stats.raster_items, (tjs_int64)stats.cache_hit_items,
++		(tjs_int64)stats.draws, (tjs_int64)stats.fallbacks, (tjs_int64)stats.empty_frames,
++		(tjs_int64)stats.upload_calls, (tjs_int64)stats.upload_bytes,
++		(tjs_int64)stats.plan_upload_calls, (tjs_int64)stats.plan_upload_bytes,
++		(tjs_int64)stats.texture_creates, (tjs_int64)stats.texture_evictions,
++		(tjs_int64)stats.readback_calls, (tjs_int64)stats.readback_bytes, (tjs_int64)stats.copy_bytes,
++		(tjs_int64)stats.atlas_bytes, (tjs_int64)stats.source_cache_bytes,
++		(tjs_int64)stats.source_cache_peak_bytes, (tjs_int64)stats.plan_ns, (tjs_int64)stats.submit_ns,
++		(tjs_int64)stats.gpu_ns, (tjs_int64)stats.readback_ns, (tjs_int64)stats.scatter_ns,
++		(tjs_int64)stats.total_ns, (tjs_int64)stats.atlas_w, (tjs_int64)stats.atlas_h,
++		(tjs_int64)stats.atlas_used_h};
+ 	iTJSDispatch2 *array = TJSCreateArrayObject();
+-	for(int i = 0; i < 12; i++)
++	for (int i = 0; i < 27; ++i)
+ 	{
+ 		tTJSVariant value(values[i]);
+ 		array->PropSetByNum(TJS_MEMBERENSURE, i, &value, array);
+@@ -7871,16 +7905,25 @@
+ 	array->Release();
+ 	return TJS_S_OK;
+ }
+-TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuStats)
+-//----------------------------------------------------------------------
+-TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuStatsReset)
+-{
+-	iTVPQLieGpuRoot *device = TVPGetQLieGpuRoot();
+-	if(device) device->ResetStats();
+-	if(result) *result = 1;
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuAtlasStats)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuAtlasReset)
++{
++	iTVPQLieGpuAtlas *device = TVPGetQLieGpuAtlas();
++	if (device) device->ResetStats();
++	if (result) *result = 1;
+ 	return TJS_S_OK;
+ }
+-TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuStatsReset)
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuAtlasReset)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuAtlasPurge)
++{
++	iTVPQLieGpuAtlas *device = TVPGetQLieGpuAtlas();
++	if (device) device->Purge();
++	if (result) *result = 1;
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuAtlasPurge)
+ TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/operateStretch)
+ {
+ 	// dx, dy, dw, dh, src, sx, sy, sw, sh, mode=omAuto, opa=255, type=0
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -612,12 +612,16 @@
+ //---------------------------------------------------------------------------
+ 
+ // ===========================================================================
+-// R016 experimental root-scoped GPU submission for the QLIE shutter effect.
+-// Default-off: the TJS side only calls this when TsukiShutterGpu is true and
+-// the root key is motion/シャッター縦.  Every failure returns false so the
+-// caller can replay the same ordered list through the untouched CPU path.
++// R017 GPU node-raster atlas bridge for the QLIE shutter root.
++//
++// The original KAG tree, ltBinder root, per-node opacity/absolute and the CPU
++// compositor are untouched.  This backend rasterizes the ordered miss list into
++// one bounded integer-texture atlas, reads it back once and scatters the exact
++// RGBA8 bytes into the original node bitmaps.  Any unsupported item, atlas
++// overflow or GL failure returns 0 so TJS can replay the same list on the CPU.
+ // ===========================================================================
+-#include "tsuki_qlie_gpu.h"
++#include "tsuki_qlie_atlas_plan.h"
++#include "tsuki_qlie_atlas_shader.h"
+ 
+ #include <chrono>
+ #include <cmath>
+@@ -628,82 +632,22 @@
+ 
+ namespace
+ {
+-using TsukiGpuClock = std::chrono::steady_clock;
+-
+-static const char *kQlieGpuVertexShader =
+-    "#version 300 es\n"
+-    "precision highp float;\n"
+-    "layout(location=0) in vec2 aPos;\n"
+-    "layout(location=1) in vec2 aUv;\n"
+-    "uniform vec2 uScreen;\n"
+-    "out vec2 vUv;\n"
+-    "void main(){\n"
+-    "  vUv=aUv;\n"
+-    "  vec2 p=(aPos/uScreen)*2.0-1.0;\n"
+-    "  gl_Position=vec4(p.x,-p.y,0.0,1.0);\n"
+-    "}\n";
+-
+-// The affine sampler mirrors TVPInterpLinTransCopy's top-left convention:
+-// sx/sy are source coordinates (no half-pixel shift), blend_x = (frac>>8),
+-// blend_x += blend_x>>7, and each channel uses b + ((a-b)*ratio>>8).
+-// The projected sampler mirrors TsukiQlieSample: snap near-integer, 7-bit
+-// two-stage bilinear, out-of-range taps transparent.  texelFetch is used so
+-// GL_LINEAR's 8-bit rounding never substitutes for the authored sampler.
+-static const char *kQlieGpuFragmentShader =
+-    "#version 300 es\n"
+-    "precision highp float;\n"
+-    "precision highp int;\n"
+-    "uniform usampler2D uTex;\n"
+-    "uniform int uProjected;\n"
+-    "uniform float uOpacity;\n"
+-    "in vec2 vUv;\n"
+-    "out vec4 oColor;\n"
+-    "uvec4 fetch(ivec2 p){\n"
+-    "  ivec2 s=textureSize(uTex,0);\n"
+-    "  if(p.x<0||p.y<0||p.x>=s.x||p.y>=s.y)return uvec4(0u);\n"
+-    "  return texelFetch(uTex,p,0).bgra;\n"
+-    "}\n"
+-    "uvec4 mix8(uvec4 a,uvec4 b,int r){\n"
+-    "  return uvec4(int(a.r)+((int(b.r)-int(a.r))*r>>8),\n"
+-    "               int(a.g)+((int(b.g)-int(a.g))*r>>8),\n"
+-    "               int(a.b)+((int(b.b)-int(a.b))*r>>8),\n"
+-    "               int(a.a)+((int(b.a)-int(a.a))*r>>8));\n"
+-    "}\n"
+-    "void main(){\n"
+-    "  vec2 uv=vUv;\n"
+-    "  uvec4 outv;\n"
+-    "  if(uProjected==1){\n"
+-    "    uv-=vec2(0.5);\n"
+-    "    if(abs(uv.x-round(uv.x))<1e-4)uv.x=round(uv.x);\n"
+-    "    if(abs(uv.y-round(uv.y))<1e-4)uv.y=round(uv.y);\n"
+-    "    ivec2 i=ivec2(floor(uv));\n"
+-    "    int fx=clamp(int((uv.x-float(i.x))*128.0),0,127);\n"
+-    "    int fy=clamp(int((uv.y-float(i.y))*128.0),0,127);\n"
+-    "    uvec4 p00=fetch(i),p10=fetch(i+ivec2(1,0)),p01=fetch(i+ivec2(0,1)),p11=fetch(i+ivec2(1,1));\n"
+-    "    int t0=(int(p00.r)*(128-fx)+int(p10.r)*fx)>>7, b0=(int(p01.r)*(128-fx)+int(p11.r)*fx)>>7;\n"
+-    "    int t1=(int(p00.g)*(128-fx)+int(p10.g)*fx)>>7, b1=(int(p01.g)*(128-fx)+int(p11.g)*fx)>>7;\n"
+-    "    int t2=(int(p00.b)*(128-fx)+int(p10.b)*fx)>>7, b2=(int(p01.b)*(128-fx)+int(p11.b)*fx)>>7;\n"
+-    "    int t3=(int(p00.a)*(128-fx)+int(p10.a)*fx)>>7, b3=(int(p01.a)*(128-fx)+int(p11.a)*fx)>>7;\n"
+-    "    outv=uvec4(uint((t0*(128-fy)+b0*fy)>>7),uint((t1*(128-fy)+b1*fy)>>7),\n"
+-    "               uint((t2*(128-fy)+b2*fy)>>7),uint((t3*(128-fy)+b3*fy)>>7));\n"
+-    "  }else{\n"
+-    "    ivec2 i=ivec2(floor(uv));\n"
+-    "    vec2 f=uv-floor(uv);\n"
+-    "    int fx=int(f.x*256.0); fx+=fx>>7;\n"
+-    "    int fy=int(f.y*256.0); fy+=fy>>7;\n"
+-    "    uvec4 c00=fetch(i),c10=fetch(i+ivec2(1,0)),c01=fetch(i+ivec2(0,1)),c11=fetch(i+ivec2(1,1));\n"
+-    "    outv=mix8(mix8(c00,c10,fx),mix8(c01,c11,fx),fy);\n"
+-    "  }\n"
+-    "  vec4 c=vec4(outv)/255.0;\n"
+-    "  c.a*=uOpacity;\n"
+-    "  oColor=c;\n"
+-    "}\n";
+-
+-static bool TsukiGpuCompileShader(GLenum type, const char *source, GLuint *out)
++using TsukiAtlasClock = std::chrono::steady_clock;
++
++static uint64_t TsukiAtlasNs(TsukiAtlasClock::time_point a, TsukiAtlasClock::time_point b)
++{
++    return static_cast<uint64_t>(std::chrono::duration_cast<std::chrono::nanoseconds>(b - a).count());
++}
++
++static const uint64_t kTsukiAtlasSourceCacheCap = 96ull * 1024ull * 1024ull;
++static const int kTsukiAtlasMaxDim = 2048;
++
++static bool TsukiAtlasCompile(GLenum type, const std::string &source, GLuint *out)
+ {
+     GLuint shader = glCreateShader(type);
+     if (!shader) return false;
+-    glShaderSource(shader, 1, &source, nullptr);
++    const char *text = source.c_str();
++    glShaderSource(shader, 1, &text, nullptr);
+     glCompileShader(shader);
+     GLint ok = 0;
+     glGetShaderiv(shader, GL_COMPILE_STATUS, &ok);
+@@ -716,183 +660,491 @@
+     return true;
+ }
+ 
+-class TsukiQlieGpuRootImpl : public iTVPQLieGpuRoot
++static GLuint TsukiAtlasProgram(const char *header)
++{
++    const std::string vs_source = std::string(header) + kTsukiQlieAtlasVertexBody;
++    const std::string fs_source = std::string(header) + kTsukiQlieAtlasFragmentBody;
++    GLuint vs = 0, fs = 0, program = 0;
++    if (!TsukiAtlasCompile(GL_VERTEX_SHADER, vs_source, &vs)) return 0;
++    if (!TsukiAtlasCompile(GL_FRAGMENT_SHADER, fs_source, &fs))
++    {
++        glDeleteShader(vs);
++        return 0;
++    }
++    program = glCreateProgram();
++    if (!program)
++    {
++        glDeleteShader(vs);
++        glDeleteShader(fs);
++        return 0;
++    }
++    glAttachShader(program, vs);
++    glAttachShader(program, fs);
++    glLinkProgram(program);
++    glDeleteShader(vs);
++    glDeleteShader(fs);
++    GLint linked = 0;
++    glGetProgramiv(program, GL_LINK_STATUS, &linked);
++    if (!linked)
++    {
++        glDeleteProgram(program);
++        return 0;
++    }
++    return program;
++}
++
++// Complete GL state saved before InitGL and restored on every exit path.
++struct TsukiAtlasSavedGL
++{
++    GLint draw_fbo = 0, read_fbo = 0;
++    GLint viewport[4] = {0, 0, 0, 0};
++    GLint scissor[4] = {0, 0, 0, 0};
++    GLint program = 0, vao = 0, array_buffer = 0;
++    GLint active_texture = GL_TEXTURE0, tex0 = 0;
++    GLint unpack_alignment = 4, pack_alignment = 4;
++    GLint unpack_row_length = 0, pack_row_length = 0;
++    GLint unpack_skip_rows = 0, unpack_skip_pixels = 0;
++    GLint pack_skip_rows = 0, pack_skip_pixels = 0;
++    GLint unpack_buffer = 0, pack_buffer = 0;
++    GLint blend_src_rgb = GL_ONE, blend_dst_rgb = GL_ZERO;
++    GLint blend_src_a = GL_ONE, blend_dst_a = GL_ZERO;
++    GLint blend_eq_rgb = GL_FUNC_ADD, blend_eq_a = GL_FUNC_ADD;
++    GLboolean blend = GL_FALSE, scissor_on = GL_FALSE;
++    GLboolean depth = GL_FALSE, cull = GL_FALSE;
++    GLfloat clear_color[4] = {0, 0, 0, 0};
++    GLboolean color_mask[4] = {GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE};
++
++    void Save()
++    {
++        glGetIntegerv(GL_DRAW_FRAMEBUFFER_BINDING, &draw_fbo);
++        glGetIntegerv(GL_READ_FRAMEBUFFER_BINDING, &read_fbo);
++        glGetIntegerv(GL_VIEWPORT, viewport);
++        glGetIntegerv(GL_SCISSOR_BOX, scissor);
++        glGetIntegerv(GL_CURRENT_PROGRAM, &program);
++        glGetIntegerv(GL_VERTEX_ARRAY_BINDING, &vao);
++        glGetIntegerv(GL_ARRAY_BUFFER_BINDING, &array_buffer);
++        glGetIntegerv(GL_ACTIVE_TEXTURE, &active_texture);
++        glGetIntegerv(GL_TEXTURE_BINDING_2D, &tex0);
++        glGetIntegerv(GL_UNPACK_ALIGNMENT, &unpack_alignment);
++        glGetIntegerv(GL_PACK_ALIGNMENT, &pack_alignment);
++        glGetIntegerv(GL_UNPACK_ROW_LENGTH, &unpack_row_length);
++        glGetIntegerv(GL_PACK_ROW_LENGTH, &pack_row_length);
++        glGetIntegerv(GL_UNPACK_SKIP_ROWS, &unpack_skip_rows);
++        glGetIntegerv(GL_UNPACK_SKIP_PIXELS, &unpack_skip_pixels);
++        glGetIntegerv(GL_PACK_SKIP_ROWS, &pack_skip_rows);
++        glGetIntegerv(GL_PACK_SKIP_PIXELS, &pack_skip_pixels);
++        glGetIntegerv(GL_PIXEL_UNPACK_BUFFER_BINDING, &unpack_buffer);
++        glGetIntegerv(GL_PIXEL_PACK_BUFFER_BINDING, &pack_buffer);
++        glGetIntegerv(GL_BLEND_SRC_RGB, &blend_src_rgb);
++        glGetIntegerv(GL_BLEND_DST_RGB, &blend_dst_rgb);
++        glGetIntegerv(GL_BLEND_SRC_ALPHA, &blend_src_a);
++        glGetIntegerv(GL_BLEND_DST_ALPHA, &blend_dst_a);
++        glGetIntegerv(GL_BLEND_EQUATION_RGB, &blend_eq_rgb);
++        glGetIntegerv(GL_BLEND_EQUATION_ALPHA, &blend_eq_a);
++        blend = glIsEnabled(GL_BLEND);
++        scissor_on = glIsEnabled(GL_SCISSOR_TEST);
++        depth = glIsEnabled(GL_DEPTH_TEST);
++        cull = glIsEnabled(GL_CULL_FACE);
++        glGetFloatv(GL_COLOR_CLEAR_VALUE, clear_color);
++        glGetBooleanv(GL_COLOR_WRITEMASK, color_mask);
++    }
++
++    void Restore() const
++    {
++        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, static_cast<GLuint>(draw_fbo));
++        glBindFramebuffer(GL_READ_FRAMEBUFFER, static_cast<GLuint>(read_fbo));
++        glViewport(viewport[0], viewport[1], viewport[2], viewport[3]);
++        glScissor(scissor[0], scissor[1], scissor[2], scissor[3]);
++        glUseProgram(static_cast<GLuint>(program));
++        glBindVertexArray(static_cast<GLuint>(vao));
++        glBindBuffer(GL_ARRAY_BUFFER, static_cast<GLuint>(array_buffer));
++        glBindBuffer(GL_PIXEL_UNPACK_BUFFER, static_cast<GLuint>(unpack_buffer));
++        glBindBuffer(GL_PIXEL_PACK_BUFFER, static_cast<GLuint>(pack_buffer));
++        glActiveTexture(static_cast<GLenum>(active_texture));
++        glBindTexture(GL_TEXTURE_2D, static_cast<GLuint>(tex0));
++        glPixelStorei(GL_UNPACK_ALIGNMENT, unpack_alignment);
++        glPixelStorei(GL_PACK_ALIGNMENT, pack_alignment);
++        glPixelStorei(GL_UNPACK_ROW_LENGTH, unpack_row_length);
++        glPixelStorei(GL_PACK_ROW_LENGTH, pack_row_length);
++        glPixelStorei(GL_UNPACK_SKIP_ROWS, unpack_skip_rows);
++        glPixelStorei(GL_UNPACK_SKIP_PIXELS, unpack_skip_pixels);
++        glPixelStorei(GL_PACK_SKIP_ROWS, pack_skip_rows);
++        glPixelStorei(GL_PACK_SKIP_PIXELS, pack_skip_pixels);
++        glBlendFuncSeparate(static_cast<GLenum>(blend_src_rgb), static_cast<GLenum>(blend_dst_rgb),
++                            static_cast<GLenum>(blend_src_a), static_cast<GLenum>(blend_dst_a));
++        glBlendEquationSeparate(static_cast<GLenum>(blend_eq_rgb), static_cast<GLenum>(blend_eq_a));
++        if (blend) glEnable(GL_BLEND); else glDisable(GL_BLEND);
++        if (scissor_on) glEnable(GL_SCISSOR_TEST); else glDisable(GL_SCISSOR_TEST);
++        if (depth) glEnable(GL_DEPTH_TEST); else glDisable(GL_DEPTH_TEST);
++        if (cull) glEnable(GL_CULL_FACE); else glDisable(GL_CULL_FACE);
++        glColorMask(color_mask[0], color_mask[1], color_mask[2], color_mask[3]);
++        glClearColor(clear_color[0], clear_color[1], clear_color[2], clear_color[3]);
++    }
++};
++
++class TsukiQlieGpuAtlasImpl : public iTVPQLieGpuAtlas
+ {
+ public:
+-    TsukiQlieGpuRootImpl() {}
+-    virtual ~TsukiQlieGpuRootImpl() { ReleaseGL(); }
++    TsukiQlieGpuAtlasImpl() {}
++    virtual ~TsukiQlieGpuAtlasImpl() { ReleaseGL(); }
+ 
+     void SetContext(iTVPGLContext *context)
+     {
+         if (context == Context) return;
+         if (Context) ReleaseGL();
+-        if (!context) { Context = nullptr; return; }
+         Context = context;
++        Failed = false;
+         Ready = false;
+-        Failed = false;
+-    }
+-
+-    virtual bool DrawRoot(uint8_t *dst, int dst_pitch, int dst_w, int dst_h,
+-                          const TsukiQlieGpuSource *sources, int source_count,
+-                          const TsukiQlieGpuItem *items, int item_count)
+-    {
+-        if (!Context || !dst || dst_w <= 0 || dst_h <= 0) return false;
+-        if (dst_w > 2048 || dst_h > 2048 || source_count < 0 || item_count < 0) return false;
+-        if (!Ready && !InitGL()) { Stats.fallbacks++; return false; }
+-
++    }
++
++    virtual int RasterAtlas(const TsukiQlieGpuDest *dests, int dest_count,
++                            const TsukiQlieGpuSource *sources, int source_count,
++                            const TsukiQlieAtlasItem *items, int item_count,
++                            int atlas_w)
++    {
++        const TsukiAtlasClock::time_point t_start = TsukiAtlasClock::now();
++        if (!Context) return 0;
++        if (dest_count < 0 || source_count < 0 || item_count < 0) return 0;
++        if (item_count > 0 && (!items || (source_count > 0 && !sources))) return 0;
++
++        int raster_count = 0;
++        for (int i = 0; i < item_count; ++i)
++            if (items[i].raster) ++raster_count;
++        if (raster_count == 0)
++        {
++            Stats.empty_frames++;
++            Stats.cache_hit_items += static_cast<uint64_t>(item_count);
++            Stats.total_ns += TsukiAtlasNs(t_start, TsukiAtlasClock::now());
++            return 2;
++        }
++
++        ++FrameCounter;
+         Context->MakeCurrent();
+-        TsukiGpuClock::time_point t0 = TsukiGpuClock::now();
+-
+-        GLint prev_fbo = 0, prev_tex = 0, prev_program = 0, prev_vao = 0, prev_vbo = 0;
+-        GLint prev_viewport[4] = {0,0,0,0};
+-        GLint prev_scissor[4] = {0,0,0,0};
+-        GLint prev_unpack = 4, prev_pack = 4, prev_active = GL_TEXTURE0;
+-        GLint prev_blend_src_rgb = GL_ONE, prev_blend_dst_rgb = GL_ZERO;
+-        GLint prev_blend_src_a = GL_ONE, prev_blend_dst_a = GL_ZERO;
+-        GLint prev_blend_eq_rgb = GL_FUNC_ADD, prev_blend_eq_a = GL_FUNC_ADD;
+-        GLboolean prev_blend = glIsEnabled(GL_BLEND);
+-        GLboolean prev_scissor_on = glIsEnabled(GL_SCISSOR_TEST);
+-        glGetIntegerv(GL_FRAMEBUFFER_BINDING, &prev_fbo);
+-        glGetIntegerv(GL_TEXTURE_BINDING_2D, &prev_tex);
+-        glGetIntegerv(GL_CURRENT_PROGRAM, &prev_program);
+-        glGetIntegerv(GL_VERTEX_ARRAY_BINDING, &prev_vao);
+-        glGetIntegerv(GL_ARRAY_BUFFER_BINDING, &prev_vbo);
+-        glGetIntegerv(GL_VIEWPORT, prev_viewport);
+-        glGetIntegerv(GL_SCISSOR_BOX, prev_scissor);
+-        glGetIntegerv(GL_UNPACK_ALIGNMENT, &prev_unpack);
+-        glGetIntegerv(GL_PACK_ALIGNMENT, &prev_pack);
+-        glGetIntegerv(GL_ACTIVE_TEXTURE, &prev_active);
+-        glGetIntegerv(GL_BLEND_SRC_RGB, &prev_blend_src_rgb);
+-        glGetIntegerv(GL_BLEND_DST_RGB, &prev_blend_dst_rgb);
+-        glGetIntegerv(GL_BLEND_SRC_ALPHA, &prev_blend_src_a);
+-        glGetIntegerv(GL_BLEND_DST_ALPHA, &prev_blend_dst_a);
+-        glGetIntegerv(GL_BLEND_EQUATION_RGB, &prev_blend_eq_rgb);
+-        glGetIntegerv(GL_BLEND_EQUATION_ALPHA, &prev_blend_eq_a);
++        TsukiAtlasSavedGL saved;
++        saved.Save();
++        struct RestoreGuard
++        {
++            const TsukiAtlasSavedGL *state;
++            ~RestoreGuard() { state->Restore(); }
++        } restore{&saved};
++
++        if (!Ready && !InitGL())
++        {
++            Stats.fallbacks++;
++            Stats.total_ns += TsukiAtlasNs(t_start, TsukiAtlasClock::now());
++            return 0;
++        }
+ 
+         bool ok = true;
+-        std::vector<uint8_t> readback;
+-        if (!EnsureTarget(dst_w, dst_h)) ok = false;
+-
+-        glBindFramebuffer(GL_FRAMEBUFFER, Fbo);
+-        glViewport(0, 0, dst_w, dst_h);
+-        glDisable(GL_SCISSOR_TEST);
+-        glDisable(GL_DEPTH_TEST);
+-        glDisable(GL_CULL_FACE);
+-        glEnable(GL_BLEND);
+-        glBlendEquationSeparate(GL_FUNC_ADD, GL_FUNC_ADD);
+-        glClearColor(0.0f, 0.0f, 0.0f, 0.0f);
+-        glClear(GL_COLOR_BUFFER_BIT);
+-
+-        glUseProgram(Program);
+-        glActiveTexture(GL_TEXTURE0);
+-        glUniform1i(UniformTex, 0);
+-        glUniform2f(UniformScreen, (float)dst_w, (float)dst_h);
+-        glBindVertexArray(Vao);
+-        glBindBuffer(GL_ARRAY_BUFFER, Vbo);
+-        glEnableVertexAttribArray(0);
+-        glEnableVertexAttribArray(1);
+-        glVertexAttribPointer(0, 2, GL_FLOAT, GL_FALSE, 4 * sizeof(float), (const void *)0);
+-        glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, 4 * sizeof(float), (const void *)(2 * sizeof(float)));
+-        glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
+-        glPixelStorei(GL_PACK_ALIGNMENT, 1);
+-
++
++        // ---- bounded shelf packing (destination bboxes only) ----
++        int atlas_width = atlas_w > 0 ? atlas_w : 2048;
++        if (atlas_width > kTsukiAtlasMaxDim) atlas_width = kTsukiAtlasMaxDim;
++        if (atlas_width < 64) atlas_width = 64;
++        std::vector<int> px(item_count, -1), py(item_count, -1);
++        int cursor_x = 0, cursor_y = 0, shelf_h = 0;
++        for (int i = 0; i < item_count && ok; ++i)
++        {
++            if (!items[i].raster) continue;
++            const int w = items[i].dw, h = items[i].dh;
++            if (w <= 0 || h <= 0 || w > atlas_width || h > kTsukiAtlasMaxDim)
++            {
++                ok = false;
++                break;
++            }
++            if (cursor_x + w > atlas_width)
++            {
++                cursor_x = 0;
++                cursor_y += shelf_h;
++                shelf_h = 0;
++            }
++            if (cursor_y + h > kTsukiAtlasMaxDim)
++            {
++                ok = false;
++                break;
++            }
++            px[i] = cursor_x;
++            py[i] = cursor_y;
++            cursor_x += w;
++            if (h > shelf_h) shelf_h = h;
++        }
++        if (!ok)
++        {
++            Stats.fallbacks++;
++            Stats.total_ns += TsukiAtlasNs(t_start, TsukiAtlasClock::now());
++            return 0;
++        }
++        int used_h = cursor_y + shelf_h;
++        if (used_h < 1) used_h = 1;
++        int atlas_height = 1;
++        while (atlas_height < used_h) atlas_height <<= 1;
++        if (atlas_height > kTsukiAtlasMaxDim) atlas_height = kTsukiAtlasMaxDim;
++        if (atlas_height < used_h)
++        {
++            Stats.fallbacks++;
++            Stats.total_ns += TsukiAtlasNs(t_start, TsukiAtlasClock::now());
++            return 0;
++        }
++
++        // ---- plans ----
++        const TsukiAtlasClock::time_point t_plan0 = TsukiAtlasClock::now();
++        int total_rows = 0;
++        for (int i = 0; i < item_count; ++i)
++            if (items[i].raster) total_rows += items[i].dh;
++        if (total_rows <= 0 || total_rows > 65536)
++        {
++            Stats.fallbacks++;
++            Stats.total_ns += TsukiAtlasNs(t_start, TsukiAtlasClock::now());
++            return 0;
++        }
++        std::vector<uint32_t> plan(static_cast<size_t>(TsukiQlieAtlas::kPlanTexWidth) * total_rows * 4, 0);
++        std::vector<int> plan_row(item_count, -1), item_mode(item_count, 0);
++        int row_cursor = 0;
++        std::vector<TsukiQlieAtlas::AffineRow> affine_rows;
++        std::vector<TsukiQlieAtlas::ProjRow> proj_rows;
++
++        for (int i = 0; i < item_count && ok; ++i)
++        {
++            if (!items[i].raster) continue;
++            const TsukiQlieAtlasItem &item = items[i];
++            if (item.card_id < 0 || item.card_id >= dest_count || !dests)
++            {
++                ok = false;
++                break;
++            }
++            const TsukiQlieGpuDest &dest = dests[item.card_id];
++            if (!dest.pixels || dest.pitch <= 0 || dest.width != item.dw || dest.height != item.dh)
++            {
++                ok = false;
++                break;
++            }
++            if (item.source_index < 0 || item.source_index >= source_count)
++            {
++                ok = false;
++                break;
++            }
++            plan_row[i] = row_cursor;
++            item_mode[i] = item.projected ? 1 : 0;
++            if (item.projected)
++            {
++                double rel[8];
++                for (int c = 0; c < 4; ++c)
++                {
++                    rel[c * 2] = item.xy[c * 2] - item.left;
++                    rel[c * 2 + 1] = item.xy[c * 2 + 1] - item.top;
++                }
++                if (!TsukiQlieAtlas::BuildProjPlan(item.dw, item.dh, item.rect[0], item.rect[1],
++                                                   item.rect[2], item.rect[3], rel, proj_rows))
++                {
++                    ok = false;
++                    break;
++                }
++                for (int y = 0; y < item.dh; ++y)
++                {
++                    const TsukiQlieAtlas::ProjRow &r = proj_rows[static_cast<size_t>(y)];
++                    uint32_t *dst = plan.data() + (static_cast<size_t>(plan_row[i] + y) *
++                                                       TsukiQlieAtlas::kPlanTexWidth) * 4;
++                    dst[0] = static_cast<uint32_t>(r.l1);
++                    dst[1] = static_cast<uint32_t>(r.r1);
++                    dst[2] = static_cast<uint32_t>(r.l2);
++                    dst[3] = static_cast<uint32_t>(r.r2);
++                    dst[4] = static_cast<uint32_t>(static_cast<uint64_t>(r.u1) >> 32);
++                    dst[5] = static_cast<uint32_t>(r.u1);
++                    dst[6] = static_cast<uint32_t>(static_cast<uint64_t>(r.v1) >> 32);
++                    dst[7] = static_cast<uint32_t>(r.v1);
++                    dst[8] = static_cast<uint32_t>(static_cast<uint64_t>(r.du1) >> 32);
++                    dst[9] = static_cast<uint32_t>(r.du1);
++                    dst[10] = static_cast<uint32_t>(static_cast<uint64_t>(r.dv1) >> 32);
++                    dst[11] = static_cast<uint32_t>(r.dv1);
++                    dst[12] = static_cast<uint32_t>(static_cast<uint64_t>(r.u2) >> 32);
++                    dst[13] = static_cast<uint32_t>(r.u2);
++                    dst[14] = static_cast<uint32_t>(static_cast<uint64_t>(r.v2) >> 32);
++                    dst[15] = static_cast<uint32_t>(r.v2);
++                    dst[16] = static_cast<uint32_t>(static_cast<uint64_t>(r.du2) >> 32);
++                    dst[17] = static_cast<uint32_t>(r.du2);
++                    dst[18] = static_cast<uint32_t>(static_cast<uint64_t>(r.dv2) >> 32);
++                    dst[19] = static_cast<uint32_t>(r.dv2);
++                }
++            }
++            else
++            {
++                if (!TsukiQlieAtlas::BuildAffinePlan(
++                        item.dw, item.dh, item.rect[0], item.rect[1], item.rect[2], item.rect[3],
++                        item.mat[0], item.mat[3], item.mat[1], item.mat[4],
++                        item.mat[9] - item.left, item.mat[10] - item.top, affine_rows))
++                {
++                    ok = false;
++                    break;
++                }
++                for (int y = 0; y < item.dh; ++y)
++                {
++                    const TsukiQlieAtlas::AffineRow &r = affine_rows[static_cast<size_t>(y)];
++                    uint32_t *dst = plan.data() + (static_cast<size_t>(plan_row[i] + y) *
++                                                       TsukiQlieAtlas::kPlanTexWidth) * 4;
++                    dst[0] = static_cast<uint32_t>(r.x0);
++                    dst[1] = static_cast<uint32_t>(r.x1);
++                    dst[2] = static_cast<uint32_t>(r.c0);
++                    dst[3] = static_cast<uint32_t>(r.c1);
++                    dst[4] = static_cast<uint32_t>(r.sx0);
++                    dst[5] = static_cast<uint32_t>(r.sy0);
++                    dst[6] = static_cast<uint32_t>(r.sxs);
++                    dst[7] = static_cast<uint32_t>(r.sys);
++                }
++            }
++            row_cursor += item.dh;
++        }
++        const TsukiAtlasClock::time_point t_plan1 = TsukiAtlasClock::now();
++        Stats.plan_ns += TsukiAtlasNs(t_plan0, t_plan1);
++        if (!ok)
++        {
++            Stats.fallbacks++;
++            Stats.total_ns += TsukiAtlasNs(t_start, TsukiAtlasClock::now());
++            return 0;
++        }
++
++        // ---- atlas/plan/source GL objects ----
++        if (!EnsureAtlas(atlas_width, atlas_height)) ok = false;
+         if (ok)
+         {
+-            for (int index = 0; index < item_count; index++)
++            glBindTexture(GL_TEXTURE_2D, PlanTex);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
++            glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
++            glPixelStorei(GL_UNPACK_ROW_LENGTH, 0);
++            glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA32UI, TsukiQlieAtlas::kPlanTexWidth, total_rows, 0,
++                         GL_RGBA_INTEGER, GL_UNSIGNED_INT, plan.data());
++            Stats.plan_upload_calls++;
++            Stats.plan_upload_bytes += static_cast<uint64_t>(TsukiQlieAtlas::kPlanTexWidth) *
++                                       static_cast<uint64_t>(total_rows) * 16ull;
++        }
++
++        std::vector<GLuint> tex_by_source(static_cast<size_t>(source_count), 0);
++        if (ok)
++        {
++            for (int i = 0; i < item_count && ok; ++i)
+             {
+-                const TsukiQlieGpuItem &item = items[index];
+-                if (item.source_index < 0 || item.source_index >= source_count) { ok = false; break; }
+-                const TsukiQlieGpuSource &source = sources[item.source_index];
++                if (!items[i].raster) continue;
++                const int si = items[i].source_index;
++                if (tex_by_source[static_cast<size_t>(si)] != 0) continue;
+                 GLuint texture = 0;
+-                if (!AcquireTexture(source, &texture)) { ok = false; break; }
+-                if (item.blend != 0 && item.blend != 2) { ok = false; break; }
+-
+-                if (item.blend == 0)
+-                    glBlendFuncSeparate(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA, GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
+-                else
+-                    glBlendFuncSeparate(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_COLOR, GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
+-
+-                float opacity = (float)item.opacity / 255.0f;
+-                glUniform1i(UniformProjected, item.projected ? 1 : 0);
+-                glUniform1f(UniformOpacity, opacity);
+-
+-                float w = item.uv_w, h = item.uv_h;
+-                float uv[4][2] = {
+-                    {item.uv_x, item.uv_y},
+-                    {item.uv_x + w, item.uv_y},
+-                    {item.uv_x + w, item.uv_y + h},
+-                    {item.uv_x, item.uv_y + h}};
+-                float vertices[6][4];
+-                const int order[6] = {0, 1, 2, 0, 2, 3};
+-                for (int v = 0; v < 6; v++)
++                if (!AcquireTexture(sources[si], &texture))
+                 {
+-                    int c = order[v];
+-                    vertices[v][0] = item.x[c];
+-                    vertices[v][1] = item.y[c];
+-                    vertices[v][2] = uv[c][0];
+-                    vertices[v][3] = uv[c][1];
++                    ok = false;
++                    break;
+                 }
+-                glBindTexture(GL_TEXTURE_2D, texture);
+-                glBufferData(GL_ARRAY_BUFFER, sizeof(vertices), vertices, GL_STREAM_DRAW);
++                tex_by_source[static_cast<size_t>(si)] = texture;
++            }
++        }
++
++        if (ok)
++        {
++            // ---- draw into the integer atlas ----
++            glBindFramebuffer(GL_FRAMEBUFFER, AtlasFbo);
++            glViewport(0, 0, atlas_width, atlas_height);
++            glDisable(GL_BLEND);
++            glDisable(GL_DEPTH_TEST);
++            glDisable(GL_CULL_FACE);
++            glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
++            glEnable(GL_SCISSOR_TEST);
++            glScissor(0, atlas_height - used_h, atlas_width, used_h);
++            const GLuint zero[4] = {0, 0, 0, 0};
++            glClearBufferuiv(GL_COLOR, 0, zero);
++            glDisable(GL_SCISSOR_TEST);
++
++            glUseProgram(Program);
++            glBindVertexArray(Vao);
++            glActiveTexture(GL_TEXTURE1);
++            glBindTexture(GL_TEXTURE_2D, PlanTex);
++            glUniform1i(UniformPlan, 1);
++            glActiveTexture(GL_TEXTURE0);
++            glUniform1i(UniformSrc, 0);
++            glUniform2f(UniformAtlas, static_cast<float>(atlas_width), static_cast<float>(atlas_height));
++            glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
++            glPixelStorei(GL_UNPACK_ROW_LENGTH, 0);
++
++            const TsukiAtlasClock::time_point t_draw0 = TsukiAtlasClock::now();
++            for (int i = 0; i < item_count && ok; ++i)
++            {
++                if (!items[i].raster) continue;
++                const TsukiQlieAtlasItem &item = items[i];
++                glUniform4i(UniformRect, px[i], py[i], item.dw, item.dh);
++                glUniform1i(UniformPlanRow, plan_row[i]);
++                glUniform1i(UniformMode, item_mode[i]);
++                glUniform4i(UniformClip, item.rect[0], item.rect[1], item.rect[0] + item.rect[2],
++                            item.rect[1] + item.rect[3]);
++                glBindTexture(GL_TEXTURE_2D, tex_by_source[static_cast<size_t>(item.source_index)]);
+                 glDrawArrays(GL_TRIANGLES, 0, 6);
+                 Stats.draws++;
+-                Stats.quads++;
+             }
+-        }
+-
+-        glFinish();
+-        TsukiGpuClock::time_point t1 = TsukiGpuClock::now();
++            glFinish();
++            const TsukiAtlasClock::time_point t_draw1 = TsukiAtlasClock::now();
++            Stats.submit_ns += TsukiAtlasNs(t_draw0, t_draw1);
++            Stats.gpu_ns += TsukiAtlasNs(t_draw0, t_draw1);
++        }
+ 
+         if (ok)
+         {
+-            readback.resize((size_t)dst_w * (size_t)dst_h * 4);
+-            glReadPixels(0, 0, dst_w, dst_h, GL_RGBA, GL_UNSIGNED_BYTE, readback.data());
+-            // FBO rows are bottom-up; dst is a top-down TVP BGRA bitmap.
+-            for (int y = 0; y < dst_h && ok; y++)
++            // ---- one readback, then scatter to the original node bitmaps ----
++            std::vector<uint8_t> readback(static_cast<size_t>(atlas_width) * used_h * 4);
++            glBindFramebuffer(GL_FRAMEBUFFER, AtlasFbo);
++            glPixelStorei(GL_PACK_ALIGNMENT, 1);
++            glPixelStorei(GL_PACK_ROW_LENGTH, 0);
++            const TsukiAtlasClock::time_point t_read0 = TsukiAtlasClock::now();
++            glReadPixels(0, atlas_height - used_h, atlas_width, used_h, GL_RGBA_INTEGER, GL_UNSIGNED_BYTE, readback.data());
++            const TsukiAtlasClock::time_point t_read1 = TsukiAtlasClock::now();
++            Stats.readback_calls++;
++            Stats.readback_bytes += static_cast<uint64_t>(atlas_width) * used_h * 4;
++
++            for (int i = 0; i < item_count && ok; ++i)
+             {
+-                const uint8_t *src_row = readback.data() + (size_t)(dst_h - 1 - y) * dst_w * 4;
+-                uint8_t *dst_row = dst + (size_t)y * dst_pitch;
+-                for (int x = 0; x < dst_w; x++)
++                if (!items[i].raster) continue;
++                const TsukiQlieAtlasItem &item = items[i];
++                const TsukiQlieGpuDest &dest = dests[item.card_id];
++                for (int j = 0; j < item.dh; ++j)
+                 {
+-                    dst_row[x * 4 + 0] = src_row[x * 4 + 2]; // B
+-                    dst_row[x * 4 + 1] = src_row[x * 4 + 1]; // G
+-                    dst_row[x * 4 + 2] = src_row[x * 4 + 0]; // R
+-                    dst_row[x * 4 + 3] = src_row[x * 4 + 3]; // A
++                    const int atlas_row_top = py[i] + j;
++                    const int src_row = used_h - 1 - atlas_row_top;
++                    const uint8_t *src = readback.data() +
++                                         (static_cast<size_t>(src_row) * atlas_width + px[i]) * 4;
++                    uint8_t *dst = dest.pixels + static_cast<size_t>(j) * dest.pitch;
++                    for (int x = 0; x < item.dw; ++x)
++                    {
++                        dst[x * 4 + 0] = src[x * 4 + 2];
++                        dst[x * 4 + 1] = src[x * 4 + 1];
++                        dst[x * 4 + 2] = src[x * 4 + 0];
++                        dst[x * 4 + 3] = src[x * 4 + 3];
++                    }
+                 }
++                Stats.copy_bytes += static_cast<uint64_t>(item.dw) * item.dh * 4;
+             }
+-            TsukiGpuClock::time_point t2 = TsukiGpuClock::now();
+-            Stats.frames++;
+-            Stats.readback_calls++;
+-            Stats.readback_bytes += (uint64_t)dst_w * dst_h * 4;
+-            Stats.gpu_ns += (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(t1 - t0).count();
+-            Stats.readback_ns += (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(t2 - t1).count();
+-        }
+-        else
++            const TsukiAtlasClock::time_point t_scatter1 = TsukiAtlasClock::now();
++            Stats.scatter_ns += TsukiAtlasNs(t_read1, t_scatter1);
++            Stats.readback_ns += TsukiAtlasNs(t_read0, t_read1);
++        }
++
++        const TsukiAtlasClock::time_point t_end = TsukiAtlasClock::now();
++        Stats.total_ns += TsukiAtlasNs(t_start, t_end);
++        Stats.atlas_w = static_cast<uint64_t>(atlas_width);
++        Stats.atlas_h = static_cast<uint64_t>(atlas_height);
++        Stats.atlas_used_h = static_cast<uint64_t>(used_h);
++        Stats.atlas_bytes = static_cast<uint64_t>(atlas_width) * atlas_height * 4ull;
++        Stats.cache_hit_items += static_cast<uint64_t>(item_count - raster_count);
++
++        if (!ok)
+         {
+             Stats.fallbacks++;
+-        }
+-
+-        glBindFramebuffer(GL_FRAMEBUFFER, (GLuint)prev_fbo);
+-        glBindTexture(GL_TEXTURE_2D, (GLuint)prev_tex);
+-        glUseProgram((GLuint)prev_program);
+-        glBindVertexArray((GLuint)prev_vao);
+-        glBindBuffer(GL_ARRAY_BUFFER, (GLuint)prev_vbo);
+-        glViewport(prev_viewport[0], prev_viewport[1], prev_viewport[2], prev_viewport[3]);
+-        glScissor(prev_scissor[0], prev_scissor[1], prev_scissor[2], prev_scissor[3]);
+-        glPixelStorei(GL_UNPACK_ALIGNMENT, prev_unpack);
+-        glPixelStorei(GL_PACK_ALIGNMENT, prev_pack);
+-        glActiveTexture((GLenum)prev_active);
+-        glBlendFuncSeparate((GLenum)prev_blend_src_rgb, (GLenum)prev_blend_dst_rgb,
+-                           (GLenum)prev_blend_src_a, (GLenum)prev_blend_dst_a);
+-        glBlendEquationSeparate((GLenum)prev_blend_eq_rgb, (GLenum)prev_blend_eq_a);
+-        if (!prev_blend) glDisable(GL_BLEND); else glEnable(GL_BLEND);
+-        if (prev_scissor_on) glEnable(GL_SCISSOR_TEST); else glDisable(GL_SCISSOR_TEST);
+-
+-        if (!ok) { Ready = false; ReleaseGL(); Failed = true; return false; }
+-        return true;
+-    }
+-
+-    virtual void GetStats(TsukiQlieGpuStats *stats)
++            Ready = false;
++            ReleaseGL();
++            return 0;
++        }
++        Stats.frames++;
++        Stats.raster_items += static_cast<uint64_t>(raster_count);
++        return 1;
++    }
++
++    virtual void GetStats(TsukiQlieAtlasStats *stats)
+     {
+         if (stats) *stats = Stats;
+     }
+@@ -900,89 +1152,119 @@
+     virtual void ResetStats()
+     {
+         std::memset(&Stats, 0, sizeof(Stats));
++    }
++
++    virtual void Purge()
++    {
++        if (!Context)
++        {
++            Textures.clear();
++            SourceBytes = 0;
++            return;
++        }
++        Context->MakeCurrent();
++        for (auto &entry : Textures)
++            if (entry.second.texture) glDeleteTextures(1, &entry.second.texture);
++        Textures.clear();
++        SourceBytes = 0;
++        Stats.source_cache_bytes = 0;
+     }
+ 
+ private:
+     struct TextureEntry
+     {
+-        GLuint Texture;
+-        int Width, Height;
+-        uint64_t Revision;
++        GLuint texture = 0;
++        int width = 0, height = 0, pitch = 0;
++        uint64_t revision = 0;
++        uint64_t last_frame = 0;
++        uint64_t bytes = 0;
+     };
+ 
+     iTVPGLContext *Context = nullptr;
+     bool Ready = false;
+     bool Failed = false;
+-    GLuint Fbo = 0, Color = 0, Vbo = 0, Vao = 0, Program = 0;
+-    GLint UniformScreen = -1, UniformProjected = -1, UniformTex = -1, UniformOpacity = -1;
+-    int TargetW = 0, TargetH = 0;
+-    TsukiQlieGpuStats Stats = {};
+-    std::unordered_map<const void *, TextureEntry> Textures;
++
++    GLuint Program = 0, Vao = 0;
++    GLint UniformAtlas = -1, UniformRect = -1, UniformClip = -1;
++    GLint UniformPlanRow = -1, UniformMode = -1, UniformSrc = -1, UniformPlan = -1;
++
++    GLuint AtlasFbo = 0, AtlasTex = 0, PlanTex = 0;
++    int AtlasW = 0, AtlasH = 0;
++
++    TsukiQlieAtlasStats Stats = {};
++    std::unordered_map<uint64_t, TextureEntry> Textures;
++    uint64_t SourceBytes = 0;
++    uint64_t FrameCounter = 0;
+ 
+     bool InitGL()
+     {
+         if (Failed) return false;
+         if (!Context) return false;
+         Context->MakeCurrent();
+-        GLuint vs = 0, fs = 0;
+-        if (!TsukiGpuCompileShader(GL_VERTEX_SHADER, kQlieGpuVertexShader, &vs)) { Failed = true; return false; }
+-        if (!TsukiGpuCompileShader(GL_FRAGMENT_SHADER, kQlieGpuFragmentShader, &fs)) { glDeleteShader(vs); Failed = true; return false; }
+-        Program = glCreateProgram();
+-        glAttachShader(Program, vs);
+-        glAttachShader(Program, fs);
+-        glLinkProgram(Program);
+-        glDeleteShader(vs);
+-        glDeleteShader(fs);
+-        GLint linked = 0;
+-        glGetProgramiv(Program, GL_LINK_STATUS, &linked);
+-        if (!linked) { glDeleteProgram(Program); Program = 0; Failed = true; return false; }
+-        UniformScreen = glGetUniformLocation(Program, "uScreen");
+-        UniformProjected = glGetUniformLocation(Program, "uProjected");
+-        UniformTex = glGetUniformLocation(Program, "uTex");
+-        UniformOpacity = glGetUniformLocation(Program, "uOpacity");
++        Program = TsukiAtlasProgram(kTsukiQlieAtlasGlesHeader);
++        if (!Program)
++        {
++            Failed = true;
++            return false;
++        }
++        UniformAtlas = glGetUniformLocation(Program, "uAtlas");
++        UniformRect = glGetUniformLocation(Program, "uRect");
++        UniformClip = glGetUniformLocation(Program, "uClip");
++        UniformPlanRow = glGetUniformLocation(Program, "uPlanRow");
++        UniformMode = glGetUniformLocation(Program, "uMode");
++        UniformSrc = glGetUniformLocation(Program, "uSrc");
++        UniformPlan = glGetUniformLocation(Program, "uPlan");
+         glGenVertexArrays(1, &Vao);
+-        glGenBuffers(1, &Vbo);
+-        glGenFramebuffers(1, &Fbo);
+-        glGenTextures(1, &Color);
+-        if (!Fbo || !Color || !Vao || !Vbo) { ReleaseGL(); Failed = true; return false; }
+-        glBindTexture(GL_TEXTURE_2D, Color);
++        glGenTextures(1, &PlanTex);
++        glGenTextures(1, &AtlasTex);
++        glGenFramebuffers(1, &AtlasFbo);
++        if (!Vao || !PlanTex || !AtlasTex || !AtlasFbo)
++        {
++            ReleaseGL();
++            Failed = true;
++            return false;
++        }
++        Ready = true;
++        return true;
++    }
++
++    bool EnsureAtlas(int width, int height)
++    {
++        if (AtlasW == width && AtlasH == height && AtlasTex && AtlasFbo) return true;
++        glBindTexture(GL_TEXTURE_2D, AtlasTex);
+         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
+         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+-        glBindTexture(GL_TEXTURE_2D, 0);
+-        Ready = true;
++        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8UI, width, height, 0, GL_RGBA_INTEGER, GL_UNSIGNED_BYTE,
++                     nullptr);
++        glBindFramebuffer(GL_FRAMEBUFFER, AtlasFbo);
++        glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, AtlasTex, 0);
++        const GLenum status = glCheckFramebufferStatus(GL_FRAMEBUFFER);
++        if (status != GL_FRAMEBUFFER_COMPLETE) return false;
++        AtlasW = width;
++        AtlasH = height;
+         return true;
+     }
+ 
+-    bool EnsureTarget(int w, int h)
+-    {
+-        if (w == TargetW && h == TargetH) return true;
+-        glBindTexture(GL_TEXTURE_2D, Color);
+-        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
+-        glBindTexture(GL_TEXTURE_2D, 0);
+-        glBindFramebuffer(GL_FRAMEBUFFER, Fbo);
+-        glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, Color, 0);
+-        GLenum status = glCheckFramebufferStatus(GL_FRAMEBUFFER);
+-        if (status != GL_FRAMEBUFFER_COMPLETE) return false;
+-        TargetW = w;
+-        TargetH = h;
+-        Stats.fbo_creates++;
+-        return true;
+-    }
+-
+     bool AcquireTexture(const TsukiQlieGpuSource &source, GLuint *out)
+     {
+         if (!source.pixels || source.width <= 0 || source.height <= 0 || source.pitch <= 0) return false;
+-        auto it = Textures.find(source.pixels);
+-        if (it != Textures.end() && it->second.Width == source.width &&
+-            it->second.Height == source.height && it->second.Revision == source.revision)
+-        {
+-            *out = it->second.Texture;
++        if (source.identity == 0) return false;
++        if (source.pitch % 4 != 0) return false;
++        const uint64_t bytes = static_cast<uint64_t>(source.pitch) * source.height;
++
++        auto it = Textures.find(source.identity);
++        const bool found = it != Textures.end();
++        if (found && it->second.width == source.width && it->second.height == source.height &&
++            it->second.pitch == source.pitch && it->second.revision == source.revision)
++        {
++            it->second.last_frame = FrameCounter;
++            *out = it->second.texture;
+             return true;
+         }
+-        GLuint texture = it == Textures.end() ? 0 : it->second.Texture;
+-        bool created = false;
++
++        GLuint texture = found ? it->second.texture : 0;
+         if (!texture)
+         {
+             glGenTextures(1, &texture);
+@@ -992,66 +1274,111 @@
+             glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+             glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+             glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+-            created = true;
++        }
++        else
++        {
++            glBindTexture(GL_TEXTURE_2D, texture);
++        }
++
++        glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
++        glPixelStorei(GL_UNPACK_ROW_LENGTH, source.pitch / 4);
++        glPixelStorei(GL_UNPACK_SKIP_ROWS, 0);
++        glPixelStorei(GL_UNPACK_SKIP_PIXELS, 0);
++        if (!found || it->second.width != source.width || it->second.height != source.height)
++        {
++            glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8UI, source.width, source.height, 0, GL_RGBA_INTEGER,
++                         GL_UNSIGNED_BYTE, source.pixels);
++        }
++        else
++        {
++            glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, source.width, source.height, GL_RGBA_INTEGER,
++                            GL_UNSIGNED_BYTE, source.pixels);
++        }
++        glPixelStorei(GL_UNPACK_ROW_LENGTH, 0);
++        Stats.upload_calls++;
++        Stats.upload_bytes += bytes;
++
++        if (!found)
++        {
+             Stats.texture_creates++;
+         }
+         else
+         {
+-            glBindTexture(GL_TEXTURE_2D, texture);
+-        }
+-        if (created || it->second.Width != source.width || it->second.Height != source.height)
+-        {
+-            glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, source.width, source.height, 0,
+-                         GL_RGBA, GL_UNSIGNED_BYTE, source.pixels);
+-        }
+-        else
+-        {
+-            glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, source.width, source.height,
+-                            GL_RGBA, GL_UNSIGNED_BYTE, source.pixels);
+-        }
++            SourceBytes -= it->second.bytes;
++        }
++        SourceBytes += bytes;
++        if (SourceBytes > Stats.source_cache_peak_bytes) Stats.source_cache_peak_bytes = SourceBytes;
++
+         TextureEntry entry;
+-        entry.Texture = texture;
+-        entry.Width = source.width;
+-        entry.Height = source.height;
+-        entry.Revision = source.revision;
+-        Textures[source.pixels] = entry;
+-        Stats.upload_calls++;
+-        Stats.upload_bytes += (uint64_t)source.pitch * (uint64_t)source.height;
++        entry.texture = texture;
++        entry.width = source.width;
++        entry.height = source.height;
++        entry.pitch = source.pitch;
++        entry.revision = source.revision;
++        entry.last_frame = FrameCounter;
++        entry.bytes = bytes;
++        Textures[source.identity] = entry;
++
++        // Bounded source cache: evict least-recently-used entries only.
++        if (SourceBytes > kTsukiAtlasSourceCacheCap)
++        {
++            std::vector<uint64_t> evict;
++            for (auto &pair : Textures)
++                if (pair.second.last_frame != FrameCounter) evict.push_back(pair.first);
++            std::sort(evict.begin(), evict.end(), [&](uint64_t a, uint64_t b)
++                      { return Textures[a].last_frame < Textures[b].last_frame; });
++            for (uint64_t key : evict)
++            {
++                if (SourceBytes <= kTsukiAtlasSourceCacheCap) break;
++                auto victim = Textures.find(key);
++                if (victim == Textures.end()) continue;
++                if (victim->second.texture) glDeleteTextures(1, &victim->second.texture);
++                SourceBytes -= victim->second.bytes;
++                Textures.erase(victim);
++                Stats.texture_evictions++;
++            }
++            if (SourceBytes > kTsukiAtlasSourceCacheCap) return false;
++        }
++        Stats.source_cache_bytes = SourceBytes;
+         *out = texture;
+         return true;
+     }
+ 
+     void ReleaseGL()
+     {
+-        if (!Context) { Ready = false; Failed = false; return; }
++        if (!Context)
++        {
++            Textures.clear();
++            SourceBytes = 0;
++            Ready = false;
++            return;
++        }
+         Context->MakeCurrent();
+-        for (auto &it : Textures)
+-            if (it.second.Texture) glDeleteTextures(1, &it.second.Texture);
++        for (auto &entry : Textures)
++            if (entry.second.texture) glDeleteTextures(1, &entry.second.texture);
+         Textures.clear();
+-        if (Color) { glDeleteTextures(1, &Color); Color = 0; }
+-        if (Fbo) { glDeleteFramebuffers(1, &Fbo); Fbo = 0; }
+-        if (Vbo) { glDeleteBuffers(1, &Vbo); Vbo = 0; }
++        SourceBytes = 0;
++        if (AtlasTex) { glDeleteTextures(1, &AtlasTex); AtlasTex = 0; }
++        if (PlanTex) { glDeleteTextures(1, &PlanTex); PlanTex = 0; }
++        if (AtlasFbo) { glDeleteFramebuffers(1, &AtlasFbo); AtlasFbo = 0; }
+         if (Vao) { glDeleteVertexArrays(1, &Vao); Vao = 0; }
+         if (Program) { glDeleteProgram(Program); Program = 0; }
+-        TargetW = TargetH = 0;
++        AtlasW = AtlasH = 0;
+         Ready = false;
+-        Failed = false;
+     }
+ };
+ 
+-TsukiQlieGpuRootImpl *g_qlie_gpu_root = nullptr;
+-
+-} // namespace
+-
+-iTVPQLieGpuRoot *TVPGetQLieGpuRoot()
+-{
+-    if (!g_qlie_gpu_root) g_qlie_gpu_root = new TsukiQlieGpuRootImpl();
+-    return g_qlie_gpu_root;
++TsukiQlieGpuAtlasImpl *g_qlie_gpu_atlas = nullptr;
++}  // namespace
++
++iTVPQLieGpuAtlas *TVPGetQLieGpuAtlas()
++{
++    if (!g_qlie_gpu_atlas) g_qlie_gpu_atlas = new TsukiQlieGpuAtlasImpl();
++    return g_qlie_gpu_atlas;
+ }
+ 
+ void TVPRegisterQLieGpuContext(iTVPGLContext *context)
+ {
+-    if (!g_qlie_gpu_root && !context) return;
+-    TsukiQlieGpuRootImpl *root = static_cast<TsukiQlieGpuRootImpl *>(TVPGetQLieGpuRoot());
+-    root->SetContext(context);
+-}
++    if (!g_qlie_gpu_atlas && !context) return;
++    static_cast<TsukiQlieGpuAtlasImpl *>(TVPGetQLieGpuAtlas())->SetContext(context);
++}
+--- a/common/visual/tsuki_qlie_gpu.h
++++ b/common/visual/tsuki_qlie_gpu.h
+@@ -1,164 +1,94 @@
+-#include "tsuki_qlie_quad.h"
+-#include "tsuki_qlie_gpu.h"
+-#include <vector>
+-#include <cstring>
+-//---------------------------------------------------------------------------
+-/*
+-	TVP2 ( T Visual Presenter 2 )  A script authoring tool
+- return TJS_S_OK;
+-}
+-TJS_END_NATIVE_STATIC_METHOD_DECL(qlieQuad)
+-//----------------------------------------------------------------------
+-// R016 experimental root-scoped GPU submission.  The TJS caller passes the
+-// target layer, a parallel source-layer array, and a flat numeric item array.
+-// The bridge validates every object and bbox before touching GL; any failure
+-// returns 0 and the caller replays the list through the CPU path.
+-TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuRoot)
++// R017 GPU node-raster atlas bridge for the QLIE shutter root.
++//
++// The original KAG layer tree, ltBinder root, per-node opacity/absolute and the
++// integer CPU compositor stay in place.  This interface only replaces the
++// per-node CPU raster with a batched GPU raster into a bounded atlas and one
++// readback, which is then copied back into each original node bitmap.
++//
++// Default-off and whole-root fallback: any unsupported item, atlas overflow,
++// missing context or GL failure returns 0 and the TJS caller replays the same
++// ordered list through the untouched CPU path.
++#pragma once
++
++#include <cstdint>
++
++struct TsukiQlieGpuSource
+ {
+-	if(numparams < 5) return TJS_E_BADPARAMCOUNT;
+-	if(!result) return TJS_S_OK;
+-	*result = 0;
+-	auto read_number = [](iTJSDispatch2 *array, int index, double *out) -> bool
+-	{
+-		tTJSVariant value;
+-		if(TJS_FAILED(array->PropGetByNum(0, index, &value, array))) return false;
+-		*out = (double)value;
+-		return true;
+-	};
++    const uint8_t *pixels;   // TVP 0xAARRGGBB buffer (B,G,R,A in memory)
++    int pitch;               // bytes per row
++    int width, height;
++    uint64_t identity;       // stable per-layer id (never a recycled pointer)
++    uint64_t revision;       // content revision for this identity
++};
+ 
+-	iTVPQLieGpuRoot *device = TVPGetQLieGpuRoot();
+-	if(!device) return TJS_S_OK;
++struct TsukiQlieGpuDest
++{
++    uint8_t *pixels;         // node bitmap write target
++    int pitch;
++    int width, height;
++};
+ 
+-	tTJSVariantClosure target_clo = param[0]->AsObjectClosureNoAddRef();
+-	tTJSNI_BaseLayer *target = NULL;
+-	if(!target_clo.Object || TJS_FAILED(target_clo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
+-		tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&target)) || !target) return TJS_S_OK;
+-	tTVPBaseBitmap *dst = target->GetMainImage();
+-	if(!dst) return TJS_S_OK;
+-	const int dst_w = (int)dst->GetWidth();
+-	const int dst_h = (int)dst->GetHeight();
+-	const int dst_pitch = dst->GetPitchBytes();
+-	if(dst_w <= 0 || dst_h <= 0 || dst_w > 2048 || dst_h > 2048) return TJS_S_OK;
++struct TsukiQlieAtlasItem
++{
++    int source_index;
++    int projected;           // 0 affine, 1 projected (whole root falls back)
++    int raster;              // 1 = needs GPU raster, 0 = retained CPU cache hit
++    int card_id;             // destination node slot (index into dests)
++    int left, top, right, bottom; // screen bbox, clipped to 1280x720
++    int dw, dh;              // node bitmap size (right-left, bottom-top)
++    int rect[4];             // source rectangle: sx, sy, sw, sh
++    double mat[12];          // final (project-scaled) screen matrix, affine path
++    double xy[8];            // projected canonical corners, screen space
++};
+ 
+-	iTJSDispatch2 *sources = param[1]->AsObjectNoAddRef();
+-	iTJSDispatch2 *items = param[2]->AsObjectNoAddRef();
+-	if(!sources || !items) return TJS_S_OK;
+-	tTJSVariant count_value;
+-	if(TJS_FAILED(sources->PropGet(0, TJS_W("count"), NULL, &count_value, sources))) return TJS_S_OK;
+-	const int source_count = (int)count_value;
+-	if(source_count < 0 || source_count > 512) return TJS_S_OK;
+-	if(TJS_FAILED(items->PropGet(0, TJS_W("count"), NULL, &count_value, items))) return TJS_S_OK;
+-	const int item_count = (int)count_value;
+-	if(item_count < 0 || item_count > 4096) return TJS_S_OK;
++struct TsukiQlieAtlasStats
++{
++    uint64_t frames;
++    uint64_t raster_items;
++    uint64_t cache_hit_items;
++    uint64_t draws;
++    uint64_t fallbacks;
++    uint64_t empty_frames;
++    uint64_t upload_calls;
++    uint64_t upload_bytes;
++    uint64_t plan_upload_calls;
++    uint64_t plan_upload_bytes;
++    uint64_t texture_creates;
++    uint64_t texture_evictions;
++    uint64_t readback_calls;
++    uint64_t readback_bytes;
++    uint64_t copy_bytes;
++    uint64_t atlas_bytes;
++    uint64_t source_cache_bytes;
++    uint64_t source_cache_peak_bytes;
++    uint64_t plan_ns;
++    uint64_t submit_ns;
++    uint64_t gpu_ns;          // CPU wall from first draw through glFinish
++    uint64_t readback_ns;
++    uint64_t scatter_ns;
++    uint64_t total_ns;
++    uint64_t atlas_w;
++    uint64_t atlas_h;
++    uint64_t atlas_used_h;
++};
+ 
+-	std::vector<TsukiQlieGpuSource> source_array;
+-	std::vector<TsukiQlieGpuItem> item_array;
+-	source_array.reserve(source_count);
+-	item_array.reserve(item_count);
++class iTVPQLieGpuAtlas
++{
++public:
++    virtual ~iTVPQLieGpuAtlas() {}
++    // Returns 1 on success, 2 for a valid empty frame (no raster items), 0 on
++    // failure (caller must replay the whole root on the CPU path).
++    virtual int RasterAtlas(const TsukiQlieGpuDest *dests, int dest_count,
++                            const TsukiQlieGpuSource *sources, int source_count,
++                            const TsukiQlieAtlasItem *items, int item_count,
++                            int atlas_w) = 0;
++    virtual void GetStats(TsukiQlieAtlasStats *stats) = 0;
++    virtual void ResetStats() = 0;
++    virtual void Purge() = 0;
++};
+ 
+-	for(int i = 0; i < source_count; i++)
+-	{
+-		tTJSVariant source_value;
+-		if(TJS_FAILED(sources->PropGetByNum(0, i, &source_value, sources))) return TJS_S_OK;
+-		tTJSVariantClosure source_clo = source_value.AsObjectClosureNoAddRef();
+-		tTJSNI_BaseLayer *source_layer = NULL;
+-		if(!source_clo.Object || TJS_FAILED(source_clo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
+-			tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&source_layer)) || !source_layer) return TJS_S_OK;
+-		tTVPBaseBitmap *bitmap = source_layer->GetMainImage();
+-		if(!bitmap) return TJS_S_OK;
+-		TsukiQlieGpuSource source;
+-		source.pixels = static_cast<const uint8_t *>(bitmap->GetScanLine(0));
+-		source.pitch = bitmap->GetPitchBytes();
+-		source.width = (int)bitmap->GetWidth();
+-		source.height = (int)bitmap->GetHeight();
+-		source.revision = 0;
+-		tTJSVariant revision_value;
+-		if(TJS_SUCCEEDED(source_clo.Object->PropGet(0, TJS_W("qRevision"), NULL, &revision_value, source_clo.Object)))
+-			source.revision = (uint64_t)(tjs_int64)revision_value;
+-		if(!source.pixels || source.pitch <= 0 || source.width <= 0 || source.height <= 0) return TJS_S_OK;
+-		source_array.push_back(source);
+-	}
++// nullptr before the SDL3/OpenGL context is created or for other draw devices.
++iTVPQLieGpuAtlas *TVPGetQLieGpuAtlas();
+ 
+-	for(int i = 0; i < item_count; i++)
+-	{
+-		tTJSVariant item_value;
+-		if(TJS_FAILED(items->PropGetByNum(0, i, &item_value, items))) return TJS_S_OK;
+-		iTJSDispatch2 *item = item_value.AsObjectNoAddRef();
+-		if(!item) return TJS_S_OK;
+-		double field[20];
+-		for(int f = 0; f < 20; f++)
+-			if(!read_number(item, f, &field[f])) return TJS_S_OK;
+-		TsukiQlieGpuItem out;
+-		out.source_index = (int)field[0];
+-		out.uv_x = (float)field[1];
+-		out.uv_y = (float)field[2];
+-		out.uv_w = (float)field[3];
+-		out.uv_h = (float)field[4];
+-		for(int c = 0; c < 4; c++)
+-		{
+-			out.x[c] = (float)field[5 + c * 2];
+-			out.y[c] = (float)field[6 + c * 2];
+-		}
+-		out.opacity = (int)field[13];
+-		out.blend = (int)field[14];
+-		out.projected = (int)field[15];
+-		out.left = (int)field[16];
+-		out.top = (int)field[17];
+-		out.right = (int)field[18];
+-		out.bottom = (int)field[19];
+-		if(out.source_index < 0 || out.source_index >= source_count) return TJS_S_OK;
+-		if(out.opacity < 0) out.opacity = 0;
+-		if(out.opacity > 255) out.opacity = 255;
+-		if(out.left < 0) out.left = 0;
+-		if(out.top < 0) out.top = 0;
+-		if(out.right > dst_w) out.right = dst_w;
+-		if(out.bottom > dst_h) out.bottom = dst_h;
+-		if(out.right <= out.left || out.bottom <= out.top) continue;
+-		item_array.push_back(out);
+-	}
+-
+-	if(item_array.empty()) { *result = 0; return TJS_S_OK; }
+-	const bool ok = device->DrawRoot(static_cast<uint8_t *>(dst->GetScanLineForWrite(0)), dst_pitch,
+-		dst_w, dst_h, source_array.empty() ? NULL : &source_array[0], (int)source_array.size(),
+-		&item_array[0], (int)item_array.size());
+-	*result = ok ? 1 : 0;
+-	return TJS_S_OK;
+-}
+-TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuRoot)
+-//----------------------------------------------------------------------
+-TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuStats)
+-{
+-	if(!result) return TJS_S_OK;
+-	iTVPQLieGpuRoot *device = TVPGetQLieGpuRoot();
+-	TsukiQlieGpuStats stats;
+-	std::memset(&stats, 0, sizeof(stats));
+-	if(device) device->GetStats(&stats);
+-	const tjs_int64 values[12] = {
+-		(tjs_int64)stats.frames, (tjs_int64)stats.quads, (tjs_int64)stats.draws,
+-		(tjs_int64)stats.fallbacks, (tjs_int64)stats.upload_calls, (tjs_int64)stats.upload_bytes,
+-		(tjs_int64)stats.texture_creates, (tjs_int64)stats.readback_calls,
+-		(tjs_int64)stats.readback_bytes, (tjs_int64)stats.readback_ns,
+-		(tjs_int64)stats.gpu_ns, (tjs_int64)stats.fbo_creates};
+-	iTJSDispatch2 *array = TJSCreateArrayObject();
+-	for(int i = 0; i < 12; i++)
+-	{
+-		tTJSVariant value(values[i]);
+-		array->PropSetByNum(TJS_MEMBERENSURE, i, &value, array);
+-	}
+-	*result = tTJSVariant(array, array);
+-	array->Release();
+-	return TJS_S_OK;
+-}
+-TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuStats)
+-//----------------------------------------------------------------------
+-TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuStatsReset)
+-{
+-	iTVPQLieGpuRoot *device = TVPGetQLieGpuRoot();
+-	if(device) device->ResetStats();
+-	if(result) *result = 1;
+-	return TJS_S_OK;
+-}
+-TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuStatsReset)
+-TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/operateStretch)
+-{
+-	// dx, dy, dw, dh, src, sx, sy, sw, sh, mode=omAuto, opa=255, type=0
++class iTVPGLContext;
++void TVPRegisterQLieGpuContext(iTVPGLContext *context);
+--- /dev/null
++++ b/common/visual/tsuki_qlie_atlas_plan.h
+@@ -0,0 +1,636 @@
++// R017 exact node-raster plans for the QLIE shutter atlas bridge.
++//
++// The GPU only performs the per-pixel sampling that the original CPU raster
++// performs; the CPU prepares the scanline edge table / spans / fixed-point
++// coefficients.  Two paths are modelled:
++//
++//  * affine: the TVP InternalAffineBlt matrix-mode scanline algorithm
++//    (16.16 fixed point, bilinear TVPInterpLinTransCopy with the original
++//    srccliprect clamping and the +0.5 shift only on the edge pixels).
++//  * projected: the exact TsukiQlieQuad two-triangle barycentric loop
++//    (double precision) with TsukiQlieSample's 7-bit bilinear and snap.
++//
++// Both builders are shared by the Android GL backend, the desktop GL harness
++// and the host CPU oracle, so the plan data has one source of truth.
++#pragma once
++
++#include <algorithm>
++#include <cmath>
++#include <cstdint>
++#include <cstring>
++#include <limits>
++#include <vector>
++
++namespace TsukiQlieAtlas {
++
++// Plan texture layout: one texture row per destination bitmap row, six
++// RGBA32UI texels.  Affine uses texels 0-1, projected uses 0-4.
++constexpr int kPlanTexWidth = 6;
++constexpr int kAffineTexels = 2;
++constexpr int kProjTexels = 5;
++
++// Q24.40 signed fixed point used for the projected UV stream.
++constexpr double kQ40Scale = 1099511627776.0;  // 2^40
++constexpr int64_t kQ40One = 1099511627776LL;
++
++struct AffineRow
++{
++    int32_t x0 = 0, x1 = 0;    // drawn range [x0,x1)
++    int32_t c0 = 0, c1 = 0;    // pixels sampled with the unshifted 16.16 coord
++    int32_t sx0 = 0, sy0 = 0;  // 16.16 source coordinate at x0 (unshifted)
++    int32_t sxs = 0, sys = 0;  // 16.16 step per destination pixel
++};
++
++struct ProjRow
++{
++    int32_t l1 = 0, r1 = 0, l2 = 0, r2 = 0;  // [l,r) per triangle, 0 = none
++    int64_t u1 = 0, v1 = 0, du1 = 0, dv1 = 0;
++    int64_t u2 = 0, v2 = 0, du2 = 0, dv2 = 0;
++};
++
++struct LinearRangeResult
++{
++    int64_t lo = 1;
++    int64_t hi = 0;
++    bool valid() const { return lo <= hi; }
++};
++
++inline int64_t FloorDiv(int64_t a, int64_t b)
++{
++    // b > 0
++    int64_t q = a / b;
++    int64_t r = a % b;
++    if (r < 0) --q;
++    return q;
++}
++
++inline int64_t CeilDiv(int64_t a, int64_t b)
++{
++    return -FloorDiv(-a, b);
++}
++
++// t range with vlo <= base + t*step < vhi.
++inline LinearRangeResult LinearRange(int64_t base, int64_t step, int64_t vlo, int64_t vhi)
++{
++    LinearRangeResult r;
++    if (vhi <= vlo) return r;
++    if (step == 0)
++    {
++        if (base >= vlo && base < vhi)
++        {
++            r.lo = std::numeric_limits<int64_t>::min();
++            r.hi = std::numeric_limits<int64_t>::max();
++        }
++        return r;
++    }
++    if (step > 0)
++    {
++        r.lo = CeilDiv(vlo - base, step);
++        r.hi = FloorDiv(vhi - 1 - base, step);
++    }
++    else
++    {
++        const int64_t s = -step;
++        r.lo = FloorDiv(base - vhi, s) + 1;
++        r.hi = FloorDiv(base - vlo, s);
++    }
++    return r;
++}
++
++inline int32_t Div16(int32_t x, int32_t y)
++{
++    return static_cast<int32_t>(static_cast<int64_t>(x) * 65536 / y);
++}
++
++inline int32_t Mul16(int32_t x, int32_t y)
++{
++    return static_cast<int32_t>(static_cast<int64_t>(x) * y / 65536);
++}
++
++inline int32_t WrapMul(int32_t a, int32_t b)
++{
++    return static_cast<int32_t>(static_cast<uint32_t>(a) * static_cast<uint32_t>(b));
++}
++
++inline int32_t WrapAdd(int32_t a, int32_t b)
++{
++    return static_cast<int32_t>(static_cast<uint32_t>(a) + static_cast<uint32_t>(b));
++}
++
++// Build the affine scanline plan.  a,b,c,d,tx,ty follow the TJS affineCopy
++// matrix order (x' = a*x + c*y + tx, y' = b*x + d*y + ty) and are relative to
++// the source rectangle origin, exactly as tTVPBaseBitmap::AffineBlt(matrix).
++// dw/dh is the destination node bitmap size; sx/sy/sw/sh the source rectangle.
++inline bool BuildAffinePlan(int dw, int dh, int sx, int sy, int sw, int sh,
++                            double a, double b, double c, double d, double tx, double ty,
++                            std::vector<AffineRow> &rows)
++{
++    rows.assign(static_cast<size_t>(std::max(0, dh)), AffineRow{});
++    if (dw <= 0 || dh <= 0 || sw <= 0 || sh <= 0) return false;
++
++    const double ulx = a * (-0.5) + c * (-0.5) + tx;
++    const double uly = b * (-0.5) + d * (-0.5) + ty;
++    const double urx = a * (sw - 0.5) + c * (-0.5) + tx;
++    const double ury = b * (sw - 0.5) + d * (-0.5) + ty;
++    const double blx = a * (-0.5) + c * (sh - 0.5) + tx;
++    const double bly = b * (-0.5) + d * (sh - 0.5) + ty;
++
++    const int32_t px0 = static_cast<int32_t>(ulx * 65536.0);
++    const int32_t py0 = static_cast<int32_t>(uly * 65536.0);
++    const int32_t px1 = static_cast<int32_t>(urx * 65536.0);
++    const int32_t py1 = static_cast<int32_t>(ury * 65536.0);
++    const int32_t px3 = static_cast<int32_t>(blx * 65536.0);
++    const int32_t py3 = static_cast<int32_t>(bly * 65536.0);
++
++    int32_t px[4], py[4];
++    px[0] = px0; py[0] = py0;
++    px[1] = px1; py[1] = py1;
++    px[2] = WrapAdd(WrapAdd(px1, -px0), px3); py[2] = WrapAdd(WrapAdd(py1, -py0), py3);
++    px[3] = px3; py[3] = py3;
++
++    const int32_t scanlinestart = std::min(std::min(py[0], py[1]), std::min(py[2], py[3]));
++    const int32_t scanlineend = std::max(std::max(py[0], py[1]), std::max(py[2], py[3]));
++
++    const int32_t rl = sx * 65536 - 32768;
++    const int32_t rt = sy * 65536 - 32768;
++    const int32_t rr = (sx + sw) * 65536 - 32768;
++    const int32_t rb = (sy + sh) * 65536 - 32768;
++
++    const double dv01x = (px[1] - px[0]) * (1.0 / 65536.0);
++    const double dv01y = (py[1] - py[0]) * (1.0 / 65536.0);
++    const double dv02x = (px[2] - px[0]) * (1.0 / 65536.0);
++    const double dv02y = (py[2] - py[0]) * (1.0 / 65536.0);
++
++    int32_t sxstep = 0, systep = 0;
++    if (py[1] == py[0])
++    {
++        if (dv01x == 0.0) return false;
++        sxstep = static_cast<int32_t>((rr - rl) / dv01x);
++        systep = 0;
++    }
++    else if (py[2] == py[0])
++    {
++        if (dv02x == 0.0) return false;
++        sxstep = 0;
++        systep = static_cast<int32_t>((rb - rt) / dv02x);
++    }
++    else
++    {
++        if (dv01y == 0.0 || dv02y == 0.0) return false;
++        const double x01 = dv01x / dv01y;
++        const double s01 = (rr - rl) / dv01y;
++        const double x02 = dv02x / dv02y;
++        const double s02 = (rt - rb) / dv02y;
++        const double len = x01 - x02;
++        if (len == 0.0) return false;
++        sxstep = static_cast<int32_t>(s01 / len);
++        systep = static_cast<int32_t>(s02 / len);
++        // The scanline intersection parameters above are edge-parameter
++        // ratios; the per-destination-pixel source step is the inverse 2x2
++        // column.  Keep the TVP intersection row starts, use the exact affine
++        // derivative for the step.
++        const double det = a * d - b * c;
++        if (std::abs(det) > 1e-12)
++        {
++            sxstep = static_cast<int32_t>((d / det) * 65536.0);
++            systep = static_cast<int32_t>((-b / det) * 65536.0);
++        }
++    }
++
++    int32_t yc = static_cast<int32_t>((scanlinestart + 32768) / 65536);
++    int32_t yclim = static_cast<int32_t>((scanlineend + 32768) / 65536);
++    if (yc < 0) yc = 0;
++    if (yclim >= dh) yclim = dh - 1;
++    if (yc >= dh || yclim < 0) return false;
++
++    for (; yc <= yclim; ++yc)
++    {
++        const int32_t yl = static_cast<int32_t>(static_cast<int64_t>(yc) * 65536);
++        if (yl < scanlinestart || yl >= scanlineend) continue;
++
++        int line_code0 = -1;
++        int32_t where0 = 0;
++        for (int code = 0; code < 4; ++code)
++        {
++            const int ip0 = code;
++            const int ip1 = (code + 1) & 3;
++            if (py[ip0] == yl && py[ip1] == yl)
++            {
++                where0 = px[ip1] > px[ip0] ? 0 : 65536;
++                line_code0 = code + 8;
++                break;
++            }
++            if (py[ip0] <= yl && py[ip1] > yl)
++            {
++                where0 = Div16(yl - py[ip0], py[ip1] - py[ip0]);
++                line_code0 = code;
++                break;
++            }
++            if (py[ip0] > yl && py[ip1] <= yl)
++            {
++                where0 = Div16(py[ip0] - yl, py[ip0] - py[ip1]);
++                line_code0 = code;
++                break;
++            }
++        }
++        if (line_code0 < 0) continue;
++
++        int line_code1 = -1;
++        int32_t where1 = 0;
++        if (line_code0 < 4)
++        {
++            for (int code = 0; code < 4; ++code)
++            {
++                if (code == line_code0) continue;
++                const int ip0 = code;
++                const int ip1 = (code + 1) & 3;
++                if (py[ip0] == yl && py[ip1] == yl)
++                {
++                    where1 = px[ip1] > px[ip0] ? 0 : 65536;
++                    line_code1 = code + 8;
++                    break;
++                }
++                if (py[ip0] <= yl && py[ip1] > yl)
++                {
++                    where1 = Div16(yl - py[ip0], py[ip1] - py[ip0]);
++                    line_code1 = code;
++                    break;
++                }
++                if (py[ip0] > yl && py[ip1] <= yl)
++                {
++                    where1 = Div16(py[ip0] - yl, py[ip0] - py[ip1]);
++                    line_code1 = code;
++                    break;
++                }
++            }
++        }
++        else
++        {
++            line_code0 &= 3;
++            line_code1 = line_code0;
++            where1 = 65536 - where0;
++        }
++        if (line_code1 < 0) continue;
++        if (line_code1 >= 4) line_code1 &= 3;
++
++        int32_t ll = 0, rrx = 0, sxl = 0, syl = 0, sxr = 0, syr = 0;
++        switch (line_code0)
++        {
++        case 0:
++            ll = WrapAdd(Mul16(px[1] - px[0], where0), px[0]);
++            sxl = WrapAdd(Mul16(rr - rl, where0), rl);
++            syl = rt;
++            break;
++        case 1:
++            ll = WrapAdd(Mul16(px[2] - px[1], where0), px[1]);
++            sxl = rr;
++            syl = WrapAdd(Mul16(rb - rt, where0), rt);
++            break;
++        case 2:
++            ll = WrapAdd(Mul16(px[3] - px[2], where0), px[2]);
++            sxl = WrapAdd(Mul16(rl - rr, where0), rr);
++            syl = rb;
++            break;
++        case 3:
++            ll = WrapAdd(Mul16(px[0] - px[3], where0), px[3]);
++            sxl = rl;
++            syl = WrapAdd(Mul16(rt - rb, where0), rb);
++            break;
++        default:
++            continue;
++        }
++
++        switch (line_code1)
++        {
++        case 0:
++            rrx = WrapAdd(Mul16(px[1] - px[0], where1), px[0]);
++            sxr = WrapAdd(Mul16(rr - rl, where1), rl);
++            syr = rt;
++            break;
++        case 1:
++            rrx = WrapAdd(Mul16(px[2] - px[1], where1), px[1]);
++            sxr = rr;
++            syr = WrapAdd(Mul16(rb - rt, where1), rt);
++            break;
++        case 2:
++            rrx = WrapAdd(Mul16(px[3] - px[2], where1), px[2]);
++            sxr = WrapAdd(Mul16(rl - rr, where1), rr);
++            syr = rb;
++            break;
++        case 3:
++            rrx = WrapAdd(Mul16(px[0] - px[3], where1), px[3]);
++            sxr = rl;
++            syr = WrapAdd(Mul16(rt - rb, where1), rb);
++            break;
++        default:
++            continue;
++        }
++
++        if (ll > rrx)
++        {
++            std::swap(ll, rrx);
++            std::swap(sxl, sxr);
++            std::swap(syl, syr);
++        }
++
++        const uint32_t u0 = static_cast<uint32_t>(ll) + 0x7FFFFFFFu;
++        int32_t l = static_cast<int32_t>(u0 / 65536u) - 32768 + 1;
++        sxl = WrapAdd(sxl, Mul16(65535 - static_cast<int32_t>(u0 % 65536u), sxstep));
++        syl = WrapAdd(syl, Mul16(65535 - static_cast<int32_t>(u0 % 65536u), systep));
++        const uint32_t u1 = static_cast<uint32_t>(rrx) + 0x7FFFFFFFu;
++        int32_t r = static_cast<int32_t>(u1 / 65536u) - 32768 + 1;
++
++        if (l < 0)
++        {
++            const int32_t d = -l;
++            sxl = WrapAdd(sxl, WrapMul(d, sxstep));
++            syl = WrapAdd(syl, WrapMul(d, systep));
++            l = 0;
++        }
++        if (r > dw) r = dw;
++        const int32_t len = r - l;
++        if (len <= 0) continue;
++
++        // Skip loops use the rounded (+0.5) base coordinate.
++        const int64_t baseX = static_cast<int64_t>(sxl) + 32768;
++        const int64_t baseY = static_cast<int64_t>(syl) + 32768;
++        const LinearRangeResult rx = LinearRange(baseX, sxstep, static_cast<int64_t>(sx) * 65536,
++                                                 static_cast<int64_t>(sx + sw) * 65536);
++        const LinearRangeResult ry = LinearRange(baseY, systep, static_cast<int64_t>(sy) * 65536,
++                                                 static_cast<int64_t>(sy + sh) * 65536);
++        const int64_t tlo = std::max<int64_t>(0, std::max(rx.lo, ry.lo));
++        const int64_t thi = std::min<int64_t>(len - 1, std::min(rx.hi, ry.hi));
++        if (tlo > thi) continue;
++
++        AffineRow row;
++        row.x0 = static_cast<int32_t>(l + tlo);
++        row.x1 = static_cast<int32_t>(l + thi + 1);
++
++        // Center pixels require the base AND base+1 taps inside srccliprect.
++        const LinearRangeResult cx = LinearRange(baseX, sxstep, static_cast<int64_t>(sx) * 65536,
++                                                 static_cast<int64_t>(sx + sw - 1) * 65536);
++        const LinearRangeResult cy = LinearRange(baseY, systep, static_cast<int64_t>(sy) * 65536,
++                                                 static_cast<int64_t>(sy + sh - 1) * 65536);
++        int64_t a0 = 1, a1 = 0;
++        if (cx.valid() && cy.valid())
++        {
++            a0 = l + std::max(cx.lo, cy.lo);
++            a1 = l + std::min(cx.hi, cy.hi);
++        }
++        row.c0 = static_cast<int32_t>(std::max<int64_t>(row.x0, a0));
++        row.c1 = static_cast<int32_t>(std::min<int64_t>(row.x1, a1 + 1));
++        if (row.c0 > row.c1) row.c0 = row.c1 = 0;
++        // The PC 2017 affineCopy samples the full drawn span with the
++        // unshifted 16.16 coordinate (edge loops only clamp the taps).
++        row.c0 = row.x0;
++        row.c1 = row.x1;
++
++        row.sx0 = WrapAdd(sxl, WrapMul(row.x0 - l, sxstep));
++        row.sy0 = WrapAdd(syl, WrapMul(row.x0 - l, systep));
++        row.sxs = sxstep;
++        row.sys = systep;
++        rows[static_cast<size_t>(yc)] = row;
++    }
++    return true;
++}
++
++inline int64_t ToQ40(double v)
++{
++    const double s = v * kQ40Scale;
++    if (s >= 9.2e18) return static_cast<int64_t>(9223372036854775807LL);
++    if (s <= -9.2e18) return static_cast<int64_t>(-9223372036854775807LL - 1);
++    return static_cast<int64_t>(std::llround(s));
++}
++
++// Build the projected two-triangle plan.  xy are the four transformed corners
++// in destination-bitmap local space, in the canonical QLIE order
++// (0,0),(w,0),(w,h),(0,h).
++inline bool BuildProjPlan(int dw, int dh, int cx, int cy, int cw, int ch,
++                          const double xy[8], std::vector<ProjRow> &rows)
++{
++    rows.assign(static_cast<size_t>(std::max(0, dh)), ProjRow{});
++    if (dw <= 0 || dh <= 0 || cw <= 0 || ch <= 0) return false;
++
++    const double u0 = cx, v0 = cy;
++    const double u1 = cx + cw, v1 = cy;
++    const double u2 = cx + cw, v2 = cy + ch;
++    const double u3 = cx, v3 = cy + ch;
++
++    for (int tri = 0; tri < 2; ++tri)
++    {
++        const int ia = 0;
++        const int ib = tri ? 2 : 1;
++        const int ic = tri ? 3 : 2;
++        const double ax = xy[ia * 2], ay = xy[ia * 2 + 1];
++        const double bx = xy[ib * 2], by = xy[ib * 2 + 1];
++        const double ccx = xy[ic * 2], ccy = xy[ic * 2 + 1];
++        const double det = (bx - ax) * (ccy - ay) - (by - ay) * (ccx - ax);
++        if (std::abs(det) < 1e-9) continue;
++
++        const int left = std::max(0, static_cast<int>(std::floor(std::min({ax, bx, ccx}))));
++        const int right = std::min(dw, static_cast<int>(std::ceil(std::max({ax, bx, ccx}))));
++        const int top = std::max(0, static_cast<int>(std::floor(std::min({ay, by, ccy}))));
++        const int bottom = std::min(dh, static_cast<int>(std::ceil(std::max({ay, by, ccy}))));
++        if (left >= right || top >= bottom) continue;
++
++        const double bdx = (ccy - ay) / det, bdy = -(ccx - ax) / det;
++        const double cdx = -(by - ay) / det, cdy = (bx - ax) / det;
++
++        const double ubx = (ib == 1 ? u1 : u2), uby = (ib == 1 ? v1 : v2);
++        const double ucx = (ic == 2 ? u2 : u3), ucy = (ic == 2 ? v2 : v3);
++        const double duvx = (ubx - u0) * bdx + (ucx - u0) * cdx;
++        const double duvy = (uby - v0) * bdx + (ucy - v0) * cdx;
++
++        for (int y = top; y < bottom; ++y)
++        {
++            const double b0 = (left + 0.5 - ax) * bdx + (y + 0.5 - ay) * bdy;
++            const double c0 = (left + 0.5 - ax) * cdx + (y + 0.5 - ay) * cdy;
++
++            double lo = -1e300, hi = 1e300;
++            bool ok = true;
++            const double eps = -1e-9;
++            auto add = [&](double f0, double df)
++            {
++                if (!ok) return;
++                if (df > 0.0)
++                {
++                    const double t = (eps - f0) / df;
++                    if (t > lo) lo = t;
++                }
++                else if (df < 0.0)
++                {
++                    const double t = (eps - f0) / df;
++                    if (t < hi) hi = t;
++                }
++                else if (f0 < eps)
++                {
++                    ok = false;
++                }
++            };
++            add(b0, bdx);
++            add(c0, cdx);
++            add(1.0 - b0 - c0, -(bdx + cdx));
++            if (!ok) continue;
++
++            int xlo = std::max(left, static_cast<int>(std::ceil(lo - 1e-12)));
++            int xhi = std::min(right - 1, static_cast<int>(std::floor(hi + 1e-12)));
++            if (xhi < xlo) continue;
++
++            const double t = static_cast<double>(xlo - left);
++            const double b = b0 + t * bdx;
++            const double c = c0 + t * cdx;
++            const double a = 1.0 - b - c;
++            const double sx = a * u0 + b * ubx + c * ucx - 0.5;
++            const double sy = a * v0 + b * uby + c * ucy - 0.5;
++
++            ProjRow &row = rows[static_cast<size_t>(y)];
++            if (tri == 0)
++            {
++                row.l1 = xlo;
++                row.r1 = xhi + 1;
++                row.u1 = ToQ40(sx);
++                row.v1 = ToQ40(sy);
++                row.du1 = ToQ40(duvx);
++                row.dv1 = ToQ40(duvy);
++            }
++            else
++            {
++                row.l2 = xlo;
++                row.r2 = xhi + 1;
++                row.u2 = ToQ40(sx);
++                row.v2 = ToQ40(sy);
++                row.du2 = ToQ40(duvx);
++                row.dv2 = ToQ40(duvy);
++            }
++        }
++    }
++    return true;
++}
++
++// ---------------------------------------------------------------------------
++// CPU reference sampling.  Kept byte-identical to the GLSL in
++// tsuki_qlie_atlas_shader.h; used only by tests / diagnostics.
++// ---------------------------------------------------------------------------
++
++inline uint32_t BlendARGB(uint32_t b, uint32_t a, int ratio)
++{
++    uint32_t b2 = b & 0x00ff00ffu;
++    uint32_t t = (b2 + (((a & 0x00ff00ffu) - b2) * static_cast<uint32_t>(ratio) >> 8)) & 0x00ff00ffu;
++    b2 = (b & 0xff00ff00u) >> 8;
++    return t + (((b2 + ((((a & 0xff00ff00u) >> 8) - b2) * static_cast<uint32_t>(ratio) >> 8)) << 8) &
++                0xff00ff00u);
++}
++
++inline uint32_t SampleAffine(const uint32_t *src, int pitch_pixels, int clip_l, int clip_t,
++                             int clip_r, int clip_b, int32_t sx, int32_t sy)
++{
++    const int ix = sx >> 16;
++    const int iy = sy >> 16;
++    int fx = (sx & 0xffff) >> 8;
++    fx += fx >> 7;
++    int fy = (sy & 0xffff) >> 8;
++    fy += fy >> 7;
++    auto fetch = [&](int x, int y) -> uint32_t
++    {
++        x = std::clamp(x, clip_l, clip_r - 1);
++        y = std::clamp(y, clip_t, clip_b - 1);
++        return src[static_cast<size_t>(y) * pitch_pixels + x];
++    };
++    const uint32_t c00 = fetch(ix, iy);
++    const uint32_t c01 = fetch(ix + 1, iy);
++    const uint32_t c10 = fetch(ix, iy + 1);
++    const uint32_t c11 = fetch(ix + 1, iy + 1);
++    return BlendARGB(BlendARGB(c00, c01, fx), BlendARGB(c10, c11, fx), fy);
++}
++
++inline void Q40Split(int64_t v, int &ip, int &frac7)
++{
++    ip = static_cast<int>(v >> 40);
++    const uint64_t frac = static_cast<uint64_t>(v) & ((1ULL << 40) - 1);
++    if (frac < 10996ULL)
++    {
++        frac7 = 0;
++    }
++    else if (frac >= ((1ULL << 40) - 10995ULL))
++    {
++        ++ip;
++        frac7 = 0;
++    }
++    else
++    {
++        frac7 = static_cast<int>((frac >> 33) & 0x7f);
++    }
++}
++
++inline uint32_t SampleProj(const uint32_t *src, int pitch_pixels, int sw, int sh, int64_t u, int64_t v)
++{
++    int ix = 0, iy = 0, fx = 0, fy = 0;
++    Q40Split(u, ix, fx);
++    Q40Split(v, iy, fy);
++    auto fetch = [&](int x, int y) -> uint32_t
++    {
++        if (x < 0 || y < 0 || x >= sw || y >= sh) return 0;
++        return src[static_cast<size_t>(y) * pitch_pixels + x];
++    };
++    const uint32_t p00 = fetch(ix, iy), p10 = fetch(ix + 1, iy);
++    const uint32_t p01 = fetch(ix, iy + 1), p11 = fetch(ix + 1, iy + 1);
++    uint32_t out = 0;
++    for (unsigned shift : {0u, 8u, 16u, 24u})
++    {
++        const unsigned top = (((p00 >> shift) & 255u) * static_cast<unsigned>(128 - fx) +
++                              ((p10 >> shift) & 255u) * static_cast<unsigned>(fx)) >> 7;
++        const unsigned bot = (((p01 >> shift) & 255u) * static_cast<unsigned>(128 - fx) +
++                              ((p11 >> shift) & 255u) * static_cast<unsigned>(fx)) >> 7;
++        out |= ((top * static_cast<unsigned>(128 - fy) + bot * static_cast<unsigned>(fy)) >> 7) << shift;
++    }
++    return out;
++}
++
++// Reference rasterizer used by the desktop oracle.  Writes top-down BGRA rows.
++inline void RasterAffineCpu(const AffineRow *rows, int dh, const uint32_t *src, int pitch_pixels,
++                            int clip_l, int clip_t, int clip_r, int clip_b, uint8_t *dst, int dst_pitch,
++                            int dw)
++{
++    for (int y = 0; y < dh; ++y)
++    {
++        uint32_t *out = reinterpret_cast<uint32_t *>(dst + static_cast<size_t>(y) * dst_pitch);
++        for (int x = 0; x < dw; ++x) out[x] = 0;
++        const AffineRow &r = rows[y];
++        for (int x = r.x0; x < r.x1; ++x)
++        {
++            int32_t sx = WrapAdd(r.sx0, WrapMul(x - r.x0, r.sxs));
++            int32_t sy = WrapAdd(r.sy0, WrapMul(x - r.x0, r.sys));
++            if (!(x >= r.c0 && x < r.c1))
++            {
++                sx = WrapAdd(sx, 32768);
++                sy = WrapAdd(sy, 32768);
++            }
++            out[x] = SampleAffine(src, pitch_pixels, clip_l, clip_t, clip_r, clip_b, sx, sy);
++        }
++    }
++}
++
++inline void RasterProjCpu(const ProjRow *rows, int dh, const uint32_t *src, int pitch_pixels, int sw,
++                          int sh, uint8_t *dst, int dst_pitch, int dw)
++{
++    for (int y = 0; y < dh; ++y)
++    {
++        uint32_t *out = reinterpret_cast<uint32_t *>(dst + static_cast<size_t>(y) * dst_pitch);
++        for (int x = 0; x < dw; ++x) out[x] = 0;
++        const ProjRow &r = rows[y];
++        for (int x = 0; x < dw; ++x)
++        {
++            const bool second = x >= r.l2 && x < r.r2;
++            const bool first = x >= r.l1 && x < r.r1;
++            if (!second && !first) continue;
++            const int64_t base_u = second ? r.u2 : r.u1;
++            const int64_t base_v = second ? r.v2 : r.v1;
++            const int64_t du = second ? r.du2 : r.du1;
++            const int64_t dv = second ? r.dv2 : r.dv1;
++            const int64_t t = x - (second ? r.l2 : r.l1);
++            out[x] = SampleProj(src, pitch_pixels, sw, sh, base_u + t * du, base_v + t * dv);
++        }
++    }
++}
++
++}  // namespace TsukiQlieAtlas
+--- /dev/null
++++ b/common/visual/tsuki_qlie_atlas_shader.h
+@@ -0,0 +1,153 @@
++// R017 shared atlas-bridge shaders.
++//
++// The GLSL body is compiled verbatim by the Android GLES3 backend and by the
++// desktop GL 3.3 oracle; only the #version line differs.  All per-pixel
++// arithmetic is integer so that the exact plan header can be compared
++// byte-for-byte with the CPU reference.
++#pragma once
++
++static const char *kTsukiQlieAtlasGlesHeader = "#version 300 es\n";
++static const char *kTsukiQlieAtlasDesktopHeader = "#version 330 core\n";
++
++static const char *kTsukiQlieAtlasVertexBody = R"GLSL(
++precision highp float;
++uniform vec2 uAtlas;
++uniform ivec4 uRect;
++void main(){
++  vec2 c;
++  int id = gl_VertexID;
++  if(id==0) c=vec2(0.0,0.0);
++  else if(id==1) c=vec2(1.0,0.0);
++  else if(id==2) c=vec2(1.0,1.0);
++  else if(id==3) c=vec2(0.0,0.0);
++  else if(id==4) c=vec2(1.0,1.0);
++  else c=vec2(0.0,1.0);
++  vec2 q = vec2(uRect.xy) + c*vec2(uRect.zw);
++  vec2 p = q/uAtlas*2.0-1.0;
++  gl_Position = vec4(p.x,-p.y,0.0,1.0);
++}
++)GLSL";
++
++static const char *kTsukiQlieAtlasFragmentBody = R"GLSL(
++precision highp float;
++precision highp int;
++uniform usampler2D uSrc;
++uniform usampler2D uPlan;
++uniform ivec4 uRect;    // atlas x,y,w,h
++uniform ivec4 uClip;    // affine srccliprect L,T,R,B (inclusive-exclusive)
++uniform vec2 uAtlas;    // atlas width,height
++uniform int uPlanRow;
++uniform int uMode;      // 0 affine, 1 projected
++out uvec4 oColor;
++
++uvec4 mix8(uvec4 a, uvec4 b, int r){
++  return uvec4(
++    uint(int(b.r) + (((int(a.r)-int(b.r))*r)>>8)),
++    uint(int(b.g) + (((int(a.g)-int(b.g))*r)>>8)),
++    uint(int(b.b) + (((int(a.b)-int(b.b))*r)>>8)),
++    uint(int(b.a) + (((int(a.a)-int(b.a))*r)>>8)));
++}
++
++uvec4 fetchClip(int x, int y){
++  x = clamp(x, uClip.x, uClip.z-1);
++  y = clamp(y, uClip.y, uClip.w-1);
++  return texelFetch(uSrc, ivec2(x,y), 0).bgra;
++}
++
++uvec4 fetchSrc(int x, int y){
++  ivec2 s = textureSize(uSrc,0);
++  if(x<0 || y<0 || x>=s.x || y>=s.y) return uvec4(0u);
++  return texelFetch(uSrc, ivec2(x,y), 0).bgra;
++}
++
++void mul32(uint a, uint b, out uint hi, out uint lo){
++  uint a0=a&0xffffu, a1=a>>16, b0=b&0xffffu, b1=b>>16;
++  uint p0=a0*b0, p1=a1*b0, p2=a0*b1, p3=a1*b1;
++  uint mid=(p0>>16)+(p1&0xffffu)+(p2&0xffffu);
++  lo=(p0&0xffffu)|(mid<<16);
++  hi=(p1>>16)+(p2>>16)+p3+(mid>>16);
++}
++
++uvec2 mul64(uvec2 v, uint m){
++  uint h1,l1,h2,l2;
++  mul32(v.y,m,h1,l1);
++  mul32(v.x,m,h2,l2);
++  return uvec2(h1+l2,l1);
++}
++
++uvec2 add64(uvec2 a, uvec2 b){
++  uint lo = a.y+b.y;
++  uint carry = (lo < a.y) ? 1u : 0u;
++  return uvec2(a.x+b.x+carry, lo);
++}
++
++uvec4 sampleProj(uvec2 uu, uvec2 vv){
++  int ix = int(uu.x)>>8;
++  int iy = int(vv.x)>>8;
++  uint ufhi = uu.x & 0xffu, uflo = uu.y;
++  uint vfhi = vv.x & 0xffu, vflo = vv.y;
++  int fx = 0, fy = 0;
++  bool ucarry = false, vcarry = false;
++  if(ufhi==0u && uflo<10996u){ fx = 0; }
++  else if(ufhi==0xffu && uflo>=0xFFFFD50Du){ ucarry = true; fx = 0; }
++  else { uint f24 = (ufhi<<16)|(uflo>>16); fx = int(f24>>17); }
++  if(vfhi==0u && vflo<10996u){ fy = 0; }
++  else if(vfhi==0xffu && vflo>=0xFFFFD50Du){ vcarry = true; fy = 0; }
++  else { uint f24 = (vfhi<<16)|(vflo>>16); fy = int(f24>>17); }
++  if(ucarry) ix += 1;
++  if(vcarry) iy += 1;
++
++  uvec4 p00=fetchSrc(ix,iy), p10=fetchSrc(ix+1,iy);
++  uvec4 p01=fetchSrc(ix,iy+1), p11=fetchSrc(ix+1,iy+1);
++  int r0=(int(p00.r)*(128-fx)+int(p10.r)*fx)>>7;
++  int g0=(int(p00.g)*(128-fx)+int(p10.g)*fx)>>7;
++  int b0=(int(p00.b)*(128-fx)+int(p10.b)*fx)>>7;
++  int a0=(int(p00.a)*(128-fx)+int(p10.a)*fx)>>7;
++  int r1=(int(p01.r)*(128-fx)+int(p11.r)*fx)>>7;
++  int g1=(int(p01.g)*(128-fx)+int(p11.g)*fx)>>7;
++  int b1=(int(p01.b)*(128-fx)+int(p11.b)*fx)>>7;
++  int a1=(int(p01.a)*(128-fx)+int(p11.a)*fx)>>7;
++  return uvec4(uint((r0*(128-fy)+r1*fy)>>7), uint((g0*(128-fy)+g1*fy)>>7),
++               uint((b0*(128-fy)+b1*fy)>>7), uint((a0*(128-fy)+a1*fy)>>7));
++}
++
++void main(){
++  int lx = int(gl_FragCoord.x) - uRect.x;
++  int ly = int(uAtlas.y-gl_FragCoord.y) - uRect.y;
++  if(lx<0 || lx>=uRect.z || ly<0 || ly>=uRect.w){ oColor=uvec4(0u); return; }
++
++  if(uMode==0){
++    uvec4 r0 = texelFetch(uPlan, ivec2(0,uPlanRow+ly), 0);
++    uvec4 r1 = texelFetch(uPlan, ivec2(1,uPlanRow+ly), 0);
++    int x0=int(r0.x), x1=int(r0.y), c0=int(r0.z), c1=int(r0.w);
++    int sx0=int(r1.x), sy0=int(r1.y), sxs=int(r1.z), sys=int(r1.w);
++    if(lx<x0 || lx>=x1){ oColor=uvec4(0u); return; }
++    int t = lx-x0;
++    int sx = sx0 + t*sxs;
++    int sy = sy0 + t*sys;
++    if(!(lx>=c0 && lx<c1)){ sx += 32768; sy += 32768; }
++    int ix = sx>>16, iy = sy>>16;
++    int fx = (sx & 0xffff)>>8; fx += fx>>7;
++    int fy = (sy & 0xffff)>>8; fy += fy>>7;
++    uvec4 c00=fetchClip(ix,iy), c01=fetchClip(ix+1,iy);
++    uvec4 c10=fetchClip(ix,iy+1), c11=fetchClip(ix+1,iy+1);
++    oColor = mix8(mix8(c11,c10,fx), mix8(c01,c00,fx), fy);
++  } else {
++    uvec4 r0 = texelFetch(uPlan, ivec2(0,uPlanRow+ly), 0);
++    int l1=int(r0.x), r1=int(r0.y), l2=int(r0.z), r2=int(r0.w);
++    int l = 0;
++    bool second = false;
++    bool hit = false;
++    if(lx>=l2 && lx<r2){ second=true; l=l2; hit=true; }
++    else if(lx>=l1 && lx<r1){ second=false; l=l1; hit=true; }
++    if(!hit){ oColor=uvec4(0u); return; }
++    int base = second ? 3 : 1;
++    uvec4 a0 = texelFetch(uPlan, ivec2(base,uPlanRow+ly), 0);
++    uvec4 a1 = texelFetch(uPlan, ivec2(base+1,uPlanRow+ly), 0);
++    uint t = uint(lx-l);
++    uvec2 uu = add64(uvec2(a0.x,a0.y), mul64(uvec2(a1.x,a1.y), t));
++    uvec2 vv = add64(uvec2(a0.z,a0.w), mul64(uvec2(a1.z,a1.w), t));
++    oColor = sampleProj(uu,vv);
++  }
++}
++)GLSL";

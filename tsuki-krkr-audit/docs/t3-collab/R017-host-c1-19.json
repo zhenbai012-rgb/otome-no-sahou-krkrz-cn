@@ -1,0 +1,12 @@
+{
+  "frames": 38,
+  "identical": 38,
+  "different": 0,
+  "missing": [],
+  "differences": [],
+  "schema": "R017-host-c1-19-1",
+  "new_run": "D:\\Projects\\tsuki-otome\\.local\\R017-host-c1-19-final\\run-correctness\\diag\\host-correctness-20261126-221252",
+  "old_run": "D:\\Projects\\tsuki-otome\\.local\\R016-host-c1-19\\run-correctness\\diag\\host-correctness-20261126-210423",
+  "production_tjs_sha256": "fd07399ed17dbe0796d9abb76dcaff65f88790792ed585fbc75f09fd464ecec1",
+  "note": "CPU path only (host engine has no qlieGpuAtlas symbol). 19 time points; pixel-identical to the R016 host frames."
+}
