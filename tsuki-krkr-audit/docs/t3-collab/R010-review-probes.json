@@ -1,0 +1,34 @@
+{
+  "engine_launches": 0,
+  "pixel_comparison_mocked_for_protocol_only": true,
+  "results": {
+    "positive_synthetic": {
+      "accepted": true,
+      "failures": []
+    },
+    "sticky_fail_then_pass": {
+      "accepted": true,
+      "failures": []
+    },
+    "duplicate_pass_1": {
+      "accepted": true,
+      "failures": []
+    },
+    "frozen_anim_clock": {
+      "accepted": true,
+      "failures": []
+    },
+    "partial_no_eof": {
+      "accepted": true,
+      "failures": []
+    },
+    "wrong_mode": {
+      "accepted": true,
+      "failures": []
+    },
+    "duplicate_negative_field": {
+      "accepted": true,
+      "failures": []
+    }
+  }
+}

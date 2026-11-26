@@ -1,0 +1,14 @@
+{
+  "apk_sha256": "3c57d91739717836dabd4f7ba6b6ad6c32f5885d0431325604b9a0cadee16c40",
+  "fixture_embedded": true,
+  "data_sha256": "3d978f9bde93b6df7dec4220040832b21ba46b1f4681e140ad907a19c86bc7af",
+  "native": {
+    "lib/arm64-v8a/libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+    "lib/arm64-v8a/libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+    "lib/arm64-v8a/libkrkrz.so": "f8299bff591f02b4d1c6e5fe51619985bbd429df591b8f3c9fe7737b3759feac"
+  },
+  "original_source_manifest_checked": 2430,
+  "original_source_mismatches": [],
+  "engine_launches": 0,
+  "verdict": "REWORK_PROFILE_GATES_AND_NATIVE_VOID_CALL"
+}
