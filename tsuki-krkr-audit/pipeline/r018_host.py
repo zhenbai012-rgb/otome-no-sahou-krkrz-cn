@@ -35,7 +35,8 @@ V34_DATA = Path("D:/Dev/TsukiAndroid/r014-stage/data.xp3")
 RUNTIME_DATA = AUDIT / "runtime/run/data"
 ENGINE = AUDIT / "runtime/run/tvpwin32.exe"
 PLUGIN = AUDIT / "runtime/run/plugin"
-PROD = AUDIT / "r018-work" / "prod" / "krkr" / "system"
+PROD = AUDIT / "krkr" / "system"
+SAVELOAD = AUDIT / "krkr" / "system" / "saveload.ks"
 WORK = AUDIT / "r018-work" / "run"
 OGG_DIR = AUDIT / "extracted/data7/ボイス"
 
@@ -46,7 +47,7 @@ CHANGED = {
     "system/source_config.ks": PROD / "source_config.ks",
     "system/config.ks": PROD / "source_config.ks",
     "system/qlie_routes.ks": PROD / "qlie_routes.ks",
-    "system/saveload.ks": PROD / "saveload.ks",
+    "system/saveload.ks": SAVELOAD,
 }
 SYSVOICE_CALL = '[call storage="system/qlie_sysvoice.ks"]'
 RUNTIME_CALL = '[call storage="system/qlie_runtime_config.ks"]'
@@ -91,7 +92,10 @@ def build_patch(include_logo_voices=False, omit=(), first_override=None,
         if old_title and name == "system/qlie_title.ks":
             continue
         raw = source.read_bytes()
-        files[name] = b"\xff\xfe" + raw.decode("utf-8-sig").encode("utf-16-le")
+        value = raw.decode("utf-8-sig")
+        if name == "system/saveload.ks":
+            value = value.replace("\r\n", "\n")
+        files[name] = b"\xff\xfe" + value.encode("utf-16-le")
 
     if first_override is not None:
         files["scenario/first.ks"] = utf16(first_override)
