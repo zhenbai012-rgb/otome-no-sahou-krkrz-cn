@@ -1,0 +1,207 @@
+{
+  "schema": "R019-artifacts-1",
+  "round": "R019",
+  "generated_at": "2026-11-27T00:56:00+08:00",
+  "task": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R019-task-dsh-2026-11-27.md",
+    "sha256": "58c5dd8154daa322f4e83a788406b6201e0cee832fdeb0f27a83433056587a25",
+    "commit": "f2c84f8"
+  },
+  "source_baseline": "bacdfb8",
+  "production_commit": "e8ae69c1f7a06e2fb3324b7b5782b83f7be02104",
+  "provider": {
+    "provider": "deepseek-harness",
+    "driver": "acpRegistry",
+    "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
+    "executed_model": "unknown"
+  },
+  "thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3",
+  "task_id": "unknown",
+  "report": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R019-report-2026-11-27.md",
+  "production_files": {
+    "tsuki-krkr-audit/krkr/system/qlie_preload.ks": "6a4414995da26fba9ee3ffb98ba8ece34d0a422001c28a6a900d4275da730614",
+    "tsuki-krkr-audit/krkr/system/qlie_title.ks": "f8673b34a3b8d2668afe8e7bc796c8d025d9b21c8b94f2e36f62aeb39c53a56c",
+    "tsuki-krkr-audit/pipeline/stage_r019_candidate.py": "eab5c23515db7c3ecb2b41ecd18866d34d8d041f24e524b5ee169bb3a0668fce",
+    "tsuki-krkr-audit/pipeline/build_r019_apk.py": "748a987e5152b0803b6612e0c61519a09d048837029239786308735fc21f506e"
+  },
+  "abmp_baseline": {
+    "source": "tracked commit 27c00dc:tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+    "encoding": "UTF-16LE BOM, CRLF as packaged by v34",
+    "bytes": 78140,
+    "sha256": "cecee33df560eb736a982ddc26ae2d994531d8e4791819058c04fcabcf013e37",
+    "identity": "byte-identical to the v34/R018 CPU ABMP",
+    "r017_excluded": true,
+    "r017_current_tree_not_used": true
+  },
+  "r018_base": {
+    "apk": "E:/tsuki-r018-20261126-1/TsukiOtome-Android-0.3.3-r018-Upgrade.apk",
+    "patch_sha256": "f402d0aecbbc5aa076e97d304f6e65abcfda1e9351287b6ce7d5a3fe31778124",
+    "changed_by_r019": [
+      "scenario/first.ks",
+      "system/qlie_title.ks",
+      "system/tsuki_accept_config.tjs"
+    ],
+    "added_by_r019": ["system/qlie_preload.ks"],
+    "unchanged_scripts": 847,
+    "unchanged_original_ogg": 24
+  },
+  "apk": {
+    "path": "E:/tsuki-r019-20261127-1/TsukiOtome-Android-0.3.4-r019-Upgrade.apk",
+    "bytes": 40741573,
+    "sha256": "2a9d288caef58d316013ac56e8cdbbe5d0c3bee690e2e7a4456c0c06bce9791a",
+    "package": "local.tsukiotome.probe",
+    "version_code": 36,
+    "version_name": "0.3.4-r019",
+    "target_sdk": 36,
+    "abi": "arm64-v8a",
+    "signing_cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+    "signature_verified": true,
+    "alignment_16kb_verified": true,
+    "zip64_eocd": false,
+    "patch": {
+      "bytes": 8225162,
+      "sha256": "a008ed218e212f4f21db22890de8c19a4006934d948e0a7dc84c39b0a0974b0b",
+      "entries": 876,
+      "scripts": 852,
+      "voices": 24
+    },
+    "native_libraries": {
+      "libSDL3.so": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753",
+      "libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+      "libkrkrz.so": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+    },
+    "native_identity_matches_v34": true,
+    "data_xp3_in_apk": false,
+    "requires_existing_media": true,
+    "standalone_complete_apk": false,
+    "media_dependency": {
+      "name": "data.xp3",
+      "bytes": 4206065114,
+      "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56",
+      "parts": [],
+      "requires_existing": true
+    },
+    "validation": "E:/tsuki-r019-20261127-1/apk-validation.json"
+  },
+  "budget": {
+    "limit_bytes": 134217728,
+    "limit_mib": 128,
+    "gpu_added_bytes": 0,
+    "observed_peak_retained_bytes": 37829188,
+    "observed_cache_bytes": 41515588,
+    "qabmp_cache_limit_unchanged": 67108864,
+    "slice_ms": 2.5,
+    "logo_frame_guard_ms": 33,
+    "title_frame_guard_ms": 20,
+    "units": 49,
+    "bundles": 11,
+    "images": 38,
+    "over_budget_units": 22,
+    "max_unit_ms": 60,
+    "slices": 27,
+    "frame_skips": 92,
+    "pending_at_status": 13,
+    "note": "13 low-priority units were not needed for title first frame or shutter static demand; they are canceled on leave. 2.5ms is a scheduling target, not a hard realtime guarantee."
+  },
+  "evidence": {
+    "summary": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/evidence/R019-evidence.json",
+    "summary_sha256": "d83fb82b51dee0e765584ab0d484080ecf0017dcf70e889699ac60f8fdcf0c21",
+    "title_frame_gaps_csv": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/evidence/title_frame_gaps.csv",
+    "title_frame_gaps_sha256": "f2f5a58d6238ced4b1554736c958d96312a3aee0aa7050ffc240023a32aa3823",
+    "title_rgba_compare": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/evidence/title_rgba_compare.json",
+    "title_rgba_compare_sha256": "5a5f7f1c7aaece8e501edcb06fd65273ec47d460d289dd32059b81c1efee0ab7",
+    "preload_logic": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/evidence/preload_logic.json",
+    "preload_logic_sha256": "37286bc892cf77d36da451f121f824431b3e92c55f6aefc5a1b5fefccf7819b5",
+    "title_on_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-on/stdout.txt",
+    "title_on_log_sha256": "62644ac1f2431fcfe158dfacbe9fd214cfc3a169fd4357ba69346d5210583e38",
+    "title_off_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-off/stdout.txt",
+    "title_off_log_sha256": "6ed26c003c3e5f4fd2d8812fc8be8455b0c40bd6859017014942517c4561ba21",
+    "logic_log": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/logic/stdout.txt",
+    "logic_log_sha256": "715d87e865aca2d7008db44ce6f7c096240d9e52759f42aa5b9f5a97226b8c88",
+    "rgba_bmp_on": [
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-on/px_0.bmp",
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-on/px_1500.bmp",
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-on/px_3500.bmp",
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-on/px_5200.bmp",
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-on/px_6000.bmp"
+    ],
+    "rgba_bmp_off": [
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-off/px_0.bmp",
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-off/px_1500.bmp",
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-off/px_3500.bmp",
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-off/px_5200.bmp",
+      "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/title-off/px_6000.bmp"
+    ]
+  },
+  "title_ab": {
+    "cold_logo_ms": {
+      "on": {"p50": 17, "p95": 17, "max": 67, "over_50": 3, "over_33": 5},
+      "off": {"p50": 17, "p95": 17, "max": 310, "over_50": 2, "over_33": 2}
+    },
+    "hot_title_ms": {
+      "on": {"p50": 32, "p95": 34, "max": 76, "over_50": 1, "over_33": 6},
+      "off": {"p50": 37, "p95": 43, "max": 80, "over_50": 1, "over_33": 77}
+    },
+    "title_open_gap_ms": {"on": 76, "off": 80},
+    "full_rgba": {
+      "0": {"pixels": [1280, 720], "diff": 0, "max_channel": 0},
+      "1500": {"pixels": [1280, 720], "diff": 0, "max_channel": 0},
+      "3500": {"pixels": [1280, 720], "diff": 0, "max_channel": 0},
+      "5200": {"pixels": [1280, 720], "diff": 0, "max_channel": 0},
+      "6000": {"pixels": [1280, 720], "diff": 0, "max_channel": 0}
+    },
+    "events": {
+      "random_calls": {"on": 1, "off": 1},
+      "phase": {"on": "title", "off": "title"},
+      "buttons_5200": {"on": 5, "off": 5},
+      "buttons_6000": {"on": 6, "off": 6},
+      "new_6000": {"on": 1, "off": 1}
+    }
+  },
+  "shutter_static_first_demand": {
+    "on": {"alias_ms": 0, "container_ms": 0, "light_ms": 0, "p_light_ms": 0, "p_sakura01_ms": 0, "p_sakura02_ms": 0, "full_prepare_ms": 40},
+    "off": {"alias_ms": 1, "container_ms": 6, "light_ms": 4, "p_light_ms": 1, "p_sakura01_ms": 0, "p_sakura02_ms": 0, "full_prepare_ms": 56},
+    "note": "Only static Light/P_Light/P_Sakura are preloaded; rep0 EC01/EC02 remain on the normal demand path."
+  },
+  "lifecycle": {
+    "dedupe": {"queued": 1, "deduped": 2, "pending": 2},
+    "cancel": {"phase": "idle", "pending": 0, "units_after_cancel": 0},
+    "background_release": {"pending_before": 1, "pending_after": 0, "phase": "idle"},
+    "lru": {"retained": 23, "bytes": 36551088, "evicted": 23, "raw_dropped": true, "prepared_cleared": true, "reload_raw_back": true, "alias_ready_after_reload": true, "cache_before_reload": 0},
+    "random_calls_during_preload": 0
+  },
+  "packaged_checks": {
+    "abmp_is_v34": true,
+    "abmp_has_no_r017_gpu": true,
+    "preload_source_bound": true,
+    "title_source_bound": true,
+    "first_calls_preload": true,
+    "first_calls_sysvoice": true,
+    "title_60hz": true,
+    "sysvoice_random_all_unlocked": true,
+    "sysvoice_random_default_zero": true,
+    "r018_base_scripts_unchanged": true,
+    "r018_24_ogg_unchanged": true,
+    "no_data_xp3": true,
+    "no_extra_parts": true
+  },
+  "android_device_verified": false,
+  "untested": [
+    "install/upgrade over v34 on Xiaomi14 Android16",
+    "reuse of the phone's existing 4.2GB data.xp3",
+    "Android present/update timing and title 60Hz",
+    "Android touch/thermal/audio",
+    "Android background System.onDeactivate delivery",
+    "full shutter first demand including EC01/EC02",
+    "full system-voice matrix after the preload module (only entry smoke)"
+  ],
+  "known_limitations": [
+    "This is a normal playable upgrade candidate, not a standalone complete APK; it needs v34 prepared media.",
+    "Cold Logo max long frame fell 310ms -> 67ms but >50ms count was 3 vs 2 in this host sample; this is flatting one stall, not eliminating all long frames.",
+    "The full shutter prepare was 40ms vs 56ms in one sample because dynamic EC images are deliberately excluded; no claim that the shutter stall is gone.",
+    "2.5ms is a scheduling target after one non-preemptible unit; 22/49 units overran, max about 60ms.",
+    "13 low-priority units remained pending at title status; they were not needed for first frame/static shutter and are canceled on leave.",
+    "Host only; Android and steady-state raster are not verified."
+  ],
+  "next": "Stop for GPT independent review. No further round started. After review: single-hotspot direct GPU specification (title sakura first, verify actual node/composite boundary); old R017 atlas stays sealed."
+}
