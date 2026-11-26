@@ -1,0 +1,144 @@
+{
+  "schema": "R020-review-1",
+  "gpu_execution": "not_run",
+  "android": "not_run",
+  "review_host_engines": 1,
+  "before_manifest": [
+    {
+      "path": "CMakeLists.txt",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "common/base/StorageIntf.cpp",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "common/visual/GraphicsLoaderIntf.cpp",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "common/visual/LoadPNG.cpp",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "common/visual/TransIntf.cpp",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "sdl3/base/storage.cpp",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "vcpkg.json",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "common/visual/packed_image.h",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "common/visual/packed_image_tvp.h",
+      "exists": true,
+      "unchanged": true
+    }
+  ],
+  "after_manifest": [
+    {
+      "path": "common/visual/LayerIntf.cpp",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "common/visual/LayerManager.cpp",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "common/visual/LayerManager.h",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "common/visual/tsuki_title_gpu.h",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "libkrkrz.so(r020-direct-gpu)",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+      "exists": true,
+      "matches": true
+    },
+    {
+      "path": "tsuki-krkr-audit/krkr/system/qlie_title.ks",
+      "exists": true,
+      "matches": false
+    }
+  ],
+  "cpu_source_binding": {
+    "qlie_abmp.ks": true,
+    "qlie_title.ks": true
+  },
+  "CPU_RGBA": [
+    {
+      "time": 0,
+      "diff_pixels": 0,
+      "max": 0
+    },
+    {
+      "time": 500,
+      "diff_pixels": 0,
+      "max": 0
+    },
+    {
+      "time": 1500,
+      "diff_pixels": 0,
+      "max": 0
+    },
+    {
+      "time": 3500,
+      "diff_pixels": 0,
+      "max": 0
+    },
+    {
+      "time": 5200,
+      "diff_pixels": 0,
+      "max": 0
+    },
+    {
+      "time": 6000,
+      "diff_pixels": 0,
+      "max": 0
+    }
+  ],
+  "known_blockers": [
+    "TJS 18 arguments versus native minimum19",
+    "RegisterPetal requires Active before BeginFrame; BeginFrame clears pending records",
+    "GL layer fragment source calls missing packBGRA/unpackBGRA/applyBlend definitions",
+    "uvec output/usampler sampled GL_RGBA8 normalized source and framebuffer",
+    "plan upload layout mismatches shader row fetches",
+    "Failed submission drops unsupported and subsequent ops, truncating CPU replay",
+    "dirty-region/framebuffer retention not proven; current Composite clears full surface",
+    "GPU TJS failure increments nodeIndex twice; capture reruns full tree, not render-only replay",
+    "GL state saved after resource initialization and incomplete texture units/PBO/color-mask restore",
+    "native patch includes unrelated preexisting dirty files; not before-after-only delta"
+  ],
+  "verdict": "REWORK_R021_LAST_DIRECT_GPU_ROUND_DEFAULT_OFF"
+}
