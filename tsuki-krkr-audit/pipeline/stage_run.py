@@ -90,7 +90,7 @@ def main():
             else:
                 shutil.copy2(item, dst)
 
-    for f in ("qlie_media.ks", "qlie_routes.ks", "qlie_faces.ks", "qlie_init.ks", "macros.ks", "qlie_images.ks", "qlie_actors.ks", "qlie_effects.ks", "qlie_reader.ks", "qlie_save_state.ks", "qlie_transitions.ks", "qlie_choice.ks", "qlie_scene_menu.ks", "qlie_cleanup.ks", "qlie_abmp.ks", "qlie_title.ks", "qlie_audio.ks", "qlie_system.ks"):
+    for f in ("qlie_media.ks", "qlie_routes.ks", "qlie_faces.ks", "qlie_init.ks", "macros.ks", "qlie_images.ks", "qlie_actors.ks", "qlie_effects.ks", "qlie_reader.ks", "qlie_save_state.ks", "qlie_transitions.ks", "qlie_choice.ks", "qlie_scene_menu.ks", "qlie_cleanup.ks", "qlie_abmp.ks", "qlie_runtime_config.ks", "qlie_title.ks", "qlie_audio.ks", "qlie_system.ks"):
         src = PROJ / "system" / f
         if src.exists():
             shutil.copy2(src, data / "system" / f)
@@ -103,6 +103,7 @@ def main():
         '[call storage="system/qlie_init.ks"]',
         '[call storage="system/macros.ks"]',
         '[call storage="system/qlie_abmp.ks"]',
+        '[call storage="system/qlie_runtime_config.ks"]',
         '[call storage="system/qlie_images.ks"]',
         '[call storage="system/qlie_actors.ks"]',
         '[call storage="system/qlie_effects.ks"]',
