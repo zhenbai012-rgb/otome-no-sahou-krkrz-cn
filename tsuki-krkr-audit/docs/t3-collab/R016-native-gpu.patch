@@ -1,0 +1,725 @@
+diff --git a/common/visual/LayerIntf.cpp b/common/visual/LayerIntf.cpp
+index e7a8e12..1fcaf75 100644
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -1,4 +1,7 @@
+ #include "tsuki_qlie_quad.h"
++#include "tsuki_qlie_gpu.h"
++#include <vector>
++#include <cstring>
+ //---------------------------------------------------------------------------
+ /*
+ 	TVP2 ( T Visual Presenter 2 )  A script authoring tool
+@@ -7727,6 +7730,157 @@ TJS_BEGIN_NATIVE_METHOD_DECL(qlieQuad)
+  return TJS_S_OK;
+ }
+ TJS_END_NATIVE_STATIC_METHOD_DECL(qlieQuad)
++//----------------------------------------------------------------------
++// R016 experimental root-scoped GPU submission.  The TJS caller passes the
++// target layer, a parallel source-layer array, and a flat numeric item array.
++// The bridge validates every object and bbox before touching GL; any failure
++// returns 0 and the caller replays the list through the CPU path.
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuRoot)
++{
++	if(numparams < 5) return TJS_E_BADPARAMCOUNT;
++	if(!result) return TJS_S_OK;
++	*result = 0;
++	auto read_number = [](iTJSDispatch2 *array, int index, double *out) -> bool
++	{
++		tTJSVariant value;
++		if(TJS_FAILED(array->PropGetByNum(0, index, &value, array))) return false;
++		*out = (double)value;
++		return true;
++	};
++
++	iTVPQLieGpuRoot *device = TVPGetQLieGpuRoot();
++	if(!device) return TJS_S_OK;
++
++	tTJSVariantClosure target_clo = param[0]->AsObjectClosureNoAddRef();
++	tTJSNI_BaseLayer *target = NULL;
++	if(!target_clo.Object || TJS_FAILED(target_clo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
++		tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&target)) || !target) return TJS_S_OK;
++	tTVPBaseBitmap *dst = target->GetMainImage();
++	if(!dst) return TJS_S_OK;
++	const int dst_w = (int)dst->GetWidth();
++	const int dst_h = (int)dst->GetHeight();
++	const int dst_pitch = dst->GetPitchBytes();
++	if(dst_w <= 0 || dst_h <= 0 || dst_w > 2048 || dst_h > 2048) return TJS_S_OK;
++
++	iTJSDispatch2 *sources = param[1]->AsObjectNoAddRef();
++	iTJSDispatch2 *items = param[2]->AsObjectNoAddRef();
++	if(!sources || !items) return TJS_S_OK;
++	tTJSVariant count_value;
++	if(TJS_FAILED(sources->PropGet(0, TJS_W("count"), NULL, &count_value, sources))) return TJS_S_OK;
++	const int source_count = (int)count_value;
++	if(source_count < 0 || source_count > 512) return TJS_S_OK;
++	if(TJS_FAILED(items->PropGet(0, TJS_W("count"), NULL, &count_value, items))) return TJS_S_OK;
++	const int item_count = (int)count_value;
++	if(item_count < 0 || item_count > 4096) return TJS_S_OK;
++
++	std::vector<TsukiQlieGpuSource> source_array;
++	std::vector<TsukiQlieGpuItem> item_array;
++	source_array.reserve(source_count);
++	item_array.reserve(item_count);
++
++	for(int i = 0; i < source_count; i++)
++	{
++		tTJSVariant source_value;
++		if(TJS_FAILED(sources->PropGetByNum(0, i, &source_value, sources))) return TJS_S_OK;
++		tTJSVariantClosure source_clo = source_value.AsObjectClosureNoAddRef();
++		tTJSNI_BaseLayer *source_layer = NULL;
++		if(!source_clo.Object || TJS_FAILED(source_clo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
++			tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&source_layer)) || !source_layer) return TJS_S_OK;
++		tTVPBaseBitmap *bitmap = source_layer->GetMainImage();
++		if(!bitmap) return TJS_S_OK;
++		TsukiQlieGpuSource source;
++		source.pixels = static_cast<const uint8_t *>(bitmap->GetScanLine(0));
++		source.pitch = bitmap->GetPitchBytes();
++		source.width = (int)bitmap->GetWidth();
++		source.height = (int)bitmap->GetHeight();
++		source.revision = 0;
++		tTJSVariant revision_value;
++		if(TJS_SUCCEEDED(source_clo.Object->PropGet(0, TJS_W("qRevision"), NULL, &revision_value, source_clo.Object)))
++			source.revision = (uint64_t)(tjs_int64)revision_value;
++		if(!source.pixels || source.pitch <= 0 || source.width <= 0 || source.height <= 0) return TJS_S_OK;
++		source_array.push_back(source);
++	}
++
++	for(int i = 0; i < item_count; i++)
++	{
++		tTJSVariant item_value;
++		if(TJS_FAILED(items->PropGetByNum(0, i, &item_value, items))) return TJS_S_OK;
++		iTJSDispatch2 *item = item_value.AsObjectNoAddRef();
++		if(!item) return TJS_S_OK;
++		double field[20];
++		for(int f = 0; f < 20; f++)
++			if(!read_number(item, f, &field[f])) return TJS_S_OK;
++		TsukiQlieGpuItem out;
++		out.source_index = (int)field[0];
++		out.uv_x = (float)field[1];
++		out.uv_y = (float)field[2];
++		out.uv_w = (float)field[3];
++		out.uv_h = (float)field[4];
++		for(int c = 0; c < 4; c++)
++		{
++			out.x[c] = (float)field[5 + c * 2];
++			out.y[c] = (float)field[6 + c * 2];
++		}
++		out.opacity = (int)field[13];
++		out.blend = (int)field[14];
++		out.projected = (int)field[15];
++		out.left = (int)field[16];
++		out.top = (int)field[17];
++		out.right = (int)field[18];
++		out.bottom = (int)field[19];
++		if(out.source_index < 0 || out.source_index >= source_count) return TJS_S_OK;
++		if(out.opacity < 0) out.opacity = 0;
++		if(out.opacity > 255) out.opacity = 255;
++		if(out.left < 0) out.left = 0;
++		if(out.top < 0) out.top = 0;
++		if(out.right > dst_w) out.right = dst_w;
++		if(out.bottom > dst_h) out.bottom = dst_h;
++		if(out.right <= out.left || out.bottom <= out.top) continue;
++		item_array.push_back(out);
++	}
++
++	if(item_array.empty()) { *result = 0; return TJS_S_OK; }
++	const bool ok = device->DrawRoot(static_cast<uint8_t *>(dst->GetScanLineForWrite(0)), dst_pitch,
++		dst_w, dst_h, source_array.empty() ? NULL : &source_array[0], (int)source_array.size(),
++		&item_array[0], (int)item_array.size());
++	*result = ok ? 1 : 0;
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuRoot)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuStats)
++{
++	if(!result) return TJS_S_OK;
++	iTVPQLieGpuRoot *device = TVPGetQLieGpuRoot();
++	TsukiQlieGpuStats stats;
++	std::memset(&stats, 0, sizeof(stats));
++	if(device) device->GetStats(&stats);
++	const tjs_int64 values[12] = {
++		(tjs_int64)stats.frames, (tjs_int64)stats.quads, (tjs_int64)stats.draws,
++		(tjs_int64)stats.fallbacks, (tjs_int64)stats.upload_calls, (tjs_int64)stats.upload_bytes,
++		(tjs_int64)stats.texture_creates, (tjs_int64)stats.readback_calls,
++		(tjs_int64)stats.readback_bytes, (tjs_int64)stats.readback_ns,
++		(tjs_int64)stats.gpu_ns, (tjs_int64)stats.fbo_creates};
++	iTJSDispatch2 *array = TJSCreateArrayObject();
++	for(int i = 0; i < 12; i++)
++	{
++		tTJSVariant value(values[i]);
++		array->PropSetByNum(TJS_MEMBERENSURE, i, &value, array);
++	}
++	*result = tTJSVariant(array, array);
++	array->Release();
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuStats)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieGpuStatsReset)
++{
++	iTVPQLieGpuRoot *device = TVPGetQLieGpuRoot();
++	if(device) device->ResetStats();
++	if(result) *result = 1;
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieGpuStatsReset)
+ TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/operateStretch)
+ {
+ 	// dx, dy, dw, dh, src, sx, sy, sw, sh, mode=omAuto, opa=255, type=0
+diff --git a/b/common/visual/tsuki_qlie_gpu.h b/common/visual/tsuki_qlie_gpu.h
+new file mode 100644
+index 0000000..4907477
+--- /dev/null
++++ b/common/visual/tsuki_qlie_gpu.h
+@@ -0,0 +1,71 @@
++// R016 experimental root-scoped GPU submission for the QLIE shutter effect.
++// This header is shared only by the generic Layer bridge and the SDL3/OpenGL
++// draw device.  The CPU path in tsuki_qlie_quad.h remains the golden reference;
++// the GPU path is default-off and must fall back as a whole root on failure.
++#pragma once
++
++#include <cstdint>
++
++// One ordered draw item of the root list.  Coordinates are in the root's
++// 1280x720 local space; uv is the authored source rectangle in source pixels.
++// The four xy pairs are the transformed quad corners (before the bbox offset).
++struct TsukiQlieGpuItem
++{
++    int source_index;      // index into TsukiQlieGpuSource[]
++    int projected;         // 0 = affine two-triangle quad, 1 = QLIE projected quad
++    int blend;             // 0 alpha, 2 screen, 3 multiply, 7 additive
++    int opacity;           // 0..255, already integer-truncated by TJS
++    int left, top, right, bottom; // destination bbox, clipped to 1280x720
++    float uv_x, uv_y, uv_w, uv_h;
++    float x[4], y[4];
++};
++
++// One retained source bitmap.  pixels points at the TVP 0xAARRGGBB buffer
++// (B,G,R,A in memory on little endian); it is consumed synchronously by
++// DrawRoot, so the caller must keep the layer alive for the call only.
++struct TsukiQlieGpuSource
++{
++    const uint8_t *pixels;
++    int pitch;
++    int width, height;
++    uint64_t revision;
++};
++
++struct TsukiQlieGpuStats
++{
++    uint64_t frames;
++    uint64_t quads;
++    uint64_t draws;
++    uint64_t fallbacks;
++    uint64_t upload_calls;
++    uint64_t upload_bytes;
++    uint64_t texture_creates;
++    uint64_t readback_calls;
++    uint64_t readback_bytes;
++    uint64_t readback_ns;
++    uint64_t gpu_ns;
++    uint64_t fbo_creates;
++};
++
++// Implemented by the real GL backend.  DrawRoot renders the ordered list into
++// a fresh RGBA8 framebuffer and copies the result into dst (top-down, BGRA).
++// It returns false when no GL context/resource is available; the caller must
++// then replay the same list through the untouched CPU path.
++class iTVPQLieGpuRoot
++{
++public:
++    virtual ~iTVPQLieGpuRoot() {}
++    virtual bool DrawRoot(uint8_t *dst, int dst_pitch, int dst_w, int dst_h,
++                          const TsukiQlieGpuSource *sources, int source_count,
++                          const TsukiQlieGpuItem *items, int item_count) = 0;
++    virtual void GetStats(TsukiQlieGpuStats *stats) = 0;
++    virtual void ResetStats() = 0;
++};
++
++// Returns nullptr when the current draw device is not the SDL3/OpenGL one or
++// before the GL context is created.
++iTVPQLieGpuRoot *TVPGetQLieGpuRoot();
++
++class iTVPGLContext;
++// Called by the SDL3/OpenGL draw device when its context is created/destroyed.
++void TVPRegisterQLieGpuContext(iTVPGLContext *context);
+\ No newline at end of file
+diff --git a/sdl3/visual/SDLOGLDrawDevice.cpp b/sdl3/visual/SDLOGLDrawDevice.cpp
+index 38f717a..ba44a9a 100644
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -27,6 +27,7 @@
+ #endif
+ 
+ #include <algorithm>
++#include "tsuki_qlie_gpu.h"
+ 
+ #ifdef KRKRZ_HAS_ELEMENTS
+ #include "elements/ElementsDialogManager.h"
+@@ -223,6 +224,7 @@ void tTVPSDLOGLDrawDevice::InitContext(void *nativeWindow)
+ 	GLContext = iTVPGLContext::GetContext(nativeWindow);
+ 
+ 	CreateTexture();
++	TVPRegisterQLieGpuContext(GLContext);
+ 	TextureDrawer.Init();
+ 
+ #ifdef KRKRZ_HAS_ELEMENTS
+@@ -264,6 +266,7 @@ void tTVPSDLOGLDrawDevice::DoneContext()
+ 	mWallpaperCache.Release();
+ 	TextureDrawer.Done();
+ 
++	TVPRegisterQLieGpuContext(nullptr);
+ 	if (GLContext) {
+ 		GLContext->Release();
+ 		GLContext = nullptr;
+@@ -607,3 +610,448 @@ void TJS_INTF_METHOD tTJSNI_SDLOGLDrawDevice::Invalidate()
+ 	if (Device) Device->Destruct(), Device = NULL;
+ }
+ //---------------------------------------------------------------------------
++
++// ===========================================================================
++// R016 experimental root-scoped GPU submission for the QLIE shutter effect.
++// Default-off: the TJS side only calls this when TsukiShutterGpu is true and
++// the root key is motion/シャッター縦.  Every failure returns false so the
++// caller can replay the same ordered list through the untouched CPU path.
++// ===========================================================================
++#include "tsuki_qlie_gpu.h"
++
++#include <chrono>
++#include <cmath>
++#include <cstring>
++#include <string>
++#include <unordered_map>
++#include <vector>
++
++namespace
++{
++using TsukiGpuClock = std::chrono::steady_clock;
++
++static const char *kQlieGpuVertexShader =
++    "#version 300 es\n"
++    "precision highp float;\n"
++    "layout(location=0) in vec2 aPos;\n"
++    "layout(location=1) in vec2 aUv;\n"
++    "uniform vec2 uScreen;\n"
++    "out vec2 vUv;\n"
++    "void main(){\n"
++    "  vUv=aUv;\n"
++    "  vec2 p=(aPos/uScreen)*2.0-1.0;\n"
++    "  gl_Position=vec4(p.x,-p.y,0.0,1.0);\n"
++    "}\n";
++
++// The affine sampler mirrors TVPInterpLinTransCopy's top-left convention:
++// sx/sy are source coordinates (no half-pixel shift), blend_x = (frac>>8),
++// blend_x += blend_x>>7, and each channel uses b + ((a-b)*ratio>>8).
++// The projected sampler mirrors TsukiQlieSample: snap near-integer, 7-bit
++// two-stage bilinear, out-of-range taps transparent.  texelFetch is used so
++// GL_LINEAR's 8-bit rounding never substitutes for the authored sampler.
++static const char *kQlieGpuFragmentShader =
++    "#version 300 es\n"
++    "precision highp float;\n"
++    "precision highp int;\n"
++    "uniform usampler2D uTex;\n"
++    "uniform int uProjected;\n"
++    "uniform float uOpacity;\n"
++    "in vec2 vUv;\n"
++    "out vec4 oColor;\n"
++    "uvec4 fetch(ivec2 p){\n"
++    "  ivec2 s=textureSize(uTex,0);\n"
++    "  if(p.x<0||p.y<0||p.x>=s.x||p.y>=s.y)return uvec4(0u);\n"
++    "  return texelFetch(uTex,p,0).bgra;\n"
++    "}\n"
++    "uvec4 mix8(uvec4 a,uvec4 b,int r){\n"
++    "  return uvec4(int(a.r)+((int(b.r)-int(a.r))*r>>8),\n"
++    "               int(a.g)+((int(b.g)-int(a.g))*r>>8),\n"
++    "               int(a.b)+((int(b.b)-int(a.b))*r>>8),\n"
++    "               int(a.a)+((int(b.a)-int(a.a))*r>>8));\n"
++    "}\n"
++    "void main(){\n"
++    "  vec2 uv=vUv;\n"
++    "  uvec4 outv;\n"
++    "  if(uProjected==1){\n"
++    "    uv-=vec2(0.5);\n"
++    "    if(abs(uv.x-round(uv.x))<1e-4)uv.x=round(uv.x);\n"
++    "    if(abs(uv.y-round(uv.y))<1e-4)uv.y=round(uv.y);\n"
++    "    ivec2 i=ivec2(floor(uv));\n"
++    "    int fx=clamp(int((uv.x-float(i.x))*128.0),0,127);\n"
++    "    int fy=clamp(int((uv.y-float(i.y))*128.0),0,127);\n"
++    "    uvec4 p00=fetch(i),p10=fetch(i+ivec2(1,0)),p01=fetch(i+ivec2(0,1)),p11=fetch(i+ivec2(1,1));\n"
++    "    int t0=(int(p00.r)*(128-fx)+int(p10.r)*fx)>>7, b0=(int(p01.r)*(128-fx)+int(p11.r)*fx)>>7;\n"
++    "    int t1=(int(p00.g)*(128-fx)+int(p10.g)*fx)>>7, b1=(int(p01.g)*(128-fx)+int(p11.g)*fx)>>7;\n"
++    "    int t2=(int(p00.b)*(128-fx)+int(p10.b)*fx)>>7, b2=(int(p01.b)*(128-fx)+int(p11.b)*fx)>>7;\n"
++    "    int t3=(int(p00.a)*(128-fx)+int(p10.a)*fx)>>7, b3=(int(p01.a)*(128-fx)+int(p11.a)*fx)>>7;\n"
++    "    outv=uvec4(uint((t0*(128-fy)+b0*fy)>>7),uint((t1*(128-fy)+b1*fy)>>7),\n"
++    "               uint((t2*(128-fy)+b2*fy)>>7),uint((t3*(128-fy)+b3*fy)>>7));\n"
++    "  }else{\n"
++    "    ivec2 i=ivec2(floor(uv));\n"
++    "    vec2 f=uv-floor(uv);\n"
++    "    int fx=int(f.x*256.0); fx+=fx>>7;\n"
++    "    int fy=int(f.y*256.0); fy+=fy>>7;\n"
++    "    uvec4 c00=fetch(i),c10=fetch(i+ivec2(1,0)),c01=fetch(i+ivec2(0,1)),c11=fetch(i+ivec2(1,1));\n"
++    "    outv=mix8(mix8(c00,c10,fx),mix8(c01,c11,fx),fy);\n"
++    "  }\n"
++    "  vec4 c=vec4(outv)/255.0;\n"
++    "  c.a*=uOpacity;\n"
++    "  oColor=c;\n"
++    "}\n";
++
++static bool TsukiGpuCompileShader(GLenum type, const char *source, GLuint *out)
++{
++    GLuint shader = glCreateShader(type);
++    if (!shader) return false;
++    glShaderSource(shader, 1, &source, nullptr);
++    glCompileShader(shader);
++    GLint ok = 0;
++    glGetShaderiv(shader, GL_COMPILE_STATUS, &ok);
++    if (!ok)
++    {
++        glDeleteShader(shader);
++        return false;
++    }
++    *out = shader;
++    return true;
++}
++
++class TsukiQlieGpuRootImpl : public iTVPQLieGpuRoot
++{
++public:
++    TsukiQlieGpuRootImpl() {}
++    virtual ~TsukiQlieGpuRootImpl() { ReleaseGL(); }
++
++    void SetContext(iTVPGLContext *context)
++    {
++        if (context == Context) return;
++        if (Context) ReleaseGL();
++        if (!context) { Context = nullptr; return; }
++        Context = context;
++        Ready = false;
++        Failed = false;
++    }
++
++    virtual bool DrawRoot(uint8_t *dst, int dst_pitch, int dst_w, int dst_h,
++                          const TsukiQlieGpuSource *sources, int source_count,
++                          const TsukiQlieGpuItem *items, int item_count)
++    {
++        if (!Context || !dst || dst_w <= 0 || dst_h <= 0) return false;
++        if (dst_w > 2048 || dst_h > 2048 || source_count < 0 || item_count < 0) return false;
++        if (!Ready && !InitGL()) { Stats.fallbacks++; return false; }
++
++        Context->MakeCurrent();
++        TsukiGpuClock::time_point t0 = TsukiGpuClock::now();
++
++        GLint prev_fbo = 0, prev_tex = 0, prev_program = 0, prev_vao = 0, prev_vbo = 0;
++        GLint prev_viewport[4] = {0,0,0,0};
++        GLint prev_scissor[4] = {0,0,0,0};
++        GLint prev_unpack = 4, prev_pack = 4, prev_active = GL_TEXTURE0;
++        GLint prev_blend_src_rgb = GL_ONE, prev_blend_dst_rgb = GL_ZERO;
++        GLint prev_blend_src_a = GL_ONE, prev_blend_dst_a = GL_ZERO;
++        GLint prev_blend_eq_rgb = GL_FUNC_ADD, prev_blend_eq_a = GL_FUNC_ADD;
++        GLboolean prev_blend = glIsEnabled(GL_BLEND);
++        GLboolean prev_scissor_on = glIsEnabled(GL_SCISSOR_TEST);
++        glGetIntegerv(GL_FRAMEBUFFER_BINDING, &prev_fbo);
++        glGetIntegerv(GL_TEXTURE_BINDING_2D, &prev_tex);
++        glGetIntegerv(GL_CURRENT_PROGRAM, &prev_program);
++        glGetIntegerv(GL_VERTEX_ARRAY_BINDING, &prev_vao);
++        glGetIntegerv(GL_ARRAY_BUFFER_BINDING, &prev_vbo);
++        glGetIntegerv(GL_VIEWPORT, prev_viewport);
++        glGetIntegerv(GL_SCISSOR_BOX, prev_scissor);
++        glGetIntegerv(GL_UNPACK_ALIGNMENT, &prev_unpack);
++        glGetIntegerv(GL_PACK_ALIGNMENT, &prev_pack);
++        glGetIntegerv(GL_ACTIVE_TEXTURE, &prev_active);
++        glGetIntegerv(GL_BLEND_SRC_RGB, &prev_blend_src_rgb);
++        glGetIntegerv(GL_BLEND_DST_RGB, &prev_blend_dst_rgb);
++        glGetIntegerv(GL_BLEND_SRC_ALPHA, &prev_blend_src_a);
++        glGetIntegerv(GL_BLEND_DST_ALPHA, &prev_blend_dst_a);
++        glGetIntegerv(GL_BLEND_EQUATION_RGB, &prev_blend_eq_rgb);
++        glGetIntegerv(GL_BLEND_EQUATION_ALPHA, &prev_blend_eq_a);
++
++        bool ok = true;
++        std::vector<uint8_t> readback;
++        if (!EnsureTarget(dst_w, dst_h)) ok = false;
++
++        glBindFramebuffer(GL_FRAMEBUFFER, Fbo);
++        glViewport(0, 0, dst_w, dst_h);
++        glDisable(GL_SCISSOR_TEST);
++        glDisable(GL_DEPTH_TEST);
++        glDisable(GL_CULL_FACE);
++        glEnable(GL_BLEND);
++        glBlendEquationSeparate(GL_FUNC_ADD, GL_FUNC_ADD);
++        glClearColor(0.0f, 0.0f, 0.0f, 0.0f);
++        glClear(GL_COLOR_BUFFER_BIT);
++
++        glUseProgram(Program);
++        glActiveTexture(GL_TEXTURE0);
++        glUniform1i(UniformTex, 0);
++        glUniform2f(UniformScreen, (float)dst_w, (float)dst_h);
++        glBindVertexArray(Vao);
++        glBindBuffer(GL_ARRAY_BUFFER, Vbo);
++        glEnableVertexAttribArray(0);
++        glEnableVertexAttribArray(1);
++        glVertexAttribPointer(0, 2, GL_FLOAT, GL_FALSE, 4 * sizeof(float), (const void *)0);
++        glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, 4 * sizeof(float), (const void *)(2 * sizeof(float)));
++        glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
++        glPixelStorei(GL_PACK_ALIGNMENT, 1);
++
++        if (ok)
++        {
++            for (int index = 0; index < item_count; index++)
++            {
++                const TsukiQlieGpuItem &item = items[index];
++                if (item.source_index < 0 || item.source_index >= source_count) { ok = false; break; }
++                const TsukiQlieGpuSource &source = sources[item.source_index];
++                GLuint texture = 0;
++                if (!AcquireTexture(source, &texture)) { ok = false; break; }
++                if (item.blend != 0 && item.blend != 2) { ok = false; break; }
++
++                if (item.blend == 0)
++                    glBlendFuncSeparate(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA, GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
++                else
++                    glBlendFuncSeparate(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_COLOR, GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
++
++                float opacity = (float)item.opacity / 255.0f;
++                glUniform1i(UniformProjected, item.projected ? 1 : 0);
++                glUniform1f(UniformOpacity, opacity);
++
++                float w = item.uv_w, h = item.uv_h;
++                float uv[4][2] = {
++                    {item.uv_x, item.uv_y},
++                    {item.uv_x + w, item.uv_y},
++                    {item.uv_x + w, item.uv_y + h},
++                    {item.uv_x, item.uv_y + h}};
++                float vertices[6][4];
++                const int order[6] = {0, 1, 2, 0, 2, 3};
++                for (int v = 0; v < 6; v++)
++                {
++                    int c = order[v];
++                    vertices[v][0] = item.x[c];
++                    vertices[v][1] = item.y[c];
++                    vertices[v][2] = uv[c][0];
++                    vertices[v][3] = uv[c][1];
++                }
++                glBindTexture(GL_TEXTURE_2D, texture);
++                glBufferData(GL_ARRAY_BUFFER, sizeof(vertices), vertices, GL_STREAM_DRAW);
++                glDrawArrays(GL_TRIANGLES, 0, 6);
++                Stats.draws++;
++                Stats.quads++;
++            }
++        }
++
++        glFinish();
++        TsukiGpuClock::time_point t1 = TsukiGpuClock::now();
++
++        if (ok)
++        {
++            readback.resize((size_t)dst_w * (size_t)dst_h * 4);
++            glReadPixels(0, 0, dst_w, dst_h, GL_RGBA, GL_UNSIGNED_BYTE, readback.data());
++            // FBO rows are bottom-up; dst is a top-down TVP BGRA bitmap.
++            for (int y = 0; y < dst_h && ok; y++)
++            {
++                const uint8_t *src_row = readback.data() + (size_t)(dst_h - 1 - y) * dst_w * 4;
++                uint8_t *dst_row = dst + (size_t)y * dst_pitch;
++                for (int x = 0; x < dst_w; x++)
++                {
++                    dst_row[x * 4 + 0] = src_row[x * 4 + 2]; // B
++                    dst_row[x * 4 + 1] = src_row[x * 4 + 1]; // G
++                    dst_row[x * 4 + 2] = src_row[x * 4 + 0]; // R
++                    dst_row[x * 4 + 3] = src_row[x * 4 + 3]; // A
++                }
++            }
++            TsukiGpuClock::time_point t2 = TsukiGpuClock::now();
++            Stats.frames++;
++            Stats.readback_calls++;
++            Stats.readback_bytes += (uint64_t)dst_w * dst_h * 4;
++            Stats.gpu_ns += (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(t1 - t0).count();
++            Stats.readback_ns += (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(t2 - t1).count();
++        }
++        else
++        {
++            Stats.fallbacks++;
++        }
++
++        glBindFramebuffer(GL_FRAMEBUFFER, (GLuint)prev_fbo);
++        glBindTexture(GL_TEXTURE_2D, (GLuint)prev_tex);
++        glUseProgram((GLuint)prev_program);
++        glBindVertexArray((GLuint)prev_vao);
++        glBindBuffer(GL_ARRAY_BUFFER, (GLuint)prev_vbo);
++        glViewport(prev_viewport[0], prev_viewport[1], prev_viewport[2], prev_viewport[3]);
++        glScissor(prev_scissor[0], prev_scissor[1], prev_scissor[2], prev_scissor[3]);
++        glPixelStorei(GL_UNPACK_ALIGNMENT, prev_unpack);
++        glPixelStorei(GL_PACK_ALIGNMENT, prev_pack);
++        glActiveTexture((GLenum)prev_active);
++        glBlendFuncSeparate((GLenum)prev_blend_src_rgb, (GLenum)prev_blend_dst_rgb,
++                           (GLenum)prev_blend_src_a, (GLenum)prev_blend_dst_a);
++        glBlendEquationSeparate((GLenum)prev_blend_eq_rgb, (GLenum)prev_blend_eq_a);
++        if (!prev_blend) glDisable(GL_BLEND); else glEnable(GL_BLEND);
++        if (prev_scissor_on) glEnable(GL_SCISSOR_TEST); else glDisable(GL_SCISSOR_TEST);
++
++        if (!ok) { Ready = false; ReleaseGL(); Failed = true; return false; }
++        return true;
++    }
++
++    virtual void GetStats(TsukiQlieGpuStats *stats)
++    {
++        if (stats) *stats = Stats;
++    }
++
++    virtual void ResetStats()
++    {
++        std::memset(&Stats, 0, sizeof(Stats));
++    }
++
++private:
++    struct TextureEntry
++    {
++        GLuint Texture;
++        int Width, Height;
++        uint64_t Revision;
++    };
++
++    iTVPGLContext *Context = nullptr;
++    bool Ready = false;
++    bool Failed = false;
++    GLuint Fbo = 0, Color = 0, Vbo = 0, Vao = 0, Program = 0;
++    GLint UniformScreen = -1, UniformProjected = -1, UniformTex = -1, UniformOpacity = -1;
++    int TargetW = 0, TargetH = 0;
++    TsukiQlieGpuStats Stats = {};
++    std::unordered_map<const void *, TextureEntry> Textures;
++
++    bool InitGL()
++    {
++        if (Failed) return false;
++        if (!Context) return false;
++        Context->MakeCurrent();
++        GLuint vs = 0, fs = 0;
++        if (!TsukiGpuCompileShader(GL_VERTEX_SHADER, kQlieGpuVertexShader, &vs)) { Failed = true; return false; }
++        if (!TsukiGpuCompileShader(GL_FRAGMENT_SHADER, kQlieGpuFragmentShader, &fs)) { glDeleteShader(vs); Failed = true; return false; }
++        Program = glCreateProgram();
++        glAttachShader(Program, vs);
++        glAttachShader(Program, fs);
++        glLinkProgram(Program);
++        glDeleteShader(vs);
++        glDeleteShader(fs);
++        GLint linked = 0;
++        glGetProgramiv(Program, GL_LINK_STATUS, &linked);
++        if (!linked) { glDeleteProgram(Program); Program = 0; Failed = true; return false; }
++        UniformScreen = glGetUniformLocation(Program, "uScreen");
++        UniformProjected = glGetUniformLocation(Program, "uProjected");
++        UniformTex = glGetUniformLocation(Program, "uTex");
++        UniformOpacity = glGetUniformLocation(Program, "uOpacity");
++        glGenVertexArrays(1, &Vao);
++        glGenBuffers(1, &Vbo);
++        glGenFramebuffers(1, &Fbo);
++        glGenTextures(1, &Color);
++        if (!Fbo || !Color || !Vao || !Vbo) { ReleaseGL(); Failed = true; return false; }
++        glBindTexture(GL_TEXTURE_2D, Color);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
++        glBindTexture(GL_TEXTURE_2D, 0);
++        Ready = true;
++        return true;
++    }
++
++    bool EnsureTarget(int w, int h)
++    {
++        if (w == TargetW && h == TargetH) return true;
++        glBindTexture(GL_TEXTURE_2D, Color);
++        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
++        glBindTexture(GL_TEXTURE_2D, 0);
++        glBindFramebuffer(GL_FRAMEBUFFER, Fbo);
++        glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, Color, 0);
++        GLenum status = glCheckFramebufferStatus(GL_FRAMEBUFFER);
++        if (status != GL_FRAMEBUFFER_COMPLETE) return false;
++        TargetW = w;
++        TargetH = h;
++        Stats.fbo_creates++;
++        return true;
++    }
++
++    bool AcquireTexture(const TsukiQlieGpuSource &source, GLuint *out)
++    {
++        if (!source.pixels || source.width <= 0 || source.height <= 0 || source.pitch <= 0) return false;
++        auto it = Textures.find(source.pixels);
++        if (it != Textures.end() && it->second.Width == source.width &&
++            it->second.Height == source.height && it->second.Revision == source.revision)
++        {
++            *out = it->second.Texture;
++            return true;
++        }
++        GLuint texture = it == Textures.end() ? 0 : it->second.Texture;
++        bool created = false;
++        if (!texture)
++        {
++            glGenTextures(1, &texture);
++            if (!texture) return false;
++            glBindTexture(GL_TEXTURE_2D, texture);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
++            created = true;
++            Stats.texture_creates++;
++        }
++        else
++        {
++            glBindTexture(GL_TEXTURE_2D, texture);
++        }
++        if (created || it->second.Width != source.width || it->second.Height != source.height)
++        {
++            glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, source.width, source.height, 0,
++                         GL_RGBA, GL_UNSIGNED_BYTE, source.pixels);
++        }
++        else
++        {
++            glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, source.width, source.height,
++                            GL_RGBA, GL_UNSIGNED_BYTE, source.pixels);
++        }
++        TextureEntry entry;
++        entry.Texture = texture;
++        entry.Width = source.width;
++        entry.Height = source.height;
++        entry.Revision = source.revision;
++        Textures[source.pixels] = entry;
++        Stats.upload_calls++;
++        Stats.upload_bytes += (uint64_t)source.pitch * (uint64_t)source.height;
++        *out = texture;
++        return true;
++    }
++
++    void ReleaseGL()
++    {
++        if (!Context) { Ready = false; Failed = false; return; }
++        Context->MakeCurrent();
++        for (auto &it : Textures)
++            if (it.second.Texture) glDeleteTextures(1, &it.second.Texture);
++        Textures.clear();
++        if (Color) { glDeleteTextures(1, &Color); Color = 0; }
++        if (Fbo) { glDeleteFramebuffers(1, &Fbo); Fbo = 0; }
++        if (Vbo) { glDeleteBuffers(1, &Vbo); Vbo = 0; }
++        if (Vao) { glDeleteVertexArrays(1, &Vao); Vao = 0; }
++        if (Program) { glDeleteProgram(Program); Program = 0; }
++        TargetW = TargetH = 0;
++        Ready = false;
++        Failed = false;
++    }
++};
++
++TsukiQlieGpuRootImpl *g_qlie_gpu_root = nullptr;
++
++} // namespace
++
++iTVPQLieGpuRoot *TVPGetQLieGpuRoot()
++{
++    if (!g_qlie_gpu_root) g_qlie_gpu_root = new TsukiQlieGpuRootImpl();
++    return g_qlie_gpu_root;
++}
++
++void TVPRegisterQLieGpuContext(iTVPGLContext *context)
++{
++    if (!g_qlie_gpu_root && !context) return;
++    TsukiQlieGpuRootImpl *root = static_cast<TsukiQlieGpuRootImpl *>(TVPGetQLieGpuRoot());
++    root->SetContext(context);
++}

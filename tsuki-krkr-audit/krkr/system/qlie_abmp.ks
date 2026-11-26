@@ -14,7 +14,16 @@ if(typeof global.QPerf!="undefined")global.QPerf.mark("abmp_plugin_loaded");
 // random tables, owners or queued events. The verified shutter key gate in
 // QABMP.tree scopes the candidate, so other ABMP containers are untouched.
 if(typeof global.TsukiShutterPlanned=="undefined")global.TsukiShutterPlanned=false;
-global.QABMP=%[plannedEnabled:global.TsukiShutterPlanned===true,raw:%[],random:[],instances:[],timer:void,stats:%[raster:0,pixels:0,paint:0,resize:0,loads:0,shared:0,planned:0]];
+// R016 experimental root-scoped GPU submission. Default false. Only the
+// shutter root key below is eligible; every other ABMP container stays on the
+// untouched CPU path. The setter flips the flag only and never resets clocks,
+// random tables, owners or queued events. A native failure disables the flag
+// and replays the same ordered list through the CPU path once.
+if(typeof global.TsukiShutterGpu=="undefined")global.TsukiShutterGpu=false;
+global.QABMP.gpuEnabled=global.TsukiShutterGpu===true;
+global.QABMP.gpuKey="1be2e8efa5133184d067155f";
+global.QABMP.gpuFailed=false;
+global.QABMP=%[plannedEnabled:global.TsukiShutterPlanned===true,raw:%[],random:[],instances:[],timer:void,stats:%[raster:0,pixels:0,paint:0,resize:0,loads:0,shared:0,planned:0,gpuFrames:0,gpuQuads:0,gpuFallbacks:0]];
 for(var i=0;i<1024;i++)global.QABMP.random.push(int(global.Math.random()*16777216));
 global.QABMP.layer=function(w,h){var l=new global.Layer(global.kag,global.kag.fore.base);l.visible=false;l.hitThreshold=256;l.setImageSize(global.Math.max(1,w),global.Math.max(1,h));l.setSize(global.Math.max(1,w),global.Math.max(1,h));l.face=global.dfAlpha;l.holdAlpha=false;l.qRevision=0;return l;};
 global.QABMP.setPlannedEnabled=function(enabled){
@@ -22,6 +31,20 @@ global.QABMP.setPlannedEnabled=function(enabled){
  global.TsukiShutterPlanned=enabled;
  global.QABMP.plannedEnabled=enabled;
  return enabled;
+};
+global.QABMP.setGpuEnabled=function(enabled){
+ enabled=(enabled===true);
+ global.TsukiShutterGpu=enabled;
+ global.QABMP.gpuEnabled=enabled;
+ if(enabled)global.QABMP.gpuFailed=false;
+ return enabled;
+};
+global.QABMP.gpuStatsGet=function(){
+ if(typeof global.Layer.qlieGpuStats=="undefined")return [];
+ return global.Layer.qlieGpuStats();
+};
+global.QABMP.gpuStatsReset=function(){
+ if(typeof global.Layer.qlieGpuStatsReset!="undefined")global.Layer.qlieGpuStatsReset();
 };
 global.QABMP.cache=%[keys:[],used:%[],bytes:0,limit:67108864];
 global.QABMP.image=function(storage){var q=global.QABMP,c=q.cache,l=q.raw[storage],now=global.System.getTickCount();c.used[storage]=now;if(l===void){l=q.layer(1,1);l.loadImages(storage);l.qCacheBytes=l.imageWidth*l.imageHeight*4;q.raw[storage]=l;c.keys.push(storage);c.bytes+=l.qCacheBytes;if(c.bytes>c.limit){var keep=[];for(var i=0;i<c.keys.count;i++){var k=c.keys[i],old=q.raw[k];if(k!=storage && now-(+c.used[k])>1000 && c.bytes>c.limit){c.bytes-=old.qCacheBytes;invalidate old;delete q.raw[k];delete c.used[k];}else keep.push(k);}c.keys=keep;}}return l;};
@@ -193,16 +216,72 @@ global.QABMP.paint=function(owner,source,rgba,add,key){
  if(cache.sig!=sig || cache.revision!=revision || cache.source!==source){var l=cache.layer;if(l.imageWidth!=source.imageWidth || l.imageHeight!=source.imageHeight)l.setImageSize(source.imageWidth,source.imageHeight);l.face=global.dfAlpha;l.copyRect(0,0,source,0,0,source.imageWidth,source.imageHeight);l.adjustGamma(1,add[0],add[0]+rgba[0],1,add[1],add[1]+rgba[1],1,add[2],add[2]+rgba[2]);l.qRevision++;cache.sig=sig;cache.revision=revision;cache.source=source;global.QABMP.stats.paint++;}
  return cache.layer;
 };
+global.QABMP.gpuAppend=function(owner,src,rect,mat,opacity,blend,projected,left,top,right,bottom,xy){
+ if(owner.gpuSources===void)owner.gpuSources=[];
+ if(owner.gpuItems===void)owner.gpuItems=[];
+ var index=-1;for(var i=0;i<owner.gpuSources.count;i++)if(owner.gpuSources[i]===src){index=i;break;}
+ if(index<0){owner.gpuSources.push(src);index=owner.gpuSources.count-1;}
+ var item=[index,rect[0],rect[1],rect[2],rect[3]];
+ for(var i=0;i<8;i++)item.push(xy[i]);
+ item.push(int(opacity),blend,projected,left,top,right,bottom);
+ for(var i=0;i<12;i++)item.push(mat[i]);
+ owner.gpuItems.push(item);
+};
+global.QABMP.gpuResetOwner=function(owner){
+ if(owner.nodes!==void)for(var i=0;i<owner.nodes.count;i++)invalidate owner.nodes[i];
+ owner.nodes=[];owner.nodeIndex=0;
+ if(owner.root!==void){invalidate owner.root;owner.root=void;}
+ owner.gpuRootMode=false;owner.gpuList=false;owner.gpuSources=[];owner.gpuItems=[];
+};
+global.QABMP.gpuReplay=function(owner){
+ // Rendering-only replay after a native failure: clocks/events already ran
+ // once in tree(); this must not advance them or duplicate sounds.
+ var items=owner.gpuItems,sources=owner.gpuSources;
+ owner.gpuList=false;
+ if(owner.nodes===void)owner.nodes=[];
+ for(var i=0;i<items.count;i++){
+  var it=items[i],src=sources[it[0]],rect=[it[1],it[2],it[3],it[4]],mat=[];
+  for(var j=0;j<12;j++)mat.push(it[20+j]);
+  if(it[15])global.QABMP.emitQuad(owner,src,rect,mat,it[13],it[14],void);
+  else global.QABMP.emit(owner,src,rect,mat,it[13],it[14],void);
+ }
+ for(var i=owner.nodeIndex;i<owner.nodes.count;i++)owner.nodes[i].visible=false;
+};
 global.QABMP.render=function(owner,key,time,dst,values=void,overrides=void,motion=0,rgba=void,add=void){
  if(values===void)values=[];if(overrides===void)overrides=%[];if(rgba===void)rgba=[255,255,255,255];if(add===void)add=[0,0,0];
  owner.paint===void && (owner.paint=%[]);owner.video===void && (owner.video=%[]);
  if(owner.nodes===void)owner.nodes=[];
- if(owner.live && owner.root===void){var root=new global.Layer(global.kag,global.kag.fore.base);root.type=global.ltBinder;root.setSize(1280,720);root.setPos(0,0);root.visible=true;root.hitThreshold=256;owner.root=root;}
+ var gpu=owner.live && global.QABMP.gpuEnabled && !global.QABMP.gpuFailed && key==global.QABMP.gpuKey && typeof global.Layer.qlieGpuRoot!="undefined";
+ if(owner.live && owner.root!==void && (owner.gpuRootMode===true)!=gpu)global.QABMP.gpuResetOwner(owner);
+ if(owner.live && owner.root===void){
+  var root=new global.Layer(global.kag,global.kag.fore.base);
+  if(gpu){root.type=global.ltAlpha;root.face=global.dfAlpha;root.holdAlpha=false;root.setImageSize(1280,720);root.setSize(1280,720);}
+  else{root.type=global.ltBinder;root.setSize(1280,720);}
+  root.setPos(0,0);root.visible=true;root.hitThreshold=256;owner.root=root;owner.gpuRootMode=gpu;
+ }
  if(owner.live){owner.root.visible=true;var priority=owner.priority===void?0:owner.priority;if(owner.root.absolute!=priority)owner.root.absolute=priority;}
  owner.nodeIndex=0;
  if(!owner.live){dst.face=global.dfAlpha;dst.fillRect(0,0,dst.imageWidth,dst.imageHeight,0);dst.qRevision++;}
  if(owner.clocks===void)owner.clocks=%[];
+ owner.gpuList=gpu;if(gpu){owner.gpuSources=[];owner.gpuItems=[];}
  global.QABMP.tree(owner,key,time,dst,values,overrides,motion,owner.matrix===void?global.QABMP.identity():owner.matrix,rgba,add,0,"root");
+ if(gpu){
+  var ok=0;
+  if(owner.gpuItems.count)ok=global.Layer.qlieGpuRoot(owner.root,owner.gpuSources,owner.gpuItems,owner.gpuItems.count,1280,720);
+  if(ok==1){owner.root.update();global.QABMP.stats.gpuFrames++;global.QABMP.stats.gpuQuads+=owner.gpuItems.count;owner.gpuList=false;}
+  else{
+   // Whole-root fallback: keep the already-computed ordered list and replay
+   // it as CPU layers without re-running clocks/events or duplicating audio.
+   var items=owner.gpuItems,sources=owner.gpuSources;
+   global.QABMP.stats.gpuFallbacks++;global.QABMP.gpuFailed=true;global.QABMP.setGpuEnabled(false);
+   global.QABMP.gpuResetOwner(owner);
+   owner.gpuSources=sources;owner.gpuItems=items;
+   var root=new global.Layer(global.kag,global.kag.fore.base);root.type=global.ltBinder;root.setSize(1280,720);root.setPos(0,0);root.visible=true;root.hitThreshold=256;
+   owner.root=root;owner.gpuRootMode=false;owner.nodeIndex=0;
+   if(owner.live){var priority=owner.priority===void?0:owner.priority;root.absolute=priority;}
+   global.QABMP.gpuReplay(owner);
+  }
+ }
  if(owner.live)for(var i=owner.nodeIndex;i<owner.nodes.count;i++)owner.nodes[i].visible=false;
 };
 global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
@@ -216,6 +295,11 @@ global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
  var left=global.Math.max(0,int(global.Math.floor(global.Math.min(xs[0],xs[1],xs[2],xs[3])))),top=global.Math.max(0,int(global.Math.floor(global.Math.min(ys[0],ys[1],ys[2],ys[3]))));
  var right=global.Math.min(1280,int(global.Math.ceil(global.Math.max(xs[0],xs[1],xs[2],xs[3])))),bottom=global.Math.min(720,int(global.Math.ceil(global.Math.max(ys[0],ys[1],ys[2],ys[3]))));
  if(right<=left || bottom<=top)return;
+ if(owner.gpuList){
+  var xy=[xs[0],ys[0],xs[1],ys[1],xs[2],ys[2],xs[3],ys[3]],mode=owner.blend===void?blend:owner.blend;
+  global.QABMP.gpuAppend(owner,src,rect,mat,int(opacity),mode,0,left,top,right,bottom,xy);
+  return;
+ }
  var id=owner.nodeIndex++,l=owner.nodes[id];if(l===void){l=global.QABMP.layer(1,1);l.parent=owner.root;owner.nodes[id]=l;}
  var signature=rect.join(",")+":"+[mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,right-left,bottom-top].join(",");
  var revision=typeof src.qRevision=="undefined"?global.System.getTickCount():src.qRevision;
@@ -240,6 +324,7 @@ global.QABMP.emitQuad=function(owner,src,rect,mat,opacity,blend,dst){
  var xy=global.QABMP.projectQuad(mat,rect[2],rect[3]);if(xy===void)return;
  var left=global.Math.max(0,int(global.Math.floor(global.Math.min(xy[0],xy[2],xy[4],xy[6])))),top=global.Math.max(0,int(global.Math.floor(global.Math.min(xy[1],xy[3],xy[5],xy[7]))));
  var right=global.Math.min(1280,int(global.Math.ceil(global.Math.max(xy[0],xy[2],xy[4],xy[6])))),bottom=global.Math.min(720,int(global.Math.ceil(global.Math.max(xy[1],xy[3],xy[5],xy[7]))));if(right<=left || bottom<=top)return;
+ if(owner.gpuList){global.QABMP.gpuAppend(owner,src,rect,mat,int(opacity),blend,1,left,top,right,bottom,xy);return;}
  var id=owner.nodeIndex++,l=owner.nodes[id];if(l===void){l=global.QABMP.layer(1,1);l.parent=owner.root;owner.nodes[id]=l;}
  for(var i=0;i<4;i++){xy[i*2]-=left;xy[i*2+1]-=top;}
  var signature=rect.join(",")+":"+xy.join(",")+":"+(right-left)+","+(bottom-top),revision=typeof src.qRevision=="undefined"?-1:src.qRevision;
@@ -271,6 +356,7 @@ global.QABMP.release=function(owner){
  if(owner.paint!==void){var keys=owner.paintKeys===void?[]:owner.paintKeys;for(var i=0;i<keys.count;i++)invalidate owner.paint[keys[i]].layer;}owner.paint=%[];
  if(owner.video!==void){var keys=owner.videoKeys===void?[]:owner.videoKeys;for(var i=0;i<keys.count;i++)invalidate owner.video[keys[i]];}owner.video=%[];owner.videoKeys=[];owner.paintKeys=[];owner.clocks=%[];
  if(owner.subKeys!==void)for(var i=0;i<owner.subKeys.count;i++)global.QABMP.release(owner.subOwners[owner.subKeys[i]]);owner.subOwners=%[];owner.subKeys=[];
+ owner.gpuRootMode=false;owner.gpuList=false;owner.gpuSources=[];owner.gpuItems=[];
 };
 global.QABMP.clockStep=function(owner,path,m,time,values,size){
  var c=owner.clocks[path];

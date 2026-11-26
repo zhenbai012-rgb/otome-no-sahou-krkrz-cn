@@ -1,0 +1,41 @@
+{
+  "schema": "R016-native-build-1",
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "generator": "Ninja (existing CMake cache)",
+  "commands": [
+    "ninja -C <cache> -n krkrz  ->  [1/3] LayerIntf.cpp.o, [2/3] SDLOGLDrawDevice.cpp.o, [3/3] link",
+    "ninja -C <cache> krkrz    ->  exit 1 (first error: GetScanLine returns const void*)",
+    "ninja -C <cache> krkrz    ->  exit 0 (after cast)",
+    "ninja -C <cache> krkrz    ->  exit 0 (after 1e-4 projected snap)",
+    "ninja -C <cache> krkrz    ->  exit 0 (after context-release fix)"
+  ],
+  "rebuilt_tus": [
+    "krkrz/CMakeFiles/krkrz.dir/common/visual/LayerIntf.cpp.o",
+    "krkrz/CMakeFiles/krkrz.dir/sdl3/visual/SDLOGLDrawDevice.cpp.o"
+  ],
+  "link_steps": 2,
+  "clean_or_full_rebuild": false,
+  "global_flags_added_or_changed": false,
+  "media_copied": false,
+  "before_lib": {
+    "bytes": 97803872,
+    "sha256": "d23935a736cd6dc77b84d24553cd16860868f8389dcbb2b60f90deb028ba8055",
+    "stripped": false
+  },
+  "after_lib": {
+    "bytes": 98030664,
+    "sha256": "7c770ef12d65c8e3ae2ad203d235b6230ce67f69151c69e6971fcea7a4e6d696",
+    "stripped": false
+  },
+  "after_lib_stripped": {
+    "bytes": 15841200,
+    "sha256": "6634f507d9da9af4740b14626b0d24ebd44d33de8f1e04ab34eca21b524b51e9",
+    "strip_command": "llvm-strip --strip-unneeded"
+  },
+  "symbols": [
+    "TVPGetQLieGpuRoot",
+    "TVPRegisterQLieGpuContext"
+  ],
+  "first_error": "LayerIntf.cpp:7792: assigning to 'const uint8_t *' from 'const void *' (GetScanLine); fixed with static_cast",
+  "note": "Existing production cache reused; no clean, no full native rebuild, no media copy."
+}

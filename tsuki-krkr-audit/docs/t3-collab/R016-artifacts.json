@@ -1,0 +1,175 @@
+{
+  "schema": "R016-artifacts-1",
+  "round": "R016",
+  "route": "R_GPU_shutter_root_spike",
+  "implementation_round": 1,
+  "status": "EXPERIMENTAL_NON_EQUIVALENT_ANDROID_UNTESTED",
+  "flag_default": false,
+  "cpu_fallback": true,
+  "android_device_verified": false,
+  "gpu_equivalence_verified": false,
+  "performance_target_met": false,
+  "apk_built": false,
+  "provider": "deepseek-harness / acpRegistry",
+  "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
+  "executed_model": "unknown",
+  "started_at": "2026-11-26T20:42:00+08:00",
+  "finished_at": "2026-11-26T21:10:00+08:00",
+  "deadline": "2026-11-29T20:32:45+08:00",
+  "rounds_used": 1,
+  "rounds_max": 2,
+  "source_baseline_commit": "0e6b773",
+  "task_commit": "df90f2c",
+  "task_doc": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R016-task-dsh-2026-11-26.md",
+    "bytes": 12381,
+    "sha256": "0d162c9f70a27a8d97eef00f7486f573646d619e898569897f5968b45b2e93c4"
+  },
+  "production": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+    "before_sha256": "34b14ac0b55483a6a15586ed698774f1565af44b5f138a6a28d6e9d28f6504f8",
+    "before_bytes": 38615,
+    "after_sha256": "d9199132355f4a037b0834260d2d4fb1cbf1914861e28be08f50ff3a5427d5e6",
+    "after_bytes": 43274,
+    "runtime_baseline_sha256": "751a179e041de1c81545a4972857448751a4c262101cbcf22ab60bf58b5299d2",
+    "runtime_baseline_unchanged": true,
+    "patch": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R016-production-tjs.patch",
+      "bytes": 11397,
+      "sha256": "5bf2b3a5fd244952947f887150b7d3f18a4d0a567a9ce0fdce6f0d68adb2e5c7",
+      "reverse_apply_check": 0
+    }
+  },
+  "native": {
+    "root": "D:/Dev/TsukiAndroid/krkrz_dev/src/core",
+    "patch": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R016-native-gpu.patch",
+      "bytes": 29990,
+      "sha256": "e299643b34318525564da57296191382c350aca5e1a5f8227e86f2ffbf62d60f",
+      "reverse_apply_check": 0
+    },
+    "files": [
+      {
+        "path": "common/visual/tsuki_qlie_gpu.h",
+        "change": "new",
+        "before_sha256": null,
+        "after_bytes": 2704
+      },
+      {
+        "path": "common/visual/LayerIntf.cpp",
+        "change": "modified",
+        "before_bytes": 335647,
+        "after_bytes": 341911
+      },
+      {
+        "path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+        "change": "modified",
+        "before_bytes": 21355,
+        "after_bytes": 39948
+      }
+    ],
+    "build_cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+    "build_command": "ninja -C <cache> krkrz",
+    "rebuilt_tus": [
+      "common/visual/LayerIntf.cpp.o",
+      "sdl3/visual/SDLOGLDrawDevice.cpp.o"
+    ],
+    "link_count": 2,
+    "clean_or_full_rebuild": false,
+    "global_flags_added": false,
+    "media_copied": false,
+    "lib_before_unstripped": {
+      "path": "D:/Projects/tsuki-otome/.local/r016-stage/before/libkrkrz.so",
+      "bytes": 97803872,
+      "sha256": "d23935a736cd6dc77b84d24553cd16860868f8389dcbb2b60f90deb028ba8055"
+    },
+    "lib_after_unstripped": {
+      "path": "D:/Projects/tsuki-otome/.local/r016-stage/libkrkrz-r016-unstripped.so",
+      "bytes": 98030664,
+      "sha256": "7c770ef12d65c8e3ae2ad203d235b6230ce67f69151c69e6971fcea7a4e6d696"
+    },
+    "lib_after_stripped": {
+      "path": "D:/Projects/tsuki-otome/.local/r016-stage/libkrkrz-r016.so",
+      "bytes": 15841200,
+      "sha256": "6634f507d9da9af4740b14626b0d24ebd44d33de8f1e04ab34eca21b524b51e9",
+      "symbols": [
+        "TVPGetQLieGpuRoot",
+        "TVPRegisterQLieGpuContext"
+      ]
+    },
+    "build_log": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R016-native-build.json",
+      "note": "structured build record; the raw ninja log stays at D:/Projects/tsuki-otome/.local/r016-stage/ninja-build4.log (ignored)"
+    }
+  },
+  "gpu_sentinel": {
+    "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R016-gpu-sentinel.json",
+    "bytes": 8627,
+    "sha256": "5a6b5d1e3f0bc2b9a06a6cb7d9ad71945571b3314f10d5e8ad5161a38ee37604",
+    "script": {
+      "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/pipeline/verify_r016_gpu_sentinel.py",
+      "bytes": 25046,
+      "sha256": "872e535c69c8d6972baa6734da5ad63dec46062d3e566e44c1eaf80be972f919"
+    },
+    "platform": "windows-desktop-OpenGL",
+    "gl_version": "4.6.0 NVIDIA 616.56",
+    "gl_renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2",
+    "not_android_gles": true,
+    "results": [
+      {"name": "projected/identity", "exact": true, "diff_pixels": 0, "pixels": 5214},
+      {"name": "projected/fractional_translate", "exact": false, "diff_pixels": 926, "pixels": 5360, "max_channel_diff": 129, "first_diff_pixel": [0, 0], "stage": "coverage/UV/7bit-sample"},
+      {"name": "projected/scaled_rotate", "exact": false, "diff_pixels": 3, "pixels": 6640, "max_channel_diff": 2, "first_diff_pixel": [30, 0], "stage": "coverage/UV/7bit-sample"},
+      {"name": "projected/out_of_bounds_uv", "exact": true, "diff_pixels": 0, "pixels": 4440},
+      {"name": "projected/thin_near_edge", "exact": false, "diff_pixels": 1, "pixels": 78, "max_channel_diff": 1, "first_diff_pixel": [12, 0], "stage": "coverage/UV/7bit-sample"},
+      {"name": "projected/ec02_crop_rotate", "exact": false, "diff_pixels": 145, "pixels": 148119, "max_channel_diff": 255, "first_diff_pixel": [11, 11], "stage": "coverage/UV/7bit-sample"},
+      {"name": "affine/identity", "exact": false, "diff_pixels": 467, "pixels": 5214, "max_channel_diff": 2, "first_diff_pixel": [78, 0], "stage": "coverage/8bit-bilinear"},
+      {"name": "affine/translate", "exact": false, "diff_pixels": 311, "pixels": 5360, "max_channel_diff": 1, "first_diff_pixel": [14, 1], "stage": "coverage/8bit-bilinear"},
+      {"name": "affine/scale", "exact": false, "diff_pixels": 1840, "pixels": 4422, "max_channel_diff": 255, "first_diff_pixel": [65, 0], "stage": "coverage/8bit-bilinear"},
+      {"name": "affine/ec02_crop", "exact": true, "diff_pixels": 0, "pixels": 230400}
+    ],
+    "exact_all": false
+  },
+  "host_cpu_fallback": {
+    "c1_19_points": {
+      "command": "py -3.14 -X utf8 pipeline/run_shutter_android_host.py --mode correctness --only-case c1-advance-t1-ec01 --round R016-host-c1-19",
+      "work": "D:/Projects/tsuki-otome/.local/R016-host-c1-19",
+      "run": "D:/Projects/tsuki-otome/.local/R016-host-c1-19/run-correctness/diag/host-correctness-20261126-210423",
+      "exit_code": 0,
+      "frames_done": 19,
+      "frames_total": 19,
+      "failed": 0,
+      "planned": 0,
+      "elapsed_ms": 22982,
+      "result_trace_sha256": "e48c578301c733380901b1e655e034fc635c3cf24279b53b088efdd6c9620472",
+      "console_sha256": "14a309b273c52b682165cdd1c24dc40bc178508537909b358fe47acafed446cd",
+      "note": "host KAG correctness only; not Android and not a frame-time result"
+    },
+    "small_2_points": {
+      "command": "py -3.14 -X utf8 pipeline/run_shutter_android_host.py --mode correctness --small --round R016-host-parse-1",
+      "work": "D:/Projects/tsuki-otome/.local/R016-host-parse-1",
+      "exit_code": 0,
+      "frames_done": 2,
+      "frames_total": 2,
+      "note": "TJS parse/cleanup and CPU fallback"
+    }
+  },
+  "not_measured": [
+    "Android GLES execution and shader compilation",
+    "Xiaomi 14 install/launch",
+    "0-1s/1-2s/2-3s frame CSV and p50/p95/max/long-frame counts",
+    "GPU upload/readback calls and bytes on device",
+    "gpu_ns/readback_ns on device",
+    "alpha/screen integer blend equivalence",
+    "transparent slide-window root-FBO-over-scene equivalence",
+    "APK build, signature, v35 incremental upgrade",
+    "temperature/memory/RSS"
+  ],
+  "known_failure_modes": [
+    "projected fractional/rotate coverage vs CPU two-triangle epsilon test",
+    "affine 16.16 scanline coverage vs GPU fill rule",
+    "float highp UV interpolation vs CPU double fixed-point sample coordinates",
+    "GL float /255 blend vs TVP integer /256 alpha and screen",
+    "root FBO composited over transparent then alpha-over scene when BG does not cover the screen"
+  ],
+  "stop": "GPT review only; no user notification, no automatic R017, flag false."
+}
