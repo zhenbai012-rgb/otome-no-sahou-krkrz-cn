@@ -971,7 +971,30 @@ global.SD.init = function () {
         " modal=" + q.enc("" + (typeof global.QReader != "undefined" && global.QReader.modal !== void ? global.QReader.modal : "undef")) +
         " transitions_time=" + int(typeof global.QTransitions != "undefined" ? global.QTransitions.time : -1) +
         " ready_frames=" + int(q.readyFrames) + " ready_forced=" + int(q.readyForced));
-    try { global.Debug.startLogToFile(); } catch (e) { }
+    // R008: probe the real Android file-logging path instead of assuming the
+    // desktop LogCore behavior.  On this Android libkrkrz.so the
+    // Debug.logLocation setter and Debug.startLogToFile are empty stubs
+    // (TVP_USE_LOGCORE is mobile-off), so the readback stays empty.  The line is
+    // evidence only; the actual console is the app-scoped logcat captured by the
+    // Java launcher, never this fixture's SD_* event lines.
+    var consoleProbe = %[set: 0, readback: "", readback_len: 0, start_called: 0, error: ""];
+    try {
+        global.Debug.logLocation = "" + global.System.dataPath;
+        consoleProbe.set = 1;
+        consoleProbe.readback = "" + global.Debug.logLocation;
+        consoleProbe.readback_len = consoleProbe.readback.length;
+    } catch (ce) { consoleProbe.error = "set:" + ce; }
+    try { global.Debug.startLogToFile(); consoleProbe.start_called = 1; }
+    catch (ce2) { consoleProbe.error += (consoleProbe.error == "" ? "" : ";") + "start:" + ce2; }
+    q.addLine("SD_CONSOLE_PROBE schema=R008-console-probe-1 file_logging_supported=" +
+        int(consoleProbe.readback_len > 0) + " set_ok=" + int(consoleProbe.set) +
+        " start_log_called=" + int(consoleProbe.start_called) +
+        " readback=" + (consoleProbe.readback == "" ? "empty" : q.enc(consoleProbe.readback)) +
+        " readback_len=" + int(consoleProbe.readback_len) +
+        " error=" + (consoleProbe.error == "" ? "none" : q.enc(consoleProbe.error)));
+    global.Debug.message("SD_CONSOLE_PROBE file_logging_supported=" +
+        int(consoleProbe.readback_len > 0) + " readback_len=" + int(consoleProbe.readback_len) +
+        " start_log_called=" + int(consoleProbe.start_called));
     q.ioProbe();
     q.progressInit();
     q.checkpoint("begin", "phase=init");

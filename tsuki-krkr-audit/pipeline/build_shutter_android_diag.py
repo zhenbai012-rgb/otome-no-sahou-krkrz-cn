@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""R005: build the standalone arm64 shutter diagnostic APK.
+"""R008: build the standalone arm64 shutter diagnostic APK.
 
 This script is deliberately separate from build_android_probe.ps1 and
 prepare_android_build.py. Those tools stage the full probe and can rewrite the
@@ -14,7 +14,7 @@ upstream application configuration. This builder:
   * never edits the formal app-config, resources, save data or delivered APK.
 
 The APK uses applicationId org.tsukiotome.shutterdiag, a fresh debug signature,
-versionCode 5001, targetSdk 36, arm64-v8a only.
+versionCode 5005, targetSdk 36, arm64-v8a only.
 """
 from __future__ import annotations
 
@@ -133,13 +133,13 @@ def patch_startup(text: str, android: bool) -> str:
         text = text.replace('Plugins.link("KAGParser.dll");', 'Plugins.link("KAGParserEx.dll");')
         text = text.replace('Plugins.link("menu.dll");',
                             'Scripts.execStorage("system/android_menu_state.tjs");')
-        prelude = ("// R005 standalone shutter diagnostic; PC baseline unchanged.\n"
+        prelude = ("// R008 standalone shutter diagnostic; PC baseline unchanged.\n"
                    "global.TsukiTouchInput=true;\nSystem.drawThreadNum=4;\n"
                    "WaveSoundBuffer.globalVolume=0;\n"
                    "global.TsukiDiagMuted=true;\n"
                    "Debug.logLocation=System.dataPath;\nDebug.startLogToFile();\n")
     else:
-        prelude = ("// R005 host protocol validation only.\n"
+        prelude = ("// R008 host protocol validation only.\n"
                    "global.TsukiHostMuted=true;\nWaveSoundBuffer.globalVolume=0;\n"
                    "if(WaveSoundBuffer.globalVolume!=0)throw \"Host audio mute failed\";\n")
     return prelude + text
@@ -202,8 +202,79 @@ def media_closure() -> dict[str, Path]:
     return out
 
 
-def build_payload(platform: str, version_code: int = 5003,
-                  version_name: str = "R007-0.1", schema: str = "",
+def console_engine_probe(lib_dir: Path) -> dict:
+    """R008: prove whether this exact Android libkrkrz.so can write a console file.
+
+    The Android build compiles sdl3/utils/LogImpl.cpp with TVP_USE_LOGCORE off.
+    In that configuration TVPStartLogToFile / TVPSetLogLocation / TVPOnError are
+    empty stubs and the LogCore file writer is not linked at all.  This probe is
+    recorded in the APK assets and repeated in console-source.json so the device
+    export never claims a file the engine cannot create.
+    """
+    so = lib_dir / "libkrkrz.so"
+    if not so.is_file():
+        raise FileNotFoundError(f"missing native library: {so}")
+    data = so.read_bytes()
+    has_filename = (b"krkr.console.log" in data
+                    or "krkr.console.log".encode("utf-16-le") in data)
+    has_logging_to = b"Logging to " in data or "Logging to ".encode("utf-16-le") in data
+    objdump = NDK_BIN / "llvm-objdump.exe"
+    readelf = NDK_BIN / "llvm-readelf.exe"
+    dyn = subprocess.check_output([str(readelf), "--dyn-syms", str(so)],
+                                  text=True, encoding="utf-8", errors="replace")
+    found: dict[str, tuple[int, int, str]] = {}
+    for line in dyn.splitlines():
+        match = re.match(r"\s*\d+:\s+([0-9a-fA-F]+)\s+(\d+)\s+FUNC\s+GLOBAL\s+DEFAULT\s+\d+\s+(\S+)", line)
+        if not match:
+            continue
+        address, size, name = int(match.group(1), 16), int(match.group(2)), match.group(3)
+        for wanted in ("TVPStartLogToFile", "TVPSetLogLocation", "TVPOnError"):
+            if wanted in name:
+                found[wanted] = (address, size, name)
+    symbols = {}
+    for name in ("TVPStartLogToFile", "TVPSetLogLocation", "TVPOnError"):
+        if name not in found:
+            symbols[name] = {"present": False, "stub_ret": False, "instructions": 0}
+            continue
+        address, size, mangled = found[name]
+        text = subprocess.check_output(
+            [str(objdump), "-d", f"--start-address={hex(address)}",
+             f"--stop-address={hex(address + max(4, size))}", str(so)],
+            text=True, encoding="utf-8", errors="replace")
+        body = [line for line in text.splitlines()
+                if re.match(r"^\s*[0-9a-fA-F]+:\s+[0-9a-fA-F]{8}\s", line)]
+        stub_ret = len(body) == 1 and "ret" in body[0]
+        symbols[name] = {"present": True, "size": size, "mangled": mangled,
+                         "instructions": len(body), "stub_ret": stub_ret}
+    file_logging = has_filename and not all(v["stub_ret"] for v in symbols.values())
+    if file_logging:
+        reason = "LogCore file writer strings/symbols are present"
+    else:
+        reason = ("libkrkrz.so has no krkr.console.log/Logging-to strings and "
+                  "TVPStartLogToFile/TVPSetLogLocation/TVPOnError are single-ret stubs; "
+                  "TVP_USE_LOGCORE is mobile-off. Android engine logs go to logcat.")
+    return {
+        "schema": "R008-console-engine-probe-1",
+        "platform": "android",
+        "libkrkrz_sha256": sha256_path(so),
+        "libkrkrz_bytes": so.stat().st_size,
+        "has_console_filename_string": has_filename,
+        "has_logging_to_string": has_logging_to,
+        "symbols": symbols,
+        "file_logging_supported": bool(file_logging),
+        "reason": reason,
+        "source": {
+            "engine": str(so),
+            "log_impl": str(ENV / "krkrz_dev/src/core/sdl3/utils/LogImpl.cpp"),
+            "logcore": str(ENV / "krkrz_dev/src/core/common/utils/LogCore.cpp"),
+            "probe_command": (f"{readelf} --dyn-syms {so}; {objdump} -d "
+                          "--start-address=<sym> --stop-address=<sym+size>"),
+        },
+    }
+
+
+def build_payload(platform: str, version_code: int = 5005,
+                  version_name: str = "R008-0.1", schema: str = "",
                   small: bool = False, only_case: str = "", max_frames: int = 0) -> tuple[dict[str, bytes], dict]:
     if platform not in ("android", "host"):
         raise ValueError(platform)
@@ -228,7 +299,7 @@ def build_payload(platform: str, version_code: int = 5003,
         entry["duration"] = 1000 if entry["phase"] == "drift" else 3000
     table_hashes = {k: table_sha(v) for k, v in tables.items()}
     if not schema:
-        schema = ("R007-android-1" if platform == "android" else "R007-host-proto-1")
+        schema = ("R008-android-1" if platform == "android" else "R008-host-proto-1")
     if small:
         schema = schema + "-small"
 
@@ -339,7 +410,7 @@ def write_data_xp3(files: dict[str, bytes], dest: Path) -> dict:
 
 
 def prepare_payload(platform: str, work: Path, build_id: str, *,
-                    version_code: int = 5003, version_name: str = "R007-0.1",
+                    version_code: int = 5005, version_name: str = "R008-0.1",
                     schema: str = "", small: bool = False,
                     only_case: str = "", max_frames: int = 0) -> tuple[dict[str, bytes], dict, dict, dict]:
     """Build the XP3 twice so AfterInit carries the final build id.
@@ -359,7 +430,7 @@ def prepare_payload(platform: str, work: Path, build_id: str, *,
     encode_unicode_scripts(files)
     xp3 = write_data_xp3(files, work / "data.xp3")
     identity = {
-        "schema": "R007-diagnostic-1",
+        "schema": "R008-diagnostic-1",
         "app_id": "org.tsukiotome.shutterdiag",
         "version_name": version_name,
         "version_code": version_code,
@@ -420,8 +491,8 @@ def stage_project(work: Path, files: dict[str, bytes], xp3: dict, info: dict, id
                                                encoding="utf-8")
     build_gradle = (DIAG_TEMPLATE / "gradle/app.build.gradle").read_text(encoding="utf-8")
     build_gradle = build_gradle.replace("{{UPSTREAM}}", UPSTREAM.as_posix())
-    build_gradle = build_gradle.replace("versionCode 5002", f"versionCode {identity['version_code']}")
-    build_gradle = build_gradle.replace("versionName 'R006-0.1'",
+    build_gradle = build_gradle.replace("versionCode 5005", f"versionCode {identity['version_code']}")
+    build_gradle = build_gradle.replace("versionName 'R008-0.1'",
                                         f"versionName '{identity['version_name']}'")
     (project / "app/build.gradle").write_text(build_gradle, encoding="utf-8")
     (project / "app/src/main/AndroidManifest.xml").write_text(
@@ -452,6 +523,14 @@ def stage_project(work: Path, files: dict[str, bytes], xp3: dict, info: dict, id
     identity["data_xp3_bytes"] = xp3["bytes"]
     identity["data_xp3_sha256"] = xp3["sha256"]
     identity["data_xp3_file_count"] = xp3["file_count"]
+    # R008: record exactly why the Android engine cannot create a console file,
+    # and what the real console source is (app-scoped logcat).
+    console_probe = console_engine_probe(lib_dir)
+    identity["console_engine"] = console_probe
+    (diag_assets / "console-engine.json").write_text(
+        json.dumps(console_probe, ensure_ascii=False, indent=2), encoding="utf-8")
+    (work / "console-engine.json").write_text(
+        json.dumps(console_probe, ensure_ascii=False, indent=2), encoding="utf-8")
     (diag_assets / "diag-identity.json").write_text(json.dumps(identity, ensure_ascii=False, indent=2), encoding="utf-8")
     (work / "diag-identity.json").write_text(json.dumps(identity, ensure_ascii=False, indent=2), encoding="utf-8")
     (work / "data-files.json").write_text(json.dumps(xp3["files"], ensure_ascii=False, indent=2), encoding="utf-8")
@@ -499,7 +578,7 @@ def run_gradle(project: Path, gradle_home: Path, log: Path, task="assembleDebug"
         "PATH": f"{JDK / 'bin'};{SDK / 'platform-tools'};{env.get('PATH', '')}",
     })
     cmd = ["cmd.exe", "/c", str(UPSTREAM / "gradlew.bat"), "-p", str(project), task,
-           "--console=plain", "--stacktrace", "--max-workers=4"]
+           "--console=plain", "--stacktrace", "--max-workers=4", "--no-watch-fs"]
     log.parent.mkdir(parents=True, exist_ok=True)
     with log.open("w", encoding="utf-8", errors="replace") as out:
         out.write("COMMAND: " + " ".join(cmd) + "\n")
@@ -554,6 +633,25 @@ def validate_apk(apk: Path, work: Path) -> dict:
         result["zip_entries"] = len(names)
         result["has_data_xp3"] = "assets/tsuki-shutterdiag/data.xp3" in names
         result["has_identity"] = "assets/tsuki-shutterdiag/diag-identity.json" in names
+        result["has_console_engine"] = "assets/tsuki-shutterdiag/console-engine.json" in names
+        if result["has_console_engine"]:
+            try:
+                probe = json.loads(z.read("assets/tsuki-shutterdiag/console-engine.json"))
+                result["console_engine_file_logging_supported"] = bool(
+                    probe.get("file_logging_supported"))
+                result["console_engine_stubs"] = {
+                    k: bool((v or {}).get("stub_ret"))
+                    for k, v in (probe.get("symbols") or {}).items()}
+                result["console_engine_ok"] = (
+                    not probe.get("file_logging_supported")
+                    and all(result["console_engine_stubs"].values())
+                    and (probe.get("libkrkrz_sha256")
+                         == (identity.get("native", {}).get("libkrkrz.so", {}) or {}).get("sha256")))
+            except (ValueError, KeyError) as exc:
+                result["console_engine_error"] = str(exc)
+                result["console_engine_ok"] = False
+        else:
+            result["console_engine_ok"] = False
         result["libs"] = sorted(n for n in names if n.startswith("lib/"))
         result["x86_entries"] = [n for n in names if "x86" in n or "armeabi" in n]
         result["data_xp3_entry"] = next(({"file_size": i.file_size, "compress_size": i.compress_size,
@@ -617,8 +715,8 @@ def validate_apk(apk: Path, work: Path) -> dict:
     result["elf"] = elf
     result["expected_package"] = "org.tsukiotome.shutterdiag"
     result["package_ok"] = result["package"] == "org.tsukiotome.shutterdiag"
-    result["version_ok"] = (result["version_code"] == identity.get("version_code", 5003)
-                            and result["version_name"] == identity.get("version_name", "R007-0.1"))
+    result["version_ok"] = (result["version_code"] == identity.get("version_code", 5005)
+                            and result["version_name"] == identity.get("version_name", "R008-0.1"))
     result["target_ok"] = result["target_sdk"] == 36
     result["cert_ok"] = "CN=R005 Shutter Diagnostic" in result["apksigner_stdout"]
     result["v2_ok"] = "APK Signature Scheme v2): true" in result["apksigner_stdout"]
@@ -627,6 +725,7 @@ def validate_apk(apk: Path, work: Path) -> dict:
     result["alignment_ok"] = result["zipalign_16k_exit"] == 0 and all(v["all_16k"] for v in elf.values())
     result["ok"] = bool(result["package_ok"] and result["version_ok"] and result["target_ok"] and
                         result["abi_ok"] and result["has_data_xp3"] and result["has_identity"] and
+                        result["has_console_engine"] and result["console_engine_ok"] and
                         result["data_identity_ok"] and result["fixture_identity_ok"] and
                         result["fixture_embedded"] and result["native_identity_ok"] and
                         not result["zip64_marker"] and result["cert_ok"] and result["v2_ok"] and
@@ -643,8 +742,8 @@ def main() -> int:
     ap.add_argument("--stage-only", action="store_true")
     ap.add_argument("--skip-build", action="store_true")
     ap.add_argument("--export-root", default=str(ENV / "shutter-android-diagnostic"))
-    ap.add_argument("--version-code", type=int, default=5003)
-    ap.add_argument("--version-name", default="R007-0.1")
+    ap.add_argument("--version-code", type=int, default=5005)
+    ap.add_argument("--version-name", default="R008-0.1")
     ap.add_argument("--schema", default="")
     ap.add_argument("--small", action="store_true")
     ap.add_argument("--only-case", default="")
@@ -652,24 +751,24 @@ def main() -> int:
     args = ap.parse_args()
 
     stamp = datetime.now(BJT).strftime("%Y%m%d-%H%M%S")
-    rnd = args.round or f"R007-android-{stamp}"
+    rnd = args.round or f"R008-android-{stamp}"
     work = Path(args.work) if args.work else Path("D:/Projects/tsuki-otome/.local") / rnd
     work.mkdir(parents=True, exist_ok=True)
-    print(f"[r007] work={work}")
+    print(f"[r008] work={work}")
 
     files, info, xp3, identity = prepare_payload(
-        args.platform, work, f"R007-{stamp}", version_code=args.version_code,
+        args.platform, work, f"R008-{stamp}", version_code=args.version_code,
         version_name=args.version_name, schema=args.schema, small=args.small,
         only_case=args.only_case, max_frames=args.max_frames)
     xp3_path = work / "data.xp3"
-    print(f"[r007] data.xp3 bytes={xp3['bytes']} files={xp3['file_count']} sha256={xp3['sha256']}")
+    print(f"[r008] data.xp3 bytes={xp3['bytes']} files={xp3['file_count']} sha256={xp3['sha256']}")
 
     project = stage_project(work, files, xp3, info, identity)
     ensure_diag_keystore(project)
     (work / "stage.json").write_text(json.dumps({
         "generated": now_bj(), "work": str(work), "project": str(project),
         "data_xp3": xp3, "identity": identity}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("[r007] staged project")
+    print("[r008] staged project")
     if args.stage_only or args.platform != "android":
         print(str(work))
         return 0
@@ -681,12 +780,12 @@ def main() -> int:
     build_log = work / "build.log"
     if not args.skip_build:
         code = run_gradle(project, Path(args.gradle_home), build_log)
-        print(f"[r007] gradle exit={code}")
+        print(f"[r008] gradle exit={code}")
         if code != 0:
             return code
     apk_candidates = sorted(project.glob("app/build/outputs/apk/debug/*.apk"), key=lambda p: p.stat().st_mtime)
     if not apk_candidates:
-        print("[r007] no APK", file=sys.stderr)
+        print("[r008] no APK", file=sys.stderr)
         return 2
     apk = apk_candidates[-1]
     validation = validate_apk(apk, work)
@@ -699,7 +798,7 @@ def main() -> int:
         for key in formal_before)
     validation["ok"] = bool(validation["ok"] and validation["formal_untouched"])
     (work / "apk-validation.json").write_text(json.dumps(validation, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[r007] apk={apk} bytes={validation['bytes']} sha256={validation['sha256']} ok={validation['ok']}")
+    print(f"[r008] apk={apk} bytes={validation['bytes']} sha256={validation['sha256']} ok={validation['ok']}")
     if not validation["ok"]:
         return 3
 
@@ -708,7 +807,7 @@ def main() -> int:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir()
-    apk_name = "TsukiOtome-ShutterDiag-R007-debug.apk"
+    apk_name = "TsukiOtome-ShutterDiag-R008-debug.apk"
     shutil.copy2(apk, out / apk_name)
     shutil.copy2(work / "apk-validation.json", out / "apk-validation.json")
     shutil.copy2(work / "data.xp3", out / "data.xp3")
@@ -725,7 +824,7 @@ def main() -> int:
         "data_xp3_sha256": xp3["sha256"],
         "publication_note": "diagnostic APK; device outcome awaiting_user; not the formal delivery",
     }, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[r007] round staged at {out}")
+    print(f"[r008] round staged at {out}")
     return 0
 
 

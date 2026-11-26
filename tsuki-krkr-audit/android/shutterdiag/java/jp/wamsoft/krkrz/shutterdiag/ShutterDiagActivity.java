@@ -32,9 +32,14 @@ import java.security.MessageDigest;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Collections;
+import java.util.Comparator;
 import java.util.Date;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
+import java.util.concurrent.TimeUnit;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
 
@@ -55,12 +60,19 @@ public class ShutterDiagActivity extends Activity {
     private static final int EXPORT = 21;
     private static final int MAX_RUNS = 2;
     private static final String RUN_MARKER = ".shutterdiag-run.json";
-    private static final String RUN_SCHEMA = "R007-diagnostic-run-1";
-    private static final String REQUEST_SCHEMA = "R007-run-request-1";
-    private static final String EXPORT_SCHEMA = "R007-android-export-1";
+    private static final String RUN_SCHEMA = "R008-diagnostic-run-1";
+    private static final String REQUEST_SCHEMA = "R008-run-request-1";
+    private static final String EXPORT_SCHEMA = "R008-android-export-1";
+    private static final String RUN_IDENTITY_SCHEMA = "R008-run-identity-1";
+    private static final String CONSOLE_SOURCE_SCHEMA = "R008-console-source-1";
+    private static final String EXIT_HISTORY_SCHEMA = "R008-app-exit-history-1";
+    private static final String PROCESS_OBS_SCHEMA = "R008-process-observation-1";
+    private static final int LOGCAT_MAX_BYTES = 8 * 1024 * 1024;
+    private static final int LOGCAT_MAX_LINES = 50000;
 
     private TextView status;
     private final List<Button> buttons = new ArrayList<>();
+    private final Object consoleLock = new Object();
     private long progressAt;
     private volatile boolean busy;
 
@@ -105,8 +117,11 @@ public class ShutterDiagActivity extends Activity {
         ScrollView scroll = new ScrollView(this);
         scroll.addView(box);
         setContentView(scroll);
-        archiveConsoleLog();
+        // R008: observe exit history first (per-run windows), then archive the
+        // real Android system log for the finished runs. The engine file logger
+        // is a stub on this Android build; see console-source.json evidence.
         observeProcessHistory();
+        archiveConsoleEvidenceAsync();
         status.setText("状态：" + latestRunSummary());
     }
 
@@ -151,6 +166,7 @@ public class ShutterDiagActivity extends Activity {
                     1024 * 1024), StandardCharsets.UTF_8));
             return getPackageName().equals(j.optString("app_id"))
                     && ("R006-diagnostic-run-1".equals(j.optString("schema"))
+                        || "R007-diagnostic-run-1".equals(j.optString("schema"))
                         || RUN_SCHEMA.equals(j.optString("schema")));
         } catch (Exception e) {
             return false;
@@ -168,7 +184,7 @@ public class ShutterDiagActivity extends Activity {
                 owned.add(dir);
             }
         }
-        owned.sort((a, b) -> Long.compare(a.lastModified(), b.lastModified()));
+        owned.sort(Comparator.comparingLong(this::runCreatedAt));
         while (owned.size() >= MAX_RUNS) {
             File old = owned.remove(0);
             compactSummary(root, old);
@@ -183,7 +199,7 @@ public class ShutterDiagActivity extends Activity {
             if (!summaries.isDirectory() && !summaries.mkdirs()) return;
             JSONObject summary = new JSONObject();
             summary.put("run", run.getName());
-            summary.put("schema", "R007-compact-run-summary-1");
+            summary.put("schema", "R008-compact-run-summary-1");
             summary.put("removed_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
             File request = new File(run, "run-request.json");
             if (request.isFile()) {
@@ -192,10 +208,14 @@ public class ShutterDiagActivity extends Activity {
                 summary.put("mode", r.optString("mode", ""));
                 summary.put("request", r);
             }
-            File result = new File(run, "result.trace.bmp");
+            File result = new File(run, "result.trace.txt");
+            if (!result.isFile()) result = new File(run, "result.trace.bmp");
             summary.put("result_bytes", result.isFile() ? result.length() : 0);
             summary.put("result_sha256", result.isFile() ? sha256(result) : "");
-            summary.put("last_end", lastEndLine(new File(run, "krkr.console.log")));
+            summary.put("last_end", lastEndLine(new File(run, "console.logcat.txt")));
+            if (summary.optString("last_end", "").isEmpty()) {
+                summary.put("last_end", lastEndLine(new File(run, "krkr.console.log")));
+            }
             writeFile(new File(summaries, run.getName() + ".json"),
                     summary.toString(2).getBytes(StandardCharsets.UTF_8));
         } catch (Exception e) {
@@ -282,6 +302,9 @@ public class ShutterDiagActivity extends Activity {
                 writeFile(new File(runsDir, "request.tjs"),
                         requestTjs.getBytes(StandardCharsets.UTF_8));
                 JSONObject request = deviceInfo();
+                long requestedAtMs = System.currentTimeMillis();
+                int pid = android.os.Process.myPid();
+                int uid = android.os.Process.myUid();
                 request.put("schema", REQUEST_SCHEMA);
                 request.put("mode", mode);
                 request.put("run", runId);
@@ -290,10 +313,33 @@ public class ShutterDiagActivity extends Activity {
                 request.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
                 request.put("fixture_sha256", identity.optJSONObject("source") == null
                         ? "" : identity.optJSONObject("source").optString("fixture_sha256", ""));
-                request.put("requested_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
+                request.put("requested_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date(requestedAtMs)));
+                request.put("requested_at_ms", requestedAtMs);
                 request.put("canvas", identity.optString("canvas", "1280x720"));
                 request.put("data_xp3_sha256", expected);
+                request.put("data_xp3_bytes", identity.optLong("data_xp3_bytes", -1));
+                request.put("pid", pid);
+                request.put("uid", uid);
                 writeFile(new File(run, "run-request.json"), request.toString(2).getBytes(StandardCharsets.UTF_8));
+
+                // R008: bind every run to the identity snapshot that produced it.
+                // The export must never validate an older run against a newer
+                // top-level identity.
+                JSONObject runIdentity = new JSONObject();
+                runIdentity.put("schema", RUN_IDENTITY_SCHEMA);
+                runIdentity.put("run", runId);
+                runIdentity.put("mode", mode);
+                runIdentity.put("app_id", getPackageName());
+                runIdentity.put("version_code", request.optLong("version_code", -1));
+                runIdentity.put("version_name", getPackageManager().getPackageInfo(getPackageName(), 0).versionName);
+                runIdentity.put("build_id", identity.optString("build_id", ""));
+                runIdentity.put("data_xp3_sha256", expected);
+                runIdentity.put("data_xp3_bytes", identity.optLong("data_xp3_bytes", -1));
+                runIdentity.put("fixture_sha256", request.optString("fixture_sha256", ""));
+                runIdentity.put("native", identity.optJSONObject("native"));
+                runIdentity.put("identity", identity);
+                runIdentity.put("created_at", request.optString("requested_at", ""));
+                writeFile(new File(run, "run-identity.json"), runIdentity.toString(2).getBytes(StandardCharsets.UTF_8));
 
                 android.system.Os.setenv("TSUKI_DIAG_MODE", mode, true);
                 android.system.Os.setenv("TSUKI_DIAG_RUN", runId, true);
@@ -392,59 +438,278 @@ public class ShutterDiagActivity extends Activity {
         return d;
     }
 
-    private void archiveConsoleLog() {
-        try {
-            // LogCore writes TVPLogLocation + "/krkr.console.log".  The engine's
-            // Debug.logLocation is System.dataPath, which is <app>/savedata on
-            // this build, not the launcher root the R006 code assumed.
-            File source = findConsoleLog();
-            if (source == null) return;
-            File run = latestOwnedRun();
-            if (run == null) return;
-            File target = new File(run, "krkr.console.log");
-            if (!target.isFile() || target.length() != source.length()
-                    || target.lastModified() < source.lastModified()) {
-                copyFile(source, target);
+    private void archiveConsoleEvidenceAsync() {
+        new Thread(this::archiveConsoleEvidence, "ShutterDiagConsole").start();
+    }
+
+    /**
+     * R008: the Android libkrkrz.so in this APK was built without LogCore
+     * (TVP_USE_LOGCORE is mobile-off). Its Debug.startLogToFile and
+     * Debug.logLocation setters are empty stubs, so no krkr.console.log is ever
+     * written. The real engine console for this build is the app's own logcat
+     * (SDL_Log -> logcat); capture that and never fabricate a file.
+     */
+    private void archiveConsoleEvidence() {
+        synchronized (consoleLock) {
+            List<File> runs = ownedRuns();
+            if (runs.isEmpty()) return;
+            LogcatDump dump = null;
+            for (File run : runs) {
+                JSONObject request = readJson(new File(run, "run-request.json"));
+                File target = new File(run, "console.logcat.txt");
+                boolean existingComplete = consoleComplete(target);
+                String error = "";
+                int exitCode = -999;
+                boolean rawTruncated = false;
+                try {
+                    int pid = request == null ? -1 : request.optInt("pid", -1);
+                    long startMs = request == null ? 0
+                            : request.optLong("requested_at_ms",
+                            parseIsoMillis(request.optString("requested_at", "")));
+                    if (pid > 0 && !existingComplete) {
+                        if (dump == null) dump = dumpLogcat();
+                        error = dump.error;
+                        exitCode = dump.exitCode;
+                        rawTruncated = dump.truncated;
+                        String filtered = filterLogcat(dump.text, pid, startMs);
+                        if (!filtered.isEmpty()) {
+                            boolean filteredComplete = consoleCompleteText(filtered);
+                            // Never replace a complete archive with a worse dump.
+                            if (!target.isFile() || filteredComplete
+                                    || filtered.length() > target.length()) {
+                                writeFile(target, filtered.getBytes(StandardCharsets.UTF_8));
+                            }
+                        }
+                    }
+                    writeConsoleSource(run, request, target, error, exitCode, rawTruncated);
+                } catch (Exception e) {
+                    Log.w(TAG, "console evidence failed for " + run.getName(), e);
+                    try {
+                        writeConsoleSource(run, request, target, "exception:" + e, -1, false);
+                    } catch (Exception ignored) {
+                    }
+                }
             }
-            JSONObject meta = new JSONObject();
-            meta.put("schema", "R007-console-source-1");
-            meta.put("source_path", source.getAbsolutePath());
-            meta.put("bytes", source.length());
-            meta.put("mtime", source.lastModified());
-            meta.put("sha256", sha256(source));
-            meta.put("copied_to", target.getAbsolutePath());
-            meta.put("found_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
-            writeFile(new File(run, "console-source.json"),
-                    meta.toString(2).getBytes(StandardCharsets.UTF_8));
+        }
+    }
+
+    private static final class LogcatDump {
+        String text = "";
+        String error = "";
+        int exitCode = -999;
+        boolean truncated;
+        String command = "";
+    }
+
+    private LogcatDump dumpLogcat() {
+        LogcatDump out = new LogcatDump();
+        List<String> command = Arrays.asList("/system/bin/logcat", "-d", "-v", "threadtime",
+                "-t", String.valueOf(LOGCAT_MAX_LINES));
+        out.command = String.join(" ", command);
+        try {
+            Process process = new ProcessBuilder(command).redirectErrorStream(true).start();
+            byte[] raw = readLimited(process.getInputStream(), LOGCAT_MAX_BYTES);
+            boolean finished = process.waitFor(8, TimeUnit.SECONDS);
+            if (!finished) {
+                process.destroy();
+                out.error = "timeout";
+            } else {
+                out.exitCode = process.exitValue();
+            }
+            out.truncated = raw.length >= LOGCAT_MAX_BYTES;
+            out.text = new String(raw, StandardCharsets.UTF_8);
+            if (out.text.isEmpty()) {
+                out.error = out.error.isEmpty() ? "empty output" : out.error + ";empty output";
+            }
         } catch (Exception e) {
-            Log.w(TAG, "console log archive failed", e);
+            out.error = "exec:" + e;
+        }
+        return out;
+    }
+
+    private String filterLogcat(String dump, int pid, long startMs) {
+        return LogcatFilter.filter(dump, pid, startMs, System.currentTimeMillis());
+    }
+
+    private boolean consoleComplete(File file) {
+        if (file == null || !file.isFile()) return false;
+        try {
+            return consoleCompleteText(new String(readLimited(new FileInputStream(file),
+                    LOGCAT_MAX_BYTES), StandardCharsets.UTF_8));
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
+    private boolean consoleCompleteText(String text) {
+        return LogcatFilter.complete(text);
+    }
+
+    private void writeConsoleSource(File run, JSONObject request, File target,
+                                    String captureError, int captureExit,
+                                    boolean rawTruncated) throws Exception {
+        JSONObject source = new JSONObject();
+        source.put("schema", CONSOLE_SOURCE_SCHEMA);
+        source.put("run", run.getName());
+        source.put("mode", request == null ? "unknown" : request.optString("mode", "unknown"));
+        source.put("generated_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX",
+                Locale.ROOT).format(new Date()));
+        source.put("platform", "android");
+        source.put("engine_file_logging", engineFileLogging());
+
+        JSONArray search = new JSONArray();
+        List<File> candidates = consoleCandidates();
+        int emitted = 0;
+        for (File file : candidates) {
+            if (emitted++ >= 20) break;
+            JSONObject item = new JSONObject();
+            item.put("path", file.getAbsolutePath());
+            item.put("exists", file.isFile());
+            item.put("readable", file.canRead());
+            item.put("bytes", file.isFile() ? file.length() : -1);
+            item.put("mtime", file.isFile() ? file.lastModified() : -1);
+            search.put(item);
+        }
+        source.put("file_search", search);
+
+        JSONObject capture = new JSONObject();
+        capture.put("kind", "android_logcat");
+        capture.put("method", "logcat -d -v threadtime -t " + LOGCAT_MAX_LINES);
+        capture.put("command", "/system/bin/logcat -d -v threadtime -t " + LOGCAT_MAX_LINES);
+        capture.put("pid", request == null ? -1 : request.optInt("pid", -1));
+        capture.put("uid", request == null ? -1 : request.optInt("uid", -1));
+        capture.put("run_requested_at_ms", request == null ? -1
+                : request.optLong("requested_at_ms", parseIsoMillis(request.optString("requested_at", ""))));
+        capture.put("capture_exit_code", captureExit);
+        capture.put("raw_truncated", rawTruncated);
+        capture.put("errors", captureError == null ? "" : captureError);
+
+        if (target.isFile()) {
+            byte[] raw = readLimited(new FileInputStream(target), LOGCAT_MAX_BYTES);
+            String text = new String(raw, StandardCharsets.UTF_8);
+            int lines = 0;
+            int engineLines = 0;
+            int nonSd = 0;
+            int ends = 0;
+            int cleans = 0;
+            String first = "";
+            String last = "";
+            for (String line : text.split("\\r?\\n")) {
+                if (line.isEmpty()) continue;
+                lines++;
+                if (first.isEmpty()) first = line;
+                last = line;
+                if (line.contains("SD_END ")) ends++;
+                if (line.contains("SD_CLEAN ")) cleans++;
+                LogcatFilter.Line parsed = LogcatFilter.parseLine(line, System.currentTimeMillis());
+                if (parsed.isEngine()) {
+                    engineLines++;
+                    if (!parsed.message.startsWith("SD_")) nonSd++;
+                }
+            }
+            boolean truncated = rawTruncated || raw.length >= LOGCAT_MAX_BYTES;
+            capture.put("path", target.getAbsolutePath());
+            capture.put("bytes", raw.length);
+            capture.put("sha256", hex(MessageDigest.getInstance("SHA-256").digest(raw)));
+            capture.put("lines", lines);
+            capture.put("engine_tag_lines", engineLines);
+            capture.put("has_engine_tag", engineLines > 0);
+            capture.put("non_sd_engine_lines", nonSd);
+            capture.put("has_non_sd_engine_line", nonSd > 0);
+            capture.put("sd_end_count", ends);
+            capture.put("sd_clean_count", cleans);
+            capture.put("has_sd_end", ends == 1);
+            capture.put("has_sd_clean", cleans == 1);
+            capture.put("truncated", truncated);
+            capture.put("first_line", first.length() > 300 ? first.substring(0, 300) : first);
+            capture.put("last_line", last.length() > 300 ? last.substring(0, 300) : last);
+            capture.put("complete", ends == 1 && cleans <= 1 && nonSd > 0 && !truncated && lines > 0);
+            source.put("found", true);
+            source.put("complete", capture.optBoolean("complete"));
+        } else {
+            capture.put("path", "");
+            capture.put("bytes", 0);
+            capture.put("sha256", "");
+            capture.put("lines", 0);
+            capture.put("has_engine_tag", false);
+            capture.put("has_non_sd_engine_line", false);
+            capture.put("has_sd_end", false);
+            capture.put("has_sd_clean", false);
+            capture.put("truncated", false);
+            capture.put("complete", false);
+            source.put("found", false);
+            source.put("complete", false);
+        }
+        source.put("capture", capture);
+        source.put("note", "Android engine file logging is stubbed in this libkrkrz.so; "
+                + "this is the diagnostic app's own logcat (same UID/PID), not a fabricated file.");
+        writeFile(new File(run, "console-source.json"),
+                source.toString(2).getBytes(StandardCharsets.UTF_8));
+    }
+
+    private JSONObject engineFileLogging() throws Exception {
+        JSONObject probe = readAssetJson("console-engine.json");
+        JSONObject out = new JSONObject();
+        if (probe == null) {
+            out.put("supported", false);
+            out.put("reason", "console-engine.json missing from assets");
+            return out;
+        }
+        out.put("supported", probe.optBoolean("file_logging_supported", false));
+        out.put("reason", probe.optString("reason", ""));
+        out.put("evidence", probe);
+        return out;
+    }
+
+    private JSONObject readAssetJson(String name) {
+        try (InputStream in = getAssets().open(ROOT + "/" + name)) {
+            return new JSONObject(new String(readLimited(in, 4 * 1024 * 1024),
+                    StandardCharsets.UTF_8));
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
+    private List<File> ownedRuns() {
+        List<File> owned = new ArrayList<>();
+        File[] dirs = new File(diagRoot(), "diag").listFiles(File::isDirectory);
+        if (dirs != null) {
+            for (File dir : dirs) if (isOwnedRun(dir)) owned.add(dir);
+        }
+        owned.sort(Comparator.comparingLong(this::runCreatedAt));
+        return owned;
+    }
+
+    private long parseIsoMillis(String text) {
+        if (text == null || text.isEmpty()) return 0;
+        try {
+            return new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).parse(text).getTime();
+        } catch (Exception e) {
+            return 0;
+        }
+    }
+
+    private JSONObject readJson(File file) {
+        if (file == null || !file.isFile()) return null;
+        try {
+            return new JSONObject(new String(readLimited(new FileInputStream(file),
+                    1024 * 1024), StandardCharsets.UTF_8));
+        } catch (Exception e) {
+            return null;
         }
     }
 
     private File latestOwnedRun() {
-        File runs = new File(diagRoot(), "diag");
-        File[] dirs = runs.listFiles(File::isDirectory);
-        if (dirs == null) return null;
-        File best = null;
-        for (File dir : dirs) {
-            if (!isOwnedRun(dir)) continue;
-            if (best == null || dir.lastModified() > best.lastModified()) best = dir;
-        }
-        return best;
+        List<File> owned = ownedRuns();
+        return owned.isEmpty() ? null : owned.get(owned.size() - 1);
     }
 
     private File findConsoleLog() {
         // Scan only this diagnostic app's private directories, never external
-        // storage or the formal game's data.
-        List<File> candidates = new ArrayList<>();
-        File root = diagRoot();
-        candidates.add(new File(root, "savedata/krkr.console.log"));
-        candidates.add(new File(root, "krkr.console.log"));
-        candidates.add(new File(getFilesDir(), "krkr.console.log"));
-        candidates.add(new File(getCacheDir(), "krkr.console.log"));
-        collectConsoleLogs(root, 0, candidates);
+        // storage or the formal game's data.  Kept for the UI summary; the
+        // authoritative evidence is console-source.json.
         File best = null;
-        for (File file : candidates) {
+        for (File file : consoleCandidates()) {
             try {
                 if (file.isFile() && file.canRead()
                         && (best == null || file.lastModified() > best.lastModified())) {
@@ -454,6 +719,20 @@ public class ShutterDiagActivity extends Activity {
             }
         }
         return best;
+    }
+
+    private List<File> consoleCandidates() {
+        List<File> candidates = new ArrayList<>();
+        File root = diagRoot();
+        candidates.add(new File(root, "savedata/krkr.console.log"));
+        candidates.add(new File(root, "krkr.console.log"));
+        candidates.add(new File(getFilesDir(), "krkr.console.log"));
+        candidates.add(new File(getCacheDir(), "krkr.console.log"));
+        try {
+            collectConsoleLogs(root, 0, candidates);
+        } catch (Exception ignored) {
+        }
+        return candidates;
     }
 
     private void collectConsoleLogs(File dir, int depth, List<File> out) {
@@ -487,57 +766,105 @@ public class ShutterDiagActivity extends Activity {
         // ApplicationExitInfo is the only real process-terminal evidence on
         // Android.  Never synthesize exit 0: a missing or non-self exit stays
         // observed=false / exit_code=null.
+        //
+        // R008 window rule: an exit belongs to a run only when it happened at
+        // or after that run's request and before the next run's request.  One
+        // exit is assigned to at most one run; a pre-request exit is never
+        // assigned.  The raw history is preserved in app-exit-history.json.
         try {
             JSONArray history = exitHistory();
             JSONObject dump = new JSONObject();
-            dump.put("schema", "R007-app-exit-history-1");
+            dump.put("schema", EXIT_HISTORY_SCHEMA);
             dump.put("observed_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
             dump.put("package", getPackageName());
             dump.put("history", history);
+            dump.put("assignment_rule", "exit_ms in [run requested_at, next run requested_at); "
+                    + "earliest unused candidate per run; each exit assigned once");
+
+            List<File> owned = ownedRuns();
+            List<RunExitMatcher.RunWindow> windows = new ArrayList<>();
+            for (File run : owned) {
+                windows.add(new RunExitMatcher.RunWindow(run.getName(), runCreatedAt(run)));
+            }
+            List<RunExitMatcher.ExitRecord> exits = new ArrayList<>();
+            for (int i = 0; i < history.length(); i++) {
+                JSONObject item = history.optJSONObject(i);
+                if (item == null) continue;
+                exits.add(new RunExitMatcher.ExitRecord(
+                        item.optLong("timestamp_ms", -1),
+                        item.optInt("reason_code", -1),
+                        item.optInt("status", -1),
+                        item.optString("reason", "UNKNOWN"),
+                        item.optString("process_name", "")));
+            }
+            long observedAt = System.currentTimeMillis();
+            RunExitMatcher.Match match = RunExitMatcher.assign(windows, exits, observedAt);
+
+            JSONObject assignments = new JSONObject();
+            for (Map.Entry<String, RunExitMatcher.ExitRecord> entry : match.assigned.entrySet()) {
+                assignments.put(entry.getKey(), entry.getValue().timestampMs);
+            }
+            JSONArray unassigned = new JSONArray();
+            for (RunExitMatcher.ExitRecord item : match.unassigned) {
+                JSONObject row = new JSONObject();
+                row.put("timestamp_ms", item.timestampMs);
+                row.put("reason", item.reason);
+                row.put("unassigned_reason", match.unassignedReasons.get(item));
+                unassigned.put(row);
+            }
+            dump.put("assignments", assignments);
+            dump.put("unassigned", unassigned);
             writeFile(new File(diagRoot(), "app-exit-history.json"),
                     dump.toString(2).getBytes(StandardCharsets.UTF_8));
-            File runs = new File(diagRoot(), "diag");
-            File[] dirs = runs.listFiles(File::isDirectory);
-            if (dirs == null) return;
-            for (File run : dirs) {
-                if (!isOwnedRun(run)) continue;
-                long created = runCreatedAt(run);
-                JSONObject match = null;
-                long matchTs = Long.MAX_VALUE;
-                for (int i = 0; i < history.length(); i++) {
-                    JSONObject item = history.optJSONObject(i);
-                    if (item == null) continue;
-                    long ts = item.optLong("timestamp_ms", -1);
-                    if (ts < created - 5000 || ts > created + 6L * 3600 * 1000) continue;
-                    if (ts < matchTs) {
-                        matchTs = ts;
-                        match = item;
-                    }
-                }
+
+            for (File run : owned) {
+                String name = run.getName();
                 JSONObject obs = new JSONObject();
-                obs.put("schema", "R007-process-observation-1");
-                obs.put("run", run.getName());
+                obs.put("schema", PROCESS_OBS_SCHEMA);
+                obs.put("run", name);
                 obs.put("source", "ApplicationExitInfo");
-                obs.put("observed", match != null);
+                obs.put("match_rule", "exit_ms_in_[request,next_request)_earliest_unused");
+                obs.put("window_start_ms", match.windowStartMs.getOrDefault(name, -1L));
+                obs.put("window_end_ms", match.windowEndMs.getOrDefault(name, -1L));
+                obs.put("candidate_count", match.candidateCounts.getOrDefault(name, 0));
+                obs.put("observed", match.assigned.containsKey(name));
                 obs.put("exit_code", JSONObject.NULL);
-                if (match != null) {
-                    boolean self = match.optInt("reason_code", -1) == ApplicationExitInfo.REASON_EXIT_SELF;
-                    obs.put("reason", match.optString("reason", "UNKNOWN"));
-                    obs.put("reason_code", match.optInt("reason_code", -1));
-                    obs.put("status", match.optInt("status", -1));
-                    obs.put("timestamp_ms", matchTs);
+                RunExitMatcher.ExitRecord assigned = match.assigned.get(name);
+                boolean keepProcess = false;
+                if (assigned != null) {
+                    boolean self = assigned.reasonCode == ApplicationExitInfo.REASON_EXIT_SELF;
+                    obs.put("reason", assigned.reason);
+                    obs.put("reason_code", assigned.reasonCode);
+                    obs.put("status", assigned.status);
+                    obs.put("timestamp_ms", assigned.timestampMs);
                     obs.put("exit_self", self);
                     if (self) {
-                        obs.put("exit_code", match.optInt("status", -1));
-                        if (match.optInt("status", -1) == 0) {
+                        obs.put("exit_code", assigned.status);
+                        if (assigned.status == 0) {
+                            keepProcess = true;
                             JSONObject proc = new JSONObject(obs.toString());
-                            proc.put("schema", "R007-device-process-1");
+                            proc.put("schema", "R008-device-process-1");
                             writeFile(new File(run, "process.json"),
                                     proc.toString(2).getBytes(StandardCharsets.UTF_8));
                         }
                     }
+                    List<RunExitMatcher.ExitRecord> alternates = match.alternates.get(name);
+                    if (alternates != null && !alternates.isEmpty()) {
+                        JSONArray other = new JSONArray();
+                        for (RunExitMatcher.ExitRecord item : alternates) {
+                            other.put(item.timestampMs);
+                        }
+                        obs.put("unassigned_candidates", other);
+                    }
                 } else {
-                    obs.put("reason", "no-matching-exit-info");
+                    obs.put("reason", "no-exit-in-window");
+                }
+                File processFile = new File(run, "process.json");
+                if (!keepProcess && processFile.isFile()) {
+                    // Derived file from an older ambiguous assignment; the raw
+                    // exit history above is preserved.  Do not keep an exit that
+                    // the current window rule cannot assign to this run.
+                    if (processFile.delete()) obs.put("removed_stale_process_json", true);
                 }
                 writeFile(new File(run, "process-observation.json"),
                         obs.toString(2).getBytes(StandardCharsets.UTF_8));
@@ -606,15 +933,11 @@ public class ShutterDiagActivity extends Activity {
 
     private String latestRunSummary() {
         try {
-            File runs = new File(diagRoot(), "diag");
-            File[] dirs = runs.listFiles(File::isDirectory);
-            if (dirs == null) return "尚无运行记录。建议先运行正确性检查，再运行基准。";
-            List<File> owned = new ArrayList<>();
-            for (File dir : dirs) if (isOwnedRun(dir)) owned.add(dir);
+            List<File> owned = ownedRuns();
             if (owned.isEmpty()) return "尚无运行记录。建议先运行正确性检查，再运行基准。";
-            owned.sort((a, b) -> Long.compare(b.lastModified(), a.lastModified()));
-            File run = owned.get(0);
-            String line = lastEndLine(new File(run, "krkr.console.log"));
+            File run = owned.get(owned.size() - 1);
+            String line = lastEndLine(new File(run, "console.logcat.txt"));
+            if (line.isEmpty()) line = lastEndLine(new File(run, "krkr.console.log"));
             if (line.isEmpty()) line = lastEndLine(findConsoleLog());
             File result = new File(run, "result.trace.txt");
             if (!result.isFile()) result = new File(run, "result.trace.bmp");
@@ -662,6 +985,8 @@ public class ShutterDiagActivity extends Activity {
                         }
                     }
                     new File(root, "krkr.console.log").delete();
+                    new File(root, "logcat-dump.txt").delete();
+                    new File(root, "app-exit-history.json").delete();
                     status.setText("已删除本诊断包 " + removed + " 个结果目录（未标记的其他目录保留）。");
                 })
                 .setNegativeButton("取消", null).show();
@@ -671,7 +996,7 @@ public class ShutterDiagActivity extends Activity {
         Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
         i.addCategory(Intent.CATEGORY_OPENABLE);
         i.setType("application/zip");
-        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterDiag-R007-" + Build.MODEL + ".zip");
+        i.putExtra(Intent.EXTRA_TITLE, "TsukiOtome-ShutterDiag-R008-" + Build.MODEL + ".zip");
         startActivityForResult(i, EXPORT);
     }
 
@@ -702,21 +1027,24 @@ public class ShutterDiagActivity extends Activity {
     }
 
     private void exportZip(Uri uri) throws Exception {
-        archiveConsoleLog();
+        archiveConsoleEvidence();
         observeProcessHistory();
         OutputStream raw = getContentResolver().openOutputStream(uri, "wt");
         if (raw == null) throw new Exception("无法创建导出文件");
         File root = diagRoot();
         JSONObject identity = readIdentity();
         JSONObject device = deviceInfo();
+        String currentBuild = identity.optString("build_id", "");
+        String currentData = identity.optString("data_xp3_sha256", "");
+        long currentVersion = getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode();
         JSONObject manifest = new JSONObject();
         manifest.put("schema", EXPORT_SCHEMA);
         manifest.put("exported_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date()));
         manifest.put("app_id", getPackageName());
         manifest.put("version_name", getPackageManager().getPackageInfo(getPackageName(), 0).versionName);
-        manifest.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
-        manifest.put("identity_build", identity.optString("build_id", ""));
-        manifest.put("data_xp3_sha256", identity.optString("data_xp3_sha256", ""));
+        manifest.put("version_code", currentVersion);
+        manifest.put("identity_build", currentBuild);
+        manifest.put("data_xp3_sha256", currentData);
         manifest.put("data_xp3_bytes", identity.optLong("data_xp3_bytes", -1));
         manifest.put("data_xp3_file_count", identity.optInt("data_xp3_file_count", -1));
         manifest.put("fixture_sha256", identity.optJSONObject("source") == null
@@ -725,44 +1053,122 @@ public class ShutterDiagActivity extends Activity {
         manifest.put("identity", identity);
         manifest.put("device", device);
         manifest.put("apk_sha256", sha256(new File(getPackageCodePath())));
+        manifest.put("classification_rule", "run is current only when its own request identity_build, "
+                + "data_xp3_sha256 and version_code match this installed build; older runs are "
+                + "listed in excluded_runs with reasons and never validated with the new identity");
+
         JSONArray runs = new JSONArray();
+        JSONArray excluded = new JSONArray();
+        JSONArray allRuns = new JSONArray();
+        JSONObject bindings = new JSONObject();
         File runsDir = new File(root, "diag");
-        File[] dirs = runsDir.listFiles(File::isDirectory);
-        List<File> owned = new ArrayList<>();
-        if (dirs != null) {
-            for (File dir : dirs) {
-                if (!isOwnedRun(dir)) continue;
-                assertOwnedPath(root, dir);
-                owned.add(dir);
+        List<File> owned = ownedRuns();
+        int start = Math.max(0, owned.size() - MAX_RUNS);
+        owned = new ArrayList<>(owned.subList(start, owned.size()));
+        String latestCurrent = "";
+        for (File dir : owned) {
+            assertOwnedPath(root, dir);
+            String name = dir.getName();
+            allRuns.put(name);
+            JSONObject request = readJson(new File(dir, "run-request.json"));
+            JSONObject runIdentity = readJson(new File(dir, "run-identity.json"));
+            RunBinding.Result result;
+            if (request == null) {
+                List<String> reasons = new ArrayList<>();
+                reasons.add("run_request_json_missing");
+                result = new RunBinding.Result(RunBinding.EXCLUDED, reasons);
+            } else {
+                result = RunBinding.classify(currentBuild, currentData, currentVersion,
+                        request.optString("identity_build", ""),
+                        request.optString("data_xp3_sha256", ""),
+                        request.optLong("version_code", -1));
+            }
+            boolean current = result.isCurrent();
+            List<String> reasons = new ArrayList<>(result.reasons);
+            if (runIdentity != null && request != null) {
+                boolean conflict = !runIdentity.optString("build_id", "")
+                        .equals(request.optString("identity_build", ""))
+                        || !runIdentity.optString("data_xp3_sha256", "")
+                        .equals(request.optString("data_xp3_sha256", ""));
+                if (conflict) {
+                    current = false;
+                    reasons.add("run_identity_request_conflict");
+                }
+            }
+            JSONObject binding = new JSONObject();
+            binding.put("run", name);
+            binding.put("classification", current ? RunBinding.CURRENT : RunBinding.EXCLUDED);
+            binding.put("reasons", new JSONArray(reasons));
+            binding.put("request_present", request != null);
+            binding.put("request_build", request == null ? "" : request.optString("identity_build", ""));
+            binding.put("request_data_xp3_sha256", request == null ? "" : request.optString("data_xp3_sha256", ""));
+            binding.put("request_version_code", request == null ? -1 : request.optLong("version_code", -1));
+            binding.put("request_mode", request == null ? "" : request.optString("mode", ""));
+            binding.put("request_pid", request == null ? -1 : request.optInt("pid", -1));
+            binding.put("run_identity_present", runIdentity != null);
+            binding.put("run_identity_build", runIdentity == null ? "" : runIdentity.optString("build_id", ""));
+            binding.put("run_identity_data_xp3_sha256",
+                    runIdentity == null ? "" : runIdentity.optString("data_xp3_sha256", ""));
+            JSONObject consoleSource = readJson(new File(dir, "console-source.json"));
+            if (consoleSource != null) {
+                binding.put("console_source", consoleSource.optJSONObject("capture"));
+                binding.put("console_found", consoleSource.optBoolean("found", false));
+                binding.put("console_complete", consoleSource.optBoolean("complete", false));
+            }
+            bindings.put(name, binding);
+            if (current) {
+                runs.put(name);
+                latestCurrent = name;
+            } else {
+                JSONObject row = new JSONObject();
+                row.put("run", name);
+                row.put("reasons", new JSONArray(reasons));
+                row.put("request_build", binding.optString("request_build", ""));
+                row.put("request_data_xp3_sha256", binding.optString("request_data_xp3_sha256", ""));
+                row.put("request_version_code", binding.optLong("request_version_code", -1));
+                row.put("request_mode", binding.optString("request_mode", ""));
+                excluded.put(row);
             }
         }
-        owned.sort((a, b) -> Long.compare(a.lastModified(), b.lastModified()));
-        int start = Math.max(0, owned.size() - MAX_RUNS);
-        for (int i = start; i < owned.size(); i++) {
-            File dir = owned.get(i);
-            manifest.put("latest_run", dir.getName());
-            runs.put(dir.getName());
-        }
         manifest.put("runs", runs);
-        manifest.put("note", "Android diagnostic evidence only; no device PASS is implied by this file.");
+        manifest.put("excluded_runs", excluded);
+        manifest.put("all_runs", allRuns);
+        manifest.put("run_bindings", bindings);
+        manifest.put("current_run_count", runs.length());
+        manifest.put("latest_run", latestCurrent);
+        manifest.put("status", runs.length() > 0 ? "current_runs_present" : "no_current_run");
+        manifest.put("note", "Android diagnostic evidence only; no device PASS is implied by this file. "
+                + "Excluded runs are kept as evidence but are not current-build successes.");
+
         JSONObject hashes = new JSONObject();
         try (ZipOutputStream zip = new ZipOutputStream(new BufferedOutputStream(raw, 1 << 20))) {
             addBytes(zip, "manifest.json", manifest.toString(2).getBytes(StandardCharsets.UTF_8), hashes);
             long total = 0;
-            for (int i = 0; i < runs.length(); i++) {
-                File dir = new File(runsDir, runs.getString(i));
-                total += dirSize(dir);
+            for (int i = 0; i < allRuns.length(); i++) {
+                total += dirSize(new File(runsDir, allRuns.getString(i)));
             }
             long done = 0;
-            for (int i = 0; i < runs.length(); i++) {
-                String name = runs.getString(i);
+            for (int i = 0; i < allRuns.length(); i++) {
+                String name = allRuns.getString(i);
                 done = addTree(zip, new File(runsDir, name), "runs/" + name, hashes, done, total);
             }
             File log = new File(root, "krkr.console.log");
             if (log.isFile()) addFile(zip, "console/krkr.console.log", log, hashes);
             File history = new File(root, "app-exit-history.json");
             if (history.isFile()) addFile(zip, "console/app-exit-history.json", history, hashes);
+            byte[] engineProbe = readAssetBytes("console-engine.json");
+            if (engineProbe != null) {
+                addBytes(zip, "console/console-engine.json", engineProbe, hashes);
+            }
             addBytes(zip, "hashes.json", hashes.toString(2).getBytes(StandardCharsets.UTF_8), null);
+        }
+    }
+
+    private byte[] readAssetBytes(String name) {
+        try (InputStream in = getAssets().open(ROOT + "/" + name)) {
+            return readLimited(in, 4 * 1024 * 1024);
+        } catch (Exception e) {
+            return null;
         }
     }
 

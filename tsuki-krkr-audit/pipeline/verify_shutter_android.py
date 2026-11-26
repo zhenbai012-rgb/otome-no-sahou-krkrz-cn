@@ -80,6 +80,11 @@ _CHUNK = 4 * 1024 * 1024
 PRODUCTION_SHA = "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5"
 IO_PROBE_LINES = ["R007-IO-1", "ascii-line", "中文与日本語の長い行", "x" * 3000, "tail"]
 PLATFORM_SCHEMA = "R007-platform-1"
+CONSOLE_SOURCE_SCHEMA = "R008-console-source-1"
+CONSOLE_PROBE_SCHEMA = "R008-console-probe-1"
+_THREADTIME = re.compile(
+    r"^\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2}\.\d{3}\s+(\d+)\s+(\d+)\s+[VDIWEF]\s+(\S+)\s*:?\s?(.*)$")
+_HOST_TIME = re.compile(r"^\d{2}:\d{2}:\d{2}\s*!?\s*")
 
 
 def _decode_enc(text: str) -> str:
@@ -305,21 +310,21 @@ def _one(lines: list[str], prefix: str, failures: list[str]) -> dict:
 
 
 def _parse_platform_line(line: str, schema: str) -> dict:
-    """Strict R007 platform line, plus a narrowly scoped R006 legacy reader.
+    """Strict R007/R008 platform line, plus a narrowly scoped R006 legacy reader.
 
     R006 wrote the raw OS string (`Linux 6.1.138-android14...`) which contains
     spaces.  Only that historical schema may consume bare version-like tokens
     after `os=`; every other malformed field is still rejected.
     """
-    if schema.startswith("R007"):
+    if schema.startswith(("R007", "R008")):
         fields = parse_fields(line)
         if "os" in fields:
-            raise ValueError("R007 SD_PLATFORM must not contain a raw os field")
+            raise ValueError("R007/R008 SD_PLATFORM must not contain a raw os field")
         if not fields.get("os_enc"):
-            raise ValueError("R007 SD_PLATFORM os_enc missing")
+            raise ValueError("R007/R008 SD_PLATFORM os_enc missing")
         length = fields.get("os_len")
         if length is None or not re.match(r"^\d+$", length):
-            raise ValueError("R007 SD_PLATFORM os_len missing/malformed")
+            raise ValueError("R007/R008 SD_PLATFORM os_len missing/malformed")
         text = _decode_enc(fields["os_enc"])
         if len(text) != int(length):
             raise ValueError(f"os_len {length} != decoded {len(text)}")
@@ -337,7 +342,7 @@ def _parse_platform_line(line: str, schema: str) -> dict:
         if index == 0 or token == "":
             continue
         if in_os and "=" not in token:
-            if schema.startswith("R007"):
+            if schema.startswith(("R007", "R008")):
                 raise ValueError(f"field without '=': {token!r}")
             if not re.match(r"^[0-9A-Za-z._+-]+$", token):
                 raise ValueError(f"illegal legacy OS token {token!r}")
@@ -528,25 +533,127 @@ def _check_end(lines: list[str], failures: list[str], mode: str) -> dict:
     return end
 
 
+def _load_json(path: Path) -> dict | None:
+    if not path.is_file():
+        return None
+    try:
+        value = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return value if isinstance(value, dict) else None
+
+
 def _read_console(run: Path) -> tuple[str | None, Path | None]:
-    candidates = [run / "krkr.console.log", run / "native-console.txt",
-                  run / "console.txt", run / "savedata" / "krkr.console.log",
-                  run / "console" / "krkr.console.log"]
+    provenance = _load_json(run / "console-source.json")
+    candidates: list[Path] = []
+    if provenance:
+        capture = provenance.get("capture") or {}
+        recorded = capture.get("path") if isinstance(capture, dict) else ""
+        if recorded:
+            candidates.append(Path(recorded))
+    candidates.extend([run / "console.logcat.txt", run / "krkr.console.log",
+                       run / "native-console.txt", run / "console.txt",
+                       run / "savedata" / "krkr.console.log",
+                       run / "console" / "krkr.console.log"])
     for path in candidates:
-        if path.is_file():
-            raw = path.read_bytes()
-            if raw.startswith(b"\xff\xfe"):
-                text = raw[2:].decode("utf-16-le", errors="replace")
-            elif raw.startswith(b"\xfe\xff"):
-                text = raw[2:].decode("utf-16-be", errors="replace")
-            else:
-                text = raw.decode("utf-8", errors="replace")
-            return text, path
+        if not path.is_file():
+            continue
+        raw = path.read_bytes()
+        if raw.startswith(b"\xff\xfe"):
+            text = raw[2:].decode("utf-16-le", errors="replace")
+        elif raw.startswith(b"\xfe\xff"):
+            text = raw[2:].decode("utf-16-be", errors="replace")
+        else:
+            text = raw.decode("utf-8", errors="replace")
+        return text, path
     return None, None
 
 
+def _logcat_engine_messages(text: str) -> list[str]:
+    out: list[str] = []
+    for line in text.splitlines():
+        match = _THREADTIME.match(line)
+        if not match:
+            continue
+        tag, message = match.group(3), match.group(4)
+        if tag == "SDL" or tag.startswith("SDL/"):
+            out.append(message)
+    return out
+
+
+def _host_non_sd_lines(text: str) -> list[str]:
+    out = []
+    for line in text.splitlines():
+        stripped = _HOST_TIME.sub("", line).strip()
+        if stripped and not stripped.startswith("SD_"):
+            out.append(stripped)
+    return out
+
+
+def _check_console_provenance(run: Path, provenance: dict, text: str, path: Path | None,
+                              request: dict | None, schema: str, failures: list[str],
+                              strict: bool) -> dict:
+    if provenance.get("schema") != CONSOLE_SOURCE_SCHEMA:
+        failures.append(f"console: provenance schema {provenance.get('schema')!r}")
+    if strict and provenance.get("found") is not True:
+        failures.append("console: provenance found != true")
+    if strict and provenance.get("complete") is not True:
+        failures.append("console: provenance complete != true")
+    capture = provenance.get("capture")
+    if not isinstance(capture, dict):
+        failures.append("console: provenance capture missing")
+        return {"present": True, "provenance": provenance}
+    kind = capture.get("kind")
+    engine_logging = provenance.get("engine_file_logging")
+    if not isinstance(engine_logging, dict):
+        failures.append("console: engine_file_logging missing")
+        engine_logging = {}
+    supported = engine_logging.get("supported")
+    if kind == "android_logcat":
+        if supported is not False:
+            failures.append("console: Android logcat source claims file-logging support")
+        if not engine_logging.get("reason"):
+            failures.append("console: Android logcat source reason missing")
+        if strict:
+            for key in ("has_engine_tag", "has_non_sd_engine_line", "has_sd_end"):
+                if capture.get(key) is not True:
+                    failures.append(f"console: logcat capture {key} != true")
+            if capture.get("truncated") is True:
+                failures.append("console: logcat capture truncated")
+            if request is not None and capture.get("pid") is not None:
+                if int(capture.get("pid", -1)) != int(request.get("pid", -1)):
+                    failures.append("console: logcat pid differs from run-request pid")
+        messages = _logcat_engine_messages(text)
+        if not messages:
+            failures.append("console: no SDL/engine logcat lines")
+        elif not any(not message.startswith("SD_") for message in messages):
+            failures.append("console: logcat contains only SD_* fixture events")
+    elif kind in ("logcore_file", "windows_console_file"):
+        if supported is not True:
+            failures.append("console: host LogCore source claims unsupported file logging")
+        if not _host_non_sd_lines(text):
+            failures.append("console: host console contains only SD_* fixture events")
+    else:
+        failures.append(f"console: unsupported provenance source kind {kind!r}")
+    if not isinstance(provenance.get("file_search"), list):
+        failures.append("console: provenance file_search missing")
+    if path is not None:
+        raw = path.read_bytes()
+        if capture.get("bytes") != len(raw):
+            failures.append("console: provenance bytes differ from console file")
+        if capture.get("sha256") != _sha256_bytes(raw):
+            failures.append("console: provenance sha256 differs from console file")
+        recorded = str(capture.get("path") or "")
+        if recorded and Path(recorded).name != path.name:
+            failures.append("console: provenance path is not the console file read")
+    return {"present": True, "path": str(path) if path else None,
+            "source_kind": kind, "complete": provenance.get("complete") is True,
+            "provenance": provenance}
+
+
 def _check_console(run: Path, failures: list[str], mode: str,
-                   result_end: dict, strict: bool) -> dict:
+                   result_end: dict, strict: bool, *,
+                   request: dict | None = None, schema: str = "") -> dict:
     text, path = _read_console(run)
     if text is None:
         if strict:
@@ -587,8 +694,47 @@ def _check_console(run: Path, failures: list[str], mode: str,
                 console_clean = {}
             if console_clean.get("ok") != "1" or console_clean.get("errors") not in ("", "none"):
                 failures.append("console: SD_CLEAN not clean")
-    return {"present": True, "path": str(path) if path else None,
-            "sd_end_count": len(ends), "sd_clean_count": len(cleans)}
+    result = {"present": True, "path": str(path) if path else None,
+              "sd_end_count": len(ends), "sd_clean_count": len(cleans)}
+    provenance = _load_json(run / "console-source.json")
+    if provenance is not None:
+        result.update(_check_console_provenance(run, provenance, text, path, request, schema,
+                                                failures, strict))
+    elif schema.startswith("R008") and strict:
+        failures.append("console: provenance console-source.json missing")
+    if path is not None and path.name == "native-console.txt" and schema.startswith("R008") and strict:
+        failures.append("console: fixture/TJS native-console.txt is not a complete engine console")
+    return result
+
+
+def _check_console_probe(lines: list[str], failures: list[str], schema: str,
+                         platform: str) -> dict:
+    if not schema.startswith("R008"):
+        return {}
+    fields = _one(lines, "SD_CONSOLE_PROBE", failures)
+    if not fields:
+        return fields
+    for key in ("set_ok", "start_log_called"):
+        if fields.get(key) != "1":
+            failures.append(f"console-probe: {key}={fields.get(key)!r} != 1")
+    supported = _int_field(fields, "file_logging_supported", failures, "console-probe",
+                           minimum=0, maximum=1)
+    readback_len = _int_field(fields, "readback_len", failures, "console-probe", minimum=0)
+    if platform == "android":
+        if supported != 0:
+            failures.append("console-probe: Android claims krkr.console.log support")
+        if readback_len not in (None, 0):
+            failures.append("console-probe: Android Debug.logLocation readback is not empty")
+        if fields.get("readback") != "empty":
+            failures.append("console-probe: Android readback is not 'empty'")
+    else:
+        if supported != 1:
+            failures.append("console-probe: host does not report file logging")
+        if readback_len in (None, 0):
+            failures.append("console-probe: host Debug.logLocation readback is empty")
+        if fields.get("readback") == "empty":
+            failures.append("console-probe: host readback is empty")
+    return fields
 
 
 def _check_io_probe(run: Path, lines: list[str], failures: list[str]) -> dict:
@@ -922,10 +1068,13 @@ def validate_correctness(run: Path, identity: dict | None, *,
         failures.append("canvas != 1280x720")
     request = _load_request(run)
     _identity_binding(header, input_fields, identity, request, failures, strict)
-    is_r007 = str(header.get("schema", "")).startswith("R007")
-    io_probe = _check_io_probe(run, lines, failures) if is_r007 else {}
-    checkpoint = _check_checkpoint(run, failures, strict) if is_r007 else {"present": False}
-    if is_r007 and result_path.suffix.lower() == ".txt":
+    is_r007plus = str(header.get("schema", "")).startswith(("R007", "R008"))
+    is_r008 = str(header.get("schema", "")).startswith("R008")
+    io_probe = _check_io_probe(run, lines, failures) if is_r007plus else {}
+    checkpoint = _check_checkpoint(run, failures, strict) if is_r007plus else {"present": False}
+    console_probe = _check_console_probe(lines, failures, header.get("schema", ""),
+                                         platform.get("platform", "")) if is_r008 else {}
+    if is_r007plus and result_path.suffix.lower() == ".txt":
         if not lines[-1].startswith("SD_EOF "):
             failures.append(f"result: text terminator {lines[-1][:40]!r} is not SD_EOF")
         else:
@@ -1120,7 +1269,7 @@ def validate_correctness(run: Path, identity: dict | None, *,
     # Non-degeneracy: the old capture compared ambient title-screen snapshots;
     # a constant or fully transparent sequence must never pass as animation.
     # Applied to the R007 contract; legacy synthetic fixtures keep their checks.
-    if is_r007:
+    if is_r007plus:
         if content_frames < max(1, len(EXPECTED_SEQUENCE) // 2):
             failures.append(f"content frames {content_frames} < {max(1, len(EXPECTED_SEQUENCE) // 2)}")
         if len(signatures) < 2:
@@ -1138,16 +1287,22 @@ def validate_correctness(run: Path, identity: dict | None, *,
     end = _check_end(lines, failures, "correctness")
     process = _check_process(run, failures, strict,
                              (identity or {}).get("native", {}).get("libkrkrz.so", {}).get("sha256"))
-    console = _check_console(run, failures, "correctness", end, strict)
-    complete = bool(not failures and result_path.suffix.lower() == ".txt"
+    console = _check_console(run, failures, "correctness", end, strict,
+                             request=request, schema=header.get("schema", ""))
+    content_ok = not failures
+    complete = bool(strict and content_ok and result_path.suffix.lower() == ".txt"
                     and checkpoint.get("final_stage") in ("exit", "finish_written")
-                    and process.get("state") == "known")
-    return dict(ok=not failures, complete=complete, device_pass=False, failures=failures,
+                    and process.get("state") == "known"
+                    and console.get("present") is True
+                    and console.get("complete") is True)
+    return dict(ok=not failures, content_ok=content_ok, strict=strict,
+                complete=complete, device_pass=False, failures=failures,
                 mode="correctness", frames=len(frames), traces=trace_total,
                 image_pairs=image_pairs, diff_frames=diff_frames, controls=controls,
                 content_frames=content_frames, distinct_images=len(signatures),
                 planned_a=planned_a, planned_b=planned_b, trace_counts=trace_counts,
-                console=console, process=process, checkpoint=checkpoint, io=io_probe,
+                console=console, console_probe=console_probe,
+                process=process, checkpoint=checkpoint, io=io_probe,
                 platform=platform, schema=header.get("schema"), summary=end,
                 last_checkpoint=checkpoint.get("last", {}))
 
@@ -1235,25 +1390,36 @@ def validate_smoke(run: Path, identity: dict | None = None, *,
             elif rec["a"] != rec["b"]:
                 failures.append(f"smoke: A/B trace differs {rec['sample']}")
     terminal = False
+    request = _load_request(run)
+    console_probe = _check_console_probe(lines, failures, header.get("schema", ""),
+                                         platform.get("platform", ""))
     if strict_terminal:
         _check_clean(lines, failures)
         end = _check_end(lines, failures, header.get("mode", "correctness"))
         process = _check_process(run, failures, True,
                                  (identity or {}).get("native", {}).get("libkrkrz.so", {}).get("sha256"))
-        console = _check_console(run, failures, header.get("mode", "correctness"), end, True)
+        console = _check_console(run, failures, header.get("mode", "correctness"), end, True,
+                                 request=request, schema=header.get("schema", ""))
         terminal = bool(result_path.suffix.lower() == ".txt" and lines[-1].startswith("SD_EOF "))
         if not terminal:
             failures.append("smoke: result is not SD_EOF-terminated")
     else:
         process = _check_process(run, failures, False)
-        console = _check_console(run, failures, header.get("mode", "correctness"), {}, False)
+        console = _check_console(run, failures, header.get("mode", "correctness"), {}, False,
+                                 request=request, schema=header.get("schema", ""))
         terminal = bool(lines and lines[-1].startswith("SD_EOF "))
-    complete = bool(not failures and terminal and process.get("state") == "known")
-    return dict(ok=not failures, complete=complete, device_pass=False, failures=failures,
+    content_ok = not failures
+    complete = bool(strict_terminal and content_ok and terminal
+                    and process.get("state") == "known"
+                    and console.get("present") is True
+                    and console.get("complete") is True)
+    return dict(ok=not failures, content_ok=content_ok, strict=strict_terminal,
+                complete=complete, device_pass=False, failures=failures,
                 mode="smoke", result=str(result_path), frames=len(frames),
                 content_frames=content, distinct_images=len(signatures),
                 node_frames=nodes, io=io_probe, checkpoint=checkpoint,
                 platform=platform, process=process, console=console,
+                console_probe=console_probe,
                 last_checkpoint=checkpoint.get("last", {}),
                 note="Smoke/partial validation only; not the full 62-frame protocol "
                      "and never an Android PASS.")
@@ -1282,8 +1448,11 @@ def validate_benchmark(run: Path, identity: dict | None, *,
     header = _one(lines, "SD_RESULT", failures)
     input_fields = _one(lines, "SD_INPUT", failures)
     platform = _platform(lines, header.get("schema", ""), failures, "result")
-    is_r007 = str(header.get("schema", "")).startswith("R007")
-    checkpoint = _check_checkpoint(run, failures, strict) if is_r007 else {"present": False}
+    is_r007plus = str(header.get("schema", "")).startswith(("R007", "R008"))
+    is_r008 = str(header.get("schema", "")).startswith("R008")
+    checkpoint = _check_checkpoint(run, failures, strict) if is_r007plus else {"present": False}
+    console_probe = _check_console_probe(lines, failures, header.get("schema", ""),
+                                         platform.get("platform", "")) if is_r008 else {}
     begin = _one(lines, "SD_BM_BEGIN", failures)
     done = _one(lines, "SD_BM_DONE", failures)
     if header.get("mode") != "benchmark":
@@ -1549,13 +1718,19 @@ def validate_benchmark(run: Path, identity: dict | None, *,
     end = _check_end(lines, failures, "benchmark")
     process = _check_process(run, failures, strict,
                              (identity or {}).get("native", {}).get("libkrkrz.so", {}).get("sha256"))
-    console = _check_console(run, failures, "benchmark", end, strict)
-    complete = bool(not failures and result_path.suffix.lower() == ".txt"
+    console = _check_console(run, failures, "benchmark", end, strict,
+                             request=request, schema=header.get("schema", ""))
+    content_ok = not failures
+    complete = bool(strict and content_ok and result_path.suffix.lower() == ".txt"
                     and checkpoint.get("final_stage") in ("exit", "finish_written")
-                    and process.get("state") == "known")
-    return dict(ok=not failures, complete=complete, device_pass=False, failures=failures,
+                    and process.get("state") == "known"
+                    and console.get("present") is True
+                    and console.get("complete") is True)
+    return dict(ok=not failures, content_ok=content_ok, strict=strict,
+                complete=complete, device_pass=False, failures=failures,
                 mode="benchmark",
                 passes=len(passes), frames=total_frames, zero_ms=zero_ms,
+                console_probe=console_probe,
                 formal=formal, pairs=pairs, drift_medians=drift,
                 drift_ratio=drift_ratio, rs_supported=rs_supported,
                 rs_effective=sorted(v for v in rs_effective_values if v is not None),
@@ -1595,6 +1770,51 @@ def _zip_has_zip64(path: Path) -> bool:
         handle.seek(max(0, size - 4096))
         tail = handle.read()
     return b"PK\x06\x06" in tail or b"PK\x06\x07" in tail
+
+
+def _classify_export_run(request: dict | None, ident: dict) -> tuple[str, list[str]]:
+    """Classify a stored run against the export's own build identity."""
+    if not isinstance(request, dict):
+        return "unknown", ["run_request_json_missing"]
+    reasons: list[str] = []
+    if not request.get("identity_build") or request.get("identity_build") != ident.get("build_id"):
+        reasons.append("identity_build_mismatch")
+    if not request.get("data_xp3_sha256") or request.get("data_xp3_sha256") != ident.get("data_xp3_sha256"):
+        reasons.append("data_xp3_sha256_mismatch")
+    if request.get("version_code") is not None and ident.get("version_code") is not None:
+        if int(request["version_code"]) != int(ident["version_code"]):
+            reasons.append("version_code_mismatch")
+    if request.get("fixture_sha256") and ident.get("fixture_sha256"):
+        if request["fixture_sha256"] != ident["fixture_sha256"]:
+            reasons.append("fixture_sha256_mismatch")
+    return ("current" if not reasons else "excluded"), reasons
+
+
+def _run_console_state(archive: zipfile.ZipFile, names_set: set[str], prefix: str) -> tuple[str, str]:
+    """Return (state, detail) for one run's console evidence."""
+    source_name = prefix + "console-source.json"
+    if source_name in names_set:
+        try:
+            source = json.loads(archive.read(source_name))
+        except ValueError as exc:
+            return "unreadable", str(exc)
+        if not isinstance(source, dict):
+            return "unreadable", "not an object"
+        if source.get("found") is not True:
+            return "missing", "console-source found=false"
+        if source.get("complete") is not True:
+            return "incomplete", "console-source complete=false"
+        capture = source.get("capture") or {}
+        kind = capture.get("kind") if isinstance(capture, dict) else ""
+        if kind not in ("android_logcat", "logcore_file", "windows_console_file"):
+            return "fixture", f"unsupported console kind {kind!r}"
+        return "complete", kind
+    for candidate in (prefix + "console.logcat.txt", prefix + "krkr.console.log"):
+        if candidate in names_set:
+            return "no-provenance", candidate
+    if prefix + "native-console.txt" in names_set:
+        return "fixture", "native-console.txt"
+    return "missing", "no console artifact"
 
 
 def validate_export(path: Path, identity: dict | None = None, *,
@@ -1640,7 +1860,7 @@ def validate_export(path: Path, identity: dict | None = None, *,
             return dict(ok=False, failures=["manifest/hashes not objects"],
                         synthetic=synthetic, device_pass=False)
         if not str(manifest.get("schema", "")).startswith(("R005-android-export", "R006-android-export",
-                                                           "R007-android-export")):
+                                                           "R007-android-export", "R008-android-export")):
             if not synthetic:
                 failures.append("manifest schema not accepted")
         names_set = set(names)
@@ -1697,53 +1917,154 @@ def validate_export(path: Path, identity: dict | None = None, *,
         if apk is not None and apk.is_file():
             if _sha256_path(apk) != apk_sha:
                 failures.append("manifest apk_sha256 differs from actual APK")
+        manifest_schema = str(manifest.get("schema", ""))
+        is_r008 = manifest_schema.startswith("R008-android-export")
         runs = manifest.get("runs")
-        if not isinstance(runs, list) or not runs or len(runs) > 2:
-            failures.append(f"manifest runs {runs!r} not 1..2")
+        if not isinstance(runs, list):
+            failures.append(f"manifest runs {runs!r} not a list")
             runs = []
+        if len(runs) > 2:
+            failures.append(f"manifest runs {runs!r} has more than 2 entries")
         if len(set(runs)) != len(runs):
             failures.append("manifest duplicate run")
-        for run_name in runs:
+        declared_excluded = manifest.get("excluded_runs") if is_r008 else []
+        if is_r008 and not isinstance(declared_excluded, list):
+            failures.append("manifest excluded_runs not a list")
+            declared_excluded = []
+        excluded_names = [row.get("run") for row in declared_excluded if isinstance(row, dict)]
+        if any(not isinstance(name, str) or not name for name in excluded_names):
+            failures.append("manifest excluded_runs has an invalid run name")
+            excluded_names = [name for name in excluded_names if isinstance(name, str) and name]
+        if len(set(excluded_names)) != len(excluded_names):
+            failures.append("manifest duplicate excluded run")
+        if set(runs) & set(excluded_names):
+            failures.append("manifest run is both current and excluded")
+        declared = list(runs) + list(excluded_names)
+        for run_name in declared:
             if not isinstance(run_name, str) or not _safe_zip_name("runs/" + run_name + "/x"):
                 failures.append(f"manifest unsafe run {run_name!r}")
-                continue
+            elif not any(name.startswith(f"runs/{run_name}/") for name in names):
+                failures.append(f"run {run_name}: directory missing")
+        run_dirs = sorted({name.split("/")[1] for name in names
+                           if name.startswith("runs/") and name.count("/") >= 2})
+        if is_r008:
+            for run_name in run_dirs:
+                if run_name not in declared:
+                    failures.append(f"run {run_name}: not classified in manifest")
+        bindings = manifest.get("run_bindings") if is_r008 else None
+        if is_r008 and not isinstance(bindings, dict):
+            failures.append("manifest run_bindings missing")
+            bindings = {}
+
+        computed_current: list[str] = []
+        computed_excluded: list[dict] = []
+        for run_name in run_dirs:
             prefix = f"runs/{run_name}/"
             request_name = prefix + "run-request.json"
-            result_name = None
-            for candidate in (prefix + "result.trace.txt", prefix + "result.trace.bmp"):
-                if candidate in names_set:
-                    result_name = candidate
-                    break
-            if request_name not in names_set:
+            request = None
+            if request_name in names_set:
+                try:
+                    request = json.loads(archive.read(request_name))
+                except ValueError as exc:
+                    failures.append(f"run {run_name}: request unreadable {exc}")
+                    request = None
+            classification, reasons = _classify_export_run(request, ident)
+            run_identity_name = prefix + "run-identity.json"
+            if run_identity_name in names_set:
+                try:
+                    run_identity = json.loads(archive.read(run_identity_name))
+                except ValueError as exc:
+                    failures.append(f"run {run_name}: run-identity unreadable {exc}")
+                    run_identity = None
+                if isinstance(run_identity, dict) and isinstance(request, dict):
+                    if (run_identity.get("build_id") != request.get("identity_build")
+                            or run_identity.get("data_xp3_sha256") != request.get("data_xp3_sha256")):
+                        classification = "excluded"
+                        reasons = list(reasons) + ["run_identity_request_conflict"]
+            if classification == "current":
+                computed_current.append(run_name)
+            else:
+                computed_excluded.append({"run": run_name, "classification": classification,
+                                          "reasons": reasons})
+            if is_r008:
+                declared_kind = ("current" if run_name in runs
+                                 else "excluded" if run_name in excluded_names else "unclassified")
+                if declared_kind == "unclassified":
+                    failures.append(f"run {run_name}: not classified in manifest")
+                elif declared_kind != classification:
+                    failures.append(f"run {run_name}: manifest classification {declared_kind} "
+                                    f"!= actual {classification}")
+                if run_name in bindings:
+                    bind = bindings.get(run_name)
+                    if not isinstance(bind, dict):
+                        failures.append(f"run {run_name}: binding not an object")
+                    elif bind.get("classification") != classification:
+                        failures.append(f"run {run_name}: binding classification mismatch")
+                else:
+                    failures.append(f"run {run_name}: binding missing")
+            if classification != "current":
+                continue
+            if request is None:
                 failures.append(f"run {run_name}: run-request.json missing")
-                continue
-            if result_name is None:
-                failures.append(f"run {run_name}: result.trace.txt/.bmp missing")
-                continue
-            try:
-                request = json.loads(archive.read(request_name))
-            except ValueError as exc:
-                failures.append(f"run {run_name}: request unreadable {exc}")
                 continue
             if request.get("run") != run_name:
                 failures.append(f"run {run_name}: request run id mismatch")
             if request.get("app_id") and request["app_id"] != manifest.get("app_id"):
                 failures.append(f"run {run_name}: request app id mismatch")
-            if request.get("identity_build") and request["identity_build"] != ident.get("build_id"):
-                failures.append(f"run {run_name}: request build mismatch")
-            if request.get("data_xp3_sha256") and request["data_xp3_sha256"] != ident.get("data_xp3_sha256"):
-                failures.append(f"run {run_name}: request data hash mismatch")
             if not synthetic and device and isinstance(request.get("device"), dict):
                 if request["device"].get("model") != device.get("model"):
                     failures.append(f"run {run_name}: request device mismatch")
-        if "console/krkr.console.log" not in names_set and "console/native-console.txt" not in names_set:
-            if not synthetic:
-                failures.append("console/krkr.console.log missing")
+            result_name = None
+            for candidate in (prefix + "result.trace.txt", prefix + "result.trace.bmp"):
+                if candidate in names_set:
+                    result_name = candidate
+                    break
+            if result_name is None:
+                failures.append(f"run {run_name}: result.trace.txt/.bmp missing")
+            if is_r008 and not synthetic:
+                state, detail = _run_console_state(archive, names_set, prefix)
+                if state == "missing":
+                    failures.append(f"run {run_name}: console missing ({detail})")
+                elif state == "incomplete":
+                    failures.append(f"run {run_name}: console incomplete ({detail})")
+                elif state == "fixture":
+                    failures.append(f"run {run_name}: fixture console is not engine console ({detail})")
+                elif state == "no-provenance":
+                    failures.append(f"run {run_name}: console provenance missing ({detail})")
+                elif state == "unreadable":
+                    failures.append(f"run {run_name}: console provenance unreadable ({detail})")
+
+        if is_r008:
+            if set(computed_current) != set(runs):
+                failures.append("manifest runs differ from actual current runs")
+            if {row["run"] for row in computed_excluded} != set(excluded_names):
+                failures.append("manifest excluded_runs differ from actual excluded runs")
+            latest = manifest.get("latest_run")
+            if latest and latest not in computed_current:
+                failures.append(f"manifest latest_run {latest!r} is not a current run")
+            if not computed_current:
+                failures.append("no current run for this build")
+            if manifest.get("status") == "current_runs_present" and not computed_current:
+                failures.append("manifest status claims current runs but none match")
+        else:
+            # R005-R007 legacy manifests have no excluded_runs classifier.  Runs
+            # whose own request does not match the top-level identity are reported
+            # as excluded evidence instead of being validated with the new build.
+            for run_name in runs:
+                if f"runs/{run_name}/run-request.json" not in names_set:
+                    failures.append(f"run {run_name}: run-request.json missing")
+            if "console/krkr.console.log" not in names_set and "console/native-console.txt" not in names_set:
+                if not synthetic:
+                    failures.append("console/krkr.console.log missing")
         if failures:
             return dict(ok=False, failures=failures, synthetic=synthetic,
-                        device_pass=False, runs=runs)
+                        device_pass=False, runs=computed_current,
+                        excluded_runs=computed_excluded,
+                        format_ok=True, no_current_run=not bool(computed_current))
     return dict(ok=True, failures=[], synthetic=synthetic, device_pass=False,
-                runs=runs, files=len(names), bytes=path.stat().st_size,
+                runs=computed_current, excluded_runs=computed_excluded,
+                format_ok=True, no_current_run=not bool(computed_current),
+                files=len(names), bytes=path.stat().st_size,
                 note="Synthetic ZIP validation does not claim an Android device result."
                      if synthetic else "Export consistency only; device PASS remains a user/GPT decision.")
 
@@ -2017,6 +2338,252 @@ def _r007_selftest_probes(results: list[dict], base: Path) -> None:
            validate_smoke(smoke_neg, strict_terminal=False, expected_frames=2), "constant")
 
 
+def _write_console_probe_run(root: Path, *, non_sd: bool = True,
+                             truncated: bool = False,
+                             kind: str = "android_logcat",
+                             supported: bool = False,
+                             hash_ok: bool = True) -> Path:
+    root.mkdir(parents=True, exist_ok=True)
+    lines = [
+        "11-26 13:57:40.000  1234  1234 I SDL/APP : TVP Log system initialized with level: 2",
+        "11-26 13:57:40.100  1234  1234 I SDL/APP : SD_BOOT mode=correctness",
+        "11-26 13:57:40.200  1234  1234 I SDL/APP : SD_CLEAN ok=1 errors=none planned=0 owners=0 temps=0 singles=0 muted=1",
+        "11-26 13:57:40.300  1234  1234 I SDL/APP : SD_END ok=1 mode=correctness failed=0 error=none",
+    ]
+    if not non_sd:
+        lines = lines[1:]
+    text = "\n".join(lines) + "\n"
+    console = root / "console.logcat.txt"
+    console.write_bytes(text.encode("utf-8"))
+    raw = console.read_bytes()
+    provenance = {
+        "schema": CONSOLE_SOURCE_SCHEMA,
+        "run": root.name,
+        "mode": "correctness",
+        "platform": "android",
+        "engine_file_logging": {"supported": supported, "reason": "stub evidence"},
+        "file_search": [{"path": str(console), "exists": True}],
+        "found": True,
+        "complete": True,
+        "capture": {
+            "kind": kind,
+            "path": str(console),
+            "bytes": len(raw),
+            "sha256": _sha256_bytes(raw) if hash_ok else "0" * 64,
+            "lines": len(lines),
+            "pid": 1234,
+            "has_engine_tag": True,
+            "has_non_sd_engine_line": non_sd,
+            "has_sd_end": True,
+            "has_sd_clean": True,
+            "truncated": truncated,
+            "complete": True,
+        },
+    }
+    (root / "console-source.json").write_text(json.dumps(provenance), encoding="utf-8")
+    (root / "run-request.json").write_text(json.dumps(
+        {"schema": "R008-run-request-1", "run": root.name, "mode": "correctness",
+         "pid": 1234, "requested_at_ms": 1795672657000}), encoding="utf-8")
+    return root
+
+
+def _write_r008_export(path: Path, identity: dict, *,
+                       current_run: bool = True,
+                       current_console: bool = True,
+                       current_listed_current: bool = True,
+                       excluded_run: bool = True,
+                       excluded_listed_current: bool = False) -> None:
+    files: dict[str, bytes] = {}
+    current_name = "20261126-140000"
+    excluded_name = "20261126-083831"
+    runs: list[str] = []
+    excluded: list[dict] = []
+    bindings: dict[str, dict] = {}
+    if current_run:
+        request = dict(schema="R008-run-request-1", mode="correctness", run=current_name,
+                       app_id=identity["app_id"], version_code=identity["version_code"],
+                       identity_build=identity["build_id"],
+                       data_xp3_sha256=identity["data_xp3_sha256"],
+                       fixture_sha256=identity["source"]["fixture_sha256"],
+                       pid=1234, requested_at_ms=1795672657000,
+                       device=dict(model="synthetic"))
+        files[f"runs/{current_name}/run-request.json"] = json.dumps(request).encode()
+        files[f"runs/{current_name}/run-identity.json"] = json.dumps(dict(
+            schema="R008-run-identity-1", run=current_name,
+            build_id=identity["build_id"], data_xp3_sha256=identity["data_xp3_sha256"],
+            version_code=identity["version_code"])).encode()
+        files[f"runs/{current_name}/result.trace.txt"] = (
+            b"\xff\xfe" + "SD_RESULT schema=R008-android-1 mode=correctness\r\n"
+            "SD_EOF schema=R008-result-1 lines=2\r\n".encode("utf-16-le"))
+        if current_console:
+            _write_console_probe_run(path.parent / "console-current")
+            src = path.parent / "console-current"
+            for name in ("console.logcat.txt", "console-source.json"):
+                files[f"runs/{current_name}/{name}"] = (src / name).read_bytes()
+            os_remove = [src / "console.logcat.txt", src / "console-source.json",
+                         src / "console-source.json", src / "run-request.json"]
+            for item in os_remove:
+                item.unlink(missing_ok=True)
+        if current_listed_current:
+            runs.append(current_name)
+            bindings[current_name] = {"run": current_name, "classification": "current"}
+        else:
+            excluded.append({"run": current_name, "reasons": ["forced_test"]})
+            bindings[current_name] = {"run": current_name, "classification": "excluded"}
+    if excluded_run:
+        request = dict(schema="R006-run-request-1", mode="benchmark", run=excluded_name,
+                       app_id=identity["app_id"], version_code=5002,
+                       identity_build="R006-old-build",
+                       data_xp3_sha256="e" * 64,
+                       fixture_sha256="f" * 64, requested_at_ms=1795653511000,
+                       device=dict(model="synthetic"))
+        files[f"runs/{excluded_name}/run-request.json"] = json.dumps(request).encode()
+        files[f"runs/{excluded_name}/result.trace.txt"] = (
+            b"\xff\xfe" + "SD_RESULT schema=R006-android-1 mode=benchmark\r\n"
+            "SD_EOF schema=R006-result-1 lines=2\r\n".encode("utf-16-le"))
+        if excluded_listed_current:
+            runs.append(excluded_name)
+            bindings[excluded_name] = {"run": excluded_name, "classification": "current"}
+        else:
+            excluded.append({"run": excluded_name,
+                             "reasons": ["identity_build_mismatch", "data_xp3_sha256_mismatch"]})
+            bindings[excluded_name] = {"run": excluded_name, "classification": "excluded"}
+    manifest = dict(schema="R008-android-export-1", app_id=identity["app_id"],
+                    version_name=identity["version_name"], version_code=identity["version_code"],
+                    identity_build=identity["build_id"],
+                    data_xp3_sha256=identity["data_xp3_sha256"],
+                    data_xp3_bytes=identity["data_xp3_bytes"],
+                    data_xp3_file_count=identity["data_xp3_file_count"],
+                    fixture_sha256=identity["source"]["fixture_sha256"],
+                    native=identity["native"], apk_sha256="b" * 64,
+                    device=dict(model="synthetic", android="16", sdk=36, abis=["arm64-v8a"]),
+                    runs=runs, excluded_runs=excluded, run_bindings=bindings,
+                    all_runs=[name for name in (current_name if current_run else "",
+                                                excluded_name if excluded_run else "") if name],
+                    current_run_count=len(runs),
+                    latest_run=runs[0] if runs else "",
+                    status="current_runs_present" if runs else "no_current_run",
+                    identity=identity, exported_at="2026-11-26T14:00:32+08:00")
+    files["manifest.json"] = json.dumps(manifest, indent=2).encode()
+    hashes = {name: dict(bytes=len(data), sha256=_sha256_bytes(data))
+              for name, data in files.items()}
+    files["hashes.json"] = json.dumps(hashes, indent=2).encode()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as archive:
+        for name, data in files.items():
+            archive.writestr(name, data)
+
+
+def _r008_selftest_probes(results: list[dict], base: Path, identity: dict) -> None:
+    # --allow-incomplete must never be complete/device_pass, while content_ok
+    # still records that frames/pixels/traces passed without console/process.
+    root = base / "allow-incomplete"
+    root.mkdir(parents=True, exist_ok=True)
+    frames = root / "frames"
+    frames.mkdir(exist_ok=True)
+    from verify_shutter_ab import write_trace_bmp  # local import to keep module import order
+    c_lines = _normalize_r005(decode_result(
+        Path("D:/Dev/TsukiAndroid/shutter-android-diagnostic/R005-android-20261126-1/host-protocol/"
+             "correctness-result.trace.bmp")), "correctness")
+    io_line = ("SD_IO schema=R007-io-probe-1 text_save=1 load_supported=1 text_load=1 "
+               "roundtrip=1 enabled=1 probe_file=io-roundtrip.txt error=none")
+    c_lines.insert(len(c_lines) - 1, io_line)
+    (root / "result.trace.bmp").write_bytes(b"")
+    write_trace_bmp(root / "result.trace.bmp", "|".join(c_lines) + "|END")
+    (root / "io-roundtrip.txt").write_bytes(
+        b"\xff\xfe" + "\r\n".join(IO_PROBE_LINES).encode("utf-16-le") + "\r\n".encode("utf-16-le"))
+    _write_correctness_images(root, c_lines)
+    for case in CASES:
+        shutil.copy2(Path("D:/Dev/TsukiAndroid/shutter-android-diagnostic/R005-android-20261126-1/"
+                          f"host-protocol/traces-{case}.bmp"), root / f"traces-{case}.bmp")
+    incomplete = validate_correctness(root, None, strict=False)
+    results.append(dict(
+        probe="allow_incomplete/content_ok_complete_false",
+        accepted=bool(incomplete.get("ok")),
+        expected="content_ok true, complete/device_pass false",
+        expected_failure_contains="", failure_reason_present=True,
+        failures=incomplete.get("failures", [])[:8],
+        pass_=(bool(incomplete.get("ok")) and bool(incomplete.get("content_ok"))
+               and incomplete.get("complete") is False
+               and incomplete.get("device_pass") is False)))
+
+    # Console provenance: a real logcat capture with an engine line passes; only
+    # SD_* fixture lines, truncation, a fake file-logging claim, and a TJS readback
+    # are rejected.
+    positive = _write_console_probe_run(base / "console-positive")
+    failures: list[str] = []
+    request = {"pid": 1234}
+    _check_console(positive, failures, "correctness",
+                   {"ok": "1", "failed": "0", "error": "none"}, True,
+                   request=request, schema="R008-android-1")
+    _probe(results, "console/logcat_engine_line_positive",
+           {"ok": not failures, "failures": failures}, "")
+    only_sd = _write_console_probe_run(base / "console-only-sd", non_sd=False)
+    failures = []
+    _check_console(only_sd, failures, "correctness",
+                   {"ok": "1", "failed": "0", "error": "none"}, True,
+                   request=request, schema="R008-android-1")
+    _probe(results, "console/only_sd_events_rejected",
+           {"ok": not failures, "failures": failures}, "only SD_*")
+    truncated = _write_console_probe_run(base / "console-truncated", truncated=True)
+    failures = []
+    _check_console(truncated, failures, "correctness",
+                   {"ok": "1", "failed": "0", "error": "none"}, True,
+                   request=request, schema="R008-android-1")
+    _probe(results, "console/truncated_rejected",
+           {"ok": not failures, "failures": failures}, "truncated")
+    lying = _write_console_probe_run(base / "console-file-logging-claim", supported=True)
+    failures = []
+    _check_console(lying, failures, "correctness",
+                   {"ok": "1", "failed": "0", "error": "none"}, True,
+                   request=request, schema="R008-android-1")
+    _probe(results, "console/android_file_logging_claim_rejected",
+           {"ok": not failures, "failures": failures}, "claims file-logging")
+    fixture = _write_console_probe_run(base / "console-fixture-kind", kind="tjs_native_console")
+    failures = []
+    _check_console(fixture, failures, "correctness",
+                   {"ok": "1", "failed": "0", "error": "none"}, True,
+                   request=request, schema="R008-android-1")
+    _probe(results, "console/fixture_readback_rejected",
+           {"ok": not failures, "failures": failures}, "unsupported provenance")
+    bad_hash = _write_console_probe_run(base / "console-bad-hash", hash_ok=False)
+    failures = []
+    _check_console(bad_hash, failures, "correctness",
+                   {"ok": "1", "failed": "0", "error": "none"}, True,
+                   request=request, schema="R008-android-1")
+    _probe(results, "console/hash_mismatch_rejected",
+           {"ok": not failures, "failures": failures}, "sha256")
+    native_only = base / "console-native-only"
+    native_only.mkdir(parents=True, exist_ok=True)
+    (native_only / "native-console.txt").write_text(
+        "SD_BOOT mode=correctness\nSD_END ok=1 mode=correctness failed=0 error=none\n",
+        encoding="utf-8")
+    failures = []
+    _check_console(native_only, failures, "correctness",
+                   {"ok": "1", "failed": "0", "error": "none"}, True,
+                   request=request, schema="R008-android-1")
+    _probe(results, "console/native_console_only_rejected",
+           {"ok": not failures, "failures": failures}, "not a complete engine console")
+
+    # Export provenance: current build vs excluded old build.
+    positive_zip = base / "r008-export-positive.zip"
+    _write_r008_export(positive_zip, identity)
+    _probe(results, "export/r008_current_plus_excluded",
+           validate_export(positive_zip, identity, synthetic=False), "")
+    miscount = base / "r008-export-old-as-current.zip"
+    _write_r008_export(miscount, identity, excluded_listed_current=True)
+    _probe(results, "export/r008_old_run_as_current_rejected",
+           validate_export(miscount, identity, synthetic=False), "classification")
+    no_current = base / "r008-export-no-current.zip"
+    _write_r008_export(no_current, identity, current_run=False, current_console=False)
+    _probe(results, "export/r008_no_current_run_rejected",
+           validate_export(no_current, identity, synthetic=False), "no current run")
+    no_console = base / "r008-export-console-missing.zip"
+    _write_r008_export(no_console, identity, current_console=False)
+    _probe(results, "export/r008_current_console_missing",
+           validate_export(no_console, identity, synthetic=False), "console")
+
+
 def run_selftest() -> int:
     """Synthetic negatives; reads the rejected R005 raw result but launches no engine."""
     source = Path("D:/Dev/TsukiAndroid/shutter-android-diagnostic/R005-android-20261126-1/host-protocol")
@@ -2180,6 +2747,7 @@ def run_selftest() -> int:
         _probe(results, "export/missing_request", validate_export(export_missing, bm_identity, synthetic=True),
                "run-request")
         _r007_selftest_probes(results, base)
+        _r008_selftest_probes(results, base, bm_identity)
     finally:
         shutil.rmtree(base, ignore_errors=True)
     ok = all(item["pass_"] for item in results)
@@ -2349,7 +2917,10 @@ def main() -> int:
     result["device_pass"] = False
     result.setdefault("complete", False)
     if args.allow_incomplete:
-        result["note_incomplete"] = ("--allow-incomplete: format checks only; complete/device_pass "
+        result["complete"] = False
+        result["strict"] = False
+        result["limited"] = True
+        result["note_incomplete"] = ("--allow-incomplete: format/content checks only; complete/device_pass "
                                      "stay false and this is never a device PASS")
     text = json.dumps(result, ensure_ascii=False, indent=2)
     if args.json_out:

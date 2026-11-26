@@ -1,0 +1,291 @@
+{
+  "schema": "R008-artifacts-1",
+  "round": "R008",
+  "generated_at": "2026-11-26T14:38:00+08:00",
+  "task": {
+    "path": "docs/t3-collab/R008-task-dsh-2026-11-26.md",
+    "commit": "d77e2454865c2ad9e2292c16524556a8f5681652",
+    "source_baseline_commit": "80c53d5",
+    "task_sha256": "7bb11d82492641183ba3e686063b51f43cce60e1599f162f77013aef1194ea81"
+  },
+  "provider": {
+    "requested": "deepseek-harness/acpRegistry, model [\"qw\",\"deepseek-v4.1-flash-1017\"], shared",
+    "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+    "executed_model": "unknown",
+    "note": "The harness reports the requested provider/model only; the actually executed backing model is unknown and is not claimed."
+  },
+  "scope": {
+    "changed": [
+      "diagnostic fixture",
+      "diagnostic Java exporter/launcher",
+      "verifier",
+      "builder",
+      "host runner",
+      "pure Java tests",
+      "R008 report/artifacts"
+    ],
+    "not_changed": [
+      "production qlie_abmp",
+      "KAG/runtime production behavior",
+      "native libraries (not rebuilt)",
+      "GPU/planned algorithms",
+      "full APK",
+      "original R007 ZIP and safe import",
+      "user save data"
+    ],
+    "production_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "planned_enabled": false,
+    "device_tested_this_round": false,
+    "full_62_frame_rerun": false,
+    "windows_12_pass_rerun": false,
+    "full_regression": false
+  },
+  "console_engine": {
+    "verdict": "Android libkrkrz.so cannot write krkr.console.log; file logging is an empty stub. The real engine console on this build is the app's own logcat.",
+    "android_cmake_option": {
+      "file": "D:/Dev/TsukiAndroid/krkrz_android/app/src/main/cpp/CMakeLists.txt",
+      "line": 95,
+      "value": "option(KRKRZ_USE_LOGCORE \"enable LogCore\" OFF)"
+    },
+    "core_cmake_definition": {
+      "file": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/CMakeLists.txt",
+      "line": 520,
+      "value": "if (KRKRZ_USE_LOGCORE) list(APPEND KRKRZ_DEFINES TVP_USE_LOGCORE)"
+    },
+    "tjs_to_native": [
+      "Debug.startLogToFile -> DebugIntf.cpp:330 method, line 337 TVPStartLogToFile(clear)",
+      "Debug.logLocation setter -> DebugIntf.cpp:410 property, line 421 TVPSetLogLocation(*param)",
+      "Debug.message -> DebugIntf.cpp:282 method, line 288 TVPAddLog(*param[0])",
+      "Debug.notice -> TVPAddImportantLog"
+    ],
+    "mobile_stubs": {
+      "file": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/sdl3/utils/LogImpl.cpp",
+      "TVPStartLogToFile": "line 279: empty stub",
+      "TVPSetLogLocation": "line 280: empty stub",
+      "TVPOnError": "line 283: empty stub",
+      "TVPGetLastLog": "line 275: returns empty ttstr",
+      "TVPAddLog": "line 185: SDL_LogInfo -> logcat",
+      "TVPAddImportantLog": "line 192: SDL_LogWarn -> logcat",
+      "TVPLogInit": "line 117: sets SDL log priorities only, no LogCore file writer"
+    },
+    "desktop_logcore_not_linked": {
+      "file": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/common/utils/LogCore.cpp",
+      "file_writer": "lines 337-418 builds TVPNativeLogLocation + '\\\\krkr.console.log', creates directory, writes UTF-16LE+BOM and flushes",
+      "start_log_to_file": "line 621 TVPStartLogToFile",
+      "set_log_location": "line 647 TVPSetLogLocation",
+      "reason_not_linked": "TVP_USE_LOGCORE is mobile-off, so LogCore.cpp is excluded and LogImpl.cpp provides the stubs above"
+    },
+    "actual_apk_library": {
+      "path": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/arm64-v8a/libkrkrz.so",
+      "sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+      "bytes": 15826576,
+      "has_krkr_console_log_string": false,
+      "has_logging_to_string": false,
+      "symbols": {
+        "TVPStartLogToFile": "_Z17TVPStartLogToFileb at 0x82df8c size 4, one instruction ret",
+        "TVPSetLogLocation": "_Z17TVPSetLogLocationRKN3TJS10tTJSStringE at 0x82df90 size 4, one instruction ret",
+        "TVPOnError": "_Z10TVPOnErrorv at 0x82df94 size 4, one instruction ret"
+      },
+      "probe": "llvm-readelf --dyn-syms + llvm-objdump -d --start-address/--stop-address",
+      "asset_receipt": "assets/tsuki-shutterdiag/console-engine.json in the R008 APK"
+    },
+    "real_source": {
+      "kind": "android_logcat",
+      "why": "SDL_Log from the app process goes through __android_log_print; Android lets an app read its own UID's logcat. This is the only real console source without rebuilding native code.",
+      "capture_command": "/system/bin/logcat -d -v threadtime -t 50000",
+      "filter": "same app PID recorded in run-request.json, request time -2 s .. observation +5 s",
+      "bound": "8 MiB / 50,000 lines per dump; benchmark does not write per-frame files",
+      "writes": "runs/<run>/console.logcat.txt and runs/<run>/console-source.json always (found=false/complete=false on failure)",
+      "complete_rule": "exactly one SD_END, at most one SD_CLEAN, at least one SDL/APP (or SDL) line whose message is not SD_*, no truncation, bytes/sha bound to console-source.json",
+      "rejected_as_console": [
+        "SD_* fixture events alone",
+        "TJS native-console.txt readback",
+        "empty or synthetic file",
+        "truncated logcat",
+        "Android claim of krkr.console.log support"
+      ]
+    },
+    "limitations": [
+      "logcat is a bounded platform ring buffer; a very large/late capture can lose early lines. The exporter detects missing SD_END/truncation and refuses to mark complete.",
+      "The engine's desktop LogCore file semantics (directory creation, UTF-16LE+BOM file, flush) cannot be reproduced without a native build; R008 records this as unsupported instead of pretending a file exists.",
+      "logcat tag/read permission on Xiaomi14 Android16 is not device-tested in this round; the next device probe will record console-source found/complete or the exact error."
+    ]
+  },
+  "export_provenance": {
+    "per_run_identity": "runs/<run>/run-identity.json stores build_id, data_xp3_sha256, version_code, fixture_sha256, native and the full identity snapshot",
+    "classification_rule": "a run is current only when its own request identity_build and data_xp3_sha256 (and version_code when present) match the installed build; otherwise it is listed in excluded_runs with reasons",
+    "manifest_fields": ["runs", "excluded_runs", "all_runs", "run_bindings", "current_run_count", "latest_run", "status"],
+    "no_current_behavior": "the ZIP is still produced as failure evidence; validation reports no current run instead of validating an old build with the new identity"
+  },
+  "exit_history": {
+    "rule": "window = [run requested_at, next run requested_at); earliest unused exit in the window; one exit assigned once; no pre-request exit",
+    "real_r007_correction": {
+      "old_run": "20261126-083831",
+      "old_wrong_assignment": "1795653507645 USER_REQUESTED, 3.355 s before the run request",
+      "new_assignment": "1795653576609 EXIT_SELF status=0 at 08:39:37.609",
+      "new_run": "20261126-135737 keeps 1795672781423 EXIT_SELF status=0",
+      "pre_request_unassigned": true,
+      "single_use": true
+    }
+  },
+  "source_hashes": {
+    "tsuki-krkr-audit/android/probe/shutter_android_fixture.tjs": "59d6a65afa91550225104982fa07741006e6de062b7b9b3253dea178a497e7b2",
+    "tsuki-krkr-audit/android/shutterdiag/java/jp/wamsoft/krkrz/shutterdiag/ShutterDiagActivity.java": "ec98db67b830b1616245b746452b67d7c9d63768452c2960320367f23049ec73",
+    "tsuki-krkr-audit/android/shutterdiag/java/jp/wamsoft/krkrz/shutterdiag/LogcatFilter.java": "2ee3b3a314840a01a64e038a19c22f8b734f7e86442813aa39c7ebd7ea981d9d",
+    "tsuki-krkr-audit/android/shutterdiag/java/jp/wamsoft/krkrz/shutterdiag/RunExitMatcher.java": "740274028a8eb93e768e7ec8c85e78d9ca6812a5cda6d6540056844bc3940729",
+    "tsuki-krkr-audit/android/shutterdiag/java/jp/wamsoft/krkrz/shutterdiag/RunBinding.java": "f007e98142f36f73da35d90df44aa5f5a1222fcbe39d535c3dff2430a045ea75",
+    "tsuki-krkr-audit/android/shutterdiag/test/RunExitMatcherTest.java": "e40c435926e6cfde09936f2322c8b448d4c03f16ae462db9475fbb034f59173e",
+    "tsuki-krkr-audit/android/shutterdiag/gradle/app.build.gradle": "f10ead133514de4e7eaadc1257bf474b46063330fe3a06326f90c98f1d3c768f",
+    "tsuki-krkr-audit/pipeline/build_shutter_android_diag.py": "15e0ce4208f11e30ca3713e494ed7d28fde8715ac74749afd39ddd0c1a360b8b",
+    "tsuki-krkr-audit/pipeline/run_shutter_android_host.py": "a9459d56a0264580ab532130146398b38e5e95e6352d6382a2114248dfadb2fd",
+    "tsuki-krkr-audit/pipeline/verify_shutter_android.py": "c1bd5c7465cb6e9690263b7e53c2b49456f9e4ee55832986f787bad6e4101932"
+  },
+  "commands": [
+    {
+      "name": "pure-java-tests",
+      "command": "D:/Dev/TsukiAndroid/jdk/jdk-21.0.13+9/bin/javac.exe -encoding UTF-8 -d D:/Projects/tsuki-otome/r008-java-test ... RunExitMatcher.java RunBinding.java LogcatFilter.java RunExitMatcherTest.java && java -cp ... RunExitMatcherTest",
+      "exit": 0,
+      "output": "RunExitMatcherTest PASS checks=29"
+    },
+    {
+      "name": "verifier-selftest",
+      "command": "py -3.14 -X utf8 pipeline/verify_shutter_android.py --selftest",
+      "exit": 0,
+      "output": "ok=true, 62 probes (50 R007 + 12 R008)"
+    },
+    {
+      "name": "host-small-2frames",
+      "command": "py -3.14 -X utf8 pipeline/run_shutter_android_host.py --mode correctness --small --round R008-host-small-1 --work D:/Projects/tsuki-otome/r008-host-small-1 --timeout 120",
+      "exit": 0,
+      "output": "engine exit 0, timed_out=false, elapsed_ms=9773"
+    },
+    {
+      "name": "host-small-verify",
+      "command": "py -3.14 -X utf8 pipeline/verify_shutter_android.py --run .../host-correctness-20261126-142930 --identity .../diag-identity.json --smoke --strict-terminal --expected-frames 2",
+      "exit": 0,
+      "output": "ok=true complete=true device_pass=false frames=2 content=2 distinct=2 nodes=2 console=logcore_file checkpoint stage=exit seq=15 process=0"
+    },
+    {
+      "name": "host-write-failure",
+      "command": "py -3.14 -X utf8 pipeline/run_shutter_android_host.py --mode correctness --small --inject result-dir --round R008-host-writefail-1 --work D:/Projects/tsuki-otome/r008-host-writefail-1 --timeout 60",
+      "exit": 0,
+      "output": "engine exit 1, timed_out=false, elapsed_ms=9480; verify exit 1, result missing, last checkpoint stage=exit seq=8"
+    },
+    {
+      "name": "r007-current-strict-reparse",
+      "command": "py -3.14 -X utf8 pipeline/verify_shutter_android.py --run .../20261126-135737 --identity D:/Projects/tsuki-otome/r008-r007-identity.json",
+      "exit": 1,
+      "output": "frames=62 pairs=62 diff=0 controls=6 content=62 distinct=39 failures=[console: missing complete console log] complete=false device_pass=false"
+    },
+    {
+      "name": "r007-current-allow-incomplete",
+      "command": "same + --allow-incomplete",
+      "exit": 0,
+      "output": "ok=true content_ok=true complete=false device_pass=false strict=false failures=[]"
+    },
+    {
+      "name": "r007-export-classified",
+      "command": "py -3.14 -X utf8 pipeline/verify_shutter_android.py --export E:/app/uuyc/GameViewer/Download/TsukiOtome-ShutterDiag-R007-23127PN0CC.zip --identity ...",
+      "exit": 1,
+      "output": "runs=[20261126-135737], excluded=[20261126-083831 reasons build/data/version/fixture mismatch], only console/krkr.console.log missing"
+    },
+    {
+      "name": "r008-apk-build",
+      "command": "py -3.14 -X utf8 pipeline/build_shutter_android_diag.py --work D:/Projects/tsuki-otome/r008-android-build-1 --round R008-android-20261126-1 --gradle-home D:/Projects/tsuki-otome/r008-gradle-home",
+      "exit": 0,
+      "output": "Gradle BUILD SUCCESSFUL in 39s; APK ok=true"
+    }
+  ],
+  "apk": {
+    "build_path": "D:/Projects/tsuki-otome/r008-android-build-1/round/TsukiOtome-ShutterDiag-R008-debug.apk",
+    "delivery_path": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/TsukiOtome-ShutterDiag-R008-debug.apk",
+    "bytes": 136554163,
+    "sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43",
+    "package": "org.tsukiotome.shutterdiag",
+    "version_code": 5005,
+    "version_name": "R008-0.1",
+    "target_sdk": 36,
+    "min_sdk": 29,
+    "abi": "arm64-v8a",
+    "zip64_marker": false,
+    "zipalign_16k_exit": 0,
+    "apksigner_exit": 0,
+    "certificate": "CN=R005 Shutter Diagnostic (same signing key)",
+    "v2_signature": true,
+    "data_xp3": {
+      "bytes": 98443434,
+      "sha256": "5e9283ee7dc6e5f802a24fd0409bcbf24f4546738ed898539acd1eff77ac8d08",
+      "file_count": 746,
+      "identity_ok": true,
+      "fixture_embedded": true
+    },
+    "native_libraries": {
+      "libkrkrz.so": {"bytes": 15826576, "sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999", "load_align_16k": true},
+      "libSDL3.so": {"bytes": 2358640, "sha256": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753", "load_align_16k": true},
+      "libc++_shared.so": {"bytes": 1253544, "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c", "load_align_16k": true}
+    },
+    "console_engine_asset": {
+      "present": true,
+      "file_logging_supported": false,
+      "stub_ret": {
+        "TVPStartLogToFile": true,
+        "TVPSetLogLocation": true,
+        "TVPOnError": true
+      }
+    },
+    "dex_contains": [
+      "R008-android-export-1",
+      "R008-console-source-1",
+      "console.logcat.txt",
+      "getHistoricalProcessExitReasons",
+      "logcat",
+      "exit_ms_in_[request,next_request)"
+    ],
+    "formal_untouched": true,
+    "validation_path": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/apk-validation.json",
+    "validation_sha256": "cc38ba285db5ba1755a12e6cc405b08b3aa25cd5c380f8420108be02c2439f40"
+  },
+  "host_evidence": {
+    "small": {
+      "work": "D:/Projects/tsuki-otome/r008-host-small-1",
+      "run": "D:/Projects/tsuki-otome/r008-host-small-1/run-correctness/diag/host-correctness-20261126-142930",
+      "result_sha256": "b79eb1bf94d9cb92d8ebe6d432a1355a09a0a2e061bb4da9da4d2ad0c4e4b441",
+      "progress_sha256": "89421e4c60d55d8b8e283df40bbd08c3dc7c2f57395f84500cf2e0cb4b992c65",
+      "console_sha256": "e474ae135296be9203230a0747fc924426184264f9cda32162fd697ac9f04ea4",
+      "console_source_sha256": "15cbd2f267ead0d05edced87804601a8e0133e9099eed0385f4a207ac7d5a190",
+      "io_probe_sha256": "8ed1a5a3da215553e46379c13fa169f54892f45b1d538b86c8acbdbf53b039b7",
+      "verify": "D:/Projects/tsuki-otome/r008-host-small-verify.json"
+    },
+    "write_failure": {
+      "work": "D:/Projects/tsuki-otome/r008-host-writefail-1",
+      "run": "D:/Projects/tsuki-otome/r008-host-writefail-1/run-correctness/diag/host-correctness-20261126-142950",
+      "progress_sha256": "8cde9bd28a4431f1dbd04f5e4431451fee57f659120762dd59479569d9af8c39",
+      "console_source_sha256": "a97e52365a6c46213826909cf144ed2b1023f05486456d0dfb47fe2d885d4ea6",
+      "verify": "D:/Projects/tsuki-otome/r008-host-writefail-verify.json"
+    }
+  },
+  "r007_reevaluation": {
+    "original_zip": "E:/app/uuyc/GameViewer/Download/TsukiOtome-ShutterDiag-R007-23127PN0CC.zip",
+    "original_zip_sha256": "91275cfd22c3d8899ffa583df7b9e5285ec5ba513c06dbea781eeb4f39c11ef1",
+    "original_zip_bytes": 134024495,
+    "original_zip_unchanged": true,
+    "import": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/device-imports/R007-return-xiaomi14-20261126",
+    "strict_current": "D:/Projects/tsuki-otome/r008-r007-current-strict.json",
+    "incomplete_current": "D:/Projects/tsuki-otome/r008-r007-current-incomplete.json",
+    "export_classified": "D:/Projects/tsuki-otome/r008-r007-export.json",
+    "old_incomplete": "D:/Projects/tsuki-otome/r008-r007-old-incomplete.json",
+    "identity": "D:/Projects/tsuki-otome/r008-r007-identity.json",
+    "result": "62 frames/62 pairs/0 diffs/6 controls/62 content/39 distinct retained; strict only console; allow-incomplete content_ok=true complete=false"
+  },
+  "untested": [
+    "Xiaomi14 Android16 install/run of the R008 APK",
+    "whether logcat -d by this app UID returns the engine's SDL/APP lines on the device",
+    "Android ApplicationExitInfo behavior with the new window rule on the device",
+    "3 s benchmark (2 warmups + 8 formal ABBAABBA + drift) on device",
+    "non-Xiaomi/tablet, GPU, full game APK, full route/manual story, audio"
+  ],
+  "failure_attempts": [
+    "First Gradle build attempt stopped in the file watcher with 'Couldn't open current thread, error = 5' under the sandbox; retried once with --no-watch-fs, then BUILD SUCCESSFUL in 39 s.",
+    "No fake console file was created. Android file logging remains unsupported and is recorded as false."
+  ]
+}
