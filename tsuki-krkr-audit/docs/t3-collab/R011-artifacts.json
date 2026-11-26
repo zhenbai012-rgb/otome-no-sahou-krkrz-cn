@@ -14,6 +14,7 @@
   },
   "baseline_commit": "05492d0",
   "task_commit": "cc9545f",
+  "code_commit": "00e212b",
   "start_head": "cc9545f1bddad4729f27d92233d7429ae3142196",
   "provider": "deepseek-harness / acpRegistry",
   "requested_model": ["qw", "deepseek-v4.1-flash-1017"],
