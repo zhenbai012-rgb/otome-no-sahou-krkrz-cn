@@ -1,0 +1,110 @@
+{
+  "zip_path": "C:\\Users\\27828\\.t3\\userdata\\attachments\\26424315-2d0b-41e5-bb94-a2ef253127e3-580361a7-a458-4e62-97ec-cb180c3e719e-zip.zip",
+  "zip_bytes": 395026,
+  "zip_sha256": "820c1209a7d8e8608eec38acacf0c5255ad4cd0e6f97ada5b9b4515addd2fcb8",
+  "device": {
+    "model": "23127PN0CC",
+    "manufacturer": "Xiaomi",
+    "android": "16",
+    "sdk": 36,
+    "page_size": 4096,
+    "abis": "arm64-v8a",
+    "app": "0.3.1-r013",
+    "app_id": "local.tsukiotome.probe",
+    "version_code": 33,
+    "apk_sha256": "c9fd50819b161532f0ca863c4dcbd8402ef93abc4839746dd18e8da1ff774498",
+    "shutter_planned_pref": false,
+    "runtime_config_present": true
+  },
+  "ready": {
+    "schema": 1,
+    "game_id": "tsukiotome-cn",
+    "version": "0.3.1-r013",
+    "scenarios": 280,
+    "reading_units": 41882,
+    "archives": [
+      {
+        "name": "data.xp3",
+        "bytes": 4206065114,
+        "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56",
+        "parts": [
+          "part00.bin",
+          "part01.bin",
+          "part02.bin",
+          "part03.bin",
+          "part04.bin",
+          "part05.bin",
+          "part06.bin",
+          "part07.bin"
+        ]
+      },
+      {
+        "name": "patch.xp3",
+        "bytes": 7815415,
+        "sha256": "b65c4f23a96574c38e87c3ff5525cdc2b542008af281bb36faa9e5cae31cca71",
+        "parts": [
+          "part08.bin"
+        ]
+      }
+    ]
+  },
+  "run_request": {
+    "schema": "R013-accept-run-1",
+    "mode": "correctness",
+    "run": "R013-20261126-192024-correctness",
+    "base_run": "R013-20261126-192024",
+    "app_id": "local.tsukiotome.probe",
+    "version_name": "0.3.1-r013",
+    "version_code": 33,
+    "requested_at_ms": 1795692024629,
+    "requested_at": "2026-11-26T19:20:24+08:00",
+    "launcher_pid": 27185,
+    "engine_process": ":shutteraccept",
+    "model": "23127PN0CC",
+    "manufacturer": "Xiaomi",
+    "android": "16",
+    "sdk": 36,
+    "abis": "arm64-v8a",
+    "runtime_config": "shutter_planned=false"
+  },
+  "result_trace_files": [],
+  "frame_files": [],
+  "startup_error": [
+    "11-26 19:20:26.078  3839  9077 D SDL/APP : [StorageCache.cpp:TVPGetStorageCacheBuffer:292] StorageCache:getbuf:file://./data/user/0/local.tsukiotome.probe/files/tsuki-integrated/data.xp3>fonts/simsun.ttc",
+    "11-26 19:20:26.127  3839  9081 D AudioTrackImpl: [audioTrackData][zero] 1s(f:0 m:0 s:0 k:0 z:1001) : pid 3839 uid 10442 sessionId 71745 sr 48000 ch 2 fmt 5",
+    "11-26 19:20:26.255  3839  9077 D SDL/APP : [StorageCache.cpp:EntryStorageCache:214] StorageCache:entry:file://./data/user/0/local.tsukiotome.probe/files/tsuki-integrated/data.xp3>fonts/simhei.ttf size=9745792",
+    "11-26 19:20:26.255  3839  9077 D SDL/APP : [StorageCache.cpp:TVPGetStorageCacheBuffer:292] StorageCache:getbuf:file://./data/user/0/local.tsukiotome.probe/files/tsuki-integrated/data.xp3>fonts/simhei.ttf",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : ==== An exception occured at startup.tjs(4)[(top level script) global], VM ip = 89 ====",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : -- Disassembled VM code --",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : #(4) global.TsukiTouchInput=true;System.drawThreadNum=4;Debug.logLocation=System.dataPath;if(global.TsukiLogToFile===true)Debug.startLogToFile();",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000051 const %1, *5\t// *5 = (int)1",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000054 global %2",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000056 spde %2.*6, %1\t// *6 = (string)\"TsukiTouchInput\"",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000060 const %1, *7\t// *7 = (int)4",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000063 gpd %2, %-2.*8\t// *8 = (string)\"System\"",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000067 spde %2.*9, %1\t// *9 = (string)\"drawThreadNum\"",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000071 gpd %1, %-2.*8\t// *8 = (string)\"System\"",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000075 gpd %2, %1.*10\t// *10 = (string)\"dataPath\"",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000079 gpd %3, %-2.*11\t// *11 = (string)\"Debug\"",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000083 spde %3.*12, %2\t// *12 = (string)\"logLocation\"",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000087 global %1",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : 00000089 gpd %2, %1.*13\t// *13 = (string)\"TsukiLogToFile\"",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : -- Register dump --",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : %-2=(object)(object 0x79a9787350:0x0)",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : %-1=(object)(object 0x-4bffff848b3acb80:0x-4bffff848b3acb80)  %0=(void)",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : %1=(object)(object 0x-4bffff848b3acb80:0x0)  %2=(string)\"user://./\"",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : %3=(object)(object 0x-4bffff83db424eb0:0x0)",
+    "11-26 19:20:26.262  3839  9077 I SDL/APP : ---------------------------------------------------------------------------------------",
+    "11-26 19:20:26.263  3839  9077 W SDL/APP : 触发脚本异常",
+    "11-26 19:20:26.263  3839  9077 W SDL/APP : 未找到 Member \"TsukiLogToFile\"",
+    "11-26 19:20:26.263  3839  9077 W SDL/APP : trace : startup.tjs(1)[(top level script) global] <-- startup",
+    "11-26 19:20:26.263  3839  9077 I SDL/APP : [pad.cpp:LogFaceButtonsOnce:180] Pad face buttons: name='KrkrZ Virtual Pad' type=1 mapping=label labels[SOUTH=A, EAST=B, WEST=X, NORTH=Y] VK_PAD1=SOUTH VK_PAD2=EAST VK_PAD3=WEST VK_PAD4=NORTH",
+    "11-26 19:20:26.263  3839  9094 W SDL/APP : ReplSocketChannel: stopped",
+    "11-26 19:20:26.299  3839  9077 W SDL/APP : [MemoryAllocatorStats.h:TVPDumpAllocatorLeakReport:321] MemoryAllocator leak [FileAllocator] tag=FileCache alloc=7 free=0 current=51.97MB total_alloc=51.97MB total_freed=0B",
+    "11-26 19:20:26.299  3839  9077 I SDL/APP : [MemoryAllocatorStats.h:TVPDumpAllocatorLeakReport:328] MemoryAllocator [SoundAllocator] clean (alloc=4 free=4 peak=1.01MB)"
+  ],
+  "verdict": "DEVICE_BOOT_FAILED_BEFORE_QABMP",
+  "phone_gain": null,
+  "device_correctness_pass": false,
+  "normal_game_both_flags_exit_user_report": true
+}
