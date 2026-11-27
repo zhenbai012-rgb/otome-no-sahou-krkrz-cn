@@ -10,7 +10,7 @@
     "spec_review": "codex:gpt-6.1-sol/high",
     "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
   },
-  "phase": "night_gpu_plan_prepared_not_started",
+  "phase": "night_gpu_scheduled_not_started",
   "dispatch_client_request_id": null,
   "current_round": "R022",
   "active_writer_task": null,
@@ -652,7 +652,7 @@
   },
   "last_user_confirmed_normal_title_version_code": 34,
   "night_execution": {
-    "status": "prepared_not_scheduled",
+    "status": "scheduled_not_started",
     "authorization": "docs/t3-collab/USER-DECISION-2026-11-27-krkrz-gpu-night.md",
     "plan": "docs/t3-collab/NIGHT-PLAN-2026-11-28.md",
     "not_before": "2026-11-28T01:00:00+08:00",
@@ -660,7 +660,7 @@
     "stop_new_dispatch_after": "2026-11-28T08:00:00+08:00",
     "hard_stop": "2026-11-28T09:00:00+08:00",
     "late_start_cutoff": "2026-11-28T03:00:00+08:00",
-    "scheduled_task_id": null,
+    "scheduled_task_id": "scheduled-task:command:mcp:60d03b2d-1098-4d94-845f-13676e2a1e2c:schedule-task:tsuki-krkrz-gpu-night-20261128-0100",
     "source_baseline_at_preparation": "3ffe2f311159864d5d793a7144082d464af98382",
     "active_writer": null,
     "next_dispatch_client_request_id": "tsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
@@ -668,7 +668,10 @@
     "max_sequential_implementation_tasks": 2,
     "default_gpu_enabled": false,
     "pixel_tolerance": 0,
-    "android_verified": false
+    "android_verified": false,
+    "schedule_receipt": "docs/t3-collab/night-schedule-2026-11-28.json",
+    "plan_commit": "6148fd7",
+    "next_run_at_utc": "2026-11-27T17:00:00.000Z"
   },
   "previous_dispatch_client_request_id": "tsuki-R021-final-title-direct-GPU-dsh-flash1017"
 }
