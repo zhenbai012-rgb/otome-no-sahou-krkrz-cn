@@ -1,0 +1,220 @@
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -1,5 +1,6 @@
+ #include "tsuki_qlie_quad.h"
+ #include "tsuki_title_gpu.h"
++#include "tsuki_title_root_self.h"
+ //---------------------------------------------------------------------------
+ /*
+ 	TVP2 ( T Visual Presenter 2 )  A script authoring tool
+@@ -5558,9 +5559,61 @@
+ void tTJSNI_BaseLayer::CopySelfForRect(tTVPBaseBitmap *dest, tjs_int destx, tjs_int desty,
+ 	const tTVPRect &srcrect)
+ {
++	TsukiTitleGpu::iTitleGpu *title_gpu = nullptr;
++	bool capture_root = false;
++	if(!Parent && dest == UpdateBitmapForChild && Manager && CurrentDrawTarget &&
++		static_cast<tTVPLayerManager *>(Manager)->IsWindowDrawTarget(CurrentDrawTarget))
++	{
++		title_gpu = TVPGetTitleGpu();
++		capture_root = title_gpu && title_gpu->RootCaptureActive();
++	}
++
+ 	// copy self image to the target
+ 	tTVPRect cr = srcrect;
+ 	cr.add_offsets(-ImageLeft, -ImageTop);
++
++	TsukiTitleGpu::RootSelfInput si;
++	si.in_transition = InTransition;
++	si.trans_with_children = TransWithChildren;
++	si.has_transition_handler = DivisibleTransHandler != nullptr;
++	si.has_main = MainImage != nullptr;
++	si.image_left = ImageLeft;
++	si.image_top = ImageTop;
++	si.display_type = static_cast<int>(DisplayType);
++	si.neutral_color = NeutralColor;
++	si.transparent_color = TransparentColor;
++	si.dest_x = destx; si.dest_y = desty;
++	si.logical_x = srcrect.left; si.logical_y = srcrect.top;
++	si.logical_w = srcrect.get_width(); si.logical_h = srcrect.get_height();
++	si.source_w = MainImage ? static_cast<int>(MainImage->GetWidth()) : 0;
++	si.source_h = MainImage ? static_cast<int>(MainImage->GetHeight()) : 0;
++	si.dest_w = static_cast<int>(dest->GetWidth());
++	si.dest_h = static_cast<int>(dest->GetHeight());
++	const TsukiTitleGpu::RootSelfRecord rec = TsukiTitleGpu::ClassifyRootSelf(si);
++
++	if(capture_root && title_gpu)
++	{
++		const tTVPRect db(rec.dest_x, rec.dest_y,
++			rec.dest_x + rec.dest_w, rec.dest_y + rec.dest_h);
++		switch(rec.kind)
++		{
++		case TsukiTitleGpu::RootSelfKind::Copy:
++			title_gpu->CaptureRootCopy(MainImage, dest, db, srcrect,
++				tTVPRect(rec.src_x, rec.src_y, rec.src_x + rec.src_w, rec.src_y + rec.src_h),
++				static_cast<int>(DisplayType), Opacity, static_cast<int>(DisplayType));
++			break;
++		case TsukiTitleGpu::RootSelfKind::Fill:
++			title_gpu->CaptureRootClear(dest, db, srcrect, rec.fill_color,
++				static_cast<int>(DisplayType));
++			break;
++		case TsukiTitleGpu::RootSelfKind::Transition:
++			title_gpu->MarkRootCaptureIncomplete("CopySelfForRect transition");
++			break;
++		default:
++			title_gpu->MarkRootCaptureIncomplete("CopySelfForRect internal crop");
++			break;
++		}
++	}
+ 
+ 	if(InTransition && !TransWithChildren && DivisibleTransHandler)
+ 	{
+@@ -6049,11 +6102,7 @@
+ 				while(it.Step())
+ 				{
+ 					tTVPRect r(*it);
+-					const tTVPRect logical(*it);
+ 					r.add_offsets(-UpdateOfsX, -UpdateOfsY);
+-					if(capture_root && title_gpu)
+-						title_gpu->CaptureRootClear(UpdateBitmapForChild, r, logical,
+-							static_cast<int>(DisplayType));
+ 					// fill r with transparent color
+ 					CopySelf(UpdateBitmapForChild,
+ 							r.left,
+--- a/common/visual/tsuki_title_gpu.h
++++ b/common/visual/tsuki_title_gpu.h
+@@ -429,7 +429,7 @@
+     virtual void CaptureRootClear(const void *target_buffer,
+                                   const tTVPRect &dest_buffer,
+                                   const tTVPRect &dest_logical,
+-                                  int target_type) = 0;
++                                  uint32_t fill_color, int target_type) = 0;
+     virtual void MarkRootCaptureIncomplete(const char *reason) = 0;
+     // The retained GPU/CPU frame must be rebuilt with a full primary redraw
+     // once (session start, fallback, or GPU disable).
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -466,7 +466,7 @@
+         RootLedger.Begin(RootGeneration);
+         // DrawCompleted does not observe the root's own CopySelf/base image.
+         // Keep the ledger explicitly incomplete until that source is modeled.
+-        RootLedger.MarkIncomplete("root bitmap/CopySelf outside DrawCompleted");
++        RootLedger.MarkIncomplete("root target/cache/binder/direct region model incomplete");
+     }
+ 
+     bool RootCaptureActive() const override { return RootCapture; }
+@@ -530,11 +530,13 @@
+     }
+ 
+     void CaptureRootClear(const void *target_buffer, const tTVPRect &dest_buffer,
+-                          const tTVPRect &dest_logical, int target_type) override
++                          const tTVPRect &dest_logical, uint32_t fill_color,
++                          int target_type) override
+     {
+         if (!RootCapture) return;
+         TsukiTitleGpu::RootPrimitive p;
+         p.kind = TsukiTitleGpu::RootClear;
++        p.fill_color = fill_color;
+         p.target_buffer = target_buffer;
+         p.dest_x = dest_buffer.left; p.dest_y = dest_buffer.top;
+         p.dest_w = dest_buffer.get_width(); p.dest_h = dest_buffer.get_height();
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -28,6 +28,7 @@
+     int logical_x = 0, logical_y = 0, logical_w = 0, logical_h = 0;
+     int src_x = 0, src_y = 0, src_w = 0, src_h = 0;
+     int type = 0, opacity = 255, target_type = 0;
++    uint32_t fill_color = 0; // actual 32-bit Fill color for RootClear
+ };
+ 
+ class RootCaptureLedger
+--- /dev/null
++++ b/common/visual/tsuki_title_root_self.h
+@@ -0,0 +1,87 @@
++// R022-S13 shared observation selector for the real CopySelfForRect branch.
++// It classifies what the existing code is about to do; it never performs or
++// replaces the CPU CopyRect/Fill/transition operation.
++#pragma once
++
++#include <cstdint>
++
++namespace TsukiTitleGpu
++{
++struct RootSelfInput
++{
++    bool in_transition = false;
++    bool trans_with_children = false;
++    bool has_transition_handler = false;
++    bool has_main = false;
++    int image_left = 0, image_top = 0;
++    int display_type = 1; // ltOpaque == 1
++    uint32_t neutral_color = 0;
++    uint32_t transparent_color = 0;
++    int dest_x = 0, dest_y = 0;
++    int logical_x = 0, logical_y = 0, logical_w = 0, logical_h = 0;
++    int source_w = 0, source_h = 0;
++    int dest_w = 0, dest_h = 0;
++};
++
++enum class RootSelfKind { None, Copy, Fill, Transition, Unsupported };
++
++struct RootSelfRecord
++{
++    RootSelfKind kind = RootSelfKind::None;
++    int dest_x = 0, dest_y = 0, dest_w = 0, dest_h = 0;
++    int logical_x = 0, logical_y = 0, logical_w = 0, logical_h = 0;
++    int src_x = 0, src_y = 0, src_w = 0, src_h = 0;
++    uint32_t fill_color = 0;
++};
++
++inline RootSelfRecord ClassifyRootSelf(const RootSelfInput &in)
++{
++    RootSelfRecord out;
++    out.logical_x = in.logical_x;
++    out.logical_y = in.logical_y;
++    out.logical_w = in.logical_w;
++    out.logical_h = in.logical_h;
++    out.dest_x = in.dest_x;
++    out.dest_y = in.dest_y;
++    out.dest_w = in.logical_w;
++    out.dest_h = in.logical_h;
++
++    if (in.logical_w <= 0 || in.logical_h <= 0 || in.dest_x < 0 || in.dest_y < 0)
++    {
++        out.kind = RootSelfKind::Unsupported;
++        return out;
++    }
++    if (in.in_transition && !in.trans_with_children && in.has_transition_handler)
++    {
++        out.kind = RootSelfKind::Transition;
++        return out;
++    }
++
++    const int cr_x = in.logical_x - in.image_left;
++    const int cr_y = in.logical_y - in.image_top;
++    out.src_x = cr_x;
++    out.src_y = cr_y;
++    out.src_w = in.logical_w;
++    out.src_h = in.logical_h;
++    const bool dest_exact = in.dest_x + in.logical_w <= in.dest_w &&
++                            in.dest_y + in.logical_h <= in.dest_h;
++    if (in.has_main)
++    {
++        out.kind = RootSelfKind::Copy;
++        const bool source_exact = cr_x >= 0 && cr_y >= 0 &&
++            cr_x + in.logical_w <= in.source_w && cr_y + in.logical_h <= in.source_h;
++        if (!dest_exact || !source_exact)
++        {
++            out.kind = RootSelfKind::Unsupported;
++            out.fill_color = 0; // not a fill
++        }
++        return out;
++    }
++
++    out.kind = RootSelfKind::Fill;
++    out.fill_color = in.display_type == 1 ? in.neutral_color : in.transparent_color;
++    if (!dest_exact)
++        out.kind = RootSelfKind::Unsupported;
++    return out;
++}
++} // namespace TsukiTitleGpu
