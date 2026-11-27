@@ -1,0 +1,516 @@
+{
+ "round": "R022-S01",
+ "title": "真实标题 P_Sakura 叶绘制到达同一生产登记入口 / CPU 不变性",
+ "verdict": "ENTRY_CONTRACT_VERIFIED",
+ "verdict_scope": "entry contract + CPU invariance only; not GPU render, not full RGBA GPU, not Android/performance",
+ "premise_correction": true,
+ "gpu_default": false,
+ "android_verified": false,
+ "apk": null,
+ "identity": {
+  "round": "R022-S01",
+  "task": "docs/t3-collab/R022-S01-task-dsh-2026-11-27.md",
+  "dispatch": "docs/t3-collab/R022-S01-dispatch.json",
+  "task_id": "node:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown",
+  "task_baseline_commit": "1f7deec2e3feea95c8caa1b4a082993850c1c6f7",
+  "source_baseline_commit": "c054ec3df1f53caecd473336b8a97611ff110926"
+ },
+ "baseline": {
+  "task_baseline_commit": "1f7deec2e3feea95c8caa1b4a082993850c1c6f7",
+  "source_baseline_commit": "c054ec3df1f53caecd473336b8a97611ff110926",
+  "production_before": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s01\\qlie_abmp.before.ks",
+   "bytes": 41836,
+   "sha256": "0286a14bb46726195ac2770779a9de245ec85f6dbcaba11c1c7d1268b38bef15"
+  },
+  "production_after": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+   "bytes": 45278,
+   "sha256": "7c17bbcd9c4e9e901849439262879543c4480e6f2e108b2895c98f79dfc5897d"
+  },
+  "production_commit": "382acee179353db7dbbf3f99c973e1b317f054ba",
+  "production_diff": {
+   "file": "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+   "diff_stat": "63 insertions(+), 12 deletions(-)",
+   "diff_sha256": "eebbe604986c951fb52839c424685349d042a3cba06b29c9d72dca5180226278",
+   "other_production_files_modified": [],
+   "title_ks_modified": false,
+   "shader_native_cmake_launcher_media_modified": false
+  }
+ },
+ "premise": {
+  "real_path": "back.b(e4114f2f) -> Back_Compo(d431a6a1) -> Particle kind20 -> P_Sakura(b0afdd05b53e09f19e9ece62)",
+  "particle_container_depth": 0,
+  "p_sakura_depth": 1000,
+  "p_sakura_motions": 4,
+  "simple_particle_plan": 4,
+  "leaf_route": "particleLeaf fast plan -> emit/emitQuad; no depth-0 generic tree for this data",
+  "actual_entry_gap": "projected leaves bypassed emit() through emitQuad(); affine leaves reached emit() only"
+ },
+ "harness": {
+  "runner": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s01\\run_contract.py",
+   "bytes": 16339,
+   "sha256": "4ecde203c96c786235606f1dd0c150873b11eb97787b025700f19f19f4e77c12"
+  },
+  "compare": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s01\\compare_contract.py",
+   "bytes": 5876,
+   "sha256": "de8aa3a68b29e5ac67a695eac28cc661f6aa430e45a3aee98bbc0f4ccf52ff95"
+  },
+  "engine": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\runtime\\run\\tvpwin32.exe",
+   "bytes": 4503552,
+   "sha256": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f"
+  },
+  "base_patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\out\\patch.xp3",
+   "bytes": 8225246,
+   "sha256": "00efe9b5aac6af2ac1c43ac2a9af368f71e364ccf607180f9e06601a4a1803fa"
+  },
+  "contract_results": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r022s01-work\\contract-results.json",
+   "bytes": 2939994,
+   "sha256": "bd193fef0b52588f7e4388e1fec7f715b95a3eda008cef6bbf70b13af3f368a1"
+  },
+  "contract_compare": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r022s01-work\\contract-compare.json",
+   "bytes": 11966,
+   "sha256": "57b955bee6d9eaac9c6007afb93a2c186db1a3fd00af189dd2e5a0421ad1d11d"
+  },
+  "evidence_summary": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r022s01-work\\evidence-summary.json",
+  "commands": [
+   {
+    "command": "py -3.14 -X utf8 tsuki-krkr-audit/docs/t3-collab/r022s01/run_contract.py",
+    "exit_code": 0
+   },
+   {
+    "command": "py -3.14 -X utf8 tsuki-krkr-audit/docs/t3-collab/r022s01/compare_contract.py",
+    "exit_code": 0
+   }
+  ],
+  "host_audio_muted": true,
+  "engine_identity": "2017 stock tvpwin32.exe, CPU host; no project native/GPU symbols"
+ },
+ "poses": {
+  "4500": {
+   "pose_ms": 4500,
+   "opened": "sakura=b0afdd05b53e09f19e9ece62|back=d431a6a17af0cb34e99e8702|tg=1",
+   "plan_line": [
+    "00:19:30 S01_PLAN=containerDepth=0|member=P_Sakura|childDepth=1000|extra0=0|motions=4|plan=4"
+   ],
+   "path_lines": [
+    "00:19:30 S01_PATH=emitQuad|node=3|m6=-0.288786351711133|m7=0.235747633973216"
+   ],
+   "nodeIndex": "42",
+   "nodes": "42",
+   "total_leaf_trace": 42,
+   "p_sakura_leaves": 31,
+   "quad_leaves": 31,
+   "affine_leaves": 0,
+   "registrations": 31,
+   "first_registration": {
+    "node": "3",
+    "rect": "0,0,79,66",
+    "mat": "0.333204886130747,0.371909032252529,0.0256549330067912,-0.235747633973216,0.236868581295658,-0.371909032252529,-0.288786351711133,0.235747633973216,0.333204886130747,1164.17753469145,692.182108428583,-10.6574974188674",
+    "opa": "255",
+    "blend": "0",
+    "clip": "1169,684,1226,707",
+    "quad": "1",
+    "pts": "1169.82413403235,695.76047482236,1209.56498291589,684.416800970168,1225.53498063149,695.195485547374,1186.04689281159,706.118813525955",
+    "src": "rsrc_4500_0.bmp",
+    "srchash": "ed4beaa43ae06dc0972f0d17fafe5d150270c153cf1501f59d86c26e465d6d22"
+   },
+   "last_registration": {
+    "node": "33",
+    "rect": "0,0,79,66",
+    "mat": "0.373181835387073,0.327107120801905,0.0611248661170199,-0.217545938667381,0.309313265299139,-0.327107120801905,-0.251811600817881,0.217545938667381,0.373181835387073,1193.9066454375,703.318828703014,-6.02520295577065",
+    "opa": "255",
+    "blend": "0",
+    "clip": "1197,694,1253,720",
+    "quad": "1",
+    "pts": "1197.26427579919,705.399933402675,1238.91077110283,694.81042303786,1252.05258422539,710.600416661156,1210.73983793951,720.727622619238",
+    "src": "rsrc_4500_30.bmp",
+    "srchash": "ed4beaa43ae06dc0972f0d17fafe5d150270c153cf1501f59d86c26e465d6d22"
+   },
+   "clock_state": "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+   "sounds": "0",
+   "math_rand_calls": "0",
+   "stats": {
+    "raster": "105",
+    "pixels": "35073459",
+    "paint": "4",
+    "resize": "90",
+    "loads": "0",
+    "shared": "4"
+   },
+   "frames": {
+    "before-off-4500": {
+     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-before-off-4500\\s01cap\\frame.bmp",
+     "bytes": 3686454,
+     "sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9"
+    },
+    "new-off-4500": {
+     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+     "bytes": 3686454,
+     "sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9"
+    },
+    "new-rec-4500": {
+     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-4500\\s01cap\\frame.bmp",
+     "bytes": 3686454,
+     "sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9"
+    }
+   },
+   "frame_checks": {
+    "frame_before_vs_off": {
+     "a": "frame.bmp",
+     "b": "frame.bmp",
+     "wa": 1280,
+     "ha": 720,
+     "bpp": 32,
+     "equal": true,
+     "diff_bytes": 0,
+     "alpha": {
+      "min": 52,
+      "max": 255,
+      "non255": 229483,
+      "zero": 0
+     }
+    },
+    "frame_before_vs_rec": {
+     "a": "frame.bmp",
+     "b": "frame.bmp",
+     "wa": 1280,
+     "ha": 720,
+     "bpp": 32,
+     "equal": true,
+     "diff_bytes": 0,
+     "alpha": {
+      "min": 52,
+      "max": 255,
+      "non255": 229483,
+      "zero": 0
+     }
+    },
+    "frame_off_vs_rec": {
+     "a": "frame.bmp",
+     "b": "frame.bmp",
+     "wa": 1280,
+     "ha": 720,
+     "bpp": 32,
+     "equal": true,
+     "diff_bytes": 0,
+     "alpha": {
+      "min": 52,
+      "max": 255,
+      "non255": 229483,
+      "zero": 0
+     }
+    }
+   },
+   "state_before_vs_new_equal": true,
+   "state_off_vs_rec_equal": true,
+   "trace_before_vs_off_equal": true,
+   "trace_before_vs_rec_equal": true,
+   "trace_off_vs_rec_equal": true,
+   "registration_matches_cpu_trace": true,
+   "registration_vs_trace_counts": [
+    31,
+    31
+   ],
+   "log": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r022s01-work\\r022s01-new-rec-4500.log",
+    "bytes": 45652,
+    "sha256": "f37e2bad7833d8095d9eaa011df1ada2bef5917544c2e4f4a7ea90cb7267e73c"
+   },
+   "patch": {
+    "bytes": 8230568,
+    "sha256": "7b1e17967961ab6cd3735d0f58d5b466caffdf8a26ca46d9ce39d0b65c819d50"
+   },
+   "data": {
+    "bytes": 122243711,
+    "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+    "media_files": 1570
+   }
+  },
+  "9000": {
+   "pose_ms": 9000,
+   "opened": "sakura=b0afdd05b53e09f19e9ece62|back=d431a6a17af0cb34e99e8702|tg=1",
+   "plan_line": [
+    "00:19:58 S01_PLAN=containerDepth=0|member=P_Sakura|childDepth=1000|extra0=0|motions=4|plan=4"
+   ],
+   "path_lines": [
+    "00:19:58 S01_PATH=emitQuad|node=3|m6=-0.477432272373321|m7=-0.14181723728169",
+    "00:19:58 S01_PATH=emit|node=76|m6=+0.0|m7=+0.0"
+   ],
+   "nodeIndex": "96",
+   "nodes": "96",
+   "total_leaf_trace": 96,
+   "p_sakura_leaves": 80,
+   "quad_leaves": 73,
+   "affine_leaves": 7,
+   "registrations": 80,
+   "first_registration": {
+    "node": "3",
+    "rect": "0,0,79,66",
+    "mat": "0.0441168505928934,-0.277233488995897,-0.413757532950068,0.14181723728169,-0.391189805323389,0.277233488995897,-0.477432272373321,-0.14181723728169,0.0441168505928934,254.986351417371,121.656645641218,16.022638316089",
+    "opa": "255",
+    "blend": "0",
+    "clip": "227,97,262,128",
+    "quad": "1",
+    "pts": "261.058001994195,125.415311263338,250.010961040069,127.823246200462,227.359860221317,98.9344329330184,239.358296881629,97.5865010811323",
+    "src": "rsrc_9000_0.bmp",
+    "srchash": "ed4beaa43ae06dc0972f0d17fafe5d150270c153cf1501f59d86c26e465d6d22"
+   },
+   "last_registration": {
+    "node": "82",
+    "rect": "0,0,79,66",
+    "mat": "-0.0426635179875296,0.616299496987425,+0.0,-0.616299496987425,-0.0426635179875296,+0.0,+0.0,+0.0,0.5,228.052784405276,133.958356718886,-190.64309541244",
+    "opa": "255",
+    "blend": "0",
+    "clip": "224,82,269,134",
+    "quad": "0",
+    "pts": "-",
+    "src": "rsrc_9000_79.bmp",
+    "srchash": "ed4beaa43ae06dc0972f0d17fafe5d150270c153cf1501f59d86c26e465d6d22"
+   },
+   "clock_state": "root/1d431a6a17af0cb34e99e87020:9000,9000,9000,9000,9000,9000,9000,9000,9000,9000,9000;root/2c2f3198cee6a0e1ece80c8cb0:2000,2000,2000,2000;root/43176f25f8814eb1867eb2a7c0:2500,2500,2500,2500;roote4114f2f16f4202ac580a2f60:7000,9000,9000,9000,7500,9000",
+   "sounds": "0",
+   "math_rand_calls": "0",
+   "stats": {
+    "raster": "326",
+    "pixels": "43108282",
+    "paint": "5",
+    "resize": "310",
+    "loads": "0",
+    "shared": "29"
+   },
+   "frames": {
+    "before-off-9000": {
+     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-before-off-9000\\s01cap\\frame.bmp",
+     "bytes": 3686454,
+     "sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1"
+    },
+    "new-off-9000": {
+     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-9000\\s01cap\\frame.bmp",
+     "bytes": 3686454,
+     "sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1"
+    },
+    "new-rec-9000": {
+     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-9000\\s01cap\\frame.bmp",
+     "bytes": 3686454,
+     "sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1"
+    }
+   },
+   "frame_checks": {
+    "frame_before_vs_off": {
+     "a": "frame.bmp",
+     "b": "frame.bmp",
+     "wa": 1280,
+     "ha": 720,
+     "bpp": 32,
+     "equal": true,
+     "diff_bytes": 0,
+     "alpha": {
+      "min": 127,
+      "max": 255,
+      "non255": 252921,
+      "zero": 0
+     }
+    },
+    "frame_before_vs_rec": {
+     "a": "frame.bmp",
+     "b": "frame.bmp",
+     "wa": 1280,
+     "ha": 720,
+     "bpp": 32,
+     "equal": true,
+     "diff_bytes": 0,
+     "alpha": {
+      "min": 127,
+      "max": 255,
+      "non255": 252921,
+      "zero": 0
+     }
+    },
+    "frame_off_vs_rec": {
+     "a": "frame.bmp",
+     "b": "frame.bmp",
+     "wa": 1280,
+     "ha": 720,
+     "bpp": 32,
+     "equal": true,
+     "diff_bytes": 0,
+     "alpha": {
+      "min": 127,
+      "max": 255,
+      "non255": 252921,
+      "zero": 0
+     }
+    }
+   },
+   "state_before_vs_new_equal": true,
+   "state_off_vs_rec_equal": true,
+   "trace_before_vs_off_equal": true,
+   "trace_before_vs_rec_equal": true,
+   "trace_off_vs_rec_equal": true,
+   "registration_matches_cpu_trace": true,
+   "registration_vs_trace_counts": [
+    80,
+    80
+   ],
+   "log": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r022s01-work\\r022s01-new-rec-9000.log",
+    "bytes": 89739,
+    "sha256": "cfd5673cd2149c3fc3416277e033f7337b793ddad7c2772db9a0efed571d7b42"
+   },
+   "patch": {
+    "bytes": 8230568,
+    "sha256": "0ea81aaaa4fa5bda5fa895d308a92adc490630292c61629befcaf52b611be0e8"
+   },
+   "data": {
+    "bytes": 122243711,
+    "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+    "media_files": 1570
+   }
+  }
+ },
+ "negative": {
+  "counts": {
+   "nontitle": "0",
+   "nontarget": "0",
+   "ctxAfter": "0"
+  },
+  "reg_records": 31,
+  "trace_sak": 31,
+  "frame_vs_rec": {
+   "a": "frame.bmp",
+   "b": "frame.bmp",
+   "wa": 1280,
+   "ha": 720,
+   "bpp": 32,
+   "equal": true,
+   "diff_bytes": 0,
+   "alpha": {
+    "min": 52,
+    "max": 255,
+    "non255": 229483,
+    "zero": 0
+   }
+  }
+ },
+ "throwing_receiver": {
+  "reg_records": 30,
+  "trace_sak": 31,
+  "frame_vs_off": {
+   "a": "frame.bmp",
+   "b": "frame.bmp",
+   "wa": 1280,
+   "ha": 720,
+   "bpp": 32,
+   "equal": true,
+   "diff_bytes": 0,
+   "alpha": {
+    "min": 52,
+    "max": 255,
+    "non255": 229483,
+    "zero": 0
+   }
+  },
+  "state_vs_off": {
+   "nodeIndex": [
+    "42",
+    "42"
+   ],
+   "nodes": [
+    "42",
+    "42"
+   ],
+   "clocks": [
+    "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+    "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500"
+   ],
+   "sounds": [
+    "0",
+    "0"
+   ],
+   "mathRand": [
+    "0",
+    "0"
+   ],
+   "raster": [
+    "105",
+    "105"
+   ],
+   "pixels": [
+    "35073459",
+    "35073459"
+   ],
+   "paint": [
+    "4",
+    "4"
+   ],
+   "resize": [
+    "90",
+    "90"
+   ],
+   "loads": [
+    "0",
+    "0"
+   ],
+   "shared": [
+    "4",
+    "4"
+   ],
+   "equal": true
+  }
+ },
+ "alpha_probe": {
+  "w": 4,
+  "h": 4,
+  "bpp": 32,
+  "alpha_values": [
+   0,
+   128
+  ],
+  "has_128": true,
+  "count_128": 1
+ },
+ "not_run": [
+  "native/GPU petal submission and actual GPU draw",
+  "full GPU failure transaction / next-frame fallback",
+  "Android/device pixel or performance",
+  "shader/native/APK/build changes",
+  "depth-0 generic-tree positive path with real title P_Sakura (not reachable: plan=4)",
+  "sound-event noninterference beyond count equality (title poses have sounds=0)"
+ ],
+ "evidence": {
+  "work_dir": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r022s01-work",
+  "case_dirs": [
+   "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-4500",
+   "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-9000"
+  ],
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S01-report-2026-11-27.md",
+  "note": "r022s01-work and r019-work/run evidence are intentionally not committed; hashes below bind them."
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+  "tsuki-krkr-audit/docs/t3-collab/r022s01/run_contract.py",
+  "tsuki-krkr-audit/docs/t3-collab/r022s01/compare_contract.py",
+  "tsuki-krkr-audit/docs/t3-collab/r022s01/qlie_abmp.before.ks",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S01-report-2026-11-27.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S01-artifacts.json"
+ ],
+ "not_committed": [
+  "r022s01-work/ (logs, images, contract JSONs, evidence summary)",
+  "r019-work/ and r018-work/ existing work dirs",
+  "GPT task/dispatch/state/review/authorization files",
+  "native/Android dirty trees, APK/media",
+  "old untracked work directories"
+ ]
+}
