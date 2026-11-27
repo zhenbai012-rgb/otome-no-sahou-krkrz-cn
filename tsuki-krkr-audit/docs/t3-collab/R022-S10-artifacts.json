@@ -40,16 +40,16 @@
      "sha256": "4ce39fa8738ae8fb42dbb2b8fade653242eb6d282bbdda7c89998e155d6176c5"
     },
     "after": {
-     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
-     "bytes": 6599,
-     "sha256": "a5e1cbbd94166887af47899aa47086e7742615fabccb87798d41ba15dc645f85"
+     "path": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual/tsuki_title_gpu_frame.h",
+     "bytes": 6836,
+     "sha256": "bcf2c2818dfd314028b697ba30941ae5de65e2ed5c3dfe5e23d43a2af012ee48"
     }
    }
   ],
   "patch": {
    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S10-native-signed-pitch.patch",
-   "bytes": 5961,
-   "sha256": "362625432dd8ecca5d51d6dcf241dd092f845aabc316d62d7e13979f28e54760"
+   "bytes": 6523,
+   "sha256": "fb48ea316974e8d8f2aadbf7e31505ca31e525c431687f62687ca3a7bdf0f67c"
   },
   "apply": "git -c core.autocrlf=false apply -p1 R022-S10-native-signed-pitch.patch",
   "forward_reverse_byte_exact": true,
@@ -223,15 +223,15 @@
   "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
   "objects": [
    {
-    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
-    "bytes": 2279224,
-    "sha256": "8cd75a3a05bd634559f912a3d15550c1b6b9b512b0887b732afc651c6be58a7b"
+    "path": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a/krkrz/CMakeFiles/krkrz.dir/sdl3/visual/SDLOGLDrawDevice.cpp.o",
+    "bytes": 2279232,
+    "sha256": "7ade0d63eee05e9a8c0309cf149103f6cf71c456522be1b540e385beb1dac008"
    }
   ],
   "so": {
-   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "path": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
    "bytes": 98558128,
-   "sha256": "e3b54504039fc2402d582f6628838445fa7b304fe49fc0b660d71bd7501a08d4"
+   "sha256": "9863e852f6e1af97d8f3c1120b6302551307232556a285d74cfb3a37bd7e06e2"
   },
   "logs": [
    {

@@ -69,7 +69,16 @@
              glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, s.w, s.h, 0, GL_RGBA, GL_UNSIGNED_BYTE, base);
 --- a/common/visual/tsuki_title_gpu_frame.h
 +++ b/common/visual/tsuki_title_gpu_frame.h
-@@ -5,7 +5,9 @@
+@@ -1,11 +1,17 @@
+-// R022-S09: shared frame assembly and synchronous consumption for the two
++// R022-S09/S10: shared frame assembly and synchronous consumption for the two
+ // accepted ordinary-alpha/projected routes.  The SDL device and the host WGL
+ // test both call this component; neither keeps a parallel GlOp builder.
++//
++// BitmapProvider layout: Pixels() is the first pixel of the logical top row;
++// Pitch() is the signed byte step to the next logical row.  Negative pitch is
++// the native bottom-up storage layout and is normalized only at Upload.
+ #pragma once
  
  #include "tsuki_title_gpu_gl.h"
  
@@ -79,7 +88,7 @@
  #include <string>
  #include <vector>
  
-@@ -62,13 +64,21 @@
+@@ -62,13 +68,21 @@
          for (size_t i = 0; i < input.count; ++i)
          {
              const FrameItem &it = input.items[i];
@@ -103,7 +112,7 @@
              if (it.projected)
              {
                  if (it.opacity != 255 || it.raw_w <= 0 || it.raw_h <= 0 ||
-@@ -94,14 +104,18 @@
+@@ -94,14 +108,18 @@
              {
                  if (it.opacity < 0 || it.opacity > 255 ||
                      it.clip_x < 0 || it.clip_y < 0 ||
