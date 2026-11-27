@@ -517,9 +517,14 @@ int main(int argc, char **argv)
         TsukiTitleGpuFrame::FrameItem its = normal_item(ps, 255);
         in.items = &its;
         bool bads = assembler.Render(r, W, H, in, false, &err);
-        std::printf("invalid_pitch zero=%d short=%d draws_delta=%d\n",
-                    (int)bad0, (int)bads, r.stats.draws - draw0);
-        if (bad0 || bads || r.stats.draws != draw0) failures++;
+        PitchedBitmap good(N, 128, true);
+        TsukiTitleGpuFrame::FrameItem itg = normal_item(good, 255);
+        TsukiTitleGpuFrame::FrameItem mixed[2] = {itg, its};
+        in.items = mixed; in.count = 2;
+        bool badmix = assembler.Render(r, W, H, in, false, &err);
+        std::printf("invalid_pitch zero=%d short=%d mixed_valid_then_invalid=%d draws_delta=%d live=%d\n",
+                    (int)bad0, (int)bads, (int)badmix, r.stats.draws - draw0, PitchedBitmap::Live);
+        if (bad0 || bads || badmix || r.stats.draws != draw0) failures++;
     }
     std::printf("final table_uploads=%d table_bytes=%d uploads=%d upload_bytes=%d repack_uploads=%d repack_bytes=%d gl_errors=%d\n",
                 r.stats.alpha_table_uploads, r.stats.alpha_table_upload_bytes,
