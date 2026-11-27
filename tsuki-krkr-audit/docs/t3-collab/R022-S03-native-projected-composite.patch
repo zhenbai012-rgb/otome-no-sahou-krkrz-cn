@@ -1,0 +1,134 @@
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -121,7 +121,43 @@
+   return (((s & 0x00ff00u) * o >> 8) & 0x00ff00u) + (((s & 0xff00ffu) * o >> 8) & 0xff00ffu);
+ }
+ uint keepDestAlpha(uint d, uint rgb){ return (rgb & 0x00ffffffu) | (d & 0xff000000u); }
++// R022-S03: exact TVPAlphaBlend_d / dest_alpha_op path used by the real CPU
++// Layer operateRect(omAlpha) when the destination face is dfAlpha:
++//   addr = (sa << 8) | da
++//   destalpha = TVPNegativeMulTable[addr]
++//   sopa = TVPOpacityOnOpacityTable[addr]
++//   alpha_blend_func(d, s, sopa) + (destalpha << 24)
++// The two tables are the production tvpgl.c formulas (a=da, b=sa):
++//   if(a) c = (b/a) / (1 - b + b/a), ci=int(c*255), clamp>=256;
++//         else ci=255
++//   negative_mul = 255 - (255-a)*(255-b)/255
++// This is deliberately a separate type; the old normal/affine types are unchanged.
++uint alphaOnAlpha(uint d, uint s){
++  uint sa = s >> 24, da = d >> 24;
++  uint sopa;
++  if(da == 0u) sopa = 255u;
++  else{
++    // Exact TVPOpacityOnOpacityTable value.  The production table is built
++    // from float c but is integer for all 65,536 entries except the eleven
++    // pairs listed below, where float truncation is one less than the exact
++    // rational 65025*sa/den.  Those eleven are the table's own values.
++    uint den = da * (255u - sa) + 255u * sa;
++    sopa = (65025u * sa) / den;
++    if(sopa >= 256u) sopa = 255u;
++    if((sa == 30u && (da == 17u || da == 51u || da == 68u || da == 136u || da == 221u)) ||
++       (sa == 51u && da == 153u) || (sa == 102u && da == 85u) ||
++       (sa == 153u && da == 51u) || (sa == 165u && da == 170u) ||
++       (sa == 180u && da == 153u) || (sa == 204u && da == 136u))
++      sopa -= 1u;
++  }
++  uint destalpha = 255u - ((255u - da) * (255u - sa)) / 255u;
++  return (alphaBlend(d, s, sopa) & 0x00ffffffu) | (destalpha << 24);
++}
+ uint applyBlend(uint d, uint s, uint a, int type, uint opa){
++  if(type == 12){
++    if(opa != 255u) return d; // _do table variant not used by this node
++    return alphaOnAlpha(d, s);
++  }
+   if(type == 1)
+   {
+     if(opa == 255u) return keepDestAlpha(d, s);
+@@ -148,6 +184,7 @@
+ uniform sampler2D uSrc;
+ uniform ivec4 uOp;    // dest x,y,w,h in surface space
+ uniform ivec4 uClip;  // source local clip 0,0,w,h
++uniform ivec4 uSrcOff; // projected raw-texture local clip origin; 0 for normal ops
+ uniform int uType;
+ uniform int uOpacity;
+ out vec4 oColor;
+@@ -155,7 +192,7 @@
+   int x = int(gl_FragCoord.x);
+   int y = int(gl_FragCoord.y);
+   if(x < uOp.x || x >= uOp.x + uOp.z || y < uOp.y || y >= uOp.y + uOp.w) discard;
+-  ivec2 sp = ivec2(x - uOp.x, y - uOp.y);
++  ivec2 sp = ivec2(x - uOp.x, y - uOp.y) + uSrcOff.xy;
+   if(sp.x < uClip.x || sp.x >= uClip.x + uClip.z || sp.y < uClip.y || sp.y >= uClip.y + uClip.w) discard;
+   uint d = packBGRA(fetchU(uDest, ivec2(x, y)));
+   uint s = packBGRA(fetchU(uSrc, sp));
+@@ -281,6 +318,18 @@
+ struct GlOp
+ {
+     bool petal = false;
++    // R022-S03: explicit projected op.  The node is rasterized by the shared
++    // raw-quad program into RawQuadTexture and then consumed by this same
++    // compositor without a readback or CPU node upload.  quad is four target
++    // pixel corners; src_c* is the original source rectangle; raw_w/raw_h is
++    // the full node texture size.  w/h is the drawn local-clip size and must
++    // equal clip_w/clip_h (this step exercises translation + local clip, no
++    // scaling); src_off_x/y is the raw-texture local clip origin.
++    bool projected = false;
++    const double *quad = nullptr;
++    int raw_w = 0, raw_h = 0;
++    double src_cx = 0, src_cy = 0, src_cw = 0, src_ch = 0;
++    int src_off_x = 0, src_off_y = 0; // projected raw-texture local clip origin
+     const SourceView *src = nullptr;
+     int dest_x = 0, dest_y = 0, w = 0, h = 0;
+     int type = 2, opacity = 255;
+@@ -429,6 +478,19 @@
+             if (!op.src || op.w <= 0 || op.h <= 0) { last_error = "bad op"; ok = false; break; }
+             if (op.dest_x < 0 || op.dest_y < 0 || op.dest_x + op.w > w || op.dest_y + op.h > h)
+             { last_error = "op out of surface"; ok = false; break; }
++            if (op.projected)
++            {
++                if (!op.quad || op.raw_w <= 0 || op.raw_h <= 0 || op.clip_w <= 0 || op.clip_h <= 0 ||
++                    op.w != op.clip_w || op.h != op.clip_h)
++                { last_error = "bad projected op"; ok = false; break; }
++                // Raster into RawQuadTexture first.  This call only uploads the
++                // original source; it does not read back and does not upload a
++                // CPU-rendered node.  It restores the caller's FBO/viewport, so
++                // the retained surface stays bound for the dirty-rect copy below.
++                if (!RasterRawQuad(*op.src, op.raw_w, op.raw_h, op.quad,
++                                   op.src_cx, op.src_cy, op.src_cw, op.src_ch))
++                { ok = false; break; }
++            }
+ 
+             // The op reads the destination, so copy the dirty rect to scratch
+             // first (a texture cannot be sampled while attached for writing).
+@@ -440,9 +502,18 @@
+             glBindFramebuffer(GL_FRAMEBUFFER, FboSurface);
+ 
+             glActiveTexture(GL_TEXTURE0);
+-            glBindTexture(GL_TEXTURE_2D, SrcTex);
+-            if (!Upload(*op.src))
+-            { last_error = "source upload"; ok = false; break; }
++            if (op.projected)
++            {
++                // The raw texture is consumed directly; do not upload the node
++                // (and do not bind SrcTex, which holds the original source).
++                glBindTexture(GL_TEXTURE_2D, RawTex);
++            }
++            else
++            {
++                glBindTexture(GL_TEXTURE_2D, SrcTex);
++                if (!Upload(*op.src))
++                { last_error = "source upload"; ok = false; break; }
++            }
+ 
+             if (op.petal)
+             {
+@@ -481,6 +552,9 @@
+             if (op.petal) glUniform1i(glGetUniformLocation(prog, "uPlan"), 2);
+             glUniform4i(glGetUniformLocation(prog, "uOp"), op.dest_x, op.dest_y, op.w, op.h);
+             glUniform4i(glGetUniformLocation(prog, "uClip"), op.clip_x, op.clip_y, op.clip_w, op.clip_h);
++            if (!op.petal)
++                glUniform4i(glGetUniformLocation(prog, "uSrcOff"),
++                            op.projected ? op.src_off_x : 0, op.projected ? op.src_off_y : 0, 0, 0);
+             glUniform1i(glGetUniformLocation(prog, "uType"), op.type);
+             glUniform1i(glGetUniformLocation(prog, "uOpacity"), op.opacity);
+             glUniform4f(glGetUniformLocation(prog, "uQuad"), -1.0f, -1.0f, 1.0f, 1.0f);
