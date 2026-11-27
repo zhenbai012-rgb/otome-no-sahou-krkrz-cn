@@ -1,0 +1,109 @@
+{
+  "schema": "night-preparation-audit-1",
+  "generated_utc": "2026-11-27T02:15:23.020090+00:00",
+  "not_before": "2026-11-28T01:00:00+08:00",
+  "production_modified_during_preparation": false,
+  "build_or_engine_executed": false,
+  "pending_delegates_observed": [],
+  "scheduled_tasks_observed_before_creation": [],
+  "native_files": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "exists": true,
+      "bytes": 339624,
+      "sha256": "fc2e749051e4aed4406b663ec10cfaf825e57bede441c5a9441ee938d6e2b3d2"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerBitmapIntf.cpp",
+      "exists": true,
+      "bytes": 121728,
+      "sha256": "9b8e47d0699057365584b5e6da2df803e89e305e389271acd2ecd0de1dc76ebb"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerManager.cpp",
+      "exists": true,
+      "bytes": 31489,
+      "sha256": "7ad4274fe4bc8376f6fbdd1526181f270755fa3a6ba7e94ab83984cce7184a63"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerManager.h",
+      "exists": true,
+      "bytes": 21347,
+      "sha256": "81dd99ec5d1684850432c014665836b1084ff542fe612492119deadbdc3ed5de"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "exists": true,
+      "bytes": 13838,
+      "sha256": "dc941f19ca0488c81f8a37d336cd063f41b3b437438225ecb64765182fa1cccc"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+      "exists": true,
+      "bytes": 26849,
+      "sha256": "0bcccae2809e98fb68276ac510eb2a95f52f37542929ba36a78b3c94e9958dfb"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "exists": true,
+      "bytes": 40461,
+      "sha256": "8d00235519affe7e9e89efca7fa36d1962f0971915850fd2836c0e0e4a2fffc6"
+    }
+  ],
+  "repos": [
+    {
+      "path": "D:\\Projects\\tsuki-otome",
+      "head": "3ffe2f311159864d5d793a7144082d464af98382",
+      "status_porcelain": "M AGENTS.md\n M tsuki-krkr-audit/STATE.json\n M tsuki-krkr-audit/docs/t3-collab/goal-map.md\n M tsuki-krkr-audit/docs/t3-collab/state.json\n?? .acl-report-r018/\n?? r008-android-build-1/\n?? r008-host-small-1/\n?? r008-host-small-verify.json\n?? r008-host-writefail-1/\n?? r008-host-writefail-verify.json\n?? r008-r007-current-incomplete.json\n?? r008-r007-current-strict.json\n?? r008-r007-export.json\n?? r008-r007-identity.json\n?? r008-r007-old-incomplete.json\n?? r008-selftest-62.json\n?? r009-work/\n?? r010-android-20261126-1/\n?? r010-host-syntax-3.json\n?? r010-host-syntax-3/\n?? r010-native-work/\n?? tsuki-krkr-audit/docs/t3-collab/NIGHT-PLAN-2026-11-28.md\n?? tsuki-krkr-audit/docs/t3-collab/R022-task-dsh-2026-11-28.md\n?? tsuki-krkr-audit/docs/t3-collab/R023-task-dsh-2026-11-28.md\n?? tsuki-krkr-audit/docs/t3-collab/USER-DECISION-2026-11-27-krkrz-gpu-night.md\n?? tsuki-krkr-audit/r018-work/\n?? tsuki-krkr-audit/r019-work/"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev",
+      "head": "21d20e9745e13c9ffe68ae2eb012548afe73aaa8",
+      "status_porcelain": "M cmake/CommonExternals.cmake\n M src/core"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core",
+      "head": "7d91ba56bcfe241df349b01badd915a156bc47cf",
+      "status_porcelain": "M CMakeLists.txt\n M common/base/StorageIntf.cpp\n M common/visual/GraphicsLoaderIntf.cpp\n M common/visual/LayerIntf.cpp\n M common/visual/LayerManager.cpp\n M common/visual/LayerManager.h\n M common/visual/LoadPNG.cpp\n M common/visual/TransIntf.cpp\n M sdl3/base/storage.cpp\n M sdl3/visual/SDLOGLDrawDevice.cpp\n M vcpkg.json\n?? common/visual/packed_image.h\n?? common/visual/packed_image_tvp.h\n?? common/visual/tsuki_qlie_quad.h\n?? common/visual/tsuki_qlie_rule_blend.h\n?? common/visual/tsuki_title_gpu.h\n?? common/visual/tsuki_title_gpu_gl.h"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_android",
+      "head": "eff2b17b5df37af29681cc4872da6b5b0bd94d63",
+      "status_porcelain": "M app/build.gradle\n M app/src/main/AndroidManifest.xml\n M app/src/main/cpp/CMakeLists.txt\n M app/src/main/cpp/vcpkg.json\n M app/src/main/java/jp/wamsoft/krkrz/BootstrapActivity.java\n M app/src/main/java/jp/wamsoft/krkrz/KrkrzActivity.java\n M app/src/main/res/layout/krkrz_drawer.xml\n M gradle/gradle-daemon-jvm.properties\n M gradle/wrapper/gradle-wrapper.properties\n?? app/src/main/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java"
+    }
+  ],
+  "readme": "Preparation hashes are a drift detector, not acceptance of sealed R021 code or proof of stable v35 source. Recheck at actual dispatch.",
+  "task_files": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\NIGHT-PLAN-2026-11-28.md",
+      "sha256": "2cde54470ff3a3f031193abf87c1e42de648f24fe869c8fdad2c40c0226264f9",
+      "bytes": 15084
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\USER-DECISION-2026-11-27-krkrz-gpu-night.md",
+      "sha256": "bc2cc50c0ff5447459442de37fe72ef5948215519ec3309772da2748bfecbe89",
+      "bytes": 3510
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-task-dsh-2026-11-28.md",
+      "sha256": "8d0c525028448ce66ba008c21e10547e95129a04c6f8b5e5a380855d10c32419",
+      "bytes": 6635
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R023-task-dsh-2026-11-28.md",
+      "sha256": "6289c8f092d4e6b44bf2f1490e2974a5e541a47da712441b0e06c9d528e185d6",
+      "bytes": 3754
+    }
+  ],
+  "provider_identity_last_completed_task": {
+    "round": "R021",
+    "status": "completed",
+    "providerInstanceId": "deepseek-harness",
+    "driverKind": "acpRegistry",
+    "model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+    "options": [],
+    "executedModel": null,
+    "hasPendingChildRuns": false,
+    "note": "Verified using terminal task_status, not a new capabilities call; recheck at actual launch on error. No task dispatched during preparation."
+  }
+}

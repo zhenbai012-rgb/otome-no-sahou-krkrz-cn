@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_date": "2026-11-26",
+  "updated_date": "2026-11-27",
   "project_root": "D:/Projects/tsuki-otome",
   "artifact_root": "D:/Dev/TsukiAndroid",
   "goal_map": "docs/t3-collab/goal-map.md",
-  "authoritative_scope": "docs/t3-collab/R021-task-dsh-2026-11-27.md",
+  "authoritative_scope": "docs/t3-collab/NIGHT-PLAN-2026-11-28.md",
   "parent_thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3",
   "roles": {
     "spec_review": "codex:gpt-6.1-sol/high",
     "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
   },
-  "phase": "direct_GPU_stopped_two_rounds_no_equivalent_hotspot",
-  "dispatch_client_request_id": "tsuki-R021-final-title-direct-GPU-dsh-flash1017",
-  "current_round": "R021",
+  "phase": "night_gpu_plan_prepared_not_started",
+  "dispatch_client_request_id": null,
+  "current_round": "R022",
   "active_writer_task": null,
   "active_writer_thread": null,
   "rounds": [
@@ -445,6 +445,24 @@
       "implementation_commit": "9f2cf9f",
       "report": "docs/t3-collab/R021-report-2026-11-27.md",
       "final_document_commit": "ba69883"
+    },
+    {
+      "round": "R022",
+      "task": "docs/t3-collab/R022-task-dsh-2026-11-28.md",
+      "status": "prepared_not_dispatched",
+      "task_id": null,
+      "thread_id": null,
+      "source_baseline_commit": null,
+      "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+      "not_before": "2026-11-28T01:00:00+08:00"
+    },
+    {
+      "round": "R023",
+      "task": "docs/t3-collab/R023-task-dsh-2026-11-28.md",
+      "status": "conditional_not_dispatched",
+      "activation_requires": "R022 independently accepted real GPU hit, full RGBA/events/fallback",
+      "task_id": null,
+      "thread_id": null
     }
   ],
   "preflight": {
@@ -632,5 +650,25 @@
     "sha256": "3edc6500a4a80aaba09863f8ff45aa38eae7e3ac8e1de113a34914d5fb8d7385",
     "status": "experimental_do_not_package_as_accepted_runtime"
   },
-  "last_user_confirmed_normal_title_version_code": 34
+  "last_user_confirmed_normal_title_version_code": 34,
+  "night_execution": {
+    "status": "prepared_not_scheduled",
+    "authorization": "docs/t3-collab/USER-DECISION-2026-11-27-krkrz-gpu-night.md",
+    "plan": "docs/t3-collab/NIGHT-PLAN-2026-11-28.md",
+    "not_before": "2026-11-28T01:00:00+08:00",
+    "not_before_utc": "2026-11-27T17:00:00Z",
+    "stop_new_dispatch_after": "2026-11-28T08:00:00+08:00",
+    "hard_stop": "2026-11-28T09:00:00+08:00",
+    "late_start_cutoff": "2026-11-28T03:00:00+08:00",
+    "scheduled_task_id": null,
+    "source_baseline_at_preparation": "3ffe2f311159864d5d793a7144082d464af98382",
+    "active_writer": null,
+    "next_dispatch_client_request_id": "tsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+    "scope": "krkrz hotspot GPU pixel operations and ordered composition; title first; shutter only after core review; no Kirikiroid2",
+    "max_sequential_implementation_tasks": 2,
+    "default_gpu_enabled": false,
+    "pixel_tolerance": 0,
+    "android_verified": false
+  },
+  "previous_dispatch_client_request_id": "tsuki-R021-final-title-direct-GPU-dsh-flash1017"
 }
