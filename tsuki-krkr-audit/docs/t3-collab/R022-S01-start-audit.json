@@ -1,0 +1,57 @@
+{
+  "checked_at_utc": "2026-11-27T15:34:39.506001+00:00",
+  "source_baseline_commit": "c054ec3df1f53caecd473336b8a97611ff110926",
+  "pending_delegates_observed": [],
+  "old_schedule_enabled": false,
+  "native_files_before": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "exists": true,
+      "sha256": "fc2e749051e4aed4406b663ec10cfaf825e57bede441c5a9441ee938d6e2b3d2"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerBitmapIntf.cpp",
+      "exists": true,
+      "sha256": "9b8e47d0699057365584b5e6da2df803e89e305e389271acd2ecd0de1dc76ebb"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerManager.cpp",
+      "exists": true,
+      "sha256": "7ad4274fe4bc8376f6fbdd1526181f270755fa3a6ba7e94ab83984cce7184a63"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerManager.h",
+      "exists": true,
+      "sha256": "81dd99ec5d1684850432c014665836b1084ff542fe612492119deadbdc3ed5de"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "exists": true,
+      "sha256": "dc941f19ca0488c81f8a37d336cd063f41b3b437438225ecb64765182fa1cccc"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+      "exists": true,
+      "sha256": "ac17da03aab72df95e8362839497aa79aa3bcb371d534f83dcf6113afeba6dd6"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "exists": true,
+      "sha256": "8d00235519affe7e9e89efca7fa36d1962f0971915850fd2836c0e0e4a2fffc6"
+    }
+  ],
+  "tjs_files_before": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+      "sha256": "0286a14bb46726195ac2770779a9de245ec85f6dbcaba11c1c7d1268b38bef15",
+      "bytes": 41836
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_title.ks",
+      "sha256": "9651c07304efbeb075ef5a38985db4151a9ce7789d35d289047035f436a33e03",
+      "bytes": 22262
+    }
+  ],
+  "task_sha256": "a115972122ada5d4cefaaf4e0082e2acada76ba64b1705f8cd51f14300a0fa5c",
+  "production_modified_by_GPT": false
+}
