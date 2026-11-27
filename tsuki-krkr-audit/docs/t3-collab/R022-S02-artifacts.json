@@ -1,0 +1,317 @@
+{
+ "round": "R022-S02",
+ "title": "一个真实投影花瓣的 GPU 原始节点光栅",
+ "verdict": "PROJECTED_NODE_RASTER_VERIFIED",
+ "verdict_scope": "single real projected node raw RGBA raster only; not full title GPU, not composition, not Android/performance",
+ "gpu_default": false,
+ "android_verified": false,
+ "full_title_gpu": false,
+ "apk": null,
+ "identity": {
+  "task": "docs/t3-collab/R022-S02-task-dsh-2026-11-28.md",
+  "task_baseline_commit": "f41555f",
+  "source_baseline_commit": "7683cabdea1faadb17c4e4b37ef92405c1073c10",
+  "task_id": "node:delegated-task:command%3Amcp%3Affb2927e-c7a5-43b3-9cca-96ff24285ce9%3Athread-send%3Atsuki-R022-S02-projected-node-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "file": "common/visual/tsuki_title_gpu_gl.h",
+  "repo_root": "D:/Dev/TsukiAndroid/krkrz_dev/src/core",
+  "before": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s02-before\\tsuki_title_gpu_gl.h.before",
+   "bytes": 27798,
+   "sha256": "ac17da03aab72df95e8362839497aa79aa3bcb371d534f83dcf6113afeba6dd6"
+  },
+  "after": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+   "bytes": 39964,
+   "sha256": "02da02dcafeb2c0ed29b69eaef832e3a430e8851a429557df955c863ad33a0a2"
+  },
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S02-native-raw-quad.patch",
+   "bytes": 14142,
+   "sha256": "8b4c7bc082c7b85597fd30af6212a9f18c5add2f2a9870d6996c60127bd59baf"
+  },
+  "apply_command": "git -c core.autocrlf=false apply -p1 tsuki-krkr-audit/docs/t3-collab/R022-S02-native-raw-quad.patch",
+  "apply_verified_byte_exact": true,
+  "reverse_verified_byte_exact": true,
+  "other_native_files_modified": [],
+  "native_file_committed": false,
+  "note": "native core submodule is user dirty/untracked; the patch is the reviewable production diff",
+  "production_diff_commit": "0d001c897ee541c486649766edfe75242a95be55",
+  "test_commit": "0d001c897ee541c486649766edfe75242a95be55",
+  "commit_note": "commit contains the reviewable patch + harness; the native core submodule itself remains user dirty/uncommitted"
+ },
+ "input_fixture": {
+  "origin": "S01 new-rec-4500 first registration node=3",
+  "source": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-4500\\s01cap\\rsrc_4500_0.bmp",
+   "bytes": 20910,
+   "sha256": "ed4beaa43ae06dc0972f0d17fafe5d150270c153cf1501f59d86c26e465d6d22"
+  },
+  "source_size": [
+   79,
+   66
+  ],
+  "rect": [
+   0,
+   0,
+   79,
+   66
+  ],
+  "clip": [
+   1169,
+   684,
+   1226,
+   707
+  ],
+  "target": [
+   57,
+   23
+  ],
+  "pts_absolute": [
+   1169.82413403235,
+   695.76047482236,
+   1209.56498291589,
+   684.416800970168,
+   1225.53498063149,
+   695.195485547374,
+   1186.04689281159,
+   706.118813525955
+  ],
+  "xy_relative": [
+   0.82413403235,
+   11.76047482236,
+   40.56498291589,
+   0.416800970168,
+   56.53498063149,
+   11.195485547374,
+   17.04689281159,
+   22.118813525955
+  ],
+  "nonaffine_residual": [
+   -0.2527610636399942,
+   0.42034587361099796
+  ],
+  "precision_note": "CPU reference uses the decimal trace values as double; GPU uniforms/shaders are 32-bit float. Same parsed constants feed both; this is the decimal/float boundary, not a changed UV/epsilon."
+ },
+ "cpu_reference": {
+  "header": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_qlie_quad.h",
+   "bytes": 2879,
+   "sha256": "e14851592a138e40eeab48db11b1567cc09dc951770860f100a325dfcbcc52f8"
+  },
+  "call": "TsukiQlieQuad(dst, 57*4, 57, 23, src, 79*4, 79, 66, 0,0,79,66, xy_relative)",
+  "output": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s02\\r022s02_cpu.rgba",
+   "bytes": 5244,
+   "sha256": "7ba50279cbb173d6a961e25c5c6b22665d0170d2eb0015b8fcccc463dd559fc2"
+  }
+ },
+ "gpu": {
+  "production_header": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+   "bytes": 39964,
+   "sha256": "02da02dcafeb2c0ed29b69eaef832e3a430e8851a429557df955c863ad33a0a2"
+  },
+  "shared_shader_source": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s02\\raw_es3.frag",
+   "bytes": 5182,
+   "sha256": "57727222fd6c110ba397061ba12f8585538914d6e3d02359a167b9c160f51850"
+  },
+  "shared_shader_note": "kGlesHeader + kBlendCommon + kRawQuadBody; the same body is compiled by the desktop GL harness and by the Android GLES path",
+  "harness_source": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s02\\r022s02_raw_harness.cpp",
+   "bytes": 12326,
+   "sha256": "f31b9bc98edd1f3bd9679dbcbd2aef3a5616af242ee4f5eda90c0355dd2c35b6"
+  },
+  "harness_exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s02\\r022s02_raw_harness.exe",
+   "bytes": 145068,
+   "sha256": "bc8c30fb0257122416a95caa9d64a2f6ca026bc398b2a3dc2e735d14f5b43b6a"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2",
+   "glsl": "4.60 NVIDIA"
+  },
+  "programs_before": 1,
+  "programs_after": 2,
+  "raw_draws": 2,
+  "raw_readbacks": 1,
+  "gl_errors": 0,
+  "uploads": 1,
+  "upload_bytes": 20856,
+  "output": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s02\\r022s02_gpu.rgba",
+   "bytes": 5244,
+   "sha256": "7ba50279cbb173d6a961e25c5c6b22665d0170d2eb0015b8fcccc463dd559fc2"
+  },
+  "no_cpu_precompute": "only the 79x66 source texture is uploaded (20,856 B); no per-pixel plan/CPU-rendered bitmap is uploaded",
+  "no_gpu_cpu_gpu": "one independent readback after the two GPU draws; no re-upload"
+ },
+ "result": {
+  "size": [
+   57,
+   23
+  ],
+  "bytes": 5244,
+  "diff_pixels": 0,
+  "max_channel_difference": 0,
+  "bbox": null,
+  "alpha": {
+   "distinct": 86,
+   "min": 0,
+   "max": 255,
+   "zero": 918,
+   "opaque255": 201,
+   "transparent_nonzero_rgb": 206
+  },
+  "alpha_histogram": {
+   "0": 918,
+   "1": 11,
+   "2": 10,
+   "3": 13,
+   "4": 8,
+   "5": 7,
+   "6": 5,
+   "7": 6,
+   "8": 4,
+   "9": 3,
+   "10": 5,
+   "11": 2,
+   "12": 4,
+   "13": 5,
+   "14": 7,
+   "15": 2,
+   "16": 1,
+   "17": 3,
+   "18": 2,
+   "19": 1,
+   "20": 3,
+   "21": 1,
+   "22": 2,
+   "23": 5,
+   "24": 2,
+   "25": 3,
+   "27": 1,
+   "28": 1,
+   "29": 2,
+   "30": 2,
+   "31": 2,
+   "32": 1,
+   "33": 3,
+   "34": 2,
+   "36": 1,
+   "37": 1,
+   "38": 2,
+   "39": 4,
+   "40": 3,
+   "42": 1,
+   "44": 1,
+   "45": 1,
+   "46": 1,
+   "48": 1,
+   "49": 2,
+   "53": 1,
+   "58": 3,
+   "67": 1,
+   "68": 1,
+   "71": 1,
+   "83": 1,
+   "90": 1,
+   "93": 1,
+   "95": 1,
+   "96": 1,
+   "99": 1,
+   "101": 1,
+   "105": 1,
+   "113": 1,
+   "137": 1,
+   "138": 1,
+   "148": 1,
+   "151": 1,
+   "158": 1,
+   "177": 1,
+   "182": 1,
+   "189": 1,
+   "190": 1,
+   "200": 1,
+   "212": 1,
+   "214": 1,
+   "219": 1,
+   "225": 1,
+   "229": 2,
+   "230": 1,
+   "233": 1,
+   "236": 1,
+   "237": 1,
+   "242": 1,
+   "244": 1,
+   "247": 1,
+   "249": 1,
+   "252": 3,
+   "253": 1,
+   "254": 1,
+   "255": 201
+  },
+  "cpu_gpu_identical": true,
+  "projected_not_affine": "A+C-B-D residual is nonzero (-0.252761063640, 0.420345873611); two triangle passes, not one affine/homography"
+ },
+ "commands": [
+  {
+   "command": "g++ -O2 -std=c++17 -DTSUKI_TITLE_GL_DESKTOP -o .local/r022s02/r022s02_raw_harness.exe tsuki-krkr-audit/docs/t3-collab/r022s02/r022s02_raw_harness.cpp -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual -lopengl32 -lgdi32 -luser32",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s02/r022s02_raw_harness.exe --src tsuki-krkr-audit/r019-work/run/r022s01-new-rec-4500/s01cap/rsrc_4500_0.bmp --out .local/r022s02",
+   "exit_code": 0
+  },
+  {
+   "command": "git -c core.autocrlf=false apply -p1 --check <R022-S02-native-raw-quad.patch>",
+   "exit_code": 0
+  }
+ ],
+ "run_log": {
+  "path": "D:\\Projects\\tsuki-otome\\.local\\r022s02\\run.log",
+  "bytes": 742,
+  "sha256": "3ae8d0980143ef41301a1679a6f759b327053885140f86e977a1a8d7138b79dc"
+ },
+ "run_log_lines": [
+  "QUAD A+C-B-D residual -0.252761063640 0.420345873611 (non-affine if nonzero)",
+  "GL 4.6.0 NVIDIA 616.56 | NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2 | programs_before=1",
+  "PROGRAMS after=2 RAW_DRAWS=2 RAW_READBACKS=1 UPLOADS=1 UPLOAD_BYTES=20856",
+  "GLSL 4.60 NVIDIA",
+  "RASTER ok=1 size=57x23 draws=2 readbacks=1 gl_errors=0 diff=0 max=0 bbox=57,23--1,-1",
+  "ALPHA distinct cpu=86 gpu=86"
+ ],
+ "not_run": [
+  "Layer native registration/consumption of this raw method",
+  "full title GPU frame, composition, blend, opacity, fallback",
+  "Android GLES compile/device pixels/performance",
+  "APK/packaging",
+  "other nodes or poses",
+  "sound/event integration (not applicable to the raw node)"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s02",
+  "before_dir": "D:\\Projects\\tsuki-otome\\.local\\r022s02-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S02-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s02/r022s02_raw_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S02-native-raw-quad.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S02-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S02-artifacts.json"
+ ],
+ "not_committed": [
+  "native core source tree (user dirty; patch is the production diff)",
+  ".local/r022s02 and .local/r022s02-before evidence",
+  "GPT task/state/review/dispatch/policy files",
+  "old untracked work directories/media/APK"
+ ]
+}
