@@ -1,6 +1,6 @@
 # 目标映射与证据边界
 
-R022-S03独立复核接受单个projected GPU纹理直连共享合成器，实际调用拦截证实中间零回读，完整小画布与当前C参考核四通道相同；未证明实际标题face/最终层序/设备性能。主线程小修已拒绝不支持opacity。当前S04把type12改查引擎实际alpha表，去掉平台浮点特例硬编码，之后再推进真实native接入。GPU默认false，G05未完成，无APK。
+R022-S04独立复核接受GPU查询实际CPU两张alpha表与有限生命周期，GPT小修备用纹理失败重试及上传偏移；S03单节点GPU纹理直连合成已接受。当前S05只接真实projected叶的TJS/native登记描述，返回“已记录未替换”，保留CPU绘制；不接完整标题消费。实际目标face/层序/回退/Android性能仍未验证，GPU默认false，G05未完成，无APK。
 
 R022-S02已独立接受一个真实投影节点GPU原始光栅（全部四通道，含透明RGB，独立重编执行通过），非整标题/Android/性能。S01真实叶登记与CPU不变性已接受；child depth1000/simple plan4、容器depth0，旧generic前提已纠正。当前S03仅做该GPU节点纹理直连合成，中间零回读；真实Layer接入/全帧与手机仍未完成，复用原DSH线程。G05仍未完成，GPU默认false，不把单节点当成已解决标题卡顿。
 

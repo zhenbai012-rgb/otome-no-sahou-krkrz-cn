@@ -1,0 +1,87 @@
+{
+  "verdict": "ACCEPT_RUNTIME_ALPHA_TABLE_GPU_WITH_PARENT_SMALL_FIX",
+  "checked": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04-before\\tsuki_title_gpu_gl.h.before",
+      "sha256": "b547de2d16c22c42275d33dab26343f1666af88868a15540de0e2fc55960b322"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S04-native-alpha-tables.patch",
+      "sha256": "2622a6befec42adbb1b7edd4f08edaaea4368887963f81cc5f97ab2295996aa9"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tvpgl.c",
+      "sha256": "ac6e084c84c5012161a660f58bc500e91bc03daf554b57c5095b455111846947"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_variation.h",
+      "sha256": "af7252e3fbe5898997fe02c34612e05f5cb7b6180f84389e6c56e6f2d76a31b4"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_functor_c.h",
+      "sha256": "6bcd459b39e2a840d68c95799735abd97f8107acdaadb9cce2c61baf0327d089"
+    }
+  ],
+  "patches_forward_reverse_byte_exact": true,
+  "parent_fix": {
+    "before_sha256": "3cd30970b1300f9e578531ece902ac032e4816785ade78eaf084571d7ec42612",
+    "after_sha256": "f9034da74105ebcde7e80744189a9bee0f1f53722f3747b7285b0c1acfbd77a0",
+    "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+    "fix": "zero/restore fallback pixel unpack offsets; delete failed fallback texture before retry"
+  },
+  "cases": [
+    {
+      "mode": "desktop",
+      "case": "case1_opaque",
+      "bytes": 38400,
+      "sha256": "ca90c9069a97589fd7e3bf7fa444cb694f4b8c3018691807bca56edf6fde4829",
+      "diff_pixels": 0
+    },
+    {
+      "mode": "desktop",
+      "case": "case2_alpha_clip",
+      "bytes": 38400,
+      "sha256": "d13253b7a18b5932b1279e7b9179bca7ea732ab4cea1e91e25aa0f92c8aa26e8",
+      "diff_pixels": 0
+    },
+    {
+      "mode": "desktop",
+      "case": "alpha256_gpu",
+      "bytes": 262144,
+      "sha256": "ede073a84c5eb77da5c1f953e135865d74870143b7e9e981eb4b44c23b8711f3",
+      "diff_pixels": 0
+    },
+    {
+      "mode": "gles_source_on_desktop_driver",
+      "case": "case1_opaque",
+      "bytes": 38400,
+      "sha256": "ca90c9069a97589fd7e3bf7fa444cb694f4b8c3018691807bca56edf6fde4829",
+      "diff_pixels": 0
+    },
+    {
+      "mode": "gles_source_on_desktop_driver",
+      "case": "case2_alpha_clip",
+      "bytes": 38400,
+      "sha256": "d13253b7a18b5932b1279e7b9179bca7ea732ab4cea1e91e25aa0f92c8aa26e8",
+      "diff_pixels": 0
+    },
+    {
+      "mode": "gles_source_on_desktop_driver",
+      "case": "alpha256_gpu",
+      "bytes": 262144,
+      "sha256": "ede073a84c5eb77da5c1f953e135865d74870143b7e9e981eb4b44c23b8711f3",
+      "diff_pixels": 0
+    }
+  ],
+  "logs": {
+    "desktop": "CPU_TABLES sopa=00630020 neg=00620020\r\nGL 4.6.0 NVIDIA 616.56 | NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2 | programs_before=1\r\ncase1_opaque ok=1 cpu_diff=0 programs=2 background_upload=1 node_cpu_upload=0 uploads_delta=1 upload_bytes_delta=20856 raw_draws_delta=2 draws_delta=1 raw_readbacks_delta=0 readpixels_during=0 getteximage_during=0 finish_during=0 teximage_calls=4 texsubimage_calls=0 final_readpixels=1 gl_errors=0 first_bytes=002040ff\r\ncase2_alpha_clip ok=1 cpu_diff=0 programs=2 background_upload=1 node_cpu_upload=0 uploads_delta=1 upload_bytes_delta=20856 raw_draws_delta=2 draws_delta=1 raw_readbacks_delta=0 readpixels_during=0 getteximage_during=0 finish_during=0 teximage_calls=0 texsubimage_calls=1 final_readpixels=1 gl_errors=0 first_bytes=070b1300\r\nalpha256 ok=1 cpu_diff=0 table_uploads_total=1 table_bytes_total=131072 readpixels_during=0 getteximage_during=0 finish_during=0 teximage_calls=1 texsubimage_calls=0 gl_errors=0\r\nreinit ok=1 table_uploads=1 table_bytes=131072 gl_errors=0\r\ntable_swap ok=1 uploads_delta=1 bytes_total=262144\r\nmissing_table accepted=0 draws_delta=0\r\nopacity128 accepted=0 draws_delta=0\r\nnormal_no_table accepted=1 draws_delta=1 gl_errors=0\r\nSUMMARY uploads_after_cases=1 bytes_after_cases=131072 uploads_after_256=1\r\nGPT_FALLBACK first=0 second=1 attempts=2 restored=1 bad_unpack=0\r\nGPT_SAME_RENDERER_RELEASE ok=1 uploads_delta=1\r\n",
+    "gles_source_on_desktop_driver": "CPU_TABLES sopa=00fd0020 neg=00fc0020\r\nGL 4.6.0 NVIDIA 616.56 | NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2 | programs_before=1\r\ncase1_opaque ok=1 cpu_diff=0 programs=2 background_upload=1 node_cpu_upload=0 uploads_delta=1 upload_bytes_delta=20856 raw_draws_delta=2 draws_delta=1 raw_readbacks_delta=0 readpixels_during=0 getteximage_during=0 finish_during=0 teximage_calls=4 texsubimage_calls=0 final_readpixels=1 gl_errors=0 first_bytes=002040ff\r\ncase2_alpha_clip ok=1 cpu_diff=0 programs=2 background_upload=1 node_cpu_upload=0 uploads_delta=1 upload_bytes_delta=20856 raw_draws_delta=2 draws_delta=1 raw_readbacks_delta=0 readpixels_during=0 getteximage_during=0 finish_during=0 teximage_calls=0 texsubimage_calls=1 final_readpixels=1 gl_errors=0 first_bytes=070b1300\r\nalpha256 ok=1 cpu_diff=0 table_uploads_total=1 table_bytes_total=131072 readpixels_during=0 getteximage_during=0 finish_during=0 teximage_calls=1 texsubimage_calls=0 gl_errors=0\r\nreinit ok=1 table_uploads=1 table_bytes=131072 gl_errors=0\r\ntable_swap ok=1 uploads_delta=1 bytes_total=262144\r\nmissing_table accepted=0 draws_delta=0\r\nopacity128 accepted=0 draws_delta=0\r\nnormal_no_table accepted=1 draws_delta=1 gl_errors=0\r\nSUMMARY uploads_after_cases=1 bytes_after_cases=131072 uploads_after_256=1\r\nGPT_FALLBACK first=0 second=1 attempts=2 restored=1 bad_unpack=0\r\nGPT_SAME_RENDERER_RELEASE ok=1 uploads_delta=1\r\n"
+  },
+  "gles_source_validation": "#version300es compiled and executed by NVIDIA desktop GL ES compatibility; not Android GLES driver/device",
+  "not_verified": [
+    "real title/native dispatch",
+    "Android/native binding",
+    "full-frame/fallback",
+    "performance/APK"
+  ]
+}

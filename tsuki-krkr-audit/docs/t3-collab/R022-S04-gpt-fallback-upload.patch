@@ -1,0 +1,34 @@
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -900,4 +900,8 @@
+         GLint active = GL_TEXTURE0, align = 4, prev3 = 0;
++        GLint unpack_row = 0, unpack_px = 0, unpack_rows = 0;
+         glGetIntegerv(GL_ACTIVE_TEXTURE, &active);
+         glGetIntegerv(GL_UNPACK_ALIGNMENT, &align);
++        glGetIntegerv(GL_UNPACK_ROW_LENGTH, &unpack_row);
++        glGetIntegerv(GL_UNPACK_SKIP_PIXELS, &unpack_px);
++        glGetIntegerv(GL_UNPACK_SKIP_ROWS, &unpack_rows);
+         glActiveTexture(GL_TEXTURE3);
+@@ -912,7 +916,21 @@
+         glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
++        glPixelStorei(GL_UNPACK_ROW_LENGTH, 0);
++        glPixelStorei(GL_UNPACK_SKIP_PIXELS, 0);
++        glPixelStorei(GL_UNPACK_SKIP_ROWS, 0);
+         glTexImage2D(GL_TEXTURE_2D, 0, GL_RG8UI, 1, 1, 0, GL_RG_INTEGER, GL_UNSIGNED_BYTE, zero);
++        GLenum upload_err = glGetError();
++        if (upload_err != GL_NO_ERROR)
++        {
++            glDeleteTextures(1, &AlphaFallbackTex);
++            AlphaFallbackTex = 0;
++            stats.gl_errors++;
++            last_error = "alpha fallback upload failed";
++        }
+         glPixelStorei(GL_UNPACK_ALIGNMENT, align);
++        glPixelStorei(GL_UNPACK_ROW_LENGTH, unpack_row);
++        glPixelStorei(GL_UNPACK_SKIP_PIXELS, unpack_px);
++        glPixelStorei(GL_UNPACK_SKIP_ROWS, unpack_rows);
+         glBindTexture(GL_TEXTURE_2D, prev3);
+         glActiveTexture(active);
+-        return glGetError() == GL_NO_ERROR;
++        return upload_err == GL_NO_ERROR;
+     }

@@ -1,0 +1,6 @@
+{
+  "before_sha256": "3cd30970b1300f9e578531ece902ac032e4816785ade78eaf084571d7ec42612",
+  "after_sha256": "f9034da74105ebcde7e80744189a9bee0f1f53722f3747b7285b0c1acfbd77a0",
+  "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+  "fix": "zero/restore fallback pixel unpack offsets; delete failed fallback texture before retry"
+}
