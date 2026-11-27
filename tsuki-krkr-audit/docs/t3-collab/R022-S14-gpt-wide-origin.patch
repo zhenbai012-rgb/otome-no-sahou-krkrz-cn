@@ -1,0 +1,39 @@
+--- a/common/visual/tsuki_title_root_self.h
++++ b/common/visual/tsuki_title_root_self.h
+@@ -6,0 +7 @@
++#include <limits>
+@@ -41,2 +42,13 @@
+-    out.logical_x = in.logical_x + in.logical_delta_x;
+-    out.logical_y = in.logical_y + in.logical_delta_y;
++    const int64_t lx = static_cast<int64_t>(in.logical_x) + in.logical_delta_x;
++    const int64_t ly = static_cast<int64_t>(in.logical_y) + in.logical_delta_y;
++    const int64_t lo = std::numeric_limits<int>::min();
++    const int64_t hi = std::numeric_limits<int>::max();
++    if (lx < lo || lx > hi || ly < lo || ly > hi ||
++        (in.logical_w > 0 && lx + in.logical_w > hi) ||
++        (in.logical_h > 0 && ly + in.logical_h > hi))
++    {
++        out.kind = RootSelfKind::Unsupported;
++        return out;
++    }
++    out.logical_x = static_cast<int>(lx);
++    out.logical_y = static_cast<int>(ly);
+@@ -61,4 +73,9 @@
+-    const int cr_x = in.logical_x - in.image_left;
+-    const int cr_y = in.logical_y - in.image_top;
+-    out.src_x = cr_x;
+-    out.src_y = cr_y;
++    const int64_t cr_x = static_cast<int64_t>(in.logical_x) - in.image_left;
++    const int64_t cr_y = static_cast<int64_t>(in.logical_y) - in.image_top;
++    if (in.has_main && (cr_x < lo || cr_x > hi || cr_y < lo || cr_y > hi))
++    {
++        out.kind = RootSelfKind::Unsupported;
++        return out;
++    }
++    out.src_x = in.has_main ? static_cast<int>(cr_x) : 0;
++    out.src_y = in.has_main ? static_cast<int>(cr_y) : 0;
+@@ -67,2 +84,2 @@
+-    const bool dest_exact = in.dest_x + in.logical_w <= in.dest_w &&
+-                            in.dest_y + in.logical_h <= in.dest_h;
++    const bool dest_exact = static_cast<int64_t>(in.dest_x) + in.logical_w <= in.dest_w &&
++                            static_cast<int64_t>(in.dest_y) + in.logical_h <= in.dest_h;
