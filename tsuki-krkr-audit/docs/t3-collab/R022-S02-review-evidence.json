@@ -1,0 +1,60 @@
+{
+  "verdict": "ACCEPT_SINGLE_PROJECTED_NODE_RAW_RASTER_ONLY",
+  "hashes_verified": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022s02-before\\tsuki_title_gpu_gl.h.before",
+      "bytes": 27798,
+      "sha256": "ac17da03aab72df95e8362839497aa79aa3bcb371d534f83dcf6113afeba6dd6"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+      "bytes": 39964,
+      "sha256": "02da02dcafeb2c0ed29b69eaef832e3a430e8851a429557df955c863ad33a0a2"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S02-native-raw-quad.patch",
+      "bytes": 14142,
+      "sha256": "8b4c7bc082c7b85597fd30af6212a9f18c5add2f2a9870d6996c60127bd59baf"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-4500\\s01cap\\rsrc_4500_0.bmp",
+      "bytes": 20910,
+      "sha256": "ed4beaa43ae06dc0972f0d17fafe5d150270c153cf1501f59d86c26e465d6d22"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_qlie_quad.h",
+      "bytes": 2879,
+      "sha256": "e14851592a138e40eeab48db11b1567cc09dc951770860f100a325dfcbcc52f8"
+    }
+  ],
+  "input_bound_to_original_S01_registration": true,
+  "independent_rebuild_command": "g++ -O2 -std=c++17 -DTSUKI_TITLE_GL_DESKTOP -o .local/r022s02/r022s02_gpt_harness.exe tsuki-krkr-audit/docs/t3-collab/r022s02/r022s02_raw_harness.cpp -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual -lopengl32 -lgdi32 -luser32",
+  "independent_rebuild_exit": 0,
+  "independent_execution_exit": 0,
+  "rebuild_binary_sha256": "dd3efcd2b7d1b7bd792a32973c82aae265c9ff90bc37801c6272652800ca5b8c",
+  "output_bytes": 5244,
+  "cpu_gpu_and_independent_rerun_identical": true,
+  "sha256": "7ba50279cbb173d6a961e25c5c6b22665d0170d2eb0015b8fcccc463dd559fc2",
+  "channel_storage": "BGRA native memory order; .rgba filename does not imply swizzle; all four channels compared",
+  "diff_pixels": 0,
+  "max_channel_diff": 0,
+  "alpha_distinct": 86,
+  "alpha_min": 0,
+  "alpha_max": 255,
+  "alpha_zero_count": 918,
+  "transparent_nonzero_rgb_count": 206,
+  "forward_and_reverse_patch_byte_exact": true,
+  "not_verified": [
+    "other quads or full-precision game arguments",
+    "GLES compilation or Android",
+    "Layer registration/consumption",
+    "composition/blend",
+    "whole frame/fallback",
+    "performance/APK"
+  ],
+  "code_review_limits": [
+    "double CPU vs float GPU can diverge for other inputs",
+    "raw operation currently uploads its source each call; no texture cache/performance claim",
+    "standalone GL pack/unpack buffer and sampler-object states not exercised; audit before engine integration"
+  ]
+}
