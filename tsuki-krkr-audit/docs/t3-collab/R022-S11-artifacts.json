@@ -1,0 +1,238 @@
+{
+ "round": "R022-S11",
+ "title": "显式完整 RGBA CopyRect GPU primitive",
+ "verdict": "EXPLICIT_RGBA_COPY_PRIMITIVE_HOST_VERIFIED",
+ "verdict_scope": "explicit CopyRgba for ordinary and projected raw source through shared FrameAssembler/host WGL; no root CopyRect capture/native execution/Android/full title/performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S11-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "721d71a633a5bd9da39f56814686a630755e3001",
+  "task_baseline_commit": "73d3e0257564137ba33a7e7eeb0ced9869ffdaf9",
+  "task_id": "node:delegated-task:command%3Amcp%3Afbc04306-7984-4e1a-acda-2b31e5428e3a%3Athread-send%3Atsuki-R022-S11-explicit-rgba-copy-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_gpu_gl.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11-before\\common\\visual\\tsuki_title_gpu_gl.h",
+     "bytes": 56258,
+     "sha256": "db91de6ab1af0e3dd2b13fb6ca360638b3d84ceb4975dff11390485eff36a25a"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+     "bytes": 59042,
+     "sha256": "c77187c9a9a57f02c5a44b1d3fa2745cf237ad27becd6a00e3af7f8d477ad68e"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_gpu_frame.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11-before\\common\\visual\\tsuki_title_gpu_frame.h",
+     "bytes": 6836,
+     "sha256": "bcf2c2818dfd314028b697ba30941ae5de65e2ed5c3dfe5e23d43a2af012ee48"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+     "bytes": 9490,
+     "sha256": "09c90f7cd9c574f67ab4664afb48a7501c7a26ef4febadc4c5cc33d242554d05"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S11-native-copy-primitive.patch",
+   "bytes": 9092,
+   "sha256": "9060c908a498e9f05d8b0837d11587804b3d8601fcb7fb91fe40c7f84b5f915b"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S11-native-copy-primitive.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "GlOp/FrameItem explicit copy flag independent of LayerType/internal type12",
+   "Layer shader copy branch writes source BGRA including alpha0 RGB; ignores dest alpha/opacity/table",
+   "BuildOrdinaryCopyGlOp/BuildProjectedCopyGlOp; projected copy uses existing raw two-triangle raster",
+   "FrameAssembler routes copy explicitly, validates 1:1 full crop, rejects mismatch atomically",
+   "copy-only does not request alpha tables; mixed alpha batch supplies them by existing rule",
+   "old type1/alpha and all other blend/sample math unchanged; no LayerIntf root capture/ReplayAll"
+  ],
+  "no_root_capture": true,
+  "no_replay_change": true,
+  "no_tjs_media_change": true,
+  "copy_commit": "b506cbe34dc4a5ef7c85ea938bcef59a3090841b",
+  "commit_note": "copy primitive + host harness; native tree remains user dirty"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s11\\r022s11_copy_primitive_harness.cpp",
+   "bytes": 27402,
+   "sha256": "a89990fb134d07acde674b1126299b836c10fd0625de072a2608e893d432fc38"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\r022s11_copy_primitive_harness.exe",
+   "bytes": 285396,
+   "sha256": "1080e300cb9f15e45a4d219c4e0427c1b97f78db3e10765089d5ebe7fab5ad41"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\harness.log",
+   "bytes": 978,
+   "sha256": "fb627b07d970e4028aa085bf758dd6f8e5ece2e2f55c90db9be09d91953c3b94"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "ordinary": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\copy_ordinary_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "e124107f20e5b4b4bd38a54a2accb76c9170d4daf6e9b948c9ed0a7658729ed0"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\copy_ordinary_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "e124107f20e5b4b4bd38a54a2accb76c9170d4daf6e9b948c9ed0a7658729ed0"
+   },
+   "diff": 0,
+   "uploads": 1,
+   "draws": 1,
+   "copy_draws": 1,
+   "raw_draws": 0,
+   "table_delta": 0,
+   "layout": "30x40 negative pitch 128, crop x3 y5 17x13, target varied alpha"
+  },
+  "projected": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\copy_projected_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "60a30a9b015fdf018d7cc5ff33ad410e1830310aa83c124856b4e99ec7ebd9ba"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\copy_projected_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "60a30a9b015fdf018d7cc5ff33ad410e1830310aa83c124856b4e99ec7ebd9ba"
+   },
+   "diff": 0,
+   "uploads": 1,
+   "draws": 1,
+   "copy_draws": 1,
+   "raw_draws": 2,
+   "table_delta": 0,
+   "note": "real node3 raw texture copied whole RGBA; no CPU node upload"
+  },
+  "overlap": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\copy_overlap_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "bbc34784ab85404541463ec3839c70bc8457abeae3245690d381d8618fae8f44"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\copy_overlap_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "bbc34784ab85404541463ec3839c70bc8457abeae3245690d381d8618fae8f44"
+   },
+   "diff": 0,
+   "uploads": 3,
+   "raw_draws": 2,
+   "draws": 3,
+   "copy_draws": 2,
+   "table_delta": 1,
+   "order": "ordinary copy -> projected copy -> ordinary alpha opa128"
+  },
+  "negative_control": {
+   "diff": 2312,
+   "expected_nonzero": true,
+   "note": "copy routed as old type1/Alpha differs; catches false pass"
+  },
+  "mismatch": {
+   "accepted": false,
+   "draws_delta": 0
+  },
+  "final": {
+   "table_uploads": 1,
+   "table_bytes": 131072,
+   "copy_draws": 4,
+   "gl_errors": 0
+  },
+  "no_intermediate_readback": true,
+  "final_readback_only_for_test": true,
+  "no_manual_glop_or_type12": true,
+  "no_manual_set_alpha_tables": true
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2296496,
+    "sha256": "3b033d0cdb2b67b3da84689695ba2f2864123cebfa24cba16f06d31a0e4831d9"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98568672,
+   "sha256": "cf8469e8663603a65ddd9753aae5ef9bacfd784b18f679feb1869272b2d35493"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\native-build.log",
+    "bytes": 69820,
+    "sha256": "cbdbffafdd44c55edb7bd1f9d4cc27d68b3ac3621366a823a0826f19de3c7620"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s11\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "commands": [
+  {
+   "command": "g++ ... r022s11_copy_primitive_harness.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s11/r022s11_copy_primitive_harness.exe --src .../rsrc_4500_0.bmp --out .local/r022s11",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "not_run": [
+  "real root CopyRect/DrawnRegion capture or LayerIntf integration",
+  "native/device FrameAssembler execution",
+  "Android/APK/performance/full title",
+  "all blend modes or full failure/resource matrix",
+  "old 62/71/12pass"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s11",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s11-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S11-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s11/r022s11_copy_primitive_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S11-native-copy-primitive.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S11-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S11-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s11 and .local/r022s11-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
