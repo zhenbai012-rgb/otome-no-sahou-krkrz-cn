@@ -1,0 +1,24 @@
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -273,3 +273,10 @@
+-            (void)TsukiTitleGpu::RootFrameConsumer::Render(
+-                Render, RootLedger, nullptr, SurfaceW, SurfaceH, resolver,
+-                TVPOpacityOnOpacityTable, TVPNegativeMulTable, &consume_error);
++            try
++            {
++                (void)TsukiTitleGpu::RootFrameConsumer::Render(
++                    Render, RootLedger, nullptr, SurfaceW, SurfaceH, resolver,
++                    TVPOpacityOnOpacityTable, TVPNegativeMulTable, &consume_error);
++            }
++            catch (...)
++            {
++                RootLedger.MarkIncomplete("root consumer allocation failed");
++            }
+@@ -629 +636 @@
+-                if (rec.leaf.src == identity) { hotspot = true; break; }
++                if (rec.leaf.dest == identity) { hotspot = true; break; }
+--- a/common/visual/tsuki_title_root_consumer.h
++++ b/common/visual/tsuki_title_root_consumer.h
+@@ -45,0 +46,2 @@
++        if (!renderer.SessionValid || renderer.Width() != surface_w || renderer.Height() != surface_h)
++            return Fail(error, "root surface not initialized");

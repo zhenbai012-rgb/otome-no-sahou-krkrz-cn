@@ -1,0 +1,50 @@
+{
+  "verdict": "ACCEPT_SINGLE_TARGET_ROOT_CONSUMER_WITH_PARENT_SAFETY_FIXES",
+  "raw": {
+    "bytes": 38400,
+    "different_bytes": 0,
+    "sha256": "5b78d86d46b20fe614ab053b8950672f4c550ab99f088bd1fc7018c0cba89505"
+  },
+  "parent_fixes": {
+    "files": [
+      {
+        "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+        "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+        "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s16-gpt-review\\SDLOGLDrawDevice.cpp.candidate",
+        "before_sha256": "45c14f3a4a4f251f3c94d0c0531cd86db50f14dcb5e58bfb5bc555d0c637574f",
+        "after_sha256": "b64c88c787a7d69c32c9aacc616e326c2eafa8a2e074eb9a43d1ca297aa92377"
+      },
+      {
+        "name": "common/visual/tsuki_title_root_consumer.h",
+        "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+        "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s16-gpt-review\\tsuki_title_root_consumer.h.candidate",
+        "before_sha256": "f26fe26615f3c1ed698134b291cb46a6a87803c75b1fe13443c5a007511d1b35",
+        "after_sha256": "d99ef4ebeb6aa0fbddeffd03821a5a3e809d67ec6a4b7898d560a1e5b2d8c3c1"
+      }
+    ],
+    "original_native_build_hashes_verified": true,
+    "fixes": [
+      "known CPU projected output is leaf.dest, not original leaf.src",
+      "native consumer observer exceptions keep CPU pass-through",
+      "reject uninitialized/mismatched retained GPU surface"
+    ]
+  },
+  "corrected_incremental_patch_replayed": true,
+  "source_owned_by_ledger_and_released": true,
+  "extra_multitarget_type_uninitialized_rejects": true,
+  "actual_hotspot_predicate_uses_dest": true,
+  "native_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "native_build": {
+    "exit_code": 0,
+    "log": "D:\\Projects\\tsuki-otome\\.local\\r022s16-gpt-review\\native-incremental.log",
+    "sha256_log": "ee0a939dca7e9952e6dfed0dcff5b4da6b8326ac941c9a15ea7997fe8e35f4a4",
+    "so": {
+      "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+      "bytes": 98737528,
+      "sha256": "c39520a16065a59b59c42d7bfa2eb16aeed3b31a3375f035f44c509b9cdaccb1"
+    },
+    "native_executed": false
+  }
+}
