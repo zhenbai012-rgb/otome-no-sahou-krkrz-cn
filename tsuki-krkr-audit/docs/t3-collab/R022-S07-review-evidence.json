@@ -1,0 +1,29 @@
+{
+  "verdict": "ACCEPT_ORDERED_DISPATCH_WITH_PARENT_SIZE_FIX",
+  "patches_byte_exact": true,
+  "parent_small_fix": {
+    "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+    "before_sha256": "bbd3a6c78698128022dde9c936118e6332bd3ad4577d3a71937966d7f6761adb",
+    "after_sha256": "71eb4750efd8105d0d00a9b4c3e9fb3f67d8eb6ba1ab1241dade35a86e7ac6d8",
+    "fix": "initialize actual destination width/height before all SubmitLayer branches",
+    "original_native_build_hashes_verified_before_parent_rebuild": true
+  },
+  "ordinary_adapter_fragment_log": "ACTUAL_INIT ok=1 ordinary_calls=3 width=16 height=16\r\n",
+  "measured_gpu_cpu_log": "GL 4.6.0 NVIDIA 616.56 | NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2\r\nvalid ok=1 gpu_vs_direct=0 replay_vs_direct=0 ledger_calls=3 uploads=3 raw=2 draws=3 raw_readbacks=0 gl_errors=0\r\nsequence_sensitivity noB_diff=938 swapBC_diff=6\r\nopa128 gpu_helper_accept=0 presented=0 ledger_calls=3 replay_vs_direct=0\r\ngpu_fail accepted=0 replay_calls=3 replay_vs_direct=0\r\nhelper_reject_type12=1 table_uploads=1 table_bytes=131072\r\n",
+  "raw_files": {
+    "valid_gpu": "fd4d33bc0fa59afac279923ca4ddb027bc7cbfee151b1fc893df023f705dd206",
+    "valid_replay": "fd4d33bc0fa59afac279923ca4ddb027bc7cbfee151b1fc893df023f705dd206",
+    "valid_direct": "fd4d33bc0fa59afac279923ca4ddb027bc7cbfee151b1fc893df023f705dd206",
+    "opa128_replay": "7b897524970ed22302dd5eb5c01fccd344cbe203b999ae9670edd54abde81a40",
+    "opa128_direct": "7b897524970ed22302dd5eb5c01fccd344cbe203b999ae9670edd54abde81a40",
+    "fail_replay": "fd4d33bc0fa59afac279923ca4ddb027bc7cbfee151b1fc893df023f705dd206"
+  },
+  "limits": [
+    "BltImageForReplay compiled but not executed by WGL",
+    "native SubmitLayer/ReplayAll state machine not executed",
+    "host shared dispatch does not prove all real submissions/source lifetimes",
+    "snapshot allocation failure and legacy affine replay not fully verified",
+    "ordinary GPU target/blend routing still needs work",
+    "no title/device/performance/APK"
+  ]
+}

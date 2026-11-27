@@ -1,0 +1,7 @@
+{
+  "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+  "before_sha256": "bbd3a6c78698128022dde9c936118e6332bd3ad4577d3a71937966d7f6761adb",
+  "after_sha256": "71eb4750efd8105d0d00a9b4c3e9fb3f67d8eb6ba1ab1241dade35a86e7ac6d8",
+  "fix": "initialize actual destination width/height before all SubmitLayer branches",
+  "original_native_build_hashes_verified_before_parent_rebuild": true
+}

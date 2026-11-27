@@ -1,0 +1,7 @@
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -316,2 +316,4 @@
+         TitleOp op;
++        op.dest_w = dest.get_width();
++        op.dest_h = dest.get_height();
+         auto pit = std::find_if(ActiveProjected.begin(), ActiveProjected.end(),
