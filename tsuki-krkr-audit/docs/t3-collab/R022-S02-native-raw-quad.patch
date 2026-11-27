@@ -1,0 +1,291 @@
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -204,6 +204,64 @@
+ }
+ )GLSL";
+ 
++// R022-S02: raw raster of one original QLIE projected quad (two affine-UV
++// triangles, same 7-bit bilinear sampler as common/visual/tsuki_qlie_quad.h).
++// It is deliberately NOT a homography and it does not blend/composite: each
++// pass covers one original triangle and overwrites the retained target in the
++// original triangle order.  A full-target quad is used so coverage is decided
++// by the same barycentric test as TsukiQlieQuad instead of hardware triangle
++// edge rules.  Target row 0 is CPU top row, matching glReadPixels row order for
++// the independent readback; normal use keeps the texture and does not read it.
++static const char *kRawQuadBody = R"GLSL(
++uniform sampler2D uSrc;
++uniform ivec4 uSrcSize; // .xy used; .zw reserved (keeps the GL2-compatible setter set)
++uniform vec4 uP01;      // triangle A.xy, B.xy in target pixels
++uniform vec4 uP2;       // triangle C.xy in .xy
++uniform vec4 uUV01;     // source UV at A.xy, B.xy
++uniform vec4 uUV2;      // source UV at C.xy in .xy
++out vec4 oColor;
++
++float rawRound(float v){ return v >= 0.0 ? floor(v + 0.5) : ceil(v - 0.5); }
++uvec4 rawPixel(ivec2 p){
++  if(p.x < 0 || p.y < 0 || p.x >= uSrcSize.x || p.y >= uSrcSize.y) return uvec4(0);
++  return fetchU(uSrc, p);
++}
++uint rawSample(vec2 s){
++  float rx = rawRound(s.x), ry = rawRound(s.y);
++  if(abs(s.x - rx) < 1e-8) s.x = rx;
++  if(abs(s.y - ry) < 1e-8) s.y = ry;
++  int ix = int(floor(s.x)), iy = int(floor(s.y));
++  int fx = clamp(int((s.x - float(ix)) * 128.0), 0, 127);
++  int fy = clamp(int((s.y - float(iy)) * 128.0), 0, 127);
++  uint q00 = packBGRA(rawPixel(ivec2(ix, iy)));
++  uint q01 = packBGRA(rawPixel(ivec2(ix + 1, iy)));
++  uint q10 = packBGRA(rawPixel(ivec2(ix, iy + 1)));
++  uint q11 = packBGRA(rawPixel(ivec2(ix + 1, iy + 1)));
++  uint res = 0u;
++  for(int sh = 0; sh < 32; sh += 8){
++    uint top = ((((q00 >> sh) & 0xffu) * uint(128 - fx) + ((q01 >> sh) & 0xffu) * uint(fx)) >> 7);
++    uint bot = ((((q10 >> sh) & 0xffu) * uint(128 - fx) + ((q11 >> sh) & 0xffu) * uint(fx)) >> 7);
++    res |= ((top * uint(128 - fy) + bot * uint(fy)) >> 7) << sh;
++  }
++  return res;
++}
++void main(){
++  vec2 p = gl_FragCoord.xy;
++  vec2 A = uP01.xy, B = uP01.zw, C = uP2.xy;
++  float det = (B.x - A.x) * (C.y - A.y) - (B.y - A.y) * (C.x - A.x);
++  if(abs(det) < 1e-9) discard;
++  float bdx = (C.y - A.y) / det, bdy = -(C.x - A.x) / det;
++  float cdx = -(B.y - A.y) / det, cdy = (B.x - A.x) / det;
++  float b = (p.x - A.x) * bdx + (p.y - A.y) * bdy;
++  float c = (p.x - A.x) * cdx + (p.y - A.y) * cdy;
++  float a = 1.0 - b - c;
++  if(a < -1e-9 || b < -1e-9 || c < -1e-9) discard;
++  vec2 uv = a * uUV01.xy + b * uUV01.zw + c * uUV2.xy;
++  uint col = rawSample(uv - vec2(0.5));
++  oColor = vec4(unpackBGRA(col)) / 255.0;
++}
++)GLSL";
++
+ static const char *kPresentBody = R"GLSL(
+ precision highp float;
+ uniform sampler2D uTex;
+@@ -234,6 +292,7 @@
+ {
+     int draws = 0, gl_errors = 0, surface_recreates = 0, uploads = 0, upload_bytes = 0;
+     int programs_built = 0;
++    int raw_draws = 0, raw_readbacks = 0;
+ };
+ 
+ class Renderer
+@@ -473,6 +532,155 @@
+         return true;
+     }
+ 
++    // R022-S02: raster one original QLIE projected quad into the retained raw
++    // target.  xy is [A,B,C,D] in target pixels (already relative to the node
++    // origin); (cx,cy,cw,ch) is the source rectangle.  Two passes reproduce the
++    // original two affine-UV triangles and their overwrite order.  No blend,
++    // no opacity and no present are applied here.
++    bool RasterRawQuad(const SourceView &src, int w, int h, const double *xy,
++                       double cx, double cy, double cw, double ch)
++    {
++        if (w <= 0 || h <= 0 || w > 1280 || h > 720 || !xy)
++        { last_error = "bad raw target"; return false; }
++
++        GLint fbo_read = 0, fbo_draw = 0, viewport[4] = {0, 0, 0, 0}, program = 0, vao = 0;
++        GLint active_tex = GL_TEXTURE0, tex0 = 0;
++        GLint unpack_row = 0, unpack_px = 0, unpack_rows = 0, unpack_align = 4;
++        GLboolean scissor_on = glIsEnabled(GL_SCISSOR_TEST), blend = glIsEnabled(GL_BLEND);
++        GLboolean depth = glIsEnabled(GL_DEPTH_TEST), cull = glIsEnabled(GL_CULL_FACE);
++        GLboolean dither = glIsEnabled(GL_DITHER);
++        GLboolean color_mask[4] = {GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE};
++        GLfloat clear_color[4] = {0, 0, 0, 0};
++        glGetIntegerv(GL_READ_FRAMEBUFFER_BINDING, &fbo_read);
++        glGetIntegerv(GL_DRAW_FRAMEBUFFER_BINDING, &fbo_draw);
++        glGetIntegerv(GL_VIEWPORT, viewport);
++        glGetIntegerv(GL_CURRENT_PROGRAM, &program);
++        glGetIntegerv(GL_VERTEX_ARRAY_BINDING, &vao);
++        glGetIntegerv(GL_ACTIVE_TEXTURE, &active_tex);
++        glGetBooleanv(GL_COLOR_WRITEMASK, color_mask);
++        glGetFloatv(GL_COLOR_CLEAR_VALUE, clear_color);
++        glActiveTexture(GL_TEXTURE0); glGetIntegerv(GL_TEXTURE_BINDING_2D, &tex0);
++        glGetIntegerv(GL_UNPACK_ROW_LENGTH, &unpack_row);
++        glGetIntegerv(GL_UNPACK_SKIP_PIXELS, &unpack_px);
++        glGetIntegerv(GL_UNPACK_SKIP_ROWS, &unpack_rows);
++        glGetIntegerv(GL_UNPACK_ALIGNMENT, &unpack_align);
++
++        bool ok = EnsureRawResources(w, h);
++        if (ok)
++        {
++            glBindFramebuffer(GL_FRAMEBUFFER, FboRaw);
++            glViewport(0, 0, w, h);
++            glDisable(GL_SCISSOR_TEST);
++            glDisable(GL_BLEND);
++            glDisable(GL_DEPTH_TEST);
++            glDisable(GL_CULL_FACE);
++            glDisable(GL_DITHER);
++            glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
++            glClearColor(0.0f, 0.0f, 0.0f, 0.0f);
++            glClear(GL_COLOR_BUFFER_BIT);
++
++            glActiveTexture(GL_TEXTURE0);
++            glBindTexture(GL_TEXTURE_2D, SrcTex);
++            if (!Upload(src)) { last_error = "raw source upload"; ok = false; }
++
++            if (ok)
++            {
++                glBindVertexArray(Vao);
++                glUseProgram(RawQuadProgram);
++                glUniform1i(glGetUniformLocation(RawQuadProgram, "uSrc"), 0);
++                glUniform4i(glGetUniformLocation(RawQuadProgram, "uSrcSize"), src.w, src.h, 0, 0);
++                glUniform4f(glGetUniformLocation(RawQuadProgram, "uQuad"), -1.0f, -1.0f, 1.0f, 1.0f);
++                for (int tri = 0; tri < 2 && ok; ++tri)
++                {
++                    int ia = 0, ib = tri ? 2 : 1, ic = tri ? 3 : 2;
++                    glUniform4f(glGetUniformLocation(RawQuadProgram, "uP01"),
++                                static_cast<float>(xy[ia * 2]), static_cast<float>(xy[ia * 2 + 1]),
++                                static_cast<float>(xy[ib * 2]), static_cast<float>(xy[ib * 2 + 1]));
++                    glUniform4f(glGetUniformLocation(RawQuadProgram, "uP2"),
++                                static_cast<float>(xy[ic * 2]), static_cast<float>(xy[ic * 2 + 1]), 0.0f, 0.0f);
++                    const double bux = cx + cw;
++                    const double buy = tri ? cy + ch : cy;
++                    const double cux = tri ? cx : cx + cw;
++                    const double cuy = cy + ch;
++                    glUniform4f(glGetUniformLocation(RawQuadProgram, "uUV01"),
++                                static_cast<float>(cx), static_cast<float>(cy),
++                                static_cast<float>(bux), static_cast<float>(buy));
++                    glUniform4f(glGetUniformLocation(RawQuadProgram, "uUV2"),
++                                static_cast<float>(cux), static_cast<float>(cuy), 0.0f, 0.0f);
++                    glDrawArrays(GL_TRIANGLES, 0, 6);
++                    stats.raw_draws++;
++                    GLenum err = glGetError();
++                    if (err != GL_NO_ERROR)
++                    {
++                        stats.gl_errors++;
++                        char buf[96];
++                        std::snprintf(buf, sizeof(buf), "raw gl error 0x%x at triangle %d", (unsigned)err, tri);
++                        last_error = buf;
++                        ok = false;
++                    }
++                }
++            }
++        }
++
++        glDisable(GL_SCISSOR_TEST);
++        glBindVertexArray(0);
++        glUseProgram(0);
++        glBindFramebuffer(GL_READ_FRAMEBUFFER, fbo_read);
++        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, fbo_draw);
++        glViewport(viewport[0], viewport[1], viewport[2], viewport[3]);
++        if (scissor_on) glEnable(GL_SCISSOR_TEST); else glDisable(GL_SCISSOR_TEST);
++        if (blend) glEnable(GL_BLEND); else glDisable(GL_BLEND);
++        if (depth) glEnable(GL_DEPTH_TEST); else glDisable(GL_DEPTH_TEST);
++        if (cull) glEnable(GL_CULL_FACE); else glDisable(GL_CULL_FACE);
++        if (dither) glEnable(GL_DITHER); else glDisable(GL_DITHER);
++        glColorMask(color_mask[0], color_mask[1], color_mask[2], color_mask[3]);
++        glClearColor(clear_color[0], clear_color[1], clear_color[2], clear_color[3]);
++        glUseProgram(program);
++        glBindVertexArray(vao);
++        glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, tex0);
++        glActiveTexture(active_tex);
++        glPixelStorei(GL_UNPACK_ROW_LENGTH, unpack_row);
++        glPixelStorei(GL_UNPACK_SKIP_PIXELS, unpack_px);
++        glPixelStorei(GL_UNPACK_SKIP_ROWS, unpack_rows);
++        glPixelStorei(GL_UNPACK_ALIGNMENT, unpack_align);
++        return ok;
++    }
++
++    // Independent correctness readback.  The target texture row 0 is CPU top
++    // row (the raw pass maps gl_FragCoord directly), so glReadPixels row 0 is
++    // CPU row 0.  Normal rendering never calls this.
++    bool ReadRawQuad(uint8_t *dst, int pitch, int w, int h)
++    {
++        if (!dst || w <= 0 || h <= 0 || w != RawW || h != RawH) { last_error = "raw readback size"; return false; }
++        GLint fbo_read = 0, fbo_draw = 0, pack_align = 4;
++        glGetIntegerv(GL_READ_FRAMEBUFFER_BINDING, &fbo_read);
++        glGetIntegerv(GL_DRAW_FRAMEBUFFER_BINDING, &fbo_draw);
++        glGetIntegerv(GL_PACK_ALIGNMENT, &pack_align);
++        glBindFramebuffer(GL_READ_FRAMEBUFFER, FboRaw);
++        glPixelStorei(GL_PACK_ALIGNMENT, 4);
++        bool ok = true;
++        if (pitch == w * 4)
++        {
++            glReadPixels(0, 0, w, h, GL_RGBA, GL_UNSIGNED_BYTE, dst);
++        }
++        else
++        {
++            std::vector<uint8_t> tmp(static_cast<size_t>(w) * h * 4);
++            glReadPixels(0, 0, w, h, GL_RGBA, GL_UNSIGNED_BYTE, tmp.data());
++            for (int y = 0; y < h; ++y)
++                std::memcpy(dst + static_cast<size_t>(y) * pitch,
++                            tmp.data() + static_cast<size_t>(y) * w * 4, static_cast<size_t>(w) * 4);
++        }
++        if (glGetError() != GL_NO_ERROR) { stats.gl_errors++; last_error = "raw readback"; ok = false; }
++        glPixelStorei(GL_PACK_ALIGNMENT, pack_align);
++        glBindFramebuffer(GL_READ_FRAMEBUFFER, fbo_read);
++        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, fbo_draw);
++        stats.raw_readbacks++;
++        return ok;
++    }
++
++    GLuint RawQuadTexture() const { return RawTex; }
++
+     // Present the retained surface.  position is the original TVP
+     // [left-top, left-bottom, right-top, right-bottom] NDC array.
+     void Present(const float *position, int surface_w, int surface_h)
+@@ -535,8 +743,10 @@
+         if (ScratchTex) glDeleteTextures(1, &ScratchTex);
+         if (SrcTex) glDeleteTextures(1, &SrcTex);
+         if (PlanTex) glDeleteTextures(1, &PlanTex);
++        if (RawTex) glDeleteTextures(1, &RawTex);
+         if (FboSurface) glDeleteFramebuffers(1, &FboSurface);
+         if (FboScratch) glDeleteFramebuffers(1, &FboScratch);
++        if (FboRaw) glDeleteFramebuffers(1, &FboRaw);
+         if (Vao) glDeleteVertexArrays(1, &Vao);
+         if (LayerProgram) glDeleteProgram(LayerProgram);
+         if (PetalProgram) glDeleteProgram(PetalProgram);
+@@ -544,6 +754,7 @@
+         SurfaceTex = ScratchTex = SrcTex = PlanTex = 0;
+         FboSurface = FboScratch = 0; Vao = 0;
+         LayerProgram = PetalProgram = PresentProgram = 0;
++        RawQuadProgram = 0; RawTex = 0; FboRaw = 0; RawW = RawH = 0;
+         CurW = CurH = 0; SessionValid = false;
+     }
+ 
+@@ -551,8 +762,39 @@
+     GLuint SurfaceTex = 0, ScratchTex = 0, SrcTex = 0, PlanTex = 0;
+     GLuint FboSurface = 0, FboScratch = 0, Vao = 0;
+     GLuint LayerProgram = 0, PetalProgram = 0, PresentProgram = 0;
+-    int CurW = 0, CurH = 0;
++    GLuint RawQuadProgram = 0, RawTex = 0, FboRaw = 0;
++    int CurW = 0, CurH = 0, RawW = 0, RawH = 0;
+     int SrcW = -1, SrcH = -1;
++
++    bool EnsureRawResources(int w, int h)
++    {
++        if (!EnsureResources()) return false;
++        if (!RawQuadProgram)
++        {
++            RawQuadProgram = BuildProgram(kRawQuadBody);
++            if (!RawQuadProgram) { last_error = "raw program build"; return false; }
++            stats.programs_built++;
++        }
++        if (!RawTex) glGenTextures(1, &RawTex);
++        if (!FboRaw) glGenFramebuffers(1, &FboRaw);
++        if (!RawTex || !FboRaw) { last_error = "raw glGen* returned 0"; return false; }
++        if (RawW != w || RawH != h)
++        {
++            glBindTexture(GL_TEXTURE_2D, RawTex);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
++            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
++            glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
++            glBindFramebuffer(GL_FRAMEBUFFER, FboRaw);
++            glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, RawTex, 0);
++            if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE)
++            { last_error = "raw FBO incomplete"; return false; }
++            glBindFramebuffer(GL_FRAMEBUFFER, 0);
++            RawW = w; RawH = h;
++        }
++        return true;
++    }
+ 
+     static GLuint Compile(const char *header, const char *body, GLenum type)
+     {
