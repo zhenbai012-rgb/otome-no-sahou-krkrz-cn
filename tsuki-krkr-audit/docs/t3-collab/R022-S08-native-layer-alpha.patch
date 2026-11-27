@@ -1,0 +1,153 @@
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -130,15 +130,18 @@
+ //   alpha_blend_func(d,s,sopa) + (destalpha << 24)
+ // No host-specific integer formula or eleven-pair exception list remains.
+ uniform usampler2D uAlphaTable;
+-uint alphaOnAlpha(uint d, uint s){
++uint alphaOnAlpha(uint d, uint s, uint opa){
++  if(opa == 0u) return d; // original bitmap Blt early guard
+   uint sa = s >> 24, da = d >> 24;
+-  uvec4 tab = texelFetch(uAlphaTable, ivec2(da, sa), 0);
++  // 255 keeps the _d table key; 1..254 is the core _do path
++  // (((sa*opa)>>8) source alpha) against the same actual table.
++  uint tsa = opa == 255u ? sa : ((sa * opa) >> 8);
++  uvec4 tab = texelFetch(uAlphaTable, ivec2(da, tsa), 0);
+   return (alphaBlend(d, s, tab.x) & 0x00ffffffu) | (tab.y << 24);
+ }
+ uint applyBlend(uint d, uint s, uint a, int type, uint opa){
+   if(type == 12){
+-    if(opa != 255u) return d; // Composite rejects this before drawing
+-    return alphaOnAlpha(d, s);
++    return alphaOnAlpha(d, s, opa);
+   }
+   if(type == 1)
+   {
+@@ -363,6 +366,30 @@
+     return true;
+ }
+ 
++// R022-S08 ordinary Layer route: only an actual ltAlpha submitted draw to an
++// alpha-using target.  The caller supplies the real TVPIsTypeUsingAlpha result
++// and the actual opacity (0..255).  Internal type 12 is selected only here;
++// the caller never writes it from a raw TJS number.  The source view is the
++// already-clipped source region.
++inline bool BuildOrdinaryAlphaGlOp(const SourceView &src,
++                                   int dest_x, int dest_y, int w, int h,
++                                   int submitted_type, bool target_uses_alpha,
++                                   int opacity, GlOp &out)
++{
++    if (!src.bits || src.w <= 0 || src.h <= 0) return false;
++    if (submitted_type != 2 || !target_uses_alpha) return false;
++    if (opacity < 0 || opacity > 255) return false;
++    if (w != src.w || h != src.h) return false;
++    out = GlOp{};
++    out.src = &src;
++    out.dest_x = dest_x; out.dest_y = dest_y;
++    out.w = w; out.h = h;
++    out.clip_x = 0; out.clip_y = 0; out.clip_w = w; out.clip_h = h;
++    out.type = 12;
++    out.opacity = opacity;
++    return true;
++}
++
+ struct GlStats
+ {
+     int draws = 0, gl_errors = 0, surface_recreates = 0, uploads = 0, upload_bytes = 0;
+@@ -540,8 +567,10 @@
+         for (size_t i = 0; i < ops.size() && ok; ++i)
+         {
+             const GlOp &op = ops[i];
+-            if (op.type == 12 && op.opacity != 255)
+-            { last_error = "unsupported alphaOnAlpha opacity"; ok = false; break; }
++            if (op.type == 12 && op.projected && op.opacity != 255)
++            { last_error = "unsupported projected alphaOnAlpha opacity"; ok = false; break; }
++            if (op.type == 12 && !op.projected && (op.opacity < 0 || op.opacity > 255))
++            { last_error = "invalid alphaOnAlpha opacity"; ok = false; break; }
+             if (!op.src || op.w <= 0 || op.h <= 0) { last_error = "bad op"; ok = false; break; }
+             if (op.dest_x < 0 || op.dest_y < 0 || op.dest_x + op.w > w || op.dest_y + op.h > h)
+             { last_error = "op out of surface"; ok = false; break; }
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -115,6 +115,7 @@
+     {
+         bool petal = false;
+         bool projected = false;
++        bool ordinary_alpha = false;
+         bool gpu_supported = true;
+         std::shared_ptr<tTVPBaseBitmap> src_hold;
+         std::shared_ptr<tTVPBaseBitmap> cpu_hold;
+@@ -380,16 +381,35 @@
+             op.petal = false;
+             op.src = bmp;
+             op.dest_x = dest.left; op.dest_y = dest.top;
++            op.dest_w = dest.get_width(); op.dest_h = dest.get_height();
+             op.clip_x = clip.left; op.clip_y = clip.top;
+             op.clip_w = clip.get_width(); op.clip_h = clip.get_height();
+             op.type = type; op.opacity = opacity; op.target_type = target_type;
+-            if (!(type == 1 || type == 2 || type == 3 || type == 5 || type == 11))
+-                op.gpu_supported = false;
+-            if (type == 1 && opacity != 255) op.gpu_supported = false;
++            op.gpu_supported = false;
++            const bool target_alpha = TVPIsTypeUsingAlpha(static_cast<tTVPLayerType>(target_type));
++            if (type == 2 && target_alpha && opacity >= 0 && opacity <= 255)
++            {
++                try
++                {
++                    op.src_hold = std::make_shared<tTVPBaseBitmap>(*bmp);
++                    op.src = op.src_hold.get();
++                    op.ordinary_alpha = true;
++                    op.gpu_supported = true;
++                }
++                catch (...)
++                {
++                    // Keep the actual submission in the ordered ledger; no
++                    // GPU approximation and no fabricated replacement bitmap.
++                    Unsupported = true;
++                    Failed = true;
++                }
++            }
+             if (clip.get_width() <= 0 || clip.get_height() <= 0 ||
+                 op.dest_x < 0 || op.dest_y < 0 ||
+-                op.dest_x + op.clip_w > SurfaceW || op.dest_y + op.clip_h > SurfaceH)
++                op.dest_x + op.clip_w > SurfaceW || op.dest_y + op.clip_h > SurfaceH ||
++                op.dest_w != op.clip_w || op.dest_h != op.clip_h)
+                 op.gpu_supported = false;
++            if (!op.gpu_supported) Unsupported = true;
+             Stats.layers++;
+         }
+         if (!op.gpu_supported) Unsupported = true;
+@@ -489,7 +509,9 @@
+     bool ComposeGpu()
+     {
+         if (!Render.HasAlphaTables() &&
+-            std::any_of(Ops.begin(), Ops.end(), [](const TitleOp &op) { return op.projected; }))
++            std::any_of(Ops.begin(), Ops.end(), [](const TitleOp &op) {
++                return op.projected || op.ordinary_alpha;
++            }))
+         {
+             if (!Render.SetAlphaTables(TVPOpacityOnOpacityTable, TVPNegativeMulTable))
+                 return false;
+@@ -502,6 +524,22 @@
+         {
+             const TitleOp &op = Ops[i];
+             if (!op.gpu_supported) return false;
++            if (op.ordinary_alpha)
++            {
++                if (!op.src_hold) return false;
++                SourceView sv;
++                sv.bits = static_cast<const uint8_t *>(op.src_hold->GetScanLine(0));
++                sv.pitch = op.src_hold->GetPitchBytes();
++                sv.x = op.clip_x; sv.y = op.clip_y;
++                sv.w = op.clip_w; sv.h = op.clip_h;
++                GlOp g;
++                if (!BuildOrdinaryAlphaGlOp(sv, op.dest_x, op.dest_y,
++                                            op.clip_w, op.clip_h,
++                                            op.type, true, op.opacity, g))
++                    return false;
++                glops.push_back(g);
++                continue;
++            }
+             if (op.projected)
+             {
+                 if (!op.src_hold) return false;
