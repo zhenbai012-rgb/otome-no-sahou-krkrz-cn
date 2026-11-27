@@ -1,0 +1,361 @@
+{
+ "round": "R022-S04",
+ "title": "GPU alpha 直接使用引擎实际 CPU 两表，移除主机浮点特例",
+ "verdict": "RUNTIME_ALPHA_TABLE_GPU_VERIFIED",
+ "verdict_scope": "desktop GL type12 uses the actual engine tables, two S03 canvases + 256x256 all-alpha-pair canvas; NOT real title/native registration/Android/performance",
+ "gpu_default": false,
+ "android_verified": false,
+ "full_title_gpu": false,
+ "apk": null,
+ "identity": {
+  "task": "docs/t3-collab/R022-S04-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "1670d944577a50b03648c4f74838857f472da2ab",
+  "task_baseline_commit": "edd187e",
+  "task_id": "node:delegated-task:command%3Amcp%3Aa7c0a1dc-6215-416d-a59e-55f4ff96adb9%3Athread-send%3Atsuki-R022-S04-runtime-alpha-tables-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "file": "common/visual/tsuki_title_gpu_gl.h",
+  "core_head": "7d91ba56bcfe241df349b01badd915a156bc47cf",
+  "before": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04-before\\tsuki_title_gpu_gl.h.before",
+   "bytes": 43988,
+   "sha256": "b547de2d16c22c42275d33dab26343f1666af88868a15540de0e2fc55960b322"
+  },
+  "after": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+   "bytes": 50198,
+   "sha256": "3cd30970b1300f9e578531ece902ac032e4816785ade78eaf084571d7ec42612"
+  },
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S04-native-alpha-tables.patch",
+   "bytes": 17289,
+   "sha256": "2622a6befec42adbb1b7edd4f08edaaea4368887963f81cc5f97ab2295996aa9"
+  },
+  "apply_command": "git -c core.autocrlf=false apply -p1 tsuki-krkr-audit/docs/t3-collab/R022-S04-native-alpha-tables.patch",
+  "apply_verified_byte_exact": true,
+  "reverse_verified_byte_exact": true,
+  "other_native_files_modified": [],
+  "native_file_committed": false,
+  "note": "native core submodule is user dirty/untracked; patch is the reviewable production diff; GPT b547 opacity rejection retained",
+  "changes": [
+   "SetAlphaTables copies the engine TVPOpacityOnOpacityTable/TVPNegativeMulTable and marks dirty",
+   "lazy 256x256 RG8UI usampler table, unit 3; 1x1 fallback for normal ops",
+   "alphaOnAlpha type12 reads (da,sa) table texel; removed integer formula + 11 host float exceptions",
+   "table upload once per GL resource generation; SetAlphaTables/Release re-upload; missing table/opacity!=255 fail before draw",
+   "normal/old affine/petal behavior unchanged; no TJS/LayerIntf/SDLOGLDrawDevice registration"
+  ],
+  "production_diff_commit": "41fd012239c0c4373c4aac07b9c280ad26e2a501",
+  "test_commit": "41fd012239c0c4373c4aac07b9c280ad26e2a501",
+  "commit_note": "commit contains the reviewable patch + minimal harness; native core submodule remains user dirty/uncommitted"
+ },
+ "cpu_tables": {
+  "source": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tvpgl.c",
+   "bytes": 192886,
+   "sha256": "ac6e084c84c5012161a660f58bc500e91bc03daf554b57c5095b455111846947"
+  },
+  "headers": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_variation.h",
+    "bytes": 7052,
+    "sha256": "af7252e3fbe5898997fe02c34612e05f5cb7b6180f84389e6c56e6f2d76a31b4"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_functor_c.h",
+    "bytes": 39916,
+    "sha256": "6bcd459b39e2a840d68c95799735abd97f8107acdaadb9cce2c61baf0327d089"
+   }
+  ],
+  "init": "TVPInitTVPGL()",
+  "supply": "Renderer::SetAlphaTables(TVPOpacityOnOpacityTable, TVPNegativeMulTable)",
+  "oracle": "dest_alpha_op<alpha_blend_func> per pixel (real production templates; not a rewritten formula)",
+  "table_bytes": 131072,
+  "table_layout": "texel (x=destAlpha, y=sourceAlpha) = (TVPOpacityOnOpacityTable[sa*256+da], TVPNegativeMulTable[sa*256+da])",
+  "note": "all 65,536 (sa,da) pairs are exercised by the 256x256 canvas; no host float formula/11 exceptions in the shader"
+ },
+ "gpu": {
+  "harness_source": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s04\\r022s04_alpha_tables_harness.cpp",
+   "bytes": 26842,
+   "sha256": "bd38bd2a3b78aaddb6917b896743d84e5aea80dc786260f739e06cb88295e21d"
+  },
+  "harness_exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\r022s04_alpha_tables_harness.exe",
+   "bytes": 275004,
+   "sha256": "122fc34f55331ad3cee194484ce91cca8252b3011b4a0296bda72685ce3d62f9"
+  },
+  "production_header": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+   "bytes": 50198,
+   "sha256": "3cd30970b1300f9e578531ece902ac032e4816785ade78eaf084571d7ec42612"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2",
+   "glsl": "4.60 NVIDIA"
+  },
+  "programs_before": 1,
+  "programs_after": 2,
+  "table_upload_bytes": 131072,
+  "gl_call_interposition": {
+   "readpixels_during_case1": 0,
+   "readpixels_during_case2": 0,
+   "readpixels_during_alpha256": 0,
+   "getteximage_during": 0,
+   "finish_during": 0,
+   "teximage_calls_case1": 4,
+   "texsubimage_calls_case1": 0,
+   "teximage_calls_case2": 0,
+   "texsubimage_calls_case2": 1,
+   "final_readpixels_case1": 1,
+   "final_readpixels_case2": 1,
+   "note": "actual wrappers around glReadPixels/glGetTexImage/glFinish/glTexImage2D/glTexSubImage2D; not printed constants"
+  },
+  "cases": {
+   "case1_opaque": {
+    "ok": "1",
+    "cpu_diff": "0",
+    "programs": "2",
+    "background_upload": "1",
+    "node_cpu_upload": "0",
+    "uploads_delta": "1",
+    "upload_bytes_delta": "20856",
+    "raw_draws_delta": "2",
+    "draws_delta": "1",
+    "raw_readbacks_delta": "0",
+    "readpixels_during": "0",
+    "getteximage_during": "0",
+    "finish_during": "0",
+    "teximage_calls": "4",
+    "texsubimage_calls": "0",
+    "final_readpixels": "1",
+    "gl_errors": "0",
+    "first_bytes": "002040ff"
+   },
+   "case2_alpha_clip": {
+    "ok": "1",
+    "cpu_diff": "0",
+    "programs": "2",
+    "background_upload": "1",
+    "node_cpu_upload": "0",
+    "uploads_delta": "1",
+    "upload_bytes_delta": "20856",
+    "raw_draws_delta": "2",
+    "draws_delta": "1",
+    "raw_readbacks_delta": "0",
+    "readpixels_during": "0",
+    "getteximage_during": "0",
+    "finish_during": "0",
+    "teximage_calls": "0",
+    "texsubimage_calls": "1",
+    "final_readpixels": "1",
+    "gl_errors": "0",
+    "first_bytes": "070b1300"
+   },
+   "alpha256": {
+    "ok": "1",
+    "cpu_diff": "0",
+    "table_uploads_total": "1",
+    "table_bytes_total": "131072",
+    "readpixels_during": "0",
+    "getteximage_during": "0",
+    "finish_during": "0",
+    "teximage_calls": "1",
+    "texsubimage_calls": "0",
+    "gl_errors": "0"
+   },
+   "reinit": {
+    "ok": "1",
+    "table_uploads": "1",
+    "table_bytes": "131072",
+    "gl_errors": "0"
+   },
+   "table_swap": {
+    "ok": "1",
+    "uploads_delta": "1",
+    "bytes_total": "262144"
+   },
+   "missing_table": {
+    "accepted": "0",
+    "draws_delta": "0"
+   },
+   "opacity128": {
+    "accepted": "0",
+    "draws_delta": "0"
+   },
+   "normal_no_table": {
+    "accepted": "1",
+    "draws_delta": "1",
+    "gl_errors": "0"
+   },
+   "SUMMARY": {
+    "uploads_after_cases": "1",
+    "bytes_after_cases": "131072",
+    "uploads_after_256": "1"
+   }
+  },
+  "no_cpu_node_upload": "source upload 20,856 B only; no 57x23 (5,244 B) CPU node upload; table upload is 131,072 B separate"
+ },
+ "results": {
+  "alpha_stats": {
+   "case1_opaque": {
+    "distinct": 1,
+    "min": 255,
+    "max": 255,
+    "zero": 0,
+    "opaque255": 9600,
+    "transparent_nonzero_rgb": 0
+   },
+   "case2_alpha_clip": {
+    "distinct": 96,
+    "min": 0,
+    "max": 255,
+    "zero": 1865,
+    "opaque255": 2111,
+    "transparent_nonzero_rgb": 1829
+   },
+   "alpha256": {
+    "distinct": 256,
+    "min": 0,
+    "max": 255,
+    "zero": 1,
+    "opaque255": 1960,
+    "transparent_nonzero_rgb": 1
+   }
+  },
+  "case1": {
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\case1_opaque_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "ca90c9069a97589fd7e3bf7fa444cb694f4b8c3018691807bca56edf6fde4829"
+   },
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\case1_opaque.rgba",
+    "bytes": 38400,
+    "sha256": "ca90c9069a97589fd7e3bf7fa444cb694f4b8c3018691807bca56edf6fde4829"
+   },
+   "diff": 0
+  },
+  "case2": {
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\case2_alpha_clip_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "d13253b7a18b5932b1279e7b9179bca7ea732ab4cea1e91e25aa0f92c8aa26e8"
+   },
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\case2_alpha_clip.rgba",
+    "bytes": 38400,
+    "sha256": "d13253b7a18b5932b1279e7b9179bca7ea732ab4cea1e91e25aa0f92c8aa26e8"
+   },
+   "diff": 0
+  },
+  "alpha256": {
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\alpha256_cpu.rgba",
+    "bytes": 262144,
+    "sha256": "ede073a84c5eb77da5c1f953e135865d74870143b7e9e981eb4b44c23b8711f3"
+   },
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\alpha256_gpu.rgba",
+    "bytes": 262144,
+    "sha256": "ede073a84c5eb77da5c1f953e135865d74870143b7e9e981eb4b44c23b8711f3"
+   },
+   "diff": 0
+  },
+  "s02_regression": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\r022s02_cpu.rgba",
+   "bytes": 5244,
+   "sha256": "7ba50279cbb173d6a961e25c5c6b22665d0170d2eb0015b8fcccc463dd559fc2"
+  },
+  "s02_regression_gpu": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\r022s02_gpu.rgba",
+   "bytes": 5244,
+   "sha256": "7ba50279cbb173d6a961e25c5c6b22665d0170d2eb0015b8fcccc463dd559fc2"
+  },
+  "s02_regression_diff": 0,
+  "s02_regression_lines": [
+   "QUAD A+C-B-D residual -0.252761063640 0.420345873611 (non-affine if nonzero)",
+   "GL 4.6.0 NVIDIA 616.56 | NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2 | programs_before=1",
+   "PROGRAMS after=2 RAW_DRAWS=2 RAW_READBACKS=1 UPLOADS=1 UPLOAD_BYTES=20856",
+   "GLSL 4.60 NVIDIA",
+   "RASTER ok=1 size=57x23 draws=2 readbacks=1 gl_errors=0 diff=0 max=0 bbox=57,23--1,-1",
+   "ALPHA distinct cpu=86 gpu=86"
+  ]
+ },
+ "lifecycle": {
+  "uploads_after_cases": 1,
+  "bytes_after_cases": 131072,
+  "uploads_after_256": 1,
+  "reinit_uploads": 1,
+  "reinit_bytes": 131072,
+  "swap_uploads_delta": 1,
+  "swap_bytes_total": 262144,
+  "missing_table_accepted": 0,
+  "missing_table_draws_delta": 0,
+  "opacity128_accepted": 0,
+  "opacity128_draws_delta": 0,
+  "normal_no_table_accepted": 1,
+  "normal_no_table_draws_delta": 1
+ },
+ "commands": [
+  {
+   "command": "gcc -O2 -std=c11 -c common/visual/tvpgl.c -Icommon/visual -Icommon/base -Icommon -Icommon/tjs2 -o .local/r022s04/tvpgl.o",
+   "exit_code": 0
+  },
+  {
+   "command": "g++ -O2 -std=c++17 -DTSUKI_TITLE_GL_DESKTOP -o .local/r022s04/r022s04_alpha_tables_harness.exe tsuki-krkr-audit/docs/t3-collab/r022s04/r022s04_alpha_tables_harness.cpp .local/r022s04/tvpgl.o -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual/gl -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/base -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/tjs2 -lopengl32 -lgdi32 -luser32 -lm",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s04/r022s04_alpha_tables_harness.exe --src tsuki-krkr-audit/r019-work/run/r022s01-new-rec-4500/s01cap/rsrc_4500_0.bmp --out .local/r022s04",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s04/r022s02_raw_harness.exe --src tsuki-krkr-audit/r019-work/run/r022s01-new-rec-4500/s01cap/rsrc_4500_0.bmp --out .local/r022s04",
+   "exit_code": 0,
+   "note": "S02 raw regression with S04 header"
+  }
+ ],
+ "run_logs": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\harness.log",
+   "bytes": 2530,
+   "sha256": "cd833e80f07a45130645444217177cf72fe7b27aaf8d55e624ee49f9424a3d83"
+  },
+  "s02_regression": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s04\\s02-regression.log",
+   "bytes": 742,
+   "sha256": "3ae8d0980143ef41301a1679a6f759b327053885140f86e977a1a8d7138b79dc"
+  }
+ },
+ "not_run": [
+  "full title/real face/LayerManager dispatch",
+  "Layer native registration/consumption",
+  "Android GLES compile/device pixels/performance",
+  "APK/packaging",
+  "other blend types/nodes/poses/failure fallback",
+  "engine-wide GL/PBO/sampler state matrix"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s04",
+  "before_dir": "D:\\Projects\\tsuki-otome\\.local\\r022s04-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S04-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s04/r022s04_alpha_tables_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S04-native-alpha-tables.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S04-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S04-artifacts.json"
+ ],
+ "not_committed": [
+  "native core source tree (user dirty; patch is the production diff)",
+  ".local/r022s04 and .local/r022s04-before evidence",
+  "GPT task/state/review/dispatch/policy files",
+  "old untracked work directories/media/APK"
+ ]
+}
