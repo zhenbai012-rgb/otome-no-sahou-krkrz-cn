@@ -1,0 +1,192 @@
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -174,6 +174,7 @@
+ uniform ivec4 uSrcOff; // projected raw-texture local clip origin; 0 for normal ops
+ uniform int uType;
+ uniform int uOpacity;
++uniform int uCopy; // explicit full-RGBA copy; ignores dest/alpha table/opacity
+ out vec4 oColor;
+ void main(){
+   int x = int(gl_FragCoord.x);
+@@ -183,7 +184,8 @@
+   if(sp.x < uClip.x || sp.x >= uClip.x + uClip.z || sp.y < uClip.y || sp.y >= uClip.y + uClip.w) discard;
+   uint d = packBGRA(fetchU(uDest, ivec2(x, y)));
+   uint s = packBGRA(fetchU(uSrc, sp));
+-  oColor = vec4(unpackBGRA(applyBlend(d, s, s >> 24, uType, uint(uOpacity)))) / 255.0;
++  if(uCopy != 0) oColor = vec4(unpackBGRA(s)) / 255.0;
++  else oColor = vec4(unpackBGRA(applyBlend(d, s, s >> 24, uType, uint(uOpacity)))) / 255.0;
+ }
+ )GLSL";
+ 
+@@ -313,6 +315,7 @@
+     // equal clip_w/clip_h (this step exercises translation + local clip, no
+     // scaling); src_off_x/y is the raw-texture local clip origin.
+     bool projected = false;
++    bool copy = false; // explicit full-RGBA CopyRect primitive
+     const double *quad = nullptr;
+     int raw_w = 0, raw_h = 0;
+     double src_cx = 0, src_cy = 0, src_cw = 0, src_ch = 0;
+@@ -373,6 +376,42 @@
+ // and the actual opacity (0..255).  Internal type 12 is selected only here;
+ // the caller never writes it from a raw TJS number.  The source view is the
+ // already-clipped source region.
++// R022-S11 explicit projected full-RGBA CopyRect.  The projected source is
++// rasterized by the existing raw two-triangle program, then copied as whole
++// BGRA bytes (source alpha included); no destination alpha/table/blend.
++inline bool BuildProjectedCopyGlOp(const SourceView &src, int raw_w, int raw_h,
++                                   const double *quad,
++                                   double src_x, double src_y, double src_w, double src_h,
++                                   int dest_x, int dest_y, int dest_w, int dest_h,
++                                   int clip_x, int clip_y, int clip_w, int clip_h,
++                                   GlOp &out)
++{
++    if (!quad || !src.bits || src.w <= 0 || src.h <= 0) return false;
++    if (raw_w <= 0 || raw_h <= 0 || dest_w <= 0 || dest_h <= 0) return false;
++    if (dest_w != clip_w || dest_h != clip_h) return false;
++    if (clip_x < 0 || clip_y < 0 || clip_x + clip_w > raw_w || clip_y + clip_h > raw_h)
++        return false;
++    if (src_x < 0.0 || src_y < 0.0 || src_w <= 0.0 || src_h <= 0.0 ||
++        src_x + src_w > src.w + 1.0e-9 || src_y + src_h > src.h + 1.0e-9)
++        return false;
++    if (dest_x < 0 || dest_y < 0) return false;
++    for (int i = 0; i < 8; ++i)
++        if (!std::isfinite(quad[i])) return false;
++    out = GlOp{};
++    out.projected = true;
++    out.copy = true;
++    out.quad = quad;
++    out.raw_w = raw_w; out.raw_h = raw_h;
++    out.src_cx = src_x; out.src_cy = src_y; out.src_cw = src_w; out.src_ch = src_h;
++    out.src_off_x = clip_x; out.src_off_y = clip_y;
++    out.src = &src;
++    out.dest_x = dest_x; out.dest_y = dest_y;
++    out.w = dest_w; out.h = dest_h;
++    out.type = 1; out.opacity = 255;
++    out.clip_x = clip_x; out.clip_y = clip_y; out.clip_w = clip_w; out.clip_h = clip_h;
++    return true;
++}
++
+ inline bool BuildOrdinaryAlphaGlOp(const SourceView &src,
+                                    int dest_x, int dest_y, int w, int h,
+                                    int submitted_type, bool target_uses_alpha,
+@@ -392,6 +431,23 @@
+     return true;
+ }
+ 
++// R022-S11 explicit ordinary full-RGBA CopyRect for an already-cropped view.
++inline bool BuildOrdinaryCopyGlOp(const SourceView &src, int dest_x, int dest_y,
++                                  int w, int h, GlOp &out)
++{
++    if (!src.bits || src.w <= 0 || src.h <= 0 || w != src.w || h != src.h ||
++        dest_x < 0 || dest_y < 0)
++        return false;
++    out = GlOp{};
++    out.copy = true;
++    out.src = &src;
++    out.dest_x = dest_x; out.dest_y = dest_y;
++    out.w = w; out.h = h;
++    out.clip_x = 0; out.clip_y = 0; out.clip_w = w; out.clip_h = h;
++    out.type = 1; out.opacity = 255;
++    return true;
++}
++
+ struct GlStats
+ {
+     int draws = 0, gl_errors = 0, surface_recreates = 0, uploads = 0, upload_bytes = 0;
+@@ -401,6 +457,7 @@
+     int alpha_table_upload_bytes = 0;
+     int repack_uploads = 0;
+     int repack_bytes = 0;
++    int copy_draws = 0;
+ };
+ 
+ class Renderer
+@@ -665,6 +722,8 @@
+                             op.projected ? op.src_off_x : 0, op.projected ? op.src_off_y : 0, 0, 0);
+             glUniform1i(glGetUniformLocation(prog, "uType"), op.type);
+             glUniform1i(glGetUniformLocation(prog, "uOpacity"), op.opacity);
++            if (!op.petal)
++                glUniform1i(glGetUniformLocation(prog, "uCopy"), op.copy ? 1 : 0);
+             glUniform4f(glGetUniformLocation(prog, "uQuad"), -1.0f, -1.0f, 1.0f, 1.0f);
+             glEnable(GL_SCISSOR_TEST);
+             // The shader maps TVP screen y directly to gl_FragCoord.y, so the
+@@ -672,6 +731,7 @@
+             glScissor(op.dest_x, op.dest_y, op.w, op.h);
+             glDrawArrays(GL_TRIANGLES, 0, 6);
+             stats.draws++;
++            if (op.copy) stats.copy_draws++;
+             GLenum err = glGetError();
+             if (err != GL_NO_ERROR)
+             {
+--- a/common/visual/tsuki_title_gpu_frame.h
++++ b/common/visual/tsuki_title_gpu_frame.h
+@@ -30,6 +30,7 @@
+ struct FrameItem
+ {
+     bool projected = false;
++    bool copy = false; // explicit full-RGBA CopyRect primitive
+     const BitmapProvider *source = nullptr;
+     int dest_x = 0, dest_y = 0, dest_w = 0, dest_h = 0;
+     int clip_x = 0, clip_y = 0, clip_w = 0, clip_h = 0;
+@@ -74,7 +75,7 @@
+             const int pitch = it.source->Pitch();
+             if (src_w <= 0 || src_h <= 0 || pitch == 0 || (pitch % 4) != 0 ||
+                 it.dest_w <= 0 || it.dest_h <= 0 || it.clip_w <= 0 || it.clip_h <= 0 ||
+-                it.type != 2 || !it.target_uses_alpha)
++                (!it.copy && (it.type != 2 || !it.target_uses_alpha)))
+             {
+                 return Fail(error, "unsupported frame item");
+             }
+@@ -83,6 +84,52 @@
+             if (abs_pitch < static_cast<int64_t>(src_w) * 4 ||
+                 abs_pitch > std::numeric_limits<int>::max())
+                 return Fail(error, "invalid source pitch");
++            if (it.copy)
++            {
++                if (it.opacity != 255 || it.dest_w != it.clip_w || it.dest_h != it.clip_h ||
++                    it.clip_x < 0 || it.clip_y < 0 ||
++                    static_cast<int64_t>(it.clip_x) + it.clip_w > src_w ||
++                    static_cast<int64_t>(it.clip_y) + it.clip_h > src_h)
++                    return Fail(error, "unsupported copy item");
++                if (it.projected)
++                {
++                    if (it.raw_w <= 0 || it.raw_h <= 0 ||
++                        it.src_w <= 0.0 || it.src_h <= 0.0)
++                        return Fail(error, "unsupported projected copy");
++                    TsukiTitleGpuGl::SourceView sv;
++                    sv.bits = it.source->Pixels();
++                    sv.pitch = pitch; sv.x = 0; sv.y = 0;
++                    sv.w = src_w; sv.h = src_h;
++                    views_.push_back(sv);
++                    TsukiTitleGpuGl::GlOp g;
++                    if (!TsukiTitleGpuGl::BuildProjectedCopyGlOp(
++                            views_.back(), it.raw_w, it.raw_h, it.quad,
++                            it.src_x, it.src_y, it.src_w, it.src_h,
++                            it.dest_x, it.dest_y, it.dest_w, it.dest_h,
++                            it.clip_x, it.clip_y, it.clip_w, it.clip_h, g))
++                        return Fail(error, "projected copy rejected");
++                    ops_.push_back(g);
++                }
++                else
++                {
++                    const int64_t byte_off = static_cast<int64_t>(it.clip_y) * pitch +
++                                             static_cast<int64_t>(it.clip_x) * 4;
++                    if (byte_off > std::numeric_limits<std::ptrdiff_t>::max() ||
++                        byte_off < std::numeric_limits<std::ptrdiff_t>::min())
++                        return Fail(error, "copy source offset overflow");
++                    TsukiTitleGpuGl::SourceView sv;
++                    sv.bits = it.source->Pixels() + static_cast<std::ptrdiff_t>(byte_off);
++                    sv.pitch = pitch; sv.x = 0; sv.y = 0;
++                    sv.w = it.clip_w; sv.h = it.clip_h;
++                    views_.push_back(sv);
++                    TsukiTitleGpuGl::GlOp g;
++                    if (!TsukiTitleGpuGl::BuildOrdinaryCopyGlOp(
++                            views_.back(), it.dest_x, it.dest_y, it.clip_w, it.clip_h, g))
++                        return Fail(error, "ordinary copy rejected");
++                    ops_.push_back(g);
++                }
++                continue; // copy-only does not require alpha tables
++            }
+             if (it.projected)
+             {
+                 if (it.opacity != 255 || it.raw_w <= 0 || it.raw_h <= 0 ||
