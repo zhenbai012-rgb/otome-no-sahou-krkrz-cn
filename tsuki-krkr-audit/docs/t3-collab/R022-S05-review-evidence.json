@@ -1,0 +1,161 @@
+{
+  "verdict": "ACCEPT_PROJECTED_REGISTRATION_CONTRACT_WITH_LIMITS",
+  "patches_both_directions_byte_exact": true,
+  "actual_tested_xp3_source_matches": true,
+  "frames": [
+    {
+      "case": "new-quadstub-4500",
+      "sha256": "99657d18f799c21a90283f9e0e8d3acdeca17b3561c3175eff3cdeb7f52c40ee",
+      "diff_bytes": 0,
+      "alpha_min": 52,
+      "nonopaque": 229483,
+      "patch_sha256": "304c579b35aacb9c6469d23ce1a19640df2a122a61f40205c38d0f1afa143fe0",
+      "state": {
+        "nodeIndex": "42",
+        "nodes": "42",
+        "clocks": "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+        "sounds": "0",
+        "mathRand": "0",
+        "raster": "105",
+        "pixels": "35073459",
+        "paint": "4",
+        "resize": "90",
+        "loads": "0",
+        "shared": "4",
+        "active": "0",
+        "failed": "0",
+        "recorded": "1",
+        "regN": "31",
+        "ctx": "0"
+      }
+    },
+    {
+      "case": "new-quadstub-9000",
+      "sha256": "cf87f2e84d6ac7025dbdbb32c6e415c35bd6833f71ba53241bb7eb21d399c9ae",
+      "diff_bytes": 0,
+      "alpha_min": 127,
+      "nonopaque": 252921,
+      "patch_sha256": "4d82c138269387d51ced301c26e0620ce84c1c9c2b168297a2a39a0024667e01",
+      "state": {
+        "nodeIndex": "96",
+        "nodes": "96",
+        "clocks": "root/1d431a6a17af0cb34e99e87020:9000,9000,9000,9000,9000,9000,9000,9000,9000,9000,9000;root/2c2f3198cee6a0e1ece80c8cb0:2000,2000,2000,2000;root/43176f25f8814eb1867eb2a7c0:2500,2500,2500,2500;roote4114f2f16f4202ac580a2f60:7000,9000,9000,9000,7500,9000",
+        "sounds": "0",
+        "mathRand": "0",
+        "raster": "326",
+        "pixels": "43108282",
+        "paint": "5",
+        "resize": "309",
+        "loads": "0",
+        "shared": "29",
+        "active": "0",
+        "failed": "1",
+        "recorded": "1",
+        "regN": "73",
+        "ctx": "0"
+      }
+    },
+    {
+      "case": "new-missing-4500",
+      "sha256": "99657d18f799c21a90283f9e0e8d3acdeca17b3561c3175eff3cdeb7f52c40ee",
+      "diff_bytes": 0,
+      "alpha_min": 52,
+      "nonopaque": 229483,
+      "patch_sha256": "3fdba9a4cd169bf2d0ace7e7c6450a964b2878dd25b7b713af4fecd156cba36d",
+      "state": {
+        "nodeIndex": "42",
+        "nodes": "42",
+        "clocks": "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+        "sounds": "0",
+        "mathRand": "0",
+        "raster": "105",
+        "pixels": "35073459",
+        "paint": "4",
+        "resize": "90",
+        "loads": "0",
+        "shared": "4",
+        "active": "0",
+        "failed": "1",
+        "recorded": "0",
+        "regN": "0",
+        "ctx": "0"
+      }
+    },
+    {
+      "case": "new-throw-4500",
+      "sha256": "99657d18f799c21a90283f9e0e8d3acdeca17b3561c3175eff3cdeb7f52c40ee",
+      "diff_bytes": 0,
+      "alpha_min": 52,
+      "nonopaque": 229483,
+      "patch_sha256": "37ed2c05ccaff1c5a89778b33e502cbeb7e23d94735f0acf65184e92b57973ff",
+      "state": {
+        "nodeIndex": "42",
+        "nodes": "42",
+        "clocks": "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+        "sounds": "0",
+        "mathRand": "0",
+        "raster": "105",
+        "pixels": "35073459",
+        "paint": "4",
+        "resize": "90",
+        "loads": "0",
+        "shared": "4",
+        "active": "0",
+        "failed": "1",
+        "recorded": "0",
+        "regN": "1",
+        "ctx": "0"
+      }
+    },
+    {
+      "case": "new-zero-4500",
+      "sha256": "99657d18f799c21a90283f9e0e8d3acdeca17b3561c3175eff3cdeb7f52c40ee",
+      "diff_bytes": 0,
+      "alpha_min": 52,
+      "nonopaque": 229483,
+      "patch_sha256": "9551157fb85ea428cb9374b25c05d5f1305b4653abb15d009e49351e94637157",
+      "state": {
+        "nodeIndex": "42",
+        "nodes": "42",
+        "clocks": "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+        "sounds": "0",
+        "mathRand": "0",
+        "raster": "105",
+        "pixels": "35073459",
+        "paint": "4",
+        "resize": "90",
+        "loads": "0",
+        "shared": "4",
+        "active": "0",
+        "failed": "1",
+        "recorded": "0",
+        "regN": "1",
+        "ctx": "0"
+      }
+    }
+  ],
+  "params": [
+    {
+      "pose": 4500,
+      "CPU_quad_calls": 31,
+      "new_entry_calls": 31,
+      "all_values_and_source_hashes_exact": true
+    },
+    {
+      "pose": 9000,
+      "CPU_quad_calls": 73,
+      "new_entry_calls": 73,
+      "all_values_and_source_hashes_exact": true
+    }
+  ],
+  "helper_log": "build=1 src=00000002 dest=00000001 rect=0,0,79,66 clip=1169,684,1226,707 opacity=255 blend=0 generation=0 max_local=8.5265128291212022e-14\r\nabsolute=1169.82413403235,695.76047482236004,1209.5649829158899,684.41680097016797,1225.53498063149,695.19548554737401,1186.0468928115899,706.11881352595503\r\nlocal=0.8241340323500026,11.760474822360038,40.564982915889914,0.41680097016796935,56.534980631490043,11.195485547374005,17.046892811589942,22.118813525955034\r\ncopied=1 reject_nan=1 reject_rect=1 reject_clip=1 reject_opacity=1 reject_blend=1\r\nPASS=1\r\n",
+  "native_objects_and_so_hashes_verified": true,
+  "limits": [
+    "native entry not executed; TJS receiver is a stub",
+    "same-frame bitmap pointers are non-owning and not yet consumed; ownership needed before GPU use",
+    "integer source rect only; native int conversion not validated for general fractional rectangles",
+    "9000 failed=1 and resize counter difference retained; not full resource equivalence",
+    "generation cleanup reviewed as source, not executed device state machine",
+    "no whole-frame/device/performance/APK"
+  ]
+}

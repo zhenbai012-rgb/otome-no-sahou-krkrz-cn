@@ -1,6 +1,6 @@
 # 目标映射与证据边界
 
-R022-S04独立复核接受GPU查询实际CPU两张alpha表与有限生命周期，GPT小修备用纹理失败重试及上传偏移；S03单节点GPU纹理直连合成已接受。当前S05只接真实projected叶的TJS/native登记描述，返回“已记录未替换”，保留CPU绘制；不接完整标题消费。实际目标face/层序/回退/Android性能仍未验证，GPU默认false，G05未完成，无APK。
+R022-S05接受真实projected登记契约/CPU画面不变性、共享helper和native编译，native入口未执行，CPU继续绘制。S06仅接设备消费分支与共享GlOp，先固定源/CPU节点快照并明确实际目标混合语义；不擅自CPU跳过。S03/S04有限共享GPU核已验收，真实整标题/层序/回退/Android性能仍未通过；GPU默认false，G05未完成，无APK。
 
 R022-S02已独立接受一个真实投影节点GPU原始光栅（全部四通道，含透明RGB，独立重编执行通过），非整标题/Android/性能。S01真实叶登记与CPU不变性已接受；child depth1000/simple plan4、容器depth0，旧generic前提已纠正。当前S03仅做该GPU节点纹理直连合成，中间零回读；真实Layer接入/全帧与手机仍未完成，复用原DSH线程。G05仍未完成，GPU默认false，不把单节点当成已解决标题卡顿。
 

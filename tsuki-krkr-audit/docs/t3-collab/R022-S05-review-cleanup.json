@@ -1,0 +1,136 @@
+{
+  "scope": "r019-work/run/r022s0*/data.xp3 only, marker+absolute path+exact known test hash checked",
+  "at": "2026-11-27T18:17:28.109948+00:00",
+  "items": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-missing-9000\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-missing-9000\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795801868.917812,
+      "action": "kept_latest_two"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-9000\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-9000\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795801859.3480844,
+      "action": "kept_latest_two"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-zero-4500\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-zero-4500\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795801829.3690536,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-throw-4500\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-throw-4500\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795801820.3976357,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-missing-4500\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-missing-4500\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795801811.3091407,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-4500\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-4500\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795801792.4514942,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-probe\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-probe\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795801524.1591828,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s03-loadcheck\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s03-loadcheck\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795799215.317273,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s03-oracle\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s03-oracle\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795798713.9315166,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-neg-4500\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-neg-4500\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795796414.3489988,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-throw-4500\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-throw-4500\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795796405.4202638,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-loadfix\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-loadfix\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795795457.293483,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-triv\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-triv\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795795318.156132,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-diag\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-diag\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795795235.4791622,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-sweep\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-sweep\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795794482.2482781,
+      "action": "removed_verified_test_data_only"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-smoke\\data.xp3",
+      "marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-smoke\\case.json",
+      "sha256": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "bytes": 122243711,
+      "mtime": 1795794038.0343022,
+      "action": "removed_verified_test_data_only"
+    }
+  ],
+  "small_logs_patches_pixels_and_sources_preserved": true,
+  "formal_media_and_saves_touched": false
+}
