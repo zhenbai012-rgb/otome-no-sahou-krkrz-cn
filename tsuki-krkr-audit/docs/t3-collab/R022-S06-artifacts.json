@@ -1,0 +1,278 @@
+{
+ "round": "R022-S06",
+ "title": "一条真实投影记录进入设备 TitleOp/共享 GlOp/GPU 消费",
+ "verdict": "PROJECTED_DEVICE_CONSUMER_IMPLEMENTED_HOST_KERNEL_VERIFIED",
+ "verdict_scope": "one projected leaf -> real device TitleOp -> shared BuildProjectedGlOp -> host WGL renderer; native branch compile/link only, no native/device execution, no full title/Android/performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S06-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "d84c002dc901924f037411436f23651e829b6525",
+  "task_baseline_commit": "17abb3b",
+  "task_id": "node:delegated-task:command%3Amcp%3A2a8e72e7-72db-43ab-bebf-1cbbdbea478c%3Athread-send%3Atsuki-R022-S06-projected-device-consume-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_gpu_gl.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06-before\\tsuki_title_gpu_gl.h.before",
+     "bytes": 51022,
+     "sha256": "f9034da74105ebcde7e80744189a9bee0f1f53722f3747b7285b0c1acfbd77a0"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+     "bytes": 53272,
+     "sha256": "f08310ff60a318854c7cf2b8823cef81ad0c640398cf4aca617b557edf36713a"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_gpu.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06-before\\common\\visual\\tsuki_title_gpu.h",
+     "bytes": 16205,
+     "sha256": "ddf029d16d1b820cba582a0d15db72610b5c1a0bf30e085f712a9afac75e1a00"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+     "bytes": 16251,
+     "sha256": "88ab92543ae3ff92cf0ab6d214a87583b43a904f977660067e69e604cb55db6f"
+    }
+   },
+   {
+    "name": "common/visual/LayerIntf.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06-before\\common\\visual\\LayerIntf.cpp",
+     "bytes": 341580,
+     "sha256": "256b9395abf14ed21f8a4cf4ef492878123aa8f5e2da1192a5e0af10f9193baa"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+     "bytes": 341615,
+     "sha256": "60c41b88fa6857e90b32cefb18dedfff99c9b7566ed3869b7b6bfeea311ccff9"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 42062,
+     "sha256": "ca8611f967bcc7ea741cacf91e5491ed54a632a085473bef6c4e76318352ad67"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 45882,
+     "sha256": "6cdba3c2631ade2118bd41bab8ffc8b709902a59d4bff3e3334c6b7dc23cc55f"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S06-native-projected-consume.patch",
+   "bytes": 10022,
+   "sha256": "2e85592f07eccf4930de4e7256cb49f45c4f55009184d89df2f6ecabaea0a711"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S06-native-projected-consume.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "ProjectedRecord copies source bitmap at registration; TitleOp holds CPU node snapshot at SubmitLayer",
+   "SubmitLayer matches projected record by bmp+generation, uses actual dest/clip/type/opacity and target DisplayType",
+   "only TVPIsTypeUsingAlpha target + submitted ltAlpha(2) + opacity255 is consumed; unknown target sets Unsupported and CPU replay stays",
+   "TitleOp -> shared BuildProjectedGlOp; actual local clip passed as clip origin/window; no CPU node upload/readback",
+   "BuildProjectedGlOp maps real ltAlpha 2 to internal 12 only; submitted real ltAddAlpha 12 rejected",
+   "ReplayAll projected branch uses CPU node snapshot and actual clip/method; no affine re-raster"
+  ],
+  "no_tjs_change": true,
+  "no_media_copy": true,
+  "consumer_commit": "824822a3e81b7c0dc6255d98c76defd1ede15c66",
+  "commit_note": "minimal WGL harness + native patch; native core tree remains user dirty"
+ },
+ "host_wgl": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s06\\r022s06_consumer_harness.cpp",
+   "bytes": 21795,
+   "sha256": "3afde2bcd6e190800b40ac8086808ae490d12b77e88d4bf68247c965bb7f82d2"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06\\r022s06_consumer_harness.exe",
+   "bytes": 266687,
+   "sha256": "9dd821fb0ddc2e7d66887725b6dff577ad6baf7c05f7719923e1877b1506b3f0"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06\\harness.log",
+   "bytes": 1016,
+   "sha256": "73957363f1c76aeda8fd61ee7cc83957deef88faab3187cd465ffba28551ade9"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "cases": {
+   "case1_full": {
+    "size": [
+     120,
+     80
+    ],
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06\\case1_full_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "2ba7d32b5c2ae3749adba6d8f00eee3bc85ebeece7ceae7f9d70c54160c091ea"
+    },
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06\\case1_full_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "2ba7d32b5c2ae3749adba6d8f00eee3bc85ebeece7ceae7f9d70c54160c091ea"
+    },
+    "diff": 0,
+    "table_uploads": 1,
+    "uploads_delta": 2,
+    "raw_draws_delta": 2,
+    "draws_delta": 2,
+    "raw_readbacks_delta": 0,
+    "gl_errors": 0
+   },
+   "case2_clip": {
+    "size": [
+     120,
+     80
+    ],
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06\\case2_clip_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "d17a9384431b5fe60cfcd28f9d88a310f6ea29b65a13ad41719688751ef4db91"
+    },
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06\\case2_clip_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "d17a9384431b5fe60cfcd28f9d88a310f6ea29b65a13ad41719688751ef4db91"
+    },
+    "diff": 0,
+    "table_uploads": 1,
+    "uploads_delta": 2,
+    "raw_draws_delta": 2,
+    "draws_delta": 2,
+    "raw_readbacks_delta": 0,
+    "gl_errors": 0
+   }
+  },
+  "background_marker": [
+   40,
+   28,
+   48,
+   36
+  ],
+  "overlay_marker": [
+   90,
+   60,
+   98,
+   68
+  ],
+  "order": "background -> projected op (raw -> composite) -> separate overlay Composite; final readback once",
+  "no_cpu_node_upload": "uploads are original source + overlay; no 57x23 CPU node upload; CPU node is only oracle/replay snapshot",
+  "helper_reject": {
+   "type12": true,
+   "opacity128": true,
+   "size_mismatch": true,
+   "clip_out": true,
+   "src_out": true
+  },
+  "gpu_fail_sim": {
+   "accepted": false,
+   "cpu_replay_diff": 0,
+   "note": "host simulated invalid projected GlOp then CPU node snapshot replay; not production device ReplayAll execution"
+  }
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerIntf.cpp.o",
+    "bytes": 3516520,
+    "sha256": "c99fb97c067ddc64ac3803d4706615b6daee6c6a757bb8bb96b7683b9fca812a"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2042704,
+    "sha256": "d5b16a47e1b6f383b3f20aa212866719eeafec069189e263e5ade819491f3a0d"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerManager.cpp.o",
+    "bytes": 659592,
+    "sha256": "8df69645f1e68b72833cc78e628c91404c19a37a4d6af09260a79cc1feb7ad1c"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98411944,
+   "sha256": "21fd978ca014dece5e9780cbf4709f4aef7877e0b9631193ba033347e60fcf31"
+  },
+  "strings": {
+   "qlieTitleGpuQuad": 62386242,
+   "RegisterProjectedLeaf": 57724431,
+   "SubmitLayer": 61952823,
+   "BuildProjectedGlOp": 57209805
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06\\native-build.log",
+    "bytes": 86622,
+    "sha256": "ba1481bce1a91cb143e57c0c14a66710724169f95570037fd9c8de3e36fc4acf"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s06\\native-link.log",
+    "bytes": 2726,
+    "sha256": "e6a8a772556869b8d5cde0d952ab2a6fe111e6e0731e8481cef240aba93f6022"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link; LayerManager also rebuilt from header dependency; no clean/full native/APK"
+ },
+ "commands": [
+  {
+   "command": "g++ ... r022s06_consumer_harness.cpp .local/r022s04/tvpgl.o ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s06/r022s06_consumer_harness.exe --src .../rsrc_4500_0.bmp --out .local/r022s06",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja LayerIntf.cpp.o SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "not_run": [
+  "native/device runtime execution of the projected consumer",
+  "real LayerManager DisplayType/hold-alpha/order in a full title frame",
+  "full title, Android device/APK, performance",
+  "production ReplayAll execution after a real GPU failure",
+  "old 62/71/12pass and media cases",
+  "other blend/target modes; unknown targets intentionally unsupported"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s06",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s06-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S06-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s06/r022s06_consumer_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S06-native-projected-consume.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S06-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S06-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s06 and .local/r022s06-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
