@@ -1,0 +1,23 @@
+{
+  "files": [
+    {
+      "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s12-gpt-review\\SDLOGLDrawDevice.cpp.candidate",
+      "before_sha256": "59ba0069f65e82436b3214b050b4737900e0929cc210cb52a75511b7efdd4beb",
+      "after_sha256": "e243bd6aa69b5d5ee817d769ec49a771e8f0aeda812ec4bd5ee34a646f35f0c9"
+    },
+    {
+      "name": "common/visual/tsuki_title_root_capture.h",
+      "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+      "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s12-gpt-review\\tsuki_title_root_capture.h.candidate",
+      "before_sha256": "fe5cc4445e62c35c3d9338c83b8ef785267bb357ebe8f6a536e01df5de32778d",
+      "after_sha256": "8fc30296e90115665d783cb7c7578417ae3050035f387b2512b4ad0695f794ff"
+    }
+  ],
+  "original_native_build_hashes_verified": true,
+  "fixes": [
+    "capture pass-through from BeginFrame, including no root callback",
+    "nonthrowing ledger refusal and sticky incomplete flag on allocation failure"
+  ]
+}

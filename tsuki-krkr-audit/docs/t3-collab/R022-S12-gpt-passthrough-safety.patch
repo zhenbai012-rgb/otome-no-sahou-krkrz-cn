@@ -1,0 +1,33 @@
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -250,0 +251,2 @@
++        // Capture/pass-through must also cover frames with no root callback.
++        BeginRootCapture();
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -53 +53 @@
+-    bool Add(RootPrimitive primitive)
++    bool Add(RootPrimitive primitive) noexcept
+@@ -92,2 +92,10 @@
+-        Items.push_back(std::move(primitive));
+-        return true;
++        try
++        {
++            Items.push_back(std::move(primitive));
++            return true;
++        }
++        catch (...)
++        {
++            MarkIncomplete("primitive allocation failed");
++            return false;
++        }
+@@ -96 +104 @@
+-    void MarkIncomplete(const char *reason)
++    void MarkIncomplete(const char *reason) noexcept
+@@ -99 +107,5 @@
+-        if (reason && *reason && Reason.empty()) Reason = reason;
++        if (reason && *reason && Reason.empty())
++        {
++            try { Reason = reason; }
++            catch (...) {} // observation failure must not prevent original CPU paint
++        }
