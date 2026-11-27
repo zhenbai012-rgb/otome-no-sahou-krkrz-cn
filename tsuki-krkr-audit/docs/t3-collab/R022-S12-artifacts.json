@@ -1,0 +1,214 @@
+{
+ "round": "R022-S12",
+ "title": "原根 DrawCompleted 的 Copy/Blt/透明初始化 primitive 捕获",
+ "verdict": "ROOT_PRIMITIVE_CAPTURE_IMPLEMENTED_SHARED_CONTRACT_VERIFIED",
+ "verdict_scope": "actual root DrawCompleted hooks + shared ledger contract host test + incremental native compile; real DrawCompleted/Finish/native not executed, no pixels/Android/performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "actual_draw_completed_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S12-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "8cca7928db6a51f00edde703f1bee7e5785d0462",
+  "task_baseline_commit": "7e8c91adb9cd92d35025dc97b5d1a9becd58323b",
+  "task_id": "node:delegated-task:command%3Amcp%3A737cf7fd-f4bc-4570-8eb5-86faf21df254%3Athread-send%3Atsuki-R022-S12-root-primitive-capture-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/LayerIntf.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s12-before\\common\\visual\\LayerIntf.cpp",
+     "bytes": 341615,
+     "sha256": "60c41b88fa6857e90b32cefb18dedfff99c9b7566ed3869b7b6bfeea311ccff9"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+     "bytes": 342918,
+     "sha256": "19a41fedfc4fbf172a2faa4164a076fb3bd1bf135ace852ab7e770ee645a34c7"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_gpu.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s12-before\\common\\visual\\tsuki_title_gpu.h",
+     "bytes": 16251,
+     "sha256": "88ab92543ae3ff92cf0ab6d214a87583b43a904f977660067e69e604cb55db6f"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+     "bytes": 17564,
+     "sha256": "65fe60d4209b533196ce013c3ea3e243e4dfe18b4cc5d3a216b24a23ab83b005"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s12-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 49133,
+     "sha256": "e012a3c867d35ee4c1fca98cce2f68e1b57867359fd996b23e0d88772a83e933"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 54806,
+     "sha256": "59ba0069f65e82436b3214b050b4737900e0929cc210cb52a75511b7efdd4beb"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_root_capture.h",
+    "before": null,
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 3466,
+     "sha256": "fe5cc4445e62c35c3d9338c83b8ef785267bb357ebe8f6a536e01df5de32778d"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S12-root-primitive-capture.patch",
+   "bytes": 17533,
+   "sha256": "28bd5e35d24f2435a8e92ad244b2ab49e556cde277b14375a2e163e6d9db2d04"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S12-root-primitive-capture.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "removed DrawCompleted SubmitLayer+return; original binder/DirectTransfer, nr/orcr, DrawnRegion, CPU calls continue",
+   "hooks immediately before actual CopyRect, CopySelf clear, and BltImage calls for window primary root only",
+   "records target buffer coords from UpdateOfs, logical coords, src crop, type/opacity/DisplayType, target/source identity",
+   "full CPU bitmap snapshot before each Copy/Blt; Clear has no fabricated source",
+   "direct-transfer/ltBinder and root CopySelf/base image marked incomplete/reason",
+   "capture mode Finish returns CPU pass-through: GpuReady=false, Replayed=false, no ComposeGpu/ReplayAll",
+   "Arm/Begin/Finish/Abort/EndSession/context clear generation and bounded ledger"
+  ],
+  "hook_lines": {
+   "copy": "LayerIntf.cpp actual CopyRect call (main-image-null new region)",
+   "clear": "LayerIntf.cpp actual CopySelf transparent initialization",
+   "blt": "LayerIntf.cpp actual BltImage calls (overlap new-region and main image)"
+  },
+  "no_shader_or_media_change": true,
+  "no_layer_manager_change": true,
+  "implementation_commit": "45ecab3025f0f83b10fee323321132b79e35ea47"
+ },
+ "host_contract": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s12\\r022s12_ledger_contract.cpp",
+   "bytes": 4443,
+   "sha256": "f3e30284d4b4d42a2b535592041930420ce8ac27f131275e8b304cdecdd22b8f"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s12\\r022s12_ledger_contract.exe",
+   "bytes": 106111,
+   "sha256": "6defd50826c969883b3d8b0ca60321c1d6ef9d595317979db94416c13f484caa"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s12\\ledger.log",
+   "bytes": 394,
+   "sha256": "62347f4e5def8094465d4a69a0cb14028c1cceba99d18b05216ae538b4df363a"
+  },
+  "result": {
+   "add_copy": true,
+   "add_clear": true,
+   "add_blt": true,
+   "order_copy_clear_blt": true,
+   "coords": true,
+   "generation": true,
+   "snapshot_refs_before": 6,
+   "snapshot_refs_after": 5,
+   "snapshot_held": true,
+   "bad_copy_rejected": true,
+   "incomplete_reason": "invalid copy",
+   "bounded_count": 4096,
+   "limit_rejected": true,
+   "clear_and_new_generation": true,
+   "final_refs": 0,
+   "failures": 0
+  },
+  "note": "shared production ledger/descriptor only; no DrawCompleted or device Finish executed"
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerIntf.cpp.o",
+    "bytes": 3518840,
+    "sha256": "3b3f5984d5c4f1fe8761e130c944e2a5e8ea2fb84c8d9f6174ccb506cdbcc4d1"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2460520,
+    "sha256": "095c6b9824d11ef6d98d01141fe4fb5fe047b3d673332bc5ac8baef625df96eb"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerManager.cpp.o",
+    "bytes": 659808,
+    "sha256": "1150bfc22d38a1ed563a6453497cb66b4f12b111578eba14fe12ed82ad4a2752"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98663144,
+   "sha256": "2b6aaeaecb1624e832c273cfef42c0dad7e9eca0511a721cc90cb6dc2e159928"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s12\\native-build.log",
+    "bytes": 69820,
+    "sha256": "fcc9f86c2d7986d6280e283b959482726928dc04f9bea5360dbb4018c443e413"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s12\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "actual tTJSNI_BaseLayer::DrawCompleted execution",
+  "actual device FinishFrame CPU pass-through / window presentation",
+  "native/device root capture or pixel comparison",
+  "Android/APK/performance/full title",
+  "root CopySelf/base image, cache/binder/direct-target complete model"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s12_ledger_contract.cpp",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s12/r022s12_ledger_contract.exe",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja LayerIntf.cpp.o SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s12",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s12-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S12-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s12/r022s12_ledger_contract.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S12-root-primitive-capture.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S12-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S12-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s12 and .local/r022s12-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
