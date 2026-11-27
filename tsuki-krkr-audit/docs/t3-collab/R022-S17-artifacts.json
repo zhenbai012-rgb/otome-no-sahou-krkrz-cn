@@ -1,0 +1,217 @@
+{
+ "round": "R022-S17",
+ "title": "登记投影节点→RootCopy→原纹理 GPU raw-copy",
+ "verdict": "PROJECTED_ROOT_COPY_LEDGER_GPU_HOST_VERIFIED",
+ "verdict_scope": "one registered projected CPU node through shared match helper/RootCopy payload/consumer/FrameAssembler host WGL; no native window/particle replacement",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "actual_finish_consumed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S17-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "993428b945b4d8fbd86244962685835e56dbd33a",
+  "task_baseline_commit": "c79e14865523917154e89064f84dd94a3429d2e7",
+  "task_id": "node:delegated-task:command%3Amcp%3Ae6777c0a-3b3b-43b7-8e7b-3e603867cb4c%3Athread-send%3Atsuki-R022-S17-projected-root-copy-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_root_capture.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s17-before\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 3846,
+     "sha256": "cce963864f612cca01c8d802d483788c5d5fc372bc2dbc357b61e5abb2819e2d"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 6802,
+     "sha256": "397a695d509e6349630fd2dfc8c72d27c40324610091dc3078e3f2a71930e02c"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_root_consumer.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s17-before\\common\\visual\\tsuki_title_root_consumer.h",
+     "bytes": 5491,
+     "sha256": "d99ef4ebeb6aa0fbddeffd03821a5a3e809d67ec6a4b7898d560a1e5b2d8c3c1"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+     "bytes": 6918,
+     "sha256": "f70bd9748dde22e94d7c1bfeb10f4c9405c62504055cd61b519e031eaabf9e5f"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s17-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 57099,
+     "sha256": "b64c88c787a7d69c32c9aacc616e326c2eafa8a2e074eb9a43d1ca297aa92377"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 58902,
+     "sha256": "6dab8d425f0a9daae4b7962167c41a660dbb95ce4d7737e6c6e21063e769b61d"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S17-projected-root-copy.patch",
+   "bytes": 9125,
+   "sha256": "b40217eebed78749de2c9e9fc8b27ac7fced98fbb17a40a49260b8b286bbf74d"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S17-projected-root-copy.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "shared AttachProjectedCopyPayload matches RootCopy.source_identity to ActiveProjected leaf.dest/current generation",
+   "payload preserves original texture snapshot/rect, raw dimensions and 8 already-origin-subtracted local corners",
+   "CaptureRootCopy keeps CPU node source_snapshot but GPU provider uses projected_source_snapshot",
+   "consumer builds existing projected+copy FrameItem -> BuildProjectedCopyGlOp/FrameAssembler",
+   "wrong generation/duplicate node/missing original snapshot reject before GPU",
+   "native resolver returns original only for projected payload; ordinary path still rejects leaf.dest CPU hotspots",
+   "no shader/sampling/blend changes; no CPU node upload"
+  ],
+  "no_shader_math_change": true,
+  "implementation_commit": "aa2219bce44550bdd767e1bacaace84797434cdb"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s17\\r022s17_projected_copy_harness.cpp",
+   "bytes": 26863,
+   "sha256": "e7823af77b453153d230ff84a896aedb50ac51c4ac243f642c6774fa5568403d"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s17\\r022s17_projected_copy_harness.exe",
+   "bytes": 310021,
+   "sha256": "d8445c53771428ac5b84afbc343a7d98758a9b38116d32dd5f6b17f70506a587"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s17\\harness.log",
+   "bytes": 692,
+   "sha256": "281aab15df8f08766a499cdb9ac1c12fb71ef5c9d8ccae8e0b8403c25fccd816"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "projected_copy": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s17\\projected_copy_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "6f8f9fe1db1af3b71a8d9f2dbc6db96a4393e498af5b6770b9f836759522c497"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s17\\projected_copy_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "6f8f9fe1db1af3b71a8d9f2dbc6db96a4393e498af5b6770b9f836759522c497"
+   },
+   "diff": 0,
+   "attach": true,
+   "add_fill": true,
+   "add_copy": true,
+   "uploads": 1,
+   "upload_bytes": 20856,
+   "raw_draws": 2,
+   "draws": 2,
+   "fill_draws": 1,
+   "table_uploads": 0,
+   "raw_readbacks": 0
+  },
+  "match_reject": {
+   "wrong_generation": true,
+   "missing_original_snapshot": true,
+   "duplicate_node": true
+  },
+  "consumer_bad_payload": {
+   "rejected": true,
+   "draws_delta": 0
+  },
+  "final": {
+   "uploads": 1,
+   "upload_bytes": 20856,
+   "fill_draws": 1,
+   "draws": 2,
+   "table_uploads": 0,
+   "gl_errors": 0
+  },
+  "note": "controlled complete ledger Fill -> projected RootCopy; actual native root ledger/Finish not run",
+  "no_cpu_node_upload": true,
+  "no_intermediate_readback": true,
+  "no_glFinish": true
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2689048,
+    "sha256": "797257bb37666c95f44a33ebf8a1c6d368f544a090df6ce17a969e2599e98c17"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98813240,
+   "sha256": "209d3d266011e8cd75ee70e52b0ef056da8109feaa26b82dd6e86024716d7fb6"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s17\\native-build.log",
+    "bytes": 48,
+    "sha256": "e58361b03434fbb24ffb52f6a2c137f2ec07e3f1902f74561b67983c92ecacdb"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s17\\native-link.log",
+    "bytes": 48,
+    "sha256": "e58361b03434fbb24ffb52f6a2c137f2ec07e3f1902f74561b67983c92ecacdb"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "actual native CaptureRootCopy/consumer/Finish or window target",
+  "multi-node/all petals/full title",
+  "RootBlt/affine/other blend extension",
+  "Android/APK/performance"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s17_projected_copy_harness.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s17/r022s17_projected_copy_harness.exe --src .../rsrc_4500_0.bmp",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s17",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s17-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S17-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s17/r022s17_projected_copy_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S17-projected-root-copy.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S17-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S17-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s17 and .local/r022s17-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
