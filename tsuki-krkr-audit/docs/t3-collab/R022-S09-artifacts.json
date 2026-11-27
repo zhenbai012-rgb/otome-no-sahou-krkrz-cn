@@ -1,0 +1,258 @@
+{
+ "round": "R022-S09",
+ "title": "生产/主机共用普通Alpha与投影帧组装器",
+ "verdict": "SHARED_FRAME_ASSEMBLY_HOST_VERIFIED",
+ "verdict_scope": "one shared FrameAssembler used by device and WGL host for ordinary alpha/projected, synchronous table supply/assembly/consume; native compile/link only, no device/Android/full title/performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S09-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "00e20e42054eb3e6a7eaec4eaf1f064a3a1afedb",
+  "task_baseline_commit": "56b2cc8",
+  "task_id": "node:delegated-task:command%3Amcp%3A0e81e88d-61be-4b18-b3b2-32d1e90d2400%3Athread-send%3Atsuki-R022-S09-shared-frame-assembly-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09-before\\SDLOGLDrawDevice.cpp.before",
+     "bytes": 49986,
+     "sha256": "cb0e12086308de919ff91472b82a1231211f249450927575d7dc095f560d9c2f"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 49017,
+     "sha256": "60a661c54de84d541d888af73e08b24a23c164f4bde1fd4949da2b17b2cfa9bf"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_gpu_frame.h",
+    "before": null,
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+     "bytes": 5714,
+     "sha256": "c259a4c2fe8fb63bc2502f89e5c63b5768bacafc5dae55cfc7ae395553b5ee05"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S09-native-frame-adapter.patch",
+   "bytes": 13336,
+   "sha256": "41c1801a5a0d548317c203b3608432a1881e1eaed50298a4d369b2b1d5cfc193"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S09-native-frame-adapter.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "new FrameAssembler owns SourceView/GlOp lifetime for synchronous call",
+   "FrameItem provider supplies full bitmap pixels/pitch/size; component crops ordinary source once",
+   "ordinary alpha + projected only; old affine/other blends return false for CPU replay",
+   "component supplies actual CPU tables on first alpha-semantic frame; no per-frame table copy",
+   "device ComposeGpu becomes thin adapter over FrameAssembler, no parallel GlOp/table code",
+   "no shader math, CPU BltImage/ReplayAll, TJS, media or CPU-skip changes"
+  ],
+  "shared_gl": "D2B6DA2FDF516BF4B43B4B71B5909BC8572C3FA6E0945C5EA4F16346097BAD4B",
+  "no_tjs_media_change": true,
+  "consumer_commit": "001a86f21a078e3283e08e720d0fec2320719493",
+  "commit_note": "shared FrameAssembler + WGL harness; native tree remains user dirty"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s09\\r022s09_shared_frame_harness.cpp",
+   "bytes": 24207,
+   "sha256": "9ff2692c165c6eb187bed53c2b9d0cf3f530a4fffedf839e9fa620848cdf0ec7"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\r022s09_shared_frame_harness.exe",
+   "bytes": 279701,
+   "sha256": "0537b9d7f66aaf100b70b8aa694e127235d38f76a093970f1b4146050cd50175"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\harness.log",
+   "bytes": 1130,
+   "sha256": "cd6b7f6264479cae0554be188a845da3280d9de49585b90edc82ffd233fa8ccd"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "normal_only": [
+   {
+    "opa": 0,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\shared_opa0_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "c996061fea3f1f46584178c97dc50fdeea9adad4fe863509f517e550babad5ef"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\shared_opa0_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "c996061fea3f1f46584178c97dc50fdeea9adad4fe863509f517e550babad5ef"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "raw_draws": 0,
+    "draws": 1,
+    "raw_readbacks": 0,
+    "table_uploads": 1
+   },
+   {
+    "opa": 128,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\shared_opa128_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "2edc9dca51bc967d2f3e05e268ebb13e06bdabc7bff9be150821bc48bd3deb7e"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\shared_opa128_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "2edc9dca51bc967d2f3e05e268ebb13e06bdabc7bff9be150821bc48bd3deb7e"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "raw_draws": 0,
+    "draws": 1,
+    "raw_readbacks": 0,
+    "table_uploads": 1
+   },
+   {
+    "opa": 255,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\shared_opa255_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "c5e74925291c4d7d180e3ceb5396b8706a5608d9cf4369c5e5304ba1cc01beb9"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\shared_opa255_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "c5e74925291c4d7d180e3ceb5396b8706a5608d9cf4369c5e5304ba1cc01beb9"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "raw_draws": 0,
+    "draws": 1,
+    "raw_readbacks": 0,
+    "table_uploads": 1
+   }
+  ],
+  "overlap": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\shared_overlap_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "68da78a4595134423dae4d9d361fbc094cc3e0d70be545338c7e13102526eabb"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\shared_overlap_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "68da78a4595134423dae4d9d361fbc094cc3e0d70be545338c7e13102526eabb"
+   },
+   "diff": 0,
+   "uploads": 3,
+   "raw_draws": 2,
+   "draws": 3,
+   "table_uploads": 1,
+   "sources": "two different ordinary sources + one projected, intersecting, same component call"
+  },
+  "table_uploads": 1,
+  "table_bytes": 131072,
+  "provider_lifetime": {
+   "normal_live": 1,
+   "overlap_live": 3,
+   "final_live": 0,
+   "note": "HostBitmap destructor count; component is synchronous and clears views before return"
+  },
+  "rejects": {
+   "ordinary_opa256": false,
+   "ordinary_target_false": false,
+   "projected_opa128": false,
+   "draws_delta": 0
+  },
+  "no_manual_glop_or_type12": true,
+  "no_manual_set_alpha_tables": true,
+  "no_cpu_node_upload": true,
+  "no_intermediate_readback": true
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2257424,
+    "sha256": "aa00465f4afcb1b4a101ca240e3e5d2fe120e274b7d93304190d84b2213d60d0"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerManager.cpp.o",
+    "bytes": 659808,
+    "sha256": "1150bfc22d38a1ed563a6453497cb66b4f12b111578eba14fe12ed82ad4a2752"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98546888,
+   "sha256": "04d164452f39140e2c594266f7d66b11cf939b57f251c3bcb40e0bf4788ebb1a"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\native-build.log",
+    "bytes": 69820,
+    "sha256": "cbdbffafdd44c55edb7bd1f9d4cc27d68b3ac3621366a823a0826f19de3c7620"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "commands": [
+  {
+   "command": "g++ ... r022s09_shared_frame_harness.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s09/r022s09_shared_frame_harness.exe --src .../rsrc_4500_0.bmp --out .local/r022s09",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o LayerManager.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "not_run": [
+  "native/device FrameAssembler/ComposeGpu execution",
+  "real LayerManager target initialization/first CopyRect/order",
+  "Android/APK/performance/full title",
+  "old affine route through shared component; it returns CPU",
+  "all blends/cache/full failure matrix/65K table matrix",
+  "old 62/71/12pass"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s09",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s09-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S09-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s09/r022s09_shared_frame_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S09-native-frame-adapter.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S09-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S09-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s09 and .local/r022s09-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
