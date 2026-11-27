@@ -1,6 +1,6 @@
 # 目标映射与证据边界
 
-R022-S09共用帧组装在正pitch有限输入下接受，GPT补失败清理与统计增量，独立GPU小画布与增量编译通过。真实native位图使用负pitch，当前组装/上传尚不支持；S10只补signed pitch和原始源行布局。真实窗口目标初始化/首次copy、完整标题/回退/Android性能仍未通过。GPU默认false、CPU继续绘制，G05未完成，无APK。
+R022-S10负pitch与原源行上传有限接受，GPT独立重编执行完整RGBA小画布和非法pitch检查通过。根层首次CopyRect与后续Blt不同，旧GPU bmCopy保留目标alpha；S11只补显式完整RGBA复制运算，不冒充根层真实区域/捕获已接通。窗口初始化/层序、完整标题/回退/Android性能仍未通过。GPU默认false、CPU继续绘制，G05未完成，无APK。
 
 R022-S02已独立接受一个真实投影节点GPU原始光栅（全部四通道，含透明RGB，独立重编执行通过），非整标题/Android/性能。S01真实叶登记与CPU不变性已接受；child depth1000/simple plan4、容器depth0，旧generic前提已纠正。当前S03仅做该GPU节点纹理直连合成，中间零回读；真实Layer接入/全帧与手机仍未完成，复用原DSH线程。G05仍未完成，GPU默认false，不把单节点当成已解决标题卡顿。
 

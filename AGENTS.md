@@ -11,7 +11,7 @@
 
 ## 当前主线（2026-11-26）
 
-**R022-S09共用帧组装在正pitch有限输入下已接受；GPT补失败清理与统计增量，独立GPU小画布/增量编译通过，非native设备运行。已核实真实位图GetPitchBytes返回负行步长，S09目前拒绝，故S10只修signed pitch与原源上传的行布局，不改shader数学、不扩整标题/目标语义。CPU继续绘制、GPU默认false，不打包。权威tsuki-krkr-audit/docs/t3-collab/R022-S09-review-2026-11-28.md、R022-S10-task-dsh-2026-11-28.md及state，复用同一DSH线程。**
+**R022-S10负行步长/原源行上传已有限接受，GPT独立重编GPU小画布及非法pitch验证通过；非native设备运行。已核实根层首次CopyRect复制MAIN|MASK，现有GPU bmCopy保留目标alpha不能代替。S11只补显式完整RGBA Copy primitive（普通/投影原纹理），暂不接根层区域状态/实际捕获，不改其它混合或采样算法。CPU继续绘制、GPU默认false，不打包。权威tsuki-krkr-audit/docs/t3-collab/R022-S10-review-2026-11-28.md、R022-S11-task-dsh-2026-11-28.md及state，复用同一DSH线程。**
 
 **R022-S02已独立复核接受：一个真实投影花瓣的GPU原始节点与原CPU核四通道逐字节相同，GPT重新编译/执行与正反补丁复现通过；仅单节点，不是整标题或Android通过。当前下一小项S03只把该GPU纹理直接接入共享合成器，中间零回读，与真实CPU单节点合成对照；不接整帧/不打包。任务/复核见docs/t3-collab/R022-S02-review-2026-11-28.md与R022-S03-task-dsh-2026-11-28.md，writer以state为准，复用同一DSH线程。**
 

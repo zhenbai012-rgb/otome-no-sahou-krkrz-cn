@@ -1,0 +1,76 @@
+{
+  "verdict": "ACCEPT_SIGNED_NATIVE_PITCH_FRAME_HOST_WITH_LIMITS",
+  "patch_forward_reverse": true,
+  "current_native_object_library_hashes_verified": true,
+  "raw": {
+    "pitch_positive_opa128_cpu": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "97d0be8c904f6630cf3b5097d1619f786012b64cc1cc288078dbaf516289a4f9"
+    },
+    "pitch_positive_opa255_cpu": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "df830bd310879b8149816e438ac92c5d1924e2b511f4a4464acefaa7ec796659"
+    },
+    "pitch_negative_opa128_cpu": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "97d0be8c904f6630cf3b5097d1619f786012b64cc1cc288078dbaf516289a4f9"
+    },
+    "pitch_negative_opa255_cpu": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "df830bd310879b8149816e438ac92c5d1924e2b511f4a4464acefaa7ec796659"
+    },
+    "negative_overlap_cpu": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "40c227c98b2746634e85f597d2aa5768d16713c77507b3aae0d50526bcaf4046"
+    }
+  },
+  "intermediate_readback_finish_calls": 0,
+  "final_test_readbacks": 5,
+  "extra_invalid_pitch": [
+    121,
+    -121,
+    -2147483648
+  ],
+  "host_log": "D:\\Projects\\tsuki-otome\\.local\\r022s10-gpt-review\\host-run.log",
+  "production_sha256": {
+    "common/visual/tsuki_title_gpu_gl.h": "db91de6ab1af0e3dd2b13fb6ca360638b3d84ceb4975dff11390485eff36a25a",
+    "common/visual/tsuki_title_gpu_frame.h": "bcf2c2818dfd314028b697ba30941ae5de65e2ed5c3dfe5e23d43a2af012ee48"
+  },
+  "native_build": {
+    "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+    "objects": [
+      {
+        "path": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a/krkrz/CMakeFiles/krkrz.dir/sdl3/visual/SDLOGLDrawDevice.cpp.o",
+        "bytes": 2279232,
+        "sha256": "7ade0d63eee05e9a8c0309cf149103f6cf71c456522be1b540e385beb1dac008"
+      }
+    ],
+    "so": {
+      "path": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
+      "bytes": 98558128,
+      "sha256": "9863e852f6e1af97d8f3c1120b6302551307232556a285d74cfb3a37bd7e06e2"
+    },
+    "logs": [
+      {
+        "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\native-build.log",
+        "bytes": 69820,
+        "sha256": "cbdbffafdd44c55edb7bd1f9d4cc27d68b3ac3621366a823a0826f19de3c7620"
+      },
+      {
+        "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\native-link.log",
+        "bytes": 276,
+        "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+      }
+    ],
+    "actual_runtime": false,
+    "note": "incremental compile/link only; no clean/full native/APK"
+  },
+  "native_executed": false,
+  "android_verified": false,
+  "performance_accepted": false
+}
