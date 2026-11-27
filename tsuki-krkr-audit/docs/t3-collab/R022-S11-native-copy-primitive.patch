@@ -8,17 +8,22 @@
  out vec4 oColor;
  void main(){
    int x = int(gl_FragCoord.x);
-@@ -183,7 +184,8 @@
+@@ -181,9 +182,12 @@
+   if(x < uOp.x || x >= uOp.x + uOp.z || y < uOp.y || y >= uOp.y + uOp.w) discard;
+   ivec2 sp = ivec2(x - uOp.x, y - uOp.y) + uSrcOff.xy;
    if(sp.x < uClip.x || sp.x >= uClip.x + uClip.z || sp.y < uClip.y || sp.y >= uClip.y + uClip.w) discard;
-   uint d = packBGRA(fetchU(uDest, ivec2(x, y)));
+-  uint d = packBGRA(fetchU(uDest, ivec2(x, y)));
    uint s = packBGRA(fetchU(uSrc, sp));
 -  oColor = vec4(unpackBGRA(applyBlend(d, s, s >> 24, uType, uint(uOpacity)))) / 255.0;
 +  if(uCopy != 0) oColor = vec4(unpackBGRA(s)) / 255.0;
-+  else oColor = vec4(unpackBGRA(applyBlend(d, s, s >> 24, uType, uint(uOpacity)))) / 255.0;
++  else {
++    uint d = packBGRA(fetchU(uDest, ivec2(x, y)));
++    oColor = vec4(unpackBGRA(applyBlend(d, s, s >> 24, uType, uint(uOpacity)))) / 255.0;
++  }
  }
  )GLSL";
  
-@@ -313,6 +315,7 @@
+@@ -313,6 +317,7 @@
      // equal clip_w/clip_h (this step exercises translation + local clip, no
      // scaling); src_off_x/y is the raw-texture local clip origin.
      bool projected = false;
@@ -26,7 +31,7 @@
      const double *quad = nullptr;
      int raw_w = 0, raw_h = 0;
      double src_cx = 0, src_cy = 0, src_cw = 0, src_ch = 0;
-@@ -373,6 +376,42 @@
+@@ -373,6 +378,42 @@
  // and the actual opacity (0..255).  Internal type 12 is selected only here;
  // the caller never writes it from a raw TJS number.  The source view is the
  // already-clipped source region.
@@ -69,7 +74,7 @@
  inline bool BuildOrdinaryAlphaGlOp(const SourceView &src,
                                     int dest_x, int dest_y, int w, int h,
                                     int submitted_type, bool target_uses_alpha,
-@@ -392,6 +431,23 @@
+@@ -392,6 +433,23 @@
      return true;
  }
  
@@ -93,7 +98,7 @@
  struct GlStats
  {
      int draws = 0, gl_errors = 0, surface_recreates = 0, uploads = 0, upload_bytes = 0;
-@@ -401,6 +457,7 @@
+@@ -401,6 +459,7 @@
      int alpha_table_upload_bytes = 0;
      int repack_uploads = 0;
      int repack_bytes = 0;
@@ -101,7 +106,7 @@
  };
  
  class Renderer
-@@ -665,6 +722,8 @@
+@@ -665,6 +724,8 @@
                              op.projected ? op.src_off_x : 0, op.projected ? op.src_off_y : 0, 0, 0);
              glUniform1i(glGetUniformLocation(prog, "uType"), op.type);
              glUniform1i(glGetUniformLocation(prog, "uOpacity"), op.opacity);
@@ -110,7 +115,7 @@
              glUniform4f(glGetUniformLocation(prog, "uQuad"), -1.0f, -1.0f, 1.0f, 1.0f);
              glEnable(GL_SCISSOR_TEST);
              // The shader maps TVP screen y directly to gl_FragCoord.y, so the
-@@ -672,6 +731,7 @@
+@@ -672,6 +733,7 @@
              glScissor(op.dest_x, op.dest_y, op.w, op.h);
              glDrawArrays(GL_TRIANGLES, 0, 6);
              stats.draws++;

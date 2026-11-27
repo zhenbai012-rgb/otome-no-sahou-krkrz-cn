@@ -27,9 +27,9 @@
      "sha256": "db91de6ab1af0e3dd2b13fb6ca360638b3d84ceb4975dff11390485eff36a25a"
     },
     "after": {
-     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
-     "bytes": 59042,
-     "sha256": "c77187c9a9a57f02c5a44b1d3fa2745cf237ad27becd6a00e3af7f8d477ad68e"
+     "path": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual/tsuki_title_gpu_gl.h",
+     "bytes": 59054,
+     "sha256": "d96353d7dcb388b6a4c92baaa18b59d0cd50943d5b4e2afc0c6d8fbdf2e5b66c"
     }
    },
    {
@@ -48,8 +48,8 @@
   ],
   "patch": {
    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S11-native-copy-primitive.patch",
-   "bytes": 9092,
-   "sha256": "9060c908a498e9f05d8b0837d11587804b3d8601fcb7fb91fe40c7f84b5f915b"
+   "bytes": 9296,
+   "sha256": "8c57f09e2bf8d0d771e40a97f14c84a50ee0f2bf5e685e03ef31b1b6afaa584a"
   },
   "apply": "git -c core.autocrlf=false apply -p1 R022-S11-native-copy-primitive.patch",
   "forward_reverse_byte_exact": true,
@@ -168,15 +168,15 @@
   "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
   "objects": [
    {
-    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
-    "bytes": 2296496,
-    "sha256": "3b033d0cdb2b67b3da84689695ba2f2864123cebfa24cba16f06d31a0e4831d9"
+    "path": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a/krkrz/CMakeFiles/krkrz.dir/sdl3/visual/SDLOGLDrawDevice.cpp.o",
+    "bytes": 2296504,
+    "sha256": "392b81a88abe512068e75baf1c7888623b9442cb6d5a75e9fffcf19fcae36e6f"
    }
   ],
   "so": {
-   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
-   "bytes": 98568672,
-   "sha256": "cf8469e8663603a65ddd9753aae5ef9bacfd784b18f679feb1869272b2d35493"
+   "path": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
+   "bytes": 98568608,
+   "sha256": "5154ae1c27fe9ea61a81a427db00c935cc83fd1d8ba8acfa7038bd516515b7a4"
   },
   "logs": [
    {
