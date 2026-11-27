@@ -443,6 +443,17 @@ int main(int argc, char **argv)
                 r.stats.draws - draw0, r.stats.raw_readbacks - rb0, r.stats.gl_errors);
     if (!ok || d_gpu || d_replay) failures++;
 
+    std::vector<uint8_t> noB = bg.bgra;
+    cpu_alpha(noB, W, A.bgra, 16, ax, ay, 0, 0, 16, 16);
+    cpu_alpha(noB, W, C.bgra, 16, cx, cy, 0, 0, 16, 16);
+    std::vector<uint8_t> swapBC = bg.bgra;
+    cpu_alpha(swapBC, W, A.bgra, 16, ax, ay, 0, 0, 16, 16);
+    cpu_alpha(swapBC, W, C.bgra, 16, cx, cy, 0, 0, 16, 16);
+    cpu_alpha(swapBC, W, node.bgra, NW, bx, by, bcx, bcy, bcw, bch);
+    std::printf("sequence_sensitivity noB_diff=%d swapBC_diff=%d\n",
+                diff_bytes(noB, direct), diff_bytes(swapBC, direct));
+    if (!diff_bytes(noB, direct) || !diff_bytes(swapBC, direct)) failures++;
+
     auto order128 = order;
     order128[1].opacity = 128;
     TsukiTitleGpuGl::GlOp b128;
