@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+      "name": "common/visual/tsuki_title_gpu_gl.h",
+      "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s11-gpt-review\\tsuki_title_gpu_gl.h.candidate",
+      "before_sha256": "d96353d7dcb388b6a4c92baaa18b59d0cd50943d5b4e2afc0c6d8fbdf2e5b66c",
+      "after_sha256": "582349055f639c497f4dcab5daa36508c586bacbe11dc5a7c8fbfbd3f9e39ffc"
+    },
+    {
+      "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+      "name": "common/visual/tsuki_title_gpu_frame.h",
+      "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s11-gpt-review\\tsuki_title_gpu_frame.h.candidate",
+      "before_sha256": "09c90f7cd9c574f67ab4664afb48a7501c7a26ef4febadc4c5cc33d242554d05",
+      "after_sha256": "51ad0e7ee2dcd194ef2be1e8623883db78e6d004b7ca47ed222c8a125c73823d"
+    }
+  ],
+  "original_native_build_hashes_verified": true,
+  "reason": "projected copy clip is raw-node local, not original-source local; reject non-finite source rect"
+}
