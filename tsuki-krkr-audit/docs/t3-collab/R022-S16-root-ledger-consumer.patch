@@ -1,0 +1,214 @@
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -54,6 +54,7 @@
+ #include "tsuki_title_replay.h"
+ #include "tsuki_title_gpu_frame.h"
+ #include "tsuki_title_root_capture.h"
++#include "tsuki_title_root_consumer.h"
+ #include "LayerBitmapIntf.h"
+ #include "tvpgl.h"
+ extern "C" {
+@@ -264,6 +265,14 @@
+             // complete root bitmap/region model.  Keep the original CPU image
+             // and never replace it with a partial GPU frame or old replay.
+             RootCapture = false;
++            // No trusted window target identity is available here.  Do not
++            // guess one from the first record; the shared consumer must reject
++            // before any GPU call, and CPU texture update continues.
++            RootCaptureResolver resolver(this);
++            std::string consume_error;
++            (void)TsukiTitleGpu::RootFrameConsumer::Render(
++                Render, RootLedger, nullptr, SurfaceW, SurfaceH, resolver,
++                TVPOpacityOnOpacityTable, TVPNegativeMulTable, &consume_error);
+             Stats.capture_frames++;
+             Stats.captured_primitives += static_cast<int>(RootLedger.Count());
+             if (RootLedger.IsIncomplete()) Stats.capture_incomplete++;
+@@ -466,7 +475,7 @@
+         RootLedger.Begin(RootGeneration);
+         // DrawCompleted does not observe the root's own CopySelf/base image.
+         // Keep the ledger explicitly incomplete until that source is modeled.
+-        RootLedger.MarkIncomplete("root bitmap/CopySelf outside DrawCompleted");
++        RootLedger.MarkIncomplete("root target/cache/binder/direct region model incomplete");
+     }
+ 
+     bool RootCaptureActive() const override { return RootCapture; }
+@@ -530,11 +539,13 @@
+     }
+ 
+     void CaptureRootClear(const void *target_buffer, const tTVPRect &dest_buffer,
+-                          const tTVPRect &dest_logical, int target_type) override
++                          const tTVPRect &dest_logical, uint32_t fill_color,
++                          int target_type) override
+     {
+         if (!RootCapture) return;
+         TsukiTitleGpu::RootPrimitive p;
+         p.kind = TsukiTitleGpu::RootClear;
++        p.fill_color = fill_color;
+         p.target_buffer = target_buffer;
+         p.dest_x = dest_buffer.left; p.dest_y = dest_buffer.top;
+         p.dest_w = dest_buffer.get_width(); p.dest_h = dest_buffer.get_height();
+@@ -601,6 +612,33 @@
+     }
+ 
+ private:
++    class RootCaptureResolver : public TsukiTitleGpu::RootFrameSourceResolver
++    {
++    public:
++        explicit RootCaptureResolver(TsukiTitleGpuDevice *owner) : Owner(owner) {}
++        const TsukiTitleGpuFrame::BitmapProvider *Resolve(
++            const TsukiTitleGpu::RootPrimitive &p) override
++        {
++            if (!Owner) return nullptr;
++            const tTVPBaseBitmap *identity = static_cast<const tTVPBaseBitmap *>(p.source_identity);
++            if (!identity) return nullptr;
++            // A CPU hotspot raster is not a GPU particle source.  Do not upload
++            // a projected/petal CPU result through this adapter.
++            bool hotspot = Owner->ActivePetals.count(identity) != 0;
++            for (const auto &rec : Owner->ActiveProjected)
++                if (rec.leaf.src == identity) { hotspot = true; break; }
++            if (hotspot) return nullptr;
++            std::shared_ptr<tTVPBaseBitmap> snap =
++                std::static_pointer_cast<tTVPBaseBitmap>(p.source_snapshot);
++            if (!snap) return nullptr;
++            Views.push_back(std::make_unique<FrameBitmapView>(snap.get()));
++            return Views.back().get();
++        }
++    private:
++        TsukiTitleGpuDevice *Owner;
++        std::vector<std::unique_ptr<FrameBitmapView>> Views;
++    };
++
+     iTVPGLContext *Context = nullptr;
+     int SurfaceW = 0, SurfaceH = 0, CpuW = 0, CpuH = 0;
+     bool Armed = false, Active = false, Failed = false, Unsupported = false;
+--- /dev/null
++++ b/common/visual/tsuki_title_root_consumer.h
+@@ -0,0 +1,128 @@
++// R022-S16 finite single-target consumption of the root primitive ledger.
++// It validates the whole ledger against one explicit buffer identity, builds
++// FrameItems, and calls the existing FrameAssembler.  It does not infer a
++// window target or consume projected/petal CPU hotspots.
++#pragma once
++
++#include "tsuki_title_gpu_frame.h"
++#include "tsuki_title_root_capture.h"
++
++#include <cstdint>
++#include <limits>
++#include <string>
++#include <vector>
++
++namespace TsukiTitleGpu
++{
++class RootFrameSourceResolver
++{
++public:
++    virtual ~RootFrameSourceResolver() {}
++    // Return the complete bitmap for a recorded source identity/snapshot.
++    // The provider only needs to remain valid for the synchronous Render call.
++    virtual const TsukiTitleGpuFrame::BitmapProvider *Resolve(const RootPrimitive &primitive) = 0;
++};
++
++class RootFrameConsumer
++{
++public:
++    static bool Render(TsukiTitleGpuGl::Renderer &renderer,
++                       const RootCaptureLedger &ledger,
++                       const void *target_buffer,
++                       int surface_w, int surface_h,
++                       RootFrameSourceResolver &resolver,
++                       const uint8_t *opacity_table,
++                       const uint8_t *negative_table,
++                       std::string *error = nullptr)
++    {
++        if (ledger.IsIncomplete())
++            return Fail(error, "root ledger incomplete");
++        if (!target_buffer)
++            return Fail(error, "root target unbound");
++        if (ledger.Count() == 0)
++            return Fail(error, "empty root ledger");
++        if (surface_w <= 0 || surface_h <= 0)
++            return Fail(error, "invalid surface");
++
++        std::vector<TsukiTitleGpuFrame::FrameItem> items;
++        items.reserve(ledger.Count());
++        const uint64_t generation = ledger.GenerationNumber();
++        for (const RootPrimitive &p : ledger.Primitives())
++        {
++            if (p.generation != generation)
++                return Fail(error, "generation mismatch");
++            if (p.target_buffer != target_buffer)
++                return Fail(error, "target mismatch");
++            if (p.dest_w <= 0 || p.dest_h <= 0 || p.dest_x < 0 || p.dest_y < 0 ||
++                static_cast<int64_t>(p.dest_x) + p.dest_w > surface_w ||
++                static_cast<int64_t>(p.dest_y) + p.dest_h > surface_h)
++                return Fail(error, "root destination out of bounds");
++
++            TsukiTitleGpuFrame::FrameItem it;
++            it.dest_x = p.dest_x; it.dest_y = p.dest_y;
++            it.dest_w = p.dest_w; it.dest_h = p.dest_h;
++            if (p.kind == RootCopy)
++            {
++                if (p.opacity != 255 || p.src_w != p.dest_w || p.src_h != p.dest_h ||
++                    p.src_w <= 0 || p.src_h <= 0 || p.src_x < 0 || p.src_y < 0 ||
++                    !p.source_snapshot)
++                    return Fail(error, "unsupported root copy");
++                const auto *provider = resolver.Resolve(p);
++                if (!provider || !provider->Pixels() || provider->Pitch() == 0)
++                    return Fail(error, "root copy source unavailable");
++                it.copy = true;
++                it.source = provider;
++                it.clip_x = p.src_x; it.clip_y = p.src_y;
++                it.clip_w = p.src_w; it.clip_h = p.src_h;
++                it.type = 2; it.opacity = 255; it.target_uses_alpha = true;
++            }
++            else if (p.kind == RootBlt)
++            {
++                if (p.type != 2 || p.target_type != 2 || p.opacity < 0 || p.opacity > 255 ||
++                    p.src_w != p.dest_w || p.src_h != p.dest_h ||
++                    p.src_w <= 0 || p.src_h <= 0 || p.src_x < 0 || p.src_y < 0 ||
++                    !p.source_snapshot)
++                    return Fail(error, "unsupported root blt");
++                const auto *provider = resolver.Resolve(p);
++                if (!provider || !provider->Pixels() || provider->Pitch() == 0)
++                    return Fail(error, "root blt source unavailable");
++                it.projected = false;
++                it.source = provider;
++                it.clip_x = p.src_x; it.clip_y = p.src_y;
++                it.clip_w = p.src_w; it.clip_h = p.src_h;
++                it.type = 2; it.opacity = p.opacity;
++                it.target_type = 2; it.target_uses_alpha = true;
++            }
++            else if (p.kind == RootClear)
++            {
++                if (p.source_identity != nullptr || p.source_snapshot)
++                    return Fail(error, "root clear with source");
++                it.fill = true;
++                it.fill_color = p.fill_color;
++                it.source = nullptr;
++                it.opacity = 255;
++            }
++            else
++            {
++                return Fail(error, "unknown root primitive");
++            }
++            items.push_back(it);
++        }
++
++        TsukiTitleGpuFrame::FrameInput input;
++        input.items = items.data();
++        input.count = items.size();
++        input.opacity_table = opacity_table;
++        input.negative_table = negative_table;
++        TsukiTitleGpuFrame::FrameAssembler assembler;
++        return assembler.Render(renderer, surface_w, surface_h, input, false, error);
++    }
++
++private:
++    static bool Fail(std::string *error, const char *reason)
++    {
++        if (error) *error = reason;
++        return false;
++    }
++};
++} // namespace TsukiTitleGpu
