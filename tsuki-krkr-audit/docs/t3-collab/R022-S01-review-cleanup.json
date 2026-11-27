@@ -1,0 +1,53 @@
+{
+  "removed_test_media_only": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-before-off-4500\\data.xp3",
+      "bytes": 122243711,
+      "case_marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-before-off-4500\\case.json",
+      "expected_sha256_from_creation_receipt": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "expected_hash_not_reread_before_unlink": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\data.xp3",
+      "bytes": 122243711,
+      "case_marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\case.json",
+      "expected_sha256_from_creation_receipt": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "expected_hash_not_reread_before_unlink": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-4500\\data.xp3",
+      "bytes": 122243711,
+      "case_marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-4500\\case.json",
+      "expected_sha256_from_creation_receipt": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "expected_hash_not_reread_before_unlink": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-before-off-9000\\data.xp3",
+      "bytes": 122243711,
+      "case_marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-before-off-9000\\case.json",
+      "expected_sha256_from_creation_receipt": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "expected_hash_not_reread_before_unlink": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-9000\\data.xp3",
+      "bytes": 122243711,
+      "case_marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-9000\\case.json",
+      "expected_sha256_from_creation_receipt": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "expected_hash_not_reread_before_unlink": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-9000\\data.xp3",
+      "bytes": 122243711,
+      "case_marker": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-9000\\case.json",
+      "expected_sha256_from_creation_receipt": "b4a081062f8b5ec7f498ed0ffb7ff3efd0704a1b5dfad29add166429f57c19ba",
+      "expected_hash_not_reread_before_unlink": true
+    }
+  ],
+  "retained_latest_two_cases": [
+    "new-neg-4500",
+    "new-throw-4500"
+  ],
+  "frames_source_bmps_logs_and_patch_preserved": true,
+  "formal_media_and_user_data_untouched": true,
+  "policy": "Only data.xp3 in known r022s01 test case directories after case/path/size/header checks; no recursive deletion."
+}

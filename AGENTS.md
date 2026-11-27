@@ -11,6 +11,8 @@
 
 ## 当前主线（2026-11-26）
 
+**R022-S01最新复核：真实标题叶登记契约/两pose CPU完整RGBA不变性已接受，非GPU绘制通过。旧depth判断已纠正：Back_Compo容器depth0，P_Sakura child depth1000/simple plan4；主要漏口为投影emitQuad绕过登记，不是generic路径。当前下一小项R022-S02仅做一个真实投影花瓣的GPU原始节点光栅，逐通道对原CPU qlieQuad；不做整帧/设备/包。复用DSH实施子线程、每项新taskId，GPT复核后推进；旧卡点停工已取消，以下错误depth/停止说明以本段及S01-review为准。**
+
 **最新协同规则（用户2026-11-27晚确认）：取消本项目按30分钟/同错次数自动停工的卡点规则，改为GPT定位具体缺口→DSH单个小任务实现→GPT独立复核→继续下一项。当前重新推进R022-S01“真实标题depth0通用粒子登记入口”，仅验入口和CPU不变性，不附加整帧GPU/设备门槛。权威 `tsuki-krkr-audit/docs/t3-collab/USER-DECISION-2026-11-27-small-tasks.md`。覆盖下文旧停工/等外部建议及小任务前置大门槛；旧失败证据仍保留，质量/默认false/单writer不变。实际writer以state为准，旧01:00定时保持关闭。**
 
 **R022最终独立复核（2026-11-27晚）：已停止、无writer、不派R023，不在凌晨重启。只有共享shader头修复，真实标题depth0 generic粒子接入未改、无整帧/回退/手机收益、无APK。原报告“5/7完整RGBA”撤回为仅RGB：harness覆写GPU alpha且比较器忽略alpha。严格RGBA未验收通过。权威 `tsuki-krkr-audit/docs/t3-collab/R022-review-2026-11-28.md`；具体可转交问题 `R022-review-handoff-2026-11-28.md`。等待具体外部建议/同源执行环境决定，不另开编号续同一失败问题，不放宽标准、不误取实验native装包。**

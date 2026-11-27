@@ -1,0 +1,18 @@
+{
+  "subtask": "R022-S01",
+  "task_id": "node:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "link": "t3-thread://v2/b1bb02b8-b1b2-407b-aa9b-58aeb588a44c/thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "task_baseline_commit": "1f7deec2e3feea95c8caa1b4a082993850c1c6f7",
+  "dispatched_at_utc": "2026-11-27T15:35:44.646650+00:00",
+  "providerInstanceId": "deepseek-harness",
+  "requested_driver": "acpRegistry",
+  "model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executedModel": null,
+  "options": [],
+  "status_at_return": "starting",
+  "next": "Completion wakes this thread. Do not wait or poll; review result and proceed to next independently justified small task.",
+  "fixed_stall_auto_stop": false,
+  "scope": "generic title petal registration entry and CPU invariance only",
+  "acceptance_ceiling": "ENTRY_CONTRACT_VERIFIED, not GPU rendering acceptance"
+}

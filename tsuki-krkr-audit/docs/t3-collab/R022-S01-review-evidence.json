@@ -1,0 +1,186 @@
+{
+  "schema": "R022-S01-gpt-review-1",
+  "generated_utc": "2026-11-27T16:29:23.137102+00:00",
+  "engine_gpu_build_executed": false,
+  "cases": {
+    "before-off-4500": {
+      "actual_patch_binds_source": true,
+      "patch_sha256": "e4131c1ee4b6510a75d62de38ffd4746ffd39ca8c3157562a673f502dd3fa7d1",
+      "frame_sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9",
+      "log_sha256": "988aa09fc4deef1e300278cd55af76214cf8cc4d37112c230f1bb2e826c0d460",
+      "log_registration_count": 0,
+      "alpha_min": 52,
+      "alpha_non255": 229483,
+      "host_exception_headers": [
+        "00:19:11 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "00:19:12 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ===="
+      ]
+    },
+    "new-off-4500": {
+      "actual_patch_binds_source": true,
+      "patch_sha256": "7275769fd8791b2fb26fa5a0a390b65419ad7b82bebd63c2d1c683885702bc6f",
+      "frame_sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9",
+      "log_sha256": "074500383252fb3e6788cd988e01d3f0f556f03414a5000966f049919d5e84c3",
+      "log_registration_count": 0,
+      "alpha_min": 52,
+      "alpha_non255": 229483,
+      "host_exception_headers": [
+        "00:19:20 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "00:19:21 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ===="
+      ]
+    },
+    "new-rec-4500": {
+      "actual_patch_binds_source": true,
+      "patch_sha256": "7b1e17967961ab6cd3735d0f58d5b466caffdf8a26ca46d9ce39d0b65c819d50",
+      "frame_sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9",
+      "log_sha256": "f37e2bad7833d8095d9eaa011df1ada2bef5917544c2e4f4a7ea90cb7267e73c",
+      "log_registration_count": 31,
+      "alpha_min": 52,
+      "alpha_non255": 229483,
+      "host_exception_headers": [
+        "00:19:29 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "00:19:30 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ===="
+      ]
+    },
+    "before-off-9000": {
+      "actual_patch_binds_source": true,
+      "patch_sha256": "faa043f60169af7f4454c40d73c9043999a39e19371b1e1abb97c99cdfb080be",
+      "frame_sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1",
+      "log_sha256": "81ed7b1e4ec70e18c749ffa98802969117648f109917ee7794d9295253abbd4c",
+      "log_registration_count": 0,
+      "alpha_min": 127,
+      "alpha_non255": 252921,
+      "host_exception_headers": [
+        "00:19:38 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "00:19:39 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ===="
+      ]
+    },
+    "new-off-9000": {
+      "actual_patch_binds_source": true,
+      "patch_sha256": "8a6ecedc74738666b89e5faf3a242e2eb53ec91b05ea0bc29c082115e9b81af1",
+      "frame_sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1",
+      "log_sha256": "e10af331c469358d19286436e70e649c8f67b5ddfaf734402c2ef6932dbbaf11",
+      "log_registration_count": 0,
+      "alpha_min": 127,
+      "alpha_non255": 252921,
+      "host_exception_headers": [
+        "00:19:47 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "00:19:49 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ===="
+      ]
+    },
+    "new-rec-9000": {
+      "actual_patch_binds_source": true,
+      "patch_sha256": "0ea81aaaa4fa5bda5fa895d308a92adc490630292c61629befcaf52b611be0e8",
+      "frame_sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1",
+      "log_sha256": "cfd5673cd2149c3fc3416277e033f7337b793ddad7c2772db9a0efed571d7b42",
+      "log_registration_count": 80,
+      "alpha_min": 127,
+      "alpha_non255": 252921,
+      "host_exception_headers": [
+        "00:19:56 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "00:19:58 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ===="
+      ]
+    },
+    "new-throw-4500": {
+      "actual_patch_binds_source": true,
+      "patch_sha256": "46849a9eca6f34418fe54f320128e836b8667640d76f06339651901f0380ecd9",
+      "frame_sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9",
+      "log_sha256": "511c0e96d5dc09b751b4a80b0d38ca7659f8429396b05544bcdb01eb7c089eee",
+      "log_registration_count": 30,
+      "alpha_min": 52,
+      "alpha_non255": 229483,
+      "host_exception_headers": [
+        "00:20:06 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "00:20:07 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ===="
+      ]
+    },
+    "new-neg-4500": {
+      "actual_patch_binds_source": true,
+      "patch_sha256": "ce76138a474cdf5ed40a4301200f6758676e50cc2922e93a1fa541fd33f5b6b6",
+      "frame_sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9",
+      "log_sha256": "9c5607c17f534b1342db1a6369b9b02d779a450bf98295f997f33d7c6adca5ce",
+      "log_registration_count": 31,
+      "alpha_min": 52,
+      "alpha_non255": 229483,
+      "host_exception_headers": [
+        "00:20:15 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====",
+        "00:20:16 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ===="
+      ]
+    }
+  },
+  "poses": {
+    "4500": {
+      "CPU_three_way_full_BGRA_equal": true,
+      "state_fields_equal": [
+        "nodeIndex",
+        "nodes",
+        "clocks",
+        "sounds",
+        "mathRand",
+        "raster",
+        "pixels",
+        "paint",
+        "resize",
+        "loads",
+        "shared"
+      ],
+      "reference_CPU_target_leaf_count": 31,
+      "registration_count": 31,
+      "quad": 31,
+      "affine": 0,
+      "source_and_all_registration_parameters_match_reference": true
+    },
+    "9000": {
+      "CPU_three_way_full_BGRA_equal": true,
+      "state_fields_equal": [
+        "nodeIndex",
+        "nodes",
+        "clocks",
+        "sounds",
+        "mathRand",
+        "raster",
+        "pixels",
+        "paint",
+        "resize",
+        "loads",
+        "shared"
+      ],
+      "reference_CPU_target_leaf_count": 80,
+      "registration_count": 80,
+      "quad": 73,
+      "affine": 7,
+      "source_and_all_registration_parameters_match_reference": true
+    }
+  },
+  "acceptance_scope": "ENTRY_CONTRACT_ONLY",
+  "gpu_render_accepted": false,
+  "negative": {
+    "nontitle": "0",
+    "nontarget": "0",
+    "ctxAfter": "0"
+  },
+  "throwing_recorder_keeps_CPU_frame_and_recorded_state": true,
+  "alpha_probe_preserved_0_and_128": true,
+  "actual_shard_depths": {
+    "b0afdd05": {
+      "path": "system/abmp-story00-b0afdd05-0.tjs",
+      "sha256": "8f9de713c54de90564fc2eab6da14248450ef24bc3af9a83635b8b3764fb6e9c",
+      "depth": 1000,
+      "extra0": 0
+    },
+    "d431a6a1": {
+      "path": "system/abmp-story00-d431a6a1-0.tjs",
+      "sha256": "2008cc96ef0bcae2e9106dc83482291098445c311aec944fb8b439d061f3bc33",
+      "depth": 0,
+      "extra0": 0
+    }
+  },
+  "premise_corrected": "container depth0 != child depth1000; actual simple leaf routes mostly through emitQuad",
+  "limitations": [
+    "generic positive path not reached by actual selected title data",
+    "native missing/reject branch not isolated: first quad returns unsupported before native check",
+    "real sound events not exercised, only zero sound counts",
+    "baseline and modified CPU host logs include common config/finalize exceptions",
+    "recorded fields are not a full event trace or actual GPU execution"
+  ]
+}

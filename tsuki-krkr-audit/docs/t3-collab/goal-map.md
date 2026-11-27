@@ -1,5 +1,7 @@
 # 目标映射与证据边界
 
+R022-S01已独立接受真实标题叶登记契约及两pose CPU全RGBA不变性，GPU/性能仍未过。实际child depth1000、simple plan4，容器depth0；旧generic前提已纠正。按真实主要投影叶需求，下一小项S02只做一个真实quad原始GPU节点光栅，复用现有DSH子线程。G05仍未完成，不把入口记录当GPU命中。
+
 最新用户确认小任务推进并取消固定卡点停工：当前R022-S01只修真实标题通用粒子登记入口，验调用契约/CPU不变性，不要求本步具备完整GPU/设备环境。通过后GPT自动决定下一小项；旧R022整体失败和R023未派保持历史事实。授权 `USER-DECISION-2026-11-27-small-tasks.md` 覆盖原30分钟/次数自动停工及等外部建议才准修的要求；GPU质量门槛和单writer不变。
 
 R022复核收口：仅生产shader头修正与构建身份可采信，GPU实际标题generic入口未改；5/7仅RGB相等，原GPU alpha被覆盖，完整RGBA未验收。R023不派，GPU仍false、无APK/手机收益，G05未完成。卡点按 `R022-review-handoff-2026-11-28.md` 等具体外部建议/同源运行环境决定，唯一writer已释放，原01:00定时保持disabled。详见R022-review及NIGHT-report。
