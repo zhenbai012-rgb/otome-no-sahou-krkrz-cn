@@ -1,0 +1,120 @@
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -5575,6 +5575,10 @@
+ 	if(capture_root && title_gpu)
+ 	{
+ 		TsukiTitleGpu::RootSelfInput si;
++		int logical_dx = 0, logical_dy = 0;
++		TsukiTitleGpu::CurrentRootSelfOffset(this, dest, logical_dx, logical_dy);
++		si.logical_delta_x = logical_dx;
++		si.logical_delta_y = logical_dy;
+ 		si.in_transition = InTransition;
+ 		si.trans_with_children = TransWithChildren;
+ 		si.has_transition_handler = DivisibleTransHandler != nullptr;
+@@ -5596,15 +5600,17 @@
+ 
+ 		const tTVPRect db(rec.dest_x, rec.dest_y,
+ 			rec.dest_x + rec.dest_w, rec.dest_y + rec.dest_h);
++		const tTVPRect logicalRect(rec.logical_x, rec.logical_y,
++			rec.logical_x + rec.logical_w, rec.logical_y + rec.logical_h);
+ 		switch(rec.kind)
+ 		{
+ 		case TsukiTitleGpu::RootSelfKind::Copy:
+-			title_gpu->CaptureRootCopy(MainImage, dest, db, srcrect,
++			title_gpu->CaptureRootCopy(MainImage, dest, db, logicalRect,
+ 				tTVPRect(rec.src_x, rec.src_y, rec.src_x + rec.src_w, rec.src_y + rec.src_h),
+ 				static_cast<int>(DisplayType), 255, static_cast<int>(DisplayType));
+ 			break;
+ 		case TsukiTitleGpu::RootSelfKind::Fill:
+-			title_gpu->CaptureRootClear(dest, db, srcrect, rec.fill_color,
++			title_gpu->CaptureRootClear(dest, db, logicalRect, rec.fill_color,
+ 				static_cast<int>(DisplayType));
+ 			break;
+ 		case TsukiTitleGpu::RootSelfKind::Transition:
+@@ -6105,6 +6111,9 @@
+ 					tTVPRect r(*it);
+ 					r.add_offsets(-UpdateOfsX, -UpdateOfsY);
+ 					// fill r with transparent color
++					TsukiTitleGpu::RootSelfObservationScope observe(
++						capture_root && title_gpu, this, UpdateBitmapForChild,
++						UpdateOfsX, UpdateOfsY);
+ 					CopySelf(UpdateBitmapForChild,
+ 							r.left,
+ 							r.top, r);
+--- a/common/visual/tsuki_title_root_self.h
++++ b/common/visual/tsuki_title_root_self.h
+@@ -19,6 +19,7 @@
+     uint32_t transparent_color = 0;
+     int dest_x = 0, dest_y = 0;
+     int logical_x = 0, logical_y = 0, logical_w = 0, logical_h = 0;
++    int logical_delta_x = 0, logical_delta_y = 0;
+     int source_w = 0, source_h = 0;
+     int dest_w = 0, dest_h = 0;
+ };
+@@ -37,8 +38,8 @@
+ inline RootSelfRecord ClassifyRootSelf(const RootSelfInput &in)
+ {
+     RootSelfRecord out;
+-    out.logical_x = in.logical_x;
+-    out.logical_y = in.logical_y;
++    out.logical_x = in.logical_x + in.logical_delta_x;
++    out.logical_y = in.logical_y + in.logical_delta_y;
+     out.logical_w = in.logical_w;
+     out.logical_h = in.logical_h;
+     out.dest_x = in.dest_x;
+@@ -84,4 +85,55 @@
+         out.kind = RootSelfKind::Unsupported;
+     return out;
+ }
++struct RootSelfObservationContext
++{
++    const void *owner = nullptr;
++    const void *target = nullptr;
++    int delta_x = 0, delta_y = 0;
++};
++
++inline RootSelfObservationContext *&RootSelfContextSlot()
++{
++    static thread_local RootSelfObservationContext *slot = nullptr;
++    return slot;
++}
++
++inline bool CurrentRootSelfOffset(const void *owner, const void *target,
++                                  int &delta_x, int &delta_y)
++{
++    RootSelfObservationContext *ctx = RootSelfContextSlot();
++    if (!ctx || ctx->owner != owner || ctx->target != target) return false;
++    delta_x = ctx->delta_x;
++    delta_y = ctx->delta_y;
++    return true;
++}
++
++// Scoped call-site coordinate context.  Disabled scopes never touch TLS;
++// nested/exception exits restore the previous context.
++class RootSelfObservationScope
++{
++public:
++    RootSelfObservationScope(bool enabled, const void *owner, const void *target,
++                             int delta_x, int delta_y)
++        : Active(enabled)
++    {
++        if (!Active) return;
++        Ctx.owner = owner; Ctx.target = target;
++        Ctx.delta_x = delta_x; Ctx.delta_y = delta_y;
++        Previous = RootSelfContextSlot();
++        RootSelfContextSlot() = &Ctx;
++    }
++    ~RootSelfObservationScope()
++    {
++        if (Active) RootSelfContextSlot() = Previous;
++    }
++    RootSelfObservationScope(const RootSelfObservationScope &) = delete;
++    RootSelfObservationScope &operator=(const RootSelfObservationScope &) = delete;
++    bool IsActive() const { return Active; }
++
++private:
++    bool Active = false;
++    RootSelfObservationContext Ctx;
++    RootSelfObservationContext *Previous = nullptr;
++};
+ } // namespace TsukiTitleGpu
