@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-11-27T14:04:14.142880+00:00",
+  "checked_at_local": "2026-11-27T22:04:14.142904+08:00",
+  "native_source_drift_from_preparation": [],
+  "pending_delegates_observed": [],
+  "old_schedule_enabled": false,
+  "old_schedule_nextRunAt": null,
+  "initial_source_baseline_commit": "e64025e433c2557526b47d540f4462b9fb4f8394",
+  "initial_tracked_worktree_clean": true,
+  "implementation_dispatched": false,
+  "model_identity_confirmed_from_terminal_R021": {
+    "provider": "deepseek-harness",
+    "driver": "acpRegistry",
+    "model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+    "options": []
+  },
+  "task_files": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-task-dsh-2026-11-28.md",
+      "sha256": "a0889e33971047c7a735d3ee7f8bb55d8a075eeff1bfb20d08a3d6e8c5a5a176",
+      "bytes": 6799
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R023-task-dsh-2026-11-28.md",
+      "sha256": "ead77405f260da20ec4e3db14d8097d4153cb09e54cebb018e7057ea0f397bd6",
+      "bytes": 3769
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\NIGHT-PLAN-2026-11-28.md",
+      "sha256": "b27e6b1f9a27a4adeecc6581934acb0710c5b7901fb97755953a9c5e91ac86eb",
+      "bytes": 15543
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\USER-DECISION-2026-11-27-krkrz-gpu-night.md",
+      "sha256": "b2abafd97909fdd37042d4ce8d656bb617cf155db89fe63219c46d68f651dc3f",
+      "bytes": 4363
+    }
+  ],
+  "note": "Preparation document hashes are historical; these hashes bind the latest authorized immediate-start revision."
+}

@@ -6,8 +6,8 @@
     "latest_review": "docs/t3-collab/R021-review-2026-11-27.md",
     "review_verdict": "STOP_DIRECT_GPU_TWO_ROUNDS_NO_EQUIVALENT_HOTSPOT_NO_APK",
     "current_task": "docs/t3-collab/R022-task-dsh-2026-11-28.md",
-    "scope": "Latest user authorizes krkrz GPU pixel/composition implementation, scheduled not-before 2026-11-28 01:00 +08; preparation only now; title first and shutter conditional. Old GPU failures preserved. No Kirikiroid2 migration.",
-    "phase": "night_gpu_scheduled_not_started",
+    "scope": "User now authorizes immediate R022 start; old 01:00 schedule disabled. krkrz title GPU pixel operations/composition first; shutter only after core review. Default false, full RGBA zero tolerance, one DSH writer.",
+    "phase": "R022_immediate_dispatch_prepared",
     "diagnostic_apk": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/TsukiOtome-ShutterDiag-R008-debug.apk",
     "diagnostic_apk_sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43",
     "latest_device_review": "docs/t3-collab/R014-device-review-2026-11-26.md",
@@ -30,10 +30,11 @@
     "remaining_direct_GPU_implementation_rounds": 0,
     "last_user_confirmed_normal_title_version_code": 34,
     "night_plan": "docs/t3-collab/NIGHT-PLAN-2026-11-28.md",
-    "scheduled_start_not_before": "2026-11-28T01:00:00+08:00",
+    "scheduled_start_not_before": "2026-11-27T22:04:14.142904+08:00",
     "scheduled_task_id": "scheduled-task:command:mcp:60d03b2d-1098-4d94-845f-13676e2a1e2c:schedule-task:tsuki-krkrz-gpu-night-20261128-0100",
-    "night_execution_status": "scheduled_not_started",
-    "schedule_receipt": "docs/t3-collab/night-schedule-2026-11-28.json"
+    "night_execution_status": "immediate_dispatch_prepared",
+    "schedule_receipt": "docs/t3-collab/night-schedule-2026-11-28.json",
+    "scheduled_task_enabled": false
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",
