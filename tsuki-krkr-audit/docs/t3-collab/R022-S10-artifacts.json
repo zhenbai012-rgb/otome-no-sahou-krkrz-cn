@@ -1,0 +1,293 @@
+{
+ "round": "R022-S10",
+ "title": "真实 native 位图 signed pitch 与原始源行上传",
+ "verdict": "SIGNED_NATIVE_PITCH_FRAME_HOST_VERIFIED",
+ "verdict_scope": "signed positive/negative pitch, bottom-up padded layout through shared FrameAssembler/host WGL; native compile/link only, no device/Android/full title/performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S10-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "fccf29c74e2fa9ba8de5c87b2b890a8039c71b9b",
+  "task_baseline_commit": "54783f6ce1d133cd50816f187b9ea28670d7d044",
+  "task_id": "node:delegated-task:command%3Amcp%3A97012025-c0ec-4ac2-a99d-30f9fb8ec62d%3Athread-send%3Atsuki-R022-S10-native-negative-pitch-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_gpu_gl.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10-before\\tsuki_title_gpu_gl.h.before",
+     "bytes": 54831,
+     "sha256": "d2b6da2fdf516bf4b43b4b71b5909bc8572c3fa6e0945c5ea4f16346097bad4b"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+     "bytes": 56258,
+     "sha256": "db91de6ab1af0e3dd2b13fb6ca360638b3d84ceb4975dff11390485eff36a25a"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_gpu_frame.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10-before\\common\\visual\\tsuki_title_gpu_frame.h",
+     "bytes": 5753,
+     "sha256": "4ce39fa8738ae8fb42dbb2b8fade653242eb6d282bbdda7c89998e155d6176c5"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+     "bytes": 6599,
+     "sha256": "a5e1cbbd94166887af47899aa47086e7742615fabccb87798d41ba15dc645f85"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S10-native-signed-pitch.patch",
+   "bytes": 5961,
+   "sha256": "362625432dd8ecca5d51d6dcf241dd092f845aabc316d62d7e13979f28e54760"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S10-native-signed-pitch.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "BitmapProvider pitch is signed; logical top row is Pixels, pitch points to next logical row",
+   "FrameAssembler validates abs pitch >= width*4, 4-byte alignment, nonzero, and signed crop offset",
+   "Upload repacks negative-pitch source rows into bounded temporary top-down buffer before GL upload",
+   "positive pitch retains the original fast path; no shader UV flip or CPU node precompute",
+   "repack uploads/bytes counted separately from original source uploads/bytes",
+   "GPT S09 early-failure cleanup and per-call stat deltas retained"
+  ],
+  "shader_math_untouched": true,
+  "no_tjs_media_change": true,
+  "signed_commit": "2b6ea710de6218439785c6235e9837b35d45da4d",
+  "test_commit": "cecf5f7e5d1267bc0dc182ed084d8be5a6816710"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s10\\r022s10_signed_pitch_harness.cpp",
+   "bytes": 25785,
+   "sha256": "896e062f083f2ad8731665c289992345660655e23617c656d112cf9d6d58531b"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\r022s10_signed_pitch_harness.exe",
+   "bytes": 286932,
+   "sha256": "7d75667991a324e0ab2186b0f4655d9bb86135e77b1fd4aa34a0b6bbcc6c59a9"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\harness.log",
+   "bytes": 1862,
+   "sha256": "8576150d39ce9508612af71dd660bdcb43f7b29923b475c0db7f231463de915c"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "layout": {
+   "ordinary": "30x40 logical, crop x3 y5 17x13, abs pitch 128 (8 padding bytes)",
+   "projected": "original 79x66, abs pitch 320 (80 aligned)",
+   "storage": "bottom-up"
+  },
+  "normal": [
+   {
+    "layout": "positive",
+    "opa": 128,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\pitch_positive_opa128_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "97d0be8c904f6630cf3b5097d1619f786012b64cc1cc288078dbaf516289a4f9"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\pitch_positive_opa128_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "97d0be8c904f6630cf3b5097d1619f786012b64cc1cc288078dbaf516289a4f9"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "upload_bytes": 884,
+    "repack_uploads": 0,
+    "repack_bytes": 0,
+    "draws": 1,
+    "table_uploads": 1
+   },
+   {
+    "layout": "positive",
+    "opa": 255,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\pitch_positive_opa255_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "df830bd310879b8149816e438ac92c5d1924e2b511f4a4464acefaa7ec796659"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\pitch_positive_opa255_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "df830bd310879b8149816e438ac92c5d1924e2b511f4a4464acefaa7ec796659"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "upload_bytes": 884,
+    "repack_uploads": 0,
+    "repack_bytes": 0,
+    "draws": 1,
+    "table_uploads": 1
+   },
+   {
+    "layout": "negative",
+    "opa": 128,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\pitch_negative_opa128_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "97d0be8c904f6630cf3b5097d1619f786012b64cc1cc288078dbaf516289a4f9"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\pitch_negative_opa128_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "97d0be8c904f6630cf3b5097d1619f786012b64cc1cc288078dbaf516289a4f9"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "upload_bytes": 884,
+    "repack_uploads": 1,
+    "repack_bytes": 884,
+    "draws": 1,
+    "table_uploads": 1
+   },
+   {
+    "layout": "negative",
+    "opa": 255,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\pitch_negative_opa255_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "df830bd310879b8149816e438ac92c5d1924e2b511f4a4464acefaa7ec796659"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\pitch_negative_opa255_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "df830bd310879b8149816e438ac92c5d1924e2b511f4a4464acefaa7ec796659"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "upload_bytes": 884,
+    "repack_uploads": 1,
+    "repack_bytes": 884,
+    "draws": 1,
+    "table_uploads": 1
+   }
+  ],
+  "overlap": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\negative_overlap_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "40c227c98b2746634e85f597d2aa5768d16713c77507b3aae0d50526bcaf4046"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\negative_overlap_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "40c227c98b2746634e85f597d2aa5768d16713c77507b3aae0d50526bcaf4046"
+   },
+   "diff": 0,
+   "uploads": 2,
+   "upload_bytes": 21740,
+   "repack_uploads": 2,
+   "repack_bytes": 21740,
+   "raw_draws": 2,
+   "draws": 2,
+   "table_uploads": 1,
+   "note": "negative ordinary crop + negative projected original source, same FrameAssembler"
+  },
+  "invalid": {
+   "pitch_zero_rejected": true,
+   "pitch_short_rejected": true,
+   "mixed_valid_then_invalid_rejected": true,
+   "draws_delta": 0
+  },
+  "commit_note": "signed pitch + WGL harness + mixed valid/invalid batch; native tree remains user dirty",
+  "final": {
+   "table_uploads": 1,
+   "table_bytes": 131072,
+   "uploads": 6,
+   "upload_bytes": 25276,
+   "repack_uploads": 4,
+   "repack_bytes": 23508,
+   "gl_errors": 0
+  },
+  "no_manual_glop_or_type12": true,
+  "no_manual_set_alpha_tables": true,
+  "no_intermediate_readback": true,
+  "final_readback_only_for_test": true
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2279224,
+    "sha256": "8cd75a3a05bd634559f912a3d15550c1b6b9b512b0887b732afc651c6be58a7b"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98558128,
+   "sha256": "e3b54504039fc2402d582f6628838445fa7b304fe49fc0b660d71bd7501a08d4"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\native-build.log",
+    "bytes": 69820,
+    "sha256": "cbdbffafdd44c55edb7bd1f9d4cc27d68b3ac3621366a823a0826f19de3c7620"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s10\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "commands": [
+  {
+   "command": "g++ ... r022s10_signed_pitch_harness.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s10/r022s10_signed_pitch_harness.exe --src .../rsrc_4500_0.bmp --out .local/r022s10",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "not_run": [
+  "native/device FrameAssembler/ComposeGpu execution",
+  "real LayerManager target initialization/first CopyRect/order",
+  "Android/APK/performance/full title",
+  "old affine route through shared component",
+  "full failure matrix/65K table matrix/old 62/71/12pass"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s10",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s10-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S10-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s10/r022s10_signed_pitch_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S10-native-signed-pitch.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S10-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S10-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s10 and .local/r022s10-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
