@@ -1,0 +1,539 @@
+{
+ "round": "R022-S03",
+ "title": "同一个真实投影花瓣的 GPU raw 纹理直连共享 Composite",
+ "verdict": "SINGLE_PROJECTED_GPU_COMPOSITE_VERIFIED",
+ "verdict_scope": "one real projected node -> shared production Composite for two small canvases; NOT full title GPU / native Layer registration / Android / performance",
+ "gpu_default": false,
+ "android_verified": false,
+ "full_title_gpu": false,
+ "apk": null,
+ "identity": {
+  "task": "docs/t3-collab/R022-S03-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "a97a512bf96ab12b110b6242ba7d51a2d2d53ee2",
+  "task_baseline_commit": "42be072",
+  "task_id": "node:delegated-task:command%3Amcp%3A4ca6ca4d-2462-444f-98c8-806684c01b0b%3Athread-send%3Atsuki-R022-S03-projected-composite-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "file": "common/visual/tsuki_title_gpu_gl.h",
+  "repo_root": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core",
+  "core_head": "7d91ba56bcfe241df349b01badd915a156bc47cf",
+  "before": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03-before\\tsuki_title_gpu_gl.h.before",
+   "bytes": 39964,
+   "sha256": "02da02dcafeb2c0ed29b69eaef832e3a430e8851a429557df955c863ad33a0a2"
+  },
+  "after": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+   "bytes": 43852,
+   "sha256": "a7b7c3dc199c314e0c7e4c05b238a4f8eba01b032b1097f506a3e8615fae836f"
+  },
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S03-native-projected-composite.patch",
+   "bytes": 6693,
+   "sha256": "9758806b4185111ec2d09c1fc11b483fbea41aab07cc0370e29b8af21c4e966a"
+  },
+  "apply_command": "git -c core.autocrlf=false apply -p1 tsuki-krkr-audit/docs/t3-collab/R022-S03-native-projected-composite.patch",
+  "apply_verified_byte_exact": true,
+  "reverse_verified_byte_exact": true,
+  "other_native_files_modified": [],
+  "native_file_committed": false,
+  "note": "native core submodule is user dirty/untracked; patch is the reviewable production diff",
+  "changes": [
+   "GlOp projected fields: quad, raw_w/raw_h, src rect, src_off_x/y, clip",
+   "Composite projected branch: RasterRawQuad -> bind RawQuadTexture -> LayerProgram; no readback, no CPU node upload",
+   "Layer shader uSrcOff: raw texture local clip origin; 0 for normal/affine ops",
+   "type 12 exact alphaOnAlpha: TVPAlphaBlend_d / dest_alpha_op<alpha_blend_func>, tables from tvpgl.c",
+   "normal Layer and old affine/petal behavior unchanged; no TJS/LayerIntf/SDLOGLDrawDevice registration"
+  ],
+  "production_diff_commit": "68e1eb6cbd18d792f82aad825d210bd9a897ad43",
+  "test_commit": "68e1eb6cbd18d792f82aad825d210bd9a897ad43",
+  "commit_note": "commit contains the reviewable patch + minimal tests; native core submodule itself remains user dirty/uncommitted"
+ },
+ "cpu_oracle": {
+  "selected_function": "dest_alpha_op<alpha_blend_func> (LayerBitmapImpl bmAlphaOnAlpha, opa=255 -> TVPAlphaBlend_d)",
+  "headers": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_variation.h",
+    "bytes": 7052,
+    "sha256": "af7252e3fbe5898997fe02c34612e05f5cb7b6180f84389e6c56e6f2d76a31b4"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_functor_c.h",
+    "bytes": 39916,
+    "sha256": "6bcd459b39e2a840d68c95799735abd97f8107acdaadb9cce2c61baf0327d089"
+   }
+  ],
+  "tables_source": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tvpgl.c",
+   "bytes": 192886,
+   "sha256": "ac6e084c84c5012161a660f58bc500e91bc03daf554b57c5095b455111846947"
+  },
+  "object": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\tvpgl.o",
+   "bytes": 106206,
+   "sha256": "d4da30da421743b49b0200c98de0843a7e4d81246b9e59a3bfa13c53de597686"
+  },
+  "executable": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\r022s03_cpu_kernel_oracle.exe",
+   "bytes": 210910,
+   "sha256": "df66f3c45bb07ad5ca27308df7cd495e9311ceb06d84467922e05f8d68291046"
+  },
+  "source": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s03\\r022s03_cpu_kernel_oracle.cpp",
+   "bytes": 4831,
+   "sha256": "3a38c03d7970f9c5c51eed79ba2cd89cd734b01abf4a849d6b6c25785b83c133"
+  },
+  "init": "TVPInitTVPGL() creates TVPOpacityOnOpacityTable / TVPNegativeMulTable",
+  "mapping_sources": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+    "bytes": 339624,
+    "sha256": "fc2e749051e4aed4406b663ec10cfaf825e57bede441c5a9441ee938d6e2b3d2"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerBitmapImpl.cpp",
+    "bytes": 51865,
+    "sha256": "7193a4ab2d14174b10a050097b333cb5f562a897072584bd76b4ac3e64f8df00"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_function.cpp",
+    "bytes": 25973,
+    "sha256": "06b565a1659b3f473053283abf33c0836ef2270daa1be9805ea5225833aaba70"
+   }
+  ],
+  "node_type": "ltAlpha=2 (qlie_abmp.ks mode 0); destination face dfAlpha -> bmAlphaOnAlpha; opacity=255",
+  "table_check": {
+   "sopa_mismatches": 0,
+   "neg_mismatches": 0,
+   "entries": 65536,
+   "sopa_exceptions": [
+    [
+     30,
+     17
+    ],
+    [
+     30,
+     51
+    ],
+    [
+     30,
+     68
+    ],
+    [
+     30,
+     136
+    ],
+    [
+     30,
+     221
+    ],
+    [
+     51,
+     153
+    ],
+    [
+     102,
+     85
+    ],
+    [
+     153,
+     51
+    ],
+    [
+     165,
+     170
+    ],
+    [
+     180,
+     153
+    ],
+    [
+     204,
+     136
+    ]
+   ]
+  },
+  "table_check_note": "GPU alphaOnAlpha formula + eleven documented table exceptions matches all 65,536 TVPOpacityOnOpacityTable and TVPNegativeMulTable entries; see .local/r022s03/table-check.json",
+  "layer_load_check": {
+   "node": {
+    "input": [
+     57,
+     23
+    ],
+    "loaded": [
+     57,
+     23
+    ],
+    "equal": true,
+    "diff_bytes": 0
+   },
+   "bg1": {
+    "input": [
+     120,
+     80
+    ],
+    "loaded": [
+     120,
+     80
+    ],
+    "equal": true,
+    "diff_bytes": 0
+   },
+   "bg2": {
+    "input": [
+     120,
+     80
+    ],
+    "loaded": [
+     120,
+     80
+    ],
+    "equal": true,
+    "diff_bytes": 0
+   }
+  },
+  "layer_load_check_note": "2017 host loads/saves node/bg1/bg2 BMP32 with all four channels equal; auxiliary alpha-preservation check only, not the final blend oracle"
+ },
+ "gpu": {
+  "harness_source": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s03\\r022s03_composite_harness.cpp",
+   "bytes": 15517,
+   "sha256": "30d6cd38f6434059d8c1cf2307070ac985a17446bb02b6271fb85f8a1fda2205"
+  },
+  "harness_exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\r022s03_composite_harness.exe",
+   "bytes": 158924,
+   "sha256": "bbd17b31f3b1c6e1648dc0a361d9643b00fa82340f9698632f117c7e8cec6119"
+  },
+  "production_header": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+   "bytes": 43852,
+   "sha256": "a7b7c3dc199c314e0c7e4c05b238a4f8eba01b032b1097f506a3e8615fae836f"
+  },
+  "shader_dump": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\raw_es3.frag",
+   "bytes": 6915,
+   "sha256": "327d496427d118e60759f316e1277cd66e030827d28750324365e9f5332bd2ac"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2",
+   "glsl": "4.60 NVIDIA"
+  },
+  "programs_before": 1,
+  "programs_after": 2,
+  "stage_counts": {
+   "background_direct_upload": 1,
+   "source_texture_upload": 1,
+   "source_upload_bytes": 20856,
+   "raw_gpu_draws": 2,
+   "composite_draws": 1,
+   "node_cpu_uploads": 0,
+   "intermediate_readbacks": 0,
+   "raw_readbacks": 0,
+   "final_readbacks": 1,
+   "gl_errors": 0
+  },
+  "cases": {
+   "case1_opaque": {
+    "ok": "1",
+    "programs": "2",
+    "background_upload": "1",
+    "node_cpu_upload": "0",
+    "uploads_delta": "1",
+    "upload_bytes_delta": "20856",
+    "raw_draws_delta": "2",
+    "draws_delta": "1",
+    "raw_readbacks_delta": "0",
+    "stage_readbacks": "0",
+    "final_readbacks": "1",
+    "gl_errors": "0",
+    "first_bytes": "002040ff"
+   },
+   "case2_alpha_clip": {
+    "ok": "1",
+    "programs": "2",
+    "background_upload": "1",
+    "node_cpu_upload": "0",
+    "uploads_delta": "1",
+    "upload_bytes_delta": "20856",
+    "raw_draws_delta": "2",
+    "draws_delta": "1",
+    "raw_readbacks_delta": "0",
+    "stage_readbacks": "0",
+    "final_readbacks": "1",
+    "gl_errors": "0",
+    "first_bytes": "070b1300"
+   }
+  },
+  "no_cpu_precompute": "only the 79x66 source texture is uploaded for the projected op (20,856 B); the raw node is produced on GPU and bound as RawQuadTexture; no CPU node bitmap is uploaded",
+  "no_gpu_cpu_gpu": "raw stage and composite stage are back-to-back GPU operations; only the completed 120x80 canvas is read back once"
+ },
+ "results": {
+  "case1_opaque": {
+   "name": "case1_opaque",
+   "size": [
+    120,
+    80
+   ],
+   "bytes": 38400,
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\cpu1_kernel.rgba",
+    "bytes": 38400,
+    "sha256": "ca90c9069a97589fd7e3bf7fa444cb694f4b8c3018691807bca56edf6fde4829"
+   },
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\case1_opaque.rgba",
+    "bytes": 38400,
+    "sha256": "ca90c9069a97589fd7e3bf7fa444cb694f4b8c3018691807bca56edf6fde4829"
+   },
+   "diff_bytes": 0,
+   "max_channel_difference": 0,
+   "bbox": null,
+   "alpha": {
+    "distinct": 1,
+    "min": 255,
+    "max": 255,
+    "zero": 0,
+    "opaque255": 9600,
+    "transparent_nonzero_rgb": 0
+   },
+   "alpha_histogram": {
+    "255": 9600
+   }
+  },
+  "case2_alpha_clip": {
+   "name": "case2_alpha_clip",
+   "size": [
+    120,
+    80
+   ],
+   "bytes": 38400,
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\cpu2_kernel.rgba",
+    "bytes": 38400,
+    "sha256": "d13253b7a18b5932b1279e7b9179bca7ea732ab4cea1e91e25aa0f92c8aa26e8"
+   },
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\case2_alpha_clip.rgba",
+    "bytes": 38400,
+    "sha256": "d13253b7a18b5932b1279e7b9179bca7ea732ab4cea1e91e25aa0f92c8aa26e8"
+   },
+   "diff_bytes": 0,
+   "max_channel_difference": 0,
+   "bbox": null,
+   "alpha": {
+    "distinct": 96,
+    "min": 0,
+    "max": 255,
+    "zero": 1865,
+    "opaque255": 2111,
+    "transparent_nonzero_rgb": 1829
+   },
+   "alpha_histogram": {
+    "0": 1865,
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 1,
+    "7": 2,
+    "9": 2,
+    "10": 1,
+    "13": 1,
+    "14": 1,
+    "17": 2,
+    "20": 2,
+    "22": 1,
+    "24": 1,
+    "27": 1,
+    "29": 1,
+    "31": 1,
+    "36": 1,
+    "39": 2,
+    "49": 1,
+    "64": 1817,
+    "66": 3,
+    "67": 4,
+    "68": 2,
+    "69": 1,
+    "70": 1,
+    "72": 1,
+    "73": 2,
+    "74": 2,
+    "77": 1,
+    "78": 1,
+    "82": 2,
+    "85": 1,
+    "87": 1,
+    "89": 1,
+    "90": 1,
+    "92": 1,
+    "93": 1,
+    "95": 1,
+    "96": 1,
+    "104": 1,
+    "105": 1,
+    "108": 1,
+    "118": 1,
+    "127": 1,
+    "128": 1814,
+    "129": 2,
+    "130": 3,
+    "131": 4,
+    "132": 1,
+    "133": 3,
+    "134": 1,
+    "135": 5,
+    "136": 1,
+    "137": 1,
+    "140": 2,
+    "143": 2,
+    "145": 1,
+    "148": 2,
+    "151": 1,
+    "152": 1,
+    "175": 2,
+    "178": 1,
+    "182": 1,
+    "190": 1,
+    "192": 1860,
+    "193": 7,
+    "194": 1,
+    "195": 1,
+    "196": 1,
+    "197": 3,
+    "198": 1,
+    "199": 1,
+    "200": 1,
+    "201": 1,
+    "202": 1,
+    "203": 1,
+    "204": 1,
+    "207": 1,
+    "214": 1,
+    "223": 1,
+    "225": 1,
+    "229": 1,
+    "230": 1,
+    "232": 1,
+    "234": 1,
+    "235": 1,
+    "237": 1,
+    "239": 1,
+    "246": 2,
+    "250": 1,
+    "252": 1,
+    "253": 1,
+    "254": 2,
+    "255": 2111
+   }
+  }
+ },
+ "s02_regression": {
+  "lines": [
+   "QUAD A+C-B-D residual -0.252761063640 0.420345873611 (non-affine if nonzero)",
+   "GL 4.6.0 NVIDIA 616.56 | NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2 | programs_before=1",
+   "PROGRAMS after=2 RAW_DRAWS=2 RAW_READBACKS=1 UPLOADS=1 UPLOAD_BYTES=20856",
+   "GLSL 4.60 NVIDIA",
+   "RASTER ok=1 size=57x23 draws=2 readbacks=1 gl_errors=0 diff=0 max=0 bbox=57,23--1,-1",
+   "ALPHA distinct cpu=86 gpu=86"
+  ],
+  "note": "S02 single-node raw raster rerun once after the S03 header changes"
+ },
+ "commands": [
+  {
+   "command": "g++ -O2 -std=c++17 -DTSUKI_TITLE_GL_DESKTOP -o .local/r022s03/r022s03_composite_harness.exe tsuki-krkr-audit/docs/t3-collab/r022s03/r022s03_composite_harness.cpp -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual -lopengl32 -lgdi32 -luser32",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s03/r022s03_composite_harness.exe --src tsuki-krkr-audit/r019-work/run/r022s01-new-rec-4500/s01cap/rsrc_4500_0.bmp --out .local/r022s03",
+   "exit_code": 0
+  },
+  {
+   "command": "gcc -O2 -std=c11 -c common/visual/tvpgl.c -Icommon/visual -Icommon/base -Icommon -Icommon/tjs2 -o .local/r022s03/tvpgl.o",
+   "exit_code": 0
+  },
+  {
+   "command": "g++ -O2 -std=c++17 -o .local/r022s03/r022s03_cpu_kernel_oracle.exe tsuki-krkr-audit/docs/t3-collab/r022s03/r022s03_cpu_kernel_oracle.cpp .local/r022s03/tvpgl.o -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual/gl -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/base -ID:/Dev/TsukiAndroid/krkrz_dev/src/core/common/tjs2 -lm",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s03/r022s03_cpu_kernel_oracle.exe --dir .local/r022s03",
+   "exit_code": 0
+  },
+  {
+   "command": "py -3.14 -X utf8 tsuki-krkr-audit/docs/t3-collab/r022s03/r022s03_compare.py",
+   "exit_code": 0
+  },
+  {
+   "command": "py -3.14 -X utf8 tsuki-krkr-audit/docs/t3-collab/r022s03/r022s03_layer_load_check.py",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s03/r022s02_raw_harness.exe --src tsuki-krkr-audit/r019-work/run/r022s01-new-rec-4500/s01cap/rsrc_4500_0.bmp --out .local/r022s03",
+   "exit_code": 0,
+   "note": "S02 single-node raw raster regression, compiled with the S03 header"
+  }
+ ],
+ "run_logs": {
+  "gpu": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\harness.log",
+   "bytes": 1104,
+   "sha256": "56a837e10db558d85b4c2f3fd805b3edc79bd68e20b6d81acd362980f27b42b4"
+  },
+  "cpu_kernel": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\cpu-kernel.log",
+   "bytes": 230,
+   "sha256": "b498dc37bf2231c32ed820cfeb598211d8b2b2fb35a24731c943e39cc906b2a5"
+  },
+  "composite_compare": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\composite-compare.json",
+   "bytes": 2819,
+   "sha256": "393305a77f69e99d0ad6f41f9f2d8256ac70f1a63989879191f1e7d1c4033061"
+  },
+  "layer_load": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\layer-load-check.json",
+   "bytes": 380,
+   "sha256": "84f309469fd5c938a90e4684affacae11129f8724fb2952b87bd816527f53b15"
+  },
+  "s02_regression": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03\\s02-regression.log",
+   "bytes": 742,
+   "sha256": "3ae8d0980143ef41301a1679a6f759b327053885140f86e977a1a8d7138b79dc"
+  }
+ },
+ "not_run": [
+  "full title GPU frame / all petals / order / composition",
+  "Layer native registration/consumption of the projected op",
+  "Android GLES compile/device pixels/performance",
+  "APK/packaging",
+  "other blends/opacities, other nodes/poses, failure/fallback transaction",
+  "engine-wide GL/PBO/sampler state restoration"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s03",
+  "before_dir": "D:\\Projects\\tsuki-otome\\.local\\r022s03-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S03-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s03/r022s03_composite_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/r022s03/r022s03_cpu_kernel_oracle.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/r022s03/r022s03_layer_load_check.py",
+  "tsuki-krkr-audit/docs/t3-collab/r022s03/r022s03_compare.py",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S03-native-projected-composite.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S03-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S03-artifacts.json"
+ ],
+ "not_committed": [
+  "native core source tree (user dirty; patch is the production diff)",
+  ".local/r022s03 and .local/r022s03-before evidence",
+  "GPT task/state/review/dispatch/policy files",
+  "old untracked work directories/media/APK"
+ ]
+}
