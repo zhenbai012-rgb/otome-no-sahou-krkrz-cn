@@ -1,0 +1,446 @@
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -5971,25 +5971,29 @@
+ 	const tTVPRect &cliprect,
+ 	tTVPLayerType type, tjs_int opacity)
+ {
+-	// R020: the primary layer is the real ordered junction.  While a title GPU
+-	// frame is armed, every leaf draw is submitted in tree order and never
+-	// blended into the CPU DrawBuffer.  Snapshot Complete() uses a different
+-	// target and keeps the original CPU path.
++	// R022-S12: observe the real primitive selected by the original root
++	// DrawCompleted below.  Do not submit-and-return here: the original
++	// binder/DirectTransfer, DrawnRegion, CopyRect, clear and Blt logic must
++	// still execute.  The capture is CPU pass-through until the root bitmap
++	// and all uncovered branches have a complete model.
++	TsukiTitleGpu::iTitleGpu *title_gpu = nullptr;
++	bool capture_root = false;
+ 	if(!Parent && Manager && CurrentDrawTarget &&
+ 		static_cast<tTVPLayerManager *>(Manager)->IsWindowDrawTarget(CurrentDrawTarget))
+ 	{
+-		TsukiTitleGpu::iTitleGpu *title_gpu = TVPGetTitleGpu();
++		title_gpu = TVPGetTitleGpu();
+ 		if(title_gpu && title_gpu->FrameActive())
+ 		{
+-			title_gpu->SubmitLayer(bmp, destrect, cliprect, static_cast<int>(type), opacity,
+-				static_cast<int>(DisplayType));
+-			return;
++			title_gpu->BeginRootCapture();
++			capture_root = title_gpu->RootCaptureActive();
+ 		}
+ 	}
+ 	// called from children to notify that the image drawing is completed.
+ 	// blend the image to the target unless bmp is the same as UpdateBitmapForChild.
+ 	if(DisplayType == ltBinder || MainImage == NULL && DirectTransferToParent)
+ 	{
++		if(capture_root && title_gpu)
++			title_gpu->MarkRootCaptureIncomplete("direct transfer/ltBinder");
+ 		tTVPRect _destrect(destrect);
+ 		tTVPRect _cliprect(cliprect);
+ 		_destrect.add_offsets(Rect.left, Rect.top);
+@@ -6023,6 +6027,13 @@
+ 					sr.right = sr.left + r.get_width();
+ 					sr.bottom = sr.top + r.get_height();
+ 
++					if(capture_root && title_gpu)
++					{
++						const tTVPRect db(r.left - UpdateOfsX, r.top - UpdateOfsY,
++							r.right - UpdateOfsX, r.bottom - UpdateOfsY);
++						title_gpu->CaptureRootCopy(bmp, UpdateBitmapForChild, db, r, sr,
++							static_cast<int>(type), opacity, static_cast<int>(DisplayType));
++					}
+ 					UpdateBitmapForChild->CopyRect(
+ 						r.left - UpdateOfsX, r.top - UpdateOfsY,
+ 						bmp, sr);
+@@ -6038,7 +6049,11 @@
+ 				while(it.Step())
+ 				{
+ 					tTVPRect r(*it);
++					const tTVPRect logical(*it);
+ 					r.add_offsets(-UpdateOfsX, -UpdateOfsY);
++					if(capture_root && title_gpu)
++						title_gpu->CaptureRootClear(UpdateBitmapForChild, r, logical,
++							static_cast<int>(DisplayType));
+ 					// fill r with transparent color
+ 					CopySelf(UpdateBitmapForChild,
+ 							r.left,
+@@ -6060,6 +6075,13 @@
+ 				sr.right = sr.left + r.get_width();
+ 				sr.bottom = sr.top + r.get_height();
+ 
++				if(capture_root && title_gpu)
++				{
++					const tTVPRect db(r.left - UpdateOfsX, r.top - UpdateOfsY,
++						r.right - UpdateOfsX, r.bottom - UpdateOfsY);
++					title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, r, sr,
++						static_cast<int>(type), opacity, static_cast<int>(DisplayType));
++				}
+ 				BltImage(UpdateBitmapForChild, DisplayType,
+ 					r.left - UpdateOfsX,
+ 					r.top - UpdateOfsY,
+@@ -6071,6 +6093,13 @@
+ 		}
+ 		else
+ 		{
++			if(capture_root && title_gpu)
++			{
++				const tTVPRect db(destrect.left - UpdateOfsX, destrect.top - UpdateOfsY,
++					destrect.right - UpdateOfsX, destrect.bottom - UpdateOfsY);
++				title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, destrect, cliprect,
++					static_cast<int>(type), opacity, static_cast<int>(DisplayType));
++			}
+ 			BltImage(UpdateBitmapForChild, DisplayType,
+ 				destrect.left - UpdateOfsX,
+ 				destrect.top - UpdateOfsY,
+--- a/common/visual/tsuki_title_gpu.h
++++ b/common/visual/tsuki_title_gpu.h
+@@ -410,6 +410,27 @@
+     virtual void SubmitLayer(tTVPBaseBitmap *bmp, const tTVPRect &dest,
+                              const tTVPRect &clip, int type, int opacity,
+                              int target_type) = 0;
++    // R022-S12 root DrawCompleted primitive observation.  These calls only
++    // build a bounded ledger; they never replace the original CPU operation.
++    virtual void BeginRootCapture() = 0;
++    virtual bool RootCaptureActive() const = 0;
++    virtual void CaptureRootCopy(const tTVPBaseBitmap *src,
++                                 const void *target_buffer,
++                                 const tTVPRect &dest_buffer,
++                                 const tTVPRect &dest_logical,
++                                 const tTVPRect &src_rect,
++                                 int type, int opacity, int target_type) = 0;
++    virtual void CaptureRootBlt(const tTVPBaseBitmap *src,
++                                const void *target_buffer,
++                                const tTVPRect &dest_buffer,
++                                const tTVPRect &dest_logical,
++                                const tTVPRect &src_rect,
++                                int type, int opacity, int target_type) = 0;
++    virtual void CaptureRootClear(const void *target_buffer,
++                                  const tTVPRect &dest_buffer,
++                                  const tTVPRect &dest_logical,
++                                  int target_type) = 0;
++    virtual void MarkRootCaptureIncomplete(const char *reason) = 0;
+     // The retained GPU/CPU frame must be rebuilt with a full primary redraw
+     // once (session start, fallback, or GPU disable).
+     virtual bool NeedsFullRedraw() const = 0;
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -53,6 +53,7 @@
+ #include "tsuki_title_gpu_gl.h"
+ #include "tsuki_title_replay.h"
+ #include "tsuki_title_gpu_frame.h"
++#include "tsuki_title_root_capture.h"
+ #include "LayerBitmapIntf.h"
+ #include "tvpgl.h"
+ extern "C" {
+@@ -105,6 +106,7 @@
+         int replay_frames = 0, dropped_frames = 0, readback_calls = 0;
+         int draws = 0, gl_errors = 0, aborts = 0, sessions = 0;
+         int projecteds = 0;
++        int capture_frames = 0, captured_primitives = 0, capture_incomplete = 0;
+     };
+ 
+     struct PetalRecord
+@@ -156,6 +158,8 @@
+         Context = ctx;
+         Armed = false;
+         Active = false;
++        RootCapture = false;
++        RootLedger.Clear();
+         Failed = false;
+         Unsupported = false;
+         GpuReady = false;
+@@ -177,6 +181,9 @@
+         PendingProjected.clear();
+         ActiveProjected.clear();
+         ++ProjectedGeneration;
++        ++RootGeneration;
++        RootCapture = false;
++        RootLedger.Clear();
+         Ops.clear();
+         Failed = false;
+         Unsupported = false;
+@@ -198,6 +205,8 @@
+     bool BeginFrame(int w, int h) override
+     {
+         Active = false;
++        RootCapture = false;
++        RootLedger.Clear();
+         Ops.clear();
+         if (!(Armed && Context && w > 0 && h > 0))
+         {
+@@ -247,6 +256,25 @@
+     {
+         if (!Active) return false;
+         Active = false;
++        if (RootCapture)
++        {
++            // S12 CPU pass-through: the root ledger is deliberately not a
++            // complete root bitmap/region model.  Keep the original CPU image
++            // and never replace it with a partial GPU frame or old replay.
++            RootCapture = false;
++            Stats.capture_frames++;
++            Stats.captured_primitives += static_cast<int>(RootLedger.Count());
++            if (RootLedger.IsIncomplete()) Stats.capture_incomplete++;
++            GpuReady = false;
++            Replayed = false;
++            Ops.clear();
++            ActivePetals.clear();
++            ActiveProjected.clear();
++            PendingPetals.clear();
++            PendingProjected.clear();
++            RootLedger.Clear();
++            return false;
++        }
+         bool ok = false;
+         if (!Failed && !Unsupported && !Ops.empty() && CpuFrame)
+             ok = ComposeGpu();
+@@ -429,10 +457,104 @@
+         if (op.clip_w > 0 && op.clip_h > 0) Ops.push_back(op);
+     }
+ 
++    void BeginRootCapture() override
++    {
++        if (!Active || RootCapture) return;
++        RootCapture = true;
++        RootLedger.Begin(RootGeneration);
++        // DrawCompleted does not observe the root's own CopySelf/base image.
++        // Keep the ledger explicitly incomplete until that source is modeled.
++        RootLedger.MarkIncomplete("root bitmap/CopySelf outside DrawCompleted");
++    }
++
++    bool RootCaptureActive() const override { return RootCapture; }
++
++    void CaptureRootCopy(const tTVPBaseBitmap *src, const void *target_buffer,
++                         const tTVPRect &dest_buffer, const tTVPRect &dest_logical,
++                         const tTVPRect &src_rect, int type, int opacity, int target_type) override
++    {
++        if (!RootCapture || !src) return;
++        try
++        {
++            std::shared_ptr<tTVPBaseBitmap> snap = std::make_shared<tTVPBaseBitmap>(*src);
++            TsukiTitleGpu::RootPrimitive p;
++            p.kind = TsukiTitleGpu::RootCopy;
++            p.source_identity = src;
++            p.source_snapshot = snap;
++            p.target_buffer = target_buffer;
++            p.dest_x = dest_buffer.left; p.dest_y = dest_buffer.top;
++            p.dest_w = dest_buffer.get_width(); p.dest_h = dest_buffer.get_height();
++            p.logical_x = dest_logical.left; p.logical_y = dest_logical.top;
++            p.logical_w = dest_logical.get_width(); p.logical_h = dest_logical.get_height();
++            p.src_x = src_rect.left; p.src_y = src_rect.top;
++            p.src_w = src_rect.get_width(); p.src_h = src_rect.get_height();
++            p.type = type; p.opacity = opacity; p.target_type = target_type;
++            if (!RootLedger.Add(std::move(p))) Stats.capture_incomplete++;
++        }
++        catch (...)
++        {
++            RootLedger.MarkIncomplete("copy snapshot failed");
++            Stats.capture_incomplete++;
++        }
++    }
++
++    void CaptureRootBlt(const tTVPBaseBitmap *src, const void *target_buffer,
++                        const tTVPRect &dest_buffer, const tTVPRect &dest_logical,
++                        const tTVPRect &src_rect, int type, int opacity, int target_type) override
++    {
++        if (!RootCapture || !src) return;
++        try
++        {
++            std::shared_ptr<tTVPBaseBitmap> snap = std::make_shared<tTVPBaseBitmap>(*src);
++            TsukiTitleGpu::RootPrimitive p;
++            p.kind = TsukiTitleGpu::RootBlt;
++            p.source_identity = src;
++            p.source_snapshot = snap;
++            p.target_buffer = target_buffer;
++            p.dest_x = dest_buffer.left; p.dest_y = dest_buffer.top;
++            p.dest_w = dest_buffer.get_width(); p.dest_h = dest_buffer.get_height();
++            p.logical_x = dest_logical.left; p.logical_y = dest_logical.top;
++            p.logical_w = dest_logical.get_width(); p.logical_h = dest_logical.get_height();
++            p.src_x = src_rect.left; p.src_y = src_rect.top;
++            p.src_w = src_rect.get_width(); p.src_h = src_rect.get_height();
++            p.type = type; p.opacity = opacity; p.target_type = target_type;
++            if (!RootLedger.Add(std::move(p))) Stats.capture_incomplete++;
++        }
++        catch (...)
++        {
++            RootLedger.MarkIncomplete("blt snapshot failed");
++            Stats.capture_incomplete++;
++        }
++    }
++
++    void CaptureRootClear(const void *target_buffer, const tTVPRect &dest_buffer,
++                          const tTVPRect &dest_logical, int target_type) override
++    {
++        if (!RootCapture) return;
++        TsukiTitleGpu::RootPrimitive p;
++        p.kind = TsukiTitleGpu::RootClear;
++        p.target_buffer = target_buffer;
++        p.dest_x = dest_buffer.left; p.dest_y = dest_buffer.top;
++        p.dest_w = dest_buffer.get_width(); p.dest_h = dest_buffer.get_height();
++        p.logical_x = dest_logical.left; p.logical_y = dest_logical.top;
++        p.logical_w = dest_logical.get_width(); p.logical_h = dest_logical.get_height();
++        p.target_type = target_type;
++        if (!RootLedger.Add(std::move(p))) Stats.capture_incomplete++;
++    }
++
++    void MarkRootCaptureIncomplete(const char *reason) override
++    {
++        if (!RootCapture) return;
++        RootLedger.MarkIncomplete(reason);
++        Stats.capture_incomplete++;
++    }
++
+     void Abort() override
+     {
+         Failed = true;
+         Active = false;
++        RootCapture = false;
++        RootLedger.Clear();
+         PendingPetals.clear();
+         ActivePetals.clear();
+         PendingProjected.clear();
+@@ -445,6 +567,8 @@
+     {
+         Active = false;
+         Armed = false;
++        RootCapture = false;
++        RootLedger.Clear();
+         PendingPetals.clear();
+         ActivePetals.clear();
+         PendingProjected.clear();
+@@ -462,7 +586,7 @@
+     int Stat(int index) override
+     {
+         const int *v = &Stats.frames;
+-        return (index >= 0 && index < 12) ? v[index] : 0;
++        return (index >= 0 && index < 16) ? v[index] : 0;
+     }
+ 
+     tTVPBaseBitmap *ReplayTarget() const { return Replayed ? CpuFrame : nullptr; }
+@@ -480,6 +604,9 @@
+     bool Armed = false, Active = false, Failed = false, Unsupported = false;
+     bool GpuReady = false, Replayed = false, SessionOngoing = false, NeedFullRedraw = false;
+     tTVPBaseBitmap *CpuFrame = nullptr;
++    bool RootCapture = false;
++    uint64_t RootGeneration = 0;
++    TsukiTitleGpu::RootCaptureLedger RootLedger;
+     std::vector<TitleOp> Ops;
+     std::unordered_map<const tTVPBaseBitmap *, PetalRecord> PendingPetals, ActivePetals;
+     std::vector<ProjectedRecord> PendingProjected, ActiveProjected;
+--- /dev/null
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -0,0 +1,114 @@
++// R022-S12: production-neutral root DrawCompleted primitive ledger.
++// The ledger records the primitives the original CPU path actually selected;
++// it never stands in for a complete root bitmap/region model.
++#pragma once
++
++#include <cstdint>
++#include <memory>
++#include <string>
++#include <vector>
++
++namespace TsukiTitleGpu
++{
++enum RootPrimitiveKind
++{
++    RootCopy = 1,
++    RootBlt = 2,
++    RootClear = 3
++};
++
++struct RootPrimitive
++{
++    uint64_t generation = 0;
++    RootPrimitiveKind kind = RootCopy;
++    const void *source_identity = nullptr;
++    std::shared_ptr<void> source_snapshot;
++    const void *target_buffer = nullptr;
++    int dest_x = 0, dest_y = 0, dest_w = 0, dest_h = 0; // target buffer coords
++    int logical_x = 0, logical_y = 0, logical_w = 0, logical_h = 0;
++    int src_x = 0, src_y = 0, src_w = 0, src_h = 0;
++    int type = 0, opacity = 255, target_type = 0;
++};
++
++class RootCaptureLedger
++{
++public:
++    static const size_t kMaxPrimitives = 4096;
++
++    void Begin(uint64_t generation)
++    {
++        Generation = generation;
++        Items.clear();
++        Incomplete = false;
++        Reason.clear();
++    }
++
++    void Clear()
++    {
++        Items.clear();
++        Incomplete = false;
++        Reason.clear();
++    }
++
++    bool Add(RootPrimitive primitive)
++    {
++        if (Items.size() >= kMaxPrimitives)
++        {
++            MarkIncomplete("primitive limit");
++            return false;
++        }
++        if (primitive.dest_w <= 0 || primitive.dest_h <= 0 ||
++            primitive.logical_w <= 0 || primitive.logical_h <= 0 ||
++            primitive.dest_x < 0 || primitive.dest_y < 0 ||
++            primitive.logical_x < 0 || primitive.logical_y < 0)
++        {
++            MarkIncomplete("invalid destination");
++            return false;
++        }
++        if (primitive.kind == RootCopy &&
++            (primitive.source_identity == nullptr || !primitive.source_snapshot ||
++             primitive.src_w != primitive.dest_w || primitive.src_h != primitive.dest_h ||
++             primitive.src_x < 0 || primitive.src_y < 0 ||
++             primitive.src_w <= 0 || primitive.src_h <= 0))
++        {
++            MarkIncomplete("invalid copy");
++            return false;
++        }
++        if (primitive.kind == RootBlt &&
++            (primitive.source_identity == nullptr || !primitive.source_snapshot ||
++             primitive.src_w <= 0 || primitive.src_h <= 0 ||
++             primitive.src_x < 0 || primitive.src_y < 0))
++        {
++            MarkIncomplete("invalid blt");
++            return false;
++        }
++        if (primitive.kind == RootClear &&
++            (primitive.source_identity != nullptr || primitive.source_snapshot))
++        {
++            MarkIncomplete("clear with source");
++            return false;
++        }
++        primitive.generation = Generation;
++        Items.push_back(std::move(primitive));
++        return true;
++    }
++
++    void MarkIncomplete(const char *reason)
++    {
++        Incomplete = true;
++        if (reason && *reason && Reason.empty()) Reason = reason;
++    }
++
++    bool IsIncomplete() const { return Incomplete; }
++    const std::string &IncompleteReason() const { return Reason; }
++    uint64_t GenerationNumber() const { return Generation; }
++    const std::vector<RootPrimitive> &Primitives() const { return Items; }
++    size_t Count() const { return Items.size(); }
++
++private:
++    uint64_t Generation = 0;
++    bool Incomplete = false;
++    std::string Reason;
++    std::vector<RootPrimitive> Items;
++};
++} // namespace TsukiTitleGpu
