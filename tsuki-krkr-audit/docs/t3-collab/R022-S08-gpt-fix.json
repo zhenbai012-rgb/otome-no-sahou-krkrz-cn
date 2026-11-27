@@ -1,0 +1,7 @@
+{
+  "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+  "before_sha256": "26cd8eda08b3d190963fe71912ac7e97ae14364b41c18d7e81ecaffba685577e",
+  "after_sha256": "cb0e12086308de919ff91472b82a1231211f249450927575d7dc095f560d9c2f",
+  "fix": "store ordinary SourceView in reserved frame vector before retaining pointer in GlOp",
+  "original_native_build_hashes_verified": true
+}

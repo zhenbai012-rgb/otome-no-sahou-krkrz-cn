@@ -1,0 +1,9 @@
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -534,4 +534,5 @@
+                 sv.w = op.clip_w; sv.h = op.clip_h;
++                sources.push_back(sv);
+                 GlOp g;
+-                if (!BuildOrdinaryAlphaGlOp(sv, op.dest_x, op.dest_y,
++                if (!BuildOrdinaryAlphaGlOp(sources.back(), op.dest_x, op.dest_y,
+                                             op.clip_w, op.clip_h,

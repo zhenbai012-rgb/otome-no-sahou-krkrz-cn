@@ -11,7 +11,7 @@
 
 ## 当前主线（2026-11-26）
 
-**R022-S07独立接受有限有序派发/拒绝项保留；GPT已补所有SubmitLayer目标尺寸，增量编译及接线片段检查通过，非实际native设备运行。当前S08只修普通Alpha Layer按真实目标/透明度选GPU混合核（含0/128/255），其它未验证组合留CPU重放，保留CPU绘制、GPU默认false，不做整标题/设备验收/打包。权威tsuki-krkr-audit/docs/t3-collab/R022-S07-review-2026-11-28.md、R022-S08-task-dsh-2026-11-28.md及state，继续复用同一DSH线程。**
+**R022-S08有限普通Alpha核已接受，GPT补普通SourceView悬空并增量编译/生产组装片段GPU测试；非实际native设备运行。当前S09只抽普通Alpha/projected帧组装与同步消费为生产/主机共用组件，消除平行组装漏测，不重写整引擎或改shader算法。CPU继续绘制、GPU默认false，不做整标题/设备验收/打包。权威tsuki-krkr-audit/docs/t3-collab/R022-S08-review-2026-11-28.md、R022-S09-task-dsh-2026-11-28.md及state，继续复用同一DSH线程。**
 
 **R022-S02已独立复核接受：一个真实投影花瓣的GPU原始节点与原CPU核四通道逐字节相同，GPT重新编译/执行与正反补丁复现通过；仅单节点，不是整标题或Android通过。当前下一小项S03只把该GPU纹理直接接入共享合成器，中间零回读，与真实CPU单节点合成对照；不接整帧/不打包。任务/复核见docs/t3-collab/R022-S02-review-2026-11-28.md与R022-S03-task-dsh-2026-11-28.md，writer以state为准，复用同一DSH线程。**
 

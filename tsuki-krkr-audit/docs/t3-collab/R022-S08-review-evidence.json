@@ -1,0 +1,41 @@
+{
+  "verdict": "ACCEPT_ORDINARY_ALPHA_ROUTE_WITH_PARENT_VIEW_LIFETIME_FIX",
+  "patches_byte_exact": true,
+  "parent_small_fix": {
+    "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+    "before_sha256": "26cd8eda08b3d190963fe71912ac7e97ae14364b41c18d7e81ecaffba685577e",
+    "after_sha256": "cb0e12086308de919ff91472b82a1231211f249450927575d7dc095f560d9c2f",
+    "fix": "store ordinary SourceView in reserved frame vector before retaining pointer in GlOp",
+    "original_native_build_hashes_verified": true
+  },
+  "raw": {
+    "opa0": {
+      "sha256": "c996061fea3f1f46584178c97dc50fdeea9adad4fe863509f517e550babad5ef",
+      "diff_pixels": 0
+    },
+    "opa128": {
+      "sha256": "2edc9dca51bc967d2f3e05e268ebb13e06bdabc7bff9be150821bc48bd3deb7e",
+      "diff_pixels": 0
+    },
+    "opa255": {
+      "sha256": "c5e74925291c4d7d180e3ceb5396b8706a5608d9cf4369c5e5304ba1cc01beb9",
+      "diff_pixels": 0
+    },
+    "overlap": {
+      "sha256": "6fe26a6c2bd5c2685a6e23b6535ab4d653d106f006cbcce0199e0e775e05d911",
+      "diff_pixels": 0
+    },
+    "adapter": {
+      "sha256": "cba37cd9ade815ba50188224f34e69451920bcd0ed77b8e97fe4aecee5a54a8a",
+      "diff_pixels": 0
+    }
+  },
+  "gpu_log": "GL 4.6.0 NVIDIA 616.56 | NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2\r\nopa0 ok=1 diff=0 uploads=1 raw=0 draws=1 raw_readbacks=0 table=1 gl=0\r\nopa128 ok=1 diff=0 uploads=1 raw=0 draws=1 raw_readbacks=0 table=1 gl=0\r\nopa255 ok=1 diff=0 uploads=1 raw=0 draws=1 raw_readbacks=0 table=1 gl=0\r\noverlap ok=1 diff=0 gl=0\r\nACTUAL_ADAPTER stable=1 views=2 ops=2 gpu_ok=1 diff=0\r\nreject ordinary_type12=1 ordinary_target=1 ordinary_opa256=1 projected_opa128=1 table_uploads=1 table_bytes=131072\r\n",
+  "scope": "actual ordinary assembly source fragment plus shared renderer; stub bitmap only exposes fixture bytes/pitch, not native engine bitmap execution",
+  "limits": [
+    "native SubmitLayer/ComposeGpu/ReplayAll not executed",
+    "first table supply wiring only compiled/reviewed",
+    "no full title/target-tree proof",
+    "no Android/performance/APK"
+  ]
+}

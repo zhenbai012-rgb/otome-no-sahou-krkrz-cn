@@ -1,6 +1,6 @@
 # 目标映射与证据边界
 
-R022-S07有限有序派发与拒绝项保留已接受，GPT补普通提交dest尺寸并增量编译。当前S08仅将普通Alpha Layer按真实target/opacity路由到GPU同源混合核，未验证组合回CPU。S06接线小修与S05/S03/S04有限证据保留；完整native状态机/标题/回退/Android性能未通过。GPU默认false、CPU继续绘制，G05未完成，无APK。
+R022-S08有限普通Alpha核接受，GPT修SourceView有效期，相关native增量编译及适配片段GPU通过。S09只抽生产/主机共用帧组装与同步消费，解决重复平行组装造成的漏测；不扩shader/blend/缓存。真实窗口目标初始化/首次copy、完整标题/回退/Android性能仍未通过。GPU默认false、CPU继续绘制，G05未完成，无APK。
 
 R022-S02已独立接受一个真实投影节点GPU原始光栅（全部四通道，含透明RGB，独立重编执行通过），非整标题/Android/性能。S01真实叶登记与CPU不变性已接受；child depth1000/simple plan4、容器depth0，旧generic前提已纠正。当前S03仅做该GPU节点纹理直连合成，中间零回读；真实Layer接入/全帧与手机仍未完成，复用原DSH线程。G05仍未完成，GPU默认false，不把单节点当成已解决标题卡顿。
 
