@@ -1,0 +1,618 @@
+{
+ "round": "R022-S05",
+ "title": "真实投影叶 TJS/native 登记契约；2=已记录未 GPU 替换",
+ "verdict": "PROJECTED_NATIVE_REGISTRATION_CONTRACT_VERIFIED",
+ "verdict_scope": "TJS parameter contract on the old host + shared descriptor helper + actual arm64 TU compile/link; NOT native execution, GPU draw, full title, Android or performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S05-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "105be25c877a3c61580fceeb8fdc0e326e0882a0",
+  "task_baseline_commit": "deb0b3f",
+  "task_id": "node:delegated-task:command%3Amcp%3Ae7f4e5fe-94bb-4d7e-a472-991821245426%3Athread-send%3Atsuki-R022-S05-projected-native-entry-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "shared_gl_before": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05-before\\tsuki_title_gpu_gl.h.before",
+   "bytes": 51022,
+   "sha256": "f9034da74105ebcde7e80744189a9bee0f1f53722f3747b7285b0c1acfbd77a0"
+  },
+  "shared_gl_after": {
+   "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+   "bytes": 51022,
+   "sha256": "f9034da74105ebcde7e80744189a9bee0f1f53722f3747b7285b0c1acfbd77a0"
+  },
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_gpu.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05-before\\tsuki_title_gpu.h.before",
+     "bytes": 13838,
+     "sha256": "dc941f19ca0488c81f8a37d336cd063f41b3b437438225ecb64765182fa1cccc"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+     "bytes": 16205,
+     "sha256": "ddf029d16d1b820cba582a0d15db72610b5c1a0bf30e085f712a9afac75e1a00"
+    }
+   },
+   {
+    "name": "common/visual/LayerIntf.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05-before\\LayerIntf.cpp.before",
+     "bytes": 339624,
+     "sha256": "fc2e749051e4aed4406b663ec10cfaf825e57bede441c5a9441ee938d6e2b3d2"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+     "bytes": 341580,
+     "sha256": "256b9395abf14ed21f8a4cf4ef492878123aa8f5e2da1192a5e0af10f9193baa"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05-before\\SDLOGLDrawDevice.cpp.before",
+     "bytes": 40461,
+     "sha256": "8d00235519affe7e9e89efca7fa36d1962f0971915850fd2836c0e0e4a2fffc6"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 42062,
+     "sha256": "ca8611f967bcc7ea741cacf91e5491ed54a632a085473bef6c4e76318352ad67"
+    }
+   },
+   {
+    "name": "krkr/system/qlie_abmp.ks",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05-before\\qlie_abmp.ks.before",
+     "bytes": 45278,
+     "sha256": "7c17bbcd9c4e9e901849439262879543c4480e6f2e108b2895c98f79dfc5897d"
+    },
+    "after": {
+     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+     "bytes": 45895,
+     "sha256": "59af5e2beb4306a37b6652da23438dfe6f0869b7d3215e0dd8faa5a57b2127bb"
+    }
+   }
+  ],
+  "native_patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S05-native-projected-entry.patch",
+   "bytes": 9082,
+   "sha256": "771f1ad3e3f3aeccc97b22e57578cd7c2a50c1cb10d6d55eb96ca07930ea0b6d"
+  },
+  "tjs_patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S05-tjs-projected-entry.patch",
+   "bytes": 3132,
+   "sha256": "7644a13ea695b60c98c690168284c652f1f37b8a427531dc362ff983d1990080"
+  },
+  "native_apply": "git -c core.autocrlf=false apply -p1 R022-S05-native-projected-entry.patch",
+  "tjs_apply": "git -c core.autocrlf=false apply -p1 R022-S05-tjs-projected-entry.patch",
+  "both_forward_reverse_byte_exact": true,
+  "shared_gl_unchanged": true,
+  "changes": [
+   "TJS titlePetalEntry quad branch uses 20-param Layer.qlieTitleGpuQuad; only 2 accepted, CPU emitQuad continues",
+   "ProjectedLeaf copies all 8 absolute doubles, builds local_quad once, keeps source rect/clip/opacity/blend",
+   "native method qlieTitleGpuQuad maps params 2..5 rect, 6..13 quad, 14..17 clip, 18 opacity, 19 blend",
+   "iTitleGpu::RegisterProjectedLeaf returns 2 and stores per-generation descriptor; no Ops/ActivePetals/GPU draw",
+   "generation cleared on Arm/SetContext/Begin invalid/Finish/Abort/EndSession; no TJS closure retained",
+   "shared GlOp type12 untouched; no table/consumer/title API/package changes"
+  ],
+  "contract_commit": "2f1424cc2bcfea0b874871d228a3c7db88149d09",
+  "commit_note": "TJS/native patches + host/harness/helper tests; native core tree remains user dirty"
+ },
+ "contract": {
+  "host_stub": "TJS same-name Layer.qlieTitleGpuQuad on 2017 host; records and returns 2; NOT native execution",
+  "host_fixture": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s05\\run_contract.py",
+   "bytes": 17725,
+   "sha256": "f53fdd4916196539799b929f68db3d18609653e631fd0cf9101bab7077a27dca"
+  },
+  "compare_script": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s05\\compare_contract.py",
+   "bytes": 4891,
+   "sha256": "c80661089f30cd9765ad059f91fab35099bee759ddbcd3d6fd958bb4dd9d7220"
+  },
+  "cases": {
+   "new-quadstub-4500": {
+    "exit": 0,
+    "qreg": 31,
+    "state": {
+     "nodeIndex": "42",
+     "nodes": "42",
+     "clocks": "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+     "sounds": "0",
+     "mathRand": "0",
+     "raster": "105",
+     "pixels": "35073459",
+     "paint": "4",
+     "resize": "90",
+     "loads": "0",
+     "shared": "4",
+     "active": "0",
+     "failed": "0",
+     "recorded": "1",
+     "regN": "31",
+     "ctx": "0"
+    },
+    "failures": []
+   },
+   "new-quadstub-9000": {
+    "exit": 0,
+    "qreg": 73,
+    "state": {
+     "nodeIndex": "96",
+     "nodes": "96",
+     "clocks": "root/1d431a6a17af0cb34e99e87020:9000,9000,9000,9000,9000,9000,9000,9000,9000,9000,9000;root/2c2f3198cee6a0e1ece80c8cb0:2000,2000,2000,2000;root/43176f25f8814eb1867eb2a7c0:2500,2500,2500,2500;roote4114f2f16f4202ac580a2f60:7000,9000,9000,9000,7500,9000",
+     "sounds": "0",
+     "mathRand": "0",
+     "raster": "326",
+     "pixels": "43108282",
+     "paint": "5",
+     "resize": "309",
+     "loads": "0",
+     "shared": "29",
+     "active": "0",
+     "failed": "1",
+     "recorded": "1",
+     "regN": "73",
+     "ctx": "0"
+    },
+    "failures": []
+   },
+   "new-missing-4500": {
+    "exit": 0,
+    "qreg": 0,
+    "state": {
+     "nodeIndex": "42",
+     "nodes": "42",
+     "clocks": "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+     "sounds": "0",
+     "mathRand": "0",
+     "raster": "105",
+     "pixels": "35073459",
+     "paint": "4",
+     "resize": "90",
+     "loads": "0",
+     "shared": "4",
+     "active": "0",
+     "failed": "1",
+     "recorded": "0",
+     "regN": "0",
+     "ctx": "0"
+    },
+    "failures": []
+   },
+   "new-throw-4500": {
+    "exit": 0,
+    "qreg": 1,
+    "state": {
+     "nodeIndex": "42",
+     "nodes": "42",
+     "clocks": "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+     "sounds": "0",
+     "mathRand": "0",
+     "raster": "105",
+     "pixels": "35073459",
+     "paint": "4",
+     "resize": "90",
+     "loads": "0",
+     "shared": "4",
+     "active": "0",
+     "failed": "1",
+     "recorded": "0",
+     "regN": "1",
+     "ctx": "0"
+    },
+    "failures": []
+   },
+   "new-zero-4500": {
+    "exit": 0,
+    "qreg": 1,
+    "state": {
+     "nodeIndex": "42",
+     "nodes": "42",
+     "clocks": "root/1d431a6a17af0cb34e99e87020:4500,4500,4500,4500,4500,4500,4500,4500,4500,4500,4500;root/2c2f3198cee6a0e1ece80c8cb0:1000,1000,1000,1000;roote4114f2f16f4202ac580a2f60:4500,4500,4500,4500,4500,4500",
+     "sounds": "0",
+     "mathRand": "0",
+     "raster": "105",
+     "pixels": "35073459",
+     "paint": "4",
+     "resize": "90",
+     "loads": "0",
+     "shared": "4",
+     "active": "0",
+     "failed": "1",
+     "recorded": "0",
+     "regN": "1",
+     "ctx": "0"
+    },
+    "failures": []
+   }
+  },
+  "frames": {
+   "s01_new_off_4500": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+    "bytes": 3686454,
+    "sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9"
+   },
+   "s01_new_rec_4500": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-4500\\s01cap\\frame.bmp",
+    "bytes": 3686454,
+    "sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9"
+   },
+   "s01_new_off_9000": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-9000\\s01cap\\frame.bmp",
+    "bytes": 3686454,
+    "sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1"
+   },
+   "s01_new_rec_9000": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-9000\\s01cap\\frame.bmp",
+    "bytes": 3686454,
+    "sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1"
+   },
+   "quadstub_4500": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-4500\\s05cap\\frame.bmp",
+    "bytes": 3686454,
+    "sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9"
+   },
+   "quadstub_9000": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-9000\\s05cap\\frame.bmp",
+    "bytes": 3686454,
+    "sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1"
+   },
+   "missing_4500": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-missing-4500\\s05cap\\frame.bmp",
+    "bytes": 3686454,
+    "sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9"
+   },
+   "throw_4500": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-throw-4500\\s05cap\\frame.bmp",
+    "bytes": 3686454,
+    "sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9"
+   },
+   "zero_4500": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-zero-4500\\s05cap\\frame.bmp",
+    "bytes": 3686454,
+    "sha256": "0268e504e9e6731fa8bc9c4e34ef7cd67626d22c867679ea7636b70cae3f1ea9"
+   }
+  },
+  "frame_compares": {
+   "quadstub-4500": {
+    "vs_off": {
+     "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+     "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-4500\\s05cap\\frame.bmp",
+     "shape": [
+      1280,
+      720,
+      32,
+      1280,
+      720,
+      32
+     ],
+     "equal": true,
+     "diff_bytes": 0,
+     "bytes": 3686400,
+     "alpha": {
+      "min": 52,
+      "max": 255,
+      "zero": 0,
+      "non255": 229483
+     }
+    },
+    "vs_rec": {
+     "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-4500\\s01cap\\frame.bmp",
+     "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-4500\\s05cap\\frame.bmp",
+     "shape": [
+      1280,
+      720,
+      32,
+      1280,
+      720,
+      32
+     ],
+     "equal": true,
+     "diff_bytes": 0,
+     "bytes": 3686400,
+     "alpha": {
+      "min": 52,
+      "max": 255,
+      "zero": 0,
+      "non255": 229483
+     }
+    }
+   },
+   "quadstub-9000": {
+    "vs_off": {
+     "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-9000\\s01cap\\frame.bmp",
+     "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-9000\\s05cap\\frame.bmp",
+     "shape": [
+      1280,
+      720,
+      32,
+      1280,
+      720,
+      32
+     ],
+     "equal": true,
+     "diff_bytes": 0,
+     "bytes": 3686400,
+     "alpha": {
+      "min": 127,
+      "max": 255,
+      "zero": 0,
+      "non255": 252921
+     }
+    },
+    "vs_rec": {
+     "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-9000\\s01cap\\frame.bmp",
+     "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-9000\\s05cap\\frame.bmp",
+     "shape": [
+      1280,
+      720,
+      32,
+      1280,
+      720,
+      32
+     ],
+     "equal": true,
+     "diff_bytes": 0,
+     "bytes": 3686400,
+     "alpha": {
+      "min": 127,
+      "max": 255,
+      "zero": 0,
+      "non255": 252921
+     }
+    }
+   },
+   "missing-4500": {
+    "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+    "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-missing-4500\\s05cap\\frame.bmp",
+    "shape": [
+     1280,
+     720,
+     32,
+     1280,
+     720,
+     32
+    ],
+    "equal": true,
+    "diff_bytes": 0,
+    "bytes": 3686400,
+    "alpha": {
+     "min": 52,
+     "max": 255,
+     "zero": 0,
+     "non255": 229483
+    }
+   },
+   "throw-4500": {
+    "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+    "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-throw-4500\\s05cap\\frame.bmp",
+    "shape": [
+     1280,
+     720,
+     32,
+     1280,
+     720,
+     32
+    ],
+    "equal": true,
+    "diff_bytes": 0,
+    "bytes": 3686400,
+    "alpha": {
+     "min": 52,
+     "max": 255,
+     "zero": 0,
+     "non255": 229483
+    }
+   },
+   "zero-4500": {
+    "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+    "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-zero-4500\\s05cap\\frame.bmp",
+    "shape": [
+     1280,
+     720,
+     32,
+     1280,
+     720,
+     32
+    ],
+    "equal": true,
+    "diff_bytes": 0,
+    "bytes": 3686400,
+    "alpha": {
+     "min": 52,
+     "max": 255,
+     "zero": 0,
+     "non255": 229483
+    }
+   }
+  },
+  "parameter_compares": {
+   "quadstub-4500": {
+    "cpu_calls": 31,
+    "host_calls": 31,
+    "ordered": true,
+    "mismatch": [],
+    "equal": true
+   },
+   "quadstub-9000": {
+    "cpu_calls": 73,
+    "host_calls": 73,
+    "ordered": true,
+    "mismatch": [],
+    "equal": true
+   }
+  },
+  "state_compares": {
+   "quadstub-4500": {},
+   "quadstub-9000": {
+    "resize": [
+     "310",
+     "309"
+    ]
+   }
+  },
+  "node_sizes": {
+   "pose": 9000,
+   "sizes_len": 1574,
+   "sizes_sha256": "a76074169886fd50ae687c980e5db61cc8e1ad1cb7ef7400705b5a4951fd61b5",
+   "quadstub": {
+    "resize": 309,
+    "sizes_sha256": "a76074169886fd50ae687c980e5db61cc8e1ad1cb7ef7400705b5a4951fd61b5"
+   },
+   "missing": {
+    "resize": 310,
+    "sizes_sha256": "a76074169886fd50ae687c980e5db61cc8e1ad1cb7ef7400705b5a4951fd61b5"
+   },
+   "note": "actual node imageWidth/imageHeight/left/top list identical; only the resize preallocation counter differs"
+  },
+  "host_notes": "quadstub 9000 reports failed=1 because the old host still lacks the old affine petal native; 73 projected calls are accepted and the CPU frame is byte-identical. Node image size list is identical between quadstub/missing; only the resize cache counter differs 309 vs 310."
+ },
+ "helper": {
+  "source": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s05\\r022s05_contract_check.cpp",
+   "bytes": 3331,
+   "sha256": "2003ca6dc16043eead969a5bd10c2b94cc4807c596034b5e516fc254bad8c847"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05\\r022s05_contract_check.exe",
+   "bytes": 91131,
+   "sha256": "0b5e735cf072120318a4efde3a1e867751a8bd41fbb0f2ec7765689baa783e01"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05\\contract-check.log",
+   "bytes": 1100,
+   "sha256": "3e1c622f6c1dfd7ca360be3ffc17f0bbb2a5e645df518bbe828b8855053873ba"
+  },
+  "passed": true,
+  "max_local_delta": 8.526512829121202e-14,
+  "note": "BuildProjectedLeaf copies all eight doubles, local_quad subtracts clip origin once; rejects nan, bad rect/clip/opacity/blend"
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerIntf.cpp.o",
+    "bytes": 3516496,
+    "sha256": "0498b788fab206beb467187ae366aa85cc560e1478d8174a8aa803f6f951f61b"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 1939968,
+    "sha256": "960a1f5334025015adf51ea23ee899e33bcd2de40b42a1c377702ac26eebe740"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerManager.cpp.o",
+    "bytes": 659592,
+    "sha256": "8df69645f1e68b72833cc78e628c91404c19a37a4d6af09260a79cc1feb7ad1c"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98351392,
+   "sha256": "bc1c4d9b3353979998992427451e02512b3a9cd734741fd731003f6b6520b058"
+  },
+  "symbols": {
+   "qlieTitleGpuQuad": {
+    "offset": 62355029,
+    "present": true
+   },
+   "RegisterProjectedLeaf": {
+    "offset": 57697505,
+    "present": true
+   },
+   "qlieTitleGpuPetal": {
+    "offset": 56068921,
+    "present": true
+   },
+   "so": {
+    "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+    "bytes": 98351392,
+    "sha256": "bc1c4d9b3353979998992427451e02512b3a9cd734741fd731003f6b6520b058"
+   }
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05\\native-layer-build.log",
+    "bytes": 8472,
+    "sha256": "bebb54c832e885ef75b17d83d729486410b368ec2df030af94d91403f2604a6a"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05\\native-sdl-build.log",
+    "bytes": 78152,
+    "sha256": "5d03c1e78c920598f271843f4a402694c6a249dfd5dc59be887352169290ab19"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s05\\native-link.log",
+    "bytes": 450,
+    "sha256": "e74479167a2ba12425f72c594987d098c1ce33ef2d0d072493e91e7a2f3a861c"
+   }
+  ],
+  "note": "incremental objects + link only; LayerManager also rebuilt from header dependency; no clean/full native/APK",
+  "actual_runtime": false
+ },
+ "commands": [
+  {
+   "command": "py -3.14 -X utf8 docs/t3-collab/r022s05/run_contract.py",
+   "exit_code": 0
+  },
+  {
+   "command": "py -3.14 -X utf8 docs/t3-collab/r022s05/compare_contract.py",
+   "exit_code": 0
+  },
+  {
+   "command": "g++ -O2 -std=c++17 -o .local/r022s05/r022s05_contract_check.exe ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s05/r022s05_contract_check.exe",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja LayerIntf.cpp.o SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "not_run": [
+  "native runtime/device execution of qlieTitleGpuQuad",
+  "full title frame / LayerManager target face / hold-alpha / order",
+  "GPU draw/replacement/performance",
+  "Android device/APK",
+  "old 62/71/12pass full suite",
+  "other blends/nodes/poses/failure matrix"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s05",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s05-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S05-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+  "tsuki-krkr-audit/docs/t3-collab/r022s05/run_contract.py",
+  "tsuki-krkr-audit/docs/t3-collab/r022s05/compare_contract.py",
+  "tsuki-krkr-audit/docs/t3-collab/r022s05/r022s05_contract_check.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S05-native-projected-entry.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S05-tjs-projected-entry.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S05-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S05-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patches are review objects)",
+  ".local/r022s05 and .local/r022s05-before",
+  "GPT task/state/review/dispatch/policy",
+  "old work directories/media/APK"
+ ]
+}
