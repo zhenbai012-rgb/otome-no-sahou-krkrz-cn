@@ -4,14 +4,14 @@
   "project_root": "D:/Projects/tsuki-otome",
   "artifact_root": "D:/Dev/TsukiAndroid",
   "goal_map": "docs/t3-collab/goal-map.md",
-  "authoritative_scope": "docs/t3-collab/NIGHT-PLAN-2026-11-28.md",
+  "authoritative_scope": "docs/t3-collab/R022-review-2026-11-28.md",
   "parent_thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3",
   "roles": {
     "spec_review": "codex:gpt-6.1-sol/high",
     "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
   },
-  "phase": "R022_immediate_dispatch_prepared",
-  "dispatch_client_request_id": null,
+  "phase": "R022_stopped_reviewed_no_RGBA_no_hotspot",
+  "dispatch_client_request_id": "tsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
   "current_round": "R022",
   "active_writer_task": null,
   "active_writer_thread": null,
@@ -449,21 +449,47 @@
     {
       "round": "R022",
       "task": "docs/t3-collab/R022-task-dsh-2026-11-28.md",
-      "status": "dispatch_prepared",
-      "task_id": null,
-      "thread_id": null,
+      "status": "completed_reviewed_stopped",
+      "task_id": "node:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+      "thread_id": "thread:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
       "source_baseline_commit": "e64025e433c2557526b47d540f4462b9fb4f8394",
       "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
       "not_before": "2026-11-27T22:04:14.142904+08:00",
-      "task_sha256": "a0889e33971047c7a735d3ee7f8bb55d8a075eeff1bfb20d08a3d6e8c5a5a176"
+      "task_sha256": "a0889e33971047c7a735d3ee7f8bb55d8a075eeff1bfb20d08a3d6e8c5a5a176",
+      "thread_link": "t3-thread://v2/b1bb02b8-b1b2-407b-aa9b-58aeb588a44c/thread:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+      "task_baseline_commit": "4b2d04271c153c021286d87875dfebc69982d671",
+      "dispatched_at_utc": "2026-11-27T14:05:57.211893+00:00",
+      "dispatched_at_local": "2026-11-27T22:05:57.211911+08:00",
+      "requested_provider": "deepseek-harness",
+      "requested_driver": "acpRegistry",
+      "executed_model": null,
+      "dispatch_status": "completed",
+      "absolute_deadline": "2026-11-28T02:30:00+08:00",
+      "candidate_commit": "6e6115377263b694d78097e5753af5b3ad80a056",
+      "verdict": "STOP_R022_NO_RGBA_ACCEPTANCE_NO_PRODUCTION_HOTSPOT_NO_APK",
+      "report": "docs/t3-collab/R022-report-2026-11-28.md",
+      "review": "docs/t3-collab/R022-review-2026-11-28.md",
+      "review_evidence": "docs/t3-collab/R022-review-evidence.json",
+      "review_handoff": "docs/t3-collab/R022-review-handoff-2026-11-28.md",
+      "performance_accepted": false,
+      "pixel_rgba_accepted": false,
+      "rgb_only_exact_cases": 5,
+      "rgb_only_total_cases": 7,
+      "original_gpu_alpha_preserved": false,
+      "full_title_gpu_hit_verified": false,
+      "fallback_verified": false,
+      "apk_released_to_user": false,
+      "started_at_utc": "2026-11-27T14:05:24.587Z",
+      "completed_at_utc": "2026-11-27T14:52:11.361Z"
     },
     {
       "round": "R023",
       "task": "docs/t3-collab/R023-task-dsh-2026-11-28.md",
-      "status": "conditional_not_dispatched",
+      "status": "not_activated_R022_failed",
       "activation_requires": "R022 independently accepted real GPU hit, full RGBA/events/fallback",
       "task_id": null,
-      "thread_id": null
+      "thread_id": null,
+      "activation_blocker": "R022 full RGBA, actual generic-petal connection, full frame and fallback unverified; no device performance"
     }
   ],
   "preflight": {
@@ -653,7 +679,7 @@
   },
   "last_user_confirmed_normal_title_version_code": 34,
   "night_execution": {
-    "status": "immediate_dispatch_prepared",
+    "status": "blocked_handoff",
     "authorization": "docs/t3-collab/USER-DECISION-2026-11-27-krkrz-gpu-night.md",
     "plan": "docs/t3-collab/NIGHT-PLAN-2026-11-28.md",
     "not_before": "2026-11-27T22:04:14.142904+08:00",
@@ -671,20 +697,26 @@
     "pixel_tolerance": 0,
     "android_verified": false,
     "schedule_receipt": "docs/t3-collab/night-schedule-2026-11-28.json",
-    "plan_commit": "6148fd7",
+    "plan_commit": "4b2d04271c153c021286d87875dfebc69982d671",
     "next_run_at_utc": null,
     "start_mode": "immediate_user_override",
     "scheduled_enabled": false,
-    "scheduled_cancelled_at_utc": "2026-11-27T14:04:14.142880+00:00"
+    "scheduled_cancelled_at_utc": "2026-11-27T14:04:14.142880+00:00",
+    "completed_review_at_utc": "2026-11-27T15:00:41.261107+00:00",
+    "R023_activated": false,
+    "night_report": "docs/t3-collab/NIGHT-report-2026-11-28.md"
   },
   "previous_dispatch_client_request_id": "tsuki-R021-final-title-direct-GPU-dsh-flash1017",
-  "updated_at_utc": "2026-11-27T14:04:14.142880+00:00",
+  "updated_at_utc": "2026-11-27T15:00:41.261107+00:00",
   "dispatch_intent": {
     "round": "R022",
     "clientRequestId": "tsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
     "created_at_utc": "2026-11-27T14:04:14.142880+00:00",
     "source_baseline_commit": "e64025e433c2557526b47d540f4462b9fb4f8394",
     "task_sha256": "a0889e33971047c7a735d3ee7f8bb55d8a075eeff1bfb20d08a3d6e8c5a5a176",
-    "status": "prepared_not_called"
+    "status": "completed_reviewed_not_releaseable",
+    "task_id": "node:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+    "thread_id": "thread:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+    "dispatch_recorded_at_utc": "2026-11-27T14:05:57.211893+00:00"
   }
 }

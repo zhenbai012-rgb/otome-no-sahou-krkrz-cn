@@ -17,10 +17,16 @@
   "plan": "docs/t3-collab/NIGHT-PLAN-2026-11-28.md",
   "first_task": "docs/t3-collab/R022-task-dsh-2026-11-28.md",
   "conditional_task": "docs/t3-collab/R023-task-dsh-2026-11-28.md",
-  "implementation_started": false,
-  "implementation_dispatched": false,
+  "implementation_started": true,
+  "implementation_dispatched": true,
   "scheduler_receipt_verified": true,
   "prompt": "北京时间 2026-11-28 01:00 的一次性已授权执行。用户决定本游戏继续 krkrz、不迁移 Kirikiroid2；已授权按落盘方案制作热点 GPU 像素运算与有序合成，用户夜间不能辅助。你是 GPT/Codex 规格与独立复核者，DSH 是唯一生产实现者。不是仅提醒用户，也不需每轮询问继续。\n\n工作根 D:/Projects/tsuki-otome；额外根 D:/Dev/TsukiAndroid。先读 AGENTS.md、tsuki-krkr-audit/STATE.json、docs/t3-collab/state.json（docs 均相对 audit 根）、USER-DECISION-2026-11-27-krkrz-gpu-night.md、NIGHT-PLAN-2026-11-28.md、R022-task-dsh-2026-11-28.md、R021-review-2026-11-27.md 与 R018-reviewed-artifacts.json。任务方案已提交 6148fd7，调度回执另有后续文档提交。文件/用户随后steering优先，不能假定旧聊天可见。\n\n只在本地 Asia/Shanghai 2026-11-28 01:00–03:00 内首次开始生产；早于01:00不派发，晚于03:00首次唤醒则写MISSED_START_WINDOW停报，不白天补跑。全部任务最晚09:00收口，无限续派未授权。用户取消/改时后不得照旧触发。\n\n先核对真实HEAD/worktree、native脏树与准备清单、state唯一writer及本线程pending delegates。发现存活任务按工具next/完成唤醒回收，不能重复派发或轮询。dispatch意图先落盘，固定clientRequestId tsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017；派发不明先读activity，不能盲重派。不得覆盖/reset/stash用户dirty，默认native输出仍是未验R021实验，不是v35CPU。\n\n用 T3 delegate_task 串行派 R022；target.providerInstanceId=deepseek-harness，target.driverKind=acpRegistry，target.model 必须是字符串 [\"qw\",\"deepseek-v4.1-flash-1017\"]（原完整任务回执确认此模型id字符串，勿换成另一个执行者）。role=implementation、isolation=shared、mode=async、runtimeMode=full-access；task自包含，给本轮任务书绝对路径、计划、6148fd7任务基线及当时真实源码基线。provider能力按本线程已自检记录及工具规则使用；实际报不可用则核查并停报，不擅换模型/CLI/其他agent。不递归互派，不同时多个writer。\n\n01:00前没有生产实现/构建，本次才开始。R022先做真实标题P_Sakura（depth0 generic emit）GPU节点运算到GPU合成/present闭环，不仅改最后上屏、不画末尾overlay、不GPU回读CPU、不放宽RGBA、不改变时长素材数量。任务书/G0–G5写明精确方法与门槛。R022最多4小时且05:30前结束；任何同问题30分钟无实质进展或同错8次停成自包含卡点报告。遵循delegate返回的next，不用task_status/sleep/Monitor轮询运行中任务；结果会自动回父线程，按要求结束当前turn等待完成唤醒，不能把结束turn等同于永久放弃复核。\n\nDSH每轮交生产diff/原始证据/报告，GPT收到后读真实源码与完整RGBA/事件/计数/源hash，必要时只针对性重算复验，写R022-review与state；不转述PASS。小复核问题自行修并定向验证，但不得借小修无限延长。核心真实GPU命中/全RGBA零差异/回退通过且尚余至少2小时，才填R023激活字段和复核SHA，再派唯一DSH复用到合页。R023不能续修标题失败，最多2小时且08:00前结束。R022卡住/不等价就不派R023，保存卡点并停问题。不要自行开R024或恢复旧atlas/planned/预取/Kirikiroid2。\n\n保持主机静音、最近两次受控大目录；不动存档/正式交付、不复制4.25GB、不clean或全量native重建。GPU flag默认false。主机通过不称Android通过，无设备不安装，不拿CPU提交时间当GPU完成。候选必须真实GPU等价/回退可用且是正常可玩升级包，保留v35系统语音/60Hz，media只复用，签名/版本/ZIP32/16KB/实际包源核对；不发近似包或纯诊断包。\n\n终态只可如实为host_verified_device_pending、partial_not_releaseable、blocked_handoff或missed_start_window，写 NIGHT-report-2026-11-28.md。报告diff/完整像素与事件/帧CSV或not_run/调用bytes资源/实际产物身份/未测项/明确用户后续真机步骤。无人值守期间缺失的真机结果不能猜。到达设备或卡点边界就收口，不用伪进度填满夜间。",
   "disabled_at_utc": "2026-11-27T14:04:14.142880+00:00",
-  "disabled_reason": "User requested immediate start; old 01:00 trigger cancelled"
+  "disabled_reason": "User requested immediate start; old 01:00 trigger cancelled",
+  "replacement_task_id": "node:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+  "replacement_thread_id": "thread:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+  "replacement_dispatch_status": "completed_reviewed",
+  "note": "Delayed trigger remains disabled. Replacement R022 completed and failed strict review; no R023.",
+  "replacement_result": "blocked_handoff_not_releaseable",
+  "replacement_completed_at_utc": "2026-11-27T14:52:11.361Z"
 }

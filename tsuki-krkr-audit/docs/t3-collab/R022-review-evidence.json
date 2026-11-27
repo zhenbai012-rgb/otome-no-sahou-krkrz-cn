@@ -1,0 +1,408 @@
+{
+  "schema": "R022-gpt-review-evidence-1",
+  "generated_utc": "2026-11-27T15:02:18.731869+00:00",
+  "candidate_commit": "6e6115377263b694d78097e5753af5b3ad80a056",
+  "production_changed": false,
+  "engine_or_gl_or_build_executed": false,
+  "original_comparison": "RGB only, despite full-RGBA report wording",
+  "gpu_alpha_overwritten_before_save": true,
+  "original_gpu_alpha_recoverable_from_saved_files": false,
+  "strict_gpu_rgba_accepted_cases": [],
+  "four_byte_counts_below_are_postprocessed_artifacts_not_original_gpu_rgba": true,
+  "cases": [
+    {
+      "name": "c1_copy",
+      "size": [
+        200,
+        160
+      ],
+      "rgb_diff_pixels": 0,
+      "saved_alpha_diff_pixels": 3321,
+      "saved_four_channel_diff_pixels": 3321,
+      "saved_max_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "first_rgb_difference": null,
+      "first_saved_alpha_difference": {
+        "xy": [
+          30,
+          20
+        ],
+        "cpu_rgba": [
+          136,
+          136,
+          136,
+          0
+        ],
+        "saved_gpu_rgba": [
+          136,
+          136,
+          136,
+          255
+        ]
+      },
+      "cpu_alpha_unique_count": 161,
+      "saved_gpu_alpha_values": [
+        255
+      ],
+      "cpu_sha256": "32c96011a41b865d4ebd8c4c753d047cc235eced799e7339d6982217d947fa64",
+      "saved_gpu_sha256": "0a360d36c3bd358c6bf3724aeb795f2ffbc05fb4657e30e4824bc32ea56f6e70",
+      "strict_gpu_rgba_verdict": "unverified_alpha_destroyed"
+    },
+    {
+      "name": "c2_alpha255",
+      "size": [
+        200,
+        160
+      ],
+      "rgb_diff_pixels": 365,
+      "saved_alpha_diff_pixels": 1654,
+      "saved_four_channel_diff_pixels": 2019,
+      "saved_max_rgba": [
+        1,
+        1,
+        1,
+        64
+      ],
+      "first_rgb_difference": {
+        "xy": [
+          44,
+          28
+        ],
+        "cpu_rgba": [
+          254,
+          253,
+          253,
+          255
+        ],
+        "saved_gpu_rgba": [
+          255,
+          254,
+          254,
+          255
+        ]
+      },
+      "first_saved_alpha_difference": {
+        "xy": [
+          45,
+          20
+        ],
+        "cpu_rgba": [
+          32,
+          48,
+          64,
+          254
+        ],
+        "saved_gpu_rgba": [
+          32,
+          48,
+          64,
+          255
+        ]
+      },
+      "cpu_alpha_unique_count": 64,
+      "saved_gpu_alpha_values": [
+        255
+      ],
+      "cpu_sha256": "36e161d51a35ac9dac6e59313f18b40c10d980bf1024a190e41e0a6514ce1a39",
+      "saved_gpu_sha256": "8a26e04f4c27270a07417d7492ba4338e7f137efbb509befbb135b144eef7dff",
+      "strict_gpu_rgba_verdict": "unverified_alpha_destroyed"
+    },
+    {
+      "name": "c3_alpha128",
+      "size": [
+        200,
+        160
+      ],
+      "rgb_diff_pixels": 0,
+      "saved_alpha_diff_pixels": 1485,
+      "saved_four_channel_diff_pixels": 1485,
+      "saved_max_rgba": [
+        0,
+        0,
+        0,
+        32
+      ],
+      "first_rgb_difference": null,
+      "first_saved_alpha_difference": {
+        "xy": [
+          43,
+          21
+        ],
+        "cpu_rgba": [
+          32,
+          48,
+          64,
+          254
+        ],
+        "saved_gpu_rgba": [
+          32,
+          48,
+          64,
+          255
+        ]
+      },
+      "cpu_alpha_unique_count": 33,
+      "saved_gpu_alpha_values": [
+        255
+      ],
+      "cpu_sha256": "9eef80de54181fdd37e8897b012991023887531427b740c7b0d45bfab8be54bf",
+      "saved_gpu_sha256": "95f373ef6b4a23c3232e8191cfc26c9d5a700383322eaaea8cf9a1f2dcae221c",
+      "strict_gpu_rgba_verdict": "unverified_alpha_destroyed"
+    },
+    {
+      "name": "c4_affine",
+      "size": [
+        200,
+        160
+      ],
+      "rgb_diff_pixels": 2547,
+      "saved_alpha_diff_pixels": 1243,
+      "saved_four_channel_diff_pixels": 2643,
+      "saved_max_rgba": [
+        223,
+        193,
+        183,
+        64
+      ],
+      "first_rgb_difference": {
+        "xy": [
+          78,
+          53
+        ],
+        "cpu_rgba": [
+          32,
+          48,
+          64,
+          254
+        ],
+        "saved_gpu_rgba": [
+          33,
+          49,
+          65,
+          255
+        ]
+      },
+      "first_saved_alpha_difference": {
+        "xy": [
+          78,
+          53
+        ],
+        "cpu_rgba": [
+          32,
+          48,
+          64,
+          254
+        ],
+        "saved_gpu_rgba": [
+          33,
+          49,
+          65,
+          255
+        ]
+      },
+      "cpu_alpha_unique_count": 65,
+      "saved_gpu_alpha_values": [
+        255
+      ],
+      "cpu_sha256": "36932204edbb0b27c49de8fca662fcdb720c517671e283d531af06c25f4f573b",
+      "saved_gpu_sha256": "a3ea2b8c43bb7affd32db8dde169e16a5726a04243fae08d399855bb1e0f22c7",
+      "strict_gpu_rgba_verdict": "unverified_alpha_destroyed"
+    },
+    {
+      "name": "c5_add",
+      "size": [
+        200,
+        160
+      ],
+      "rgb_diff_pixels": 0,
+      "saved_alpha_diff_pixels": 0,
+      "saved_four_channel_diff_pixels": 0,
+      "saved_max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_rgb_difference": null,
+      "first_saved_alpha_difference": null,
+      "cpu_alpha_unique_count": 1,
+      "saved_gpu_alpha_values": [
+        255
+      ],
+      "cpu_sha256": "928f381e0072da61e924ac229f35dbafe07e1e2fce3906352316a484bdf66556",
+      "saved_gpu_sha256": "e3192fe1e25ecad1e2dc0a374d2f51e861c75fc6bf1f4d0e77fbe9991e8dbf25",
+      "strict_gpu_rgba_verdict": "unverified_alpha_destroyed"
+    },
+    {
+      "name": "c6_mul",
+      "size": [
+        200,
+        160
+      ],
+      "rgb_diff_pixels": 0,
+      "saved_alpha_diff_pixels": 5214,
+      "saved_four_channel_diff_pixels": 5214,
+      "saved_max_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "first_rgb_difference": null,
+      "first_saved_alpha_difference": {
+        "xy": [
+          30,
+          20
+        ],
+        "cpu_rgba": [
+          17,
+          25,
+          34,
+          0
+        ],
+        "saved_gpu_rgba": [
+          17,
+          25,
+          34,
+          255
+        ]
+      },
+      "cpu_alpha_unique_count": 161,
+      "saved_gpu_alpha_values": [
+        255
+      ],
+      "cpu_sha256": "0730e7d9bf05fe9b4b5c234cbb6ece32f90fc16d6708a6a06dfb3d2f8403a0cb",
+      "saved_gpu_sha256": "86b874757b9262defdd32e5492cb7e94cfb3eece1b9f1e0e0ee55a50f07ad15f",
+      "strict_gpu_rgba_verdict": "unverified_alpha_destroyed"
+    },
+    {
+      "name": "c7_screen",
+      "size": [
+        200,
+        160
+      ],
+      "rgb_diff_pixels": 0,
+      "saved_alpha_diff_pixels": 0,
+      "saved_four_channel_diff_pixels": 0,
+      "saved_max_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_rgb_difference": null,
+      "first_saved_alpha_difference": null,
+      "cpu_alpha_unique_count": 1,
+      "saved_gpu_alpha_values": [
+        255
+      ],
+      "cpu_sha256": "3edae810f51096bb25741d1cd1181308a34e4149822beb96c0e13e439a80c1f4",
+      "saved_gpu_sha256": "e52db22d96eeeb72efe06e3cae466c9a5328d21f02885055f9d9921b57caf68c",
+      "strict_gpu_rgba_verdict": "unverified_alpha_destroyed"
+    }
+  ],
+  "hash_checks": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022-before\\tsuki_title_gpu_gl.h.before",
+      "bytes": 26849,
+      "sha256": "0bcccae2809e98fb68276ac510eb2a95f52f37542929ba36a78b3c94e9958dfb",
+      "matches_manifest": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+      "bytes": 27798,
+      "sha256": "ac17da03aab72df95e8362839497aa79aa3bcb371d534f83dcf6113afeba6dd6",
+      "matches_manifest": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-native-gpu-gl.patch",
+      "bytes": 6580,
+      "sha256": "be69d23a3269e8388d48ebcc28841e80579e5d12495736144f72fdf7e75ff1ef",
+      "matches_manifest": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+      "bytes": 98275176,
+      "sha256": "83f97693a8f0b9c61107d3aa5349d036e18bdc9f64f9db4df8ab6ed23dd0736a",
+      "matches_manifest": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022\\r022_op_harness.cpp",
+      "bytes": 11773,
+      "sha256": "8fa254c04b72cd1ba02135331b3a0f3810c7275beb7f89276d743b02e6beef2f",
+      "matches_manifest": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022-oracle\\r022_op_harness_final.exe",
+      "bytes": 142570,
+      "sha256": "4f4d768b9ddfe923ffcf3581b107d3aec7829be2db9bd84e4fe4240dd5b35f54",
+      "matches_manifest": true
+    }
+  ],
+  "rgb_exact_cases": [
+    "c1_copy",
+    "c3_alpha128",
+    "c5_add",
+    "c6_mul",
+    "c7_screen"
+  ],
+  "native_changes_since_preparation": [
+    "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h"
+  ],
+  "tjs_changes_from_task_baseline": "",
+  "opaque_presentation_only_would_not_verify_internal_alpha_contract": true,
+  "compiled_harness_check": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022-oracle\\r022_op_harness_final.exe",
+    "sha256": "4f4d768b9ddfe923ffcf3581b107d3aec7829be2db9bd84e4fe4240dd5b35f54",
+    "matches_manifest_exe_sha256": true,
+    "glsl_literal_count": 6,
+    "current_glsl_literals_present": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "all_current_glsl_literals_present_in_executable": true,
+    "note": "Use _final.exe bound by manifest hash; unqualified exe is a different experiment. Static identity only, not a new GPU execution."
+  },
+  "patch_reproduction": {
+    "exit_code": 0,
+    "byte_exact": true,
+    "isolated_directory": "D:\\Dev\\TsukiAndroid\\hotspot-gpu-night\\R022-gpt-patch-review",
+    "after_sha256": "ac17da03aab72df95e8362839497aa79aa3bcb371d534f83dcf6113afeba6dd6",
+    "note": "Initial attempt inside parent git working directory skipped patch (exit0, unchanged file); not accepted. Repeated outside repo; asserted bytes/hash, not just exit code."
+  },
+  "environment_check": {
+    "adb_devices": [],
+    "adb_command": "D:/Dev/TsukiAndroid/sdk/platform-tools/adb.exe devices -l",
+    "adb_daemon_started_for_inventory": true,
+    "standard_sdk_emulator_present": false,
+    "checked_windows_kits_lib_present": false,
+    "mingw_gpp_present": true,
+    "android_sdk_cmake_ninja_present": true,
+    "same_source_windows_gpu_runtime_executed": false,
+    "windows_presets_include": [
+      "x86-windows",
+      "x64-windows",
+      "arm64-windows"
+    ],
+    "not_proof_that_desktop_build_is_impossible": true
+  },
+  "task_timeline_from_t3": {
+    "requested_at_utc": "2026-11-27T14:05:19.739Z",
+    "started_at_utc": "2026-11-27T14:05:24.587Z",
+    "completed_at_utc": "2026-11-27T14:52:11.361Z",
+    "progress_document_late_times_not_accepted": true
+  },
+  "review_verdict": "STOP_R022_NO_RGBA_ACCEPTANCE_NO_PRODUCTION_HOTSPOT_NO_APK",
+  "R023_dispatch_allowed": false,
+  "full_title_gpu_hit": "not_run",
+  "cpu_failure_replay": "not_run",
+  "android_performance": "not_run"
+}
