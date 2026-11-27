@@ -1,0 +1,222 @@
+--- a/common/visual/tsuki_title_gpu.h
++++ b/common/visual/tsuki_title_gpu.h
+@@ -333,6 +333,53 @@
+     int32_t sxstep = 0, systep = 0;
+ };
+ 
++// R022-S05: a real projected leaf descriptor shared by the native method, the
++// SDL device and the small C++ contract test.  All eight quad doubles are
++// copied; local_quad is the absolute quad minus the clip origin exactly once.
++struct ProjectedLeaf
++{
++    const tTVPBaseBitmap *src = nullptr;
++    tTVPBaseBitmap *dest = nullptr;
++    int sx = 0, sy = 0, sw = 0, sh = 0;
++    double quad[8] = {0, 0, 0, 0, 0, 0, 0, 0};       // absolute screen pixels
++    double local_quad[8] = {0, 0, 0, 0, 0, 0, 0, 0}; // quad - (left, top)
++    int left = 0, top = 0, right = 0, bottom = 0;    // clip
++    int opacity = 255, blend = 0;
++    uint64_t generation = 0;
++};
++
++// Numeric/descriptor validation only.  Bitmap extents are checked by the
++// device, which has the complete tTVPBaseBitmap definition.  This helper does
++// not retain TJS arrays or closures.
++inline bool BuildProjectedLeaf(tTVPBaseBitmap *dest, const tTVPBaseBitmap *src,
++                               int sx, int sy, int sw, int sh, const double *quad,
++                               int left, int top, int right, int bottom,
++                               int opacity, int blend, ProjectedLeaf &out)
++{
++    if (!dest || !src || !quad) return false;
++    if (sx < 0 || sy < 0 || sw <= 0 || sh <= 0) return false;
++    if (left < 0 || top < 0 || right <= left || bottom <= top) return false;
++    if (right > 8192 || bottom > 8192) return false;
++    if (opacity < 0 || opacity > 255 || blend < 0 || blend > 11) return false;
++    for (int i = 0; i < 8; ++i)
++    {
++        const double v = quad[i];
++        if (!std::isfinite(v) || v < -1.0e7 || v > 1.0e7) return false;
++    }
++    out.dest = dest;
++    out.src = src;
++    out.sx = sx; out.sy = sy; out.sw = sw; out.sh = sh;
++    out.left = left; out.top = top; out.right = right; out.bottom = bottom;
++    out.opacity = opacity; out.blend = blend;
++    out.generation = 0;
++    for (int i = 0; i < 8; ++i)
++    {
++        out.quad[i] = quad[i];
++        out.local_quad[i] = quad[i] - (i & 1 ? static_cast<double>(top) : static_cast<double>(left));
++    }
++    return true;
++}
++
+ class iTitleGpu
+ {
+ public:
+@@ -355,6 +402,10 @@
+                                double a, double b, double c, double d, double tx, double ty,
+                                int left, int top, int right, int bottom,
+                                int opacity, int blend) = 0;
++    // R022-S05: records a real projected leaf for the current generation.
++    // Returns 2 = accepted/recorded but NOT GPU-replaced; the caller must keep
++    // the original CPU raster.  No draw/order/replay list is produced here.
++    virtual int RegisterProjectedLeaf(const ProjectedLeaf &leaf) = 0;
+     // Records every ordered primary-leaf draw, including unsupported types.
+     virtual void SubmitLayer(tTVPBaseBitmap *bmp, const tTVPRect &dest,
+                              const tTVPRect &clip, int type, int opacity) = 0;
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -7797,6 +7797,44 @@
+ }
+ TJS_END_NATIVE_STATIC_METHOD_DECL(qlieTitleGpuPetal)
+ //----------------------------------------------------------------------
++// R022-S05: real projected leaf.  Parameters:
++//   dest, src, sx, sy, sw, sh, quad0..quad7, left, top, right, bottom,
++//   opacity, blend  == 20.  The eight absolute screen doubles are copied by
++//   BuildProjectedLeaf; no TJS array/closure is retained.  Return 2 means
++//   "recorded, not GPU-replaced"; the TJS CPU emitQuad must continue.
++TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuQuad)
++{
++	if(numparams < 20) return TJS_E_BADPARAMCOUNT;
++	if(result) *result = 0;
++	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
++	if(!g || !g->Ready()) return TJS_S_OK;
++	tTJSVariantClosure dclo = param[0]->AsObjectClosureNoAddRef();
++	tTJSVariantClosure sclo = param[1]->AsObjectClosureNoAddRef();
++	tTJSNI_BaseLayer *dl = NULL, *sl = NULL;
++	if(!dclo.Object || !sclo.Object) return TJS_S_OK;
++	if(TJS_FAILED(dclo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
++		tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&dl)) || !dl) return TJS_S_OK;
++	if(TJS_FAILED(sclo.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
++		tTJSNC_Layer::ClassID, (iTJSNativeInstance**)&sl)) || !sl) return TJS_S_OK;
++	tTVPBaseBitmap *dest = dl->GetMainImage();
++	const tTVPBaseBitmap *src = sl->GetMainImage();
++	if(!dest || !src) return TJS_S_OK;
++	double quad[8];
++	for(int i = 0; i < 8; ++i) quad[i] = static_cast<double>(*param[6 + i]);
++	TsukiTitleGpu::ProjectedLeaf leaf;
++	if(!TsukiTitleGpu::BuildProjectedLeaf(dest, src,
++		static_cast<int>(*param[2]), static_cast<int>(*param[3]),
++		static_cast<int>(*param[4]), static_cast<int>(*param[5]), quad,
++		static_cast<int>(*param[14]), static_cast<int>(*param[15]),
++		static_cast<int>(*param[16]), static_cast<int>(*param[17]),
++		static_cast<int>(*param[18]), static_cast<int>(*param[19]), leaf))
++		return TJS_S_OK;
++	const int status = g->RegisterProjectedLeaf(leaf);
++	if(result) *result = status == 2 ? 2 : 0;
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(qlieTitleGpuQuad)
++//----------------------------------------------------------------------
+ TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuAbort)
+ {
+ 	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -85,6 +85,7 @@
+         int frames = 0, layers = 0, petals = 0, uploads = 0, upload_bytes = 0;
+         int replay_frames = 0, dropped_frames = 0, readback_calls = 0;
+         int draws = 0, gl_errors = 0, aborts = 0, sessions = 0;
++        int projecteds = 0;
+     };
+ 
+     struct PetalRecord
+@@ -129,6 +130,8 @@
+         SessionOngoing = false;
+         PendingPetals.clear();
+         ActivePetals.clear();
++        PendingProjected.clear();
++        ActiveProjected.clear();
+         Ops.clear();
+         if (CpuFrame) { delete CpuFrame; CpuFrame = nullptr; }
+         CpuW = CpuH = 0;
+@@ -139,6 +142,9 @@
+     {
+         PendingPetals.clear();
+         ActivePetals.clear();
++        PendingProjected.clear();
++        ActiveProjected.clear();
++        ++ProjectedGeneration;
+         Ops.clear();
+         Failed = false;
+         Unsupported = false;
+@@ -165,6 +171,8 @@
+         {
+             PendingPetals.clear();
+             ActivePetals.clear();
++            PendingProjected.clear();
++            ActiveProjected.clear();
+             Armed = false;
+             if (SessionOngoing)
+             {
+@@ -177,6 +185,8 @@
+         }
+         ActivePetals.swap(PendingPetals);
+         PendingPetals.clear();
++        ActiveProjected.swap(PendingProjected);
++        PendingProjected.clear();
+         Armed = false;
+         Active = true;
+         Failed = false;
+@@ -222,6 +232,7 @@
+         }
+         Ops.clear();
+         ActivePetals.clear();
++        ActiveProjected.clear();
+         return ok;
+     }
+ 
+@@ -251,6 +262,24 @@
+         if (Active) ActivePetals[dest] = rec;
+         else PendingPetals[dest] = rec;
+         return true;
++    }
++
++    int RegisterProjectedLeaf(const ProjectedLeaf &leaf) override
++    {
++        if (!Context || Failed || !leaf.src || !leaf.dest) return 0;
++        if (!Armed && !Active) return 0;
++        if (leaf.left < 0 || leaf.top < 0 || leaf.right <= leaf.left || leaf.bottom <= leaf.top) return 0;
++        if (leaf.right > SurfaceW || leaf.bottom > SurfaceH) return 0;
++        if (leaf.right - leaf.left > 512 || leaf.bottom - leaf.top > 512) return 0;
++        if (leaf.sx < 0 || leaf.sy < 0 || leaf.sw <= 0 || leaf.sh <= 0) return 0;
++        if (leaf.sx + leaf.sw > static_cast<int>(leaf.src->GetWidth()) ||
++            leaf.sy + leaf.sh > static_cast<int>(leaf.src->GetHeight())) return 0;
++        ProjectedLeaf rec = leaf;
++        rec.generation = ProjectedGeneration;
++        if (Active) ActiveProjected.push_back(rec);
++        else PendingProjected.push_back(rec);
++        Stats.projecteds++;
++        return 2;
+     }
+ 
+     void SubmitLayer(tTVPBaseBitmap *bmp, const tTVPRect &dest,
+@@ -301,6 +330,9 @@
+         Failed = true;
+         Active = false;
+         PendingPetals.clear();
++        ActivePetals.clear();
++        PendingProjected.clear();
++        ActiveProjected.clear();
+         Ops.clear();
+         Stats.aborts++;
+     }
+@@ -311,6 +343,8 @@
+         Armed = false;
+         PendingPetals.clear();
+         ActivePetals.clear();
++        PendingProjected.clear();
++        ActiveProjected.clear();
+         Ops.clear();
+         GpuReady = false;
+         if (SessionOngoing)
+@@ -344,6 +378,8 @@
+     tTVPBaseBitmap *CpuFrame = nullptr;
+     std::vector<TitleOp> Ops;
+     std::unordered_map<const tTVPBaseBitmap *, PetalRecord> PendingPetals, ActivePetals;
++    std::vector<ProjectedLeaf> PendingProjected, ActiveProjected;
++    uint64_t ProjectedGeneration = 0;
+     TsukiTitleGpuGl::Renderer Render;
+     StatsT Stats;
+ 

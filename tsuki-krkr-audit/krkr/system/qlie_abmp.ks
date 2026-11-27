@@ -197,12 +197,14 @@ global.QABMP.paint=function(owner,source,rgba,add,key){
  if(cache.sig!=sig || cache.revision!=revision || cache.source!==source){var l=cache.layer;if(l.imageWidth!=source.imageWidth || l.imageHeight!=source.imageHeight)l.setImageSize(source.imageWidth,source.imageHeight);l.face=global.dfAlpha;l.copyRect(0,0,source,0,0,source.imageWidth,source.imageHeight);l.adjustGamma(1,add[0],add[0]+rgba[0],1,add[1],add[1]+rgba[1],1,add[2],add[2]+rgba[2]);l.qRevision++;cache.sig=sig;cache.revision=revision;cache.source=source;global.QABMP.stats.paint++;}
  return cache.layer;
 };
-// R022-S01: the single production registration entry for the real title
-// P_Sakura family. The planned/fast leaf and the depth-0 generic tree leaves
-// both arrive here from the actual emit call, so the native/recorded rect,
-// matrix, clip, opacity, blend and node id are exactly the CPU draw's values.
+// R022-S01/S05: the single production registration entry for the real title
+// P_Sakura family. The real fast leaf (and, if reached, the generic tree leaf)
+// arrives here from the actual emit call, so the native/recorded rect, matrix,
+// clip, opacity, blend and node id are exactly the CPU draw's values.
 // A recording sink is a test-only alternative receiver: it reports 2
 // ("recorded, not drawn"), so the original CPU raster below still runs.
+// R022-S05: projected leaves use the real 20-parameter native contract.  Its 2
+// also means "recorded, NOT GPU-replaced"; the CPU qlieQuad below must run.
 global.QABMP.titlePetalEntry=function(l,src,rect,mat,opacity,blend,left,top,right,bottom,node,quad){
  var rec=global.QABMP.titlePetalRecord;
  if(rec!==void){
@@ -211,10 +213,21 @@ global.QABMP.titlePetalEntry=function(l,src,rect,mat,opacity,blend,left,top,righ
   catch(e){global.Debug.message("TITLE_GPU_RECORD_FAIL "+e);}
   return 2;
  }
- // The current native petal API is a 2x3 affine.  A projected quad is a real
- // leaf of the same family but cannot be represented here yet: decline it so
- // the original CPU raster continues.  Do not invent an affine approximation.
- if(quad!==void)return 0;
+ // R022-S05: a projected quad is a real leaf but the old native API is 2x3
+ // affine.  Use the real 20-parameter projected entry; only 2 (recorded, not
+ // GPU-replaced) is accepted.  Missing entry/0/exception falls through to the
+ // original CPU qlieQuad below.  Never approximate the quad with an affine.
+ if(quad!==void){
+  var qfn=void;
+  try{qfn=global.Layer.qlieTitleGpuQuad;}catch(e){qfn=void;}
+  if(qfn===void)return 0;
+  try{
+   var gq=qfn(l,src,rect[0],rect[1],rect[2],rect[3],
+    quad[0],quad[1],quad[2],quad[3],quad[4],quad[5],quad[6],quad[7],
+    left,top,right,bottom,int(opacity),blend);
+   return int(gq)==2?2:0;
+  }catch(e){global.Debug.message("TITLE_GPU_QUAD_FAIL "+e);return 0;}
+ }
  if(typeof global.Layer.qlieTitleGpuPetal!="function")return 0;
  try{return global.Layer.qlieTitleGpuPetal(l,src,rect[0],rect[1],rect[2],rect[3],mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,left,top,right,bottom,int(opacity),blend);}
  catch(e){global.Debug.message("TITLE_GPU_ENTRY_FAIL "+e);return 0;}
