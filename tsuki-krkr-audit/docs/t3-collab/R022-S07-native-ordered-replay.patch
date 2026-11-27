@@ -1,0 +1,244 @@
+--- a/common/visual/LayerIntf.h
++++ b/common/visual/LayerIntf.h
+@@ -873,6 +873,15 @@
+ 	void UpdateByScript(const tTVPRect &rect) { CallOnPaint = true; Update(rect); }
+ 	void UpdateByScript() { CallOnPaint = true; Update(); }
+ 
++	// R022-S07: the ordered CPU replay uses the exact private BltImage
++	// target/drawtype selection instead of duplicating a blend table.
++	static void BltImageForReplay(tTVPBaseBitmap *dest, tTVPLayerType targettype,
++		tjs_int destx, tjs_int desty, tTVPBaseBitmap *src, const tTVPRect &srcrect,
++		tTVPLayerType drawtype, tjs_int opacity)
++	{
++		BltImage(dest, targettype, destx, desty, src, srcrect, drawtype, opacity);
++	}
++
+ 	void SetCallOnPaint(bool b) { CallOnPaint = b; }
+ 	bool GetCallOnPaint() const { return CallOnPaint; }
+ 
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -51,6 +51,7 @@
+ // ===========================================================================
+ #include "tsuki_title_gpu.h"
+ #include "tsuki_title_gpu_gl.h"
++#include "tsuki_title_replay.h"
+ #include "LayerBitmapIntf.h"
+ #include "tvpgl.h"
+ extern "C" {
+@@ -124,6 +125,7 @@
+         int clip_x = 0, clip_y = 0, clip_w = 0, clip_h = 0;
+         int type = 0;
+         int opacity = 255;
++        int target_type = 0;
+         int sx = 0, sy = 0, sw = 0, sh = 0;
+         int bw = 0, bh = 0;
+         double m[6] = {1, 0, 0, 1, 0, 0};
+@@ -318,25 +320,26 @@
+             });
+         if (pit != ActiveProjected.end())
+         {
+-            // R022-S06: only the verified alpha destination path is consumed.
+-            // Real ltAddAlpha type 12 is not accepted or forwarded here.
+-            if (type != 2 || opacity != 255 ||
+-                !TVPIsTypeUsingAlpha(static_cast<tTVPLayerType>(target_type)) ||
+-                !pit->src_snapshot)
+-            {
+-                Unsupported = true;
+-                return;
+-            }
++            // R022-S07: record the actual submission first.  GPU support is a
++            // separate decision; a rejected projected op must still be present
++            // once in Ops for the ordered CPU replay.
++            const bool gpu_support = type == 2 && opacity == 255 &&
++                TVPIsTypeUsingAlpha(static_cast<tTVPLayerType>(target_type)) &&
++                pit->src_snapshot != nullptr;
+             try
+             {
+                 op.cpu_hold = std::make_shared<tTVPBaseBitmap>(*bmp);
+             }
+             catch (...)
+             {
++                // No safe CPU node snapshot: report the boundary instead of
++                // silently replacing it with a differently rasterized node.
+                 Unsupported = true;
++                Failed = true;
+                 return;
+             }
+             op.projected = true;
++            op.gpu_supported = gpu_support;
+             op.src_hold = pit->src_snapshot;
+             op.src = op.src_hold.get();
+             op.dest_x = dest.left; op.dest_y = dest.top;
+@@ -348,8 +351,9 @@
+             op.bw = static_cast<int>(bmp->GetWidth());
+             op.bh = static_cast<int>(bmp->GetHeight());
+             std::memcpy(op.proj_quad, pit->leaf.local_quad, sizeof(op.proj_quad));
+-            op.type = type; op.opacity = opacity;
++            op.type = type; op.opacity = opacity; op.target_type = target_type;
+             Ops.push_back(op);
++            if (!op.gpu_supported) Unsupported = true;
+             return;
+         }
+         auto it = ActivePetals.find(bmp);
+@@ -363,7 +367,7 @@
+             op.sx = p.sx; op.sy = p.sy; op.sw = p.sw; op.sh = p.sh;
+             op.bw = op.clip_w; op.bh = op.clip_h;
+             std::memcpy(op.m, p.m, sizeof(op.m));
+-            op.type = p.type; op.opacity = p.opacity;
++            op.type = p.type; op.opacity = p.opacity; op.target_type = target_type;
+             op.rows = p.rows;
+             if (p.left < 0 || p.top < 0 || p.right > SurfaceW || p.bottom > SurfaceH)
+                 op.gpu_supported = false;
+@@ -376,7 +380,7 @@
+             op.dest_x = dest.left; op.dest_y = dest.top;
+             op.clip_x = clip.left; op.clip_y = clip.top;
+             op.clip_w = clip.get_width(); op.clip_h = clip.get_height();
+-            op.type = type; op.opacity = opacity;
++            op.type = type; op.opacity = opacity; op.target_type = target_type;
+             if (!(type == 1 || type == 2 || type == 3 || type == 5 || type == 11))
+                 op.gpu_supported = false;
+             if (type == 1 && opacity != 255) op.gpu_supported = false;
+@@ -495,6 +499,7 @@
+         for (size_t i = 0; i < Ops.size(); ++i)
+         {
+             const TitleOp &op = Ops[i];
++            if (!op.gpu_supported) return false;
+             if (op.projected)
+             {
+                 if (!op.src_hold) return false;
+@@ -552,43 +557,66 @@
+     void ReplayAll()
+     {
+         if (!CpuFrame) return;
++        std::vector<TsukiTitleGpu::OrderedSubmit> order;
++        order.reserve(Ops.size());
+         for (size_t i = 0; i < Ops.size(); ++i)
+         {
+             const TitleOp &op = Ops[i];
+-            if (op.projected)
++            TsukiTitleGpu::OrderedSubmit s;
++            s.index = static_cast<int>(i);
++            s.dest_x = op.dest_x; s.dest_y = op.dest_y;
++            s.dest_w = op.dest_w; s.dest_h = op.dest_h;
++            s.clip_x = op.clip_x; s.clip_y = op.clip_y;
++            s.clip_w = op.clip_w; s.clip_h = op.clip_h;
++            s.type = op.type; s.opacity = op.opacity; s.target_type = op.target_type;
++            s.gpu_supported = op.gpu_supported;
++            order.push_back(s);
++        }
++        bool ok = TsukiTitleGpu::DispatchOrdered(order,
++            [&](const TsukiTitleGpu::OrderedSubmit &s) -> bool
+             {
+-                if (!op.cpu_hold || op.clip_w <= 0 || op.clip_h <= 0) continue;
+-                CpuFrame->Blt(op.dest_x, op.dest_y, op.cpu_hold.get(),
+-                              tTVPRect(op.clip_x, op.clip_y,
+-                                       op.clip_x + op.clip_w, op.clip_y + op.clip_h),
+-                              bmAlphaOnAlpha, op.opacity, false);
+-                continue;
+-            }
+-            if (!op.src) continue;
+-            if (op.petal)
+-            {
+-                tTVPBaseBitmap tmp(op.bw, op.bh, 32);
+-                tmp.Fill(tTVPRect(0, 0, op.bw, op.bh), 0);
+-                tTVPRect upd;
+-                t2DAffineMatrix mat;
+-                mat.a = op.m[0]; mat.b = op.m[1]; mat.c = op.m[2];
+-                mat.d = op.m[3]; mat.tx = op.m[4]; mat.ty = op.m[5];
+-                tmp.AffineBlt(tTVPRect(0, 0, op.bw, op.bh), op.src,
+-                              tTVPRect(op.sx, op.sy, op.sx + op.sw, op.sy + op.sh),
+-                              mat, bmCopy, 255, &upd, false, stLinear, false, 0);
+-                CpuFrame->Blt(op.dest_x, op.dest_y, &tmp,
+-                              tTVPRect(0, 0, op.bw, op.bh),
+-                              MethodFor(op.type), op.opacity, false);
+-            }
+-            else
+-            {
+-                CpuFrame->Blt(op.dest_x, op.dest_y, op.src,
+-                              tTVPRect(op.clip_x, op.clip_y,
+-                                       op.clip_x + op.clip_w, op.clip_y + op.clip_h),
+-                              MethodFor(op.type), op.opacity, false);
+-            }
+-        }
+-        Replayed = true;
++                const TitleOp &op = Ops[static_cast<size_t>(s.index)];
++                if (op.projected)
++                {
++                    if (!op.cpu_hold) return false;
++                    // R022-S07: use the original BltImage target/drawtype
++                    // choice. Real ltAddAlpha (12) is not reinterpreted as
++                    // internal type12.
++                    tTJSNI_BaseLayer::BltImageForReplay(
++                        CpuFrame, static_cast<tTVPLayerType>(op.target_type),
++                        op.dest_x, op.dest_y, op.cpu_hold.get(),
++                        tTVPRect(op.clip_x, op.clip_y,
++                                 op.clip_x + op.clip_w, op.clip_y + op.clip_h),
++                        static_cast<tTVPLayerType>(op.type), op.opacity);
++                    return true;
++                }
++                if (!op.src) return false;
++                if (op.petal)
++                {
++                    tTVPBaseBitmap tmp(op.bw, op.bh, 32);
++                    tmp.Fill(tTVPRect(0, 0, op.bw, op.bh), 0);
++                    tTVPRect upd;
++                    t2DAffineMatrix mat;
++                    mat.a = op.m[0]; mat.b = op.m[1]; mat.c = op.m[2];
++                    mat.d = op.m[3]; mat.tx = op.m[4]; mat.ty = op.m[5];
++                    tmp.AffineBlt(tTVPRect(0, 0, op.bw, op.bh), op.src,
++                                  tTVPRect(op.sx, op.sy, op.sx + op.sw, op.sy + op.sh),
++                                  mat, bmCopy, 255, &upd, false, stLinear, false, 0);
++                    tTJSNI_BaseLayer::BltImageForReplay(
++                        CpuFrame, static_cast<tTVPLayerType>(op.target_type),
++                        op.dest_x, op.dest_y, &tmp, tTVPRect(0, 0, op.bw, op.bh),
++                        static_cast<tTVPLayerType>(op.type), op.opacity);
++                    return true;
++                }
++                tTJSNI_BaseLayer::BltImageForReplay(
++                    CpuFrame, static_cast<tTVPLayerType>(op.target_type),
++                    op.dest_x, op.dest_y, const_cast<tTVPBaseBitmap *>(op.src),
++                    tTVPRect(op.clip_x, op.clip_y,
++                             op.clip_x + op.clip_w, op.clip_y + op.clip_h),
++                    static_cast<tTVPLayerType>(op.type), op.opacity);
++                return true;
++            });
++        Replayed = ok;
+     }
+ };
+ 
+--- /dev/null
++++ b/common/visual/tsuki_title_replay.h
+@@ -0,0 +1,32 @@
++// R022-S07: minimal ordered submit ledger shared by the SDL device replay and
++// the small WGL sequence test.  It carries only actual submission fields; no
++// blend table is duplicated here.
++#pragma once
++
++#include <cstdint>
++#include <vector>
++
++namespace TsukiTitleGpu
++{
++struct OrderedSubmit
++{
++    int index = 0;
++    int dest_x = 0, dest_y = 0, dest_w = 0, dest_h = 0;
++    int clip_x = 0, clip_y = 0, clip_w = 0, clip_h = 0;
++    int type = 0, opacity = 255, target_type = 0;
++    bool gpu_supported = false;
++};
++
++template <class Fn>
++inline bool DispatchOrdered(const std::vector<OrderedSubmit> &items, Fn fn)
++{
++    for (size_t i = 0; i < items.size(); ++i)
++    {
++        const OrderedSubmit &s = items[i];
++        if (s.dest_w <= 0 || s.dest_h <= 0 || s.clip_w <= 0 || s.clip_h <= 0)
++            return false;
++        if (!fn(s)) return false;
++    }
++    return true;
++}
++} // namespace TsukiTitleGpu
