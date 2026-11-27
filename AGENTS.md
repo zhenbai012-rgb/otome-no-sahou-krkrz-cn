@@ -11,7 +11,7 @@
 
 ## 当前主线（2026-11-26）
 
-**R022-S16单目标普通账本GPU消费有限接受；GPT修热点判断为leaf.dest、未初始化surface拒绝和观察异常边界，纠正累计patch基线，实际小图与snapshot所有权通过，非native设备运行。S17只接登记投影节点→RootCopy→原纹理GPU raw-copy，限定一个真实node，不扩其它Blt/仿射/窗口模型。账本仍incomplete/CPU呈现，GPU false，无整标题/Android/性能/打包。权威tsuki-krkr-audit/docs/t3-collab/R022-S16-review-2026-11-28.md、R022-S17-task-dsh-2026-11-28.md及state，复用同一DSH线程。**
+**2026-11-28本夜已收口：R022-S17单投影节点RootCopy→原纹理GPU消费有限接受；GPT补旧payload清除、当前代际/节点/原snapshot核对和候选裸指针保护，独立完整小图RGBA/无中间回读/所有权释放通过。真实标题叶能否到达primary-only捕获点仍未证明，根账本incomplete、CPU呈现、GPU false，无整标题/Android/性能/APK。已过05:00新派截止，06:00前保存状态；当前无writer，S18只准备未派发，原定时保持关闭。权威 `tsuki-krkr-audit/docs/t3-collab/NIGHT-small-tasks-report-2026-11-28.md`、`R022-S17-review-2026-11-28.md`、`R022-S18-task-dsh-2026-11-28.md` 及state。下次恢复先核旧任务，再复用同一DSH线程；取消卡点停工的新规则不变。以下段落为历史推进记录，不覆盖本段当前状态。**
 
 **R022-S02已独立复核接受：一个真实投影花瓣的GPU原始节点与原CPU核四通道逐字节相同，GPT重新编译/执行与正反补丁复现通过；仅单节点，不是整标题或Android通过。当前下一小项S03只把该GPU纹理直接接入共享合成器，中间零回读，与真实CPU单节点合成对照；不接整帧/不打包。任务/复核见docs/t3-collab/R022-S02-review-2026-11-28.md与R022-S03-task-dsh-2026-11-28.md，writer以state为准，复用同一DSH线程。**
 

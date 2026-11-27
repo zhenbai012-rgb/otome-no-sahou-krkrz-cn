@@ -1,0 +1,70 @@
+{
+  "verdict": "ACCEPT_ONE_PROJECTED_ROOT_COPY_WITH_PARENT_CONTRACT_FIXES",
+  "raw": {
+    "projected_copy": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "6f8f9fe1db1af3b71a8d9f2dbc6db96a4393e498af5b6770b9f836759522c497"
+    },
+    "ordinary": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "d0b563dc5c869d2e21ba42bfe6be930e707015e1b97d0abe68d4d25fc5dde558"
+    }
+  },
+  "parent_fixes": {
+    "files": [
+      {
+        "name": "common/visual/tsuki_title_root_capture.h",
+        "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+        "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s17-gpt-review\\tsuki_title_root_capture.h.candidate",
+        "before_sha256": "397a695d509e6349630fd2dfc8c72d27c40324610091dc3078e3f2a71930e02c",
+        "after_sha256": "1fcdfd35bc6735f93a51a9f3d1cb449a8a55382d48b599dbef302910abc2fbd8"
+      },
+      {
+        "name": "common/visual/tsuki_title_root_consumer.h",
+        "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+        "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s17-gpt-review\\tsuki_title_root_consumer.h.candidate",
+        "before_sha256": "f70bd9748dde22e94d7c1bfeb10f4c9405c62504055cd61b519e031eaabf9e5f",
+        "after_sha256": "c1e3a3d95acf1b78e63b881c574c915688ded7c3872c828393feefbc567f7744"
+      },
+      {
+        "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+        "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+        "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s17-gpt-review\\SDLOGLDrawDevice.cpp.candidate",
+        "before_sha256": "6dab8d425f0a9daae4b7962167c41a660dbb95ce4d7737e6c6e21063e769b61d",
+        "after_sha256": "cdbbc85607925a63e26e59edaa094ad698ef050d92fca45a4b4a9dd7894b9373"
+      }
+    ],
+    "original_native_build_hashes_verified": true,
+    "fixes": [
+      "clear payload on failed reattachment; reject zero generation and wide crop overflow",
+      "reject projected tags on non-copy primitive",
+      "filter candidate node before any raw pointer read",
+      "resolver checks live projected generation, node identity and original snapshot"
+    ]
+  },
+  "actual_native_candidate_assembly_excerpt_executed": true,
+  "substitute_registration_bitmap_resources": true,
+  "original_snapshot_provider_and_release": true,
+  "stale_payload_cleared_and_rejected": true,
+  "actual_intermediate_readback_finish": 0,
+  "final_test_readbacks": 2,
+  "unrelated_raw_node_not_dereferenced": true,
+  "ordinary_copy_regression": true,
+  "native_resolver_and_layer_manager_executed": false,
+  "native_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "native_build": {
+    "exit_code": 0,
+    "log": "D:\\Projects\\tsuki-otome\\.local\\r022s17-gpt-review\\native-incremental.log",
+    "sha256_log": "b1ed20ec808c4f05938409183c570efe28456653f8630f642829f687c4bf51eb",
+    "so": {
+      "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+      "bytes": 98815856,
+      "sha256": "81ba905c2e8ac5152bdc3e14a369648ec289090a0abd5259d1ba6b062646d25e"
+    },
+    "native_executed": false
+  }
+}

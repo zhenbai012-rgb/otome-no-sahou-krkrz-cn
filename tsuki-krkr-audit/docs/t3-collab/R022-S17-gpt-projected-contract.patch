@@ -1,0 +1,40 @@
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -60 +60,7 @@
+-    if (primitive.kind != RootCopy || primitive.opacity != 255 ||
++    // Failed reattachment must not leave a previously valid GPU payload.
++    primitive.projected_copy = false;
++    primitive.projected_source_snapshot.reset();
++    primitive.projected_generation = 0;
++    primitive.projected_raw_w = primitive.projected_raw_h = 0;
++
++    if (current_generation == 0 || primitive.kind != RootCopy || primitive.opacity != 255 ||
+@@ -77,2 +83,2 @@
+-        primitive.src_x + primitive.src_w > hit->raw_w ||
+-        primitive.src_y + primitive.src_h > hit->raw_h)
++        static_cast<int64_t>(primitive.src_x) + primitive.src_w > hit->raw_w ||
++        static_cast<int64_t>(primitive.src_y) + primitive.src_h > hit->raw_h)
+--- a/common/visual/tsuki_title_root_consumer.h
++++ b/common/visual/tsuki_title_root_consumer.h
+@@ -63,0 +64,2 @@
++            if (p.projected_copy && p.kind != RootCopy)
++                return Fail(error, "projected payload on non-copy primitive");
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -515 +515,2 @@
+-                if (rec.leaf.dest == src) cpu_hotspot = true;
++                if (rec.leaf.dest != src) continue;
++                cpu_hotspot = true;
+@@ -523,2 +524,2 @@
+-                c.raw_w = rec.leaf.dest ? static_cast<int>(rec.leaf.dest->GetWidth()) : 0;
+-                c.raw_h = rec.leaf.dest ? static_cast<int>(rec.leaf.dest->GetHeight()) : 0;
++                c.raw_w = static_cast<int>(src->GetWidth());
++                c.raw_h = static_cast<int>(src->GetHeight());
+@@ -660,0 +662,7 @@
++                if (p.projected_generation != Owner->ProjectedGeneration) return nullptr;
++                bool registered = false;
++                for (const auto &rec : Owner->ActiveProjected)
++                    if (rec.leaf.dest == identity && rec.leaf.generation == p.projected_generation &&
++                        rec.src_snapshot.get() == p.projected_source_snapshot.get())
++                        { registered = true; break; }
++                if (!registered) return nullptr;

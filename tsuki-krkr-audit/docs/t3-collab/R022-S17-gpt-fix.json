@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "name": "common/visual/tsuki_title_root_capture.h",
+      "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+      "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s17-gpt-review\\tsuki_title_root_capture.h.candidate",
+      "before_sha256": "397a695d509e6349630fd2dfc8c72d27c40324610091dc3078e3f2a71930e02c",
+      "after_sha256": "1fcdfd35bc6735f93a51a9f3d1cb449a8a55382d48b599dbef302910abc2fbd8"
+    },
+    {
+      "name": "common/visual/tsuki_title_root_consumer.h",
+      "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+      "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s17-gpt-review\\tsuki_title_root_consumer.h.candidate",
+      "before_sha256": "f70bd9748dde22e94d7c1bfeb10f4c9405c62504055cd61b519e031eaabf9e5f",
+      "after_sha256": "c1e3a3d95acf1b78e63b881c574c915688ded7c3872c828393feefbc567f7744"
+    },
+    {
+      "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s17-gpt-review\\SDLOGLDrawDevice.cpp.candidate",
+      "before_sha256": "6dab8d425f0a9daae4b7962167c41a660dbb95ce4d7737e6c6e21063e769b61d",
+      "after_sha256": "cdbbc85607925a63e26e59edaa094ad698ef050d92fca45a4b4a9dd7894b9373"
+    }
+  ],
+  "original_native_build_hashes_verified": true,
+  "fixes": [
+    "clear payload on failed reattachment; reject zero generation and wide crop overflow",
+    "reject projected tags on non-copy primitive",
+    "filter candidate node before any raw pointer read",
+    "resolver checks live projected generation, node identity and original snapshot"
+  ]
+}
