@@ -1,0 +1,12 @@
+{
+  "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+  "name": "common/visual/tsuki_title_gpu_gl.h",
+  "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s15-gpt-review\\tsuki_title_gpu_gl.h.candidate",
+  "before_sha256": "1dd7268363da4bb0724c1c2f3a929b13c971792a75be1469333f09dcc47aa891",
+  "after_sha256": "fc19a6666f743ab1d62d4ec122acf0be42bc2deedb1f336de12230b3479fa1c2",
+  "original_native_build_hashes_verified": true,
+  "fixes": [
+    "bind existing normalized RGBA8 scratch to unused float sampler on Fill"
+  ],
+  "scissor_leak_finding_withdrawn": true
+}

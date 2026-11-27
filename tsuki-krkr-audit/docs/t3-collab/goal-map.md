@@ -1,6 +1,6 @@
 # 目标映射与证据边界
 
-R022-S14逻辑原点契约有限接受，GPT补溢出拒绝，真实调用片段/函数体加替身资源的小图坐标/洞通过；非native执行。S15只补source-less GPU有色Fill，通过同一FrameAssembler与Copy/Alpha顺序核对，不扩根账本消费/完整窗口。账本incomplete/CPU呈现，完整标题/回退/Android性能未通过。GPU false，G05未完成，无APK。
+R022-S15 GPU Fill有限接受，GPT修Fill float sampler绑定，独立RGBA/冲突拒绝与定向GL状态检查通过；原scissor漏恢复怀疑撤回。S16只做显式单目标buffer账本的普通Fill/Copy/Alpha消费，不猜窗口绑定/不冒称GPU粒子。真实账本incomplete/CPU呈现，完整标题/回退/Android性能未通过。GPU false，G05未完成，无APK。
 
 R022-S02已独立接受一个真实投影节点GPU原始光栅（全部四通道，含透明RGB，独立重编执行通过），非整标题/Android/性能。S01真实叶登记与CPU不变性已接受；child depth1000/simple plan4、容器depth0，旧generic前提已纠正。当前S03仅做该GPU节点纹理直连合成，中间零回读；真实Layer接入/全帧与手机仍未完成，复用原DSH线程。G05仍未完成，GPU默认false，不把单节点当成已解决标题卡顿。
 

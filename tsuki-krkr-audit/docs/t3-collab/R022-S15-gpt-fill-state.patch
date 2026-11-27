@@ -1,0 +1,11 @@
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -718,2 +718,3 @@
+-                // Source-less Fill: no scratch read, no source upload.  uSrc is
+-                // only a valid 1x1 sampler binding; the shader returns early.
++                // Source-less Fill: no scratch read or source upload.  Bind the
++                // existing normalized RGBA8 scratch to the unused float sampler;
++                // the RG8UI alpha table belongs only to the unsigned sampler.
+@@ -721 +722 @@
+-                glBindTexture(GL_TEXTURE_2D, AlphaFallbackTex);
++                glBindTexture(GL_TEXTURE_2D, ScratchTex);
