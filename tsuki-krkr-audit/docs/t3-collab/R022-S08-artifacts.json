@@ -1,0 +1,262 @@
+{
+ "round": "R022-S08",
+ "title": "普通 ltAlpha 按真实 alpha 目标/opacity 路由共享 GPU 核",
+ "verdict": "ORDINARY_ALPHA_TARGET_ROUTE_HOST_VERIFIED",
+ "verdict_scope": "ordinary ltAlpha->alpha target route, opa0/128/255, normal-only and normal+projected overlap on host WGL; native compile/link only, no device/Android/full title/performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S08-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "bf6e553e07730da51a5c288f276a5dafa0f5a56a",
+  "task_baseline_commit": "2b3e58a",
+  "task_id": "node:delegated-task:command%3Amcp%3Aed79e696-1300-4b58-a6f5-e42abf7f69a8%3Athread-send%3Atsuki-R022-S08-ordinary-alpha-route-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_gpu_gl.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08-before\\tsuki_title_gpu_gl.h.before",
+     "bytes": 53367,
+     "sha256": "d24452716cb9b159b5f72504762a3b2d8bb0468c1a723864d9ebfceb5722dbe7"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+     "bytes": 54831,
+     "sha256": "d2b6da2fdf516bf4b43b4b71b5909bc8572c3fa6e0945c5ea4f16346097bad4b"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08-before\\SDLOGLDrawDevice.cpp.before",
+     "bytes": 48285,
+     "sha256": "71eb4750efd8105d0d00a9b4c3e9fb3f67d8eb6ba1ab1241dade35a86e7ac6d8"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 49934,
+     "sha256": "26cd8eda08b3d190963fe71912ac7e97ae14364b41c18d7e81ecaffba685577e"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S08-native-layer-alpha.patch",
+   "bytes": 7031,
+   "sha256": "9c3b88ccaa9808f2e667ee4fba20f32d6abdd5da56ceb4af8f50725a6e586e5b"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S08-native-layer-alpha.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "BuildOrdinaryAlphaGlOp shared helper accepts only submitted ltAlpha(2), actual target alpha, opacity 0..255",
+   "SubmitLayer normal branch holds source COW snapshot and marks ordinary_alpha only for that route",
+   "unknown target/type/opacity stays in Ops with gpu_supported=false and CPU replay",
+   "alphaOnAlpha supports opa0 no-op, opa255 _d key, 1..254 _do source-alpha scaling against actual table",
+   "projected helper remains opacity255-only; Composite projected precheck retained, ordinary type12 0..255 allowed",
+   "ComposeGpu supplies tables for normal ordinary alpha too, not only projected",
+   "shader geometry/scissor/CPU tables unchanged except type12 opacity behavior"
+  ],
+  "shared_gl_before": "D24452716CB9B159B5F72504762A3B2D8BB0468C1A723864D9EBFCEB5722DBE7",
+  "no_tjs_media_change": true,
+  "consumer_commit": "500b3d1c17ea1cc483d2b35552c9caba6ad9a228",
+  "commit_note": "minimal WGL harness + native patch; native tree remains user dirty"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s08\\r022s08_ordinary_harness.cpp",
+   "bytes": 20301,
+   "sha256": "a567e8940d21e41d9d7542f39ae1505a6b4ac8d01dffdf2cbf963207db827ede"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\r022s08_ordinary_harness.exe",
+   "bytes": 268428,
+   "sha256": "2304ada9d0d8b18f058ac7b2cb47a48bda8a6e26638a505f7a5409ce5fe730b0"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\harness.log",
+   "bytes": 846,
+   "sha256": "48ad7faf9b89fa444e6594c86b3cdffcfd2228eddaeeb774e3c3491f6f83168b"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "normal_only": [
+   {
+    "opa": 0,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\opa0_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "c996061fea3f1f46584178c97dc50fdeea9adad4fe863509f517e550babad5ef"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\opa0_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "c996061fea3f1f46584178c97dc50fdeea9adad4fe863509f517e550babad5ef"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "raw_draws": 0,
+    "draws": 1,
+    "raw_readbacks": 0,
+    "table_uploads": 1,
+    "gl_errors": 0,
+    "note": "source has alpha0 nonzero RGB; opa0 is original Blt early no-op"
+   },
+   {
+    "opa": 128,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\opa128_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "2edc9dca51bc967d2f3e05e268ebb13e06bdabc7bff9be150821bc48bd3deb7e"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\opa128_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "2edc9dca51bc967d2f3e05e268ebb13e06bdabc7bff9be150821bc48bd3deb7e"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "raw_draws": 0,
+    "draws": 1,
+    "raw_readbacks": 0,
+    "table_uploads": 1,
+    "gl_errors": 0
+   },
+   {
+    "opa": 255,
+    "gpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\opa255_gpu.rgba",
+     "bytes": 38400,
+     "sha256": "c5e74925291c4d7d180e3ceb5396b8706a5608d9cf4369c5e5304ba1cc01beb9"
+    },
+    "cpu": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\opa255_cpu.rgba",
+     "bytes": 38400,
+     "sha256": "c5e74925291c4d7d180e3ceb5396b8706a5608d9cf4369c5e5304ba1cc01beb9"
+    },
+    "diff": 0,
+    "uploads": 1,
+    "raw_draws": 0,
+    "draws": 1,
+    "raw_readbacks": 0,
+    "table_uploads": 1,
+    "gl_errors": 0
+   }
+  ],
+  "overlap": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\overlap_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "6fe26a6c2bd5c2685a6e23b6535ab4d653d106f006cbcce0199e0e775e05d911"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\overlap_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "6fe26a6c2bd5c2685a6e23b6535ab4d653d106f006cbcce0199e0e775e05d911"
+   },
+   "diff": 0,
+   "order": "projected B then ordinary alpha N overlap; same Composite"
+  },
+  "table_uploads": 1,
+  "table_bytes": 131072,
+  "rejects": {
+   "ordinary_type12": true,
+   "ordinary_target_false": true,
+   "ordinary_opa256": true,
+   "projected_opa128": true
+  },
+  "no_cpu_node_upload": true,
+  "no_intermediate_readback": true,
+  "note": "normal-only route uses shared BuildOrdinaryAlphaGlOp; test does not hand-write internal type12"
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2134968,
+    "sha256": "9c56f1988c86f8eb987ab61a5a2fa4b8fac24300207f171a28774f9cc595678e"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerManager.cpp.o",
+    "bytes": 659808,
+    "sha256": "1150bfc22d38a1ed563a6453497cb66b4f12b111578eba14fe12ed82ad4a2752"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98469160,
+   "sha256": "2ea57388766aaa76abbc68d9a6b309e28d62f1955ce1b5de82921c69b3ac0543"
+  },
+  "strings": {
+   "BuildOrdinaryAlphaGlOp": 58790809,
+   "BuildProjectedGlOp": 57234598,
+   "alphaOnAlpha": 2209824,
+   "SubmitLayer": 61984223
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\native-build.log",
+    "bytes": 69820,
+    "sha256": "fb4ac8fd019f56d708b2401ac9bd6c787380e22011b6eb06c44eab73ef9255d8"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s08\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "commands": [
+  {
+   "command": "g++ ... r022s08_ordinary_harness.cpp .local/r022s04/tvpgl.o ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s08/r022s08_ordinary_harness.exe --src .../rsrc_4500_0.bmp --out .local/r022s08",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o LayerManager.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "not_run": [
+  "native/device SubmitLayer/ComposeGpu/ReplayAll execution",
+  "real LayerManager target type/hold-alpha/order in full title",
+  "Android/APK/performance, full title",
+  "all blend modes, texture cache, full 65K table matrix",
+  "old 62/71/12pass",
+  "CPU skip / production GPU enable"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s08",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s08-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S08-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s08/r022s08_ordinary_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S08-native-layer-alpha.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S08-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S08-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s08 and .local/r022s08-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
