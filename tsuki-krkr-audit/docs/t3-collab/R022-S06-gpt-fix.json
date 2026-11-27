@@ -1,0 +1,17 @@
+{
+  "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+  "before_sha256": "6cdba3c2631ade2118bd41bab8ffc8b709902a59d4bff3e3334c6b7dc23cc55f",
+  "after_sha256": "ca87e3540cc462886deed0ca1d061f5337f6a034d88eb36ad1970a014d9a8b53",
+  "changes": [
+    "use node-local corners instead of absolute corners",
+    "provide engine tables before projected Composite once per retained renderer tables",
+    "supported projected replay uses bmAlphaOnAlpha not bmAlpha"
+  ],
+  "unsupported_submit_drop_fixed": false,
+  "shared_gl_fix": {
+    "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+    "before_sha256": "f08310ff60a318854c7cf2b8823cef81ad0c640398cf4aca617b557edf36713a",
+    "after_sha256": "d24452716cb9b159b5f72504762a3b2d8bb0468c1a723864d9ebfceb5722dbe7",
+    "fix": "disable prior-op scissor before dirty destination blit in a multi-op batch"
+  }
+}

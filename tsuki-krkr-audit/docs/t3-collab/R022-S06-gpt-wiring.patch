@@ -1,0 +1,34 @@
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -55,2 +55,6 @@
+ #include "tvpgl.h"
++extern "C" {
++extern unsigned char TVPOpacityOnOpacityTable[256 * 256];
++extern unsigned char TVPNegativeMulTable[256 * 256];
++}
+ #include <cstring>
+@@ -345,3 +349,3 @@
+             op.bh = static_cast<int>(bmp->GetHeight());
+-            std::memcpy(op.proj_quad, pit->leaf.quad, sizeof(op.proj_quad));
++            std::memcpy(op.proj_quad, pit->leaf.local_quad, sizeof(op.proj_quad));
+             op.type = type; op.opacity = opacity;
+@@ -480,2 +484,8 @@
+     {
++        if (!Render.HasAlphaTables() &&
++            std::any_of(Ops.begin(), Ops.end(), [](const TitleOp &op) { return op.projected; }))
++        {
++            if (!Render.SetAlphaTables(TVPOpacityOnOpacityTable, TVPNegativeMulTable))
++                return false;
++        }
+         std::vector<GlOp> glops;
+@@ -553,3 +563,3 @@
+                                        op.clip_x + op.clip_w, op.clip_y + op.clip_h),
+-                              MethodFor(op.type), op.opacity, false);
++                              bmAlphaOnAlpha, op.opacity, false);
+                 continue;
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -563,2 +563,3 @@
+             // first (a texture cannot be sampled while attached for writing).
++            glDisable(GL_SCISSOR_TEST); // dirty copy must not inherit the previous op scissor
+             glBindFramebuffer(GL_READ_FRAMEBUFFER, FboSurface);

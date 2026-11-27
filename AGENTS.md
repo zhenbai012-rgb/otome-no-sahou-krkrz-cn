@@ -11,7 +11,7 @@
 
 ## 当前主线（2026-11-26）
 
-**R022-S05已独立接受真实投影登记契约/两pose CPU四通道不变性、共享helper和ARM64编译；native入口未执行，记录中位图非拥有指针尚不能直接消费。当前S06只接一条投影记录到设备TitleOp/共享GlOp，补源/CPU节点快照和明确目标混合语义，仍返回记录状态、CPU继续画；不做整标题/设备验收/打包。S03/S04有限GPU运算证据保留，GPU默认false。权威tsuki-krkr-audit/docs/t3-collab/R022-S05-review-2026-11-28.md、R022-S06-task-dsh-2026-11-28.md及state，继续复用同一DSH线程。**
+**R022-S06独立复核仅接受共享核有限像素，设备消费需有序重放返工。GPT已修局部quad、设备供表、支持分支重放方法及批内scissor小接线，增量编译/小画布通过；不等于native运行。当前S07只修拒绝提交仍完整记录并按原序CPU重放，保留CPU绘制，GPU默认false，不做整标题/设备验收/打包。权威tsuki-krkr-audit/docs/t3-collab/R022-S06-review-2026-11-28.md、R022-S07-task-dsh-2026-11-28.md及state，继续复用同一DSH线程。**
 
 **R022-S02已独立复核接受：一个真实投影花瓣的GPU原始节点与原CPU核四通道逐字节相同，GPT重新编译/执行与正反补丁复现通过；仅单节点，不是整标题或Android通过。当前下一小项S03只把该GPU纹理直接接入共享合成器，中间零回读，与真实CPU单节点合成对照；不接整帧/不打包。任务/复核见docs/t3-collab/R022-S02-review-2026-11-28.md与R022-S03-task-dsh-2026-11-28.md，writer以state为准，复用同一DSH线程。**
 

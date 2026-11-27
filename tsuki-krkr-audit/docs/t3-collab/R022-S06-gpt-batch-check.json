@@ -1,0 +1,19 @@
+{
+  "scope": "three overlapping ops in one Composite, shared kernel only, not production replay",
+  "cases": [
+    {
+      "case": "case1_full",
+      "sha256": "b4f345e0c62f8608621d26e1a8962e75ad0a557178b0bfb1a9be803c000c9909",
+      "diff_pixels": 0
+    },
+    {
+      "case": "case2_clip",
+      "sha256": "182010eab9bcfc4d0078e8982991a6f0070cc9eaf8260cf4a26d1df8ee2b27e5",
+      "diff_pixels": 0
+    }
+  ],
+  "source": ".local\\r022s06-gpt-review\\batch-check\\batch.cpp",
+  "log": ".local\\r022s06-gpt-review\\batch-check\\run.log",
+  "source_sha256": "b7c0d9ad24edf72be82b848edf578702b1ff9c800d24eae79f065ec9d6f7b4eb",
+  "log_sha256": "f264337ea26d0211522a1ab1d128576e2fef870455b0bca721d64b4a3a44bd45"
+}

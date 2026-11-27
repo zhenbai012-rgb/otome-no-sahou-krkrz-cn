@@ -1,0 +1,74 @@
+{
+  "verdict": "PARTIAL_KERNEL_ACCEPTED_DEVICE_CONSUMER_NEEDS_REPLAY_REWORK",
+  "patches_byte_exact": true,
+  "parent_small_fix": {
+    "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+    "before_sha256": "6cdba3c2631ade2118bd41bab8ffc8b709902a59d4bff3e3334c6b7dc23cc55f",
+    "after_sha256": "ca87e3540cc462886deed0ca1d061f5337f6a034d88eb36ad1970a014d9a8b53",
+    "changes": [
+      "use node-local corners instead of absolute corners",
+      "provide engine tables before projected Composite once per retained renderer tables",
+      "supported projected replay uses bmAlphaOnAlpha not bmAlpha"
+    ],
+    "unsupported_submit_drop_fixed": false,
+    "shared_gl_fix": {
+      "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+      "before_sha256": "f08310ff60a318854c7cf2b8823cef81ad0c640398cf4aca617b557edf36713a",
+      "after_sha256": "d24452716cb9b159b5f72504762a3b2d8bb0468c1a723864d9ebfceb5722dbe7",
+      "fix": "disable prior-op scissor before dirty destination blit in a multi-op batch"
+    }
+  },
+  "parent_incremental_native_build": {
+    "command": [
+      "D:/Dev/TsukiAndroid/sdk/cmake/3.22.1/bin/ninja.exe",
+      "-C",
+      "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+      "krkrz"
+    ],
+    "exit": 0,
+    "so": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+    "bytes": 98419376,
+    "sha256": "6a446b137b2cac22d20e1a94c8e86300d871eae5c4b493789ccdf3ef58d051c6"
+  },
+  "adapter_assignment_extracted_from_production": "std::memcpy(op.proj_quad, pit->leaf.local_quad, sizeof(op.proj_quad));",
+  "cases": [
+    {
+      "case": "case1_full",
+      "diff_pixels": 0,
+      "sha256": "2ba7d32b5c2ae3749adba6d8f00eee3bc85ebeece7ceae7f9d70c54160c091ea"
+    },
+    {
+      "case": "case2_clip",
+      "diff_pixels": 0,
+      "sha256": "d17a9384431b5fe60cfcd28f9d88a310f6ea29b65a13ad41719688751ef4db91"
+    }
+  ],
+  "gpu_log": "CPU_TABLES sopa=0051e000 neg=0050e000\r\nGL 4.6.0 NVIDIA 616.56 | NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2 | programs_before=1\r\ncase1_full ok=1 cpu_diff=0 uploads_delta=2 raw_draws_delta=2 draws_delta=2 raw_readbacks_delta=0 gl_errors=0\r\ncase2_clip ok=1 cpu_diff=0 uploads_delta=2 raw_draws_delta=2 draws_delta=2 raw_readbacks_delta=0 gl_errors=0\r\ngpu_fail_sim accepted=0 replay_cpu_diff=0\r\nhelper_reject type12=1 opacity128=1 size_mismatch=1 clip_out=1 src_out=1\r\ntable_uploads=1 table_bytes=131072 gl_errors=0\r\n",
+  "not_accepted": [
+    "original native consumer wiring",
+    "unsupported SubmitLayer early return loses CPU replay op",
+    "host replay simulation is identical hand-built CPU sequences, not production ReplayAll",
+    "non-overlap overlay in separate Composite does not prove batch/order",
+    "native/device execution and performance"
+  ],
+  "test_scope": "shared helper/GPU kernel plus source-extracted assignment, not native class runtime",
+  "overlapping_batch_kernel_sanity_only": {
+    "scope": "three overlapping ops in one Composite, shared kernel only, not production replay",
+    "cases": [
+      {
+        "case": "case1_full",
+        "sha256": "b4f345e0c62f8608621d26e1a8962e75ad0a557178b0bfb1a9be803c000c9909",
+        "diff_pixels": 0
+      },
+      {
+        "case": "case2_clip",
+        "sha256": "182010eab9bcfc4d0078e8982991a6f0070cc9eaf8260cf4a26d1df8ee2b27e5",
+        "diff_pixels": 0
+      }
+    ],
+    "source": ".local\\r022s06-gpt-review\\batch-check\\batch.cpp",
+    "log": ".local\\r022s06-gpt-review\\batch-check\\run.log",
+    "source_sha256": "b7c0d9ad24edf72be82b848edf578702b1ff9c800d24eae79f065ec9d6f7b4eb",
+    "log_sha256": "f264337ea26d0211522a1ab1d128576e2fef870455b0bca721d64b4a3a44bd45"
+  }
+}
