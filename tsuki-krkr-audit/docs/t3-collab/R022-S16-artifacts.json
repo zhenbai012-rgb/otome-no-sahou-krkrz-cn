@@ -1,0 +1,199 @@
+{
+ "round": "R022-S16",
+ "title": "有限单目标根账本接入共用 GPU 消费",
+ "verdict": "SINGLE_TARGET_ROOT_LEDGER_GPU_HOST_VERIFIED",
+ "verdict_scope": "controlled complete RootCaptureLedger -> shared consumer -> FrameAssembler host WGL; native adapter compile only, no window target/present",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "actual_finish_consumed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S16-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "e7933cb25e98db23ccbf9632686dd3529a8a633d",
+  "task_baseline_commit": "6a037996eddc5856b736ef20be955cef6f3aab96",
+  "task_id": "node:delegated-task:command%3Amcp%3A6afb578f-cb34-4934-8ec4-d81b3e783312%3Athread-send%3Atsuki-R022-S16-single-target-root-consumer-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s16-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 54914,
+     "sha256": "e243bd6aa69b5d5ee817d769ec49a771e8f0aeda812ec4bd5ee34a646f35f0c9"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 56905,
+     "sha256": "45c14f3a4a4f251f3c94d0c0531cd86db50f14dcb5e58bfb5bc555d0c637574f"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_root_consumer.h",
+    "before": null,
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+     "bytes": 5324,
+     "sha256": "f26fe26615f3c1ed698134b291cb46a6a87803c75b1fe13443c5a007511d1b35"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S16-root-ledger-consumer.patch",
+   "bytes": 9543,
+   "sha256": "0a2cb8f75a32e4da9b0ced7fb34fb9fd81641e183d4da2b386c4f5b49ac457cf"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S16-root-ledger-consumer.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "RootFrameConsumer prechecks incomplete/generation/one explicit target/nonempty/wide bounds",
+   "RootClear -> source-less Fill, RootCopy -> full RGBA copy, RootBlt type2/target2 -> ordinary Alpha",
+   "resolver supplies full bitmap only; crop/GlOp/table assembly stays in FrameAssembler",
+   "whole-batch reject for unknown kind/mismatch/out-of-bounds/non-1:1; no GPU call",
+   "native resolver rejects ActiveProjected/ActivePetals CPU hotspot identities",
+   "Finish capture branch calls consumer with explicit unbound target; no guessed window target, zero GPU, CPU pass-through",
+   "GpuReady/Replayed remain false; no root complete/GPU present/CPU skip"
+  ],
+  "no_shader_math_change": true,
+  "no_window_mapping": true,
+  "implementation_commit": "f6cb7da10266acab54832563c6e3e2475f36ffb5"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s16\\r022s16_ledger_consumer_harness.cpp",
+   "bytes": 25520,
+   "sha256": "2aa473ffb001b449ba78e907cc549071abbc40cd4731dacaa5e314c3ba837660"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s16\\r022s16_ledger_consumer_harness.exe",
+   "bytes": 297427,
+   "sha256": "52a43cb12584dca1fec0ad93123e262e09ff06a15590284d08077b5e86ec478d"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s16\\harness.log",
+   "bytes": 564,
+   "sha256": "084d92926c6092604f1f24d056d6ef3a20b5b2b13aa7bb8ef176a35b318e8dab"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "ledger": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s16\\ledger_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "5b78d86d46b20fe614ab053b8950672f4c550ab99f088bd1fc7018c0cba89505"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s16\\ledger_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "5b78d86d46b20fe614ab053b8950672f4c550ab99f088bd1fc7018c0cba89505"
+   },
+   "diff": 0,
+   "add_fill": true,
+   "add_copy": true,
+   "add_blt": true,
+   "uploads": 2,
+   "draws": 3,
+   "fill_draws": 1,
+   "table_uploads": 1,
+   "raw_draws": 0,
+   "raw_readbacks": 0
+  },
+  "rejects": {
+   "incomplete": true,
+   "unbound": true,
+   "target_mismatch": true,
+   "unknown_kind": true,
+   "out_of_bounds": true,
+   "valid_then_invalid": true
+  },
+  "final": {
+   "table_uploads": 1,
+   "table_bytes": 131072,
+   "fill_draws": 1,
+   "draws": 3,
+   "gl_errors": 0
+  },
+  "no_manual_frameitem": true,
+  "no_manual_set_alpha_tables": true,
+  "no_intermediate_readback": true,
+  "no_glFinish": true,
+  "note": "controlled complete ledger, negative-pitch source, one explicit target; actual root ledger incomplete/native Finish not run"
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2559360,
+    "sha256": "7ba55d6f4763634fdec302ff5d48ddd3df2c903a509c15422cd6e9b9057d3064"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98737048,
+   "sha256": "94bc190ce094fa3cdd44572cd71e3284eee5cd1dddac7268d5f34c8de38f6154"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s16\\native-build.log",
+    "bytes": 69820,
+    "sha256": "cfe3fe55e4820e7dc5ba893957eff1427213b3fb3e6a067b750e7ddbb90e8ee9"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s16\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "actual native FinishFrame consumer execution/window target binding",
+  "actual real root ledger (sticky incomplete) GPU consumption",
+  "GPU particle replacement/cache/binder/direct/multi-buffer",
+  "Android/APK/performance/full title"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s16_ledger_consumer_harness.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s16/r022s16_ledger_consumer_harness.exe --src .../rsrc_4500_0.bmp",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s16",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s16-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S16-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s16/r022s16_ledger_consumer_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S16-root-ledger-consumer.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S16-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S16-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s16 and .local/r022s16-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
