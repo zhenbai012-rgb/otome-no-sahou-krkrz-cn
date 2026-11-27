@@ -11,6 +11,8 @@
 
 ## 当前主线（2026-11-26）
 
+**R022-S03已独立接受有限单节点GPU纹理直连合成：GPT重编真实CPU核/GPU并拦截GL，完整小画布四通道相同，中间零回读/CPU节点上传；仅当前C参考运算，不代表真实标题目标face/最终层序或Android。GPT已补type12非255透明度前置拒绝。当前S04只将alpha运算改为使用CPU引擎实际两张表，移除主机11项浮点特例硬编码；不接整标题/不打包。权威S03-review、S04-task及state，继续复用同一DSH线程。**
+
 **R022-S02已独立复核接受：一个真实投影花瓣的GPU原始节点与原CPU核四通道逐字节相同，GPT重新编译/执行与正反补丁复现通过；仅单节点，不是整标题或Android通过。当前下一小项S03只把该GPU纹理直接接入共享合成器，中间零回读，与真实CPU单节点合成对照；不接整帧/不打包。任务/复核见docs/t3-collab/R022-S02-review-2026-11-28.md与R022-S03-task-dsh-2026-11-28.md，writer以state为准，复用同一DSH线程。**
 
 **R022-S01最新复核：真实标题叶登记契约/两pose CPU完整RGBA不变性已接受，非GPU绘制通过。旧depth判断已纠正：Back_Compo容器depth0，P_Sakura child depth1000/simple plan4；主要漏口为投影emitQuad绕过登记，不是generic路径。当前下一小项R022-S02仅做一个真实投影花瓣的GPU原始节点光栅，逐通道对原CPU qlieQuad；不做整帧/设备/包。复用DSH实施子线程、每项新taskId，GPT复核后推进；旧卡点停工已取消，以下错误depth/停止说明以本段及S01-review为准。**

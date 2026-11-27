@@ -1,0 +1,6 @@
+{
+  "before_sha256": "a7b7c3dc199c314e0c7e4c05b238a4f8eba01b032b1097f506a3e8615fae836f",
+  "after_sha256": "b547de2d16c22c42275d33dab26343f1666af88868a15540de0e2fc55960b322",
+  "fix": "reject type12 opacity other than255 before dispatch instead of successful no-op",
+  "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h"
+}

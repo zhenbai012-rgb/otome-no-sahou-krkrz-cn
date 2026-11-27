@@ -1,0 +1,78 @@
+{
+  "verdict": "ACCEPT_SINGLE_PROJECTED_COMPOSITE_AGAINST_CURRENT_C_REFERENCE_ONLY",
+  "patch_replay_both_directions": true,
+  "checked": [
+    {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03-before\\tsuki_title_gpu_gl.h.before",
+      "sha256": "02da02dcafeb2c0ed29b69eaef832e3a430e8851a429557df955c863ad33a0a2"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022s03-gpt-review\\s03-candidate.h",
+      "sha256": "a7b7c3dc199c314e0c7e4c05b238a4f8eba01b032b1097f506a3e8615fae836f"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S03-native-projected-composite.patch",
+      "sha256": "9758806b4185111ec2d09c1fc11b483fbea41aab07cc0370e29b8af21c4e966a"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_variation.h",
+      "sha256": "af7252e3fbe5898997fe02c34612e05f5cb7b6180f84389e6c56e6f2d76a31b4"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_functor_c.h",
+      "sha256": "6bcd459b39e2a840d68c95799735abd97f8107acdaadb9cce2c61baf0327d089"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "sha256": "fc2e749051e4aed4406b663ec10cfaf825e57bede441c5a9441ee938d6e2b3d2"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerBitmapImpl.cpp",
+      "sha256": "7193a4ab2d14174b10a050097b333cb5f562a897072584bd76b4ac3e64f8df00"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_function.cpp",
+      "sha256": "06b565a1659b3f473053283abf33c0836ef2270daa1be9805ea5225833aaba70"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tvpgl.c",
+      "sha256": "ac6e084c84c5012161a660f58bc500e91bc03daf554b57c5095b455111846947"
+    }
+  ],
+  "independent_rebuild_and_gpu_cpu_execution": true,
+  "cases": [
+    {
+      "case": "case1_opaque",
+      "bytes": 38400,
+      "sha256": "ca90c9069a97589fd7e3bf7fa444cb694f4b8c3018691807bca56edf6fde4829",
+      "diff_pixels": 0,
+      "alpha_distinct": 1,
+      "alpha_zero": 0,
+      "transparent_nonzero_rgb": 0
+    },
+    {
+      "case": "case2_alpha_clip",
+      "bytes": 38400,
+      "sha256": "d13253b7a18b5932b1279e7b9179bca7ea732ab4cea1e91e25aa0f92c8aa26e8",
+      "diff_pixels": 0,
+      "alpha_distinct": 96,
+      "alpha_zero": 1865,
+      "transparent_nonzero_rgb": 1829
+    }
+  ],
+  "instrumented_log": "GL 4.6.0 NVIDIA 616.56 | NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2 | programs_before=1\r\nGPT_STAGE case1_opaque read=0 get=0 finish=0 image_data=1 sub_data=0 cpu_node=0\r\ncase1_opaque ok=1 programs=2 background_upload=1 node_cpu_upload=0 uploads_delta=1 upload_bytes_delta=20856 raw_draws_delta=2 draws_delta=1 raw_readbacks_delta=0 stage_readbacks=0 final_readbacks=1 gl_errors=0 first_bytes=002040ff\r\nGPT_STAGE case2_alpha_clip read=0 get=0 finish=0 image_data=0 sub_data=1 cpu_node=0\r\ncase2_alpha_clip ok=1 programs=2 background_upload=1 node_cpu_upload=0 uploads_delta=1 upload_bytes_delta=20856 raw_draws_delta=2 draws_delta=1 raw_readbacks_delta=0 stage_readbacks=0 final_readbacks=1 gl_errors=0 first_bytes=070b1300\r\nGPT_UNSUPPORTED accepted=0 draws=0 error=unsupported alphaOnAlpha opacity\r\n",
+  "instrumented_source_sha256": "b83591cdb2b008193e6a150b4a217e692b1e2da10d34d7c027fc59cc6e41b537",
+  "limits": [
+    "dfAlpha reference operation only; not actual title LayerManager destination/blend dispatch",
+    "host-built float tables not verified against ARM64 runtime tables",
+    "single projected node, not other quads",
+    "no Android/device/frame-time/full-frame/fallback"
+  ],
+  "parent_small_fix": {
+    "before_sha256": "a7b7c3dc199c314e0c7e4c05b238a4f8eba01b032b1097f506a3e8615fae836f",
+    "after_sha256": "b547de2d16c22c42275d33dab26343f1666af88868a15540de0e2fc55960b322",
+    "fix": "reject type12 opacity other than255 before dispatch instead of successful no-op",
+    "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h"
+  },
+  "unsupported_opacity_rejected_before_draw": true
+}

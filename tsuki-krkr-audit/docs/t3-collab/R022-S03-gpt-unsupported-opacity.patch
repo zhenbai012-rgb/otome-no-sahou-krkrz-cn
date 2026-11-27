@@ -1,0 +1,11 @@
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -475,6 +475,8 @@
+         for (size_t i = 0; i < ops.size() && ok; ++i)
+         {
+             const GlOp &op = ops[i];
++            if (op.type == 12 && op.opacity != 255)
++            { last_error = "unsupported alphaOnAlpha opacity"; ok = false; break; }
+             if (!op.src || op.w <= 0 || op.h <= 0) { last_error = "bad op"; ok = false; break; }
+             if (op.dest_x < 0 || op.dest_y < 0 || op.dest_x + op.w > w || op.dest_y + op.h > h)
+             { last_error = "op out of surface"; ok = false; break; }
