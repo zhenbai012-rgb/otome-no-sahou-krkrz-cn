@@ -1,0 +1,64 @@
+{
+  "verdict": "ACCEPT_ROOT_SELF_SELECTOR_WITH_PARENT_GUARD_COPY_OPACITY_FIX",
+  "patch_replay": true,
+  "parent_fixes": {
+    "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+    "name": "common/visual/LayerIntf.cpp",
+    "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s13-gpt-review\\LayerIntf.cpp.candidate",
+    "before_sha256": "08436f70e438b66ce32808b6404624b2198f46f5252d23bcbefee32e915cb896",
+    "after_sha256": "8b9f3f9ebc760c8f2566bb1090890cdfc1c848a849a59f2e2453952fd06dbf3d",
+    "original_native_build_hashes_verified": true,
+    "fixes": [
+      "only build observer input when capture is active",
+      "base CopyRect primitive records full opacity 255"
+    ]
+  },
+  "actual_self_method_bodies_extracted": true,
+  "substitute_resources": true,
+  "limited_small_canvas_full_32bit_on_off_equal": true,
+  "raw": {
+    "0": {
+      "bytes": 7680,
+      "different_bytes": 0,
+      "sha256": "9c9c35dda52e3973d0770b3597e85d4f4b31246f2536c5ac951d356502a28710"
+    },
+    "1": {
+      "bytes": 7680,
+      "different_bytes": 0,
+      "sha256": "4c968bd019d7c156dd7a5f5023efd6629b8412e4fe987d0ccbb9dcbc18a018de"
+    },
+    "2": {
+      "bytes": 7680,
+      "different_bytes": 0,
+      "sha256": "20ee9dab2235546b7eef0143931bac8950bbe9b78aca167f7b573592252a475d"
+    },
+    "3": {
+      "bytes": 7680,
+      "different_bytes": 0,
+      "sha256": "ace62c0464f06f489b89e43b1ddc2d9a75e55a1026508764a044c87e9ccd137d"
+    },
+    "4": {
+      "bytes": 7680,
+      "different_bytes": 0,
+      "sha256": "141e47c23e24cad39464c3f90ec10434f9c760d19bc60f36527339f34b94efb7"
+    }
+  },
+  "exclusion_hole_and_two_regions_verified_in_extracted_bodies": true,
+  "caller_logical_coordinate_gap_reproduced": true,
+  "native_bitmap_kernel_executed": false,
+  "native_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "host_log": "D:\\Projects\\tsuki-otome\\.local\\r022s13-gpt-review\\actual-body-run.log",
+  "native_build": {
+    "exit_code": 0,
+    "log": "D:\\Projects\\tsuki-otome\\.local\\r022s13-gpt-review\\native-incremental.log",
+    "sha256_log": "bc2548c2a0f7e5242b6a400e32e61f481fb2c9494e07b240e5d141217064e910",
+    "so": {
+      "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+      "bytes": 98667568,
+      "sha256": "efae5dc8630fbc37617854e8356029f8d7a449fb1789a5c7675316b2017a642c"
+    },
+    "native_executed": false
+  }
+}

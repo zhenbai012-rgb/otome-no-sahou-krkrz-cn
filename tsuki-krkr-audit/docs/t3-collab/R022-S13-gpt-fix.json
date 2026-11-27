@@ -1,0 +1,12 @@
+{
+  "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+  "name": "common/visual/LayerIntf.cpp",
+  "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s13-gpt-review\\LayerIntf.cpp.candidate",
+  "before_sha256": "08436f70e438b66ce32808b6404624b2198f46f5252d23bcbefee32e915cb896",
+  "after_sha256": "8b9f3f9ebc760c8f2566bb1090890cdfc1c848a849a59f2e2453952fd06dbf3d",
+  "original_native_build_hashes_verified": true,
+  "fixes": [
+    "only build observer input when capture is active",
+    "base CopyRect primitive records full opacity 255"
+  ]
+}

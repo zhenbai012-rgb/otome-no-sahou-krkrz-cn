@@ -11,7 +11,7 @@
 
 ## 当前主线（2026-11-26）
 
-**R022-S12根Copy/Blt调用点有限接受，GPT补BeginFrame即CPU pass-through覆盖无回调帧、账本分配拒绝不抛异常；非实际native设备运行。外层CopySelf前Clear并非精确操作：有排除区/颜色/transition差异。S13只在真实CopySelfForRect记录底图Copy与实际32位Fill颜色，移除外层粗略Clear；不扩cache/binder/direct-target完整模型。账本继续incomplete/CPU呈现，GPU默认false，无整标题/设备/打包。权威tsuki-krkr-audit/docs/t3-collab/R022-S12-review-2026-11-28.md、R022-S13-task-dsh-2026-11-28.md及state，复用同一DSH线程。**
+**R022-S13底图Copy/Fill选择有限接受，GPT补观察关闭不运行分类、底图Copy记录opacity255，并提取真实CopySelf函数体/替身资源验证排除洞与CPU开关图。已复现子清空srcrect是buffer坐标却被记为root logical的缺口。S14只补该调用点作用域坐标契约，源cr与CPU参数不变；不扩GPU数学/完整窗口。账本继续incomplete/CPU呈现，GPU false，无整标题/设备/打包。权威tsuki-krkr-audit/docs/t3-collab/R022-S13-review-2026-11-28.md、R022-S14-task-dsh-2026-11-28.md及state，复用同一DSH线程。**
 
 **R022-S02已独立复核接受：一个真实投影花瓣的GPU原始节点与原CPU核四通道逐字节相同，GPT重新编译/执行与正反补丁复现通过；仅单节点，不是整标题或Android通过。当前下一小项S03只把该GPU纹理直接接入共享合成器，中间零回读，与真实CPU单节点合成对照；不接整帧/不打包。任务/复核见docs/t3-collab/R022-S02-review-2026-11-28.md与R022-S03-task-dsh-2026-11-28.md，writer以state为准，复用同一DSH线程。**
 

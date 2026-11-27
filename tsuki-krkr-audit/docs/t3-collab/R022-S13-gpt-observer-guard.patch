@@ -1,0 +1,46 @@
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -5575,19 +5574,0 @@
+-	TsukiTitleGpu::RootSelfInput si;
+-	si.in_transition = InTransition;
+-	si.trans_with_children = TransWithChildren;
+-	si.has_transition_handler = DivisibleTransHandler != nullptr;
+-	si.has_main = MainImage != nullptr;
+-	si.image_left = ImageLeft;
+-	si.image_top = ImageTop;
+-	si.display_type = static_cast<int>(DisplayType);
+-	si.neutral_color = NeutralColor;
+-	si.transparent_color = TransparentColor;
+-	si.dest_x = destx; si.dest_y = desty;
+-	si.logical_x = srcrect.left; si.logical_y = srcrect.top;
+-	si.logical_w = srcrect.get_width(); si.logical_h = srcrect.get_height();
+-	si.source_w = MainImage ? static_cast<int>(MainImage->GetWidth()) : 0;
+-	si.source_h = MainImage ? static_cast<int>(MainImage->GetHeight()) : 0;
+-	si.dest_w = static_cast<int>(dest->GetWidth());
+-	si.dest_h = static_cast<int>(dest->GetHeight());
+-	const TsukiTitleGpu::RootSelfRecord rec = TsukiTitleGpu::ClassifyRootSelf(si);
+-
+@@ -5595,0 +5577,20 @@
++		TsukiTitleGpu::RootSelfInput si;
++		si.in_transition = InTransition;
++		si.trans_with_children = TransWithChildren;
++		si.has_transition_handler = DivisibleTransHandler != nullptr;
++		si.has_main = MainImage != nullptr;
++		si.image_left = ImageLeft;
++		si.image_top = ImageTop;
++		si.display_type = static_cast<int>(DisplayType);
++		si.neutral_color = NeutralColor;
++		si.transparent_color = TransparentColor;
++		si.dest_x = destx; si.dest_y = desty;
++		si.logical_x = srcrect.left; si.logical_y = srcrect.top;
++		si.logical_w = srcrect.get_width(); si.logical_h = srcrect.get_height();
++		si.source_w = MainImage ? static_cast<int>(MainImage->GetWidth()) : 0;
++		si.source_h = MainImage ? static_cast<int>(MainImage->GetHeight()) : 0;
++		si.dest_w = static_cast<int>(dest->GetWidth());
++		si.dest_h = static_cast<int>(dest->GetHeight());
++		const TsukiTitleGpu::RootSelfRecord rec = TsukiTitleGpu::ClassifyRootSelf(si);
++
++
+@@ -5603 +5604 @@
+-				static_cast<int>(DisplayType), Opacity, static_cast<int>(DisplayType));
++				static_cast<int>(DisplayType), 255, static_cast<int>(DisplayType));

@@ -1,6 +1,6 @@
 # 目标映射与证据边界
 
-R022-S12根Copy/Blt实际调用点有限接受，GPT补无根回调帧也强制CPU pass-through及账本安全拒绝；原函数体替身资源路由验证/增量编译通过，非native设备执行。S13只补真实CopySelfForRect底图Copy/有色Fill，移除粗略Clear，保留原排除区拆分。账本继续incomplete，窗口初始化/层序、完整标题/回退/Android性能未通过。GPU默认false，G05未完成，无APK。
+R022-S13底图选择有限接受，GPT修观察关闭开销与Copy opacity，提取原函数体/替身资源验证小图和排除洞；非native执行。已复现子清空buffer/root logical坐标混淆，S14只补调用点作用域逻辑原点，保持源cr和CPU参数。账本继续incomplete，窗口初始化/层序、完整标题/回退/Android性能未通过。GPU false，G05未完成，无APK。
 
 R022-S02已独立接受一个真实投影节点GPU原始光栅（全部四通道，含透明RGB，独立重编执行通过），非整标题/Android/性能。S01真实叶登记与CPU不变性已接受；child depth1000/simple plan4、容器depth0，旧generic前提已纠正。当前S03仅做该GPU节点纹理直连合成，中间零回读；真实Layer接入/全帧与手机仍未完成，复用原DSH线程。G05仍未完成，GPU默认false，不把单节点当成已解决标题卡顿。
 
