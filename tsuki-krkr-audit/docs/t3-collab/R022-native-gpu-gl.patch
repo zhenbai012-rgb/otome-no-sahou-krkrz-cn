@@ -1,0 +1,154 @@
+diff --git a/common/visual/tsuki_title_gpu_gl.h b/common/visual/tsuki_title_gpu_gl.h
+index 486df22..92a30e8 100644
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -67,9 +67,10 @@ void main(){
+ static const char *kBlendCommon = R"GLSL(
+ precision highp int;
+ precision highp float;
+-uvec4 fetchU(sampler2D t, ivec2 p){ return uvec4(floor(texture(t, vec2(p) + 0.5) * 255.0 + 0.5)); }
++uvec4 fetchU(sampler2D t, ivec2 p){ return uvec4(floor(texelFetch(t, p, 0) * 255.0 + 0.5)); }
+ uint packBGRA(uvec4 t){ return t.x | (t.y << 8) | (t.z << 16) | (t.w << 24); }
+ uvec4 unpackBGRA(uint c){ return uvec4(c & 0xffu, (c >> 8) & 0xffu, (c >> 16) & 0xffu, (c >> 24) & 0xffu); }
++// tvpgl.h TVPBlendARGB (unsigned wrapping arithmetic, exactly as the C code).
+ uint blendARGB(uint b, uint a, uint ratio){
+   uint b2 = b & 0x00ff00ffu;
+   uint t = (b2 + (((a & 0x00ff00ffu) - b2) * ratio >> 8)) & 0x00ff00ffu;
+@@ -77,6 +78,7 @@ uint blendARGB(uint b, uint a, uint ratio){
+   hi = (hi + ((((a & 0xff00ff00u) >> 8) - hi) * ratio >> 8)) << 8;
+   return t + (hi & 0xff00ff00u);
+ }
++// blend_functor_c.h alpha_blend_func (existing, matches oracle for a < 255).
+ uint alphaBlend(uint d, uint s, uint a){
+   uint lo = d & 0x00ff00ffu;
+   lo = (lo + (((s & 0x00ff00ffu) - lo) * a >> 8)) & 0x00ff00ffu;
+@@ -84,36 +86,58 @@ uint alphaBlend(uint d, uint s, uint a){
+   hi = (hi + (((s & 0x0000ff00u) - hi) * a >> 8)) & 0x0000ff00u;
+   return lo | hi;
+ }
+-uint addBlend(uint d, uint s, uint a){
+-  uint t = (((s & 0x00ff00u) * a >> 8) & 0x00ff00u) + (((s & 0xff00ffu) * a >> 8) & 0xff00ffu);
+-  uint tmp = ((d & t) + (((d ^ t) >> 1) & 0x7f7f7f7fu)) & 0x80808080u;
++// const_alpha_blend_functor (bmCopy with opacity, RGB only).
++uint constBlend(uint d, uint s, uint o){
++  uint lo = d & 0x00ff00ffu;
++  lo = (lo + (((s & 0x00ff00ffu) - lo) * o >> 8)) & 0x00ff00ffu;
++  uint hi = d & 0x0000ff00u;
++  hi = (hi + (((s & 0x0000ff00u) - hi) * o >> 8)) & 0x0000ff00u;
++  return lo | hi;
++}
++// add_blend_functor saturated add.
++uint satAdd(uint d, uint s){
++  uint tmp = ((d & s) + (((d ^ s) >> 1) & 0x7f7f7f7fu)) & 0x80808080u;
+   tmp = (tmp << 1) - (tmp >> 7);
+-  return (d + t - tmp) | tmp;
++  return (d + s - tmp) | tmp;
+ }
+-uint mulBlend(uint d, uint s, uint a){
+-  uint inv = ~s;
+-  inv = ~((((inv & 0x00ff00u) * a >> 8) & 0x00ff00u) + (((inv & 0xff00ffu) * a >> 8) & 0xff00ffu));
+-  uint tmp = (d & 0xffu) * (inv & 0xffu) & 0xff00u;
+-  tmp |= ((d & 0xff00u) >> 8) * (inv & 0xff00u) & 0xff0000u;
+-  tmp |= ((d & 0xff0000u) >> 16) * (inv & 0xff0000u) & 0xff000000u;
++// mul_blend_functor (all 32 bits).
++uint mulRaw(uint d, uint s){
++  uint tmp = (d & 0xffu) * (s & 0xffu) & 0xff00u;
++  tmp |= ((d & 0xff00u) >> 8) * (s & 0xff00u) & 0xff0000u;
++  tmp |= ((d & 0xff0000u) >> 16) * (s & 0xff0000u) & 0xff000000u;
+   return tmp >> 8;
+ }
+-uint screenBlend(uint d, uint s, uint a){
++// screen_blend_functor (all 32 bits).
++uint screenRaw(uint d, uint s){
+   uint dd = ~d;
+-  uint inv = ~s;
+-  inv = ~((((inv & 0x00ff00u) * a >> 8) & 0x00ff00u) + (((inv & 0xff00ffu) * a >> 8) & 0xff00ffu));
+-  uint tmp = (dd & 0xffu) * (inv & 0xffu) & 0xff00u;
+-  tmp |= ((dd & 0xff00u) >> 8) * (inv & 0xff00u) & 0xff0000u;
+-  tmp |= ((dd & 0xff0000u) >> 16) * (inv & 0xff0000u) & 0xff000000u;
+-  tmp >>= 8;
+-  return ~tmp;
++  uint ss = ~s;
++  uint tmp = (dd & 0xffu) * (ss & 0xffu) & 0xff00u;
++  tmp |= ((dd & 0xff00u) >> 8) * (ss & 0xff00u) & 0xff0000u;
++  tmp |= ((dd & 0xff0000u) >> 16) * (ss & 0xff0000u) & 0xff000000u;
++  return ~(tmp >> 8);
++}
++// _o variants scale the whole source by the constant opacity first.
++uint scaleOpa(uint s, uint o){
++  return (((s & 0x00ff00u) * o >> 8) & 0x00ff00u) + (((s & 0xff00ffu) * o >> 8) & 0xff00ffu);
+ }
+-uint applyBlend(uint d, uint s, uint a, int type){
+-  if(type == 1) return s;
+-  if(type == 2) return alphaBlend(d, s, a);
+-  if(type == 3) return addBlend(d, s, a);
+-  if(type == 5) return mulBlend(d, s, a);
+-  if(type == 11) return screenBlend(d, s, a);
++uint keepDestAlpha(uint d, uint rgb){ return (rgb & 0x00ffffffu) | (d & 0xff000000u); }
++uint applyBlend(uint d, uint s, uint a, int type, uint opa){
++  if(type == 1)
++  {
++    if(opa == 255u) return keepDestAlpha(d, s);
++    return keepDestAlpha(d, constBlend(d, s, opa));
++  }
++  if(type == 2)
++  {
++    uint aa = a;
++    if(opa != 255u) aa = (aa * opa) >> 8;
++    if(aa == 0u) return d;
++    if(aa == 255u) return keepDestAlpha(d, s);
++    return keepDestAlpha(d, alphaBlend(d, s, aa));
++  }
++  if(type == 3) return satAdd(d, opa == 255u ? s : scaleOpa(s, opa));
++  if(type == 5) return mulRaw(d, opa == 255u ? s : scaleOpa(s, opa));
++  if(type == 11) return screenRaw(d, opa == 255u ? s : scaleOpa(s, opa));
+   return d;
+ }
+ )GLSL";
+@@ -135,9 +159,7 @@ void main(){
+   if(sp.x < uClip.x || sp.x >= uClip.x + uClip.z || sp.y < uClip.y || sp.y >= uClip.y + uClip.w) discard;
+   uint d = packBGRA(fetchU(uDest, ivec2(x, y)));
+   uint s = packBGRA(fetchU(uSrc, sp));
+-  uint a = s >> 24;
+-  if(uOpacity != 255) a = (a * uint(uOpacity)) >> 8;
+-  oColor = vec4(unpackBGRA(applyBlend(d, s, a, uType))) / 255.0;
++  oColor = vec4(unpackBGRA(applyBlend(d, s, s >> 24, uType, uint(uOpacity)))) / 255.0;
+ }
+ )GLSL";
+ 
+@@ -178,9 +200,7 @@ void main(){
+   uint c11 = packBGRA(fetchU(uSrc, ivec2(cx1, cy1)));
+   uint col = blendARGB(blendARGB(c00, c01, bx), blendARGB(c10, c11, bx), by);
+   uint d = packBGRA(fetchU(uDest, ivec2(x, y)));
+-  uint a = col >> 24;
+-  if(uOpacity != 255) a = (a * uint(uOpacity)) >> 8;
+-  oColor = vec4(unpackBGRA(applyBlend(d, col, a, uType))) / 255.0;
++  oColor = vec4(unpackBGRA(applyBlend(d, col, col >> 24, uType, uint(uOpacity)))) / 255.0;
+ }
+ )GLSL";
+ 
+@@ -189,7 +209,7 @@ precision highp float;
+ uniform sampler2D uTex;
+ in vec2 vTex;
+ out vec4 oColor;
+-void main(){ oColor = texture(uTex, vTex); }
++void main(){ vec4 t = texture(uTex, vTex); oColor = vec4(t.b, t.g, t.r, 1.0); }
+ )GLSL";
+ 
+ // A source region to upload.  x/y is the top-left inside the source bitmap.
+@@ -600,6 +620,8 @@ private:
+     bool Upload(const SourceView &s)
+     {
+         if (!s.bits || s.w <= 0 || s.h <= 0) return false;
++        // texelFetch indexes the uploaded rows directly: uploaded row 0 is the
++        // first source row (TVP top-down), so no vertical flip is applied here.
+         glPixelStorei(GL_UNPACK_ALIGNMENT, 4);
+         glPixelStorei(GL_UNPACK_ROW_LENGTH, s.pitch / 4);
+         glPixelStorei(GL_UNPACK_SKIP_PIXELS, 0);
+@@ -625,4 +647,4 @@ private:
+     }
+ };
+ 
+-} // namespace TsukiTitleGpuGl
+\ No newline at end of file
++} // namespace TsukiTitleGpuGl

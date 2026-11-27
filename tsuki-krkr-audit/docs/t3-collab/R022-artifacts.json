@@ -1,0 +1,129 @@
+{
+  "round": "R022",
+  "title": "鏍囬 P_Sakura GPU 浣嶅浘杩愮畻/鏈夊簭鍚堟垚鍚庣",
+  "verdict": "IMPLEMENTED_PARTIAL_NOT_RELEASEABLE",
+  "gpu_default": false,
+  "android_verified": false,
+  "apk": null,
+  "identity": {
+    "provider": "deepseek-harness",
+    "driver": "acpRegistry",
+    "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+    "executed_model": "unknown",
+    "task_id": "node:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+    "thread_id": "thread:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+    "thread_link": "t3-thread://v2/b1bb02b8-b1b2-407b-aa9b-58aeb588a44c/thread:delegated-task:command%3Amcp%3A8d0b21c5-16d1-4eb1-965f-ec60bb1c8c8c%3Adelegate-task%3Atsuki-R022-krkrz-gpu-bitmap-20261128-dsh-flash1017",
+    "task_baseline_commit": "4b2d04271c153c021286d87875dfebc69982d671",
+    "source_baseline_commit": "e64025e433c2557526b47d540f4462b9fb4f8394",
+    "native_head": "7d91ba56bcfe241df349b01badd915a156bc47cf",
+    "started_at_local": "2026-11-27T22:05:58+08:00",
+    "deadline_local": "2026-11-28T02:30:00+08:00",
+    "started_at_utc": "2026-11-27T14:05:58Z"
+  },
+  "production_diff": {
+    "file": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual/tsuki_title_gpu_gl.h",
+    "before_bytes": 26849,
+    "before_sha256": "0BCCCAE2809E98FB68276AC510EB2A95F52F37542929BA36A78B3C94E9958DFB",
+    "before_path": "D:/Projects/tsuki-otome/.local/r022-before/tsuki_title_gpu_gl.h.before",
+    "after_bytes": 27798,
+    "after_sha256": "AC17DA03AAB72DF95E8362839497AA79AA3BCB371D534F83DCF6113AFEBA6DD6",
+    "patch": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-native-gpu-gl.patch",
+    "patch_bytes": 6580,
+    "patch_sha256": "BE69D23A3269E8388D48EBCC28841E80579E5D12495736144F72FDF7E75FF1EF",
+    "patch_hunks": 8,
+    "apply_command": "git -c core.autocrlf=false apply -p1 R022-native-gpu-gl.patch",
+    "apply_verified_byte_exact": true,
+    "changes": [
+      "fetchU: texture(normalized) -> texelFetch",
+      "alpha==0/==255 branches and destination-alpha preservation",
+      "additive/mul/screen use opacity/raw src (not src alpha) + screen ~s fix",
+      "present outputs RGBA (b,g,r,1.0)"
+    ],
+    "other_native_files_modified": false,
+    "tsuki_title_gpu_h_reverted_sha256": "DC941F19CA0488C81F8A37D336CD063F41B3B437438225ECB64765182FA1CCCC"
+  },
+  "android_incremental_build": {
+    "command": "D:/Dev/TsukiAndroid/sdk/cmake/3.22.1/bin/ninja.exe -C D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a krkrz",
+    "exit_code": 0,
+    "log": "D:/Projects/tsuki-otome/.local/r022-build4.log (same content as build3.log)",
+    "log_sha256": "031D21523858D9F1584D8087F81F9E669C026D63FA4EF5EF8A751DE7350E19A9",
+    "so": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
+    "so_bytes": 98275176,
+    "so_sha256": "83F97693A8F0B9C61107D3AA5349D036E18BDC9F64F9DB4DF8AB6ED23DD0736A",
+    "accepted": false,
+    "note": "experimental; not v35 e024ffef..., not packaged, not Android evidence"
+  },
+  "g1_real_engine_oracle": {
+    "harness": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/r022/r022_op_harness.cpp",
+    "harness_sha256": "8FA254C04B72CD1BA02135331B3A0F3810C7275BEB7F89276D743B02E6BEEF2F",
+    "harness_exe_sha256": "4F4D768B9DDFE923FFCF3581B107D3AEC7829BE2DB9BD84E4FE4240DD5B35F54",
+    "oracle_runner": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/r022/r022_op_oracle.py",
+    "oracle_runner_sha256": "94E06EB8BE2E664F893AD281974349AD2B59C6767E699614DF671DB577BB39BA",
+    "engine": "D:/Projects/tsuki-otome/tsuki-krkr-audit/runtime/run/tvpwin32.exe",
+    "engine_bytes": 4503552,
+    "engine_sha256": "9228F50103B2A7BF95C241BEF945FA254750840FD1CE4D4FF0B9A5078724175F",
+    "source_texture": "D:/Projects/tsuki-otome/.local/r022-oracle/cap/petalsrc0.bmp",
+    "source_texture_sha256": "ED4BEAA43AE06DC0972F0D17FAFE5D150270C153CF1501F59D86C26E465D6D22",
+    "loaded_source_equals_file": true,
+    "gl": "OpenGL 4.6.0 NVIDIA 616.56 / GeForce GTX 1650 Ti",
+    "programs_built": 1,
+    "draws": 14,
+    "gl_errors": 0,
+    "exit_code": 0,
+    "surface": "200x160 RGBA",
+    "cases": [
+      {"name": "c1_copy", "type": 1, "diff_pixels": 0, "max_channel": 0, "oracle": "c1_copy.bmp", "oracle_sha256": "32C96011A41B865D4EBD8C4C753D047CC235ECED799E7339D6982217D947FA64", "pass": true},
+      {"name": "c2_alpha255", "type": 2, "opacity": 255, "diff_pixels": 365, "max_channel": 1, "first": {"x": 44, "y": 28, "cpu_rgb": [254, 253, 253], "gpu_rgb": [255, 254, 254]}, "oracle_sha256": "36E161D51A35AC9DAC6E59313F18B40C10D980BF1024A190E41E0A6514CE1A39", "pass": false},
+      {"name": "c3_alpha128", "type": 2, "opacity": 128, "diff_pixels": 0, "max_channel": 0, "oracle_sha256": "9EEF80DE54181FDD37E8897B012991023887531427B740C7B0D45BFAB8BE54BF", "pass": true},
+      {"name": "c4_affine", "type": 2, "opacity": 255, "matrix": [0.8, 0.2, -0.15, 0.9, 40, 30], "diff_pixels": 2547, "max_channel": 223, "first": {"x": 78, "y": 53, "cpu_rgb": [32, 48, 64], "gpu_rgb": [33, 49, 65]}, "bbox": [68, 53, 123, 122], "oracle_sha256": "36932204EDBB0B27C49DE8FCA662FCDB720C517671E283D531AF06C25F4F573B", "gpu_raw_sha256": "A3EA2B8C43BB7AFFD32DB8DDE169E16A5726A04243FAE08D399855BB1E0F22C7", "pass": false},
+      {"name": "c5_add", "type": 3, "diff_pixels": 0, "max_channel": 0, "oracle_sha256": "928F381E0072DA61E924AC229F35DBAFE07E1E2FCE3906352316A484BDF66556", "pass": true},
+      {"name": "c6_mul", "type": 5, "diff_pixels": 0, "max_channel": 0, "oracle_sha256": "0730E7D9BF05FE9B4B5C234CBB6ECE32F90FC16D6708A6A06DFB3D2F8403A0CB", "pass": true},
+      {"name": "c7_screen", "type": 11, "diff_pixels": 0, "max_channel": 0, "oracle_sha256": "3EDAE810F51096BB25741D1CD1181308A34E4149822BEB96C0E13E439A80C1F4", "pass": true}
+    ],
+    "summary": {"cases": 7, "exact": 5, "residual": 2},
+    "evidence": {
+      "oracle_dir": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022-op-oracle/r022/",
+      "oracle_log": "D:/Projects/tsuki-otome/.local/r022-oracle/oracle.log",
+      "oracle_log_sha256": "5709F19D3222296B8211F3CC4816259956AA935AA2FA93950910F35C1E5E82D4",
+      "compare": "D:/Projects/tsuki-otome/.local/r022-oracle/compare.txt",
+      "compare_sha256": "088E4591F9D32755221CFCC9EF04D7AE35050AC872D7D45CE092165D524F57B4",
+      "harness_run": "D:/Projects/tsuki-otome/.local/r022-oracle/harness-run.txt",
+      "harness_run_sha256": "F5E48E92921FA2433CE547B084B29D46209438959259008893A2EADA65EA003F",
+      "gpu_dir": "D:/Projects/tsuki-otome/.local/r022-oracle/gpu/"
+    }
+  },
+  "g2_title_six_pose": {
+    "status": "not_run",
+    "petal_gpu_hits": "not_run",
+    "full_rgba": "not_run",
+    "events_layers_counts": "not_run",
+    "reason": "no executable instance of the production native recorded-op path: stock 2017 tvpwin32.exe without project native symbols; no Windows engine build tree/SDK; no Android device; R021 capture corpus is LAYER-only, alpha-lossy and dump-ordered"
+  },
+  "g3_fallback": {
+    "status": "not_run",
+    "early_middle_late": "not_run",
+    "next_frame": "not_run",
+    "reason": "requires the native GPU device in a running engine"
+  },
+  "performance": {
+    "status": "not_run",
+    "frame_csv": null,
+    "p50_ms": null,
+    "p95_ms": null,
+    "max_ms": null,
+    "long_frames_16_7": null,
+    "long_frames_33_3": null,
+    "long_frames_50": null,
+    "normal_frame_readback": "not_run",
+    "gpu_completion_clock": "unsupported",
+    "note": "only op-level draws/uploads recorded; no production frame timing"
+  },
+  "blocker": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-blocker-2026-11-28.md",
+  "progress": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-progress.md",
+  "not_committed": [
+    "GPT task/dispatch/state/plan/review files",
+    "native tree user dirty",
+    ".local evidence directory",
+    "old untracked work directories"
+  ]
+}
