@@ -1,0 +1,95 @@
+{
+  "verdict": "ACCEPT_SHARED_FRAME_ASSEMBLY_POSITIVE_PITCH_WITH_LIMITS",
+  "patch_replay": true,
+  "parent_patch_replay": true,
+  "original_native_build_hashes_verified_before_parent_build": true,
+  "raw": {
+    "shared_opa0": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "c996061fea3f1f46584178c97dc50fdeea9adad4fe863509f517e550babad5ef"
+    },
+    "shared_opa128": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "2edc9dca51bc967d2f3e05e268ebb13e06bdabc7bff9be150821bc48bd3deb7e"
+    },
+    "shared_opa255": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "c5e74925291c4d7d180e3ceb5396b8706a5608d9cf4369c5e5304ba1cc01beb9"
+    },
+    "shared_overlap": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "68da78a4595134423dae4d9d361fbc094cc3e0d70be545338c7e13102526eabb"
+    },
+    "reuse": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "2edc9dca51bc967d2f3e05e268ebb13e06bdabc7bff9be150821bc48bd3deb7e"
+    }
+  },
+  "partial_reject_zero_draw": true,
+  "reuse_after_reject": true,
+  "parent_fixes": {
+    "files": [
+      {
+        "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+        "name": "common/visual/tsuki_title_gpu_frame.h",
+        "before_sha256": "c259a4c2fe8fb63bc2502f89e5c63b5768bacafc5dae55cfc7ae395553b5ee05",
+        "after_sha256": "4ce39fa8738ae8fb42dbb2b8fade653242eb6d282bbdda7c89998e155d6176c5",
+        "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s09-gpt-review\\tsuki_title_gpu_frame.h.candidate"
+      },
+      {
+        "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+        "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+        "before_sha256": "60a661c54de84d541d888af73e08b24a23c164f4bde1fd4949da2b17b2cfa9bf",
+        "after_sha256": "e012a3c867d35ee4c1fca98cce2f68e1b57867359fd996b23e0d88772a83e933",
+        "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s09-gpt-review\\SDLOGLDrawDevice.cpp.candidate"
+      }
+    ],
+    "fixes": [
+      "clear temporary view/op references on all failure returns",
+      "accumulate per-call stats deltas, not cumulative renderer totals"
+    ],
+    "original_native_build_hashes_verified": true
+  },
+  "host_log": "D:\\Projects\\tsuki-otome\\.local\\r022s09-gpt-review\\host-run.log",
+  "production_blocker": "GetPitchBytes is negative; FrameAssembler rejects <=0 and Upload cannot accept negative GL_UNPACK_ROW_LENGTH",
+  "native_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "native_build": {
+    "exit_code": 0,
+    "incremental": true,
+    "log": {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022s09-gpt-review\\native-incremental.log",
+      "bytes": 70304,
+      "sha256": "725b08b0502dca258ddc350f2bcc7b9f9a18d95ff0cf10fe41be95c7d3029994"
+    },
+    "log_encoding": "UTF-16LE BOM (PowerShell redirection)",
+    "so": {
+      "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+      "bytes": 98549704,
+      "sha256": "ee3ecb48168e6d5d23d62f9be22a1b68990bc2dce5d71570bc92178ad47b8652"
+    },
+    "actual_runtime": false,
+    "native_source": [
+      {
+        "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+        "name": "common/visual/tsuki_title_gpu_frame.h",
+        "before_sha256": "c259a4c2fe8fb63bc2502f89e5c63b5768bacafc5dae55cfc7ae395553b5ee05",
+        "after_sha256": "4ce39fa8738ae8fb42dbb2b8fade653242eb6d282bbdda7c89998e155d6176c5",
+        "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s09-gpt-review\\tsuki_title_gpu_frame.h.candidate"
+      },
+      {
+        "file": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+        "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+        "before_sha256": "60a661c54de84d541d888af73e08b24a23c164f4bde1fd4949da2b17b2cfa9bf",
+        "after_sha256": "e012a3c867d35ee4c1fca98cce2f68e1b57867359fd996b23e0d88772a83e933",
+        "candidate_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s09-gpt-review\\SDLOGLDrawDevice.cpp.candidate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+--- a/common/visual/tsuki_title_gpu_frame.h
++++ b/common/visual/tsuki_title_gpu_frame.h
+@@ -143 +143 @@
+-    static bool Fail(std::string *error, const char *message)
++    bool Fail(std::string *error, const char *message)
+@@ -144,0 +145,2 @@
++        ops_.clear();
++        views_.clear();
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -564,0 +565 @@
++        const auto before = Render.stats;
+@@ -566,4 +567,4 @@
+-        Stats.gl_errors += Render.stats.gl_errors;
+-        Stats.uploads += Render.stats.uploads;
+-        Stats.upload_bytes += Render.stats.upload_bytes;
+-        Stats.draws += Render.stats.draws;
++        Stats.gl_errors += Render.stats.gl_errors - before.gl_errors;
++        Stats.uploads += Render.stats.uploads - before.uploads;
++        Stats.upload_bytes += Render.stats.upload_bytes - before.upload_bytes;
++        Stats.draws += Render.stats.draws - before.draws;
