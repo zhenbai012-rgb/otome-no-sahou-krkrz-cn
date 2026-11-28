@@ -10,6 +10,7 @@
 global.TsukiTitleGpu = false;
 global.TsukiRuntimeConfig = %[
 	applied: false,
+	accepted: false,
 	title_gpu: false,
 	shutter_planned: false,
 	source: "default",
@@ -20,6 +21,7 @@ global.TsukiRuntimeConfig = %[
 global.TsukiRuntimeConfig.apply = function () {
 	var cfg = global.TsukiRuntimeConfig;
 	cfg.applied = false;
+	cfg.accepted = false;
 	cfg.title_gpu = false;
 	cfg.shutter_planned = false;
 	cfg.source = "default";
@@ -86,7 +88,9 @@ global.TsukiRuntimeConfig.apply = function () {
 	}
 
 	// Apply only after the complete file was accepted.
-	cfg.applied = true;
+	// Keep the R013 acceptance contract: applied means planned enabled.
+	cfg.applied = planned;
+	cfg.accepted = true;
 	cfg.title_gpu = title;
 	cfg.shutter_planned = planned;
 	cfg.source = (sawTitle || sawPlanned) ? "file" : "default_empty";

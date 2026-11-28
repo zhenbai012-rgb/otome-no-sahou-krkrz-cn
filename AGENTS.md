@@ -16,7 +16,7 @@
 
 标题樱花优先，接通真实GPU路径和可玩候选后直接省掉被替代的CPU工作，再复用到合页。本游戏不转Kirikiroid2；旧planned微调、R015尺寸复用、R019预取及GPU回读atlas路线不恢复。
 
-S28A真实Draw挂接经GPT修window/buffer身份和跨条带sticky失败后源码接受；native/Android实际窗口、手机收益仍未验收。S28B旧包仍是v35 manifest/脚本且无开关，已拒绝交付。当前S28C先使用已准备的无CMake薄工程，完成真实版本、当前patch和启动器GPU开关三个交付点；以state为准，禁止重复派发。
+S28C package/config accepted after GPT source fixes and real host parser test; actual GPU/Android runtime and CPU savings remain unverified. S28D connects explicit CPU affine fallback, continuous complete-window frame input and actual Finish counters, then builds code38 playable upgrade. See current state/task/review; no duplicate writer.
 
 用户最新决定：
 - `docs/t3-collab/USER-DECISION-2026-11-28-product-first.md`：成品优先，验证并入实现，复用证据，减少GPT往返；非阻断角落记known limitation。

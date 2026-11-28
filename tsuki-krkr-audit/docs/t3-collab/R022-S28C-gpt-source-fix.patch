@@ -1,0 +1,110 @@
+diff --git a/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java b/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java
+index 33ca9c8..04c71ac 100644
+--- a/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java
++++ b/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java
+@@ -137,16 +137,16 @@ public class TsukiLauncherActivity extends Activity {
+         status=new TextView(this);status.setText("正在检查内置资源…");box.addView(status);
+ 
+         shutterToggle = new CheckBox(this);
+-        shutterToggle.setText("Title GPU (experimental)");
++        shutterToggle.setText("标题GPU（实验）");
+         shutterToggle.setChecked(getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_TITLE_GPU, false));
+         shutterToggle.setOnCheckedChangeListener((v, checked) -> {
+             getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(PREF_TITLE_GPU, checked).commit();
+-            setStatus("Title GPU (experimental) " + (checked ? "ON" : "OFF") + ". Applies to the next game start.");
++            setStatus("标题GPU（实验）已" + (checked ? "开启" : "关闭") + "。下次「开始游戏」生效。");
+         });
+         box.addView(shutterToggle);
+         TextView toggleNote=new TextView(this);
+         toggleNote.setTextSize(12);
+-        toggleNote.setText("Default OFF. OFF keeps the original CPU path; ON uses the experimental title GPU path only. Timing, quality, resolution and petal counts are unchanged. Applies to the next normal game start, not acceptance.");
++        toggleNote.setText("默认关闭。仅用于标题实验绘制，尚未验证手机收益；动画时长、画质、分辨率和花瓣数不变。仅影响随后启动的正常游戏，不影响原合页验收。");
+         box.addView(toggleNote);
+ 
+         addButton(box,"开始游戏",this::runImported);
+@@ -322,7 +322,7 @@ public class TsukiLauncherActivity extends Activity {
+                     .setPositiveButton("确定", null).show();
+             return;
+         }
+-        setStatus("Starting game: Title GPU (experimental)=" + (titleGpu ? "ON" : "OFF") + ".");
++        setStatus("已启动正常游戏：标题GPU（实验）=" + (titleGpu ? "开" : "关") + "。");
+         Intent i = new Intent(this, KrkrzActivity.class);
+         i.putExtra(KrkrzActivity.EXTRA_ASSET_ROOT, root.getAbsolutePath() + "/");
+         startActivity(i);
+diff --git a/tsuki-krkr-audit/krkr/first.ks b/tsuki-krkr-audit/krkr/first.ks
+index 6a815a8..05eaece 100644
+--- a/tsuki-krkr-audit/krkr/first.ks
++++ b/tsuki-krkr-audit/krkr/first.ks
+@@ -4,7 +4,6 @@
+ 
+ ; 变量层必须先于任何 [eval] 载入
+ [call storage="system/qlie_init.ks"]
+-[call storage="system/qlie_runtime_config.ks"]
+ ; 语义宏
+ [call storage="system/macros.ks"]
+ ; 章节流程表（build_flowmap.py 生成）
+diff --git a/tsuki-krkr-audit/krkr/system/qlie_runtime_config.ks b/tsuki-krkr-audit/krkr/system/qlie_runtime_config.ks
+index d6518da..10f429f 100644
+--- a/tsuki-krkr-audit/krkr/system/qlie_runtime_config.ks
++++ b/tsuki-krkr-audit/krkr/system/qlie_runtime_config.ks
+@@ -10,6 +10,7 @@
+ global.TsukiTitleGpu = false;
+ global.TsukiRuntimeConfig = %[
+ 	applied: false,
++	accepted: false,
+ 	title_gpu: false,
+ 	shutter_planned: false,
+ 	source: "default",
+@@ -20,6 +21,7 @@ global.TsukiRuntimeConfig = %[
+ global.TsukiRuntimeConfig.apply = function () {
+ 	var cfg = global.TsukiRuntimeConfig;
+ 	cfg.applied = false;
++	cfg.accepted = false;
+ 	cfg.title_gpu = false;
+ 	cfg.shutter_planned = false;
+ 	cfg.source = "default";
+@@ -86,7 +88,9 @@ global.TsukiRuntimeConfig.apply = function () {
+ 	}
+ 
+ 	// Apply only after the complete file was accepted.
+-	cfg.applied = true;
++	// Keep the R013 acceptance contract: applied means planned enabled.
++	cfg.applied = planned;
++	cfg.accepted = true;
+ 	cfg.title_gpu = title;
+ 	cfg.shutter_planned = planned;
+ 	cfg.source = (sawTitle || sawPlanned) ? "file" : "default_empty";
+@@ -102,4 +106,4 @@ global.TsukiRuntimeConfig.apply();
+ 
+ [endscript]
+ 
+-[return]
+\ No newline at end of file
++[return]
+diff --git a/tsuki-krkr-audit/r022s28c/stage_assets.py b/tsuki-krkr-audit/r022s28c/stage_assets.py
+index 2f42925..fcae9ca 100644
+--- a/tsuki-krkr-audit/r022s28c/stage_assets.py
++++ b/tsuki-krkr-audit/r022s28c/stage_assets.py
+@@ -24,7 +24,6 @@ for name, src in [
+     ('system/qlie_abmp.ks', AUDIT / 'krkr/system/qlie_abmp.ks'),
+     ('system/qlie_title.ks', AUDIT / 'krkr/system/qlie_title.ks'),
+     ('system/qlie_runtime_config.ks', AUDIT / 'krkr/system/qlie_runtime_config.ks'),
+-    ('first.ks', AUDIT / 'krkr/first.ks'),
+ ]:
+     files[name] = H.utf16(src.read_text(encoding='utf-8'))
+ outp = work / 'patch-s28c.xp3'
+@@ -36,6 +35,7 @@ p.write_bytes(new)
+ 
+ def sha(b): return hashlib.sha256(b).hexdigest()
+ manifest = json.loads((PROJ / 'app/src/main/assets/tsuki/manifest.json').read_text())
++manifest['version'] = '0.3.5-r022-s28c'
+ manifest['archives'][1]['bytes'] = len(new)
+ manifest['archives'][1]['sha256'] = sha(new)
+ (PROJ / 'app/src/main/assets/tsuki/manifest.json').write_text(json.dumps(manifest, indent=2), encoding='utf-8')
+@@ -47,4 +47,4 @@ bi['title_gpu_default'] = False
+ bi['patch']['bytes'] = len(new)
+ bi['patch']['sha256'] = sha(new)
+ (PROJ / 'app/src/main/assets/build-info.json').write_text(json.dumps(bi, indent=2), encoding='utf-8')
+-print(json.dumps(dict(patch_bytes=len(new), patch_sha256=sha(new), files=len(files)), indent=1))
+\ No newline at end of file
++print(json.dumps(dict(patch_bytes=len(new), patch_sha256=sha(new), files=len(files)), indent=1))

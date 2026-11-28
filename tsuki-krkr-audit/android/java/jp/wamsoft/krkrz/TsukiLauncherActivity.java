@@ -137,16 +137,16 @@ public class TsukiLauncherActivity extends Activity {
         status=new TextView(this);status.setText("正在检查内置资源…");box.addView(status);
 
         shutterToggle = new CheckBox(this);
-        shutterToggle.setText("Title GPU (experimental)");
+        shutterToggle.setText("标题GPU（实验）");
         shutterToggle.setChecked(getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_TITLE_GPU, false));
         shutterToggle.setOnCheckedChangeListener((v, checked) -> {
             getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(PREF_TITLE_GPU, checked).commit();
-            setStatus("Title GPU (experimental) " + (checked ? "ON" : "OFF") + ". Applies to the next game start.");
+            setStatus("标题GPU（实验）已" + (checked ? "开启" : "关闭") + "。下次「开始游戏」生效。");
         });
         box.addView(shutterToggle);
         TextView toggleNote=new TextView(this);
         toggleNote.setTextSize(12);
-        toggleNote.setText("Default OFF. OFF keeps the original CPU path; ON uses the experimental title GPU path only. Timing, quality, resolution and petal counts are unchanged. Applies to the next normal game start, not acceptance.");
+        toggleNote.setText("默认关闭。仅用于标题实验绘制，尚未验证手机收益；动画时长、画质、分辨率和花瓣数不变。仅影响随后启动的正常游戏，不影响原合页验收。");
         box.addView(toggleNote);
 
         addButton(box,"开始游戏",this::runImported);
@@ -322,7 +322,7 @@ public class TsukiLauncherActivity extends Activity {
                     .setPositiveButton("确定", null).show();
             return;
         }
-        setStatus("Starting game: Title GPU (experimental)=" + (titleGpu ? "ON" : "OFF") + ".");
+        setStatus("已启动正常游戏：标题GPU（实验）=" + (titleGpu ? "开" : "关") + "。");
         Intent i = new Intent(this, KrkrzActivity.class);
         i.putExtra(KrkrzActivity.EXTRA_ASSET_ROOT, root.getAbsolutePath() + "/");
         startActivity(i);

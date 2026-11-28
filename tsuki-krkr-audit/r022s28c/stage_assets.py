@@ -24,7 +24,6 @@ for name, src in [
     ('system/qlie_abmp.ks', AUDIT / 'krkr/system/qlie_abmp.ks'),
     ('system/qlie_title.ks', AUDIT / 'krkr/system/qlie_title.ks'),
     ('system/qlie_runtime_config.ks', AUDIT / 'krkr/system/qlie_runtime_config.ks'),
-    ('first.ks', AUDIT / 'krkr/first.ks'),
 ]:
     files[name] = H.utf16(src.read_text(encoding='utf-8'))
 outp = work / 'patch-s28c.xp3'
@@ -36,6 +35,7 @@ p.write_bytes(new)
 
 def sha(b): return hashlib.sha256(b).hexdigest()
 manifest = json.loads((PROJ / 'app/src/main/assets/tsuki/manifest.json').read_text())
+manifest['version'] = '0.3.5-r022-s28c'
 manifest['archives'][1]['bytes'] = len(new)
 manifest['archives'][1]['sha256'] = sha(new)
 (PROJ / 'app/src/main/assets/tsuki/manifest.json').write_text(json.dumps(manifest, indent=2), encoding='utf-8')

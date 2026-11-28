@@ -1,0 +1,10 @@
+{
+  "host_only": true,
+  "android_verified": false,
+  "exit_code": 0,
+  "parser_sha256": "4032951a9f5d7e72d06b455aecb995f03a87b7e3aed206a4f5a0cd94916f4567",
+  "results": "missing=1 title=0 planned=0 applied=0\nfalse=1 title=0 planned=0 applied=0\ntrue=1 title=1 planned=0 applied=0\ninvalid=1 title=0 planned=0 applied=0\nduplicate=1 title=0 planned=0 applied=0\nunknown=1 title=0 planned=0 applied=0\ntitle_only=1 title=1 planned=0 applied=0\nplanned_legacy=1 title=0 planned=1 applied=1\nfailures=0\n",
+  "stdout": "D:\\Dev\\TsukiAndroid\\r022s28c-config-review\\stdout.txt",
+  "muted": true,
+  "ok": true
+}
