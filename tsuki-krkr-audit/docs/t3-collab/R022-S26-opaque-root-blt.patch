@@ -1,0 +1,26 @@
+--- a/common/visual/tsuki_title_root_consumer.h
++++ b/common/visual/tsuki_title_root_consumer.h
+@@ -144,7 +144,12 @@
+                 }
+                 else
+                 {
+-                    if (p.type != 2 || p.target_type != 2 || p.opacity < 0 || p.opacity > 255 ||
++                    // R022-S26: ordinary non-projected type2 Blt may target explicit
++    // opaque (1) only at opacity255; target2 keeps its existing 0..255 path.
++                    const bool opaque_target = p.target_type == 1;
++                    if (p.type != 2 || (p.target_type != 1 && p.target_type != 2) ||
++                        (opaque_target && p.opacity != 255) ||
++                        p.opacity < 0 || p.opacity > 255 ||
+                         p.src_w != p.dest_w || p.src_h != p.dest_h ||
+                         p.src_w <= 0 || p.src_h <= 0 || p.src_x < 0 || p.src_y < 0 ||
+                         !p.source_snapshot)
+@@ -157,7 +162,8 @@
+                     it.clip_x = p.src_x; it.clip_y = p.src_y;
+                     it.clip_w = p.src_w; it.clip_h = p.src_h;
+                     it.type = 2; it.opacity = p.opacity;
+-                    it.target_type = 2; it.target_uses_alpha = true;
++                    it.target_type = opaque_target ? 1 : 2;
++                    it.target_uses_alpha = !opaque_target;
+                 }
+             }
+             else if (p.kind == RootClear)
