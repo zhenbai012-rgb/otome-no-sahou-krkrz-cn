@@ -1,0 +1,174 @@
+{
+ "round": "R022-S18",
+ "title": "真实标题提交边界与登记 Layer 归属",
+ "verdict": "ROOT_LAYER_ORIGIN_ASSOCIATION_CONTRACT_VERIFIED",
+ "verdict_scope": "real 2017 host two-pose layer-tree query + production Layer-origin fields compile; current native registration not executed, no GPU/window/performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "actual_native_registration_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S18-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "c68f166efc9678d8f319d01a4df04dfefcbb9d44",
+  "task_baseline_commit": "e73fb423aec22f926a99c137daccd7e878ce819d",
+  "task_id": "node:delegated-task:command%3Amcp%3A56db66e7-b909-4c63-b8f8-fee24165cd5b%3Athread-send%3Atsuki-R022-S18-title-submit-boundary-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_gpu.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s18-before\\common\\visual\\tsuki_title_gpu.h",
+     "bytes": 17585,
+     "sha256": "e679e10803dd23e65928bbc94fe05d00e00adfc0166397fcfeae0da38003ff08"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+     "bytes": 18073,
+     "sha256": "d7598cdae78250ae05f75658c1ed19cb49923d8ce3185229d3db36f78291befc"
+    }
+   },
+   {
+    "name": "common/visual/LayerIntf.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s18-before\\common\\visual\\LayerIntf.cpp",
+     "bytes": 344831,
+     "sha256": "8b9f3f9ebc760c8f2566bb1090890cdfc1c848a849a59f2e2453952fd06dbf3d"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+     "bytes": 346174,
+     "sha256": "d753266dcab3949636e7b869b311a47c8db8a6d87e192204f2f548dcbc2dcc5d"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s18-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 59360,
+     "sha256": "cdbbc85607925a63e26e59edaa094ad698ef050d92fca45a4b4a9dd7894b9373"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 59425,
+     "sha256": "de230fc416d031dbb55f58ad835fa3609612520141493ddf349b655277ee0395"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S18-layer-origin.patch",
+   "bytes": 4438,
+   "sha256": "fc9f94bf17bb2c5a1b44176d234ef0d2fc0d2efe1863367c6c89ff9e214ea608"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S18-layer-origin.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "ProjectedLayerAssociation stores copyable dest/parent/grandparent type+absolute and booleans; no raw Layer/parent pointer",
+   "real qlieTitleGpuQuad param[0] destination Layer fills association",
+   "device sets association generation to ProjectedGeneration",
+   "no capture point move: actual leaf is child of owner.root binder, not primary",
+   "no shader/GPU math, no TJS, no CPU skip/window target/GPU present"
+  ],
+  "no_tjs_change": true,
+  "no_shader_change": true,
+  "implementation_commit": "4de50b269f5b3ceec015d68647b7d92bffe8fbf3"
+ },
+ "real_tree": {
+  "summary": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S18-chain-summary.json",
+   "bytes": 1261,
+   "sha256": "23d2b319e234bf19aaaa522e34bcd9a7769fb8f3e92505b9a468a284b4804e99"
+  },
+  "poses": [
+   4500,
+   9000
+  ],
+  "records": [
+   31,
+   80
+  ],
+  "leaf_type": 2,
+  "parent_type": 0,
+  "parent_absolute": 1900000,
+  "is_root": false,
+  "parent_is_root": true,
+  "parent_parent_is_base": true,
+  "root_type": 0,
+  "absolute_ranges": [
+   [
+    3,
+    33
+   ],
+   [
+    3,
+    82
+   ]
+  ],
+  "source": "2017 Windows KAG host, real title pose; S01-style recorder",
+  "conclusion": "leaf is child of owner.root ltBinder, not a primary Layer; current !Parent window-target capture cannot see these leaf callbacks",
+  "not_proven": "current native registration execution; binder/direct precomposition pixel path; window target"
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerIntf.cpp.o",
+    "bytes": 3536424,
+    "sha256": "65a0e4cf7491e495aef0d278beb3492c69a8a05b47c1e19f80271d869f229332"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2694912,
+    "sha256": "97de7528274d01ebad1c69a4abb30263e2d0c060ee4866d466fd47c98b4ef0ec"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98818224,
+   "sha256": "a40cc7508027947269e81b9bc70139f1dae10c351b4c0074d821cd6bd1bde6bc"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s18\\native-build.log",
+    "bytes": 170,
+    "sha256": "92a9c537551fe10f4b9e6964475a35ba9a170d4483b479b70d8130a91561ac27"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s18\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "current native qlieTitleGpuQuad association execution",
+  "binder/direct/cache precomposition pixel path",
+  "GPU window target/present/CPU skip",
+  "full title/Android/APK/performance"
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s18",
+  "work": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r022s18-work",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s18-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S18-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/R022-S18-layer-origin.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S18-chain-summary.json",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S18-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S18-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s18* and r022s18-work",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
