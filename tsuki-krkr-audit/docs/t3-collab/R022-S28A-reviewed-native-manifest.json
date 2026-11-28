@@ -1,0 +1,101 @@
+{
+  "captured_at_utc": "2026-11-28T08:47:46.261879+00:00",
+  "source_candidate_main_commit": "7aabccc0c2a70a1a97f03d124b8c6d9f9267663c",
+  "native_core_head": "7d91ba56bcfe241df349b01badd915a156bc47cf",
+  "native_sources_uncommitted": true,
+  "files": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "bytes": 349245,
+      "sha256": "f9023e8dfadc81195def65fcb4b60a28613b6d293927c7d1d3599240004678d7"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.h",
+      "bytes": 37886,
+      "sha256": "8c31f50411b2ab18b41eded590465fdfc73a8c06bbdd9efef2416010e03ff4ee"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerManager.cpp",
+      "bytes": 31489,
+      "sha256": "7ad4274fe4bc8376f6fbdd1526181f270755fa3a6ba7e94ab83984cce7184a63"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerManager.h",
+      "bytes": 21347,
+      "sha256": "81dd99ec5d1684850432c014665836b1084ff542fe612492119deadbdc3ed5de"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "bytes": 19253,
+      "sha256": "7d1a695162796fd8703070c8f37d57d2469e3ba708d38fec70ab003b5517c6b9"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+      "bytes": 64682,
+      "sha256": "f4e507edb5169997065d81e2449bf33aa665eb623962a482d40cb8bd9473fc99"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+      "bytes": 13541,
+      "sha256": "71b61801acf4bff689837f3031071a687209e87fd20f0018ebb44325cac71613"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_replay.h",
+      "bytes": 895,
+      "sha256": "bcde38be48d67f50e8f7765f7de9a5f47b236998a5835b852856fe16084d97ee"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+      "bytes": 26862,
+      "sha256": "fd49705650b561dc85461d4ae43a729ee8846cc52b77dfab083496d7926e9150"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+      "bytes": 17730,
+      "sha256": "e47515138dce0f3bdf28cef42e43d94c8b83481599e9e4f771e7be44f24ee19f"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_self.h",
+      "bytes": 5278,
+      "sha256": "71004c0e030f62137461e316d10fa51ebaa203ac2dfd067cbfe0b03df2fb8026"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_qlie_quad.h",
+      "bytes": 2879,
+      "sha256": "e14851592a138e40eeab48db11b1567cc09dc951770860f100a325dfcbcc52f8"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "bytes": 68513,
+      "sha256": "5dbe77a1f490eaef5b38cac2a0033082aa14e17a2cc2c0bf0e48386e252b4967"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+      "bytes": 45892,
+      "sha256": "fa5c0fa436c388de3dda78b529472708ef71fd6ae7390b0c283a6a2e4f338988"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_title.ks",
+      "bytes": 22262,
+      "sha256": "9651c07304efbeb075ef5a38985db4151a9ce7789d35d289047035f436a33e03"
+    }
+  ],
+  "experimental_build": {
+    "exit_code": 0,
+    "so": {
+      "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+      "bytes": 98955048,
+      "sha256": "3aba079cb9906e12afa9e29d397a96f361ebf207c3591bb494798bd57b8ac78d"
+    },
+    "log": {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022s28a-gpt-review\\native-incremental-final.log"
+    },
+    "native_executed": false
+  },
+  "do_not_package_as_accepted_cpu_native": true,
+  "accepted_v35_cpu_native_sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999",
+  "gpu_enabled": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "parent_patch": "docs/t3-collab/R022-S28A-reviewed-production.patch"
+}

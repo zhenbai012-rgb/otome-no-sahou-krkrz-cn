@@ -1,0 +1,193 @@
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -5723,0 +5724,33 @@
++	// R022-S28A: one generation-scoped ticket for a real primary window Draw.
++	// It starts unproven; early return/exception leaves it rejected in the guard.
++	TsukiTitleGpu::iTitleGpu *draw_gpu = nullptr;
++	bool draw_ticket = false;
++	if(!Parent && Manager && target &&
++		static_cast<tTVPLayerManager *>(Manager)->IsWindowDrawTarget(target))
++	{
++		draw_gpu = TVPGetTitleGpu();
++		if(draw_gpu && draw_gpu->RootCaptureActive())
++		{
++			bool exposed_intersect = false;
++			tTVPRect observed_rect = r;
++			ParentRectToChildRect(observed_rect);
++			const tTVPComplexRect &exposed = GetExposedRegion();
++			tTVPComplexRect::tIterator ei = exposed.GetIterator();
++			while(ei.Step())
++			{
++				tTVPRect er(*ei);
++				if(TVPIntersectRect(&er, er, observed_rect)) { exposed_intersect = true; break; }
++			}
++			draw_ticket = draw_gpu->BeginRootDrawObservation(
++				target, static_cast<int>(DisplayType), Opacity,
++				InTransition, GetCacheEnabled() != 0,
++				static_cast<int>(GetVisibleChildrenCount()), exposed_intersect);
++		}
++	}
++	struct RootDrawScope
++	{
++		TsukiTitleGpu::iTitleGpu *gpu;
++		bool active;
++		~RootDrawScope() { if(active && gpu) gpu->EndRootDrawObservation(); }
++	} root_draw_scope{draw_gpu, draw_ticket};
++
+@@ -6024,0 +6058 @@
++	if(draw_ticket && draw_gpu) draw_gpu->CompleteRootDrawObservation();
+@@ -6077,0 +6112,4 @@
++	// R022-S28A: an in-place child write into the primary buffer cannot be
++	// proven to be recorded by the root ledger; reject this narrow path.
++	if(capture_root && title_gpu && bmp == UpdateBitmapForChild)
++		title_gpu->RejectRootDrawObservation("drawcompleted alias bmp");
+--- a/common/visual/tsuki_title_gpu.h
++++ b/common/visual/tsuki_title_gpu.h
+@@ -432,0 +433,9 @@
++    // R022-S28A: one real primary window Draw observation ticket.  It starts
++    // unproven and is closed by the Draw RAII scope.
++    virtual bool BeginRootDrawObservation(const void *target, int type, int opacity,
++                                          bool transition, bool cache_enabled,
++                                          int visible_children, bool exposed_intersect) = 0;
++    virtual void CompleteRootDrawObservation() = 0;
++    virtual void EndRootDrawObservation() = 0;
++    virtual void RejectRootDrawObservation(const char *reason) = 0;
++    virtual bool RootDrawObservationPassed(const void *target, uint64_t generation) const = 0;
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -284 +284,4 @@
+-            if (closure_ok)
++            bool frame_gpu_ok = false;
++            if (closure_ok &&
++                DrawObs.completed && !DrawObs.rejected &&
++                RootDrawObservationPassed(closure.TargetBuffer(), RootGeneration))
+@@ -297 +300,2 @@
+-                    if (!consumed)
++                    frame_gpu_ok = consumed && Render.SessionValid;
++                    if (!frame_gpu_ok)
+@@ -312 +316 @@
+-                RootLedger.MarkIncomplete("root frame closure rejected");
++                RootLedger.MarkIncomplete("root frame closure/draw path rejected");
+@@ -320 +324 @@
+-            GpuReady = false;
++            GpuReady = frame_gpu_ok;
+@@ -328 +332,2 @@
+-            return false;
++            DrawObs = RootDrawEvidence{};
++            return frame_gpu_ok;
+@@ -520,3 +525 @@
+-        // A geometrically complete ledger does not prove every real primary
+-        // Draw branch was observed. Keep the real path closed until attested.
+-        RootLedger.MarkIncomplete("primary Draw path observation not yet proven");
++        DrawObs = RootDrawEvidence{};
+@@ -525,0 +529,61 @@
++
++    bool BeginRootDrawObservation(const void *target, int type, int opacity,
++                                  bool transition, bool cache_enabled,
++                                  int visible_children, bool exposed_intersect) override
++    {
++        if (!Active || !RootCapture) return false;
++        if (!target || DrawObs.active ||
++            (DrawObs.generation && DrawObs.generation != RootGeneration) ||
++            (DrawObs.target && DrawObs.target != target))
++        {
++            DrawObs.rejected = true;
++            RootLedger.MarkIncomplete("primary Draw target/generation/nesting rejected");
++            return false;
++        }
++        // Frame-wide rejection, target identities and completed count are sticky.
++        DrawObs.active = true;
++        DrawObs.completed = false;
++        DrawObs.segment_seen = false;
++        DrawObs.generation = RootGeneration;
++        DrawObs.target = target;
++        DrawObs.supported = type == 1 && opacity == 255 && !transition &&
++                            !cache_enabled && visible_children > 0 && !exposed_intersect;
++        DrawObs.exposed_intersect = exposed_intersect;
++        if (!DrawObs.supported)
++        {
++            DrawObs.rejected = true;
++            RootLedger.MarkIncomplete("unsupported primary Draw path");
++        }
++        return true;
++    }
++    void CompleteRootDrawObservation() override
++    {
++        if (!DrawObs.active) return;
++        if (DrawObs.supported && DrawObs.segment_seen && !DrawObs.rejected && !RootSegments.Current())
++        {
++            DrawObs.completed = true;
++            ++DrawObs.completed_count;
++        }
++    }
++    void EndRootDrawObservation() override
++    {
++        if (!DrawObs.active) return;
++        if (!DrawObs.completed)
++        {
++            DrawObs.rejected = true;
++            RootLedger.MarkIncomplete("primary Draw did not complete");
++        }
++        DrawObs.active = false;
++    }
++    void RejectRootDrawObservation(const char *reason) override
++    {
++        DrawObs.rejected = true;
++        DrawObs.reason = reason ? reason : "rejected";
++        RootLedger.MarkIncomplete(DrawObs.reason);
++        Stats.capture_incomplete++;
++    }
++    bool RootDrawObservationPassed(const void *target, uint64_t generation) const override
++    {
++        return !DrawObs.active && DrawObs.completed_count > 0 && !DrawObs.rejected &&
++               DrawObs.generation == generation && DrawObs.buffer_target == target;
++    }
+@@ -532,0 +597,7 @@
++        if (!DrawObs.active || DrawObs.generation != RootGeneration ||
++            (DrawObs.buffer_target && DrawObs.buffer_target != target))
++        {
++            DrawObs.rejected = true;
++            RootLedger.MarkIncomplete("segment outside observed primary Draw or buffer changed");
++            return false;
++        }
+@@ -548,0 +620,2 @@
++        DrawObs.buffer_target = target;
++        DrawObs.segment_seen = true;
+@@ -703,0 +777 @@
++        Armed = false;
+@@ -709,0 +784,5 @@
++        DrawObs = RootDrawEvidence{};
++        GpuReady = false;
++        Replayed = false;
++        Render.ResetSession();
++        NeedFullRedraw = true;
+@@ -725,0 +805 @@
++        DrawObs = RootDrawEvidence{};
+@@ -731,0 +812 @@
++        Replayed = false;
+@@ -809,0 +891,15 @@
++    struct RootDrawEvidence
++    {
++        bool active = false;
++        bool supported = false;
++        bool completed = false;
++        bool rejected = false;
++        bool exposed_intersect = false;
++        bool segment_seen = false;
++        uint64_t generation = 0;
++        const void *target = nullptr; // window drawable identity
++        const void *buffer_target = nullptr; // distinct reusable strip bitmap
++        uint32_t completed_count = 0;
++        const char *reason = nullptr;
++    };
++    RootDrawEvidence DrawObs;
+--- a/tsuki-krkr-audit/krkr/system/qlie_abmp.ks
++++ b/tsuki-krkr-audit/krkr/system/qlie_abmp.ks
+@@ -291 +291,2 @@
+-   if(typeof global.Layer.qlieTitleGpuAbort=="function")global.Layer.qlieTitleGpuAbort();
++   var gab=void;try{gab=global.Layer.qlieTitleGpuAbort;}catch(e2){gab=void;}
++   if(gab!==void){try{gab();}catch(e3){global.Debug.message("TITLE_GPU_ABORT_FAIL "+e3);}}
+@@ -330 +331,2 @@
+-   if(typeof global.Layer.qlieTitleGpuAbort=="function")global.Layer.qlieTitleGpuAbort();
++   var gab=void;try{gab=global.Layer.qlieTitleGpuAbort;}catch(e2){gab=void;}
++   if(gab!==void){try{gab();}catch(e3){global.Debug.message("TITLE_GPU_ABORT_FAIL "+e3);}}

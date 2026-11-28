@@ -1,0 +1,49 @@
+{
+  "verdict": "ACCEPT_HOOK_SOURCE_AFTER_PARENT_IDENTITY_AND_STICKY_FIX_CANDIDATE_PENDING",
+  "source_bound_methods_sha256": "02aded20219bc982c74418e3df9a452831761436c338611106a2519d7a299ff1",
+  "control_extraction_executed": true,
+  "current_native_window_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "formal_config_restored_sha256": "8eaa7d1e0931ae48b1e50e0dd222823752c915b83723c1a89ecc11e8eba715dd",
+  "production_patch": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S28A-reviewed-production.patch",
+    "bytes": 8255,
+    "sha256": "5373a5c1c7544f182197568dbcea46ee13a887630e680bde5dd65ab4c56b1eef",
+    "apply": "git -c core.autocrlf=false apply --unidiff-zero -p1",
+    "forward_reverse_exact": true
+  },
+  "files": [
+    {
+      "name": "common/visual/LayerIntf.cpp",
+      "before_sha256": "958ea43b2ea74bc4997a0b0cc286f1f888f862ad2789fd4466d86a04f9e5f9a1",
+      "after_sha256": "f9023e8dfadc81195def65fcb4b60a28613b6d293927c7d1d3599240004678d7",
+      "after_path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp"
+    },
+    {
+      "name": "common/visual/tsuki_title_gpu.h",
+      "before_sha256": "63b4acfdb463fb8fe3a07d2079c3a602bafd923c2f339673416d4078526c40ff",
+      "after_sha256": "7d1a695162796fd8703070c8f37d57d2469e3ba708d38fec70ab003b5517c6b9",
+      "after_path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h"
+    },
+    {
+      "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "before_sha256": "45980d0b4301e2e53ca0f24bdb915ebcfcbad32060b82adb4403f36b6d71c357",
+      "after_sha256": "5dbe77a1f490eaef5b38cac2a0033082aa14e17a2cc2c0bf0e48386e252b4967",
+      "after_path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp"
+    },
+    {
+      "name": "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+      "before_sha256": "568a212d7ca8152b800743ddc6cb90349dd3542145ca85e2fd6ef3e855f116e5",
+      "after_sha256": "fa5c0fa436c388de3dda78b529472708ef71fd6ae7390b0c283a6a2e4f338988",
+      "after_path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks"
+    }
+  ],
+  "parent_native_build": {
+    "exit_code": 0,
+    "so": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+    "bytes": 98955048,
+    "sha256": "3aba079cb9906e12afa9e29d397a96f361ebf207c3591bb494798bd57b8ac78d",
+    "log": "D:\\Projects\\tsuki-otome\\.local\\r022s28a-gpt-review\\native-incremental-final.log"
+  }
+}

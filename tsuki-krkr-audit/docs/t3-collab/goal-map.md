@@ -1,5 +1,7 @@
 # 目标映射与证据边界
 
+S28A真实挂接源码经GPT修身份比较/跨条带sticky失败后有限接受，当前native已增量构建，窗口/Android未运行；无APK。S28B直接用预编译库的隔离升级打包，避免重配CMake；明确未GPU替代的affine叶作为CPU fallback，不伪装GPU raster，projected仍用原纹理。实验开关默认关，实际省CPU/手机收益尚未完成。以S28A-review及S28B-task/state为准。
+
 用户最新改为成品优先、验证并入实现，减少GPT往返。S28无生产改动不算完成；S28A已具体指定窄真实Draw支持/拒绝点，接安全GPU呈现与可玩候选准备，不再只列分支或做helper轮。CPU暂保留使候选安全，不能把双算GPU呈现当提速；默认false、画质/RGBA目标不变。以product-first决定、S28-review/S28A-task及state为准。
 
 当前S27只有闭合形状+摘取真实Finish控制体有限接受：GPT补90条带1280×720完整RGBA，修初始化/消费失败/GL首次状态，恢复未证明真实Draw保护。不是窗口通过。S28必须接真实primary Draw进入/完成/拒绝证据到Finish，不能再只添helper或纯补测。GPU false/CPU继续，整标题/Android/性能/候选仍未验收，以S27-review/S28-task及state为准。

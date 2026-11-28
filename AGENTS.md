@@ -11,6 +11,8 @@
 
 ## 当前主线（2026-11-26）
 
+**S28A挂接源码修后接受/候选未完成：GPT修window与bitmap误比、每条Draw洗掉失败、exposed坐标、Abort disarm；窄真实方法体/增量编译通过，当前实验库3aba079c…。公共probe配置已精确恢复原hash。S28B改用隔离Java/资源+预编译native升级流程，不修无关CMake/json；code37，独立标题GPU开关默认关。明确CPU affine fallback可常规上传但不计GPU raster，projected必须原纹理payload。仍需真正省CPU后才称提速。writer以state为准，同DSH上下文；权威S28A-review/精确patch、S28B-task。以下历史。**
+
 **用户最新要求成品优先、减少验证往返：S28只交分支报告无生产修改，不算完成；GPT已指定S28A实际Draw入口RAII/opaque无cache无transition重叠路径、exposed相交拒绝和alias回调拒绝，再接安全GPU呈现/可玩升级准备。验证并入实现，复用已有证据，非阻断角落known limitation；CPU保留阶段不宣称提速，GPU默认false。writer以state为准，同DSH上下文。权威product-first决定、S28-review及S28A-task。以下历史。**
 
 **R022-S27仅闭合形状/摘取Finish有限接受：GPT补90条带完整RGBA，修私有面未初始化/忽略消费结果/首次GL状态恢复/失败旧描述，并恢复真实Draw未证明保护。原DSH未挂未知路径拒绝就去incomplete，不接受真实窗口完成。S28只接真实primary Draw进入/完成/拒绝的当代证据并绑定Finish，不能只交helper。writer以state为准，同DSH上下文；GPU false/CPU继续，无Android/性能/APK。权威S27-review/GPT patch/evidence/build、S28-task。以下历史。**
