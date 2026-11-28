@@ -288,7 +288,8 @@ global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
    // A failed registration must not consume an extra node index: the same
    // node id is rasterized by the original CPU path below.
    owner.titleGpuActive=false;global.QABMP.titleGpuFailed=true;global.QABMP.titleGpuArmed=0;
-   if(typeof global.Layer.qlieTitleGpuAbort=="function")global.Layer.qlieTitleGpuAbort();
+   var gab=void;try{gab=global.Layer.qlieTitleGpuAbort;}catch(e2){gab=void;}
+   if(gab!==void){try{gab();}catch(e3){global.Debug.message("TITLE_GPU_ABORT_FAIL "+e3);}}
    l.qSignature=void;l.qSource=void;
   }
  }
@@ -327,7 +328,8 @@ global.QABMP.emitQuad=function(owner,src,rect,mat,opacity,blend,dst){
   if(gok==2)owner.gpuPetalRecorded=(owner.gpuPetalRecorded||0)+1;
   else if(gok!=1){
    owner.titleGpuActive=false;global.QABMP.titleGpuFailed=true;global.QABMP.titleGpuArmed=0;
-   if(typeof global.Layer.qlieTitleGpuAbort=="function")global.Layer.qlieTitleGpuAbort();
+   var gab=void;try{gab=global.Layer.qlieTitleGpuAbort;}catch(e2){gab=void;}
+   if(gab!==void){try{gab();}catch(e3){global.Debug.message("TITLE_GPU_ABORT_FAIL "+e3);}}
    l.qSignature=void;l.qSource=void;
   }
  }
