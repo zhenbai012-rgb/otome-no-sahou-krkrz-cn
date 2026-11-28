@@ -8,9 +8,9 @@
   "parent_thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3",
   "roles": {
     "spec_review": "codex:gpt-6.1-sol/high",
-    "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
+    "implementation": "antigravity:gemini-4-hydrogen/high"
   },
-  "phase": "product_first_S28F1_owned_destination_prepared",
+  "phase": "S28F1_gemini_prepared",
   "dispatch_client_request_id": "tsuki-R022-S28F1-owned-layer-materialize-dsh-flash1017",
   "current_round": "R022-S28F1",
   "active_writer_task": null,
@@ -1617,10 +1617,10 @@
   "planned_enabled": false,
   "old_performance_data_valid": false,
   "android_device_verified_this_work": false,
-  "next_action": "Implement owned and revalidated TJS Layer destination plus original-kernel CPU materialization, attach to real projected registration with code2; then single recovery entry and real raster defer.",
+  "next_action": "User requested concise F1 task to Gemini; implement owned Layer/materialization only, then GPT review.",
   "round": "R022-S28F1",
-  "task_path": "docs/t3-collab/R022-S28F1-task-dsh-2026-11-28.md",
-  "report_path": "docs/t3-collab/R022-S28F1-report-2026-11-28.md",
+  "task_path": "docs/t3-collab/R022-S28F1-task-gemini-2026-11-28.md",
+  "report_path": "docs/t3-collab/R022-S28F1-Gemini-report-2026-11-28.md",
   "review_path": "docs/t3-collab/R022-S28F-review-2026-11-28.md",
   "baseline_commit": "7aabccc0c2a70a1a97f03d124b8c6d9f9267663c",
   "candidate_commit": "2f1e5db0e80719c3db36a16b93ee0acdd759fcf7",
@@ -1821,17 +1821,14 @@
     "legacy_round_budget_superseded_by_small_task_policy": true
   },
   "previous_dispatch_client_request_id": "tsuki-R021-final-title-direct-GPU-dsh-flash1017",
-  "updated_at_utc": "2026-11-28T10:11:54.046983+00:00",
+  "updated_at_utc": "2026-11-28T15:15:15.109840+00:00",
   "dispatch_intent": {
-    "round": "R022-S28F1",
-    "clientRequestId": "tsuki-R022-S28F1-owned-layer-materialize-dsh-flash1017",
-    "created_at_utc": "2026-11-28T10:11:54.046983+00:00",
-    "source_baseline_commit": "9dba0473757983e26a3fd06359c3c6d0e87f5eec",
+    "round": "R022-S28F1-Gemini",
+    "clientRequestId": "tsuki-S28F1-gemini-owned-layer-20261128",
+    "created_at_utc": "2026-11-28T15:15:15.109840+00:00",
     "status": "prepared",
-    "method": "t3_thread_send",
-    "freshContext": false,
-    "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
-    "task_sha256": "28ccaf733116599709dca2a37dac7be098ce763e429a0296fc957225f6d228f6"
+    "method": "delegate_task",
+    "task_sha256": "674b6f22adf3ef3e8e191cbe94098b61cc47dc8b7b67643b8c9df37f551f63f9"
   },
   "execution_policy": {
     "source": "docs/t3-collab/USER-DECISION-2026-11-27-small-tasks.md",
@@ -1858,7 +1855,11 @@
     "validation_mode": "targeted_product_critical_checks_reuse_accepted_evidence",
     "parent_review_scope": "core_diff_actual_hit_pixels_fallback_candidate_identity",
     "batch_interface_details_in_same_turn": true,
-    "cpu_affine_retained_fallback": "Explicit CPU-retained affine nodes may upload normally and must be counted separately; projected missing payload remains rejected; no GPU readback bridge."
+    "cpu_affine_retained_fallback": "Explicit CPU-retained affine nodes may upload normally and must be counted separately; projected missing payload remains rejected; no GPU readback bridge.",
+    "auto_dispatch_enabled": false,
+    "user_manual_takeover": false,
+    "current_implementation_provider": "antigravity",
+    "resume_scope": "F1_Gemini_implementation_and_GPT_review"
   },
   "dispatch_history": [
     {
@@ -1887,21 +1888,18 @@
   "next_prepared_task": "docs/t3-collab/R022-S28F1-task-dsh-2026-11-28.md",
   "last_completed_task_id": "node:delegated-task:command%3Amcp%3Ae24a5d62-9ff5-4afb-a25b-4fa7e51f1716%3Athread-send%3Atsuki-R022-S28F-first-real-deferred-projected-dsh-flash1017",
   "prepared_next": {
-    "round": "R022-S28F1",
-    "parent_round": "R022-S28F",
-    "kind": "production_owned_destination_materialize",
+    "round": "R022-S28F1-Gemini",
+    "task": "docs/t3-collab/R022-S28F1-task-gemini-2026-11-28.md",
     "status": "prepared_not_dispatched",
-    "task": "docs/t3-collab/R022-S28F1-task-dsh-2026-11-28.md",
-    "source_baseline_commit": "9dba0473757983e26a3fd06359c3c6d0e87f5eec",
-    "source_manifest": "docs/t3-collab/R022-S28F1-before-manifest.json",
-    "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
-    "reuse_context": true,
-    "requested_provider": "deepseek-harness",
-    "requested_driver": "acpRegistry",
-    "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
-    "executed_model": null
+    "requested_provider": "antigravity",
+    "requested_model": "gemini-4-hydrogen",
+    "requested_options": {
+      "thought_level": "high"
+    },
+    "source_manifest": "docs/t3-collab/R022-S28F1-Gemini-before.json"
   },
   "task_baseline_commit": "9dba0473757983e26a3fd06359c3c6d0e87f5eec",
   "resume_record": "docs/t3-collab/RESUME-2026-11-28-S18.md",
-  "current_native_source_manifest": "docs/t3-collab/R022-S28E1-reviewed-native-manifest.json"
+  "current_native_source_manifest": "docs/t3-collab/R022-S28E1-reviewed-native-manifest.json",
+  "handoff": "docs/t3-collab/HANDOFF-2026-11-28-manual-takeover.md"
 }
