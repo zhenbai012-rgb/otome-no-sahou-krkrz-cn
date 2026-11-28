@@ -1,0 +1,81 @@
+{
+  "apk": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\deliver\\merged-r042\\TsukiOtome-Android-0.3.27-r042-merged-Upgrade.apk",
+  "sha256": "96bc5a779464217140969f1dffe52fb2404f98f71ca70b4f03a05bee775348f8",
+  "bytes": 46223157,
+  "version_code": 59,
+  "version_name": "0.3.27-r042-merged",
+  "base_apk": "E:\\tsuki-r022-s28d-1\\TsukiOtome-Android-0.3.6-r022-s28d-Upgrade.apk",
+  "base_sha256": "9604e5674cf1d0a99a8fe775ec0d6fd7aca4f5bfb839a4ef046767e9801c2c45",
+  "source_zip": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\deliver\\credit-sysvoice-r042.zip",
+  "source_zip_sha256": "d608c749b9fb2ba4bd70f327a473d064bb255713e887ebb72a80d07282cb4105",
+  "changed_patch_entries": [
+    "system/config.ks",
+    "system/qlie_sysvoice.ks",
+    "system/source_config.ks",
+    "system/tsuki_accept_config.tjs"
+  ],
+  "unchanged_patch_entries": 871,
+  "patch_sha256": "d6a580562054022848b124c675ff127d7bc57b27c547895bb3cb1c0c3d6966a8",
+  "patch_bytes": 8225464,
+  "patch_entries": 875,
+  "voices": 24,
+  "credit": "移植：kdktheworld1",
+  "dex_native_resources_identical_to_code38": true,
+  "restored_engine_assets_from_v34": [
+    "assets/SysInitScript.tjs",
+    "assets/config.cf",
+    "assets/elements_basic.ttf",
+    "assets/gamecontrollerdb.txt",
+    "assets/messages-chs.json",
+    "assets/messages-cht.json",
+    "assets/messages-en.json",
+    "assets/messages.json",
+    "assets/notoemoji-regular.ttf",
+    "assets/notosansjp-regular.otf",
+    "assets/optiondesc-chs.json",
+    "assets/optiondesc-cht.json",
+    "assets/optiondesc-en.json",
+    "assets/optiondesc.json",
+    "assets/roboto-regular.ttf",
+    "assets/licenses/Migration-Source.zip"
+  ],
+  "first_ks_existing_sysvoice_call_reused": true,
+  "all_packaged_entries_readback": true,
+  "signature_verified": true,
+  "signing_cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+  "alignment_16kb_verified": true,
+  "android_verified": false,
+  "host_smoke": {
+    "ok": true,
+    "exit_code": 0,
+    "host_only": true,
+    "android_verified": false,
+    "muted": true,
+    "packaged_patch": true,
+    "log": "D:\\Dev\\TsukiAndroid\\r042-merged-smoke\\stdout.txt",
+    "scope": "startup, config credit visibility/cleanup, real system voice decode/play",
+    "reused_same_patch_sha256": "d6a580562054022848b124c675ff127d7bc57b27c547895bb3cb1c0c3d6966a8"
+  },
+  "requires_existing_v34_media": true,
+  "standalone_complete_apk": false,
+  "gpu_default": false,
+  "gpu_cpu_skip_implemented": false,
+  "encoding_note": "Delivery data table is UTF-8 despite README; both scripts normalized to UTF-16LE BOM.",
+  "device_smoke": {
+    "serial": "4938daea",
+    "model": "2201123C",
+    "android": "15",
+    "usb_install": true,
+    "normal_title": true,
+    "config_credit_visible": true,
+    "system_voice_default_none_silence_observed": true,
+    "screenshots": [
+      "device/normal-title.png",
+      "device/config-credit.png"
+    ],
+    "limits": [
+      "No role unlock/save values modified on device; real voice decode/play checked by muted host only.",
+      "Not Android16/Xiaomi14 verification."
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\tsuki_title_gpu.h",
+      "sha256": "c40c7fa58980c6db8d1dfe763d46289ba80da3d7d116335aab82cd5c6bbb377e"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\LayerIntf.cpp",
+      "sha256": "cf074a9c0f8f2a69f82fdec90eda650333185d137c8e7a8e1f1ab763fba2a049"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "sha256": "101f0e2dd844c4bc93eed3f0f46e9898d43dc1aff3ef7e9a415b34d036d9296e"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\qlie_abmp.ks",
+      "sha256": "fa5c0fa436c388de3dda78b529472708ef71fd6ae7390b0c283a6a2e4f338988"
+    }
+  ]
+}

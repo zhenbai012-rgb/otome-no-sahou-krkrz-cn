@@ -1,0 +1,358 @@
+diff --git a/common/visual/tsuki_title_gpu.h b/common/visual/tsuki_title_gpu.h
+index b26e9b5..24cada0 100644
+--- a/common/visual/tsuki_title_gpu.h
++++ b/common/visual/tsuki_title_gpu.h
+@@ -12,6 +12,7 @@
+ #include <algorithm>
+ #include <cmath>
+ #include <cstdint>
++#include <memory>
+ #include <vector>
+ 
+ class tTVPBaseBitmap;
+@@ -351,6 +352,15 @@ struct ProjectedLayerAssociation
+     uint64_t generation = 0;
+ };
+ 
++struct ProjectedLeaf;
++class ProjectedDestination
++{
++public:
++    virtual ~ProjectedDestination() = default;
++    virtual bool Valid(const ProjectedLeaf &, uint64_t generation) const = 0;
++    virtual bool Materialize(const ProjectedLeaf &, const tTVPBaseBitmap *, uint64_t generation) = 0;
++};
++
+ struct ProjectedLeaf
+ {
+     const tTVPBaseBitmap *src = nullptr;
+@@ -362,6 +372,7 @@ struct ProjectedLeaf
+     int opacity = 255, blend = 0;
+     uint64_t generation = 0;
+     ProjectedLayerAssociation layer_origin;
++    std::shared_ptr<ProjectedDestination> destination_owner;
+ };
+ 
+ // Numeric/descriptor validation only.  Bitmap extents are checked by the
+@@ -419,9 +430,11 @@ public:
+                                int left, int top, int right, int bottom,
+                                int opacity, int blend) = 0;
+     // R022-S05: records a real projected leaf for the current generation.
+-    // Returns 2 = accepted/recorded but NOT GPU-replaced; the caller must keep
+-    // the original CPU raster.  No draw/order/replay list is produced here.
++    // Returns 2 for eager CPU, 3 only with an owned validated destination and
++    // complete deferred materialization/repaint support. 0 rejects the entry.
+     virtual int RegisterProjectedLeaf(const ProjectedLeaf &leaf) = 0;
++    virtual void PrepareCpuRead(const tTVPBaseBitmap *) {}
++    virtual bool TakeCpuRedraw() { return false; }
+     // Records every ordered primary-leaf draw, including unsupported types.
+     virtual void SubmitLayer(tTVPBaseBitmap *bmp, const tTVPRect &dest,
+                              const tTVPRect &clip, int type, int opacity,
+diff --git a/common/visual/LayerIntf.cpp b/common/visual/LayerIntf.cpp
+index 0eac5da..a976ff4 100644
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -22,6 +22,7 @@
+ #include "LayerIntf.h"
+ #include "MsgIntf.h"
+ #include "LayerBitmapIntf.h"
++#include "tsuki_title_projected_destination.h"
+ #include "LayerTreeOwner.h"
+ #include "GraphicsLoaderIntf.h"
+ #include "StorageIntf.h"
+@@ -5294,6 +5295,10 @@ void tTJSNI_BaseLayer::BltImage(tTVPBaseBitmap *dest, tTVPLayerType destlayertyp
+ 	tjs_int desty, tTVPBaseBitmap *src, const tTVPRect &srcrect,
+ 	tTVPLayerType drawtype, tjs_int opacity)
+ {
++	if(auto *gpu = TVPGetTitleGpu()) {
++		int dx = 0, dy = 0, type = 0;
++		if(!gpu->RootTargetCoordinates(dest, dx, dy, type)) gpu->PrepareCpuRead(src);
++	}
+ 	// draw src to dest according with layer type
+ /*
+ 	// do the effect
+@@ -5494,6 +5499,8 @@ void tTJSNI_BaseLayer::BltImage(tTVPBaseBitmap *dest, tTVPLayerType destlayertyp
+ void tTJSNI_BaseLayer::DrawSelf(tTVPDrawable *target, tTVPRect &pr,
+ 	tTVPRect &cr)
+ {
++	if(auto *gpu = TVPGetTitleGpu())
++		if(!gpu->RootCaptureActive()) gpu->PrepareCpuRead(MainImage);
+ 	if(!MainImage)
+ 	{
+ 		if(DisplayType == ltOpaque)
+@@ -5564,6 +5571,7 @@ void tTJSNI_BaseLayer::CopySelfForRect(tTVPBaseBitmap *dest, tjs_int destx, tjs_
+ 	int root_dx = 0, root_dy = 0, root_type = 0;
+ 	title_gpu = TVPGetTitleGpu();
+ 	capture_root = title_gpu && title_gpu->RootTargetCoordinates(dest, root_dx, root_dy, root_type);
++	if(title_gpu && !capture_root) title_gpu->PrepareCpuRead(MainImage);
+ 
+ 	// copy self image to the target
+ 	tTVPRect cr = srcrect;
+@@ -6158,6 +6166,7 @@ void tTJSNI_BaseLayer::DrawCompleted(const tTVPRect &destrect,
+ 						title_gpu->CaptureRootCopy(bmp, UpdateBitmapForChild, db, logical, sr,
+ 							static_cast<int>(type), opacity, root_type);
+ 					}
++					if(title_gpu && !capture_root) title_gpu->PrepareCpuRead(bmp);
+ 					UpdateBitmapForChild->CopyRect(
+ 						r.left - UpdateOfsX, r.top - UpdateOfsY,
+ 						bmp, sr);
+@@ -7999,8 +8008,10 @@ TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuQuad)
+ 	leaf.layer_origin.parent_is_binder = parent && parent->GetType() == ltBinder;
+ 	leaf.layer_origin.grandparent_type = grandparent ? static_cast<int>(grandparent->GetType()) : 0;
+ 	leaf.layer_origin.grandparent_absolute = grandparent ? grandparent->GetAbsoluteOrderIndex() : -1;
++	try { leaf.destination_owner = std::make_shared<TsukiTitleGpu::OwnedProjectedDestination>(*param[0], dest); }
++	catch(...) { leaf.destination_owner.reset(); }
+ 	const int status = g->RegisterProjectedLeaf(leaf);
+-	if(result) *result = status == 2 ? 2 : 0;
++	if(result) *result = (status == 2 || status == 3) ? status : 0;
+ 	return TJS_S_OK;
+ }
+ TJS_END_NATIVE_STATIC_METHOD_DECL(qlieTitleGpuQuad)
+@@ -8018,7 +8029,7 @@ TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuStats)
+ {
+ 	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
+ 	iTJSDispatch2 *array = TJSCreateArrayObject();
+-	for(int i = 0; i < 21; ++i)
++	for(int i = 0; i < 25; ++i)
+ 	{
+ 		tTJSVariant value(g ? g->Stat(i) : 0);
+ 		array->PropSetByNum(TJS_MEMBERENSURE, i, &value, array);
+diff --git a/common/visual/LayerIntf.h b/common/visual/LayerIntf.h
+index 221ad00..efb4c5f 100644
+--- a/common/visual/LayerIntf.h
++++ b/common/visual/LayerIntf.h
+@@ -459,6 +459,9 @@ private:
+ 	void ImageLayerSizeChanged(); // called from geographical management
+ public:
+ 	tTVPBaseBitmap * GetMainImage() { ApplyFont(); return MainImage; }
++	// Synchronous repaint inside the current completion; no new onPaint,
++	// timer, transition clock or script event is dispatched.
++	void RedrawCurrentFrameForGpuFallback(tTVPDrawable *target, const tTVPRect &rect) { Draw(target, rect, false); }
+ 	tTVPBaseBitmap * GetProvinceImage() { ApplyFont(); return ProvinceImage; }
+ 		// exporting of these two members is a bit dangerous
+ 		// in the manner of protecting
+diff --git a/sdl3/visual/SDLOGLDrawDevice.cpp b/sdl3/visual/SDLOGLDrawDevice.cpp
+index f055d7d..dec2353 100644
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -129,6 +129,7 @@ public:
+     {
+         ProjectedLeaf leaf;
+         std::shared_ptr<tTVPBaseBitmap> src_snapshot;
++        bool deferred = false, consumed = false;
+     };
+ 
+     struct TitleOp
+@@ -159,6 +160,8 @@ public:
+     void SetContext(iTVPGLContext *ctx)
+     {
+         if (ctx == Context) return;
++        MaterializeDeferred(false);
++        AllowDeferred = LastGpuFrame = false;
+         if (Context) Render.Release();
+         Context = ctx;
+         Armed = false;
+@@ -183,6 +186,10 @@ public:
+ 
+     void ArmNextFrame() override
+     {
++        // A TJS tick may be superseded without a window completion.
++        // Only already consumed GPU nodes may be replaced without CPU work.
++        MaterializeDeferred(true);
++        AllowDeferred = LastGpuFrame && Render.SessionValid;
+         PendingPetals.clear();
+         ActivePetals.clear();
+         PendingProjected.clear();
+@@ -396,6 +403,18 @@ public:
+                 Stats.finish_cpu_fallback++;
+                 if (Stats.last_fallback_reason == 0) Stats.last_fallback_reason = 4;
+             }
++            LastGpuFrame = frame_gpu_ok;
++            if (frame_gpu_ok) {
++                for(auto &entry : DeferredNodes) {
++                    auto &rec = entry.second;
++                    if(rec.leaf.generation == ProjectedGeneration && !rec.consumed) {
++                        rec.consumed = true; ++DeferredGpuSkipped;
++                    }
++                }
++            } else if(!DeferredNodes.empty()) {
++                MaterializeDeferred(false);
++                CpuRedrawRequired = true;
++            }
+             GpuReady = frame_gpu_ok;
+             Replayed = false;
+             Ops.clear();
+@@ -482,9 +501,36 @@ public:
+         if (Active) ActiveProjected.push_back(rec);
+         else PendingProjected.push_back(rec);
+         Stats.projecteds++;
++        if(AllowDeferred && rec.leaf.destination_owner && DeferredNodes.size() < 4096) {
++            try {
++                if(rec.leaf.destination_owner->Valid(rec.leaf, ProjectedGeneration)) {
++                    rec.deferred = true;
++                    DeferredNodes[leaf.dest] = rec;
++                    if(Active) ActiveProjected.back().deferred = true;
++                    else PendingProjected.back().deferred = true;
++                    ++DeferredRegistered;
++                    return 3;
++                }
++            } catch(...) { /* record-only keeps the eager CPU path */ }
++        }
+         return 2;
+     }
+ 
++    void PrepareCpuRead(const tTVPBaseBitmap *bitmap) override
++    {
++        auto it = DeferredNodes.find(bitmap);
++        if(it == DeferredNodes.end()) return;
++        MaterializeOne(it->second);
++        DeferredNodes.erase(it);
++        if(Active) {
++            RootLedger.MarkIncomplete("deferred node read outside primary strip");
++            CpuRedrawRequired = true;
++        }
++    }
++    bool TakeCpuRedraw() override {
++        bool result = CpuRedrawRequired; CpuRedrawRequired = false; return result;
++    }
++
+     void SubmitLayer(tTVPBaseBitmap *bmp, const tTVPRect &dest,
+                      const tTVPRect &clip, int type, int opacity, int target_type) override
+     {
+@@ -874,6 +920,8 @@ public:
+ 
+     void Abort() override
+     {
++        MaterializeDeferred(false);
++        AllowDeferred = LastGpuFrame = false;
+         Armed = false;
+         Failed = true;
+         Active = false;
+@@ -898,6 +946,8 @@ public:
+ 
+     void EndSession() override
+     {
++        MaterializeDeferred(false);
++        AllowDeferred = LastGpuFrame = false;
+         Active = false;
+         Armed = false;
+         RootCapture = false;
+@@ -947,6 +997,10 @@ public:
+         case 18: return Stats.projected_gpu_ops;
+         case 19: return Stats.cpu_affine_ops;
+         case 20: return Stats.last_fallback_reason;
++        case 21: return DeferredRegistered;
++        case 22: return DeferredMaterialized;
++        case 23: return DeferredGpuSkipped;
++        case 24: return DeferredRejected;
+         default: return 0;
+         }
+     }
+@@ -966,6 +1020,24 @@ public:
+     }
+ 
+ private:
++    bool MaterializeOne(ProjectedRecord &rec) {
++        if(!rec.deferred) return true;
++        try {
++            if(rec.leaf.destination_owner && rec.leaf.destination_owner->Materialize(
++                rec.leaf, rec.src_snapshot.get(), rec.leaf.generation)) {
++                rec.deferred = false; ++DeferredMaterialized; return true;
++            }
++        } catch(...) {}
++        ++DeferredRejected;
++        return false; // invalid/rebound storage must never receive an old write
++    }
++    void MaterializeDeferred(bool unconsumed_only) {
++        for(auto it = DeferredNodes.begin(); it != DeferredNodes.end();) {
++            if(unconsumed_only && it->second.consumed) { ++it; continue; }
++            MaterializeOne(it->second);
++            it = DeferredNodes.erase(it);
++        }
++    }
+     class RootCaptureResolver : public TsukiTitleGpu::RootFrameSourceResolver
+     {
+     public:
+@@ -1061,6 +1133,9 @@ private:
+     std::vector<TitleOp> Ops;
+     std::unordered_map<const tTVPBaseBitmap *, PetalRecord> PendingPetals, ActivePetals;
+     std::vector<ProjectedRecord> PendingProjected, ActiveProjected;
++    std::unordered_map<const tTVPBaseBitmap *, ProjectedRecord> DeferredNodes;
++    bool AllowDeferred = false, LastGpuFrame = false, CpuRedrawRequired = false;
++    int DeferredRegistered = 0, DeferredMaterialized = 0, DeferredGpuSkipped = 0, DeferredRejected = 0;
+     uint64_t ProjectedGeneration = 0;
+     TsukiTitleGpuGl::Renderer Render;
+     TsukiTitleGpuFrame::FrameAssembler FrameAssembly;
+@@ -1639,6 +1714,16 @@ void TJS_INTF_METHOD tTVPSDLOGLDrawDevice::EndBitmapCompletion(iTVPLayerManager
+ 	if (!TextureInstance) return;
+ 	if (TVPTitleGpuFrameActive()) {
+ 		if (TVPTitleGpuFinish()) return; // retained on the GPU, zero readback
++		if (auto *gpu = TVPGetTitleGpu()) {
++			if (gpu->TakeCpuRedraw()) {
++				// Completion is still synchronous and no animation/event is
++				// re-sampled. Redraw the same native tree with materialized
++				// nodes before any texture is presented, even for unknown Draw.
++				tjs_int rw = 0, rh = 0; GetSrcSize(rw, rh);
++				if (auto *primary = manager->GetPrimaryLayer())
++					primary->RedrawCurrentFrameForGpuFallback(static_cast<tTVPLayerManager *>(manager), tTVPRect(0,0,rw,rh));
++			}
++		}
+ 		tTVPBaseBitmap *replay = TVPTitleGpuReplayTarget();
+ 		if (replay) {
+ 			tjs_int gw = 0, gh = 0;
+diff --git a/common/visual/tsuki_title_projected_destination.h b/common/visual/tsuki_title_projected_destination.h
+new file mode 100644
+index 0000000..8b98154
+--- /dev/null
++++ b/common/visual/tsuki_title_projected_destination.h
+@@ -0,0 +1,50 @@
++// The variant owns the dispatch closure, never the native Layer pointer.
++#pragma once
++#include "tsuki_title_gpu.h"
++#include "tsuki_qlie_quad.h"
++#include "LayerIntf.h"
++#include "LayerBitmapIntf.h"
++
++namespace TsukiTitleGpu {
++class OwnedProjectedDestination final : public ProjectedDestination {
++    tTJSVariant Owner;
++    const tTVPBaseBitmap *Identity;
++    const void *Pixels;
++    int Width, Height, Pitch;
++    bool Resolve(const ProjectedLeaf &leaf, uint64_t generation,
++                 tTJSNI_BaseLayer *&layer, tTVPBaseBitmap *&bitmap) const {
++        if (!generation || leaf.generation != generation || leaf.dest != Identity) return false;
++        auto closure = Owner.AsObjectClosureNoAddRef();
++        if (!closure.Object || closure.Object->IsValid(0, nullptr, nullptr, closure.ObjThis) != TJS_S_TRUE) return false;
++        if (closure.ObjThis && closure.ObjThis != closure.Object &&
++            closure.ObjThis->IsValid(0, nullptr, nullptr, closure.ObjThis) != TJS_S_TRUE) return false;
++        layer = nullptr;
++        if (TJS_FAILED(closure.Object->NativeInstanceSupport(TJS_NIS_GETINSTANCE,
++            tTJSNC_Layer::ClassID, reinterpret_cast<iTJSNativeInstance **>(&layer))) || !layer) return false;
++        bitmap = layer->GetMainImage();
++        return bitmap && bitmap == Identity && Width == leaf.right-leaf.left && Height == leaf.bottom-leaf.top &&
++            static_cast<int>(bitmap->GetWidth()) == Width && static_cast<int>(bitmap->GetHeight()) == Height &&
++            bitmap->GetPitchBytes() == Pitch && bitmap->GetScanLine(0) == Pixels;
++    }
++public:
++    OwnedProjectedDestination(const tTJSVariant &owner, tTVPBaseBitmap *bitmap)
++        : Owner(owner), Identity(bitmap), Pixels(bitmap->GetScanLineForWrite(0)),
++          Width(bitmap->GetWidth()), Height(bitmap->GetHeight()), Pitch(bitmap->GetPitchBytes()) {}
++    bool Valid(const ProjectedLeaf &leaf, uint64_t generation) const override {
++        tTJSNI_BaseLayer *layer = nullptr; tTVPBaseBitmap *bitmap = nullptr;
++        return Resolve(leaf, generation, layer, bitmap);
++    }
++    bool Materialize(const ProjectedLeaf &leaf, const tTVPBaseBitmap *source, uint64_t generation) override {
++        tTJSNI_BaseLayer *layer = nullptr; tTVPBaseBitmap *bitmap = nullptr;
++        if (!source || !Resolve(leaf, generation, layer, bitmap)) return false;
++        if (leaf.sx < 0 || leaf.sy < 0 || leaf.sw <= 0 || leaf.sh <= 0 ||
++            leaf.sx+leaf.sw > static_cast<int>(source->GetWidth()) ||
++            leaf.sy+leaf.sh > static_cast<int>(source->GetHeight())) return false;
++        TsukiQlieQuad(static_cast<uint8_t *>(bitmap->GetScanLineForWrite(0)), Pitch, Width, Height,
++            static_cast<const uint8_t *>(source->GetScanLine(0)), source->GetPitchBytes(),
++            source->GetWidth(), source->GetHeight(), leaf.sx, leaf.sy, leaf.sw, leaf.sh, leaf.local_quad);
++        layer->Update();
++        return true;
++    }
++};
++}

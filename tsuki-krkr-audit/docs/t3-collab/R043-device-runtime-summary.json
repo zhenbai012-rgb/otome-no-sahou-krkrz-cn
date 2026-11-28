@@ -1,0 +1,39 @@
+{
+  "serial": "4938daea",
+  "model": "2201123C",
+  "android": "15",
+  "gpu_runtime_hit": true,
+  "cpu_skip_implemented_in_installed_APK": false,
+  "performance_accepted": false,
+  "last_row": {
+    "tick_ms": "15068",
+    "enabled": "1",
+    "gpu_finish": "42",
+    "cpu_fallback": "0",
+    "reason": "0",
+    "projected_gpu_ops": "353",
+    "cpu_affine_ops": "966",
+    "uploads": "2165",
+    "upload_bytes": "980216428",
+    "draws": "2165",
+    "readbacks": "0",
+    "cpu_raster": "1710",
+    "cpu_resize": "697"
+  },
+  "rows_retained": 9,
+  "notes": [
+    "This CSV is cumulative frame counters, not FPS.",
+    "upload_bytes is signed 32-bit and wraps; do not infer bandwidth from it.",
+    "Full title RGBA/event equivalence has not been verified."
+  ],
+  "handoff_device_state": "code60 installed; titleGpu preference restored false; launcher left open",
+  "earlier_tool_observation": {
+    "gpu_finish": 399,
+    "cpu_fallback": 0,
+    "projected_gpu_ops": 5136,
+    "cpu_affine_ops": 7695,
+    "readbacks": 0,
+    "tick_ms": 57185,
+    "source": "parent exec output before later app restart; original long CSV overwritten by app restart, latest raw CSV retained separately"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "files": [
+    {
+      "repository": "native core",
+      "relative_path": "common/visual/tsuki_title_gpu.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\tsuki_title_gpu.h",
+      "before_sha256": "c40c7fa58980c6db8d1dfe763d46289ba80da3d7d116335aab82cd5c6bbb377e",
+      "after_sha256": "823cb18b85e445cc4459f13eec24e41d337a92dee412d115fcd5006732a600b9"
+    },
+    {
+      "repository": "native core",
+      "relative_path": "common/visual/LayerIntf.cpp",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\LayerIntf.cpp",
+      "before_sha256": "cf074a9c0f8f2a69f82fdec90eda650333185d137c8e7a8e1f1ab763fba2a049",
+      "after_sha256": "42f5b17fbc0aca0c4e3de6a69c2093e6487e48333e58a055495ab36a52f882b0"
+    },
+    {
+      "repository": "native core",
+      "relative_path": "common/visual/LayerIntf.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.h",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\LayerIntf.h",
+      "before_sha256": "8c31f50411b2ab18b41eded590465fdfc73a8c06bbdd9efef2416010e03ff4ee",
+      "after_sha256": "b27290c47f218088b013b27c3be74a6d6574155fc62354c2f6a707b2fedb1de4"
+    },
+    {
+      "repository": "native core",
+      "relative_path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "before_sha256": "101f0e2dd844c4bc93eed3f0f46e9898d43dc1aff3ef7e9a415b34d036d9296e",
+      "after_sha256": "f50f4a651868e9cd5feaf816749fa522de95f63e35d922ac482cef1dd7e31056"
+    },
+    {
+      "repository": "native core",
+      "relative_path": "common/visual/tsuki_title_projected_destination.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_projected_destination.h",
+      "new_file": true,
+      "after_sha256": "64b79576ec46a4e4d202662816602a6ee319ecc3c5429605836922fdcd889365"
+    },
+    {
+      "repository": "main",
+      "relative_path": "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\qlie_abmp.ks",
+      "before_sha256": "fa5c0fa436c388de3dda78b529472708ef71fd6ae7390b0c283a6a2e4f338988",
+      "after_sha256": "0cd18865114c9ca1f07d1ed1c805498dd097c98fac5804c002b8785e1a3b0150"
+    },
+    {
+      "repository": "main",
+      "relative_path": "tsuki-krkr-audit/krkr/system/qlie_title.ks",
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_title.ks",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\qlie_title.ks",
+      "before_sha256": "7698ca6235e756be2357b1f28cb0121ada4ffe2ace7155298cc27d98ea4adac5",
+      "after_sha256": "d6bc38fd116c0b010ce195d7905068ea74ec928357a1427192ab70e5e8c84d59"
+    }
+  ],
+  "native_compile_link_exit": 0,
+  "validation_status": "R044_UNTESTED_NOT_ACCEPTED",
+  "native_build_log": "D:\\Projects\\tsuki-otome\\.local\\r043-gpu-device\\r044-native-build.log",
+  "handoff_at_utc": "2026-11-28T16:15:28.921650+00:00"
+}

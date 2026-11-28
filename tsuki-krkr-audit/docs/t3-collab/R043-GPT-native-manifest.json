@@ -1,0 +1,73 @@
+{
+  "files": [
+    {
+      "relative_path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r043-gpt-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "before_sha256": "f9deb87e26a7bfbbc110a1f9ebc7d6425ebef87cb5b54015e05f942fe6a3f3f7",
+      "after_sha256": "101f0e2dd844c4bc93eed3f0f46e9898d43dc1aff3ef7e9a415b34d036d9296e",
+      "bytes": 76580,
+      "r043_source_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp"
+    },
+    {
+      "relative_path": "common/visual/LayerIntf.cpp",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r043-gpt-before\\common\\visual\\LayerIntf.cpp",
+      "before_sha256": "a58d77f03638543828671ad3794bb1ba29b801483a6cd41f92fc4ea0f5d93e7c",
+      "after_sha256": "cf074a9c0f8f2a69f82fdec90eda650333185d137c8e7a8e1f1ab763fba2a049",
+      "bytes": 349352,
+      "r043_source_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\LayerIntf.cpp"
+    },
+    {
+      "relative_path": "common/visual/tsuki_title_gpu.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r043-gpt-before\\common\\visual\\tsuki_title_gpu.h",
+      "before_sha256": "7d1a695162796fd8703070c8f37d57d2469e3ba708d38fec70ab003b5517c6b9",
+      "after_sha256": "c40c7fa58980c6db8d1dfe763d46289ba80da3d7d116335aab82cd5c6bbb377e",
+      "bytes": 19566,
+      "r043_source_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\tsuki_title_gpu.h"
+    },
+    {
+      "relative_path": "common/visual/tsuki_title_gpu_frame.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r043-gpt-before\\common\\visual\\tsuki_title_gpu_frame.h",
+      "before_sha256": "71b61801acf4bff689837f3031071a687209e87fd20f0018ebb44325cac71613",
+      "after_sha256": "8f7cb7ae60661666df082cdea56436f19f6c9a802e2d068899b270c43db2a549",
+      "bytes": 13604,
+      "r043_source_copy": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h"
+    },
+    {
+      "relative_path": "common/visual/tsuki_title_gpu_gl.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r043-gpt-before\\common\\visual\\tsuki_title_gpu_gl.h",
+      "before_sha256": "f4e507edb5169997065d81e2449bf33aa665eb623962a482d40cb8bd9473fc99",
+      "after_sha256": "5c429d2161c30e3d47dfd25d4a3056be209254d889a0abb110b406bcee55e61f",
+      "bytes": 65006,
+      "r043_source_copy": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h"
+    },
+    {
+      "relative_path": "common/visual/tsuki_title_root_consumer.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r043-gpt-before\\common\\visual\\tsuki_title_root_consumer.h",
+      "before_sha256": "e47515138dce0f3bdf28cef42e43d94c8b83481599e9e4f771e7be44f24ee19f",
+      "after_sha256": "11b38601af60c0b99b0ff3e13c9195dff3a89c415e101de7618f795fb93c4f52",
+      "bytes": 17813,
+      "r043_source_copy": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h"
+    }
+  ],
+  "compile_link_exit": 0,
+  "build_log": "D:\\Projects\\tsuki-otome\\.local\\r043-gpu-device\\native-build.log",
+  "lib": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\deliver\\r043-gpu\\libkrkrz.so",
+    "sha256": "9f15161576b970fe37e427a37ce68d64d7b67d996cc6ecfbdf8e20faba2b3d36",
+    "bytes": 15947544,
+    "kind": "packaged stripped R043 library; current global debug output is R044 WIP"
+  },
+  "cpu_eager_retained": true,
+  "performance_accepted": false,
+  "small_blend_RGBA_cases": 30,
+  "RGBA_differences": 0,
+  "captured_at_utc": "2026-11-28T16:03:27.001177+00:00",
+  "handoff_at_utc": "2026-11-28T16:20:21.670811+00:00",
+  "source_identity_note": "R043 endpoints preserved before R044 for three edited files; remaining three unchanged since R043"
+}

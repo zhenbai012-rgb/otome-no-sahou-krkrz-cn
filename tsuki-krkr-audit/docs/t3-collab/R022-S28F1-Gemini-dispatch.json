@@ -1,0 +1,16 @@
+{
+  "taskId": "node:delegated-task:command%3Amcp%3A8ccb0273-2841-4dc2-99d4-b27f3acafb8e%3Adelegate-task%3Atsuki-S28F1-gemini-owned-layer-20261128",
+  "childThreadId": "thread:delegated-task:command%3Amcp%3A8ccb0273-2841-4dc2-99d4-b27f3acafb8e%3Adelegate-task%3Atsuki-S28F1-gemini-owned-layer-20261128",
+  "childRunId": "run:thread:thread%3Adelegated-task%3Acommand%253Amcp%253A8ccb0273-2841-4dc2-99d4-b27f3acafb8e%253Adelegate-task%253Atsuki-S28F1-gemini-owned-layer-20261128:ordinal:1",
+  "providerInstanceId": "antigravity",
+  "model": "gemini-4-hydrogen",
+  "executedModel": null,
+  "options": [
+    {
+      "id": "thought_level",
+      "value": "high"
+    }
+  ],
+  "status": "starting",
+  "link": "[F1 Gemini：安全持有Layer与CPU物化](t3-thread://v2/b1bb02b8-b1b2-407b-aa9b-58aeb588a44c/thread:delegated-task:command%3Amcp%3A8ccb0273-2841-4dc2-99d4-b27f3acafb8e%3Adelegate-task%3Atsuki-S28F1-gemini-owned-layer-20261128)"
+}

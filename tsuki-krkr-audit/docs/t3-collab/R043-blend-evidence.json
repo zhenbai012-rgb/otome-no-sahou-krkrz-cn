@@ -1,0 +1,10 @@
+{
+  "host_small_RGBA": true,
+  "cases": 30,
+  "rgba_differences": 0,
+  "production_headers": true,
+  "core_C_functors": true,
+  "intermediate_readbacks": 0,
+  "android_full_RGBA_verified": false,
+  "log": "D:\\Projects\\tsuki-otome\\.local\\r043-blend-check\\run.log"
+}

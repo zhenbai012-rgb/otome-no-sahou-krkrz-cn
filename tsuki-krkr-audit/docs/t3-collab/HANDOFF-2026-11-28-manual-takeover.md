@@ -1,6 +1,10 @@
+> 历史交接，当前状态已被`HANDOFF-2026-11-29-GPT-to-DSH.md`及两份state覆盖。R043已真机接通GPU，R044在制交DSH；下文停止范围不覆盖最新授权。
+
 # 人工接管：当前进度、剩余实现与源码入口
 
-用户要求报告进度后自行制作；自动派发停止。已核同DSH线程最后ordinal35 completed，activeRun=null、pending=0、background=[]。S28F1只有任务书，**没有派发**，没有需要等待的实现writer。
+最新状态：F1曾派发Gemini，用户随后在子线程明确要求“取消，清理你的产出”。已独立核验两份native文件回到F1-before，新增helper/临时工作目录已删除；清理完成，无active writer，不重启。见`R022-S28F1-Gemini-cancel-review-2026-11-28.md`及证据JSON。当前实验lib已按回退源码重新链接，其身份记录在最新state，不等于code38内库。
+
+下文为人工接管时的技术进度；其中“F1尚未派发”仅描述当时历史，派发与取消以以上最新状态为准。用户要求自行制作；自动派发停止。
 
 ## 实际进度
 

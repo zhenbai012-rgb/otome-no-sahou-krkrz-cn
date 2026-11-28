@@ -1,0 +1,339 @@
+diff --git a/common/visual/tsuki_title_gpu.h b/common/visual/tsuki_title_gpu.h
+index 2e0c0bc..b26e9b5 100644
+--- a/common/visual/tsuki_title_gpu.h
++++ b/common/visual/tsuki_title_gpu.h
+@@ -430,6 +430,10 @@ public:
+     // build a bounded ledger; they never replace the original CPU operation.
+     virtual void BeginRootCapture() = 0;
+     virtual bool RootCaptureActive() const = 0;
++    // A descendant may borrow the primary strip bitmap and write in place.
++    // Identify that exact live strip, including its buffer-to-window offset.
++    virtual bool RootTargetCoordinates(const void *target, int &dx, int &dy,
++                                       int &target_type) const { return false; }
+     // R022-S28A: one real primary window Draw observation ticket.  It starts
+     // unproven and is closed by the Draw RAII scope.
+     virtual bool BeginRootDrawObservation(const void *target, int type, int opacity,
+@@ -475,4 +479,4 @@ public:
+ } // namespace TsukiTitleGpu
+ 
+ TsukiTitleGpu::iTitleGpu *TVPGetTitleGpu();
+-void TVPRegisterTitleGpu(TsukiTitleGpu::iTitleGpu *device);
+\ No newline at end of file
++void TVPRegisterTitleGpu(TsukiTitleGpu::iTitleGpu *device);
+diff --git a/common/visual/LayerIntf.cpp b/common/visual/LayerIntf.cpp
+index f85c7d1..0eac5da 100644
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -5561,12 +5561,9 @@ void tTJSNI_BaseLayer::CopySelfForRect(tTVPBaseBitmap *dest, tjs_int destx, tjs_
+ {
+ 	TsukiTitleGpu::iTitleGpu *title_gpu = nullptr;
+ 	bool capture_root = false;
+-	if(!Parent && dest == UpdateBitmapForChild && Manager && CurrentDrawTarget &&
+-		static_cast<tTVPLayerManager *>(Manager)->IsWindowDrawTarget(CurrentDrawTarget))
+-	{
+-		title_gpu = TVPGetTitleGpu();
+-		capture_root = title_gpu && title_gpu->RootCaptureActive();
+-	}
++	int root_dx = 0, root_dy = 0, root_type = 0;
++	title_gpu = TVPGetTitleGpu();
++	capture_root = title_gpu && title_gpu->RootTargetCoordinates(dest, root_dx, root_dy, root_type);
+ 
+ 	// copy self image to the target
+ 	tTVPRect cr = srcrect;
+@@ -5575,10 +5572,8 @@ void tTJSNI_BaseLayer::CopySelfForRect(tTVPBaseBitmap *dest, tjs_int destx, tjs_
+ 	if(capture_root && title_gpu)
+ 	{
+ 		TsukiTitleGpu::RootSelfInput si;
+-		int logical_dx = 0, logical_dy = 0;
+-		TsukiTitleGpu::CurrentRootSelfOffset(this, dest, logical_dx, logical_dy);
+-		si.logical_delta_x = logical_dx;
+-		si.logical_delta_y = logical_dy;
++		si.logical_delta_x = destx + root_dx - srcrect.left;
++		si.logical_delta_y = desty + root_dy - srcrect.top;
+ 		si.in_transition = InTransition;
+ 		si.trans_with_children = TransWithChildren;
+ 		si.has_transition_handler = DivisibleTransHandler != nullptr;
+@@ -5607,11 +5602,11 @@ void tTJSNI_BaseLayer::CopySelfForRect(tTVPBaseBitmap *dest, tjs_int destx, tjs_
+ 		case TsukiTitleGpu::RootSelfKind::Copy:
+ 			title_gpu->CaptureRootCopy(MainImage, dest, db, logicalRect,
+ 				tTVPRect(rec.src_x, rec.src_y, rec.src_x + rec.src_w, rec.src_y + rec.src_h),
+-				static_cast<int>(DisplayType), 255, static_cast<int>(DisplayType));
++				static_cast<int>(DisplayType), 255, root_type);
+ 			break;
+ 		case TsukiTitleGpu::RootSelfKind::Fill:
+ 			title_gpu->CaptureRootClear(dest, db, logicalRect, rec.fill_color,
+-				static_cast<int>(DisplayType));
++				root_type);
+ 			break;
+ 		case TsukiTitleGpu::RootSelfKind::Transition:
+ 			title_gpu->MarkRootCaptureIncomplete("CopySelfForRect transition");
+@@ -6109,10 +6104,13 @@ void tTJSNI_BaseLayer::DrawCompleted(const tTVPRect &destrect,
+ 			capture_root = title_gpu->RootCaptureActive();
+ 		}
+ 	}
+-	// R022-S28A: an in-place child write into the primary buffer cannot be
+-	// proven to be recorded by the root ledger; reject this narrow path.
+-	if(capture_root && title_gpu && bmp == UpdateBitmapForChild)
+-		title_gpu->RejectRootDrawObservation("drawcompleted alias bmp");
++	// Descendants borrowing the primary strip write through CopySelfForRect
++	// and DrawCompleted below. An alias completion itself performs no write.
++	// The unchanged closure still requires complete recorded initialization.
++	int root_dx = 0, root_dy = 0, root_type = 0;
++	if(!title_gpu) title_gpu = TVPGetTitleGpu();
++	capture_root = title_gpu && title_gpu->RootTargetCoordinates(
++		UpdateBitmapForChild, root_dx, root_dy, root_type);
+ 	// called from children to notify that the image drawing is completed.
+ 	// blend the image to the target unless bmp is the same as UpdateBitmapForChild.
+ 	if(DisplayType == ltBinder || MainImage == NULL && DirectTransferToParent)
+@@ -6156,8 +6154,9 @@ void tTJSNI_BaseLayer::DrawCompleted(const tTVPRect &destrect,
+ 					{
+ 						const tTVPRect db(r.left - UpdateOfsX, r.top - UpdateOfsY,
+ 							r.right - UpdateOfsX, r.bottom - UpdateOfsY);
+-						title_gpu->CaptureRootCopy(bmp, UpdateBitmapForChild, db, r, sr,
+-							static_cast<int>(type), opacity, static_cast<int>(DisplayType));
++						tTVPRect logical(db); logical.add_offsets(root_dx, root_dy);
++						title_gpu->CaptureRootCopy(bmp, UpdateBitmapForChild, db, logical, sr,
++							static_cast<int>(type), opacity, root_type);
+ 					}
+ 					UpdateBitmapForChild->CopyRect(
+ 						r.left - UpdateOfsX, r.top - UpdateOfsY,
+@@ -6203,8 +6202,9 @@ void tTJSNI_BaseLayer::DrawCompleted(const tTVPRect &destrect,
+ 				{
+ 					const tTVPRect db(r.left - UpdateOfsX, r.top - UpdateOfsY,
+ 						r.right - UpdateOfsX, r.bottom - UpdateOfsY);
+-					title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, r, sr,
+-						static_cast<int>(type), opacity, static_cast<int>(DisplayType));
++					tTVPRect logical(db); logical.add_offsets(root_dx, root_dy);
++					title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, logical, sr,
++						static_cast<int>(type), opacity, root_type);
+ 				}
+ 				BltImage(UpdateBitmapForChild, DisplayType,
+ 					r.left - UpdateOfsX,
+@@ -6221,8 +6221,9 @@ void tTJSNI_BaseLayer::DrawCompleted(const tTVPRect &destrect,
+ 			{
+ 				const tTVPRect db(destrect.left - UpdateOfsX, destrect.top - UpdateOfsY,
+ 					destrect.right - UpdateOfsX, destrect.bottom - UpdateOfsY);
+-				title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, destrect, cliprect,
+-					static_cast<int>(type), opacity, static_cast<int>(DisplayType));
++				tTVPRect logical(db); logical.add_offsets(root_dx, root_dy);
++				title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, logical, cliprect,
++					static_cast<int>(type), opacity, root_type);
+ 			}
+ 			BltImage(UpdateBitmapForChild, DisplayType,
+ 				destrect.left - UpdateOfsX,
+diff --git a/sdl3/visual/SDLOGLDrawDevice.cpp b/sdl3/visual/SDLOGLDrawDevice.cpp
+index 6c791a4..f055d7d 100644
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -217,6 +217,11 @@ public:
+     {
+         Active = false;
+         RootCapture = false;
++        // Registration happens in the TJS tick, before the next GPU frame.
++        // Track the real window dimensions during ordinary CPU frames too;
++        // otherwise the first registration is rejected against 0x0 and Abort
++        // prevents the armed BeginFrame that used to initialize these values.
++        if (w > 0 && h > 0) { SurfaceW = w; SurfaceH = h; }
+         RootReplayFrame.reset();
+         RootReplayGeneration = 0;
+         // S28D: an armed title GPU frame deliberately requests a full-window
+@@ -321,6 +326,10 @@ public:
+                     }
+                     if (!frame_gpu_ok)
+                     {
++                        if (Stats.frames == 1 || Stats.frames % 120 == 0)
++                            TVPLOG_INFO("TITLE_GPU_BATCH_REJECT error={} primitives={} projecteds={} affine={} gl_errors={}",
++                                consume_error, RootLedger.Count(), ActiveProjected.size(),
++                                ActivePetals.size(), Render.stats.gl_errors);
+                         // R022-S28E1: trusted closure/Draw but GPU batch failed.
+                         // Build the same-generation CPU frame before clearing the
+                         // ledger; it is uploaded by the existing ReplayTarget route.
+@@ -361,6 +370,11 @@ public:
+             }
+             else
+             {
++                if (Stats.frames == 1 || Stats.frames % 120 == 0)
++                    TVPLOG_INFO("TITLE_GPU_ROOT_REJECT closure={} ledger={} draw={} supported={} completed={} exposed={} primitives={}",
++                        closure_error, RootLedger.IncompleteReason(),
++                        DrawObs.reason ? DrawObs.reason : "", DrawObs.supported,
++                        DrawObs.completed_count, DrawObs.exposed_intersect, RootLedger.Count());
+                 Render.ResetSession();
+                 Stats.last_fallback_reason = 2;
+                 RootLedger.MarkIncomplete("root frame closure/draw path rejected");
+@@ -589,6 +603,18 @@ public:
+ 
+     bool RootCaptureActive() const override { return RootCapture; }
+ 
++    bool RootTargetCoordinates(const void *target, int &dx, int &dy,
++                               int &target_type) const override
++    {
++        const auto *segment = RootSegments.Current();
++        if (!Active || !RootCapture || !segment || segment->target != target ||
++            segment->generation != RootGeneration) return false;
++        dx = segment->logical_x - segment->clip_x;
++        dy = segment->logical_y - segment->clip_y;
++        target_type = segment->target_type;
++        return true;
++    }
++
+     bool BeginRootDrawObservation(const void *target, int type, int opacity,
+                                   bool transition, bool cache_enabled,
+                                   int visible_children, bool exposed_intersect) override
+diff --git a/common/visual/tsuki_title_root_consumer.h b/common/visual/tsuki_title_root_consumer.h
+index aee44ca..5b57773 100644
+--- a/common/visual/tsuki_title_root_consumer.h
++++ b/common/visual/tsuki_title_root_consumer.h
+@@ -117,7 +117,7 @@ public:
+                     return Fail(error, "copy payload on blt");
+                 if (p.projected_blt)
+                 {
+-                    if (p.type != 2 || p.target_type != 1 || p.opacity != 255 ||
++                    if (p.type != 2 || p.target_type != 1 || p.opacity < 0 || p.opacity > 255 ||
+                         p.src_w != p.dest_w || p.src_h != p.dest_h ||
+                         p.src_w <= 0 || p.src_h <= 0 || p.src_x < 0 || p.src_y < 0 ||
+                         !p.projected_source_snapshot || p.projected_raw_w <= 0 ||
+@@ -139,16 +139,16 @@ public:
+                     it.src_h = p.projected_src_h;
+                     it.clip_x = p.src_x; it.clip_y = p.src_y;
+                     it.clip_w = p.src_w; it.clip_h = p.src_h;
+-                    it.type = 2; it.opacity = 255;
++                    it.type = 2; it.opacity = p.opacity;
+                     it.target_type = 1; it.target_uses_alpha = false;
+                 }
+                 else
+                 {
+-                    // R022-S26: ordinary non-projected type2 Blt may target explicit
+-    // opaque (1) only at opacity255; target2 keeps its existing 0..255 path.
++                    // These are the existing core non-HDA operations on an
++                    // opaque target. Affine leaves retain their CPU raster.
+                     const bool opaque_target = p.target_type == 1;
+-                    if (p.type != 2 || (p.target_type != 1 && p.target_type != 2) ||
+-                        (opaque_target && p.opacity != 255) ||
++                    const bool opaque_type = p.type == 1 || p.type == 2 || p.type == 3 || p.type == 5 || p.type == 11;
++                    if ((opaque_target ? !opaque_type : (p.target_type != 2 || p.type != 2)) ||
+                         p.opacity < 0 || p.opacity > 255 ||
+                         p.src_w != p.dest_w || p.src_h != p.dest_h ||
+                         p.src_w <= 0 || p.src_h <= 0 || p.src_x < 0 || p.src_y < 0 ||
+@@ -161,7 +161,7 @@ public:
+                     it.source = provider;
+                     it.clip_x = p.src_x; it.clip_y = p.src_y;
+                     it.clip_w = p.src_w; it.clip_h = p.src_h;
+-                    it.type = 2; it.opacity = p.opacity;
++                    it.type = p.type; it.opacity = p.opacity;
+                     it.target_type = opaque_target ? 1 : 2;
+                     it.target_uses_alpha = !opaque_target;
+                 }
+diff --git a/common/visual/tsuki_title_gpu_frame.h b/common/visual/tsuki_title_gpu_frame.h
+index ec64a47..fbf13d9 100644
+--- a/common/visual/tsuki_title_gpu_frame.h
++++ b/common/visual/tsuki_title_gpu_frame.h
+@@ -90,11 +90,11 @@ public:
+             const int src_w = it.source->Width(), src_h = it.source->Height();
+             const int pitch = it.source->Pitch();
+             const bool opaque_alpha = !it.copy && !it.projected &&
+-                it.type == 2 && it.target_type == 1 && !it.target_uses_alpha &&
+-                it.opacity == 255;
++                (it.type == 1 || it.type == 2 || it.type == 3 || it.type == 5 || it.type == 11) &&
++                it.target_type == 1 && !it.target_uses_alpha && it.opacity >= 0 && it.opacity <= 255;
+             const bool projected_opaque = it.projected && !it.copy &&
+                 it.type == 2 && it.target_type == 1 && !it.target_uses_alpha &&
+-                it.opacity == 255;
++                it.opacity >= 0 && it.opacity <= 255;
+             if (src_w <= 0 || src_h <= 0 || pitch == 0 || (pitch % 4) != 0 ||
+                 it.dest_w <= 0 || it.dest_h <= 0 || it.clip_w <= 0 || it.clip_h <= 0 ||
+                 (!it.copy && !opaque_alpha && !projected_opaque &&
+@@ -156,7 +156,7 @@ public:
+             }
+             if (opaque_alpha)
+             {
+-                if (it.opacity != 255 || it.dest_w != it.clip_w || it.dest_h != it.clip_h ||
++                if (it.dest_w != it.clip_w || it.dest_h != it.clip_h ||
+                     it.clip_x < 0 || it.clip_y < 0 ||
+                     static_cast<int64_t>(it.clip_x) + it.clip_w > src_w ||
+                     static_cast<int64_t>(it.clip_y) + it.clip_h > src_h)
+@@ -181,7 +181,7 @@ public:
+             }
+             if (projected_opaque)
+             {
+-                if (it.opacity != 255 || it.raw_w <= 0 || it.raw_h <= 0 ||
++                if (it.raw_w <= 0 || it.raw_h <= 0 ||
+                     it.src_w <= 0.0 || it.src_h <= 0.0)
+                     return Fail(error, "unsupported projected opaque item");
+                 TsukiTitleGpuGl::SourceView sv;
+diff --git a/common/visual/tsuki_title_gpu_gl.h b/common/visual/tsuki_title_gpu_gl.h
+index b4d5f0c..f332295 100644
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -143,11 +143,13 @@ uint alphaOnAlpha(uint d, uint s, uint opa){
+   return (alphaBlend(d, s, tab.x) & 0x00ffffffu) | (tab.y << 24);
+ }
+ uint applyBlend(uint d, uint s, uint a, int type, uint opa){
++  if(opa == 0u) return d; // bitmap Blt's early guard applies to every mode
+   if(type == 12){
+     return alphaOnAlpha(d, s, opa);
+   }
+   if(type == 1)
+   {
++    if(uOpaqueTarget != 0) return opa == 255u ? s : constBlend(d, s, opa);
+     if(opa == 255u) return keepDestAlpha(d, s);
+     return keepDestAlpha(d, constBlend(d, s, opa));
+   }
+@@ -166,7 +168,7 @@ uint applyBlend(uint d, uint s, uint a, int type, uint opa){
+     return keepDestAlpha(d, alphaBlend(d, s, aa));
+   }
+   if(type == 3) return satAdd(d, opa == 255u ? s : scaleOpa(s, opa));
+-  if(type == 5) return mulRaw(d, opa == 255u ? s : scaleOpa(s, opa));
++  if(type == 5) return mulRaw(d, opa == 255u ? s : ~scaleOpa(~s, opa));
+   if(type == 11) return screenRaw(d, opa == 255u ? s : scaleOpa(s, opa));
+   return d;
+ }
+@@ -442,7 +444,7 @@ inline bool BuildProjectedOpaqueGlOp(const SourceView &src, int raw_w, int raw_h
+                                      GlOp &out)
+ {
+     if (!quad || !src.bits || src.w <= 0 || src.h <= 0) return false;
+-    if (submitted_type != 2 || target_type != 1 || opacity != 255) return false;
++    if (submitted_type != 2 || target_type != 1 || opacity < 0 || opacity > 255) return false;
+     if (raw_w <= 0 || raw_h <= 0 || dest_w <= 0 || dest_h <= 0) return false;
+     if (dest_w != clip_w || dest_h != clip_h) return false;
+     if (clip_x < 0 || clip_y < 0 ||
+@@ -467,7 +469,7 @@ inline bool BuildProjectedOpaqueGlOp(const SourceView &src, int raw_w, int raw_h
+     out.src = &src;
+     out.dest_x = dest_x; out.dest_y = dest_y;
+     out.w = dest_w; out.h = dest_h;
+-    out.type = 2; out.opacity = 255;
++    out.type = 2; out.opacity = opacity;
+     out.opaque_target = true;
+     out.clip_x = clip_x; out.clip_y = clip_y; out.clip_w = clip_w; out.clip_h = clip_h;
+     return true;
+@@ -492,24 +494,26 @@ inline bool BuildOrdinaryAlphaGlOp(const SourceView &src,
+     return true;
+ }
+ 
+-// R022-S19 ordinary ltAlpha(2) -> explicit ltOpaque(1), opacity 255 only.
+-// This is bmAlpha, not alphaOnAlpha/type12 and not the HDA path.
++// Ordinary core operations on an opaque target, preserving their exact mode
++// and opacity. This is not alphaOnAlpha/type12 or the HDA path.
+ inline bool BuildOrdinaryAlphaOpaqueGlOp(const SourceView &src,
+                                          int dest_x, int dest_y, int w, int h,
+                                          int submitted_type, int target_type,
+                                          int opacity, GlOp &out)
+ {
+     if (!src.bits || src.w <= 0 || src.h <= 0) return false;
+-    if (submitted_type != 2 || target_type != 1 || opacity != 255) return false;
++    if (target_type != 1 || opacity < 0 || opacity > 255) return false;
++    if (submitted_type != 1 && submitted_type != 2 && submitted_type != 3 &&
++        submitted_type != 5 && submitted_type != 11) return false;
+     if (w != src.w || h != src.h) return false;
+     out = GlOp{};
+     out.src = &src;
+     out.dest_x = dest_x; out.dest_y = dest_y;
+     out.w = w; out.h = h;
+     out.clip_x = 0; out.clip_y = 0; out.clip_w = w; out.clip_h = h;
+-    out.type = 2;
++    out.type = submitted_type;
+     out.opaque_target = true;
+-    out.opacity = 255;
++    out.opacity = opacity;
+     return true;
+ }
+ 

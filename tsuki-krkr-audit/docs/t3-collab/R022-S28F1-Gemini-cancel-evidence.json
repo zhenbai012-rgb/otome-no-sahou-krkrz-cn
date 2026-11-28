@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-11-28T15:27:33.596764+00:00",
+  "verdict": "CANCELLED_BY_USER_ROLLBACK_VERIFIED",
+  "thread_id": "thread:delegated-task:command%3Amcp%3A8ccb0273-2841-4dc2-99d4-b27f3acafb8e%3Adelegate-task%3Atsuki-S28F1-gemini-owned-layer-20261128",
+  "user_cancel_message_id": "8d7a765b-c8b7-40b3-81f2-b780ab005443",
+  "user_instruction": "取消，清理你的产出",
+  "user_instruction_at_utc": "2026-11-28T15:24:00.577Z",
+  "implementation_status": "interrupted",
+  "cleanup_task_id": "node:delegated-task:08b66c73-ade9-458e-96cd-a05f6e7598e0",
+  "cleanup_status": "completed",
+  "active_run": null,
+  "pending_requests": 0,
+  "pending_background_tasks": [],
+  "files": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "sha256": "7d1a695162796fd8703070c8f37d57d2469e3ba708d38fec70ab003b5517c6b9",
+      "bytes": 19253,
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f1-gemini-before\\common\\visual\\tsuki_title_gpu.h",
+      "actual_sha256": "7d1a695162796fd8703070c8f37d57d2469e3ba708d38fec70ab003b5517c6b9",
+      "matches_before": true,
+      "backup_matches": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "sha256": "a58d77f03638543828671ad3794bb1ba29b801483a6cd41f92fc4ea0f5d93e7c",
+      "bytes": 349245,
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f1-gemini-before\\common\\visual\\LayerIntf.cpp",
+      "actual_sha256": "a58d77f03638543828671ad3794bb1ba29b801483a6cd41f92fc4ea0f5d93e7c",
+      "matches_before": true,
+      "backup_matches": true
+    }
+  ],
+  "absent": [
+    "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_projected_destination.h",
+    "D:\\Projects\\tsuki-otome\\.local\\r022s28f1-gemini"
+  ],
+  "incremental_build": {
+    "source": "child activity position 133, command call_8334258406251248042",
+    "completed_at_utc": "2026-11-28T15:24:50.724Z",
+    "exit_code": 0,
+    "steps": [
+      "compile LayerIntf.cpp.o",
+      "link libkrkrz.so"
+    ],
+    "parent_rerun": false
+  },
+  "current_library": {
+    "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+    "sha256": "0f54a77e842b452339149d2e38e1fc483e26d485403f4272dc713651efcfd95e",
+    "bytes": 99170256,
+    "status": "experimental_rebuilt_after_F1_cancel_not_packaged",
+    "source_round": "R022-S28F1-before_restored",
+    "native_executed": false
+  },
+  "git_status_before_document_closeout": {
+    "D:\\Projects\\tsuki-otome": " M tsuki-krkr-audit/STATE.json\n M tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java\n M tsuki-krkr-audit/docs/t3-collab/r022s12/r022s12_ledger_contract.cpp\n M tsuki-krkr-audit/docs/t3-collab/state.json\n M tsuki-krkr-audit/krkr/system/qlie_audio.ks\n M tsuki-krkr-audit/krkr/system/qlie_faces.ks\n M tsuki-krkr-audit/krkr/system/qlie_reader.ks\n M tsuki-krkr-audit/krkr/system/qlie_sysvoice.ks\n M tsuki-krkr-audit/krkr/system/source_config.ks\n M tsuki-krkr-audit/pipeline/build_r018_apk.py\n M tsuki-krkr-audit/pipeline/r018_host.py\n M tsuki-krkr-audit/pipeline/stage_r018_candidate.py\n?? .acl-report-r018/\n?? r008-android-build-1/\n?? r008-host-small-1/\n?? r008-host-small-verify.json\n?? r008-host-writefail-1/\n?? r008-host-writefail-verify.json\n?? r008-r007-current-incomplete.json\n?? r008-r007-current-strict.json\n?? r008-r007-export.json\n?? r008-r007-identity.json\n?? r008-r007-old-incomplete.json\n?? r008-selftest-62.json\n?? r009-work/\n?? r010-android-20261126-1/\n?? r010-host-syntax-3.json\n?? r010-host-syntax-3/\n?? r010-native-work/\n?? r014-work/\n?? tsuki-krkr-audit/.local-r022s25-s05/\n?? tsuki-krkr-audit/.local-r022s25-work/\n?? tsuki-krkr-audit/deliver/\n?? tsuki-krkr-audit/docs/t3-collab/R022-S28E-native.patch\n?? tsuki-krkr-audit/docs/t3-collab/R022-S28F1-Gemini-dispatch.json\n?? tsuki-krkr-audit/docs/t3-collab/r022s18/qlie_abmp.before.ks\n?? tsuki-krkr-audit/r018-work/\n?? tsuki-krkr-audit/r019-work/\n?? tsuki-krkr-audit/r022s01-work/\n?? tsuki-krkr-audit/r022s05-work/\n?? tsuki-krkr-audit/r022s18-work/\n?? tsuki-krkr-audit/r022s28e/\n?? tsuki_title_gpu.h\n?? tsuki_title_gpu_gl.h\n",
+    "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core": " M CMakeLists.txt\n M common/base/StorageIntf.cpp\n M common/visual/GraphicsLoaderIntf.cpp\n M common/visual/LayerIntf.cpp\n M common/visual/LayerIntf.h\n M common/visual/LayerManager.cpp\n M common/visual/LayerManager.h\n M common/visual/LoadPNG.cpp\n M common/visual/TransIntf.cpp\n M sdl3/base/storage.cpp\n M sdl3/visual/SDLOGLDrawDevice.cpp\n M vcpkg.json\n?? common/visual/packed_image.h\n?? common/visual/packed_image_tvp.h\n?? common/visual/tsuki_qlie_quad.h\n?? common/visual/tsuki_qlie_rule_blend.h\n?? common/visual/tsuki_title_gpu.h\n?? common/visual/tsuki_title_gpu_frame.h\n?? common/visual/tsuki_title_gpu_gl.h\n?? common/visual/tsuki_title_replay.h\n?? common/visual/tsuki_title_root_capture.h\n?? common/visual/tsuki_title_root_consumer.h\n?? common/visual/tsuki_title_root_replay.h\n?? common/visual/tsuki_title_root_self.h\n"
+  },
+  "limits": [
+    "Verified two native files against saved before bytes and hashes; did not prove a full repository before/after diff for unrelated dirty files.",
+    "No runtime, RGBA, Android device or performance acceptance; F1 implementation cancelled."
+  ]
+}

@@ -16,7 +16,7 @@
 
 标题樱花优先，接通真实GPU路径和可玩候选后直接省掉被替代的CPU工作，再复用到合页。本游戏不转Kirikiroid2；旧planned微调、R015尺寸复用、R019预取及GPU回读atlas路线不恢复。
 
-S28F无生产修改。用户最新指定F1改由Gemini执行，使用简短任务书`R022-S28F1-task-gemini-2026-11-28.md`：仅安全持有/校验目的Layer并执行原CPU核物化，保留码2与eager CPU，不扩恢复/CPU skip/APK。code38不变，无Android/性能结论。以state实际writer为准。
+S28F/Gemini F1取消与回退已核验，不重启。用户随后授权GPT直接实施GPU及USB调试；现在应用户要求封存交接，暂无active writer、未派新任务。R042署名/系统语音已合入；code60在USB手机2201123C/Android15实际运行真实GPU路径，但仍eager CPU、无提速或完整RGBA结论。code61/R044的CPU延后代码已编译打包，未安装未验收。DSH下一步沿当前R044 WIP完成，见`docs/t3-collab/HANDOFF-2026-11-29-GPT-to-DSH.md`和`R044-DSH-resume-2026-11-29.md`；均为依赖v34媒体的升级包。
 
 用户最新决定：
 - `docs/t3-collab/USER-DECISION-2026-11-28-product-first.md`：成品优先，验证并入实现，复用证据，减少GPT往返；非阻断角落记known limitation。
@@ -27,8 +27,8 @@ S28F无生产修改。用户最新指定F1改由Gemini执行，使用简短任�
 
 ## 实施与验收边界
 
-- GPT负责任务与独立复核；当前F1由用户指定的Gemini唯一实施，T3直接协作，不由用户转述，不递归互派，不并行工程writer。
-- 当前provider为`antigravity`，模型`gemini-4-hydrogen`、thought_level=high；旧DSH线程已结束，不重复派发。执行身份以state回执为准；本次只恢复F1实施及GPT复核，后续另按用户指示。
+- GPT负责任务与独立复核；用户最新授权必要时GPT直接实施GPU，简单任务仍可顺序交DSH，不并行工程writer。原Gemini任务不重启。
+- F1历史provider为`antigravity`，模型`gemini-4-hydrogen`、thought_level=high；旧DSH线程已结束，不重复派发。执行身份以state回执为准。
 - 每项先落盘任务再派发，回传后读实际diff与必要原始数据；小复核问题直接修，避免纯工具/门禁轮。给完整可运行目标，相关必要检查并入一次回传。
 - 恢复先核旧任务，运行中遵循T3 next/完成事件，不轮询或重复派发。writer以state实际回执为准。
 - 不改原画质、素材、分辨率、动画时长/参数、数量、随机表、UV/混合/层序/事件。主机结果不等于真机；真实设备结论由用户确认。
