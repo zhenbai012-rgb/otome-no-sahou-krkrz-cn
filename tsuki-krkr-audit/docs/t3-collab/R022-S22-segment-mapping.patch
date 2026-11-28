@@ -1,0 +1,89 @@
+--- a/common/visual/tsuki_title_root_consumer.h
++++ b/common/visual/tsuki_title_root_consumer.h
+@@ -185,6 +185,86 @@
+         return assembler.Render(renderer, surface_w, surface_h, input, false, error);
+     }
+ 
++// R022-S22: explicit one-segment mapping.  The caller supplies the trusted
++    // strip and logical surface; every record is checked against it before any
++    // GPU work, then the existing Render path receives logical destinations.
++    static bool RenderMappedSegment(TsukiTitleGpuGl::Renderer &renderer,
++                                    const RootCaptureLedger &ledger,
++                                    const RootTargetSegment &segment,
++                                    uint64_t current_generation,
++                                    int logical_w, int logical_h,
++                                    RootFrameSourceResolver &resolver,
++                                    const uint8_t *opacity_table,
++                                    const uint8_t *negative_table,
++                                    std::string *error = nullptr)
++    {
++        if (ledger.IsIncomplete())
++            return Fail(error, "root ledger incomplete");
++        if (ledger.Count() == 0)
++            return Fail(error, "empty root ledger");
++        if (!segment.target || segment.target_type != 1 ||
++            segment.generation == 0 || current_generation == 0 ||
++            segment.generation != current_generation ||
++            ledger.GenerationNumber() != current_generation)
++            return Fail(error, "segment generation/target mismatch");
++        if (segment.target_w <= 0 || segment.target_h <= 0 ||
++            segment.clip_w <= 0 || segment.clip_h <= 0 ||
++            segment.logical_w != segment.clip_w || segment.logical_h != segment.clip_h ||
++            segment.clip_x < 0 || segment.clip_y < 0 ||
++            segment.logical_x < 0 || segment.logical_y < 0 ||
++            static_cast<int64_t>(segment.clip_x) + segment.clip_w > segment.target_w ||
++            static_cast<int64_t>(segment.clip_y) + segment.clip_h > segment.target_h)
++            return Fail(error, "invalid segment rect");
++        if (logical_w <= 0 || logical_h <= 0 ||
++            static_cast<int64_t>(segment.logical_x) + segment.logical_w > logical_w ||
++            static_cast<int64_t>(segment.logical_y) + segment.logical_h > logical_h)
++            return Fail(error, "segment logical out of surface");
++
++        RootCaptureLedger mapped;
++        mapped.Begin(current_generation);
++        for (const RootPrimitive &p : ledger.Primitives())
++        {
++            if (p.generation != current_generation || p.target_generation != current_generation ||
++                !p.has_target_segment || p.target_segment != segment.sequence ||
++                p.target_buffer != segment.target || p.target_w != segment.target_w ||
++                p.target_h != segment.target_h || p.target_type != 1 ||
++                p.target_clip_x != segment.clip_x || p.target_clip_y != segment.clip_y ||
++                p.target_clip_w != segment.clip_w || p.target_clip_h != segment.clip_h)
++                return Fail(error, "record not in bound segment");
++            if (p.dest_w <= 0 || p.dest_h <= 0 || p.logical_w != p.dest_w ||
++                p.logical_h != p.dest_h ||
++                p.logical_x < segment.logical_x || p.logical_y < segment.logical_y ||
++                static_cast<int64_t>(p.logical_x) + p.logical_w >
++                    static_cast<int64_t>(segment.logical_x) + segment.logical_w ||
++                static_cast<int64_t>(p.logical_y) + p.logical_h >
++                    static_cast<int64_t>(segment.logical_y) + segment.logical_h ||
++                p.dest_x < segment.clip_x || p.dest_y < segment.clip_y ||
++                static_cast<int64_t>(p.dest_x) + p.dest_w >
++                    static_cast<int64_t>(segment.clip_x) + segment.clip_w ||
++                static_cast<int64_t>(p.dest_y) + p.dest_h >
++                    static_cast<int64_t>(segment.clip_y) + segment.clip_h)
++                return Fail(error, "record segment rect rejected");
++            if (static_cast<int64_t>(p.logical_x) - segment.logical_x !=
++                    static_cast<int64_t>(p.dest_x) - segment.clip_x ||
++                static_cast<int64_t>(p.logical_y) - segment.logical_y !=
++                    static_cast<int64_t>(p.dest_y) - segment.clip_y)
++                return Fail(error, "record segment translation rejected");
++            if (static_cast<int64_t>(p.logical_x) + p.logical_w > logical_w ||
++                static_cast<int64_t>(p.logical_y) + p.logical_h > logical_h)
++                return Fail(error, "record logical out of surface");
++
++            RootPrimitive q = p;
++            q.dest_x = p.logical_x;
++            q.dest_y = p.logical_y;
++            q.target_buffer = segment.target;
++            q.target_type = 1;
++            if (!mapped.Add(q))
++                return Fail(error, "mapped ledger add rejected");
++        }
++        return Render(renderer, mapped, segment.target, logical_w, logical_h,
++                      resolver, opacity_table, negative_table, error);
++    }
++
+ private:
+     static bool Fail(std::string *error, const char *reason)
+     {
