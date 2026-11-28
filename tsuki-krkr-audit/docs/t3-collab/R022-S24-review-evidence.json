@@ -1,0 +1,44 @@
+{
+  "verdict": "ACCEPT_CONTROLLED_SINGLE_BATCH_WITH_INDEPENDENT_MID_DRAW_FAILURE",
+  "production_source_changed_in_review": false,
+  "different_bytes": 0,
+  "rgba_sha256": "4b4f17d6d5ccf596a04b9fecebab7dfd6ec6e1997926c501e68d3dbe7978b200",
+  "bad_last_no_draw_upload": true,
+  "mid_draw_error_after_successful_prefix": true,
+  "invalid_surface_present_suppressed": true,
+  "explicit_reinitialization_restores_rgba": true,
+  "actual_intermediate_readback_finish": 0,
+  "input_selected_fields_and_refcounts_unchanged": true,
+  "native_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "native_build": {
+    "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+    "objects": [
+      {
+        "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+        "bytes": 2812192,
+        "sha256": "eb558fa7b56b0897b60148bd22e026f3601a822d526bcd242f9af2c33893ad93"
+      }
+    ],
+    "so": {
+      "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+      "bytes": 98892368,
+      "sha256": "bde012a300eb6d5eef065854c020b0386a0b9ec8a7ed3329cb013f0a7076e44e"
+    },
+    "logs": [
+      {
+        "path": "D:\\Projects\\tsuki-otome\\.local\\r022s24\\native-build.log",
+        "bytes": 69820,
+        "sha256": "fdbd074559656224404ca0284c2bcd65b07d15225139caa458d27c7fde1998b3"
+      },
+      {
+        "path": "D:\\Projects\\tsuki-otome\\.local\\r022s24\\native-link.log",
+        "bytes": 276,
+        "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+      }
+    ],
+    "actual_runtime": false,
+    "note": "incremental compile/link only; no clean/full native/APK"
+  }
+}
