@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "relative_path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "before_e1_sha256": "fa8b03d025d1b2ea85b3ebc690eeab8af8735f7593966e84d2831183b53cdfef",
+      "bytes": 72822,
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28e-review\\before-e1\\sdl3\\visual\\SDLOGLDrawDevice.cpp"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_replay.h",
+      "relative_path": "common/visual/tsuki_title_root_replay.h",
+      "before_e1_sha256": "f242c0a0487c6eb6f76a89af3391a5b5cf260c05a0cb6b740387e6bfcd9ba41e",
+      "bytes": 9991,
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28e-review\\before-e1\\common\\visual\\tsuki_title_root_replay.h"
+    }
+  ],
+  "captured_at_utc": "2026-11-28T09:51:35.549987+00:00",
+  "status": "dormant_parent_corrected_compile_only_not_pixel_verified",
+  "compile_exit": 0,
+  "compile_log": "D:\\Projects\\tsuki-otome\\.local\\r022s28e-review\\compile.log",
+  "native_link_executed": false,
+  "apk_changed": false,
+  "code38_preserved_sha256": "9604e5674cf1d0a99a8fe775ec0d6fd7aca4f5bfb839a4ef046767e9801c2c45"
+}
