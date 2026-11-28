@@ -1,0 +1,136 @@
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -32,6 +32,10 @@
+     uint32_t fill_color = 0; // actual 32-bit Fill color for RootClear
+     // S17: verified projected-root-copy payload.  source_snapshot above still
+     // owns the CPU node; projected_source_snapshot owns the original texture.
++    // S28D: explicitly registered affine CPU leaf is allowed as an ordinary
++    // snapshot input; it is never counted as GPU raster.
++    bool cpu_affine_fallback = false;
++    uint64_t cpu_affine_generation = 0;
+     bool projected_copy = false;
+     bool projected_blt = false;
+     std::shared_ptr<void> projected_source_snapshot;
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -108,7 +108,9 @@
+         int draws = 0, gl_errors = 0, aborts = 0, sessions = 0;
+         int projecteds = 0;
+         int capture_frames = 0, captured_primitives = 0, capture_incomplete = 0;
+-            };
++        int finish_gpu_ok = 0, finish_cpu_fallback = 0;
++        int projected_gpu_ops = 0, cpu_affine_ops = 0, last_fallback_reason = 0;
++    };
+ 
+     struct PetalRecord
+     {
+@@ -209,6 +211,10 @@
+     {
+         Active = false;
+         RootCapture = false;
++        // S28D: an armed title GPU frame deliberately requests a full-window
++        // CPU redraw so every consecutive frame satisfies the full closure.
++        // This is extra CPU work, not a speedup; the next task removes it.
++        if (Armed && Context) NeedFullRedraw = true;
+         RootLedger.Clear();
+         Ops.clear();
+         if (!(Armed && Context && w > 0 && h > 0))
+@@ -261,6 +267,7 @@
+     {
+         if (!Active) return false;
+         Active = false;
++        Stats.last_fallback_reason = 0;
+         if (RootCapture)
+         {
+             // S12 CPU pass-through: the root ledger is deliberately not a
+@@ -301,6 +308,7 @@
+                     if (!frame_gpu_ok)
+                     {
+                         Render.ResetSession();
++                        Stats.last_fallback_reason = 3;
+                         RootLedger.MarkIncomplete("root GPU batch rejected");
+                     }
+                 }
+@@ -313,6 +321,7 @@
+             else
+             {
+                 Render.ResetSession();
++                Stats.last_fallback_reason = 2;
+                 RootLedger.MarkIncomplete("root frame closure/draw path rejected");
+             }
+             RootCapture = false;
+@@ -321,6 +330,12 @@
+             Stats.capture_frames++;
+             Stats.captured_primitives += static_cast<int>(RootLedger.Count());
+             if (RootLedger.IsIncomplete()) Stats.capture_incomplete++;
++            if (frame_gpu_ok) Stats.finish_gpu_ok++;
++            else
++            {
++                Stats.finish_cpu_fallback++;
++                if (Stats.last_fallback_reason == 0) Stats.last_fallback_reason = 4;
++            }
+             GpuReady = frame_gpu_ok;
+             Replayed = false;
+             Ops.clear();
+@@ -709,7 +724,12 @@
+             p.src_x = src_rect.left; p.src_y = src_rect.top;
+             p.src_w = src_rect.get_width(); p.src_h = src_rect.get_height();
+             p.type = type; p.opacity = opacity; p.target_type = target_type;
+-                        if (!TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer, RootSegments.GenerationNumber()))
++            if (ActivePetals.count(src))
++            {
++                p.cpu_affine_fallback = true;
++                p.cpu_affine_generation = RootGeneration;
++            }
++            if (!TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer, RootSegments.GenerationNumber()))
+             { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; }
+ 
+             std::vector<TsukiTitleGpu::ProjectedCopyCandidate> candidates;
+@@ -821,7 +841,7 @@
+     int Stat(int index) override
+     {
+         const int *v = &Stats.frames;
+-        return (index >= 0 && index < 16) ? v[index] : 0;
++        return (index >= 0 && index < 21) ? v[index] : 0;
+     }
+ 
+     tTVPBaseBitmap *ReplayTarget() const { return Replayed ? CpuFrame : nullptr; }
+@@ -858,11 +878,25 @@
+                 std::shared_ptr<tTVPBaseBitmap> orig =
+                     std::static_pointer_cast<tTVPBaseBitmap>(p.projected_source_snapshot);
+                 if (!orig) return nullptr;
++                Owner->Stats.projected_gpu_ops++;
+                 Views.push_back(std::make_unique<FrameBitmapView>(orig.get()));
+                 return Views.back().get();
+             }
+-            // A CPU hotspot raster is not a GPU particle source.  Do not upload
+-            // a projected/petal CPU result through this adapter.
++            // S28D: only an explicitly marked, current-generation, registered affine
++            // CPU leaf may use its CPU snapshot as an ordinary ordered input.
++            if (p.cpu_affine_fallback)
++            {
++                if (p.cpu_affine_generation != Owner->RootGeneration ||
++                    Owner->ActivePetals.count(identity) == 0)
++                    return nullptr;
++                std::shared_ptr<tTVPBaseBitmap> snap =
++                    std::static_pointer_cast<tTVPBaseBitmap>(p.source_snapshot);
++                if (!snap) return nullptr;
++                Owner->Stats.cpu_affine_ops++;
++                Views.push_back(std::make_unique<FrameBitmapView>(snap.get()));
++                return Views.back().get();
++            }
++            // Other CPU hotspot rasters are not GPU particle sources.
+             bool hotspot = Owner->ActivePetals.count(identity) != 0;
+             for (const auto &rec : Owner->ActiveProjected)
+                 if (rec.leaf.dest == identity) { hotspot = true; break; }
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -8017,7 +8017,7 @@
+ {
+ 	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
+ 	iTJSDispatch2 *array = TJSCreateArrayObject();
+-	for(int i = 0; i < 12; ++i)
++	for(int i = 0; i < 21; ++i)
+ 	{
+ 		tTJSVariant value(g ? g->Stat(i) : 0);
+ 		array->PropSetByNum(TJS_MEMBERENSURE, i, &value, array);

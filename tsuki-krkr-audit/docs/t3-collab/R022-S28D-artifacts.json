@@ -1,0 +1,51 @@
+{
+ "round": "R022-S28D",
+ "verdict": "CODE38_CANDIDATE_WITH_AFFINE_FALLBACK_AND_CONTINUOUS_INPUT_COMPILED_NOT_RUNTIME_VERIFIED",
+ "apk": {
+  "path": "E:/tsuki-r022-s28d-1/TsukiOtome-Android-0.3.6-r022-s28d-Upgrade.apk",
+  "bytes": 40767376,
+  "sha256": "bd28163ecc4a1b1b6b3d0f9c048470978a85c36c36c5220ed93b71d1fb7212b5",
+  "version_code": 38,
+  "version_name": "0.3.6-r022-s28d",
+  "cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+  "zip_16k_aligned": true
+ },
+ "patch": {
+  "bytes": 8223981,
+  "sha256": "326748c2825d83391c7661644dc802af5c3aa45f06e4c5b7c7f6ae6df3b7526f",
+  "entries": 875,
+  "reused_reviewed_s28c": true
+ },
+ "native": {
+  "source_so_bytes": 98962512,
+  "source_so_sha256": "1b8f5ae04913492c11613d8808456d6cab2cb34624f646fb7ea0c89cdddbc192",
+  "stripped_bytes": 15932792,
+  "stripped_sha256": "386e38d426cf1aff818457879f216e84ee985c27383e0c45c9fd13829f448e93"
+ },
+ "production_patch": {
+  "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-S28D-native.patch",
+  "bytes": 6141,
+  "sha256": "020b9a269bd9d841edfe6fefc49b78ac43bd5e3e3a2e2875c0fb1798a1325a01",
+  "forward_reverse_exact": true
+ },
+ "connections": {
+  "cpu_affine_fallback": "explicit marked current-generation ActivePetals only",
+  "projected_payload": "unchanged original texture requirement",
+  "continuous_full_redraw": "Armed title frame requests full-window CPU input",
+  "finish_counters": ["finish_gpu_ok", "finish_cpu_fallback", "projected_gpu_ops", "cpu_affine_ops", "last_fallback_reason"],
+  "stats_file_export": false
+ },
+ "tests": {
+  "native_compile_exit": 0,
+  "native_link_exit": 0,
+  "apk_build_exit": 0,
+  "aapt_code38": true,
+  "signature_ok": true,
+  "alignment_ok": true,
+  "ordered_mixed_rgba": false,
+  "continuous_frames": false,
+  "android_runtime": false,
+  "speedup_claim": false
+ },
+ "report": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-S28D-report-2026-11-28.md"
+}
