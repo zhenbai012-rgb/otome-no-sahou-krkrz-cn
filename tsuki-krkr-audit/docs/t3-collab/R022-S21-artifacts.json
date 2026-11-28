@@ -1,0 +1,231 @@
+{
+ "round": "R022-S21",
+ "title": "实际 primary opaque 单条带目标与逻辑区域绑定",
+ "verdict": "PRIMARY_TARGET_SEGMENT_CONTRACT_HOST_VERIFIED",
+ "verdict_scope": "shared segment tracker + actual primary GetDrawTargetBitmap insertion compiled; host tracker strip contract only, no native Draw/window execution",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "actual_native_draw_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S21-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "3618524827d05304aa4762fbe807daa48e458b56",
+  "task_baseline_commit": "fcf5ae236bb695e0c3b27f8b1d03cdbe41f03031",
+  "task_id": "node:delegated-task:command%3Amcp%3Afd6999c7-8c95-4e42-b230-13b34b43cd77%3Athread-send%3Atsuki-R022-S21-root-target-segment-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_root_capture.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s21-before\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 9400,
+     "sha256": "53d4942b6ec3c65a2e4cdc18171929e155ff4ec375c34677f9f44cda85c9ee42"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 13808,
+     "sha256": "c87a7570e53c238f3c782555732d4c77dbfd271bd5591d1df1167923e6f84d18"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_gpu.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s21-before\\common\\visual\\tsuki_title_gpu.h",
+     "bytes": 18073,
+     "sha256": "d7598cdae78250ae05f75658c1ed19cb49923d8ce3185229d3db36f78291befc"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+     "bytes": 18602,
+     "sha256": "63b4acfdb463fb8fe3a07d2079c3a602bafd923c2f339673416d4078526c40ff"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s21-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 60679,
+     "sha256": "5e6fdbf52da6da390093b3fbff2dfba1c30e75942d1a431a8b86763bcad8c704"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 61902,
+     "sha256": "4e32aa7931c6b1495d18012034c893c1188b7fc43be513ea3ac567a9b30d5932"
+    }
+   },
+   {
+    "name": "common/visual/LayerIntf.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s21-before\\common\\visual\\LayerIntf.cpp",
+     "bytes": 346174,
+     "sha256": "d753266dcab3949636e7b869b311a47c8db8a6d87e192204f2f548dcbc2dcc5d"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+     "bytes": 347478,
+     "sha256": "349205d165e0c5f645f320f9cc2fb116179b56dd78dec5dcfb0fc166f8f66651"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S21-primary-segment.patch",
+   "bytes": 11905,
+   "sha256": "05910f9d77a67343b86d6236957d2da73e2adfa975ebe0ca4cc764ebeb869548"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S21-primary-segment.patch",
+  "forward_reverse_byte_exact": true,
+  "before_manifest_match": true,
+  "changes": [
+   "bounded shared RootTargetSegment/Tracker: target identity, target size, local clip, logical rect, type, generation, sequence",
+   "actual primary opaque GetDrawTargetBitmap return point binds segment only for !Parent/window/opaque/no-transition/no-temp",
+   "RAII scope covers CopySelf and children, restores on normal/exception; disabled does no push/allocation",
+   "CaptureRootCopy/Blt/Clear attach copied segment only when target/logical/dest match; no CPU args or call counts changed",
+   "start/new generation/Abort/EndSession/Finish clear segment; no Layer/Manager pointer retained",
+   "consumer/Finish null target/ledger incomplete/CPU skip unchanged"
+  ],
+  "no_pixel_change": true,
+  "no_consumer_change": true,
+  "implementation_commit": "7851c7c2d70bbea7aefcdb2f340dd848b161ffc9"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s21\\r022s21_segment_contract.cpp",
+   "bytes": 3732,
+   "sha256": "9183529b6c087c07056648dadd3acd60c0863632ffe545896e4266849820936b"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s21\\r022s21_segment_contract.exe",
+   "bytes": 90514,
+   "sha256": "2d2baec521aa1460a733ac00e3a699736f69d56a3ceff34f8150b443bbbd86ef"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s21\\segment.log",
+   "bytes": 234,
+   "sha256": "232bc0c21a1f6ba48f197452cfaddd48b7bad252f18a95667c7d3858c0182e32"
+  },
+  "result": "segments=1/2/3 link=1/1/1 shift2=1 shift3=1 stale=1 reject(target=1,size=1,bounds=1,type=1,gen0=1) new=1 seq_new=1",
+  "same_buffer_two_strips": {
+   "sequence": [
+    1,
+    2
+   ],
+   "clip": [
+    0,
+    0,
+    1280,
+    8
+   ],
+   "logical_y": [
+    0,
+    8
+   ],
+   "translation": 8
+  },
+  "nonzero_clip": {
+   "sequence": 3,
+   "clip": [
+    10,
+    5,
+    100,
+    8
+   ],
+   "logical": [
+    100,
+    20,
+    100,
+    8
+   ],
+   "no_double_origin": true
+  },
+  "rejects": {
+   "wrong_target": true,
+   "size_mismatch": true,
+   "out_of_bounds": true,
+   "target_type2": true,
+   "generation0": true
+  },
+  "stale_next_strip_rejected": true,
+  "actual_call_bound_compiled": true,
+  "actual_primary_draw_executed": false
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerIntf.cpp.o",
+    "bytes": 3540920,
+    "sha256": "9583d2348f3da00a52128372ae406863af13f79be6c303638464aa5a749a9e27"
+   },
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2762168,
+    "sha256": "6d6596a9792a51747c96842dcafaf5250928443d65a67c36a90907779e3ab2c3"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98862480,
+   "sha256": "228bf7f46bff898515c3e411b259032928e9489e876aadb19e2c9022570af721"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s21\\native-build.log",
+    "bytes": 69988,
+    "sha256": "ecd95b9a7e06eca326af67a94eae64026eb48fa4f523ad56741417b41589efd0"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s21\\native-link.log",
+    "bytes": 450,
+    "sha256": "e74479167a2ba12425f72c594987d098c1ce33ef2d0d072493e91e7a2f3a861c"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "actual primary Draw scope/native window/CPU call counts",
+  "consumer/window target/GPU present/CPU skip",
+  "full title/62/71/12pass/Android/performance"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s21_segment_contract.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s21/r022s21_segment_contract.exe",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja LayerIntf.cpp.o SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s21",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s21-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S21-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s21/r022s21_segment_contract.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S21-primary-segment.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S21-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S21-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s21 and .local/r022s21-before*",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
