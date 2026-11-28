@@ -1,0 +1,9 @@
+{
+  "threadId": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "link": "[R022-S01 小任务：接通标题通用粒子登记入口](t3-thread://v2/b1bb02b8-b1b2-407b-aa9b-58aeb588a44c/thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017)",
+  "messageId": "message:mcp:0c03753f-bac6-4904-a5ce-2d6be6253145:thread-send:tsuki-R022-S28-primary-draw-path-evidence-dsh-flash1017",
+  "runId": "run:thread:thread%3Adelegated-task%3Acommand%253Amcp%253Aaa6fe689-ad49-4262-85a0-74fc743877c8%253Adelegate-task%253Atsuki-R022-S01-generic-entry-dsh-flash1017:ordinal:28",
+  "taskId": "node:delegated-task:command%3Amcp%3A0c03753f-bac6-4904-a5ce-2d6be6253145%3Athread-send%3Atsuki-R022-S28-primary-draw-path-evidence-dsh-flash1017",
+  "status": "starting",
+  "delivery": "started"
+}
