@@ -62,7 +62,11 @@
    "no GPU algorithm/window/coverage/TJS particle changes"
   ],
   "no_gpu_algorithm": true,
-  "implementation_commit": "c76e8337371ecced8125b8d946781bcb5371cea9"
+  "implementation_commit": "c76e8337371ecced8125b8d946781bcb5371cea9 + be11dc543da492e2b802fad0da7bb807764a1e78",
+  "implementation_commits": [
+   "c76e8337371ecced8125b8d946781bcb5371cea9",
+   "be11dc543da492e2b802fad0da7bb807764a1e78"
+  ]
  },
  "host": {
   "runner": {
