@@ -1,0 +1,30 @@
+{
+ "round": "R022-S28",
+ "verdict": "REAL_DRAW_PATH_EVIDENCE_BLOCKED_NO_PRODUCTION_CHANGE",
+ "production_changed": false,
+ "why_blocked": "LayerIntf::Draw has multiple early returns and cache/no-cache/overlapped/exposed/transition/temp/direct branches; no safe generation-scoped completion proof without covering every exit and observed pixel branch",
+ "identity": {
+  "task": "docs/t3-collab/R022-S28-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "12d86c156254d627a711ec2c3ac688cafd0a537c",
+  "task_baseline_commit": "f854d20",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "current_native": {
+  "so": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so",
+  "sha256": "7ffb7c8fbe54228b1afe6061a42a0fd0b9fede03fcfe49956f4810183d56658a",
+  "executed": false
+ },
+ "source_evidence": [
+  "LayerIntf.cpp Draw: visible/intersection early returns, TransDrawable, cache branch, overlapped temp/opaque, exposed DrawSelf/children, DirectTransferToParent",
+  "CopySelfForRect captures only primary dest==UpdateBitmapForChild",
+  "DrawCompleted captures root Copy/Blt/Fill but not every exposed/cache/direct pixel path",
+  "RootFrameClosure only proves recorded segment geometry, not Draw branch observation"
+ ],
+ "not_run": [
+  "new production patch",
+  "90-strip RGBA rerun",
+  "native Draw/Finish/window/Android"
+ ],
+ "report": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-S28-report-2026-11-28.md"
+}
