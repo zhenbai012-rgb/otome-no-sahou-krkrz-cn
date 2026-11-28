@@ -1,5 +1,7 @@
 # 目标映射与证据边界
 
+当前S22显式单段logical消费经GPT补完整描述/seq0后有限接受，实际WGL完整小图与GL IO补验通过，非native窗口。S23接实际绑定条带的可信registry→原序结构plan，不从记录猜目标，不启用整帧GPU/present。GPU false、CPU继续/incomplete，整标题/Android/手机收益/APK未完成。以S22-review/S23-task和state为准，以下历史。
+
 当前S21条带绑定经GPT补平移/代际/完整logical矩形后有限接受；只共用组件和local RAII片段运行，未执行完整primary Draw。S22接显式单segment→logical GPU面，验证同buffer多origin不覆盖；真实窗口Finish/整帧完整性未接，GPU false/CPU继续，无Android/手机收益/APK。以S21-review/S22-task和state为准，以下历史。
 
 当前S20单投影RootBlt原纹理GPU链修后有限接受；父线程验证完整小图RGBA/释放外部owner后消费并清账本释放/无中间回读。S21只绑定实际primary条带buffer与logical区域，不把复用同一DrawBuffer当整窗口，暂不整帧GPU消费。GPU false、CPU继续，无当前native/Android/手机收益/APK；详见S20-review/S21-task及state，以下历史。

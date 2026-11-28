@@ -11,6 +11,8 @@
 
 ## 当前主线（2026-11-26）
 
+**R022-S22单segment映射修后有限接受：GPT补完整target logical描述比对/拒绝seq0，重编WGL小图RGBA相同，原账本选定字段/引用数不变、实际中间GL IO零。S23只在真实Begin/End保留可信条带注册表并按原账本顺序做结构分组，不能从首record猜segment，不执行GPU整帧/窗口present。writer以state为准，同DSH上下文；GPU false/CPU继续/incomplete，无当前native/Android/性能/APK。权威S22-review/GPT patch/build、S23-task。以下历史。**
+
 **R022-S21条带绑定修后有限接受：GPT补严格平移等式/current generation/正尺寸与target核对、完整logical段快照、绑定失败mark incomplete，执行共用tracker和实际local RAII片段，非完整primary Draw。S22只将显式可信单segment账本映射到GPU logical面，用同buffer两条带小图验证；不猜窗口target、不改真实Finish/不清incomplete/不skipCPU。writer以state为准，同DSH上下文。GPU false/CPU继续，无当前native/Android/性能/APK；权威S21-review/GPT fix/build与S22-task。以下历史。**
 
 **R022-S20单投影RootBlt修后有限接受：GPT补候选先过滤再读raw指针、finite源rect、实际payload provider和外部owner释放后消费，完整小图RGBA/无中间回读通过；纠正原patch累计S18块，使用corrected-incremental。S21只在实际primary opaque Draw拿到bitmap后绑定条带target/buffer clip/logical region，解决同DrawBuffer复用不同origin，暂不消费整窗口、不清incomplete/不skipCPU。writer以state为准，同DSH上下文。GPU false/CPU继续，无当前native/Android/性能/APK；权威S20-review/GPT fix/build、S21-task。以下历史。**

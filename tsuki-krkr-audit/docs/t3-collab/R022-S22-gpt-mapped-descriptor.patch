@@ -1,0 +1,11 @@
+--- a/common/visual/tsuki_title_root_consumer.h
++++ b/common/visual/tsuki_title_root_consumer.h
+@@ -188 +188 @@
+-// R022-S22: explicit one-segment mapping.  The caller supplies the trusted
++    // R022-S22: explicit one-segment mapping.  The caller supplies the trusted
+@@ -205 +205 @@
+-        if (!segment.target || segment.target_type != 1 ||
++        if (!segment.target || segment.target_type != 1 || segment.sequence == 0 ||
+@@ -230,0 +231,2 @@
++                p.target_logical_x != segment.logical_x || p.target_logical_y != segment.logical_y ||
++                p.target_logical_w != segment.logical_w || p.target_logical_h != segment.logical_h ||
