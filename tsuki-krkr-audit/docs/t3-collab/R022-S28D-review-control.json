@@ -1,0 +1,10 @@
+{
+  "source_bound_control_executed": true,
+  "source_methods_sha256": "cb3a2233e69b23d9c207b488274548ab1231b6fd03f0920d7d5574be1349089c",
+  "bitmap_context_types_substituted": true,
+  "actual_native_window_executed": false,
+  "gpu_pixels_tested": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "stdout": "S28D_CONTROL_PASS copy=1 blt=1 held_snapshot=1 stale_rejected=1 projected_no_bypass=1 resolution_not_completion=1 explicit_stats=1 two_frames=1 disable=1\n"
+}

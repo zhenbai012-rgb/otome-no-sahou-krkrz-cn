@@ -342,6 +342,8 @@ public class TsukiLauncherActivity extends Activity {
             out.getFD().sync();
         }
         android.system.Os.rename(pending.getAbsolutePath(), target.getAbsolutePath());
+        File gpuStatus = new File(root, "title-gpu-runtime.csv");
+        if (gpuStatus.exists() && !gpuStatus.delete()) throw new java.io.IOException("无法清理上次标题实验记录");
     }
 
     private void clearAcceptRequest(File root) {
@@ -697,6 +699,9 @@ public class TsukiLauncherActivity extends Activity {
                 File cfg = new File(root, "tsuki-runtime.cfg");
                 if (cfg.isFile()) addBytes(zip, "runtime/tsuki-runtime.cfg", readFile(cfg, 4096));
                 device.put("runtime_config_present", cfg.isFile());
+                File gpuStatus = new File(root, "title-gpu-runtime.csv");
+                if (gpuStatus.isFile()) addBytes(zip, "runtime/title-gpu-runtime.csv", readFile(gpuStatus, 128 * 1024));
+                device.put("title_gpu_status_present", gpuStatus.isFile());
             }
             addBytes(zip, "device.json", device.toString(2).getBytes(StandardCharsets.UTF_8));
             if (root != null) collectLogs(zip, new File(root, "accept"), "accept", 0);

@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "relative_path": "common/visual/LayerIntf.cpp",
+      "before_sha256": "f9023e8dfadc81195def65fcb4b60a28613b6d293927c7d1d3599240004678d7",
+      "after_sha256": "a58d77f03638543828671ad3794bb1ba29b801483a6cd41f92fc4ea0f5d93e7c",
+      "bytes": 349245,
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp"
+    },
+    {
+      "relative_path": "common/visual/tsuki_title_root_capture.h",
+      "before_sha256": "fd49705650b561dc85461d4ae43a729ee8846cc52b77dfab083496d7926e9150",
+      "after_sha256": "54c9e9c35f0e677c30b6f5c78a7e7ea91a5cd954db1dfa62369bab6ab4e48c30",
+      "bytes": 27075,
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h"
+    },
+    {
+      "relative_path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "before_sha256": "5dbe77a1f490eaef5b38cac2a0033082aa14e17a2cc2c0bf0e48386e252b4967",
+      "after_sha256": "17eba4f5818bef105bb67f0298d271680d688f2098bfe844ba60b619f5102030",
+      "bytes": 72784,
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp"
+    }
+  ],
+  "captured_at_utc": "2026-11-28T09:41:21.545783+00:00",
+  "native_head": "7d91ba56bcfe241df349b01badd915a156bc47cf",
+  "source_uncommitted": true,
+  "parent_baseline_manifest": "R022-S28A-reviewed-native-manifest.json",
+  "corrected_patch": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S28D-reviewed-native.patch",
+  "patch_sha256": "e1b3e745f39dd2ff7ec3676aa93fa12aef9e933aee4618f6b5fb0a7642307ede",
+  "forward_reverse_exact": true,
+  "lib": {
+    "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+    "sha256": "11efb5029ef21142a38abfa7cb1eddf02ff1ad2c516c3c45d7b9d6062e7c3014",
+    "bytes": 98970208
+  },
+  "compile_exit": 0,
+  "link_exit": 0,
+  "control_evidence": "R022-S28D-review-control.json",
+  "native_window_executed": false,
+  "android_verified": false,
+  "gpu_default": false,
+  "performance_accepted": false
+}

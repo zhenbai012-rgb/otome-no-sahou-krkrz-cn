@@ -1,0 +1,52 @@
+{
+  "verdict": "ACCEPT_HYBRID_CONTROL_AND_PACKAGE_AFTER_PARENT_FIXES_ANDROID_PENDING",
+  "apk": "E:\\tsuki-r022-s28d-1\\TsukiOtome-Android-0.3.6-r022-s28d-Upgrade.apk",
+  "sha256": "9604e5674cf1d0a99a8fe775ec0d6fd7aca4f5bfb839a4ef046767e9801c2c45",
+  "bytes": 48980159,
+  "original_dsh_apk": "E:\\tsuki-r022-s28d-1\\TsukiOtome-Android-0.3.6-r022-s28d-Upgrade-DSH-original.apk",
+  "patch_sha256": "b08e2019226c5169e7b1d5c5655877e3279142c3d0c3e137bed516c8b66cb303",
+  "patch_bytes": 8224391,
+  "entries": 875,
+  "changed_entries": [
+    "system/qlie_abmp.ks",
+    "system/qlie_runtime_config.ks",
+    "system/qlie_title.ks"
+  ],
+  "unchanged_entries": 872,
+  "scenario_first_unchanged": true,
+  "native_sha256": "0450a0fdbc9f22185510d3d82a77bc1278824352a3d6a0ace7b0c844092757a1",
+  "checks": {
+    "badging": {
+      "exit_code": 0,
+      "output": [
+        "package: name='local.tsukiotome.probe' versionCode='38' versionName='0.3.6-r022-s28d' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+        "minSdkVersion:'29'",
+        "targetSdkVersion:'36'",
+        "uses-permission: name='android.permission.VIBRATE'",
+        "uses-permission: name='android.permission.FOREGROUND_SERVICE'"
+      ]
+    },
+    "signature": {
+      "exit_code": 0,
+      "output": [
+        "Signer #1 certificate DN: C=US, O=Android, CN=Android Debug",
+        "Signer #1 certificate SHA-256 digest: 15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+        "Signer #1 certificate SHA-1 digest: ce1bb98760e7d29729f6e8c4af3f8d3c2284ac4d",
+        "Signer #1 certificate MD5 digest: ac32a9a16b1b602c505de52639d848d6"
+      ]
+    },
+    "alignment": {
+      "exit_code": 0,
+      "output": []
+    }
+  },
+  "control_test": "R022-S28D-review-control.json",
+  "status_test": "R022-S28D-status-review.json",
+  "android_verified": false,
+  "gpu_runtime_verified": false,
+  "cpu_skip_implemented": false,
+  "performance_accepted": false,
+  "requires_existing_media": true,
+  "native_manifest": "R022-S28D-reviewed-native-manifest.json",
+  "statistics_export_implemented": true
+}

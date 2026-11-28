@@ -1,0 +1,124 @@
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -8020 +8020 @@
+-	for(int i = 0; i < 12; ++i)
++	for(int i = 0; i < 21; ++i)
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -34,0 +35,4 @@
++    // S28D: explicitly registered affine CPU leaf is allowed as an ordinary
++    // snapshot input; it is never counted as GPU raster.
++    bool cpu_affine_fallback = false;
++    uint64_t cpu_affine_generation = 0;
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -110,0 +111,2 @@
++        int finish_gpu_ok = 0, finish_cpu_fallback = 0;
++        int projected_gpu_ops = 0, cpu_affine_ops = 0, last_fallback_reason = 0;
+@@ -114,0 +117 @@
++        uint64_t generation = 0;
+@@ -211,0 +215,4 @@
++        // S28D: an armed title GPU frame deliberately requests a full-window
++        // CPU redraw so every consecutive frame satisfies the full closure.
++        // This is extra CPU work, not a speedup; the next task removes it.
++        if (Armed && Context) NeedFullRedraw = true;
+@@ -263,0 +271 @@
++        Stats.last_fallback_reason = 0;
+@@ -284,0 +293 @@
++            const TsukiTitleGpuGl::GlStats render_before = Render.stats;
+@@ -300,0 +310,5 @@
++                    if (frame_gpu_ok)
++                    {
++                        Stats.projected_gpu_ops += resolver.ProjectedCount();
++                        Stats.cpu_affine_ops += resolver.CpuAffineCount();
++                    }
+@@ -303,0 +318 @@
++                        Stats.last_fallback_reason = 3;
+@@ -315,0 +331 @@
++                Stats.last_fallback_reason = 2;
+@@ -317,0 +334,5 @@
++            Stats.uploads += Render.stats.uploads - render_before.uploads;
++            Stats.upload_bytes += Render.stats.upload_bytes - render_before.upload_bytes;
++            Stats.draws += Render.stats.draws - render_before.draws;
++            Stats.gl_errors += Render.stats.gl_errors - render_before.gl_errors;
++            Stats.readback_calls += Render.stats.raw_readbacks - render_before.raw_readbacks;
+@@ -323,0 +345,6 @@
++            if (frame_gpu_ok) Stats.finish_gpu_ok++;
++            else
++            {
++                Stats.finish_cpu_fallback++;
++                if (Stats.last_fallback_reason == 0) Stats.last_fallback_reason = 4;
++            }
+@@ -370,0 +398 @@
++        rec.generation = RootGeneration;
+@@ -654,0 +683,6 @@
++            const auto affine = ActivePetals.find(src);
++            if (affine != ActivePetals.end() && affine->second.generation == RootGeneration)
++            {
++                p.cpu_affine_fallback = true;
++                p.cpu_affine_generation = affine->second.generation;
++            }
+@@ -711,0 +746,6 @@
++            const auto affine = ActivePetals.find(src);
++            if (affine != ActivePetals.end() && affine->second.generation == RootGeneration)
++            {
++                p.cpu_affine_fallback = true;
++                p.cpu_affine_generation = affine->second.generation;
++            }
+@@ -823,2 +863,25 @@
+-        const int *v = &Stats.frames;
+-        return (index >= 0 && index < 16) ? v[index] : 0;
++        switch (index)
++        {
++        case 0: return Stats.frames;
++        case 1: return Stats.layers;
++        case 2: return Stats.petals;
++        case 3: return Stats.uploads;
++        case 4: return Stats.upload_bytes;
++        case 5: return Stats.replay_frames;
++        case 6: return Stats.dropped_frames;
++        case 7: return Stats.readback_calls;
++        case 8: return Stats.draws;
++        case 9: return Stats.gl_errors;
++        case 10: return Stats.aborts;
++        case 11: return Stats.sessions;
++        case 12: return Stats.projecteds;
++        case 13: return Stats.capture_frames;
++        case 14: return Stats.captured_primitives;
++        case 15: return Stats.capture_incomplete;
++        case 16: return Stats.finish_gpu_ok;
++        case 17: return Stats.finish_cpu_fallback;
++        case 18: return Stats.projected_gpu_ops;
++        case 19: return Stats.cpu_affine_ops;
++        case 20: return Stats.last_fallback_reason;
++        default: return 0;
++        }
+@@ -860,0 +924 @@
++                ++ProjectedOps;
+@@ -864,2 +928,19 @@
+-            // A CPU hotspot raster is not a GPU particle source.  Do not upload
+-            // a projected/petal CPU result through this adapter.
++            // S28D: only an explicitly marked, current-generation, registered affine
++            // CPU leaf may use its CPU snapshot as an ordinary ordered input.
++            if (p.cpu_affine_fallback)
++            {
++                const auto affine = Owner->ActivePetals.find(identity);
++                if (p.cpu_affine_generation != Owner->RootGeneration ||
++                    affine == Owner->ActivePetals.end() ||
++                    affine->second.generation != p.cpu_affine_generation)
++                    return nullptr;
++                for (const auto &rec : Owner->ActiveProjected)
++                    if (rec.leaf.dest == identity) return nullptr;
++                std::shared_ptr<tTVPBaseBitmap> snap =
++                    std::static_pointer_cast<tTVPBaseBitmap>(p.source_snapshot);
++                if (!snap) return nullptr;
++                ++CpuAffineOps;
++                Views.push_back(std::make_unique<FrameBitmapView>(snap.get()));
++                return Views.back().get();
++            }
++            // Other CPU hotspot rasters are not GPU particle sources.
+@@ -875,0 +957,2 @@
++        int ProjectedCount() const { return ProjectedOps; }
++        int CpuAffineCount() const { return CpuAffineOps; }
+@@ -876,0 +960 @@
++        int ProjectedOps = 0, CpuAffineOps = 0;

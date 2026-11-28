@@ -1,0 +1,9 @@
+{
+  "host_tjs_only": true,
+  "native_stats_receiver_stub": true,
+  "android_verified": false,
+  "ok": true,
+  "exit_code": 0,
+  "stdout": "D:\\Dev\\TsukiAndroid\\r022s28d-status-review\\stdout.txt",
+  "output": "D:\\Dev\\TsukiAndroid\\r022s28d-status-review\\title-gpu-runtime.csv"
+}

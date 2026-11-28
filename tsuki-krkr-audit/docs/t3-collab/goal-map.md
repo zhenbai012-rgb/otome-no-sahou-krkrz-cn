@@ -1,6 +1,6 @@
 # 目标映射与证据边界
 
-S28C actual code37/current patch/GPU setting accepted after parent fixes; parser host test and package identity passed, not GPU runtime or speedup. S28D connects CPU-retained affine leaves and continuous full-frame input to the existing ordered GPU path, with actual Finish counters and code38 upgrade. GPU default false; removing replaced CPU raster remains pending. Authority: S28C-review, S28D-task and state.
+S28D hybrid control/package accepted after GPT fixes; code38 has bounded runtime stats export, no Android GPU/performance proof and CPU raster remains. S28E implements same-frame CPU replay from original projected payload so the following change can safely remove eager CPU raster. Code38 normal title/device feedback can proceed once; see current state/task/review.
 
 
 用户最新改为成品优先、验证并入实现，减少GPT往返。S28无生产改动不算完成；S28A已具体指定窄真实Draw支持/拒绝点，接安全GPU呈现与可玩候选准备，不再只列分支或做helper轮。CPU暂保留使候选安全，不能把双算GPU呈现当提速；默认false、画质/RGBA目标不变。以product-first决定、S28-review/S28A-task及state为准。

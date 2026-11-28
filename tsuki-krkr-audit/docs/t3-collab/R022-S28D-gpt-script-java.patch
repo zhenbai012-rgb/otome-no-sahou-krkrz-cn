@@ -1,0 +1,68 @@
+diff --git a/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java b/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java
+index 04c71ac..74ab4be 100644
+--- a/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java
++++ b/tsuki-krkr-audit/android/java/jp/wamsoft/krkrz/TsukiLauncherActivity.java
+@@ -342,6 +342,8 @@ public class TsukiLauncherActivity extends Activity {
+             out.getFD().sync();
+         }
+         android.system.Os.rename(pending.getAbsolutePath(), target.getAbsolutePath());
++        File gpuStatus = new File(root, "title-gpu-runtime.csv");
++        if (gpuStatus.exists() && !gpuStatus.delete()) throw new java.io.IOException("无法清理上次标题实验记录");
+     }
+ 
+     private void clearAcceptRequest(File root) {
+@@ -697,6 +699,9 @@ public class TsukiLauncherActivity extends Activity {
+                 File cfg = new File(root, "tsuki-runtime.cfg");
+                 if (cfg.isFile()) addBytes(zip, "runtime/tsuki-runtime.cfg", readFile(cfg, 4096));
+                 device.put("runtime_config_present", cfg.isFile());
++                File gpuStatus = new File(root, "title-gpu-runtime.csv");
++                if (gpuStatus.isFile()) addBytes(zip, "runtime/title-gpu-runtime.csv", readFile(gpuStatus, 128 * 1024));
++                device.put("title_gpu_status_present", gpuStatus.isFile());
+             }
+             addBytes(zip, "device.json", device.toString(2).getBytes(StandardCharsets.UTF_8));
+             if (root != null) collectLogs(zip, new File(root, "accept"), "accept", 0);
+diff --git a/tsuki-krkr-audit/krkr/system/qlie_title.ks b/tsuki-krkr-audit/krkr/system/qlie_title.ks
+index 9c013da..92c1731 100644
+--- a/tsuki-krkr-audit/krkr/system/qlie_title.ks
++++ b/tsuki-krkr-audit/krkr/system/qlie_title.ks
+@@ -14,6 +14,7 @@ class QTitleButton extends QSourceButton {
+  function onMouseUp(x,y,b,shift){if(b==global.mbLeft && pressed){pressed=false;display(hover?2:1);if(x>=0 && y>=0 && x<width && y<height){global.SysButtons.se("sys_onclick.wav");global.QTitle.action(spec);}}}
+ }
+ global.QTitle.close=function(){
++ global.QTitle.writeGpuStatus(true);
+  var q=global.QTitle;q.active=false;q.timer.enabled=false;
+  if(typeof global.QPreload!="undefined")global.QPreload.cancel("title_close",false);
+  if(q.owner!==void)global.QABMP.release(q.owner);q.owner=void;if(q.newOwner!==void)global.QABMP.release(q.newOwner);q.newOwner=void;
+@@ -108,6 +109,8 @@ global.QTitle.open=function(logo=false){
+  if(typeof global.QPerf!="undefined")global.QPerf.mark(logo?"logo_open":"title_open");
+  if(global.QTitle.phase=="logo")global.kag.se[15].stop();
+  var q=global.QTitle;global.QTitle.close();global.QTitle.clearStory();q.active=true;q.phase=logo?"logo":"title";q.started=global.System.getTickCount();q.pending="";q.introSkipped=false;q.introDone=false;q.animBase=0;q.runBase=0;q.newAt=0;q.perfFrames=0;q.logoFrames=0;q.titlePrep=void;q.bgElapsed=void;
++ q.gpuStatusRows=["# cumulative completed-frame counters; not FPS; CPU raster retained","tick_ms,enabled,gpu_finish,cpu_fallback,reason,projected_gpu_ops,cpu_affine_ops,uploads,upload_bytes,draws,readbacks,cpu_raster,cpu_resize"];
++ q.gpuStatusAt=-1000;
+  global.QReader.modal="title";q.owner=%[live:true,project:!logo,priority:1900000];q.surface=global.QABMP.layer(1280,720);
+  var back=global.QABMP.layer(1280,720);back.fillRect(0,0,1280,720,0xff000000);back.absolute=1899999;back.visible=true;q.layers.push(back);
+  q.mouseX=640;q.logoVoice=false;q.pausedAt=0;
+@@ -159,7 +162,23 @@ global.QTitle.open=function(logo=false){
+  if(!logo && typeof global.QPreload!="undefined" && global.QPreload.enabled)global.QTitle.initIdlePrep();
+  q.timer.enabled=true;
+ };
++global.QTitle.writeGpuStatus=function(force=false){
++ var q=global.QTitle;
++ if(!q.active || q.phase!="title" || typeof global.TsukiTitleGpu=="undefined" || global.TsukiTitleGpu!==true)return;
++ var now=global.System.getTickCount();
++ if(!force && q.gpuStatusAt!==void && now-q.gpuStatusAt<1000)return;
++ q.gpuStatusAt=now;
++ try{
++  var api=global.Layer.qlieTitleGpuStats;
++  if(api===void || q.gpuStatusRows===void)return;
++  var st=global.Layer.qlieTitleGpuStats(),cs=global.QABMP.stats;
++  q.gpuStatusRows.push(now+",1,"+st[16]+","+st[17]+","+st[20]+","+st[18]+","+st[19]+","+st[3]+","+st[4]+","+st[8]+","+st[7]+","+cs.raster+","+cs.resize);
++  if(q.gpuStatusRows.count>122)q.gpuStatusRows.erase(2);
++  q.gpuStatusRows.save(global.System.exePath+"title-gpu-runtime.csv");
++ }catch(e){global.Debug.message("TITLE_GPU_STATUS_FAIL "+e);}
++};
+ global.QTitle.tick=function(){
++ global.QTitle.writeGpuStatus();
+  var tickStart=global.System.getTickCount();
+  var q=global.QTitle;if(!q.active)return;var now=global.System.getTickCount(),elapsed=now-q.started;
+  if(q.pending!="" && now>=q.due){var pending=q.pending;q.pending="";if(pending=="start"){global.kag.bgm.stop();global.QTitle.close();global.QTitle.clearStory();global.QReader.modal="";global.QReader.history=[];global.QReader.current=void;global.QScenes.current="";global.SysButtons.setVisible(true);if(typeof global.QRoutes!="undefined")global.QRoutes.start("root",true);else global.kag.process("scenario/本編/c00_01a.ks","*MAIN",false);return;}if(pending=="quit"){global.System.exit();return;}if(pending=="reset"){global.QTitle.open(false);return;}}
