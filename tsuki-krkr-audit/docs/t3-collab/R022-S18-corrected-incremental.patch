@@ -1,0 +1,39 @@
+--- a/common/visual/tsuki_title_gpu.h
++++ b/common/visual/tsuki_title_gpu.h
+@@ -338,0 +339,15 @@
++struct ProjectedLayerAssociation
++{
++    // Copyable, non-owning structural identity captured from the real target
++    // Layer at registration; never a raw parent pointer.
++    int dest_type = 0;
++    int dest_absolute = -1;
++    int parent_type = 0;
++    int parent_absolute = -1;
++    int grandparent_type = 0;
++    int grandparent_absolute = -1;
++    bool dest_is_primary = false;
++    bool parent_is_binder = false;
++    uint64_t generation = 0;
++};
++
+@@ -348,0 +364 @@
++    ProjectedLayerAssociation layer_origin;
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -7920,0 +7921,12 @@
++	// R022-S18: capture the real destination Layer's structural ownership.
++	// No parent/Layer raw pointer is retained across callbacks.
++	tTJSNI_BaseLayer *parent = dl->GetParent();
++	tTJSNI_BaseLayer *grandparent = parent ? parent->GetParent() : nullptr;
++	leaf.layer_origin.dest_type = static_cast<int>(dl->GetType());
++	leaf.layer_origin.dest_absolute = dl->GetAbsoluteOrderIndex();
++	leaf.layer_origin.dest_is_primary = parent == nullptr;
++	leaf.layer_origin.parent_type = parent ? static_cast<int>(parent->GetType()) : 0;
++	leaf.layer_origin.parent_absolute = parent ? parent->GetAbsoluteOrderIndex() : -1;
++	leaf.layer_origin.parent_is_binder = parent && parent->GetType() == ltBinder;
++	leaf.layer_origin.grandparent_type = grandparent ? static_cast<int>(grandparent->GetType()) : 0;
++	leaf.layer_origin.grandparent_absolute = grandparent ? grandparent->GetAbsoluteOrderIndex() : -1;
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -357,0 +358 @@
++        rec.leaf.layer_origin.generation = ProjectedGeneration;

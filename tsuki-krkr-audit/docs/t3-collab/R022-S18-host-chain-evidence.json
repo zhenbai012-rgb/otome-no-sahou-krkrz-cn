@@ -1,0 +1,15 @@
+{
+  "exit": 0,
+  "base_chain": {
+    "baseIsPrimary": "1",
+    "baseType": "1",
+    "baseParentVoid": "0",
+    "baseParentIsPrimary": "0",
+    "rootParentIsPrimary": "1",
+    "primaryType": "1"
+  },
+  "log": "D:\\Projects\\tsuki-otome\\.local\\r022s18-gpt-host\\r022s01-gpt-s18-chain-rec-4500.log",
+  "log_sha256": "5eef73e0d9afaaa1e67d899c64aec81323747d2ba40b4958d40333964140f524",
+  "host": "2017 Windows KAG; global host muted",
+  "current_native_executed": false
+}

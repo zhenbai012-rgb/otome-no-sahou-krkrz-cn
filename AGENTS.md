@@ -11,6 +11,8 @@
 
 ## 当前主线（2026-11-26）
 
+**R022-S18独立复核只接受Layer结构快照：type/absolute不是唯一identity；撤回“非primary叶故根不可达”推断，实际binder透传同bmp，GPT补查真实host fore.base==primary/type1。S18累计patch夹S14，使用corrected-incremental。下一S19只补普通ltAlpha→明确ltOpaque/opa255的真实bmAlpha GPU原语，不搬入口、不扩投影RootBlt/窗口模型；writer/taskId以state为准，同DSH上下文。GPU false、CPU继续、无当前native/Android/性能/APK。权威S18-review及S19-task。下列夜间/早间段为历史记录。**
+
 **2026-11-28早恢复：用户问“为什么不继续了”，GPT说明夜间收口原因后恢复小任务推进；旧夜间窗口已结束，不重复作为本次停止条件。已核原DSH上下文17项全结束、无writer/active run，S17生产指纹未变。当前S18只核真实标题提交边界并安全绑定登记目的Layer归属，复用同一deepseek-harness线程，以state实际taskId/writer为准。GPU false、CPU呈现、不扩整标题/窗口模型、不打包。权威 `tsuki-krkr-audit/docs/t3-collab/RESUME-2026-11-28-S18.md`、S18-task与state；原定时仍关闭。**
 
 **2026-11-28本夜已收口：R022-S17单投影节点RootCopy→原纹理GPU消费有限接受；GPT补旧payload清除、当前代际/节点/原snapshot核对和候选裸指针保护，独立完整小图RGBA/无中间回读/所有权释放通过。真实标题叶能否到达primary-only捕获点仍未证明，根账本incomplete、CPU呈现、GPU false，无整标题/Android/性能/APK。已过05:00新派截止，06:00前保存状态；当前无writer，S18只准备未派发，原定时保持关闭。权威 `tsuki-krkr-audit/docs/t3-collab/NIGHT-small-tasks-report-2026-11-28.md`、`R022-S17-review-2026-11-28.md`、`R022-S18-task-dsh-2026-11-28.md` 及state。下次恢复先核旧任务，再复用同一DSH线程；取消卡点停工的新规则不变。以下段落为历史推进记录，不覆盖本段当前状态。**

@@ -1,0 +1,56 @@
+{
+  "verdict": "ACCEPT_STRUCTURAL_METADATA_ONLY_WITH_FORWARDING_CORRECTION",
+  "corrected_incremental": [
+    {
+      "name": "common/visual/tsuki_title_gpu.h",
+      "before_sha256": "e679e10803dd23e65928bbc94fe05d00e00adfc0166397fcfeae0da38003ff08",
+      "after_sha256": "d7598cdae78250ae05f75658c1ed19cb49923d8ce3185229d3db36f78291befc"
+    },
+    {
+      "name": "common/visual/LayerIntf.cpp",
+      "before_sha256": "f5f5c72ee2c922d7903a838bf1cbc9183a62a9de8db2b6dee8fff3ea021ff318",
+      "after_sha256": "d753266dcab3949636e7b869b311a47c8db8a6d87e192204f2f548dcbc2dcc5d"
+    },
+    {
+      "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "before_sha256": "cdbbc85607925a63e26e59edaa094ad698ef050d92fca45a4b4a9dd7894b9373",
+      "after_sha256": "de230fc416d031dbb55f58ad835fa3609612520141493ddf349b655277ee0395"
+    }
+  ],
+  "patch_sha256": "10f1d57f31f2df561336f45a0b23800ebe346576b2eebc5aaacae4739f30eba8",
+  "original_patch_contains_S14_hunks": true,
+  "raw_log_reparse": {
+    "4500": {
+      "records": 31,
+      "isRoot_compares_owner_root_not_primary": true,
+      "direct_primary_reachability_proven": false
+    },
+    "9000": {
+      "records": 80,
+      "isRoot_compares_owner_root_not_primary": true,
+      "direct_primary_reachability_proven": false
+    }
+  },
+  "association_assignment_excerpt_executed": true,
+  "substitute_layers": true,
+  "current_native_executed": false,
+  "actual_primary_chain_proven": false,
+  "host_base_chain_extra": {
+    "exit": 0,
+    "base_chain": {
+      "baseIsPrimary": "1",
+      "baseType": "1",
+      "baseParentVoid": "0",
+      "baseParentIsPrimary": "0",
+      "rootParentIsPrimary": "1",
+      "primaryType": "1"
+    },
+    "log": "D:\\Projects\\tsuki-otome\\.local\\r022s18-gpt-host\\r022s01-gpt-s18-chain-rec-4500.log",
+    "log_sha256": "5eef73e0d9afaaa1e67d899c64aec81323747d2ba40b4958d40333964140f524",
+    "host": "2017 Windows KAG; global host muted",
+    "current_native_executed": false
+  },
+  "type_absolute_is_unique_identity": false,
+  "android_verified": false,
+  "performance_accepted": false
+}
