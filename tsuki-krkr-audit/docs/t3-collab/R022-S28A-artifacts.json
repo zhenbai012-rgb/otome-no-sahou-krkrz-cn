@@ -1,0 +1,40 @@
+{
+ "round": "R022-S28A",
+ "verdict": "S28A_PRODUCTION_HOOK_COMPILED_CANDIDATE_BLOCKED",
+ "production_changed": true,
+ "production_patch": null,
+ "identity": {
+  "source_baseline": "12d86c1 + S27 GPT native",
+  "task_baseline": "1636df8",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "files_after": [
+  {"path": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual/LayerIntf.cpp", "bytes": 349161, "sha256": "0439d892e9addcc15558ca4003455139547412ddaf5316a249d6be8c2d170f66"},
+  {"path": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual/tsuki_title_gpu.h", "bytes": 19253, "sha256": "7d1a695162796fd8703070c8f37d57d2469e3ba708d38fec70ab003b5517c6b9"},
+  {"path": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/sdl3/visual/SDLOGLDrawDevice.cpp", "bytes": 67158, "sha256": "f68a68228895c54fecc0234ae95d7db4d5607ebaae70ca0ba572b95d22d42543"},
+  {"path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/krkr/system/qlie_abmp.ks", "bytes": 45892, "sha256": "fa5c0fa436c388de3dda78b529472708ef71fd6ae7390b0c283a6a2e4f338988"}
+ ],
+ "native": {
+  "objects": [
+   {"path": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a/krkrz/CMakeFiles/krkrz.dir/common/visual/LayerIntf.cpp.o", "bytes": 3548256, "sha256": "4b129552bc5a3f4a3614da5044f41f0204cba0877d074d660eabbe8b98dd8d66"},
+   {"path": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a/krkrz/CMakeFiles/krkrz.dir/sdl3/visual/SDLOGLDrawDevice.cpp.o", "bytes": 2905048, "sha256": "94587018856dca088178c6786fdbe5a95e2f66cc53ec2ea05435a52519827dcd"}
+  ],
+  "so": {"path": "D:/Dev/TsukiAndroid/probe/build/android/app/intermediates/cxx/Debug/4l2q2265/obj/arm64-v8a/libkrkrz.so", "bytes": 98950768, "sha256": "0a3e3fcfcd1f6df252c06d8e91e44f0c866a578f8482dfc279e3ab6f000f69a9"},
+  "executed": false
+ },
+ "candidate": {
+  "versionName": "0.3.1-integrated",
+  "versionCode": 33,
+  "apk": null,
+  "build_error": "Plugin 'json' not found in any of: (krkrz_dev/src/core/CMakeLists.txt:617)"
+ },
+ "tests": {
+  "draw_ticket_executed": false,
+  "finish_executed": false,
+  "full_rgba_rerun": false,
+  "candidate_built": false
+ },
+ "report": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-S28A-report-2026-11-28.md",
+ "commit": "c3841c78cd4767a3588c661ffe7b41f27419fa5a"
+}
