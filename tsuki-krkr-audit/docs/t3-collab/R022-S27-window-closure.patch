@@ -1,0 +1,173 @@
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -554,4 +554,89 @@
+     int SpanCount = 0;
+     RootSegmentSpan Spans[kMaxSpans];
+ };
++
++// R022-S27 narrow complete-window closure.  Only a full logical surface made
++// of non-overlapping full-width strips in registry order is accepted; each
++// strip must start with a full-strip Copy/Fill before any Blt.
++class RootFrameClosure
++{
++public:
++    bool Build(const RootSegmentRegistry &registry, const RootCaptureLedger &ledger,
++               uint64_t current_generation, int logical_w, int logical_h,
++               std::string *error = nullptr)
++    {
++        Valid = false;
++        if (error) error->clear();
++        RootSegmentPlan plan;
++        if (!plan.Build(registry, ledger, current_generation, logical_w, logical_h, error))
++            return false;
++        if (plan.Count() <= 0) return Fail(error, "empty closure");
++        const RootTargetSegment *first = &plan.At(0)->segment;
++        if (!first->target || first->target_type != 1 || first->target_w <= 0 ||
++            first->target_h <= 0)
++            return Fail(error, "closure target invalid");
++        int64_t expected_y = 0;
++        for (int i = 0; i < plan.Count(); ++i)
++        {
++            const RootSegmentSpan *span = plan.At(i);
++            const RootTargetSegment &s = span->segment;
++            if (s.target != first->target || s.target_w != first->target_w ||
++                s.target_h != first->target_h || s.target_type != 1)
++                return Fail(error, "closure target changed");
++            if (s.logical_x != 0 || s.logical_w != logical_w ||
++                s.clip_w != logical_w || s.logical_h != s.clip_h ||
++                s.logical_y != expected_y)
++                return Fail(error, "closure not contiguous full-width strips");
++            expected_y += s.logical_h;
++            bool initialized = false;
++            const auto &items = ledger.Primitives();
++            for (size_t k = 0; k < span->count; ++k)
++            {
++                const RootPrimitive &p = items[span->begin + k];
++                if (p.kind == RootClear || p.kind == RootCopy)
++                {
++                    if (p.logical_x == 0 && p.logical_w == logical_w &&
++                        p.logical_y == s.logical_y && p.logical_h == s.logical_h)
++                        initialized = true;
++                }
++                else if (p.kind == RootBlt && !initialized)
++                {
++                    return Fail(error, "closure blt before full-strip initialization");
++                }
++            }
++            if (!initialized)
++                return Fail(error, "closure strip not initialized");
++        }
++        if (expected_y != logical_h)
++            return Fail(error, "closure does not cover logical surface");
++        Target = first->target;
++        TargetW = first->target_w;
++        TargetH = first->target_h;
++        LogicalW = logical_w;
++        LogicalH = logical_h;
++        Generation = current_generation;
++        Valid = true;
++        return true;
++    }
++    bool IsValid() const { return Valid; }
++    const void *TargetBuffer() const { return Target; }
++    int Width() const { return TargetW; }
++    int Height() const { return TargetH; }
++    int LogicalWidth() const { return LogicalW; }
++    int LogicalHeight() const { return LogicalH; }
++    uint64_t GenerationNumber() const { return Generation; }
++
++private:
++    bool Fail(std::string *error, const char *reason)
++    {
++        Valid = false;
++        if (error) *error = reason;
++        return false;
++    }
++    bool Valid = false;
++    const void *Target = nullptr;
++    int TargetW = 0, TargetH = 0;
++    int LogicalW = 0, LogicalH = 0;
++    uint64_t Generation = 0;
++};
+ } // namespace TsukiTitleGpu
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -266,37 +266,44 @@
+             // S12 CPU pass-through: the root ledger is deliberately not a
+             // complete root bitmap/region model.  Keep the original CPU image
+             // and never replace it with a partial GPU frame or old replay.
+-            // S23: structural plan is evaluated before the registry is cleared;
+-            // it is NOT a GPU-frame coverage proof and does not enable Render.
+-            TsukiTitleGpu::RootSegmentPlan segment_plan;
+-            std::string segment_plan_error;
++            // S27: only a narrow, explicitly complete/initialized full-window closure
++            // may consume the private GPU surface.  It never becomes presented
++            // GPU output and Finish still returns false with CPU texture update.
++            TsukiTitleGpu::RootFrameClosure closure;
++            std::string closure_error;
++            bool closure_ok = false;
+             try
+             {
+-                (void)segment_plan.Build(RootRegistry, RootLedger, RootGeneration,
+-                                         SurfaceW, SurfaceH, &segment_plan_error);
++                closure_ok = closure.Build(RootRegistry, RootLedger, RootGeneration,
++                                           SurfaceW, SurfaceH, &closure_error);
+             }
+             catch (...)
+             {
+-                RootLedger.MarkIncomplete("segment plan allocation failed");
++                RootLedger.MarkIncomplete("closure allocation failed");
++            }
++            if (closure_ok)
++            {
++                RootCaptureResolver resolver(this);
++                std::string consume_error;
++                try
++                {
++                    (void)TsukiTitleGpu::RootFrameConsumer::RenderMappedBatch(
++                        Render, RootRegistry, RootLedger, RootGeneration,
++                        SurfaceW, SurfaceH, resolver,
++                        TVPOpacityOnOpacityTable, TVPNegativeMulTable, &consume_error);
++                }
++                catch (...)
++                {
++                    RootLedger.MarkIncomplete("root batch consumer allocation failed");
++                }
++            }
++            else
++            {
++                RootLedger.MarkIncomplete("root frame closure rejected");
+             }
+             RootCapture = false;
+             RootSegments.Clear();
+             RootRegistry.Clear();
+-            // No trusted window target identity is available here.  Do not
+-            // guess one from the first record; the shared consumer must reject
+-            // before any GPU call, and CPU texture update continues.
+-            RootCaptureResolver resolver(this);
+-            std::string consume_error;
+-            try
+-            {
+-                (void)TsukiTitleGpu::RootFrameConsumer::Render(
+-                    Render, RootLedger, nullptr, SurfaceW, SurfaceH, resolver,
+-                    TVPOpacityOnOpacityTable, TVPNegativeMulTable, &consume_error);
+-            }
+-            catch (...)
+-            {
+-                RootLedger.MarkIncomplete("root consumer allocation failed");
+-            }
+             Stats.capture_frames++;
+             Stats.captured_primitives += static_cast<int>(RootLedger.Count());
+             if (RootLedger.IsIncomplete()) Stats.capture_incomplete++;
+@@ -500,9 +507,8 @@
+         RootLedger.Begin(RootGeneration);
+         RootSegments.Begin(RootGeneration);
+         RootRegistry.Begin(RootGeneration);
+-        // DrawCompleted does not observe the root's own CopySelf/base image.
+-        // Keep the ledger explicitly incomplete until that source is modeled.
+-        RootLedger.MarkIncomplete("root target/cache/binder/direct region model incomplete");
++        // S27: completeness is decided by the narrow full-window closure at
++        // Finish; unknown branches mark incomplete themselves.
+     }
+ 
+     bool RootCaptureActive() const override { return RootCapture; }
