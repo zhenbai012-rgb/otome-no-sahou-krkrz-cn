@@ -1,0 +1,171 @@
+{
+ "round": "R022-S27",
+ "title": "完整不透明主窗口帧闭合与真实 Finish 私有 GPU 消费",
+ "verdict": "ROOT_FRAME_CLOSURE_AND_FINISH_CONSUME_COMPILED_NOT_FULLY_VERIFIED",
+ "verdict_scope": "narrow full-window closure + Finish RenderMappedBatch production connection compiled; only 10-strip 120x80 closure host contract, no 90-strip RGBA/real native window",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S27-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "12d86c156254d627a711ec2c3ac688cafd0a537c",
+  "task_baseline_commit": "adaef097996d1c7f10f1f60b61a309de0691e460",
+  "task_id": "node:delegated-task:command%3Amcp%3A9ed51fec-43ba-4e9d-9334-3a1ecd278d86%3Athread-send%3Atsuki-R022-S27-real-root-frame-finish-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_root_capture.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s27-before\\tsuki_title_root_capture.h",
+     "bytes": 23232,
+     "sha256": "74e1c1922706c5dd5b2f205b3b949a5f5c751af6327d9a27d02dd60dcfa53d2c"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 26759,
+     "sha256": "de4347a41d67ec916f2c1f51ffcbf9bdded3c9ac8ecdcfe822605193d609dbc2"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s27-before\\SDLOGLDrawDevice.cpp",
+     "bytes": 63943,
+     "sha256": "8cb1c1658190139276675d7bba712a2f7e823a981ed5763a12147767303ccae4"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 64008,
+     "sha256": "31529c4128faf0083f945fd8705a388dfbdda5356b64a30f2f1387c285559d4f"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S27-window-closure.patch",
+   "bytes": 7915,
+   "sha256": "b230ef1b39fc8cf3435e53c808034cc78109b1cadbfaa9c85892f74fc66a4e2b"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S27-window-closure.patch",
+  "forward_reverse_byte_exact": true,
+  "before_manifest_match": true,
+  "changes": [
+   "RootFrameClosure accepts only contiguous full-width initialized opaque strips",
+   "each strip requires full-strip Copy/Fill before any Blt",
+   "Finish builds closure before registry clear and calls RenderMappedBatch only when valid",
+   "no hardcoded incomplete at Begin; unknown branches/closure failure mark incomplete",
+   "success still GpuReady=false/Replayed=false/Finish false/CPU present"
+  ],
+  "no_shader_change": true,
+  "no_present": true,
+  "no_cpu_skip": true,
+  "implementation_commit": "ec8b72a80a1adc17788936201f0c0a9d41841e50"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s27\\r022s27_window_closure.cpp",
+   "bytes": 2603,
+   "sha256": "8facb14250bb11ef7a2f4400463c97a7aff357395e80b10249818051c74846f3"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s27\\r022s27_window_closure.exe",
+   "bytes": 117349,
+   "sha256": "217e1fda48a9517a37bd07ab2f55345d7c9af3645248bcfe3f03881de8480433"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s27\\closure.log",
+   "bytes": 84,
+   "sha256": "7d72afc9eb877d5854a6b81e795f22148f3b1727069969d808bb8da523457e43"
+  },
+  "result": "closure=1 gap=0 noinit=0 partial=0",
+  "closure": {
+   "valid": true,
+   "strips": 10,
+   "width": 120,
+   "height": 80,
+   "strip_h": 8
+  },
+  "rejects": {
+   "gap": true,
+   "blt_before_init": true,
+   "missing_last_strip": true
+  },
+  "full_rgba": false,
+  "full_batch_executed": false,
+  "note": "small closure host contract only; no 90-strip 1280x720 GPU RGBA"
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2891448,
+    "sha256": "8c8007bf18c18079caa83b2f6bd535f851cf822e45978fd201522d0208fd0595"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98937992,
+   "sha256": "a2bb45853b2519eae9744f9cc0ed62abadf50381f7ebfd359db4ca123c05bca9"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s27\\native-build.log",
+    "bytes": 69820,
+    "sha256": "ec55663222ba756b062b38dd1aba0e3648ab158cc1d52d73a2fcd86751374eac"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s27\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "90-strip full 1280x720 closure/RenderMappedBatch RGBA",
+  "actual primary Draw/Finish/window target/CPU call counts",
+  "Android GLES/performance/APK/full title"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s27_window_closure.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s27/r022s27_window_closure.exe",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s27",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s27-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S27-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s27/r022s27_window_closure.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S27-window-closure.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S27-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S27-artifacts.json"
+ ],
+ "not_committed": [
+  "native core dirty (patch is review object)",
+  ".local/r022s27*",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
