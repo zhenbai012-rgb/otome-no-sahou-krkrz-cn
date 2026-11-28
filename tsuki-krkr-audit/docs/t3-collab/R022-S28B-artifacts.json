@@ -1,0 +1,32 @@
+{
+ "round": "R022-S28B",
+ "verdict": "CANDIDATE_APK_BUILT_BUT_IDENTITY_AND_PATCH_NOT_ACCEPTABLE",
+ "apk": {
+  "path": "E:/tsuki-r022-s28b-1/TsukiOtome-Android-0.3.5-r022-s28b-Upgrade.apk",
+  "bytes": 40839877,
+  "sha256": "15677279df47d675bcbbcba2bdd149287b758d77f6e6bb35e22f7165394b0b63",
+  "cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+  "manifest_version_code": 35,
+  "manifest_version_name": "0.3.3-r018",
+  "build_info_version_code": 37,
+  "build_info_version_name": "0.3.5-r022-s28b"
+ },
+ "base_apk": {
+  "path": "E:/tsuki-r018-20261126-1/TsukiOtome-Android-0.3.3-r018-Upgrade.apk",
+  "sha256": "f0d4cf5560861349904b98d1ae3decf39e6c8173df8a40018021c305bcd60664"
+ },
+ "native": {
+  "source_so_sha256": "3aba079cb9906e12afa9e29d397a96f361ebf207c3591bb494798bd57b8ac78d",
+  "source_so_bytes": 98955048,
+  "stripped_so_sha256": "1c5a1f1f65a72b6aa88d4c73b7b5b364b3363f7b6ecfa8ae867a26e512eae499",
+  "stripped_so_bytes": 15931912
+ },
+ "not_acceptable": [
+  "AndroidManifest versionCode/versionName unchanged (35/0.3.3-r018)",
+  "patch assets reused from v35; S25/S28A source not packaged",
+  "title GPU experimental switch not implemented/bound",
+  "no Android device execution or GPU/CPU fallback counts"
+ ],
+ "packaging_script": "D:/Projects/tsuki-otome/tsuki-krkr-audit/r022s28b/build_candidate.py",
+ "report": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-S28B-report-2026-11-28.md"
+}
