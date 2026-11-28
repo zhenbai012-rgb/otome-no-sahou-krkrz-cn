@@ -1,0 +1,68 @@
+{
+ "round": "R022-S28C",
+ "verdict": "PLAYABLE_UPGRADE_CANDIDATE_READY_FOR_REVIEW",
+ "apk": {
+  "path": "E:/tsuki-r022-s28c-1/TsukiOtome-Android-0.3.5-r022-s28c-Upgrade.apk",
+  "bytes": 40766752,
+  "sha256": "4b25fe110d04e13480d6d6f2884c920b8a59a2d62fd3e93a66a0ed81b8b7f5d0",
+  "package": "local.tsukiotome.probe",
+  "version_code": 37,
+  "version_name": "0.3.5-r022-s28c",
+  "cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+  "zip_16k_aligned": true,
+  "requires_existing_media": true
+ },
+ "patch": {
+  "bytes": 8224300,
+  "sha256": "8e8e79e1f3e2beb6e9b31c55729df929998a79f8c92edbdbada5055f0a33735b",
+  "xp3_entries": 876,
+  "overridden": [
+   "system/qlie_abmp.ks",
+   "system/qlie_title.ks",
+   "system/qlie_runtime_config.ks",
+   "first.ks"
+  ],
+  "script_compare_exact": true
+ },
+ "native": {
+  "source_sha256": "3aba079cb9906e12afa9e29d397a96f361ebf207c3591bb494798bd57b8ac78d",
+  "stripped_bytes": 15931912,
+  "stripped_sha256": "1c5a1f1f65a72b6aa88d4c73b7b5b364b3363f7b6ecfa8ae867a26e512eae499"
+ },
+ "java_switch": {
+  "preference": "titleGpu",
+  "default": false,
+  "checkbox": "Title GPU (experimental)",
+  "runtime_keys": ["shutter_planned", "title_gpu"],
+  "dex_strings_present": true,
+  "first_ks_load": true
+ },
+ "build": {
+  "command": "gradlew :app:assembleDebug --offline --no-daemon --no-watch-fs",
+  "exit_code": 0,
+  "seconds": 88,
+  "no_cmake": true,
+  "no_full_native": true
+ },
+ "tests": {
+  "aapt2_badging_code37": true,
+  "apksigner_verified": true,
+  "zipalign_16k": true,
+  "packaged_scripts_exact": true,
+  "android_device": false,
+  "gpu_window": false,
+  "full_rgba_rerun": false,
+  "cpu_speedup": false
+ },
+ "production_patch": {
+  "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-S28C-production.patch",
+  "bytes": 22862,
+  "sha256": "22e030b0abaa2e22aefc8250e9e166a54cb8a5c596c3b3a37f27845acacfc03d"
+ },
+ "known_limitations": [
+  "affine CPU fallback counter and real Finish hit counters not implemented in this task",
+  "CPU raster retained; no speedup claim",
+  "no Android runtime/GPU window verification"
+ ],
+ "report": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-S28C-report-2026-11-28.md"
+}

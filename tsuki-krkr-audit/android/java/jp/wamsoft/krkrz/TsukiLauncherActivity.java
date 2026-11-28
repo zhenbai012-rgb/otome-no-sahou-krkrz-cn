@@ -57,7 +57,7 @@ import java.util.zip.ZipOutputStream;
 public class TsukiLauncherActivity extends Activity {
     private static final int IMPORT = 10, EXPORT = 11;
     private static final String PREFS = "tsuki-launcher";
-    private static final String PREF_SHUTTER = "shutterPlanned";
+    private static final String PREF_TITLE_GPU = "titleGpu";
     private static final String PREF_PHASE = "acceptPhase";
     private static final String PREF_PHASE_RUN = "acceptPhaseRun";
     private static final String PREF_BASE_RUN = "acceptBaseRun";
@@ -137,17 +137,16 @@ public class TsukiLauncherActivity extends Activity {
         status=new TextView(this);status.setText("正在检查内置资源…");box.addView(status);
 
         shutterToggle = new CheckBox(this);
-        shutterToggle.setText("合页优化（实验）");
-        shutterToggle.setChecked(getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_SHUTTER, false));
+        shutterToggle.setText("Title GPU (experimental)");
+        shutterToggle.setChecked(getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_TITLE_GPU, false));
         shutterToggle.setOnCheckedChangeListener((v, checked) -> {
-            getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(PREF_SHUTTER, checked).commit();
-            setStatus("合页优化（实验）已" + (checked ? "开启" : "关闭") + "。下次「开始游戏」生效。");
+            getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(PREF_TITLE_GPU, checked).commit();
+            setStatus("Title GPU (experimental) " + (checked ? "ON" : "OFF") + ". Applies to the next game start.");
         });
         box.addView(shutterToggle);
         TextView toggleNote=new TextView(this);
         toggleNote.setTextSize(12);
-        toggleNote.setText("默认关闭。关闭时走原绘制路径；开启后仅对已验证的合页动画使用实验路径，"
-                + "动画时长、画质、分辨率和花瓣数不变。该开关只影响随后启动的正常游戏，不影响验收过程。");
+        toggleNote.setText("Default OFF. OFF keeps the original CPU path; ON uses the experimental title GPU path only. Timing, quality, resolution and petal counts are unchanged. Applies to the next normal game start, not acceptance.");
         box.addView(toggleNote);
 
         addButton(box,"开始游戏",this::runImported);
@@ -314,26 +313,27 @@ public class TsukiLauncherActivity extends Activity {
                     .setPositiveButton("确定", null).show();
             return;
         }
-        boolean planned = shutterToggle != null && shutterToggle.isChecked();
+        boolean titleGpu = shutterToggle != null && shutterToggle.isChecked();
         try {
-            writeRuntimeConfig(root, planned);
+            writeRuntimeConfig(root, titleGpu);
             clearAcceptRequest(root);
         } catch (Exception e) {
             new AlertDialog.Builder(this).setMessage("无法写入运行配置：" + e.getMessage())
                     .setPositiveButton("确定", null).show();
             return;
         }
-        setStatus("已启动正常游戏：合页优化（实验）=" + (planned ? "开" : "关") + "，默认关闭。");
+        setStatus("Starting game: Title GPU (experimental)=" + (titleGpu ? "ON" : "OFF") + ".");
         Intent i = new Intent(this, KrkrzActivity.class);
         i.putExtra(KrkrzActivity.EXTRA_ASSET_ROOT, root.getAbsolutePath() + "/");
         startActivity(i);
     }
 
     /** Strict UTF-16LE text consumed by system/qlie_runtime_config.ks via Array.load. */
-    private void writeRuntimeConfig(File root, boolean planned) throws Exception {
-        String text = "# TsukiOtome R013 runtime config\n"
+    private void writeRuntimeConfig(File root, boolean titleGpu) throws Exception {
+        String text = "# TsukiOtome runtime config\n"
                 + "# accepted values: only exact lowercase true/false\n"
-                + "shutter_planned=" + (planned ? "true" : "false") + "\n";
+                + "shutter_planned=false\n"
+                + "title_gpu=" + (titleGpu ? "true" : "false") + "\n";
         File target = new File(root, "tsuki-runtime.cfg");
         File pending = new File(root, "tsuki-runtime.cfg.pending");
         try (FileOutputStream out = new FileOutputStream(pending)) {
@@ -690,8 +690,8 @@ public class TsukiLauncherActivity extends Activity {
             device.put("app_id", getPackageName());
             device.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
             device.put("apk_sha256", sha256(new File(getPackageCodePath())));
-            device.put("shutter_planned_pref",
-                    getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_SHUTTER, false));
+            device.put("title_gpu_pref",
+                    getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_TITLE_GPU, false));
             File root = resourceRoot();
             if (root != null) {
                 File cfg = new File(root, "tsuki-runtime.cfg");
