@@ -229,7 +229,12 @@ global.QABMP.titlePetalEntry=function(l,src,rect,mat,opacity,blend,left,top,righ
   }catch(e){global.Debug.message("TITLE_GPU_QUAD_FAIL "+e);return 0;}
  }
  if(typeof global.Layer.qlieTitleGpuPetal!="function")return 0;
- try{return global.Layer.qlieTitleGpuPetal(l,src,rect[0],rect[1],rect[2],rect[3],mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,left,top,right,bottom,int(opacity),blend);}
+ try{
+  var gp=global.Layer.qlieTitleGpuPetal(l,src,rect[0],rect[1],rect[2],rect[3],mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,left,top,right,bottom,int(opacity),blend);
+  // R022-S25: record-only is exactly 2.  Legacy 1/0/unknown must not claim
+  // GPU replacement or let emit skip the original affineCopy.
+  return int(gp)==2?2:0;
+ }
  catch(e){global.Debug.message("TITLE_GPU_ENTRY_FAIL "+e);return 0;}
 };
 global.QABMP.render=function(owner,key,time,dst,values=void,overrides=void,motion=0,rgba=void,add=void){
@@ -276,14 +281,8 @@ global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
   l.face=global.dfAlpha;
   var gsrc=pg!==void?pg.src:src,gblend=pg!==void?pg.blend:blend;
   var gok=global.QABMP.titlePetalEntry(l,gsrc,rect,mat,opacity,gblend,left,top,right,bottom,id);
-  if(gok==1){
-   if(l.left!=left || l.top!=top)l.setPos(left,top);l.opacity=int(opacity);if(l.absolute!=id)l.absolute=id;
-   var pmode=owner.blend===void?gblend:owner.blend;
-   l.type=(pmode==7 || pmode=="add")?global.ltAdditive:(pmode==2?global.ltScreen:(pmode==3?global.ltMultiplicative:global.ltAlpha));l.visible=true;
-   return;
-  }
   if(gok==2)owner.gpuPetalRecorded=(owner.gpuPetalRecorded||0)+1;
-  else{
+  else if(gok!=1){
    // A failed registration must not consume an extra node index: the same
    // node id is rasterized by the original CPU path below.
    owner.titleGpuActive=false;global.QABMP.titleGpuFailed=true;global.QABMP.titleGpuArmed=0;
