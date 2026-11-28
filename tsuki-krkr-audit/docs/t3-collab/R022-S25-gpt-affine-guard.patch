@@ -1,0 +1,29 @@
+--- a/tsuki-krkr-audit/krkr/system/qlie_abmp.ks
++++ b/tsuki-krkr-audit/krkr/system/qlie_abmp.ks
+@@ -228,12 +228,14 @@
+    return int(gq)==2?2:0;
+   }catch(e){global.Debug.message("TITLE_GPU_QUAD_FAIL "+e);return 0;}
+  }
+- if(typeof global.Layer.qlieTitleGpuPetal!="function")return 0;
++ var pfn=void;
++ try{pfn=global.Layer.qlieTitleGpuPetal;}catch(e){pfn=void;}
++ if(pfn===void)return 0;
+  try{
+-  var gp=global.Layer.qlieTitleGpuPetal(l,src,rect[0],rect[1],rect[2],rect[3],mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,left,top,right,bottom,int(opacity),blend);
++  var gp=pfn(l,src,rect[0],rect[1],rect[2],rect[3],mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,left,top,right,bottom,int(opacity),blend);
+   // R022-S25: record-only is exactly 2.  Legacy 1/0/unknown must not claim
+   // GPU replacement or let emit skip the original affineCopy.
+-  return int(gp)==2?2:0;
++  return gp===2?2:0;
+  }
+  catch(e){global.Debug.message("TITLE_GPU_ENTRY_FAIL "+e);return 0;}
+ };
+@@ -282,7 +284,7 @@
+   var gsrc=pg!==void?pg.src:src,gblend=pg!==void?pg.blend:blend;
+   var gok=global.QABMP.titlePetalEntry(l,gsrc,rect,mat,opacity,gblend,left,top,right,bottom,id);
+   if(gok==2)owner.gpuPetalRecorded=(owner.gpuPetalRecorded||0)+1;
+-  else if(gok!=1){
++  else{
+    // A failed registration must not consume an extra node index: the same
+    // node id is rasterized by the original CPU path below.
+    owner.titleGpuActive=false;global.QABMP.titleGpuFailed=true;global.QABMP.titleGpuArmed=0;

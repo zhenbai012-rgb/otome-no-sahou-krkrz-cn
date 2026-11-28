@@ -11,6 +11,8 @@
 
 ## 当前主线（2026-11-26）
 
+**R022-S25修后有限接受：GPT定位TJS函数typeof实际为Object，修仿射入口错误function守卫/严格码2/非2失败CPU继续；真实9000ms已实际7 affine+73 projected登记，旧1/0/异常完整CPU帧相同。非native运行/无性能。S26只将普通RootBlt type2→明确target1/opa255接既有S19 bmAlpha，不新shader/不接Finish/不清incomplete/不skipCPU。writer以state为准，同DSH上下文；GPU false/CPU继续，无Android/性能/APK。权威S25-review/GPT patch/evidence、S26-task。以下历史。**
+
 **R022-S24可信条带单批消费有限接受：GPT重编完整小图RGBA相同，补真实draw前缀后GL故障、共享Present不发布、重建恢复及中间GL IO零。未接真实Finish/窗口/coverage。复核发现旧仿射登记返回1会触发TJS跳CPU，与当前CPU pass-through矛盾；S25优先改record-only入口并验真实9000ms混合叶CPU不变，不扩GPU算法。writer以state为准，同DSH上下文；GPU false/incomplete/CPU继续，无Android/性能/APK。权威S24-review/evidence、S25-task。以下历史。**
 
 **R022-S23注册表/plan修后有限接受：GPT修重复Build旧count累加、Registry type拒绝和Push失败标记，容量统一128，摘取实际Begin/End体以替代成员验证90条带/失败回栈，非native窗口。S24只将可信有序条带映射成一次全批预检GPU操作，验证末段坏项零draw与执行失败失效/恢复；不接真实Finish/present/不清incomplete/不skipCPU。writer以state为准，同DSH上下文；GPU false/CPU继续，无Android/性能/APK。权威S23-review/GPT fix/build、S24-task。以下历史。**

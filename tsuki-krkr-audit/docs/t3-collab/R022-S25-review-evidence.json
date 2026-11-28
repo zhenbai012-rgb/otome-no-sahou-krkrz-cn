@@ -1,0 +1,161 @@
+{
+  "verdict": "ACCEPT_AFFINE_RECORD_ONLY_AFTER_PARENT_TJS_GUARD_FIX",
+  "production_review_fix": true,
+  "child_stub_ineffective_claim_corrected": true,
+  "results": {
+    "quadstub": {
+      "exit": 0,
+      "affine_trace": 7,
+      "affine_calls": 7,
+      "projected_calls": 73,
+      "contracts": {
+        "1": "0",
+        "2": "2",
+        "0": "0",
+        "FRACTION": "0",
+        "STRING": "0",
+        "THROW": "0",
+        "MISSING": "0"
+      },
+      "state": {
+        "nodeIndex": "96",
+        "nodes": "96",
+        "clocks": "root/1d431a6a17af0cb34e99e87020:9000,9000,9000,9000,9000,9000,9000,9000,9000,9000,9000;root/2c2f3198cee6a0e1ece80c8cb0:2000,2000,2000,2000;root/43176f25f8814eb1867eb2a7c0:2500,2500,2500,2500;roote4114f2f16f4202ac580a2f60:7000,9000,9000,9000,7500,9000",
+        "sounds": "0",
+        "mathRand": "0",
+        "raster": "326",
+        "pixels": "43108282",
+        "paint": "5",
+        "resize": "303",
+        "loads": "0",
+        "shared": "29",
+        "active": "0",
+        "failed": "0",
+        "recorded": "1",
+        "regN": "73",
+        "ctx": "0"
+      },
+      "frame_sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1",
+      "diff_bytes": 0
+    },
+    "petal1": {
+      "exit": 0,
+      "affine_trace": 7,
+      "affine_calls": 1,
+      "projected_calls": 73,
+      "contracts": {
+        "1": "0",
+        "2": "2",
+        "0": "0",
+        "FRACTION": "0",
+        "STRING": "0",
+        "THROW": "0",
+        "MISSING": "0"
+      },
+      "state": {
+        "nodeIndex": "96",
+        "nodes": "96",
+        "clocks": "root/1d431a6a17af0cb34e99e87020:9000,9000,9000,9000,9000,9000,9000,9000,9000,9000,9000;root/2c2f3198cee6a0e1ece80c8cb0:2000,2000,2000,2000;root/43176f25f8814eb1867eb2a7c0:2500,2500,2500,2500;roote4114f2f16f4202ac580a2f60:7000,9000,9000,9000,7500,9000",
+        "sounds": "0",
+        "mathRand": "0",
+        "raster": "326",
+        "pixels": "43108282",
+        "paint": "5",
+        "resize": "309",
+        "loads": "0",
+        "shared": "29",
+        "active": "0",
+        "failed": "1",
+        "recorded": "1",
+        "regN": "73",
+        "ctx": "0"
+      },
+      "frame_sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1",
+      "diff_bytes": 0
+    },
+    "zero": {
+      "exit": 0,
+      "affine_trace": 7,
+      "affine_calls": 1,
+      "projected_calls": 73,
+      "contracts": {
+        "1": "0",
+        "2": "2",
+        "0": "0",
+        "FRACTION": "0",
+        "STRING": "0",
+        "THROW": "0",
+        "MISSING": "0"
+      },
+      "state": {
+        "nodeIndex": "96",
+        "nodes": "96",
+        "clocks": "root/1d431a6a17af0cb34e99e87020:9000,9000,9000,9000,9000,9000,9000,9000,9000,9000,9000;root/2c2f3198cee6a0e1ece80c8cb0:2000,2000,2000,2000;root/43176f25f8814eb1867eb2a7c0:2500,2500,2500,2500;roote4114f2f16f4202ac580a2f60:7000,9000,9000,9000,7500,9000",
+        "sounds": "0",
+        "mathRand": "0",
+        "raster": "326",
+        "pixels": "43108282",
+        "paint": "5",
+        "resize": "309",
+        "loads": "0",
+        "shared": "29",
+        "active": "0",
+        "failed": "1",
+        "recorded": "1",
+        "regN": "73",
+        "ctx": "0"
+      },
+      "frame_sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1",
+      "diff_bytes": 0
+    },
+    "throw": {
+      "exit": 0,
+      "affine_trace": 7,
+      "affine_calls": 1,
+      "projected_calls": 73,
+      "contracts": {
+        "1": "0",
+        "2": "2",
+        "0": "0",
+        "FRACTION": "0",
+        "STRING": "0",
+        "THROW": "0",
+        "MISSING": "0"
+      },
+      "state": {
+        "nodeIndex": "96",
+        "nodes": "96",
+        "clocks": "root/1d431a6a17af0cb34e99e87020:9000,9000,9000,9000,9000,9000,9000,9000,9000,9000,9000;root/2c2f3198cee6a0e1ece80c8cb0:2000,2000,2000,2000;root/43176f25f8814eb1867eb2a7c0:2500,2500,2500,2500;roote4114f2f16f4202ac580a2f60:7000,9000,9000,9000,7500,9000",
+        "sounds": "0",
+        "mathRand": "0",
+        "raster": "326",
+        "pixels": "43108282",
+        "paint": "5",
+        "resize": "309",
+        "loads": "0",
+        "shared": "29",
+        "active": "0",
+        "failed": "1",
+        "recorded": "1",
+        "regN": "73",
+        "ctx": "0"
+      },
+      "frame_sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1",
+      "diff_bytes": 0
+    }
+  },
+  "native_mapping_source_verified": true,
+  "native_method_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "parent_fix": {
+    "before_sha256": "4216c83e72ec0601cd5b500ef6e59e6951bd5723baebe5d007e4be2980e59aaf",
+    "after_sha256": "568a212d7ca8152b800743ddc6cb90349dd3542145ca85e2fd6ef3e855f116e5",
+    "patch": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S25-gpt-affine-guard.patch",
+    "patch_sha256": "ca0b70c9d7586faed3d35717b748e2be28db40981b7363c006ef6e9e94f6c421",
+    "forward_reverse_exact": true,
+    "actual_TJS_function_type": "Object",
+    "native_source_unchanged_from_child": true,
+    "new_native_build_required": false
+  }
+}

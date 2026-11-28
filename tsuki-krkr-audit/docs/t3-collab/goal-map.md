@@ -1,5 +1,7 @@
 # 目标映射与证据边界
 
+当前S25仿射record-only经GPT修TJS类型守卫后有限接受，真实7 affine+73 projected调用和旧1/0/异常CPU完整帧定向补验通过，非native/性能。S26只接普通RootBlt Alpha→明确Opaque/opa255的已有运算，不新shader、不接窗口。GPU false/incomplete/CPU继续，整标题/Android/手机收益/APK仍未完成，以S25-review/S26-task及state为准，以下历史。
+
 当前S24可信条带单批消费有限接受，GPT重编完整小图与实际draw前缀故障/共享Present保护/恢复/中间GL IO补验通过。S25优先修旧仿射登记码1触发CPU跳过的入口矛盾，验证真实9000ms混合叶仍完整CPU绘制；不扩GPU算法或窗口。真实coverage/Finish/present/CPU skip未接，GPU false/incomplete，未取得Android/手机性能/APK进展；以S24-review/S25-task和state为准，以下历史。
 
 当前S23可信registry/plan经GPT修重复计数/type/容量后有限接受，真实风格90条带和设备方法摘取契约通过，非native窗口。S24接单次全批预检GPU执行，避免末段失败留下已画前缀；真实coverage/present/CPU skip仍未接。GPU false/CPU继续，无Android/手机收益/APK，以S23-review/S24-task和state为准，以下历史。
