@@ -1,0 +1,41 @@
+{
+ "round": "R022-S28E1",
+ "verdict": "REPLAY_FINISH_CONNECTION_COMPILED_LINKED_NOT_PIXEL_VERIFIED",
+ "production_changed": true,
+ "connections": {
+  "finish_gpu_failure": "calls RootCpuReplay::Build before MarkIncomplete/registry clear",
+  "holder": "RootReplayFrame shared_ptr + RootReplayGeneration",
+  "replay_target": "current generation holder first when !GpuReady, legacy fallback otherwise",
+  "lifecycle_clear": ["BeginFrame", "ArmNextFrame", "Abort", "EndSession", "SetContext"],
+  "eager_cpu_retained": true,
+  "cpu_skip": false
+ },
+ "files": [
+  {"path": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/sdl3/visual/SDLOGLDrawDevice.cpp", "before_bytes": 72822, "before_sha256": "17eba4f5818bef105bb67f0298d271680d688f2098bfe844ba60b619f5102030", "bytes": 74853, "sha256": "f9deb87e26a7bfbbc110a1f9ebc7d6425ebef87cb5b54015e05f942fe6a3f3f7"},
+  {"path": "D:/Dev/TsukiAndroid/krkrz_dev/src/core/common/visual/tsuki_title_root_replay.h", "bytes": 9991, "sha256": "f242c0a0487c6eb6f76a89af3391a5b5cf260c05a0cb6b740387e6bfcd9ba41e"}
+ ],
+ "native": {
+  "lib_bytes": 99150808,
+  "lib_sha256": "eef8999f5ffbfa834ed0baf839517b4ef21fac8a149eb5fb3149295d78e87913",
+  "compile_exit": 0,
+  "link_exit": 0
+ },
+ "patch": {
+  "path": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-S28E1-native.patch",
+  "bytes": 4244,
+  "sha256": "7385dbbbcf3326df13164b901e34dc3e0e4ae19046b3355e5bf3e0e04ecc9eed",
+  "forward_reverse_lf_exact": true
+ },
+ "tests": {
+  "host_120x80_two_strips": false,
+  "projected_snapshot_null": false,
+  "two_strip_single_raster": false,
+  "wrong_generation_reject": false,
+  "missing_payload_reject": false,
+  "finish_holder_extracted": false,
+  "android": false,
+  "speedup": false
+ },
+ "known_issue": "projected crop src_w/src_h vs dest_w/dest_h equality may reject 7/16-row two-strip crop; unverified",
+ "report": "D:/Projects/tsuki-otome/tsuki-krkr-audit/docs/t3-collab/R022-S28E1-report-2026-11-28.md"
+}
