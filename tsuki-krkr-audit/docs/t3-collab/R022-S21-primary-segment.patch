@@ -1,0 +1,267 @@
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -40,7 +40,111 @@
+     double projected_src_w = 0, projected_src_h = 0;
+     int projected_raw_w = 0, projected_raw_h = 0;
+     uint64_t projected_generation = 0;
+-};
++    // S21: one actual primary opaque Draw strip.  This is a copied descriptor,
++    // never an owned Layer/Manager pointer.
++    bool has_target_segment = false;
++    uint64_t target_generation = 0;
++    uint64_t target_segment = 0;
++    int target_w = 0, target_h = 0;
++    int target_clip_x = 0, target_clip_y = 0, target_clip_w = 0, target_clip_h = 0;
++};
++
++struct RootTargetSegment
++{
++    const void *target = nullptr;
++    uint64_t generation = 0;
++    uint64_t sequence = 0;
++    int target_w = 0, target_h = 0;
++    int clip_x = 0, clip_y = 0, clip_w = 0, clip_h = 0;
++    int logical_x = 0, logical_y = 0, logical_w = 0, logical_h = 0;
++    int target_type = 0;
++};
++
++// Bounded production/test-shared strip target contract.  A reused DrawBuffer
++// pointer is not a frame identity: every push gets a new sequence and keeps
++// the local clip plus the logical region that produced it.
++class RootTargetSegmentTracker
++{
++public:
++    static const int kMaxDepth = 8;
++    void Begin(uint64_t generation)
++    {
++        Generation = generation;
++        Depth = 0;
++        Sequence = 0;
++    }
++    void Clear() { Depth = 0; Sequence = 0; Generation = 0; }
++    bool Push(const void *target, int target_w, int target_h,
++              int clip_x, int clip_y, int clip_w, int clip_h,
++              int logical_x, int logical_y, int logical_w, int logical_h,
++              int target_type)
++    {
++        if (Generation == 0 || !target || target_type != 1 || target_w <= 0 || target_h <= 0 ||
++            clip_w <= 0 || clip_h <= 0 || logical_w != clip_w || logical_h != clip_h ||
++            clip_x < 0 || clip_y < 0 || logical_x < 0 || logical_y < 0 ||
++            static_cast<int64_t>(clip_x) + clip_w > target_w ||
++            static_cast<int64_t>(clip_y) + clip_h > target_h)
++            return false;
++        if (Depth >= kMaxDepth) return false;
++        RootTargetSegment s;
++        s.target = target; s.generation = Generation;
++        s.sequence = ++Sequence;
++        s.target_w = target_w; s.target_h = target_h;
++        s.clip_x = clip_x; s.clip_y = clip_y; s.clip_w = clip_w; s.clip_h = clip_h;
++        s.logical_x = logical_x; s.logical_y = logical_y;
++        s.logical_w = logical_w; s.logical_h = logical_h;
++        s.target_type = target_type;
++        Stack[Depth++] = s;
++        return true;
++    }
++    void Pop()
++    {
++        if (Depth > 0) --Depth;
++    }
++    const RootTargetSegment *Current() const
++    {
++        return Depth > 0 ? &Stack[Depth - 1] : nullptr;
++    }
++    uint64_t GenerationNumber() const { return Generation; }
++    uint64_t SequenceNumber() const { return Sequence; }
++
++private:
++    uint64_t Generation = 0, Sequence = 0;
++    int Depth = 0;
++    RootTargetSegment Stack[kMaxDepth];
++};
++
++inline bool AttachTargetSegment(RootPrimitive &primitive,
++                                const RootTargetSegment *segment,
++                                const void *target_buffer)
++{
++    primitive.has_target_segment = false;
++    if (!segment || !target_buffer || segment->target != target_buffer ||
++        segment->generation == 0 || segment->sequence == 0 ||
++        segment->target_type != 1 || primitive.logical_w != primitive.dest_w ||
++        primitive.logical_h != primitive.dest_h ||
++        primitive.logical_x < segment->logical_x || primitive.logical_y < segment->logical_y ||
++        static_cast<int64_t>(primitive.logical_x) + primitive.logical_w >
++            static_cast<int64_t>(segment->logical_x) + segment->logical_w ||
++        static_cast<int64_t>(primitive.logical_y) + primitive.logical_h >
++            static_cast<int64_t>(segment->logical_y) + segment->logical_h ||
++        primitive.dest_x < segment->clip_x || primitive.dest_y < segment->clip_y ||
++        static_cast<int64_t>(primitive.dest_x) + primitive.dest_w >
++            static_cast<int64_t>(segment->clip_x) + segment->clip_w ||
++        static_cast<int64_t>(primitive.dest_y) + primitive.dest_h >
++            static_cast<int64_t>(segment->clip_y) + segment->clip_h)
++        return false;
++    primitive.has_target_segment = true;
++    primitive.target_generation = segment->generation;
++    primitive.target_segment = segment->sequence;
++    primitive.target_w = segment->target_w;
++    primitive.target_h = segment->target_h;
++    primitive.target_clip_x = segment->clip_x;
++    primitive.target_clip_y = segment->clip_y;
++    primitive.target_clip_w = segment->clip_w;
++    primitive.target_clip_h = segment->clip_h;
++    return true;
++}
+ 
+ struct ProjectedCopyCandidate
+ {
+--- a/common/visual/tsuki_title_gpu.h
++++ b/common/visual/tsuki_title_gpu.h
+@@ -430,6 +430,13 @@
+     // build a bounded ledger; they never replace the original CPU operation.
+     virtual void BeginRootCapture() = 0;
+     virtual bool RootCaptureActive() const = 0;
++    // R022-S21: one actual primary opaque Draw strip.  The buffer clip may
++    // start at 0 while logical y advances; both are kept separately.
++    virtual bool BeginRootTargetSegment(const void *target, int target_w, int target_h,
++                                        int clip_x, int clip_y, int clip_w, int clip_h,
++                                        int logical_x, int logical_y, int logical_w, int logical_h,
++                                        int target_type) = 0;
++    virtual void EndRootTargetSegment() = 0;
+     virtual void CaptureRootCopy(const tTVPBaseBitmap *src,
+                                  const void *target_buffer,
+                                  const tTVPRect &dest_buffer,
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -185,6 +185,7 @@
+         ++RootGeneration;
+         RootCapture = false;
+         RootLedger.Clear();
++        RootSegments.Clear();
+         Ops.clear();
+         Failed = false;
+         Unsupported = false;
+@@ -265,6 +266,7 @@
+             // complete root bitmap/region model.  Keep the original CPU image
+             // and never replace it with a partial GPU frame or old replay.
+             RootCapture = false;
++            RootSegments.Clear();
+             // No trusted window target identity is available here.  Do not
+             // guess one from the first record; the shared consumer must reject
+             // before any GPU call, and CPU texture update continues.
+@@ -481,12 +483,26 @@
+         if (!Active || RootCapture) return;
+         RootCapture = true;
+         RootLedger.Begin(RootGeneration);
++        RootSegments.Begin(RootGeneration);
+         // DrawCompleted does not observe the root's own CopySelf/base image.
+         // Keep the ledger explicitly incomplete until that source is modeled.
+         RootLedger.MarkIncomplete("root target/cache/binder/direct region model incomplete");
+     }
+ 
+     bool RootCaptureActive() const override { return RootCapture; }
++
++    bool BeginRootTargetSegment(const void *target, int target_w, int target_h,
++                                int clip_x, int clip_y, int clip_w, int clip_h,
++                                int logical_x, int logical_y, int logical_w, int logical_h,
++                                int target_type) override
++    {
++        if (!Active || !RootCapture || target_type != 1) return false;
++        return RootSegments.Push(target, target_w, target_h,
++                                 clip_x, clip_y, clip_w, clip_h,
++                                 logical_x, logical_y, logical_w, logical_h,
++                                 target_type);
++    }
++    void EndRootTargetSegment() override { RootSegments.Pop(); }
+ 
+     void CaptureRootCopy(const tTVPBaseBitmap *src, const void *target_buffer,
+                          const tTVPRect &dest_buffer, const tTVPRect &dest_logical,
+@@ -508,6 +524,7 @@
+             p.src_x = src_rect.left; p.src_y = src_rect.top;
+             p.src_w = src_rect.get_width(); p.src_h = src_rect.get_height();
+             p.type = type; p.opacity = opacity; p.target_type = target_type;
++            TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer);
+ 
+             std::vector<TsukiTitleGpu::ProjectedCopyCandidate> candidates;
+             bool cpu_hotspot = false;
+@@ -563,6 +580,7 @@
+             p.src_x = src_rect.left; p.src_y = src_rect.top;
+             p.src_w = src_rect.get_width(); p.src_h = src_rect.get_height();
+             p.type = type; p.opacity = opacity; p.target_type = target_type;
++            TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer);
+ 
+             std::vector<TsukiTitleGpu::ProjectedCopyCandidate> candidates;
+             bool cpu_hotspot = false;
+@@ -612,6 +630,7 @@
+         p.logical_x = dest_logical.left; p.logical_y = dest_logical.top;
+         p.logical_w = dest_logical.get_width(); p.logical_h = dest_logical.get_height();
+         p.target_type = target_type;
++        TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer);
+         if (!RootLedger.Add(std::move(p))) Stats.capture_incomplete++;
+     }
+ 
+@@ -628,6 +647,7 @@
+         Active = false;
+         RootCapture = false;
+         RootLedger.Clear();
++        RootSegments.Clear();
+         PendingPetals.clear();
+         ActivePetals.clear();
+         PendingProjected.clear();
+@@ -642,6 +662,7 @@
+         Armed = false;
+         RootCapture = false;
+         RootLedger.Clear();
++        RootSegments.Clear();
+         PendingPetals.clear();
+         ActivePetals.clear();
+         PendingProjected.clear();
+@@ -724,6 +745,7 @@
+     bool RootCapture = false;
+     uint64_t RootGeneration = 0;
+     TsukiTitleGpu::RootCaptureLedger RootLedger;
++    TsukiTitleGpu::RootTargetSegmentTracker RootSegments;
+     std::vector<TitleOp> Ops;
+     std::unordered_map<const tTVPBaseBitmap *, PetalRecord> PendingPetals, ActivePetals;
+     std::vector<ProjectedRecord> PendingProjected, ActiveProjected;
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -5858,6 +5858,8 @@
+ 
+ 				tTVPRect updaterectforchild;
+ 				bool tempalloc = false;
++				bool root_segment_bound = false;
++				TsukiTitleGpu::iTitleGpu *root_segment_gpu = nullptr;
+ 
+ 				// setup UpdateBitmapForChild and "updaterectforchild"
+ 				if(totalopaque)
+@@ -5880,6 +5882,31 @@
+ 					updaterectforchild.right = cr.get_width();
+ 					updaterectforchild.bottom = cr.get_height();
+ 				}
++
++				// R022-S21: only after the real primary opaque target bitmap
++				// has been returned.  The guard covers CopySelf and children;
++				// the same DrawBuffer pointer gets a new segment per strip.
++				if(totalopaque && !tempalloc && !InTransition && !Parent &&
++					Manager && CurrentDrawTarget && UpdateBitmapForChild &&
++					static_cast<tTVPLayerManager *>(Manager)->IsWindowDrawTarget(CurrentDrawTarget))
++				{
++					root_segment_gpu = TVPGetTitleGpu();
++					if(root_segment_gpu && root_segment_gpu->RootCaptureActive())
++						root_segment_bound = root_segment_gpu->BeginRootTargetSegment(
++							UpdateBitmapForChild,
++							static_cast<int>(UpdateBitmapForChild->GetWidth()),
++							static_cast<int>(UpdateBitmapForChild->GetHeight()),
++							updaterectforchild.left, updaterectforchild.top,
++							updaterectforchild.get_width(), updaterectforchild.get_height(),
++							cr.left, cr.top, cr.get_width(), cr.get_height(),
++							static_cast<int>(GetTargetLayerType()));
++				}
++				struct RootSegmentScope
++				{
++					TsukiTitleGpu::iTitleGpu *gpu;
++					bool active;
++					~RootSegmentScope() { if(active && gpu) gpu->EndRootTargetSegment(); }
++				} root_segment_scope{root_segment_gpu, root_segment_bound};
+ 
+ 				try
+ 				{
