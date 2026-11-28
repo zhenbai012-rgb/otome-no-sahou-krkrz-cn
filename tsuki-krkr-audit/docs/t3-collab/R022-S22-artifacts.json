@@ -1,0 +1,211 @@
+{
+ "round": "R022-S22",
+ "title": "显式单条带账本→GPU logical 面映射",
+ "verdict": "SINGLE_SEGMENT_LOGICAL_MAPPING_GPU_HOST_VERIFIED",
+ "verdict_scope": "explicit one-segment mapper through existing RootFrameConsumer/FrameAssembler host WGL; no native primary/window/Android/full title",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S22-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "c25571a96a26b374da50bfa62efb5fa8bcca29d1",
+  "task_baseline_commit": "ae46e96f08a88d248ad110de86480267554bb9a6",
+  "task_id": "node:delegated-task:command%3Amcp%3Ade00758a-b3da-4183-be8f-94dc447bd62c%3Athread-send%3Atsuki-R022-S22-segment-logical-mapping-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atuski-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_root_consumer.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s21-before\\common\\visual\\tsuki_title_root_consumer.h",
+     "bytes": 9093,
+     "sha256": "15eff618fd5c6787c227cb579b72c39c616cc3d765ee6d59b499aeeb7ad473c4"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+     "bytes": 13962,
+     "sha256": "c93618e64b790615918e6f95ec17aaaf07ef8905f25f89371989c95c76b7f046"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S22-segment-mapping.patch",
+   "bytes": 5241,
+   "sha256": "9855778704d863703230b8360a1132d7babcd0bf55e32adf73b821fc3c29d64a"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S22-segment-mapping.patch",
+  "forward_reverse_byte_exact": true,
+  "before_manifest_match": true,
+  "changes": [
+   "RenderMappedSegment takes one explicit RootTargetSegment/current generation/logical surface",
+   "whole batch precheck generation/sequence/target dimensions/clip/logical/1:1 translation/surface bounds",
+   "copied records map only dest_x/y to logical_x/y; source/raw/quad/rect unchanged",
+   "existing RootFrameConsumer/FrameAssembler used via bounded mapped ledger",
+   "old Render/no-mapping unchanged; Finish/incomplete/CPU present/GPU false unchanged"
+  ],
+  "no_shader_change": true,
+  "no_capture_change": true,
+  "implementation_commit": "135c36db5a5d38f6839106b214a3ca2fb8cd171c"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s22\\r022s22_mapped_segment_harness.cpp",
+   "bytes": 31290,
+   "sha256": "3e927a515b8bcb337abf4d49d48c82175fcf3b9dc582d3895cfdf8170b3a9970"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s22\\r022s22_mapped_segment_harness.exe",
+   "bytes": 326117,
+   "sha256": "1a0e6abf6107076a974579a5649d17ac40b5d3dae62bfeb0ae23deffdf8a71d1"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s22\\harness.log",
+   "bytes": 704,
+   "sha256": "e075f349aec0c78e3d1e47919a005e9810f31bffa3613e288188844eff25d6ea"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "mapped": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s22\\mapped_segment_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "30de819d50054e3310be7b6c9e95f9cdf8686089721c46784713e2749a7cfe44"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s22\\mapped_segment_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "30de819d50054e3310be7b6c9e95f9cdf8686089721c46784713e2749a7cfe44"
+   },
+   "diff": 0,
+   "uploads": 2,
+   "upload_bytes": 41712,
+   "raw_draws": 4,
+   "draws": 5,
+   "fill_draws": 3,
+   "table_uploads": 0,
+   "raw_readbacks": 0
+  },
+  "segments": {
+   "same_buffer": [
+    1,
+    2
+   ],
+   "clip": [
+    0,
+    0,
+    120,
+    8
+   ],
+   "logical_y": [
+    0,
+    8
+   ],
+   "nonzero_clip": {
+    "sequence": 3,
+    "clip": [
+     10,
+     2,
+     100,
+     8
+    ],
+    "logical": [
+     10,
+     30,
+     100,
+     8
+    ]
+   }
+  },
+  "old_consumer": {
+   "ok": true,
+   "diff": 0
+  },
+  "rejects": {
+   "wrong_generation": true,
+   "mixed_segment": true,
+   "wrong_translation": true,
+   "out_of_surface": true,
+   "valid_then_invalid": true
+  },
+  "cpu_oracle": "original qlieQuad node + current C alpha_blend_func(d,s), no alpha endpoint shortcuts",
+  "payload_provider": "resolver reads projected_source_snapshot bitmap; external owner released before Render",
+  "no_cpu_node_upload": true,
+  "readback_count": "renderer raw_readbacks=0; no explicit Finish wrapper, not claimed"
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2768080,
+    "sha256": "8aa66a3fa08871431c07a11f074b6636a3a52197d8bc071905d1dc6b5b58eda3"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98866000,
+   "sha256": "dffaceb830cf0b897a6baf1f573d6182f76b3b6dec1d25dbdcd868ca6e2b5629"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s22\\native-build.log",
+    "bytes": 69820,
+    "sha256": "d2e22fbee9054908ba8abda87631fd6ae23a22ef522ee3fa2acd0f3caf46a1d9"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s22\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "actual primary Draw/window consumption/Finish",
+  "multi-segment full-frame scheduling/coverage/CPU skip",
+  "Android GLES/performance/APK/full title"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s22_mapped_segment_harness.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s22/r022s22_mapped_segment_harness.exe ...",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s22",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s21-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S22-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s22/r022s22_mapped_segment_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S22-segment-mapping.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S22-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S22-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s22 and .local/r022s21-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
