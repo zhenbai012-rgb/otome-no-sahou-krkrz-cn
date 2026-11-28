@@ -1,0 +1,29 @@
+{
+  "verdict": "SMALL_REPLAY_RGBA_AND_SOURCE_BOUND_PUBLICATION_VERIFIED",
+  "results": [
+    {
+      "case": "copy",
+      "bytes": 38400,
+      "sha256": "bffa7344fc17fa3381122e27ca64c738d924869e3c23ad36a75857f94456b9c0",
+      "rgba_diff_bytes": 0,
+      "raster_calls": 1
+    },
+    {
+      "case": "blt",
+      "bytes": 38400,
+      "sha256": "de0efc5724933ef39eb6df5ecfe369ad1448293f1ec64f1e8e8b3a546d063d81",
+      "rgba_diff_bytes": 0,
+      "raster_calls": 1
+    }
+  ],
+  "source_header_sha256": "f242c0a0487c6eb6f76a89af3391a5b5cf260c05a0cb6b740387e6bfcd9ba41e",
+  "same_as_production_header": true,
+  "source_bound_publish_sha256": "207549c74113bb6d067421873aefa437aa37f6193b377df2044013f4dfbf9991",
+  "source_bmp_sha256": "ed4beaa43ae06dc0972f0d17fafe5d150270c153cf1501f59d86c26e465d6d22",
+  "stdout": "D:\\Projects\\tsuki-otome\\.local\\r022s28e1-review\\run.log",
+  "bitmap_shell_substituted": true,
+  "blend_core": "current alpha_blend_func C reference, hda=false",
+  "current_native_window_executed": false,
+  "android_verified": false,
+  "performance_accepted": false
+}

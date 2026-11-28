@@ -250,7 +250,7 @@ global.QTitle.cpuPoseForCapture=function(){
  global.QABMP.renderOnly=false;
  q.gpuUsed=false;
 };
-if(typeof global.QTransitions!="undefined" && typeof global.QTransitions.before=="function"){
+if(typeof global.QTransitions!="undefined" && global.QTransitions.before!==void){
  global.QTitle.nativeTransBefore=global.QTransitions.before;
  global.QTransitions.before=function(){global.QTitle.cpuPoseForCapture();return global.QTitle.nativeTransBefore();};
 }

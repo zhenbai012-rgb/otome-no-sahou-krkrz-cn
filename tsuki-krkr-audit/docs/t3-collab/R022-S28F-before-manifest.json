@@ -1,0 +1,49 @@
+{
+  "captured_at_utc": "2026-11-28T10:05:33.259739+00:00",
+  "files": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "bytes": 349245,
+      "sha256": "a58d77f03638543828671ad3794bb1ba29b801483a6cd41f92fc4ea0f5d93e7c",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f-before\\common\\visual\\LayerIntf.cpp"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "bytes": 19253,
+      "sha256": "7d1a695162796fd8703070c8f37d57d2469e3ba708d38fec70ab003b5517c6b9",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f-before\\common\\visual\\tsuki_title_gpu.h"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+      "bytes": 27485,
+      "sha256": "b1035671e2dcb3d0e497a2d1d4f67cec952d92b841da011ec36e082c81848cf2",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f-before\\common\\visual\\tsuki_title_root_capture.h"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_replay.h",
+      "bytes": 9991,
+      "sha256": "f242c0a0487c6eb6f76a89af3391a5b5cf260c05a0cb6b740387e6bfcd9ba41e",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f-before\\common\\visual\\tsuki_title_root_replay.h"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "bytes": 74853,
+      "sha256": "f9deb87e26a7bfbbc110a1f9ebc7d6425ebef87cb5b54015e05f942fe6a3f3f7",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+      "bytes": 45892,
+      "sha256": "fa5c0fa436c388de3dda78b529472708ef71fd6ae7390b0c283a6a2e4f338988",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f-before\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks"
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_title.ks",
+      "bytes": 23421,
+      "sha256": "7698ca6235e756be2357b1f28cb0121ada4ffe2ace7155298cc27d98ea4adac5",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f-before\\tsuki-krkr-audit\\krkr\\system\\qlie_title.ks"
+    }
+  ],
+  "gpu_default": false,
+  "current_apk_unchanged": true
+}

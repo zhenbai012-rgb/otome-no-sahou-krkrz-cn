@@ -1,0 +1,39 @@
+{
+  "files": [
+    {
+      "relative_path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "before_sha256": "fa8b03d025d1b2ea85b3ebc690eeab8af8735f7593966e84d2831183b53cdfef",
+      "after_sha256": "f9deb87e26a7bfbbc110a1f9ebc7d6425ebef87cb5b54015e05f942fe6a3f3f7",
+      "bytes": 74853
+    },
+    {
+      "relative_path": "common/visual/tsuki_title_root_capture.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+      "before_sha256": "54c9e9c35f0e677c30b6f5c78a7e7ea91a5cd954db1dfa62369bab6ab4e48c30",
+      "after_sha256": "b1035671e2dcb3d0e497a2d1d4f67cec952d92b841da011ec36e082c81848cf2",
+      "bytes": 27485
+    }
+  ],
+  "captured_at_utc": "2026-11-28T10:05:33.259739+00:00",
+  "replay_header": {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_replay.h",
+    "bytes": 9991,
+    "sha256": "f242c0a0487c6eb6f76a89af3391a5b5cf260c05a0cb6b740387e6bfcd9ba41e",
+    "audited_snapshot": "r022s28e/root-replay-parent-corrected.h"
+  },
+  "compile_link_exit": 0,
+  "native_log": "D:\\Projects\\tsuki-otome\\.local\\r022s28e1-review\\native-build.log",
+  "lib": {
+    "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+    "bytes": 99151192,
+    "sha256": "574c4ee443d9f51e2330ae159ccd7ea3291cd8cc2ca858777fe85cb132a4fd9f"
+  },
+  "patch_sha256": "acec50f00dc14c4b9c285742e8e8138c68650dc6625c14fe58c4e3058d76245d",
+  "forward_reverse_exact": true,
+  "pixel_control_evidence": "R022-S28E1-review-evidence.json",
+  "native_window_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "cpu_eager_retained": true
+}

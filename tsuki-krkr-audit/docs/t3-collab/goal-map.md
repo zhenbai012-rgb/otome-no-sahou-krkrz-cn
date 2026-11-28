@@ -1,6 +1,6 @@
 # 目标映射与证据边界
 
-S28E incomplete: dormant replay helper only, not connected or pixel verified. GPT corrected raw/source dimensions, Copy/Blt semantics and bounds; S28E1 now explicitly connects trusted failed Finish via current-generation RootReplayFrame to existing ReplayTarget upload and runs small RGBA tests. Code38 unchanged; CPU eager remains, no Android/performance proof. See state/task/review.
+S28E1 replay small full-RGBA and source-bound publication accepted after GPT fixed original-texture-only ledger acceptance. CPU eager remains; S28F now implements max-one real projected raster defer with safe materialization and same-frame CPU redraw for unconsumed/unknown paths, then expands after review. Code38 unchanged; no Android/performance proof. See state/task/review.
 
 
 用户最新改为成品优先、验证并入实现，减少GPT往返。S28无生产改动不算完成；S28A已具体指定窄真实Draw支持/拒绝点，接安全GPU呈现与可玩候选准备，不再只列分支或做helper轮。CPU暂保留使候选安全，不能把双算GPU呈现当提速；默认false、画质/RGBA目标不变。以product-first决定、S28-review/S28A-task及state为准。

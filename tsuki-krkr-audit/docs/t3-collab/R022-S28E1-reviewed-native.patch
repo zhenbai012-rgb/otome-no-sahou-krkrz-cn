@@ -1,0 +1,69 @@
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -167,0 +168,2 @@
++        RootReplayFrame.reset();
++        RootReplayGeneration = 0;
+@@ -187,0 +190,2 @@
++        RootReplayFrame.reset();
++        RootReplayGeneration = 0;
+@@ -215,0 +220,2 @@
++        RootReplayFrame.reset();
++        RootReplayGeneration = 0;
+@@ -317,0 +324,27 @@
++                        // R022-S28E1: trusted closure/Draw but GPU batch failed.
++                        // Build the same-generation CPU frame before clearing the
++                        // ledger; it is uploaded by the existing ReplayTarget route.
++                        std::shared_ptr<tTVPBaseBitmap> replay;
++                        std::string replay_error;
++                        try
++                        {
++                            if (TsukiTitleGpu::RootCpuReplay::Build(
++                                    RootRegistry, RootLedger, RootGeneration,
++                                    SurfaceW, SurfaceH, replay, &replay_error) &&
++                                replay && replay->GetWidth() == SurfaceW &&
++                                replay->GetHeight() == SurfaceH)
++                            {
++                                RootReplayFrame = std::move(replay);
++                                RootReplayGeneration = RootGeneration;
++                            }
++                            else
++                            {
++                                RootReplayFrame.reset();
++                                RootReplayGeneration = 0;
++                            }
++                        }
++                        catch (...)
++                        {
++                            RootReplayFrame.reset();
++                            RootReplayGeneration = 0;
++                        }
+@@ -824,0 +858,2 @@
++        RootReplayFrame.reset();
++        RootReplayGeneration = 0;
+@@ -845,0 +881,2 @@
++        RootReplayFrame.reset();
++        RootReplayGeneration = 0;
+@@ -891 +928,6 @@
+-    tTVPBaseBitmap *ReplayTarget() const { return Replayed ? CpuFrame : nullptr; }
++    tTVPBaseBitmap *ReplayTarget() const
++    {
++        if (RootReplayFrame && RootReplayGeneration == RootGeneration && !GpuReady)
++            return RootReplayFrame.get();
++        return Replayed ? CpuFrame : nullptr;
++    }
+@@ -990,0 +1033,2 @@
++    std::shared_ptr<tTVPBaseBitmap> RootReplayFrame;
++    uint64_t RootReplayGeneration = 0;
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -370,0 +371,4 @@
++        const bool original_projected_source =
++            primitive.projected_generation == Generation && primitive.projected_source_snapshot &&
++            ((primitive.kind == RootCopy && primitive.projected_copy && !primitive.projected_blt) ||
++             (primitive.kind == RootBlt && primitive.projected_blt && !primitive.projected_copy));
+@@ -372 +376 @@
+-            (primitive.source_identity == nullptr || !primitive.source_snapshot ||
++            (primitive.source_identity == nullptr || (!primitive.source_snapshot && !original_projected_source) ||
+@@ -381 +385 @@
+-            (primitive.source_identity == nullptr || !primitive.source_snapshot ||
++            (primitive.source_identity == nullptr || (!primitive.source_snapshot && !original_projected_source) ||

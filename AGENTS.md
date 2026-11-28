@@ -16,7 +16,7 @@
 
 标题樱花优先，接通真实GPU路径和可玩候选后直接省掉被替代的CPU工作，再复用到合页。本游戏不转Kirikiroid2；旧planned微调、R015尺寸复用、R019预取及GPU回读atlas路线不恢复。
 
-S28E incomplete: dormant replay helper only, not connected or pixel verified. GPT corrected raw/source dimensions, Copy/Blt semantics and bounds; S28E1 now explicitly connects trusted failed Finish via current-generation RootReplayFrame to existing ReplayTarget upload and runs small RGBA tests. Code38 unchanged; CPU eager remains, no Android/performance proof. See state/task/review.
+S28E1 replay small full-RGBA and source-bound publication accepted after GPT fixed original-texture-only ledger acceptance. CPU eager remains; S28F now implements max-one real projected raster defer with safe materialization and same-frame CPU redraw for unconsumed/unknown paths, then expands after review. Code38 unchanged; no Android/performance proof. See state/task/review.
 
 用户最新决定：
 - `docs/t3-collab/USER-DECISION-2026-11-28-product-first.md`：成品优先，验证并入实现，复用证据，减少GPT往返；非阻断角落记known limitation。
