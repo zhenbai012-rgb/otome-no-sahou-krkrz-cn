@@ -1,0 +1,81 @@
+--- a/common/visual/tsuki_title_root_consumer.h
++++ b/common/visual/tsuki_title_root_consumer.h
+@@ -185,7 +185,77 @@
+         return assembler.Render(renderer, surface_w, surface_h, input, false, error);
+     }
+ 
+-    // R022-S22: explicit one-segment mapping.  The caller supplies the trusted
++    // R022-S24: rebuild the trusted plan internally, map the complete ledger, and
++    // submit it to the existing Render/FrameAssembler exactly once.  No prefix
++    // segment can be drawn before a later unsupported operation is discovered.
++    static bool RenderMappedBatch(TsukiTitleGpuGl::Renderer &renderer,
++                                  const RootSegmentRegistry &registry,
++                                  const RootCaptureLedger &ledger,
++                                  uint64_t current_generation,
++                                  int logical_w, int logical_h,
++                                  RootFrameSourceResolver &resolver,
++                                  const uint8_t *opacity_table,
++                                  const uint8_t *negative_table,
++                                  std::string *error = nullptr)
++    {
++        RootSegmentPlan plan;
++        if (!plan.Build(registry, ledger, current_generation, logical_w, logical_h, error))
++            return false;
++        const RootTargetSegment *first = plan.At(0) ? &plan.At(0)->segment : nullptr;
++        if (!first) return Fail(error, "empty batch plan");
++        for (int i = 0; i < plan.Count(); ++i)
++        {
++            const RootSegmentSpan *span = plan.At(i);
++            if (!span || span->segment.target != first->target ||
++                span->segment.target_w != first->target_w ||
++                span->segment.target_h != first->target_h ||
++                span->segment.target_type != 1)
++                return Fail(error, "batch target identity mismatch");
++        }
++
++        RootCaptureLedger mapped;
++        mapped.Begin(current_generation);
++        for (int si = 0; si < plan.Count(); ++si)
++        {
++            const RootSegmentSpan *span = plan.At(si);
++            const auto &items = ledger.Primitives();
++            for (size_t k = 0; k < span->count; ++k)
++            {
++                const size_t index = span->begin + k;
++                if (index >= items.size()) return Fail(error, "batch plan span out of range");
++                const RootPrimitive &p = items[index];
++                RootPrimitive q = p;
++                q.dest_x = p.logical_x;
++                q.dest_y = p.logical_y;
++                q.target_buffer = first->target;
++                q.target_type = 1;
++                if (!mapped.Add(q))
++                    return Fail(error, "batch mapped ledger add rejected");
++            }
++        }
++        bool ok = false;
++        try
++        {
++            // Existing Render performs all FrameItem/FrameAssembler semantic
++            // checks before its single Composite call.
++            ok = Render(renderer, mapped, first->target, logical_w, logical_h,
++                        resolver, opacity_table, negative_table, error);
++        }
++        catch (...)
++        {
++            renderer.ResetSession();
++            return Fail(error, "batch execution exception");
++        }
++        if (!ok)
++        {
++            // Precheck failures are already no-draw.  Composite itself clears
++            // SessionValid on a real GL failure; keep that invalid state.
++            return false;
++        }
++        return true;
++    }
++
++// R022-S22: explicit one-segment mapping.  The caller supplies the trusted
+     // strip and logical surface; every record is checked against it before any
+     // GPU work, then the existing Render path receives logical destinations.
+     static bool RenderMappedSegment(TsukiTitleGpuGl::Renderer &renderer,
