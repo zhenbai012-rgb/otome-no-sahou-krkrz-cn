@@ -1,0 +1,208 @@
+{
+ "round": "R022-S19",
+ "title": "普通 ltAlpha→ltOpaque/opa255 的真实 bmAlpha GPU 原语",
+ "verdict": "ORDINARY_ALPHA_TO_OPAQUE_BMALPHA_HOST_VERIFIED",
+ "verdict_scope": "explicit sourceType2/targetType1/opa255 bmAlpha via shared FrameAssembler/helper host WGL; no native/ARM/Android/full title/performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S19-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "45e5d4849517bc37ff232e5cf1918520a8e5234a",
+  "task_baseline_commit": "88abbbf4a569b9fe4e328ddd12aa44e063a54d18",
+  "task_id": "node:delegated-task:command%3Amcp%3A11dfb3b7-e9a3-4a67-8887-7564e0a08fbc%3Athread-send%3Atsuki-R022-S19-alpha-opaque-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_gpu_gl.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19-before\\common\\visual\\tsuki_title_gpu_gl.h",
+     "bytes": 61208,
+     "sha256": "fc19a6666f743ab1d62d4ec122acf0be42bc2deedb1f336de12230b3479fa1c2"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+     "bytes": 62823,
+     "sha256": "0166aef335199749ed9566fc3a6d0befd7c68375b2723c91ae1e1be6683bad31"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_gpu_frame.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19-before\\common\\visual\\tsuki_title_gpu_frame.h",
+     "bytes": 10466,
+     "sha256": "fe31514451caffda866a468152a83d7053d1c9afab787690b43b6c59746dc46b"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+     "bytes": 12202,
+     "sha256": "d0f5c0d7b49ac3aa59a6c2da6d6f62553c0c44c3c7e057f0b427f984050ec89e"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S19-alpha-opaque.patch",
+   "bytes": 5957,
+   "sha256": "a190e2ebda27646062e798139d16e76656ca278d1e4cd975135bfdfbb62fcd80"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S19-alpha-opaque.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "BuildOrdinaryAlphaOpaqueGlOp accepts only sourceType2/targetType1/opa255",
+   "FrameAssembler routes only explicit target1+target_uses_alpha=false+opa255",
+   "shader type2 opaque branch follows current bmAlpha copy_src_branch: alpha0 keeps dest, alpha255 copies source, partial blends RGB and writes alpha0",
+   "AA target/type12/opa128/unknown target remain separate/rejected",
+   "no Alpha table for opaque path; AA table path unchanged"
+  ],
+  "no_root_ledger_change": true,
+  "no_capture_move": true,
+  "implementation_commit": "4557a5400b6f290e06ba38103a5195accba810cf"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s19\\r022s19_alpha_opaque_harness.cpp",
+   "bytes": 25136,
+   "sha256": "b5cf82923975afeebbdb33a460d27c8c636a1f02a38c8346cf6aa806fec9604a"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19\\r022s19_alpha_opaque_harness.exe",
+   "bytes": 278725,
+   "sha256": "7615564f89c26cbaf028d6d237cc35e62c27bb455f3df68f589e9342bf500256"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19\\harness.log",
+   "bytes": 612,
+   "sha256": "176937cc0083f2d740b20107f9eb92d16e7be8e83ec520851b105cba9e54f02f"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "opaque": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19\\opaque_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "475aa2ae10fbe310a153d9a5bf5f74824ab16ef74638c4117267ecedaac47ca9"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19\\opaque_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "475aa2ae10fbe310a153d9a5bf5f74824ab16ef74638c4117267ecedaac47ca9"
+   },
+   "diff": 0,
+   "uploads": 1,
+   "draws": 1,
+   "table_uploads": 0,
+   "raw_draws": 0,
+   "raw_readbacks": 0
+  },
+  "aa128": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19\\aa128_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "77e6edcee812715ff55d6244029c1215beb5bb1056151040f302d6bac37ae509"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19\\aa128_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "77e6edcee812715ff55d6244029c1215beb5bb1056151040f302d6bac37ae509"
+   },
+   "diff": 0,
+   "uploads": 1,
+   "draws": 1,
+   "table_uploads": 1,
+   "raw_draws": 0,
+   "raw_readbacks": 0
+  },
+  "rejects": {
+   "unknown_target": true,
+   "sourceType12": true,
+   "opa128": true,
+   "valid_then_invalid": true
+  },
+  "final": {
+   "table_uploads": 1,
+   "table_bytes": 131072,
+   "draws": 2,
+   "gl_errors": 0
+  },
+  "cpu_oracle": "current core bmAlpha copy_src_branch semantics: alpha0 keeps full dest, alpha255 copies full source, partial C alpha_blend_func with alpha0 result; host C template, not ARM dispatch",
+  "no_intermediate_readback": true,
+  "no_glFinish": true
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2704608,
+    "sha256": "d950ae652434e15802494ba15d8a0a5616d0793f0f446d274928e56292f1fe04"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98824984,
+   "sha256": "9d22fa368a62b71ea806162d8311e2a1cda5238fdbdc2eef66914a0527651239"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19\\native-build.log",
+    "bytes": 69820,
+    "sha256": "c9cec50b995eb4fb6a5d8e0c6e25f8eb2d1e82b91ba9847e941f0a94037b3c58"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "native/ARM dispatch or Android GLES execution",
+  "root ledger/consumer/Finish/GPU present/CPU skip",
+  "full title/62/71/12pass/performance"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s19_alpha_opaque_harness.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s19/r022s19_alpha_opaque_harness.exe --src .../rsrc_4500_0.bmp",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s19",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s19-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S19-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s19/r022s19_alpha_opaque_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S19-alpha-opaque.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S19-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S19-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s19 and .local/r022s19-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
