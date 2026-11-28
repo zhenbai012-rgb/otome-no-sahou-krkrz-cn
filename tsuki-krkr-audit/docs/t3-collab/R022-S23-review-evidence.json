@@ -1,0 +1,29 @@
+{
+  "verdict": "ACCEPT_REGISTRY_PLAN_WITH_PARENT_REBUILD_FIX",
+  "repeat_build_count_reset": true,
+  "success_failure_success_reuse": true,
+  "registry_rejects_non_opaque_type": true,
+  "capacity": 128,
+  "full_height_720_8_strips": 90,
+  "actual_device_begin_end_excerpt_executed": true,
+  "substitute_device_members": true,
+  "failed_register_restores_active_stack": true,
+  "actual_native_device_executed": false,
+  "native_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "native_build": {
+    "exit_code": 0,
+    "so": {
+      "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+      "bytes": 98892032,
+      "sha256": "b3266f797b5b8f78e3597df2944bd4a708a08e45e2c8ec5cb4356d2ce3702aff"
+    },
+    "log": {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022s23-gpt-review\\native-incremental.log",
+      "bytes": 70304,
+      "sha256": "aa7f6aca8e96fe3e5c02f69311c29026f7a9536c53b0ebce1cce53e4a9423c40"
+    },
+    "native_executed": false
+  }
+}

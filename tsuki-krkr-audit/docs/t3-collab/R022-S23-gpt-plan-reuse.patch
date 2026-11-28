@@ -1,0 +1,21 @@
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -165 +165 @@
+-    static const int kMaxSegments = 16;
++    static const int kMaxSegments = 128; // 720/8 = 90 ordinary full-height strips
+@@ -184 +184 @@
+-        if (!segment.target || segment.target_w <= 0 || segment.target_h <= 0 ||
++        if (segment.target_type != 1 || !segment.target || segment.target_w <= 0 || segment.target_h <= 0 ||
+@@ -438,2 +438,2 @@
+-    static const int kMaxSpans = 16;
+-    void Clear() { Valid = false; SpanCount = 0; }
++    static const int kMaxSpans = RootSegmentRegistry::kMaxSegments;
++    void Clear() { Valid = false; SpanCount = 0; for (auto &span : Spans) span = RootSegmentSpan{}; }
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -519,0 +520,3 @@
++        {
++            RootLedger.MarkIncomplete("target segment push rejected");
++            Stats.capture_incomplete++;
+@@ -520,0 +524 @@
++        }

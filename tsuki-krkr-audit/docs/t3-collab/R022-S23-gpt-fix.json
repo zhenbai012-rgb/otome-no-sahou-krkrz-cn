@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "name": "common/visual/tsuki_title_root_capture.h",
+      "snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s23-gpt-review\\tsuki_title_root_capture.h.candidate",
+      "before_sha256": "3683091f8260bf74bef30489e936766de0add2b2b619e24afafbf60d55c16b20",
+      "after_sha256": "74e1c1922706c5dd5b2f205b3b949a5f5c751af6327d9a27d02dd60dcfa53d2c"
+    },
+    {
+      "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s23-gpt-review\\SDLOGLDrawDevice.cpp.candidate",
+      "before_sha256": "fdf5a8c2de6d40ff9d02d6663e584240df156550f36f827cf70f2c82bc565ed0",
+      "after_sha256": "8cb1c1658190139276675d7bba712a2f7e823a981ed5763a12147767303ccae4"
+    }
+  ]
+}
