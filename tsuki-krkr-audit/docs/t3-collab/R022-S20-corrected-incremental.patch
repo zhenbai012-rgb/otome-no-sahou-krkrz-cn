@@ -1,0 +1,226 @@
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -35,0 +36 @@
++    bool projected_blt = false;
+@@ -61,0 +63 @@
++    primitive.projected_blt = false;
+@@ -100,0 +103,45 @@
++inline bool AttachProjectedBltPayload(RootPrimitive &primitive,
++                                      const std::vector<ProjectedCopyCandidate> &candidates,
++                                      uint64_t current_generation)
++{
++    primitive.projected_blt = false;
++    primitive.projected_copy = false;
++    primitive.projected_source_snapshot.reset();
++    primitive.projected_generation = 0;
++    primitive.projected_raw_w = primitive.projected_raw_h = 0;
++    if (current_generation == 0 || primitive.kind != RootBlt ||
++        primitive.type != 2 || primitive.target_type != 1 || primitive.opacity != 255 ||
++        !primitive.source_identity || primitive.src_w <= 0 || primitive.src_h <= 0 ||
++        primitive.src_w != primitive.dest_w || primitive.src_h != primitive.dest_h)
++        return false;
++    const ProjectedCopyCandidate *hit = nullptr;
++    for (const ProjectedCopyCandidate &c : candidates)
++    {
++        if (c.node_identity != primitive.source_identity) continue;
++        if (c.generation != current_generation) continue;
++        if (hit) return false;
++        hit = &c;
++    }
++    if (!hit || !hit->source_snapshot || hit->raw_w <= 0 || hit->raw_h <= 0 ||
++        !std::isfinite(hit->src_x) || !std::isfinite(hit->src_y) ||
++        !std::isfinite(hit->src_w) || !std::isfinite(hit->src_h) ||
++        hit->src_w <= 0.0 || hit->src_h <= 0.0 ||
++        primitive.src_x < 0 || primitive.src_y < 0 ||
++        static_cast<int64_t>(primitive.src_x) + primitive.src_w > hit->raw_w ||
++        static_cast<int64_t>(primitive.src_y) + primitive.src_h > hit->raw_h)
++        return false;
++    for (int i = 0; i < 8; ++i)
++        if (!std::isfinite(hit->quad[i])) return false;
++    primitive.projected_blt = true;
++    primitive.projected_source_snapshot = hit->source_snapshot;
++    for (int i = 0; i < 8; ++i) primitive.projected_quad[i] = hit->quad[i];
++    primitive.projected_src_x = hit->src_x;
++    primitive.projected_src_y = hit->src_y;
++    primitive.projected_src_w = hit->src_w;
++    primitive.projected_src_h = hit->src_h;
++    primitive.projected_raw_w = hit->raw_w;
++    primitive.projected_raw_h = hit->raw_h;
++    primitive.projected_generation = current_generation;
++    return true;
++}
++
+--- a/common/visual/tsuki_title_root_consumer.h
++++ b/common/visual/tsuki_title_root_consumer.h
+@@ -65,0 +66,2 @@
++            if (p.projected_blt && p.kind != RootBlt)
++                return Fail(error, "blt payload on non-blt primitive");
+@@ -70,0 +73,2 @@
++                if (p.projected_blt)
++                    return Fail(error, "blt payload on copy");
+@@ -112,14 +116,46 @@
+-                if (p.type != 2 || p.target_type != 2 || p.opacity < 0 || p.opacity > 255 ||
+-                    p.src_w != p.dest_w || p.src_h != p.dest_h ||
+-                    p.src_w <= 0 || p.src_h <= 0 || p.src_x < 0 || p.src_y < 0 ||
+-                    !p.source_snapshot)
+-                    return Fail(error, "unsupported root blt");
+-                const auto *provider = resolver.Resolve(p);
+-                if (!provider || !provider->Pixels() || provider->Pitch() == 0)
+-                    return Fail(error, "root blt source unavailable");
+-                it.projected = false;
+-                it.source = provider;
+-                it.clip_x = p.src_x; it.clip_y = p.src_y;
+-                it.clip_w = p.src_w; it.clip_h = p.src_h;
+-                it.type = 2; it.opacity = p.opacity;
+-                it.target_type = 2; it.target_uses_alpha = true;
++                if (p.projected_copy)
++                    return Fail(error, "copy payload on blt");
++                if (p.projected_blt)
++                {
++                    if (p.type != 2 || p.target_type != 1 || p.opacity != 255 ||
++                        p.src_w != p.dest_w || p.src_h != p.dest_h ||
++                        p.src_w <= 0 || p.src_h <= 0 || p.src_x < 0 || p.src_y < 0 ||
++                        !p.projected_source_snapshot || p.projected_raw_w <= 0 ||
++                        p.projected_raw_h <= 0 || p.projected_src_w <= 0.0 ||
++                        p.projected_src_h <= 0.0 || p.projected_generation == 0)
++                        return Fail(error, "invalid projected root blt");
++                    const auto *provider = resolver.Resolve(p);
++                    if (!provider || !provider->Pixels() || provider->Pitch() == 0)
++                        return Fail(error, "projected root blt source unavailable");
++                    it.projected = true;
++                    it.copy = false;
++                    it.source = provider;
++                    it.raw_w = p.projected_raw_w;
++                    it.raw_h = p.projected_raw_h;
++                    std::memcpy(it.quad, p.projected_quad, sizeof(it.quad));
++                    it.src_x = p.projected_src_x;
++                    it.src_y = p.projected_src_y;
++                    it.src_w = p.projected_src_w;
++                    it.src_h = p.projected_src_h;
++                    it.clip_x = p.src_x; it.clip_y = p.src_y;
++                    it.clip_w = p.src_w; it.clip_h = p.src_h;
++                    it.type = 2; it.opacity = 255;
++                    it.target_type = 1; it.target_uses_alpha = false;
++                }
++                else
++                {
++                    if (p.type != 2 || p.target_type != 2 || p.opacity < 0 || p.opacity > 255 ||
++                        p.src_w != p.dest_w || p.src_h != p.dest_h ||
++                        p.src_w <= 0 || p.src_h <= 0 || p.src_x < 0 || p.src_y < 0 ||
++                        !p.source_snapshot)
++                        return Fail(error, "unsupported root blt");
++                    const auto *provider = resolver.Resolve(p);
++                    if (!provider || !provider->Pixels() || provider->Pitch() == 0)
++                        return Fail(error, "root blt source unavailable");
++                    it.projected = false;
++                    it.source = provider;
++                    it.clip_x = p.src_x; it.clip_y = p.src_y;
++                    it.clip_w = p.src_w; it.clip_h = p.src_h;
++                    it.type = 2; it.opacity = p.opacity;
++                    it.target_type = 2; it.target_uses_alpha = true;
++                }
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -565,0 +566,25 @@
++
++            std::vector<TsukiTitleGpu::ProjectedCopyCandidate> candidates;
++            bool cpu_hotspot = false;
++            for (const auto &rec : ActiveProjected)
++            {
++                if (rec.leaf.dest == src) cpu_hotspot = true;
++                TsukiTitleGpu::ProjectedCopyCandidate c;
++                c.node_identity = rec.leaf.dest;
++                c.source_snapshot = rec.src_snapshot;
++                c.generation = rec.leaf.generation;
++                for (int i = 0; i < 8; ++i) c.quad[i] = rec.leaf.local_quad[i];
++                c.src_x = rec.leaf.sx; c.src_y = rec.leaf.sy;
++                c.src_w = rec.leaf.sw; c.src_h = rec.leaf.sh;
++                c.raw_w = rec.leaf.dest ? static_cast<int>(rec.leaf.dest->GetWidth()) : 0;
++                c.raw_h = rec.leaf.dest ? static_cast<int>(rec.leaf.dest->GetHeight()) : 0;
++                candidates.push_back(c);
++            }
++            const bool projected = TsukiTitleGpu::AttachProjectedBltPayload(
++                p, candidates, ProjectedGeneration);
++            if (cpu_hotspot && !projected)
++            {
++                RootLedger.MarkIncomplete("projected root blt match failed");
++                Stats.capture_incomplete++;
++                return;
++            }
+@@ -661 +686 @@
+-            if (p.projected_copy)
++            if (p.projected_copy || p.projected_blt)
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -434,0 +435,39 @@
++// R022-S20 projected raw texture consumed by the S19 opaque-target bmAlpha.
++inline bool BuildProjectedOpaqueGlOp(const SourceView &src, int raw_w, int raw_h,
++                                     const double *quad,
++                                     double src_x, double src_y, double src_w, double src_h,
++                                     int dest_x, int dest_y, int dest_w, int dest_h,
++                                     int clip_x, int clip_y, int clip_w, int clip_h,
++                                     int submitted_type, int target_type, int opacity,
++                                     GlOp &out)
++{
++    if (!quad || !src.bits || src.w <= 0 || src.h <= 0) return false;
++    if (submitted_type != 2 || target_type != 1 || opacity != 255) return false;
++    if (raw_w <= 0 || raw_h <= 0 || dest_w <= 0 || dest_h <= 0) return false;
++    if (dest_w != clip_w || dest_h != clip_h) return false;
++    if (clip_x < 0 || clip_y < 0 ||
++        static_cast<int64_t>(clip_x) + clip_w > raw_w ||
++        static_cast<int64_t>(clip_y) + clip_h > raw_h)
++        return false;
++    if (src_x < 0.0 || src_y < 0.0 || src_w <= 0.0 || src_h <= 0.0 ||
++        src_x + src_w > src.w + 1.0e-9 || src_y + src_h > src.h + 1.0e-9)
++        return false;
++    if (dest_x < 0 || dest_y < 0) return false;
++    for (int i = 0; i < 8; ++i)
++        if (!std::isfinite(quad[i])) return false;
++    out = GlOp{};
++    out.projected = true;
++    out.copy = false;
++    out.quad = quad;
++    out.raw_w = raw_w; out.raw_h = raw_h;
++    out.src_cx = src_x; out.src_cy = src_y; out.src_cw = src_w; out.src_ch = src_h;
++    out.src_off_x = clip_x; out.src_off_y = clip_y;
++    out.src = &src;
++    out.dest_x = dest_x; out.dest_y = dest_y;
++    out.w = dest_w; out.h = dest_h;
++    out.type = 2; out.opacity = 255;
++    out.opaque_target = true;
++    out.clip_x = clip_x; out.clip_y = clip_y; out.clip_w = clip_w; out.clip_h = clip_h;
++    return true;
++}
++
+--- a/common/visual/tsuki_title_gpu_frame.h
++++ b/common/visual/tsuki_title_gpu_frame.h
+@@ -94,0 +95,3 @@
++            const bool projected_opaque = it.projected && !it.copy &&
++                it.type == 2 && it.target_type == 1 && !it.target_uses_alpha &&
++                it.opacity == 255;
+@@ -97 +100,2 @@
+-                (!it.copy && !opaque_alpha && (it.type != 2 || !it.target_uses_alpha)))
++                (!it.copy && !opaque_alpha && !projected_opaque &&
++                 (it.type != 2 || !it.target_uses_alpha)))
+@@ -177,0 +182,21 @@
++            if (projected_opaque)
++            {
++                if (it.opacity != 255 || it.raw_w <= 0 || it.raw_h <= 0 ||
++                    it.src_w <= 0.0 || it.src_h <= 0.0)
++                    return Fail(error, "unsupported projected opaque item");
++                TsukiTitleGpuGl::SourceView sv;
++                sv.bits = it.source->Pixels();
++                sv.pitch = pitch; sv.x = 0; sv.y = 0;
++                sv.w = src_w; sv.h = src_h;
++                views_.push_back(sv);
++                TsukiTitleGpuGl::GlOp g;
++                if (!TsukiTitleGpuGl::BuildProjectedOpaqueGlOp(
++                        views_.back(), it.raw_w, it.raw_h, it.quad,
++                        it.src_x, it.src_y, it.src_w, it.src_h,
++                        it.dest_x, it.dest_y, it.dest_w, it.dest_h,
++                        it.clip_x, it.clip_y, it.clip_w, it.clip_h,
++                        it.type, it.target_type, it.opacity, g))
++                    return Fail(error, "projected opaque rejected");
++                ops_.push_back(g);
++                continue; // projected bmAlpha to opaque has no AA table
++            }

@@ -1,0 +1,17 @@
+{
+  "files": [
+    {
+      "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s20-gpt-review\\SDLOGLDrawDevice.cpp.candidate",
+      "before_sha256": "95242b32aca5a1a4a001120348940e0caff781bca87641cc40a8896acf81b3f0",
+      "after_sha256": "5e6fdbf52da6da390093b3fbff2dfba1c30e75942d1a431a8b86763bcad8c704"
+    },
+    {
+      "name": "common/visual/tsuki_title_gpu_gl.h",
+      "snapshot": "D:\\Projects\\tsuki-otome\\.local\\r022s20-gpt-review\\tsuki_title_gpu_gl.h.candidate",
+      "before_sha256": "ec4e21aa82c2e5a26f8a375882e0a0a4db8dc5e7b8e2263804c9d516959c2465",
+      "after_sha256": "7fb4281d74c619557ac520e2caa35870cd7b5514f066b4871f434b339a06cd66"
+    }
+  ],
+  "corrected_baseline_includes_existing_S18_generation": true
+}
