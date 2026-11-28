@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "relative_path": "common/visual/LayerIntf.cpp",
+      "sha256": "a58d77f03638543828671ad3794bb1ba29b801483a6cd41f92fc4ea0f5d93e7c",
+      "bytes": 349245,
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f1-before\\common\\visual\\LayerIntf.cpp"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "relative_path": "common/visual/tsuki_title_gpu.h",
+      "sha256": "7d1a695162796fd8703070c8f37d57d2469e3ba708d38fec70ab003b5517c6b9",
+      "bytes": 19253,
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r022s28f1-before\\common\\visual\\tsuki_title_gpu.h"
+    }
+  ],
+  "captured_at_utc": "2026-11-28T10:11:54.046983+00:00",
+  "new_owner_header_expected": true,
+  "code38_unchanged": true
+}

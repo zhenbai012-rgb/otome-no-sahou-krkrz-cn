@@ -1,0 +1,38 @@
+{
+  "verdict": "NOT_IMPLEMENTED_REQUESTED_INTERFACES_ARE_IMPLEMENTATION_WORK",
+  "files_unchanged": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_replay.h",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_title.ks",
+      "unchanged": true
+    }
+  ],
+  "native_compiled_this_task": false,
+  "apk_changed": false,
+  "tjs_variant_copy_source": "common/tjs2/tjsVariant.cpp:330-338",
+  "copy_addrefs_object_and_objthis": true,
+  "next_scope": "owned destination Layer and source-bound CPU materialization only"
+}
