@@ -1,0 +1,191 @@
+{
+ "round": "R022-S24",
+ "title": "可信有序条带→单次预检 GPU 操作批",
+ "verdict": "TRUSTED_SEGMENTS_SINGLE_BATCH_HOST_VERIFIED",
+ "verdict_scope": "internal plan rebuild + complete mapping + one existing Render/FrameAssembler host WGL; no native Finish/window/Android/full title",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S24-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "5a363f1107e2708797ce39121329a3e9ce9c517d",
+  "task_baseline_commit": "cf8b095c81a889abf678f464b97cf3c678009c80",
+  "task_id": "node:delegated-task:command%3Amcp%3A511f121b-74c2-4b69-82c9-e364249ef3b0%3Athread-send%3Atsuki-R022-S24-registered-gpu-batch-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_root_consumer.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s24-before\\common\\visual\\tsuki_title_root_consumer.h",
+     "bytes": 14195,
+     "sha256": "9fa8742d5542e851e46be393216a11837d09f99f16c26c20661d076cc7e98a6b"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+     "bytes": 17338,
+     "sha256": "8caf57e9c24d1ca173effb9f050697c32ae9ba0830f940bfe8ca166f4133f572"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S24-batch-consume.patch",
+   "bytes": 3822,
+   "sha256": "e6a582efbec1fdcf5cc660f1c0a75be7f678a98287e96dd5a7bcec6e6b15e4d5"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S24-batch-consume.patch",
+  "forward_reverse_byte_exact": true,
+  "before_manifest_match": true,
+  "changes": [
+   "RenderMappedBatch internally rebuilds RootSegmentPlan from registry/ledger",
+   "requires one same target identity/type/dims; rejects mixed target",
+   "maps every record to logical dest, copies input into bounded ledger",
+   "calls existing Render/FrameAssembler once; all semantic checks before Composite",
+   "last unsupported/invalid record rejects whole batch with no draw/upload",
+   "old Render/RenderMappedSegment unchanged; no Finish/present/skipCPU"
+  ],
+  "no_shader_change": true,
+  "no_capture_change": true,
+  "implementation_commit": "7f09c0b42e1940c0f2c605883d06cf60e745428b"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s24\\r022s24_batch_harness.cpp",
+   "bytes": 31202,
+   "sha256": "1939e0ed6f664b327e3a0b5b27e09b35a00f4dc6fea345002acc99a651e486f8"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s24\\r022s24_batch_harness.exe",
+   "bytes": 337448,
+   "sha256": "9c7902d1d55b42a8070df1cdde8604d89367910c923783a24920b02af7cf6a86"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s24\\harness.log",
+   "bytes": 776,
+   "sha256": "06f03f5dd993c38b86a447a32eab29d46c87cabd816cffcf8f4e3268a02330ca"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "batch": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s24\\batch_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "4b4f17d6d5ccf596a04b9fecebab7dfd6ec6e1997926c501e68d3dbe7978b200"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s24\\batch_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "4b4f17d6d5ccf596a04b9fecebab7dfd6ec6e1997926c501e68d3dbe7978b200"
+   },
+   "diff": 0,
+   "uploads": 2,
+   "upload_bytes": 41712,
+   "raw_draws": 4,
+   "draws": 5,
+   "fill_draws": 3,
+   "table_uploads": 0,
+   "raw_readbacks": 0
+  },
+  "overlap": {
+   "order_diff": 2400
+  },
+  "bad_last": {
+   "rejected": true,
+   "no_draw_upload": true,
+   "error": "unsupported root blt"
+  },
+  "gl_failure": {
+   "failed": true,
+   "session_valid": false,
+   "prefix_draws": 1,
+   "error": "gl error 0x502 at op 0"
+  },
+  "recovery": {
+   "rearm": true,
+   "rerun": true,
+   "diff": 0
+  },
+  "old_single": {
+   "ok": true,
+   "diff": 0
+  },
+  "no_cpu_node_upload": true,
+  "intermediate_readback": "raw_readbacks=0; no explicit Finish wrapper, not claimed"
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2812192,
+    "sha256": "eb558fa7b56b0897b60148bd22e026f3601a822d526bcd242f9af2c33893ad93"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98892368,
+   "sha256": "bde012a300eb6d5eef065854c020b0386a0b9ec8a7ed3329cb013f0a7076e44e"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s24\\native-build.log",
+    "bytes": 69820,
+    "sha256": "fdbd074559656224404ca0284c2bcd65b07d15225139caa458d27c7fde1998b3"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s24\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "actual native Finish/primary window consumption/present",
+  "full-frame multi-segment coverage/CPU skip",
+  "Android GLES/performance/APK/full title"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s24_batch_harness.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s24/r022s24_batch_harness.exe ...",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s24",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s24-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S24-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s24/r022s24_batch_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S24-batch-consume.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S24-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S24-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s24 and .local/r022s24-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
