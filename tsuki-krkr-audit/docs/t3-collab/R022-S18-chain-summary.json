@@ -1,0 +1,60 @@
+{
+ "4500": {
+  "log": "tsuki-krkr-audit\\r022s18-work\\r022s01-new-rec-4500.log",
+  "sha256": "1ea49e2a319df0174453c15eb6a0235e9b3b976e8ec1343ca5525eb2bcda5aaf",
+  "records": 31,
+  "dest_unique": 31,
+  "leaf_type": [
+   "2"
+  ],
+  "parent_type": [
+   "0"
+  ],
+  "parent_absolute": [
+   "1900000"
+  ],
+  "is_root": [
+   "0"
+  ],
+  "parent_is_root": [
+   "1"
+  ],
+  "parent_parent_is_base": [
+   "1"
+  ],
+  "absolute_range": [
+   3,
+   33
+  ],
+  "first": "type=2|abs=3|parentType=0|parentAbs=1900000|isRoot=0|parentIsRoot=1|parentIsBase=0|parentParentIsBase=1|isBase=0|rootType=0|rootParentIsBase=1"
+ },
+ "9000": {
+  "log": "tsuki-krkr-audit\\r022s18-work\\r022s01-new-rec-9000.log",
+  "sha256": "4efd7641eb32fe6e13fe86b7561b0d69869c0ddb44be5d135da2f43f2221ac4a",
+  "records": 80,
+  "dest_unique": 80,
+  "leaf_type": [
+   "2"
+  ],
+  "parent_type": [
+   "0"
+  ],
+  "parent_absolute": [
+   "1900000"
+  ],
+  "is_root": [
+   "0"
+  ],
+  "parent_is_root": [
+   "1"
+  ],
+  "parent_parent_is_base": [
+   "1"
+  ],
+  "absolute_range": [
+   3,
+   82
+  ],
+  "first": "type=2|abs=3|parentType=0|parentAbs=1900000|isRoot=0|parentIsRoot=1|parentIsBase=0|parentParentIsBase=1|isBase=0|rootType=0|rootParentIsBase=1"
+ }
+}
