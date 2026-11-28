@@ -5,9 +5,9 @@
     "goals": "docs/t3-collab/goal-map.md",
     "latest_review": "docs/t3-collab/R022-S17-review-2026-11-28.md",
     "review_verdict": "ACCEPT_ONE_PROJECTED_ROOT_COPY_WITH_PARENT_CONTRACT_FIXES",
-    "current_task": null,
-    "scope": "One projected RootCopy original-source GPU consumer accepted with parent fixes; actual title submit boundary remains unverified. CPU presents, GPU false; no Android/performance/APK acceptance.",
-    "phase": "night_closed_S17_reviewed_S18_prepared",
+    "current_task": "docs/t3-collab/R022-S18-task-dsh-2026-11-28.md",
+    "scope": "Resumed after night closure: S18 verifies actual title submit boundary and binds destination Layer ownership; GPU false, no CPU skip/device/performance acceptance.",
+    "phase": "small_tasks_S18_prepared_after_resume",
     "diagnostic_apk": "D:/Dev/TsukiAndroid/shutter-android-diagnostic/R008-android-20261126-1/TsukiOtome-ShutterDiag-R008-debug.apk",
     "diagnostic_apk_sha256": "bab0a2bf903fd514e7f8161031a6af109ea49596d763f7425535aec4b01ffc43",
     "latest_device_review": "docs/t3-collab/R014-device-review-2026-11-26.md",
@@ -41,7 +41,8 @@
     "fixed_legacy_round_limit_applies": false,
     "reuse_adjacent_DSH_implementation_thread": true,
     "next_prepared_task": "docs/t3-collab/R022-S18-task-dsh-2026-11-28.md",
-    "native_manifest": "docs/t3-collab/NIGHT-small-tasks-native-manifest-2026-11-28.json"
+    "native_manifest": "docs/t3-collab/NIGHT-small-tasks-native-manifest-2026-11-28.json",
+    "resume_record": "docs/t3-collab/RESUME-2026-11-28-S18.md"
   },
   "target_contract": {
     "reference": "PC 中文版，近月少女的礼仪_v1.0.exe；追求一比一完全复刻",

@@ -1,5 +1,7 @@
 # 目标映射与证据边界
 
+2026-11-28早已恢复既有小任务推进，S18核真实标题提交边界/目的Layer关联；原夜间收口为历史记录，不重复套用旧时间窗口。state记录当前writer和taskId，原定时仍关闭。S17有限接受/CPU继续/GPU false/无手机收益的证据边界不变，详见 `RESUME-2026-11-28-S18.md`。
+
 当前：R022-S17单投影节点登记→RootCopy→原纹理GPU路径有限接受，GPT修payload/代际/身份/候选访问边界，独立小图完整RGBA与snapshot持有/释放通过；不是CPU花瓣图上传。真实标题到primary捕获点的可达性仍未证明，窗口绑定/完整回退/Android性能未通过。GPU false，CPU继续光栅/呈现，G05未完成，无APK。已按05:00新派截止/06:00收口保存，当前无writer；S18真实提交边界/Layer归属任务仅准备未派，原定时关闭。见 `NIGHT-small-tasks-report-2026-11-28.md`、`R022-S17-review-2026-11-28.md` 和state。下列为历史记录，以本段及最新state为准。
 
 R022-S02已独立接受一个真实投影节点GPU原始光栅（全部四通道，含透明RGB，独立重编执行通过），非整标题/Android/性能。S01真实叶登记与CPU不变性已接受；child depth1000/simple plan4、容器depth0，旧generic前提已纠正。当前S03仅做该GPU节点纹理直连合成，中间零回读；真实Layer接入/全帧与手机仍未完成，复用原DSH线程。G05仍未完成，GPU默认false，不把单节点当成已解决标题卡顿。

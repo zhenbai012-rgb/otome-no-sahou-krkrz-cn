@@ -4,15 +4,15 @@
   "project_root": "D:/Projects/tsuki-otome",
   "artifact_root": "D:/Dev/TsukiAndroid",
   "goal_map": "docs/t3-collab/goal-map.md",
-  "authoritative_scope": "docs/t3-collab/R022-S17-review-2026-11-28.md",
+  "authoritative_scope": "docs/t3-collab/R022-S18-task-dsh-2026-11-28.md",
   "parent_thread_id": "26424315-2d0b-41e5-bb94-a2ef253127e3",
   "roles": {
     "spec_review": "codex:gpt-6.1-sol/high",
     "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
   },
-  "phase": "night_closed_S17_reviewed_S18_prepared",
-  "dispatch_client_request_id": "tsuki-R022-S17-projected-root-copy-dsh-flash1017",
-  "current_round": "R022-S17",
+  "phase": "small_tasks_S18_prepared_after_resume",
+  "dispatch_client_request_id": "tsuki-R022-S18-title-submit-boundary-dsh-flash1017",
+  "current_round": "R022-S18",
   "active_writer_task": null,
   "active_writer_thread": null,
   "rounds": [
@@ -1048,6 +1048,21 @@
       "android_verified": false,
       "performance_accepted": false,
       "parent_patch": "docs/t3-collab/R022-S17-gpt-projected-contract.patch"
+    },
+    {
+      "round": "R022-S18",
+      "parent_round": "R022",
+      "kind": "small_task",
+      "status": "prepared_after_resume",
+      "task": "docs/t3-collab/R022-S18-task-dsh-2026-11-28.md",
+      "source_baseline_commit": "c68f166efc9678d8f319d01a4df04dfefcbb9d44",
+      "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+      "reuse_context": true,
+      "requested_provider": "deepseek-harness",
+      "requested_driver": "acpRegistry",
+      "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+      "executed_model": null,
+      "task_id": null
     }
   ],
   "preflight": {
@@ -1068,9 +1083,9 @@
   "planned_enabled": false,
   "old_performance_data_valid": false,
   "android_device_verified_this_work": false,
-  "next_action": "S18 prepared only: verify actual title leaf submission boundary and safely bind destination Layer ownership in existing registration; no new dispatch this night.",
-  "round": "R022-S17",
-  "task_path": "docs/t3-collab/R022-S17-task-dsh-2026-11-28.md",
+  "next_action": "Dispatch one title destination-Layer association and real submit-boundary task in existing DSH thread; then independently review.",
+  "round": "R022-S18",
+  "task_path": "docs/t3-collab/R022-S18-task-dsh-2026-11-28.md",
   "report_path": "docs/t3-collab/R022-S17-report-2026-11-28.md",
   "review_path": "docs/t3-collab/R022-S17-review-2026-11-28.md",
   "baseline_commit": "993428b945b4d8fbd86244962685835e56dbd33a",
@@ -1240,7 +1255,7 @@
   },
   "last_user_confirmed_normal_title_version_code": 34,
   "night_execution": {
-    "status": "closed_S17_reviewed_next_prepared",
+    "status": "historical_session_closed_resumed_separately",
     "authorization": "docs/t3-collab/USER-DECISION-2026-11-27-krkrz-gpu-night.md",
     "plan": "docs/t3-collab/NIGHT-PLAN-2026-11-28.md",
     "not_before": "2026-11-27T22:04:14.142904+08:00",
@@ -1272,19 +1287,17 @@
     "legacy_round_budget_superseded_by_small_task_policy": true
   },
   "previous_dispatch_client_request_id": "tsuki-R021-final-title-direct-GPU-dsh-flash1017",
-  "updated_at_utc": "2026-11-27T21:14:42.795638+00:00",
+  "updated_at_utc": "2026-11-28T00:21:11.612982+00:00",
   "dispatch_intent": {
-    "round": "R022-S17",
-    "clientRequestId": "tsuki-R022-S17-projected-root-copy-dsh-flash1017",
-    "created_at_utc": "2026-11-27T20:51:20.936806+00:00",
-    "source_baseline_commit": "993428b945b4d8fbd86244962685835e56dbd33a",
-    "status": "completed_reviewed",
+    "round": "R022-S18",
+    "clientRequestId": "tsuki-R022-S18-title-submit-boundary-dsh-flash1017",
+    "created_at_utc": "2026-11-28T00:21:11.612982+00:00",
+    "source_baseline_commit": "c68f166efc9678d8f319d01a4df04dfefcbb9d44",
+    "status": "prepared",
     "method": "t3_thread_send",
     "freshContext": false,
     "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
-    "task_sha256": "9a7f18ecaff5c9cafc8ae2a7ac562988f8cdf7a45fdd2aec7ea960233a883af5",
-    "task_id": "node:delegated-task:command%3Amcp%3Ae6777c0a-3b3b-43b7-8e7b-3e603867cb4c%3Athread-send%3Atsuki-R022-S17-projected-root-copy-dsh-flash1017",
-    "dispatch_recorded_at_utc": "2026-11-27T20:51:54.921979+00:00"
+    "task_sha256": "1076643ece442bf7789f41577236ce3f3bb8847559c0eefcdfe756d030abc4b1"
   },
   "execution_policy": {
     "source": "docs/t3-collab/USER-DECISION-2026-11-27-small-tasks.md",
@@ -1298,7 +1311,7 @@
     "gpu_default_enabled": false,
     "full_rgba_release_tolerance": 0,
     "one_writer": true,
-    "current_session_close": "2026-11-28T06:00:00+08:00",
+    "current_session_close": null,
     "reuse_adjacent_implementation_thread": true,
     "reuse_only_after_completion_and_GPT_review": true,
     "freshContext_for_continuation": false,
@@ -1335,11 +1348,12 @@
   "prepared_next": {
     "round": "R022-S18",
     "task": "docs/t3-collab/R022-S18-task-dsh-2026-11-28.md",
-    "status": "prepared_not_dispatched_after_night_cutoff",
+    "status": "ready_after_resume",
     "task_id": null,
     "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
     "freshContext": false,
     "automatic_restart": false
   },
-  "task_baseline_commit": "c79e14865523917154e89064f84dd94a3429d2e7"
+  "task_baseline_commit": "c79e14865523917154e89064f84dd94a3429d2e7",
+  "resume_record": "docs/t3-collab/RESUME-2026-11-28-S18.md"
 }
