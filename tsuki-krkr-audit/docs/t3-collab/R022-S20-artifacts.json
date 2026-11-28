@@ -1,0 +1,247 @@
+{
+ "round": "R022-S20",
+ "title": "单投影 RootBlt→原纹理 GPU raw→Opaque bmAlpha",
+ "verdict": "PROJECTED_ROOT_BLT_OPAQUE_GPU_HOST_VERIFIED",
+ "verdict_scope": "one registered projected node RootBlt through shared matcher/consumer/frame/GL helpers host WGL; no native/window/Android/full title/performance",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S20-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "aba7cbb3c78c20a77a4bc727556e46bd41290a58",
+  "task_baseline_commit": "89a3b7838c957217fe73b3b0c51c48c95bf38a49",
+  "task_id": "node:delegated-task:command%3Amcp%3A73258e65-36e7-456d-9318-d3045e80fa99%3Athread-send%3Atsuki-R022-S20-projected-root-blt-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_root_capture.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20-before\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 7138,
+     "sha256": "1fcdfd35bc6735f93a51a9f3d1cb449a8a55382d48b599dbef302910abc2fbd8"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 9400,
+     "sha256": "53d4942b6ec3c65a2e4cdc18171929e155ff4ec375c34677f9f44cda85c9ee42"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_root_consumer.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20-before\\common\\visual\\tsuki_title_root_consumer.h",
+     "bytes": 7053,
+     "sha256": "c1e3a3d95acf1b78e63b881c574c915688ded7c3872c828393feefbc567f7744"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_consumer.h",
+     "bytes": 9093,
+     "sha256": "15eff618fd5c6787c227cb579b72c39c616cc3d765ee6d59b499aeeb7ad473c4"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 59360,
+     "sha256": "cdbbc85607925a63e26e59edaa094ad698ef050d92fca45a4b4a9dd7894b9373"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 60712,
+     "sha256": "95242b32aca5a1a4a001120348940e0caff781bca87641cc40a8896acf81b3f0"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_gpu_gl.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20-before\\common\\visual\\tsuki_title_gpu_gl.h",
+     "bytes": 62606,
+     "sha256": "1614b9c2b7ccc7c4a0d3481eefe596c86fd542c1cfcd3e6f8ce8aa40126aafb3"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_gl.h",
+     "bytes": 64520,
+     "sha256": "ec4e21aa82c2e5a26f8a375882e0a0a4db8dc5e7b8e2263804c9d516959c2465"
+    }
+   },
+   {
+    "name": "common/visual/tsuki_title_gpu_frame.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20-before\\common\\visual\\tsuki_title_gpu_frame.h",
+     "bytes": 12202,
+     "sha256": "d0f5c0d7b49ac3aa59a6c2da6d6f62553c0c44c3c7e057f0b427f984050ec89e"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu_frame.h",
+     "bytes": 13541,
+     "sha256": "71b61801acf4bff689837f3031071a687209e87fd20f0018ebb44325cac71613"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S20-projected-root-blt.patch",
+   "bytes": 14990,
+   "sha256": "6cd4e4d0ca61230ba12dc6a610e85c21e3d0d6aaf69aee4df93dcda48d23996d"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S20-projected-root-blt.patch",
+  "forward_reverse_byte_exact": true,
+  "changes": [
+   "projected_blt payload distinct from projected_copy",
+   "AttachProjectedBltPayload matches leaf.dest/current generation, preserves original snapshot/rect/local quad/raw",
+   "CaptureRootBlt attaches only for unique current registration; mismatch marks incomplete and does not upload CPU node",
+   "resolver returns original for projected Blt and checks current generation/node/snapshot",
+   "consumer builds projected target1/opa255 FrameItem for projected Blt; ordinary Blt target2 unchanged",
+   "FrameAssembler uses projected raw + BuildProjectedOpaqueGlOp (bmAlpha), no copy/type12/AA table",
+   "no shader sampling/new blend math; no CPU node upload"
+  ],
+  "no_shader_math_change": true,
+  "no_capture_move": true,
+  "implementation_commit": "4a02e5e762f8a68393a6a1c7918657a830d010ca"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s20\\r022s20_projected_blt_harness.cpp",
+   "bytes": 28302,
+   "sha256": "3c876a26aa7328e431804721a83e489f4fe0177cfabd2e1c485102165657f9ed"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20\\r022s20_projected_blt_harness.exe",
+   "bytes": 323606,
+   "sha256": "bfb36ab604ac3de5e60876c31aaaba508ee958966e43d212ced0f232c8b549d0"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20\\harness.log",
+   "bytes": 748,
+   "sha256": "0b4294e00f08b7b0ed6d2657ee46ecf883e46a91fe4d40d1c7230a29b075653b"
+  },
+  "gl": {
+   "version": "4.6.0 NVIDIA 616.56",
+   "renderer": "NVIDIA GeForce GTX 1650 Ti/PCIe/SSE2"
+  },
+  "projected_blt": {
+   "gpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20\\projected_blt_gpu.rgba",
+    "bytes": 38400,
+    "sha256": "6c5b2853b6b9084a84de6f6e9f36c4d6d80c04d8c70ee424ac358c49e99ffd2a"
+   },
+   "cpu": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20\\projected_blt_cpu.rgba",
+    "bytes": 38400,
+    "sha256": "6c5b2853b6b9084a84de6f6e9f36c4d6d80c04d8c70ee424ac358c49e99ffd2a"
+   },
+   "diff": 0,
+   "attach": true,
+   "add_fill": true,
+   "add_blt": true,
+   "uploads": 1,
+   "upload_bytes": 20856,
+   "raw_draws": 2,
+   "draws": 2,
+   "fill_draws": 1,
+   "table_uploads": 0,
+   "raw_readbacks": 0
+  },
+  "copy_regression": {
+   "add": true,
+   "diff": 0
+  },
+  "rejects": {
+   "tag_mix": true,
+   "wrong_generation": true,
+   "missing_original": true,
+   "opa128": true
+  },
+  "snapshot": {
+   "held": true,
+   "released_after_ledger_clear": true
+  },
+  "final": {
+   "uploads": 2,
+   "upload_bytes": 22928,
+   "fill_draws": 1,
+   "draws": 3,
+   "table_uploads": 0,
+   "gl_errors": 0
+  },
+  "cpu_oracle": "real qlieQuad node + current C alpha_blend_functor(d,s), no alpha0/255 shortcuts",
+  "no_cpu_node_upload": true,
+  "no_intermediate_readback": true,
+  "no_glFinish": true
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2738392,
+    "sha256": "34c36d97ce25449282cd6221ca72f326b3da73d7efaf509679b288909c0238d9"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98844808,
+   "sha256": "f5845436224e04f571283ea65010aad13be55b1451f957b5552faa27e53a0f2f"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20\\native-build.log",
+    "bytes": 48,
+    "sha256": "e58361b03434fbb24ffb52f6a2c137f2ec07e3f1902f74561b67983c92ecacdb"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s20\\native-link.log",
+    "bytes": 48,
+    "sha256": "e58361b03434fbb24ffb52f6a2c137f2ec07e3f1902f74561b67983c92ecacdb"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "native CaptureRootBlt/consumer/Finish/window target",
+  "all petals/full title/Android GLES/performance",
+  "other Blt/affine/opacity/blend"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s20_projected_blt_harness.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s20/r022s20_projected_blt_harness.exe --src .../rsrc_4500_0.bmp",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja LayerIntf.cpp.o SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s20",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s20-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S20-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s20/r022s20_projected_blt_harness.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S20-projected-root-blt.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S20-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S20-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s20 and .local/r022s20-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
