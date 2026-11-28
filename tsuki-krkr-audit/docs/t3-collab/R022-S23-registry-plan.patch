@@ -1,0 +1,317 @@
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -157,6 +157,75 @@
+     return true;
+ }
+ 
++// R022-S23: bounded history of strips actually registered by successful
++// primary Begin/End bindings.  Pop does not erase the descriptor.
++class RootSegmentRegistry
++{
++public:
++    static const int kMaxSegments = 16;
++    void Begin(uint64_t generation)
++    {
++        Generation = generation;
++        Count = 0;
++        LastSequence = 0;
++    }
++    void Clear()
++    {
++        Generation = 0;
++        Count = 0;
++        LastSequence = 0;
++    }
++    bool Register(const RootTargetSegment &segment)
++    {
++        if (Generation == 0 || segment.generation != Generation ||
++            segment.sequence == 0 || segment.sequence <= LastSequence ||
++            Count >= kMaxSegments)
++            return false;
++        if (!segment.target || segment.target_w <= 0 || segment.target_h <= 0 ||
++            segment.clip_w <= 0 || segment.clip_h <= 0 ||
++            segment.logical_w != segment.clip_w || segment.logical_h != segment.clip_h ||
++            segment.clip_x < 0 || segment.clip_y < 0 ||
++            segment.logical_x < 0 || segment.logical_y < 0 ||
++            static_cast<int64_t>(segment.clip_x) + segment.clip_w > segment.target_w ||
++            static_cast<int64_t>(segment.clip_y) + segment.clip_h > segment.target_h)
++            return false;
++        Items[Count].segment = segment;
++        Items[Count].closed = false;
++        ++Count;
++        LastSequence = segment.sequence;
++        return true;
++    }
++    bool Close(uint64_t sequence)
++    {
++        for (int i = Count - 1; i >= 0; --i)
++        {
++            if (Items[i].segment.sequence != sequence) continue;
++            if (Items[i].closed) return false;
++            Items[i].closed = true;
++            return true;
++        }
++        return false;
++    }
++    int CountSegments() const { return Count; }
++    uint64_t GenerationNumber() const { return Generation; }
++    const RootTargetSegment *At(int i) const
++    {
++        return i >= 0 && i < Count ? &Items[i].segment : nullptr;
++    }
++    bool IsClosed(int i) const { return i >= 0 && i < Count && Items[i].closed; }
++
++private:
++    struct Entry
++    {
++        RootTargetSegment segment;
++        bool closed = false;
++    };
++    uint64_t Generation = 0;
++    uint64_t LastSequence = 0;
++    int Count = 0;
++    Entry Items[kMaxSegments];
++};
++
+ struct ProjectedCopyCandidate
+ {
+     const void *node_identity = nullptr;   // CPU qlieQuad node (leaf.dest)
+@@ -353,4 +422,136 @@
+     std::string Reason;
+     std::vector<RootPrimitive> Items;
+ };
++
++// R022-S23: read-only structural grouping of the original ledger order.
++// It stores descriptors and index/count spans; no pixels and no ledger pointers.
++struct RootSegmentSpan
++{
++    RootTargetSegment segment;
++    size_t begin = 0;
++    size_t count = 0;
++};
++
++class RootSegmentPlan
++{
++public:
++    static const int kMaxSpans = 16;
++    void Clear() { Valid = false; SpanCount = 0; }
++    bool Build(const RootSegmentRegistry &registry, const RootCaptureLedger &ledger,
++               uint64_t current_generation, int logical_w, int logical_h,
++               std::string *error = nullptr)
++    {
++        Clear();
++        if (error) error->clear();
++        if (ledger.IsIncomplete()) return Fail(error, "ledger incomplete");
++        if (ledger.Count() == 0) return Fail(error, "empty ledger");
++        if (current_generation == 0 || registry.GenerationNumber() != current_generation ||
++            ledger.GenerationNumber() != current_generation)
++            return Fail(error, "plan generation mismatch");
++        const int segments = registry.CountSegments();
++        if (segments <= 0 || static_cast<size_t>(segments) > kMaxSpans)
++            return Fail(error, "no registered segments");
++        for (int i = 0; i < segments; ++i)
++        {
++            const RootTargetSegment *s = registry.At(i);
++            if (!s || !registry.IsClosed(i) || s->generation != current_generation ||
++                s->sequence == 0 || (i > 0 && s->sequence <= registry.At(i - 1)->sequence))
++                return Fail(error, "segment registry not closed/ordered");
++            if (logical_w <= 0 || logical_h <= 0 ||
++                static_cast<int64_t>(s->logical_x) + s->logical_w > logical_w ||
++                static_cast<int64_t>(s->logical_y) + s->logical_h > logical_h)
++                return Fail(error, "segment logical out of surface");
++        }
++
++        int active = -1;
++        const auto &items = ledger.Primitives();
++        for (size_t i = 0; i < items.size(); ++i)
++        {
++            const RootPrimitive &p = items[i];
++            if (!p.has_target_segment || p.generation != current_generation ||
++                p.target_generation != current_generation || p.target_segment == 0)
++                return Fail(error, "record missing trusted segment");
++            if (p.kind != RootCopy && p.kind != RootBlt && p.kind != RootClear)
++                return Fail(error, "unknown primitive kind");
++            if (active < 0)
++            {
++                if (p.target_segment != registry.At(0)->sequence)
++                    return Fail(error, "first record not first segment");
++                active = 0;
++                Spans[0].begin = i;
++                Spans[0].segment = *registry.At(0);
++            }
++            else if (p.target_segment == registry.At(active)->sequence)
++            {
++                // continue current contiguous span
++            }
++            else if (active + 1 < segments &&
++                     p.target_segment == registry.At(active + 1)->sequence)
++            {
++                ++active;
++                Spans[active].begin = i;
++                Spans[active].segment = *registry.At(active);
++            }
++            else
++            {
++                return Fail(error, "segment order/reentry rejected");
++            }
++            const RootTargetSegment &s = *registry.At(active);
++            if (p.target_buffer != s.target || p.target_w != s.target_w ||
++                p.target_h != s.target_h || p.target_type != s.target_type ||
++                p.target_clip_x != s.clip_x || p.target_clip_y != s.clip_y ||
++                p.target_clip_w != s.clip_w || p.target_clip_h != s.clip_h ||
++                p.target_logical_x != s.logical_x || p.target_logical_y != s.logical_y ||
++                p.target_logical_w != s.logical_w || p.target_logical_h != s.logical_h)
++                return Fail(error, "record segment descriptor mismatch");
++            if (p.dest_w <= 0 || p.dest_h <= 0 || p.logical_w != p.dest_w ||
++                p.logical_h != p.dest_h || p.logical_w <= 0 || p.logical_h <= 0 ||
++                p.dest_x < s.clip_x || p.dest_y < s.clip_y ||
++                static_cast<int64_t>(p.dest_x) + p.dest_w >
++                    static_cast<int64_t>(s.clip_x) + s.clip_w ||
++                static_cast<int64_t>(p.dest_y) + p.dest_h >
++                    static_cast<int64_t>(s.clip_y) + s.clip_h ||
++                p.logical_x < s.logical_x || p.logical_y < s.logical_y ||
++                static_cast<int64_t>(p.logical_x) + p.logical_w >
++                    static_cast<int64_t>(s.logical_x) + s.logical_w ||
++                static_cast<int64_t>(p.logical_y) + p.logical_h >
++                    static_cast<int64_t>(s.logical_y) + s.logical_h)
++                return Fail(error, "record segment rect rejected");
++            if (static_cast<int64_t>(p.logical_x) - s.logical_x !=
++                    static_cast<int64_t>(p.dest_x) - s.clip_x ||
++                static_cast<int64_t>(p.logical_y) - s.logical_y !=
++                    static_cast<int64_t>(p.dest_y) - s.clip_y)
++                return Fail(error, "record segment translation rejected");
++            if (static_cast<int64_t>(p.logical_x) + p.logical_w > logical_w ||
++                static_cast<int64_t>(p.logical_y) + p.logical_h > logical_h)
++                return Fail(error, "record logical out of surface");
++            ++Spans[active].count;
++        }
++        if (active != segments - 1)
++            return Fail(error, "registered segment missing records");
++        for (int i = 0; i < segments; ++i)
++            if (Spans[i].count == 0)
++                return Fail(error, "empty registered segment");
++        SpanCount = segments;
++        Valid = true;
++        return true;
++    }
++    bool IsValid() const { return Valid; }
++    int Count() const { return SpanCount; }
++    const RootSegmentSpan *At(int i) const
++    {
++        return i >= 0 && i < SpanCount ? &Spans[i] : nullptr;
++    }
++
++private:
++    bool Fail(std::string *error, const char *reason)
++    {
++        Clear();
++        if (error) *error = reason;
++        return false;
++    }
++    bool Valid = false;
++    int SpanCount = 0;
++    RootSegmentSpan Spans[kMaxSpans];
++};
+ } // namespace TsukiTitleGpu
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -186,6 +186,7 @@
+         RootCapture = false;
+         RootLedger.Clear();
+         RootSegments.Clear();
++        RootRegistry.Clear();
+         Ops.clear();
+         Failed = false;
+         Unsupported = false;
+@@ -265,8 +266,22 @@
+             // S12 CPU pass-through: the root ledger is deliberately not a
+             // complete root bitmap/region model.  Keep the original CPU image
+             // and never replace it with a partial GPU frame or old replay.
++            // S23: structural plan is evaluated before the registry is cleared;
++            // it is NOT a GPU-frame coverage proof and does not enable Render.
++            TsukiTitleGpu::RootSegmentPlan segment_plan;
++            std::string segment_plan_error;
++            try
++            {
++                (void)segment_plan.Build(RootRegistry, RootLedger, RootGeneration,
++                                         SurfaceW, SurfaceH, &segment_plan_error);
++            }
++            catch (...)
++            {
++                RootLedger.MarkIncomplete("segment plan allocation failed");
++            }
+             RootCapture = false;
+             RootSegments.Clear();
++            RootRegistry.Clear();
+             // No trusted window target identity is available here.  Do not
+             // guess one from the first record; the shared consumer must reject
+             // before any GPU call, and CPU texture update continues.
+@@ -484,6 +499,7 @@
+         RootCapture = true;
+         RootLedger.Begin(RootGeneration);
+         RootSegments.Begin(RootGeneration);
++        RootRegistry.Begin(RootGeneration);
+         // DrawCompleted does not observe the root's own CopySelf/base image.
+         // Keep the ledger explicitly incomplete until that source is modeled.
+         RootLedger.MarkIncomplete("root target/cache/binder/direct region model incomplete");
+@@ -497,12 +513,30 @@
+                                 int target_type) override
+     {
+         if (!Active || !RootCapture || target_type != 1) return false;
+-        return RootSegments.Push(target, target_w, target_h,
+-                                 clip_x, clip_y, clip_w, clip_h,
+-                                 logical_x, logical_y, logical_w, logical_h,
+-                                 target_type);
+-    }
+-    void EndRootTargetSegment() override { RootSegments.Pop(); }
++        if (!RootSegments.Push(target, target_w, target_h,
++                               clip_x, clip_y, clip_w, clip_h,
++                               logical_x, logical_y, logical_w, logical_h,
++                               target_type))
++            return false;
++        if (!RootRegistry.Register(*RootSegments.Current()))
++        {
++            RootSegments.Pop();
++            RootLedger.MarkIncomplete("segment registry rejected");
++            Stats.capture_incomplete++;
++            return false;
++        }
++        return true;
++    }
++    void EndRootTargetSegment() override
++    {
++        const TsukiTitleGpu::RootTargetSegment *current = RootSegments.Current();
++        if (current && !RootRegistry.Close(current->sequence))
++        {
++            RootLedger.MarkIncomplete("segment registry close failed");
++            Stats.capture_incomplete++;
++        }
++        RootSegments.Pop();
++    }
+ 
+     void CaptureRootCopy(const tTVPBaseBitmap *src, const void *target_buffer,
+                          const tTVPRect &dest_buffer, const tTVPRect &dest_logical,
+@@ -651,6 +685,7 @@
+         RootCapture = false;
+         RootLedger.Clear();
+         RootSegments.Clear();
++        RootRegistry.Clear();
+         PendingPetals.clear();
+         ActivePetals.clear();
+         PendingProjected.clear();
+@@ -666,6 +701,7 @@
+         RootCapture = false;
+         RootLedger.Clear();
+         RootSegments.Clear();
++        RootRegistry.Clear();
+         PendingPetals.clear();
+         ActivePetals.clear();
+         PendingProjected.clear();
+@@ -749,6 +785,7 @@
+     uint64_t RootGeneration = 0;
+     TsukiTitleGpu::RootCaptureLedger RootLedger;
+     TsukiTitleGpu::RootTargetSegmentTracker RootSegments;
++    TsukiTitleGpu::RootSegmentRegistry RootRegistry;
+     std::vector<TitleOp> Ops;
+     std::unordered_map<const tTVPBaseBitmap *, PetalRecord> PendingPetals, ActivePetals;
+     std::vector<ProjectedRecord> PendingProjected, ActiveProjected;
