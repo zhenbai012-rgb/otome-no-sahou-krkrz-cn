@@ -1,0 +1,14 @@
+{
+  "exit_code": 0,
+  "so": {
+    "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+    "bytes": 98824872,
+    "sha256": "86b94d56450a115a070d16305c2bfb6e9c178c01d2967beda1df8ef296d725b7"
+  },
+  "log": {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19-gpt-review\\native-incremental.log",
+    "bytes": 70304,
+    "sha256": "f89208f13c47b05261aaac1ac6f81dab33fa0cf09fcfaef9dcd9372f52f17766"
+  },
+  "native_executed": false
+}

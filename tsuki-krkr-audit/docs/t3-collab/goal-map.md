@@ -1,5 +1,7 @@
 # 目标映射与证据边界
 
+当前S19普通Alpha→Opaque/opa255经GPT修正端点后有限接受：当前ARM无copy捷径，真实C模板定向RGBA通过，非ARM/整标题通过。S20只接单投影RootBlt→原纹理GPU raw→该Opaque分支，不搬入口或窗口呈现。GPU false，CPU继续，仍无手机收益/APK；见S19-review/S20-task和state，以下为历史。
+
 当前S18结构快照有限接受，根不可达推断已纠正：GPT真实host补查fore.base==primary/type1，binder源码透传原bmp；native回调仍未执行。S19只补普通Alpha→Opaque/opa255真实bmAlpha语义，不移动捕获点。GPU false/CPU继续，完整标题、手机收益、APK尚未完成；见S18-review/S19-task与state，以下为历史推进。
 
 2026-11-28早已恢复既有小任务推进，S18核真实标题提交边界/目的Layer关联；原夜间收口为历史记录，不重复套用旧时间窗口。state记录当前writer和taskId，原定时仍关闭。S17有限接受/CPU继续/GPU false/无手机收益的证据边界不变，详见 `RESUME-2026-11-28-S18.md`。

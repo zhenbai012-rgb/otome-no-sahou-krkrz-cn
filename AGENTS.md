@@ -11,6 +11,8 @@
 
 ## 当前主线（2026-11-26）
 
+**R022-S19修后有限接受：DSH oracle/shader误用alpha0/255 copy捷径，GPT查当前ARM copy_func无捷径，删新分支端点并以真实C模板补验，完整小图RGBA/AA回归/无中间回读通过，非ARM执行。S20只连接单个登记投影RootBlt(type2/target1/opa255)→原纹理GPU raw→修正bmAlpha；不搬捕获点、不清incomplete/不skipCPU/不窗口。writer/taskId以state为准，同DSH上下文。GPU false，无整标题/Android/性能/APK。权威S19-review/GPT patch/build与S20-task。下列为历史推进记录。**
+
 **R022-S18独立复核只接受Layer结构快照：type/absolute不是唯一identity；撤回“非primary叶故根不可达”推断，实际binder透传同bmp，GPT补查真实host fore.base==primary/type1。S18累计patch夹S14，使用corrected-incremental。下一S19只补普通ltAlpha→明确ltOpaque/opa255的真实bmAlpha GPU原语，不搬入口、不扩投影RootBlt/窗口模型；writer/taskId以state为准，同DSH上下文。GPU false、CPU继续、无当前native/Android/性能/APK。权威S18-review及S19-task。下列夜间/早间段为历史记录。**
 
 **2026-11-28早恢复：用户问“为什么不继续了”，GPT说明夜间收口原因后恢复小任务推进；旧夜间窗口已结束，不重复作为本次停止条件。已核原DSH上下文17项全结束、无writer/active run，S17生产指纹未变。当前S18只核真实标题提交边界并安全绑定登记目的Layer归属，复用同一deepseek-harness线程，以state实际taskId/writer为准。GPU false、CPU呈现、不扩整标题/窗口模型、不打包。权威 `tsuki-krkr-audit/docs/t3-collab/RESUME-2026-11-28-S18.md`、S18-task与state；原定时仍关闭。**

@@ -1,0 +1,13 @@
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -159,7 +159,3 @@
+-      // bmAlpha to ltOpaque: TVPAlphaBlend blends RGB and writes alpha 0;
+-      // it does not hold the destination alpha (that is the AA/HDA path).
+-      // copy_src_branch: alpha0 keeps the full destination pixel,
+-      // alpha255 copies the full source pixel (including alpha); partial
+-      // alpha uses alpha_blend_func and leaves alpha 0.
+-      if(aa == 0u) return d;
+-      if(aa == 255u) return s;
++      // Current Android NEON copy_func and C alpha_blend_functor have no
++      // alpha0/255 copy shortcuts; all inputs use the /256 RGB kernel,
++      // with result alpha zero (hda=false).

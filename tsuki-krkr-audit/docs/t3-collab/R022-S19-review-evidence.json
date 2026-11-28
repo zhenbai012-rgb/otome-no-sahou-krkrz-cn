@@ -1,0 +1,64 @@
+{
+  "verdict": "ACCEPT_ORDINARY_OPAQUE_WITH_PARENT_ANDROID_ENDPOINT_FIX",
+  "wrong_child_oracle_copy_shortcuts_rejected": true,
+  "before_sha256": "0166aef335199749ed9566fc3a6d0befd7c68375b2723c91ae1e1be6683bad31",
+  "after_sha256": "1614b9c2b7ccc7c4a0d3481eefe596c86fd542c1cfcd3e6f8ce8aa40126aafb3",
+  "raw": {
+    "opaque": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "9e130828dbad1b3c62e14d368297706d356d890c685b36b25694b67e343a0189"
+    },
+    "opaque_ff": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "6dd593337a15de97f58e3f9f6ccdee189867b8f48d3dca71be06d1ed4a638ce0"
+    },
+    "aa128": {
+      "bytes": 38400,
+      "different_bytes": 0,
+      "sha256": "235d6b743ba75da3d16fe968f8a6c71c5954d2751975728ee01f765fbcfce9a3"
+    }
+  },
+  "actual_intermediate_GL_io": 0,
+  "cpu_oracle": "current core alpha_blend_functor directly; scalar C reference to current NEON formula, no ARM execution",
+  "native_executed": false,
+  "android_verified": false,
+  "performance_accepted": false,
+  "native_build": {
+    "exit_code": 0,
+    "so": {
+      "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+      "bytes": 98824872,
+      "sha256": "86b94d56450a115a070d16305c2bfb6e9c178c01d2967beda1df8ef296d725b7"
+    },
+    "log": {
+      "path": "D:\\Projects\\tsuki-otome\\.local\\r022s19-gpt-review\\native-incremental.log",
+      "bytes": 70304,
+      "sha256": "f89208f13c47b05261aaac1ac6f81dab33fa0cf09fcfaef9dcd9372f52f17766"
+    },
+    "native_executed": false
+  },
+  "cpu_source_evidence": [
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_function_neon.cpp",
+      "bytes": 29181,
+      "sha256": "9e19c4b19aa9bc2e2e585c3a9c7cd973a1ba3522ffc7bd83cd52a0262ac2b7cf"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_functor_neon.h",
+      "bytes": 33995,
+      "sha256": "d7e3da44e1d1cca384f5121c0dda6923e7284ca5cd0b30fb19302d5c4f321538"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_functor_c.h",
+      "bytes": 39916,
+      "sha256": "6bcd459b39e2a840d68c95799735abd97f8107acdaadb9cce2c61baf0327d089"
+    },
+    {
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\gl\\blend_variation.h",
+      "bytes": 7052,
+      "sha256": "af7252e3fbe5898997fe02c34612e05f5cb7b6180f84389e6c56e6f2d76a31b4"
+    }
+  ]
+}
