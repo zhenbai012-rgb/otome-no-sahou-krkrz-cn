@@ -1,0 +1,208 @@
+{
+ "round": "R022-S23",
+ "title": "真实条带注册表→有序账本消费计划",
+ "verdict": "TRUSTED_REGISTRY_PLAN_HOST_VERIFIED",
+ "verdict_scope": "bounded registry populated at real Begin/End + shared structural plan; Finish plan compiled but real ledger incomplete and no GPU/window/native run",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S23-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "d5c83a767130e820bfa46f63af414a7cb444b221",
+  "task_baseline_commit": "0c0a6e81c50c79fc466964bbfcc5135a4f167ae5",
+  "task_id": "node:delegated-task:command%3Amcp%3A8cd7398b-7773-4041-bea7-e5eaffdce477%3Athread-send%3Atsuki-R022-S23-trusted-registry-plan-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "common/visual/tsuki_title_root_capture.h",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s23-before\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 14689,
+     "sha256": "10072c3c4facc7cc9544ef78b47a467ea3575d2a29f93f3307e9e8729463463b"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_root_capture.h",
+     "bytes": 23079,
+     "sha256": "3683091f8260bf74bef30489e936766de0add2b2b619e24afafbf60d55c16b20"
+    }
+   },
+   {
+    "name": "sdl3/visual/SDLOGLDrawDevice.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s23-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 62370,
+     "sha256": "3d6212edb1caa059fcbbbd3b1769c696ed19cb54181602dcba0e6de47542f10f"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+     "bytes": 63808,
+     "sha256": "fdf5a8c2de6d40ff9d02d6663e584240df156550f36f827cf70f2c82bc565ed0"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S23-registry-plan.patch",
+   "bytes": 13449,
+   "sha256": "8211348de2611984b56b38e09e0c25c0b732aa60a51d5a7cab81658c7c81888a"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S23-registry-plan.patch",
+  "forward_reverse_byte_exact": true,
+  "before_manifest_match": true,
+  "changes": [
+   "bounded RootSegmentRegistry copies complete descriptor after successful tracker Push",
+   "End closes descriptor; Pop/scope end keeps history; Begin/Abort/EndSession/Finish clear",
+   "Register failure pops active tracker and marks ledger incomplete, no exception/CPU change",
+   "RootSegmentPlan groups const ledger in original order into contiguous registered spans",
+   "plan rejects unclosed/missing/old/unknown/reentry/out-of-order/descriptor/translation/surface mismatch",
+   "Finish builds plan before clearing registry but ledger incomplete; no RenderMappedSegment/GPU"
+  ],
+  "no_pixel_change": true,
+  "no_capture_change": true,
+  "implementation_commit": "c88bbaec7f55bb277fab7bf5b5857a2ade927bbb"
+ },
+ "host": {
+  "harness": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s23\\r022s23_registry_plan.cpp",
+   "bytes": 7353,
+   "sha256": "65f78305b8fc0b050d779b70abcc928ff1943ed123a2ea460c62c24ef81b4bc9"
+  },
+  "exe": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s23\\r022s23_registry_plan.exe",
+   "bytes": 123616,
+   "sha256": "8a2ee5589da71856a6169bc819df180c61b543fcfd3735dc86b64fdced4aae4c"
+  },
+  "log": {
+   "path": "D:\\Projects\\tsuki-otome\\.local\\r022s23\\plan.log",
+   "bytes": 362,
+   "sha256": "700e2d719147408ead12789cf5f21f92a7900e5e03f02e33c84904a87543e56f"
+  },
+  "result": "register=1/1/1 seq=1/2/3 plan=1 spans=1 count=3 reject(gen=1,old=1,incomplete=1,desc=1,seq=1,reentry=1,order=1,unclosed=1,missing=1) cap=1 cleared=1 close_unknown=1 begin0=1",
+  "registry": {
+   "segments": 3,
+   "sequences": [
+    1,
+    2,
+    3
+   ],
+   "closed": true,
+   "same_target": true,
+   "logical_y": [
+    0,
+    8,
+    30
+   ],
+   "nonzero_clip": [
+    10,
+    2,
+    100,
+    8
+   ]
+  },
+  "plan": {
+   "spans": 3,
+   "begins": [
+    0,
+    1,
+    2
+   ],
+   "counts": [
+    1,
+    1,
+    1
+   ]
+  },
+  "rejects": {
+   "wrong_generation": true,
+   "old_ledger": true,
+   "incomplete": true,
+   "descriptor": true,
+   "unknown_sequence": true,
+   "reentry": true,
+   "out_of_order": true,
+   "unclosed": true,
+   "missing_records": true
+  },
+  "capacity": {
+   "accepted": 16,
+   "cleared": true,
+   "unknown_close_rejected": true,
+   "zero_generation_rejected": true
+  },
+  "actual_device_begin_executed": false
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\sdl3\\visual\\SDLOGLDrawDevice.cpp.o",
+    "bytes": 2805424,
+    "sha256": "b34dfd7a8a4276d1542e51fb84d51e29df91e073a556db379aaf4bd231477c75"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98888312,
+   "sha256": "219d16c6862e5e230231b5731c644bf579539cafa68e1de1e0a78153e444421e"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s23\\native-build.log",
+    "bytes": 69820,
+    "sha256": "b43601dfa7af69a3668f518e3f5b25d40e5b372b42833699ef860cd803dcce88"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s23\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "actual device Begin/End/Finish/native primary Draw/window",
+  "GPU frame consumption/coverage/CPU skip/present",
+  "Android/performance/APK/full title"
+ ],
+ "commands": [
+  {
+   "command": "g++ ... r022s23_registry_plan.cpp ...",
+   "exit_code": 0
+  },
+  {
+   "command": ".local/r022s23/r022s23_registry_plan.exe",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja SDLOGLDrawDevice.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s23",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s23-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S23-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s23/r022s23_registry_plan.cpp",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S23-registry-plan.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S23-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S23-artifacts.json"
+ ],
+ "not_committed": [
+  "native core tree (user dirty; patch is review object)",
+  ".local/r022s23 and .local/r022s23-before",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
