@@ -1,0 +1,16 @@
+{
+  "verdict": "REJECT_OLD_MANIFEST_OLD_PATCH_NO_GPU_SWITCH",
+  "badging": "package: name='local.tsukiotome.probe' versionCode='35' versionName='0.3.3-r018' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+  "patch_equals_reviewed_v35": true,
+  "patch_sha256": "f402d0aecbbc5aa076e97d304f6e65abcfda1e9351287b6ce7d5a3fe31778124",
+  "candidate_not_for_user": true,
+  "prepared_shell": {
+    "project": "D:\\Projects\\tsuki-otome\\.local\\r022s28c-project",
+    "compile_task": ":app:compileDebugJavaWithJavac --offline --no-daemon --no-watch-fs",
+    "exit_code": 0,
+    "log": "D:\\Projects\\tsuki-otome\\.local\\r022s28c-shell-compile-ready.log",
+    "log_sha256": "6dc7fd0e6e5736397b7a76037f1d3188a84635528a71e0c64bfded7eba26bb13",
+    "native_build_invoked": false,
+    "old_assets_still_require_replacement": true
+  }
+}

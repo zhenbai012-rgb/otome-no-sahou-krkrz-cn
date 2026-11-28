@@ -10,9 +10,9 @@
     "spec_review": "codex:gpt-6.1-sol/high",
     "implementation": "deepseek-harness:[\"qw\",\"deepseek-v4.1-flash-1017\"]"
   },
-  "phase": "product_first_S28B_prebuilt_playable_prepared",
-  "dispatch_client_request_id": "tsuki-R022-S28B-prebuilt-playable-upgrade-dsh-flash1017",
-  "current_round": "R022-S28B",
+  "phase": "product_first_S28C_actual_package_prepared",
+  "dispatch_client_request_id": "tsuki-R022-S28C-real-manifest-patch-toggle-dsh-flash1017",
+  "current_round": "R022-S28C",
   "active_writer_task": null,
   "active_writer_thread": null,
   "rounds": [
@@ -1420,7 +1420,7 @@
       "round": "R022-S28B",
       "parent_round": "R022-S28A",
       "kind": "product_candidate_implementation",
-      "status": "prepared_not_dispatched",
+      "status": "completed_rejected_candidate_identity",
       "task": "docs/t3-collab/R022-S28B-task-dsh-2026-11-28.md",
       "source_baseline_commit": "7aabccc0c2a70a1a97f03d124b8c6d9f9267663c",
       "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
@@ -1429,7 +1429,34 @@
       "requested_driver": "acpRegistry",
       "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
       "executed_model": null,
-      "task_id": null
+      "task_id": "node:delegated-task:command%3Amcp%3A1beefef0-40e2-4845-8a00-067303840707%3Athread-send%3Atsuki-R022-S28B-prebuilt-playable-upgrade-dsh-flash1017",
+      "thread_link": "[R022-S01 小任务：接通标题通用粒子登记入口](t3-thread://v2/b1bb02b8-b1b2-407b-aa9b-58aeb588a44c/thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017)",
+      "task_baseline_commit": "9fcd62b836c1bb84bc258e9d0597cff50a40424b",
+      "dispatched_at_utc": "2026-11-28T08:49:31.760392+00:00",
+      "dispatch_status": "completed",
+      "dispatch_method": "t3_thread_send",
+      "completed_at_utc": "2026-11-28T08:52:26.196Z",
+      "review": "docs/t3-collab/R022-S28B-review-2026-11-28.md",
+      "review_evidence": "docs/t3-collab/R022-S28B-review-evidence.json",
+      "report": "docs/t3-collab/R022-S28B-report-2026-11-28.md",
+      "verdict": "REJECT_OLD_MANIFEST_OLD_PATCH_NO_GPU_SWITCH",
+      "candidate_commit": "2f1e5db0e80719c3db36a16b93ee0acdd759fcf7",
+      "production_changed": false,
+      "active_run": null
+    },
+    {
+      "round": "R022-S28C",
+      "parent_round": "R022-S28B",
+      "kind": "product_candidate_implementation",
+      "status": "prepared_not_dispatched",
+      "task": "docs/t3-collab/R022-S28C-task-dsh-2026-11-28.md",
+      "source_baseline_commit": "2f1e5db0e80719c3db36a16b93ee0acdd759fcf7",
+      "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+      "reuse_context": true,
+      "requested_provider": "deepseek-harness",
+      "requested_driver": "acpRegistry",
+      "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+      "executed_model": null
     }
   ],
   "preflight": {
@@ -1450,26 +1477,26 @@
   "planned_enabled": false,
   "old_performance_data_valid": false,
   "android_device_verified_this_work": false,
-  "next_action": "Build isolated Java/resources/prebuilt-native playable upgrade code37, real title GPU toggle and honest CPU-affine fallback; no CMake reconfiguration.",
-  "round": "R022-S28B",
-  "task_path": "docs/t3-collab/R022-S28B-task-dsh-2026-11-28.md",
-  "report_path": "docs/t3-collab/R022-S28A-report-2026-11-28.md",
-  "review_path": "docs/t3-collab/R022-S28A-review-2026-11-28.md",
+  "next_action": "Complete tracked Java/runtime title GPU setting, current patch and actual code37 Manifest using compiled isolated Java shell; then remove duplicate CPU work, no performance claim yet.",
+  "round": "R022-S28C",
+  "task_path": "docs/t3-collab/R022-S28C-task-dsh-2026-11-28.md",
+  "report_path": "docs/t3-collab/R022-S28C-report-2026-11-28.md",
+  "review_path": "docs/t3-collab/R022-S28B-review-2026-11-28.md",
   "baseline_commit": "7aabccc0c2a70a1a97f03d124b8c6d9f9267663c",
-  "candidate_commit": "7aabccc0c2a70a1a97f03d124b8c6d9f9267663c",
+  "candidate_commit": "2f1e5db0e80719c3db36a16b93ee0acdd759fcf7",
   "task_id": null,
   "child_thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
   "active_run": null,
-  "verdict": "ACCEPT_HOOK_SOURCE_AFTER_PARENT_IDENTITY_AND_STICKY_FIX_CANDIDATE_PENDING",
+  "verdict": "REJECT_OLD_MANIFEST_OLD_PATCH_NO_GPU_SWITCH",
   "blockers": [
-    "Playable candidate still missing; choose prebuilt-native thin Gradle project instead of unrelated json CMake configure",
-    "Real title GPU execution/pixels on Android untested",
-    "CPU raster still retained; performance optimization not complete"
+    "Actual package switch and current patch missing in S28B; S28C has compiled Java shell",
+    "CPU retained affine routing and projected CPU work removal pending",
+    "Android execution and performance untested"
   ],
-  "updated_at": "2026-11-28T08:47:46.261879+00:00",
+  "updated_at": "2026-11-28T09:09:06.001134+00:00",
   "guidance_path": "docs/t3-collab/guidance-source-2026-11-26.md",
   "guidance_sha256": "71a823ea09157c5d5f04a7acc06d3110518cb8cfb2a3954dcdba70bc6aecd183",
-  "latest_review_verdict": "ACCEPT_HOOK_SOURCE_AFTER_PARENT_IDENTITY_AND_STICKY_FIX_CANDIDATE_PENDING",
+  "latest_review_verdict": "REJECT_OLD_MANIFEST_OLD_PATCH_NO_GPU_SWITCH",
   "host_measurement_mainline_complete": true,
   "device_request": {
     "apk": "E:\\tsuki-r014-20261126-1\\TsukiOtome-Android-0.3.2-r014-Full.apk",
@@ -1654,17 +1681,17 @@
     "legacy_round_budget_superseded_by_small_task_policy": true
   },
   "previous_dispatch_client_request_id": "tsuki-R021-final-title-direct-GPU-dsh-flash1017",
-  "updated_at_utc": "2026-11-28T08:47:46.261879+00:00",
+  "updated_at_utc": "2026-11-28T09:09:06.001134+00:00",
   "dispatch_intent": {
-    "round": "R022-S28B",
-    "clientRequestId": "tsuki-R022-S28B-prebuilt-playable-upgrade-dsh-flash1017",
-    "created_at_utc": "2026-11-28T08:47:46.261879+00:00",
-    "source_baseline_commit": "7aabccc0c2a70a1a97f03d124b8c6d9f9267663c",
-    "status": "prepared_not_dispatched",
+    "round": "R022-S28C",
+    "clientRequestId": "tsuki-R022-S28C-real-manifest-patch-toggle-dsh-flash1017",
+    "created_at_utc": "2026-11-28T09:09:06.001134+00:00",
+    "source_baseline_commit": "2f1e5db0e80719c3db36a16b93ee0acdd759fcf7",
+    "status": "prepared",
     "method": "t3_thread_send",
     "freshContext": false,
     "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
-    "task_sha256": "854fbccc8a7acb525e87787e82f63ec5808ff4b046a18b69c1422adc13b2a697"
+    "task_sha256": "7c18b0cc3c53039f9b2f3181f472ac1f2351ddf4d98bcf0aaab07373fc90536c"
   },
   "execution_policy": {
     "source": "docs/t3-collab/USER-DECISION-2026-11-27-small-tasks.md",
@@ -1717,17 +1744,23 @@
       "dispatch_recorded_at_utc": "2026-11-27T15:35:44.646650+00:00"
     }
   ],
-  "next_prepared_task": "docs/t3-collab/R022-S28B-task-dsh-2026-11-28.md",
-  "last_completed_task_id": "node:delegated-task:command%3Amcp%3A836753f9-d948-4038-a9b2-4caf34192817%3Athread-send%3Atsuki-R022-S28A-playable-title-gpu-path-dsh-flash1017",
+  "next_prepared_task": "docs/t3-collab/R022-S28C-task-dsh-2026-11-28.md",
+  "last_completed_task_id": "node:delegated-task:command%3Amcp%3A1beefef0-40e2-4845-8a00-067303840707%3Athread-send%3Atsuki-R022-S28B-prebuilt-playable-upgrade-dsh-flash1017",
   "prepared_next": {
-    "round": "R022-S28B",
-    "task": "docs/t3-collab/R022-S28B-task-dsh-2026-11-28.md",
+    "round": "R022-S28C",
+    "parent_round": "R022-S28B",
+    "kind": "product_candidate_implementation",
     "status": "prepared_not_dispatched",
-    "task_id": null,
+    "task": "docs/t3-collab/R022-S28C-task-dsh-2026-11-28.md",
+    "source_baseline_commit": "2f1e5db0e80719c3db36a16b93ee0acdd759fcf7",
     "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
-    "freshContext": false
+    "reuse_context": true,
+    "requested_provider": "deepseek-harness",
+    "requested_driver": "acpRegistry",
+    "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+    "executed_model": null
   },
-  "task_baseline_commit": "1636df8d20e2ec46f3f4371ee2cd3e2b3b88a1c9",
+  "task_baseline_commit": "9fcd62b836c1bb84bc258e9d0597cff50a40424b",
   "resume_record": "docs/t3-collab/RESUME-2026-11-28-S18.md",
   "current_native_source_manifest": "docs/t3-collab/R022-S28A-reviewed-native-manifest.json"
 }
