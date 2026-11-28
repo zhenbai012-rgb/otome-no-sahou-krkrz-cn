@@ -1,0 +1,177 @@
+{
+ "round": "R022-S25",
+ "title": "仿射花瓣登记不得跳过 CPU",
+ "verdict": "AFFINE_RECORD_ONLY_CONTRACT_AND_9000_CPU_FRAME_VERIFIED",
+ "verdict_scope": "native/TJS record-only source change + real 9000 CPU frame unchanged; direct TJS stub override not effective on this host, native not executed",
+ "gpu_default": false,
+ "native_executed": false,
+ "android_executed": false,
+ "identity": {
+  "task": "docs/t3-collab/R022-S25-task-dsh-2026-11-28.md",
+  "source_baseline_commit": "f069cf31cecd7e6ec563d0a776c9b60fe5f4f813",
+  "task_baseline_commit": "ee8f1eb8f00eecae3d0c1811ae98b4f27c9561a5",
+  "task_id": "node:delegated-task:command%3Amcp%3A82fadf8f-46b1-4d45-be26-6dd60fe64faa%3Athread-send%3Atsuki-R022-S25-affine-record-only-dsh-flash1017",
+  "thread_id": "thread:delegated-task:command%3Amcp%3Aaa6fe689-ad49-4262-85a0-74fc743877c8%3Adelegate-task%3Atsuki-R022-S01-generic-entry-dsh-flash1017",
+  "provider": "deepseek-harness",
+  "driver": "acpRegistry",
+  "requested_model": "[\"qw\",\"deepseek-v4.1-flash-1017\"]",
+  "executed_model": "unknown"
+ },
+ "production": {
+  "files": [
+   {
+    "name": "krkr/system/qlie_abmp.ks",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s25-before\\qlie_abmp.ks",
+     "bytes": 45895,
+     "sha256": "59af5e2beb4306a37b6652da23438dfe6f0869b7d3215e0dd8faa5a57b2127bb"
+    },
+    "after": {
+     "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+     "bytes": 45737,
+     "sha256": "4216c83e72ec0601cd5b500ef6e59e6951bd5723baebe5d007e4be2980e59aaf"
+    }
+   },
+   {
+    "name": "common/visual/LayerIntf.cpp",
+    "before": {
+     "path": "D:\\Projects\\tsuki-otome\\.local\\r022s25-before\\LayerIntf.cpp",
+     "bytes": 347478,
+     "sha256": "349205d165e0c5f645f320f9cc2fb116179b56dd78dec5dcfb0fc166f8f66651"
+    },
+    "after": {
+     "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+     "bytes": 347707,
+     "sha256": "958ea43b2ea74bc4997a0b0cc286f1f888f862ad2789fd4466d86a04f9e5f9a1"
+    }
+   }
+  ],
+  "patch": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S25-affine-record-only.patch",
+   "bytes": 2535,
+   "sha256": "37ff4533f369c414ff6e9523e40da397f1eaa4b0e91844ab559d81a2a64d209e"
+  },
+  "apply": "git -c core.autocrlf=false apply -p1 R022-S25-affine-record-only.patch",
+  "forward_reverse_byte_exact": true,
+  "before_manifest_match": true,
+  "changes": [
+   "native qlieTitleGpuPetal returns 2 on success, 0 on reject/not ready",
+   "TJS affine entry returns exactly 2 only for native 2; legacy 1/0 -> 0",
+   "emit old gok==1 CPU-skip branch removed; gok1 no longer skips CPU",
+   "emitQuad legacy 1 fallback remains CPU pass-through",
+   "no GPU algorithm/window/coverage/TJS particle changes"
+  ],
+  "no_gpu_algorithm": true,
+  "implementation_commit": "c76e8337371ecced8125b8d946781bcb5371cea9"
+ },
+ "host": {
+  "runner": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\r022s25\\run_s25_s05.py",
+   "bytes": 18712,
+   "sha256": "3f93a70d5f5e65d7e39de02aa3878c333d832f220101cc1a2c0e794c1ee652b0"
+  },
+  "log_quad": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\.local-r022s25-s05\\r022s05-new-quadstub-9000.log",
+   "bytes": 73504,
+   "sha256": "506d1f7566beed8a9d88840cea26283f5807db2456f96a5e524ae9c2a6a52d5c"
+  },
+  "log_petal1": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\.local-r022s25-s05\\r022s05-new-petal1-9000.log",
+   "bytes": 73495,
+   "sha256": "f701f91197c5a865f691efedfa09ecda4df4d739070f8c0040331be13f959d9a"
+  },
+  "frame_quad": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-9000\\s05cap\\frame.bmp",
+   "bytes": 3686454,
+   "sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1"
+  },
+  "frame_petal1": {
+   "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-petal1-9000\\s05cap\\frame.bmp",
+   "bytes": 3686454,
+   "sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1"
+  },
+  "counts": {
+   "projected_qreg": 73,
+   "affine_trace_sakura": 7,
+   "nodes": 96,
+   "clocks": "root/1d431a6a17af0cb34e99e87020:9000;root/2c2f3198cee6a0e1ece80c8cb0:2000;root/43176f25f8814eb1867eb2a7c0:2500;roote4114f2f16f4202ac580a2f60:7000,9000,9000,9000,7500,9000",
+   "raster": 326,
+   "pixels": 43108282
+  },
+  "frame_sha256": "7d5513cf04f790ee2c21f4282edb607f3ee3b3fbf24a098835028d314aa5fde1",
+  "frame_equal": true,
+  "affine_registration_observed": false,
+  "tjs_contract": {
+   "stub1": 0,
+   "stub2": 0,
+   "stub0": 0,
+   "note": "host Layer static override did not reach production method; no pass claimed"
+  }
+ },
+ "native_build": {
+  "cache": "D:/Dev/TsukiAndroid/krkrz_android/app/.cxx/Debug/4l2q2265/arm64-v8a",
+  "objects": [
+   {
+    "path": "D:\\Dev\\TsukiAndroid\\krkrz_android\\app\\.cxx\\Debug\\4l2q2265\\arm64-v8a\\krkrz\\CMakeFiles\\krkrz.dir\\common\\visual\\LayerIntf.cpp.o",
+    "bytes": 3540936,
+    "sha256": "78fd1aae7bd14a681bc58b83703010a33c2c2a0a045b093cf349fecd6e4aad4f"
+   }
+  ],
+  "so": {
+   "path": "D:\\Dev\\TsukiAndroid\\probe\\build\\android\\app\\intermediates\\cxx\\Debug\\4l2q2265\\obj\\arm64-v8a\\libkrkrz.so",
+   "bytes": 98892392,
+   "sha256": "2316f26a33ca81b3f021558df2a0381cbba6cd0c57b3339258b29760355d840f"
+  },
+  "logs": [
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s25\\native-build.log",
+    "bytes": 170,
+    "sha256": "92a9c537551fe10f4b9e6964475a35ba9a170d4483b479b70d8130a91561ac27"
+   },
+   {
+    "path": "D:\\Projects\\tsuki-otome\\.local\\r022s25\\native-link.log",
+    "bytes": 276,
+    "sha256": "dd2148fc959819b54fe08a0d80477ac7377e94b649cf67f1cfe5b70eb7fc596d"
+   }
+  ],
+  "actual_runtime": false,
+  "note": "incremental compile/link only; no clean/full native/APK"
+ },
+ "not_run": [
+  "actual native qlieTitleGpuPetal method",
+  "7 affine leaves through titlePetalEntry in current host fixture",
+  "direct TJS old1/2 stub override (host static override ineffective)",
+  "Android/title/performance/APK"
+ ],
+ "commands": [
+  {
+   "command": "py run_s25_s05.py",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja LayerIntf.cpp.o",
+   "exit_code": 0
+  },
+  {
+   "command": "ninja libkrkrz.so",
+   "exit_code": 0
+  }
+ ],
+ "evidence": {
+  "local": "D:\\Projects\\tsuki-otome\\.local\\r022s25",
+  "before": "D:\\Projects\\tsuki-otome\\.local\\r022s25-before",
+  "report": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R022-S25-report-2026-11-28.md"
+ },
+ "committed_files": [
+  "tsuki-krkr-audit/docs/t3-collab/r022s25/run_s25_s05.py",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S25-affine-record-only.patch",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S25-report-2026-11-28.md",
+  "tsuki-krkr-audit/docs/t3-collab/R022-S25-artifacts.json"
+ ],
+ "not_committed": [
+  "native core dirty (patch is review object)",
+  ".local/r022s25* and .local-r022s25-s05",
+  "GPT task/state/review/policy",
+  "old media/test packages/APK"
+ ]
+}
