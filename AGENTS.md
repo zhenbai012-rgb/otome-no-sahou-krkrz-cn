@@ -11,6 +11,8 @@
 
 ## 当前主线（2026-11-26）
 
+**R022-S21条带绑定修后有限接受：GPT补严格平移等式/current generation/正尺寸与target核对、完整logical段快照、绑定失败mark incomplete，执行共用tracker和实际local RAII片段，非完整primary Draw。S22只将显式可信单segment账本映射到GPU logical面，用同buffer两条带小图验证；不猜窗口target、不改真实Finish/不清incomplete/不skipCPU。writer以state为准，同DSH上下文。GPU false/CPU继续，无当前native/Android/性能/APK；权威S21-review/GPT fix/build与S22-task。以下历史。**
+
 **R022-S20单投影RootBlt修后有限接受：GPT补候选先过滤再读raw指针、finite源rect、实际payload provider和外部owner释放后消费，完整小图RGBA/无中间回读通过；纠正原patch累计S18块，使用corrected-incremental。S21只在实际primary opaque Draw拿到bitmap后绑定条带target/buffer clip/logical region，解决同DrawBuffer复用不同origin，暂不消费整窗口、不清incomplete/不skipCPU。writer以state为准，同DSH上下文。GPU false/CPU继续，无当前native/Android/性能/APK；权威S20-review/GPT fix/build、S21-task。以下历史。**
 
 **R022-S19修后有限接受：DSH oracle/shader误用alpha0/255 copy捷径，GPT查当前ARM copy_func无捷径，删新分支端点并以真实C模板补验，完整小图RGBA/AA回归/无中间回读通过，非ARM执行。S20只连接单个登记投影RootBlt(type2/target1/opa255)→原纹理GPU raw→修正bmAlpha；不搬捕获点、不清incomplete/不skipCPU/不窗口。writer/taskId以state为准，同DSH上下文。GPU false，无整标题/Android/性能/APK。权威S19-review/GPT patch/build与S20-task。下列为历史推进记录。**

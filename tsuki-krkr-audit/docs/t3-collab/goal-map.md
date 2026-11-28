@@ -1,5 +1,7 @@
 # 目标映射与证据边界
 
+当前S21条带绑定经GPT补平移/代际/完整logical矩形后有限接受；只共用组件和local RAII片段运行，未执行完整primary Draw。S22接显式单segment→logical GPU面，验证同buffer多origin不覆盖；真实窗口Finish/整帧完整性未接，GPU false/CPU继续，无Android/手机收益/APK。以S21-review/S22-task和state为准，以下历史。
+
 当前S20单投影RootBlt原纹理GPU链修后有限接受；父线程验证完整小图RGBA/释放外部owner后消费并清账本释放/无中间回读。S21只绑定实际primary条带buffer与logical区域，不把复用同一DrawBuffer当整窗口，暂不整帧GPU消费。GPU false、CPU继续，无当前native/Android/手机收益/APK；详见S20-review/S21-task及state，以下历史。
 
 当前S19普通Alpha→Opaque/opa255经GPT修正端点后有限接受：当前ARM无copy捷径，真实C模板定向RGBA通过，非ARM/整标题通过。S20只接单投影RootBlt→原纹理GPU raw→该Opaque分支，不搬入口或窗口呈现。GPU false，CPU继续，仍无手机收益/APK；见S19-review/S20-task和state，以下为历史。

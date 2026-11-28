@@ -1,0 +1,37 @@
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -49,0 +50 @@
++    int target_logical_x = 0, target_logical_y = 0, target_logical_w = 0, target_logical_h = 0;
+@@ -119 +120 @@
+-                                const void *target_buffer)
++                                const void *target_buffer, uint64_t current_generation)
+@@ -121,0 +123 @@
++    primitive.target_generation = primitive.target_segment = 0;
+@@ -122,0 +125,2 @@
++        primitive.target_buffer != target_buffer || segment->generation != current_generation ||
++        primitive.target_type != segment->target_type || primitive.dest_w <= 0 || primitive.dest_h <= 0 ||
+@@ -124 +128,4 @@
+-        segment->target_type != 1 || primitive.logical_w != primitive.dest_w ||
++        segment->target_type != 1 ||
++        static_cast<int64_t>(primitive.logical_x) - segment->logical_x != static_cast<int64_t>(primitive.dest_x) - segment->clip_x ||
++        static_cast<int64_t>(primitive.logical_y) - segment->logical_y != static_cast<int64_t>(primitive.dest_y) - segment->clip_y ||
++        primitive.logical_w != primitive.dest_w ||
+@@ -145,0 +153,4 @@
++    primitive.target_logical_x = segment->logical_x;
++    primitive.target_logical_y = segment->logical_y;
++    primitive.target_logical_w = segment->logical_w;
++    primitive.target_logical_h = segment->logical_h;
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -527 +527,2 @@
+-            TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer);
++            if (!TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer, RootSegments.GenerationNumber()))
++            { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; }
+@@ -583 +584,2 @@
+-            TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer);
++            if (!TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer, RootSegments.GenerationNumber()))
++            { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; }
+@@ -633 +635,2 @@
+-        TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer);
++        if (!TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer, RootSegments.GenerationNumber()))
++            { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; }
