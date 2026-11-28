@@ -1,5 +1,7 @@
 # 目标映射与证据边界
 
+当前S27只有闭合形状+摘取真实Finish控制体有限接受：GPT补90条带1280×720完整RGBA，修初始化/消费失败/GL首次状态，恢复未证明真实Draw保护。不是窗口通过。S28必须接真实primary Draw进入/完成/拒绝证据到Finish，不能再只添helper或纯补测。GPU false/CPU继续，整标题/Android/性能/候选仍未验收，以S27-review/S28-task及state为准。
+
 当前S26普通RootBlt→Opaque经GPT独立重编RGBA/坏末段/中间GL IO补验有限接受。S27优先闭合受支持真实primary完整帧并接真实Finish的GPU消费，只内部消费、不发布/不CPU skip；明确初始化和覆盖/拒绝未知，不能盲清incomplete。GPU false，整标题/Android/性能/候选仍未验收，以S26-review/S27-task和state为准。
 
 当前S25仿射record-only经GPT修TJS类型守卫后有限接受，真实7 affine+73 projected调用和旧1/0/异常CPU完整帧定向补验通过，非native/性能。S26只接普通RootBlt Alpha→明确Opaque/opa255的已有运算，不新shader、不接窗口。GPU false/incomplete/CPU继续，整标题/Android/手机收益/APK仍未完成，以S25-review/S26-task及state为准，以下历史。

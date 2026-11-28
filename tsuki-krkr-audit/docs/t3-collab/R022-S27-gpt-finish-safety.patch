@@ -1,0 +1,42 @@
+--- a/common/visual/tsuki_title_root_capture.h
++++ b/common/visual/tsuki_title_root_capture.h
+@@ -563,0 +564 @@
++    void Clear() { Valid = false; Target = nullptr; TargetW = TargetH = LogicalW = LogicalH = 0; Generation = 0; }
+@@ -568 +569 @@
+-        Valid = false;
++        Clear();
+@@ -632 +633 @@
+-        Valid = false;
++        Clear();
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -290 +290,4 @@
+-                    (void)TsukiTitleGpu::RootFrameConsumer::RenderMappedBatch(
++                    bool initialized = Render.SessionValid && Render.Width() == SurfaceW && Render.Height() == SurfaceH;
++                    if (!initialized)
++                        initialized = Render.Composite(std::vector<TsukiTitleGpuGl::GlOp>{}, SurfaceW, SurfaceH, true);
++                    const bool consumed = initialized && TsukiTitleGpu::RootFrameConsumer::RenderMappedBatch(
+@@ -293,0 +297,5 @@
++                    if (!consumed)
++                    {
++                        Render.ResetSession();
++                        RootLedger.MarkIncomplete("root GPU batch rejected");
++                    }
+@@ -296,0 +305 @@
++                    Render.ResetSession();
+@@ -301,0 +311 @@
++                Render.ResetSession();
+@@ -510,2 +520,3 @@
+-        // S27: completeness is decided by the narrow full-window closure at
+-        // Finish; unknown branches mark incomplete themselves.
++        // A geometrically complete ledger does not prove every real primary
++        // Draw branch was observed. Keep the real path closed until attested.
++        RootLedger.MarkIncomplete("primary Draw path observation not yet proven");
+--- a/common/visual/tsuki_title_gpu_gl.h
++++ b/common/visual/tsuki_title_gpu_gl.h
+@@ -666 +665,0 @@
+-        if (!EnsureSurface(w, h)) return false;
+@@ -703 +702,2 @@
+-        bool ok = true;
++        // Resource setup also changes GL bindings; capture state before it.
++        bool ok = EnsureSurface(w, h);
