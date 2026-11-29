@@ -1,0 +1,30 @@
+kag.visible=false;global.TsukiSkipTitle=false;
+System.exceptionHandler=function(e){global.Debug.message("R018_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.P=%[stage:0,started:global.System.getTickCount(),at:0];
+global.P.emit=function(k,v){global.Debug.message("R018RESULT "+k+"="+v);};
+global.P.wait=function(ms){global.P.at=global.System.getTickCount()+ms;global.P.stage++;};
+global.P.tick=function(){
+ var t=global.P,q=global.QTitle,now=global.System.getTickCount();
+ if(now<t.at)return;
+ if(now-t.started>30000){t.emit("timeout",t.stage);global.System.exit();return;}
+ if(typeof q=="undefined" || typeof global.QSysVoice=="undefined")return;
+ if(t.stage==0){
+  q.open(false);t.wait(1500);return;
+ }
+ if(t.stage==1){
+  t.before=q.started;global.QReader.modal="config";global.CFG.open();
+  t.emit("config_open",int(global.CFG.isOpen)+","+global.QSysVoice.last.event);
+  t.wait(600);return;
+ }
+ if(t.stage==2){
+  t.emit("paused",int(q.pausedAt!=0)+","+int(q.started==t.before));
+  global.QReader.modal="title";global.CFG.close();
+  t.wait(600);return;
+ }
+ if(t.stage==3){
+  t.emit("resumed",int(q.pausedAt==0)+","+int(q.started>t.before));
+  t.emit("fail",int(!(q.pausedAt==0 && q.started>t.before)));
+  global.System.exit();return;
+ }
+};
+global.P.timer=new global.Timer(global.P.tick,"");global.P.timer.interval=20;global.P.timer.enabled=true;

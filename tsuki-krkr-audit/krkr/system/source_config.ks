@@ -269,12 +269,21 @@ global.CFG.open=function() {
     }
     global.SysButtons.setVisible(false);global.CFG.isOpen=true;global.CFG.refresh();
     global.QReader.frame.visible=false;
+    // Port credit, bottom-right, above every config page.
+    global.CFG.credit=global.QReader.textLayer(1070,648,200,24);
+    global.CFG.credit.setFont(%[size:12,color:0x666666]);
+    global.CFG.credit.drawText(0,0,"移植：kdktheworld1",0x666666,255);
+    global.CFG.credit.absolute=3500000;
+    global.CFG.credit.opacity=255;
+    global.CFG.credit.visible=true;
+    global.Debug.message("CFG_CREDIT w="+global.CFG.credit.width+" h="+global.CFG.credit.height+" op="+global.CFG.credit.opacity+" abs="+global.CFG.credit.absolute);
 };
 global.CFG.close=function() {
     global.QReader.inputUntil=global.System.getTickCount()+200;
     global.CFG.persist();
     if(global.kag.se[15].status=="play")global.kag.se[15].fade(%[time:200,volume:0]);
     global.CFG.isOpen=false;global.CFG.refresh();
+    if(global.CFG.credit!==void){invalidate global.CFG.credit;global.CFG.credit=void;}
     for(var i=0;i<global.CFG.saved.count;i++)global.CFG.saved[i][0].visible=global.CFG.saved[i][1];
     global.SysButtons.setVisible(true);
     if(global.QReader.frameMode=="full")global.QReader.setFrame("full");

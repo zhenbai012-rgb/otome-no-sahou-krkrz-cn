@@ -1,0 +1,180 @@
+{
+ "frames": {
+  "quadstub-4500": {
+   "vs_off": {
+    "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+    "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-4500\\s05cap\\frame.bmp",
+    "shape": [
+     1280,
+     720,
+     32,
+     1280,
+     720,
+     32
+    ],
+    "equal": true,
+    "diff_bytes": 0,
+    "bytes": 3686400,
+    "alpha": {
+     "min": 52,
+     "max": 255,
+     "zero": 0,
+     "non255": 229483
+    }
+   },
+   "vs_rec": {
+    "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-4500\\s01cap\\frame.bmp",
+    "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-4500\\s05cap\\frame.bmp",
+    "shape": [
+     1280,
+     720,
+     32,
+     1280,
+     720,
+     32
+    ],
+    "equal": true,
+    "diff_bytes": 0,
+    "bytes": 3686400,
+    "alpha": {
+     "min": 52,
+     "max": 255,
+     "zero": 0,
+     "non255": 229483
+    }
+   }
+  },
+  "quadstub-9000": {
+   "vs_off": {
+    "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-9000\\s01cap\\frame.bmp",
+    "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-9000\\s05cap\\frame.bmp",
+    "shape": [
+     1280,
+     720,
+     32,
+     1280,
+     720,
+     32
+    ],
+    "equal": true,
+    "diff_bytes": 0,
+    "bytes": 3686400,
+    "alpha": {
+     "min": 127,
+     "max": 255,
+     "zero": 0,
+     "non255": 252921
+    }
+   },
+   "vs_rec": {
+    "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-rec-9000\\s01cap\\frame.bmp",
+    "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-quadstub-9000\\s05cap\\frame.bmp",
+    "shape": [
+     1280,
+     720,
+     32,
+     1280,
+     720,
+     32
+    ],
+    "equal": true,
+    "diff_bytes": 0,
+    "bytes": 3686400,
+    "alpha": {
+     "min": 127,
+     "max": 255,
+     "zero": 0,
+     "non255": 252921
+    }
+   }
+  },
+  "missing-4500": {
+   "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+   "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-missing-4500\\s05cap\\frame.bmp",
+   "shape": [
+    1280,
+    720,
+    32,
+    1280,
+    720,
+    32
+   ],
+   "equal": true,
+   "diff_bytes": 0,
+   "bytes": 3686400,
+   "alpha": {
+    "min": 52,
+    "max": 255,
+    "zero": 0,
+    "non255": 229483
+   }
+  },
+  "throw-4500": {
+   "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+   "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-throw-4500\\s05cap\\frame.bmp",
+   "shape": [
+    1280,
+    720,
+    32,
+    1280,
+    720,
+    32
+   ],
+   "equal": true,
+   "diff_bytes": 0,
+   "bytes": 3686400,
+   "alpha": {
+    "min": 52,
+    "max": 255,
+    "zero": 0,
+    "non255": 229483
+   }
+  },
+  "zero-4500": {
+   "a": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s01-new-off-4500\\s01cap\\frame.bmp",
+   "b": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\r019-work\\run\\r022s05-new-zero-4500\\s05cap\\frame.bmp",
+   "shape": [
+    1280,
+    720,
+    32,
+    1280,
+    720,
+    32
+   ],
+   "equal": true,
+   "diff_bytes": 0,
+   "bytes": 3686400,
+   "alpha": {
+    "min": 52,
+    "max": 255,
+    "zero": 0,
+    "non255": 229483
+   }
+  }
+ },
+ "params": {
+  "quadstub-4500": {
+   "cpu_calls": 31,
+   "host_calls": 31,
+   "ordered": true,
+   "mismatch": [],
+   "equal": true
+  },
+  "quadstub-9000": {
+   "cpu_calls": 73,
+   "host_calls": 73,
+   "ordered": true,
+   "mismatch": [],
+   "equal": true
+  }
+ },
+ "states": {
+  "quadstub-4500": {},
+  "quadstub-9000": {
+   "resize": [
+    "310",
+    "309"
+   ]
+  }
+ }
+}

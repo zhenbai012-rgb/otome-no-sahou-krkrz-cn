@@ -6,6 +6,7 @@ import build_r042_merged_apk as B
 
 B.CODE = 60
 B.VERSION = '0.3.28-r043-gpu'
+B.CANDIDATE = 'R043-real-title-GPU-bootstrap'
 B.OUT = B.A/'deliver/r043-gpu'
 B.SHELL = B.ROOT/'.local/r043-gpu-shell'
 B.OUT.mkdir(parents=True, exist_ok=True)

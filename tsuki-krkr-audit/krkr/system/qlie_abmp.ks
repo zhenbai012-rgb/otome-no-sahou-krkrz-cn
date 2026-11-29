@@ -1,4 +1,4 @@
-; Native ABLayer records, nested images and original timeline clocks.
+﻿; Native ABLayer records, nested images and original timeline clocks.
 ; Numeric field/curve policies adapted from CrySirror, fixed commit recorded
 ; in qlie_animation.py. MPL-2.0; see licenses/CrySirror-MPL-2.0.txt.
 [iscript]
@@ -189,7 +189,7 @@ global.QABMP.combine=function(s,c){
  var from=c.key[1]==20 || c.key[1]==21?107:20,to=s.key[1]==20 || s.key[1]==21?107:20;
  for(var j=0;j<8;j++)s["v"+(to+j)]+=c["v"+(from+j)];s.v13+=c.v13;s.v14+=c.v14;
 };
-global.QABMP.paint=function(owner,source,rgba,add,key){
+ global.QABMP.paint=function(owner,source,rgba,add,key){
  if(rgba[0]==255 && rgba[1]==255 && rgba[2]==255 && add[0]==0 && add[1]==0 && add[2]==0)return source;
  var cache=owner.paint[key],sig=rgba[0]+","+rgba[1]+","+rgba[2]+":"+add.join(",");
  var revision=typeof source.qRevision=="undefined"?global.System.getTickCount():source.qRevision;
@@ -282,8 +282,19 @@ global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
   if(!recording && (l.imageWidth!=right-left || l.imageHeight!=bottom-top)){l.setImageSize(right-left,bottom-top);l.setSize(right-left,bottom-top);}
   l.face=global.dfAlpha;
   var gsrc=pg!==void?pg.src:src,gblend=pg!==void?pg.blend:blend;
-  var gok=global.QABMP.titlePetalEntry(l,gsrc,rect,mat,opacity,gblend,left,top,right,bottom,id);
-  if(gok==2)owner.gpuPetalRecorded=(owner.gpuPetalRecorded||0)+1;
+  // R048: a 2D affine leaf has an exact four-corner quad, so it uses the same
+  // projected registration as the qlieQuad leaves.  The GPU then draws it from the
+  // original texture and the CPU stretch copy (TVPInterpStretchCopy_c, the largest
+  // single profiled cost) is skipped on GPU frames.
+  var gxy=void;
+  if(mat[6]==0 && mat[7]==0){
+   var wq=rect[2],hq=rect[3];
+   gxy=[mat[9],mat[10],mat[9]+mat[0]*wq,mat[10]+mat[3]*wq,mat[9]+mat[0]*wq+mat[1]*hq,mat[10]+mat[3]*wq+mat[4]*hq,mat[9]+mat[1]*hq,mat[10]+mat[4]*hq];
+  }
+  var gpuDeferred=false;
+  var gok=global.QABMP.titlePetalEntry(l,gsrc,rect,mat,opacity,gblend,left,top,right,bottom,id,gxy);
+  if(gok==3){gpuDeferred=true;owner.gpuPetalRecorded=(owner.gpuPetalRecorded||0)+1;}
+  else if(gok==2)owner.gpuPetalRecorded=(owner.gpuPetalRecorded||0)+1;
   else{
    // A failed registration must not consume an extra node index: the same
    // node id is rasterized by the original CPU path below.
@@ -295,7 +306,7 @@ global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
  }
  var signature=rect.join(",")+":"+[mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,right-left,bottom-top].join(",");
  var revision=typeof src.qRevision=="undefined"?global.System.getTickCount():src.qRevision;
- if(typeof l.qSignature=="undefined" || l.qSignature!=signature || l.qSource!==src || l.qSourceRevision!=revision){
+ if(gpuDeferred){l.qSignature=signature;l.qSource=src;l.qSourceRevision=revision;l.qCpuDeferred=true;l.update();}else if(typeof l.qSignature=="undefined" || l.qSignature!=signature || l.qSource!==src || l.qSourceRevision!=revision){
   if(mat[0]==1 && mat[1]==0 && mat[3]==0 && mat[4]==1 && mat[9]==left && mat[10]==top && rect[0]==0 && rect[1]==0 && right-left==w && bottom-top==h && w==src.imageWidth && h==src.imageHeight){
    l.assignImages(src);l.setSize(w,h);global.QABMP.stats.shared++;
   }else{

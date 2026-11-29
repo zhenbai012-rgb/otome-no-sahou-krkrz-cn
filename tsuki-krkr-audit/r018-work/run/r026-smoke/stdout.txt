@@ -1,0 +1,61 @@
+
+
+19:38:27 （info）Data 路径：file://./d/projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/r026-smoke/userdata/
+
+
+
+
+19:38:27 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+19:38:27 （info）CPU #0 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=00100800
+19:38:27 （info）CPU #1 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=01100800
+19:38:27 （info）CPU #2 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=02100800
+19:38:27 （info）CPU #3 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=03100800
+19:38:27 （info）CPU #4 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=04100800
+19:38:27 （info）CPU #5 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=05100800
+19:38:27 （info）CPU #6 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=06100800
+19:38:27 （info）CPU #7 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=07100800
+
+
+
+
+19:38:27 当前机器支持多点触控。
+
+
+
+
+
+
+
+19:38:27 (info) Total 875 file(s) found, 875 file(s) activated. (1ms)
+19:38:27 wuvorbis: SSE enabled. MMX enabled. 3DNow! disabled.
+
+19:38:27 (info) Total 950 file(s) found, 949 file(s) activated. (1ms)
+
+19:38:27 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+19:38:27 OS : Windows NT 10.0.1624  (Win64)
+19:38:27 KAG : 3.32 stable rev. 2
+19:38:27 Kirikiri : 1.4.0.8
+19:38:27 Config.tjs を読み込みました(1ms)
+19:38:27 UpdateConfig.tjs を読み込みました(1ms)
+19:38:27 KAG System スクリプトを読み込んでいます...
+19:38:27 Utils.tjs を読み込みました(0ms)
+19:38:27 KAGLayer.tjs を読み込みました(1ms)
+19:38:27 HistoryLayer.tjs を読み込みました(3ms)
+19:38:27 BGM.tjs を読み込みました(2ms)
+19:38:27 SE.tjs を読み込みました(1ms)
+19:38:27 Movie.tjs を読み込みました(1ms)
+19:38:27 Conductor.tjs を読み込みました(1ms)
+19:38:27 AnimationLayer.tjs を読み込みました(3ms)
+19:38:27 GraphicLayer.tjs を読み込みました(1ms)
+19:38:27 MessageLayer.tjs を読み込みました(9ms)
+19:38:27 Menus.tjs を読み込みました(1ms)
+19:38:27 DefaultMover.tjs を読み込みました(1ms)
+19:38:27 MainWindow.tjs を読み込みました(17ms)
+19:38:27 スクリプトの読み込みに 43ms かかりました
+19:38:27 (info) Use Process HeadAlloc allocater for Bitmap
+19:38:27 KAGMainWindow のコンストラクタで 62ms かかりました
+
+19:38:27 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+19:38:27 R026_SMOKE

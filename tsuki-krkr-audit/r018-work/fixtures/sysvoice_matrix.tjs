@@ -1,0 +1,145 @@
+kag.visible=false;
+System.exceptionHandler=function(e){global.Debug.message("R018_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.R=%[stage:0,started:global.System.getTickCount(),at:0,n:0,fail:0,seq:[],vols:%[]];
+global.R.emit=function(k,v){global.Debug.message("R018RESULT "+k+"="+v);};
+global.R.check=function(ok,name){if(!ok){global.R.fail++;global.R.emit("FAIL_"+name,1);}else global.R.emit("PASS_"+name,1);};
+global.R.sel=function(v){global.QSysVoice.setSelected(v);};
+global.R.last=function(){var l=global.QSysVoice.last;return l.event+"/"+l.name+"/"+l.code+"/"+l.reason;};
+global.R.wait=function(ms){global.R.at=global.System.getTickCount()+ms;global.R.stage++;};
+global.R.tick=function(){
+ var t=global.R,now=global.System.getTickCount(),b=global.kag.se[15];
+ if(now-t.started>60000){t.emit("timeout",t.stage);global.System.exit();return;}
+ if(now<t.at)return;
+ if(typeof global.QSysVoice=="undefined" || typeof global.CFG=="undefined" || typeof global.SL=="undefined")return;
+ if(t.stage==0){
+  t.emit("schema",global.QSysVoiceData.schema);
+  t.check(global.QSysVoice.selected()=="none","default_none");
+  var r=global.QSysVoice.play("config");
+  t.check(r.reason=="none","none_is_silent");
+  t.check(b.status!="play","none_stops_channel");
+  t.check(global.QSysVoice.play("save").reason=="empty_event","empty_save");
+  t.check(global.QSysVoice.play("title").reason=="empty_event","empty_title");
+  t.check(global.QSysVoice.play("continue").reason=="empty_event","empty_continue");
+  t.sel("ルナ");
+  t.events=["maker","maker2","start","load","config","quit","album","music","memory_h","memory_ed"];
+  for(var ei=0;ei<t.events.count;ei++){
+    var e=t.events[ei];
+    var q=global.QSysVoice.play(e);
+    t.emit("matrix_"+e,q.reason+"|"+q.code+"|"+q.path+"|"+(global.kag.se[15].status));
+    t.check(q.reason=="ok" && q.path.indexOf("data7/ボイス/lun_")==0,"matrix_"+e);
+  }
+  t.emit("matrix_empty_save_reason",global.QSysVoiceData.events["save"]);
+  t.emit("stop_ms",global.QSysVoiceData.stop_ms);
+  t.emit("config_close_ms",global.QSysVoiceData.config_close_ms);
+  var codes=["ルナ","湊","ユルシュール","瑞穂","none"];
+  for(var i=0;i<codes.count;i++){
+    t.sel(codes[i]);
+    var q2=global.QSysVoice.play("config");
+    t.emit("role_"+i,codes[i]+"|"+q2.reason+"|"+q2.code+"|"+q2.path);
+    t.check((codes[i]=="none"?q2.reason=="none":q2.reason=="ok"),"role_"+i);
+  }
+  t.sel("random");global.sf.SystemVoiceRandomNo=-1;global.QSysVoice.randomCodes=[];
+  for(var j=0;j<8;j++){
+    var q3=global.QSysVoice.play("config"),code=q3.code;
+    global.QSysVoice.randomCodes.push(code);
+    t.emit("random_"+j,code);
+    if(j>0)t.check(code!=global.QSysVoice.randomCodes[j-1],"random_no_repeat_"+j);
+  }
+  t.sel("ルナ");
+  global.CFG.vals.VoiceVolume=50;global.CFG.vals.MasterVolume=50;global.CFG.vals.MasterVolumeMute=0;
+  global.CFG.apply("MasterVolume");
+  global.QSysVoice.play("config");
+  t.check(b.volume==100,"local_volume_255_equiv_100");
+  t.check(b.volume2==25000,"gvolume_voice50_master50");
+  global.CFG.vals.MasterVolumeMute=1;global.CFG.apply("MasterVolume");
+  global.QSysVoice.play("config");
+  t.check(b.volume2==0,"master_mute_zero");
+  global.CFG.vals.MasterVolumeMute=0;global.CFG.vals.MasterVolume=100;global.CFG.vals.VoiceVolume=100;
+  global.CFG.apply("MasterVolume");
+  global.QSysVoice.play("config");
+  t.check(b.volume2==100000,"full_gvolume");
+  global.QSysVoice.stop(250);
+  t.vols["stop250_t0"]=b.volume;t.vols["stop250_status0"]=b.status;
+  t.wait(120);
+  return;
+ }
+ if(t.stage==1){
+  t.vols["stop250_120"]=b.volume;
+  t.wait(220);return;
+ }
+ if(t.stage==2){
+  t.vols["stop250_340"]=b.volume;t.vols["stop250_status340"]=b.status;
+  t.emit("stop250_samples",t.vols["stop250_t0"]+"|"+t.vols["stop250_120"]+"|"+t.vols["stop250_340"]+"|"+t.vols["stop250_status340"]);
+  t.check(t.vols["stop250_120"]>0 && t.vols["stop250_120"]<100,"stop250_midfade");
+  t.check(t.vols["stop250_340"]==0,"stop250_finished");
+  // late fade must not kill the next clip
+  global.QSysVoice.play("load");global.QSysVoice.stop(250);
+  t.wait(40);return;
+ }
+ if(t.stage==3){
+  global.QSysVoice.play("config");
+  t.wait(300);return;
+ }
+ if(t.stage==4){
+  t.emit("late_fade",b.status+"|"+b.volume+"|"+b.currentStorage);
+  t.check(b.status=="play" && b.volume==100,"late_fade_new_play_alive");
+  global.QSysVoice.stop(0);t.wait(30);return;
+ }
+ if(t.stage==5){
+  // real config open/close (200ms path)
+  t.sel("ルナ");global.CFG.open();
+  t.check(global.QSysVoice.last.event=="config" && global.QSysVoice.last.reason=="ok","real_config_open_voice");
+  t.check(global.CFG.isOpen,"config_open");
+  global.QSysVoice.play("config");global.CFG.close();
+  t.vols["cfgclose_t0"]=b.volume;t.vols["cfgclose_status0"]=b.status;
+  t.wait(90);return;
+ }
+ if(t.stage==6){
+  t.vols["cfgclose_90"]=b.volume;t.wait(220);return;
+ }
+ if(t.stage==7){
+  t.vols["cfgclose_310"]=b.volume;t.vols["cfgclose_status310"]=b.status;
+  t.emit("cfgclose_samples",t.vols["cfgclose_t0"]+"|"+t.vols["cfgclose_90"]+"|"+t.vols["cfgclose_310"]+"|"+t.vols["cfgclose_status310"]);
+  t.check(t.vols["cfgclose_310"]==0,"cfgclose_200_finished");
+  t.check(t.vols["cfgclose_310"]==0,"cfgclose_200_finished");
+  global.QSysVoice.stop(0);
+  // save and load real entries
+  global.SL.open("save");t.check(global.SL.isOpen,"sl_save_open");
+  t.emit("sl_save_voice",t.last());
+  t.check(global.QSysVoice.last.event=="save" && global.QSysVoice.last.reason=="empty_event","sl_save_voice_silent");
+  t.check(b.status!="play","sl_save_silent_channel");
+  global.SL.close(false);t.wait(50);return;
+ }
+ if(t.stage==8){
+  global.SL.open("load");t.check(global.SL.isOpen,"sl_load_open");
+  t.emit("sl_load_voice",t.last());
+  t.check(global.QSysVoice.last.event=="load" && global.QSysVoice.last.reason=="ok","sl_load_voice_plays");
+  t.check(b.status=="play" && global.QSysVoice.last.path.indexOf("lun_sp04")>0,"sl_load_storage");
+  global.SL.close(false);t.wait(50);return;
+ }
+ if(t.stage==9){
+  // unlock existence semantics
+  if(global.sf.routeValues===void)global.sf.routeValues=%[];
+  delete global.Q.SystemVoiceEnable_LUN;delete global.Q.SystemVoiceEnable_MIN;
+  delete global.Q.SystemVoiceEnable_UFJ;delete global.Q.SystemVoiceEnable_MIZ;
+  delete global.sf.routeValues.SystemVoiceEnable_LUN;delete global.sf.routeValues.SystemVoiceEnable_MIN;
+  delete global.sf.routeValues.SystemVoiceEnable_UFJ;delete global.sf.routeValues.SystemVoiceEnable_MIZ;
+  var op=function(a){return global.CFG.canOperate(%[action:"SystemVoice",argument:a]);};
+  t.check(!op("ルナ") && !op("random") && op("none"),"unlock_none");
+  global.Q.SystemVoiceEnable_LUN=0;
+  t.check(op("ルナ") && op("random"),"unlock_exists_zero");
+  global.sf.routeValues.SystemVoiceEnable_UFJ=0;
+  t.check(op("ユルシュール"),"unlock_routevalues_existence");
+  delete global.Q.SystemVoiceEnable_LUN;global.Q.SystemVoiceEnable_MIN=1;
+  t.check(op("湊"),"unlock_exists_one");
+  t.check(!op("瑞穂") || op("none"),"unlock_missing_still_none");
+  // persistence write for the second process
+  t.check(global.QSysVoice.setSelected("ルナ"),"persist_select");
+  global.Q.SystemVoiceEnable_LUN=0;global.sf.routeValues.SystemVoiceEnable_LUN=0;
+  global.QSysVoice.persist();global.kag.saveSystemVariables();
+  t.emit("persist_written","SystemVoice="+global.CFG.vals.SystemVoice+" unlock="+int(global.Q.SystemVoiceEnable_LUN!==void));
+  t.emit("fail",t.fail);
+  global.System.exit();return;
+ }
+};
+global.R.timer=new global.Timer(global.R.tick,"");global.R.timer.interval=10;global.R.timer.enabled=true;

@@ -1,0 +1,7 @@
+��# cumulative completed-frame counters; not FPS; projected CPU may be deferred
+tick_ms,enabled,gpu_finish,cpu_fallback,reason,projected_gpu_ops,cpu_affine_ops,uploads,upload_bytes,draws,readbacks,cpu_raster,cpu_resize,deferred_registered,deferred_materialized,deferred_gpu_skipped,deferred_rejected,skipped_cpu_writes
+17915,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+18946,1,12,0,0,33,33,174,312933444,174,0,114,85,32,0,32,0,174
+19961,1,25,0,0,142,106,465,597632560,465,0,269,257,141,0,141,0,465
+20984,1,38,0,0,342,252,939,873193528,939,0,517,543,341,0,341,0,939
+22025,1,48,0,0,481,428,1367,1088659920,1367,0,836,792,466,0,466,0,1367

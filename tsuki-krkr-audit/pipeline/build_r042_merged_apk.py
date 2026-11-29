@@ -28,6 +28,7 @@ VERSION = '0.3.27-r042-merged'
 CODE = 59
 SCRIPT_OVERLAYS = {}
 NATIVE_OVERRIDE = None
+CANDIDATE = None  # candidate label override for the build-info table
 CPU_SKIP_IMPLEMENTED = False
 BASE_SHA = '9604e5674cf1d0a99a8fe775ec0d6fd7aca4f5bfb839a4ef046767e9801c2c45'
 CERT = '15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686'
@@ -130,7 +131,9 @@ def main():
         if NATIVE_OVERRIDE is not None:
             native = NATIVE_OVERRIDE.read_bytes()
             overlays['lib/arm64-v8a/libkrkrz.so'] = native
-            build.update(candidate='R043-real-title-GPU-bootstrap', native_libkrkrz_sha256=sha(native))
+            if CANDIDATE:
+                build.update(candidate=CANDIDATE)
+            build.update(native_libkrkrz_sha256=sha(native))
             overlays['assets/build-info.json'] = json.dumps(build, ensure_ascii=False, indent=2).encode('utf8')
         unsigned = OUT/'unsigned.apk'
         with zipfile.ZipFile(unsigned, 'w', allowZip64=False) as out:

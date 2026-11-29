@@ -1,0 +1,39 @@
+{
+  "patch": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R045-DSH-native.patch",
+  "patch_sha256": "279cb0914c9ad6b574085a85108be8620bfda708f14b16e3ca5fbe00333ea701",
+  "patch_bytes": 72416,
+  "applies_to": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core",
+  "before_state": "D:\\Projects\\tsuki-otome\\.local\\r044-patch-check",
+  "parent_patch": "docs/t3-collab/R044-DSH-native.patch (sha256 e579476c…)",
+  "files": [
+    {
+      "relative_path": "common/visual/tsuki_title_gpu.h",
+      "before_sha256": "823cb18b85e445cc4459f13eec24e41d337a92dee412d115fcd5006732a600b9",
+      "after_sha256": "34dc65c3a848db23e27702e1c5cc432c3a62230b610baf98bf5757ca42b8aa9e"
+    },
+    {
+      "relative_path": "common/visual/LayerIntf.cpp",
+      "before_sha256": "42f5b17fbc0aca0c4e3de6a69c2093e6487e48333e58a055495ab36a52f882b0",
+      "after_sha256": "94dba56ca0a7e9bfa621660acdd84aacce59f99c86e0a107f4e756b70e8069b4"
+    },
+    {
+      "relative_path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "before_sha256": "0927449f59c3c8165d3e683362e455107c2ace7d9b676ef21ee463f81b19b9ee",
+      "after_sha256": "e3b845b09f8309727d05239dec37e3f66d66687902641388005f70b2aa069273"
+    }
+  ],
+  "scripts": [
+    {
+      "path": "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+      "note": "sourceRevision experiment reverted; behaviour equals R044"
+    },
+    {
+      "path": "tsuki-krkr-audit/krkr/system/qlie_title.ks",
+      "note": "added msrender/mstick timing plus skipped_cpu_writes CSV column"
+    }
+  ],
+  "build": {
+    "ninja_log": "D:\\Projects\\tsuki-otome\\.local\\r043-gpu-device\\r045-skip-build.log",
+    "compile_link_exit": 0
+  }
+}

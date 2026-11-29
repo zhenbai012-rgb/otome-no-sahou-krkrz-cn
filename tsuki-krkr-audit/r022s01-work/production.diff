@@ -1,0 +1,125 @@
+﻿diff --git a/tsuki-krkr-audit/krkr/system/qlie_abmp.ks b/tsuki-krkr-audit/krkr/system/qlie_abmp.ks
+index e113725..04c4897 100644
+--- a/tsuki-krkr-audit/krkr/system/qlie_abmp.ks
++++ b/tsuki-krkr-audit/krkr/system/qlie_abmp.ks
+@@ -197,6 +197,28 @@ global.QABMP.paint=function(owner,source,rgba,add,key){
+  if(cache.sig!=sig || cache.revision!=revision || cache.source!==source){var l=cache.layer;if(l.imageWidth!=source.imageWidth || l.imageHeight!=source.imageHeight)l.setImageSize(source.imageWidth,source.imageHeight);l.face=global.dfAlpha;l.copyRect(0,0,source,0,0,source.imageWidth,source.imageHeight);l.adjustGamma(1,add[0],add[0]+rgba[0],1,add[1],add[1]+rgba[1],1,add[2],add[2]+rgba[2]);l.qRevision++;cache.sig=sig;cache.revision=revision;cache.source=source;global.QABMP.stats.paint++;}
+  return cache.layer;
+ };
++// R022-S01: the single production registration entry for the real title
++// P_Sakura family. The planned/fast leaf and the depth-0 generic tree leaves
++// both arrive here from the actual emit call, so the native/recorded rect,
++// matrix, clip, opacity, blend and node id are exactly the CPU draw's values.
++// A recording sink is a test-only alternative receiver: it reports 2
++// ("recorded, not drawn"), so the original CPU raster below still runs.
++global.QABMP.titlePetalEntry=function(l,src,rect,mat,opacity,blend,left,top,right,bottom,node,quad){
++ var rec=global.QABMP.titlePetalRecord;
++ if(rec!==void){
++  var projected=quad===void?void:[quad[0],quad[1],quad[2],quad[3],quad[4],quad[5],quad[6],quad[7]];
++  try{rec(%[dest:l,src:src,rect:[rect[0],rect[1],rect[2],rect[3]],matrix:[mat[0],mat[1],mat[2],mat[3],mat[4],mat[5],mat[6],mat[7],mat[8],mat[9],mat[10],mat[11]],opacity:int(opacity),blend:blend,clip:[left,top,right,bottom],node:node,projected:projected,quad:quad!==void]);}
++  catch(e){global.Debug.message("TITLE_GPU_RECORD_FAIL "+e);}
++  return 2;
++ }
++ // The current native petal API is a 2x3 affine.  A projected quad is a real
++ // leaf of the same family but cannot be represented here yet: decline it so
++ // the original CPU raster continues.  Do not invent an affine approximation.
++ if(quad!==void)return 0;
++ if(typeof global.Layer.qlieTitleGpuPetal!="function")return 0;
++ try{return global.Layer.qlieTitleGpuPetal(l,src,rect[0],rect[1],rect[2],rect[3],mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,left,top,right,bottom,int(opacity),blend);}
++ catch(e){global.Debug.message("TITLE_GPU_ENTRY_FAIL "+e);return 0;}
++};
+ global.QABMP.render=function(owner,key,time,dst,values=void,overrides=void,motion=0,rgba=void,add=void){
+  if(values===void)values=[];if(overrides===void)overrides=%[];if(rgba===void)rgba=[255,255,255,255];if(add===void)add=[0,0,0];
+  owner.paint===void && (owner.paint=%[]);owner.video===void && (owner.video=%[]);
+@@ -215,8 +237,10 @@ global.QABMP.render=function(owner,key,time,dst,values=void,overrides=void,motio
+  // frame.  Any registration failure aborts the whole segment and the native
+  // side replays the exact ordered list on the CPU.
+  owner.titleGpuActive=(owner.titleGpu===true && global.QABMP.titleGpuArmed===1 && global.QABMP.titleGpuFailed!==true);
+- owner.gpuPetal=void;owner.gpuPetalChild=false;
++ owner.gpuPetal=void;owner.gpuPetalChild=false;owner.titleGpuContext=false;owner.gpuPetalRecorded=0;
+  global.QABMP.tree(owner,key,time,dst,values,overrides,motion,owner.matrix===void?global.QABMP.identity():owner.matrix,rgba,add,0,"root");
++ // A recording sink proves the entry contract only; it never means a GPU draw.
++ if(owner.gpuPetalRecorded>0)owner.titleGpuActive=false;
+  if(owner.live)for(var i=owner.nodeIndex;i<owner.nodes.count;i++)owner.nodes[i].visible=false;
+ };
+ global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
+@@ -231,21 +255,28 @@ global.QABMP.emit=function(owner,src,rect,mat,opacity,blend,dst){
+  var right=global.Math.min(1280,int(global.Math.ceil(global.Math.max(xs[0],xs[1],xs[2],xs[3])))),bottom=global.Math.min(720,int(global.Math.ceil(global.Math.max(ys[0],ys[1],ys[2],ys[3]))));
+  if(right<=left || bottom<=top)return;
+  var id=owner.nodeIndex++,l=owner.nodes[id];if(l===void){l=global.QABMP.layer(1,1);l.parent=owner.root;owner.nodes[id]=l;}
+- if(owner.gpuPetal!==void && owner.titleGpuActive===true){
+-  if(l.imageWidth!=right-left || l.imageHeight!=bottom-top){l.setImageSize(right-left,bottom-top);l.setSize(right-left,bottom-top);}
++ if((owner.gpuPetal!==void || owner.titleGpuContext===true) && owner.titleGpuActive===true){
++  var pg=owner.gpuPetal,recording=(global.QABMP.titlePetalRecord!==void);
++  // A recording sink must leave the retained node untouched so the CPU path
++  // below is byte-identical to a plain CPU frame.
++  if(!recording && (l.imageWidth!=right-left || l.imageHeight!=bottom-top)){l.setImageSize(right-left,bottom-top);l.setSize(right-left,bottom-top);}
+   l.face=global.dfAlpha;
+-  var pg=owner.gpuPetal;
+-  var gok=global.Layer.qlieTitleGpuPetal(l,pg.src,rect[0],rect[1],rect[2],rect[3],mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,left,top,right,bottom,int(opacity),pg.blend);
++  var gsrc=pg!==void?pg.src:src,gblend=pg!==void?pg.blend:blend;
++  var gok=global.QABMP.titlePetalEntry(l,gsrc,rect,mat,opacity,gblend,left,top,right,bottom,id);
+   if(gok==1){
+    if(l.left!=left || l.top!=top)l.setPos(left,top);l.opacity=int(opacity);if(l.absolute!=id)l.absolute=id;
+-   var pmode=owner.blend===void?pg.blend:owner.blend;
++   var pmode=owner.blend===void?gblend:owner.blend;
+    l.type=(pmode==7 || pmode=="add")?global.ltAdditive:(pmode==2?global.ltScreen:(pmode==3?global.ltMultiplicative:global.ltAlpha));l.visible=true;
+    return;
+   }
+-  // A failed registration must not consume an extra node index: the same node
+-  // id is rasterized by the original CPU path below.
+-  owner.titleGpuActive=false;global.QABMP.titleGpuFailed=true;global.QABMP.titleGpuArmed=0;global.Layer.qlieTitleGpuAbort();
+-  l.qSignature=void;l.qSource=void;
++  if(gok==2)owner.gpuPetalRecorded=(owner.gpuPetalRecorded||0)+1;
++  else{
++   // A failed registration must not consume an extra node index: the same
++   // node id is rasterized by the original CPU path below.
++   owner.titleGpuActive=false;global.QABMP.titleGpuFailed=true;global.QABMP.titleGpuArmed=0;
++   if(typeof global.Layer.qlieTitleGpuAbort=="function")global.Layer.qlieTitleGpuAbort();
++   l.qSignature=void;l.qSource=void;
++  }
+  }
+  var signature=rect.join(",")+":"+[mat[0],mat[3],mat[1],mat[4],mat[9]-left,mat[10]-top,right-left,bottom-top].join(",");
+  var revision=typeof src.qRevision=="undefined"?global.System.getTickCount():src.qRevision;
+@@ -271,6 +302,21 @@ global.QABMP.emitQuad=function(owner,src,rect,mat,opacity,blend,dst){
+  var left=global.Math.max(0,int(global.Math.floor(global.Math.min(xy[0],xy[2],xy[4],xy[6])))),top=global.Math.max(0,int(global.Math.floor(global.Math.min(xy[1],xy[3],xy[5],xy[7]))));
+  var right=global.Math.min(1280,int(global.Math.ceil(global.Math.max(xy[0],xy[2],xy[4],xy[6])))),bottom=global.Math.min(720,int(global.Math.ceil(global.Math.max(xy[1],xy[3],xy[5],xy[7]))));if(right<=left || bottom<=top)return;
+  var id=owner.nodeIndex++,l=owner.nodes[id];if(l===void){l=global.QABMP.layer(1,1);l.parent=owner.root;owner.nodes[id]=l;}
++ // R022-S01: the real title P_Sakura petals carry a projected matrix, so the
++ // production leaf draw arrives here rather than in emit().  Register the same
++ // actual leaf (source/rect/full matrix/projected quad/clip/opacity/blend/node)
++ // through the one shared entry above.
++ if((owner.gpuPetal!==void || owner.titleGpuContext===true) && owner.titleGpuActive===true){
++  var pg=owner.gpuPetal,recording=(global.QABMP.titlePetalRecord!==void);
++  var gsrc=pg!==void?pg.src:src,gblend=pg!==void?pg.blend:blend;
++  var gok=global.QABMP.titlePetalEntry(l,gsrc,rect,mat,opacity,gblend,left,top,right,bottom,id,xy);
++  if(gok==2)owner.gpuPetalRecorded=(owner.gpuPetalRecorded||0)+1;
++  else if(gok!=1){
++   owner.titleGpuActive=false;global.QABMP.titleGpuFailed=true;global.QABMP.titleGpuArmed=0;
++   if(typeof global.Layer.qlieTitleGpuAbort=="function")global.Layer.qlieTitleGpuAbort();
++   l.qSignature=void;l.qSource=void;
++  }
++ }
+  for(var i=0;i<4;i++){xy[i*2]-=left;xy[i*2+1]-=top;}
+  var signature=rect.join(",")+":"+xy.join(",")+":"+(right-left)+","+(bottom-top),revision=typeof src.qRevision=="undefined"?-1:src.qRevision;
+  if(typeof l.qSignature=="undefined" || l.qSignature!=signature || l.qSource!==src || l.qSourceRevision!=revision){
+@@ -474,12 +520,17 @@ global.QABMP.particles=function(owner,a,s,dst,values,overrides,parent,rgba,add,d
+   if(member.nested!==void){
+    var child=global.QABMP.data(member.nested),nm=child.motions.count,motion=global.Math.min(nm-1,int(nm*noise(code^(i+seed+999))+0.5)),sampleTime=global.QABMP.normalizeTime(child,t);
+    var tg=(owner.titleGpuActive===true && typeof global.QTitle!="undefined" && global.QTitle.sakuraKey!==void && member.nested===global.QTitle.sakuraKey && owner===global.QTitle.owner);
++   var prevChild=owner.gpuPetalChild,prevContext=owner.titleGpuContext;
+    owner.gpuPetalChild=tg;
++   // The resolved P_Sakura ancestor marks this whole generic subtree. The
++   // flag is restored on every exit so no later sibling/nested leaf inherits
++   // the identity; planning false only selects the generic tree, it is not a
++   // registration failure.
++   if(tg)owner.titleGpuContext=true;
+    if(!global.QABMP.particleLeaf(owner,child,motion,sampleTime,mat,color,add,dst)){
+-    if(tg){owner.titleGpuActive=false;global.QABMP.titleGpuFailed=true;global.Layer.qlieTitleGpuAbort();}
+     global.QABMP.tree(owner,member.nested,sampleTime,dst,values,%[],motion,mat,color,add,depth+1,path+"/particle"+i,true);
+    }
+-   owner.gpuPetalChild=false;
++   owner.gpuPetalChild=prevChild;owner.titleGpuContext=prevContext;
+   }
+   else if(member.storage!==void){var raw=global.QABMP.image(member.storage),paint=global.QABMP.paint(owner,raw,color,add,member.storage);global.QABMP.emit(owner,paint,[0,0,size[0],size[1]],mat,color[3],s.key[2],dst);}
+  }

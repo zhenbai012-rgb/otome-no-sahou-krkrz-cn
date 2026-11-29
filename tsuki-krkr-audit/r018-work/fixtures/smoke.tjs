@@ -1,0 +1,9 @@
+kag.visible=false;global.TsukiSkipTitle=false;
+System.exceptionHandler=function(e){global.Debug.message("R018_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.SM=%[started:global.System.getTickCount(),n:0];
+global.SM.tick=function(){
+ var t=global.SM,now=global.System.getTickCount();t.n++;
+ if(t.n<12 || t.n%10==0)global.Debug.message("R018TICK n="+t.n+" dt="+(now-t.started)+" title="+(typeof global.QTitle)+" voice="+(typeof global.QSysVoice)+" cfg="+(typeof global.CFG)+" first="+(typeof global.Script));
+ if(now-t.started>3000){global.Debug.message("R018RESULT ok=1 ticks="+t.n+" title="+(typeof global.QTitle)+" voice="+(typeof global.QSysVoice));global.System.exit();}
+};
+global.SM.timer=new global.Timer(global.SM.tick,"");global.SM.timer.interval=20;global.SM.timer.enabled=true;

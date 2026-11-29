@@ -6,6 +6,7 @@ import build_r042_merged_apk as B
 
 B.CODE = 61
 B.VERSION = '0.3.29-r044-gpu'
+B.CANDIDATE = 'R044-deferred-projected-CPU'
 B.OUT = B.A/'deliver/r044-gpu'
 B.SHELL = B.ROOT/'.local/r044-gpu-shell'
 B.CPU_SKIP_IMPLEMENTED = True

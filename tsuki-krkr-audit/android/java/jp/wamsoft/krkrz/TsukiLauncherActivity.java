@@ -6,11 +6,14 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.Environment;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
+import android.provider.Settings;
 import android.widget.Button;
 import android.widget.CheckBox;
+import android.widget.ProgressBar;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
@@ -57,7 +60,7 @@ import java.util.zip.ZipOutputStream;
 public class TsukiLauncherActivity extends Activity {
     private static final int IMPORT = 10, EXPORT = 11;
     private static final String PREFS = "tsuki-launcher";
-    private static final String PREF_TITLE_GPU = "titleGpu";
+    private static final String PREF_SHUTTER = "shutterPlanned";
     private static final String PREF_PHASE = "acceptPhase";
     private static final String PREF_PHASE_RUN = "acceptPhaseRun";
     private static final String PREF_BASE_RUN = "acceptBaseRun";
@@ -68,6 +71,11 @@ public class TsukiLauncherActivity extends Activity {
     private final List<Button> buttons = new ArrayList<>();
     private TextView status;
     private CheckBox shutterToggle;
+    private ProgressBar bar;
+    private boolean pendingSaveStart;
+    private boolean saveDirAsked;
+    private static boolean gameStarted;
+    private LinearLayout rootBox;
     private long progressAt;
     private boolean busy;
     private boolean transitioning;
@@ -78,6 +86,11 @@ public class TsukiLauncherActivity extends Activity {
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
+        TextView black=new TextView(this);
+        black.setBackgroundColor(0xFF000000);
+        black.setTextColor(0x00000000);
+        setContentView(black);
+        if(gameStarted){ finish(); return; }
         try (InputStream in = getAssets().open("tsuki/manifest.json")) {
             openIntegrated(new String(readLimited(in, 1024 * 1024), StandardCharsets.UTF_8));
             return;
@@ -105,13 +118,6 @@ public class TsukiLauncherActivity extends Activity {
             i.setType("*/*");
             startActivityForResult(i, IMPORT);
         });
-        addButton(box, "导出诊断日志", () -> {
-            Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
-            i.addCategory(Intent.CATEGORY_OPENABLE);
-            i.setType("application/zip");
-            i.putExtra(Intent.EXTRA_TITLE, "Tsuki-Android-Diagnostics.zip");
-            startActivityForResult(i, EXPORT);
-        });
         status = new TextView(this);
         status.setText("无需网络或存储管理权限。\n设备：" + Build.MANUFACTURER + " " + Build.MODEL
                 + "\nAndroid " + Build.VERSION.RELEASE + "（API " + Build.VERSION.SDK_INT + "）");
@@ -127,64 +133,118 @@ public class TsukiLauncherActivity extends Activity {
         if (manifest.getInt("schema") != 1 || !"tsukiotome-cn".equals(manifest.getString("game_id")))
             throw new Exception("内置资源清单格式不支持");
         upgradeNeedsV34=manifest.optBoolean("requires_existing_media",false);
-        LinearLayout box = new LinearLayout(this);box.setOrientation(LinearLayout.VERTICAL);
-        int pad=(int)(24*getResources().getDisplayMetrics().density);box.setPadding(pad,pad,pad,pad);
-        TextView title=new TextView(this);title.setText("近月少女的礼仪");title.setTextSize(24);box.addView(title);
-        TextView version=new TextView(this);
-        version.setText("0.3.3 系统语音与标题60Hz · 升级候选\n需要手机已安装并准备过 v34（0.3.2-r014）");
-        version.setTextSize(13);
-        box.addView(version);
-        status=new TextView(this);status.setText("正在检查内置资源…");box.addView(status);
+        File readyFile=new File(new File(getFilesDir(),"tsuki-integrated"),"ready.json");
+        boolean ready=false;
+        if(readyFile.isFile()){
+            try{
+                String txt=new String(java.nio.file.Files.readAllBytes(readyFile.toPath()),java.nio.charset.StandardCharsets.UTF_8);
+                ready=manifest.optString("version","").equals(new JSONObject(txt).optString("version",""));
+            }catch(Exception ignore){}
+        }
+        if(ready && resourceRoot()!=null){ startGameAndFinish(); return; }
+        // First run: no visible loading UI; prepare quietly in the background.
+        startPreparation(manifest,manifestText);
+    }
 
-        shutterToggle = new CheckBox(this);
-        shutterToggle.setText("标题GPU（实验）");
-        shutterToggle.setChecked(getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_TITLE_GPU, false));
-        shutterToggle.setOnCheckedChangeListener((v, checked) -> {
-            getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(PREF_TITLE_GPU, checked).commit();
-            setStatus("标题GPU（实验）已" + (checked ? "开启" : "关闭") + "。下次「开始游戏」生效。");
-        });
-        box.addView(shutterToggle);
-        TextView toggleNote=new TextView(this);
-        toggleNote.setTextSize(12);
-        toggleNote.setText("默认关闭。仅用于标题实验绘制，尚未验证手机收益；动画时长、画质、分辨率和花瓣数不变。仅影响随后启动的正常游戏，不影响原合页验收。");
-        box.addView(toggleNote);
-
-        addButton(box,"开始游戏",this::runImported);
-        addButton(box,"运行一次自动验收（正确性 + 固定轨迹 A/B）",this::startAcceptance);
-        addButton(box,"导出结果（ZIP）",()->{
-            Intent i=new Intent(Intent.ACTION_CREATE_DOCUMENT);i.addCategory(Intent.CATEGORY_OPENABLE);
-            i.setType("application/zip");i.putExtra(Intent.EXTRA_TITLE,"TsukiOtome-R013-Acceptance.zip");
-            startActivityForResult(i,EXPORT);
-        });
-
-        TextView boundary=new TextView(this);
-        boundary.setTextSize(12);
-        boundary.setText("\n验收在同一 APK 内运行：先完整像素/事件正确性，再固定 100 点轨迹 A/B，"
-                + "结束后回到本页，可继续开始游戏或导出。验收过程自动静音；不会修改存档。"
-                + "\n设备：" + Build.MANUFACTURER + " " + Build.MODEL + "，Android "
-                + Build.VERSION.RELEASE + "（API " + Build.VERSION.SDK_INT + "），"
-                + String.join(",", Build.SUPPORTED_ABIS) + "。");
-        box.addView(boundary);
-
-        for(Button b:buttons)b.setEnabled(false);setContentView(box);
-        getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+    private void startPreparation(JSONObject manifest,String manifestText){
+        if(bar!=null)bar.setProgress(0);
+        setStatus("正在准备资源，首次启动可能需要几分钟…");
         new Thread(()->{
             try {
                 synchronized(EMBEDDED_IO_LOCK) { prepareIntegrated(manifest,manifestText); }
                 runOnUiThread(()->{
                     getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-                    setStatus("全部剧情与音画资源已就绪，可直接离线游玩。");
-                    for(Button b:buttons)b.setEnabled(true);
+                    if(bar!=null)bar.setProgress(100);
+                    setStatus("加载完成，正在进入游戏…");
+                    handler.postDelayed(this::startGameAndFinish,350);
                 });
             } catch(Exception e) {
                 android.util.Log.e("TsukiLauncher","integrated preparation failed",e);
                 runOnUiThread(()->{
                     getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-                    setStatus("资源准备未完成："+e.getMessage()+"\n关闭后重开可继续。存档不受影响。");
-                    buttons.get(0).setEnabled(true);
+                    setStatus("资源准备未完成："+e.getMessage()+"\n请检查空间后重试；存档不受影响。");
+                    Button retry=new Button(this);retry.setText("重试");
+                    retry.setOnClickListener(v->{ if(rootBox!=null)rootBox.removeView(retry); startPreparation(manifest,manifestText); });
+                    if(rootBox!=null)rootBox.addView(retry);
                 });
             }
         },"TsukiEmbeddedResources").start();
+    }
+
+    private void enterGameWithSave(){
+        File dir=null;
+        if(Build.VERSION.SDK_INT<30 || Environment.isExternalStorageManager()){
+            File docs=Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOCUMENTS);
+            dir=new File(docs,"TsukiOtomeSaves");
+            if(!dir.isDirectory() && !dir.mkdirs()) dir=null;
+        }
+        if(dir==null && !saveDirAsked && Build.VERSION.SDK_INT>=30){
+            saveDirAsked=true;
+            new AlertDialog.Builder(this)
+                .setMessage("为了在文件管理器中直接看到存档文件夹，需要授予“所有文件访问权限”。\n\n允许后存档会保存到：\nDocuments/TsukiOtomeSaves\n\n取消则使用应用专用目录（文件管理器可能看不到）。")
+                .setPositiveButton("去授权",(d,w)->{
+                    pendingSaveStart=true;
+                    try{startActivity(new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION,Uri.parse("package:"+getPackageName())));}
+                    catch(Exception e){pendingSaveStart=false;enterGameWithSave();}
+                })
+                .setNegativeButton("取消",(d,w)->enterGameWithSave())
+                .setCancelable(false).show();
+            return;
+        }
+        if(dir==null){
+            File ext=getExternalFilesDir(null);
+            if(ext!=null){dir=new File(ext,"saves");dir.mkdirs();}
+        }
+        writeSaveDirConfig(dir);
+        startGameAndFinish();
+    }
+
+    private void writeSaveDirConfig(File dir){
+        File root=resourceRoot();
+        if(root==null || dir==null)return;
+        String path=dir.getAbsolutePath().replace('\\','/');
+        File legacy=new File(root,"savedata");
+        if(legacy.isDirectory()){
+            File[] old=legacy.listFiles();
+            if(old!=null)for(File f:old){
+                if(!f.isFile())continue;
+                File dst=new File(dir,f.getName());
+                if(dst.exists())continue;
+                try(FileInputStream in=new FileInputStream(f);FileOutputStream out=new FileOutputStream(dst)){
+                    byte[] buf=new byte[64*1024];int n;while((n=in.read(buf))!=-1)out.write(buf,0,n);
+                    out.getFD().sync();
+                }catch(Exception ignore){}
+            }
+        }
+        File target=new File(root,"tsuki-save-dir.tjs");
+        File pending=new File(root,"tsuki-save-dir.tjs.pending");
+        String text="global.TsukiSaveDir=\""+path.replace("\\","/").replace("\"","\\\"")+"\";\n";
+        try(FileOutputStream out=new FileOutputStream(pending)){
+            out.write(text.getBytes(StandardCharsets.UTF_8));
+            out.getFD().sync();
+            android.system.Os.rename(pending.getAbsolutePath(),target.getAbsolutePath());
+            android.util.Log.i("TsukiLauncher","save dir: "+path);
+        }catch(Exception e){
+            android.util.Log.e("TsukiLauncher","save dir config failed",e);
+            new AlertDialog.Builder(this).setMessage("无法创建存档文件夹："+e.getMessage()).setPositiveButton("确定",null).show();
+        }
+    }
+
+    private void startGameAndFinish(){
+        File root=resourceRoot();
+        if(root==null){setStatus("资源尚未就绪，无法进入游戏。");return;}
+        try{
+            writeRuntimeConfig(root,true);
+            clearAcceptRequest(root);
+        }catch(Exception e){
+            setStatus("无法写入运行配置："+e.getMessage());
+            return;
+        }
+        Intent i=new Intent(this,KrkrzActivity.class);
+        i.putExtra(KrkrzActivity.EXTRA_ASSET_ROOT,root.getAbsolutePath()+"/");
+        startActivity(i);
+        gameStarted=true;
+        finish();
     }
 
     private void prepareIntegrated(JSONObject manifest,String text) throws Exception {
@@ -260,7 +320,7 @@ public class TsukiLauncherActivity extends Activity {
                                 if(written>a.getLong("bytes"))throw new Exception("内置资源长度超限");
                                 long now=android.os.SystemClock.uptimeMillis();
                                 if(now-progressAt>250){progressAt=now;final long percent=(completed+written)*100/Math.max(1,pendingBytes);
-                                    runOnUiThread(()->status.setText("更新内置资源 "+percent+"%\n仅重写发生变化的档案，请保持应用打开。"));}
+                                    runOnUiThread(()->{ if(bar!=null)bar.setProgress((int)percent); if(status!=null)status.setText("更新内置资源 "+percent+"%\n仅重写发生变化的档案，请保持应用打开。"); });}
                             }
                         }
                     }
@@ -313,27 +373,14 @@ public class TsukiLauncherActivity extends Activity {
                     .setPositiveButton("确定", null).show();
             return;
         }
-        boolean titleGpu = shutterToggle != null && shutterToggle.isChecked();
-        try {
-            writeRuntimeConfig(root, titleGpu);
-            clearAcceptRequest(root);
-        } catch (Exception e) {
-            new AlertDialog.Builder(this).setMessage("无法写入运行配置：" + e.getMessage())
-                    .setPositiveButton("确定", null).show();
-            return;
-        }
-        setStatus("已启动正常游戏：标题GPU（实验）=" + (titleGpu ? "开" : "关") + "。");
-        Intent i = new Intent(this, KrkrzActivity.class);
-        i.putExtra(KrkrzActivity.EXTRA_ASSET_ROOT, root.getAbsolutePath() + "/");
-        startActivity(i);
+        startGameAndFinish();
     }
 
     /** Strict UTF-16LE text consumed by system/qlie_runtime_config.ks via Array.load. */
-    private void writeRuntimeConfig(File root, boolean titleGpu) throws Exception {
-        String text = "# TsukiOtome runtime config\n"
+    private void writeRuntimeConfig(File root, boolean planned) throws Exception {
+        String text = "# TsukiOtome R013 runtime config\n"
                 + "# accepted values: only exact lowercase true/false\n"
-                + "shutter_planned=false\n"
-                + "title_gpu=" + (titleGpu ? "true" : "false") + "\n";
+                + "shutter_planned=" + (planned ? "true" : "false") + "\n";
         File target = new File(root, "tsuki-runtime.cfg");
         File pending = new File(root, "tsuki-runtime.cfg.pending");
         try (FileOutputStream out = new FileOutputStream(pending)) {
@@ -342,8 +389,6 @@ public class TsukiLauncherActivity extends Activity {
             out.getFD().sync();
         }
         android.system.Os.rename(pending.getAbsolutePath(), target.getAbsolutePath());
-        File gpuStatus = new File(root, "title-gpu-runtime.csv");
-        if (gpuStatus.exists() && !gpuStatus.delete()) throw new java.io.IOException("无法清理上次标题实验记录");
     }
 
     private void clearAcceptRequest(File root) {
@@ -538,6 +583,12 @@ public class TsukiLauncherActivity extends Activity {
         super.onResume();
         launcherResumed = true;
         transitioning = false;
+        if(pendingSaveStart){
+            pendingSaveStart=false;
+            enterGameWithSave();
+            return;
+        }
+        if(gameStarted){ finish(); return; }
         maybeAdvanceAccept();
     }
 
@@ -692,16 +743,13 @@ public class TsukiLauncherActivity extends Activity {
             device.put("app_id", getPackageName());
             device.put("version_code", getPackageManager().getPackageInfo(getPackageName(), 0).getLongVersionCode());
             device.put("apk_sha256", sha256(new File(getPackageCodePath())));
-            device.put("title_gpu_pref",
-                    getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_TITLE_GPU, false));
+            device.put("shutter_planned_pref",
+                    getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(PREF_SHUTTER, false));
             File root = resourceRoot();
             if (root != null) {
                 File cfg = new File(root, "tsuki-runtime.cfg");
                 if (cfg.isFile()) addBytes(zip, "runtime/tsuki-runtime.cfg", readFile(cfg, 4096));
                 device.put("runtime_config_present", cfg.isFile());
-                File gpuStatus = new File(root, "title-gpu-runtime.csv");
-                if (gpuStatus.isFile()) addBytes(zip, "runtime/title-gpu-runtime.csv", readFile(gpuStatus, 128 * 1024));
-                device.put("title_gpu_status_present", gpuStatus.isFile());
             }
             addBytes(zip, "device.json", device.toString(2).getBytes(StandardCharsets.UTF_8));
             if (root != null) collectLogs(zip, new File(root, "accept"), "accept", 0);

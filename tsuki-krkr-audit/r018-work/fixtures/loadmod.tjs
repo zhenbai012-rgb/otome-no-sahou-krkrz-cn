@@ -1,0 +1,5 @@
+kag.visible=false;
+System.exceptionHandler=function(e){Debug.message("R018_FAIL "+(typeof e=="String"?e:e.message));System.exit();return true;};
+try{Scripts.execStorage("system/qlie_sysvoice_data.tjs");Debug.message("R018_LOADDATA ok");}catch(e){Debug.message("R018_LOADDATA err="+(typeof e=="String"?e:e.message));}
+try{Scripts.execStorage("system/qlie_sysvoice.ks");Debug.message("R018_LOADMOD ok type="+(typeof global.QSysVoice));}catch(e){Debug.message("R018_LOADMOD err="+(typeof e=="String"?e:e.message));}
+System.exit();

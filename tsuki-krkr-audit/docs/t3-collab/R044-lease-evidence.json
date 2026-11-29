@@ -1,0 +1,25 @@
+{
+  "host_check": "r044 projected destination lease + qlieQuad materialization",
+  "production_lease_header": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_projected_lease.h",
+  "production_kernel_header": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_qlie_quad.h",
+  "production_adapter": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_projected_destination.h",
+  "cases": 36,
+  "failures": 0,
+  "rgba_reference_is_full_screen_absolute_quad_cropped": true,
+  "rejections_covered": [
+    "later_generation",
+    "stale_leaf_generation",
+    "generation_zero",
+    "different_destination_object",
+    "resized_node",
+    "rebound_storage",
+    "changed_pitch",
+    "empty_storage",
+    "released_destination"
+  ],
+  "tjs_object_liveness_modelled": false,
+  "tjs_object_liveness_note": "IsValid/NativeInstanceSupport need the real TJS VM; covered by the device run, not by this host check",
+  "passed": true,
+  "compile_log": "D:\\Projects\\tsuki-otome\\.local\\r044-lease-check\\compile.log",
+  "run_log": "D:\\Projects\\tsuki-otome\\.local\\r044-lease-check\\run.log"
+}

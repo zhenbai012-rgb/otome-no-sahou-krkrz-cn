@@ -1,0 +1,26 @@
+kag.visible=false;global.TsukiSkipTitle=false;global.Math.random=function(){return 0.25;};
+System.exceptionHandler=function(e){global.Debug.message("R018_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.X=%[done:false,started:global.System.getTickCount()];
+global.X.tick=function(){
+ var q=global.QTitle,now=global.System.getTickCount();
+ if(global.X.done)return;
+ if(now-global.X.started>20000){global.Debug.message("R018RESULT px_timeout=1");global.System.exit();return;}
+ if(typeof q=="undefined" || typeof global.QSysVoice=="undefined")return;
+ global.X.done=true;
+ q.open(false);q.timer.enabled=false;q.mouseX=640;global.kag.primaryLayer.cursorX=640;global.QTransitions.stop();
+ var times=[0,500,1500,3500,5200,6000];
+ for(var j=0;j<times.count;j++){
+  var t=times[j];q.pausedAt=0;q.introSkipped=false;q.runBase=0;q.animBase=0;q.introDone=false;
+  q.started=global.System.getTickCount()-t;
+  for(var bi=0;bi<q.buttons.count;bi++){q.buttons[bi].showAt=q.started+global.QTitleData.intro_wait+bi*global.QTitleData.button_step;q.buttons[bi].stateStart=q.started;}
+  if(q.newAt>0)q.newAt=q.started+global.QTitleData.intro_wait+q.buttons.count*global.QTitleData.button_step+global.QTitleData.new_delay;
+  q.mouseX=640;global.kag.primaryLayer.cursorX=640;for(var k=0;k<4;k++){q.bgElapsed=void;q.tick();var got=int(q.bgElapsed);if(got==t)break;var delta=got-t;q.started-=delta;for(var bi2=0;bi2<q.buttons.count;bi2++){q.buttons[bi2].showAt-=delta;q.buttons[bi2].stateStart-=delta;}if(q.newAt>0)q.newAt-=delta;}
+  var shot=global.QTransitions.snapshot();
+  shot.saveLayerImage(global.System.exePath+"px_"+t+".bmp","bmp32");invalidate shot;
+  var vis=0;for(var i=0;i<q.buttons.count;i++)if(q.buttons[i].visible)vis++;
+  global.Debug.message("R018RESULT px_"+t+"=bg="+int(q.bgElapsed)+",buttons="+vis+",new="+int(q.newOwner!==void));
+ }
+ global.Debug.message("R018RESULT px_done=1");
+ global.System.exit();
+};
+global.X.timer=new global.Timer(global.X.tick,"");global.X.timer.interval=20;global.X.timer.enabled=true;

@@ -1,4 +1,4 @@
-; Original title menu and its source entry/exit timing.
+﻿; Original title menu and its source entry/exit timing.
 [iscript]
 Scripts.execStorage("system/qlie_title_data.tjs");
 global.QTitle=%[active:false,phase:"",started:0,owner:void,surface:void,buttons:[],layers:[],timer:void,pending:"",due:0,introSkipped:false,introDone:false,skipElapsed:0,newAt:0,sakuraKey:void,backCompKey:void,gpuUsed:false,gpuValues:[]];
@@ -104,12 +104,22 @@ global.QTitle.initIdlePrep=function(){
  }catch(e){global.Debug.message("QPRELOAD_SHUTTER_ALIAS_FAIL "+e);}
  return true;
 };
+global.QTitle.motionInfo=function(a){
+ var out=[];
+ if(a===void || a.motions===void)return "none";
+ for(var i=0;i<a.motions.count;i++){
+  var mo=a.motions[i],mx=0;
+  if(mo.layers!==void)for(var j=0;j<mo.layers.count;j++){var f=mo.layers[j].frames;if(f!==void && f.count>0 && f[f.count-1][0]>mx)mx=f[f.count-1][0];}
+  out.push(i+":d"+int(mo.depth)+",r"+int(mo.extra===void?0:mo.extra[0])+",max"+int(mx));
+ }
+ return "motions="+a.motions.count+" ["+out.join(" ")+"]";
+};
 global.QTitle.open=function(logo=false){
  var captured=logo?void:global.QTransitions.before();
  if(typeof global.QPerf!="undefined")global.QPerf.mark(logo?"logo_open":"title_open");
  if(global.QTitle.phase=="logo")global.kag.se[15].stop();
  var q=global.QTitle;global.QTitle.close();global.QTitle.clearStory();q.active=true;q.phase=logo?"logo":"title";q.started=global.System.getTickCount();q.pending="";q.introSkipped=false;q.introDone=false;q.animBase=0;q.runBase=0;q.newAt=0;q.perfFrames=0;q.logoFrames=0;q.titlePrep=void;q.bgElapsed=void;
- q.gpuStatusRows=["# cumulative completed-frame counters; not FPS; projected CPU may be deferred","tick_ms,enabled,gpu_finish,cpu_fallback,reason,projected_gpu_ops,cpu_affine_ops,uploads,upload_bytes,draws,readbacks,cpu_raster,cpu_resize,deferred_registered,deferred_materialized,deferred_gpu_skipped,deferred_rejected"];
+ q.gpuStatusRows=["# cumulative completed-frame counters; not FPS; projected CPU may be deferred","tick_ms,enabled,gpu_finish,cpu_fallback,reason,projected_gpu_ops,cpu_affine_ops,uploads,upload_bytes,draws,readbacks,cpu_raster,cpu_resize,deferred_registered,deferred_materialized,deferred_gpu_skipped,deferred_rejected,skipped_cpu_writes"];
  q.gpuStatusAt=-1000;
  global.QReader.modal="title";q.owner=%[live:true,project:!logo,priority:1900000];q.surface=global.QABMP.layer(1280,720);
  var back=global.QABMP.layer(1280,720);back.fillRect(0,0,1280,720,0xff000000);back.absolute=1899999;back.visible=true;q.layers.push(back);
@@ -149,6 +159,10 @@ global.QTitle.open=function(logo=false){
     }
    }
   }catch(e){global.Debug.message("TITLE_GPU_KEY_FAIL "+e);}
+  try{var _bk=global.QABMPData.aliases['script/title/back.b'],_b=global.QABMP.data(_bk);
+   global.Debug.message("TITLE_MOTION back.b "+global.QTitle.motionInfo(_b));
+   if(q.sakuraKey!==void)global.Debug.message("TITLE_MOTION P_Sakura "+global.QTitle.motionInfo(global.QABMP.data(q.sakuraKey)));
+  }catch(e){global.Debug.message("TITLE_MOTION_FAIL "+e);}
   if(q.sakuraKey===void)global.Debug.message("TITLE_GPU_DISABLED no P_Sakura identity");
   else q.owner.titleGpu=true;
  }
@@ -172,7 +186,7 @@ global.QTitle.writeGpuStatus=function(force=false){
   var api=global.Layer.qlieTitleGpuStats;
   if(api===void || q.gpuStatusRows===void)return;
   var st=global.Layer.qlieTitleGpuStats(),cs=global.QABMP.stats;
-  q.gpuStatusRows.push(now+",1,"+st[16]+","+st[17]+","+st[20]+","+st[18]+","+st[19]+","+st[3]+","+st[4]+","+st[8]+","+st[7]+","+cs.raster+","+cs.resize+","+st[21]+","+st[22]+","+st[23]+","+st[24]);
+  q.gpuStatusRows.push(now+",1,"+st[16]+","+st[17]+","+st[20]+","+st[18]+","+st[19]+","+st[3]+","+st[4]+","+st[8]+","+st[7]+","+cs.raster+","+cs.resize+","+st[21]+","+st[22]+","+st[23]+","+st[24]+","+st[25]);
   if(q.gpuStatusRows.count>122)q.gpuStatusRows.erase(2);
   q.gpuStatusRows.save(global.System.exePath+"title-gpu-runtime.csv");
  }catch(e){global.Debug.message("TITLE_GPU_STATUS_FAIL "+e);}
@@ -218,12 +232,13 @@ global.QTitle.tick=function(){
  global.QABMP.titleGpuArmed=armGpu;
  global.QABMP.titleGpuFailed=false;
  q.gpuValues=values;
- global.QABMP.render(q.owner,global.QABMPData.aliases[alias],bgElapsed,q.surface,values);
+ var renderStart=global.System.getTickCount();global.QABMP.render(q.owner,global.QABMPData.aliases[alias],bgElapsed,q.surface,values);q.msRender=(q.msRender===void?0:q.msRender)+(global.System.getTickCount()-renderStart);
  global.QABMP.titleGpuArmed=0;
  q.gpuUsed=(q.phase=="title" && q.owner.titleGpuActive===true && global.QABMP.titleGpuFailed!==true);
  if(q.phase=="title"){
   q.perfFrames=(q.perfFrames===void?0:q.perfFrames)+1;
-  if(q.perfFrames%60==0)global.Debug.message("QLIE_PERF_TITLE frames="+q.perfFrames+" elapsed="+(now-q.started)+" raster="+global.QABMP.stats.raster+" pixels="+global.QABMP.stats.pixels+" resize="+global.QABMP.stats.resize+" loads="+global.QABMP.stats.loads+" shared="+global.QABMP.stats.shared);
+  q.msTick=(q.msTick===void?0:q.msTick)+(global.System.getTickCount()-tickStart);
+  if(q.perfFrames%60==0)global.Debug.message("QLIE_PERF_TITLE msrender="+int((q.msRender===void?0:q.msRender)/60)+" mstick="+int((q.msTick===void?0:q.msTick)/60)+" frames="+q.perfFrames+" elapsed="+(now-q.started)+" raster="+global.QABMP.stats.raster+" pixels="+global.QABMP.stats.pixels+" resize="+global.QABMP.stats.resize+" loads="+global.QABMP.stats.loads+" shared="+global.QABMP.stats.shared);q.msRender=0;q.msTick=0;
  }
  if(q.phase=="title"){
   for(var i=0;i<q.buttons.count;i++){var b=q.buttons[i];if(!b.shown && now>=b.showAt){b.shown=true;b.visible=true;b.enabled=true;b.display(0);}if(b.shown)b.tick(now);}

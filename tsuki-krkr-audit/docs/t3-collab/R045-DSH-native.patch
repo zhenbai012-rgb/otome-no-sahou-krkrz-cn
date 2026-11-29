@@ -1,0 +1,1684 @@
+--- a/common/visual/tsuki_title_gpu.h
++++ b/common/visual/tsuki_title_gpu.h
+@@ -1,495 +1,502 @@
+-// R020 narrow direct-GPU path for the title P_Sakura family.
+-//
+-// This module deliberately does NOT contain the archived R016/R017 atlas
+-// bridge: there is no atlas, no GPU->CPU readback, no node-bitmap scatter and
+-// no replay list.  It only provides
+-//   * the exact TVP InternalAffineBlt scanline plan used by the original
+-//     affineCopy (same 16.16 intersection/DDA arithmetic), and
+-//   * a tiny interface the SDLOGL draw device implements, so the real KAG
+-//     layer tree can submit the ordered title segment on the GPU.
+-#pragma once
+-
+-#include <algorithm>
+-#include <cmath>
+-#include <cstdint>
+-#include <memory>
+-#include <vector>
+-
+-class tTVPBaseBitmap;
+-struct tTVPRect;
+-
+-namespace TsukiTitleGpu
+-{
+-struct AffineRow
+-{
+-    int32_t x0 = 0, x1 = 0;   // destination span, [x0,x1)
+-    int32_t sx0 = 0, sy0 = 0; // source 16.16 at x0
+-    int32_t sxs = 0, sys = 0; // source 16.16 step per pixel
+-};
+-
+-inline int32_t WrapMul(int32_t a, int32_t b)
+-{
+-    return static_cast<int32_t>(static_cast<uint32_t>(a) * static_cast<uint32_t>(b));
+-}
+-inline int32_t WrapAdd(int32_t a, int32_t b)
+-{
+-    return static_cast<int32_t>(static_cast<uint32_t>(a) + static_cast<uint32_t>(b));
+-}
+-inline int32_t Div16(int32_t x, int32_t y)
+-{
+-    return static_cast<int32_t>(static_cast<int64_t>(x) * 65536 / y);
+-}
+-inline int32_t Mul16(int32_t x, int32_t y)
+-{
+-    return static_cast<int32_t>(static_cast<int64_t>(x) * y / 65536);
+-}
+-
+-// Replicates tTVPBaseBitmap::AffineBlt(matrix) -> InternalAffineBlt's
+-// scanline setup for a destination bitmap of dw x dh and source rectangle
+-// (sx,sy,sw,sh).  a,b,c,d,tx,ty follow the TJS affineCopy order:
+-//   x' = a*x + c*y + tx,  y' = b*x + d*y + ty
+-inline bool BuildAffinePlan(int dw, int dh, int sx, int sy, int sw, int sh,
+-                            double a, double b, double c, double d, double tx, double ty,
+-                            std::vector<AffineRow> &rows, int32_t &sxstep_out, int32_t &systep_out)
+-{
+-    rows.assign(static_cast<size_t>(std::max(0, dh)), AffineRow{});
+-    sxstep_out = systep_out = 0;
+-    if (dw <= 0 || dh <= 0 || sw <= 0 || sh <= 0) return false;
+-    const int32_t srcrect_l = sx, srcrect_t = sy;
+-    const int32_t srcrect_r = sx + sw, srcrect_b = sy + sh;
+-
+-    // AffineBlt(matrix) uses the pixel centres of the source rectangle.
+-    const double ulx = a * (-0.5) + c * (-0.5) + tx;
+-    const double uly = b * (-0.5) + d * (-0.5) + ty;
+-    const double urx = a * (sw - 0.5) + c * (-0.5) + tx;
+-    const double ury = b * (sw - 0.5) + d * (-0.5) + ty;
+-    const double blx = a * (-0.5) + c * (sh - 0.5) + tx;
+-    const double bly = b * (-0.5) + d * (sh - 0.5) + ty;
+-
+-    const int32_t px0 = static_cast<int32_t>(ulx * 65536.0);
+-    const int32_t py0 = static_cast<int32_t>(uly * 65536.0);
+-    const int32_t px1 = static_cast<int32_t>(urx * 65536.0);
+-    const int32_t py1 = static_cast<int32_t>(ury * 65536.0);
+-    const int32_t px3 = static_cast<int32_t>(blx * 65536.0);
+-    const int32_t py3 = static_cast<int32_t>(bly * 65536.0);
+-
+-    int32_t px[4], py[4];
+-    px[0] = px0; py[0] = py0;
+-    px[1] = px1; py[1] = py1;
+-    px[2] = WrapAdd(WrapAdd(px1, -px0), px3);
+-    py[2] = WrapAdd(WrapAdd(py1, -py0), py3);
+-    px[3] = px3; py[3] = py3;
+-
+-    const int32_t scanlinestart = std::min(std::min(py[0], py[1]), std::min(py[2], py[3]));
+-    const int32_t scanlineend = std::max(std::max(py[0], py[1]), std::max(py[2], py[3]));
+-
+-    const int32_t rl = sx * 65536 - 32768;
+-    const int32_t rt = sy * 65536 - 32768;
+-    const int32_t rr = (sx + sw) * 65536 - 32768;
+-    const int32_t rb = (sy + sh) * 65536 - 32768;
+-
+-    const double dv01x = (px[1] - px[0]) * (1.0 / 65536.0);
+-    const double dv01y = (py[1] - py[0]) * (1.0 / 65536.0);
+-    const double dv02x = (px[2] - px[0]) * (1.0 / 65536.0);
+-    const double dv02y = (py[2] - py[0]) * (1.0 / 65536.0);
+-
+-    int32_t sxstep = 0, systep = 0;
+-    if (py[1] == py[0])
+-    {
+-        if (dv01x == 0.0) return false;
+-        sxstep = static_cast<int32_t>((rr - rl) / dv01x);
+-        systep = 0;
+-    }
+-    else if (py[2] == py[0])
+-    {
+-        if (dv02x == 0.0) return false;
+-        sxstep = 0;
+-        systep = static_cast<int32_t>((rb - rt) / dv02x);
+-    }
+-    else
+-    {
+-        if (dv01y == 0.0 || dv02y == 0.0) return false;
+-        const double x01 = dv01x / dv01y;
+-        const double s01 = (rr - rl) / dv01y;
+-        const double x02 = dv02x / dv02y;
+-        const double s02 = (rt - rb) / dv02y;
+-        const double len = x01 - x02;
+-        if (len == 0.0) return false;
+-        sxstep = static_cast<int32_t>(s01 / len);
+-        systep = static_cast<int32_t>(s02 / len);
+-    }
+-    sxstep_out = sxstep;
+-    systep_out = systep;
+-
+-    int32_t yc = static_cast<int32_t>((scanlinestart + 32768) / 65536);
+-    int32_t yclim = static_cast<int32_t>((scanlineend + 32768) / 65536);
+-    if (yc < 0) yc = 0;
+-    if (yclim >= dh) yclim = dh - 1;
+-    if (yc >= dh || yclim < 0) return false;
+-
+-    for (; yc <= yclim; ++yc)
+-    {
+-        const int32_t yl = static_cast<int32_t>(static_cast<int64_t>(yc) * 65536);
+-        if (yl < scanlinestart || yl >= scanlineend) continue;
+-
+-        int line_code0 = -1;
+-        int32_t where0 = 0;
+-        for (int code = 0; code < 4; ++code)
+-        {
+-            const int ip0 = code, ip1 = (code + 1) & 3;
+-            if (py[ip0] == yl && py[ip1] == yl)
+-            {
+-                where0 = px[ip1] > px[ip0] ? 0 : 65536;
+-                line_code0 = code + 8;
+-                break;
+-            }
+-            if (py[ip0] <= yl && py[ip1] > yl)
+-            {
+-                where0 = Div16(yl - py[ip0], py[ip1] - py[ip0]);
+-                line_code0 = code;
+-                break;
+-            }
+-            if (py[ip0] > yl && py[ip1] <= yl)
+-            {
+-                where0 = Div16(py[ip0] - yl, py[ip0] - py[ip1]);
+-                line_code0 = code;
+-                break;
+-            }
+-        }
+-        if (line_code0 < 0) continue;
+-
+-        int line_code1 = -1;
+-        int32_t where1 = 0;
+-        if (line_code0 < 4)
+-        {
+-            for (int code = 0; code < 4; ++code)
+-            {
+-                if (code == line_code0) continue;
+-                const int ip0 = code, ip1 = (code + 1) & 3;
+-                if (py[ip0] == yl && py[ip1] == yl)
+-                {
+-                    where1 = px[ip1] > px[ip0] ? 0 : 65536;
+-                    line_code1 = code + 8;
+-                    break;
+-                }
+-                if (py[ip0] <= yl && py[ip1] > yl)
+-                {
+-                    where1 = Div16(yl - py[ip0], py[ip1] - py[ip0]);
+-                    line_code1 = code;
+-                    break;
+-                }
+-                if (py[ip0] > yl && py[ip1] <= yl)
+-                {
+-                    where1 = Div16(py[ip0] - yl, py[ip0] - py[ip1]);
+-                    line_code1 = code;
+-                    break;
+-                }
+-            }
+-        }
+-        else
+-        {
+-            line_code0 &= 3;
+-            line_code1 = line_code0;
+-            where1 = 65536 - where0;
+-        }
+-        if (line_code1 < 0) continue;
+-        if (line_code1 >= 4) line_code1 &= 3;
+-
+-        int32_t ll = 0, rrx = 0, sxl = 0, syl = 0, sxr = 0, syr = 0;
+-        switch (line_code0)
+-        {
+-        case 0:
+-            ll = WrapAdd(Mul16(px[1] - px[0], where0), px[0]);
+-            sxl = WrapAdd(Mul16(rr - rl, where0), rl);
+-            syl = rt;
+-            break;
+-        case 1:
+-            ll = WrapAdd(Mul16(px[2] - px[1], where0), px[1]);
+-            sxl = rr;
+-            syl = WrapAdd(Mul16(rb - rt, where0), rt);
+-            break;
+-        case 2:
+-            ll = WrapAdd(Mul16(px[3] - px[2], where0), px[2]);
+-            sxl = WrapAdd(Mul16(rl - rr, where0), rr);
+-            syl = rb;
+-            break;
+-        case 3:
+-            ll = WrapAdd(Mul16(px[0] - px[3], where0), px[3]);
+-            sxl = rl;
+-            syl = WrapAdd(Mul16(rt - rb, where0), rb);
+-            break;
+-        default:
+-            continue;
+-        }
+-        switch (line_code1)
+-        {
+-        case 0:
+-            rrx = WrapAdd(Mul16(px[1] - px[0], where1), px[0]);
+-            sxr = WrapAdd(Mul16(rr - rl, where1), rl);
+-            syr = rt;
+-            break;
+-        case 1:
+-            rrx = WrapAdd(Mul16(px[2] - px[1], where1), px[1]);
+-            sxr = rr;
+-            syr = WrapAdd(Mul16(rb - rt, where1), rt);
+-            break;
+-        case 2:
+-            rrx = WrapAdd(Mul16(px[3] - px[2], where1), px[2]);
+-            sxr = WrapAdd(Mul16(rl - rr, where1), rr);
+-            syr = rb;
+-            break;
+-        case 3:
+-            rrx = WrapAdd(Mul16(px[0] - px[3], where1), px[3]);
+-            sxr = rl;
+-            syr = WrapAdd(Mul16(rt - rb, where1), rb);
+-            break;
+-        default:
+-            continue;
+-        }
+-
+-        if (ll > rrx)
+-        {
+-            std::swap(ll, rrx);
+-            std::swap(sxl, sxr);
+-            std::swap(syl, syr);
+-        }
+-
+-        const uint32_t u0 = static_cast<uint32_t>(ll) + 0x7FFFFFFFu;
+-        int32_t l = static_cast<int32_t>(u0 / 65536u) - 32768 + 1;
+-        sxl = WrapAdd(sxl, Mul16(65535 - static_cast<int32_t>(u0 % 65536u), sxstep));
+-        syl = WrapAdd(syl, Mul16(65535 - static_cast<int32_t>(u0 % 65536u), systep));
+-        const uint32_t u1 = static_cast<uint32_t>(rrx) + 0x7FFFFFFFu;
+-        int32_t r = static_cast<int32_t>(u1 / 65536u) - 32768 + 1;
+-
+-        if (l < 0)
+-        {
+-            const int32_t dd = -l;
+-            sxl = WrapAdd(sxl, WrapMul(dd, sxstep));
+-            syl = WrapAdd(syl, WrapMul(dd, systep));
+-            l = 0;
+-        }
+-        if (r > dw) r = dw;
+-        if (r <= l) continue;
+-
+-        // Exact replication of TVPDoBilinearAffineLoop's end trimming: pixels
+-        // whose source sample lies outside srcrect at either end of the span
+-        // are not drawn at all (interior samples are clamped by FIX_SX_SY).
+-        {
+-            int32_t len_remain = r - l;
+-            int32_t tpx = WrapAdd(WrapAdd(sxl, 32768), WrapMul(len_remain - 1, sxstep));
+-            int32_t tpy = WrapAdd(WrapAdd(syl, 32768), WrapMul(len_remain - 1, systep));
+-            while (len_remain > 0)
+-            {
+-                const int32_t sx = tpx >> 16, sy = tpy >> 16;
+-                if (sx >= srcrect_l && sx < srcrect_r && sy >= srcrect_t && sy < srcrect_b) break;
+-                tpx = WrapAdd(tpx, -sxstep);
+-                tpy = WrapAdd(tpy, -systep);
+-                --len_remain;
+-            }
+-            tpx = WrapAdd(sxl, 32768);
+-            tpy = WrapAdd(syl, 32768);
+-            while (len_remain > 0)
+-            {
+-                const int32_t sx = tpx >> 16, sy = tpy >> 16;
+-                if (sx >= srcrect_l && sx < srcrect_r && sy >= srcrect_t && sy < srcrect_b) break;
+-                ++l;
+-                tpx = WrapAdd(tpx, sxstep);
+-                tpy = WrapAdd(tpy, systep);
+-                --len_remain;
+-                sxl = WrapAdd(sxl, sxstep);
+-                syl = WrapAdd(syl, systep);
+-            }
+-            if (len_remain <= 0) continue;
+-            r = l + len_remain;
+-            if (r <= l) continue;
+-        }
+-
+-        AffineRow row;
+-        row.x0 = l;
+-        row.x1 = r;
+-        row.sx0 = sxl;
+-        row.sy0 = syl;
+-        row.sxs = sxstep;
+-        row.sys = systep;
+-        rows[static_cast<size_t>(yc)] = row;
+-    }
+-    return true;
+-}
+-
+-// One GPU-visible draw in the title segment, in real tree order.
+-struct TitleOp
+-{
+-    enum Kind { Layer, Petal } kind = Layer;
+-    const tTVPBaseBitmap *src = nullptr;   // layer bitmap or petal source bitmap
+-    tTVPBaseBitmap *dest = nullptr;  // petal destination node bitmap (identity)
+-    int dest_x = 0, dest_y = 0;            // top-left in the final surface
+-    int clip_x = 0, clip_y = 0, clip_w = 0, clip_h = 0; // source rectangle
+-    int type = 0;                          // tTVPLayerType
+-    int opacity = 255;
+-    // petal affine plan / CPU replay data
+-    int sx = 0, sy = 0, sw = 0, sh = 0;
+-    int bw = 0, bh = 0;
+-    double m[6] = {1, 0, 0, 1, 0, 0};
+-    std::vector<AffineRow> rows;
+-    int32_t sxstep = 0, systep = 0;
+-};
+-
+-// R022-S05: a real projected leaf descriptor shared by the native method, the
+-// SDL device and the small C++ contract test.  All eight quad doubles are
+-// copied; local_quad is the absolute quad minus the clip origin exactly once.
+-struct ProjectedLayerAssociation
+-{
+-    // Copyable, non-owning structural identity captured from the real target
+-    // Layer at registration; never a raw parent pointer.
+-    int dest_type = 0;
+-    int dest_absolute = -1;
+-    int parent_type = 0;
+-    int parent_absolute = -1;
+-    int grandparent_type = 0;
+-    int grandparent_absolute = -1;
+-    bool dest_is_primary = false;
+-    bool parent_is_binder = false;
+-    uint64_t generation = 0;
+-};
+-
+-struct ProjectedLeaf;
+-class ProjectedDestination
+-{
+-public:
+-    virtual ~ProjectedDestination() = default;
+-    virtual bool Valid(const ProjectedLeaf &, uint64_t generation) const = 0;
+-    virtual bool Materialize(const ProjectedLeaf &, const tTVPBaseBitmap *, uint64_t generation) = 0;
+-};
+-
+-struct ProjectedLeaf
+-{
+-    const tTVPBaseBitmap *src = nullptr;
+-    tTVPBaseBitmap *dest = nullptr;
+-    int sx = 0, sy = 0, sw = 0, sh = 0;
+-    double quad[8] = {0, 0, 0, 0, 0, 0, 0, 0};       // absolute screen pixels
+-    double local_quad[8] = {0, 0, 0, 0, 0, 0, 0, 0}; // quad - (left, top)
+-    int left = 0, top = 0, right = 0, bottom = 0;    // clip
+-    int opacity = 255, blend = 0;
+-    uint64_t generation = 0;
+-    ProjectedLayerAssociation layer_origin;
+-    std::shared_ptr<ProjectedDestination> destination_owner;
+-};
+-
+-// Numeric/descriptor validation only.  Bitmap extents are checked by the
+-// device, which has the complete tTVPBaseBitmap definition.  This helper does
+-// not retain TJS arrays or closures.
+-inline bool BuildProjectedLeaf(tTVPBaseBitmap *dest, const tTVPBaseBitmap *src,
+-                               int sx, int sy, int sw, int sh, const double *quad,
+-                               int left, int top, int right, int bottom,
+-                               int opacity, int blend, ProjectedLeaf &out)
+-{
+-    if (!dest || !src || !quad) return false;
+-    if (sx < 0 || sy < 0 || sw <= 0 || sh <= 0) return false;
+-    if (left < 0 || top < 0 || right <= left || bottom <= top) return false;
+-    if (right > 8192 || bottom > 8192) return false;
+-    if (opacity < 0 || opacity > 255 || blend < 0 || blend > 11) return false;
+-    for (int i = 0; i < 8; ++i)
+-    {
+-        const double v = quad[i];
+-        if (!std::isfinite(v) || v < -1.0e7 || v > 1.0e7) return false;
+-    }
+-    out.dest = dest;
+-    out.src = src;
+-    out.sx = sx; out.sy = sy; out.sw = sw; out.sh = sh;
+-    out.left = left; out.top = top; out.right = right; out.bottom = bottom;
+-    out.opacity = opacity; out.blend = blend;
+-    out.generation = 0;
+-    for (int i = 0; i < 8; ++i)
+-    {
+-        out.quad[i] = quad[i];
+-        out.local_quad[i] = quad[i] - (i & 1 ? static_cast<double>(top) : static_cast<double>(left));
+-    }
+-    return true;
+-}
+-
+-class iTitleGpu
+-{
+-public:
+-    virtual ~iTitleGpu() {}
+-    virtual bool Ready() const = 0;
+-    // Starts a pending registration generation.  Petals registered after this
+-    // call (and before BeginFrame) belong to the frame that is about to be
+-    // composed; the previous frame's records are not reused.
+-    virtual void ArmNextFrame() = 0;
+-    virtual bool FrameActive() const = 0;
+-    // Consumes the pending generation.  Returns true when a new retained
+-    // session was created (the caller must force a full primary redraw).
+-    virtual bool BeginFrame(int surface_w, int surface_h) = 0;
+-    virtual bool FinishFrame() = 0;
+-    virtual bool GpuSurfaceReady() const = 0;
+-    virtual void DrawSurface(const float *position, int surface_w, int surface_h) = 0;
+-    // Accepted while a generation is pending or active.
+-    virtual bool RegisterPetal(tTVPBaseBitmap *dest, const tTVPBaseBitmap *src,
+-                               int sx, int sy, int sw, int sh,
+-                               double a, double b, double c, double d, double tx, double ty,
+-                               int left, int top, int right, int bottom,
+-                               int opacity, int blend) = 0;
+-    // R022-S05: records a real projected leaf for the current generation.
+-    // Returns 2 for eager CPU, 3 only with an owned validated destination and
+-    // complete deferred materialization/repaint support. 0 rejects the entry.
+-    virtual int RegisterProjectedLeaf(const ProjectedLeaf &leaf) = 0;
+-    virtual void PrepareCpuRead(const tTVPBaseBitmap *) {}
+-    virtual bool TakeCpuRedraw() { return false; }
+-    // Records every ordered primary-leaf draw, including unsupported types.
+-    virtual void SubmitLayer(tTVPBaseBitmap *bmp, const tTVPRect &dest,
+-                             const tTVPRect &clip, int type, int opacity,
+-                             int target_type) = 0;
+-    // R022-S12 root DrawCompleted primitive observation.  These calls only
+-    // build a bounded ledger; they never replace the original CPU operation.
+-    virtual void BeginRootCapture() = 0;
+-    virtual bool RootCaptureActive() const = 0;
+-    // A descendant may borrow the primary strip bitmap and write in place.
+-    // Identify that exact live strip, including its buffer-to-window offset.
+-    virtual bool RootTargetCoordinates(const void *target, int &dx, int &dy,
+-                                       int &target_type) const { return false; }
+-    // R022-S28A: one real primary window Draw observation ticket.  It starts
+-    // unproven and is closed by the Draw RAII scope.
+-    virtual bool BeginRootDrawObservation(const void *target, int type, int opacity,
+-                                          bool transition, bool cache_enabled,
+-                                          int visible_children, bool exposed_intersect) = 0;
+-    virtual void CompleteRootDrawObservation() = 0;
+-    virtual void EndRootDrawObservation() = 0;
+-    virtual void RejectRootDrawObservation(const char *reason) = 0;
+-    virtual bool RootDrawObservationPassed(const void *target, uint64_t generation) const = 0;
+-    // R022-S21: one actual primary opaque Draw strip.  The buffer clip may
+-    // start at 0 while logical y advances; both are kept separately.
+-    virtual bool BeginRootTargetSegment(const void *target, int target_w, int target_h,
+-                                        int clip_x, int clip_y, int clip_w, int clip_h,
+-                                        int logical_x, int logical_y, int logical_w, int logical_h,
+-                                        int target_type) = 0;
+-    virtual void EndRootTargetSegment() = 0;
+-    virtual void CaptureRootCopy(const tTVPBaseBitmap *src,
+-                                 const void *target_buffer,
+-                                 const tTVPRect &dest_buffer,
+-                                 const tTVPRect &dest_logical,
+-                                 const tTVPRect &src_rect,
+-                                 int type, int opacity, int target_type) = 0;
+-    virtual void CaptureRootBlt(const tTVPBaseBitmap *src,
+-                                const void *target_buffer,
+-                                const tTVPRect &dest_buffer,
+-                                const tTVPRect &dest_logical,
+-                                const tTVPRect &src_rect,
+-                                int type, int opacity, int target_type) = 0;
+-    virtual void CaptureRootClear(const void *target_buffer,
+-                                  const tTVPRect &dest_buffer,
+-                                  const tTVPRect &dest_logical,
+-                                  uint32_t fill_color, int target_type) = 0;
+-    virtual void MarkRootCaptureIncomplete(const char *reason) = 0;
+-    // The retained GPU/CPU frame must be rebuilt with a full primary redraw
+-    // once (session start, fallback, or GPU disable).
+-    virtual bool NeedsFullRedraw() const = 0;
+-    virtual void ConsumeFullRedraw() = 0;
+-    virtual void EndSession() = 0;
+-    virtual void Abort() = 0;
+-    virtual int Stat(int index) = 0;
+-};
+-
+-} // namespace TsukiTitleGpu
+-
+-TsukiTitleGpu::iTitleGpu *TVPGetTitleGpu();
+-void TVPRegisterTitleGpu(TsukiTitleGpu::iTitleGpu *device);
++// R020 narrow direct-GPU path for the title P_Sakura family.
++//
++// This module deliberately does NOT contain the archived R016/R017 atlas
++// bridge: there is no atlas, no GPU->CPU readback, no node-bitmap scatter and
++// no replay list.  It only provides
++//   * the exact TVP InternalAffineBlt scanline plan used by the original
++//     affineCopy (same 16.16 intersection/DDA arithmetic), and
++//   * a tiny interface the SDLOGL draw device implements, so the real KAG
++//     layer tree can submit the ordered title segment on the GPU.
++#pragma once
++
++#include <algorithm>
++#include <cmath>
++#include <cstdint>
++#include <memory>
++#include <vector>
++
++class tTVPBaseBitmap;
++struct tTVPRect;
++
++namespace TsukiTitleGpu
++{
++struct AffineRow
++{
++    int32_t x0 = 0, x1 = 0;   // destination span, [x0,x1)
++    int32_t sx0 = 0, sy0 = 0; // source 16.16 at x0
++    int32_t sxs = 0, sys = 0; // source 16.16 step per pixel
++};
++
++inline int32_t WrapMul(int32_t a, int32_t b)
++{
++    return static_cast<int32_t>(static_cast<uint32_t>(a) * static_cast<uint32_t>(b));
++}
++inline int32_t WrapAdd(int32_t a, int32_t b)
++{
++    return static_cast<int32_t>(static_cast<uint32_t>(a) + static_cast<uint32_t>(b));
++}
++inline int32_t Div16(int32_t x, int32_t y)
++{
++    return static_cast<int32_t>(static_cast<int64_t>(x) * 65536 / y);
++}
++inline int32_t Mul16(int32_t x, int32_t y)
++{
++    return static_cast<int32_t>(static_cast<int64_t>(x) * y / 65536);
++}
++
++// Replicates tTVPBaseBitmap::AffineBlt(matrix) -> InternalAffineBlt's
++// scanline setup for a destination bitmap of dw x dh and source rectangle
++// (sx,sy,sw,sh).  a,b,c,d,tx,ty follow the TJS affineCopy order:
++//   x' = a*x + c*y + tx,  y' = b*x + d*y + ty
++inline bool BuildAffinePlan(int dw, int dh, int sx, int sy, int sw, int sh,
++                            double a, double b, double c, double d, double tx, double ty,
++                            std::vector<AffineRow> &rows, int32_t &sxstep_out, int32_t &systep_out)
++{
++    rows.assign(static_cast<size_t>(std::max(0, dh)), AffineRow{});
++    sxstep_out = systep_out = 0;
++    if (dw <= 0 || dh <= 0 || sw <= 0 || sh <= 0) return false;
++    const int32_t srcrect_l = sx, srcrect_t = sy;
++    const int32_t srcrect_r = sx + sw, srcrect_b = sy + sh;
++
++    // AffineBlt(matrix) uses the pixel centres of the source rectangle.
++    const double ulx = a * (-0.5) + c * (-0.5) + tx;
++    const double uly = b * (-0.5) + d * (-0.5) + ty;
++    const double urx = a * (sw - 0.5) + c * (-0.5) + tx;
++    const double ury = b * (sw - 0.5) + d * (-0.5) + ty;
++    const double blx = a * (-0.5) + c * (sh - 0.5) + tx;
++    const double bly = b * (-0.5) + d * (sh - 0.5) + ty;
++
++    const int32_t px0 = static_cast<int32_t>(ulx * 65536.0);
++    const int32_t py0 = static_cast<int32_t>(uly * 65536.0);
++    const int32_t px1 = static_cast<int32_t>(urx * 65536.0);
++    const int32_t py1 = static_cast<int32_t>(ury * 65536.0);
++    const int32_t px3 = static_cast<int32_t>(blx * 65536.0);
++    const int32_t py3 = static_cast<int32_t>(bly * 65536.0);
++
++    int32_t px[4], py[4];
++    px[0] = px0; py[0] = py0;
++    px[1] = px1; py[1] = py1;
++    px[2] = WrapAdd(WrapAdd(px1, -px0), px3);
++    py[2] = WrapAdd(WrapAdd(py1, -py0), py3);
++    px[3] = px3; py[3] = py3;
++
++    const int32_t scanlinestart = std::min(std::min(py[0], py[1]), std::min(py[2], py[3]));
++    const int32_t scanlineend = std::max(std::max(py[0], py[1]), std::max(py[2], py[3]));
++
++    const int32_t rl = sx * 65536 - 32768;
++    const int32_t rt = sy * 65536 - 32768;
++    const int32_t rr = (sx + sw) * 65536 - 32768;
++    const int32_t rb = (sy + sh) * 65536 - 32768;
++
++    const double dv01x = (px[1] - px[0]) * (1.0 / 65536.0);
++    const double dv01y = (py[1] - py[0]) * (1.0 / 65536.0);
++    const double dv02x = (px[2] - px[0]) * (1.0 / 65536.0);
++    const double dv02y = (py[2] - py[0]) * (1.0 / 65536.0);
++
++    int32_t sxstep = 0, systep = 0;
++    if (py[1] == py[0])
++    {
++        if (dv01x == 0.0) return false;
++        sxstep = static_cast<int32_t>((rr - rl) / dv01x);
++        systep = 0;
++    }
++    else if (py[2] == py[0])
++    {
++        if (dv02x == 0.0) return false;
++        sxstep = 0;
++        systep = static_cast<int32_t>((rb - rt) / dv02x);
++    }
++    else
++    {
++        if (dv01y == 0.0 || dv02y == 0.0) return false;
++        const double x01 = dv01x / dv01y;
++        const double s01 = (rr - rl) / dv01y;
++        const double x02 = dv02x / dv02y;
++        const double s02 = (rt - rb) / dv02y;
++        const double len = x01 - x02;
++        if (len == 0.0) return false;
++        sxstep = static_cast<int32_t>(s01 / len);
++        systep = static_cast<int32_t>(s02 / len);
++    }
++    sxstep_out = sxstep;
++    systep_out = systep;
++
++    int32_t yc = static_cast<int32_t>((scanlinestart + 32768) / 65536);
++    int32_t yclim = static_cast<int32_t>((scanlineend + 32768) / 65536);
++    if (yc < 0) yc = 0;
++    if (yclim >= dh) yclim = dh - 1;
++    if (yc >= dh || yclim < 0) return false;
++
++    for (; yc <= yclim; ++yc)
++    {
++        const int32_t yl = static_cast<int32_t>(static_cast<int64_t>(yc) * 65536);
++        if (yl < scanlinestart || yl >= scanlineend) continue;
++
++        int line_code0 = -1;
++        int32_t where0 = 0;
++        for (int code = 0; code < 4; ++code)
++        {
++            const int ip0 = code, ip1 = (code + 1) & 3;
++            if (py[ip0] == yl && py[ip1] == yl)
++            {
++                where0 = px[ip1] > px[ip0] ? 0 : 65536;
++                line_code0 = code + 8;
++                break;
++            }
++            if (py[ip0] <= yl && py[ip1] > yl)
++            {
++                where0 = Div16(yl - py[ip0], py[ip1] - py[ip0]);
++                line_code0 = code;
++                break;
++            }
++            if (py[ip0] > yl && py[ip1] <= yl)
++            {
++                where0 = Div16(py[ip0] - yl, py[ip0] - py[ip1]);
++                line_code0 = code;
++                break;
++            }
++        }
++        if (line_code0 < 0) continue;
++
++        int line_code1 = -1;
++        int32_t where1 = 0;
++        if (line_code0 < 4)
++        {
++            for (int code = 0; code < 4; ++code)
++            {
++                if (code == line_code0) continue;
++                const int ip0 = code, ip1 = (code + 1) & 3;
++                if (py[ip0] == yl && py[ip1] == yl)
++                {
++                    where1 = px[ip1] > px[ip0] ? 0 : 65536;
++                    line_code1 = code + 8;
++                    break;
++                }
++                if (py[ip0] <= yl && py[ip1] > yl)
++                {
++                    where1 = Div16(yl - py[ip0], py[ip1] - py[ip0]);
++                    line_code1 = code;
++                    break;
++                }
++                if (py[ip0] > yl && py[ip1] <= yl)
++                {
++                    where1 = Div16(py[ip0] - yl, py[ip0] - py[ip1]);
++                    line_code1 = code;
++                    break;
++                }
++            }
++        }
++        else
++        {
++            line_code0 &= 3;
++            line_code1 = line_code0;
++            where1 = 65536 - where0;
++        }
++        if (line_code1 < 0) continue;
++        if (line_code1 >= 4) line_code1 &= 3;
++
++        int32_t ll = 0, rrx = 0, sxl = 0, syl = 0, sxr = 0, syr = 0;
++        switch (line_code0)
++        {
++        case 0:
++            ll = WrapAdd(Mul16(px[1] - px[0], where0), px[0]);
++            sxl = WrapAdd(Mul16(rr - rl, where0), rl);
++            syl = rt;
++            break;
++        case 1:
++            ll = WrapAdd(Mul16(px[2] - px[1], where0), px[1]);
++            sxl = rr;
++            syl = WrapAdd(Mul16(rb - rt, where0), rt);
++            break;
++        case 2:
++            ll = WrapAdd(Mul16(px[3] - px[2], where0), px[2]);
++            sxl = WrapAdd(Mul16(rl - rr, where0), rr);
++            syl = rb;
++            break;
++        case 3:
++            ll = WrapAdd(Mul16(px[0] - px[3], where0), px[3]);
++            sxl = rl;
++            syl = WrapAdd(Mul16(rt - rb, where0), rb);
++            break;
++        default:
++            continue;
++        }
++        switch (line_code1)
++        {
++        case 0:
++            rrx = WrapAdd(Mul16(px[1] - px[0], where1), px[0]);
++            sxr = WrapAdd(Mul16(rr - rl, where1), rl);
++            syr = rt;
++            break;
++        case 1:
++            rrx = WrapAdd(Mul16(px[2] - px[1], where1), px[1]);
++            sxr = rr;
++            syr = WrapAdd(Mul16(rb - rt, where1), rt);
++            break;
++        case 2:
++            rrx = WrapAdd(Mul16(px[3] - px[2], where1), px[2]);
++            sxr = WrapAdd(Mul16(rl - rr, where1), rr);
++            syr = rb;
++            break;
++        case 3:
++            rrx = WrapAdd(Mul16(px[0] - px[3], where1), px[3]);
++            sxr = rl;
++            syr = WrapAdd(Mul16(rt - rb, where1), rb);
++            break;
++        default:
++            continue;
++        }
++
++        if (ll > rrx)
++        {
++            std::swap(ll, rrx);
++            std::swap(sxl, sxr);
++            std::swap(syl, syr);
++        }
++
++        const uint32_t u0 = static_cast<uint32_t>(ll) + 0x7FFFFFFFu;
++        int32_t l = static_cast<int32_t>(u0 / 65536u) - 32768 + 1;
++        sxl = WrapAdd(sxl, Mul16(65535 - static_cast<int32_t>(u0 % 65536u), sxstep));
++        syl = WrapAdd(syl, Mul16(65535 - static_cast<int32_t>(u0 % 65536u), systep));
++        const uint32_t u1 = static_cast<uint32_t>(rrx) + 0x7FFFFFFFu;
++        int32_t r = static_cast<int32_t>(u1 / 65536u) - 32768 + 1;
++
++        if (l < 0)
++        {
++            const int32_t dd = -l;
++            sxl = WrapAdd(sxl, WrapMul(dd, sxstep));
++            syl = WrapAdd(syl, WrapMul(dd, systep));
++            l = 0;
++        }
++        if (r > dw) r = dw;
++        if (r <= l) continue;
++
++        // Exact replication of TVPDoBilinearAffineLoop's end trimming: pixels
++        // whose source sample lies outside srcrect at either end of the span
++        // are not drawn at all (interior samples are clamped by FIX_SX_SY).
++        {
++            int32_t len_remain = r - l;
++            int32_t tpx = WrapAdd(WrapAdd(sxl, 32768), WrapMul(len_remain - 1, sxstep));
++            int32_t tpy = WrapAdd(WrapAdd(syl, 32768), WrapMul(len_remain - 1, systep));
++            while (len_remain > 0)
++            {
++                const int32_t sx = tpx >> 16, sy = tpy >> 16;
++                if (sx >= srcrect_l && sx < srcrect_r && sy >= srcrect_t && sy < srcrect_b) break;
++                tpx = WrapAdd(tpx, -sxstep);
++                tpy = WrapAdd(tpy, -systep);
++                --len_remain;
++            }
++            tpx = WrapAdd(sxl, 32768);
++            tpy = WrapAdd(syl, 32768);
++            while (len_remain > 0)
++            {
++                const int32_t sx = tpx >> 16, sy = tpy >> 16;
++                if (sx >= srcrect_l && sx < srcrect_r && sy >= srcrect_t && sy < srcrect_b) break;
++                ++l;
++                tpx = WrapAdd(tpx, sxstep);
++                tpy = WrapAdd(tpy, systep);
++                --len_remain;
++                sxl = WrapAdd(sxl, sxstep);
++                syl = WrapAdd(syl, systep);
++            }
++            if (len_remain <= 0) continue;
++            r = l + len_remain;
++            if (r <= l) continue;
++        }
++
++        AffineRow row;
++        row.x0 = l;
++        row.x1 = r;
++        row.sx0 = sxl;
++        row.sy0 = syl;
++        row.sxs = sxstep;
++        row.sys = systep;
++        rows[static_cast<size_t>(yc)] = row;
++    }
++    return true;
++}
++
++// One GPU-visible draw in the title segment, in real tree order.
++struct TitleOp
++{
++    enum Kind { Layer, Petal } kind = Layer;
++    const tTVPBaseBitmap *src = nullptr;   // layer bitmap or petal source bitmap
++    tTVPBaseBitmap *dest = nullptr;  // petal destination node bitmap (identity)
++    int dest_x = 0, dest_y = 0;            // top-left in the final surface
++    int clip_x = 0, clip_y = 0, clip_w = 0, clip_h = 0; // source rectangle
++    int type = 0;                          // tTVPLayerType
++    int opacity = 255;
++    // petal affine plan / CPU replay data
++    int sx = 0, sy = 0, sw = 0, sh = 0;
++    int bw = 0, bh = 0;
++    double m[6] = {1, 0, 0, 1, 0, 0};
++    std::vector<AffineRow> rows;
++    int32_t sxstep = 0, systep = 0;
++};
++
++// R022-S05: a real projected leaf descriptor shared by the native method, the
++// SDL device and the small C++ contract test.  All eight quad doubles are
++// copied; local_quad is the absolute quad minus the clip origin exactly once.
++struct ProjectedLayerAssociation
++{
++    // Copyable, non-owning structural identity captured from the real target
++    // Layer at registration; never a raw parent pointer.
++    int dest_type = 0;
++    int dest_absolute = -1;
++    int parent_type = 0;
++    int parent_absolute = -1;
++    int grandparent_type = 0;
++    int grandparent_absolute = -1;
++    bool dest_is_primary = false;
++    bool parent_is_binder = false;
++    uint64_t generation = 0;
++};
++
++struct ProjectedLeaf;
++class ProjectedDestination
++{
++public:
++    virtual ~ProjectedDestination() = default;
++    virtual bool Valid(const ProjectedLeaf &, uint64_t generation) const = 0;
++    virtual bool Materialize(const ProjectedLeaf &, const tTVPBaseBitmap *, uint64_t generation) = 0;
++};
++
++struct ProjectedLeaf
++{
++    const tTVPBaseBitmap *src = nullptr;
++    tTVPBaseBitmap *dest = nullptr;
++    int sx = 0, sy = 0, sw = 0, sh = 0;
++    double quad[8] = {0, 0, 0, 0, 0, 0, 0, 0};       // absolute screen pixels
++    double local_quad[8] = {0, 0, 0, 0, 0, 0, 0, 0}; // quad - (left, top)
++    int left = 0, top = 0, right = 0, bottom = 0;    // clip
++    int opacity = 255, blend = 0;
++    uint64_t generation = 0;
++    ProjectedLayerAssociation layer_origin;
++    std::shared_ptr<ProjectedDestination> destination_owner;
++};
++
++// Numeric/descriptor validation only.  Bitmap extents are checked by the
++// device, which has the complete tTVPBaseBitmap definition.  This helper does
++// not retain TJS arrays or closures.
++inline bool BuildProjectedLeaf(tTVPBaseBitmap *dest, const tTVPBaseBitmap *src,
++                               int sx, int sy, int sw, int sh, const double *quad,
++                               int left, int top, int right, int bottom,
++                               int opacity, int blend, ProjectedLeaf &out)
++{
++    if (!dest || !src || !quad) return false;
++    if (sx < 0 || sy < 0 || sw <= 0 || sh <= 0) return false;
++    if (left < 0 || top < 0 || right <= left || bottom <= top) return false;
++    if (right > 8192 || bottom > 8192) return false;
++    if (opacity < 0 || opacity > 255 || blend < 0 || blend > 11) return false;
++    for (int i = 0; i < 8; ++i)
++    {
++        const double v = quad[i];
++        if (!std::isfinite(v) || v < -1.0e7 || v > 1.0e7) return false;
++    }
++    out.dest = dest;
++    out.src = src;
++    out.sx = sx; out.sy = sy; out.sw = sw; out.sh = sh;
++    out.left = left; out.top = top; out.right = right; out.bottom = bottom;
++    out.opacity = opacity; out.blend = blend;
++    out.generation = 0;
++    for (int i = 0; i < 8; ++i)
++    {
++        out.quad[i] = quad[i];
++        out.local_quad[i] = quad[i] - (i & 1 ? static_cast<double>(top) : static_cast<double>(left));
++    }
++    return true;
++}
++
++class iTitleGpu
++{
++public:
++    virtual ~iTitleGpu() {}
++    virtual bool Ready() const = 0;
++    // Starts a pending registration generation.  Petals registered after this
++    // call (and before BeginFrame) belong to the frame that is about to be
++    // composed; the previous frame's records are not reused.
++    virtual void ArmNextFrame() = 0;
++    virtual bool FrameActive() const = 0;
++    // Consumes the pending generation.  Returns true when a new retained
++    // session was created (the caller must force a full primary redraw).
++    virtual bool BeginFrame(int surface_w, int surface_h) = 0;
++    virtual bool FinishFrame() = 0;
++    virtual bool GpuSurfaceReady() const = 0;
++    virtual void DrawSurface(const float *position, int surface_w, int surface_h) = 0;
++    // Accepted while a generation is pending or active.
++    virtual bool RegisterPetal(tTVPBaseBitmap *dest, const tTVPBaseBitmap *src,
++                               int sx, int sy, int sw, int sh,
++                               double a, double b, double c, double d, double tx, double ty,
++                               int left, int top, int right, int bottom,
++                               int opacity, int blend) = 0;
++    // R022-S05: records a real projected leaf for the current generation.
++    // Returns 2 for eager CPU, 3 only with an owned validated destination and
++    // complete deferred materialization/repaint support. 0 rejects the entry.
++    virtual int RegisterProjectedLeaf(const ProjectedLeaf &leaf) = 0;
++    virtual void PrepareCpuRead(const tTVPBaseBitmap *) {}
++    virtual bool TakeCpuRedraw() { return false; }
++    // Records every ordered primary-leaf draw, including unsupported types.
++    virtual void SubmitLayer(tTVPBaseBitmap *bmp, const tTVPRect &dest,
++                             const tTVPRect &clip, int type, int opacity,
++                             int target_type) = 0;
++    // R022-S12 root DrawCompleted primitive observation.  These calls only
++    // build a bounded ledger; they never replace the original CPU operation.
++    virtual void BeginRootCapture() = 0;
++    virtual bool RootCaptureActive() const = 0;
++    // A descendant may borrow the primary strip bitmap and write in place.
++    // Identify that exact live strip, including its buffer-to-window offset.
++    virtual bool RootTargetCoordinates(const void *target, int &dx, int &dy,
++                                       int &target_type) const { return false; }
++    // R022-S28A: one real primary window Draw observation ticket.  It starts
++    // unproven and is closed by the Draw RAII scope.
++    virtual bool BeginRootDrawObservation(const void *target, int type, int opacity,
++                                          bool transition, bool cache_enabled,
++                                          int visible_children, bool exposed_intersect) = 0;
++    virtual void CompleteRootDrawObservation() = 0;
++    virtual void EndRootDrawObservation() = 0;
++    virtual void RejectRootDrawObservation(const char *reason) = 0;
++    virtual bool RootDrawObservationPassed(const void *target, uint64_t generation) const = 0;
++    // R022-S21: one actual primary opaque Draw strip.  The buffer clip may
++    // start at 0 while logical y advances; both are kept separately.
++    virtual bool BeginRootTargetSegment(const void *target, int target_w, int target_h,
++                                        int clip_x, int clip_y, int clip_w, int clip_h,
++                                        int logical_x, int logical_y, int logical_w, int logical_h,
++                                        int target_type) = 0;
++    virtual void EndRootTargetSegment() = 0;
++    virtual bool CaptureRootCopy(const tTVPBaseBitmap *src,
++                                 const void *target_buffer,
++                                 const tTVPRect &dest_buffer,
++                                 const tTVPRect &dest_logical,
++                                 const tTVPRect &src_rect,
++                                 int type, int opacity, int target_type) = 0;
++    virtual bool CaptureRootBlt(const tTVPBaseBitmap *src,
++                                const void *target_buffer,
++                                const tTVPRect &dest_buffer,
++                                const tTVPRect &dest_logical,
++                                const tTVPRect &src_rect,
++                                int type, int opacity, int target_type) = 0;
++    virtual bool CaptureRootClear(const void *target_buffer,
++                                  const tTVPRect &dest_buffer,
++                                  const tTVPRect &dest_logical,
++                                  uint32_t fill_color, int target_type) = 0;
++    // A root strip write was reproduced in the ledger, so its CPU raster is
++    // skipped.  Only destinations covered by a recorded segment are skipped.
++    virtual void NoteSkippedCpuWrite() = 0;
++    // Present-path timing, reported by the draw device so the next step knows whether
++    // the frame interval is spent in Show()/swap or elsewhere.
++    virtual void NoteShowTime(int64_t us) = 0;
++    virtual void NoteSwapTime(int64_t us) = 0;
++    virtual void MarkRootCaptureIncomplete(const char *reason) = 0;
++    // The retained GPU/CPU frame must be rebuilt with a full primary redraw
++    // once (session start, fallback, or GPU disable).
++    virtual bool NeedsFullRedraw() const = 0;
++    virtual void ConsumeFullRedraw() = 0;
++    virtual void EndSession() = 0;
++    virtual void Abort() = 0;
++    virtual int Stat(int index) = 0;
++};
++
++} // namespace TsukiTitleGpu
++
++TsukiTitleGpu::iTitleGpu *TVPGetTitleGpu();
++void TVPRegisterTitleGpu(TsukiTitleGpu::iTitleGpu *device);
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -5574,12 +5574,13 @@
+ 	if(title_gpu && !capture_root) title_gpu->PrepareCpuRead(MainImage);
+ 
+ 	// copy self image to the target
+ 	tTVPRect cr = srcrect;
+ 	cr.add_offsets(-ImageLeft, -ImageTop);
+ 
++		bool strip_recorded = false;
+ 	if(capture_root && title_gpu)
+ 	{
+ 		TsukiTitleGpu::RootSelfInput si;
+ 		si.logical_delta_x = destx + root_dx - srcrect.left;
+ 		si.logical_delta_y = desty + root_dy - srcrect.top;
+ 		si.in_transition = InTransition;
+@@ -5605,30 +5606,36 @@
+ 			rec.dest_x + rec.dest_w, rec.dest_y + rec.dest_h);
+ 		const tTVPRect logicalRect(rec.logical_x, rec.logical_y,
+ 			rec.logical_x + rec.logical_w, rec.logical_y + rec.logical_h);
+ 		switch(rec.kind)
+ 		{
+ 		case TsukiTitleGpu::RootSelfKind::Copy:
+-			title_gpu->CaptureRootCopy(MainImage, dest, db, logicalRect,
++			strip_recorded = title_gpu->CaptureRootCopy(MainImage, dest, db, logicalRect,
+ 				tTVPRect(rec.src_x, rec.src_y, rec.src_x + rec.src_w, rec.src_y + rec.src_h),
+ 				static_cast<int>(DisplayType), 255, root_type);
+ 			break;
+ 		case TsukiTitleGpu::RootSelfKind::Fill:
+-			title_gpu->CaptureRootClear(dest, db, logicalRect, rec.fill_color,
++			strip_recorded = title_gpu->CaptureRootClear(dest, db, logicalRect, rec.fill_color,
+ 				root_type);
+ 			break;
+ 		case TsukiTitleGpu::RootSelfKind::Transition:
+ 			title_gpu->MarkRootCaptureIncomplete("CopySelfForRect transition");
+ 			break;
+ 		default:
+ 			title_gpu->MarkRootCaptureIncomplete("CopySelfForRect internal crop");
+ 			break;
+ 		}
+ 	}
+ 
+-	if(InTransition && !TransWithChildren && DivisibleTransHandler)
++	if(strip_recorded)
++	{
++		// The GPU frame (or its same-generation replay) reproduces exactly this
++		// recorded segment, so the CPU destination write is dropped.
++		title_gpu->NoteSkippedCpuWrite();
++	}
++	else if(InTransition && !TransWithChildren && DivisibleTransHandler)
+ 	{
+ 		// transition without children
+ 		DoDivisibleTransition(dest, destx, desty, cr);
+ 	}
+ 	else
+ 	{
+@@ -6155,24 +6162,29 @@
+ 					tTVPRect sr;
+ 					sr.left = cliprect.left + (r.left - destrect.left);
+ 					sr.top  = cliprect.top  + (r.top  - destrect.top );
+ 					sr.right = sr.left + r.get_width();
+ 					sr.bottom = sr.top + r.get_height();
+ 
++					bool strip_recorded = false;
+ 					if(capture_root && title_gpu)
+ 					{
+ 						const tTVPRect db(r.left - UpdateOfsX, r.top - UpdateOfsY,
+ 							r.right - UpdateOfsX, r.bottom - UpdateOfsY);
+ 						tTVPRect logical(db); logical.add_offsets(root_dx, root_dy);
+-						title_gpu->CaptureRootCopy(bmp, UpdateBitmapForChild, db, logical, sr,
++						strip_recorded = title_gpu->CaptureRootCopy(bmp, UpdateBitmapForChild, db, logical, sr,
+ 							static_cast<int>(type), opacity, root_type);
+ 					}
+-					if(title_gpu && !capture_root) title_gpu->PrepareCpuRead(bmp);
+-					UpdateBitmapForChild->CopyRect(
+-						r.left - UpdateOfsX, r.top - UpdateOfsY,
+-						bmp, sr);
++					if(strip_recorded) title_gpu->NoteSkippedCpuWrite();
++					else
++					{
++						if(title_gpu && !capture_root) title_gpu->PrepareCpuRead(bmp);
++						UpdateBitmapForChild->CopyRect(
++							r.left - UpdateOfsX, r.top - UpdateOfsY,
++							bmp, sr);
++					}
+ 				}
+ 				// calculate operation region
+ 				orcr.Or(destrect);
+ 				orcr.Sub(nr);
+ 			}
+ 			else
+@@ -6204,40 +6216,46 @@
+ 				tTVPRect sr;
+ 				sr.left = cliprect.left + (r.left - destrect.left);
+ 				sr.top  = cliprect.top  + (r.top  - destrect.top );
+ 				sr.right = sr.left + r.get_width();
+ 				sr.bottom = sr.top + r.get_height();
+ 
++				bool strip_recorded = false;
+ 				if(capture_root && title_gpu)
+ 				{
+ 					const tTVPRect db(r.left - UpdateOfsX, r.top - UpdateOfsY,
+ 						r.right - UpdateOfsX, r.bottom - UpdateOfsY);
+ 					tTVPRect logical(db); logical.add_offsets(root_dx, root_dy);
+-					title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, logical, sr,
++					strip_recorded = title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, logical, sr,
+ 						static_cast<int>(type), opacity, root_type);
+ 				}
+-				BltImage(UpdateBitmapForChild, DisplayType,
+-					r.left - UpdateOfsX,
+-					r.top - UpdateOfsY,
+-					bmp, sr, type, opacity);
++				if(strip_recorded) title_gpu->NoteSkippedCpuWrite();
++				else
++					BltImage(UpdateBitmapForChild, DisplayType,
++						r.left - UpdateOfsX,
++						r.top - UpdateOfsY,
++						bmp, sr, type, opacity);
+ 			}
+ 
+ 			// update DrawnRegion
+ 			DrawnRegion.Or(destrect);
+ 		}
+ 		else
+ 		{
++			bool strip_recorded = false;
+ 			if(capture_root && title_gpu)
+ 			{
+ 				const tTVPRect db(destrect.left - UpdateOfsX, destrect.top - UpdateOfsY,
+ 					destrect.right - UpdateOfsX, destrect.bottom - UpdateOfsY);
+ 				tTVPRect logical(db); logical.add_offsets(root_dx, root_dy);
+-				title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, logical, cliprect,
++				strip_recorded = title_gpu->CaptureRootBlt(bmp, UpdateBitmapForChild, db, logical, cliprect,
+ 					static_cast<int>(type), opacity, root_type);
+ 			}
+-			BltImage(UpdateBitmapForChild, DisplayType,
++			if(strip_recorded) title_gpu->NoteSkippedCpuWrite();
++			else
++				BltImage(UpdateBitmapForChild, DisplayType,
+ 				destrect.left - UpdateOfsX,
+ 				destrect.top - UpdateOfsY,
+ 				bmp, cliprect, type, opacity);
+ 		}
+ 	}
+ }
+@@ -8026,13 +8044,13 @@
+ TJS_END_NATIVE_STATIC_METHOD_DECL(qlieTitleGpuAbort)
+ //----------------------------------------------------------------------
+ TJS_BEGIN_NATIVE_METHOD_DECL(qlieTitleGpuStats)
+ {
+ 	TsukiTitleGpu::iTitleGpu *g = TVPGetTitleGpu();
+ 	iTJSDispatch2 *array = TJSCreateArrayObject();
+-	for(int i = 0; i < 25; ++i)
++	for(int i = 0; i < 26; ++i)
+ 	{
+ 		tTJSVariant value(g ? g->Stat(i) : 0);
+ 		array->PropSetByNum(TJS_MEMBERENSURE, i, &value, array);
+ 	}
+ 	if(result) *result = tTJSVariant(array, array);
+ 	array->Release();
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -59,12 +59,13 @@
+ #include "LayerBitmapIntf.h"
+ #include "tvpgl.h"
+ extern "C" {
+ extern unsigned char TVPOpacityOnOpacityTable[256 * 256];
+ extern unsigned char TVPNegativeMulTable[256 * 256];
+ }
++#include <chrono>
+ #include <cstring>
+ #include <string>
+ #include <unordered_map>
+ #include <vector>
+ 
+ namespace
+@@ -108,12 +109,20 @@
+         int replay_frames = 0, dropped_frames = 0, readback_calls = 0;
+         int draws = 0, gl_errors = 0, aborts = 0, sessions = 0;
+         int projecteds = 0;
+         int capture_frames = 0, captured_primitives = 0, capture_incomplete = 0;
+         int finish_gpu_ok = 0, finish_cpu_fallback = 0;
+         int projected_gpu_ops = 0, cpu_affine_ops = 0, last_fallback_reason = 0;
++        int cpu_writes_skipped = 0;
++        // R046 cost split: per-frame source snapshots, ledger snapshots and the
++        // GL batch duration, so the next optimisation targets meas ured work.
++        int src_copy_calls = 0, src_copy_hits = 0;
++        int64_t src_copy_bytes = 0, snap_copy_bytes = 0;
++        int64_t gl_batch_us = 0, gl_batch_frames = 0;
++        int64_t draw_us = 0, gap_us = 0, phase_frames = 0;
++        int64_t show_us = 0, swap_us = 0, show_frames = 0;
+     };
+ 
+     struct PetalRecord
+     {
+         uint64_t generation = 0;
+         const tTVPBaseBitmap *src = nullptr;
+@@ -177,12 +186,14 @@
+         GpuReady = false;
+         SessionOngoing = false;
+         PendingPetals.clear();
+         ActivePetals.clear();
+         PendingProjected.clear();
+         ActiveProjected.clear();
++        FrameSources.clear();
++        LiveSources.clear();
+         Ops.clear();
+         if (CpuFrame) { delete CpuFrame; CpuFrame = nullptr; }
+         CpuW = CpuH = 0;
+         if (ctx) { NeedFullRedraw = true; }
+     }
+ 
+@@ -192,12 +203,14 @@
+         // deferred node the previous completion never consumed.
+         MaterializeDeferred(true);
+         // Consumed leases belong to the previous generation.  Keeping them would
+         // retain dead Layer objects and let an old record become the write
+         // target of a later generation, so the new generation starts empty.
+         DeferredNodes.clear();
++        FrameSources.clear();
++        LiveSources.clear();
+         // Only the last retained GPU frame decides: the renderer session itself is
+         // re-initialized by any non-armed completion between two title ticks, so
+         // Render.SessionValid is not a signal for "the screen came from the GPU".
+         // If this frame then fails, FinishFrame restores every node and asks for
+         // one native CPU redraw, so the skip can never outlive a failed frame.
+         AllowDeferred = LastGpuFrame;
+@@ -230,12 +243,16 @@
+     bool GpuSurfaceReady() const override { return GpuReady && Render.SessionValid; }
+     bool NeedsFullRedraw() const override { return NeedFullRedraw; }
+     void ConsumeFullRedraw() override { NeedFullRedraw = false; }
+ 
+     bool BeginFrame(int w, int h) override
+     {
++        FrameStart = std::chrono::steady_clock::now();
++        if (LastFinishValid)
++            Stats.gap_us += std::chrono::duration_cast<std::chrono::microseconds>(
++                FrameStart - LastFinish).count();
+         Active = false;
+         RootCapture = false;
+         // Registration happens in the TJS tick, before the next GPU frame.
+         // Track the real window dimensions during ordinary CPU frames too;
+         // otherwise the first registration is rejected against 0x0 and Abort
+         // prevents the armed BeginFrame that used to initialize these values.
+@@ -254,19 +271,22 @@
+             ActivePetals.clear();
+             PendingProjected.clear();
+             ActiveProjected.clear();
+             Armed = false;
+             if (SessionOngoing)
+             {
+-                SessionOngoing = false;
++                // R056 step 1: keep the retained surface.  A non-armed completion
++                // only means this frame is presented from the CPU texture; dropping
++                // the renderer here forced a full re-initialisation (clear +
++                // re-upload of every primitive) on the next armed frame.
+                 GpuReady = false;
+-                Render.ResetSession();
+                 NeedFullRedraw = true;
+             }
+             return false;
+         }
++        SkippedWritesThisFrame = 0;
+         ActivePetals.swap(PendingPetals);
+         PendingPetals.clear();
+         ActiveProjected.swap(PendingProjected);
+         PendingProjected.clear();
+         Armed = false;
+         Active = true;
+@@ -329,16 +349,20 @@
+                 std::string consume_error;
+                 try
+                 {
+                     bool initialized = Render.SessionValid && Render.Width() == SurfaceW && Render.Height() == SurfaceH;
+                     if (!initialized)
+                         initialized = Render.Composite(std::vector<TsukiTitleGpuGl::GlOp>{}, SurfaceW, SurfaceH, true);
++                    const auto batch_t0 = std::chrono::steady_clock::now();
+                     const bool consumed = initialized && TsukiTitleGpu::RootFrameConsumer::RenderMappedBatch(
+                         Render, RootRegistry, RootLedger, RootGeneration,
+                         SurfaceW, SurfaceH, resolver,
+                         TVPOpacityOnOpacityTable, TVPNegativeMulTable, &consume_error);
++                    Stats.gl_batch_us += std::chrono::duration_cast<std::chrono::microseconds>(
++                        std::chrono::steady_clock::now() - batch_t0).count();
++                    ++Stats.gl_batch_frames;
+                     frame_gpu_ok = consumed && Render.SessionValid;
+                     if (frame_gpu_ok)
+                     {
+                         Stats.projected_gpu_ops += resolver.ProjectedCount();
+                         Stats.cpu_affine_ops += resolver.CpuAffineCount();
+                     }
+@@ -411,24 +435,55 @@
+             if (frame_gpu_ok) Stats.finish_gpu_ok++;
+             else
+             {
+                 Stats.finish_cpu_fallback++;
+                 if (Stats.last_fallback_reason == 0) Stats.last_fallback_reason = 4;
+             }
++            Stats.draw_us += std::chrono::duration_cast<std::chrono::microseconds>(
++                std::chrono::steady_clock::now() - FrameStart).count();
++            ++Stats.phase_frames;
++            LastFinish = std::chrono::steady_clock::now();
++            LastFinishValid = true;
+             LastGpuFrame = frame_gpu_ok;
++            if (!frame_gpu_ok && SkippedWritesThisFrame > 0)
++            {
++                // The primary strip was never filled this frame; make sure the
++                // native redraw runs before anything is presented.
++                CpuRedrawRequired = true;
++            }
+             if (frame_gpu_ok) {
+                 for(auto &entry : DeferredNodes) {
+                     auto &rec = entry.second;
+                     if(rec.leaf.generation == ProjectedGeneration && !rec.consumed) {
+                         rec.consumed = true; ++DeferredGpuSkipped;
+                     }
+                 }
+             } else if(!DeferredNodes.empty()) {
+                 MaterializeDeferred(false);
+                 CpuRedrawRequired = true;
+             }
++            if (Stats.frames == 60 || Stats.frames % 120 == 0)
++                TVPLOG_WARNING("TITLE_GPU_COST src_copy={} hits={} src_mb={} snap_mb={} gl_ms={} skips={}",
++                    Stats.src_copy_calls, Stats.src_copy_hits,
++                    static_cast<int>(Stats.src_copy_bytes / (1024 * 1024)),
++                    static_cast<int>(Stats.snap_copy_bytes / (1024 * 1024)),
++                    Stats.gl_batch_frames ? static_cast<int>(Stats.gl_batch_us / Stats.gl_batch_frames / 1000) : -1,
++                    Stats.cpu_writes_skipped);
++            if (Stats.frames == 60 || Stats.frames % 120 == 0)
++                TVPLOG_WARNING("TITLE_GPU_VIEW views={} live={}", snap_views,
++                    static_cast<int>(LiveSources.size()));
++            if (Stats.frames == 60 || Stats.frames % 120 == 0)
++                TVPLOG_WARNING("TITLE_GPU_SHOW show_ms={} swap_ms={} n={}",
++                    Stats.show_frames ? static_cast<int>(Stats.show_us / Stats.show_frames / 1000) : -1,
++                    Stats.show_frames ? static_cast<int>(Stats.swap_us / Stats.show_frames / 1000) : -1,
++                    Stats.show_frames);
++            if (Stats.frames == 60 || Stats.frames % 120 == 0)
++                TVPLOG_WARNING("TITLE_GPU_PHASE draw_ms={} gap_ms={} n={}",
++                    Stats.phase_frames ? static_cast<int>(Stats.draw_us / Stats.phase_frames / 1000) : -1,
++                    Stats.phase_frames ? static_cast<int>(Stats.gap_us / Stats.phase_frames / 1000) : -1,
++                    Stats.phase_frames);
+             GpuReady = frame_gpu_ok;
+             Replayed = false;
+             Ops.clear();
+             ActivePetals.clear();
+             ActiveProjected.clear();
+             PendingPetals.clear();
+@@ -500,13 +555,23 @@
+         ProjectedRecord rec;
+         rec.leaf = leaf;
+         rec.leaf.generation = ProjectedGeneration;
+         rec.leaf.layer_origin.generation = ProjectedGeneration;
+         try
+         {
+-            rec.src_snapshot = std::make_shared<tTVPBaseBitmap>(*leaf.src);
++            auto cached = FrameSources.find(leaf.src);
++            if (cached != FrameSources.end()) { rec.src_snapshot = cached->second; ++Stats.src_copy_hits; }
++            else
++            {
++                rec.src_snapshot = std::make_shared<tTVPBaseBitmap>(*leaf.src);
++                FrameSources.emplace(leaf.src, rec.src_snapshot);
++                ++Stats.src_copy_calls;
++                Stats.src_copy_bytes += static_cast<int64_t>(leaf.src->GetPitchBytes() < 0 ?
++                    -leaf.src->GetPitchBytes() : leaf.src->GetPitchBytes()) *
++                    static_cast<int64_t>(leaf.src->GetHeight());
++            }
+         }
+         catch (...)
+         {
+             return 0;
+         }
+         if (Active) ActiveProjected.push_back(rec);
+@@ -789,20 +854,34 @@
+             RootLedger.MarkIncomplete("segment registry close failed");
+             Stats.capture_incomplete++;
+         }
+         RootSegments.Pop();
+     }
+ 
+-    void CaptureRootCopy(const tTVPBaseBitmap *src, const void *target_buffer,
++    // A non-owning view of a bitmap that outlives every consumer of this frame's
++    // ledger (the batch runs inside FinishFrame, the replay is built from the
++    // same live pixels).  No pixel copy, no allocation.
++    std::shared_ptr<tTVPBaseBitmap> LiveSource(const tTVPBaseBitmap *src)
++    {
++        auto it = LiveSources.find(src);
++        if (it != LiveSources.end()) return it->second;
++        std::shared_ptr<tTVPBaseBitmap> view(const_cast<tTVPBaseBitmap *>(src),
++                                             [](tTVPBaseBitmap *) {});
++        LiveSources.emplace(src, view);
++        ++snap_views;
++        return view;
++    }
++
++    bool CaptureRootCopy(const tTVPBaseBitmap *src, const void *target_buffer,
+                          const tTVPRect &dest_buffer, const tTVPRect &dest_logical,
+                          const tTVPRect &src_rect, int type, int opacity, int target_type) override
+     {
+-        if (!RootCapture || !src) return;
++        if (!RootCapture || !src) return false;
+         try
+         {
+-            std::shared_ptr<tTVPBaseBitmap> snap = std::make_shared<tTVPBaseBitmap>(*src);
++            std::shared_ptr<tTVPBaseBitmap> snap = LiveSource(src);
+             TsukiTitleGpu::RootPrimitive p;
+             p.kind = TsukiTitleGpu::RootCopy;
+             p.source_identity = src;
+             p.source_snapshot = snap;
+             p.target_buffer = target_buffer;
+             p.dest_x = dest_buffer.left; p.dest_y = dest_buffer.top;
+@@ -816,13 +895,13 @@
+             if (affine != ActivePetals.end() && affine->second.generation == RootGeneration)
+             {
+                 p.cpu_affine_fallback = true;
+                 p.cpu_affine_generation = affine->second.generation;
+             }
+             if (!TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer, RootSegments.GenerationNumber()))
+-            { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; }
++            { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; return false; }
+ 
+             std::vector<TsukiTitleGpu::ProjectedCopyCandidate> candidates;
+             bool cpu_hotspot = false;
+             for (const auto &rec : ActiveProjected)
+             {
+                 if (rec.leaf.dest != src) continue;
+@@ -841,31 +920,33 @@
+             const bool projected = TsukiTitleGpu::AttachProjectedCopyPayload(
+                 p, candidates, ProjectedGeneration);
+             if (cpu_hotspot && !projected)
+             {
+                 RootLedger.MarkIncomplete("projected root copy match failed");
+                 Stats.capture_incomplete++;
+-                return;
+-            }
+-            if (!RootLedger.Add(std::move(p))) Stats.capture_incomplete++;
++                return false;
++            }
++            if (!RootLedger.Add(std::move(p))) { Stats.capture_incomplete++; return false; }
++            return true;
+         }
+         catch (...)
+         {
+             RootLedger.MarkIncomplete("copy snapshot failed");
+             Stats.capture_incomplete++;
+         }
+-    }
+-
+-    void CaptureRootBlt(const tTVPBaseBitmap *src, const void *target_buffer,
++        return false;
++    }
++
++    bool CaptureRootBlt(const tTVPBaseBitmap *src, const void *target_buffer,
+                         const tTVPRect &dest_buffer, const tTVPRect &dest_logical,
+                         const tTVPRect &src_rect, int type, int opacity, int target_type) override
+     {
+-        if (!RootCapture || !src) return;
++        if (!RootCapture || !src) return false;
+         try
+         {
+-            std::shared_ptr<tTVPBaseBitmap> snap = std::make_shared<tTVPBaseBitmap>(*src);
++            std::shared_ptr<tTVPBaseBitmap> snap = LiveSource(src);
+             TsukiTitleGpu::RootPrimitive p;
+             p.kind = TsukiTitleGpu::RootBlt;
+             p.source_identity = src;
+             p.source_snapshot = snap;
+             p.target_buffer = target_buffer;
+             p.dest_x = dest_buffer.left; p.dest_y = dest_buffer.top;
+@@ -879,13 +960,13 @@
+             if (affine != ActivePetals.end() && affine->second.generation == RootGeneration)
+             {
+                 p.cpu_affine_fallback = true;
+                 p.cpu_affine_generation = affine->second.generation;
+             }
+             if (!TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer, RootSegments.GenerationNumber()))
+-            { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; }
++            { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; return false; }
+ 
+             std::vector<TsukiTitleGpu::ProjectedCopyCandidate> candidates;
+             bool cpu_hotspot = false;
+             for (const auto &rec : ActiveProjected)
+             {
+                 if (rec.leaf.dest != src) continue;
+@@ -904,41 +985,50 @@
+             const bool projected = TsukiTitleGpu::AttachProjectedBltPayload(
+                 p, candidates, ProjectedGeneration);
+             if (cpu_hotspot && !projected)
+             {
+                 RootLedger.MarkIncomplete("projected root blt match failed");
+                 Stats.capture_incomplete++;
+-                return;
+-            }
+-            if (!RootLedger.Add(std::move(p))) Stats.capture_incomplete++;
++                return false;
++            }
++            if (!RootLedger.Add(std::move(p))) { Stats.capture_incomplete++; return false; }
++            return true;
+         }
+         catch (...)
+         {
+             RootLedger.MarkIncomplete("blt snapshot failed");
+             Stats.capture_incomplete++;
+         }
+-    }
+-
+-    void CaptureRootClear(const void *target_buffer, const tTVPRect &dest_buffer,
++        return false;
++    }
++
++    bool CaptureRootClear(const void *target_buffer, const tTVPRect &dest_buffer,
+                           const tTVPRect &dest_logical, uint32_t fill_color,
+                           int target_type) override
+     {
+-        if (!RootCapture) return;
++        if (!RootCapture) return false;
+         TsukiTitleGpu::RootPrimitive p;
+         p.kind = TsukiTitleGpu::RootClear;
+         p.fill_color = fill_color;
+         p.target_buffer = target_buffer;
+         p.dest_x = dest_buffer.left; p.dest_y = dest_buffer.top;
+         p.dest_w = dest_buffer.get_width(); p.dest_h = dest_buffer.get_height();
+         p.logical_x = dest_logical.left; p.logical_y = dest_logical.top;
+         p.logical_w = dest_logical.get_width(); p.logical_h = dest_logical.get_height();
+         p.target_type = target_type;
+         if (!TsukiTitleGpu::AttachTargetSegment(p, RootSegments.Current(), target_buffer, RootSegments.GenerationNumber()))
+-            { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; }
+-        if (!RootLedger.Add(std::move(p))) Stats.capture_incomplete++;
+-    }
++            { RootLedger.MarkIncomplete("target segment unavailable or inconsistent"); Stats.capture_incomplete++; return false; }
++        if (!RootLedger.Add(std::move(p))) { Stats.capture_incomplete++; return false; }
++        return true;
++    }
++
++    // The root strip write was reproduced in the ledger instead of rasterized.
++    // Only the destination covered by a recorded segment is ever skipped.
++    void NoteSkippedCpuWrite() override { ++Stats.cpu_writes_skipped; ++SkippedWritesThisFrame; }
++    void NoteShowTime(int64_t us) override { Stats.show_us += us; ++Stats.show_frames; }
++    void NoteSwapTime(int64_t us) override { Stats.swap_us += us; }
+ 
+     void MarkRootCaptureIncomplete(const char *reason) override
+     {
+         if (!RootCapture) return;
+         RootLedger.MarkIncomplete(reason);
+         Stats.capture_incomplete++;
+@@ -1024,12 +1114,13 @@
+         case 19: return Stats.cpu_affine_ops;
+         case 20: return Stats.last_fallback_reason;
+         case 21: return DeferredRegistered;
+         case 22: return DeferredMaterialized;
+         case 23: return DeferredGpuSkipped;
+         case 24: return DeferredRejected;
++        case 25: return Stats.cpu_writes_skipped;
+         default: return 0;
+         }
+     }
+ 
+     tTVPBaseBitmap *ReplayTarget() const
+     {
+@@ -1157,14 +1248,27 @@
+     std::shared_ptr<tTVPBaseBitmap> RootReplayFrame;
+     uint64_t RootReplayGeneration = 0;
+     std::vector<TitleOp> Ops;
+     std::unordered_map<const tTVPBaseBitmap *, PetalRecord> PendingPetals, ActivePetals;
+     std::vector<ProjectedRecord> PendingProjected, ActiveProjected;
+     std::unordered_map<const tTVPBaseBitmap *, ProjectedRecord> DeferredNodes;
++    // One snapshot per source bitmap per generation: the title registers many
++    // projected leaves that all sample the same sheet, and copying the whole
++    // bitmap per leaf per frame was the largest single cost in this path.
++    std::unordered_map<const tTVPBaseBitmap *, std::shared_ptr<tTVPBaseBitmap>> FrameSources;
++    // R046: ledger sources stay alive for the whole frame (nothing redraws a node
++    // before the batch/replay for that frame runs), so the ledger references the
++    // live bitmap instead of copying it.  The copies used to cost ~21 MB/frame.
++    std::unordered_map<const tTVPBaseBitmap *, std::shared_ptr<tTVPBaseBitmap>> LiveSources;
++    int64_t snap_views = 0;
+     bool AllowDeferred = false, LastGpuFrame = false, CpuRedrawRequired = false;
+     int DeferredRegistered = 0, DeferredMaterialized = 0, DeferredGpuSkipped = 0, DeferredRejected = 0;
++    int SkippedWritesThisFrame = 0;
++    std::chrono::steady_clock::time_point LastFinish;
++    std::chrono::steady_clock::time_point FrameStart;
++    bool LastFinishValid = false;
+     uint64_t ProjectedGeneration = 0;
+     TsukiTitleGpuGl::Renderer Render;
+     TsukiTitleGpuFrame::FrameAssembler FrameAssembly;
+     StatsT Stats;
+ 
+     static tTVPBBBltMethod MethodFor(int type)
+@@ -1370,12 +1474,21 @@
+ }
+ 
+ //---------------------------------------------------------------------------
+ void TJS_INTF_METHOD tTVPSDLOGLDrawDevice::Show()
+ {
+ 	if (!GLContext) return;
++	const auto show_t0 = std::chrono::steady_clock::now();
++	struct ShowTimer {
++		std::chrono::steady_clock::time_point t0;
++		~ShowTimer() {
++			auto *g = TVPGetTitleGpu();
++			if (g) g->NoteShowTime(std::chrono::duration_cast<std::chrono::microseconds>(
++				std::chrono::steady_clock::now() - t0).count());
++		}
++	} show_timer{show_t0};
+ 
+ 	GLContext->MakeCurrent();
+ 	InitPosition();
+ 
+ 	if (ShowVideo()) {
+ 		// 鍕曠敾鎻忕敾銇椼仧鍫村悎銇仢銈屻仩銇?
+@@ -1432,13 +1545,19 @@
+ 				TVPSetScreenCaptureResult(req.path, 0, 0, false);
+ 			}
+ 		}
+ 	}
+ #endif // KRKRZ_USE_REPL
+ 
++	const auto swap_t0 = std::chrono::steady_clock::now();
+ 	GLContext->Swap();
++	{
++		auto *g = TVPGetTitleGpu();
++		if (g) g->NoteSwapTime(std::chrono::duration_cast<std::chrono::microseconds>(
++			std::chrono::steady_clock::now() - swap_t0).count());
++	}
+ }
+ 
+ //---------------------------------------------------------------------------
+ void tTVPSDLOGLDrawDevice::DestroyTexture()
+ {
+ 	// invalidate Texture object
+@@ -1735,33 +1854,38 @@
+ }
+ 
+ //---------------------------------------------------------------------------
+ void TJS_INTF_METHOD tTVPSDLOGLDrawDevice::EndBitmapCompletion(iTVPLayerManager * manager)
+ {
+ 	if (!TextureInstance) return;
+-	if (TVPTitleGpuFrameActive()) {
++	const bool title_frame = TVPTitleGpuFrameActive();
++	if (title_frame) {
+ 		if (TVPTitleGpuFinish()) return; // retained on the GPU, zero readback
+-		if (auto *gpu = TVPGetTitleGpu()) {
+-			if (gpu->TakeCpuRedraw()) {
+-				// Completion is still synchronous and no animation/event is
+-				// re-sampled. Redraw the same native tree with materialized
+-				// nodes before any texture is presented, even for unknown Draw.
+-				tjs_int rw = 0, rh = 0; GetSrcSize(rw, rh);
+-				if (auto *primary = manager->GetPrimaryLayer())
+-					primary->RedrawCurrentFrameForGpuFallback(static_cast<tTVPLayerManager *>(manager), tTVPRect(0,0,rw,rh));
++	}
++	if (auto *gpu = TVPGetTitleGpu()) {
++		if (gpu->TakeCpuRedraw()) {
++			// Completion is still synchronous and no animation/event is
++			// re-sampled. Redraw the same native tree with materialized
++			// nodes before any texture is presented, even for unknown Draw.
++			// Also reached for a completion whose root strip writes were
++			// skipped but which never became the GPU frame (abort/context).
++			tjs_int rw = 0, rh = 0; GetSrcSize(rw, rh);
++			if (auto *primary = manager->GetPrimaryLayer())
++				primary->RedrawCurrentFrameForGpuFallback(static_cast<tTVPLayerManager *>(manager), tTVPRect(0,0,rw,rh));
++		}
++		if (title_frame) {
++			tTVPBaseBitmap *replay = TVPTitleGpuReplayTarget();
++			if (replay) {
++				tjs_int gw = 0, gh = 0;
++				GetSrcSize(gw, gh);
++				mTextureUpdateRect.Update(TextureInstance, 0, 0, gw, gh,
++					static_cast<const tjs_uint8 *>(replay->GetScanLine(0)),
++					replay->GetPitchBytes(), 0, 0);
++				mTextureUpdateRect.RenderToTexture(TextureInstance);
++				return;
+ 			}
+-		}
+-		tTVPBaseBitmap *replay = TVPTitleGpuReplayTarget();
+-		if (replay) {
+-			tjs_int gw = 0, gh = 0;
+-			GetSrcSize(gw, gh);
+-			mTextureUpdateRect.Update(TextureInstance, 0, 0, gw, gh,
+-				static_cast<const tjs_uint8 *>(replay->GetScanLine(0)),
+-				replay->GetPitchBytes(), 0, 0);
+-			mTextureUpdateRect.RenderToTexture(TextureInstance);
+-			return;
+ 		}
+ 	}
+ 	mTextureUpdateRect.RenderToTexture(TextureInstance);
+ }
+ 
+ //---------------------------------------------------------------------------

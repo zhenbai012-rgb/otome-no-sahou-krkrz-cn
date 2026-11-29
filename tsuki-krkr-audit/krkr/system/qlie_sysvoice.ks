@@ -16,7 +16,31 @@
 ; storage identities. Event voices *_sp02..*_sp07 are carried by the R018 patch
 ; because the delivered v34 data.xp3 only contains the four *_sp01 logo clips.
 [iscript]
-Scripts.execStorage("system/qlie_sysvoice_data.tjs");
+// R023 hardening: never let a missing/invalid data table abort startup.
+// If it cannot load, system voice silently disables (the game still runs).
+try{
+	Scripts.execStorage("system/qlie_sysvoice_data.tjs");
+}catch(e){
+	global.QSysVoiceData=%[events:%[],names:%[],randomlist:[],storage_prefix:"",extension:"",stop_ms:250];
+	if(typeof global.Debug!="undefined" && global.Debug.message)
+		global.Debug.message("QSYSVOICE data unavailable: "+e);
+}
+
+// R026: the patch startup runs before TsukiScriptArchive exists on Android;
+// mount the 24 event OGGs from the patch archive here as a safe fallback.
+try {
+	if (typeof global.TsukiScriptArchive != "undefined") {
+		Storages.addAutoPath(global.TsukiScriptArchive + "data7/");
+		Storages.addAutoPath(global.TsukiScriptArchive + "data7/ボイス/");
+	} else {
+		var _svBase = Storages.extractStoragePath(System.exePath + "patch.xp3") + "data7/";
+		Storages.addAutoPath(_svBase);
+		Storages.addAutoPath(_svBase + "ボイス/");
+	}
+} catch (e) {
+	if (typeof global.Debug != "undefined" && global.Debug.message)
+		global.Debug.message("QSYSVOICE autopath failed: " + e);
+}
 
 global.QSysVoice=%[last:%[event:"",name:"",code:"",path:"",reason:""],lastPlayed:void,traces:[]];
 
@@ -24,7 +48,8 @@ global.QSysVoice.trace = function (text) {
 	var t = global.QSysVoice.traces;
 	t.push(text);
 	if (t.count > 200) t.shift();
-	global.Debug.message("QSYSVOICE " + text);
+	if (typeof global.Debug!="undefined" && global.Debug.message)
+		global.Debug.message("QSYSVOICE " + text);
 };
 
 // One canonical value: the existing config store CFG.vals/sf.sourceConfig.
@@ -32,17 +57,28 @@ global.QSysVoice.trace = function (text) {
 // it, and adoptRoute() keeps the canonical value in sync instead of letting the
 // two copies diverge.
 global.QSysVoice.selected = function () {
+	var canon = "none";
 	if (typeof global.CFG != "undefined" && global.CFG.vals !== void &&
 		global.CFG.vals.SystemVoice !== void)
-		return "" + global.CFG.vals.SystemVoice;
-	return "none";
+		canon = "" + global.CFG.vals.SystemVoice;
+	var route = "";
+	if (typeof global.Q != "undefined" && global.Q.SystemVoice !== void)
+		route = "" + global.Q.SystemVoice;
+	if (route == "" && typeof global.sf != "undefined" && global.sf.routeValues !== void &&
+		global.sf.routeValues.SystemVoice !== void)
+		route = "" + global.sf.routeValues.SystemVoice;
+	// A cleared route writes #SystemVoice; prefer it when the config was never
+	// explicitly changed (default "none").
+	if ((canon == "" || canon == "none") && route != "" && route != "none")
+		return route;
+	return canon == "" ? "none" : canon;
 };
 
 global.QSysVoice.unlocked = function (code) {
 	// Original config/main.s uses \vexs (variable existence), not its value:
 	// a declared 0 is unlocked.
-	if (global.Q["SystemVoiceEnable_" + code] !== void) return true;
-	if (global.sf.routeValues !== void &&
+	if (typeof global.Q != "undefined" && global.Q["SystemVoiceEnable_" + code] !== void) return true;
+	if (typeof global.sf != "undefined" && global.sf.routeValues !== void &&
 		global.sf.routeValues["SystemVoiceEnable_" + code] !== void) return true;
 	return false;
 };
@@ -56,7 +92,7 @@ global.QSysVoice.allUnlocked = function () {
 
 global.QSysVoice.persist = function () {
 	if (typeof global.CFG == "undefined" || global.CFG.vals === void) return false;
-	global.CFG.persist();
+	if (typeof global.CFG.persist != "undefined") global.CFG.persist();
 	return true;
 };
 
@@ -67,7 +103,7 @@ global.QSysVoice.setSelected = function (value) {
 	if (typeof global.Q != "undefined") global.Q.SystemVoice = value;
 	// Keep the original route #SystemVoice store identical; it is the same value,
 	// not a second independent setting.
-	if (global.sf.routeValues !== void) global.sf.routeValues.SystemVoice = value;
+	if (typeof global.sf != "undefined" && global.sf.routeValues !== void) global.sf.routeValues.SystemVoice = value;
 	global.QSysVoice.persist();
 	global.QSysVoice.trace("select name=" + value);
 	return true;
@@ -78,7 +114,7 @@ global.QSysVoice.setSelected = function (value) {
 global.QSysVoice.adoptRoute = function (value) {
 	if (typeof global.CFG == "undefined" || global.CFG.vals === void) return;
 	value = "" + value;
-	global.Q.SystemVoice = value;
+	if (typeof global.Q != "undefined") global.Q.SystemVoice = value;
 	if (global.QSysVoice.selected() != value) {
 		global.CFG.vals.SystemVoice = value;
 		global.QSysVoice.persist();
@@ -99,7 +135,7 @@ global.QSysVoice.resolve = function (event, override) {
 	r.name = name;
 	if (name == "random") {
 		var list = d.randomlist, count = list.count;
-		var previous = global.sf.SystemVoiceRandomNo === void
+		var previous = (typeof global.sf == "undefined" || global.sf.SystemVoiceRandomNo === void)
 			? 0 : int(global.sf.SystemVoiceRandomNo);
 		var pick = 0;
 		// Original loop repeats until the index differs from the previous one.
@@ -111,8 +147,8 @@ global.QSysVoice.resolve = function (event, override) {
 		}
 		if (count > 1 && pick == previous) pick = (previous + 1) % count;
 		name = list[pick];
-		global.sf.SystemVoiceRandomNo = pick;
-		global.kag.saveSystemVariables();
+		if (typeof global.sf != "undefined") global.sf.SystemVoiceRandomNo = pick;
+		if (typeof global.kag != "undefined" && typeof global.kag.saveSystemVariables != "undefined") global.kag.saveSystemVariables();
 		global.QSysVoice.trace("random pick=" + pick + " name=" + name);
 	}
 	r.name = name;
@@ -142,7 +178,8 @@ global.QSysVoice.resolve = function (event, override) {
 // Original \scp,snd[15] \i starts by resetting the channel, before the table can
 // return an empty event. Stop first so an empty save/title event is silent.
 global.QSysVoice.play = function (event, override) {
-	var buffer = global.kag.se[15];
+	var buffer = (typeof global.kag != "undefined" && global.kag.se) ? global.kag.se[15] : void;
+	if (buffer === void) return %[event: event, name: "", code: "", path: "", reason: "no_audio"];
 	try { buffer.stop(); } catch (e) {}
 	var r = global.QSysVoice.resolve(event, override);
 	global.QSysVoice.last = r;
@@ -176,7 +213,8 @@ global.QSysVoice.play = function (event, override) {
 // CFG.close; this helper is the 250 ms original Stop.
 global.QSysVoice.stop = function (ms) {
 	if (ms === void) ms = +global.QSysVoiceData.stop_ms;
-	var buffer = global.kag.se[15];
+	var buffer = (typeof global.kag != "undefined" && global.kag.se) ? global.kag.se[15] : void;
+	if (buffer === void) return;
 	try {
 		if (ms <= 0) buffer.stop();
 		else if (buffer.status == "play" || buffer.paused)

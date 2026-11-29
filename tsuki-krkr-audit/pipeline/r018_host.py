@@ -46,14 +46,21 @@ CHANGED = {
     "system/qlie_sysvoice_data.tjs": PROD / "qlie_sysvoice_data.tjs",
     "system/source_config.ks": PROD / "source_config.ks",
     "system/config.ks": PROD / "source_config.ks",
+    "system/qlie_audio.ks": PROD / "qlie_audio.ks",
+    "system/qlie_reader.ks": PROD / "qlie_reader.ks",
+    "system/qlie_faces.ks": PROD / "qlie_faces.ks",
     "system/qlie_routes.ks": PROD / "qlie_routes.ks",
     "system/saveload.ks": SAVELOAD,
 }
 SYSVOICE_CALL = '[call storage="system/qlie_sysvoice.ks"]'
 RUNTIME_CALL = '[call storage="system/qlie_runtime_config.ks"]'
 VOICE_AUTOPATH = (
+    'try {\n'
+    'if (typeof global.TsukiScriptArchive != "undefined") {\n'
     'Storages.addAutoPath(global.TsukiScriptArchive+"data7/");\n'
-    'Storages.addAutoPath(global.TsukiScriptArchive+"data7/ボイス/");\n')
+    'Storages.addAutoPath(global.TsukiScriptArchive+"data7/ボイス/");\n'
+    '}\n'
+    '} catch (e) { global.Debug.message("VOICE_AUTOPATH_FAIL "+e); }\n')
 
 
 def sha(data: bytes) -> str:

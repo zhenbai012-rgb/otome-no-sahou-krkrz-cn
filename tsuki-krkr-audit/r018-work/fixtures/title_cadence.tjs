@@ -1,0 +1,42 @@
+kag.visible=false;global.TsukiSkipTitle=false;
+System.exceptionHandler=function(e){global.Debug.message("R018_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.T=%[stage:0,started:global.System.getTickCount(),at:0,times:[],interval:0,checks:0];
+global.T.emit=function(k,v){global.Debug.message("R018RESULT "+k+"="+v);};
+global.T.wait=function(ms){global.T.at=global.System.getTickCount()+ms;global.T.stage++;};
+global.T.capture=function(label){
+ var q=global.QTitle,shot=global.QTransitions.snapshot();
+ shot.saveLayerImage(global.System.exePath+label+".bmp","bmp32");invalidate shot;
+ var vis=0;for(var i=0;i<q.buttons.count;i++)if(q.buttons[i].visible)vis++;
+ global.Debug.message("R018RESULT capture_"+label+"=bg="+int(q.bgElapsed)+",buttons="+vis+",new="+int(q.newOwner!==void)+",phase="+q.phase);
+};
+global.T.freeze=function(t){
+ var q=global.QTitle;q.timer.enabled=false;q.pausedAt=0;
+ var old=q.started;q.started=global.System.getTickCount()-t;var d=q.started-old;
+ for(var bi=0;bi<q.buttons.count;bi++){q.buttons[bi].showAt+=d;q.buttons[bi].stateStart+=d;}
+ if(q.newAt>0)q.newAt+=d;
+ q.bgElapsed=void;q.introSkipped=false;q.runBase=0;q.animBase=0;q.introDone=false;
+};
+global.T.tick=function(){
+ var t=global.T,q=global.QTitle,now=global.System.getTickCount();
+ if(now<t.at)return;
+ if(now-t.started>30000){t.emit("timeout",t.stage);global.System.exit();return;}
+ if(typeof q=="undefined" || typeof global.QSysVoice=="undefined")return;
+ if(t.stage==0){
+  q.open(false);t.interval=q.timer.interval;
+  t.emit("interval",q.timer.interval);
+  t.checkInterval=(q.timer.interval>16.6 && q.timer.interval<16.7);
+  t.orig=q.timer.callback;
+  q.timer.callback=function(){global.T.times.push(global.System.getTickCount());global.T.orig();};
+  t.wait(3200);return;
+ }
+ if(t.stage==1){
+  t.emit("ticks",t.times.count);
+  t.emit("tick_csv",t.times.join(","));
+  q.timer.callback=t.orig;q.timer.enabled=false;
+  var times=[0,500,1500,3500,5200,6000];
+  for(var j=0;j<times.count;j++){t.freeze(times[j]);q.tick();t.capture("title_"+times[j]);}
+  t.emit("fail",int(!t.checkInterval));
+  global.System.exit();return;
+ }
+};
+global.T.timer=new global.Timer(global.T.tick,"");global.T.timer.interval=20;global.T.timer.enabled=true;

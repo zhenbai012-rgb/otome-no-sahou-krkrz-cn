@@ -1,0 +1,311 @@
+
+
+00:03:42 （info）Data 路径：file://./d/projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice2/userdata/
+
+
+
+
+00:03:42 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+00:03:42 （info）CPU #0 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=00100800
+00:03:42 （info）CPU #1 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=01100800
+00:03:42 （info）CPU #2 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=02100800
+00:03:42 （info）CPU #3 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=03100800
+00:03:42 （info）CPU #4 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=04100800
+00:03:42 （info）CPU #5 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=05100800
+00:03:42 （info）CPU #6 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=06100800
+00:03:42 （info）CPU #7 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=07100800
+
+
+
+
+00:03:42 当前机器支持多点触控。
+
+
+
+
+
+
+
+00:03:42 (info) Total 875 file(s) found, 875 file(s) activated. (0ms)
+00:03:42 wuvorbis: SSE enabled. MMX enabled. 3DNow! disabled.
+
+00:03:42 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+
+00:03:42 (info) Total 950 file(s) found, 949 file(s) activated. (1ms)
+00:03:42 OS : Windows NT 10.0.1624  (Win64)
+00:03:42 KAG : 3.32 stable rev. 2
+00:03:42 Kirikiri : 1.4.0.8
+00:03:42 Config.tjs を読み込みました(0ms)
+00:03:42 UpdateConfig.tjs を読み込みました(1ms)
+00:03:42 KAG System スクリプトを読み込んでいます...
+00:03:42 Utils.tjs を読み込みました(0ms)
+00:03:42 KAGLayer.tjs を読み込みました(2ms)
+00:03:42 HistoryLayer.tjs を読み込みました(3ms)
+00:03:42 BGM.tjs を読み込みました(1ms)
+00:03:42 SE.tjs を読み込みました(1ms)
+00:03:42 Movie.tjs を読み込みました(1ms)
+00:03:42 Conductor.tjs を読み込みました(1ms)
+00:03:42 AnimationLayer.tjs を読み込みました(3ms)
+00:03:42 GraphicLayer.tjs を読み込みました(1ms)
+00:03:42 MessageLayer.tjs を読み込みました(9ms)
+00:03:42 Menus.tjs を読み込みました(1ms)
+00:03:42 DefaultMover.tjs を読み込みました(1ms)
+00:03:42 MainWindow.tjs を読み込みました(15ms)
+00:03:42 スクリプトの読み込みに 40ms かかりました
+00:03:42 (info) Use Process HeadAlloc allocater for Bitmap
+00:03:42 KAGMainWindow のコンストラクタで 42ms かかりました
+
+00:03:42 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:42 AfterInit.tjs を読み込みました(2ms)
+00:03:42 処理を開始します
+
+00:03:42 QLIE_PERF init_loaded=0
+
+
+00:03:42 QLIE_PERF abmp_start=12
+00:03:42 QLIE_PERF abmp_data_before=12
+00:03:42 QLIE_PERF abmp_data_loaded=14
+00:03:42 QLIE_PERF abmp_plugin_loaded=16
+00:03:42 QLIE_PERF abmp_loaded=17
+00:03:42 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====
+00:03:42 -- Disassembled VM code --
+00:03:42 #(57) lines.load(path);
+00:03:42 00000180 calld %0, %-5.*19(%-4)	// *19 = (string)"load"
+00:03:42 -- Register dump --
+00:03:42 %-13=(string)"trail_first_"  %-12=(int)0  %-11=(int)1  %-10=(int)0
+00:03:42 %-9=(object)(object 0x039AF7D8:0x039AF7D8)  %-8=(int)17  %-7=(string)"abmp_loaded"  %-6=(void)
+00:03:42 %-5=(object)(object 0x039AF500:0x039AF500)
+00:03:42 %-4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice2/tsuki-runtime.cfg"
+00:03:42 %-3=(object)(object 0x039AFDF0:0x039AFDF0)  %-2=(object)(object 0x00F9DA64:0x00000000)
+00:03:42 %-1=(object)(object 0x039AFDF0:0x039AFDF0)  %0=(void)  %1=(object)(object 0x039AF500:0x039AF500)  %2=(int)0
+00:03:42 %3=(object)(object 0x012F2198:0x00000000)
+00:03:42 %4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice2/"
+00:03:42 %5=(string)"tsuki-runtime.cfg"  %6=(object)(object 0x03D89850:0x00000000)  %7=(void)
+00:03:42 %8=(object)(object 0x03D21988:0x03D21988)  %9=(void)  %10=(int)0
+00:03:42 ------------------------------------------------------------------------------------------------------------
+00:03:42 TSR_CFG planned=0 source=default_absent path=file://./d/projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice2/tsuki-runtime.cfg
+00:03:42 ButtonLayer.tjs を読み込みました(1ms)
+00:03:42 SysButtons: btn qsave size=88x27 pos=406,689 abs=1900000 visible=1 enabled=1 hitType=0 parent=1
+00:03:42 SysButtons: btn qload size=88x27 pos=496,689 abs=1900001 visible=1 enabled=1 hitType=0 parent=1
+00:03:42 SysButtons: btn back size=88x27 pos=586,689 abs=1900002 visible=1 enabled=1 hitType=0 parent=1
+00:03:42 SysButtons: btn save size=88x27 pos=676,689 abs=1900003 visible=1 enabled=1 hitType=0 parent=1
+00:03:42 SysButtons: btn load size=88x27 pos=766,689 abs=1900004 visible=1 enabled=1 hitType=0 parent=1
+00:03:42 SysButtons: btn config size=88x27 pos=856,689 abs=1900005 visible=1 enabled=1 hitType=0 parent=1
+00:03:42 SysButtons: btn skip size=88x27 pos=946,689 abs=1900006 visible=1 enabled=1 hitType=0 parent=1
+00:03:42 SysButtons: btn auto size=88x27 pos=1036,689 abs=1900007 visible=1 enabled=1 hitType=0 parent=1
+00:03:42 SysButtons: btn log size=88x27 pos=1126,689 abs=1900008 visible=1 enabled=1 hitType=0 parent=1
+00:03:42 QLIE_BOOT aux=1 qslots=1 ops=1 ready=Object err=
+00:03:42 QLIE_PERF reader_loaded=332
+00:03:42 QLIE_PERF system_loaded=552
+00:03:42 R018_MODULES_READY
+
+00:03:43 R018RESULT schema=R018-sysvoice-1
+00:03:43 R018RESULT PASS_default_none=1
+00:03:43 QSYSVOICE silent event=config name=none reason=none
+00:03:43 R018RESULT PASS_none_is_silent=1
+00:03:43 R018RESULT PASS_none_stops_channel=1
+00:03:43 QSYSVOICE silent event=save name= reason=empty_event
+00:03:43 R018RESULT PASS_empty_save=1
+00:03:43 QSYSVOICE silent event=title name= reason=empty_event
+00:03:43 R018RESULT PASS_empty_title=1
+00:03:43 QSYSVOICE silent event=continue name= reason=empty_event
+00:03:43 R018RESULT PASS_empty_continue=1
+00:03:43 QSYSVOICE select name=ルナ
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+
+
+
+00:03:43 (info) DirectSound Driver/Device found : 24QS2 (NVIDIA High Definition Audio) [{0.0.0.00000000}.{719464a1-b3a4-44c6-880b-1dbbf58c1cc5} ... is not found in search path]
+00:03:43 (info) Accepted DirectSound primary buffer format : format container = WAVE_FORMAT_EXTENSIBLE, frequency = 44100Hz, bits = 16bits, channels = 2, valid bits = 16bits, channel mask = 0x00000003, sub type = KSDATAFORMAT_SUBTYPE_PCM
+00:03:43 QSYSVOICE play event=maker name=ルナ path=data7/ボイス/lun_sp01.ogg status=play
+00:03:43 R018RESULT matrix_maker=ok|LUN|data7/ボイス/lun_sp01.ogg|play
+00:03:43 R018RESULT PASS_matrix_maker=1
+00:03:43 QSYSVOICE play event=maker2 name=ルナ path=data7/ボイス/lun_sp02.ogg status=play
+00:03:43 R018RESULT matrix_maker2=ok|LUN|data7/ボイス/lun_sp02.ogg|play
+00:03:43 R018RESULT PASS_matrix_maker2=1
+00:03:43 QSYSVOICE play event=start name=ルナ path=data7/ボイス/lun_sp03.ogg status=play
+00:03:43 R018RESULT matrix_start=ok|LUN|data7/ボイス/lun_sp03.ogg|play
+00:03:43 R018RESULT PASS_matrix_start=1
+00:03:43 QSYSVOICE play event=load name=ルナ path=data7/ボイス/lun_sp04.ogg status=play
+00:03:43 R018RESULT matrix_load=ok|LUN|data7/ボイス/lun_sp04.ogg|play
+00:03:43 R018RESULT PASS_matrix_load=1
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:43 R018RESULT matrix_config=ok|LUN|data7/ボイス/lun_sp05.ogg|play
+00:03:43 R018RESULT PASS_matrix_config=1
+00:03:43 QSYSVOICE play event=quit name=ルナ path=data7/ボイス/lun_sp07.ogg status=play
+00:03:43 R018RESULT matrix_quit=ok|LUN|data7/ボイス/lun_sp07.ogg|play
+00:03:43 R018RESULT PASS_matrix_quit=1
+00:03:43 QSYSVOICE play event=album name=ルナ path=data7/ボイス/lun_sp06.ogg status=play
+00:03:43 R018RESULT matrix_album=ok|LUN|data7/ボイス/lun_sp06.ogg|play
+00:03:43 R018RESULT PASS_matrix_album=1
+00:03:43 QSYSVOICE play event=music name=ルナ path=data7/ボイス/lun_sp06.ogg status=play
+00:03:43 R018RESULT matrix_music=ok|LUN|data7/ボイス/lun_sp06.ogg|play
+00:03:43 R018RESULT PASS_matrix_music=1
+00:03:43 QSYSVOICE play event=memory_h name=ルナ path=data7/ボイス/lun_sp06.ogg status=play
+00:03:43 R018RESULT matrix_memory_h=ok|LUN|data7/ボイス/lun_sp06.ogg|play
+00:03:43 R018RESULT PASS_matrix_memory_h=1
+00:03:43 QSYSVOICE play event=memory_ed name=ルナ path=data7/ボイス/lun_sp06.ogg status=play
+00:03:43 R018RESULT matrix_memory_ed=ok|LUN|data7/ボイス/lun_sp06.ogg|play
+00:03:43 R018RESULT PASS_matrix_memory_ed=1
+00:03:43 R018RESULT matrix_empty_save_reason=
+00:03:43 R018RESULT stop_ms=250
+00:03:43 R018RESULT config_close_ms=200
+00:03:43 QSYSVOICE select name=ルナ
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (1ms)
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:43 R018RESULT role_0=ルナ|ok|LUN|data7/ボイス/lun_sp05.ogg
+00:03:43 R018RESULT PASS_role_0=1
+00:03:43 QSYSVOICE select name=湊
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=湊 path=data7/ボイス/min_sp05.ogg status=play
+00:03:43 R018RESULT role_1=湊|ok|MIN|data7/ボイス/min_sp05.ogg
+00:03:43 R018RESULT PASS_role_1=1
+00:03:43 QSYSVOICE select name=ユルシュール
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=ユルシュール path=data7/ボイス/ufj_sp05.ogg status=play
+00:03:43 R018RESULT role_2=ユルシュール|ok|UFJ|data7/ボイス/ufj_sp05.ogg
+00:03:43 R018RESULT PASS_role_2=1
+00:03:43 QSYSVOICE select name=瑞穂
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=瑞穂 path=data7/ボイス/miz_sp05.ogg status=play
+00:03:43 R018RESULT role_3=瑞穂|ok|MIZ|data7/ボイス/miz_sp05.ogg
+00:03:43 R018RESULT PASS_role_3=1
+00:03:43 QSYSVOICE select name=none
+00:03:43 QSYSVOICE silent event=config name=none reason=none
+00:03:43 R018RESULT role_4=none|none||
+00:03:43 R018RESULT PASS_role_4=1
+00:03:43 QSYSVOICE select name=random
+00:03:43 QSYSVOICE random pick=2 name=ユルシュール
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=ユルシュール path=data7/ボイス/ufj_sp05.ogg status=play
+00:03:43 R018RESULT random_0=UFJ
+00:03:43 QSYSVOICE random pick=1 name=湊
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=湊 path=data7/ボイス/min_sp05.ogg status=play
+00:03:43 R018RESULT random_1=MIN
+00:03:43 R018RESULT PASS_random_no_repeat_1=1
+00:03:43 QSYSVOICE random pick=0 name=ルナ
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (1ms)
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:43 R018RESULT random_2=LUN
+00:03:43 R018RESULT PASS_random_no_repeat_2=1
+00:03:43 QSYSVOICE random pick=1 name=湊
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=湊 path=data7/ボイス/min_sp05.ogg status=play
+00:03:43 R018RESULT random_3=MIN
+00:03:43 R018RESULT PASS_random_no_repeat_3=1
+00:03:43 QSYSVOICE random pick=0 name=ルナ
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:43 R018RESULT random_4=LUN
+00:03:43 R018RESULT PASS_random_no_repeat_4=1
+00:03:43 QSYSVOICE random pick=2 name=ユルシュール
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=ユルシュール path=data7/ボイス/ufj_sp05.ogg status=play
+00:03:43 R018RESULT random_5=UFJ
+00:03:43 R018RESULT PASS_random_no_repeat_5=1
+00:03:43 QSYSVOICE random pick=3 name=瑞穂
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=瑞穂 path=data7/ボイス/miz_sp05.ogg status=play
+00:03:43 R018RESULT random_6=MIZ
+00:03:43 R018RESULT PASS_random_no_repeat_6=1
+00:03:43 QSYSVOICE random pick=0 name=ルナ
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:43 R018RESULT random_7=LUN
+00:03:43 R018RESULT PASS_random_no_repeat_7=1
+00:03:43 QSYSVOICE select name=ルナ
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (1ms)
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:43 R018RESULT PASS_local_volume_255_equiv_100=1
+00:03:43 R018RESULT PASS_gvolume_voice50_master50=1
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:43 R018RESULT PASS_master_mute_zero=1
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:43 R018RESULT PASS_full_gvolume=1
+00:03:43 QSYSVOICE stop ms=250
+00:03:43 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs exists=1
+00:03:43 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs present=1 members=0/1
+00:03:43 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs exists=1
+00:03:43 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs present=1 members=1/1
+00:03:43 R018RESULT stop250_samples=100|28|0|play
+00:03:43 R018RESULT PASS_stop250_midfade=1
+00:03:43 R018RESULT PASS_stop250_finished=1
+00:03:43 QSYSVOICE play event=load name=ルナ path=data7/ボイス/lun_sp04.ogg status=play
+00:03:43 QSYSVOICE stop ms=250
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:43 R018RESULT late_fade=play|100|
+00:03:43 R018RESULT PASS_late_fade_new_play_alive=1
+00:03:43 QSYSVOICE stop ms=0
+00:03:43 QSYSVOICE select name=ルナ
+
+00:03:43 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:43 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:44 TSUKI_READER transition name=config_enter time=250 lock=250
+00:03:44 R018RESULT PASS_real_config_open_voice=1
+00:03:44 R018RESULT PASS_config_open=1
+00:03:44 QSYSVOICE play event=config name=ルナ path=data7/ボイス/lun_sp05.ogg status=play
+00:03:44 TSUKI_READER transition name=config_leave time=200 lock=200
+00:03:44 R018RESULT cfgclose_samples=100|0|0|play
+00:03:44 R018RESULT PASS_cfgclose_200_finished=1
+00:03:44 R018RESULT PASS_cfgclose_200_finished=1
+00:03:44 QSYSVOICE stop ms=0
+00:03:44 SL: open enter mode=save isOpen=0 built=0
+00:03:44 QSYSVOICE silent event=save name= reason=empty_event
+
+00:03:44 (info) Total 950 file(s) found, 949 file(s) activated. (0ms)
+00:03:44 SL: open done mode=save layers=80
+00:03:44 TSUKI_READER transition name=save_enter time=300 lock=250
+00:03:44 R018RESULT PASS_sl_save_open=1
+00:03:44 R018RESULT sl_save_voice=save///empty_event
+00:03:44 R018RESULT PASS_sl_save_voice_silent=1
+00:03:44 R018RESULT PASS_sl_save_silent_channel=1
+00:03:44 SL: open enter mode=load isOpen=0 built=1
+
+00:03:44 (info) Total 950 file(s) found, 949 file(s) activated. (1ms)
+00:03:44 QSYSVOICE play event=load name=ルナ path=data7/ボイス/lun_sp04.ogg status=play
+00:03:44 SL: open done mode=load layers=80
+00:03:44 TSUKI_READER transition name=load_enter time=300 lock=250
+00:03:44 R018RESULT PASS_sl_load_open=1
+00:03:44 R018RESULT sl_load_voice=load/ルナ/LUN/ok
+00:03:44 R018RESULT PASS_sl_load_voice_plays=1
+00:03:44 R018RESULT PASS_sl_load_storage=1
+00:03:44 R018RESULT PASS_unlock_none=1
+00:03:44 R018RESULT PASS_unlock_exists_zero=1
+00:03:44 R018RESULT PASS_unlock_routevalues_existence=1
+00:03:44 R018RESULT PASS_unlock_exists_one=1
+00:03:44 R018RESULT PASS_unlock_missing_still_none=1
+00:03:44 QSYSVOICE select name=ルナ
+00:03:44 R018RESULT PASS_persist_select=1
+00:03:44 R018RESULT persist_written=SystemVoice=ルナ unlock=1
+00:03:44 R018RESULT fail=0
+00:03:44 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ====
+00:03:44 -- Disassembled VM code --
+00:03:44 #(17) class ButtonLayer extends KAGLayer
+00:03:44 00000000 global %1
+00:03:44 00000002 gpd %2, %1.*0	// *0 = (string)"KAGLayer"
+00:03:44 -- Register dump --
+00:03:44 %-2=(object)(object 0x00F9F0C8:0x00000000)
+00:03:44 %-1=(object)(object 0x088861B0:0x088861B0)  %0=(void)
+00:03:44 %1=(object)(object 0x012D7C38:0x00000000)  %2=(void)
+00:03:44 -------------------------------------------------------------------------------------

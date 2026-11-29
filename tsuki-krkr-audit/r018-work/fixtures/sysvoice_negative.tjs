@@ -1,0 +1,17 @@
+kag.visible=false;
+System.exceptionHandler=function(e){global.Debug.message("R018_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.N=%[started:global.System.getTickCount(),done:false];
+global.N.tick=function(){
+ if(global.N.done)return;
+ if(global.System.getTickCount()-global.N.started>10000){global.Debug.message("R018RESULT neg_timeout=1");global.System.exit();return;}
+ if(typeof global.QSysVoice=="undefined")return;
+ global.N.done=true;
+ global.QSysVoice.setSelected("ユルシュール");
+ var r=global.QSysVoice.play("album");
+ global.Debug.message("R018RESULT missing_reason="+r.reason);
+ global.Debug.message("R018RESULT missing_path="+r.path);
+ global.Debug.message("R018RESULT missing_status="+global.kag.se[15].status);
+ global.Debug.message("R018RESULT missing_fail="+int(!(r.reason=="missing" && r.path.indexOf("ufj_sp06")>0 && global.kag.se[15].status!="play")));
+ global.System.exit();
+};
+global.N.timer=new global.Timer(global.N.tick,"");global.N.timer.interval=20;global.N.timer.enabled=true;

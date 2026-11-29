@@ -1,0 +1,57 @@
+global.QSlots.clone = function(n) {
+ var c=%[schema:n.schema,seq:n.seq+1,slots:[],records:[]];
+ for(var i=0;i<n.slots.count;i++)c.slots.push(n.slots[i]);
+ for(var i=0;i<n.records.count;i++)c.records.push(n.records[i]);
+ return c;
+};
+global.QSlots.resolve = function(slot) {
+ if(global.QSlots.index===void || slot<0 || slot>101)return void;
+ var rid=global.QSlots.index.slots[slot];
+ if(rid===void || rid==="")return void;
+ return global.QSlots.index.records[rid];
+};
+global.QSlots.has = function(slot) {return global.QSlots.resolve(slot)!==void;};
+global.QSlots.usedPos = function() {
+ var u=%[],n;
+ for(var which=0;which<2;which++){
+  n=which===0?global.QSlots.index:global.QSlots.other;if(n===void)continue;
+  for(var i=0;i<n.slots.count;i++){var id=n.slots[i];if(id!==void && id!=="")u[id]=true;}
+ }
+ return u;
+};
+global.QSlots.alloc = function() {
+ var u=global.QSlots.usedPos();
+ for(var p=0;p<global.QSlots.POOL;p++)if(u[p]===void)return p;
+ return -1;
+};
+global.QSlots.commit = function(slot,rid,meta) {
+ var pos=meta.pos===void?(+rid):meta.pos;
+ var n=global.QSlots.clone(global.QSlots.index);n.slots[slot]=pos;n.records[pos]=meta;
+ return global.QSlots.write(n);
+};
+global.QSlots.copy = function(from,to) {
+ var id=global.QSlots.index.slots[from];
+ if(id===void || id==="")return false;
+ return global.QSlots.commit(to,id,global.QSlots.index.records[id]);
+};
+global.QSlots.erase = function(slot) {
+ var n=global.QSlots.clone(global.QSlots.index);n.slots[slot]="";return global.QSlots.write(n);
+};
+global.QSlots.latest = function() {
+ var best=-1,bestTime=-1;
+ for(var i=0;i<=101;i++){var r=global.QSlots.resolve(i);if(r!==void && (+r.time)>bestTime){bestTime=+r.time;best=i;}}
+ return best;
+};
+global.QSlots.loadSlot = function(slot) {
+ var r=global.QSlots.resolve(slot);if(r===void)return false;
+ if(typeof global.QScenes!="undefined")global.QScenes.resetFlow();
+ return global.kag.loadBookMarkFromFile(r.data,true);
+};
+global.QSlots.ensure = function() {if(global.QSlots.index===void)global.QSlots.load();};
+global.QSlots.ready = function() {
+ return typeof global.QSlots.ensure!="undefined" && typeof global.QSlots.resolve!="undefined" &&
+        typeof global.QSlots.commit!="undefined" && typeof global.QSlots.copy!="undefined" &&
+        typeof global.QSlots.erase!="undefined" && typeof global.QSlots.loadSlot!="undefined" &&
+        typeof global.QSlots.alloc!="undefined";
+};
+try{global.QSlots.load();}catch(e){global.Debug.message("QSLOTS_LOAD_FAIL "+e);}

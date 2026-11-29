@@ -1,0 +1,167 @@
+{
+  "round": "R044",
+  "author": "DSH (continuation of the GPT handoff)",
+  "date": "2026-11-29",
+  "status": "DELIVERED_CANDIDATE_DEVICE_VERIFIED_PARTIAL",
+  "apk": {
+    "path": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\deliver\\r044-gpu\\TsukiOtome-Android-0.3.29-r044-gpu-Upgrade.apk",
+    "sha256": "fd4556dcc232670a011f79bd48bef4b79ef41492185b315556672062d727965f",
+    "bytes": 46251829,
+    "version_code": 61,
+    "version_name": "0.3.29-r044-gpu",
+    "build_info_candidate": "R044-deferred-projected-CPU",
+    "native_libkrkrz_sha256": "cdfbaf5b80093c435d2cb5fbe9b465e897f5c292c7b43ffc5fc06538311960e8",
+    "title_gpu_default": false,
+    "signature_verified": true,
+    "alignment_16kb_verified": true,
+    "packaged_entries_readback": true,
+    "device_installed": true,
+    "rollback_baseline": "deliver/r043-gpu/TsukiOtome-Android-0.3.28-r043-gpu-Upgrade.apk (code60, was installed before this round)"
+  },
+  "native_patch": {
+    "patch": "docs/t3-collab/R044-DSH-native.patch",
+    "sha256": "e579476ca9594d1f603d4a5e4755b8adae836b328278e5c0cbf11c97d4ad73bc",
+    "bytes": 42507,
+    "hunks": 37,
+    "applies_to": "D:/Dev/TsukiAndroid/krkrz_dev/src/core",
+    "before_snapshot": ".local/r044-gpt-before",
+    "apply_verified_reproduces_all_six_files_byte_exact": true,
+    "files": [
+      {
+        "path": "common/visual/tsuki_title_gpu.h",
+        "after_sha256": "823cb18b85e445cc4459f13eec24e41d337a92dee412d115fcd5006732a600b9",
+        "state": "modified"
+      },
+      {
+        "path": "common/visual/LayerIntf.h",
+        "after_sha256": "b27290c47f218088b013b27c3be74a6d6574155fc62354c2f6a707b2fedb1de4",
+        "state": "modified"
+      },
+      {
+        "path": "common/visual/LayerIntf.cpp",
+        "after_sha256": "42f5b17fbc0aca0c4e3de6a69c2093e6487e48333e58a055495ab36a52f882b0",
+        "state": "modified"
+      },
+      {
+        "path": "common/visual/tsuki_title_projected_destination.h",
+        "after_sha256": "0f9f5cb3dc320061e0bfb6feeca001040a26ed64b173d3827451543dd05157c6",
+        "state": "added"
+      },
+      {
+        "path": "common/visual/tsuki_title_projected_lease.h",
+        "after_sha256": "22fbb6fc360cb2a86db2dfd3ef27714fe37045b1adddb8d37c308c1f75fc3d69",
+        "state": "added"
+      },
+      {
+        "path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+        "after_sha256": "0927449f59c3c8165d3e683362e455107c2ace7d9b676ef21ee463f81b19b9ee",
+        "state": "modified"
+      }
+    ],
+    "scripts": [
+      {
+        "path": "tsuki-krkr-audit/krkr/system/qlie_abmp.ks",
+        "after_sha256": "0cd18865114c9ca1f07d1ed1c805498dd097c98fac5804c002b8785e1a3b0150"
+      },
+      {
+        "path": "tsuki-krkr-audit/krkr/system/qlie_title.ks",
+        "after_sha256": "d6bc38fd116c0b010ce195d7905068ea74ec928357a1427192ab70e5e8c84d59"
+      }
+    ],
+    "build_log": ".local/r043-gpu-device/r044-dsh-native-build.log",
+    "compile_link_exit": 0
+  },
+  "host_lease_check": {
+    "script": "docs/t3-collab/r044_lease_check.py",
+    "source": "docs/t3-collab/r044_lease_check.cpp",
+    "evidence": "docs/t3-collab/R044-lease-evidence.json",
+    "production_header": "common/visual/tsuki_title_projected_lease.h",
+    "production_kernel": "common/visual/tsuki_qlie_quad.h",
+    "cases": 36,
+    "failures": 0,
+    "rgba_reference": "full-screen absolute-quad raster cropped to the node rectangle",
+    "rgba_differences": 0,
+    "rejections_covered": [
+      "later_generation",
+      "stale_leaf_generation",
+      "generation_zero",
+      "different_destination_object",
+      "resized_node",
+      "rebound_storage",
+      "changed_pitch",
+      "empty_storage",
+      "released_destination"
+    ],
+    "limits": "the TJS object-liveness half of the lease (IsValid / NativeInstanceSupport) needs the real VM and is not host-tested"
+  },
+  "device": {
+    "serial": "4938daea",
+    "model": "2201123C",
+    "android": "15",
+    "package": "local.tsukiotome.probe",
+    "launch_path": "launcher 开始游戏 overwrites tsuki-runtime.cfg and drops title_gpu; the check re-applies the staged cfg in the same shell call",
+    "gpu_on_final_run_76_frames": {
+      "gpu_finish": 76,
+      "cpu_fallback": 0,
+      "reason": 0,
+      "readbacks": 0,
+      "deferred_registered": 677,
+      "deferred_materialized": 0,
+      "deferred_gpu_skipped": 677,
+      "deferred_rejected": 0
+    },
+    "gpu_on_long_run_180_frames": {
+      "gpu_finish": 180,
+      "cpu_fallback": 0,
+      "deferred_registered": 2677,
+      "deferred_materialized": 15,
+      "deferred_gpu_skipped": 2662,
+      "deferred_rejected": 0
+    },
+    "gpu_on_1519_frames_with_config_open_close": {
+      "gpu_finish": 1519,
+      "cpu_fallback": 0,
+      "deferred_registered": 24254,
+      "deferred_materialized": 221,
+      "deferred_gpu_skipped": 24033,
+      "deferred_rejected": 0
+    },
+    "cpu_raster_compare_same_apk": {
+      "frame_180_gpu_on": 4892,
+      "frame_180_gpu_off": 6768,
+      "delta": "-28% node raster calls with the GPU path active"
+    },
+    "wall_time_compare_ms_per_60_frames": {
+      "gpu_on": [
+        5459,
+        11463,
+        17394
+      ],
+      "gpu_off": [
+        3846,
+        8146,
+        12194
+      ],
+      "conclusion": "GPU path is ~43% slower per frame at frame 180; no speedup claim"
+    },
+    "recovery_checks": {
+      "config_open_cpu_pose_render": "PASS (config screenshots, title kept correct pixels behind the panel)",
+      "config_close_resume_gpu": "PASS (title back with petals, counters kept rising, no fallback)",
+      "gpu_off_default_rendering": "PASS (identical title, no CSV by design)",
+      "resolution_change_1600x900_and_2000x1000": "PASS (counters kept rising, cpu_fallback stayed 0)"
+    },
+    "not_verified": [
+      "GPU frame failure with deferred nodes was NOT reproducible: cpu_fallback stayed 0 across 1700+ GPU frames, config open/close and two display-size changes. The restore+same-frame native redraw branch is implemented and reviewed but not device-triggered.",
+      "Full title RGBA/event 1:1 equivalence against the original CPU path is still not established.",
+      "No performance improvement; measured slower."
+    ],
+    "evidence_dir": "docs/t3-collab/R044-evidence"
+  },
+  "behaviour_notes": [
+    "The title still draws one plain CPU frame per tick; R044 only removes the projected-node raster from it.",
+    "Reads of a deferred node outside an armed frame no longer materialize (proved safe by the blank-node experiment: the screen still shows petals because the retained GPU frame is presented afterwards).",
+    "If a GPU frame fails, FinishFrame materializes every deferred node and asks for one native CPU redraw before the texture is presented.",
+    "Pre-existing (not changed): every non-armed completion resets the renderer session, so the retained GPU surface is re-initialized every frame ; AllowDeferred therefore keys off LastGpuFrame only.",
+    "upload_bytes is a signed 32-bit cumulative counter that wraps; do not derive bandwidth from it."
+  ]
+}

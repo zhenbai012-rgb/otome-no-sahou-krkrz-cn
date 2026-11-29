@@ -18,9 +18,9 @@ from xp3_reader import XP3Reader  # noqa: E402
 
 OUT = H.AUDIT / "r018-work" / "out"
 ASSETS = H.AUDIT / "r018-work" / "apk-assets" / "tsuki"
-VERSION_NAME = "0.3.3-r018"
-VERSION_CODE = 35
-BUILD_ID = "R018-0.3.3-r018"
+VERSION_NAME = "0.3.26-safe"
+VERSION_CODE = 58
+BUILD_ID = "R042-0.3.26-safe"
 
 
 def sha(data: bytes) -> str:
@@ -55,6 +55,7 @@ def main() -> int:
     allow = {
         "scenario/first.ks", "startup.tjs", "system/config.ks",
         "system/source_config.ks", "system/qlie_title.ks",
+        "system/qlie_audio.ks", "system/qlie_reader.ks", "system/qlie_faces.ks",
         "system/qlie_routes.ks", "system/saveload.ks",
         "system/tsuki_accept_config.tjs",
     }

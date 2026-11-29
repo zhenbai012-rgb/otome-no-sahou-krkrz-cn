@@ -93,3 +93,12 @@ Adobe Premiere Pro Audio Previews/
 .workbuddy/
 .workbuddy-ai/
 .cache/
+
+# release artefacts -> GitHub Release assets
+HANDOFF-*/
+deliver/
+.local/
+dist/
+*.apk
+*.xp3
+*.mp4

@@ -1,0 +1,212 @@
+
+
+23:48:03 （info）Data 路径：file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022s01-sweep/userdata/
+
+
+
+
+23:48:03 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+23:48:03 （info）CPU #0 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=00100800
+23:48:03 （info）CPU #1 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=01100800
+23:48:03 （info）CPU #2 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=02100800
+23:48:03 （info）CPU #3 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=03100800
+23:48:03 （info）CPU #4 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=04100800
+23:48:03 （info）CPU #5 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=05100800
+23:48:03 （info）CPU #6 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=06100800
+23:48:03 （info）CPU #7 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=07100800
+
+
+
+
+23:48:03 当前机器支持多点触控。
+
+
+
+
+
+
+
+23:48:03 (info) Total 876 file(s) found, 876 file(s) activated. (0ms)
+23:48:03 wuvorbis: SSE enabled. MMX enabled. 3DNow! disabled.
+
+23:48:03 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+
+23:48:03 (info) Total 951 file(s) found, 950 file(s) activated. (1ms)
+23:48:03 OS : Windows NT 10.0.1624  (Win64)
+23:48:03 KAG : 3.32 stable rev. 2
+23:48:03 Kirikiri : 1.4.0.8
+23:48:03 Config.tjs を読み込みました(1ms)
+23:48:03 UpdateConfig.tjs を読み込みました(0ms)
+23:48:03 KAG System スクリプトを読み込んでいます...
+23:48:03 Utils.tjs を読み込みました(0ms)
+23:48:03 KAGLayer.tjs を読み込みました(2ms)
+23:48:03 HistoryLayer.tjs を読み込みました(2ms)
+23:48:03 BGM.tjs を読み込みました(2ms)
+23:48:03 SE.tjs を読み込みました(0ms)
+23:48:03 Movie.tjs を読み込みました(1ms)
+23:48:03 Conductor.tjs を読み込みました(1ms)
+23:48:03 AnimationLayer.tjs を読み込みました(3ms)
+23:48:03 GraphicLayer.tjs を読み込みました(1ms)
+23:48:03 MessageLayer.tjs を読み込みました(8ms)
+23:48:03 Menus.tjs を読み込みました(2ms)
+23:48:03 DefaultMover.tjs を読み込みました(1ms)
+23:48:03 MainWindow.tjs を読み込みました(14ms)
+23:48:03 スクリプトの読み込みに 38ms かかりました
+23:48:03 (info) Use Process HeadAlloc allocater for Bitmap
+23:48:03 KAGMainWindow のコンストラクタで 54ms かかりました
+
+23:48:03 (info) Total 951 file(s) found, 950 file(s) activated. (1ms)
+23:48:03 AfterInit.tjs を読み込みました(7ms)
+
+23:48:03 (info) Total 951 file(s) found, 950 file(s) activated. (1ms)
+23:48:03 処理を開始します
+
+23:48:03 QLIE_PERF init_loaded=0
+
+
+23:48:03 QLIE_PERF abmp_start=13
+23:48:03 QLIE_PERF abmp_data_before=13
+23:48:03 QLIE_PERF abmp_data_loaded=15
+23:48:03 QLIE_PERF abmp_plugin_loaded=39
+23:48:03 QLIE_PERF abmp_loaded=40
+23:48:03 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====
+23:48:03 -- Disassembled VM code --
+23:48:03 #(57) lines.load(path);
+23:48:03 00000180 calld %0, %-5.*19(%-4)	// *19 = (string)"load"
+23:48:03 -- Register dump --
+23:48:03 %-13=(string)"trail_first_"  %-12=(int)0  %-11=(int)1  %-10=(int)0
+23:48:03 %-9=(object)(object 0x041BCB20:0x041BCB20)  %-8=(int)40  %-7=(string)"abmp_loaded"  %-6=(void)
+23:48:03 %-5=(object)(object 0x041BCDF8:0x041BCDF8)
+23:48:03 %-4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022s01-sweep/tsuki-runtime.cfg"
+23:48:03 %-3=(object)(object 0x041BC368:0x041BC368)  %-2=(object)(object 0x011AD644:0x00000000)
+23:48:03 %-1=(object)(object 0x041BC368:0x041BC368)  %0=(void)  %1=(object)(object 0x041BCDF8:0x041BCDF8)  %2=(int)0
+23:48:03 %3=(object)(object 0x01657DC8:0x00000000)
+23:48:03 %4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022s01-sweep/"
+23:48:03 %5=(string)"tsuki-runtime.cfg"  %6=(object)(object 0x04145368:0x00000000)  %7=(void)
+23:48:03 %8=(object)(object 0x040BE0A8:0x040BE0A8)  %9=(void)  %10=(int)0
+23:48:03 ------------------------------------------------------------------------------------------------------------
+23:48:03 TSR_CFG planned=0 source=default_absent path=file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022s01-sweep/tsuki-runtime.cfg
+23:48:03 ButtonLayer.tjs を読み込みました(1ms)
+23:48:03 SysButtons: btn qsave size=88x27 pos=406,689 abs=1900000 visible=1 enabled=1 hitType=0 parent=1
+23:48:03 SysButtons: btn qload size=88x27 pos=496,689 abs=1900001 visible=1 enabled=1 hitType=0 parent=1
+23:48:03 SysButtons: btn back size=88x27 pos=586,689 abs=1900002 visible=1 enabled=1 hitType=0 parent=1
+23:48:03 SysButtons: btn save size=88x27 pos=676,689 abs=1900003 visible=1 enabled=1 hitType=0 parent=1
+23:48:03 SysButtons: btn load size=88x27 pos=766,689 abs=1900004 visible=1 enabled=1 hitType=0 parent=1
+23:48:03 SysButtons: btn config size=88x27 pos=856,689 abs=1900005 visible=1 enabled=1 hitType=0 parent=1
+23:48:03 SysButtons: btn skip size=88x27 pos=946,689 abs=1900006 visible=1 enabled=1 hitType=0 parent=1
+23:48:03 SysButtons: btn auto size=88x27 pos=1036,689 abs=1900007 visible=1 enabled=1 hitType=0 parent=1
+23:48:03 SysButtons: btn log size=88x27 pos=1126,689 abs=1900008 visible=1 enabled=1 hitType=0 parent=1
+23:48:03 QLIE_BOOT aux=1 qslots=1 ops=1 ready=Object err=
+23:48:03 QLIE_PERF reader_loaded=345
+23:48:04 QLIE_PERF system_loaded=579
+23:48:04 R019_MODULES_READY
+23:48:04 ==== An exception occured at qlie_preload.ks(232)[(function expression) (anonymous)], VM ip = 24 ====
+23:48:04 -- Disassembled VM code --
+23:48:04 #(232)   if(global.QPreload.prevDeactivate!==void){try{global.QPreload.prevDeactivate();}catch(e){global.Debug.message("QPRELOAD_PREV_DEACTIVATE_FAIL "+e);}}
+23:48:04 00000000 global %1
+23:48:04 00000002 gpd %2, %1.*0	// *0 = (string)"QPreload"
+23:48:04 00000006 gpd %3, %2.*1	// *1 = (string)"prevDeactivate"
+23:48:04 00000010 cdeq %3, %0
+23:48:04 00000013 jf 000000053
+23:48:04 00000015 entry 000000032, %1
+23:48:04 00000018 global %1
+23:48:04 00000020 gpd %2, %1.*0	// *0 = (string)"QPreload"
+23:48:04 00000024 calld %0, %2.*1()	// *1 = (string)"prevDeactivate"
+23:48:04 -- Register dump --
+23:48:04 %-3=(int)-1  %-2=(object)(object 0x011AF140:0x00000000)  %-1=(object)(object 0x0414B8C0:0x0414B8C0)
+23:48:04 %0=(void)  %1=(object)(object 0x0163BE50:0x00000000)  %2=(object)(object 0x041BC7E0:0x041BC7E0)
+23:48:04 %3=(object)(object 0x00000000:0x00000000)
+23:48:04 -----------------------------------------------------------------------------------------------------
+23:48:04 QPRELOAD_PREV_DEACTIVATE_FAIL (object 0x08AAB9D8:0x08AAB9D8)
+
+23:48:04 QLIE_PERF title_open=587
+23:48:04 TSUKI_READER voice_stop serial=0 reason=title
+23:48:04 QLIE_IMAGE: bg1 file=none scale=100,100 time=0 move=linear
+23:48:04 QLIE_IMAGE: bg2 file=none scale=100,100 time=0 move=linear
+23:48:04 QLIE_IMAGE: bg3 file=none scale=100,100 time=0 move=linear
+23:48:04 QLIE_IMAGE: bg4 file=none scale=100,100 time=0 move=linear
+23:48:04 QLIE_ACTOR: 1 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+23:48:04 QLIE_ACTOR: 2 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+23:48:04 QLIE_ACTOR: 3 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+23:48:04 QLIE_ACTOR: 4 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+23:48:04 QLIE_ACTOR: 5 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+23:48:04 QLIE_ACTOR: 6 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+23:48:04 QLIE_ACTOR: 7 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+23:48:04 QLIE_ACTOR: 8 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+23:48:04 QLIE_ACTOR: 9 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+23:48:04 QLIE_ACTOR: 10 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+
+
+
+23:48:04 (info) DirectSound Driver/Device found : 24QS2 (NVIDIA High Definition Audio) [{0.0.0.00000000}.{719464a1-b3a4-44c6-880b-1dbbf58c1cc5} ... is not found in search path]
+23:48:04 (info) Accepted DirectSound primary buffer format : format container = WAVE_FORMAT_EXTENSIBLE, frequency = 44100Hz, bits = 16bits, channels = 2, valid bits = 16bits, channel mask = 0x00000003, sub type = KSDATAFORMAT_SUBTYPE_PCM
+23:48:04 ABMP_SHARD_BEGIN key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-0.tjs exists=1
+23:48:04 ABMP_SHARD_END key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-0.tjs present=1 members=0/5
+23:48:04 ABMP_SHARD_BEGIN key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-1.tjs exists=1
+23:48:04 ABMP_SHARD_END key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-1.tjs present=1 members=5/5
+23:48:04 ABMP_SHARD_BEGIN key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-0.tjs exists=1
+23:48:04 ABMP_SHARD_END key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-0.tjs present=1 members=0/12
+23:48:04 ABMP_SHARD_BEGIN key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-1.tjs exists=1
+23:48:04 ABMP_SHARD_END key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-1.tjs present=1 members=12/12
+23:48:04 ABMP_SHARD_BEGIN key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-0.tjs exists=1
+23:48:04 ABMP_SHARD_END key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-0.tjs present=1 members=0/2
+23:48:04 ABMP_SHARD_BEGIN key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-1.tjs exists=1
+23:48:04 ABMP_SHARD_END key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-1.tjs present=1 members=2/2
+23:48:04 ABMP_SHARD_BEGIN key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-0.tjs exists=1
+23:48:04 ABMP_SHARD_END key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-0.tjs present=1 members=0/6
+23:48:04 ABMP_SHARD_BEGIN key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-1.tjs exists=1
+23:48:04 ABMP_SHARD_END key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-1.tjs present=1 members=6/6
+23:48:04 ABMP_SHARD_BEGIN key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-0.tjs exists=1
+23:48:04 ABMP_SHARD_END key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-0.tjs present=1 members=0/4
+23:48:04 ABMP_SHARD_BEGIN key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-1.tjs exists=1
+23:48:04 ABMP_SHARD_END key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-1.tjs present=1 members=4/4
+23:48:04 ABMP_SHARD_BEGIN key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-0.tjs exists=1
+23:48:04 ABMP_SHARD_END key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-0.tjs present=1 members=0/2
+23:48:04 ABMP_SHARD_BEGIN key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-1.tjs exists=1
+23:48:04 ABMP_SHARD_END key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-1.tjs present=1 members=2/2
+23:48:04 ABMP_SHARD_BEGIN key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-0.tjs exists=1
+23:48:04 ABMP_SHARD_END key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-0.tjs present=1 members=0/2
+23:48:04 ABMP_SHARD_BEGIN key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-1.tjs exists=1
+23:48:04 ABMP_SHARD_END key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-1.tjs present=1 members=2/2
+23:48:04 ABMP_SHARD_BEGIN key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-0.tjs exists=1
+23:48:04 ABMP_SHARD_END key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-0.tjs present=1 members=0/1
+23:48:04 ABMP_SHARD_BEGIN key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-1.tjs exists=1
+23:48:04 ABMP_SHARD_END key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-1.tjs present=1 members=1/1
+23:48:04 QLIE_PERF title_first_frame=1018
+23:48:04 TSUKI_READER transition name=title_intro time=1000 lock=0
+23:48:04 S01RESULT opened=sakura=b0afdd05b53e09f19e9ece62 back=d431a6a17af0cb34e99e8702
+23:48:04 S01RESULT sweep=t=0 entry=0 on=0 off=0 nodes=6 active=1 rec=0
+23:48:04 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs exists=1
+23:48:04 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs present=1 members=0/1
+23:48:04 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs exists=1
+23:48:04 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs present=1 members=1/1
+23:48:04 S01RESULT sweep=t=500 entry=0 on=0 off=0 nodes=6 active=1 rec=0
+23:48:04 S01RESULT sweep=t=1000 entry=0 on=0 off=0 nodes=6 active=1 rec=0
+23:48:04 S01RESULT sweep=t=1500 entry=0 on=0 off=0 nodes=6 active=1 rec=0
+23:48:04 S01RESULT sweep=t=2000 entry=0 on=0 off=0 nodes=7 active=1 rec=0
+23:48:04 S01RESULT sweep=t=2500 entry=0 on=0 off=0 nodes=8 active=1 rec=0
+23:48:04 S01RESULT sweep=t=3000 entry=0 on=0 off=0 nodes=9 active=1 rec=0
+23:48:05 S01RESULT sweep=t=3500 entry=0 on=0 off=0 nodes=9 active=1 rec=0
+23:48:05 S01RESULT sweep=t=4000 entry=0 on=0 off=0 nodes=10 active=1 rec=0
+23:48:05 S01RESULT sweep=t=4500 entry=31 on=31 off=0 nodes=42 active=0 rec=1
+23:48:05 S01RESULT sweep=t=5000 entry=0 on=0 off=0 nodes=13 active=1 rec=0
+23:48:05 S01RESULT sweep=t=6000 entry=0 on=0 off=0 nodes=16 active=1 rec=0
+23:48:05 S01RESULT sweep=t=7000 entry=0 on=0 off=0 nodes=16 active=1 rec=0
+23:48:05 S01RESULT sweep=t=8000 entry=35 on=35 off=0 nodes=51 active=0 rec=1
+23:48:05 S01RESULT sweep=t=9000 entry=80 on=80 off=0 nodes=96 active=0 rec=1
+23:48:05 S01RESULT sweep=t=10000 entry=45 on=45 off=0 nodes=61 active=0 rec=1
+23:48:05 S01RESULT sweep=t=11000 entry=0 on=0 off=0 nodes=16 active=1 rec=0
+23:48:05 S01RESULT sweep=t=11500 entry=0 on=0 off=0 nodes=16 active=1 rec=0
+23:48:05 S01RESULT done=1
+23:48:05 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ====
+23:48:05 -- Disassembled VM code --
+23:48:05 #(17) class ButtonLayer extends KAGLayer
+23:48:05 00000000 global %1
+23:48:05 00000002 gpd %2, %1.*0	// *0 = (string)"KAGLayer"
+23:48:05 -- Register dump --
+23:48:05 %-2=(object)(object 0x011AECA8:0x00000000)
+23:48:05 %-1=(object)(object 0x05BE4F58:0x05BE4F58)  %0=(void)
+23:48:05 %1=(object)(object 0x0163BE50:0x00000000)  %2=(void)
+23:48:05 -------------------------------------------------------------------------------------

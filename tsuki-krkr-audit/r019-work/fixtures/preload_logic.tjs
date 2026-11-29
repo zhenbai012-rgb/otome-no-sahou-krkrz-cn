@@ -1,0 +1,75 @@
+kag.visible=false;global.TsukiSkipTitle=false;
+System.exceptionHandler=function(e){global.Debug.message("R019_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.LG=%[stage:0,started:global.System.getTickCount(),at:0,rand:0];
+global.LG.emit=function(k,v){global.Debug.message("R019RESULT "+k+"="+v);};
+global.LG.wait=function(ms){global.LG.at=global.System.getTickCount()+ms;global.LG.stage++;};
+global.LG.tick=function(){
+ var t=global.LG,p=global.QPreload,q=global.QTitle,now=global.System.getTickCount();
+ if(now<t.at)return;
+ if(now-t.started>30000){t.emit("timeout",t.stage);global.System.exit();return;}
+ if(t.stage==0){
+  t.emit("enabled",int(p.enabled));
+  t.origRandom=global.Math.random;
+  global.Math.random=function(){global.LG.rand++;return 0.25;};
+  // duplicate image + bundle coalescing
+  p.begin("logic");
+  var key=global.QABMPData.aliases['script/title/back.b'];
+  p.enqueueImage("image/qtitle/7a96a77de0ae3e377c69d2fb34c78b32fe5258bd186739a0d0e1d1eac1846f5d.png","","test");
+  var q0=p.stats.queued,pd0=p.stats.deduped;
+  p.enqueueImage("image/qtitle/7a96a77de0ae3e377c69d2fb34c78b32fe5258bd186739a0d0e1d1eac1846f5d.png","","test");
+  p.enqueueBundle(key,"test",void);p.enqueueBundle(key,"test",void);
+  t.emit("dedupe","queued="+(p.stats.queued-q0)+",deduped="+(p.stats.deduped-pd0)+",pending="+(p.queue.count-p.head));
+  p.cancel("logic_cancel",false);
+  var u0=p.stats.units;var did=p.pump(50);
+  t.emit("cancel","phase="+p.phase+",pending="+(p.queue.count-p.head)+",cancel="+p.stats.cancel+",unitsAfterCancel="+(p.stats.units-u0)+",pumpDone="+int(did));
+  // background ownership release through the real System.onDeactivate handler
+  p.begin("bg");
+  p.enqueueAlias('script/title/back.b');
+  var pending0=p.queue.count-p.head;
+  try{global.System.onDeactivate();}catch(e){t.emit("deactivate_error",e);}
+  t.emit("background","pending0="+pending0+",phase="+p.phase+",pending="+(p.queue.count-p.head));
+  // Fill the retained set through the real cooperative pump (synchronous here
+  // only because this is a logic fixture, not a frame-budget measurement).
+  p.begin("lru");
+  p.enqueueAlias('script/title/back.b');
+  var guard=0;
+  while(!p.pump(50) && guard++<40){}
+  t.emit("preload","retained="+p.order.count+",bytes="+p.bytes+",units="+p.stats.units+",failed="+p.stats.failed);
+  t.wait(200);return;
+ }
+ if(t.stage==1){
+  // Title assets are now loaded; force a tiny budget and prove LRU reclaim,
+  // prepared-flag clearing and the normal on-demand reload.
+  var key=global.QABMPData.aliases['script/title/back.b'];
+  var probe="";
+  var a=global.QABMP.data(key);
+  for(var i=0;i<a.members.count;i++){var m=a.members[i];if(m.storage!==void){probe=m.storage;break;}}
+  global.QABMP.prepare(key);
+  var before=int(global.QABMP.prepared[key]!==void);
+  var rawBefore=int(global.QABMP.raw[probe]!==void);
+  var keys=[];
+  for(var i=0;i<p.order.count && i<3;i++)keys.push(p.order[i].substring(p.order[i].length-12)+":"+int(global.QABMP.raw[p.order[i]]!==void));
+  t.emit("retained_probe",keys.join(",")+",probe="+probe.substring(probe.length-12)+":"+rawBefore);
+  var oldLimit=p.limit;
+  var d=global.QPreload.drop(probe);
+  t.emit("drop_direct","ret="+int(d)+",raw="+int(global.QABMP.raw[probe]!==void)+",cache="+global.QABMP.cache.bytes+",bytes="+p.bytes);
+  p.limit=1;
+  var ev=p.trim();
+  var rawAfter=int(global.QABMP.raw[probe]===void);
+  var prepAfter=int(global.QABMP.prepared[key]===void);
+  t.emit("lru_before_reload","cache="+global.QABMP.cache.bytes+",bytes="+p.bytes+",rawProbe="+int(global.QABMP.raw[probe]!==void));
+  var cache=p.cacheBytes;
+  p.limit=oldLimit;
+  var t0=global.System.getTickCount();
+  global.QABMP.prepare(key);
+  var reloadMs=global.System.getTickCount()-t0;
+  t.emit("lru_evict","evicted="+ev+",rawBefore="+rawBefore+",rawDropped="+rawAfter+",preparedBefore="+before+",preparedCleared="+prepAfter);
+  t.emit("lru_reload","prepareMs="+reloadMs+",rawBack="+int(global.QABMP.raw[probe]!==void)+",aliasReady="+int(p.aliasReady('script/title/back.b')));
+  t.emit("budget","bytes="+p.bytes+",cacheBytes="+global.QABMP.cache.bytes+",limit="+oldLimit);
+  t.emit("random","calls="+t.rand);
+  p.emitStatus("logic");
+  t.emit("done",1);
+  global.System.exit();return;
+ }
+};
+global.LG.timer=new global.Timer(global.LG.tick,"");global.LG.timer.interval=20;global.LG.timer.enabled=true;

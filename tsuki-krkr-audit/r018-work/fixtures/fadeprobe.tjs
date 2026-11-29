@@ -1,0 +1,19 @@
+kag.visible=false;
+System.exceptionHandler=function(e){global.Debug.message("R018_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.F=%[stage:0,at:0,started:global.System.getTickCount(),out:[]];
+global.F.tick=function(){
+ var t=global.F,now=global.System.getTickCount(),b=global.kag.se[15];
+ if(now<t.at)return;
+ if(now-t.started>10000){t.done();return;}
+ if(t.stage==0){
+  global.QSysVoice.setSelected("ルナ");global.QSysVoice.play("config");
+  t.out.push("t0="+b.volume+","+b.status);
+  b.fade(%[time:200,volume:0]);t.at=now+50;t.stage=1;return;
+ }
+ if(t.stage==1){t.out.push("t50="+b.volume+","+b.status);t.at=now+50;t.stage=2;return;}
+ if(t.stage==2){t.out.push("t100="+b.volume+","+b.status);t.at=now+50;t.stage=3;return;}
+ if(t.stage==3){t.out.push("t150="+b.volume+","+b.status);t.at=now+100;t.stage=4;return;}
+ if(t.stage==4){t.done();return;}
+};
+global.F.done=function(){global.Debug.message("R018RESULT fadeprobe="+global.F.out.join("|"));global.System.exit();};
+global.F.timer=new global.Timer(global.F.tick,"");global.F.timer.interval=10;global.F.timer.enabled=true;

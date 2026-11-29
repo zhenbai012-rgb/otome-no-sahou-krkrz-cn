@@ -1,0 +1,60 @@
+{
+  "patch": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\docs\\t3-collab\\R044-DSH-native.patch",
+  "patch_sha256": "e579476ca9594d1f603d4a5e4755b8adae836b328278e5c0cbf11c97d4ad73bc",
+  "patch_bytes": 42507,
+  "applies_to": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core",
+  "before_snapshot": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before",
+  "files": [
+    {
+      "relative_path": "common/visual/tsuki_title_gpu.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_gpu.h",
+      "after_sha256": "823cb18b85e445cc4459f13eec24e41d337a92dee412d115fcd5006732a600b9",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\tsuki_title_gpu.h",
+      "before_sha256": "c40c7fa58980c6db8d1dfe763d46289ba80da3d7d116335aab82cd5c6bbb377e",
+      "state": "modified"
+    },
+    {
+      "relative_path": "common/visual/LayerIntf.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.h",
+      "after_sha256": "b27290c47f218088b013b27c3be74a6d6574155fc62354c2f6a707b2fedb1de4",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\LayerIntf.h",
+      "before_sha256": "8c31f50411b2ab18b41eded590465fdfc73a8c06bbdd9efef2416010e03ff4ee",
+      "state": "modified"
+    },
+    {
+      "relative_path": "common/visual/LayerIntf.cpp",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\LayerIntf.cpp",
+      "after_sha256": "42f5b17fbc0aca0c4e3de6a69c2093e6487e48333e58a055495ab36a52f882b0",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\common\\visual\\LayerIntf.cpp",
+      "before_sha256": "cf074a9c0f8f2a69f82fdec90eda650333185d137c8e7a8e1f1ab763fba2a049",
+      "state": "modified"
+    },
+    {
+      "relative_path": "common/visual/tsuki_title_projected_destination.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_projected_destination.h",
+      "after_sha256": "0f9f5cb3dc320061e0bfb6feeca001040a26ed64b173d3827451543dd05157c6",
+      "state": "added",
+      "note": "added by R044; GPT WIP copy at docs/t3-collab/r044-native/tsuki_title_projected_destination.h"
+    },
+    {
+      "relative_path": "common/visual/tsuki_title_projected_lease.h",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\visual\\tsuki_title_projected_lease.h",
+      "after_sha256": "22fbb6fc360cb2a86db2dfd3ef27714fe37045b1adddb8d37c308c1f75fc3d69",
+      "state": "added",
+      "note": "added by DSH during R044 handoff; pure lease predicates used by the adapter and the host check"
+    },
+    {
+      "relative_path": "sdl3/visual/SDLOGLDrawDevice.cpp",
+      "path": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "after_sha256": "0927449f59c3c8165d3e683362e455107c2ace7d9b676ef21ee463f81b19b9ee",
+      "before_copy": "D:\\Projects\\tsuki-otome\\.local\\r044-gpt-before\\sdl3\\visual\\SDLOGLDrawDevice.cpp",
+      "before_sha256": "101f0e2dd844c4bc93eed3f0f46e9898d43dc1aff3ef7e9a415b34d036d9296e",
+      "state": "modified"
+    }
+  ],
+  "build": {
+    "ninja_log": "D:\\Projects\\tsuki-otome\\.local\\r043-gpu-device\\r044-dsh-native-build.log",
+    "compile_link_exit": 0
+  },
+  "candidate_apk": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\deliver\\r044-gpu\\TsukiOtome-Android-0.3.29-r044-gpu-Upgrade.apk"
+}

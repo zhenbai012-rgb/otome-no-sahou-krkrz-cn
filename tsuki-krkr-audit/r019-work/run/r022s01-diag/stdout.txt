@@ -1,0 +1,252 @@
+
+
+00:00:36 （info）Data 路径：file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022s01-diag/userdata/
+
+
+
+
+00:00:36 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+00:00:36 （info）CPU #0 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=00100800
+00:00:36 （info）CPU #1 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=01100800
+00:00:36 （info）CPU #2 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=02100800
+00:00:36 （info）CPU #3 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=03100800
+00:00:36 （info）CPU #4 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=04100800
+00:00:36 （info）CPU #5 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=05100800
+00:00:36 （info）CPU #6 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=06100800
+00:00:36 （info）CPU #7 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=07100800
+
+
+
+
+00:00:36 当前机器支持多点触控。
+
+
+
+
+
+
+
+00:00:36 (info) Total 876 file(s) found, 876 file(s) activated. (0ms)
+00:00:36 wuvorbis: SSE enabled. MMX enabled. 3DNow! disabled.
+
+00:00:36 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+
+00:00:36 (info) Total 951 file(s) found, 950 file(s) activated. (1ms)
+00:00:36 OS : Windows NT 10.0.1624  (Win64)
+00:00:36 KAG : 3.32 stable rev. 2
+00:00:36 Kirikiri : 1.4.0.8
+00:00:36 Config.tjs を読み込みました(1ms)
+00:00:36 UpdateConfig.tjs を読み込みました(0ms)
+00:00:36 KAG System スクリプトを読み込んでいます...
+00:00:36 Utils.tjs を読み込みました(1ms)
+00:00:36 KAGLayer.tjs を読み込みました(1ms)
+00:00:36 HistoryLayer.tjs を読み込みました(3ms)
+00:00:36 BGM.tjs を読み込みました(1ms)
+00:00:36 SE.tjs を読み込みました(1ms)
+00:00:36 Movie.tjs を読み込みました(1ms)
+00:00:36 Conductor.tjs を読み込みました(1ms)
+00:00:36 AnimationLayer.tjs を読み込みました(2ms)
+00:00:36 GraphicLayer.tjs を読み込みました(1ms)
+00:00:36 MessageLayer.tjs を読み込みました(8ms)
+00:00:36 Menus.tjs を読み込みました(1ms)
+00:00:36 DefaultMover.tjs を読み込みました(1ms)
+00:00:36 MainWindow.tjs を読み込みました(13ms)
+00:00:36 スクリプトの読み込みに 37ms かかりました
+00:00:36 (info) Use Process HeadAlloc allocater for Bitmap
+00:00:36 KAGMainWindow のコンストラクタで 53ms かかりました
+
+00:00:36 (info) Total 951 file(s) found, 950 file(s) activated. (1ms)
+00:00:36 AfterInit.tjs を読み込みました(9ms)
+
+00:00:36 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+00:00:36 処理を開始します
+
+00:00:36 QLIE_PERF init_loaded=0
+
+
+00:00:36 QLIE_PERF abmp_start=12
+00:00:36 QLIE_PERF abmp_data_before=12
+00:00:36 QLIE_PERF abmp_data_loaded=14
+00:00:36 QLIE_PERF abmp_plugin_loaded=35
+00:00:36 QLIE_PERF abmp_loaded=36
+00:00:36 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====
+00:00:36 -- Disassembled VM code --
+00:00:36 #(57) lines.load(path);
+00:00:36 00000180 calld %0, %-5.*19(%-4)	// *19 = (string)"load"
+00:00:36 -- Register dump --
+00:00:36 %-13=(string)"trail_first_"  %-12=(int)0  %-11=(int)1  %-10=(int)0
+00:00:36 %-9=(object)(object 0x03558280:0x03558280)  %-8=(int)36  %-7=(string)"abmp_loaded"  %-6=(void)
+00:00:36 %-5=(object)(object 0x03558898:0x03558898)
+00:00:36 %-4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022s01-diag/tsuki-runtime.cfg"
+00:00:36 %-3=(object)(object 0x03558D78:0x03558D78)  %-2=(object)(object 0x00B7DC7C:0x00000000)
+00:00:36 %-1=(object)(object 0x03558D78:0x03558D78)  %0=(void)  %1=(object)(object 0x03558898:0x03558898)  %2=(int)0
+00:00:36 %3=(object)(object 0x00F77908:0x00000000)
+00:00:36 %4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022s01-diag/"
+00:00:36 %5=(string)"tsuki-runtime.cfg"  %6=(object)(object 0x03946B00:0x00000000)  %7=(void)
+00:00:36 %8=(object)(object 0x038966A0:0x038966A0)  %9=(void)  %10=(int)0
+00:00:36 ------------------------------------------------------------------------------------------------------------
+00:00:36 TSR_CFG planned=0 source=default_absent path=file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022s01-diag/tsuki-runtime.cfg
+00:00:36 ButtonLayer.tjs を読み込みました(2ms)
+00:00:36 SysButtons: btn qsave size=88x27 pos=406,689 abs=1900000 visible=1 enabled=1 hitType=0 parent=1
+00:00:36 SysButtons: btn qload size=88x27 pos=496,689 abs=1900001 visible=1 enabled=1 hitType=0 parent=1
+00:00:36 SysButtons: btn back size=88x27 pos=586,689 abs=1900002 visible=1 enabled=1 hitType=0 parent=1
+00:00:36 SysButtons: btn save size=88x27 pos=676,689 abs=1900003 visible=1 enabled=1 hitType=0 parent=1
+00:00:36 SysButtons: btn load size=88x27 pos=766,689 abs=1900004 visible=1 enabled=1 hitType=0 parent=1
+00:00:36 SysButtons: btn config size=88x27 pos=856,689 abs=1900005 visible=1 enabled=1 hitType=0 parent=1
+00:00:36 SysButtons: btn skip size=88x27 pos=946,689 abs=1900006 visible=1 enabled=1 hitType=0 parent=1
+00:00:36 SysButtons: btn auto size=88x27 pos=1036,689 abs=1900007 visible=1 enabled=1 hitType=0 parent=1
+00:00:36 SysButtons: btn log size=88x27 pos=1126,689 abs=1900008 visible=1 enabled=1 hitType=0 parent=1
+00:00:36 QLIE_BOOT aux=1 qslots=1 ops=1 ready=Object err=
+00:00:36 QLIE_PERF reader_loaded=321
+00:00:36 QLIE_PERF system_loaded=560
+00:00:36 R019_MODULES_READY
+00:00:36 ==== An exception occured at qlie_preload.ks(232)[(function expression) (anonymous)], VM ip = 24 ====
+00:00:36 -- Disassembled VM code --
+00:00:36 #(232)   if(global.QPreload.prevDeactivate!==void){try{global.QPreload.prevDeactivate();}catch(e){global.Debug.message("QPRELOAD_PREV_DEACTIVATE_FAIL "+e);}}
+00:00:36 00000000 global %1
+00:00:36 00000002 gpd %2, %1.*0	// *0 = (string)"QPreload"
+00:00:36 00000006 gpd %3, %2.*1	// *1 = (string)"prevDeactivate"
+00:00:36 00000010 cdeq %3, %0
+00:00:36 00000013 jf 000000053
+00:00:36 00000015 entry 000000032, %1
+00:00:36 00000018 global %1
+00:00:36 00000020 gpd %2, %1.*0	// *0 = (string)"QPreload"
+00:00:36 00000024 calld %0, %2.*1()	// *1 = (string)"prevDeactivate"
+00:00:36 -- Register dump --
+00:00:36 %-3=(int)-1  %-2=(object)(object 0x00B7F778:0x00000000)  %-1=(object)(object 0x0394B2F8:0x0394B2F8)
+00:00:36 %0=(void)  %1=(object)(object 0x00F5B8A0:0x00000000)  %2=(object)(object 0x03558968:0x03558968)
+00:00:36 %3=(object)(object 0x00000000:0x00000000)
+00:00:36 -----------------------------------------------------------------------------------------------------
+00:00:36 QPRELOAD_PREV_DEACTIVATE_FAIL (object 0x056118C8:0x056118C8)
+
+00:00:36 QLIE_PERF title_open=569
+00:00:36 TSUKI_READER voice_stop serial=0 reason=title
+00:00:36 QLIE_IMAGE: bg1 file=none scale=100,100 time=0 move=linear
+00:00:36 QLIE_IMAGE: bg2 file=none scale=100,100 time=0 move=linear
+00:00:36 QLIE_IMAGE: bg3 file=none scale=100,100 time=0 move=linear
+00:00:36 QLIE_IMAGE: bg4 file=none scale=100,100 time=0 move=linear
+00:00:36 QLIE_ACTOR: 1 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+00:00:36 QLIE_ACTOR: 2 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+00:00:36 QLIE_ACTOR: 3 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+00:00:36 QLIE_ACTOR: 4 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+00:00:36 QLIE_ACTOR: 5 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+00:00:36 QLIE_ACTOR: 6 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+00:00:36 QLIE_ACTOR: 7 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+00:00:36 QLIE_ACTOR: 8 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+00:00:36 QLIE_ACTOR: 9 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+00:00:36 QLIE_ACTOR: 10 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+
+
+
+00:00:37 (info) DirectSound Driver/Device found : 24QS2 (NVIDIA High Definition Audio) [{0.0.0.00000000}.{719464a1-b3a4-44c6-880b-1dbbf58c1cc5} ... is not found in search path]
+00:00:37 (info) Accepted DirectSound primary buffer format : format container = WAVE_FORMAT_EXTENSIBLE, frequency = 44100Hz, bits = 16bits, channels = 2, valid bits = 16bits, channel mask = 0x00000003, sub type = KSDATAFORMAT_SUBTYPE_PCM
+00:00:37 ABMP_SHARD_BEGIN key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-0.tjs exists=1
+00:00:37 ABMP_SHARD_END key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-0.tjs present=1 members=0/5
+00:00:37 ABMP_SHARD_BEGIN key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-1.tjs exists=1
+00:00:37 ABMP_SHARD_END key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-1.tjs present=1 members=5/5
+00:00:37 ABMP_SHARD_BEGIN key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-0.tjs exists=1
+00:00:37 ABMP_SHARD_END key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-0.tjs present=1 members=0/12
+00:00:37 ABMP_SHARD_BEGIN key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-1.tjs exists=1
+00:00:37 ABMP_SHARD_END key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-1.tjs present=1 members=12/12
+00:00:37 ABMP_SHARD_BEGIN key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-0.tjs exists=1
+00:00:37 ABMP_SHARD_END key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-0.tjs present=1 members=0/2
+00:00:37 ABMP_SHARD_BEGIN key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-1.tjs exists=1
+00:00:37 ABMP_SHARD_END key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-1.tjs present=1 members=2/2
+00:00:37 ABMP_SHARD_BEGIN key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-0.tjs exists=1
+00:00:37 ABMP_SHARD_END key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-0.tjs present=1 members=0/6
+00:00:37 ABMP_SHARD_BEGIN key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-1.tjs exists=1
+00:00:37 ABMP_SHARD_END key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-1.tjs present=1 members=6/6
+00:00:37 ABMP_SHARD_BEGIN key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-0.tjs exists=1
+00:00:37 ABMP_SHARD_END key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-0.tjs present=1 members=0/4
+00:00:37 ABMP_SHARD_BEGIN key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-1.tjs exists=1
+00:00:37 ABMP_SHARD_END key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-1.tjs present=1 members=4/4
+00:00:37 ABMP_SHARD_BEGIN key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-0.tjs exists=1
+00:00:37 ABMP_SHARD_END key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-0.tjs present=1 members=0/2
+00:00:37 ABMP_SHARD_BEGIN key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-1.tjs exists=1
+00:00:37 ABMP_SHARD_END key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-1.tjs present=1 members=2/2
+00:00:37 ABMP_SHARD_BEGIN key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-0.tjs exists=1
+00:00:37 ABMP_SHARD_END key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-0.tjs present=1 members=0/2
+00:00:37 ABMP_SHARD_BEGIN key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-1.tjs exists=1
+00:00:37 ABMP_SHARD_END key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-1.tjs present=1 members=2/2
+00:00:37 ABMP_SHARD_BEGIN key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-0.tjs exists=1
+00:00:37 ABMP_SHARD_END key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-0.tjs present=1 members=0/1
+00:00:37 ABMP_SHARD_BEGIN key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-1.tjs exists=1
+00:00:37 ABMP_SHARD_END key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-1.tjs present=1 members=1/1
+00:00:37 S01RESULT emit=n=1 m6=+0.0 m7=+0.0 gpu=0 ctx=0 act=0 opa=255 blend=0
+00:00:37 S01RESULT emit=n=2 m6=+0.0 m7=+0.0 gpu=0 ctx=0 act=0 opa=255 blend=0
+00:00:37 S01RESULT emit=n=3 m6=+0.0 m7=+0.0 gpu=0 ctx=0 act=0 opa=255 blend=0
+00:00:37 S01RESULT particles=n=1 v9=10 name=P_Sakura nested=b0afdd05b53e09f19e9ece62 sakura=b0afdd05b53e09f19e9ece62 n107=80 depth=0 extra0=0 rgba=255,255,255,255 ownerTitle=1 act=0 qtype=Object same=1 own=1
+00:00:37 S01RESULT leaf=n=1 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=0 child=0
+00:00:37 S01RESULT emit=n=4 m6=0.298952491528759 m7=-0.239630447254344 gpu=0 ctx=0 act=0 opa=255 blend=0
+00:00:37 S01RESULT quad=n=1 m6=0.298952491528759 m7=-0.239630447254344 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1536.34338014589,-242.004348086476,-1286.01666842451,-133.927649697576,-1412.59239849609,-63.6462713377624,-1688.91598666639,-171.907967622346
+00:00:37 S01RESULT leaf_after=n=1 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT leaf=n=2 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=0 child=0
+00:00:37 S01RESULT emit=n=5 m6=0.301464770844512 m7=-0.240506917896521 gpu=0 ctx=0 act=0 opa=255 blend=0
+00:00:37 S01RESULT quad=n=2 m6=0.301464770844512 m7=-0.240506917896521 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1531.64221119968,-240.137103141318,-1281.29653089439,-131.697182694274,-1407.69700174209,-61.5194482882545,-1684.16868276726,-170.146343602464
+00:00:37 S01RESULT leaf_after=n=2 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT leaf=n=3 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=0 child=0
+00:00:37 S01RESULT quad=n=3 m6=0.301464770844512 m7=-0.240506917896521 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1526.68432199588,-237.988401017383,-1276.87685630315,-129.781702323235,-1402.95460001105,-59.5450813389124,-1678.80896067117,-167.919541923308
+00:00:37 S01RESULT leaf_after=n=3 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT leaf=n=4 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=0 child=0
+00:00:37 S01RESULT quad=n=4 m6=0.303965148847303 m7=-0.241345409708318 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1521.99944736737,-236.123223318285,-1272.18837910879,-127.568562974745,-1398.06975028223,-57.4261245927056,-1674.05036213334,-166.148212480471
+00:00:37 S01RESULT leaf_after=n=4 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT leaf=n=5 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=0 child=0
+00:00:37 S01RESULT quad=n=5 m6=0.303965148847303 m7=-0.241345409708318 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1517.05308431447,-233.979406568366,-1267.78132910954,-125.658665244546,-1393.34064058072,-55.4573465988469,-1668.70251811193,-163.926200715775
+00:00:37 S01RESULT leaf_after=n=5 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT quad=n=6 m6=0.306453526826488 m7=-0.242145790282158 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1512.38437770028,-232.116248675987,-1263.12415063634,-123.46275089267,-1388.46634046276,-53.3462488749237,-1663.93286700739,-162.14519243963
+00:00:37 S01RESULT quad=n=7 m6=0.306453526826488 m7=-0.242145790282158 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1507.44948231552,-229.977295568699,-1258.72963126215,-121.558392415641,-1383.75047797518,-51.3830387385424,-1658.59691083308,-159.927978593632
+00:00:37 S01RESULT quad=n=8 m6=0.306453526826488 m7=-0.242145790282158 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1502.5211446648,-227.841184808554,-1254.34049307921,-119.656365869921,-1379.04070580774,-49.4223639980499,-1653.26846789751,-157.71388667304
+00:00:37 S01RESULT quad=n=9 m6=0.308929806545167 m7=-0.242907933228668 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1497.87333110925,-225.981998037416,-1249.72130899041,-117.480736479337,-1374.18407076203,-47.3221300844231,-1648.49239281018,-155.924913340938
+00:00:37 S01RESULT quad=n=10 m6=0.308929806545167 m7=-0.242907933228668 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1492.95638121291,-223.850720017889,-1245.34458462957,-115.584195757702,-1369.48747505011,-45.3669912556153,-1643.17582378014,-153.715617723282
+00:00:37 S01RESULT quad=n=11 m6=0.311393890244056 m7=-0.243631718196644 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1488.32444575207,-221.993443208764,-1240.75591037628,-113.425548793552,-1364.64137826618,-43.2745936485076,-1638.38922005935,-151.91704590452
+00:00:37 S01RESULT quad=n=12 m6=0.311393890244056 m7=-0.243631718196644 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1483.4188260921,-219.86697657435,-1236.39150776253,-111.534451302157,-1359.95791460353,-41.3249698413046,-1633.08453417444,-149.712554444091
+00:00:37 S01RESULT quad=n=13 m6=0.31384568064535 m7=-0.244317030892048 gpu=0 ctx=0 act=0 opa=255 blend=0 pts=-1478.80264129489,-218.011559557376,-1231.83298539413,-109.392679457236,-1355.12236052918,-39.2404031077212,-1628.28765054558,-147.904420364875
+00:00:37 S01RESULT particles_after=n=1 active=0 rec=0
+00:00:37 QLIE_PERF title_first_frame=1045
+00:00:37 TSUKI_READER transition name=title_intro time=1000 lock=0
+00:00:37 S01RESULT opened=sakura=b0afdd05b53e09f19e9ece62 back=d431a6a17af0cb34e99e8702 tg=1
+00:00:37 S01RESULT emit=n=1 m6=+0.0 m7=+0.0 gpu=0 ctx=0 act=1 opa=255 blend=0
+00:00:37 S01RESULT emit=n=2 m6=+0.0 m7=+0.0 gpu=0 ctx=0 act=1 opa=255 blend=0
+00:00:37 S01RESULT emit=n=3 m6=+0.0 m7=+0.0 gpu=0 ctx=0 act=1 opa=255 blend=0
+00:00:37 S01RESULT particles=n=1 v9=10 name=P_Sakura nested=b0afdd05b53e09f19e9ece62 sakura=b0afdd05b53e09f19e9ece62 n107=80 depth=0 extra0=0 rgba=255,255,255,255 ownerTitle=1 act=1 qtype=Object same=1 own=1
+00:00:37 S01RESULT leaf=n=1 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=1 child=1
+00:00:37 S01RESULT emit=n=4 m6=-0.0062830199416763 m7=-0.00628252386083436 gpu=1 ctx=1 act=1 opa=255 blend=0
+00:00:37 S01RESULT quad=n=1 m6=-0.0062830199416763 m7=-0.00628252386083436 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1421.60259152197,576.234156888775,1463.63178353869,576.870310086946,1463.54918815186,611.751679078231,1421.50167526708,611.097003553176
+00:00:37 S01RESULT leaf_after=n=1 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT leaf=n=2 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=1 child=1
+00:00:37 S01RESULT emit=n=5 m6=-0.00942421985770411 m7=-0.00942254566748365 gpu=1 ctx=1 act=1 opa=255 blend=0
+00:00:37 S01RESULT quad=n=2 m6=-0.00942421985770411 m7=-0.00942254566748365 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1422.40985648846,576.498262699523,1464.62635304897,577.452375827563,1464.49901014182,612.374236645845,1422.25495566322,611.39210837259
+00:00:37 S01RESULT leaf_after=n=2 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT leaf=n=3 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=1 child=1
+00:00:37 S01RESULT quad=n=3 m6=-0.00942421985770411 m7=-0.00942254566748365 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1423.30167421223,576.976903677965,1465.51047394423,577.931202430227,1465.3837359443,612.846427122764,1423.14738834154,611.86412387863
+00:00:37 S01RESULT leaf_after=n=3 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT leaf=n=4 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=1 child=1
+00:00:37 S01RESULT quad=n=4 m6=-0.0125650477216688 m7=-0.0125610795449424 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1424.1111707036,577.242295793659,1466.50450806095,578.514481990979,1466.33093570897,613.467625679137,1423.90077235643,612.157794877719
+00:00:37 S01RESULT leaf_after=n=4 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT leaf=n=5 depth=1000 extra0=0 motions=4 plan=4 motion=+0.0 alpha=255 ctx=1 child=1
+00:00:37 S01RESULT quad=n=5 m6=-0.0125650477216688 m7=-0.0125610795449424 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1425.00204009635,577.720461375881,1467.38788074107,578.992894440274,1467.21511472232,613.939501312651,1424.79246110254,612.629437742319
+00:00:37 S01RESULT leaf_after=n=5 ret=1 rec=0 gpuPetal=0
+00:00:37 S01RESULT quad=n=6 m6=-0.0157053795390642 m7=-0.0156976298823284 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1425.81376185464,577.987198323386,1468.38137193356,579.577403926557,1468.15969430926,614.55930016654,1425.54595695784,612.921679489805
+00:00:37 S01RESULT quad=n=7 m6=-0.0157053795390642 m7=-0.0156976298823284 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1426.70368405576,578.46488903847,1469.26399734763,580.05540244303,1469.04332732534,615.030861393634,1426.43690256477,613.392950404556
+00:00:37 S01RESULT quad=n=8 m6=-0.0157053795390642 m7=-0.0156976298823284 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1427.59325310281,578.94239018818,1470.14627204597,580.533211024323,1469.9266088421,615.502235038933,1427.32749422613,613.864034097701
+00:00:37 S01RESULT quad=n=9 m6=-0.0188450913349671 m7=-0.0188317013819831 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1428.40660021474,579.210245314092,1471.13881687947,581.118742506749,1470.86837709935,616.120467285802,1428.08072179493,614.154667284885
+00:00:37 S01RESULT quad=n=10 m6=-0.0188450913349671 m7=-0.0188317013819831 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1429.29522384842,579.687272443259,1472.0203457204,581.596137624816,1471.75111368323,616.591527124502,1428.97057156056,614.625379948955
+00:00:37 S01RESULT quad=n=11 m6=-0.0219840591589326 m7=-0.0219627991376859 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1430.11078194466,579.956588428386,1473.01233215093,582.1829304324,1472.69026789569,617.208279094891,1429.72392791035,614.914593966322
+00:00:37 S01RESULT quad=n=12 m6=-0.0219840591589326 m7=-0.0219627991376859 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1430.99846134768,580.433142065298,1473.89311611194,582.659912316182,1473.57246030451,617.679025562447,1430.6130365535,615.384936281304
+00:00:37 S01RESULT quad=n=13 m6=-0.0251221590898847 m7=-0.0250904287128037 gpu=1 ctx=1 act=1 opa=255 blend=0 pts=1431.81622186904,580.703976169561,1474.88453567744,583.247981744402,1474.50900407019,618.294257123825,1431.36653007806,615.672736199845
+00:00:37 S01RESULT particles_after=n=1 active=1 rec=0
+00:00:37 S01RESULT qdbg=s01=1 same=0 entryType=Object paintType=Object recType=Object origEntryType=Object
+00:00:37 S01RESULT pose3500=P=1 leaf=80 entry=0 rec=0 emit=89 quad=73 active=1 failed=0 recorded=0
+00:00:37 S01RESULT done=1
+00:00:37 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ====
+00:00:37 -- Disassembled VM code --
+00:00:37 #(17) class ButtonLayer extends KAGLayer
+00:00:37 00000000 global %1
+00:00:37 00000002 gpd %2, %1.*0	// *0 = (string)"KAGLayer"
+00:00:37 -- Register dump --
+00:00:37 %-2=(object)(object 0x00B7EF90:0x00000000)
+00:00:37 %-1=(object)(object 0x054CD000:0x054CD000)  %0=(void)
+00:00:37 %1=(object)(object 0x00F5B8A0:0x00000000)  %2=(void)
+00:00:37 -------------------------------------------------------------------------------------

@@ -1,0 +1,36 @@
+kag.visible=false;global.TsukiSkipTitle=false;
+System.exceptionHandler=function(e){global.Debug.message("R019_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.CL=%[stage:0,started:global.System.getTickCount(),at:0];
+global.CL.emit=function(k,v){global.Debug.message("R019RESULT "+k+"="+v);};
+global.CL.wait=function(ms){global.CL.at=global.System.getTickCount()+ms;global.CL.stage++;};
+global.CL.tick=function(){
+ var t=global.CL,q=global.QTitle,now=global.System.getTickCount();
+ if(now<t.at)return;
+ if(now-t.started>20000){t.emit("timeout",t.stage);global.System.exit();return;}
+ if(typeof q=="undefined" || typeof global.QPreload=="undefined")return;
+ if(t.stage==0){q.open(false);t.emit("title",q.phase+","+int(q.active));t.wait(1200);return;}
+ if(t.stage==1){
+  t.emit("pre_status",global.QPreload.phase+","+global.QPreload.gen);
+  q.action(%[action:"Config"]);
+  t.emit("config_open","cfg="+int(global.CFG.isOpen)+",pre="+global.QPreload.phase+",gen="+global.QPreload.gen);
+  t.wait(600);return;
+ }
+ if(t.stage==2){
+  global.CFG.close();
+  t.emit("config_close","cfg="+int(global.CFG.isOpen)+",modal="+global.QReader.modal+",pre="+global.QPreload.phase);
+  t.wait(800);return;
+ }
+ if(t.stage==3){
+  q.action(%[action:"Load"]);
+  t.emit("load_open","sl="+int(global.SL.isOpen)+",pre="+global.QPreload.phase+",gen="+global.QPreload.gen);
+  t.wait(600);return;
+ }
+ if(t.stage==4){
+  global.SL.close();
+  t.emit("load_close","sl="+int(global.SL.isOpen)+",modal="+global.QReader.modal+",pre="+global.QPreload.phase+",pending="+global.Math.max(0,global.QPreload.queue.count-global.QPreload.head));
+  global.QPreload.emitStatus("cfgload");
+  t.emit("done",1);
+  global.System.exit();return;
+ }
+};
+global.CL.timer=new global.Timer(global.CL.tick,"");global.CL.timer.interval=20;global.CL.timer.enabled=true;

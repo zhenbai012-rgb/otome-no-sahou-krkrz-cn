@@ -1,0 +1,56 @@
+{
+  "apk": "E:\\tsuki-r023-safe\\TsukiOtome-Android-0.3.26-safe-Upgrade.apk",
+  "bytes": 46133045,
+  "sha256": "aafb04fe53e12ec15e5f4709e7ae5b684626ea3b79c7b55febdb3c2ac0d4a37e",
+  "android_device_verified": false,
+  "requires_existing_media": true,
+  "standalone_complete_apk": false,
+  "zip64_eocd": false,
+  "alignment_16kb_verified": true,
+  "signature_verified": true,
+  "signing_cert_sha256": "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686",
+  "package": "local.tsukiotome.probe",
+  "version_code": 58,
+  "version_name": "0.3.26-safe",
+  "target_sdk": 36,
+  "native_libraries": {
+    "libSDL3.so": {
+      "bytes": 2358640,
+      "sha256": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753"
+    },
+    "libc++_shared.so": {
+      "bytes": 1253544,
+      "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+    },
+    "libkrkrz.so": {
+      "bytes": 15826576,
+      "sha256": "e024ffef40de9d5590863aee0b28f73d68f49ca47db9425653b3381cb0f73999"
+    }
+  },
+  "native_identity_matches_v34": true,
+  "patch": {
+    "bytes": 8224478,
+    "sha256": "27b33d97aad2e3f5afd65f6e99e4e980858154e127194c45dedaedbf64ace534",
+    "entries": 875,
+    "scripts": 875
+  },
+  "data_xp3": null,
+  "data_xp3_reuse_only": true,
+  "media_dependency": {
+    "name": "data.xp3",
+    "bytes": 4206065114,
+    "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56",
+    "parts": [],
+    "requires_existing": true
+  },
+  "upgrade_shell": true,
+  "device_untested": [
+    "install over v34",
+    "media reuse",
+    "system voice",
+    "title 60Hz",
+    "touch",
+    "thermal",
+    "save persistence"
+  ]
+}

@@ -61,5 +61,7 @@
   "device_cpu_skip_verified": false,
   "destination_lifecycle_test": "NOT_RUN",
   "rgba_test": "NOT_RUN_FOR_R044",
-  "build_info_candidate_label": "still R043 label; fix on next packaging"
+  "build_info_candidate_label": "still R043 label; fix on next packaging",
+  "superseded_by": "R044-DSH-artifacts.json (2026-11-29 DSH continuation: code61 installed and device-verified; this file keeps the pre-verification WIP state)",
+  "status_before_handoff": "WIP_NOT_INSTALLED_NOT_ACCEPTED"
 }

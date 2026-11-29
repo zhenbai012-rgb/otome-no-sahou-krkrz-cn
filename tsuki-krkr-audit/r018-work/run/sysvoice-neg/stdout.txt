@@ -1,0 +1,121 @@
+
+
+00:03:37 （info）Data 路径：file://./d/projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice-neg/userdata/
+
+
+
+
+00:03:37 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+00:03:37 （info）CPU #0 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=00100800
+00:03:37 （info）CPU #1 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=01100800
+00:03:37 （info）CPU #2 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=02100800
+00:03:37 （info）CPU #3 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=03100800
+00:03:37 （info）CPU #4 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=04100800
+00:03:37 （info）CPU #5 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=05100800
+00:03:37 （info）CPU #6 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=06100800
+00:03:37 （info）CPU #7 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=07100800
+
+
+
+
+00:03:37 当前机器支持多点触控。
+
+
+
+
+
+
+
+00:03:37 (info) Total 874 file(s) found, 874 file(s) activated. (0ms)
+00:03:37 wuvorbis: SSE enabled. MMX enabled. 3DNow! disabled.
+
+00:03:37 (info) Total 949 file(s) found, 948 file(s) activated. (0ms)
+
+00:03:37 (info) Total 949 file(s) found, 948 file(s) activated. (1ms)
+00:03:37 OS : Windows NT 10.0.1624  (Win64)
+00:03:37 KAG : 3.32 stable rev. 2
+00:03:37 Kirikiri : 1.4.0.8
+00:03:37 Config.tjs を読み込みました(0ms)
+00:03:37 UpdateConfig.tjs を読み込みました(1ms)
+00:03:37 KAG System スクリプトを読み込んでいます...
+00:03:37 Utils.tjs を読み込みました(0ms)
+00:03:37 KAGLayer.tjs を読み込みました(1ms)
+00:03:37 HistoryLayer.tjs を読み込みました(3ms)
+00:03:37 BGM.tjs を読み込みました(1ms)
+00:03:37 SE.tjs を読み込みました(0ms)
+00:03:37 Movie.tjs を読み込みました(1ms)
+00:03:37 Conductor.tjs を読み込みました(1ms)
+00:03:37 AnimationLayer.tjs を読み込みました(3ms)
+00:03:37 GraphicLayer.tjs を読み込みました(1ms)
+00:03:37 MessageLayer.tjs を読み込みました(8ms)
+00:03:37 Menus.tjs を読み込みました(1ms)
+00:03:37 DefaultMover.tjs を読み込みました(1ms)
+00:03:37 MainWindow.tjs を読み込みました(13ms)
+00:03:37 スクリプトの読み込みに 36ms かかりました
+00:03:37 (info) Use Process HeadAlloc allocater for Bitmap
+00:03:37 KAGMainWindow のコンストラクタで 45ms かかりました
+
+00:03:37 (info) Total 949 file(s) found, 948 file(s) activated. (1ms)
+00:03:37 AfterInit.tjs を読み込みました(2ms)
+00:03:37 処理を開始します
+
+00:03:37 QLIE_PERF init_loaded=0
+
+
+00:03:37 QLIE_PERF abmp_start=10
+00:03:37 QLIE_PERF abmp_data_before=10
+00:03:37 QLIE_PERF abmp_data_loaded=11
+00:03:37 QLIE_PERF abmp_plugin_loaded=13
+00:03:37 QLIE_PERF abmp_loaded=14
+00:03:37 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====
+00:03:37 -- Disassembled VM code --
+00:03:37 #(57) lines.load(path);
+00:03:37 00000180 calld %0, %-5.*19(%-4)	// *19 = (string)"load"
+00:03:37 -- Register dump --
+00:03:37 %-13=(string)"trail_first_"  %-12=(int)0  %-11=(int)1  %-10=(int)0
+00:03:37 %-9=(object)(object 0x03533A10:0x03533A10)  %-8=(int)14  %-7=(string)"abmp_loaded"  %-6=(void)
+00:03:37 %-5=(object)(object 0x03533C18:0x03533C18)
+00:03:37 %-4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice-neg/tsuki-runtime.cfg"
+00:03:37 %-3=(object)(object 0x035333F8:0x035333F8)  %-2=(object)(object 0x0073D6AC:0x00000000)
+00:03:37 %-1=(object)(object 0x035333F8:0x035333F8)  %0=(void)  %1=(object)(object 0x03533C18:0x03533C18)  %2=(int)0
+00:03:37 %3=(object)(object 0x010C0FE0:0x00000000)
+00:03:37 %4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice-neg/"
+00:03:37 %5=(string)"tsuki-runtime.cfg"  %6=(object)(object 0x03933EC8:0x00000000)  %7=(void)
+00:03:37 %8=(object)(object 0x03869118:0x03869118)  %9=(void)  %10=(int)0
+00:03:37 ------------------------------------------------------------------------------------------------------------
+00:03:37 TSR_CFG planned=0 source=default_absent path=file://./d/projects/tsuki-otome/tsuki-krkr-audit/r018-work/run/sysvoice-neg/tsuki-runtime.cfg
+00:03:37 ButtonLayer.tjs を読み込みました(1ms)
+00:03:37 SysButtons: btn qsave size=88x27 pos=406,689 abs=1900000 visible=1 enabled=1 hitType=0 parent=1
+00:03:37 SysButtons: btn qload size=88x27 pos=496,689 abs=1900001 visible=1 enabled=1 hitType=0 parent=1
+00:03:37 SysButtons: btn back size=88x27 pos=586,689 abs=1900002 visible=1 enabled=1 hitType=0 parent=1
+00:03:37 SysButtons: btn save size=88x27 pos=676,689 abs=1900003 visible=1 enabled=1 hitType=0 parent=1
+00:03:37 SysButtons: btn load size=88x27 pos=766,689 abs=1900004 visible=1 enabled=1 hitType=0 parent=1
+00:03:37 SysButtons: btn config size=88x27 pos=856,689 abs=1900005 visible=1 enabled=1 hitType=0 parent=1
+00:03:37 SysButtons: btn skip size=88x27 pos=946,689 abs=1900006 visible=1 enabled=1 hitType=0 parent=1
+00:03:37 SysButtons: btn auto size=88x27 pos=1036,689 abs=1900007 visible=1 enabled=1 hitType=0 parent=1
+00:03:37 SysButtons: btn log size=88x27 pos=1126,689 abs=1900008 visible=1 enabled=1 hitType=0 parent=1
+00:03:38 QLIE_BOOT aux=1 qslots=1 ops=1 ready=Object err=
+00:03:38 QLIE_PERF reader_loaded=279
+00:03:38 QLIE_PERF system_loaded=471
+00:03:38 R018_MODULES_READY
+
+00:03:38 QSYSVOICE select name=ユルシュール
+
+00:03:38 (info) Total 949 file(s) found, 948 file(s) activated. (0ms)
+00:03:38 QSYSVOICE silent event=album name=ユルシュール reason=missing
+00:03:38 R018RESULT missing_reason=missing
+00:03:38 R018RESULT missing_path=data7/ボイス/ufj_sp06.ogg
+00:03:38 R018RESULT missing_status=unload
+00:03:38 R018RESULT missing_fail=0
+00:03:38 ==== An exception occured at buttonlayer.tjs(17)[(function) finalize], VM ip = 2 ====
+00:03:38 -- Disassembled VM code --
+00:03:38 #(17) class ButtonLayer extends KAGLayer
+00:03:38 00000000 global %1
+00:03:38 00000002 gpd %2, %1.*0	// *0 = (string)"KAGLayer"
+00:03:38 -- Register dump --
+00:03:38 %-2=(object)(object 0x0073E9C0:0x00000000)
+00:03:38 %-1=(object)(object 0x075F0BB0:0x075F0BB0)  %0=(void)
+00:03:38 %1=(object)(object 0x010A6F10:0x00000000)  %2=(void)
+00:03:38 -------------------------------------------------------------------------------------

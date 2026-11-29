@@ -1,0 +1,327 @@
+
+
+02:27:51 （info）Data 路径：file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r021-capture/userdata/
+
+
+
+
+02:27:51 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+02:27:51 （info）CPU #0 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=00100800
+02:27:51 （info）CPU #1 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=01100800
+02:27:51 （info）CPU #2 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=02100800
+02:27:51 （info）CPU #3 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=03100800
+02:27:51 （info）CPU #4 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=04100800
+02:27:51 （info）CPU #5 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=05100800
+02:27:51 （info）CPU #6 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=06100800
+02:27:51 （info）CPU #7 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=07100800
+
+
+
+
+02:27:51 当前机器支持多点触控。
+
+
+
+
+
+
+
+02:27:51 (info) Total 876 file(s) found, 876 file(s) activated. (0ms)
+02:27:51 wuvorbis: SSE enabled. MMX enabled. 3DNow! disabled.
+
+02:27:51 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+
+02:27:51 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+02:27:51 OS : Windows NT 10.0.1624  (Win64)
+02:27:51 KAG : 3.32 stable rev. 2
+02:27:51 Kirikiri : 1.4.0.8
+02:27:51 Config.tjs を読み込みました(1ms)
+02:27:51 UpdateConfig.tjs を読み込みました(0ms)
+02:27:51 KAG System スクリプトを読み込んでいます...
+02:27:51 Utils.tjs を読み込みました(1ms)
+02:27:51 KAGLayer.tjs を読み込みました(1ms)
+02:27:51 HistoryLayer.tjs を読み込みました(3ms)
+02:27:51 BGM.tjs を読み込みました(1ms)
+02:27:51 SE.tjs を読み込みました(1ms)
+02:27:51 Movie.tjs を読み込みました(1ms)
+02:27:51 Conductor.tjs を読み込みました(1ms)
+02:27:51 AnimationLayer.tjs を読み込みました(2ms)
+02:27:51 GraphicLayer.tjs を読み込みました(2ms)
+02:27:51 MessageLayer.tjs を読み込みました(8ms)
+02:27:51 Menus.tjs を読み込みました(1ms)
+02:27:51 DefaultMover.tjs を読み込みました(1ms)
+02:27:51 MainWindow.tjs を読み込みました(13ms)
+02:27:51 スクリプトの読み込みに 37ms かかりました
+02:27:51 (info) Use Process HeadAlloc allocater for Bitmap
+02:27:51 KAGMainWindow のコンストラクタで 42ms かかりました
+
+02:27:51 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+02:27:51 AfterInit.tjs を読み込みました(3ms)
+02:27:51 処理を開始します
+
+02:27:51 QLIE_PERF init_loaded=0
+
+
+02:27:51 QLIE_PERF abmp_start=11
+02:27:51 QLIE_PERF abmp_data_before=11
+02:27:51 QLIE_PERF abmp_data_loaded=12
+02:27:51 QLIE_PERF abmp_plugin_loaded=14
+02:27:51 QLIE_PERF abmp_loaded=15
+02:27:51 ==== An exception occured at qlie_runtime_config.ks(57)[(function expression) (anonymous)], VM ip = 180 ====
+02:27:51 -- Disassembled VM code --
+02:27:51 #(57) lines.load(path);
+02:27:51 00000180 calld %0, %-5.*19(%-4)	// *19 = (string)"load"
+02:27:51 -- Register dump --
+02:27:51 %-13=(string)"trail_first_"  %-12=(int)0  %-11=(int)1  %-10=(int)0
+02:27:51 %-9=(object)(object 0x03631D98:0x03631D98)  %-8=(int)15  %-7=(string)"abmp_loaded"  %-6=(void)
+02:27:51 %-5=(object)(object 0x03631E68:0x03631E68)
+02:27:51 %-4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r021-capture/tsuki-runtime.cfg"
+02:27:51 %-3=(object)(object 0x03631ED0:0x03631ED0)  %-2=(object)(object 0x00CFDAEC:0x00000000)
+02:27:51 %-1=(object)(object 0x03631ED0:0x03631ED0)  %0=(void)  %1=(object)(object 0x03631E68:0x03631E68)  %2=(int)0
+02:27:51 %3=(object)(object 0x00EBAA28:0x00000000)
+02:27:51 %4=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r021-capture/"
+02:27:51 %5=(string)"tsuki-runtime.cfg"  %6=(object)(object 0x03A1A250:0x00000000)  %7=(void)
+02:27:51 %8=(object)(object 0x039642D0:0x039642D0)  %9=(void)  %10=(int)0
+02:27:51 ------------------------------------------------------------------------------------------------------------
+02:27:51 TSR_CFG planned=0 source=default_absent path=file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r021-capture/tsuki-runtime.cfg
+02:27:51 ButtonLayer.tjs を読み込みました(1ms)
+02:27:51 SysButtons: btn qsave size=88x27 pos=406,689 abs=1900000 visible=1 enabled=1 hitType=0 parent=1
+02:27:51 SysButtons: btn qload size=88x27 pos=496,689 abs=1900001 visible=1 enabled=1 hitType=0 parent=1
+02:27:51 SysButtons: btn back size=88x27 pos=586,689 abs=1900002 visible=1 enabled=1 hitType=0 parent=1
+02:27:51 SysButtons: btn save size=88x27 pos=676,689 abs=1900003 visible=1 enabled=1 hitType=0 parent=1
+02:27:51 SysButtons: btn load size=88x27 pos=766,689 abs=1900004 visible=1 enabled=1 hitType=0 parent=1
+02:27:51 SysButtons: btn config size=88x27 pos=856,689 abs=1900005 visible=1 enabled=1 hitType=0 parent=1
+02:27:51 SysButtons: btn skip size=88x27 pos=946,689 abs=1900006 visible=1 enabled=1 hitType=0 parent=1
+02:27:51 SysButtons: btn auto size=88x27 pos=1036,689 abs=1900007 visible=1 enabled=1 hitType=0 parent=1
+02:27:51 SysButtons: btn log size=88x27 pos=1126,689 abs=1900008 visible=1 enabled=1 hitType=0 parent=1
+02:27:51 QLIE_BOOT aux=1 qslots=1 ops=1 ready=Object err=
+02:27:51 QLIE_PERF reader_loaded=313
+02:27:51 QLIE_PERF system_loaded=524
+02:27:51 R019_MODULES_READY
+
+02:27:51 QLIE_PERF logo_open=645
+02:27:51 TSUKI_READER voice_stop serial=0 reason=title
+02:27:51 QLIE_IMAGE: bg1 file=none scale=100,100 time=0 move=linear
+02:27:51 QLIE_IMAGE: bg2 file=none scale=100,100 time=0 move=linear
+02:27:51 QLIE_IMAGE: bg3 file=none scale=100,100 time=0 move=linear
+02:27:51 QLIE_IMAGE: bg4 file=none scale=100,100 time=0 move=linear
+02:27:51 QLIE_ACTOR: 1 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 QLIE_ACTOR: 2 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 QLIE_ACTOR: 3 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 QLIE_ACTOR: 4 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 QLIE_ACTOR: 5 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 QLIE_ACTOR: 6 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 QLIE_ACTOR: 7 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 QLIE_ACTOR: 8 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 QLIE_ACTOR: 9 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 QLIE_ACTOR: 10 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:27:51 ABMP_SHARD_BEGIN key=4133965d98b3598630ec4e47 path=system/abmp-logo-4133965d-0.tjs exists=1
+02:27:51 ABMP_SHARD_END key=4133965d98b3598630ec4e47 path=system/abmp-logo-4133965d-0.tjs present=1 members=0/1
+02:27:51 ABMP_SHARD_BEGIN key=4133965d98b3598630ec4e47 path=system/abmp-logo-4133965d-1.tjs exists=1
+02:27:51 ABMP_SHARD_END key=4133965d98b3598630ec4e47 path=system/abmp-logo-4133965d-1.tjs present=1 members=1/1
+02:27:51 QLIE_PERF logo_first_frame=660
+02:27:51 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs exists=1
+02:27:51 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs present=1 members=0/1
+02:27:51 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs exists=1
+02:27:51 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs present=1 members=1/1
+02:27:51 ABMP_SHARD_BEGIN key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-0.tjs exists=1
+02:27:51 ABMP_SHARD_END key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-0.tjs present=1 members=0/5
+02:27:51 ABMP_SHARD_BEGIN key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-1.tjs exists=1
+02:27:51 ABMP_SHARD_END key=e4114f2f16f4202ac580a2f6 path=system/abmp-title-e4114f2f-1.tjs present=1 members=5/5
+02:27:51 ABMP_SHARD_BEGIN key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-0.tjs exists=1
+02:27:51 ABMP_SHARD_END key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-0.tjs present=1 members=0/12
+02:27:51 ABMP_SHARD_BEGIN key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-1.tjs exists=1
+02:27:51 ABMP_SHARD_END key=d431a6a17af0cb34e99e8702 path=system/abmp-story00-d431a6a1-1.tjs present=1 members=12/12
+02:27:52 ABMP_SHARD_BEGIN key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-0.tjs exists=1
+02:27:52 ABMP_SHARD_END key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-0.tjs present=1 members=0/2
+02:27:52 ABMP_SHARD_BEGIN key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-1.tjs exists=1
+02:27:52 ABMP_SHARD_END key=b0afdd05b53e09f19e9ece62 path=system/abmp-story00-b0afdd05-1.tjs present=1 members=2/2
+02:27:52 ABMP_SHARD_BEGIN key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-0.tjs exists=1
+02:27:52 ABMP_SHARD_END key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-0.tjs present=1 members=0/6
+02:27:52 ABMP_SHARD_BEGIN key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-1.tjs exists=1
+02:27:52 ABMP_SHARD_END key=c2f3198cee6a0e1ece80c8cb path=system/abmp-story00-c2f3198c-1.tjs present=1 members=6/6
+02:27:52 ABMP_SHARD_BEGIN key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-0.tjs exists=1
+02:27:52 ABMP_SHARD_END key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-0.tjs present=1 members=0/4
+02:27:52 ABMP_SHARD_BEGIN key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-1.tjs exists=1
+02:27:52 ABMP_SHARD_END key=3176f25f8814eb1867eb2a7c path=system/abmp-story00-3176f25f-1.tjs present=1 members=4/4
+02:27:52 ABMP_SHARD_BEGIN key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-0.tjs exists=1
+02:27:52 ABMP_SHARD_END key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-0.tjs present=1 members=0/2
+02:27:52 ABMP_SHARD_BEGIN key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-1.tjs exists=1
+02:27:52 ABMP_SHARD_END key=9e291dab05a7027c6faecfda path=system/abmp-story00-9e291dab-1.tjs present=1 members=2/2
+02:27:52 ABMP_SHARD_BEGIN key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-0.tjs exists=1
+02:27:52 ABMP_SHARD_END key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-0.tjs present=1 members=0/2
+02:27:52 ABMP_SHARD_BEGIN key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-1.tjs exists=1
+02:27:52 ABMP_SHARD_END key=ccf4e7301b26aac318487819 path=system/abmp-title-ccf4e730-1.tjs present=1 members=2/2
+02:27:52 ABMP_SHARD_BEGIN key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-0.tjs exists=1
+02:27:52 ABMP_SHARD_END key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-0.tjs present=1 members=0/1
+02:27:52 ABMP_SHARD_BEGIN key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-1.tjs exists=1
+02:27:52 ABMP_SHARD_END key=44b100e09b8b6b19107b08ac path=system/abmp-title-44b100e0-1.tjs present=1 members=1/1
+
+
+
+02:28:02 (info) Accepted DirectSound primary buffer format : format container = WAVE_FORMAT_EXTENSIBLE, frequency = 44100Hz, bits = 16bits, channels = 2, valid bits = 16bits, channel mask = 0x00000003, sub type = KSDATAFORMAT_SUBTYPE_PCM
+02:28:07 QLIE_PERF title_open=16169
+02:28:07 QPRELOAD_CANCEL reason=title_close gen=2 left=+0.0
+02:28:07 TSUKI_READER voice_stop serial=0 reason=title
+02:28:07 QLIE_IMAGE: bg1 file=none scale=100,100 time=0 move=linear
+02:28:07 QLIE_IMAGE: bg2 file=none scale=100,100 time=0 move=linear
+02:28:07 QLIE_IMAGE: bg3 file=none scale=100,100 time=0 move=linear
+02:28:07 QLIE_IMAGE: bg4 file=none scale=100,100 time=0 move=linear
+02:28:07 QLIE_ACTOR: 1 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 QLIE_ACTOR: 2 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 QLIE_ACTOR: 3 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 QLIE_ACTOR: 4 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 QLIE_ACTOR: 5 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 QLIE_ACTOR: 6 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 QLIE_ACTOR: 7 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 QLIE_ACTOR: 8 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 QLIE_ACTOR: 9 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 QLIE_ACTOR: 10 storage= x=0 y=0 scale=100,100 mul=$FFFFFF time=0
+02:28:07 R021RESULT DIAG=v107=80,v108=0,v109=0,v110=24,v9=10 depth=0 extra0=0 motions=2 plan=-1 sakura=b0afdd05b53e09f19e9ece62
+02:28:07 QLIE_PERF title_first_frame=16283
+02:28:07 TSUKI_READER transition name=title_intro time=1000 lock=0
+02:28:09 QLIE_PERF_TITLE frames=60 elapsed=1841 raster=368 pixels=217802918 resize=232 loads=373 shared=373
+02:28:10 R021RESULT BASE=t0.bmp
+02:28:10 R021RESULT OP=t0_0.bmp,LAYER,0,0,1280,720,2,255,1899999,base/27
+02:28:10 R021RESULT OP=t0_1.bmp,LAYER,0,0,1280,720,2,255,0,base/28/0
+02:28:10 R021RESULT OP=t0_2.bmp,LAYER,381,204,738,516,2,255,1,base/28/1
+02:28:10 R021RESULT OP=t0_3.bmp,LAYER,574,6,706,714,2,255,2,base/28/2
+02:28:10 R021RESULT OP=t0_4.bmp,LAYER,1047,0,233,720,2,255,3,base/28/3
+02:28:10 R021RESULT OP=t0_5.bmp,LAYER,0,0,1280,720,2,255,4,base/28/4
+02:28:10 R021RESULT OP=t0_6.bmp,LAYER,0,0,1280,720,2,255,5,base/28/5
+02:28:10 R021RESULT ENDCAP=0 P=94 PP=0 L=7520 LF=0 E=9185 maxNode=7
+02:28:10 R021RESULT BASE=t500.bmp
+02:28:10 R021RESULT OP=t500_0.bmp,LAYER,0,0,1280,720,2,255,1899999,base/27
+02:28:10 R021RESULT OP=t500_1.bmp,LAYER,0,0,1280,720,2,255,0,base/28/0
+02:28:10 R021RESULT OP=t500_2.bmp,LAYER,428,232,604,488,2,255,1,base/28/1
+02:28:10 R021RESULT OP=t500_3.bmp,LAYER,590,90,690,630,2,255,2,base/28/2
+02:28:10 R021RESULT OP=t500_4.bmp,LAYER,933,0,347,720,2,255,3,base/28/3
+02:28:10 R021RESULT OP=t500_5.bmp,LAYER,0,0,1277,720,2,255,4,base/28/4
+02:28:10 R021RESULT OP=t500_6.bmp,LAYER,0,0,1280,720,2,255,5,base/28/5
+02:28:10 R021RESULT ENDCAP=500 P=95 PP=0 L=7600 LF=0 E=9273 maxNode=7
+02:28:11 R021RESULT BASE=t1500.bmp
+02:28:11 R021RESULT OP=t1500_0.bmp,LAYER,0,0,1280,720,2,255,1899999,base/27
+02:28:11 R021RESULT OP=t1500_1.bmp,LAYER,0,0,1280,720,2,255,0,base/28/0
+02:28:11 R021RESULT OP=t1500_2.bmp,LAYER,475,261,469,459,2,255,1,base/28/1
+02:28:11 R021RESULT OP=t1500_3.bmp,LAYER,603,164,677,556,2,255,2,base/28/2
+02:28:11 R021RESULT OP=t1500_4.bmp,LAYER,843,9,437,711,2,255,3,base/28/3
+02:28:11 R021RESULT OP=t1500_5.bmp,LAYER,0,0,1054,720,2,255,4,base/28/4
+02:28:11 R021RESULT OP=t1500_6.bmp,LAYER,0,0,1280,720,2,255,5,base/28/5
+02:28:11 R021RESULT ENDCAP=1500 P=96 PP=0 L=7680 LF=0 E=9361 maxNode=7
+
+02:28:11 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+02:28:11 R021RESULT BASE=t3500.bmp
+02:28:11 R021RESULT OP=t3500_0.bmp,LAYER,0,0,1280,720,2,255,1899999,base/27
+02:28:11 R021RESULT OP=t3500_1.bmp,LAYER,0,0,1280,720,2,255,0,base/28/0
+02:28:11 R021RESULT OP=t3500_2.bmp,LAYER,506,279,381,441,2,255,1,base/28/1
+02:28:11 R021RESULT OP=t3500_3.bmp,LAYER,611,207,540,513,2,255,2,base/28/2
+02:28:11 R021RESULT OP=t3500_4.bmp,LAYER,793,94,487,626,2,255,3,base/28/3
+02:28:11 R021RESULT OP=t3500_5.bmp,LAYER,0,0,943,720,2,255,4,base/28/4
+02:28:11 R021RESULT OP=t3500_6.bmp,LAYER,1155,0,125,153,2,255,5,base/28/5
+02:28:11 R021RESULT OP=t3500_7.bmp,LAYER,0,546,197,174,2,255,6,base/28/6
+02:28:11 R021RESULT OP=t3500_8.bmp,LAYER,0,0,1280,720,2,255,7,base/28/7
+02:28:11 R021RESULT OP=t3500_9.bmp,LAYER,381,0,448,270,2,255,8,base/28/8
+02:28:11 R021RESULT ENDCAP=3500 P=97 PP=0 L=7760 LF=0 E=9450 maxNode=8
+
+
+02:28:11 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+02:28:11 R021RESULT BASE=t5200.bmp
+02:28:11 R021RESULT OP=t5200_0.bmp,LAYER,0,0,1280,720,2,255,1899999,base/27
+02:28:11 R021RESULT OP=t5200_1.bmp,LAYER,0,0,1280,720,2,255,0,base/28/0
+02:28:11 R021RESULT OP=t5200_2.bmp,LAYER,510,282,370,438,2,255,1,base/28/1
+02:28:11 R021RESULT OP=t5200_3.bmp,LAYER,612,212,522,508,2,255,2,base/28/2
+02:28:11 R021RESULT OP=t5200_4.bmp,LAYER,788,104,492,616,2,255,3,base/28/3
+02:28:11 R021RESULT OP=t5200_5.bmp,LAYER,0,0,931,720,2,255,4,base/28/4
+02:28:11 R021RESULT OP=t5200_6.bmp,LAYER,1130,0,150,163,2,255,5,base/28/5
+02:28:11 R021RESULT OP=t5200_7.bmp,LAYER,0,537,219,183,2,255,6,base/28/6
+02:28:11 R021RESULT OP=t5200_8.bmp,LAYER,0,0,1280,720,2,255,7,base/28/7
+02:28:11 R021RESULT OP=t5200_9.bmp,LAYER,360,0,520,301,2,103,8,base/28/8
+02:28:11 R021RESULT OP=t5200_10.bmp,LAYER,382,1,446,268,2,255,9,base/28/9
+02:28:11 R021RESULT OP=t5200_11.bmp,LAYER,390,30,324,125,2,255,10,base/28/10
+02:28:11 R021RESULT OP=t5200_12.bmp,LAYER,500,150,358,127,2,255,11,base/28/11
+02:28:11 R021RESULT OP=t5200_13.bmp,LAYER,30,680,112,14,2,51,12,base/28/12
+02:28:11 R021RESULT OP=t5200_14.bmp,LAYER,784,82,12,120,2,255,13,base/28/13
+02:28:11 ==== An exception occured at afterinit.tjs(68)[(function expression) (anonymous)], VM ip = 558 ====
+02:28:11 -- Disassembled VM code --
+02:28:11 #(68)    c.saveLayerImage(global.AB.dir+name,"bmp32");
+02:28:11 00000542 global %1
+02:28:11 00000544 gpd %2, %1.*35	// *35 = (string)"AB"
+02:28:11 00000548 gpd %3, %2.*37	// *37 = (string)"dir"
+02:28:11 00000552 add %3, %-11
+02:28:11 00000555 const %4, *38	// *38 = (string)"bmp32"
+02:28:11 00000558 calld %0, %-8.*39(%3, %4)	// *39 = (string)"saveLayerImage"
+02:28:11 -- Register dump --
+02:28:11 %-12=(void)  %-11=(string)"t5200_15.bmp"  %-10=(int)-1  %-9=(int)0
+02:28:11 %-8=(object)(object 0x08B36F70:0x08B36F70)  %-7=(int)110  %-6=(int)131  %-5=(string)"base"
+02:28:11 %-4=(object)(object 0x08601620:0x08601620)  %-3=(object)(object 0x03AAF060:0x03AAF060)
+02:28:11 %-2=(object)(object 0x00CFF0A4:0x00000000)  %-1=(object)(object 0x035E9570:0x035E9570)  %0=(void)
+02:28:11 %1=(object)(object 0x00E9DC98:0x00000000)  %2=(object)(object 0x035E9570:0x035E9570)
+02:28:11 %3=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r021-capture/r021cap/t5200_15.bmp"
+02:28:11 %4=(string)"bmp32"  %5=(object)(object 0x00E9DC98:0x00000000)
+02:28:11 %6=(object)(object 0x035E9570:0x035E9570)  %7=(int)4  %8=(int)5200  %9=(string)"_"
+02:28:11 %10=(object)(object 0x00E9DC98:0x00000000)  %11=(object)(object 0x035E9570:0x035E9570)  %12=(int)15
+02:28:11 %13=(string)".bmp"  %14=(int)255  %15=(string)","  %16=(int)1899999  %17=(string)","
+02:28:11 %18=(string)"/"  %19=(object)(object 0x00E9DC98:0x00000000)
+02:28:11 %20=(object)(object 0x035E9570:0x035E9570)  %21=(object)(object 0x08B37790:0x08B37790)
+02:28:11 %22=(object)(object 0x08B37040:0x08B37040)  %23=(int)0  %24=(object)(object 0x076D8380:0x076D8380)
+02:28:11 %25=(object)(object 0x08B36F08:0x08B36F08)  %26=(object)(object 0x085F1F88:0x085F1F88)
+02:28:11 %27=(int)-39  %28=(string)"ccf4e7301b26aac318487819"  %29=(object)(object 0x085F2740:0x085F2740)
+02:28:11 %30=(void)  %31=(object)(object 0x03631B28:0x03631B28)  %32=(void)
+02:28:11 %33=(object)(object 0x08B36E38:0x08B36E38)  %34=(int)0  %35=(object)(object 0x039DD6A0:0x039DD6A0)
+02:28:11 %36=(object)(object 0x085F1D80:0x085F1D80)  %37=(int)0  %38=(string)"root"
+02:28:11 %39=(object)(object 0x00E9DC98:0x00000000)
+02:28:11 ---------------------------------------------------------------------------------------------------
+
+02:28:11 R021RESULT ENDCAP=5200 P=98 PP=0 L=7840 LF=0 E=9544 maxNode=13
+02:28:11 R021RESULT BASE=t6000.bmp
+02:28:11 R021RESULT OP=t6000_0.bmp,LAYER,0,0,1280,720,2,255,1899999,base/27
+02:28:11 R021RESULT OP=t6000_1.bmp,LAYER,0,0,1280,720,2,255,0,base/28/0
+02:28:11 R021RESULT OP=t6000_2.bmp,LAYER,510,282,370,438,2,255,1,base/28/1
+02:28:11 R021RESULT OP=t6000_3.bmp,LAYER,612,212,522,508,2,255,2,base/28/2
+02:28:11 R021RESULT OP=t6000_4.bmp,LAYER,788,104,492,616,2,255,3,base/28/3
+02:28:11 R021RESULT OP=t6000_5.bmp,LAYER,0,0,931,720,2,255,4,base/28/4
+02:28:11 R021RESULT OP=t6000_6.bmp,LAYER,1130,0,150,163,2,255,5,base/28/5
+02:28:11 R021RESULT OP=t6000_7.bmp,LAYER,0,537,219,183,2,255,6,base/28/6
+02:28:11 R021RESULT OP=t6000_8.bmp,LAYER,0,0,1280,720,2,255,7,base/28/7
+02:28:11 R021RESULT OP=t6000_9.bmp,LAYER,360,0,520,301,2,223,8,base/28/8
+02:28:11 R021RESULT OP=t6000_10.bmp,LAYER,382,1,446,268,2,255,9,base/28/9
+02:28:11 R021RESULT OP=t6000_11.bmp,LAYER,390,30,324,125,2,255,10,base/28/10
+02:28:11 R021RESULT OP=t6000_12.bmp,LAYER,500,150,357,127,2,255,11,base/28/11
+02:28:11 R021RESULT OP=t6000_13.bmp,LAYER,30,680,112,14,2,255,12,base/28/12
+02:28:11 R021RESULT OP=t6000_14.bmp,LAYER,730,93,112,109,2,48,13,base/28/13
+02:28:11 R021RESULT OP=t6000_15.bmp,LAYER,741,96,98,98,2,255,14,base/28/14
+02:28:11 R021RESULT OP=t6000_16.bmp,LAYER,759,182,54,12,2,255,15,base/28/15
+02:28:11 ==== An exception occured at afterinit.tjs(68)[(function expression) (anonymous)], VM ip = 558 ====
+02:28:11 -- Disassembled VM code --
+02:28:11 #(68)    c.saveLayerImage(global.AB.dir+name,"bmp32");
+02:28:11 00000542 global %1
+02:28:11 00000544 gpd %2, %1.*35	// *35 = (string)"AB"
+02:28:11 00000548 gpd %3, %2.*37	// *37 = (string)"dir"
+02:28:11 00000552 add %3, %-11
+02:28:11 00000555 const %4, *38	// *38 = (string)"bmp32"
+02:28:11 00000558 calld %0, %-8.*39(%3, %4)	// *39 = (string)"saveLayerImage"
+02:28:11 -- Register dump --
+02:28:11 %-12=(void)  %-11=(string)"t6000_17.bmp"  %-10=(int)-1  %-9=(int)0
+02:28:11 %-8=(object)(object 0x03B6B748:0x03B6B748)  %-7=(int)110  %-6=(int)135  %-5=(string)"base"
+02:28:11 %-4=(object)(object 0x08601620:0x08601620)  %-3=(object)(object 0x03AAF060:0x03AAF060)
+02:28:11 %-2=(object)(object 0x00CFF0A4:0x00000000)  %-1=(object)(object 0x035E9570:0x035E9570)  %0=(void)
+02:28:11 %1=(object)(object 0x00E9DC98:0x00000000)  %2=(object)(object 0x035E9570:0x035E9570)
+02:28:11 %3=(string)"file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r021-capture/r021cap/t6000_17.bmp"
+02:28:11 %4=(string)"bmp32"  %5=(object)(object 0x00E9DC98:0x00000000)
+02:28:11 %6=(object)(object 0x035E9570:0x035E9570)  %7=(int)5  %8=(int)6000  %9=(string)"_"
+02:28:11 %10=(object)(object 0x00E9DC98:0x00000000)  %11=(object)(object 0x035E9570:0x035E9570)  %12=(int)17
+02:28:11 %13=(string)".bmp"  %14=(int)255  %15=(string)","  %16=(int)1899999  %17=(string)","
+02:28:11 %18=(string)"/"  %19=(object)(object 0x00E9DC98:0x00000000)
+02:28:11 %20=(object)(object 0x035E9570:0x035E9570)  %21=(object)(object 0x00EBA488:0x00000000)  %22=(void)
+02:28:11 %23=(int)0  %24=(object)(object 0x085F0D40:0x085F0D40)  %25=(int)2
+02:28:11 %26=(object)(object 0x03B728A0:0x03B728A0)  %27=(object)(object 0x03B72630:0x03B72630)  %28=(real)1
+02:28:11 %29=(real)1  %30=(int)53  %31=(int)65  %32=(object)(object 0x03B6BB58:0x03B6BB58)  %33=(void)
+02:28:11 %34=(string)"image/qabmp/9975ff6c4848520e5c4c43955c0e35fa1e2e2eeac5138b4f680e428d58bf5ec6.png"
+02:28:11 %35=(object)(object 0x085F0D40:0x085F0D40)  %36=(object)(object 0x085F0450:0x085F0450)
+02:28:11 %37=(object)(object 0x03B6C378:0x03B6C378)  %38=(object)(object 0x03B6C7F0:0x03B6C7F0)  %39=(int)4
+02:28:11 ---------------------------------------------------------------------------------------------------
+
+02:28:11 R021RESULT ENDCAP=6000 P=99 PP=0 L=7920 LF=0 E=9648 maxNode=15
+02:28:12 R021RESULT done=1

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "game_id": "tsukiotome-cn",
+  "version": "0.3.26-safe",
+  "scenarios": 280,
+  "reading_units": 41882,
+  "requires_existing_media": true,
+  "archives": [
+    {
+      "name": "data.xp3",
+      "bytes": 4206065114,
+      "sha256": "b38d8cd70aa06348afb3bb08c77aee749537aca6581a96a84420a51636bb6f56",
+      "parts": [],
+      "requires_existing": true
+    },
+    {
+      "name": "patch.xp3",
+      "bytes": 8224478,
+      "sha256": "27b33d97aad2e3f5afd65f6e99e4e980858154e127194c45dedaedbf64ace534",
+      "parts": [
+        "part00.bin"
+      ]
+    }
+  ]
+}

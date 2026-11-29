@@ -38,6 +38,7 @@ int main()
     clear.target_buffer = reinterpret_cast<const void *>(0x1000);
     clear.dest_x = 28; clear.dest_y = 18; clear.dest_w = 9; clear.dest_h = 7;
     clear.logical_x = 38; clear.logical_y = 28; clear.logical_w = 9; clear.logical_h = 7;
+    clear.fill_color = 0x12345678u;
     bool add_clear = ledger.Add(clear);
     RootPrimitive blt = MakeCopy(source_identity, hold);
     blt.kind = RootBlt;

@@ -25,14 +25,14 @@ SIGNER = ENV / "sdk/build-tools/36.0.0/lib/apksigner.jar"
 ALIGN = ENV / "sdk/build-tools/36.0.0/zipalign.exe"
 AAPT = ENV / "sdk/build-tools/36.0.0/aapt2.exe"
 KEYSTORE = Path("C:/Users/27828/.android/debug.keystore")
-OUT = Path("E:/tsuki-r018-20261126-1")
+OUT = Path("E:/tsuki-r023-safe")
 WORK = AUDIT / "r018-work/out"
 ASSETS = AUDIT / "r018-work/apk-assets/tsuki"
 PATCH = WORK / "patch.xp3"
 PATCH_JSON = WORK / "R018-patch.json"
 V34_APK = Path("E:/tsuki-r014-20261126-1/TsukiOtome-Android-0.3.2-r014-Full.apk")
-VERSION_CODE = 35
-VERSION_NAME = "0.3.3-r018"
+VERSION_CODE = 58
+VERSION_NAME = "0.3.26-safe"
 FORMAL_CERT = "15cd30a74d3f8256571ebf970781659884874ccd964c9d5af59ecde4df0b5686"
 PACKAGE = "local.tsukiotome.probe"
 NATIVE = ("libSDL3.so", "libc++_shared.so", "libkrkrz.so")
@@ -99,7 +99,7 @@ def package(base: Path) -> Path:
     if manifest["archives"][1]["sha256"] != patch_sha:
         raise SystemExit("patch manifest hash mismatch")
     build_info = dict(schema=3, version=VERSION_NAME, version_code=VERSION_CODE,
-                      candidate="R018-playable-upgrade-systemvoice-title60",
+                      candidate="R024-playable-upgrade-bgm-sysvoice-face-save",
                       requires_existing_media=True,
                       data_xp3=manifest["archives"][0],
                       patch=manifest["archives"][1],
@@ -115,6 +115,17 @@ def package(base: Path) -> Path:
                 if info.filename == "assets/build-info.json":
                     continue
                 out.writestr(info, src.read(info))
+            # The Gradle debug shell has no engine assets; copy the 16
+            # SysInitScript/config/font/message assets from the verified v34 APK.
+            existing = {i.filename for i in src.infolist()}
+            with zipfile.ZipFile(V34_APK) as v34:
+                for info in v34.infolist():
+                    name = info.filename
+                    if not name.startswith("assets/") or name.startswith("assets/tsuki/"):
+                        continue
+                    if name in existing:
+                        continue
+                    out.writestr(info, v34.read(info))
             out.writestr("assets/build-info.json",
                          json.dumps(build_info, ensure_ascii=False).encode("utf8"))
             for name, data in (("manifest.json", (ASSETS / "manifest.json").read_bytes()),

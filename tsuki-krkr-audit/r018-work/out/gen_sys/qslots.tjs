@@ -1,0 +1,73 @@
+// Slot index + fixed record pool. No file copy/delete/move is used.
+global.QSlots = %[SCHEMA:1,POOL:104,fileA:"",fileB:"",current:"",index:void,other:void,broken:false];
+global.QSlots.emptySlots = function() {var a=[];for(var i=0;i<=101;i++)a.push("");return a;};
+global.QSlots.hash = function(s) {
+ var h=5381;for(var i=0;i<s.length;i++)h=(h*33+(#s.charAt(i)))&0x7fffffff;
+ return ""+h;
+};
+global.QSlots.checksum = function(n) {
+ var s=n.schema+"|"+n.seq+"|";
+ for(var i=0;i<n.slots.count;i++)s+=i+"="+n.slots[i]+";";
+ for(var i=0;i<n.records.count;i++){var r=n.records[i];if(r!==void)s+=i+":"+r.data+":"+r.thumb+";";}
+ return global.QSlots.hash(s);
+};
+global.QSlots.valid = function(n) {
+ if(n===void || n.schema!=global.QSlots.SCHEMA || n.seq===void || n.slots===void || n.records===void)return false;
+ if(n.slots.count!=102 || n.records.count>global.QSlots.POOL)return false;
+ return n.checksum===global.QSlots.checksum(n);
+};
+global.QSlots.read = function(file) {
+ try{var n=(Dictionary.loadStruct incontextof %[])(global.Storages.getLocalName(file),"b");global.Debug.message("QSLOTS_READ "+(n===void?"void":("seq="+n.seq+" ck="+n.checksum+" calc="+global.QSlots.checksum(n))));return global.QSlots.valid(n)?n:void;}catch(e){global.Debug.message("QSLOTS_READ_ERR "+e);return void;}
+};
+global.QSlots.pad = function(pos) {
+ if(pos===void || pos!=int(pos) || pos<0 || pos>=global.QSlots.POOL)throw new global.Exception("record position out of range: "+pos);
+ var s="000"+pos;
+ return s.substring(s.length-3);
+};
+global.QSlots.recordPath = function(pos) {return global.kag.saveDataLocation+"/slot-rec-"+global.QSlots.pad(pos)+".kdt";};
+global.QSlots.thumbPath = function(pos) {return global.kag.saveDataLocation+"/slot-rec-"+global.QSlots.pad(pos)+".bmp";};
+global.QSlots.syncProjection = function() {
+ for(var i=0;i<=101;i++){var r=global.QSlots.resolve(i);global.kag.bookMarkNames[i]=r===void?"":r.name;global.kag.bookMarkDates[i]=r===void?"":r.date;}
+};
+global.QSlots.importLegacy = function(n) {
+ var slots=global.QSlots.emptySlots(),records=[],pos=0;
+ for(var s=0;s<=101;s++){
+  var f=global.kag.getBookMarkFileNameAtNum(s);
+  if(!global.Storages.isExistentStorage(f))continue;
+  if(pos>=global.QSlots.POOL)break;
+  var rid=pos,th=global.kag.saveDataLocation+"/tsuki-sl"+s+".bmp";
+  if(!global.Storages.isExistentStorage(th))th=global.kag.saveDataLocation+"/sl"+s+".bmp";
+  slots[s]=rid;
+  records[rid]=%[id:"legacy_"+s,pos:pos,data:f,thumb:th,name:global.kag.bookMarkNames[s]===void?"":global.kag.bookMarkNames[s],date:global.kag.bookMarkDates[s]===void?"":global.kag.bookMarkDates[s],time:0,chapter:"",route:"",text:""];
+  pos++;
+ }
+ if(pos==0)return;
+ n.slots=slots;n.records=records;n.seq=1;
+ global.QSlots.write(n);
+ global.Debug.message("QLIE_SLOTS legacy_imported="+pos);
+};
+global.QSlots.load = function() {
+ global.QSlots.fileA=global.kag.saveDataLocation+"/slot-index-a.ksd";
+ global.QSlots.fileB=global.kag.saveDataLocation+"/slot-index-b.ksd";
+ var a=global.sf.qSlotsIndex,b=void;
+ global.QSlots.broken=false;
+ if(global.QSlots.valid(a)){global.QSlots.index=a;global.QSlots.other=void;global.QSlots.current="system";}
+ else{
+  global.QSlots.index=%[schema:global.QSlots.SCHEMA,seq:0,slots:global.QSlots.emptySlots(),records:[],checksum:""];
+  global.QSlots.index.checksum=global.QSlots.checksum(global.QSlots.index);global.QSlots.current="";
+  global.QSlots.importLegacy(global.QSlots.index);
+ }
+ global.QSlots.syncProjection();
+};
+global.QSlots.write = function(n) {
+ var old=global.sf.qSlotsIndex;
+ try{
+  n.checksum=global.QSlots.checksum(n);
+  global.sf.qSlotsIndex=n;
+  global.kag.saveSystemVariables();
+  var back=global.sf.qSlotsIndex;
+  if(!global.QSlots.valid(back) || back.seq!=n.seq || back.checksum!=n.checksum)throw new global.Exception("slot index readback failed");
+  global.QSlots.current="system";global.QSlots.index=back;global.QSlots.other=void;
+  global.QSlots.syncProjection();return true;
+ }catch(e){global.sf.qSlotsIndex=old;global.Debug.message("QLIE_SLOTS index_write_failed "+(e.message===void?e:e.message));return false;}
+};

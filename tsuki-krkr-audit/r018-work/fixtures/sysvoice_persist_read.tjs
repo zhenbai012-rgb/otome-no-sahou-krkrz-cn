@@ -1,0 +1,20 @@
+kag.visible=false;
+System.exceptionHandler=function(e){global.Debug.message("R018_FAIL "+(typeof e=="String"?e:e.message));global.System.exit();return true;};
+global.PR=%[started:global.System.getTickCount(),fail:0,done:false];
+global.PR.tick=function(){
+ var t=global.PR,now=global.System.getTickCount();
+ if(t.done)return;
+ if(now-t.started>10000){global.Debug.message("R018RESULT persist_timeout=1");global.System.exit();return;}
+ if(typeof global.QSysVoice=="undefined" || typeof global.CFG=="undefined" || typeof global.SL=="undefined")return;
+ t.done=true;
+ global.Debug.message("R018RESULT persist_selected="+global.CFG.vals.SystemVoice);
+ global.Debug.message("R018RESULT persist_unlock="+int(global.QSysVoice.unlocked("LUN")));
+ var r=global.QSysVoice.play("config");
+ global.Debug.message("R018RESULT persist_play="+r.reason+","+r.code+","+r.path+","+global.kag.se[15].status);
+ if(global.CFG.vals.SystemVoice!="ルナ")t.fail++;
+ if(!global.QSysVoice.unlocked("LUN"))++t.fail;
+ if(r.reason!="ok" || r.code!="LUN")t.fail++;
+ global.Debug.message("R018RESULT persist_fail="+t.fail);
+ global.System.exit();
+};
+global.PR.timer=new global.Timer(global.PR.tick,"");global.PR.timer.interval=20;global.PR.timer.enabled=true;

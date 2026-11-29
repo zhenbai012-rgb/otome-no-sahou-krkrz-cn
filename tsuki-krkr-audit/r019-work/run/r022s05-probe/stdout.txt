@@ -1,0 +1,64 @@
+
+
+01:45:24 （info）Data 路径：file://./d/projects/tsuki-otome/tsuki-krkr-audit/r019-work/run/r022s05-probe/userdata/
+
+
+
+
+01:45:24 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+01:45:24 （info）CPU #0 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=00100800
+01:45:24 （info）CPU #1 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=01100800
+01:45:24 （info）CPU #2 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=02100800
+01:45:24 （info）CPU #3 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=03100800
+01:45:24 （info）CPU #4 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=04100800
+01:45:24 （info）CPU #5 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=05100800
+01:45:24 （info）CPU #6 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=06100800
+01:45:24 （info）CPU #7 :   FPU:yes  MMX:yes  3DN:no  SSE:yes  CMOVcc:yes  E3DN:no  EMMX:yes  SSE2:yes  TSC:yes  TSCP:yes  SSE3:yes  SSSE3:yes  SSE41:yes  SSE42:yes  SSE4A:no  AVX:yes  AVX2:yes  FMA3:yes  AES:yes  RDRAND:yes  RDSEED:yes  Intel(GenuineIntel) [Intel(R) Core(TM) i5-10200H CPU @ 2.40GHz]  CPUID(1)/EAX=000A0652 CPUID(1)/EBX=07100800
+
+
+
+
+01:45:24 当前机器支持多点触控。
+
+
+
+
+
+
+
+01:45:24 (info) Total 876 file(s) found, 876 file(s) activated. (0ms)
+01:45:24 wuvorbis: SSE enabled. MMX enabled. 3DNow! disabled.
+
+01:45:24 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+
+01:45:24 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+01:45:24 OS : Windows NT 10.0.1624  (Win64)
+01:45:24 KAG : 3.32 stable rev. 2
+01:45:24 Kirikiri : 1.4.0.8
+01:45:24 Config.tjs を読み込みました(1ms)
+01:45:24 UpdateConfig.tjs を読み込みました(1ms)
+01:45:24 KAG System スクリプトを読み込んでいます...
+01:45:24 Utils.tjs を読み込みました(0ms)
+01:45:24 KAGLayer.tjs を読み込みました(1ms)
+01:45:24 HistoryLayer.tjs を読み込みました(3ms)
+01:45:24 BGM.tjs を読み込みました(1ms)
+01:45:24 SE.tjs を読み込みました(0ms)
+01:45:24 Movie.tjs を読み込みました(1ms)
+01:45:24 Conductor.tjs を読み込みました(1ms)
+01:45:24 AnimationLayer.tjs を読み込みました(3ms)
+01:45:24 GraphicLayer.tjs を読み込みました(1ms)
+01:45:24 MessageLayer.tjs を読み込みました(8ms)
+01:45:24 Menus.tjs を読み込みました(1ms)
+01:45:24 DefaultMover.tjs を読み込みました(1ms)
+01:45:25 MainWindow.tjs を読み込みました(15ms)
+01:45:25 スクリプトの読み込みに 39ms かかりました
+01:45:25 (info) Use Process HeadAlloc allocater for Bitmap
+01:45:25 KAGMainWindow のコンストラクタで 57ms かかりました
+
+01:45:25 (info) Total 951 file(s) found, 950 file(s) activated. (0ms)
+01:45:25 PROBE before=undefined
+01:45:25 PROBE assign=ok
+01:45:25 PROBE after=Object
+01:45:25 PROBE call=2
