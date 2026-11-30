@@ -1,0 +1,215 @@
+{
+  "ok": true,
+  "content_ok": true,
+  "strict": false,
+  "complete": false,
+  "device_pass": false,
+  "failures": [],
+  "mode": "benchmark",
+  "passes": 12,
+  "frames": 663,
+  "zero_ms": 0,
+  "console_probe": {},
+  "formal": {
+    "1": {
+      "path": "A",
+      "seq": 3,
+      "frames": 63,
+      "sum_ms": 1866,
+      "median_ms": 5.0,
+      "zero_ms": 0,
+      "max_ms": 92,
+      "rows": 63
+    },
+    "2": {
+      "path": "B",
+      "seq": 4,
+      "frames": 66,
+      "sum_ms": 1840,
+      "median_ms": 5.0,
+      "zero_ms": 0,
+      "max_ms": 81,
+      "rows": 66
+    },
+    "3": {
+      "path": "B",
+      "seq": 5,
+      "frames": 63,
+      "sum_ms": 1836,
+      "median_ms": 5.0,
+      "zero_ms": 0,
+      "max_ms": 79,
+      "rows": 63
+    },
+    "4": {
+      "path": "A",
+      "seq": 6,
+      "frames": 63,
+      "sum_ms": 1892,
+      "median_ms": 4.0,
+      "zero_ms": 0,
+      "max_ms": 91,
+      "rows": 63
+    },
+    "5": {
+      "path": "A",
+      "seq": 7,
+      "frames": 59,
+      "sum_ms": 1888,
+      "median_ms": 4.0,
+      "zero_ms": 0,
+      "max_ms": 101,
+      "rows": 59
+    },
+    "6": {
+      "path": "B",
+      "seq": 8,
+      "frames": 69,
+      "sum_ms": 1857,
+      "median_ms": 4.0,
+      "zero_ms": 0,
+      "max_ms": 80,
+      "rows": 69
+    },
+    "7": {
+      "path": "B",
+      "seq": 9,
+      "frames": 65,
+      "sum_ms": 1841,
+      "median_ms": 5.0,
+      "zero_ms": 0,
+      "max_ms": 83,
+      "rows": 65
+    },
+    "8": {
+      "path": "A",
+      "seq": 10,
+      "frames": 62,
+      "sum_ms": 1880,
+      "median_ms": 4.5,
+      "zero_ms": 0,
+      "max_ms": 91,
+      "rows": 62
+    }
+  },
+  "pairs": [
+    {
+      "a": 1,
+      "b": 2,
+      "a_frames": 63,
+      "b_frames": 66,
+      "a_sum_ms": 1866,
+      "b_sum_ms": 1840,
+      "ratio": 0.9860664523043944,
+      "a_median_ms": 5.0,
+      "b_median_ms": 5.0,
+      "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "a_frames": 63,
+      "b_frames": 63,
+      "a_sum_ms": 1892,
+      "b_sum_ms": 1836,
+      "ratio": 0.9704016913319239,
+      "a_median_ms": 4.0,
+      "b_median_ms": 5.0,
+      "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "a_frames": 59,
+      "b_frames": 69,
+      "a_sum_ms": 1888,
+      "b_sum_ms": 1857,
+      "ratio": 0.9835805084745762,
+      "a_median_ms": 4.0,
+      "b_median_ms": 4.0,
+      "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+    },
+    {
+      "a": 8,
+      "b": 7,
+      "a_frames": 62,
+      "b_frames": 65,
+      "a_sum_ms": 1880,
+      "b_sum_ms": 1841,
+      "ratio": 0.9792553191489362,
+      "a_median_ms": 4.5,
+      "b_median_ms": 5.0,
+      "note": "sum_render_ms ratio is not a fixed-workload benefit when sample counts/times differ"
+    }
+  ],
+  "drift_medians": [
+    77.0,
+    73.0
+  ],
+  "drift_ratio": 0.05194805194805195,
+  "rs_supported": 1,
+  "rs_effective": [
+    1
+  ],
+  "rs_observation": "observed",
+  "target_hz": 60,
+  "call_cost_ms": {
+    "n": 663,
+    "min": 1,
+    "p50": 5.0,
+    "p95": 81.0,
+    "max": 329,
+    "zero": 0
+  },
+  "real_frame_intervals_ms": {
+    "n": 651,
+    "median": 37.0,
+    "max": 342
+  },
+  "note": "Protocol/data validation only; no retain/reject decision, no host_candidate, no S/R/C selection. Different frame counts or sampling times are not a same-workload comparison.",
+  "console": {
+    "present": false
+  },
+  "process": {
+    "present": true,
+    "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-083831\\process-observation.json",
+    "exit_code": null,
+    "reason": "USER_REQUESTED",
+    "state": "unknown",
+    "raw": {
+      "schema": "R007-process-observation-1",
+      "run": "20261126-083831",
+      "source": "ApplicationExitInfo",
+      "observed": true,
+      "exit_code": null,
+      "reason": "USER_REQUESTED",
+      "reason_code": 10,
+      "status": 0,
+      "timestamp_ms": 1795653507645,
+      "exit_self": false
+    }
+  },
+  "checkpoint": {
+    "present": false
+  },
+  "platform": {
+    "platform": "android",
+    "openGLES": "320",
+    "os": "Linux",
+    "processors": "8",
+    "exe_bits": "64",
+    "os_text": "Linux 6.1.138-android14-11-g0c3d559bcd85-ab14529422",
+    "legacy": "1"
+  },
+  "schema": "R006-android-1",
+  "summary": {
+    "ok": "1",
+    "mode": "benchmark",
+    "failed": "0",
+    "error": "none"
+  },
+  "last_checkpoint": {},
+  "run": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-083831",
+  "limited": true,
+  "note_incomplete": "--allow-incomplete: format/content checks only; complete/device_pass stay false and this is never a device PASS"
+}

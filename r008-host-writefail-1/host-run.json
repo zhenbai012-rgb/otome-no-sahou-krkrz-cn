@@ -1,0 +1,13 @@
+{
+  "round": "R008-host-writefail-1",
+  "work": "D:\\Projects\\tsuki-otome\\r008-host-writefail-1",
+  "run": "D:\\Projects\\tsuki-otome\\r008-host-writefail-1\\run-correctness\\diag\\host-correctness-20261126-142950",
+  "mode": "correctness",
+  "small": true,
+  "inject": "result-dir",
+  "exit_code": 1,
+  "timed_out": false,
+  "elapsed_ms": 9480,
+  "data_xp3_sha256": "48629f419b3ecedefad1e7aeeebde7476db8bc79b09e58edd36e52dce51913d2",
+  "identity": "D:\\Projects\\tsuki-otome\\r008-host-writefail-1\\diag-identity.json"
+}

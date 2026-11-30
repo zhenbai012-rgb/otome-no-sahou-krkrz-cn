@@ -1,0 +1,39 @@
+{
+  "schema": "R008-console-engine-probe-1",
+  "platform": "android",
+  "libkrkrz_sha256": "f8299bff591f02b4d1c6e5fe51619985bbd429df591b8f3c9fe7737b3759feac",
+  "libkrkrz_bytes": 15845888,
+  "has_console_filename_string": false,
+  "has_logging_to_string": false,
+  "symbols": {
+    "TVPStartLogToFile": {
+      "present": true,
+      "size": 4,
+      "mangled": "_Z17TVPStartLogToFileb",
+      "instructions": 1,
+      "stub_ret": true
+    },
+    "TVPSetLogLocation": {
+      "present": true,
+      "size": 4,
+      "mangled": "_Z17TVPSetLogLocationRKN3TJS10tTJSStringE",
+      "instructions": 1,
+      "stub_ret": true
+    },
+    "TVPOnError": {
+      "present": true,
+      "size": 4,
+      "mangled": "_Z10TVPOnErrorv",
+      "instructions": 1,
+      "stub_ret": true
+    }
+  },
+  "file_logging_supported": false,
+  "reason": "libkrkrz.so has no krkr.console.log/Logging-to strings and TVPStartLogToFile/TVPSetLogLocation/TVPOnError are single-ret stubs; TVP_USE_LOGCORE is mobile-off. Android engine logs go to logcat.",
+  "source": {
+    "engine": "D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R010-native-20261126-1\\libs-stripped\\libkrkrz.so",
+    "log_impl": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\sdl3\\utils\\LogImpl.cpp",
+    "logcore": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\utils\\LogCore.cpp",
+    "probe_command": "D:\\Dev\\TsukiAndroid\\sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\llvm-readelf.exe --dyn-syms D:\\Dev\\TsukiAndroid\\shutter-native-profile\\R010-native-20261126-1\\libs-stripped\\libkrkrz.so; D:\\Dev\\TsukiAndroid\\sdk\\ndk\\28.2.13676358\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\llvm-objdump.exe -d --start-address=<sym> --stop-address=<sym+size>"
+  }
+}

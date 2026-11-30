@@ -1,0 +1,38 @@
+{
+  "ok": false,
+  "complete": false,
+  "device_pass": false,
+  "failures": [
+    "result.trace.txt/.bmp missing"
+  ],
+  "mode": "smoke",
+  "checkpoint": {
+    "present": true,
+    "path": "D:\\Projects\\tsuki-otome\\r008-host-writefail-1\\run-correctness\\diag\\host-correctness-20261126-142950\\progress.bmp",
+    "count": 8,
+    "last": {
+      "seq": "8",
+      "stage": "exit",
+      "mode": "correctness",
+      "run": "host-correctness-20261126-142950",
+      "ticks": "17785443",
+      "done": "1",
+      "total": "2",
+      "phase": "exit",
+      "ok": "0"
+    },
+    "final_stage": "exit"
+  },
+  "last_checkpoint": {
+    "seq": "8",
+    "stage": "exit",
+    "mode": "correctness",
+    "run": "host-correctness-20261126-142950",
+    "ticks": "17785443",
+    "done": "1",
+    "total": "2",
+    "phase": "exit",
+    "ok": "0"
+  },
+  "run": "D:\\Projects\\tsuki-otome\\r008-host-writefail-1\\run-correctness\\diag\\host-correctness-20261126-142950"
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The diagnostic project does not use Play Asset Delivery packs. -->
+<resources>
+    <string-array name="pad_fetch_packs" translatable="false" />
+</resources>

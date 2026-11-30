@@ -1,0 +1,10 @@
+{
+  "round": "R010-android-20261126-1",
+  "generated": "2026-11-26T16:17:49+08:00",
+  "work": "D:\\Projects\\tsuki-otome\\r010-android-20261126-1",
+  "apk": "D:\\Projects\\tsuki-otome\\r010-android-20261126-1\\round\\TsukiOtome-ShutterProf-R010-debug.apk",
+  "apk_sha256": "3c57d91739717836dabd4f7ba6b6ad6c32f5885d0431325604b9a0cadee16c40",
+  "apk_bytes": 136636911,
+  "data_xp3_sha256": "3d978f9bde93b6df7dec4220040832b21ba46b1f4681e140ad907a19c86bc7af",
+  "publication_note": "diagnostic APK; device outcome awaiting_user; not the formal delivery"
+}

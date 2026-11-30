@@ -1,0 +1,13 @@
+{
+  "round": "R010-host-syntax-3",
+  "work": "D:\\Projects\\tsuki-otome\\r010-host-syntax-3",
+  "run": "D:\\Projects\\tsuki-otome\\r010-host-syntax-3\\run-profile\\diag\\host-profile-20261126-161719",
+  "mode": "profile",
+  "small": false,
+  "inject": "none",
+  "exit_code": 1,
+  "timed_out": false,
+  "elapsed_ms": 11093,
+  "data_xp3_sha256": "0270a51752daf0f6a5f592efd5381843a03a43f806ad3824e9339ab1bc528d8f",
+  "identity": "D:\\Projects\\tsuki-otome\\r010-host-syntax-3\\diag-identity.json"
+}

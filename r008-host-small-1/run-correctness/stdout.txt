@@ -1,0 +1,93 @@
+
+14:29:32 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+14:29:32 当前机器支持多点触控。
+
+
+
+
+
+14:29:32 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+14:29:32 (info) Total 414 file(s) found, 411 file(s) activated. (0ms)
+14:29:32 Config.tjs を読み込みました(1ms)
+14:29:32 UpdateConfig.tjs を読み込みました(0ms)
+14:29:32 KAG System スクリプトを読み込んでいます...
+14:29:32 Utils.tjs を読み込みました(1ms)
+14:29:32 KAGLayer.tjs を読み込みました(1ms)
+14:29:32 HistoryLayer.tjs を読み込みました(2ms)
+14:29:32 BGM.tjs を読み込みました(2ms)
+14:29:32 SE.tjs を読み込みました(0ms)
+14:29:32 Movie.tjs を読み込みました(2ms)
+14:29:32 Conductor.tjs を読み込みました(2ms)
+14:29:32 AnimationLayer.tjs を読み込みました(3ms)
+14:29:32 GraphicLayer.tjs を読み込みました(1ms)
+14:29:32 MessageLayer.tjs を読み込みました(8ms)
+14:29:32 Menus.tjs を読み込みました(1ms)
+14:29:32 DefaultMover.tjs を読み込みました(1ms)
+14:29:32 MainWindow.tjs を読み込みました(13ms)
+14:29:32 スクリプトの読み込みに 38ms かかりました
+14:29:32 (info) Use Process HeadAlloc allocater for Bitmap
+14:29:32 KAGMainWindow のコンストラクタで 138ms かかりました
+14:29:32 SD_REQUEST loaded=1 error=
+14:29:32 SD_BOOT mode=correctness run=host-correctness-20261126-142930 base=01z02202501y00r00g00g00f00g01x00g02902b02802301y01w02d02c00g02d02c02e02402200e02802d02802601y00g02b00h00h00p00e02102802c02d00e02c02601u02502500e00i00g02b02e02700e01w02802b02b01y01w02d02701y02c02c00g01x02201u02000g02102802c02d00e01w02802b02b01y01w02d02701y02c02c00e00j00h00j00n00i00i00j00n00e00i00l00j00q00k00h00g
+14:29:32 AfterInit.tjs を読み込みました(27ms)
+
+14:29:32 (info) Total 414 file(s) found, 411 file(s) activated. (0ms)
+14:29:32 処理を開始します
+
+14:29:32 プラグインを読み込みました : wuvorbis.dll
+14:29:32 QLIE_PERF init_loaded=0
+
+
+14:29:32 QLIE_PERF abmp_start=9
+14:29:32 QLIE_PERF abmp_data_before=9
+14:29:32 QLIE_PERF abmp_data_loaded=11
+14:29:32 QLIE_PERF abmp_plugin_loaded=34
+14:29:32 QLIE_PERF abmp_loaded=35
+14:29:32 ButtonLayer.tjs を読み込みました(1ms)
+14:29:32 SysButtons: btn qsave size=88x27 pos=406,689 abs=1900000 visible=1 enabled=1 hitType=0 parent=1
+14:29:32 SysButtons: btn qload size=88x27 pos=496,689 abs=1900001 visible=1 enabled=1 hitType=0 parent=1
+14:29:32 SysButtons: btn back size=88x27 pos=586,689 abs=1900002 visible=1 enabled=1 hitType=0 parent=1
+14:29:32 SysButtons: btn save size=88x27 pos=676,689 abs=1900003 visible=1 enabled=1 hitType=0 parent=1
+14:29:32 SysButtons: btn load size=88x27 pos=766,689 abs=1900004 visible=1 enabled=1 hitType=0 parent=1
+14:29:32 SysButtons: btn config size=88x27 pos=856,689 abs=1900005 visible=1 enabled=1 hitType=0 parent=1
+14:29:32 SysButtons: btn skip size=88x27 pos=946,689 abs=1900006 visible=1 enabled=1 hitType=0 parent=1
+14:29:32 SysButtons: btn auto size=88x27 pos=1036,689 abs=1900007 visible=1 enabled=1 hitType=0 parent=1
+14:29:32 SysButtons: btn log size=88x27 pos=1126,689 abs=1900008 visible=1 enabled=1 hitType=0 parent=1
+14:29:40 QLIE_BOOT aux=1 qslots=1 ops=1 ready=Object err=
+14:29:40 QLIE_PERF reader_loaded=7746
+14:29:40 QLIE_PERF system_loaded=7933
+14:29:40 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs exists=1
+14:29:40 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs present=1 members=0/1
+14:29:40 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs exists=1
+14:29:40 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs present=1 members=1/1
+14:29:40 SD_CONSOLE_PROBE file_logging_supported=1 readback_len=75 start_log_called=1
+14:29:40 SD_IO schema=R007-io-probe-1 text_save=1 load_supported=1 text_load=1 roundtrip=1 enabled=1 error=
+14:29:40 SD_CKPT seq=1 stage=begin mode=correctness run=host-correctness-20261126-142930 ticks=17764781 done=0 total=2 phase=init
+14:29:40 SD_RUN_BEGIN mode=correctness run=host-correctness-20261126-142930 key=00i01v01y00j01y00p01y01z01u00m00i00k00k00i00p00l01x00h00n00o00i00m00m01z muted=1 memory_supported=0 renderStats_supported=0
+14:29:40 SD_CB_BEGIN cases=1 frames_expected=2
+14:29:40 SD_CASE_BEGIN case=c1-advance-t1-ec01 kind=advance frames=2
+14:29:40 SD_CKPT seq=3 stage=stage mode=correctness run=host-correctness-20261126-142930 ticks=17764793 done=0 total=2 phase=pair_begin sample=c1-advance-t1-ec01-00 idx=0 t=0
+14:29:40 ABMP_SHARD_BEGIN key=1be2e8efa5133184d067155f path=system/abmp-story00-1be2e8ef-0.tjs exists=1
+14:29:40 ABMP_SHARD_END key=1be2e8efa5133184d067155f path=system/abmp-story00-1be2e8ef-0.tjs present=1 members=0/6
+14:29:40 ABMP_SHARD_BEGIN key=1be2e8efa5133184d067155f path=system/abmp-story00-1be2e8ef-1.tjs exists=1
+14:29:40 ABMP_SHARD_END key=1be2e8efa5133184d067155f path=system/abmp-story00-1be2e8ef-1.tjs present=1 members=6/6
+
+14:29:40 (info) Total 414 file(s) found, 411 file(s) activated. (0ms)
+14:29:40 ABMP_SHARD_BEGIN key=1667d1381d436983ac061d6a path=system/abmp-story00-1667d138-0.tjs exists=1
+14:29:40 ABMP_SHARD_END key=1667d1381d436983ac061d6a path=system/abmp-story00-1667d138-0.tjs present=1 members=0/2
+14:29:40 ABMP_SHARD_BEGIN key=1667d1381d436983ac061d6a path=system/abmp-story00-1667d138-1.tjs exists=1
+14:29:40 ABMP_SHARD_END key=1667d1381d436983ac061d6a path=system/abmp-story00-1667d138-1.tjs present=1 members=2/2
+14:29:40 SD_CKPT seq=4 stage=stage mode=correctness run=host-correctness-20261126-142930 ticks=17764985 done=0 total=2 phase=pair_rendered sample=c1-advance-t1-ec01-00
+14:29:40 SD_CKPT seq=5 stage=stage mode=correctness run=host-correctness-20261126-142930 ticks=17765129 done=0 total=2 phase=pair_saved sample=c1-advance-t1-ec01-00 fmtA=png fmtB=png
+14:29:40 SD_CKPT seq=6 stage=stage mode=correctness run=host-correctness-20261126-142930 ticks=17765131 done=1 total=2 phase=frame_done sample=c1-advance-t1-ec01-00
+14:29:40 SD_CKPT seq=7 stage=stage mode=correctness run=host-correctness-20261126-142930 ticks=17765140 done=1 total=2 phase=pair_begin sample=c1-advance-t1-ec01-01 idx=1 t=16
+14:29:40 SD_CKPT seq=8 stage=stage mode=correctness run=host-correctness-20261126-142930 ticks=17765229 done=1 total=2 phase=pair_rendered sample=c1-advance-t1-ec01-01
+14:29:41 SD_CKPT seq=9 stage=stage mode=correctness run=host-correctness-20261126-142930 ticks=17765457 done=1 total=2 phase=pair_saved sample=c1-advance-t1-ec01-01 fmtA=png fmtB=png
+14:29:41 SD_CKPT seq=10 stage=stage mode=correctness run=host-correctness-20261126-142930 ticks=17765458 done=2 total=2 phase=frame_done sample=c1-advance-t1-ec01-01
+14:29:41 SD_CKPT seq=13 stage=finish mode=correctness run=host-correctness-20261126-142930 ticks=17765478 done=2 total=2 requested_ok=1 failed=0
+14:29:41 SD_CLEAN ok=1 errors=none planned=0 owners=0 temps=0 singles=0 muted=1
+14:29:41 SD_END ok=1 mode=correctness failed=0 error=none
+14:29:41 SD_CKPT seq=15 stage=exit mode=correctness run=host-correctness-20261126-142930 ticks=17765699 done=2 total=2 phase=exit ok=1

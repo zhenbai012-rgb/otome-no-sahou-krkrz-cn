@@ -1,0 +1,27 @@
+{
+  "ok": false,
+  "failures": [
+    "console/krkr.console.log missing"
+  ],
+  "synthetic": false,
+  "device_pass": false,
+  "runs": [
+    "20261126-135737"
+  ],
+  "excluded_runs": [
+    {
+      "run": "20261126-083831",
+      "classification": "excluded",
+      "reasons": [
+        "identity_build_mismatch",
+        "data_xp3_sha256_mismatch",
+        "version_code_mismatch",
+        "fixture_sha256_mismatch"
+      ]
+    }
+  ],
+  "format_ok": true,
+  "no_current_run": false,
+  "zip": "E:/app/uuyc/GameViewer/Download/TsukiOtome-ShutterDiag-R007-23127PN0CC.zip",
+  "complete": false
+}

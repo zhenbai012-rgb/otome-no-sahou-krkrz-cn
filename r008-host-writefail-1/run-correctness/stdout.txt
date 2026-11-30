@@ -1,0 +1,134 @@
+
+14:29:52 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+14:29:52 当前机器支持多点触控。
+
+
+
+
+
+14:29:52 (info) Total 0 file(s) found, 0 file(s) activated. (1ms)
+
+14:29:52 (info) Total 414 file(s) found, 411 file(s) activated. (0ms)
+14:29:52 Config.tjs を読み込みました(0ms)
+14:29:52 UpdateConfig.tjs を読み込みました(1ms)
+14:29:52 KAG System スクリプトを読み込んでいます...
+14:29:52 Utils.tjs を読み込みました(0ms)
+14:29:52 KAGLayer.tjs を読み込みました(2ms)
+14:29:52 HistoryLayer.tjs を読み込みました(2ms)
+14:29:52 BGM.tjs を読み込みました(2ms)
+14:29:52 SE.tjs を読み込みました(0ms)
+14:29:52 Movie.tjs を読み込みました(1ms)
+14:29:52 Conductor.tjs を読み込みました(1ms)
+14:29:52 AnimationLayer.tjs を読み込みました(2ms)
+14:29:52 GraphicLayer.tjs を読み込みました(2ms)
+14:29:52 MessageLayer.tjs を読み込みました(8ms)
+14:29:52 Menus.tjs を読み込みました(1ms)
+14:29:52 DefaultMover.tjs を読み込みました(1ms)
+14:29:52 MainWindow.tjs を読み込みました(13ms)
+14:29:52 スクリプトの読み込みに 36ms かかりました
+14:29:52 (info) Use Process HeadAlloc allocater for Bitmap
+14:29:52 KAGMainWindow のコンストラクタで 134ms かかりました
+14:29:52 SD_REQUEST loaded=1 error=
+14:29:52 SD_BOOT mode=correctness run=host-correctness-20261126-142950 base=01z02202501y00r00g00g00f00g01x00g02902b02802301y01w02d02c00g02d02c02e02402200e02802d02802601y00g02b00h00h00p00e02102802c02d00e02g02b02202d01y01z01u02202500e00i00g02b02e02700e01w02802b02b01y01w02d02701y02c02c00g01x02201u02000g02102802c02d00e01w02802b02b01y01w02d02701y02c02c00e00j00h00j00n00i00i00j00n00e00i00l00j00q00m00h00g
+14:29:52 AfterInit.tjs を読み込みました(25ms)
+
+14:29:52 (info) Total 414 file(s) found, 411 file(s) activated. (0ms)
+14:29:52 処理を開始します
+
+14:29:52 プラグインを読み込みました : wuvorbis.dll
+14:29:52 QLIE_PERF init_loaded=0
+
+
+14:29:52 QLIE_PERF abmp_start=9
+14:29:52 QLIE_PERF abmp_data_before=9
+14:29:52 QLIE_PERF abmp_data_loaded=10
+14:29:52 QLIE_PERF abmp_plugin_loaded=32
+14:29:52 QLIE_PERF abmp_loaded=32
+14:29:52 ButtonLayer.tjs を読み込みました(1ms)
+14:29:52 SysButtons: btn qsave size=88x27 pos=406,689 abs=1900000 visible=1 enabled=1 hitType=0 parent=1
+14:29:52 SysButtons: btn qload size=88x27 pos=496,689 abs=1900001 visible=1 enabled=1 hitType=0 parent=1
+14:29:52 SysButtons: btn back size=88x27 pos=586,689 abs=1900002 visible=1 enabled=1 hitType=0 parent=1
+14:29:52 SysButtons: btn save size=88x27 pos=676,689 abs=1900003 visible=1 enabled=1 hitType=0 parent=1
+14:29:52 SysButtons: btn load size=88x27 pos=766,689 abs=1900004 visible=1 enabled=1 hitType=0 parent=1
+14:29:52 SysButtons: btn config size=88x27 pos=856,689 abs=1900005 visible=1 enabled=1 hitType=0 parent=1
+14:29:52 SysButtons: btn skip size=88x27 pos=946,689 abs=1900006 visible=1 enabled=1 hitType=0 parent=1
+14:29:52 SysButtons: btn auto size=88x27 pos=1036,689 abs=1900007 visible=1 enabled=1 hitType=0 parent=1
+14:29:52 SysButtons: btn log size=88x27 pos=1126,689 abs=1900008 visible=1 enabled=1 hitType=0 parent=1
+14:30:00 QLIE_BOOT aux=1 qslots=1 ops=1 ready=Object err=
+14:30:00 QLIE_PERF reader_loaded=7710
+14:30:00 QLIE_PERF system_loaded=7908
+14:30:00 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs exists=1
+14:30:00 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs present=1 members=0/1
+14:30:00 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs exists=1
+14:30:00 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs present=1 members=1/1
+14:30:00 SD_CONSOLE_PROBE file_logging_supported=1 readback_len=79 start_log_called=1
+14:30:00 SD_IO schema=R007-io-probe-1 text_save=1 load_supported=1 text_load=1 roundtrip=1 enabled=1 error=
+14:30:00 SD_CKPT seq=1 stage=begin mode=correctness run=host-correctness-20261126-142950 ticks=17784782 done=0 total=2 phase=init
+14:30:00 SD_RUN_BEGIN mode=correctness run=host-correctness-20261126-142950 key=00i01v01y00j01y00p01y01z01u00m00i00k00k00i00p00l01x00h00n00o00i00m00m01z muted=1 memory_supported=0 renderStats_supported=0
+14:30:00 SD_CB_BEGIN cases=1 frames_expected=2
+14:30:00 SD_CASE_BEGIN case=c1-advance-t1-ec01 kind=advance frames=2
+14:30:00 SD_CKPT seq=3 stage=stage mode=correctness run=host-correctness-20261126-142950 ticks=17784797 done=0 total=2 phase=pair_begin sample=c1-advance-t1-ec01-00 idx=0 t=0
+14:30:00 ABMP_SHARD_BEGIN key=1be2e8efa5133184d067155f path=system/abmp-story00-1be2e8ef-0.tjs exists=1
+14:30:00 ABMP_SHARD_END key=1be2e8efa5133184d067155f path=system/abmp-story00-1be2e8ef-0.tjs present=1 members=0/6
+14:30:00 ABMP_SHARD_BEGIN key=1be2e8efa5133184d067155f path=system/abmp-story00-1be2e8ef-1.tjs exists=1
+14:30:00 ABMP_SHARD_END key=1be2e8efa5133184d067155f path=system/abmp-story00-1be2e8ef-1.tjs present=1 members=6/6
+
+14:30:00 (info) Total 414 file(s) found, 411 file(s) activated. (0ms)
+14:30:00 ABMP_SHARD_BEGIN key=1667d1381d436983ac061d6a path=system/abmp-story00-1667d138-0.tjs exists=1
+14:30:00 ABMP_SHARD_END key=1667d1381d436983ac061d6a path=system/abmp-story00-1667d138-0.tjs present=1 members=0/2
+14:30:00 ABMP_SHARD_BEGIN key=1667d1381d436983ac061d6a path=system/abmp-story00-1667d138-1.tjs exists=1
+14:30:00 ABMP_SHARD_END key=1667d1381d436983ac061d6a path=system/abmp-story00-1667d138-1.tjs present=1 members=2/2
+14:30:00 SD_CKPT seq=4 stage=stage mode=correctness run=host-correctness-20261126-142950 ticks=17784988 done=0 total=2 phase=pair_rendered sample=c1-advance-t1-ec01-00
+14:30:00 SD_CKPT seq=5 stage=stage mode=correctness run=host-correctness-20261126-142950 ticks=17785133 done=0 total=2 phase=pair_saved sample=c1-advance-t1-ec01-00 fmtA=png fmtB=png
+14:30:00 ==== An exception occured at afterinit.tjs(132)[(function expression) (anonymous)], VM ip = 54 ====
+14:30:00 -- Disassembled VM code --
+14:30:00 #(132)         a.save(target);
+14:30:00 00000054 calld %0, %-5.*5(%-4)	// *5 = (string)"save"
+14:30:00 -- Register dump --
+14:30:00 %-6=(int)11  %-5=(object)(object 0x0DB4AD50:0x0DB4AD50)
+14:30:00 %-4=(string)"file://./d/projects/tsuki-otome/r008-host-writefail-1/run-correctness/diag/host-correctness-20261126-142950/result.trace.txt"
+14:30:00 %-3=(object)(object 0x0DB3AB58:0x0DB3AB58)  %-2=(object)(object 0x001AE5B4:0x00000000)
+14:30:00 %-1=(object)(object 0x06FCB080:0x06FCB080)  %0=(void)  %1=(int)11
+14:30:00 %2=(string)"SD_PARTIAL schema=R007-result-1 lines=11"  %3=(int)0
+14:30:00 %4=(object)(object 0x09A34398:0x09A34398)
+14:30:00 ---------------------------------------------------------------------------------------------------
+14:30:00 SD_TEXT_FAIL path=file://./d/projects/tsuki-otome/r008-host-writefail-1/run-correctness/diag/host-correctness-20261126-142950/result.trace.txt error=(object 0x0DB45660:0x0DB45660)
+14:30:00 SD_IO_FALLBACK base=file://./d/projects/tsuki-otome/r008-host-writefail-1/run-correctness/diag/host-correctness-20261126-142950/result.trace
+14:30:00 ==== An exception occured at afterinit.tjs(168)[(function expression) (anonymous)], VM ip = 458 ====
+14:30:00 -- Disassembled VM code --
+14:30:00 #(168)     try { l.saveLayerImage(target, "bmp32"); }
+14:30:00 00000452 entry 000000468, %1
+14:30:00 00000455 const %1, *29	// *29 = (string)"bmp32"
+14:30:00 00000458 calld %0, %-8.*30(%-4, %1)	// *30 = (string)"saveLayerImage"
+14:30:00 -- Register dump --
+14:30:00 %-14=(int)36  %-13=(int)46  %-12=(int)37  %-11=(int)2496  %-10=(int)64  %-9=(int)1
+14:30:00 %-8=(object)(object 0x0DB47540:0x0DB47540)  %-7=(real)4  %-6=(int)256  %-5=(int)2496
+14:30:00 %-4=(string)"file://./d/projects/tsuki-otome/r008-host-writefail-1/run-correctness/diag/host-correctness-20261126-142950/result.trace.bmp"
+14:30:00 %-3=(string)"SD_RESULT schema=R008-host-proto-1-small mode=correctness run=host-correctness-20261126-142950 app=org.tsukiotome.shutterdiag version=R008-0.1 version_code=5005 build=R008-HOST-20261126-142950 canvas=1280x720 abi=host-x86_64|SD_INPUT fixture_sha256=59d6a65afa91550225104982fa07741006e6de062b7b9b3253dea178a497e7b2 production_sha256=0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5 runtime_production_sha256=0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5 engine_sha25...
+14:30:00 %-2=(object)(object 0x001AE5B4:0x00000000)  %-1=(object)(object 0x06FCB080:0x06FCB080)  %0=(void)
+14:30:00 %1=(string)"bmp32"  %2=(int)3  %3=(int)4280626724  %4=(int)2424832  %5=(int)16  %6=(int)11776
+14:30:00 %7=(int)8  %8=(int)36  %9=(real)4
+14:30:00 ----------------------------------------------------------------------------------------------------
+14:30:00 SD_FAIL result_write
+14:30:00 SD_CKPT seq=6 stage=finish mode=correctness run=host-correctness-20261126-142950 ticks=17785136 done=1 total=2 requested_ok=0 failed=1
+14:30:00 SD_CLEAN ok=0 errors=file:file://./d/projects/tsuki-otome/r008-host-writefail-1/run-correctness/diag/host-correctness-20261126-142950/result.trace.bmp:(object 0x0DB48240:0x0DB48240) planned=0 owners=0 temps=0 singles=0 muted=1
+14:30:00 ==== An exception occured at afterinit.tjs(168)[(function expression) (anonymous)], VM ip = 458 ====
+14:30:00 -- Disassembled VM code --
+14:30:00 #(168)     try { l.saveLayerImage(target, "bmp32"); }
+14:30:00 00000452 entry 000000468, %1
+14:30:00 00000455 const %1, *29	// *29 = (string)"bmp32"
+14:30:00 00000458 calld %0, %-8.*30(%-4, %1)	// *30 = (string)"saveLayerImage"
+14:30:00 -- Register dump --
+14:30:00 %-14=(int)0  %-13=(int)36  %-12=(int)46  %-11=(int)3090  %-10=(int)6  %-9=(int)1
+14:30:00 %-8=(object)(object 0x0DB44758:0x0DB44758)  %-7=(real)5  %-6=(int)256  %-5=(int)3089
+14:30:00 %-4=(string)"file://./d/projects/tsuki-otome/r008-host-writefail-1/run-correctness/diag/host-correctness-20261126-142950/result.trace.bmp"
+14:30:00 %-3=(string)"SD_RESULT schema=R008-host-proto-1-small mode=correctness run=host-correctness-20261126-142950 app=org.tsukiotome.shutterdiag version=R008-0.1 version_code=5005 build=R008-HOST-20261126-142950 canvas=1280x720 abi=host-x86_64|SD_INPUT fixture_sha256=59d6a65afa91550225104982fa07741006e6de062b7b9b3253dea178a497e7b2 production_sha256=0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5 runtime_production_sha256=0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5 engine_sha25...
+14:30:00 %-2=(object)(object 0x001AE16C:0x00000000)  %-1=(object)(object 0x06FCB080:0x06FCB080)  %0=(void)
+14:30:00 %1=(string)"bmp32"  %2=(int)3  %3=(int)4281213952  %4=(int)3014656  %5=(int)16  %6=(int)9216
+14:30:00 %7=(int)8  %8=(int)36  %9=(real)5
+14:30:00 ----------------------------------------------------------------------------------------------------
+14:30:00 SD_FAIL result_write
+14:30:00 SD_END ok=0 mode=correctness failed=1 error=none
+14:30:01 SD_CKPT seq=8 stage=exit mode=correctness run=host-correctness-20261126-142950 ticks=17785443 done=1 total=2 phase=exit ok=0

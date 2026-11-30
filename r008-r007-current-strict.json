@@ -1,0 +1,100 @@
+{
+  "ok": false,
+  "content_ok": false,
+  "strict": true,
+  "complete": false,
+  "device_pass": false,
+  "failures": [
+    "console: missing complete console log"
+  ],
+  "mode": "correctness",
+  "frames": 62,
+  "traces": 62,
+  "image_pairs": 62,
+  "diff_frames": 0,
+  "controls": 6,
+  "content_frames": 62,
+  "distinct_images": 39,
+  "planned_a": 0,
+  "planned_b": 81,
+  "trace_counts": {
+    "nodes": 8298,
+    "clocks": 124,
+    "events": 46,
+    "sounds": 22
+  },
+  "console": {
+    "present": false
+  },
+  "console_probe": {},
+  "process": {
+    "present": true,
+    "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737\\process.json",
+    "exit_code": 0,
+    "timed_out": false,
+    "state": "known",
+    "raw": {
+      "schema": "R007-device-process-1",
+      "run": "20261126-135737",
+      "source": "ApplicationExitInfo",
+      "observed": true,
+      "exit_code": 0,
+      "reason": "EXIT_SELF",
+      "reason_code": 1,
+      "status": 0,
+      "timestamp_ms": 1795672781423,
+      "exit_self": true
+    }
+  },
+  "checkpoint": {
+    "present": true,
+    "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737\\progress.txt",
+    "count": 264,
+    "last": {
+      "seq": "264",
+      "stage": "exit",
+      "mode": "correctness",
+      "run": "20261126-135737",
+      "ticks": "123148",
+      "done": "62",
+      "total": "62"
+    },
+    "final_stage": "exit"
+  },
+  "io": {
+    "present": true,
+    "path": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737\\io-roundtrip.txt",
+    "bytes": 6078,
+    "sha256": "0d29afcb477ce5ce244ed64cf28194a0e7ed96a18f311c896a651ffd25c2ddfe",
+    "lines": 5,
+    "load_supported": "1",
+    "roundtrip": "1"
+  },
+  "platform": {
+    "platform": "android",
+    "openGLES": "320",
+    "os_enc": "01902202702e02h00100n00f00i00f00i00k00p00e01u02701x02b02802201x00i00l00e00i00i00e02000h01w00k01x00m00m00q01v01w01x00p00m00e01u01v00i00l00m00j00q00l00j00j",
+    "os_len": "51",
+    "processors": "8",
+    "exe_bits": "64",
+    "os_text": "Linux 6.1.138-android14-11-g0c3d559bcd85-ab14529422",
+    "legacy": "0"
+  },
+  "schema": "R007-android-1",
+  "summary": {
+    "ok": "1",
+    "mode": "correctness",
+    "failed": "0",
+    "error": "none"
+  },
+  "last_checkpoint": {
+    "seq": "264",
+    "stage": "exit",
+    "mode": "correctness",
+    "run": "20261126-135737",
+    "ticks": "123148",
+    "done": "62",
+    "total": "62"
+  },
+  "run": "D:\\Dev\\TsukiAndroid\\shutter-android-diagnostic\\device-imports\\R007-return-xiaomi14-20261126\\runs\\20261126-135737"
+}

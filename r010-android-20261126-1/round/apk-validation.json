@@ -1,0 +1,153 @@
+{
+  "apk": "D:\\Projects\\tsuki-otome\\r010-android-20261126-1\\project\\app\\build\\outputs\\apk\\debug\\app-debug.apk",
+  "bytes": 136636911,
+  "sha256": "3c57d91739717836dabd4f7ba6b6ad6c32f5885d0431325604b9a0cadee16c40",
+  "badging_head": "package: name='org.tsukiotome.shutterprof' versionCode='5006' versionName='R010-0.1' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'\nminSdkVersion:'29'\ntargetSdkVersion:'36'\nuses-permission: name='android.permission.VIBRATE'\nuses-permission: name='android.permission.WAKE_LOCK'\nuses-permission: name='android.permission.FOREGROUND_SERVICE'\nuses-permission: name='android.permission.FOREGROUND_SERVICE_DATA_SYNC'\nuses-permission: name='android.permission.ACCESS_NETWORK_STATE'\nuses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'\nuses-permission: name='org.tsukiotome.shutterprof.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'\napplication-label:'近月·合页诊断'\napplication-label-af:'近月·合页诊断'",
+  "package": "org.tsukiotome.shutterprof",
+  "version_code": 5006,
+  "version_name": "R010-0.1",
+  "target_sdk": 36,
+  "native_code": "arm64-v8a",
+  "launchable": "jp.wamsoft.krkrz.shutterdiag.ShutterDiagActivity",
+  "zip_entries": 887,
+  "has_data_xp3": true,
+  "has_identity": true,
+  "has_console_engine": true,
+  "console_engine_file_logging_supported": false,
+  "console_engine_stubs": {
+    "TVPStartLogToFile": true,
+    "TVPSetLogLocation": true,
+    "TVPOnError": true
+  },
+  "console_engine_ok": true,
+  "libs": [
+    "lib/arm64-v8a/libSDL3.so",
+    "lib/arm64-v8a/libc++_shared.so",
+    "lib/arm64-v8a/libkrkrz.so"
+  ],
+  "x86_entries": [],
+  "data_xp3_entry": {
+    "file_size": 98506548,
+    "compress_size": 98506548,
+    "compress_type": 0
+  },
+  "data_xp3_actual_sha256": "3d978f9bde93b6df7dec4220040832b21ba46b1f4681e140ad907a19c86bc7af",
+  "data_identity_ok": true,
+  "after_init_present": true,
+  "fixture_embedded": true,
+  "fixture_identity_ok": true,
+  "native_identity_ok": true,
+  "zip64_marker": false,
+  "top_level_bytes": {
+    "META-INF": 994,
+    "classes.dex": 10957748,
+    "classes10.dex": 91868,
+    "classes2.dex": 496636,
+    "classes3.dex": 57692,
+    "classes4.dex": 2776,
+    "classes5.dex": 3744,
+    "classes6.dex": 19616,
+    "classes7.dex": 724,
+    "classes8.dex": 9052,
+    "classes9.dex": 62908,
+    "lib": 19458072,
+    "assets": 105967922,
+    "AndroidManifest.xml": 15724,
+    "res": 596210,
+    "resources.arsc": 1000580,
+    "DebugProbesKt.bin": 1738,
+    "asset-delivery.properties": 64,
+    "core-common.properties": 58,
+    "kotlin": 51125,
+    "play-services-basement.properties": 82,
+    "play-services-tasks.properties": 76
+  },
+  "zipalign_16k_exit": 0,
+  "zipalign_16k_stdout": "",
+  "apksigner_exit": 0,
+  "apksigner_stdout": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: CN=R005 Shutter Diagnostic, O=TsukiOtome, C=CN\nSigner #1 certificate SHA-256 digest: e9b1d0816b7f2aca6946937f59028f6bf7a70d282657d357334882cdc61a9c1b\nSigner #1 certificate SHA-1 digest: 4bcfeabfe09692f6e23f0726a66ead0f1d7e7435\nSigner #1 certificate MD5 digest: d2af2271ef255a94dabbd0a581726b95\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: 49e5bb616ef72e5b39c584aae6aa93cd449bfdcfebd1ab79ba1532821fce3014\nSigner #1 public key SHA-1 digest: d6fe5662f34a884eeaea673999e7587b112526bf\nSigner #1 public key MD5 digest: 36c560af41aec186d4d9f2bba6201de9",
+  "elf": {
+    "libc++_shared.so": {
+      "load_align": [
+        "0x4000",
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_16k": true,
+      "bytes": 1253544,
+      "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+    },
+    "libkrkrz.so": {
+      "load_align": [
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_16k": true,
+      "bytes": 15845888,
+      "sha256": "f8299bff591f02b4d1c6e5fe51619985bbd429df591b8f3c9fe7737b3759feac"
+    },
+    "libSDL3.so": {
+      "load_align": [
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_16k": true,
+      "bytes": 2358640,
+      "sha256": "d7a17c375adcb71818210581b885f59832d5f95b663aa7a7d493484a00a94753"
+    }
+  },
+  "expected_package": "org.tsukiotome.shutterprof",
+  "package_ok": true,
+  "version_ok": true,
+  "target_ok": true,
+  "cert_ok": true,
+  "v2_ok": true,
+  "abi_ok": true,
+  "alignment_ok": true,
+  "profile_identity_ok": true,
+  "ok": true,
+  "formal_before": {
+    "D:\\Dev\\TsukiAndroid\\probe\\app-config.json": {
+      "exists": true,
+      "bytes": 1100,
+      "mtime": 1795603751.4031498,
+      "sha256": "8eaa7d1e0931ae48b1e50e0dd222823752c915b83723c1a89ecc11e8eba715dd"
+    },
+    "D:\\Dev\\TsukiAndroid\\krkrz_android\\app-config.json": {
+      "exists": true,
+      "bytes": 2277,
+      "mtime": 1794493478.3236198,
+      "sha256": "10eeaf378e68315f9ae8f9cce6f27f277a3688b6a189da4430d35bbd8d21cb8c"
+    },
+    "D:\\Game\\TsukiOtome_Android_Full\\0.3.0-integrated\\TsukiOtome-Android-0.3.0-Full.apk": {
+      "exists": true,
+      "bytes": 4251902713,
+      "mtime": 1795621428.1284976,
+      "sha256": null
+    }
+  },
+  "formal_after": {
+    "D:\\Dev\\TsukiAndroid\\probe\\app-config.json": {
+      "exists": true,
+      "bytes": 1100,
+      "mtime": 1795603751.4031498,
+      "sha256": "8eaa7d1e0931ae48b1e50e0dd222823752c915b83723c1a89ecc11e8eba715dd"
+    },
+    "D:\\Dev\\TsukiAndroid\\krkrz_android\\app-config.json": {
+      "exists": true,
+      "bytes": 2277,
+      "mtime": 1794493478.3236198,
+      "sha256": "10eeaf378e68315f9ae8f9cce6f27f277a3688b6a189da4430d35bbd8d21cb8c"
+    },
+    "D:\\Game\\TsukiOtome_Android_Full\\0.3.0-integrated\\TsukiOtome-Android-0.3.0-Full.apk": {
+      "exists": true,
+      "bytes": 4251902713,
+      "mtime": 1795621428.1284976,
+      "sha256": null
+    }
+  },
+  "formal_untouched": true
+}

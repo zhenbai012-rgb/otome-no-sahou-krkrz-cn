@@ -1,0 +1,172 @@
+{
+  "schema": "R008-diagnostic-1",
+  "app_id": "org.tsukiotome.shutterdiag",
+  "version_name": "R008-0.1",
+  "version_code": 5005,
+  "target_sdk": 36,
+  "min_sdk": 29,
+  "abi": "host-x86_64",
+  "canvas": "1280x720",
+  "build_id": "R008-HOST-20261126-142930",
+  "built_at": "2026-11-26T14:29:31+08:00",
+  "host_platform": "host",
+  "fixture_sha256": "59d6a65afa91550225104982fa07741006e6de062b7b9b3253dea178a497e7b2",
+  "source": {
+    "fixture": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\android\\probe\\shutter_android_fixture.tjs",
+    "fixture_sha256": "59d6a65afa91550225104982fa07741006e6de062b7b9b3253dea178a497e7b2",
+    "production_module": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\krkr\\system\\qlie_abmp.ks",
+    "production_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "runtime_production": "D:\\Projects\\tsuki-otome\\tsuki-krkr-audit\\runtime\\run\\data\\system\\qlie_abmp.ks",
+    "runtime_production_sha256": "0cf64c6f80e492ea712de548a63952d642f8fd67c664ad48631c8139569666a5",
+    "production_default_planned": false
+  },
+  "tables": {
+    "T1": {
+      "seed": "0x5a17e001",
+      "count": 1024,
+      "sha256": "5609ed64c057f1280b9eac5da4d6003d675f1089e1b98bae14079acf71e24610"
+    },
+    "T2": {
+      "seed": "0x5a17e002",
+      "count": 1024,
+      "sha256": "0cee46e76dc0625922588d54203ed7c82b8f89af5718655f5eea6e67b0658d96"
+    }
+  },
+  "images": {
+    "A": {
+      "storage": "dpng_fixed/data2/画像/bg/ec01.png",
+      "sha256": "c1e923fcd21ff5ab6e1513593e688007512736a31b85c8aabf26de76cb4f4edd"
+    },
+    "B": {
+      "storage": "dpng_fixed/data12/画像/bg/乙女理論_アイキャッチ.png",
+      "sha256": "6fc8562f64ba6cd1b2bf8835d1ea53621788ea7fe7ad9ce4a6194ceec5728302"
+    }
+  },
+  "native": {
+    "libkrkrz.so": {
+      "sha256": "9228f50103b2a7bf95c241bef945fa254750840fd1ce4d4ff0b9a5078724175f"
+    }
+  },
+  "benchmark": {
+    "plan": [
+      {
+        "phase": "warmup",
+        "pass": 0,
+        "path": "A",
+        "seq": 0,
+        "duration": 3000
+      },
+      {
+        "phase": "warmup",
+        "pass": 0,
+        "path": "B",
+        "seq": 1,
+        "duration": 3000
+      },
+      {
+        "phase": "drift",
+        "pass": 0,
+        "path": "A",
+        "seq": 2,
+        "duration": 1000
+      },
+      {
+        "phase": "formal",
+        "pass": 1,
+        "path": "A",
+        "seq": 3,
+        "duration": 3000
+      },
+      {
+        "phase": "formal",
+        "pass": 2,
+        "path": "B",
+        "seq": 4,
+        "duration": 3000
+      },
+      {
+        "phase": "formal",
+        "pass": 3,
+        "path": "B",
+        "seq": 5,
+        "duration": 3000
+      },
+      {
+        "phase": "formal",
+        "pass": 4,
+        "path": "A",
+        "seq": 6,
+        "duration": 3000
+      },
+      {
+        "phase": "formal",
+        "pass": 5,
+        "path": "A",
+        "seq": 7,
+        "duration": 3000
+      },
+      {
+        "phase": "formal",
+        "pass": 6,
+        "path": "B",
+        "seq": 8,
+        "duration": 3000
+      },
+      {
+        "phase": "formal",
+        "pass": 7,
+        "path": "B",
+        "seq": 9,
+        "duration": 3000
+      },
+      {
+        "phase": "formal",
+        "pass": 8,
+        "path": "A",
+        "seq": 10,
+        "duration": 3000
+      },
+      {
+        "phase": "drift",
+        "pass": 1,
+        "path": "A",
+        "seq": 11,
+        "duration": 1000
+      }
+    ],
+    "duration_ms": 3000,
+    "drift_ms": 1000
+  },
+  "correctness": {
+    "cases": 1,
+    "frames": 2
+  },
+  "expected_media": [
+    "data2/画像/motion/シャッター縦.b",
+    "data2/画像/motion/シャッター縦__1.png",
+    "data2/画像/motion/シャッター縦__2.png",
+    "data2/画像/motion/シャッター縦__3.jpg",
+    "dpng_fixed/data12/画像/bg/乙女理論_アイキャッチ.png",
+    "dpng_fixed/data2/画像/bg/ec01.png",
+    "image/qabmp/7cf19134902a5a0ab5ea0c810a236544826474364bab50a8b0565fd60245c51d.png",
+    "image/qabmp/af596dff9f978c5ab649458c56553f6a4138e5b58f0b0839a970518b367a118c.png",
+    "image/qabmp/c9a68f7daba4cc8bc7aba50cd3c7cebbbd658c2254236ed068aac141890d279e.png",
+    "image/qabmp/d8526dbd9a4712d2b20e93c32725672837740642f02619f993fd14df09d87ad1.png",
+    "image/qabmp/ed04509511070a6372ba3cd4449387696d6a976facfe017fa2e407739c7123a3.png",
+    "sound/qabmp/0cd6c5f8d16df6923804458c48d7c7bababe71650060e9dbbfc5bc30fc25b9b8.ogg"
+  ],
+  "device_result": "awaiting_device",
+  "android_pass_claimed": false,
+  "data_xp3_sha256": "0c3069739dc379a611d415d9f67328ada3a5f5376ddbe07265ef8150ceacb33a",
+  "data_xp3_bytes": 105892130,
+  "data_xp3_file_count": 761,
+  "console_engine": {
+    "schema": "R008-console-engine-probe-1",
+    "platform": "host",
+    "file_logging_supported": true,
+    "reason": "Windows host uses LogCore (TVP_USE_LOGCORE on); krkr.console.log is a real file",
+    "source": {
+      "log_impl": "D:\\Dev\\TsukiAndroid\\krkrz_dev\\src\\core\\common\\utils\\LogCore.cpp"
+    }
+  }
+}

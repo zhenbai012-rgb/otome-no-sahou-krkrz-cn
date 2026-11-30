@@ -1,0 +1,13 @@
+{
+  "round": "R008-host-small-1",
+  "work": "D:\\Projects\\tsuki-otome\\r008-host-small-1",
+  "run": "D:\\Projects\\tsuki-otome\\r008-host-small-1\\run-correctness\\diag\\host-correctness-20261126-142930",
+  "mode": "correctness",
+  "small": true,
+  "inject": "none",
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_ms": 9773,
+  "data_xp3_sha256": "0c3069739dc379a611d415d9f67328ada3a5f5376ddbe07265ef8150ceacb33a",
+  "identity": "D:\\Projects\\tsuki-otome\\r008-host-small-1\\diag-identity.json"
+}

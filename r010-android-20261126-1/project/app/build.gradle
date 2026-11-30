@@ -1,0 +1,85 @@
+plugins {
+    id 'com.android.application' version '9.1.1'
+}
+
+// Standalone diagnostic project. It reuses the exact prebuilt arm64 native
+// libraries and the upstream Java/resource layer; it does not configure
+// externalNativeBuild, so building this APK never recompiles native code.
+def upstream = new File('D:/Dev/TsukiAndroid/krkrz_android')
+
+android {
+    namespace 'jp.wamsoft.krkrz'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'org.tsukiotome.shutterprof'
+        minSdk 29
+        targetSdk 36
+        versionCode 5006
+        versionName 'R010-0.1'
+        ndk { abiFilters 'arm64-v8a' }
+    }
+
+    sourceSets {
+        main {
+            java.srcDirs = [
+                    new File(upstream, 'app/src/main/java'),
+                    new File(upstream, 'app/src/nogames/java'),
+                    file('src/main/java')
+            ]
+            res.srcDirs = [
+                    new File(upstream, 'app/src/main/res'),
+                    file('src/main/res')
+            ]
+            manifest.srcFile 'src/main/AndroidManifest.xml'
+            jniLibs.srcDirs = ['src/main/jniLibs']
+            assets.srcDirs = ['src/main/assets']
+        }
+    }
+
+    signingConfigs {
+        // Throwaway project-local diagnostic key. It never replaces or updates
+        // the formal game signature and does not touch ~/.android.
+        debug {
+            storeFile file('../diag-debug.jks')
+            storePassword 'shutterdiag'
+            keyAlias 'shutterdiag'
+            keyPassword 'shutterdiag'
+        }
+    }
+
+    buildTypes {
+        debug {
+            debuggable true
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    packaging {
+        jniLibs {
+            useLegacyPackaging = false
+        }
+    }
+
+    androidResources {
+        noCompress += ['xp3']
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.10.0'
+    implementation 'com.google.android.play:asset-delivery:2.3.0'
+    implementation files(new File(upstream, 'app/libs/SDL3-3.4.4.aar'))
+}

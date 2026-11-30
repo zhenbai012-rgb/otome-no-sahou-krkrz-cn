@@ -1,0 +1,849 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -234,6 +234,11 @@
+ # Switch 等で他コアが使われずメインだけ詰まる現象の調査用。
+ # OFF (デフォルト): カウンタ操作が完全に消えるので実 build に影響なし。
+ option(KRKRZ_DRAW_STATS "collect DrawThreadPool usage stats (atomic counters)" OFF)
++
++# R010 diagnostic-only QLIE per-op raster/emit probe (six native operations,
++# emit/emitQuad attribution, relative ns clock). Default OFF: the production
++# source has no timing code in the render path unless this flag is defined.
++option(KRKRZ_QLIE_PROBE "enable the R010 QLIE raster/emit diagnostic probe" OFF)
+ 
+ # SDL3 内部の malloc/calloc/realloc/free を SDL_SetMemoryFunctions で
+ # 本体側に redirect し GlobalAllocStats の Sdl collector に集計する機能。
+@@ -523,6 +528,10 @@
+ 
+ if (KRKRZ_DRAW_STATS)
+ list(APPEND KRKRZ_DEFINES KRKRZ_DRAW_STATS)
++endif()
++
++if (KRKRZ_QLIE_PROBE)
++list(APPEND KRKRZ_DEFINES KRKRZ_QLIE_PROBE)
+ endif()
+ 
+ if (KRKRZ_SDLMEMORY_STAT)
+diff --git a/common/base/SystemIntf.cpp b/common/base/SystemIntf.cpp
+--- a/common/base/SystemIntf.cpp
++++ b/common/base/SystemIntf.cpp
+@@ -976,18 +976,54 @@
+ 		if (result) {
+ 			TVPTexUploadStats s;
+ 			TVPGetTexUploadStats(s);
++			TVPRenderStatsSnapshot rs;
++			TVPGetRenderStats(rs);
+ 			iTJSDispatch2 * dic = TJSCreateDictionaryObject();
+ 			auto put = [dic](const tjs_char * name, tjs_uint64 v) {
+ 				tjs_int64 sv = (tjs_int64)v;
+ 				tTJSVariant tmp(sv);
+ 				dic->PropSet(TJS_MEMBERENSURE, name, NULL, &tmp, dic);
+ 			};
+-			// 転送 1 回 = dirty 矩形 1 個。 frames は転送フェーズの実行回数
+-			// (≒ 画面更新フレーム数) で、 更新の無いフレームは含まれない。
++			auto puts = [dic](const tjs_char * name, const tjs_char * v) {
++				tTJSVariant tmp(v);
++				dic->PropSet(TJS_MEMBERENSURE, name, NULL, &tmp, dic);
++			};
++			// R008-compatible always-on transfer counters (µs / calls / bytes).
+ 			put(TJS_W("texUploadUs"),    s.upload_ns / 1000);
+ 			put(TJS_W("texUploads"),     s.upload_count);
+ 			put(TJS_W("texUploadBytes"), s.upload_bytes);
+ 			put(TJS_W("frames"),         s.frame_count);
++			put(TJS_W("uploadSupported"), 1);
++			puts(TJS_W("schema"), TJS_W("R010-render-stats-1"));
++			put(TJS_W("version"), 1);
++			puts(TJS_W("unit"), TJS_W("ns"));
++#ifdef KRKRZ_DRAW_STATS
++			// R010: the same 17 detailed counters already collected in
++			// TVPRenderStatsSnapshot, exposed cumulatively in nanoseconds.
++			put(TJS_W("supported"), 1);
++			put(TJS_W("texUpdateNs"),       rs.tex_update_ns);
++			put(TJS_W("texRenderNs"),       rs.tex_render_ns);
++			put(TJS_W("texBytes"),          rs.tex_bytes);
++			put(TJS_W("texRects"),          rs.tex_rect_count);
++			put(TJS_W("texRenderFrames"),   rs.frame_count);
++			put(TJS_W("showClearNs"),       rs.show_clear_ns);
++			put(TJS_W("showTexNs"),         rs.show_tex_ns);
++			put(TJS_W("showOverlayNs"),     rs.show_overlay_ns);
++			put(TJS_W("showPresentNs"),     rs.show_present_ns);
++			put(TJS_W("frameUpdateNs"),     rs.frame_update_ns);
++			put(TJS_W("frameShowNs"),       rs.frame_show_ns);
++			put(TJS_W("frameDispatchNs"),   rs.frame_dispatch_ns);
++			put(TJS_W("layerCmpWns"),       rs.layer_complete_window_ns);
++			put(TJS_W("layerCmpNs"),        rs.layer_complete_ns);
++			put(TJS_W("layerDrawNs"),       rs.layer_draw_ns);
++			put(TJS_W("layerBefNs"),        rs.layer_before_completion_ns);
++			put(TJS_W("layerAftNs"),        rs.layer_after_completion_ns);
++			put(TJS_W("snapshotTickMs"),    rs.snapshot_tick_ms);
++#else
++			// Do not report zeroes as if the detailed counters were free: the
++			// consumer must treat supported=0 as "not measured".
++			put(TJS_W("supported"), 0);
++#endif
+ 			*result = tTJSVariant(dic, dic);
+ 			dic->Release();
+ 		}
+@@ -1002,10 +1038,160 @@
+ TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/renderStatsReset)
+ {
+ 	TVPResetTexUploadStats();
++	TVPResetRenderStats();
+ 	if (result) *result = 1;
+ 	return TJS_S_OK;
+ }
+ TJS_END_NATIVE_METHOD_DECL(/*func. name*/renderStatsReset)
++//----------------------------------------------------------------------
++// getProfilerTick(): relative monotonic ns since the first call (int64 exact in
++// a TJS double for ~104 days). Only differences are meaningful.
++TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/getProfilerTick)
++{
++	if (result) *result = (tjs_int64)TVPGetProfilerTickNs();
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(/*func. name*/getProfilerTick)
++//----------------------------------------------------------------------
++// R010 diagnostic-only QLIE probe control. With KRKRZ_QLIE_PROBE undefined the
++// methods report -1/0 and the stats property reports supported=0; zeroes are
++// never reported as a valid measurement.
++TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/qlieProbeBegin)
++{
++#ifdef KRKRZ_QLIE_PROBE
++	if (result) *result = (tjs_int64)TVPQLieProbeBegin();
++#else
++	if (result) *result = (tjs_int64)-1;
++#endif
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(/*func. name*/qlieProbeBegin)
++TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/qlieProbeEnd)
++{
++#ifdef KRKRZ_QLIE_PROBE
++	if (result) *result = (tjs_int64)TVPQLieProbeEnd();
++#else
++	if (result) *result = (tjs_int64)-1;
++#endif
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(/*func. name*/qlieProbeEnd)
++TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/qlieProbeEmitEnter)
++{
++#ifdef KRKRZ_QLIE_PROBE
++	TVPQLieProbeEmitEnter();
++	if (result) *result = 1;
++#else
++	if (result) *result = 0;
++#endif
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(/*func. name*/qlieProbeEmitEnter)
++TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/qlieProbeEmitLeave)
++{
++#ifdef KRKRZ_QLIE_PROBE
++	TVPQLieProbeEmitLeave();
++	if (result) *result = 1;
++#else
++	if (result) *result = 0;
++#endif
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(/*func. name*/qlieProbeEmitLeave)
++TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/qlieProbeQuadEnter)
++{
++#ifdef KRKRZ_QLIE_PROBE
++	TVPQLieProbeQuadEnter();
++	if (result) *result = 1;
++#else
++	if (result) *result = 0;
++#endif
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(/*func. name*/qlieProbeQuadEnter)
++TJS_BEGIN_NATIVE_METHOD_DECL(/*func. name*/qlieProbeQuadLeave)
++{
++#ifdef KRKRZ_QLIE_PROBE
++	TVPQLieProbeQuadLeave();
++	if (result) *result = 1;
++#else
++	if (result) *result = 0;
++#endif
++	return TJS_S_OK;
++}
++TJS_END_NATIVE_STATIC_METHOD_DECL(/*func. name*/qlieProbeQuadLeave)
++//----------------------------------------------------------------------
++TJS_BEGIN_NATIVE_PROP_DECL(qlieProbeStats)
++{
++	TJS_BEGIN_NATIVE_PROP_GETTER
++	{
++		if (result) {
++			iTJSDispatch2 * dic = TJSCreateDictionaryObject();
++			auto put = [dic](const tjs_char * name, tjs_uint64 v) {
++				tjs_int64 sv = (tjs_int64)v;
++				tTJSVariant tmp(sv);
++				dic->PropSet(TJS_MEMBERENSURE, name, NULL, &tmp, dic);
++			};
++			auto puts = [dic](const tjs_char * name, const tjs_char * v) {
++				tTJSVariant tmp(v);
++				dic->PropSet(TJS_MEMBERENSURE, name, NULL, &tmp, dic);
++			};
++			puts(TJS_W("schema"), TJS_W("R010-qlie-raster-1"));
++			put(TJS_W("version"), 1);
++			puts(TJS_W("unit"), TJS_W("ns"));
++#ifdef KRKRZ_QLIE_PROBE
++			tsuki::QLieRasterSnapshot q = tsuki::QLieProbe::instance().snapshot();
++			put(TJS_W("supported"), 1);
++			put(TJS_W("quadNs"),     q.op[tsuki::qroQuad].ns);
++			put(TJS_W("quadCalls"),  q.op[tsuki::qroQuad].calls);
++			put(TJS_W("quadPixels"), q.op[tsuki::qroQuad].pixels);
++			put(TJS_W("affineNs"),     q.op[tsuki::qroAffine].ns);
++			put(TJS_W("affineCalls"),  q.op[tsuki::qroAffine].calls);
++			put(TJS_W("affinePixels"), q.op[tsuki::qroAffine].pixels);
++			put(TJS_W("fillNs"),     q.op[tsuki::qroFill].ns);
++			put(TJS_W("fillCalls"),  q.op[tsuki::qroFill].calls);
++			put(TJS_W("fillPixels"), q.op[tsuki::qroFill].pixels);
++			put(TJS_W("resizeNs"),     q.op[tsuki::qroResize].ns);
++			put(TJS_W("resizeCalls"),  q.op[tsuki::qroResize].calls);
++			put(TJS_W("resizePixels"), q.op[tsuki::qroResize].pixels);
++			put(TJS_W("copyNs"),     q.op[tsuki::qroCopy].ns);
++			put(TJS_W("copyCalls"),  q.op[tsuki::qroCopy].calls);
++			put(TJS_W("copyPixels"), q.op[tsuki::qroCopy].pixels);
++			put(TJS_W("gammaNs"),     q.op[tsuki::qroGamma].ns);
++			put(TJS_W("gammaCalls"),  q.op[tsuki::qroGamma].calls);
++			put(TJS_W("gammaPixels"), q.op[tsuki::qroGamma].pixels);
++			put(TJS_W("clockPairNs"),      q.clock_pair_ns);
++			put(TJS_W("clockPairTotalNs"), q.clock_pair_total_ns);
++			put(TJS_W("clockPairLoops"),   q.clock_pair_loops);
++			put(TJS_W("beginCount"),     q.interval_begin_count);
++			put(TJS_W("endCount"),       q.interval_end_count);
++			put(TJS_W("depth"),          (tjs_uint64)(tjs_int64)q.depth);
++			put(TJS_W("enabled"),        (tjs_uint64)(tjs_int64)q.enabled);
++			put(TJS_W("ownerThread"),    (tjs_uint64)(tjs_int64)q.owner_current_thread);
++			put(TJS_W("intervalErrors"), q.interval_errors);
++			put(TJS_W("nestedSkips"),    q.nested_skips);
++			put(TJS_W("outsideCalls"),   q.outside_calls);
++			put(TJS_W("threadMismatch"), q.thread_mismatch);
++			put(TJS_W("emitOpNs"),       q.emit_op_ns);
++			put(TJS_W("quadOpNs"),       q.quad_op_ns);
++			put(TJS_W("outsideOpNs"),    q.outside_op_ns);
++			put(TJS_W("emitEnterCount"), q.emit_enter_count);
++			put(TJS_W("emitLeaveCount"), q.emit_leave_count);
++			put(TJS_W("emitDepthErrors"), q.emit_depth_errors);
++			put(TJS_W("emitDepth"),      (tjs_uint64)(tjs_int64)tsuki::QLieProbe::instance().emit_depth());
++			put(TJS_W("quadDepth"),      (tjs_uint64)(tjs_int64)tsuki::QLieProbe::instance().quad_depth());
++#else
++			put(TJS_W("supported"), 0);
++#endif
++			*result = tTJSVariant(dic, dic);
++			dic->Release();
++		}
++		return TJS_S_OK;
++	}
++	TJS_END_NATIVE_PROP_GETTER
++	TJS_DENY_NATIVE_PROP_SETTER
++}
++TJS_END_NATIVE_STATIC_PROP_DECL(qlieProbeStats)
+ //----------------------------------------------------------------------
+ #ifdef TVP_USE_OPENGL
+ // texUploadUsePBO プロパティ (static): 画面転送に PBO を使うかの強制指定。
+diff --git a/common/utils/ThreadIntf.h b/common/utils/ThreadIntf.h
+--- a/common/utils/ThreadIntf.h
++++ b/common/utils/ThreadIntf.h
+@@ -15,6 +15,10 @@
+ #include <condition_variable>
+ #include <mutex>
+ #include <atomic>
++
++#ifdef KRKRZ_QLIE_PROBE
++#include "QLieProbe.h"
++#endif
+ 
+ /*[*/
+ 
+@@ -244,6 +248,31 @@
+ 	tjs_uint64 snapshot_tick_ms;
+ };
+ void TVPGetRenderStats(TVPRenderStatsSnapshot &out);
++void TVPResetRenderStats();
++
++//---------------------------------------------------------------------------
++// R010: strictly relative monotonic nanosecond clock for the TJS fixture.
++// The value is int64 nanoseconds since the first call in this process, so it
++// stays exactly representable in a TJS double (2^53 ns ≈ 104 days) and never
++// encodes an absolute epoch. Only differences are meaningful.
++//---------------------------------------------------------------------------
++tjs_int64 TVPGetProfilerTickNs();
++
++//---------------------------------------------------------------------------
++// R010 diagnostic QLIE raster/emit probe (KRKRZ_QLIE_PROBE, default OFF).
++// These entry points are the only TJS-visible surface; the counters are
++// cumulative and are read by delta. begin/end bracket one main/TJS-thread
++// QABMP.render interval. Anything outside it is counted as outside_calls and
++// never timed.
++//---------------------------------------------------------------------------
++#ifdef KRKRZ_QLIE_PROBE
++tjs_int64 TVPQLieProbeBegin();
++tjs_int64 TVPQLieProbeEnd();
++void TVPQLieProbeEmitEnter();
++void TVPQLieProbeEmitLeave();
++void TVPQLieProbeQuadEnter();
++void TVPQLieProbeQuadLeave();
++#endif
+ 
+ //---------------------------------------------------------------------------
+ // テクスチャ転送の常時計測 (KRKRZ_DRAW_STATS に依存しない)
+diff --git a/common/utils/ThreadIntf.cpp b/common/utils/ThreadIntf.cpp
+--- a/common/utils/ThreadIntf.cpp
++++ b/common/utils/ThreadIntf.cpp
+@@ -371,6 +371,54 @@
+ #endif
+ }
+ 
++//---------------------------------------------------------------------------
++// R010: reset only the detailed render/draw counters owned by this diagnostic.
++// The always-on texture upload counters are reset by TVPResetTexUploadStats.
++// Under KRKRZ_DRAW_STATS=OFF this is a no-op.
++//---------------------------------------------------------------------------
++void TVPResetRenderStats()
++{
++#ifdef KRKRZ_DRAW_STATS
++	g_render_stats.tex_update_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.tex_render_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.tex_bytes.store(0, std::memory_order_relaxed);
++	g_render_stats.tex_rect_count.store(0, std::memory_order_relaxed);
++	g_render_stats.frame_count.store(0, std::memory_order_relaxed);
++	g_render_stats.show_clear_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.show_tex_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.show_overlay_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.show_present_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.frame_update_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.frame_show_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.frame_dispatch_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.layer_complete_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.layer_draw_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.layer_complete_window_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.layer_before_completion_ns.store(0, std::memory_order_relaxed);
++	g_render_stats.layer_after_completion_ns.store(0, std::memory_order_relaxed);
++#endif
++}
++
++//---------------------------------------------------------------------------
++// R010: relative monotonic ns clock. int64 keeps the value exact in a TJS
++// double for ~104 days of uptime; only differences are used.
++//---------------------------------------------------------------------------
++tjs_int64 TVPGetProfilerTickNs()
++{
++	using namespace std::chrono;
++	static const steady_clock::time_point origin = steady_clock::now();
++	return (tjs_int64)duration_cast<nanoseconds>(steady_clock::now() - origin).count();
++}
++
++#ifdef KRKRZ_QLIE_PROBE
++tjs_int64 TVPQLieProbeBegin() { return tsuki::QLieProbe::instance().begin_interval(); }
++tjs_int64 TVPQLieProbeEnd() { return tsuki::QLieProbe::instance().end_interval(); }
++void TVPQLieProbeEmitEnter() { tsuki::QLieProbe::instance().emit_enter(); }
++void TVPQLieProbeEmitLeave() { tsuki::QLieProbe::instance().emit_leave(); }
++void TVPQLieProbeQuadEnter() { tsuki::QLieProbe::instance().quad_enter(); }
++void TVPQLieProbeQuadLeave() { tsuki::QLieProbe::instance().quad_leave(); }
++#endif
++
+ void TVPGetDrawCallsiteSnapshots(TVPDrawCallsiteSnapshot out[TVPDrawCallsiteMax])
+ {
+ #ifdef KRKRZ_DRAW_STATS
+diff --git a/common/utils/QLieProbe.h b/common/utils/QLieProbe.h
+new file mode 100644
+--- /dev/null
++++ b/common/utils/QLieProbe.h
+@@ -0,0 +1,277 @@
++//---------------------------------------------------------------------------
++// R010 diagnostic-only QLIE raster/emit probe.
++//
++// This header is compiled only when KRKRZ_QLIE_PROBE is defined (default OFF).
++// It has no dependency on TVP/TJS so the same code can be exercised by the
++// host unit test with a plain C++ compiler.
++//
++// Semantics (must match R010-report-2026-11-26.md):
++//   * only a top-level interval opened by begin_interval() on one thread is
++//     measured;
++//   * the six native operations are mutually exclusive: nested operations are
++//     pruned and counted as nested_skips (never added twice);
++//   * an op that is attempted but throws contributes calls+ns and pixels=0;
++//   * interval begin/end imbalance is reported, never silently clamped;
++//   * emit/emitQuad are inclusive TJS regions; op time is attributed to the
++//     region it happened in, so emit >= quad and outside+emit+quad == total.
++//---------------------------------------------------------------------------
++#ifndef QLieProbeH
++#define QLieProbeH
++
++#include <atomic>
++#include <chrono>
++#include <cstdint>
++#include <thread>
++
++namespace tsuki {
++
++enum QLieRasterOp {
++	qroQuad = 0,
++	qroAffine = 1,
++	qroFill = 2,
++	qroResize = 3,
++	qroCopy = 4,
++	qroGamma = 5,
++	qroCount = 6
++};
++
++struct QLieRasterOpSnapshot {
++	uint64_t ns;
++	uint64_t calls;
++	uint64_t pixels;
++};
++
++struct QLieRasterSnapshot {
++	QLieRasterOpSnapshot op[qroCount];
++	uint64_t clock_pair_total_ns;
++	uint64_t clock_pair_ns;
++	uint64_t clock_pair_loops;
++	uint64_t interval_begin_count;
++	uint64_t interval_end_count;
++	uint64_t interval_errors;
++	uint64_t nested_skips;
++	uint64_t outside_calls;
++	uint64_t thread_mismatch;
++	uint64_t emit_op_ns;
++	uint64_t quad_op_ns;
++	uint64_t outside_op_ns;
++	uint64_t emit_enter_count;
++	uint64_t emit_leave_count;
++	uint64_t emit_depth_errors;
++	int enabled;
++	int depth;
++	int owner_current_thread;
++	int version;
++};
++
++class QLieProbe {
++public:
++	static QLieProbe &instance() {
++		static QLieProbe probe;
++		return probe;
++	}
++
++	// One-time empty-scope calibration. Reports the raw total and the integer
++	// per-pair average; callers must not treat the average as a free cost.
++	void calibrate() {
++		int expected = 0;
++		if (!calibrated_.compare_exchange_strong(expected, 1)) return;
++		const int loops = 10000;
++		const auto t0 = clock::now();
++		uint64_t sink = 0;
++		for (int i = 0; i < loops; ++i) {
++			const auto a = clock::now();
++			const auto b = clock::now();
++			sink += (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(b - a).count();
++		}
++		const auto t1 = clock::now();
++		const uint64_t total = (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(t1 - t0).count();
++		clock_pair_total_ns_.store(total, std::memory_order_relaxed);
++		clock_pair_ns_.store(total / (uint64_t)loops, std::memory_order_relaxed);
++		clock_pair_loops_.store((uint64_t)loops, std::memory_order_relaxed);
++		clock_pair_sink_.store(sink, std::memory_order_relaxed);
++	}
++
++	int64_t begin_interval() {
++		calibrate();
++		begin_count_.fetch_add(1, std::memory_order_relaxed);
++		int expected = 0;
++		if (!enabled_.compare_exchange_strong(expected, 1)) {
++			// Nested/overlapping interval: keep counting the depth so the caller
++			// can pair its end(), but report the protocol error.
++			depth_.fetch_add(1, std::memory_order_relaxed);
++			interval_errors_.fetch_add(1, std::memory_order_relaxed);
++			return now_ns();
++		}
++		owner_.store(std::this_thread::get_id(), std::memory_order_relaxed);
++		depth_.store(1, std::memory_order_relaxed);
++		return now_ns();
++	}
++
++	int64_t end_interval() {
++		const int d = depth_.load(std::memory_order_relaxed);
++		if (d <= 0) {
++			interval_errors_.fetch_add(1, std::memory_order_relaxed);
++			return now_ns();
++		}
++		const int nd = d - 1;
++		depth_.store(nd, std::memory_order_relaxed);
++		if (nd == 0) enabled_.store(0, std::memory_order_relaxed);
++		end_count_.fetch_add(1, std::memory_order_relaxed);
++		return now_ns();
++	}
++
++	bool enabled() const { return enabled_.load(std::memory_order_relaxed) != 0; }
++	int depth() const { return depth_.load(std::memory_order_relaxed); }
++	bool owned_by_current_thread() const {
++		return enabled() && owner_.load(std::memory_order_relaxed) == std::this_thread::get_id();
++	}
++
++	void note_outside() { outside_calls_.fetch_add(1, std::memory_order_relaxed); }
++	void note_thread_mismatch() { thread_mismatch_.fetch_add(1, std::memory_order_relaxed); }
++	void note_nested() { nested_skips_.fetch_add(1, std::memory_order_relaxed); }
++
++	void add_op(int op, uint64_t ns, uint64_t pixels) {
++		if (op < 0 || op >= qroCount) return;
++		ns_[op].fetch_add(ns, std::memory_order_relaxed);
++		calls_[op].fetch_add(1, std::memory_order_relaxed);
++		pixels_[op].fetch_add(pixels, std::memory_order_relaxed);
++		if (tl_quad_depth > 0) quad_op_ns_.fetch_add(ns, std::memory_order_relaxed);
++		else if (tl_emit_depth > 0) emit_op_ns_.fetch_add(ns, std::memory_order_relaxed);
++		else outside_op_ns_.fetch_add(ns, std::memory_order_relaxed);
++	}
++
++	void emit_enter() {
++		emit_enter_count_.fetch_add(1, std::memory_order_relaxed);
++		++tl_emit_depth;
++	}
++	void emit_leave() {
++		emit_leave_count_.fetch_add(1, std::memory_order_relaxed);
++		if (tl_emit_depth <= 0) {
++			emit_depth_errors_.fetch_add(1, std::memory_order_relaxed);
++			tl_emit_depth = 0;
++			return;
++		}
++		--tl_emit_depth;
++	}
++	void quad_enter() { ++tl_quad_depth; }
++	void quad_leave() {
++		if (tl_quad_depth <= 0) {
++			emit_depth_errors_.fetch_add(1, std::memory_order_relaxed);
++			tl_quad_depth = 0;
++			return;
++		}
++		--tl_quad_depth;
++	}
++
++	int emit_depth() const { return tl_emit_depth; }
++	int quad_depth() const { return tl_quad_depth; }
++
++	QLieRasterSnapshot snapshot() const {
++		QLieRasterSnapshot s;
++		for (int i = 0; i < qroCount; ++i) {
++			s.op[i].ns = ns_[i].load(std::memory_order_relaxed);
++			s.op[i].calls = calls_[i].load(std::memory_order_relaxed);
++			s.op[i].pixels = pixels_[i].load(std::memory_order_relaxed);
++		}
++		s.clock_pair_total_ns = clock_pair_total_ns_.load(std::memory_order_relaxed);
++		s.clock_pair_ns = clock_pair_ns_.load(std::memory_order_relaxed);
++		s.clock_pair_loops = clock_pair_loops_.load(std::memory_order_relaxed);
++		s.interval_begin_count = begin_count_.load(std::memory_order_relaxed);
++		s.interval_end_count = end_count_.load(std::memory_order_relaxed);
++		s.interval_errors = interval_errors_.load(std::memory_order_relaxed);
++		s.nested_skips = nested_skips_.load(std::memory_order_relaxed);
++		s.outside_calls = outside_calls_.load(std::memory_order_relaxed);
++		s.thread_mismatch = thread_mismatch_.load(std::memory_order_relaxed);
++		s.emit_op_ns = emit_op_ns_.load(std::memory_order_relaxed);
++		s.quad_op_ns = quad_op_ns_.load(std::memory_order_relaxed);
++		s.outside_op_ns = outside_op_ns_.load(std::memory_order_relaxed);
++		s.emit_enter_count = emit_enter_count_.load(std::memory_order_relaxed);
++		s.emit_leave_count = emit_leave_count_.load(std::memory_order_relaxed);
++		s.emit_depth_errors = emit_depth_errors_.load(std::memory_order_relaxed);
++		s.enabled = enabled() ? 1 : 0;
++		s.depth = depth();
++		s.owner_current_thread = (enabled() && owner_.load(std::memory_order_relaxed) == std::this_thread::get_id()) ? 1 : 0;
++		s.version = 1;
++		return s;
++	}
++
++private:
++	using clock = std::chrono::steady_clock;
++
++	static int64_t now_ns() {
++		static const clock::time_point origin = clock::now();
++		return (int64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(clock::now() - origin).count();
++	}
++
++	std::atomic<int> enabled_{0};
++	std::atomic<int> depth_{0};
++	std::atomic<std::thread::id> owner_{};
++	std::atomic<int> calibrated_{0};
++	std::atomic<uint64_t> begin_count_{0};
++	std::atomic<uint64_t> end_count_{0};
++	std::atomic<uint64_t> interval_errors_{0};
++	std::atomic<uint64_t> nested_skips_{0};
++	std::atomic<uint64_t> outside_calls_{0};
++	std::atomic<uint64_t> thread_mismatch_{0};
++	std::atomic<uint64_t> ns_[qroCount]{};
++	std::atomic<uint64_t> calls_[qroCount]{};
++	std::atomic<uint64_t> pixels_[qroCount]{};
++	std::atomic<uint64_t> clock_pair_total_ns_{0};
++	std::atomic<uint64_t> clock_pair_ns_{0};
++	std::atomic<uint64_t> clock_pair_loops_{0};
++	std::atomic<uint64_t> clock_pair_sink_{0};
++	std::atomic<uint64_t> emit_op_ns_{0};
++	std::atomic<uint64_t> quad_op_ns_{0};
++	std::atomic<uint64_t> outside_op_ns_{0};
++	std::atomic<uint64_t> emit_enter_count_{0};
++	std::atomic<uint64_t> emit_leave_count_{0};
++	std::atomic<uint64_t> emit_depth_errors_{0};
++
++	inline static thread_local int tl_emit_depth = 0;
++	inline static thread_local int tl_quad_depth = 0;
++	inline static thread_local int tl_op_depth = 0;
++};
++
++// RAII op timer. Only the first top-level op inside the current interval is
++// timed; nested ops are pruned and reported. The caller passes a success flag
++// that must be set only after the native call returns normally, so a throwing
++// call records calls+ns with pixels=0.
++class QLieRasterScope {
++public:
++	QLieRasterScope(int op, uint64_t pixels, const bool *ok)
++		: op_(op), pixels_(pixels), ok_(ok) {
++		QLieProbe &p = QLieProbe::instance();
++		if (!p.enabled()) { p.note_outside(); return; }
++		if (!p.owned_by_current_thread()) { p.note_thread_mismatch(); return; }
++		if (p.depth() != 1 || tl_op_depth_() > 0) { p.note_nested(); return; }
++		++tl_op_depth_();
++		active_ = true;
++		t0_ = clock::now();
++	}
++	~QLieRasterScope() {
++		if (!active_) return;
++		const auto t1 = clock::now();
++		const uint64_t ns = (uint64_t)std::chrono::duration_cast<std::chrono::nanoseconds>(t1 - t0_).count();
++		QLieProbe::instance().add_op(op_, ns, (ok_ && *ok_) ? pixels_ : 0);
++		--tl_op_depth_();
++	}
++	QLieRasterScope(const QLieRasterScope &) = delete;
++	QLieRasterScope &operator=(const QLieRasterScope &) = delete;
++
++private:
++	using clock = std::chrono::steady_clock;
++	static int &tl_op_depth_() {
++		static thread_local int depth = 0;
++		return depth;
++	}
++	int op_;
++	uint64_t pixels_;
++	const bool *ok_;
++	bool active_ = false;
++	clock::time_point t0_{};
++};
++
++} // namespace tsuki
++
++#endif // QLieProbeH
+diff --git a/common/visual/LayerIntf.cpp b/common/visual/LayerIntf.cpp
+--- a/common/visual/LayerIntf.cpp
++++ b/common/visual/LayerIntf.cpp
+@@ -7177,7 +7177,18 @@
+ {
+ 	TJS_GET_NATIVE_INSTANCE(/*var. name*/_this, /*var. type*/tTJSNI_BaseLayer);
+ 	if(numparams < 2) return TJS_E_BADPARAMCOUNT;
++#ifdef KRKRZ_QLIE_PROBE
++	const tjs_int _qlie_w = (tjs_int)*param[0];
++	const tjs_int _qlie_h = (tjs_int)*param[1];
++	bool _qlie_ok = false;
++	tsuki::QLieRasterScope _qlie_scope(tsuki::qroResize,
++		(_qlie_w > 0 && _qlie_h > 0) ? (tjs_uint64)_qlie_w * (tjs_uint64)_qlie_h : 0,
++		&_qlie_ok);
++#endif
+ 	_this->SetImageSize((tjs_int)*param[0], (tjs_int)*param[1]);
++#ifdef KRKRZ_QLIE_PROBE
++	_qlie_ok = true;
++#endif
+ 	return TJS_S_OK;
+ }
+ TJS_END_NATIVE_METHOD_DECL(/*func. name*/setImageSize)
+@@ -7237,8 +7248,18 @@
+ 	tjs_int x, y;
+ 	x = *param[0];
+ 	y = *param[1];
+-	_this->FillRect(tTVPRect(x, y, x+(tjs_int)*param[2], y+(tjs_int)*param[3]),
++	const tjs_int w = (tjs_int)*param[2];
++	const tjs_int h = (tjs_int)*param[3];
++#ifdef KRKRZ_QLIE_PROBE
++	bool _qlie_ok = false;
++	tsuki::QLieRasterScope _qlie_scope(tsuki::qroFill,
++		(w > 0 && h > 0) ? (tjs_uint64)w * (tjs_uint64)h : 0, &_qlie_ok);
++#endif
++	_this->FillRect(tTVPRect(x, y, x+w, y+h),
+ 		static_cast<tjs_uint32>((tjs_int64)*param[4]));
++#ifdef KRKRZ_QLIE_PROBE
++	_qlie_ok = true;
++#endif
+ 	return TJS_S_OK;
+ }
+ TJS_END_NATIVE_METHOD_DECL(/*func. name*/fillRect)
+@@ -7557,7 +7578,18 @@
+ 	rect.right += rect.left;
+ 	rect.bottom += rect.top;
+ 
++#ifdef KRKRZ_QLIE_PROBE
++	const tjs_int _qlie_w = rect.right - rect.left;
++	const tjs_int _qlie_h = rect.bottom - rect.top;
++	bool _qlie_ok = false;
++	tsuki::QLieRasterScope _qlie_scope(tsuki::qroCopy,
++		(_qlie_w > 0 && _qlie_h > 0) ? (tjs_uint64)_qlie_w * (tjs_uint64)_qlie_h : 0,
++		&_qlie_ok);
++#endif
+ 	_this->CopyRect(*param[0], *param[1], src, provinceSrc, rect);
++#ifdef KRKRZ_QLIE_PROBE
++	_qlie_ok = true;
++#endif
+ 
+ 	return TJS_S_OK;
+ }
+@@ -7721,9 +7753,20 @@
+ {
+  if(numparams<20)return TJS_E_BADPARAMCOUNT;
+  double xy[8];for(int i=0;i<8;i++)xy[i]=static_cast<tjs_real>(*param[12+i]);
++#ifdef KRKRZ_QLIE_PROBE
++ const tjs_int _qlie_w = (tjs_int)*param[2];
++ const tjs_int _qlie_h = (tjs_int)*param[3];
++ bool _qlie_ok = false;
++ tsuki::QLieRasterScope _qlie_scope(tsuki::qroQuad,
++  (_qlie_w > 0 && _qlie_h > 0) ? (tjs_uint64)_qlie_w * (tjs_uint64)_qlie_h : 0,
++  &_qlie_ok);
++#endif
+  TsukiQlieQuad(reinterpret_cast<uint8_t*>(static_cast<intptr_t>(static_cast<tjs_int64>(*param[0]))),*param[1],*param[2],*param[3],
+   reinterpret_cast<const uint8_t*>(static_cast<intptr_t>(static_cast<tjs_int64>(*param[4]))),*param[5],*param[6],*param[7],
+   static_cast<tjs_real>(*param[8]),static_cast<tjs_real>(*param[9]),static_cast<tjs_real>(*param[10]),static_cast<tjs_real>(*param[11]),xy);
++#ifdef KRKRZ_QLIE_PROBE
++ _qlie_ok = true;
++#endif
+  return TJS_S_OK;
+ }
+ TJS_END_NATIVE_STATIC_METHOD_DECL(qlieQuad)
+@@ -7838,6 +7881,14 @@
+ 	if(numparams >= 14 && param[13]->Type() != tvtVoid)
+ 		clear = 0!=(tjs_int)*param[13];
+ 
++	#ifdef KRKRZ_QLIE_PROBE
++	const tjs_int _qlie_w = srcrect.right - srcrect.left;
++	const tjs_int _qlie_h = srcrect.bottom - srcrect.top;
++	bool _qlie_ok = false;
++	tsuki::QLieRasterScope _qlie_scope(tsuki::qroAffine,
++		(_qlie_w > 0 && _qlie_h > 0) ? (tjs_uint64)_qlie_w * (tjs_uint64)_qlie_h : 0,
++		&_qlie_ok);
++#endif
+ 	if(param[5]->operator bool())
+ 	{
+ 		// affine matrix mode
+@@ -7862,6 +7913,9 @@
+ 		points[2].y = *param[11];
+ 		_this->AffineCopy(points, src, srcrect, type, clear);
+ 	}
++#ifdef KRKRZ_QLIE_PROBE
++	_qlie_ok = true;
++#endif
+ 
+ 	return TJS_S_OK;
+ }
+@@ -8000,7 +8054,18 @@
+ 	if(numparams >= 9 && param[8]->Type() != tvtVoid)
+ 		data.BCeil  = *param[8];
+ 
++	#ifdef KRKRZ_QLIE_PROBE
++	const tjs_uint _qlie_w = _this->GetImageWidth();
++	const tjs_uint _qlie_h = _this->GetImageHeight();
++	bool _qlie_ok = false;
++	tsuki::QLieRasterScope _qlie_scope(tsuki::qroGamma,
++		(_qlie_w > 0 && _qlie_h > 0) ? (tjs_uint64)_qlie_w * (tjs_uint64)_qlie_h : 0,
++		&_qlie_ok);
++#endif
+ 	_this->AdjustGamma(data);
++#ifdef KRKRZ_QLIE_PROBE
++	_qlie_ok = true;
++#endif
+ 
+ 	return TJS_S_OK;
+ }
+diff --git a/sdl3/visual/SDLOGLDrawDevice.cpp b/sdl3/visual/SDLOGLDrawDevice.cpp
+--- a/sdl3/visual/SDLOGLDrawDevice.cpp
++++ b/sdl3/visual/SDLOGLDrawDevice.cpp
+@@ -72,28 +72,40 @@
+ {
+ 	if (!GLContext) return;
+ 
++	// R010: frameShow covers MakeCurrent/InitPosition + the branches below.
++	// Note: ShowVideo() is inside frameShow but is NOT split into clear/tex;
++	// PresentDialogOverlay() is inside frameShow but outside the section scopes.
++	// Swap() is a wall-clock present wait (vsync/driver), never GPU execution.
++	KRKRZ_RENDER_STATS_SCOPE(TVPRenderStatsAddFrameShow);
++
+ 	GLContext->MakeCurrent();
+ 	InitPosition();
+ 
+ 	if (ShowVideo()) {
+-		// 動画描画した場合はそれだけ
++		// 動画描画した場合はそれだけ (not split into clear/tex scopes)
+ 	} else if (TextureInstance) {
+ 		// ビューポート余白の背景色でクリア。
+-		tjs_uint32 bg = GetViewportBgColor();
+-		glClearColor(((bg >> 16) & 0xff) / 255.0f, ((bg >> 8) & 0xff) / 255.0f,
+-		             (bg & 0xff) / 255.0f, ((bg >> 24) & 0xff) / 255.0f);
+-		glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
+-
+-		// 壁紙があれば余白として描画 (ゲーム描画より前)。
+-		TVPDrawGLViewportWallpaper(TextureDrawer, mWallpaperCache, *this,
+-			SurfaceWidth, SurfaceHeight);
+-
+-		TextureDrawer.DrawTexture(TextureInstance->GetTexture(),
+-			SurfaceWidth, SurfaceHeight, _position,
+-			TextureInstance->GetWidth(),
+-			TextureInstance->GetHeight());
+-		// 再生矩形が指定された動画はゲーム画面の上へ重ねる (画面を覆う動画は ShowVideo 側)
+-		RenderPartialVideo();
++		{
++			KRKRZ_RENDER_STATS_SCOPE(TVPRenderStatsAddShowClear);
++			tjs_uint32 bg = GetViewportBgColor();
++			glClearColor(((bg >> 16) & 0xff) / 255.0f, ((bg >> 8) & 0xff) / 255.0f,
++			             (bg & 0xff) / 255.0f, ((bg >> 24) & 0xff) / 255.0f);
++			glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
++		}
++
++		{
++			KRKRZ_RENDER_STATS_SCOPE(TVPRenderStatsAddShowTex);
++			// 壁紙があれば余白として描画 (ゲーム描画より前)。
++			TVPDrawGLViewportWallpaper(TextureDrawer, mWallpaperCache, *this,
++				SurfaceWidth, SurfaceHeight);
++
++			TextureDrawer.DrawTexture(TextureInstance->GetTexture(),
++				SurfaceWidth, SurfaceHeight, _position,
++				TextureInstance->GetWidth(),
++				TextureInstance->GetHeight());
++			// 再生矩形が指定された動画はゲーム画面の上へ重ねる (画面を覆う動画は ShowVideo 側)
++			RenderPartialVideo();
++		}
+ 	}
+ 
+ 	// Layer 合成完了直後 + memoverlay の前に Elements ダイアログを上に貼る
+@@ -102,10 +114,13 @@
+ 	// memoverlay の OpenGL 直接版描画 + 計測値更新 + log 出力。
+ 	// SDL_Renderer 不在経路用に font 8x8 embed + shader/VBO で実装した独自描画。
+ 	// SDLDrawDevice (SDL_Renderer 経路) は引き続き TVPRenderMemoryOverlay(renderer)。
+-	TVPRenderMemoryOverlayGL();
+-	TVPRenderPadOverlayGL();
+-	// プラグイン登録の post-render コールバック (仮想パッド等の GL ES 直描画)
+-	TVPDispatchPostRenderCallbacksGL();
++	{
++		KRKRZ_RENDER_STATS_SCOPE(TVPRenderStatsAddShowOverlay);
++		TVPRenderMemoryOverlayGL();
++		TVPRenderPadOverlayGL();
++		// プラグイン登録の post-render コールバック (仮想パッド等の GL ES 直描画)
++		TVPDispatchPostRenderCallbacksGL();
++	}
+ 
+ #ifdef KRKRZ_USE_REPL
+ 	// エージェント駆動: 保留中の画面キャプチャを Swap 直前に読み戻して保存。
+@@ -124,7 +139,10 @@
+ 	}
+ #endif // KRKRZ_USE_REPL
+ 
+-	GLContext->Swap();
++	{
++		KRKRZ_RENDER_STATS_SCOPE(TVPRenderStatsAddShowPresent);
++		GLContext->Swap();
++	}
+ }
+ 
+ //---------------------------------------------------------------------------

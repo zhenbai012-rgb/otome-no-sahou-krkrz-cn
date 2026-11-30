@@ -1,0 +1,736 @@
+﻿{
+  "ok": true,
+  "engine_launches": 0,
+  "probes": [
+    {
+      "probe": "benchmark/positive",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": false,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/failure_then_success",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "SD_FAIL",
+      "failure_reason_present": true,
+      "failures": [
+        "result: failure marker 'SD_FAIL' in 'SD_FAIL injected_failure'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/cleanup_error",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "SD_CLEAN errors",
+      "failure_reason_present": true,
+      "failures": [
+        "clean: SD_CLEAN errors='release_failed'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/all_times_frozen",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "anim",
+      "failure_reason_present": true,
+      "failures": [
+        "pass seq=0/frame 1: tick not strictly increasing",
+        "pass seq=0/frame 1: gap 0 < frame gate 16",
+        "pass seq=0/frame 2: tick not strictly increasing",
+        "pass seq=0/frame 2: gap 0 < frame gate 16",
+        "pass seq=0/frame 3: tick not strictly increasing",
+        "pass seq=0/frame 3: gap 0 < frame gate 16",
+        "pass seq=0/frame 4: tick not strictly increasing",
+        "pass seq=0/frame 4: gap 0 < frame gate 16"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/negative_render",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "render_ms",
+      "failure_reason_present": true,
+      "failures": [
+        "SD_BM_FRAME: render_ms=-130 < 0",
+        "SD_BM_FRAME: render_ms=-33 < 0",
+        "SD_BM_FRAME: render_ms=-33 < 0",
+        "SD_BM_FRAME: render_ms=-34 < 0",
+        "SD_BM_FRAME: render_ms=-36 < 0",
+        "SD_BM_FRAME: render_ms=-33 < 0",
+        "SD_BM_FRAME: render_ms=-30 < 0",
+        "SD_BM_FRAME: render_ms=-31 < 0"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/duplicate_key",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "duplicate field",
+      "failure_reason_present": true,
+      "failures": [
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'",
+        "SD_BM_PASS: duplicate field 'muted'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/duplicate_pass",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "passes",
+      "failure_reason_present": true,
+      "failures": [
+        "passes 13 != 12"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/unsorted_seq",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "seq",
+      "failure_reason_present": true,
+      "failures": [
+        "pass seq=0: seq '99'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/missing_end",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "SD_END",
+      "failure_reason_present": true,
+      "failures": [
+        "SD_END: record count 0 != 1",
+        "console: SD_END ok differs from result",
+        "console: SD_END failed differs from result",
+        "console: SD_END error differs from result"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/bad_clean_temps",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "temps",
+      "failure_reason_present": true,
+      "failures": [
+        "clean: temps=1 != 0"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/nonmonotonic_tick",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "tick",
+      "failure_reason_present": true,
+      "failures": [
+        "pass seq=3/frame 1: tick not strictly increasing",
+        "pass seq=3/frame 1: gap 33 != tick delta -81911423",
+        "pass seq=3/frame 1: anim 33 != clamp(tick-start) 0",
+        "pass seq=3/frame 2: gap 32 != tick delta 81911488"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/bad_anim",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "anim",
+      "failure_reason_present": true,
+      "failures": [
+        "pass seq=3/frame 1: anim 1 != clamp(tick-start) 33",
+        "pass seq=3: skipped_gt40ms 0 != 1"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/missing_row",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "rows",
+      "failure_reason_present": true,
+      "failures": [
+        "SD_INPUT: record count 0 != 1",
+        "result: SD_PLATFORM record count 0 != 1",
+        "SD_BM_BEGIN: record count 0 != 1",
+        "SD_BM_DONE: record count 0 != 1",
+        "SD_INPUT: missing fixture_sha256",
+        "SD_INPUT: missing production_sha256",
+        "SD_INPUT: missing engine_sha256",
+        "SD_INPUT: missing table_T1"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/wrong_plan",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "identity",
+      "failure_reason_present": true,
+      "failures": [
+        "pass seq=1: identity warmup/0/A != warmup/0/B"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/duplicate_end",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "SD_END",
+      "failure_reason_present": true,
+      "failures": [
+        "SD_END: record count 2 != 1",
+        "console: SD_END ok differs from result",
+        "console: SD_END failed differs from result",
+        "console: SD_END error differs from result"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/missing_terminal",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "SD_END",
+      "failure_reason_present": true,
+      "failures": [
+        "SD_END: record count 0 != 1",
+        "console: SD_END ok differs from result",
+        "console: SD_END failed differs from result",
+        "console: SD_END error differs from result"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/console_late_exception",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "console",
+      "failure_reason_present": true,
+      "failures": [
+        "console: failure marker 'An exception occured at' in 'SD_CLEAN ok=1 errors=none planned=0 owners=0 singles=0 temps=0 muted=1\\r\\nSD_END ok=1 mode=benchmark failed=0 error=none\\r\\n07:00:00 ==== An exception occured at bu'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/console_missing",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "console",
+      "failure_reason_present": true,
+      "failures": [
+        "console: missing complete console log"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/process_nonzero",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "exit_code",
+      "failure_reason_present": true,
+      "failures": [
+        "process: exit_code=1 != 0"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/positive",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": false,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/all_times_zero",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "frame c1-advance-t1-ec01-01",
+      "failure_reason_present": true,
+      "failures": [
+        "frame c1-advance-t1-ec01-01: t '0' != 16",
+        "frame c1-advance-t1-ec01-02: t '0' != 33",
+        "frame c1-advance-t1-ec01-03: t '0' != 100",
+        "frame c1-advance-t1-ec01-04: t '0' != 250",
+        "frame c1-advance-t1-ec01-05: t '0' != 499",
+        "frame c1-advance-t1-ec01-06: t '0' != 500",
+        "frame c1-advance-t1-ec01-07: t '0' != 999",
+        "frame c1-advance-t1-ec01-08: t '0' != 1000"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/duplicate_sample",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "duplicate",
+      "failure_reason_present": true,
+      "failures": [
+        "duplicate frame sample",
+        "frame c1-advance-t1-ec01-01: sample 'c1-advance-t1-ec01-00'",
+        "frame c1-advance-t1-ec01-01: idx '0' != 1",
+        "frame c1-advance-t1-ec01-01: t '0' != 16",
+        "frame sample set differs from R004 manifest",
+        "c1-advance-t1-ec01-01/A: parsed nodes=103 != frame None",
+        "c1-advance-t1-ec01-01/A: parsed clocks=1 != frame None",
+        "c1-advance-t1-ec01-01/A: parsed events=0 != frame None"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/wrong_revision",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "revision",
+      "failure_reason_present": true,
+      "failures": [
+        "frame c4-rebind-t1-00: revision '3' != 1"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/missing_control",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "control image missing",
+      "failure_reason_present": true,
+      "failures": [
+        "rebind control image missing c4-rebind-t1-02",
+        "rebind controls 5 != 6"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/trace_file_missing",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "missing/unreadable",
+      "failure_reason_present": true,
+      "failures": [
+        "missing/unreadable traces-c6-replace-all-t1.bmp",
+        "trace records 58 != 62"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/node_count",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "nodes",
+      "failure_reason_present": true,
+      "failures": [
+        "c1-advance-t1-ec01-00/A: parsed nodes=101 != frame '100'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/sd_fail_after_end",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "SD_FAIL",
+      "failure_reason_present": true,
+      "failures": [
+        "result: failure marker 'SD_FAIL' in 'SD_FAIL late_failure'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/cleanup_fail",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "SD_CLEAN errors",
+      "failure_reason_present": true,
+      "failures": [
+        "SD_CANCEL errors='release_failed'",
+        "clean: SD_CLEAN errors='release_failed'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "correctness/missing_cancel",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "SD_CANCEL",
+      "failure_reason_present": true,
+      "failures": [
+        "SD_CANCEL: record count 0 != 1",
+        "SD_CANCEL record missing"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/identity_positive",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": false,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/identity_table_mismatch",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "table T1",
+      "failure_reason_present": true,
+      "failures": [
+        "identity: table T1 hash mismatch"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/identity_data_mismatch",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "data.xp3",
+      "failure_reason_present": true,
+      "failures": [
+        "identity: data.xp3 hash mismatch",
+        "run-request: data hash mismatch"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "benchmark/identity_input_missing",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "SD_INPUT",
+      "failure_reason_present": true,
+      "failures": [
+        "SD_INPUT: record count 0 != 1",
+        "SD_INPUT: missing fixture_sha256",
+        "SD_INPUT: missing production_sha256",
+        "SD_INPUT: missing engine_sha256",
+        "SD_INPUT: missing table_T1",
+        "SD_INPUT: missing table_T2",
+        "SD_INPUT: missing image_a",
+        "SD_INPUT: missing image_b"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "export/positive",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": false,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "export/traversal",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "unsafe",
+      "failure_reason_present": true,
+      "failures": [
+        "ZIP unsafe path '../escape.txt'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "export/hash_mismatch",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "hash",
+      "failure_reason_present": true,
+      "failures": [
+        "hash sha256 mismatch 'runs/run-1/run-request.json'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "export/duplicate",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "duplicate",
+      "failure_reason_present": true,
+      "failures": [
+        "ZIP duplicate entry name"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "export/missing_request",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "run-request",
+      "failure_reason_present": true,
+      "failures": [
+        "run run-1: run-request.json missing"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "platform/r007_encoded_positive",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": true,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "platform/r007_raw_os_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "raw os",
+      "failure_reason_present": true,
+      "failures": [
+        "raw os: field without '=': '6.1.138-android14-11'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "platform/r007_bad_index_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "index",
+      "failure_reason_present": true,
+      "failures": [
+        "index: encoded index out of alphabet"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "platform/r007_len_mismatch_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "os_len",
+      "failure_reason_present": true,
+      "failures": [
+        "os_len: os_len 3 != decoded 51"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "platform/r006_legacy_accepted",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": true,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "platform/r006_illegal_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "legacy OS",
+      "failure_reason_present": true,
+      "failures": [
+        "legacy OS: illegal legacy OS token '$(rm)'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "io/r007_probe_positive",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": false,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "io/r007_probe_mutated_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "content mismatch",
+      "failure_reason_present": true,
+      "failures": [
+        "io: probe content mismatch lines=5"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "checkpoint/stale_stage_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "final stage",
+      "failure_reason_present": true,
+      "failures": [
+        "checkpoint: final stage 'stage' is not terminal"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "checkpoint/stale_stage_incomplete_accepted",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": false,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "smoke/positive",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": false,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "smoke/constant_images_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "constant",
+      "failure_reason_present": true,
+      "failures": [
+        "smoke: image sequence is constant"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "allow_incomplete/content_ok_complete_false",
+      "accepted": true,
+      "expected": "content_ok true, complete/device_pass false",
+      "expected_failure_contains": "",
+      "failure_reason_present": true,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "console/logcat_engine_line_positive",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": false,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "console/only_sd_events_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "only SD_*",
+      "failure_reason_present": true,
+      "failures": [
+        "console: logcat capture has_non_sd_engine_line != true",
+        "console: logcat contains only SD_* fixture events"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "console/truncated_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "truncated",
+      "failure_reason_present": true,
+      "failures": [
+        "console: logcat capture truncated"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "console/android_file_logging_claim_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "claims file-logging",
+      "failure_reason_present": true,
+      "failures": [
+        "console: Android logcat source claims file-logging support"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "console/fixture_readback_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "unsupported provenance",
+      "failure_reason_present": true,
+      "failures": [
+        "console: unsupported provenance source kind 'tjs_native_console'"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "console/hash_mismatch_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "sha256",
+      "failure_reason_present": true,
+      "failures": [
+        "console: provenance sha256 differs from console file"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "console/native_console_only_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "not a complete engine console",
+      "failure_reason_present": true,
+      "failures": [
+        "console: provenance console-source.json missing",
+        "console: fixture/TJS native-console.txt is not a complete engine console"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "export/r008_current_plus_excluded",
+      "accepted": true,
+      "expected": "accept",
+      "expected_failure_contains": "",
+      "failure_reason_present": false,
+      "failures": [],
+      "pass_": true
+    },
+    {
+      "probe": "export/r008_old_run_as_current_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "classification",
+      "failure_reason_present": true,
+      "failures": [
+        "run 20261126-083831: manifest classification current != actual excluded",
+        "run 20261126-083831: binding classification mismatch",
+        "manifest runs differ from actual current runs",
+        "manifest excluded_runs differ from actual excluded runs"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "export/r008_no_current_run_rejected",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "no current run",
+      "failure_reason_present": true,
+      "failures": [
+        "no current run for this build"
+      ],
+      "pass_": true
+    },
+    {
+      "probe": "export/r008_current_console_missing",
+      "accepted": false,
+      "expected": "reject",
+      "expected_failure_contains": "console",
+      "failure_reason_present": true,
+      "failures": [
+        "run 20261126-140000: console missing (no console artifact)"
+      ],
+      "pass_": true
+    }
+  ]
+}

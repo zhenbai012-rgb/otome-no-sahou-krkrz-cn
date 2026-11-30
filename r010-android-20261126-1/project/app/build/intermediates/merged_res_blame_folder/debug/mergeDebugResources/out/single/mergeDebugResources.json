@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/layout_activity_settings.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/xml_backup_rules.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/layout_activity_playgames.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/layout/activity_playgames.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/layout_krkrz_drawer.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/layout/krkrz_drawer.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/menu_krkrz_drawer_menu.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/menu/krkrz_drawer_menu.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/xml_data_extraction_rules.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/layout_bootstrap.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/layout/bootstrap.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/layout_activity_license.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/layout/activity_license.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/layout_krkrz_drawer_header.xml.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/layout/krkrz_drawer_header.xml"
+    },
+    {
+        "merged": "jp.wamsoft.krkrz.app-debug-39:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "jp.wamsoft.krkrz.app-main-0:/mipmap-hdpi/ic_launcher_round.webp"
+    }
+]

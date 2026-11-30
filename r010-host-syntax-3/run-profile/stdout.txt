@@ -1,0 +1,74 @@
+
+16:17:21 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+
+16:17:21 当前机器支持多点触控。
+
+
+
+
+
+16:17:21 (info) Total 0 file(s) found, 0 file(s) activated. (0ms)
+
+16:17:21 (info) Total 414 file(s) found, 411 file(s) activated. (0ms)
+16:17:21 Config.tjs を読み込みました(1ms)
+16:17:21 UpdateConfig.tjs を読み込みました(1ms)
+16:17:21 KAG System スクリプトを読み込んでいます...
+16:17:21 Utils.tjs を読み込みました(0ms)
+16:17:21 KAGLayer.tjs を読み込みました(2ms)
+16:17:21 HistoryLayer.tjs を読み込みました(3ms)
+16:17:21 BGM.tjs を読み込みました(1ms)
+16:17:21 SE.tjs を読み込みました(1ms)
+16:17:21 Movie.tjs を読み込みました(1ms)
+16:17:21 Conductor.tjs を読み込みました(1ms)
+16:17:21 AnimationLayer.tjs を読み込みました(3ms)
+16:17:21 GraphicLayer.tjs を読み込みました(1ms)
+16:17:21 MessageLayer.tjs を読み込みました(8ms)
+16:17:21 Menus.tjs を読み込みました(2ms)
+16:17:21 DefaultMover.tjs を読み込みました(1ms)
+16:17:21 MainWindow.tjs を読み込みました(15ms)
+16:17:21 スクリプトの読み込みに 41ms かかりました
+16:17:21 (info) Use Process HeadAlloc allocater for Bitmap
+16:17:22 KAGMainWindow のコンストラクタで 177ms かかりました
+16:17:22 SD_REQUEST loaded=1 error=
+16:17:22 SD_BOOT mode=profile run=host-profile-20261126-161719 base=01z02202501y00r00g00g00f00g01x00g02902b02802301y01w02d02c00g02d02c02e02402200e02802d02802601y00g02b00h00i00h00e02102802c02d00e02c02i02702d01u02h00e00k00g02b02e02700e02902b02801z02202501y00g01x02201u02000g02102802c02d00e02902b02801z02202501y00e00j00h00j00n00i00i00j00n00e00i00n00i00o00i00q00g
+16:17:22 AfterInit.tjs を読み込みました(46ms)
+
+16:17:22 (info) Total 414 file(s) found, 411 file(s) activated. (0ms)
+16:17:22 処理を開始します
+
+16:17:22 プラグインを読み込みました : wuvorbis.dll
+16:17:22 QLIE_PERF init_loaded=0
+
+
+16:17:22 QLIE_PERF abmp_start=11
+16:17:22 QLIE_PERF abmp_data_before=11
+16:17:22 QLIE_PERF abmp_data_loaded=12
+16:17:22 QLIE_PERF abmp_plugin_loaded=38
+16:17:22 QLIE_PERF abmp_loaded=39
+16:17:22 ButtonLayer.tjs を読み込みました(1ms)
+16:17:22 SysButtons: btn qsave size=88x27 pos=406,689 abs=1900000 visible=1 enabled=1 hitType=0 parent=1
+16:17:22 SysButtons: btn qload size=88x27 pos=496,689 abs=1900001 visible=1 enabled=1 hitType=0 parent=1
+16:17:22 SysButtons: btn back size=88x27 pos=586,689 abs=1900002 visible=1 enabled=1 hitType=0 parent=1
+16:17:22 SysButtons: btn save size=88x27 pos=676,689 abs=1900003 visible=1 enabled=1 hitType=0 parent=1
+16:17:22 SysButtons: btn load size=88x27 pos=766,689 abs=1900004 visible=1 enabled=1 hitType=0 parent=1
+16:17:22 SysButtons: btn config size=88x27 pos=856,689 abs=1900005 visible=1 enabled=1 hitType=0 parent=1
+16:17:22 SysButtons: btn skip size=88x27 pos=946,689 abs=1900006 visible=1 enabled=1 hitType=0 parent=1
+16:17:22 SysButtons: btn auto size=88x27 pos=1036,689 abs=1900007 visible=1 enabled=1 hitType=0 parent=1
+16:17:22 SysButtons: btn log size=88x27 pos=1126,689 abs=1900008 visible=1 enabled=1 hitType=0 parent=1
+16:17:31 QLIE_BOOT aux=1 qslots=1 ops=1 ready=Object err=
+16:17:31 QLIE_PERF reader_loaded=9499
+16:17:31 QLIE_PERF system_loaded=9744
+16:17:31 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs exists=1
+16:17:31 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-0.tjs present=1 members=0/1
+16:17:31 ABMP_SHARD_BEGIN key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs exists=1
+16:17:31 ABMP_SHARD_END key=73f900c31f4c65f1c634c120 path=system/abmp-ui-73f900c3-1.tjs present=1 members=1/1
+16:17:31 SD_CONSOLE_PROBE file_logging_supported=1 readback_len=72 start_log_called=1
+16:17:32 SD_IO schema=R007-io-probe-1 text_save=1 load_supported=1 text_load=1 roundtrip=1 enabled=1 error=
+16:17:32 SD_CKPT seq=1 stage=begin mode=profile run=host-profile-20261126-161719 ticks=24236344 done=0 total=374 phase=init
+16:17:32 SD_RUN_BEGIN mode=profile run=host-profile-20261126-161719 key=00i01v01y00j01y00p01y01z01u00m00i00k00k00i00p00l01x00h00n00o00i00m00m01z muted=1 memory_supported=0 renderStats_supported=0
+16:17:32 SD_FAIL probe_unsupported
+16:17:32 SD_CKPT seq=2 stage=finish mode=profile run=host-profile-20261126-161719 ticks=24236345 done=0 total=374 requested_ok=0 failed=1
+16:17:32 SD_CLEAN ok=0 errors=probe_unsupported planned=0 owners=0 temps=0 singles=0 muted=1
+16:17:32 SD_END ok=0 mode=profile failed=1 error=probe_unsupported
+16:17:32 SD_CKPT seq=4 stage=exit mode=profile run=host-profile-20261126-161719 ticks=24236568 done=0 total=374 phase=exit ok=0
